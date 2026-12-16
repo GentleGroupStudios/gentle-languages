@@ -1,0 +1,169 @@
+{
+  "id": "de-a1-d-im-cafe",
+  "targetLanguage": "de",
+  "level": "A1",
+  "status": "draft",
+  "genre": "dialogue",
+  "title": {
+    "en": "At the café",
+    "tr": "Kafede",
+    "bs": "U kafiću",
+    "de": "Im Café"
+  },
+  "context": {
+    "en": "Lena and Tom order in a café. The waiter uses Sie (formal).",
+    "tr": "Lena ve Tom bir kafede sipariş veriyor. Garson Sie (resmî) kullanıyor.",
+    "bs": "Lena i Tom naručuju u kafiću. Konobar koristi Sie (formalno)."
+  },
+  "lines": [
+    {
+      "speaker": "Kellner",
+      "t": "Guten Tag! Was möchten Sie trinken?",
+      "translations": {
+        "en": "Good afternoon! What would you like to drink?",
+        "tr": "İyi günler! Ne içmek istersiniz?",
+        "bs": "Dobar dan! Šta želite piti?"
+      }
+    },
+    {
+      "speaker": "Lena",
+      "t": "Ich nehme einen Kaffee mit Milch, bitte.",
+      "translations": {
+        "en": "I'll have a coffee with milk, please.",
+        "tr": "Sütlü bir kahve alayım, lütfen.",
+        "bs": "Uzet ću kafu s mlijekom, molim."
+      }
+    },
+    {
+      "speaker": "Tom",
+      "t": "Und ich möchte einen Tee.",
+      "translations": {
+        "en": "And I would like a tea.",
+        "tr": "Ben de bir çay istiyorum.",
+        "bs": "A ja bih čaj."
+      }
+    },
+    {
+      "speaker": "Kellner",
+      "t": "Möchten Sie auch etwas essen?",
+      "translations": {
+        "en": "Would you like something to eat too?",
+        "tr": "Bir şey de yemek ister misiniz?",
+        "bs": "Želite li i nešto jesti?"
+      }
+    },
+    {
+      "speaker": "Lena",
+      "t": "Ja, ein Stück Apfelkuchen, bitte.",
+      "translations": {
+        "en": "Yes, a piece of apple cake, please.",
+        "tr": "Evet, bir dilim elmalı kek, lütfen.",
+        "bs": "Da, komad pite od jabuka, molim."
+      }
+    },
+    {
+      "speaker": "Tom",
+      "t": "Für mich nichts, danke.",
+      "translations": {
+        "en": "Nothing for me, thanks.",
+        "tr": "Bana bir şey yok, teşekkürler.",
+        "bs": "Za mene ništa, hvala."
+      }
+    },
+    {
+      "speaker": "Lena",
+      "t": "Die Rechnung, bitte. Zusammen.",
+      "translations": {
+        "en": "The bill, please. Together.",
+        "tr": "Hesap lütfen. Birlikte.",
+        "bs": "Račun, molim. Zajedno."
+      }
+    },
+    {
+      "speaker": "Kellner",
+      "t": "Das macht 9,80 Euro.",
+      "translations": {
+        "en": "That comes to 9.80 euros.",
+        "tr": "Toplam 9,80 avro.",
+        "bs": "To je 9,80 eura."
+      }
+    },
+    {
+      "speaker": "Lena",
+      "t": "10 Euro. Stimmt so.",
+      "translations": {
+        "en": "10 euros. Keep the change.",
+        "tr": "10 avro. Üstü kalsın.",
+        "bs": "10 eura. U redu je tako."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "type": "specific_information",
+      "question": {
+        "en": "What does Tom drink?",
+        "tr": "Tom ne içiyor?",
+        "bs": "Šta Tom pije?"
+      },
+      "options": [
+        {
+          "en": "coffee",
+          "tr": "kahve",
+          "bs": "kafu"
+        },
+        {
+          "en": "tea",
+          "tr": "çay",
+          "bs": "čaj"
+        },
+        {
+          "en": "water",
+          "tr": "su",
+          "bs": "vodu"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "type": "true_false",
+      "question": {
+        "en": "Tom eats apple cake.",
+        "tr": "Tom elmalı kek yiyor.",
+        "bs": "Tom jede pitu od jabuka."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "type": "specific_information",
+      "question": {
+        "en": "How much do they pay in total?",
+        "tr": "Toplam ne kadar ödüyorlar?",
+        "bs": "Koliko ukupno plaćaju?"
+      },
+      "options": [
+        "9,80 €",
+        "10 €",
+        "8,90 €"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The bill is 9.80 €; Lena gives 10 € and says \"Stimmt so\" (tip).",
+        "tr": "Hesap 9,80 €; Lena 10 € veriyor ve \"Stimmt so\" diyor (bahşiş).",
+        "bs": "Račun je 9,80 €; Lena daje 10 € i kaže \"Stimmt so\" (napojnica)."
+      }
+    }
+  ]
+}

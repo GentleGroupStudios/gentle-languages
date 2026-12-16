@@ -1,0 +1,295 @@
+{
+  "id": "en-a1-c12-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Wiederholung: Wochentage, Monate, in/on/at, Datum, Verabredungen.",
+    "tr": "Tekrar: günler, aylar, in/on/at, tarih, buluşmalar.",
+    "bs": "Ponavljanje: dani, mjeseci, in/on/at, datumi, dogovori."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-calendar",
+      "t": "calendar",
+      "pos": "noun",
+      "ipa": "/ˈkæləndɚ/",
+      "translations": {
+        "de": [
+          "Kalender"
+        ],
+        "tr": [
+          "takvim"
+        ],
+        "bs": [
+          "kalendar"
+        ]
+      },
+      "example": {
+        "t": "Check your calendar.",
+        "translations": {
+          "de": "Schau in deinen Kalender.",
+          "tr": "Takvimine bak.",
+          "bs": "Pogledaj u kalendar."
+        }
+      },
+      "register": "neutral",
+      "topic": "time"
+    },
+    {
+      "id": "en-v-noon",
+      "t": "noon",
+      "pos": "noun",
+      "ipa": "/nun/",
+      "translations": {
+        "de": [
+          "Mittag (12 Uhr)"
+        ],
+        "tr": [
+          "öğle (saat 12)"
+        ],
+        "bs": [
+          "podne"
+        ]
+      },
+      "example": {
+        "t": "Let's meet at noon.",
+        "translations": {
+          "de": "Treffen wir uns um zwölf Uhr mittags.",
+          "tr": "Öğlen buluşalım.",
+          "bs": "Nađimo se u podne."
+        }
+      },
+      "register": "neutral",
+      "topic": "time"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-monday",
+    "en-v-friday",
+    "en-v-saturday",
+    "en-v-sunday",
+    "en-v-week",
+    "en-v-month",
+    "en-v-january",
+    "en-v-june",
+    "en-v-july",
+    "en-v-december",
+    "en-v-morning",
+    "en-v-evening",
+    "en-v-night",
+    "en-v-year",
+    "en-v-date",
+    "en-v-birthday",
+    "en-v-first",
+    "en-v-holiday",
+    "en-v-vacation",
+    "en-v-party",
+    "en-v-when",
+    "en-v-next",
+    "en-v-tomorrow",
+    "en-v-tonight",
+    "en-v-weekend"
+  ],
+  "sentences": [
+    {
+      "t": "Let's meet at noon on Sunday.",
+      "translations": {
+        "de": [
+          "Lass uns am Sonntag um zwölf treffen."
+        ],
+        "tr": [
+          "Pazar günü öğlen buluşalım."
+        ],
+        "bs": [
+          "Nađimo se u nedjelju u podne."
+        ]
+      },
+      "focus": "noon"
+    },
+    {
+      "t": "The date is in my calendar.",
+      "translations": {
+        "de": [
+          "Das Datum steht in meinem Kalender."
+        ],
+        "tr": [
+          "Tarih takvimimde yazılı."
+        ],
+        "bs": [
+          "Datum je u mom kalendaru."
+        ]
+      },
+      "focus": "calendar"
+    },
+    {
+      "t": "My birthday is on December 5th. When's yours?",
+      "translations": {
+        "de": [
+          "Ich habe am 5. Dezember Geburtstag. Wann hast du?"
+        ],
+        "tr": [
+          "Doğum günüm 5 Aralık'ta. Seninki ne zaman?"
+        ],
+        "bs": [
+          "Rođendan mi je 5. decembra. Kad je tvoj?"
+        ]
+      },
+      "focus": "December"
+    },
+    {
+      "t": "I don't work on the weekend.",
+      "alt": [
+        "I don't work at the weekend."
+      ],
+      "translations": {
+        "de": [
+          "Am Wochenende arbeite ich nicht."
+        ],
+        "tr": [
+          "Hafta sonu çalışmam."
+        ],
+        "bs": [
+          "Vikendom ne radim."
+        ]
+      },
+      "focus": "weekend"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Emma's party is ___ Saturday, May 14th, ___ 8 ___ the evening.",
+      "translation": {
+        "de": "Emmas Party ist am Samstag, dem 14. Mai, um 8 Uhr abends.",
+        "tr": "Emma'nın partisi 14 Mayıs cumartesi akşam saat 8'de.",
+        "bs": "Emmina žurka je u subotu, 14. maja, u 8 uveče."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "on"
+          ],
+          "options": [
+            "on",
+            "in",
+            "at"
+          ]
+        },
+        {
+          "answers": [
+            "at"
+          ],
+          "options": [
+            "on",
+            "in",
+            "at"
+          ]
+        },
+        {
+          "answers": [
+            "in"
+          ],
+          "options": [
+            "on",
+            "in",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "short_reading",
+      "question": {
+        "de": "Wann ist Sams Prüfung?",
+        "tr": "Sam'in sınavı ne zaman?",
+        "bs": "Kad je Samov ispit?"
+      },
+      "passage": "Hi Sam! Don't forget: the exam is on Thursday at 9 a.m., not on Tuesday. Good luck! Ms. Clark",
+      "options": [
+        {
+          "de": "am Donnerstag um 9 Uhr",
+          "tr": "perşembe saat 9'da",
+          "bs": "u četvrtak u 9"
+        },
+        {
+          "de": "am Dienstag um 9 Uhr",
+          "tr": "salı saat 9'da",
+          "bs": "u utorak u 9"
+        },
+        {
+          "de": "am Donnerstagabend",
+          "tr": "perşembe akşamı",
+          "bs": "u četvrtak uveče"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "'The exam is on Thursday at 9 a.m.'",
+        "tr": "'The exam is on Thursday at 9 a.m.'",
+        "bs": "'The exam is on Thursday at 9 a.m.'"
+      }
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "de": "Bilde den Satz.",
+        "tr": "Cümleyi kurun.",
+        "bs": "Složite rečenicu."
+      },
+      "items": [
+        "My",
+        "birthday",
+        "is",
+        "on",
+        "March",
+        "3rd"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "de": "Übersetze: Ich habe im September Geburtstag.",
+        "tr": "Çevirin: Doğum günüm eylülde.",
+        "bs": "Prevedite: Rođendan mi je u septembru."
+      },
+      "answers": [
+        "My birthday is in September."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "de": "Lade eine Freundin zu deiner Geburtstagsparty ein. Schreib den Tag, das Datum und die Uhrzeit.",
+        "tr": "Bir arkadaşınızı doğum günü partinize davet edin. Günü, tarihi ve saati yazın.",
+        "bs": "Pozovite prijateljicu na rođendansku žurku. Napišite dan, datum i sat."
+      },
+      "minWords": 15,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Hi Nina! My birthday party is on Saturday, June 21st, at 7 in the evening at my house. Can you come? Love, Mia",
+      "checklist": [
+        {
+          "de": "on + Tag/Datum, at + Uhrzeit, in the evening",
+          "tr": "on + gün/tarih, at + saat, in the evening",
+          "bs": "on + dan/datum, at + sat, in the evening"
+        },
+        {
+          "de": "Großschreibung von Tagen und Monaten",
+          "tr": "gün ve ay adlarında büyük harf",
+          "bs": "veliko slovo za dane i mjesece"
+        }
+      ]
+    }
+  ]
+}

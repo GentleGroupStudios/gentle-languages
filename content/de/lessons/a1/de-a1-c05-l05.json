@@ -1,0 +1,246 @@
+{
+  "id": "de-a1-c05-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A German address: street + house number, then postcode + city. Email addresses: \"at\" is \"ät\", \".\" is \"Punkt\".",
+    "tr": "Almanca adres: sokak + kapı numarası, sonra posta kodu + şehir. E-posta adreslerinde \"@\" \"ät\", \".\" \"Punkt\" diye okunur.",
+    "bs": "Njemačka adresa: ulica + kućni broj, zatim poštanski broj + grad. U e-mail adresama \"@\" se čita \"ät\", a \".\" \"Punkt\"."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-adresse",
+      "t": "Adresse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Adressen",
+      "translations": {
+        "en": [
+          "address"
+        ],
+        "tr": [
+          "adres"
+        ],
+        "bs": [
+          "adresa"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hausnummer",
+      "t": "Hausnummer",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Hausnummern",
+      "translations": {
+        "en": [
+          "house number"
+        ],
+        "tr": [
+          "kapı numarası",
+          "bina numarası"
+        ],
+        "bs": [
+          "kućni broj"
+        ]
+      }
+    },
+    {
+      "id": "de-v-postleitzahl",
+      "t": "Postleitzahl",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Postleitzahlen",
+      "translations": {
+        "en": [
+          "zip code",
+          "postcode",
+          "postal code"
+        ],
+        "tr": [
+          "posta kodu"
+        ],
+        "bs": [
+          "poštanski broj"
+        ]
+      }
+    },
+    {
+      "id": "de-v-e-mail",
+      "t": "E-Mail",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die E-Mails",
+      "translations": {
+        "en": [
+          "email",
+          "e-mail"
+        ],
+        "tr": [
+          "e-posta",
+          "e-mail"
+        ],
+        "bs": [
+          "e-mail",
+          "imejl"
+        ]
+      }
+    },
+    {
+      "id": "de-v-punkt",
+      "t": "Punkt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Punkte",
+      "translations": {
+        "en": [
+          "dot",
+          "point",
+          "full stop"
+        ],
+        "tr": [
+          "nokta"
+        ],
+        "bs": [
+          "tačka"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-strasse",
+    "de-v-stadt",
+    "de-v-wohnort"
+  ],
+  "sentences": [
+    {
+      "t": "Meine Adresse ist Lindenstraße 12, 50674 Köln.",
+      "translations": {
+        "en": [
+          "My address is Lindenstraße 12, 50674 Cologne."
+        ],
+        "tr": [
+          "Adresim Lindenstraße 12, 50674 Köln."
+        ],
+        "bs": [
+          "Moja adresa je Lindenstraße 12, 50674 Köln."
+        ]
+      },
+      "focus": "Adresse",
+      "noOrder": true
+    },
+    {
+      "t": "Wie ist die Hausnummer?",
+      "translations": {
+        "en": [
+          "What is the house number?"
+        ],
+        "tr": [
+          "Kapı numarası kaç?"
+        ],
+        "bs": [
+          "Koji je kućni broj?"
+        ]
+      },
+      "focus": "Hausnummer"
+    },
+    {
+      "t": "Die Postleitzahl ist 80331.",
+      "translations": {
+        "en": [
+          "The zip code is 80331.",
+          "The postcode is 80331."
+        ],
+        "tr": [
+          "Posta kodu 80331."
+        ],
+        "bs": [
+          "Poštanski broj je 80331."
+        ]
+      },
+      "focus": "Postleitzahl"
+    },
+    {
+      "t": "Meine E-Mail-Adresse ist lena.fischer@post.de.",
+      "translations": {
+        "en": [
+          "My email address is lena.fischer@post.de."
+        ],
+        "tr": [
+          "E-posta adresim lena.fischer@post.de."
+        ],
+        "bs": [
+          "Moja e-mail adresa je lena.fischer@post.de."
+        ]
+      },
+      "focus": "E-Mail",
+      "noOrder": true
+    },
+    {
+      "t": "Lena Punkt Fischer ät post Punkt de.",
+      "translations": {
+        "en": [
+          "Lena dot Fischer at post dot de."
+        ],
+        "tr": [
+          "Lena nokta Fischer et post nokta de."
+        ],
+        "bs": [
+          "Lena tačka Fischer et post tačka de."
+        ]
+      },
+      "focus": "Punkt",
+      "noOrder": true
+    }
+  ],
+  "culturalNote": {
+    "en": "In Germany the house number comes after the street name (Hauptstraße 5), and the postcode comes before the city (10115 Berlin). Austria and Switzerland use four-digit postcodes.",
+    "tr": "Almanya'da kapı numarası sokak adından sonra gelir (Hauptstraße 5), posta kodu ise şehirden önce (10115 Berlin). Avusturya ve İsviçre'de posta kodları dört hanelidir.",
+    "bs": "U Njemačkoj kućni broj dolazi iza naziva ulice (Hauptstraße 5), a poštanski broj ispred grada (10115 Berlin). Austrija i Švicarska imaju četverocifrene poštanske brojeve."
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Hauptstraße",
+        "7",
+        "10115",
+        "Berlin"
+      ],
+      "question": {
+        "en": "Put the address in the German order.",
+        "tr": "Adresi Almanca sıraya göre dizin.",
+        "bs": "Poredajte adresu po njemačkom redoslijedu."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "\"80331\" in \"80331 München\" is the …",
+        "tr": "\"80331 München\" ifadesindeki \"80331\" nedir?",
+        "bs": "\"80331\" u \"80331 München\" je …"
+      },
+      "options": [
+        "Postleitzahl",
+        "Hausnummer",
+        "Telefonnummer"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "How do you say \"@\" when you spell an email address in German?",
+        "tr": "Almancada e-posta adresini söylerken \"@\" nasıl okunur?",
+        "bs": "Kako se na njemačkom izgovara \"@\" u e-mail adresi?"
+      },
+      "answers": [
+        "ät",
+        "at"
+      ]
+    }
+  ]
+}

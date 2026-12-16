@@ -1,0 +1,251 @@
+{
+  "id": "bs-a1-c11-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read an invitation and find the date, time and place.",
+    "de": "Lies eine Einladung und finde Datum, Uhrzeit und Ort.",
+    "tr": "Bir davetiyeyi okuyun; tarihi, saati ve yeri bulun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pozivnica",
+      "t": "pozivnica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "pozivnice",
+      "translations": {
+        "en": [
+          "invitation (card)"
+        ],
+        "de": [
+          "die Einladung(skarte)",
+          "Einladung(skarte)"
+        ],
+        "tr": [
+          "davetiye"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pozvati",
+      "t": "pozvati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pozovem",
+        "3pl": "pozovu",
+        "perfekat-m": "pozvao"
+      },
+      "translations": {
+        "en": [
+          "to invite",
+          "to call"
+        ],
+        "de": [
+          "einladen",
+          "anrufen"
+        ],
+        "tr": [
+          "davet etmek",
+          "çağırmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-doci",
+      "t": "doći",
+      "pos": "verb",
+      "forms": {
+        "1sg": "dođem",
+        "3pl": "dođu",
+        "perfekat-m": "došao"
+      },
+      "translations": {
+        "en": [
+          "to come"
+        ],
+        "de": [
+          "kommen"
+        ],
+        "tr": [
+          "gelmek"
+        ]
+      },
+      "notes": {
+        "en": "Perfective; imperfective dolaziti (dolazim). Dođi! = Come!",
+        "de": "Perfektiv; dođi! = komm!",
+        "tr": "Bitmişlik bildirir; dođi! = gel!"
+      }
+    },
+    {
+      "id": "bs-v-vjencanje",
+      "t": "vjenčanje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "vjenčanja",
+      "translations": {
+        "en": [
+          "wedding"
+        ],
+        "de": [
+          "die Hochzeit",
+          "Hochzeit"
+        ],
+        "tr": [
+          "düğün",
+          "nikâh"
+        ]
+      },
+      "notes": {
+        "en": "Also svadba (wedding party).",
+        "de": "Auch svadba.",
+        "tr": "svadba da denir."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-rodjendan",
+    "bs-v-proslava",
+    "bs-v-subota",
+    "bs-v-datum",
+    "bs-v-sretan",
+    "bs-v-poklon"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": {
+      "en": "An invitation",
+      "de": "Eine Einladung",
+      "tr": "Bir davetiye"
+    },
+    "genre": "message",
+    "text": "Draga Anna,\n\npozivam te na proslavu mog tridesetog rođendana!\n\nKad? U subotu, 20. septembra, u 19 sati\nGdje? Restoran „Kod Kenana“, Titova 12, Sarajevo\n\nMolim te, javi mi do petka, 12. septembra, da li dolaziš.\nNe treba poklon — samo dobro raspoloženje!\n\nVidimo se,\nSelma",
+    "translation": {
+      "en": "Dear Anna,\n\nI invite you to my thirtieth birthday party!\n\nWhen? On Saturday, 20 September, at 7 p.m.\nWhere? Restaurant “Kod Kenana”, Titova 12, Sarajevo\n\nPlease let me know by Friday, 12 September, whether you are coming.\nNo present needed — just a good mood!\n\nSee you,\nSelma",
+      "de": "Liebe Anna,\n\nich lade dich zur Feier meines dreißigsten Geburtstags ein!\n\nWann? Am Samstag, dem 20. September, um 19 Uhr\nWo? Restaurant „Kod Kenana“, Titova 12, Sarajevo\n\nBitte sag mir bis Freitag, den 12. September, ob du kommst.\nKein Geschenk nötig — nur gute Laune!\n\nBis dann,\nSelma",
+      "tr": "Sevgili Anna,\n\nseni otuzuncu doğum günü kutlamama davet ediyorum!\n\nNe zaman? 20 eylül cumartesi, saat 19.00’da\nNerede? “Kod Kenana” Restoranı, Titova 12, Saraybosna\n\nLütfen 12 eylül cumaya kadar gelip gelmeyeceğini bana bildir.\nHediye gerekmez — sadece iyi bir ruh hâli!\n\nGörüşmek üzere,\nSelma"
+    },
+    "glossary": [
+      {
+        "t": "javiti",
+        "translations": {
+          "en": "to let know",
+          "de": "Bescheid sagen",
+          "tr": "haber vermek"
+        }
+      },
+      {
+        "t": "raspoloženje",
+        "translations": {
+          "en": "mood",
+          "de": "Laune",
+          "tr": "ruh hâli"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "When is the party?",
+          "de": "Wann ist die Feier?",
+          "tr": "Kutlama ne zaman?"
+        },
+        "options": [
+          {
+            "en": "Saturday, 20 September",
+            "de": "Samstag, 20. September",
+            "tr": "20 eylül cumartesi"
+          },
+          {
+            "en": "Friday, 12 September",
+            "de": "Freitag, 12. September",
+            "tr": "12 eylül cuma"
+          },
+          {
+            "en": "Sunday, 30 September",
+            "de": "Sonntag, 30. September",
+            "tr": "30 eylül pazar"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "How old will Selma be?",
+          "de": "Wie alt wird Selma?",
+          "tr": "Selma kaç yaşına giriyor?"
+        },
+        "options": [
+          "30",
+          "20",
+          "19"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What should Anna do by 12 September?",
+          "de": "Was soll Anna bis zum 12. September tun?",
+          "tr": "Anna 12 eylüle kadar ne yapmalı?"
+        },
+        "options": [
+          {
+            "en": "say if she is coming",
+            "de": "Bescheid sagen, ob sie kommt",
+            "tr": "gelip gelmeyeceğini söylemeli"
+          },
+          {
+            "en": "buy a present",
+            "de": "ein Geschenk kaufen",
+            "tr": "hediye almalı"
+          },
+          {
+            "en": "book the restaurant",
+            "de": "das Restaurant reservieren",
+            "tr": "restoranı ayırtmalı"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a short reply to Selma: say thank you and whether you are coming.",
+        "de": "Schreib Selma eine kurze Antwort: bedanke dich und sag, ob du kommst.",
+        "tr": "Selma’ya kısa bir cevap yazın: teşekkür edin ve gelip gelmeyeceğinizi söyleyin."
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Draga Selma, hvala puno na pozivu! Naravno da dolazim u subotu. Vidimo se 20. septembra u 19 sati! Anna",
+      "checklist": [
+        {
+          "en": "I thanked Selma",
+          "de": "Ich habe mich bedankt",
+          "tr": "Teşekkür ettim"
+        },
+        {
+          "en": "I mentioned the day or date",
+          "de": "Ich habe Tag oder Datum genannt",
+          "tr": "Günü veya tarihi belirttim"
+        },
+        {
+          "en": "I used a greeting and a closing",
+          "de": "Ich habe Anrede und Gruß verwendet",
+          "tr": "Hitap ve kapanış kullandım"
+        }
+      ]
+    }
+  ]
+}

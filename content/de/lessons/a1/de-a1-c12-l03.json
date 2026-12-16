@@ -1,0 +1,295 @@
+{
+  "id": "de-a1-c12-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Announcements, timetables and the media use the 24-hour clock: 17:45 = siebzehn Uhr fünfundvierzig.",
+    "tr": "Anonslar, tarifeler ve medya 24 saat sistemini kullanır: 17:45 = siebzehn Uhr fünfundvierzig.",
+    "bs": "Obavještenja, redovi vožnje i mediji koriste 24-satni format: 17:45 = siebzehn Uhr fünfundvierzig."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-zug",
+      "t": "Zug",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Züge",
+      "translations": {
+        "en": [
+          "train"
+        ],
+        "tr": [
+          "tren"
+        ],
+        "bs": [
+          "voz"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fahren",
+      "t": "fahren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fährt",
+        "perfect": "ist gefahren"
+      },
+      "translations": {
+        "en": [
+          "to go (by vehicle)",
+          "to drive",
+          "to leave"
+        ],
+        "tr": [
+          "gitmek (araçla)",
+          "araba sürmek",
+          "kalkmak"
+        ],
+        "bs": [
+          "voziti",
+          "ići (vozilom)",
+          "polaziti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gleis",
+      "t": "Gleis",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gleise",
+      "translations": {
+        "en": [
+          "platform",
+          "track"
+        ],
+        "tr": [
+          "peron"
+        ],
+        "bs": [
+          "peron",
+          "kolosijek"
+        ]
+      }
+    },
+    {
+      "id": "de-v-abfahrt",
+      "t": "Abfahrt",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Abfahrten",
+      "translations": {
+        "en": [
+          "departure"
+        ],
+        "tr": [
+          "kalkış"
+        ],
+        "bs": [
+          "polazak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verspaetung",
+      "t": "Verspätung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Verspätungen",
+      "translations": {
+        "en": [
+          "delay"
+        ],
+        "tr": [
+          "rötar",
+          "gecikme"
+        ],
+        "bs": [
+          "kašnjenje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-uhr",
+    "de-v-minute",
+    "de-v-spaet"
+  ],
+  "sentences": [
+    {
+      "t": "Der Zug fährt um 17:45 Uhr.",
+      "translations": {
+        "en": [
+          "The train leaves at 17:45.",
+          "The train departs at 5:45 p.m."
+        ],
+        "tr": [
+          "Tren saat 17.45'te kalkıyor."
+        ],
+        "bs": [
+          "Voz polazi u 17:45."
+        ]
+      },
+      "focus": "fährt"
+    },
+    {
+      "t": "Der Zug nach Hamburg fährt von Gleis drei.",
+      "translations": {
+        "en": [
+          "The train to Hamburg leaves from platform three.",
+          "The train to Hamburg departs from track three."
+        ],
+        "tr": [
+          "Hamburg treni üç numaralı perondan kalkıyor."
+        ],
+        "bs": [
+          "Voz za Hamburg polazi s perona tri."
+        ]
+      },
+      "focus": "Gleis"
+    },
+    {
+      "t": "Die Abfahrt ist um neun Uhr zehn.",
+      "translations": {
+        "en": [
+          "The departure is at 9:10.",
+          "Departure is at ten past nine."
+        ],
+        "tr": [
+          "Kalkış saat dokuzu on geçe."
+        ],
+        "bs": [
+          "Polazak je u devet i deset."
+        ]
+      },
+      "focus": "Abfahrt"
+    },
+    {
+      "t": "Der Zug hat zwanzig Minuten Verspätung.",
+      "translations": {
+        "en": [
+          "The train is twenty minutes late.",
+          "The train has a twenty-minute delay."
+        ],
+        "tr": [
+          "Trenin yirmi dakika rötarı var."
+        ],
+        "bs": [
+          "Voz kasni dvadeset minuta."
+        ]
+      },
+      "focus": "Verspätung"
+    },
+    {
+      "t": "Fährst du mit dem Zug?",
+      "translations": {
+        "en": [
+          "Are you going by train?"
+        ],
+        "tr": [
+          "Trenle mi gidiyorsun?"
+        ],
+        "bs": [
+          "Ideš li vozom?"
+        ]
+      },
+      "focus": "Fährst",
+      "register": "informal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Announcement at the station",
+      "tr": "İstasyonda anons",
+      "bs": "Obavještenje na stanici"
+    },
+    "context": {
+      "en": "Emre is at Köln Hauptbahnhof.",
+      "tr": "Emre Köln Merkez Garı'nda.",
+      "bs": "Emre je na glavnoj stanici u Kölnu."
+    },
+    "lines": [
+      {
+        "speaker": "Durchsage",
+        "t": "Gleis 7: Der ICE nach München, Abfahrt 17:45 Uhr, hat heute circa fünfzehn Minuten Verspätung.",
+        "translations": {
+          "en": "Platform 7: The ICE to Munich, departure 17:45, is about fifteen minutes late today.",
+          "tr": "Peron 7: Saat 17.45'te kalkacak olan Münih ICE treninin bugün yaklaşık on beş dakika rötarı var.",
+          "bs": "Peron 7: ICE za München, polazak u 17:45, danas kasni oko petnaest minuta."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Entschuldigung, fährt der Zug nach München von Gleis sieben?",
+        "translations": {
+          "en": "Excuse me, does the train to Munich leave from platform seven?",
+          "tr": "Affedersiniz, Münih treni yedi numaralı perondan mı kalkıyor?",
+          "bs": "Izvinite, polazi li voz za München s perona sedam?"
+        }
+      },
+      {
+        "speaker": "Frau",
+        "t": "Ja, aber er hat Verspätung. Er fährt erst um 18 Uhr.",
+        "translations": {
+          "en": "Yes, but it's delayed. It only leaves at six.",
+          "tr": "Evet ama rötarı var. Ancak saat 18.00'de kalkıyor.",
+          "bs": "Da, ali kasni. Polazi tek u 18 sati."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Oh nein! Dann trinke ich noch einen Kaffee. Danke!",
+        "translations": {
+          "en": "Oh no! Then I'll have another coffee. Thanks!",
+          "tr": "Olamaz! O zaman bir kahve daha içeyim. Teşekkürler!",
+          "bs": "O ne! Onda ću popiti još jednu kafu. Hvala!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where is the train going?",
+        "tr": "Tren nereye gidiyor?",
+        "bs": "Kamo ide voz?"
+      },
+      "options": [
+        "München",
+        "Hamburg",
+        "Köln"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When does the train actually leave?",
+        "tr": "Tren aslında saat kaçta kalkıyor?",
+        "bs": "Kada voz zaista polazi?"
+      },
+      "options": [
+        "18:00",
+        "17:45",
+        "17:15"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the time in digits.",
+        "tr": "Dinleyin ve saati rakamla yazın.",
+        "bs": "Slušajte i napišite vrijeme brojkama."
+      },
+      "answers": [
+        "21:35"
+      ],
+      "audioText": "Abfahrt einundzwanzig Uhr fünfunddreißig"
+    }
+  ]
+}

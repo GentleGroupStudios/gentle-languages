@@ -1,0 +1,339 @@
+{
+  "id": "bs-a1-c11-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dates use ordinal numbers: prvi maj (1 May), peti juni. In writing: 1. 5. or 1. maj.",
+    "de": "Daten mit Ordnungszahlen: prvi maj, peti juni. Schriftlich: 1. 5. oder 1. maj.",
+    "tr": "Tarihler sıra sayılarıyla: prvi maj, peti juni. Yazıda: 1. 5. ya da 1. maj."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-prvi",
+      "t": "prvi",
+      "pos": "numeral",
+      "forms": {
+        "f": "prva",
+        "n": "prvo"
+      },
+      "translations": {
+        "en": [
+          "first"
+        ],
+        "de": [
+          "erster"
+        ],
+        "tr": [
+          "birinci"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-drugi",
+      "t": "drugi",
+      "pos": "numeral",
+      "forms": {
+        "f": "druga",
+        "n": "drugo"
+      },
+      "translations": {
+        "en": [
+          "second",
+          "other"
+        ],
+        "de": [
+          "zweiter",
+          "anderer"
+        ],
+        "tr": [
+          "ikinci",
+          "diğer"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-treci",
+      "t": "treći",
+      "pos": "numeral",
+      "forms": {
+        "f": "treća",
+        "n": "treće"
+      },
+      "translations": {
+        "en": [
+          "third"
+        ],
+        "de": [
+          "dritter"
+        ],
+        "tr": [
+          "üçüncü"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-cetvrti",
+      "t": "četvrti",
+      "pos": "numeral",
+      "forms": {
+        "f": "četvrta",
+        "n": "četvrto"
+      },
+      "translations": {
+        "en": [
+          "fourth"
+        ],
+        "de": [
+          "vierter"
+        ],
+        "tr": [
+          "dördüncü"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-peti",
+      "t": "peti",
+      "pos": "numeral",
+      "forms": {
+        "f": "peta",
+        "n": "peto"
+      },
+      "translations": {
+        "en": [
+          "fifth"
+        ],
+        "de": [
+          "fünfter"
+        ],
+        "tr": [
+          "beşinci"
+        ]
+      },
+      "notes": {
+        "en": "Others: šesti, sedmi, osmi, deveti, deseti, jedanaesti, dvadeseti, trideseti, dvadeset prvi …",
+        "de": "Weitere: šesti, sedmi … dvadeset prvi.",
+        "tr": "Diğerleri: šesti, sedmi … dvadeset prvi."
+      }
+    },
+    {
+      "id": "bs-v-datum",
+      "t": "datum",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "datumi",
+      "translations": {
+        "en": [
+          "date"
+        ],
+        "de": [
+          "das Datum",
+          "Datum"
+        ],
+        "tr": [
+          "tarih"
+        ]
+      },
+      "example": {
+        "t": "Koji je danas datum?",
+        "translations": {
+          "en": "What’s the date today?",
+          "de": "Welches Datum ist heute?",
+          "tr": "Bugün ayın kaçı?"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-januar",
+    "bs-v-maj",
+    "bs-v-juni",
+    "bs-v-decembar",
+    "bs-v-jedan",
+    "bs-v-dva",
+    "bs-v-tri",
+    "bs-v-pet"
+  ],
+  "sentences": [
+    {
+      "t": "Danas je prvi maj.",
+      "translations": {
+        "en": [
+          "Today is the first of May."
+        ],
+        "de": [
+          "Heute ist der erste Mai."
+        ],
+        "tr": [
+          "Bugün bir mayıs."
+        ]
+      },
+      "focus": "prvi"
+    },
+    {
+      "t": "Koji je danas datum?",
+      "translations": {
+        "en": [
+          "What’s the date today?",
+          "What's the date today?"
+        ],
+        "de": [
+          "Welches Datum ist heute?"
+        ],
+        "tr": [
+          "Bugün ayın kaçı?"
+        ]
+      },
+      "focus": "datum"
+    },
+    {
+      "t": "Danas je dvadeset treći oktobar.",
+      "translations": {
+        "en": [
+          "Today is the twenty-third of October."
+        ],
+        "de": [
+          "Heute ist der dreiundzwanzigste Oktober."
+        ],
+        "tr": [
+          "Bugün 23 ekim."
+        ]
+      },
+      "focus": "treći"
+    },
+    {
+      "t": "Rođendan mi je petog juna.",
+      "translations": {
+        "en": [
+          "My birthday is on the fifth of June."
+        ],
+        "de": [
+          "Mein Geburtstag ist am fünften Juni."
+        ],
+        "tr": [
+          "Doğum günüm beş haziranda."
+        ]
+      },
+      "focus": "petog juna"
+    },
+    {
+      "t": "Moja kancelarija je na drugom spratu.",
+      "translations": {
+        "en": [
+          "My office is on the second floor."
+        ],
+        "de": [
+          "Mein Büro ist im zweiten Stock."
+        ],
+        "tr": [
+          "Ofisim ikinci katta."
+        ]
+      },
+      "focus": "drugom"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-ordinal-numbers-dates",
+    "summary": {
+      "en": "Ordinals are adjectives: prvi/prva/prvo, drugi, treći, četvrti, peti, šesti, sedmi, osmi, deveti, deseti … dvadeseti, dvadeset prvi. Date (what is it?): nominative – Danas je prvi maj. Date (when?): genitive – petog juna, prvog maja. In writing a full stop marks an ordinal: 5. juni, 5. 6. 2026.",
+      "de": "Ordnungszahlen sind Adjektive. Datum (was?): Nominativ – Danas je prvi maj. Datum (wann?): Genitiv – petog juna. Schriftlich mit Punkt: 5. juni.",
+      "tr": "Sıra sayıları sıfattır. Tarih (ne?): yalın – Danas je prvi maj. Tarih (ne zaman?): tamlayan – petog juna. Yazıda nokta konur: 5. juni."
+    },
+    "examples": [
+      {
+        "t": "Danas je treći mart. Ispit je desetog marta.",
+        "translations": {
+          "en": "Today is the 3rd of March. The exam is on the 10th of March.",
+          "de": "Heute ist der 3. März. Die Prüfung ist am 10. März.",
+          "tr": "Bugün 3 mart. Sınav 10 martta."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "1.",
+          "right": "prvi"
+        },
+        {
+          "left": "2.",
+          "right": "drugi"
+        },
+        {
+          "left": "3.",
+          "right": "treći"
+        },
+        {
+          "left": "4.",
+          "right": "četvrti"
+        },
+        {
+          "left": "5.",
+          "right": "peti"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "“Today is the 2nd of April.”",
+        "de": "„Heute ist der 2. April.“",
+        "tr": "“Bugün 2 nisan.”"
+      },
+      "options": [
+        "Danas je drugi april.",
+        "Danas je dva april.",
+        "Danas je drugog aprila."
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "“Today is …” uses the nominative ordinal.",
+        "de": "„Heute ist …“ mit Nominativ.",
+        "tr": "“Bugün …” yalın sıra sayısıyla."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write the date in numbers (day.month.), e.g. 5.6.",
+        "de": "Schreib das Datum in Ziffern (Tag.Monat.), z. B. 5.6.",
+        "tr": "Tarihi rakamla yazın (gün.ay.), örn. 5.6."
+      },
+      "answers": [
+        "14.2.",
+        "14. 2.",
+        "14.2",
+        "14.02."
+      ],
+      "audioText": "Danas je četrnaesti februar."
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Nova godina je ___ januara.",
+      "translation": {
+        "en": "New Year is on the first of January.",
+        "de": "Neujahr ist am ersten Januar.",
+        "tr": "Yılbaşı bir ocakta."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "prvog"
+          ],
+          "options": [
+            "prvi",
+            "prvog",
+            "prva"
+          ]
+        }
+      ]
+    }
+  ]
+}

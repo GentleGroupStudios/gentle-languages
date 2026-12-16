@@ -1,0 +1,326 @@
+{
+  "id": "de-a2-c08-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Emre wants to buy a new phone. He compares two models with a salesperson.",
+    "tr": "Emre yeni bir telefon almak istiyor. Bir satış elemanıyla iki modeli karşılaştırıyor.",
+    "bs": "Emre želi kupiti novi mobitel. S prodavačicom poredi dva modela."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-akku",
+      "t": "Akku",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Akkus",
+      "translations": {
+        "en": [
+          "battery (rechargeable)"
+        ],
+        "tr": [
+          "pil",
+          "batarya"
+        ],
+        "bs": [
+          "baterija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kamera",
+      "t": "Kamera",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kameras",
+      "translations": {
+        "en": [
+          "camera"
+        ],
+        "tr": [
+          "kamera"
+        ],
+        "bs": [
+          "kamera"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bildschirm",
+      "t": "Bildschirm",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Bildschirme",
+      "translations": {
+        "en": [
+          "screen",
+          "display"
+        ],
+        "tr": [
+          "ekran"
+        ],
+        "bs": [
+          "ekran"
+        ]
+      }
+    },
+    {
+      "id": "de-v-speicher",
+      "t": "Speicher",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Speicher",
+      "translations": {
+        "en": [
+          "storage",
+          "memory"
+        ],
+        "tr": [
+          "hafıza",
+          "depolama"
+        ],
+        "bs": [
+          "memorija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vergleichen",
+      "t": "vergleichen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "vergleicht",
+        "perfect": "hat verglichen"
+      },
+      "translations": {
+        "en": [
+          "to compare"
+        ],
+        "tr": [
+          "karşılaştırmak"
+        ],
+        "bs": [
+          "porediti",
+          "uporediti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-handy",
+    "de-v-besser",
+    "de-v-teuer",
+    "de-v-am-besten"
+  ],
+  "sentences": [
+    {
+      "t": "Der Akku hält zwei Tage.",
+      "translations": {
+        "en": [
+          "The battery lasts two days."
+        ],
+        "tr": [
+          "Pil iki gün dayanıyor."
+        ],
+        "bs": [
+          "Baterija traje dva dana."
+        ]
+      },
+      "focus": "Akku"
+    },
+    {
+      "t": "Die Kamera ist besser als bei meinem alten Handy.",
+      "translations": {
+        "en": [
+          "The camera is better than on my old phone."
+        ],
+        "tr": [
+          "Kamerası eski telefonumunkinden daha iyi."
+        ],
+        "bs": [
+          "Kamera je bolja nego na mom starom mobitelu."
+        ]
+      },
+      "focus": "Kamera"
+    },
+    {
+      "t": "Ich möchte die beiden Modelle vergleichen.",
+      "translations": {
+        "en": [
+          "I'd like to compare the two models."
+        ],
+        "tr": [
+          "İki modeli karşılaştırmak istiyorum."
+        ],
+        "bs": [
+          "Želim uporediti oba modela."
+        ]
+      },
+      "focus": "vergleichen"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Which phone should I buy?",
+      "tr": "Hangi telefonu almalıyım?",
+      "bs": "Koji mobitel da kupim?"
+    },
+    "context": {
+      "en": "An electronics shop in Köln.",
+      "tr": "Köln'de bir elektronik mağazası.",
+      "bs": "Prodavnica elektronike u Kölnu."
+    },
+    "lines": [
+      {
+        "speaker": "Emre",
+        "t": "Entschuldigung, ich suche ein neues Handy. Was ist der Unterschied zwischen diesen beiden?",
+        "translations": {
+          "en": "Excuse me, I'm looking for a new phone. What's the difference between these two?",
+          "tr": "Affedersiniz, yeni bir telefon arıyorum. Bu ikisi arasındaki fark ne?",
+          "bs": "Izvinite, tražim novi mobitel. Koja je razlika između ova dva?"
+        }
+      },
+      {
+        "speaker": "Verkäuferin",
+        "t": "Das Modell X ist neuer und hat eine bessere Kamera. Das Modell S ist älter, aber auch billiger.",
+        "translations": {
+          "en": "Model X is newer and has a better camera. Model S is older, but also cheaper.",
+          "tr": "X modeli daha yeni ve daha iyi bir kamerası var. S modeli daha eski ama daha ucuz.",
+          "bs": "Model X je noviji i ima bolju kameru. Model S je stariji, ali i jeftiniji."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Wie viel billiger?",
+        "translations": {
+          "en": "How much cheaper?",
+          "tr": "Ne kadar daha ucuz?",
+          "bs": "Koliko jeftiniji?"
+        }
+      },
+      {
+        "speaker": "Verkäuferin",
+        "t": "Das S kostet 399 Euro, das X 649 Euro.",
+        "translations": {
+          "en": "The S costs 399 euros, the X 649 euros.",
+          "tr": "S 399 euro, X 649 euro.",
+          "bs": "S košta 399 eura, X 649 eura."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Und der Akku? Ich telefoniere viel und brauche einen guten Akku.",
+        "translations": {
+          "en": "And the battery? I make a lot of calls and need a good battery.",
+          "tr": "Peki pil? Çok telefonla konuşuyorum, iyi bir pile ihtiyacım var.",
+          "bs": "A baterija? Puno telefoniram i treba mi dobra baterija."
+        }
+      },
+      {
+        "speaker": "Verkäuferin",
+        "t": "Da ist das S sogar besser: Der Akku hält länger, weil der Bildschirm kleiner ist.",
+        "translations": {
+          "en": "The S is actually better there: the battery lasts longer because the screen is smaller.",
+          "tr": "Orada S daha bile iyi: ekranı daha küçük olduğu için pili daha uzun dayanıyor.",
+          "bs": "Tu je S čak bolji: baterija traje duže jer je ekran manji."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Interessant. Die Kamera ist mir nicht so wichtig wie der Akku. Dann nehme ich das S.",
+        "translations": {
+          "en": "Interesting. The camera isn't as important to me as the battery. Then I'll take the S.",
+          "tr": "İlginç. Kamera benim için pil kadar önemli değil. O zaman S'yi alıyorum.",
+          "bs": "Zanimljivo. Kamera mi nije tako važna kao baterija. Onda uzimam S."
+        }
+      },
+      {
+        "speaker": "Verkäuferin",
+        "t": "Gute Wahl! Das ist im Moment unser beliebtestes Modell.",
+        "translations": {
+          "en": "Good choice! It's our most popular model at the moment.",
+          "tr": "İyi seçim! Şu an en popüler modelimiz bu.",
+          "bs": "Dobar izbor! To je trenutno naš najpopularniji model."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Emre choose model S?",
+        "tr": "Emre neden S modelini seçiyor?",
+        "bs": "Zašto Emre bira model S?"
+      },
+      "options": [
+        {
+          "en": "The battery is more important to him.",
+          "tr": "Pil onun için daha önemli.",
+          "bs": "Baterija mu je važnija."
+        },
+        {
+          "en": "It has the best camera.",
+          "tr": "En iyi kamerası var.",
+          "bs": "Ima najbolju kameru."
+        },
+        {
+          "en": "It is newer.",
+          "tr": "Daha yeni.",
+          "bs": "Noviji je."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much more does model X cost?",
+        "tr": "X modeli ne kadar daha pahalı?",
+        "bs": "Koliko je model X skuplji?"
+      },
+      "options": [
+        {
+          "en": "250 euros",
+          "tr": "250 euro",
+          "bs": "250 eura"
+        },
+        {
+          "en": "150 euros",
+          "tr": "150 euro",
+          "bs": "150 eura"
+        },
+        {
+          "en": "399 euros",
+          "tr": "399 euro",
+          "bs": "399 eura"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Model S has a smaller screen.",
+        "tr": "S modelinin ekranı daha küçük.",
+        "bs": "Model S ima manji ekran."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

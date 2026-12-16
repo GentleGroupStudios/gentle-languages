@@ -1,0 +1,253 @@
+{
+  "id": "de-a2-c10-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Landmarks and street features that help you give and understand directions.",
+    "tr": "Yol tarif ederken ve anlarken yardımcı olan simge yapılar ve sokak öğeleri.",
+    "bs": "Orijentiri i dijelovi ulice koji pomažu pri davanju i razumijevanju uputstava."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bruecke",
+      "t": "Brücke",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Brücken",
+      "translations": {
+        "en": [
+          "bridge"
+        ],
+        "tr": [
+          "köprü"
+        ],
+        "bs": [
+          "most"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kreisverkehr",
+      "t": "Kreisverkehr",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Kreisverkehre",
+      "translations": {
+        "en": [
+          "roundabout",
+          "traffic circle"
+        ],
+        "tr": [
+          "göbek",
+          "döner kavşak"
+        ],
+        "bs": [
+          "kružni tok"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fussgaengerzone",
+      "t": "Fußgängerzone",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Fußgängerzonen",
+      "translations": {
+        "en": [
+          "pedestrian zone"
+        ],
+        "tr": [
+          "yaya bölgesi"
+        ],
+        "bs": [
+          "pješačka zona"
+        ]
+      }
+    },
+    {
+      "id": "de-v-denkmal",
+      "t": "Denkmal",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Denkmäler",
+      "translations": {
+        "en": [
+          "monument",
+          "memorial"
+        ],
+        "tr": [
+          "anıt"
+        ],
+        "bs": [
+          "spomenik"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-strasse",
+    "de-v-links",
+    "de-v-rechts",
+    "de-v-geradeaus",
+    "de-v-kirche",
+    "de-v-kreuzung",
+    "de-v-ampel",
+    "de-v-ecke",
+    "de-v-platz"
+  ],
+  "sentences": [
+    {
+      "t": "Gehen Sie bis zur Kreuzung und dann links.",
+      "translations": {
+        "en": [
+          "Go as far as the crossroads and then left."
+        ],
+        "tr": [
+          "Kavşağa kadar gidin, sonra sola dönün."
+        ],
+        "bs": [
+          "Idite do raskrsnice, a onda lijevo."
+        ]
+      },
+      "focus": "Kreuzung",
+      "register": "formal"
+    },
+    {
+      "t": "An der Ampel müssen Sie rechts abbiegen.",
+      "translations": {
+        "en": [
+          "At the traffic lights you have to turn right."
+        ],
+        "tr": [
+          "Trafik lambasında sağa dönmeniz gerekiyor."
+        ],
+        "bs": [
+          "Na semaforu morate skrenuti desno."
+        ]
+      },
+      "focus": "Ampel",
+      "register": "formal"
+    },
+    {
+      "t": "Die Apotheke ist gleich um die Ecke.",
+      "translations": {
+        "en": [
+          "The pharmacy is just around the corner."
+        ],
+        "tr": [
+          "Eczane hemen köşede."
+        ],
+        "bs": [
+          "Apoteka je odmah iza ćoška."
+        ]
+      },
+      "focus": "Ecke"
+    },
+    {
+      "t": "Fahren Sie über die Brücke.",
+      "translations": {
+        "en": [
+          "Drive over the bridge."
+        ],
+        "tr": [
+          "Köprünün üstünden geçin."
+        ],
+        "bs": [
+          "Vozite preko mosta."
+        ]
+      },
+      "focus": "Brücke",
+      "register": "formal"
+    },
+    {
+      "t": "In der Fußgängerzone gibt es viele Geschäfte.",
+      "translations": {
+        "en": [
+          "There are lots of shops in the pedestrian zone."
+        ],
+        "tr": [
+          "Yaya bölgesinde çok sayıda dükkân var."
+        ],
+        "bs": [
+          "U pješačkoj zoni ima mnogo prodavnica."
+        ]
+      },
+      "focus": "Fußgängerzone"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Ampel",
+          "right": {
+            "en": "traffic lights",
+            "tr": "trafik lambası",
+            "bs": "semafor"
+          }
+        },
+        {
+          "left": "die Kreuzung",
+          "right": {
+            "en": "crossroads",
+            "tr": "kavşak",
+            "bs": "raskrsnica"
+          }
+        },
+        {
+          "left": "die Brücke",
+          "right": {
+            "en": "bridge",
+            "tr": "köprü",
+            "bs": "most"
+          }
+        },
+        {
+          "left": "der Kreisverkehr",
+          "right": {
+            "en": "roundabout",
+            "tr": "göbek",
+            "bs": "kružni tok"
+          }
+        },
+        {
+          "left": "das Denkmal",
+          "right": {
+            "en": "monument",
+            "tr": "anıt",
+            "bs": "spomenik"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Warten Sie, die ___ ist rot!",
+        "tr": "Warten Sie, die ___ ist rot!",
+        "bs": "Warten Sie, die ___ ist rot!"
+      },
+      "options": [
+        "Ampel",
+        "Brücke",
+        "Ecke"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write the German word with article: square (in a town)",
+        "tr": "Almanca sözcüğü artikeliyle yazın: meydan",
+        "bs": "Napišite njemačku riječ s članom: trg"
+      },
+      "answers": [
+        "der Platz"
+      ]
+    }
+  ]
+}

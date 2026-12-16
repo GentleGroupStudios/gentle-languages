@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: scripts } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: scripts/package-lock.json }
+      - run: npm ci
+      - run: npx tsx content/validate.ts
+      - run: npx tsx --test content/*.test.ts
+      - run: npx tsx content/build.ts
+      - uses: actions/upload-artifact@v4
+        with: { name: content-dist, path: content/dist }
+
+  backend:
+    needs: content
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: content-dist, path: content/dist }
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '10.0.x' }
+      - run: dotnet build backend/GentleLanguages.slnx -c Release
+      - run: dotnet test backend/GentleLanguages.Tests -c Release --no-build
+      - name: Check for model changes without a migration
+        run: |
+          dotnet tool install --global dotnet-ef
+          dotnet ef migrations has-pending-model-changes -p backend/GentleLanguages.Infrastructure -s backend/GentleLanguages.Api
+        env: { ConnectionStrings__Default: "Server=localhost;Database=ci;Trusted_Connection=False;User Id=x;Password=x" }
+
+  admin:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: apps/admin } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/admin/package-lock.json }
+      - run: npm ci
+      - run: npm run build
+
+  mobile:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: apps/mobile } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/mobile/package-lock.json }
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm test --if-present -- --ci
+      - run: npx expo export --platform web

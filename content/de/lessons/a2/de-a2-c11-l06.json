@@ -1,0 +1,236 @@
+{
+  "id": "de-a2-c11-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Your train was late and you missed your connection. Explain the problem and ask what you can do — with modal verbs.",
+    "tr": "Treniniz geç kaldı ve aktarmanızı kaçırdınız. Sorunu açıklayın ve ne yapabileceğinizi sorun — modal fiillerle.",
+    "bs": "Vaš voz je kasnio i propustili ste vezu. Objasnite problem i pitajte šta možete uraditi — s modalnim glagolima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-verpassen",
+      "t": "verpassen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verpasst",
+        "perfect": "hat verpasst"
+      },
+      "translations": {
+        "en": [
+          "to miss (a train, a chance)"
+        ],
+        "tr": [
+          "kaçırmak"
+        ],
+        "bs": [
+          "propustiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fahrgastrechte",
+      "t": "Fahrgastrechte",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Fahrgastrechte",
+      "translations": {
+        "en": [
+          "passenger rights"
+        ],
+        "tr": [
+          "yolcu hakları"
+        ],
+        "bs": [
+          "prava putnika"
+        ]
+      },
+      "notes": {
+        "en": "Plural only.",
+        "tr": "Sadece çoğul.",
+        "bs": "Samo množina."
+      }
+    },
+    {
+      "id": "de-v-erstatten",
+      "t": "erstatten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "erstattet",
+        "perfect": "hat erstattet"
+      },
+      "translations": {
+        "en": [
+          "to refund",
+          "to reimburse"
+        ],
+        "tr": [
+          "iade etmek",
+          "geri ödemek"
+        ],
+        "bs": [
+          "vratiti (novac)",
+          "refundirati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-anschluss",
+    "de-v-muessen",
+    "de-v-koennen",
+    "de-v-duerfen"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe meinen Anschluss verpasst. Was kann ich jetzt machen?",
+      "translations": {
+        "en": [
+          "I've missed my connection. What can I do now?"
+        ],
+        "tr": [
+          "Aktarmamı kaçırdım. Şimdi ne yapabilirim?"
+        ],
+        "bs": [
+          "Propustio sam vezu. Šta sada mogu uraditi?",
+          "Propustila sam vezu. Šta sada mogu uraditi?"
+        ]
+      },
+      "focus": "verpasst"
+    },
+    {
+      "t": "Darf ich mit meinem Ticket den nächsten Zug nehmen?",
+      "translations": {
+        "en": [
+          "May I take the next train with my ticket?"
+        ],
+        "tr": [
+          "Biletimle bir sonraki trene binebilir miyim?"
+        ],
+        "bs": [
+          "Smijem li sa svojom kartom uzeti sljedeći voz?"
+        ]
+      },
+      "focus": "Darf"
+    },
+    {
+      "t": "Ab einer Stunde Verspätung bekommen Sie einen Teil des Geldes erstattet.",
+      "translations": {
+        "en": [
+          "From a one-hour delay, you get part of the money refunded."
+        ],
+        "tr": [
+          "Bir saatlik gecikmeden itibaren paranın bir kısmı iade edilir."
+        ],
+        "bs": [
+          "Od sat vremena kašnjenja dobijate dio novca nazad."
+        ]
+      },
+      "focus": "erstattet",
+      "register": "formal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-modal-verbs",
+    "summary": {
+      "en": "Modal verb (position 2) + infinitive at the end: Ich muss umsteigen. Kann ich den nächsten Zug nehmen? Darf ich hier sitzen? Sie müssen nicht warten = you don't have to wait (≠ dürfen nicht = must not).",
+      "tr": "Modal fiil (2. konum) + sonda mastar: Ich muss umsteigen. Kann ich den nächsten Zug nehmen? Darf ich hier sitzen? Sie müssen nicht warten = beklemek zorunda değilsiniz (≠ dürfen nicht = yasak).",
+      "bs": "Modalni glagol (2. mjesto) + infinitiv na kraju: Ich muss umsteigen. Kann ich den nächsten Zug nehmen? Darf ich hier sitzen? Sie müssen nicht warten = ne morate čekati (≠ dürfen nicht = ne smijete)."
+    },
+    "examples": [
+      {
+        "t": "Sie können den nächsten ICE nehmen, Sie müssen kein neues Ticket kaufen.",
+        "translations": {
+          "en": "You can take the next ICE; you don't have to buy a new ticket.",
+          "tr": "Bir sonraki ICE'ye binebilirsiniz, yeni bilet almanız gerekmiyor.",
+          "bs": "Možete uzeti sljedeći ICE, ne morate kupiti novu kartu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You missed your connection and talk to the staff at the information desk.",
+        "tr": "Aktarmanızı kaçırdınız ve danışmadaki görevliyle konuşuyorsunuz.",
+        "bs": "Propustili ste vezu i razgovarate s osobljem na informacijama."
+      },
+      "turns": [
+        {
+          "speaker": "Mitarbeiterin",
+          "t": "Guten Tag, wie kann ich Ihnen helfen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Mein Zug hatte Verspätung, und ich habe meinen Anschluss nach Leipzig verpasst.",
+          "options": [
+            "Mein Zug hatte Verspätung, und ich habe meinen Anschluss nach Leipzig verpasst.",
+            "Mein Zug ist Verspätung, und ich bin Anschluss verpasst.",
+            "Ich verpasse Leipzig."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Mitarbeiterin",
+          "t": "Das tut mir leid. Der nächste Zug fährt in 40 Minuten."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Kann ich mit meinem Ticket diesen Zug nehmen?",
+          "options": [
+            "Kann ich mit meinem Ticket diesen Zug nehmen?",
+            "Kann ich mit meinem Ticket diesen Zug nehme?",
+            "Ich kann nehmen Zug?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Mitarbeiterin",
+          "t": "Ja, natürlich. Sie müssen kein neues Ticket kaufen."
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Sie ___ (müssen) in Fulda umsteigen. ___ (dürfen) ich hier mein Fahrrad mitnehmen? Wir ___ (können) leider nicht pünktlich ankommen.",
+      "blanks": [
+        {
+          "answers": [
+            "müssen"
+          ]
+        },
+        {
+          "answers": [
+            "Darf"
+          ]
+        },
+        {
+          "answers": [
+            "können"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "You have to change in Fulda. May I take my bike here? Unfortunately we can't arrive on time.",
+        "tr": "Fulda'da aktarma yapmanız gerekiyor. Burada bisikletimi yanıma alabilir miyim? Maalesef zamanında varamıyoruz.",
+        "bs": "Morate presjesti u Fuldi. Smijem li ovdje ponijeti bicikl? Nažalost ne možemo stići na vrijeme."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Ihr Zug hat eine Stunde Verspätung. Was sagen Sie am Infoschalter?",
+      "modelAnswer": "Entschuldigung, mein Zug hat eine Stunde Verspätung, und ich muss heute noch nach Graz. Kann ich einen anderen Zug nehmen? Bekomme ich Geld zurück?",
+      "instruction": {
+        "en": "Explain the problem and ask two questions with modal verbs.",
+        "tr": "Sorunu açıklayın ve modal fiillerle iki soru sorun.",
+        "bs": "Objasnite problem i postavite dva pitanja s modalnim glagolima."
+      }
+    }
+  ]
+}

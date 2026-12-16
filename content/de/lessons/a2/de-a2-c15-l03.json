@@ -1,0 +1,350 @@
+{
+  "id": "de-a2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Emre has hurt himself playing football and explains what happened to the doctor.",
+    "tr": "Emre futbol oynarken yaralandı ve olanları doktora anlatıyor.",
+    "bs": "Emre se povrijedio igrajući fudbal i doktoru objašnjava šta se desilo."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-sich-verletzen",
+      "t": "sich verletzen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verletzt sich",
+        "perfect": "hat sich verletzt"
+      },
+      "translations": {
+        "en": [
+          "to hurt oneself",
+          "to get injured"
+        ],
+        "tr": [
+          "yaralanmak",
+          "sakatlanmak"
+        ],
+        "bs": [
+          "povrijediti se",
+          "ozlijediti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-knie",
+      "t": "Knie",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Knie",
+      "translations": {
+        "en": [
+          "knee"
+        ],
+        "tr": [
+          "diz"
+        ],
+        "bs": [
+          "koljeno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-geschwollen",
+      "t": "geschwollen",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "swollen"
+        ],
+        "tr": [
+          "şişmiş"
+        ],
+        "bs": [
+          "otečen"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hinfallen",
+      "t": "hinfallen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fällt hin",
+        "perfect": "ist hingefallen"
+      },
+      "translations": {
+        "en": [
+          "to fall (down)"
+        ],
+        "tr": [
+          "düşmek"
+        ],
+        "bs": [
+          "pasti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-roentgenbild",
+      "t": "Röntgenbild",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Röntgenbilder",
+      "translations": {
+        "en": [
+          "X-ray (image)"
+        ],
+        "tr": [
+          "röntgen filmi"
+        ],
+        "bs": [
+          "rendgenski snimak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-arzt",
+    "de-v-schmerzen",
+    "de-v-verletzung",
+    "de-v-sich-fuehlen"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe mich beim Fußball am Knie verletzt.",
+      "translations": {
+        "en": [
+          "I hurt my knee playing football."
+        ],
+        "tr": [
+          "Futbol oynarken dizimi sakatladım."
+        ],
+        "bs": [
+          "Povrijedio sam koljeno na fudbalu.",
+          "Povrijedila sam koljeno na fudbalu."
+        ]
+      },
+      "focus": "verletzt"
+    },
+    {
+      "t": "Das Knie ist dick und geschwollen.",
+      "translations": {
+        "en": [
+          "The knee is thick and swollen."
+        ],
+        "tr": [
+          "Diz kalın ve şişmiş."
+        ],
+        "bs": [
+          "Koljeno je debelo i otečeno."
+        ]
+      },
+      "focus": "geschwollen"
+    },
+    {
+      "t": "Ich bin auf der Treppe hingefallen.",
+      "translations": {
+        "en": [
+          "I fell down on the stairs."
+        ],
+        "tr": [
+          "Merdivende düştüm."
+        ],
+        "bs": [
+          "Pao sam na stepenicama.",
+          "Pala sam na stepenicama."
+        ]
+      },
+      "focus": "hingefallen"
+    },
+    {
+      "t": "Wir machen sicherheitshalber ein Röntgenbild.",
+      "translations": {
+        "en": [
+          "We'll take an X-ray to be on the safe side."
+        ],
+        "tr": [
+          "Ne olur ne olmaz diye bir röntgen çekelim."
+        ],
+        "bs": [
+          "Za svaki slučaj napravit ćemo rendgenski snimak."
+        ]
+      },
+      "focus": "Röntgenbild"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "I've hurt myself",
+      "tr": "Yaralandım",
+      "bs": "Povrijedio sam se"
+    },
+    "context": {
+      "en": "An orthopaedic practice, Monday morning.",
+      "tr": "Bir ortopedi muayenehanesi, pazartesi sabahı.",
+      "bs": "Ortopedska ordinacija, ponedjeljak ujutro."
+    },
+    "lines": [
+      {
+        "speaker": "Ärztin",
+        "t": "Guten Morgen, Herr Yılmaz. Was ist denn passiert?",
+        "translations": {
+          "en": "Good morning, Mr Yılmaz. What happened?",
+          "tr": "Günaydın Yılmaz Bey. Ne oldu?",
+          "bs": "Dobro jutro, gospodine Yılmaz. Šta se desilo?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Ich habe gestern Abend Fußball gespielt und bin hingefallen. Dabei habe ich mich am Knie verletzt.",
+        "translations": {
+          "en": "I played football last night and fell. I hurt my knee.",
+          "tr": "Dün akşam futbol oynadım ve düştüm. Bu sırada dizimi sakatladım.",
+          "bs": "Sinoć sam igrao fudbal i pao. Pri tome sam povrijedio koljeno."
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Zeigen Sie mal … Oh, das ist ja ziemlich geschwollen. Tut das weh?",
+        "translations": {
+          "en": "Let me see… Oh, that's quite swollen. Does that hurt?",
+          "tr": "Gösterin bakalım … Oo, epey şişmiş. Acıyor mu?",
+          "bs": "Pokažite … Oh, to je dosta otečeno. Boli li ovo?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Au! Ja, sehr. Ich kann kaum laufen.",
+        "translations": {
+          "en": "Ouch! Yes, a lot. I can hardly walk.",
+          "tr": "Ay! Evet, çok. Neredeyse yürüyemiyorum.",
+          "bs": "Au! Da, jako. Jedva hodam."
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Haben Sie das Knie gekühlt?",
+        "translations": {
+          "en": "Did you put ice on the knee?",
+          "tr": "Dizinize soğuk uyguladınız mı?",
+          "bs": "Jeste li hladili koljeno?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Ja, mit Eis, aber es ist nicht besser geworden. Ich habe heute Nacht kaum geschlafen.",
+        "translations": {
+          "en": "Yes, with ice, but it hasn't got better. I hardly slept last night.",
+          "tr": "Evet, buzla, ama düzelmedi. Bu gece neredeyse hiç uyumadım.",
+          "bs": "Da, ledom, ali nije bolje. Noćas skoro nisam spavao."
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Ich glaube nicht, dass etwas gebrochen ist. Aber wir machen sicherheitshalber ein Röntgenbild. Legen Sie sich bitte dort hin, die Kollegin kommt gleich.",
+        "translations": {
+          "en": "I don't think anything is broken. But we'll take an X-ray to be safe. Please lie down over there; my colleague will be right with you.",
+          "tr": "Bir şeyin kırıldığını sanmıyorum. Ama ne olur ne olmaz diye bir röntgen çekelim. Lütfen şuraya uzanın, meslektaşım hemen geliyor.",
+          "bs": "Ne vjerujem da je nešto slomljeno. Ali za svaki slučaj napravit ćemo rendgenski snimak. Molim vas, lezite tamo, kolegica dolazi odmah."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Danke. Kann ich am Samstag wieder spielen?",
+        "translations": {
+          "en": "Thanks. Can I play again on Saturday?",
+          "tr": "Teşekkürler. Cumartesi tekrar oynayabilir miyim?",
+          "bs": "Hvala. Mogu li u subotu opet igrati?"
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Am Samstag? Auf keinen Fall. Sie müssen sich mindestens zwei Wochen schonen.",
+        "translations": {
+          "en": "On Saturday? No way. You have to take it easy for at least two weeks.",
+          "tr": "Cumartesi mi? Kesinlikle hayır. En az iki hafta kendinizi korumanız gerekiyor.",
+          "bs": "U subotu? Nikako. Morate se čuvati najmanje dvije sedmice."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How did Emre hurt himself?",
+        "tr": "Emre nasıl yaralandı?",
+        "bs": "Kako se Emre povrijedio?"
+      },
+      "options": [
+        {
+          "en": "He fell while playing football.",
+          "tr": "Futbol oynarken düştü.",
+          "bs": "Pao je igrajući fudbal."
+        },
+        {
+          "en": "He fell on the stairs.",
+          "tr": "Merdivende düştü.",
+          "bs": "Pao je na stepenicama."
+        },
+        {
+          "en": "He had a bike accident.",
+          "tr": "Bisiklet kazası geçirdi.",
+          "bs": "Imao je nesreću na biciklu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the doctor do?",
+        "tr": "Doktor ne yapıyor?",
+        "bs": "Šta doktorica radi?"
+      },
+      "options": [
+        {
+          "en": "She orders an X-ray.",
+          "tr": "Röntgen istiyor.",
+          "bs": "Naručuje rendgenski snimak."
+        },
+        {
+          "en": "She sends him home.",
+          "tr": "Onu eve gönderiyor.",
+          "bs": "Šalje ga kući."
+        },
+        {
+          "en": "She gives him an injection.",
+          "tr": "Ona iğne yapıyor.",
+          "bs": "Daje mu injekciju."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Emre may play football again on Saturday.",
+        "tr": "Emre cumartesi tekrar futbol oynayabilir.",
+        "bs": "Emre smije opet igrati fudbal u subotu."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 1
+    }
+  ]
+}

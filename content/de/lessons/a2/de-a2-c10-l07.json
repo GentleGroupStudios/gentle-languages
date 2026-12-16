@@ -1,0 +1,120 @@
+{
+  "id": "de-a2-c10-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describe a route you know well — from your home to your workplace, school or favourite café.",
+    "tr": "İyi bildiğiniz bir güzergâhı tarif edin — evinizden işinize, okulunuza veya en sevdiğiniz kafeye.",
+    "bs": "Opišite put koji dobro poznajete — od kuće do posla, škole ili omiljenog kafića."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-abbiegen",
+    "de-v-zuerst",
+    "de-v-dann",
+    "de-v-danach",
+    "de-v-weg",
+    "de-v-zu-fuss",
+    "de-v-haltestelle"
+  ],
+  "sentences": [
+    {
+      "t": "Mein Weg zur Arbeit dauert zwanzig Minuten.",
+      "translations": {
+        "en": [
+          "My way to work takes twenty minutes."
+        ],
+        "tr": [
+          "İşe gitmem yirmi dakika sürüyor."
+        ],
+        "bs": [
+          "Put do posla mi traje dvadeset minuta."
+        ]
+      },
+      "focus": "Weg"
+    },
+    {
+      "t": "Ich gehe zu Fuß zur Haltestelle.",
+      "translations": {
+        "en": [
+          "I walk to the stop."
+        ],
+        "tr": [
+          "Durağa yürüyerek gidiyorum."
+        ],
+        "bs": [
+          "Idem pješice do stanice."
+        ]
+      },
+      "focus": "zu Fuß"
+    },
+    {
+      "t": "Zuerst gehe ich die Straße entlang, dann biege ich rechts ab.",
+      "translations": {
+        "en": [
+          "First I walk along the street, then I turn right."
+        ],
+        "tr": [
+          "Önce cadde boyunca yürüyorum, sonra sağa dönüyorum."
+        ],
+        "bs": [
+          "Prvo idem duž ulice, onda skrećem desno."
+        ]
+      },
+      "focus": "Zuerst"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "instruction": {
+        "en": "Describe your route from home to work, school or a café (about 45 seconds). Use zuerst/dann/danach and at least three prepositions (entlang, über, durch, bis zu, an … vorbei).",
+        "tr": "Evinizden işe, okula veya bir kafeye giden yolunuzu tarif edin (yaklaşık 45 saniye). zuerst/dann/danach ve en az üç edat kullanın (entlang, über, durch, bis zu, an … vorbei).",
+        "bs": "Opišite svoj put od kuće do posla, škole ili kafića (oko 45 sekundi). Upotrijebite zuerst/dann/danach i bar tri prijedloga (entlang, über, durch, bis zu, an … vorbei)."
+      },
+      "modelAnswer": "Ich wohne in der Lindenstraße. Zuerst gehe ich die Straße entlang bis zur Kreuzung. Dann gehe ich über die Ampel und durch einen kleinen Park. Danach nehme ich an der Haltestelle die Straßenbahn Nummer 5. Nach drei Stationen steige ich aus, und das Büro ist direkt gegenüber. Insgesamt dauert der Weg ungefähr zwanzig Minuten."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A tourist asks you the way to the station.",
+        "tr": "Bir turist size istasyonun yolunu soruyor.",
+        "bs": "Turista vas pita za put do stanice."
+      },
+      "turns": [
+        {
+          "speaker": "Tourist",
+          "t": "Entschuldigung, wie komme ich zum Bahnhof?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Gehen Sie hier geradeaus bis zur Ampel und dann links.",
+          "options": [
+            "Gehen Sie hier geradeaus bis zur Ampel und dann links.",
+            "Gehen Sie hier geradeaus bis die Ampel und dann links.",
+            "Sie gehen zum Ampel."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Tourist",
+          "t": "Ist das weit?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Nein, zu Fuß sind es ungefähr fünf Minuten.",
+          "options": [
+            "Nein, zu Fuß sind es ungefähr fünf Minuten.",
+            "Nein, mit Fuß fünf Minuten.",
+            "Ja, nach Hause."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "de-a2-c17-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: school and training vocabulary, modal verbs in the Präteritum.",
+    "tr": "Tekrar: okul ve meslek eğitimi sözcükleri, Präteritum'da modal fiiller.",
+    "bs": "Ponavljanje: vokabular o školi i obrazovanju, modalni glagoli u preteritu."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-fach",
+    "de-v-note",
+    "de-v-mathe",
+    "de-v-erdkunde",
+    "de-v-zeugnis",
+    "de-v-pruefung",
+    "de-v-bestehen",
+    "de-v-durchfallen",
+    "de-v-grundschule",
+    "de-v-gymnasium",
+    "de-v-abitur",
+    "de-v-musste",
+    "de-v-konnte",
+    "de-v-durfte",
+    "de-v-wollte",
+    "de-v-hausaufgabe",
+    "de-v-streng",
+    "de-v-studium",
+    "de-v-studieren",
+    "de-v-azubi",
+    "de-v-abschluss",
+    "de-v-berufsschule",
+    "de-v-betrieb",
+    "de-v-damals",
+    "de-v-klassenfahrt"
+  ],
+  "sentences": [
+    {
+      "t": "Nach dem Abitur wollte ich eigentlich studieren, aber dann habe ich eine Ausbildung gemacht.",
+      "translations": {
+        "en": [
+          "After the Abitur I actually wanted to go to university, but then I did vocational training."
+        ],
+        "tr": [
+          "Abitur'dan sonra aslında üniversite okumak istiyordum ama sonra meslek eğitimi yaptım."
+        ],
+        "bs": [
+          "Nakon mature sam zapravo htio studirati, ali onda sam završio stručno obrazovanje.",
+          "Nakon mature sam zapravo htjela studirati, ali onda sam završila stručno obrazovanje."
+        ]
+      },
+      "focus": "wollte"
+    },
+    {
+      "t": "Mein Sohn konnte die Prüfung leider nicht bestehen.",
+      "translations": {
+        "en": [
+          "Unfortunately my son couldn't pass the exam."
+        ],
+        "tr": [
+          "Oğlum maalesef sınavı geçemedi."
+        ],
+        "bs": [
+          "Moj sin nažalost nije uspio položiti ispit."
+        ]
+      },
+      "focus": "konnte"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Als Kind ___ (wollen) ich Astronaut werden. In der Schule ___ (müssen) wir eine Uniform tragen. Wir ___ (dürfen) nicht mit dem Handy spielen. Aber in der Pause ___ (können) wir Fußball spielen.",
+      "blanks": [
+        {
+          "answers": [
+            "wollte"
+          ]
+        },
+        {
+          "answers": [
+            "mussten"
+          ]
+        },
+        {
+          "answers": [
+            "durften"
+          ]
+        },
+        {
+          "answers": [
+            "konnten"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "As a child I wanted to be an astronaut. At school we had to wear a uniform. We weren't allowed to play with our phones. But at break we could play football.",
+        "tr": "Çocukken astronot olmak istiyordum. Okulda forma giymek zorundaydık. Telefonla oynamamıza izin yoktu. Ama teneffüste futbol oynayabiliyorduk.",
+        "bs": "Kao dijete sam htio postati astronaut. U školi smo morali nositi uniformu. Nismo smjeli igrati se mobitelom. Ali na odmoru smo mogli igrati fudbal."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Gestern müsste ich lange arbeiten.",
+        "tr": "Cümleyi düzeltin: Gestern müsste ich lange arbeiten.",
+        "bs": "Ispravite rečenicu: Gestern müsste ich lange arbeiten."
+      },
+      "answers": [
+        "Gestern musste ich lange arbeiten."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A new colleague asks about your education.",
+        "tr": "Yeni bir iş arkadaşı eğitiminizi soruyor.",
+        "bs": "Novi kolega pita o vašem obrazovanju."
+      },
+      "turns": [
+        {
+          "speaker": "Kollege",
+          "t": "Was hast du nach der Schule gemacht?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich habe drei Jahre eine Ausbildung als Köchin gemacht.",
+          "options": [
+            "Ich habe drei Jahre eine Ausbildung als Köchin gemacht.",
+            "Ich bin drei Jahre Ausbildung gemacht.",
+            "Ich mache Köchin seit drei Jahre."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollege",
+          "t": "Und wolltest du nicht studieren?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Doch, aber ich konnte nicht, weil ich Geld verdienen musste.",
+          "options": [
+            "Doch, aber ich konnte nicht, weil ich Geld verdienen musste.",
+            "Doch, aber ich könnte nicht, weil ich musste Geld verdienen.",
+            "Ja, ich wollte nicht studieren gekonnt."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

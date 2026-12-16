@@ -1,0 +1,133 @@
+{
+  "id": "de-g-es-gibt",
+  "targetLanguage": "de",
+  "level": "A1",
+  "category": "verbs",
+  "title": {
+    "en": "es gibt: there is / there are",
+    "tr": "es gibt: var",
+    "bs": "es gibt: ima, postoji"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "To say that something exists, use ***es gibt*** + **accusative** — for singular *and* plural:\n- *In der Wohnung **gibt es einen** Balkon.* (there is a balcony)\n- ***Es gibt** zwei Schlafzimmer.* (there are two bedrooms)\n- *Hier **gibt es keinen** Supermarkt.* (there is no supermarket)\n\n*es gibt* never changes to \"es geben\" for plurals. Question: ***Gibt es** hier ein Café?* — With a place first, *es* follows the verb: *Im Zimmer **gibt es** …*\n\nDon't confuse it with *sein* for location: *Der Balkon **ist** groß* (describing a known thing), *Wo **ist** der Bahnhof?* (location of a specific thing).",
+    "tr": "Bir şeyin var olduğunu söylemek için ***es gibt*** + **akkusativ** kullanılır — tekil ve çoğul için aynıdır. Türkçedeki **\"var / yok\"** yapısının karşılığıdır:\n- *In der Wohnung **gibt es einen** Balkon.* (Dairede bir balkon **var**.)\n- ***Es gibt** zwei Schlafzimmer.* (İki yatak odası **var**.)\n- *Hier **gibt es keinen** Supermarkt.* (Burada süpermarket **yok**.)\n\nSoru: ***Gibt es** hier ein Café?* (Burada kafe var mı?)\n\nDikkat: Türkçede \"var\" sahiplik için de kullanılır (\"Arabam var\"); Almancada sahiplik için *haben* kullanılır (*Ich habe ein Auto*), *es gibt* yalnızca bir yerde bir şeyin bulunması/var olması içindir.",
+    "bs": "Za postojanje nečega koristi se ***es gibt*** + **akuzativ** — za jedninu i množinu. Odgovara bosanskom **\"ima / nema\"** u značenju \"postoji\":\n- *In der Wohnung **gibt es einen** Balkon.* (U stanu ima balkon.)\n- ***Es gibt** zwei Schlafzimmer.* (Ima dvije spavaće sobe.)\n- *Hier **gibt es keinen** Supermarkt.* (Ovdje nema supermarketa.)\n\nPažnja: bosansko \"nema supermarketa\" ima genitiv, a njemački uvijek **akuzativ**: *keinen Supermarkt*. I bosansko \"ima\" (postoji) ne prevodi se s *haben* — *haben* je samo za posjedovanje (*Ich habe ein Auto*).\n\nPitanje: ***Gibt es** hier ein Café?* (Ima li ovdje kafić?)"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "es gibt + accusative",
+        "tr": "es gibt + akkusativ",
+        "bs": "es gibt + akuzativ"
+      },
+      "body": {
+        "en": "The thing that exists is an accusative object; masculine → einen/keinen.",
+        "tr": "Var olan şey akkusativ nesnedir; eril → einen/keinen.",
+        "bs": "Ono što postoji je objekat u akuzativu; muški rod → einen/keinen."
+      },
+      "examples": [
+        {
+          "t": "Es gibt einen Park in der Nähe.",
+          "translations": {
+            "en": "There is a park nearby.",
+            "tr": "Yakınlarda bir park var.",
+            "bs": "U blizini ima park."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Same form for singular and plural",
+        "tr": "Tekil ve çoğulda aynı biçim",
+        "bs": "Isti oblik za jedninu i množinu"
+      },
+      "body": {
+        "en": "Always \"gibt\".",
+        "tr": "Her zaman \"gibt\".",
+        "bs": "Uvijek \"gibt\"."
+      },
+      "examples": [
+        {
+          "t": "Im Kurs gibt es zwölf Teilnehmer.",
+          "translations": {
+            "en": "There are twelve participants in the course.",
+            "tr": "Kursta on iki katılımcı var.",
+            "bs": "Na kursu ima dvanaest polaznika."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Es gibt ein Balkon.",
+      "right": "Es gibt einen Balkon.",
+      "explanation": {
+        "en": "Accusative masculine: einen.",
+        "tr": "Eril akkusativ: einen.",
+        "bs": "Akuzativ muškog roda: einen."
+      }
+    },
+    {
+      "wrong": "Es geben zwei Zimmer.",
+      "right": "Es gibt zwei Zimmer.",
+      "explanation": {
+        "en": "es gibt does not change in the plural.",
+        "tr": "es gibt çoğulda değişmez.",
+        "bs": "es gibt se ne mijenja u množini."
+      }
+    },
+    {
+      "wrong": "Hier hat einen Supermarkt.",
+      "right": "Hier gibt es einen Supermarkt.",
+      "explanation": {
+        "en": "Existence = es gibt, not haben.",
+        "tr": "Var olma = es gibt, haben değil.",
+        "bs": "Postojanje = es gibt, ne haben."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "In meiner Straße gibt es ___ Bäckerei und ___ Kiosk.",
+      "options": [
+        "eine … einen",
+        "ein … ein",
+        "eine … ein"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: Is there a pharmacy here?",
+        "tr": "Çevirin: Burada eczane var mı?",
+        "bs": "Prevedite: Ima li ovdje apoteka?"
+      },
+      "answers": [
+        "Gibt es hier eine Apotheke?"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Negate: Es gibt einen Aufzug.",
+        "tr": "Olumsuz yapın: Es gibt einen Aufzug.",
+        "bs": "Negirajte: Es gibt einen Aufzug."
+      },
+      "answers": [
+        "Es gibt keinen Aufzug."
+      ]
+    }
+  ],
+  "related": [
+    "de-g-accusative-case",
+    "de-g-negation-nicht-kein"
+  ]
+}

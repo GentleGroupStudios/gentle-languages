@@ -1,0 +1,302 @@
+{
+  "id": "en-a1-c18-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Du bist im Urlaub und machst einen Videoanruf. Beschreibe, was gerade passiert.",
+    "tr": "Tatildesiniz ve görüntülü arama yapıyorsunuz. Şu an ne olduğunu anlatın.",
+    "bs": "Na odmoru ste i imate video poziv. Opišite šta se upravo dešava."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-beach",
+      "t": "beach",
+      "pos": "noun",
+      "ipa": "/bitʃ/",
+      "translations": {
+        "de": [
+          "Strand"
+        ],
+        "tr": [
+          "plaj",
+          "kumsal"
+        ],
+        "bs": [
+          "plaža"
+        ]
+      },
+      "example": {
+        "t": "We're lying on the beach.",
+        "translations": {
+          "de": "Wir liegen am Strand.",
+          "tr": "Plajda uzanıyoruz.",
+          "bs": "Ležimo na plaži."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    },
+    {
+      "id": "en-v-sea",
+      "t": "sea",
+      "pos": "noun",
+      "ipa": "/si/",
+      "translations": {
+        "de": [
+          "Meer",
+          "See"
+        ],
+        "tr": [
+          "deniz"
+        ],
+        "bs": [
+          "more"
+        ]
+      },
+      "example": {
+        "t": "The sea is warm.",
+        "translations": {
+          "de": "Das Meer ist warm.",
+          "tr": "Deniz ılık.",
+          "bs": "More je toplo."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    },
+    {
+      "id": "en-v-mountains",
+      "t": "mountains",
+      "pos": "noun",
+      "lemma": "mountain",
+      "ipa": "/ˈmaʊntənz/",
+      "translations": {
+        "de": [
+          "Berge",
+          "Gebirge"
+        ],
+        "tr": [
+          "dağlar"
+        ],
+        "bs": [
+          "planine"
+        ]
+      },
+      "example": {
+        "t": "We're skiing in the mountains.",
+        "translations": {
+          "de": "Wir fahren in den Bergen Ski.",
+          "tr": "Dağlarda kayak yapıyoruz.",
+          "bs": "Skijamo u planinama."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    },
+    {
+      "id": "en-v-take-photos",
+      "t": "take photos",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "Fotos machen",
+          "fotografieren"
+        ],
+        "tr": [
+          "fotoğraf çekmek"
+        ],
+        "bs": [
+          "slikati",
+          "fotografisati"
+        ]
+      },
+      "example": {
+        "t": "I'm taking a lot of photos.",
+        "translations": {
+          "de": "Ich mache viele Fotos.",
+          "tr": "Çok fotoğraf çekiyorum.",
+          "bs": "Mnogo slikam."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "We're at the beach. The sun is shining!",
+      "alt": [
+        "We are at the beach. The sun is shining!"
+      ],
+      "translations": {
+        "de": [
+          "Wir sind am Strand. Die Sonne scheint!"
+        ],
+        "tr": [
+          "Plajdayız. Güneş parlıyor!"
+        ],
+        "bs": [
+          "Na plaži smo. Sunce sija!"
+        ]
+      },
+      "focus": "beach"
+    },
+    {
+      "t": "The kids are swimming in the sea.",
+      "translations": {
+        "de": [
+          "Die Kinder schwimmen im Meer."
+        ],
+        "tr": [
+          "Çocuklar denizde yüzüyor."
+        ],
+        "bs": [
+          "Djeca plivaju u moru."
+        ]
+      },
+      "focus": "sea"
+    },
+    {
+      "t": "It's cold, but we're having fun in the mountains.",
+      "translations": {
+        "de": [
+          "Es ist kalt, aber wir haben Spaß in den Bergen."
+        ],
+        "tr": [
+          "Hava soğuk ama dağlarda eğleniyoruz."
+        ],
+        "bs": [
+          "Hladno je, ali zabavljamo se u planinama."
+        ]
+      },
+      "focus": "mountains"
+    },
+    {
+      "t": "David is taking photos of the lake.",
+      "translations": {
+        "de": [
+          "David macht Fotos vom See."
+        ],
+        "tr": [
+          "David gölün fotoğraflarını çekiyor."
+        ],
+        "bs": [
+          "David slika jezero."
+        ]
+      },
+      "focus": "taking photos"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du bist am Strand. Deine Mutter ruft per Video an. Sprich die Antworten laut.",
+        "tr": "Plajdasınız. Anneniz görüntülü arıyor. Yanıtları sesli söyleyin.",
+        "bs": "Na plaži ste. Mama vas zove video pozivom. Izgovorite odgovore naglas."
+      },
+      "turns": [
+        {
+          "speaker": "Mom",
+          "t": "Hi sweetie! Where are you?",
+          "translations": {
+            "de": "Hallo Schatz! Wo bist du?",
+            "tr": "Merhaba canım! Neredesin?",
+            "bs": "Zdravo, dušo! Gdje si?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "Hi Mom! I'm at the beach.",
+          "learner": true
+        },
+        {
+          "speaker": "Mom",
+          "t": "What's the weather like?",
+          "translations": {
+            "de": "Wie ist das Wetter?",
+            "tr": "Hava nasıl?",
+            "bs": "Kakvo je vrijeme?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "It's sunny and hot. It's about 30 degrees.",
+          "learner": true
+        },
+        {
+          "speaker": "Mom",
+          "t": "What are you doing right now?",
+          "translations": {
+            "de": "Was machst du gerade?",
+            "tr": "Şu anda ne yapıyorsun?",
+            "bs": "Šta upravo radiš?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "I'm sitting in a café and drinking a cold juice.",
+          "learner": true
+        },
+        {
+          "speaker": "Mom",
+          "t": "And where's Ben?",
+          "translations": {
+            "de": "Und wo ist Ben?",
+            "tr": "Peki Ben nerede?",
+            "bs": "A gdje je Ben?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "He's swimming in the sea.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "de": "Beschreibe das Bild: Strand, Sonne, ein Mann liest, zwei Kinder spielen im Sand, eine Frau schwimmt.",
+        "tr": "Resmi anlatın: plaj, güneş, bir adam kitap okuyor, iki çocuk kumda oynuyor, bir kadın yüzüyor.",
+        "bs": "Opišite sliku: plaža, sunce, muškarac čita, dvoje djece se igra u pijesku, žena pliva."
+      },
+      "modelAnswer": "It's sunny. A man is reading a book. Two children are playing in the sand. A woman is swimming in the sea.",
+      "expected": [
+        "is reading",
+        "are playing",
+        "is swimming",
+        "it's sunny"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "de": "Deine Freundin ruft an, aber du bist im Kino. Was schreibst du?",
+        "tr": "Arkadaşınız arıyor ama sinemadasınız. Ne yazarsınız?",
+        "bs": "Prijateljica zove, ali vi ste u kinu. Šta napišete?"
+      },
+      "options": [
+        "Sorry, I'm watching a movie. I'll call you later.",
+        "Sorry, I watch a movie.",
+        "Sorry, I'm watch a movie.",
+        "Sorry, I watching a movie."
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "Jetzt → I'm watching.",
+        "tr": "Şu an → I'm watching.",
+        "bs": "Sada → I'm watching."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Hi everyone! We're in the mountains. It's snowing and it's very cold, but we're having a great time. Tom is skiing and I'm drinking hot chocolate!"
+    }
+  ]
+}

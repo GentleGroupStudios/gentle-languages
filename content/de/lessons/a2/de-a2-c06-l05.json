@@ -1,0 +1,291 @@
+{
+  "id": "de-a2-c06-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Food labels: bio, regional, vegan, laktosefrei, glutenfrei, halal.",
+    "tr": "Gıda etiketleri: bio, regional, vegan, laktosefrei, glutenfrei, halal.",
+    "bs": "Oznake na hrani: bio, regional, vegan, laktosefrei, glutenfrei, halal."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bio",
+      "t": "bio",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "organic"
+        ],
+        "tr": [
+          "organik"
+        ],
+        "bs": [
+          "organski",
+          "bio"
+        ]
+      },
+      "notes": {
+        "en": "Not declined: ein Bio-Apfel, bio Eier. The EU organic logo is a green leaf of stars.",
+        "tr": "Çekimlenmez: ein Bio-Apfel, bio Eier. AB organik logosu yıldızlardan oluşan yeşil bir yapraktır.",
+        "bs": "Ne mijenja se: ein Bio-Apfel, bio Eier. EU logo za organsko je zeleni list od zvjezdica."
+      }
+    },
+    {
+      "id": "de-v-regional",
+      "t": "regional",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "local",
+          "regional"
+        ],
+        "tr": [
+          "yöresel",
+          "bölgesel"
+        ],
+        "bs": [
+          "regionalni",
+          "lokalni"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vegan",
+      "t": "vegan",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "vegan"
+        ],
+        "tr": [
+          "vegan"
+        ],
+        "bs": [
+          "veganski"
+        ]
+      }
+    },
+    {
+      "id": "de-v-laktosefrei",
+      "t": "laktosefrei",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "lactose-free"
+        ],
+        "tr": [
+          "laktozsuz"
+        ],
+        "bs": [
+          "bez laktoze"
+        ]
+      }
+    },
+    {
+      "id": "de-v-halal",
+      "t": "halal",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "halal"
+        ],
+        "tr": [
+          "helal"
+        ],
+        "bs": [
+          "halal"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zutat",
+      "t": "Zutat",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Zutaten",
+      "translations": {
+        "en": [
+          "ingredient"
+        ],
+        "tr": [
+          "malzeme",
+          "içerik"
+        ],
+        "bs": [
+          "sastojak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-enthalten",
+      "t": "enthalten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "enthält",
+        "perfect": "hat enthalten"
+      },
+      "translations": {
+        "en": [
+          "to contain"
+        ],
+        "tr": [
+          "içermek"
+        ],
+        "bs": [
+          "sadržavati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-frisch",
+    "de-v-milch",
+    "de-v-fleisch",
+    "de-v-ei"
+  ],
+  "sentences": [
+    {
+      "t": "Ich kaufe am liebsten regionales Obst.",
+      "translations": {
+        "en": [
+          "I prefer to buy local fruit."
+        ],
+        "tr": [
+          "En çok yöresel meyve almayı tercih ederim."
+        ],
+        "bs": [
+          "Najradije kupujem regionalno voće."
+        ]
+      },
+      "focus": "regionales"
+    },
+    {
+      "t": "Mein Sohn verträgt keine Milch, deshalb kaufen wir laktosefreie Produkte.",
+      "translations": {
+        "en": [
+          "My son can't tolerate milk, so we buy lactose-free products."
+        ],
+        "tr": [
+          "Oğlum sütü kaldıramıyor, bu yüzden laktozsuz ürünler alıyoruz."
+        ],
+        "bs": [
+          "Moj sin ne podnosi mlijeko, zato kupujemo proizvode bez laktoze."
+        ]
+      },
+      "focus": "laktosefreie"
+    },
+    {
+      "t": "Gibt es hier auch Halal-Fleisch?",
+      "translations": {
+        "en": [
+          "Is there halal meat here too?"
+        ],
+        "tr": [
+          "Burada helal et de var mı?"
+        ],
+        "bs": [
+          "Ima li ovdje i halal mesa?"
+        ]
+      },
+      "focus": "Halal"
+    },
+    {
+      "t": "Enthält dieser Kuchen Eier?",
+      "translations": {
+        "en": [
+          "Does this cake contain eggs?"
+        ],
+        "tr": [
+          "Bu kek yumurta içeriyor mu?"
+        ],
+        "bs": [
+          "Sadrži li ovaj kolač jaja?"
+        ]
+      },
+      "focus": "Enthält"
+    },
+    {
+      "t": "Lies mal die Zutaten auf der Packung!",
+      "translations": {
+        "en": [
+          "Read the ingredients on the pack!"
+        ],
+        "tr": [
+          "Paketteki içeriklere bir bak!"
+        ],
+        "bs": [
+          "Pročitaj sastojke na pakovanju!"
+        ]
+      },
+      "focus": "Zutaten",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "vegan",
+          "right": {
+            "en": "no animal products",
+            "tr": "hayvansal ürün yok",
+            "bs": "bez životinjskih proizvoda"
+          }
+        },
+        {
+          "left": "laktosefrei",
+          "right": {
+            "en": "no lactose",
+            "tr": "laktoz yok",
+            "bs": "bez laktoze"
+          }
+        },
+        {
+          "left": "regional",
+          "right": {
+            "en": "from the area",
+            "tr": "yöreden",
+            "bs": "iz okoline"
+          }
+        },
+        {
+          "left": "bio",
+          "right": {
+            "en": "organic",
+            "tr": "organik",
+            "bs": "organski"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Ich esse kein Fleisch, keine Eier und keine Milchprodukte. Ich lebe ___.",
+        "tr": "Ich esse kein Fleisch, keine Eier und keine Milchprodukte. Ich lebe ___.",
+        "bs": "Ich esse kein Fleisch, keine Eier und keine Milchprodukte. Ich lebe ___."
+      },
+      "options": [
+        "vegan",
+        "regional",
+        "halal"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "Ask if the soup contains meat: ___ die Suppe Fleisch?",
+        "tr": "Çorbanın et içerip içermediğini sorun: ___ die Suppe Fleisch?",
+        "bs": "Pitajte sadrži li supa meso: ___ die Suppe Fleisch?"
+      },
+      "answers": [
+        "Enthält"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "de-a2-c17-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Talking about vocational training and studies.",
+    "tr": "Meslek eğitimi ve üniversite eğitimi hakkında konuşmak.",
+    "bs": "Razgovor o stručnom obrazovanju i studiju."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-studium",
+      "t": "Studium",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Studien",
+      "translations": {
+        "en": [
+          "university studies",
+          "degree course"
+        ],
+        "tr": [
+          "üniversite eğitimi",
+          "öğrenim"
+        ],
+        "bs": [
+          "studij"
+        ]
+      }
+    },
+    {
+      "id": "de-v-azubi",
+      "t": "Azubi",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Azubis",
+      "translations": {
+        "en": [
+          "trainee",
+          "apprentice"
+        ],
+        "tr": [
+          "çırak",
+          "meslek eğitimi öğrencisi"
+        ],
+        "bs": [
+          "pripravnik",
+          "šegrt"
+        ]
+      },
+      "notes": {
+        "en": "Short for Auszubildende(r); used for men and women (der/die Azubi).",
+        "tr": "Auszubildende(r)'nin kısaltması; kadın ve erkek için (der/die Azubi).",
+        "bs": "Skraćeno od Auszubildende(r); za muškarce i žene (der/die Azubi)."
+      }
+    },
+    {
+      "id": "de-v-abschluss",
+      "t": "Abschluss",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Abschlüsse",
+      "translations": {
+        "en": [
+          "qualification",
+          "degree",
+          "diploma"
+        ],
+        "tr": [
+          "diploma",
+          "mezuniyet"
+        ],
+        "bs": [
+          "diploma",
+          "završena škola"
+        ]
+      }
+    },
+    {
+      "id": "de-v-semester",
+      "t": "Semester",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Semester",
+      "translations": {
+        "en": [
+          "semester",
+          "term"
+        ],
+        "tr": [
+          "dönem",
+          "yarıyıl"
+        ],
+        "bs": [
+          "semestar"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ausbildung",
+    "de-v-pruefung",
+    "de-v-bestehen",
+    "de-v-abitur",
+    "de-v-studieren",
+    "de-v-universitaet"
+  ],
+  "sentences": [
+    {
+      "t": "Meine Schwester studiert Medizin in Wien.",
+      "translations": {
+        "en": [
+          "My sister is studying medicine in Vienna."
+        ],
+        "tr": [
+          "Kız kardeşim Viyana'da tıp okuyor."
+        ],
+        "bs": [
+          "Moja sestra studira medicinu u Beču."
+        ]
+      },
+      "focus": "studiert"
+    },
+    {
+      "t": "Ich bin Azubi bei einer Bank, im zweiten Lehrjahr.",
+      "translations": {
+        "en": [
+          "I'm a trainee at a bank, in my second year."
+        ],
+        "tr": [
+          "Bir bankada meslek eğitimi öğrencisiyim, ikinci yılımdayım."
+        ],
+        "bs": [
+          "Ja sam pripravnik u banci, na drugoj godini.",
+          "Ja sam pripravnica u banci, na drugoj godini."
+        ]
+      },
+      "focus": "Azubi"
+    },
+    {
+      "t": "Wird dein Abschluss aus Bosnien in Deutschland anerkannt?",
+      "translations": {
+        "en": [
+          "Is your qualification from Bosnia recognised in Germany?"
+        ],
+        "tr": [
+          "Bosna'dan aldığın diploma Almanya'da tanınıyor mu?"
+        ],
+        "bs": [
+          "Je li tvoja diploma iz Bosne priznata u Njemačkoj?"
+        ]
+      },
+      "focus": "Abschluss",
+      "register": "informal"
+    },
+    {
+      "t": "Das Studium dauert sechs Semester.",
+      "translations": {
+        "en": [
+          "The course lasts six semesters."
+        ],
+        "tr": [
+          "Öğrenim altı dönem sürüyor."
+        ],
+        "bs": [
+          "Studij traje šest semestara."
+        ]
+      },
+      "focus": "Semester"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "university",
+            "tr": "üniversite",
+            "bs": "univerzitet"
+          },
+          "items": [
+            "Studium",
+            "Semester",
+            "studieren"
+          ]
+        },
+        {
+          "label": {
+            "en": "vocational training",
+            "tr": "meslek eğitimi",
+            "bs": "stručno obrazovanje"
+          },
+          "items": [
+            "Azubi",
+            "Ausbildung",
+            "Lehrjahr"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Nach drei Jahren Ausbildung hat Tom seinen ___ als Elektriker gemacht.",
+        "tr": "Nach drei Jahren Ausbildung hat Tom seinen ___ als Elektriker gemacht.",
+        "bs": "Nach drei Jahren Ausbildung hat Tom seinen ___ als Elektriker gemacht."
+      },
+      "options": [
+        "Abschluss",
+        "Semester",
+        "Zeugnis"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: I studied in Sarajevo.",
+        "tr": "Çevirin: Saraybosna'da üniversite okudum.",
+        "bs": "Prevedite: Studirao/la sam u Sarajevu."
+      },
+      "answers": [
+        "Ich habe in Sarajevo studiert."
+      ]
+    }
+  ]
+}

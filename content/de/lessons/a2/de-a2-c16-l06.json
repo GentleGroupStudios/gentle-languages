@@ -1,0 +1,276 @@
+{
+  "id": "de-a2-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a pharmacist explaining how to take a medicine.",
+    "tr": "Bir ilacın nasıl alınacağını açıklayan bir eczacıyı dinleyin.",
+    "bs": "Slušajte farmaceuta koji objašnjava kako se uzima lijek."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-antibiotikum",
+      "t": "Antibiotikum",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Antibiotika",
+      "translations": {
+        "en": [
+          "antibiotic"
+        ],
+        "tr": [
+          "antibiyotik"
+        ],
+        "bs": [
+          "antibiotik"
+        ]
+      }
+    },
+    {
+      "id": "de-v-auf-nuechternen-magen",
+      "t": "auf nüchternen Magen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on an empty stomach"
+        ],
+        "tr": [
+          "aç karnına"
+        ],
+        "bs": [
+          "na prazan stomak",
+          "natašte"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zu-ende-nehmen",
+      "t": "zu Ende nehmen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to finish (a course of medicine)"
+        ],
+        "tr": [
+          "(ilacı) sonuna kadar kullanmak"
+        ],
+        "bs": [
+          "popiti do kraja (lijek)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-dosierung",
+    "de-v-einnehmen",
+    "de-v-sollen",
+    "de-v-wenn"
+  ],
+  "sentences": [
+    {
+      "t": "Das Antibiotikum müssen Sie zu Ende nehmen, auch wenn es Ihnen besser geht.",
+      "translations": {
+        "en": [
+          "You must finish the antibiotic, even if you feel better."
+        ],
+        "tr": [
+          "Kendinizi daha iyi hissetseniz bile antibiyotiği sonuna kadar kullanmalısınız."
+        ],
+        "bs": [
+          "Antibiotik morate popiti do kraja, čak i ako vam bude bolje."
+        ]
+      },
+      "focus": "Antibiotikum",
+      "register": "formal"
+    },
+    {
+      "t": "Nehmen Sie die Kapsel auf nüchternen Magen.",
+      "translations": {
+        "en": [
+          "Take the capsule on an empty stomach."
+        ],
+        "tr": [
+          "Kapsülü aç karnına alın."
+        ],
+        "bs": [
+          "Uzmite kapsulu na prazan stomak."
+        ]
+      },
+      "focus": "nüchternen Magen",
+      "register": "formal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "How should I take this?",
+      "tr": "Bunu nasıl almalıyım?",
+      "bs": "Kako da ovo uzimam?"
+    },
+    "context": {
+      "en": "A pharmacy in Hamburg; Amra has a prescription.",
+      "tr": "Hamburg'da bir eczane; Amra'nın reçetesi var.",
+      "bs": "Apoteka u Hamburgu; Amra ima recept."
+    },
+    "lines": [
+      {
+        "speaker": "Apotheker",
+        "t": "So, Frau Hadžić, das ist Ihr Antibiotikum. Sie sollen zweimal am Tag eine Tablette nehmen, morgens und abends, also ungefähr alle zwölf Stunden.",
+        "translations": {
+          "en": "So, Ms Hadžić, this is your antibiotic. You should take one tablet twice a day, morning and evening, so about every twelve hours.",
+          "tr": "Evet Hadžić Hanım, bu sizin antibiyotiğiniz. Günde iki kez bir tablet almalısınız, sabah ve akşam, yani yaklaşık on iki saatte bir.",
+          "bs": "Dakle, gospođo Hadžić, ovo je vaš antibiotik. Trebate uzimati jednu tabletu dvaput dnevno, ujutro i navečer, dakle otprilike svakih dvanaest sati."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Vor oder nach dem Essen?",
+        "translations": {
+          "en": "Before or after meals?",
+          "tr": "Yemekten önce mi, sonra mı?",
+          "bs": "Prije ili poslije jela?"
+        }
+      },
+      {
+        "speaker": "Apotheker",
+        "t": "Eine Stunde vor dem Essen, auf nüchternen Magen. Und bitte nicht mit Milch, nur mit Wasser.",
+        "translations": {
+          "en": "One hour before meals, on an empty stomach. And please not with milk, only with water.",
+          "tr": "Yemekten bir saat önce, aç karnına. Ve lütfen sütle değil, sadece suyla.",
+          "bs": "Sat vremena prije jela, na prazan stomak. I molim vas, ne s mlijekom, samo s vodom."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Wie lange soll ich es nehmen?",
+        "translations": {
+          "en": "How long should I take it?",
+          "tr": "Ne kadar süre almalıyım?",
+          "bs": "Koliko dugo da ga uzimam?"
+        }
+      },
+      {
+        "speaker": "Apotheker",
+        "t": "Sieben Tage. Ganz wichtig: Nehmen Sie die Packung zu Ende, auch wenn es Ihnen nach drei Tagen schon besser geht.",
+        "translations": {
+          "en": "Seven days. Very important: finish the pack, even if you feel better after three days.",
+          "tr": "Yedi gün. Çok önemli: Üç gün sonra kendinizi daha iyi hissetseniz bile kutuyu bitirin.",
+          "bs": "Sedam dana. Jako važno: popijte cijelo pakovanje, čak i ako vam već nakon tri dana bude bolje."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Und wenn ich eine Tablette vergesse?",
+        "translations": {
+          "en": "And if I forget a tablet?",
+          "tr": "Peki bir tableti unutursam?",
+          "bs": "A ako zaboravim tabletu?"
+        }
+      },
+      {
+        "speaker": "Apotheker",
+        "t": "Dann nehmen Sie sie, sobald Sie daran denken. Aber nehmen Sie nie zwei Tabletten auf einmal.",
+        "translations": {
+          "en": "Then take it as soon as you remember. But never take two tablets at once.",
+          "tr": "O zaman aklınıza gelir gelmez alın. Ama asla aynı anda iki tablet almayın.",
+          "bs": "Onda je uzmite čim se sjetite. Ali nikad ne uzimajte dvije tablete odjednom."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How often should Amra take the antibiotic?",
+        "tr": "Amra antibiyotiği ne sıklıkla almalı?",
+        "bs": "Koliko često Amra treba uzimati antibiotik?"
+      },
+      "options": [
+        {
+          "en": "twice a day",
+          "tr": "günde iki kez",
+          "bs": "dvaput dnevno"
+        },
+        {
+          "en": "three times a day",
+          "tr": "günde üç kez",
+          "bs": "triput dnevno"
+        },
+        {
+          "en": "once a day",
+          "tr": "günde bir kez",
+          "bs": "jednom dnevno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What should Amra not take the tablets with?",
+        "tr": "Amra tabletleri neyle almamalı?",
+        "bs": "S čim Amra ne treba uzimati tablete?"
+      },
+      "options": [
+        {
+          "en": "milk",
+          "tr": "süt",
+          "bs": "mlijeko"
+        },
+        {
+          "en": "water",
+          "tr": "su",
+          "bs": "voda"
+        },
+        {
+          "en": "food",
+          "tr": "yemek",
+          "bs": "hrana"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What should she do if she forgets a tablet?",
+        "tr": "Bir tableti unutursa ne yapmalı?",
+        "bs": "Šta treba uraditi ako zaboravi tabletu?"
+      },
+      "options": [
+        {
+          "en": "take it as soon as she remembers",
+          "tr": "aklına gelir gelmez almalı",
+          "bs": "uzeti je čim se sjeti"
+        },
+        {
+          "en": "take two next time",
+          "tr": "bir dahaki sefere iki tane almalı",
+          "bs": "sljedeći put uzeti dvije"
+        },
+        {
+          "en": "stop taking them",
+          "tr": "almayı bırakmalı",
+          "bs": "prestati ih uzimati"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the sentence.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "Sie sollen zweimal am Tag eine Tablette nehmen."
+      ],
+      "audioText": "Sie sollen zweimal am Tag eine Tablette nehmen."
+    }
+  ]
+}

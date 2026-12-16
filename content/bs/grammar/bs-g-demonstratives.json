@@ -1,0 +1,126 @@
+{
+  "id": "bs-g-demonstratives",
+  "targetLanguage": "bs",
+  "level": "A1",
+  "category": "pronouns",
+  "title": {
+    "en": "Demonstratives: ovaj, taj, onaj",
+    "de": "Demonstrativa: ovaj, taj, onaj",
+    "tr": "İşaret sözcükleri: ovaj, taj, onaj"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Bosnian distinguishes **three distances**:\n\n| | m | f | n | meaning |\n|---|---|---|---|---|\n| near the speaker | ovaj | ova | ovo | this (here) |\n| near the listener / just mentioned | taj | ta | to | that (by you) |\n| far from both | onaj | ona | ono | that (over there) |\n\nThey agree with the noun: *ovaj grad, ova kuća, ovo selo*. Plural forms come later (*ovi, ove, ova*).\n\n**“This is / that is”**: use neuter *ovo / to / ono* regardless of the noun: *Ovo je Amra. To je moj auto. Šta je ono?*\n\nRelated words follow the same pattern: *evo / eto / eno* (here is / there is), *ovdje / tu / tamo* (here / there / over there).",
+    "de": "Das Bosnische unterscheidet **drei Entfernungen**:\n\n| | m | f | n | Bedeutung |\n|---|---|---|---|---|\n| beim Sprecher | ovaj | ova | ovo | dieser hier |\n| beim Hörer / gerade erwähnt | taj | ta | to | der da |\n| weit weg | onaj | ona | ono | jener dort |\n\nSie richten sich nach dem Nomen: *ovaj grad, ova kuća, ovo selo*.\n\n**„Das ist …“**: immer neutral *ovo / to*: *Ovo je Amra. To je moj auto.* — wie im Deutschen „das ist“ unabhängig vom Genus.\n\nEbenso: *evo / eto / eno* (hier ist / da ist / dort ist), *ovdje / tu / tamo* (hier / da / dort).",
+    "tr": "Boşnakça, Türkçedeki gibi **üç uzaklık** ayırt eder: **bu / şu / o**.\n\n| | eril | dişil | nötr | anlam |\n|---|---|---|---|---|\n| konuşana yakın | ovaj | ova | ovo | bu |\n| dinleyene yakın / az önce sözü edilen | taj | ta | to | şu |\n| ikisinden de uzak | onaj | ona | ono | o |\n\nTürkçeden farkı: Boşnakçada bu sözcükler ismin **cinsiyetine uyar**: *ovaj grad, ova kuća, ovo selo*.\n\n**“Bu …dır”** cümlelerinde, Türkçedeki *bu* gibi, her zaman nötr *ovo / to* kullanılır: *Ovo je Amra.* (Bu Amra.) *To je moj auto.* (O benim arabam.)\n\nAynı sistem: *evo / eto / eno* (işte burada / işte orada / işte şurada), *ovdje / tu / tamo* (burada / şurada / orada)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Agreement",
+        "de": "Angleichung",
+        "tr": "Uyum"
+      },
+      "body": {
+        "en": "ovaj (m), ova (f), ovo (n) before a noun.",
+        "de": "ovaj, ova, ovo vor dem Nomen.",
+        "tr": "İsimden önce ovaj, ova, ovo."
+      },
+      "examples": [
+        {
+          "t": "Ovaj čaj je dobar, ova kahva je bolja.",
+          "translations": {
+            "en": "This tea is good, this coffee is better.",
+            "de": "Dieser Tee ist gut, dieser Kaffee ist besser.",
+            "tr": "Bu çay iyi, bu kahve daha iyi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Ovo je …",
+        "de": "Ovo je …",
+        "tr": "Ovo je …"
+      },
+      "body": {
+        "en": "Neuter ovo/to introduces anything.",
+        "de": "Neutrales ovo/to stellt alles vor.",
+        "tr": "Nötr ovo/to her şeyi tanıtır."
+      },
+      "examples": [
+        {
+          "t": "Ovo je moj prijatelj Haris.",
+          "translations": {
+            "en": "This is my friend Haris.",
+            "de": "Das ist mein Freund Haris.",
+            "tr": "Bu arkadaşım Haris."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ovaj je Haris.",
+      "right": "Ovo je Haris.",
+      "explanation": {
+        "en": "Introducing someone: ovo je.",
+        "de": "Beim Vorstellen: ovo je.",
+        "tr": "Tanıtırken: ovo je."
+      }
+    },
+    {
+      "wrong": "Ovo knjiga",
+      "right": "Ova knjiga",
+      "explanation": {
+        "en": "Before a noun the demonstrative agrees.",
+        "de": "Vor einem Nomen passt es sich an.",
+        "tr": "İsimden önce cinsiyete uyar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ grad je lijep.",
+      "translation": {
+        "en": "This town is beautiful.",
+        "de": "Diese Stadt ist schön.",
+        "tr": "Bu şehir güzel."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Ovaj"
+          ],
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?"
+      },
+      "options": [
+        "To je moja sestra.",
+        "Ta je moja sestra.",
+        "Taj je moja sestra."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-noun-gender",
+    "bs-g-adjective-agreement"
+  ]
+}

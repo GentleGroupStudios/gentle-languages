@@ -1,0 +1,185 @@
+{
+  "id": "de-a1-c04-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: articles der/die/das, ein/eine and negation with kein and nicht.",
+    "tr": "Tekrar: der/die/das, ein/eine artikelleri ve kein ile nicht ile olumsuzluk.",
+    "bs": "Ponavljanje: članovi der/die/das, ein/eine i negacija s kein i nicht."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-schluessel",
+    "de-v-tasche",
+    "de-v-handy",
+    "de-v-tisch",
+    "de-v-stuhl",
+    "de-v-tuer",
+    "de-v-buch",
+    "de-v-zeitung",
+    "de-v-uhr",
+    "de-v-tafel",
+    "de-v-lehrerin",
+    "de-v-kein",
+    "de-v-woerterbuch",
+    "de-v-frage",
+    "de-v-bedeuten"
+  ],
+  "sentences": [
+    {
+      "t": "Das ist kein Handy, das ist eine Uhr.",
+      "translations": {
+        "en": [
+          "That's not a cell phone, that's a watch.",
+          "That is not a mobile, it is a watch."
+        ],
+        "tr": [
+          "Bu telefon değil, saat."
+        ],
+        "bs": [
+          "To nije mobitel, to je sat."
+        ]
+      },
+      "focus": "kein"
+    },
+    {
+      "t": "Der Schlüssel ist nicht in der Tasche.",
+      "translations": {
+        "en": [
+          "The key is not in the bag.",
+          "The key isn't in the bag."
+        ],
+        "tr": [
+          "Anahtar çantada değil."
+        ],
+        "bs": [
+          "Ključ nije u torbi."
+        ]
+      },
+      "focus": "nicht"
+    },
+    {
+      "t": "Die Lehrerin hat eine Frage.",
+      "translations": {
+        "en": [
+          "The teacher has a question."
+        ],
+        "tr": [
+          "Öğretmenin bir sorusu var."
+        ],
+        "bs": [
+          "Nastavnica ima pitanje."
+        ]
+      },
+      "focus": "eine Frage"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "der",
+          "items": [
+            "Stuhl",
+            "Ausweis",
+            "Computer"
+          ]
+        },
+        {
+          "label": "die",
+          "items": [
+            "Tür",
+            "Uhr",
+            "Zeitung"
+          ]
+        },
+        {
+          "label": "das",
+          "items": [
+            "Fenster",
+            "Heft",
+            "Wörterbuch"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Hier ist ___ Tisch. Auf dem Tisch ist ___ Buch. ___ Buch ist ___ Wörterbuch, es ist ein Roman.",
+      "blanks": [
+        {
+          "answers": [
+            "ein"
+          ],
+          "options": [
+            "ein",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "ein"
+          ],
+          "options": [
+            "ein",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "Das"
+          ],
+          "options": [
+            "Der",
+            "Die",
+            "Das"
+          ]
+        },
+        {
+          "answers": [
+            "kein"
+          ],
+          "options": [
+            "kein",
+            "nicht",
+            "keine"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Here is a table. On the table is a book. The book is not a dictionary, it is a novel.",
+        "tr": "Burada bir masa var. Masanın üstünde bir kitap var. Kitap sözlük değil, roman.",
+        "bs": "Ovdje je sto. Na stolu je knjiga. Knjiga nije rječnik, to je roman."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je ispravna?"
+      },
+      "options": [
+        "Das ist keine Brille.",
+        "Das ist nicht eine Brille.",
+        "Das ist kein Brille."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": "Was ist in deiner Tasche?",
+      "modelAnswer": "In meiner Tasche sind ein Handy, ein Schlüssel und eine Geldbörse. Ein Wörterbuch ist nicht da.",
+      "instruction": {
+        "en": "Say what is (and is not) in your bag. Use ein/eine and kein/keine.",
+        "tr": "Çantanızda ne olduğunu (ve ne olmadığını) söyleyin. ein/eine ve kein/keine kullanın.",
+        "bs": "Recite šta jeste (i šta nije) u vašoj torbi. Koristite ein/eine i kein/keine."
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "de-a2-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: clothes, adjective endings after der and ein, trying on and exchanging.",
+    "tr": "Tekrar: giysiler, der ve ein'dan sonra sıfat ekleri, denemek ve değiştirmek.",
+    "bs": "Ponavljanje: odjeća, nastavci pridjeva iza der i ein, probanje i zamjena."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-kleidung",
+    "de-v-jacke",
+    "de-v-mantel",
+    "de-v-hose",
+    "de-v-rock",
+    "de-v-kleid",
+    "de-v-hemd",
+    "de-v-bequem",
+    "de-v-eng",
+    "de-v-dunkel",
+    "de-v-modisch",
+    "de-v-elegant",
+    "de-v-groesse",
+    "de-v-anprobieren",
+    "de-v-passen",
+    "de-v-anzug",
+    "de-v-umtauschen",
+    "de-v-kassenbon",
+    "de-v-bestellung",
+    "de-v-falsch"
+  ],
+  "sentences": [
+    {
+      "t": "Die neue Hose passt nicht. Ich muss sie umtauschen.",
+      "translations": {
+        "en": [
+          "The new trousers don't fit. I have to exchange them."
+        ],
+        "tr": [
+          "Yeni pantolon olmadı. Değiştirmem lazım."
+        ],
+        "bs": [
+          "Nove hlače ne odgovaraju. Moram ih zamijeniti."
+        ]
+      },
+      "focus": "neue"
+    },
+    {
+      "t": "Ich suche ein bequemes Kleid für den Sommer.",
+      "translations": {
+        "en": [
+          "I'm looking for a comfortable dress for the summer."
+        ],
+        "tr": [
+          "Yaz için rahat bir elbise arıyorum."
+        ],
+        "bs": [
+          "Tražim udobnu haljinu za ljeto."
+        ]
+      },
+      "focus": "bequemes"
+    },
+    {
+      "t": "Welcher Mantel gefällt dir besser: der lange oder der kurze?",
+      "translations": {
+        "en": [
+          "Which coat do you like better: the long one or the short one?"
+        ],
+        "tr": [
+          "Hangi paltoyu daha çok beğeniyorsun: uzun olanı mı, kısa olanı mı?"
+        ],
+        "bs": [
+          "Koji ti se kaput više sviđa: dugi ili kratki?"
+        ]
+      },
+      "focus": "Welcher",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ich habe einen neu___ Mantel gekauft. Der neu___ Mantel ist grau. Dazu trage ich eine rot___ Mütze und die schwarz___ Stiefel.",
+      "blanks": [
+        {
+          "answers": [
+            "en"
+          ]
+        },
+        {
+          "answers": [
+            "e"
+          ]
+        },
+        {
+          "answers": [
+            "e"
+          ]
+        },
+        {
+          "answers": [
+            "en"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "I bought a new coat. The new coat is grey. With it I wear a red woolly hat and the black boots.",
+        "tr": "Yeni bir palto aldım. Yeni palto gri. Yanına kırmızı bir bere ve siyah çizmeleri giyiyorum.",
+        "bs": "Kupio sam novi kaput. Novi kaput je siv. Uz njega nosim crvenu kapu i crne čizme."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "options": [
+        "Haben Sie diesen Pullover auch in einer kleineren Größe?",
+        "Haben Sie dieser Pullover auch in einer kleineren Größe?",
+        "Haben Sie diesen Pullover auch in eine kleinere Größe?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You want to try on a jacket in a shop.",
+        "tr": "Bir mağazada bir ceket denemek istiyorsunuz.",
+        "bs": "Želite probati jaknu u prodavnici."
+      },
+      "turns": [
+        {
+          "speaker": "Verkäufer",
+          "t": "Kann ich Ihnen helfen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, kann ich diese schwarze Jacke anprobieren?",
+          "options": [
+            "Ja, kann ich diese schwarze Jacke anprobieren?",
+            "Ja, kann ich dieser schwarzen Jacke anprobieren?",
+            "Ja, ich probiere Jacke."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Verkäufer",
+          "t": "Natürlich. Welche Größe brauchen Sie?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Größe M, bitte.",
+          "options": [
+            "Größe M, bitte.",
+            "Ich bin groß.",
+            "Die Größe passt mir gut aus."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Verkäufer",
+          "t": "Und? Passt sie?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, sie passt perfekt. Ich nehme sie.",
+          "options": [
+            "Ja, sie passt perfekt. Ich nehme sie.",
+            "Ja, sie steht perfekt.",
+            "Ja, ich passe."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

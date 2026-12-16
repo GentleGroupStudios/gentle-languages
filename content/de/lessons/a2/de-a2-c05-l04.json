@@ -1,0 +1,233 @@
+{
+  "id": "de-a2-c05-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Order a full meal: drinks, starter, main course and dessert. Ask for recommendations.",
+    "tr": "Eksiksiz bir yemek sipariş edin: içecekler, başlangıç, ana yemek ve tatlı. Tavsiye isteyin.",
+    "bs": "Naručite cijeli obrok: piće, predjelo, glavno jelo i desert. Pitajte za preporuke."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-empfehlen",
+      "t": "empfehlen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "empfiehlt",
+        "perfect": "hat empfohlen",
+        "2sg": "empfiehlst"
+      },
+      "translations": {
+        "en": [
+          "to recommend"
+        ],
+        "tr": [
+          "tavsiye etmek",
+          "önermek"
+        ],
+        "bs": [
+          "preporučiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gericht",
+      "t": "Gericht",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gerichte",
+      "translations": {
+        "en": [
+          "dish",
+          "meal"
+        ],
+        "tr": [
+          "yemek"
+        ],
+        "bs": [
+          "jelo"
+        ]
+      }
+    },
+    {
+      "id": "de-v-guten-appetit",
+      "t": "Guten Appetit!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Enjoy your meal!",
+          "Bon appétit!"
+        ],
+        "tr": [
+          "Afiyet olsun!"
+        ],
+        "bs": [
+          "Prijatno!"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zum-wohl",
+      "t": "Zum Wohl!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Cheers!"
+        ],
+        "tr": [
+          "Şerefe!",
+          "Sağlığınıza!"
+        ],
+        "bs": [
+          "Živjeli!",
+          "U zdravlje!"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-bestellen",
+    "de-v-haette-gern",
+    "de-v-wuerde-gern",
+    "de-v-kellner"
+  ],
+  "sentences": [
+    {
+      "t": "Was können Sie uns empfehlen?",
+      "translations": {
+        "en": [
+          "What can you recommend?"
+        ],
+        "tr": [
+          "Bize ne tavsiye edersiniz?"
+        ],
+        "bs": [
+          "Šta nam možete preporučiti?"
+        ]
+      },
+      "focus": "empfehlen",
+      "register": "formal"
+    },
+    {
+      "t": "Das Gericht des Tages ist Lachs mit Kartoffeln.",
+      "translations": {
+        "en": [
+          "The dish of the day is salmon with potatoes."
+        ],
+        "tr": [
+          "Günün yemeği patatesli somon."
+        ],
+        "bs": [
+          "Jelo dana je losos s krompirom."
+        ]
+      },
+      "focus": "Gericht"
+    },
+    {
+      "t": "Guten Appetit! – Danke, gleichfalls!",
+      "translations": {
+        "en": [
+          "Enjoy your meal! – Thanks, you too!"
+        ],
+        "tr": [
+          "Afiyet olsun! – Teşekkürler, size de!"
+        ],
+        "bs": [
+          "Prijatno! – Hvala, i vama!"
+        ]
+      },
+      "focus": "Guten Appetit"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You are ordering in a restaurant.",
+        "tr": "Bir restoranda sipariş veriyorsunuz.",
+        "bs": "Naručujete u restoranu."
+      },
+      "turns": [
+        {
+          "speaker": "Kellnerin",
+          "t": "Guten Abend! Was darf ich Ihnen zu trinken bringen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich hätte gern ein Mineralwasser, bitte.",
+          "options": [
+            "Ich hätte gern ein Mineralwasser, bitte.",
+            "Ich bin ein Mineralwasser.",
+            "Bringen Wasser!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kellnerin",
+          "t": "Gern. Und zum Essen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Was können Sie empfehlen?",
+          "options": [
+            "Was können Sie empfehlen?",
+            "Was empfehlen Sie mich?",
+            "Ich empfehle Sie."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kellnerin",
+          "t": "Heute ist das Hähnchen mit Gemüse sehr gut."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Dann nehme ich das Hähnchen. Und als Vorspeise eine Suppe, bitte.",
+          "options": [
+            "Dann nehme ich das Hähnchen. Und als Vorspeise eine Suppe, bitte.",
+            "Dann bin ich das Hähnchen.",
+            "Hähnchen ist Vorspeise."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Haben Sie schon gewählt?",
+      "modelAnswer": "Ja. Als Vorspeise hätte ich gern den Salat, und als Hauptgericht würde ich gern das Fischgericht nehmen.",
+      "instruction": {
+        "en": "Order a starter and a main course politely.",
+        "tr": "Kibarca bir başlangıç ve bir ana yemek sipariş edin.",
+        "bs": "Ljubazno naručite predjelo i glavno jelo."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Guten Appetit!",
+          "right": "Danke, gleichfalls!"
+        },
+        {
+          "left": "Zum Wohl!",
+          "right": "Prost!"
+        },
+        {
+          "left": "Haben Sie schon gewählt?",
+          "right": "Ja, ich hätte gern die Suppe."
+        },
+        {
+          "left": "Hat es geschmeckt?",
+          "right": "Ja, sehr gut, danke."
+        }
+      ]
+    }
+  ]
+}

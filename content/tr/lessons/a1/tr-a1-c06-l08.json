@@ -1,0 +1,265 @@
+{
+  "id": "tr-a1-c06-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: objects, colours, bu/şu/o, adjectives, var and yok.",
+    "de": "Wiederholung: Gegenstände, Farben, bu/şu/o, Adjektive, var und yok.",
+    "bs": "Ponavljanje: predmeti, boje, bu/şu/o, pridjevi, var i yok."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-gri",
+      "t": "gri",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "grey",
+          "gray"
+        ],
+        "de": [
+          "grau"
+        ],
+        "bs": [
+          "siv",
+          "siva",
+          "sivo"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-turuncu",
+      "t": "turuncu",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "orange"
+        ],
+        "de": [
+          "orange"
+        ],
+        "bs": [
+          "narandžast",
+          "narančast"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-pembe",
+      "t": "pembe",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "pink"
+        ],
+        "de": [
+          "rosa"
+        ],
+        "bs": [
+          "roze",
+          "ružičast"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kitap",
+    "tr-v-defter",
+    "tr-v-kalem",
+    "tr-v-masa",
+    "tr-v-sandalye",
+    "tr-v-canta",
+    "tr-v-su-that",
+    "tr-v-bunlar",
+    "tr-v-kirmizi",
+    "tr-v-mavi",
+    "tr-v-sari",
+    "tr-v-yesil",
+    "tr-v-siyah",
+    "tr-v-beyaz",
+    "tr-v-buyuk",
+    "tr-v-kucuk",
+    "tr-v-temiz",
+    "tr-v-kirli",
+    "tr-v-var",
+    "tr-v-yok",
+    "tr-v-tane"
+  ],
+  "sentences": [
+    {
+      "t": "Gri bir çanta ve pembe bir defter",
+      "translations": {
+        "en": [
+          "a grey bag and a pink notebook"
+        ],
+        "de": [
+          "eine graue Tasche und ein rosa Heft"
+        ],
+        "bs": [
+          "siva torba i roze sveska"
+        ]
+      },
+      "focus": "pembe"
+    },
+    {
+      "t": "Turuncu kalem yok mu?",
+      "translations": {
+        "en": [
+          "Isn't there an orange pen?",
+          "Is there no orange pen?"
+        ],
+        "de": [
+          "Gibt es keinen orangen Stift?"
+        ],
+        "bs": [
+          "Zar nema narandžaste olovke?"
+        ]
+      },
+      "focus": "Turuncu"
+    },
+    {
+      "t": "Şu sandalye çok eski ama temiz.",
+      "translations": {
+        "en": [
+          "That chair is very old but clean."
+        ],
+        "de": [
+          "Der Stuhl da ist sehr alt, aber sauber."
+        ],
+        "bs": [
+          "Ta stolica je jako stara, ali čista."
+        ]
+      },
+      "focus": "Şu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "colours",
+            "de": "Farben",
+            "bs": "boje"
+          },
+          "items": [
+            "gri",
+            "turuncu",
+            "pembe",
+            "mavi"
+          ]
+        },
+        {
+          "label": {
+            "en": "objects",
+            "de": "Gegenstände",
+            "bs": "predmeti"
+          },
+          "items": [
+            "silgi",
+            "anahtar",
+            "defter",
+            "çanta"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "A: ___ ne? (near you) B: Bu ___ kitap. A: Ne renk? B: ___.",
+      "translation": {
+        "en": "A: What is this? B: This is a book. A: What colour? B: Red.",
+        "de": "A: Was ist das? B: Das ist ein Buch. A: Welche Farbe? B: Rot.",
+        "bs": "A: Šta je ovo? B: Ovo je knjiga. A: Koje boje? B: Crvene."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Bu"
+          ],
+          "options": [
+            "Bu",
+            "Şunlar",
+            "Onlar"
+          ]
+        },
+        {
+          "answers": [
+            "bir"
+          ],
+          "options": [
+            "bir",
+            "var",
+            "yok"
+          ]
+        },
+        {
+          "answers": [
+            "Kırmızı"
+          ],
+          "options": [
+            "Kırmızı",
+            "Kitap",
+            "Büyük"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: Bir büyük ev var. (= There is a big house.)",
+        "de": "Korrigiere: Bir büyük ev var.",
+        "bs": "Ispravi: Bir büyük ev var."
+      },
+      "answers": [
+        "Büyük bir ev var."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What is NOT in the bag?",
+        "de": "Was ist NICHT in der Tasche?",
+        "bs": "Šta NIJE u torbi?"
+      },
+      "options": [
+        {
+          "en": "a key",
+          "de": "ein Schlüssel",
+          "bs": "ključ"
+        },
+        {
+          "en": "a book",
+          "de": "ein Buch",
+          "bs": "knjiga"
+        },
+        {
+          "en": "a pen",
+          "de": "ein Stift",
+          "bs": "olovka"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Çantada bir kitap ve bir kalem var. Anahtar yok."
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: There is a small white cat.",
+        "de": "Übersetze: Es gibt eine kleine weiße Katze.",
+        "bs": "Prevedi: Ima jedna mala bijela mačka."
+      },
+      "answers": [
+        "Küçük beyaz bir kedi var.",
+        "Beyaz küçük bir kedi var."
+      ]
+    }
+  ]
+}

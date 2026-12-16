@@ -1,0 +1,228 @@
+{
+  "id": "de-a2-c01-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "denn and weil both mean \"because\". The difference is word order: after denn the verb stays in position 2, after weil it goes to the end.",
+    "tr": "denn ve weil ikisi de \"çünkü\" demektir. Fark kelime sırasındadır: denn'den sonra fiil 2. konumda kalır, weil'den sonra sona gider.",
+    "bs": "denn i weil oba znače \"jer\". Razlika je u redu riječi: iza denn glagol ostaje na 2. mjestu, iza weil ide na kraj."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-trotzdem",
+      "t": "trotzdem",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "nevertheless",
+          "still",
+          "anyway"
+        ],
+        "tr": [
+          "yine de",
+          "buna rağmen"
+        ],
+        "bs": [
+          "ipak",
+          "uprkos tome"
+        ]
+      }
+    },
+    {
+      "id": "de-v-naemlich",
+      "t": "nämlich",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "you see",
+          "namely",
+          "because"
+        ],
+        "tr": [
+          "çünkü",
+          "zira"
+        ],
+        "bs": [
+          "naime",
+          "jer"
+        ]
+      },
+      "notes": {
+        "en": "nämlich gives a reason inside a main clause, never at the start: Ich bin müde. Ich habe nämlich schlecht geschlafen.",
+        "tr": "nämlich ana cümle içinde sebep verir, asla başta değil: Ich bin müde. Ich habe nämlich schlecht geschlafen.",
+        "bs": "nämlich daje razlog unutar glavne rečenice, nikad na početku: Ich bin müde. Ich habe nämlich schlecht geschlafen."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-denn",
+    "de-v-weil",
+    "de-v-deshalb",
+    "de-v-aber",
+    "de-v-und"
+  ],
+  "sentences": [
+    {
+      "t": "Ich bleibe zu Hause, denn ich bin krank.",
+      "translations": {
+        "en": [
+          "I'm staying at home because I'm ill."
+        ],
+        "tr": [
+          "Evde kalıyorum, çünkü hastayım."
+        ],
+        "bs": [
+          "Ostajem kod kuće jer sam bolestan.",
+          "Ostajem kod kuće jer sam bolesna."
+        ]
+      },
+      "focus": "denn"
+    },
+    {
+      "t": "Ich bleibe zu Hause, weil ich krank bin.",
+      "translations": {
+        "en": [
+          "I'm staying at home because I'm ill."
+        ],
+        "tr": [
+          "Evde kalıyorum, çünkü hastayım."
+        ],
+        "bs": [
+          "Ostajem kod kuće jer sam bolestan.",
+          "Ostajem kod kuće jer sam bolesna."
+        ]
+      },
+      "focus": "weil"
+    },
+    {
+      "t": "Es regnet, trotzdem gehen wir spazieren.",
+      "translations": {
+        "en": [
+          "It's raining, but we're going for a walk anyway."
+        ],
+        "tr": [
+          "Yağmur yağıyor, yine de yürüyüşe çıkıyoruz."
+        ],
+        "bs": [
+          "Pada kiša, ipak idemo u šetnju."
+        ]
+      },
+      "focus": "trotzdem"
+    },
+    {
+      "t": "Ich kann nicht kommen. Ich muss nämlich arbeiten.",
+      "translations": {
+        "en": [
+          "I can't come. I have to work, you see."
+        ],
+        "tr": [
+          "Gelemem. Çünkü çalışmam lazım."
+        ],
+        "bs": [
+          "Ne mogu doći. Naime, moram raditi."
+        ]
+      },
+      "focus": "nämlich"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-coordinating-conjunctions",
+    "summary": {
+      "en": "denn = position 0, no change: …, denn ich habe Hunger. weil = verb at the end: …, weil ich Hunger habe. Only weil can start a sentence or answer a warum-question alone: Warum? – Weil ich Hunger habe.",
+      "tr": "denn = 0. konum, sıra değişmez: …, denn ich habe Hunger. weil = fiil sonda: …, weil ich Hunger habe. Sadece weil cümleye başlayabilir veya warum sorusuna tek başına cevap olabilir: Warum? – Weil ich Hunger habe.",
+      "bs": "denn = pozicija 0, bez promjene: …, denn ich habe Hunger. weil = glagol na kraju: …, weil ich Hunger habe. Samo weil može početi rečenicu ili sam odgovoriti na warum-pitanje: Warum? – Weil ich Hunger habe."
+    },
+    "examples": [
+      {
+        "t": "Ich esse jetzt, denn ich habe Hunger. / Ich esse jetzt, weil ich Hunger habe.",
+        "translations": {
+          "en": "I'm eating now because I'm hungry.",
+          "tr": "Şimdi yemek yiyorum, çünkü acıktım.",
+          "bs": "Sad jedem jer sam gladan."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ich nehme ein Taxi, ___ ich spät dran bin. Ich nehme ein Taxi, ___ ich bin spät dran.",
+      "blanks": [
+        {
+          "answers": [
+            "weil"
+          ],
+          "options": [
+            "weil",
+            "denn"
+          ]
+        },
+        {
+          "answers": [
+            "denn"
+          ],
+          "options": [
+            "weil",
+            "denn"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "I'm taking a taxi because I'm late.",
+        "tr": "Taksiye biniyorum, çünkü geç kaldım.",
+        "bs": "Uzimam taksi jer kasnim."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with weil: Ich lerne viel, denn ich habe morgen eine Prüfung.",
+        "tr": "weil ile yeniden yazın: Ich lerne viel, denn ich habe morgen eine Prüfung.",
+        "bs": "Prepišite s weil: Ich lerne viel, denn ich habe morgen eine Prüfung."
+      },
+      "answers": [
+        "Ich lerne viel, weil ich morgen eine Prüfung habe."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "verb in position 2",
+            "tr": "fiil 2. konumda",
+            "bs": "glagol na 2. mjestu"
+          },
+          "items": [
+            "…, denn er hat Zeit.",
+            "…, aber er hat Zeit.",
+            "Er hat nämlich Zeit."
+          ]
+        },
+        {
+          "label": {
+            "en": "verb at the end",
+            "tr": "fiil sonda",
+            "bs": "glagol na kraju"
+          },
+          "items": [
+            "…, weil er Zeit hat."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "options": [
+        "Warum kommst du nicht? – Weil ich keine Lust habe.",
+        "Warum kommst du nicht? – Denn ich habe keine Lust.",
+        "Warum kommst du nicht? – Weil ich habe keine Lust."
+      ],
+      "correct": 0
+    }
+  ]
+}

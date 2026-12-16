@@ -1,0 +1,273 @@
+{
+  "id": "de-a2-c16-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Find the dosage and side effects in a package insert.",
+    "tr": "Prospektüste dozu ve yan etkileri bulun.",
+    "bs": "Pronađite doziranje i nuspojave u uputstvu za lijek."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-beipackzettel",
+      "t": "Beipackzettel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Beipackzettel",
+      "translations": {
+        "en": [
+          "package insert",
+          "patient information leaflet"
+        ],
+        "tr": [
+          "prospektüs",
+          "kullanma talimatı"
+        ],
+        "bs": [
+          "uputstvo za lijek"
+        ]
+      }
+    },
+    {
+      "id": "de-v-dosierung",
+      "t": "Dosierung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Dosierungen",
+      "translations": {
+        "en": [
+          "dosage"
+        ],
+        "tr": [
+          "dozaj",
+          "doz"
+        ],
+        "bs": [
+          "doziranje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hoechstens",
+      "t": "höchstens",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "at most",
+          "no more than"
+        ],
+        "tr": [
+          "en fazla"
+        ],
+        "bs": [
+          "najviše"
+        ]
+      }
+    },
+    {
+      "id": "de-v-einnehmen",
+      "t": "einnehmen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "nimmt ein",
+        "perfect": "hat eingenommen"
+      },
+      "translations": {
+        "en": [
+          "to take (medicine)"
+        ],
+        "tr": [
+          "(ilaç) almak",
+          "içmek"
+        ],
+        "bs": [
+          "uzimati (lijek)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-nebenwirkung",
+    "de-v-schmerzmittel",
+    "de-v-regelmaessig",
+    "de-v-packung"
+  ],
+  "sentences": [
+    {
+      "t": "Lesen Sie vor der Einnahme den Beipackzettel.",
+      "translations": {
+        "en": [
+          "Read the package insert before taking it."
+        ],
+        "tr": [
+          "Almadan önce prospektüsü okuyun."
+        ],
+        "bs": [
+          "Prije uzimanja pročitajte uputstvo."
+        ]
+      },
+      "focus": "Beipackzettel",
+      "register": "formal"
+    },
+    {
+      "t": "Nehmen Sie höchstens vier Tabletten am Tag ein.",
+      "translations": {
+        "en": [
+          "Take no more than four tablets a day."
+        ],
+        "tr": [
+          "Günde en fazla dört tablet alın."
+        ],
+        "bs": [
+          "Uzimajte najviše četiri tablete dnevno."
+        ]
+      },
+      "focus": "höchstens",
+      "register": "formal"
+    },
+    {
+      "t": "Die Dosierung für Kinder ist anders.",
+      "translations": {
+        "en": [
+          "The dosage for children is different."
+        ],
+        "tr": [
+          "Çocuklar için doz farklı."
+        ],
+        "bs": [
+          "Doziranje za djecu je drugačije."
+        ]
+      },
+      "focus": "Dosierung"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "The package insert",
+      "tr": "Prospektüs",
+      "bs": "Uputstvo za lijek"
+    },
+    "genre": "professional",
+    "text": "Gebrauchsinformation: Ibuprofen 400 mg Filmtabletten\n\nWofür wird es angewendet? Gegen leichte bis mäßig starke Schmerzen wie Kopf-, Zahn- oder Regelschmerzen und gegen Fieber.\n\nDosierung: Erwachsene und Jugendliche ab 12 Jahren nehmen 1 Tablette ein. Wenn nötig, können Sie nach 6 Stunden eine weitere Tablette nehmen. Nehmen Sie höchstens 3 Tabletten (1200 mg) pro Tag. Für Kinder unter 12 Jahren ist dieses Medikament nicht geeignet.\n\nArt der Einnahme: Nehmen Sie die Tabletten mit einem Glas Wasser, am besten während oder nach einer Mahlzeit. Nehmen Sie das Medikament ohne ärztlichen Rat nicht länger als 3 Tage bei Fieber und 4 Tage bei Schmerzen.\n\nMögliche Nebenwirkungen: Magenschmerzen, Übelkeit, Durchfall. Selten: Kopfschmerzen, Schwindel. Wenn Sie Nebenwirkungen bemerken, sprechen Sie mit Ihrem Arzt oder Apotheker.\n\nAufbewahrung: Für Kinder unzugänglich aufbewahren. Nicht über 25 °C lagern.",
+    "translation": {
+      "en": "Patient information: Ibuprofen 400 mg film-coated tablets\n\nWhat is it used for? For mild to moderate pain such as headache, toothache or period pain, and for fever.\n\nDosage: Adults and adolescents aged 12 and over take 1 tablet. If necessary, you can take another tablet after 6 hours. Take no more than 3 tablets (1200 mg) per day. This medicine is not suitable for children under 12.\n\nHow to take: Take the tablets with a glass of water, ideally during or after a meal. Do not take the medicine for longer than 3 days for fever or 4 days for pain without medical advice.\n\nPossible side effects: stomach ache, nausea, diarrhoea. Rare: headache, dizziness. If you notice side effects, speak to your doctor or pharmacist.\n\nStorage: Keep out of the reach of children. Do not store above 25 °C.",
+      "tr": "Kullanma talimatı: Ibuprofen 400 mg film tablet\n\nNe için kullanılır? Baş, diş veya adet ağrısı gibi hafif ve orta şiddetli ağrılara ve ateşe karşı.\n\nDoz: Yetişkinler ve 12 yaş üstü gençler 1 tablet alır. Gerekirse 6 saat sonra bir tablet daha alabilirsiniz. Günde en fazla 3 tablet (1200 mg) alın. Bu ilaç 12 yaş altı çocuklar için uygun değildir.\n\nKullanım şekli: Tabletleri bir bardak suyla, en iyisi yemek sırasında veya sonrasında alın. Doktora danışmadan ateşte 3 günden, ağrıda 4 günden uzun kullanmayın.\n\nOlası yan etkiler: mide ağrısı, bulantı, ishal. Nadiren: baş ağrısı, baş dönmesi. Yan etki fark ederseniz doktorunuza veya eczacınıza danışın.\n\nSaklama: Çocukların ulaşamayacağı yerde saklayın. 25 °C'nin üzerinde saklamayın.",
+      "bs": "Uputstvo za pacijenta: Ibuprofen 400 mg film tablete\n\nZa šta se koristi? Protiv blagih do umjereno jakih bolova kao što su glavobolja, zubobolja ili menstrualni bolovi, i protiv temperature.\n\nDoziranje: Odrasli i mladi od 12 godina uzimaju 1 tabletu. Ako je potrebno, možete nakon 6 sati uzeti još jednu tabletu. Uzimajte najviše 3 tablete (1200 mg) dnevno. Ovaj lijek nije prikladan za djecu mlađu od 12 godina.\n\nNačin uzimanja: Uzimajte tablete s čašom vode, najbolje tokom ili nakon obroka. Bez savjeta ljekara ne uzimajte lijek duže od 3 dana kod temperature i 4 dana kod bolova.\n\nMoguće nuspojave: bolovi u stomaku, mučnina, proljev. Rijetko: glavobolja, vrtoglavica. Ako primijetite nuspojave, razgovarajte s ljekarom ili farmaceutom.\n\nČuvanje: Čuvati van domašaja djece. Ne čuvati na temperaturi iznad 25 °C."
+    },
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "How many tablets may adults take per day at most?",
+          "tr": "Yetişkinler günde en fazla kaç tablet alabilir?",
+          "bs": "Koliko tableta odrasli smiju uzeti dnevno najviše?"
+        },
+        "options": [
+          {
+            "en": "3",
+            "tr": "3",
+            "bs": "3"
+          },
+          {
+            "en": "4",
+            "tr": "4",
+            "bs": "4"
+          },
+          {
+            "en": "6",
+            "tr": "6",
+            "bs": "6"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "A 10-year-old child may take this medicine.",
+          "tr": "10 yaşında bir çocuk bu ilacı alabilir.",
+          "bs": "Dijete od 10 godina smije uzimati ovaj lijek."
+        },
+        "options": [
+          {
+            "en": "true",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "When is the best time to take the tablets?",
+          "tr": "Tabletleri almanın en iyi zamanı ne?",
+          "bs": "Kada je najbolje uzimati tablete?"
+        },
+        "options": [
+          {
+            "en": "during or after a meal",
+            "tr": "yemek sırasında veya sonrasında",
+            "bs": "tokom ili nakon obroka"
+          },
+          {
+            "en": "on an empty stomach",
+            "tr": "aç karnına",
+            "bs": "natašte"
+          },
+          {
+            "en": "only at night",
+            "tr": "sadece gece",
+            "bs": "samo noću"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Dosierung",
+          "right": {
+            "en": "dosage",
+            "tr": "doz",
+            "bs": "doziranje"
+          }
+        },
+        {
+          "left": "die Nebenwirkung",
+          "right": {
+            "en": "side effect",
+            "tr": "yan etki",
+            "bs": "nuspojava"
+          }
+        },
+        {
+          "left": "einnehmen",
+          "right": {
+            "en": "to take (medicine)",
+            "tr": "(ilaç) almak",
+            "bs": "uzimati (lijek)"
+          }
+        },
+        {
+          "left": "höchstens",
+          "right": {
+            "en": "at most",
+            "tr": "en fazla",
+            "bs": "najviše"
+          }
+        }
+      ]
+    }
+  ]
+}

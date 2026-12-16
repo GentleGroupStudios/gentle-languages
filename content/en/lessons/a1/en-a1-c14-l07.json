@@ -1,0 +1,291 @@
+{
+  "id": "en-a1-c14-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Erzähle von deinem Alltag. Benutze Zeiten und Häufigkeitsadverbien.",
+    "tr": "Gündelik hayatınızı anlatın. Saatleri ve sıklık zarflarını kullanın.",
+    "bs": "Ispričajte svoju svakodnevicu. Koristite vrijeme i priloge učestalosti."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-weekday",
+      "t": "weekday",
+      "pos": "noun",
+      "ipa": "/ˈwikdeɪ/",
+      "translations": {
+        "de": [
+          "Wochentag",
+          "Werktag"
+        ],
+        "tr": [
+          "hafta içi günü"
+        ],
+        "bs": [
+          "radni dan"
+        ]
+      },
+      "example": {
+        "t": "On weekdays, I get up early.",
+        "translations": {
+          "de": "An Werktagen stehe ich früh auf.",
+          "tr": "Hafta içi erken kalkarım.",
+          "bs": "Radnim danima rano ustajem."
+        }
+      },
+      "register": "neutral",
+      "topic": "daily-routine"
+    },
+    {
+      "id": "en-v-lunch-break",
+      "t": "lunch break",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Mittagspause"
+        ],
+        "tr": [
+          "öğle arası"
+        ],
+        "bs": [
+          "pauza za ručak"
+        ]
+      },
+      "example": {
+        "t": "My lunch break is at one.",
+        "translations": {
+          "de": "Meine Mittagspause ist um eins.",
+          "tr": "Öğle aram saat birde.",
+          "bs": "Pauza za ručak mi je u jedan."
+        }
+      },
+      "register": "neutral",
+      "topic": "daily-routine"
+    },
+    {
+      "id": "en-v-a-long-day",
+      "t": "a long day",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "ein langer Tag"
+        ],
+        "tr": [
+          "uzun bir gün"
+        ],
+        "bs": [
+          "dug dan"
+        ]
+      },
+      "example": {
+        "t": "It's a long day!",
+        "translations": {
+          "de": "Es ist ein langer Tag!",
+          "tr": "Uzun bir gün!",
+          "bs": "Dug je dan!"
+        }
+      },
+      "register": "neutral",
+      "topic": "daily-routine"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "On weekdays, I usually get up at 6:30.",
+      "translations": {
+        "de": [
+          "An Werktagen stehe ich normalerweise um 6:30 auf."
+        ],
+        "tr": [
+          "Hafta içi genellikle 6:30'da kalkarım."
+        ],
+        "bs": [
+          "Radnim danima obično ustajem u 6:30."
+        ]
+      },
+      "focus": "weekdays"
+    },
+    {
+      "t": "I have a lunch break from twelve to one.",
+      "translations": {
+        "de": [
+          "Ich habe von zwölf bis eins Mittagspause."
+        ],
+        "tr": [
+          "On ikiden bire kadar öğle aram var."
+        ],
+        "bs": [
+          "Pauzu za ručak imam od dvanaest do jedan."
+        ]
+      },
+      "focus": "lunch break"
+    },
+    {
+      "t": "On Mondays I have a long day.",
+      "translations": {
+        "de": [
+          "Montags habe ich einen langen Tag."
+        ],
+        "tr": [
+          "Pazartesileri uzun bir günüm olur."
+        ],
+        "bs": [
+          "Ponedjeljkom imam dug dan."
+        ]
+      },
+      "focus": "long day"
+    },
+    {
+      "t": "I sometimes cook, but I usually order food.",
+      "translations": {
+        "de": [
+          "Ich koche manchmal, aber meistens bestelle ich Essen."
+        ],
+        "tr": [
+          "Bazen yemek yaparım ama genellikle yemek sipariş ederim."
+        ],
+        "bs": [
+          "Ponekad kuham, ali obično naručim hranu."
+        ]
+      },
+      "focus": "sometimes"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Eine neue Kollegin fragt nach deinem Tag. Sprich die Antworten laut.",
+        "tr": "Yeni bir iş arkadaşınız gününüzü soruyor. Yanıtları sesli söyleyin.",
+        "bs": "Nova kolegica pita o vašem danu. Izgovorite odgovore naglas."
+      },
+      "turns": [
+        {
+          "speaker": "Emma",
+          "t": "What time do you usually get up?",
+          "translations": {
+            "de": "Wann stehst du normalerweise auf?",
+            "tr": "Genellikle saat kaçta kalkarsın?",
+            "bs": "U koliko obično ustaješ?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "I usually get up at seven.",
+          "learner": true
+        },
+        {
+          "speaker": "Emma",
+          "t": "Do you have breakfast at home?",
+          "translations": {
+            "de": "Frühstückst du zu Hause?",
+            "tr": "Evde kahvaltı yapar mısın?",
+            "bs": "Doručkuješ li kod kuće?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, I always have breakfast at home. / No, I never have breakfast.",
+          "learner": true
+        },
+        {
+          "speaker": "Emma",
+          "t": "How often do you go to the gym?",
+          "translations": {
+            "de": "Wie oft gehst du ins Fitnessstudio?",
+            "tr": "Ne sıklıkla spor salonuna gidersin?",
+            "bs": "Koliko često ideš u teretanu?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "I go twice a week. / I never go to the gym.",
+          "learner": true
+        },
+        {
+          "speaker": "Emma",
+          "t": "And what do you do in the evening?",
+          "translations": {
+            "de": "Und was machst du abends?",
+            "tr": "Peki akşamları ne yaparsın?",
+            "bs": "A šta radiš uveče?"
+          }
+        },
+        {
+          "speaker": "You",
+          "t": "I usually cook dinner and watch TV.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "de": "Beschreibe den Tagesablauf auf dem Bild: 7:00 Wecker, 7:30 Frühstück, 8:15 Bus, 17:30 nach Hause, 23:00 Bett.",
+        "tr": "Resimdeki günlük rutini anlatın: 7:00 alarm, 7:30 kahvaltı, 8:15 otobüs, 17:30 eve dönüş, 23:00 yatak.",
+        "bs": "Opišite rutinu na slici: 7:00 budilnik, 7:30 doručak, 8:15 autobus, 17:30 kući, 23:00 krevet."
+      },
+      "modelAnswer": "He gets up at seven. He has breakfast at half past seven. He takes the bus at a quarter past eight. He comes home at half past five and goes to bed at eleven.",
+      "expected": [
+        "gets up",
+        "has breakfast",
+        "goes to bed",
+        "comes home"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "How often do you cook?",
+      "modelAnswer": "I cook every day.",
+      "expected": [
+        "every day",
+        "once a week",
+        "twice a week",
+        "sometimes",
+        "never",
+        "always",
+        "usually",
+        "often"
+      ],
+      "audioText": "How often do you cook?"
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "de": "Beschreibe deinen typischen Wochentag (6–8 Sätze). Benutze Uhrzeiten und always/usually/often/sometimes/never.",
+        "tr": "Tipik bir hafta içi gününüzü anlatın (6–8 cümle). Saatleri ve always/usually/often/sometimes/never kullanın.",
+        "bs": "Opišite svoj tipičan radni dan (6–8 rečenica). Koristite vrijeme i always/usually/often/sometimes/never."
+      },
+      "minWords": 40,
+      "maxWords": 100,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "On weekdays, I usually get up at 6:30. First, I take a shower. Then I have breakfast – I always drink tea. I go to work at eight. I have a lunch break at one. I come home at six. I sometimes cook, and I often watch TV. I go to bed at eleven.",
+      "checklist": [
+        {
+          "de": "Adverb vor dem Verb / nach be",
+          "tr": "zarf fiilden önce / be'den sonra",
+          "bs": "prilog ispred glagola / iza be"
+        },
+        {
+          "de": "Uhrzeiten mit at",
+          "tr": "saatler at ile",
+          "bs": "vrijeme sa at"
+        },
+        {
+          "de": "first/then/after that",
+          "tr": "first/then/after that",
+          "bs": "first/then/after that"
+        }
+      ]
+    }
+  ]
+}

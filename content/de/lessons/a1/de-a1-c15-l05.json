@@ -1,0 +1,278 @@
+{
+  "id": "de-a1-c15-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Directions: links, rechts, geradeaus. Die erste/zweite Straße links.",
+    "tr": "Yol tarifi: links (sol), rechts (sağ), geradeaus (düz). Die erste/zweite Straße links.",
+    "bs": "Upute za put: links, rechts, geradeaus. Die erste/zweite Straße links."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-links",
+      "t": "links",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "left",
+          "on the left"
+        ],
+        "tr": [
+          "sola",
+          "solda"
+        ],
+        "bs": [
+          "lijevo"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rechts",
+      "t": "rechts",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "right",
+          "on the right"
+        ],
+        "tr": [
+          "sağa",
+          "sağda"
+        ],
+        "bs": [
+          "desno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-geradeaus",
+      "t": "geradeaus",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "straight ahead",
+          "straight on"
+        ],
+        "tr": [
+          "dümdüz",
+          "doğru"
+        ],
+        "bs": [
+          "pravo",
+          "ravno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-abbiegen",
+      "t": "abbiegen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "biegt ab",
+        "perfect": "ist abgebogen"
+      },
+      "translations": {
+        "en": [
+          "to turn (off)"
+        ],
+        "tr": [
+          "dönmek (yöne)"
+        ],
+        "bs": [
+          "skrenuti"
+        ]
+      },
+      "notes": {
+        "en": "Separable: Biegen Sie links ab.",
+        "tr": "Ayrılabilen: Biegen Sie links ab.",
+        "bs": "Razdvojiv: Biegen Sie links ab."
+      }
+    },
+    {
+      "id": "de-v-zu-fuss",
+      "t": "zu Fuß",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on foot"
+        ],
+        "tr": [
+          "yürüyerek",
+          "yaya olarak"
+        ],
+        "bs": [
+          "pješke",
+          "pješice"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-strasse",
+    "de-v-ampel",
+    "de-v-kreuzung",
+    "de-v-erste"
+  ],
+  "sentences": [
+    {
+      "t": "Gehen Sie hier geradeaus.",
+      "translations": {
+        "en": [
+          "Go straight ahead here.",
+          "Go straight on here."
+        ],
+        "tr": [
+          "Buradan dümdüz gidin."
+        ],
+        "bs": [
+          "Idite ovdje pravo."
+        ]
+      },
+      "focus": "geradeaus",
+      "register": "formal"
+    },
+    {
+      "t": "Die Bank ist links.",
+      "translations": {
+        "en": [
+          "The bank is on the left."
+        ],
+        "tr": [
+          "Banka solda."
+        ],
+        "bs": [
+          "Banka je lijevo."
+        ]
+      },
+      "focus": "links"
+    },
+    {
+      "t": "An der Ampel biegen Sie rechts ab.",
+      "translations": {
+        "en": [
+          "Turn right at the traffic lights."
+        ],
+        "tr": [
+          "Trafik lambasında sağa dönün."
+        ],
+        "bs": [
+          "Na semaforu skrenite desno."
+        ]
+      },
+      "focus": "rechts"
+    },
+    {
+      "t": "Nehmen Sie die zweite Straße links.",
+      "translations": {
+        "en": [
+          "Take the second street on the left.",
+          "Take the second left."
+        ],
+        "tr": [
+          "İkinci sokaktan sola dönün."
+        ],
+        "bs": [
+          "Uzmite drugu ulicu lijevo."
+        ]
+      },
+      "focus": "zweite Straße",
+      "register": "formal"
+    },
+    {
+      "t": "Wir gehen zu Fuß.",
+      "translations": {
+        "en": [
+          "We are walking.",
+          "We're going on foot."
+        ],
+        "tr": [
+          "Yürüyerek gidiyoruz."
+        ],
+        "bs": [
+          "Idemo pješke."
+        ]
+      },
+      "focus": "zu Fuß"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "links",
+          "right": "←"
+        },
+        {
+          "left": "rechts",
+          "right": "→"
+        },
+        {
+          "left": "geradeaus",
+          "right": "↑"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"Biegen Sie an der Kreuzung links ab.\" What do you do?",
+        "tr": "\"Biegen Sie an der Kreuzung links ab.\" Ne yaparsınız?",
+        "bs": "\"Biegen Sie an der Kreuzung links ab.\" Šta radite?"
+      },
+      "options": [
+        {
+          "en": "turn left at the crossroads",
+          "tr": "kavşakta sola dönerim",
+          "bs": "na raskrsnici skrenem lijevo"
+        },
+        {
+          "en": "turn right at the lights",
+          "tr": "trafik lambasında sağa dönerim",
+          "bs": "na semaforu skrenem desno"
+        },
+        {
+          "en": "go straight on",
+          "tr": "düz giderim",
+          "bs": "idem pravo"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Gehen Sie ___ bis zur Ampel. Dann biegen Sie ___ ab.",
+      "blanks": [
+        {
+          "answers": [
+            "geradeaus"
+          ],
+          "options": [
+            "geradeaus",
+            "neben",
+            "zwischen"
+          ]
+        },
+        {
+          "answers": [
+            "rechts",
+            "links"
+          ],
+          "options": [
+            "rechts",
+            "hinter",
+            "zu Fuß"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Go straight ahead to the traffic lights. Then turn right.",
+        "tr": "Trafik lambasına kadar dümdüz gidin. Sonra sağa dönün.",
+        "bs": "Idite pravo do semafora. Onda skrenite desno."
+      }
+    }
+  ]
+}

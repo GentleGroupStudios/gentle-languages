@@ -1,0 +1,152 @@
+{
+  "id": "bs-a1-c12-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: telling the time, parts of the day, appointments and clitic order.",
+    "de": "Wiederholung: Uhrzeit, Tageszeiten, Termine und Reihenfolge der Klitika.",
+    "tr": "Tekrar: saat, günün bölümleri, randevular ve klitik sırası."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "bs-v-sat",
+    "bs-v-minuta",
+    "bs-v-pola",
+    "bs-v-cetvrt",
+    "bs-v-u-koliko-sati",
+    "bs-v-jutro",
+    "bs-v-podne",
+    "bs-v-popodne",
+    "bs-v-vece",
+    "bs-v-rano",
+    "bs-v-kasno",
+    "bs-v-termin",
+    "bs-v-slobodan",
+    "bs-v-otvoren",
+    "bs-v-zatvoren",
+    "bs-v-radno-vrijeme",
+    "bs-v-poruka"
+  ],
+  "sentences": [
+    {
+      "t": "Imam termin kod ljekara u pola deset.",
+      "translations": {
+        "en": [
+          "I have a doctor’s appointment at half past nine.",
+          "I have a doctor's appointment at half past nine."
+        ],
+        "de": [
+          "Ich habe um halb zehn einen Arzttermin."
+        ],
+        "tr": [
+          "Saat dokuz buçukta doktor randevum var."
+        ]
+      },
+      "focus": "pola deset"
+    },
+    {
+      "t": "Sviđa li Vam se ovaj termin?",
+      "translations": {
+        "en": [
+          "Does this time work for you?",
+          "Do you like this slot?"
+        ],
+        "de": [
+          "Passt Ihnen dieser Termin?"
+        ],
+        "tr": [
+          "Bu randevu size uygun mu?"
+        ]
+      },
+      "focus": "li Vam se",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Sad je dva ___. Kurs počinje u ___ tri (2:30). Banka je ___ od devet do pet.",
+      "translation": {
+        "en": "It’s two o’clock. The class starts at half past two. The bank is open from nine to five.",
+        "de": "Es ist zwei Uhr. Der Kurs beginnt um halb drei. Die Bank ist von neun bis fünf geöffnet.",
+        "tr": "Saat iki. Kurs iki buçukta başlıyor. Banka dokuzdan beşe kadar açık."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "sata"
+          ]
+        },
+        {
+          "answers": [
+            "pola"
+          ]
+        },
+        {
+          "answers": [
+            "otvorena"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "9:45 = ?",
+      "options": [
+        "četvrt do deset",
+        "pola deset",
+        "devet i četvrt"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: “Do you like Sarajevo?” (formal)",
+        "de": "Ordne: „Gefällt Ihnen Sarajevo?“",
+        "tr": "Sıralayın: “Saraybosna hoşunuza gidiyor mu?”"
+      },
+      "items": [
+        "Sviđa",
+        "li",
+        "Vam",
+        "se",
+        "Sarajevo?"
+      ],
+      "unit": "word",
+      "alternatives": [
+        [
+          "Sarajevo",
+          "li",
+          "Vam",
+          "se",
+          "sviđa?"
+        ]
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “The shop is closed on Sundays.”",
+        "de": "Übersetze: „Der Laden ist sonntags geschlossen.“",
+        "tr": "Çevirin: “Dükkân pazar günleri kapalı.”"
+      },
+      "answers": [
+        "Prodavnica je zatvorena nedjeljom.",
+        "Nedjeljom je prodavnica zatvorena.",
+        "Prodavnica je nedjeljom zatvorena.",
+        "Radnja je zatvorena nedjeljom."
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "U koliko sati ustaješ i u koliko sati ideš na posao?",
+      "modelAnswer": "Ustajem u pola sedam, a na posao idem u osam."
+    }
+  ]
+}

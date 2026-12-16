@@ -1,0 +1,155 @@
+{
+  "id": "de-g-ordinal-numbers",
+  "targetLanguage": "de",
+  "level": "A1",
+  "category": "numbers",
+  "title": {
+    "en": "Ordinal numbers and dates",
+    "tr": "Sıra sayıları ve tarihler",
+    "bs": "Redni brojevi i datumi"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Ordinal numbers (*first, second …*) are formed like this:\n- **1–19: number + -te**: *der zwei**te**, vier**te**, neunzehn**te***. Irregular: *der **erste**, der **dritte**, der **siebte*** (and *achte*: just one t).\n- **from 20: number + -ste**: *der zwanzig**ste**, einunddreißig**ste***.\n\nIn writing, an ordinal is a number with a **full stop**: *der 3. Mai* = *der dritte Mai*.\n\n**Dates**\n- What's the date? *Heute ist **der** erste Mai.* (*der 1. Mai*)\n- On which date? ***Am** ersten Mai.* (*am 1. Mai*) — after *am* the ending is **-en**: *am zweiten, am dritten, am zwanzigsten*.\n- Written: *Berlin, 14.12.2026* (day.month.year — never month first!).",
+    "tr": "Sıra sayıları (*birinci, ikinci …*) şöyle yapılır:\n- **1–19: sayı + -te**: *der zwei**te**, vier**te***. Düzensiz: *der **erste**, der **dritte**, der **siebte*** (*achte*: tek t).\n- **20'den itibaren: sayı + -ste**: *der zwanzig**ste**, einunddreißig**ste***.\n\nYazıda sıra sayısı **noktalı** rakamla gösterilir: *der 3. Mai* = *der dritte Mai* — tıpkı Türkçedeki *3. sınıf* gibi!\n\n**Tarihler**\n- Bugün ayın kaçı? *Heute ist **der** erste Mai.* (Bugün bir mayıs.)\n- Hangi tarihte? ***Am** ersten Mai.* (Bir mayısta.) — *am*'dan sonra ek **-en** olur: *am zweiten, am dritten*.\n- Yazılışı Türkçedeki gibi gün.ay.yıl: *14.12.2026*.\n\nTürkçede tarihlerde asıl sayı kullanılır (\"bir mayıs\"); Almancada **sıra sayısı** kullanılır (\"birinci mayıs\").",
+    "bs": "Redni brojevi (*prvi, drugi …*) tvore se ovako:\n- **1–19: broj + -te**: *der zwei**te**, vier**te***. Nepravilni: *der **erste**, der **dritte**, der **siebte*** (*achte*: jedno t).\n- **od 20: broj + -ste**: *der zwanzig**ste**, einunddreißig**ste***.\n\nU pisanju redni broj ima **tačku** — kao u bosanskom: *der 3. Mai* = *der dritte Mai* (3. maj).\n\n**Datumi** — kao u bosanskom, koriste se redni brojevi:\n- *Heute ist **der** erste Mai.* (Danas je prvi maj.)\n- ***Am** ersten Mai.* (Prvog maja.) — poslije *am* nastavak je **-en**: *am zweiten, am dritten*. Bosanski ovdje ima genitiv (*prvog maja*), njemački *am* + dativ.\n- Pisanje: dan.mjesec.godina, kao i kod nas: *14.12.2026*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "-te up to 19, -ste from 20",
+        "tr": "19'a kadar -te, 20'den itibaren -ste",
+        "bs": "Do 19 -te, od 20 -ste"
+      },
+      "body": {
+        "en": "Irregular: erste, dritte, siebte, achte.",
+        "tr": "Düzensiz: erste, dritte, siebte, achte.",
+        "bs": "Nepravilni: erste, dritte, siebte, achte."
+      },
+      "examples": [
+        {
+          "t": "Heute ist der zwanzigste Juni.",
+          "translations": {
+            "en": "Today is the twentieth of June.",
+            "tr": "Bugün yirmi haziran.",
+            "bs": "Danas je dvadeseti juni."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "am + ordinal + -en",
+        "tr": "am + sıra sayısı + -en",
+        "bs": "am + redni broj + -en"
+      },
+      "body": {
+        "en": "Answer \"Wann?\" with am …ten / am …sten.",
+        "tr": "\"Wann?\" sorusuna am …ten / am …sten ile cevap verilir.",
+        "bs": "Na \"Wann?\" odgovara se s am …ten / am …sten."
+      },
+      "examples": [
+        {
+          "t": "Ich habe am dritten März Geburtstag.",
+          "translations": {
+            "en": "My birthday is on the third of March.",
+            "tr": "Doğum günüm üç mart.",
+            "bs": "Rođendan mi je trećeg marta."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "der dreite Mai",
+      "right": "der dritte Mai",
+      "explanation": {
+        "en": "3rd is irregular: dritte.",
+        "tr": "3. düzensizdir: dritte.",
+        "bs": "3. je nepravilan: dritte."
+      }
+    },
+    {
+      "wrong": "am eins Mai",
+      "right": "am ersten Mai",
+      "explanation": {
+        "en": "Dates use ordinal numbers with -en after am.",
+        "tr": "Tarihlerde am'dan sonra -en ekli sıra sayısı kullanılır.",
+        "bs": "Datumi koriste redne brojeve s -en poslije am."
+      }
+    },
+    {
+      "wrong": "05.14.2026",
+      "right": "14.05.2026",
+      "explanation": {
+        "en": "German writes day before month.",
+        "tr": "Almancada gün aydan önce yazılır.",
+        "bs": "U njemačkom dan dolazi prije mjeseca."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Heute ist der ___ (3.) Oktober. Ich habe am ___ (7.) Juli Geburtstag.",
+      "blanks": [
+        {
+          "answers": [
+            "dritte"
+          ]
+        },
+        {
+          "answers": [
+            "siebten",
+            "siebenten"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Today is the 3rd of October. My birthday is on the 7th of July.",
+        "tr": "Bugün üç ekim. Doğum günüm yedi temmuz.",
+        "bs": "Danas je treći oktobar. Rođendan mi je sedmog jula."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "1.",
+          "right": "erste"
+        },
+        {
+          "left": "3.",
+          "right": "dritte"
+        },
+        {
+          "left": "7.",
+          "right": "siebte"
+        },
+        {
+          "left": "20.",
+          "right": "zwanzigste"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write in words: am 1. Mai → am … Mai",
+        "tr": "Yazıyla yazın: am 1. Mai → am … Mai",
+        "bs": "Napišite riječima: am 1. Mai → am … Mai"
+      },
+      "answers": [
+        "ersten"
+      ]
+    }
+  ],
+  "related": [
+    "de-g-numbers",
+    "de-g-prepositions-time"
+  ]
+}

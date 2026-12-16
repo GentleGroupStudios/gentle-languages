@@ -1,0 +1,207 @@
+{
+  "id": "de-a1-c05-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: numbers, haben and personal details.",
+    "tr": "Tekrar: sayılar, haben ve kişisel bilgiler.",
+    "bs": "Ponavljanje: brojevi, haben i lični podaci."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-zahl",
+    "de-v-zwanzig",
+    "de-v-hundert",
+    "de-v-haben",
+    "de-v-zeit",
+    "de-v-alt",
+    "de-v-jahr",
+    "de-v-telefonnummer",
+    "de-v-adresse",
+    "de-v-postleitzahl",
+    "de-v-formular",
+    "de-v-ausfuellen",
+    "de-v-verheiratet",
+    "de-v-wiederholen"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe eine neue Telefonnummer.",
+      "translations": {
+        "en": [
+          "I have a new phone number.",
+          "I've got a new phone number."
+        ],
+        "tr": [
+          "Yeni bir telefon numaram var."
+        ],
+        "bs": [
+          "Imam novi broj telefona."
+        ]
+      },
+      "focus": "habe"
+    },
+    {
+      "t": "Mein Opa ist dreiundachtzig Jahre alt.",
+      "translations": {
+        "en": [
+          "My grandpa is eighty-three years old."
+        ],
+        "tr": [
+          "Dedem seksen üç yaşında."
+        ],
+        "bs": [
+          "Moj djed ima osamdeset tri godine."
+        ]
+      },
+      "focus": "dreiundachtzig"
+    },
+    {
+      "t": "Haben Sie eine E-Mail-Adresse?",
+      "translations": {
+        "en": [
+          "Do you have an email address?"
+        ],
+        "tr": [
+          "E-posta adresiniz var mı?"
+        ],
+        "bs": [
+          "Imate li e-mail adresu?"
+        ]
+      },
+      "focus": "Haben",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You register at a gym. Answer the receptionist.",
+        "tr": "Bir spor salonuna kayıt oluyorsunuz. Görevliyi cevaplayın.",
+        "bs": "Prijavljujete se u teretanu. Odgovorite recepcioneru."
+      },
+      "turns": [
+        {
+          "speaker": "Rezeption",
+          "t": "Wie ist Ihr Name?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Hodžić. H-O-D-Ž-I-Ć.",
+          "options": [
+            "Hodžić. H-O-D-Ž-I-Ć.",
+            "Ich bin neunundzwanzig.",
+            "Ich habe keine Zeit."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Wie alt sind Sie?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich bin neunundzwanzig.",
+          "options": [
+            "Ich bin neunundzwanzig.",
+            "Ich habe neunundzwanzig.",
+            "Neunundzwanzig Euro."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Und Ihre Telefonnummer?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "0151 274 9036.",
+          "options": [
+            "0151 274 9036.",
+            "Leopoldstraße 41.",
+            "Ledig."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Wir ___ zwei Kinder. Unser Sohn ___ acht und unsere Tochter ___ fünf Jahre alt.",
+      "blanks": [
+        {
+          "answers": [
+            "haben"
+          ]
+        },
+        {
+          "answers": [
+            "ist"
+          ]
+        },
+        {
+          "answers": [
+            "ist"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "We have two children. Our son is eight and our daughter is five years old.",
+        "tr": "İki çocuğumuz var. Oğlumuz sekiz, kızımız beş yaşında.",
+        "bs": "Imamo dvoje djece. Naš sin ima osam, a kćerka pet godina."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "77",
+          "right": "siebenundsiebzig"
+        },
+        {
+          "left": "150",
+          "right": "hundertfünfzig"
+        },
+        {
+          "left": "333",
+          "right": "dreihundertdreiunddreißig"
+        },
+        {
+          "left": "1000",
+          "right": "tausend"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write 3 sentences about yourself: your age, your address (invented is fine) and whether you have a car or a pet.",
+        "tr": "Kendiniz hakkında 3 cümle yazın: yaşınız, adresiniz (uydurma olabilir) ve arabanız ya da evcil hayvanınız olup olmadığı.",
+        "bs": "Napišite 3 rečenice o sebi: godine, adresu (može izmišljena) i imate li auto ili kućnog ljubimca."
+      },
+      "minWords": 12,
+      "maxWords": 40,
+      "modelAnswer": "Ich bin vierunddreißig Jahre alt. Meine Adresse ist Goethestraße 8, 60313 Frankfurt. Ich habe kein Auto, aber ich habe eine Katze.",
+      "checklist": [
+        {
+          "en": "I used sein for my age",
+          "tr": "Yaşım için sein kullandım",
+          "bs": "Za godine sam upotrijebio/la sein"
+        },
+        {
+          "en": "I used haben or kein correctly",
+          "tr": "haben veya kein'i doğru kullandım",
+          "bs": "Ispravno sam upotrijebio/la haben ili kein"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "id": "de-a1-c18-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the doctor's surgery: reception, waiting room, consultation.",
+    "tr": "Muayenehanede: kayıt, bekleme odası, muayene.",
+    "bs": "U ordinaciji: prijem, čekaonica, pregled."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-patient",
+      "t": "Patient",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Patienten",
+      "translations": {
+        "en": [
+          "patient"
+        ],
+        "tr": [
+          "hasta"
+        ],
+        "bs": [
+          "pacijent"
+        ]
+      }
+    },
+    {
+      "id": "de-v-patientin",
+      "t": "Patientin",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Patientinnen",
+      "translations": {
+        "en": [
+          "patient (female)"
+        ],
+        "tr": [
+          "hasta (kadın)"
+        ],
+        "bs": [
+          "pacijentica",
+          "pacijentkinja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wartezimmer",
+      "t": "Wartezimmer",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Wartezimmer",
+      "translations": {
+        "en": [
+          "waiting room"
+        ],
+        "tr": [
+          "bekleme odası"
+        ],
+        "bs": [
+          "čekaonica"
+        ]
+      }
+    },
+    {
+      "id": "de-v-untersuchen",
+      "t": "untersuchen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "untersucht",
+        "perfect": "hat untersucht"
+      },
+      "translations": {
+        "en": [
+          "to examine"
+        ],
+        "tr": [
+          "muayene etmek"
+        ],
+        "bs": [
+          "pregledati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rezept",
+      "t": "Rezept",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Rezepte",
+      "translations": {
+        "en": [
+          "prescription",
+          "recipe"
+        ],
+        "tr": [
+          "reçete",
+          "tarif"
+        ],
+        "bs": [
+          "recept"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-schmerzen",
+    "de-v-fieber",
+    "de-v-seit",
+    "de-v-versichertenkarte"
+  ],
+  "sentences": [
+    {
+      "t": "Bitte nehmen Sie im Wartezimmer Platz.",
+      "translations": {
+        "en": [
+          "Please take a seat in the waiting room."
+        ],
+        "tr": [
+          "Lütfen bekleme odasında oturun."
+        ],
+        "bs": [
+          "Izvolite sjesti u čekaonicu."
+        ]
+      },
+      "focus": "Wartezimmer",
+      "register": "formal"
+    },
+    {
+      "t": "Die Ärztin untersucht den Patienten.",
+      "translations": {
+        "en": [
+          "The doctor examines the patient."
+        ],
+        "tr": [
+          "Doktor hastayı muayene ediyor."
+        ],
+        "bs": [
+          "Doktorica pregleda pacijenta."
+        ]
+      },
+      "focus": "untersucht"
+    },
+    {
+      "t": "Seit wann haben Sie die Schmerzen?",
+      "translations": {
+        "en": [
+          "How long have you had the pain?",
+          "Since when have you had the pain?"
+        ],
+        "tr": [
+          "Ağrınız ne zamandan beri var?"
+        ],
+        "bs": [
+          "Otkad imate bolove?"
+        ]
+      },
+      "focus": "Seit wann",
+      "register": "formal"
+    },
+    {
+      "t": "Ich schreibe Ihnen ein Rezept.",
+      "translations": {
+        "en": [
+          "I'll write you a prescription."
+        ],
+        "tr": [
+          "Size bir reçete yazıyorum."
+        ],
+        "bs": [
+          "Napisat ću vam recept."
+        ]
+      },
+      "focus": "Rezept",
+      "register": "formal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the doctor's",
+      "tr": "Doktorda",
+      "bs": "Kod doktora"
+    },
+    "context": {
+      "en": "Emre is at his family doctor's in Cologne.",
+      "tr": "Emre Köln'de aile hekiminde.",
+      "bs": "Emre je kod porodičnog ljekara u Kölnu."
+    },
+    "lines": [
+      {
+        "speaker": "Ärztin",
+        "t": "Guten Tag, Herr Kaya. Was fehlt Ihnen?",
+        "translations": {
+          "en": "Hello, Mr Kaya. What seems to be the problem?",
+          "tr": "İyi günler Bay Kaya. Şikâyetiniz ne?",
+          "bs": "Dobar dan, gospodine Kaya. Šta vas muči?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Ich habe Halsschmerzen und Husten. Und mein Kopf tut weh.",
+        "translations": {
+          "en": "I have a sore throat and a cough. And my head hurts.",
+          "tr": "Boğazım ağrıyor ve öksürüyorum. Başım da ağrıyor.",
+          "bs": "Boli me grlo i kašljem. I boli me glava."
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Seit wann haben Sie die Beschwerden?",
+        "translations": {
+          "en": "How long have you had the symptoms?",
+          "tr": "Şikâyetleriniz ne zamandan beri var?",
+          "bs": "Otkad imate tegobe?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Seit drei Tagen. Am Abend habe ich auch Fieber.",
+        "translations": {
+          "en": "For three days. In the evenings I have a fever too.",
+          "tr": "Üç gündür. Akşamları ateşim de çıkıyor.",
+          "bs": "Već tri dana. Navečer imam i temperaturu."
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Ich untersuche Sie jetzt. … Machen Sie bitte den Mund auf. … Sie haben eine Erkältung.",
+        "translations": {
+          "en": "I'll examine you now. … Please open your mouth. … You have a cold.",
+          "tr": "Şimdi sizi muayene edeyim. … Lütfen ağzınızı açın. … Soğuk algınlığınız var.",
+          "bs": "Sada ću vas pregledati. … Otvorite usta, molim. … Prehlađeni ste."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Muss ich Tabletten nehmen?",
+        "translations": {
+          "en": "Do I have to take tablets?",
+          "tr": "Hap almam gerekiyor mu?",
+          "bs": "Moram li uzimati tablete?"
+        }
+      },
+      {
+        "speaker": "Ärztin",
+        "t": "Ich schreibe Ihnen ein Rezept. Sie müssen viel trinken und drei Tage zu Hause bleiben. Sie dürfen nicht arbeiten.",
+        "translations": {
+          "en": "I'll write you a prescription. You have to drink a lot and stay at home for three days. You must not work.",
+          "tr": "Size bir reçete yazıyorum. Bol sıvı içmeniz ve üç gün evde kalmanız gerekiyor. Çalışmamalısınız.",
+          "bs": "Napisat ću vam recept. Morate mnogo piti i ostati kod kuće tri dana. Ne smijete raditi."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Danke, Frau Doktor.",
+        "translations": {
+          "en": "Thank you, doctor.",
+          "tr": "Teşekkürler doktor hanım.",
+          "bs": "Hvala, doktorice."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How long has Emre been ill?",
+        "tr": "Emre ne zamandır hasta?",
+        "bs": "Koliko dugo je Emre bolestan?"
+      },
+      "options": [
+        {
+          "en": "three days",
+          "tr": "üç gün",
+          "bs": "tri dana"
+        },
+        {
+          "en": "one week",
+          "tr": "bir hafta",
+          "bs": "sedmicu dana"
+        },
+        {
+          "en": "since this morning",
+          "tr": "bu sabahtan beri",
+          "bs": "od jutros"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What must Emre NOT do?",
+        "tr": "Emre ne YAPMAMALI?",
+        "bs": "Šta Emre NE smije raditi?"
+      },
+      "options": [
+        {
+          "en": "work",
+          "tr": "çalışmak",
+          "bs": "raditi"
+        },
+        {
+          "en": "drink a lot",
+          "tr": "bol sıvı içmek",
+          "bs": "mnogo piti"
+        },
+        {
+          "en": "stay at home",
+          "tr": "evde kalmak",
+          "bs": "ostati kod kuće"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are at the doctor's. Answer the doctor.",
+        "tr": "Doktordasınız. Doktora cevap verin.",
+        "bs": "Kod doktora ste. Odgovorite doktoru."
+      },
+      "turns": [
+        {
+          "speaker": "Arzt",
+          "t": "Was fehlt Ihnen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Mein Bauch tut weh.",
+          "options": [
+            "Mein Bauch tut weh.",
+            "Mein Bauch fehlt.",
+            "Ich bin Bauch."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Arzt",
+          "t": "Seit wann?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Seit gestern.",
+          "options": [
+            "Seit gestern.",
+            "Bis morgen.",
+            "Um acht Uhr."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Arzt",
+          "t": "Haben Sie auch Fieber?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Nein, ich habe kein Fieber.",
+          "options": [
+            "Nein, ich habe kein Fieber.",
+            "Nein, ich habe nicht Fieber.",
+            "Ja, ich bin Fieber."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

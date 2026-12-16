@@ -1,0 +1,293 @@
+{
+  "id": "de-a1-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Station announcements are fast. Listen for the key information: train, platform, time, delay.",
+    "tr": "İstasyon anonsları hızlıdır. Anahtar bilgilere odaklanın: tren, peron, saat, rötar.",
+    "bs": "Obavještenja na stanici su brza. Slušajte ključne informacije: voz, peron, vrijeme, kašnjenje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-durchsage",
+      "t": "Durchsage",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Durchsagen",
+      "translations": {
+        "en": [
+          "announcement"
+        ],
+        "tr": [
+          "anons"
+        ],
+        "bs": [
+          "obavještenje (preko razglasa)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ankommen",
+      "t": "ankommen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "kommt an",
+        "perfect": "ist angekommen"
+      },
+      "translations": {
+        "en": [
+          "to arrive"
+        ],
+        "tr": [
+          "varmak",
+          "ulaşmak"
+        ],
+        "bs": [
+          "stići",
+          "doći"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ausfallen",
+      "t": "ausfallen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fällt aus",
+        "perfect": "ist ausgefallen"
+      },
+      "translations": {
+        "en": [
+          "to be cancelled",
+          "to be canceled"
+        ],
+        "tr": [
+          "iptal olmak",
+          "yapılmamak"
+        ],
+        "bs": [
+          "biti otkazan",
+          "ne voziti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-achtung",
+      "t": "Achtung",
+      "pos": "interjection",
+      "translations": {
+        "en": [
+          "attention",
+          "caution",
+          "watch out"
+        ],
+        "tr": [
+          "dikkat"
+        ],
+        "bs": [
+          "pažnja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gleis",
+    "de-v-verspaetung",
+    "de-v-koennen",
+    "de-v-muessen"
+  ],
+  "sentences": [
+    {
+      "t": "Achtung an Gleis fünf!",
+      "translations": {
+        "en": [
+          "Attention on platform five!",
+          "Attention at track five!"
+        ],
+        "tr": [
+          "Beş numaralı peronda dikkat!"
+        ],
+        "bs": [
+          "Pažnja na peronu pet!"
+        ]
+      },
+      "focus": "Achtung"
+    },
+    {
+      "t": "Der Zug kommt um 10:30 Uhr in Bremen an.",
+      "translations": {
+        "en": [
+          "The train arrives in Bremen at 10:30."
+        ],
+        "tr": [
+          "Tren Bremen'e saat 10.30'da varıyor."
+        ],
+        "bs": [
+          "Voz stiže u Bremen u 10:30."
+        ]
+      },
+      "focus": "kommt"
+    },
+    {
+      "t": "Der Zug nach Linz fällt heute aus.",
+      "translations": {
+        "en": [
+          "The train to Linz is cancelled today.",
+          "The train to Linz is canceled today."
+        ],
+        "tr": [
+          "Linz treni bugün iptal."
+        ],
+        "bs": [
+          "Voz za Linz danas ne vozi.",
+          "Voz za Linz je danas otkazan."
+        ]
+      },
+      "focus": "fällt"
+    },
+    {
+      "t": "Ich verstehe die Durchsage nicht.",
+      "translations": {
+        "en": [
+          "I don't understand the announcement."
+        ],
+        "tr": [
+          "Anonsu anlamıyorum."
+        ],
+        "bs": [
+          "Ne razumijem obavještenje."
+        ]
+      },
+      "focus": "Durchsage"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Station announcements",
+      "tr": "İstasyon anonsları",
+      "bs": "Obavještenja na stanici"
+    },
+    "context": {
+      "en": "Four announcements at Munich main station.",
+      "tr": "Münih Merkez Garı'nda dört anons.",
+      "bs": "Četiri obavještenja na glavnoj stanici u Münchenu."
+    },
+    "lines": [
+      {
+        "speaker": "Durchsage 1",
+        "t": "Achtung an Gleis 4: Es fährt ein der Regionalexpress nach Nürnberg. Bitte Vorsicht bei der Einfahrt.",
+        "translations": {
+          "en": "Attention at platform 4: the regional express to Nuremberg is arriving. Please take care as the train enters.",
+          "tr": "Peron 4'te dikkat: Nürnberg bölgesel ekspresi perona giriyor. Lütfen tren girerken dikkatli olun.",
+          "bs": "Pažnja na peronu 4: ulazi regionalni ekspres za Nürnberg. Molimo oprez pri ulasku voza."
+        }
+      },
+      {
+        "speaker": "Durchsage 2",
+        "t": "Der ICE nach Hamburg, Abfahrt 12:15 Uhr, fährt heute von Gleis 9.",
+        "translations": {
+          "en": "The ICE to Hamburg, departure 12:15, leaves from platform 9 today.",
+          "tr": "Saat 12.15'te kalkacak Hamburg ICE treni bugün 9 numaralı perondan kalkıyor.",
+          "bs": "ICE za Hamburg, polazak u 12:15, danas polazi s perona 9."
+        }
+      },
+      {
+        "speaker": "Durchsage 3",
+        "t": "Information zur S-Bahn nach Flughafen: Die S-Bahn hat circa zehn Minuten Verspätung.",
+        "translations": {
+          "en": "Information about the S-Bahn to the airport: the S-Bahn is about ten minutes late.",
+          "tr": "Havalimanı banliyö treni hakkında bilgi: Trenin yaklaşık on dakika rötarı var.",
+          "bs": "Informacija o gradskoj željeznici za aerodrom: kasni otprilike deset minuta."
+        }
+      },
+      {
+        "speaker": "Durchsage 4",
+        "t": "Der Zug nach Passau um 13:02 Uhr fällt heute aus. Bitte nehmen Sie den Zug um 14:02 Uhr.",
+        "translations": {
+          "en": "The 13:02 train to Passau is cancelled today. Please take the 14:02 train.",
+          "tr": "Saat 13.02'deki Passau treni bugün iptal. Lütfen saat 14.02 trenine binin.",
+          "bs": "Voz za Passau u 13:02 danas ne vozi. Molimo uzmite voz u 14:02."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "From which platform does the ICE to Hamburg leave today?",
+        "tr": "Hamburg ICE treni bugün hangi perondan kalkıyor?",
+        "bs": "S kojeg perona danas polazi ICE za Hamburg?"
+      },
+      "options": [
+        "9",
+        "4",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is the problem with the train to Passau?",
+        "tr": "Passau treniyle ilgili sorun ne?",
+        "bs": "Koji je problem s vozom za Passau?"
+      },
+      "options": [
+        {
+          "en": "It is cancelled.",
+          "tr": "İptal edildi.",
+          "bs": "Otkazan je."
+        },
+        {
+          "en": "It is 10 minutes late.",
+          "tr": "10 dakika rötarlı.",
+          "bs": "Kasni 10 minuta."
+        },
+        {
+          "en": "It leaves from another platform.",
+          "tr": "Başka perondan kalkıyor.",
+          "bs": "Polazi s drugog perona."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The S-Bahn to the airport is about ten minutes late.",
+        "tr": "Havalimanı banliyö treninin yaklaşık on dakika rötarı var.",
+        "bs": "Gradska željeznica za aerodrom kasni oko deset minuta."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write.",
+        "tr": "Dinleyin ve yazın.",
+        "bs": "Slušajte i napišite."
+      },
+      "answers": [
+        "Der Zug fällt heute aus."
+      ],
+      "audioText": "Der Zug fällt heute aus."
+    }
+  ]
+}

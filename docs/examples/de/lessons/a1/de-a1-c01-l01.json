@@ -1,0 +1,100 @@
+{
+  "id": "de-a1-c01-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "German greetings change with the time of day. \"Hallo\" works almost anytime among friends; \"Guten Tag\" is the safe neutral choice.",
+    "tr": "Almanca selamlaşmalar günün saatine göre değişir. \"Hallo\" arkadaşlar arasında neredeyse her zaman kullanılır; \"Guten Tag\" güvenli, nötr seçenektir.",
+    "bs": "Njemački pozdravi zavise od doba dana. \"Hallo\" se među prijateljima koristi gotovo uvijek; \"Guten Tag\" je siguran, neutralan izbor."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-hallo",
+      "t": "Hallo",
+      "pos": "interjection",
+      "translations": { "en": ["hello", "hi"], "tr": ["merhaba", "selam"], "bs": ["zdravo", "ćao"] },
+      "example": { "t": "Hallo, Lena!", "translations": { "en": "Hello, Lena!", "tr": "Merhaba Lena!", "bs": "Zdravo, Lena!" } },
+      "register": "informal",
+      "topic": "greetings"
+    },
+    {
+      "id": "de-v-guten-morgen",
+      "t": "Guten Morgen",
+      "pos": "phrase",
+      "translations": { "en": ["good morning"], "tr": ["günaydın"], "bs": ["dobro jutro"] },
+      "register": "neutral",
+      "topic": "greetings"
+    },
+    {
+      "id": "de-v-guten-tag",
+      "t": "Guten Tag",
+      "pos": "phrase",
+      "translations": { "en": ["good day", "hello"], "tr": ["iyi günler", "merhaba"], "bs": ["dobar dan"] },
+      "register": "formal",
+      "notes": {
+        "en": "Used from late morning until early evening, especially in formal situations.",
+        "tr": "Öğleden önceden akşama kadar, özellikle resmî durumlarda kullanılır.",
+        "bs": "Koristi se od kasnog jutra do ranih večernjih sati, posebno u formalnim situacijama."
+      },
+      "topic": "greetings"
+    },
+    {
+      "id": "de-v-guten-abend",
+      "t": "Guten Abend",
+      "pos": "phrase",
+      "translations": { "en": ["good evening"], "tr": ["iyi akşamlar"], "bs": ["dobro veče", "dobra večer"] },
+      "topic": "greetings"
+    },
+    {
+      "id": "de-v-tschuess",
+      "t": "Tschüss",
+      "pos": "interjection",
+      "translations": { "en": ["bye"], "tr": ["hoşça kal", "görüşürüz"], "bs": ["ćao", "zbogom"] },
+      "register": "informal",
+      "topic": "greetings"
+    }
+  ],
+  "sentences": [
+    {
+      "t": "Guten Morgen, Herr Weber!",
+      "translations": { "en": ["Good morning, Mr Weber!", "Good morning, Mr. Weber!"], "tr": ["Günaydın Bay Weber!", "Günaydın Weber Bey!"], "bs": ["Dobro jutro, gospodine Weber!"] },
+      "focus": "Morgen"
+    },
+    {
+      "t": "Hallo, ich bin Lena.",
+      "alt": ["Hallo, ich heiße Lena."],
+      "translations": { "en": ["Hello, I am Lena.", "Hi, I'm Lena.", "Hello, I'm Lena."], "tr": ["Merhaba, ben Lena.", "Merhaba, ben Lena'yım."], "bs": ["Zdravo, ja sam Lena."] },
+      "focus": "bin"
+    },
+    {
+      "t": "Guten Abend, Frau Schmidt.",
+      "translations": { "en": ["Good evening, Mrs Schmidt.", "Good evening, Ms Schmidt."], "tr": ["İyi akşamlar Bayan Schmidt.", "İyi akşamlar Schmidt Hanım."], "bs": ["Dobro veče, gospođo Schmidt.", "Dobra večer, gospođo Schmidt."] },
+      "focus": "Abend"
+    }
+  ],
+  "dialogue": {
+    "title": { "en": "In the office", "tr": "Ofiste", "bs": "U kancelariji" },
+    "lines": [
+      { "speaker": "Herr Weber", "t": "Guten Morgen, Frau Schmidt!", "translations": { "en": "Good morning, Mrs Schmidt!", "tr": "Günaydın Bayan Schmidt!", "bs": "Dobro jutro, gospođo Schmidt!" } },
+      { "speaker": "Frau Schmidt", "t": "Guten Morgen, Herr Weber!", "translations": { "en": "Good morning, Mr Weber!", "tr": "Günaydın Bay Weber!", "bs": "Dobro jutro, gospodine Weber!" } }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "It is 8 p.m. You meet your neighbour. What do you say?",
+        "tr": "Saat akşam 8. Komşunuzla karşılaşıyorsunuz. Ne dersiniz?",
+        "bs": "Osam je sati uveče. Srećete komšiju. Šta kažete?"
+      },
+      "options": ["Guten Abend!", "Guten Morgen!", "Tschüss!"],
+      "correct": 0,
+      "explanation": {
+        "en": "\"Guten Abend\" is used in the evening.",
+        "tr": "\"Guten Abend\" akşam kullanılır.",
+        "bs": "\"Guten Abend\" se koristi uveče."
+      }
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "en-a1-c11-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Lies die Anzeige und finde die Preise.",
+    "tr": "İlanı okuyun ve fiyatları bulun.",
+    "bs": "Pročitajte oglas i pronađite cijene."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-sale",
+      "t": "sale",
+      "pos": "noun",
+      "ipa": "/seɪl/",
+      "translations": {
+        "de": [
+          "Ausverkauf",
+          "Schlussverkauf",
+          "Rabattaktion"
+        ],
+        "tr": [
+          "indirim",
+          "kampanya"
+        ],
+        "bs": [
+          "rasprodaja",
+          "akcija",
+          "sniženje"
+        ]
+      },
+      "example": {
+        "t": "These shoes are on sale.",
+        "translations": {
+          "de": "Diese Schuhe sind im Angebot.",
+          "tr": "Bu ayakkabılar indirimde.",
+          "bs": "Ove cipele su na sniženju."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-open",
+      "t": "open",
+      "pos": "adjective",
+      "ipa": "/ˈoʊpən/",
+      "translations": {
+        "de": [
+          "offen",
+          "geöffnet"
+        ],
+        "tr": [
+          "açık"
+        ],
+        "bs": [
+          "otvoren"
+        ]
+      },
+      "antonyms": [
+        "closed"
+      ],
+      "example": {
+        "t": "The store is open on Sundays.",
+        "translations": {
+          "de": "Das Geschäft ist sonntags geöffnet.",
+          "tr": "Mağaza pazar günleri açık.",
+          "bs": "Prodavnica je otvorena nedjeljom."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-closed",
+      "t": "closed",
+      "pos": "adjective",
+      "ipa": "/kloʊzd/",
+      "translations": {
+        "de": [
+          "geschlossen"
+        ],
+        "tr": [
+          "kapalı"
+        ],
+        "bs": [
+          "zatvoren"
+        ]
+      },
+      "antonyms": [
+        "open"
+      ],
+      "example": {
+        "t": "The bank is closed today.",
+        "translations": {
+          "de": "Die Bank ist heute geschlossen.",
+          "tr": "Banka bugün kapalı.",
+          "bs": "Banka je danas zatvorena."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-half-price",
+      "t": "half price",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "zum halben Preis"
+        ],
+        "tr": [
+          "yarı fiyatına"
+        ],
+        "bs": [
+          "pola cijene"
+        ]
+      },
+      "example": {
+        "t": "All jackets are half price.",
+        "translations": {
+          "de": "Alle Jacken kosten die Hälfte.",
+          "tr": "Tüm montlar yarı fiyatına.",
+          "bs": "Sve jakne su po pola cijene."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-free",
+      "t": "free",
+      "pos": "adjective",
+      "ipa": "/fri/",
+      "translations": {
+        "de": [
+          "kostenlos",
+          "gratis"
+        ],
+        "tr": [
+          "bedava",
+          "ücretsiz"
+        ],
+        "bs": [
+          "besplatan",
+          "gratis"
+        ]
+      },
+      "example": {
+        "t": "Buy two, get one free!",
+        "translations": {
+          "de": "Kauf zwei, bekomme eins gratis!",
+          "tr": "İki al, bir bedava!",
+          "bs": "Kupi dva, treći gratis!"
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "free = kostenlos; auch 'frei' (Zeit): Are you free tonight?",
+        "tr": "free = bedava; ayrıca 'boş' (zaman): Are you free tonight?",
+        "bs": "free = besplatan; i 'slobodan' (vrijeme): Are you free tonight?"
+      },
+      "topic": "shopping"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Everything is on sale!",
+      "translations": {
+        "de": [
+          "Alles ist reduziert!"
+        ],
+        "tr": [
+          "Her şey indirimde!"
+        ],
+        "bs": [
+          "Sve je na sniženju!"
+        ]
+      },
+      "focus": "sale"
+    },
+    {
+      "t": "The store is open from 9 to 8.",
+      "alt": [
+        "The shop is open from 9 to 8."
+      ],
+      "translations": {
+        "de": [
+          "Das Geschäft ist von 9 bis 20 Uhr geöffnet."
+        ],
+        "tr": [
+          "Mağaza 9'dan 8'e kadar açık."
+        ],
+        "bs": [
+          "Prodavnica radi od 9 do 20."
+        ]
+      },
+      "focus": "open"
+    },
+    {
+      "t": "Sorry, we're closed.",
+      "alt": [
+        "Sorry, we are closed."
+      ],
+      "translations": {
+        "de": [
+          "Tut mir leid, wir haben geschlossen."
+        ],
+        "tr": [
+          "Üzgünüz, kapalıyız."
+        ],
+        "bs": [
+          "Žao nam je, zatvoreno je."
+        ]
+      },
+      "focus": "closed"
+    },
+    {
+      "t": "Hats are half price today.",
+      "translations": {
+        "de": [
+          "Hüte kosten heute die Hälfte."
+        ],
+        "tr": [
+          "Şapkalar bugün yarı fiyatına."
+        ],
+        "bs": [
+          "Šeširi su danas po pola cijene."
+        ]
+      },
+      "focus": "half price"
+    },
+    {
+      "t": "The bag is free with every dress.",
+      "translations": {
+        "de": [
+          "Zu jedem Kleid gibt es die Tasche gratis."
+        ],
+        "tr": [
+          "Her elbiseyle çanta bedava."
+        ],
+        "bs": [
+          "Torba je gratis uz svaku haljinu."
+        ]
+      },
+      "focus": "free"
+    }
+  ],
+  "reading": {
+    "title": {
+      "de": "Ausverkauf bei Fashion Corner",
+      "tr": "Fashion Corner'da indirim",
+      "bs": "Rasprodaja u Fashion Corneru"
+    },
+    "genre": "message",
+    "text": "BIG SUMMER SALE at Fashion Corner!\n\nT-shirts: only $8 (old price $15)\nJeans: $30 – buy two, get one free!\nAll dresses and skirts: half price\nSocks: 3 pairs for $10\nShoes: from $25\n\nOpen Monday to Saturday, 9 a.m. to 8 p.m. Closed on Sundays.\nWe take cash and cards. Free bag with every order over $50!",
+    "translation": {
+      "de": "GROSSER SOMMERSCHLUSSVERKAUF bei Fashion Corner!\n\nT-Shirts: nur 8 $ (alter Preis 15 $)\nJeans: 30 $ – kauf zwei, bekomme eine gratis!\nAlle Kleider und Röcke: zum halben Preis\nSocken: 3 Paar für 10 $\nSchuhe: ab 25 $\n\nGeöffnet Montag bis Samstag, 9 bis 20 Uhr. Sonntags geschlossen.\nWir nehmen Bargeld und Karten. Gratis-Tasche bei jedem Einkauf über 50 $!",
+      "tr": "Fashion Corner'da BÜYÜK YAZ İNDİRİMİ!\n\nTişörtler: sadece 8 $ (eski fiyat 15 $)\nKotlar: 30 $ – iki al, bir bedava!\nTüm elbiseler ve etekler: yarı fiyatına\nÇoraplar: 3 çift 10 $\nAyakkabılar: 25 $'dan başlayan fiyatlarla\n\nPazartesi'den Cumartesi'ye 9:00–20:00 açık. Pazar günleri kapalı.\nNakit ve kart geçerlidir. 50 $ üzeri her alışverişte çanta hediye!",
+      "bs": "VELIKA LJETNA RASPRODAJA u Fashion Corneru!\n\nMajice: samo 8 $ (stara cijena 15 $)\nFarmerke: 30 $ – kupi dvije, treće gratis!\nSve haljine i suknje: pola cijene\nČarape: 3 para za 10 $\nCipele: od 25 $\n\nRadimo od ponedjeljka do subote, od 9 do 20 sati. Nedjeljom zatvoreno.\nPrimamo gotovinu i kartice. Gratis torba uz svaku kupovinu preko 50 $!"
+    },
+    "questions": [
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "de": "Wie viel kostet ein T-Shirt jetzt?",
+          "tr": "Bir tişört şimdi ne kadar?",
+          "bs": "Koliko sada košta majica?"
+        },
+        "options": [
+          "$8",
+          "$15",
+          "$10"
+        ],
+        "correct": 0,
+        "explanation": {
+          "de": "'T-shirts: only $8 (old price $15)'",
+          "tr": "'T-shirts: only $8 (old price $15)'",
+          "bs": "'T-shirts: only $8 (old price $15)'"
+        }
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "de": "Das Geschäft ist sonntags geöffnet.",
+          "tr": "Mağaza pazar günleri açık.",
+          "bs": "Prodavnica je otvorena nedjeljom."
+        },
+        "options": [
+          {
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "de": "'Closed on Sundays.'",
+          "tr": "'Closed on Sundays.'",
+          "bs": "'Closed on Sundays.'"
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "de": "Lisa kauft drei Jeans. Wie viel bezahlt sie?",
+          "tr": "Lisa üç kot alıyor. Ne kadar ödüyor?",
+          "bs": "Lisa kupuje tri farmerke. Koliko plaća?"
+        },
+        "options": [
+          "$60",
+          "$90",
+          "$30"
+        ],
+        "correct": 0,
+        "explanation": {
+          "de": "'buy two, get one free' → 2 × $30 = $60.",
+          "tr": "'buy two, get one free' → 2 × 30 $ = 60 $.",
+          "bs": "'buy two, get one free' → 2 × 30 $ = 60 $."
+        }
+      }
+    ],
+    "glossary": [
+      {
+        "t": "summer",
+        "translations": {
+          "de": "Sommer",
+          "tr": "yaz",
+          "bs": "ljeto"
+        }
+      },
+      {
+        "t": "old price",
+        "translations": {
+          "de": "alter Preis",
+          "tr": "eski fiyat",
+          "bs": "stara cijena"
+        }
+      },
+      {
+        "t": "pair",
+        "translations": {
+          "de": "Paar",
+          "tr": "çift",
+          "bs": "par"
+        }
+      },
+      {
+        "t": "from $25",
+        "translations": {
+          "de": "ab 25 $",
+          "tr": "25 $'dan başlayan",
+          "bs": "od 25 $"
+        }
+      },
+      {
+        "t": "over",
+        "translations": {
+          "de": "über",
+          "tr": "üzeri",
+          "bs": "preko"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "short_reading",
+      "question": {
+        "de": "Wie viel kostet ein Kleid für 40 $ im Ausverkauf?",
+        "tr": "İndirimde 40 dolarlık bir elbise ne kadar?",
+        "bs": "Koliko košta haljina od 40 $ na rasprodaji?"
+      },
+      "passage": "All dresses and skirts: half price.",
+      "options": [
+        "$20",
+        "$40",
+        "$10",
+        "$30"
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "'half price' → 40 / 2 = 20.",
+        "tr": "'half price' → 40 / 2 = 20.",
+        "bs": "'half price' → 40 / 2 = 20."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "main_idea",
+      "question": {
+        "de": "Worum geht es in dem Text?",
+        "tr": "Metin ne hakkında?",
+        "bs": "O čemu je tekst?"
+      },
+      "options": [
+        {
+          "de": "Ein Geschäft hat niedrige Preise.",
+          "tr": "Bir mağazada fiyatlar düşük.",
+          "bs": "Prodavnica ima niske cijene."
+        },
+        {
+          "de": "Ein Geschäft sucht Mitarbeiter.",
+          "tr": "Bir mağaza eleman arıyor.",
+          "bs": "Prodavnica traži radnike."
+        },
+        {
+          "de": "Ein Geschäft schließt für immer.",
+          "tr": "Bir mağaza sonsuza dek kapanıyor.",
+          "bs": "Prodavnica se zauvijek zatvara."
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "Es ist eine Anzeige für einen Ausverkauf.",
+        "tr": "Bu bir indirim ilanı.",
+        "bs": "To je oglas za rasprodaju."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "de": "Was ist das Gegenteil von 'open'?",
+        "tr": "'open' kelimesinin zıttı nedir?",
+        "bs": "Šta je suprotno od 'open'?"
+      },
+      "options": [
+        "closed",
+        "free",
+        "cheap",
+        "sale"
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "open ↔ closed.",
+        "tr": "open ↔ closed.",
+        "bs": "open ↔ closed."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "de": "Ergänze: 'Buy two, get one ___!' (gratis)",
+        "tr": "Tamamlayın: 'Buy two, get one ___!' (bedava)",
+        "bs": "Dopunite: 'Buy two, get one ___!' (gratis)"
+      },
+      "answers": [
+        "free"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

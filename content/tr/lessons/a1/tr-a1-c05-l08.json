@@ -1,0 +1,275 @@
+{
+  "id": "tr-a1-c05-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: numbers, age, phone numbers and personal details.",
+    "de": "Wiederholung: Zahlen, Alter, Telefonnummern und persönliche Angaben.",
+    "bs": "Ponavljanje: brojevi, godine, brojevi telefona i lični podaci."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-milyon",
+      "t": "milyon",
+      "pos": "numeral",
+      "translations": {
+        "en": [
+          "million"
+        ],
+        "de": [
+          "Million",
+          "eine Million"
+        ],
+        "bs": [
+          "milion"
+        ]
+      },
+      "notes": {
+        "en": "Unlike yüz and bin, milyon needs bir: bir milyon.",
+        "de": "Anders als yüz und bin braucht milyon ein bir: bir milyon.",
+        "bs": "Za razliku od yüz i bin, milyon traži bir: bir milyon."
+      }
+    },
+    {
+      "id": "tr-v-insan",
+      "t": "insan",
+      "pos": "noun",
+      "plural": "insanlar",
+      "translations": {
+        "en": [
+          "person",
+          "human being",
+          "people"
+        ],
+        "de": [
+          "der Mensch",
+          "Mensch",
+          "die Leute",
+          "Leute"
+        ],
+        "bs": [
+          "čovjek",
+          "osoba",
+          "ljudi"
+        ]
+      },
+      "notes": {
+        "en": "After numbers singular: on beş milyon insan.",
+        "de": "Nach Zahlen Singular.",
+        "bs": "Iza brojeva jednina."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-iki",
+    "tr-v-uc",
+    "tr-v-dort",
+    "tr-v-bes",
+    "tr-v-alti",
+    "tr-v-yedi",
+    "tr-v-sekiz",
+    "tr-v-dokuz",
+    "tr-v-on",
+    "tr-v-yirmi",
+    "tr-v-otuz",
+    "tr-v-kirk",
+    "tr-v-elli",
+    "tr-v-yuz",
+    "tr-v-bin",
+    "tr-v-kac",
+    "tr-v-yas",
+    "tr-v-soyadi",
+    "tr-v-adres",
+    "tr-v-numara"
+  ],
+  "sentences": [
+    {
+      "t": "İstanbul'da on beş milyon insan var.",
+      "translations": {
+        "en": [
+          "There are fifteen million people in Istanbul."
+        ],
+        "de": [
+          "In Istanbul gibt es fünfzehn Millionen Menschen."
+        ],
+        "bs": [
+          "U Istanbulu ima petnaest miliona ljudi."
+        ]
+      },
+      "focus": "milyon"
+    },
+    {
+      "t": "Bir milyon lira",
+      "translations": {
+        "en": [
+          "one million lira",
+          "a million lira"
+        ],
+        "de": [
+          "eine Million Lira"
+        ],
+        "bs": [
+          "milion lira"
+        ]
+      },
+      "focus": "Bir milyon",
+      "noOrder": true
+    },
+    {
+      "t": "Adresim Moda Caddesi otuz iki.",
+      "translations": {
+        "en": [
+          "My address is Moda Street 32.",
+          "My address is 32 Moda Street."
+        ],
+        "de": [
+          "Meine Adresse ist Moda-Straße 32."
+        ],
+        "bs": [
+          "Moja adresa je Moda Caddesi 32."
+        ]
+      },
+      "focus": "otuz iki"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write 2026 as words.",
+        "de": "Schreib 2026 in Worten.",
+        "bs": "Napiši 2026 riječima."
+      },
+      "answers": [
+        "iki bin yirmi altı"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "How old is Murat?",
+        "de": "Wie alt ist Murat?",
+        "bs": "Koliko godina ima Murat?"
+      },
+      "options": [
+        "44",
+        "14",
+        "40"
+      ],
+      "correct": 0,
+      "audioText": "Murat kırk dört yaşında."
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "A: ___ yaşındasınız? B: Otuz yedi yaşında___.",
+      "translation": {
+        "en": "A: How old are you? B: I am thirty-seven.",
+        "de": "A: Wie alt sind Sie? B: Ich bin siebenunddreißig.",
+        "bs": "A: Koliko imate godina? B: Imam trideset sedam."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Kaç"
+          ],
+          "options": [
+            "Kaç",
+            "Ne",
+            "Kim"
+          ]
+        },
+        {
+          "answers": [
+            "yım"
+          ],
+          "options": [
+            "yım",
+            "sınız",
+            "sın"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: Ben otuz yaşım var.",
+        "de": "Korrigiere: Ben otuz yaşım var.",
+        "bs": "Ispravi: Ben otuz yaşım var."
+      },
+      "answers": [
+        "Ben otuz yaşındayım.",
+        "Otuz yaşındayım."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You register at a hotel in İzmir.",
+        "de": "Du meldest dich in einem Hotel in İzmir an.",
+        "bs": "Prijavljuješ se u hotelu u İzmiru."
+      },
+      "turns": [
+        {
+          "speaker": "Resepsiyon",
+          "t": "Hoş geldiniz! Adınız ve soyadınız lütfen.",
+          "translations": {
+            "en": "Welcome! Your first name and surname, please.",
+            "de": "Willkommen! Ihr Vor- und Nachname, bitte.",
+            "bs": "Dobro došli! Ime i prezime, molim."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Adım Amir, soyadım Delić.",
+          "learner": true,
+          "options": [
+            "Adım Amir, soyadım Delić.",
+            "Otuz yaşındayım.",
+            "Alo, Amir?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Resepsiyon",
+          "t": "Telefon numaranız?",
+          "translations": {
+            "en": "Your phone number?",
+            "de": "Ihre Telefonnummer?",
+            "bs": "Vaš broj telefona?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Sıfır beş yüz otuz iki, yüz on bir, yirmi iki, otuz üç.",
+          "learner": true,
+          "options": [
+            "Sıfır beş yüz otuz iki, yüz on bir, yirmi iki, otuz üç.",
+            "Bosnalıyım.",
+            "Medeni durum: evli."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Resepsiyon",
+          "t": "Teşekkürler. Oda numaranız dört yüz beş.",
+          "translations": {
+            "en": "Thank you. Your room number is 405.",
+            "de": "Danke. Ihre Zimmernummer ist 405.",
+            "bs": "Hvala. Broj Vaše sobe je 405."
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Telefon numaram sıfır beş yüz kırk iki, üç yüz on bir, altmış, yetmiş beş."
+    }
+  ]
+}

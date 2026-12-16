@@ -1,0 +1,267 @@
+{
+  "id": "de-a2-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "In A&E: describe what happened, where it hurts and how you feel.",
+    "tr": "Acil serviste: ne olduğunu, nerenizin ağrıdığını ve nasıl hissettiğinizi anlatın.",
+    "bs": "U hitnoj pomoći: opišite šta se desilo, gdje boli i kako se osjećate."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-notaufnahme",
+      "t": "Notaufnahme",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Notaufnahmen",
+      "translations": {
+        "en": [
+          "A&E",
+          "emergency room"
+        ],
+        "tr": [
+          "acil servis"
+        ],
+        "bs": [
+          "hitna pomoć",
+          "urgentni centar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sich-schneiden",
+      "t": "sich schneiden",
+      "pos": "verb",
+      "forms": {
+        "3sg": "schneidet sich",
+        "perfect": "hat sich geschnitten"
+      },
+      "translations": {
+        "en": [
+          "to cut oneself"
+        ],
+        "tr": [
+          "kendini kesmek",
+          "elini kesmek"
+        ],
+        "bs": [
+          "posjeći se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bluten",
+      "t": "bluten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "blutet",
+        "perfect": "hat geblutet"
+      },
+      "translations": {
+        "en": [
+          "to bleed"
+        ],
+        "tr": [
+          "kanamak"
+        ],
+        "bs": [
+          "krvariti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-krankenwagen",
+      "t": "Krankenwagen",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Krankenwagen",
+      "translations": {
+        "en": [
+          "ambulance"
+        ],
+        "tr": [
+          "ambulans"
+        ],
+        "bs": [
+          "hitna kola",
+          "ambulantna kola"
+        ]
+      },
+      "notes": {
+        "en": "Emergency number in D-A-CH and the EU: 112.",
+        "tr": "D-A-CH ve AB'de acil numarası: 112.",
+        "bs": "Broj hitne pomoći u D-A-CH i EU: 112."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sich-verletzen",
+    "de-v-hinfallen",
+    "de-v-schwindlig",
+    "de-v-sich-fuehlen",
+    "de-v-krankenhaus"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe mich beim Kochen in den Finger geschnitten.",
+      "translations": {
+        "en": [
+          "I cut my finger while cooking."
+        ],
+        "tr": [
+          "Yemek yaparken parmağımı kestim."
+        ],
+        "bs": [
+          "Posjekao sam se po prstu dok sam kuhao.",
+          "Posjekla sam se po prstu dok sam kuhala."
+        ]
+      },
+      "focus": "geschnitten"
+    },
+    {
+      "t": "Die Wunde blutet stark.",
+      "translations": {
+        "en": [
+          "The wound is bleeding heavily."
+        ],
+        "tr": [
+          "Yara çok kanıyor."
+        ],
+        "bs": [
+          "Rana jako krvari."
+        ]
+      },
+      "focus": "blutet"
+    },
+    {
+      "t": "Rufen Sie bitte sofort einen Krankenwagen!",
+      "translations": {
+        "en": [
+          "Please call an ambulance immediately!"
+        ],
+        "tr": [
+          "Lütfen hemen bir ambulans çağırın!"
+        ],
+        "bs": [
+          "Molim vas, odmah pozovite hitnu!"
+        ]
+      },
+      "focus": "Krankenwagen",
+      "register": "formal"
+    },
+    {
+      "t": "In der Notaufnahme mussten wir drei Stunden warten.",
+      "translations": {
+        "en": [
+          "We had to wait three hours in A&E."
+        ],
+        "tr": [
+          "Acil serviste üç saat beklemek zorunda kaldık."
+        ],
+        "bs": [
+          "U hitnoj smo morali čekati tri sata."
+        ]
+      },
+      "focus": "Notaufnahme"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Ich",
+        "habe",
+        "mich",
+        "beim",
+        "Joggen",
+        "am",
+        "Fuß",
+        "verletzt"
+      ],
+      "question": {
+        "en": "Build the sentence: I hurt my foot while jogging.",
+        "tr": "Cümleyi kurun: Koşarken ayağımı sakatladım.",
+        "bs": "Složite rečenicu: Povrijedio/la sam stopalo dok sam trčao/la."
+      },
+      "alternatives": [
+        [
+          "Ich",
+          "habe",
+          "mich",
+          "beim",
+          "Joggen",
+          "am",
+          "Fuß",
+          "verletzt"
+        ],
+        [
+          "Beim",
+          "Joggen",
+          "habe",
+          "ich",
+          "mich",
+          "am",
+          "Fuß",
+          "verletzt"
+        ]
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You are in A&E after a fall. The nurse asks you questions.",
+        "tr": "Düştükten sonra acil servistesiniz. Hemşire size sorular soruyor.",
+        "bs": "U hitnoj ste nakon pada. Medicinska sestra vam postavlja pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Pflegerin",
+          "t": "Guten Abend. Was ist passiert?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich bin auf der Straße hingefallen und habe mich am Arm verletzt.",
+          "options": [
+            "Ich bin auf der Straße hingefallen und habe mich am Arm verletzt.",
+            "Ich habe auf der Straße hingefallen und bin mich verletzt.",
+            "Ich falle Straße Arm."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Pflegerin",
+          "t": "Wie fühlen Sie sich jetzt? Ist Ihnen schwindlig?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, mir ist ein bisschen schwindlig, und der Arm tut sehr weh.",
+          "options": [
+            "Ja, mir ist ein bisschen schwindlig, und der Arm tut sehr weh.",
+            "Ja, ich bin ein bisschen schwindlig mich.",
+            "Ja, der Arm tut mir sehr wehen."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Pflegerin",
+          "t": "Gut, setzen Sie sich bitte. Die Ärztin kommt gleich."
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Was ist passiert, und wie fühlen Sie sich?",
+      "modelAnswer": "Ich habe mich beim Fußballspielen am Knie verletzt. Ich bin hingefallen, und jetzt ist das Knie geschwollen. Ich fühle mich nicht gut, mir ist ein bisschen schwindlig.",
+      "instruction": {
+        "en": "Describe an accident (Perfekt) and how you feel, with at least two reflexive verbs.",
+        "tr": "Bir kazayı (Perfekt) ve nasıl hissettiğinizi en az iki dönüşlü fiille anlatın.",
+        "bs": "Opišite nesreću (Perfekt) i kako se osjećate, s najmanje dva povratna glagola."
+      }
+    }
+  ]
+}

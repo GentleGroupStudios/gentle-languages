@@ -1,0 +1,283 @@
+{
+  "id": "de-a1-c07-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "mein, dein, sein, ihr … work like ein: mein Bruder, meine Schwester.",
+    "tr": "mein, dein, sein, ihr … ein gibi çalışır: mein Bruder, meine Schwester.",
+    "bs": "mein, dein, sein, ihr … ponašaju se kao ein: mein Bruder, meine Schwester."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bruder",
+      "t": "Bruder",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Brüder",
+      "translations": {
+        "en": [
+          "brother"
+        ],
+        "tr": [
+          "erkek kardeş",
+          "ağabey"
+        ],
+        "bs": [
+          "brat"
+        ]
+      }
+    },
+    {
+      "id": "de-v-schwester",
+      "t": "Schwester",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Schwestern",
+      "translations": {
+        "en": [
+          "sister"
+        ],
+        "tr": [
+          "kız kardeş",
+          "abla"
+        ],
+        "bs": [
+          "sestra"
+        ]
+      }
+    },
+    {
+      "id": "de-v-geschwister",
+      "t": "Geschwister",
+      "pos": "noun",
+      "plural": "die Geschwister",
+      "translations": {
+        "en": [
+          "siblings",
+          "brothers and sisters"
+        ],
+        "tr": [
+          "kardeşler"
+        ],
+        "bs": [
+          "braća i sestre"
+        ]
+      },
+      "notes": {
+        "en": "Plural only (no singular).",
+        "tr": "Yalnızca çoğul kullanılır (tekili yok).",
+        "bs": "Samo množina (nema jednine)."
+      }
+    },
+    {
+      "id": "de-v-mein",
+      "t": "mein",
+      "pos": "determiner",
+      "translations": {
+        "en": [
+          "my"
+        ],
+        "tr": [
+          "benim"
+        ],
+        "bs": [
+          "moj"
+        ]
+      }
+    },
+    {
+      "id": "de-v-dein",
+      "t": "dein",
+      "pos": "determiner",
+      "translations": {
+        "en": [
+          "your"
+        ],
+        "tr": [
+          "senin"
+        ],
+        "bs": [
+          "tvoj"
+        ]
+      },
+      "register": "informal"
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-vater",
+    "de-v-mutter",
+    "de-v-kind"
+  ],
+  "sentences": [
+    {
+      "t": "Mein Bruder wohnt in Graz.",
+      "translations": {
+        "en": [
+          "My brother lives in Graz."
+        ],
+        "tr": [
+          "Erkek kardeşim Graz'da oturuyor.",
+          "Ağabeyim Graz'da oturuyor."
+        ],
+        "bs": [
+          "Moj brat živi u Grazu."
+        ]
+      },
+      "focus": "Mein"
+    },
+    {
+      "t": "Meine Schwester wohnt in Hamburg.",
+      "translations": {
+        "en": [
+          "My sister lives in Hamburg."
+        ],
+        "tr": [
+          "Kız kardeşim Hamburg'da oturuyor.",
+          "Ablam Hamburg'da yaşıyor."
+        ],
+        "bs": [
+          "Moja sestra živi u Hamburgu."
+        ]
+      },
+      "focus": "Meine"
+    },
+    {
+      "t": "Hast du Geschwister?",
+      "translations": {
+        "en": [
+          "Do you have any siblings?",
+          "Do you have brothers or sisters?"
+        ],
+        "tr": [
+          "Kardeşin var mı?"
+        ],
+        "bs": [
+          "Imaš li braće i sestara?"
+        ]
+      },
+      "focus": "Geschwister",
+      "register": "informal"
+    },
+    {
+      "t": "Wie heißt dein Vater?",
+      "translations": {
+        "en": [
+          "What is your father's name?",
+          "What's your father called?"
+        ],
+        "tr": [
+          "Babanın adı ne?"
+        ],
+        "bs": [
+          "Kako se zove tvoj otac?"
+        ]
+      },
+      "focus": "dein",
+      "register": "informal"
+    },
+    {
+      "t": "Deine Mutter ist sehr nett.",
+      "translations": {
+        "en": [
+          "Your mother is very nice."
+        ],
+        "tr": [
+          "Annen çok iyi biri.",
+          "Annen çok nazik."
+        ],
+        "bs": [
+          "Tvoja majka je jako draga."
+        ]
+      },
+      "focus": "Deine",
+      "register": "informal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-possessive-articles",
+    "summary": {
+      "en": "mein/dein/sein/ihr/unser/euer/Ihr + no ending (masculine, neuter), + -e (feminine, plural).",
+      "tr": "mein/dein/sein/ihr/unser/euer/Ihr + eksiz (eril, nötr), + -e (dişil, çoğul).",
+      "bs": "mein/dein/sein/ihr/unser/euer/Ihr + bez nastavka (muški, srednji rod), + -e (ženski rod, množina)."
+    },
+    "examples": [
+      {
+        "t": "mein Sohn, meine Tochter, mein Kind, meine Kinder",
+        "translations": {
+          "en": "my son, my daughter, my child, my children",
+          "tr": "oğlum, kızım, çocuğum, çocuklarım",
+          "bs": "moj sin, moja kćerka, moje dijete, moja djeca"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Das ist ___ Bruder und das ist ___ Schwester. Und das sind ___ Eltern.",
+      "blanks": [
+        {
+          "answers": [
+            "mein"
+          ],
+          "options": [
+            "mein",
+            "meine"
+          ]
+        },
+        {
+          "answers": [
+            "meine"
+          ],
+          "options": [
+            "mein",
+            "meine"
+          ]
+        },
+        {
+          "answers": [
+            "meine"
+          ],
+          "options": [
+            "mein",
+            "meine"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "This is my brother and this is my sister. And these are my parents.",
+        "tr": "Bu erkek kardeşim, bu da kız kardeşim. Bunlar da annemle babam.",
+        "bs": "Ovo je moj brat, a ovo je moja sestra. A ovo su moji roditelji."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Choose the correct question.",
+        "tr": "Doğru soruyu seçin.",
+        "bs": "Odaberite ispravno pitanje."
+      },
+      "options": [
+        "Wie heißt deine Schwester?",
+        "Wie heißt dein Schwester?",
+        "Wie heißt deinen Schwester?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: My son is ten.",
+        "tr": "Çevirin: Oğlum on yaşında.",
+        "bs": "Prevedite: Moj sin ima deset godina."
+      },
+      "answers": [
+        "Mein Sohn ist zehn.",
+        "Mein Sohn ist zehn Jahre alt."
+      ]
+    }
+  ]
+}

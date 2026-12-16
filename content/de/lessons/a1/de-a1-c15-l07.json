@@ -1,0 +1,361 @@
+{
+  "id": "de-a1-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Asking the way: Wie komme ich zum Bahnhof / zur Post? (zu + dem = zum, zu + der = zur)",
+    "tr": "Yol sormak: Wie komme ich zum Bahnhof / zur Post? (zu + dem = zum, zu + der = zur)",
+    "bs": "Pitanje za put: Wie komme ich zum Bahnhof / zur Post? (zu + dem = zum, zu + der = zur)"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-weg",
+      "t": "Weg",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Wege",
+      "translations": {
+        "en": [
+          "way",
+          "path"
+        ],
+        "tr": [
+          "yol"
+        ],
+        "bs": [
+          "put"
+        ]
+      }
+    },
+    {
+      "id": "de-v-finden",
+      "t": "finden",
+      "pos": "verb",
+      "forms": {
+        "3sg": "findet",
+        "perfect": "hat gefunden"
+      },
+      "translations": {
+        "en": [
+          "to find"
+        ],
+        "tr": [
+          "bulmak"
+        ],
+        "bs": [
+          "naći",
+          "pronaći"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ungefaehr",
+      "t": "ungefähr",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "about",
+          "approximately",
+          "roughly"
+        ],
+        "tr": [
+          "yaklaşık",
+          "aşağı yukarı"
+        ],
+        "bs": [
+          "otprilike",
+          "oko"
+        ]
+      }
+    },
+    {
+      "id": "de-v-meter",
+      "t": "Meter",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Meter",
+      "translations": {
+        "en": [
+          "metre",
+          "meter"
+        ],
+        "tr": [
+          "metre"
+        ],
+        "bs": [
+          "metar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wie-komme-ich",
+      "t": "Wie komme ich …?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "How do I get to …?"
+        ],
+        "tr": [
+          "…-e nasıl giderim?"
+        ],
+        "bs": [
+          "Kako da dođem do …?"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-links",
+    "de-v-rechts",
+    "de-v-geradeaus",
+    "de-v-bahnhof",
+    "de-v-weit"
+  ],
+  "sentences": [
+    {
+      "t": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "translations": {
+        "en": [
+          "Excuse me, how do I get to the station?"
+        ],
+        "tr": [
+          "Affedersiniz, istasyona nasıl gidebilirim?"
+        ],
+        "bs": [
+          "Izvinite, kako da dođem do stanice?"
+        ]
+      },
+      "focus": "wie komme ich"
+    },
+    {
+      "t": "Ich finde den Weg nicht.",
+      "translations": {
+        "en": [
+          "I can't find the way.",
+          "I don't find the way."
+        ],
+        "tr": [
+          "Yolu bulamıyorum."
+        ],
+        "bs": [
+          "Ne mogu naći put.",
+          "Ne nalazim put."
+        ]
+      },
+      "focus": "Weg"
+    },
+    {
+      "t": "Das sind ungefähr dreihundert Meter.",
+      "translations": {
+        "en": [
+          "That's about three hundred metres.",
+          "It's roughly three hundred meters."
+        ],
+        "tr": [
+          "Yaklaşık üç yüz metre."
+        ],
+        "bs": [
+          "To je otprilike tristo metara."
+        ]
+      },
+      "focus": "ungefähr"
+    },
+    {
+      "t": "Wie komme ich zur Universität?",
+      "translations": {
+        "en": [
+          "How do I get to the university?"
+        ],
+        "tr": [
+          "Üniversiteye nasıl giderim?"
+        ],
+        "bs": [
+          "Kako da dođem do univerziteta?"
+        ]
+      },
+      "focus": "zur"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "How do I get to the station?",
+      "tr": "İstasyona nasıl giderim?",
+      "bs": "Kako da dođem do stanice?"
+    },
+    "context": {
+      "en": "Amra is looking for the station in Salzburg.",
+      "tr": "Amra Salzburg'da istasyonu arıyor.",
+      "bs": "Amra traži stanicu u Salzburgu."
+    },
+    "lines": [
+      {
+        "speaker": "Amra",
+        "t": "Entschuldigung, wie komme ich zum Bahnhof?",
+        "translations": {
+          "en": "Excuse me, how do I get to the station?",
+          "tr": "Affedersiniz, istasyona nasıl giderim?",
+          "bs": "Izvinite, kako da dođem do stanice?"
+        }
+      },
+      {
+        "speaker": "Mann",
+        "t": "Zum Bahnhof? Gehen Sie hier geradeaus bis zur Ampel.",
+        "translations": {
+          "en": "To the station? Go straight ahead here as far as the traffic lights.",
+          "tr": "İstasyona mı? Buradan trafik lambasına kadar dümdüz gidin.",
+          "bs": "Do stanice? Idite ovdje pravo do semafora."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Bis zur Ampel, ja.",
+        "translations": {
+          "en": "To the traffic lights, yes.",
+          "tr": "Trafik lambasına kadar, tamam.",
+          "bs": "Do semafora, da."
+        }
+      },
+      {
+        "speaker": "Mann",
+        "t": "Dann biegen Sie links ab. Nehmen Sie die zweite Straße rechts. Der Bahnhof ist dann direkt vor Ihnen.",
+        "translations": {
+          "en": "Then turn left. Take the second street on the right. The station is then right in front of you.",
+          "tr": "Sonra sola dönün. İkinci sokaktan sağa girin. İstasyon o zaman tam karşınızda.",
+          "bs": "Onda skrenite lijevo. Uzmite drugu ulicu desno. Stanica je onda pravo ispred vas."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ist das weit?",
+        "translations": {
+          "en": "Is it far?",
+          "tr": "Uzak mı?",
+          "bs": "Je li daleko?"
+        }
+      },
+      {
+        "speaker": "Mann",
+        "t": "Nein, ungefähr fünfhundert Meter.",
+        "translations": {
+          "en": "No, about five hundred metres.",
+          "tr": "Hayır, yaklaşık beş yüz metre.",
+          "bs": "Ne, otprilike petsto metara."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Vielen Dank!",
+        "translations": {
+          "en": "Thank you very much!",
+          "tr": "Çok teşekkürler!",
+          "bs": "Hvala lijepa!"
+        }
+      },
+      {
+        "speaker": "Mann",
+        "t": "Gern geschehen.",
+        "translations": {
+          "en": "You're welcome.",
+          "tr": "Rica ederim.",
+          "bs": "Nema na čemu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "geradeaus bis zur Ampel",
+        "links abbiegen",
+        "die zweite Straße rechts",
+        "der Bahnhof"
+      ],
+      "question": {
+        "en": "Put the directions in the order of the dialogue.",
+        "tr": "Yol tarifini diyalogdaki sıraya koyun.",
+        "bs": "Poredajte upute redom iz dijaloga."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How far is the station?",
+        "tr": "İstasyon ne kadar uzakta?",
+        "bs": "Koliko je daleko stanica?"
+      },
+      "options": [
+        {
+          "en": "about 500 m",
+          "tr": "yaklaşık 500 m",
+          "bs": "otprilike 500 m"
+        },
+        {
+          "en": "about 50 m",
+          "tr": "yaklaşık 50 m",
+          "bs": "otprilike 50 m"
+        },
+        {
+          "en": "5 km",
+          "tr": "5 km",
+          "bs": "5 km"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are looking for the post office. Ask a passer-by.",
+        "tr": "Postaneyi arıyorsunuz. Yoldan geçen birine sorun.",
+        "bs": "Tražite poštu. Pitajte prolaznika."
+      },
+      "turns": [
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Entschuldigung, wie komme ich zur Post?",
+          "options": [
+            "Entschuldigung, wie komme ich zur Post?",
+            "Entschuldigung, wie komme ich zum Post?",
+            "Gehen Sie zur Post!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Frau",
+          "t": "Gehen Sie geradeaus und dann rechts. Die Post ist neben der Bank."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ist das weit?",
+          "options": [
+            "Ist das weit?",
+            "Ist das links?",
+            "Gern geschehen."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Frau",
+          "t": "Nein, nur zwei Minuten zu Fuß."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Vielen Dank!",
+          "options": [
+            "Vielen Dank!",
+            "Gern geschehen!",
+            "Bitte schön, die Post!"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

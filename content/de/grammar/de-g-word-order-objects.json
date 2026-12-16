@@ -1,0 +1,205 @@
+{
+  "id": "de-g-word-order-objects",
+  "targetLanguage": "de",
+  "level": "A2",
+  "category": "word_order",
+  "title": {
+    "en": "Order of dative and accusative objects",
+    "tr": "Dativ ve akkusativ nesnelerin sırası",
+    "bs": "Red dativnog i akuzativnog objekta"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Verbs like *geben, schenken, zeigen, schicken, bringen, erklären* have two objects: a person (**dative**) and a thing (**accusative**). Their order depends on whether they are nouns or pronouns:\n\n1. **Two nouns** → dative before accusative:\n   *Ich schenke **meiner Schwester** **ein Buch**.*\n2. **Accusative is a pronoun** → accusative pronoun first:\n   *Ich schenke **es** **meiner Schwester**.*\n3. **Two pronouns** → accusative before dative:\n   *Ich schenke **es** **ihr**.*\n4. **Dative pronoun + accusative noun** → pronoun first:\n   *Ich schenke **ihr** **ein Buch**.*\n\nShort rule: **pronouns before nouns**; with two nouns **dative first**, with two pronouns **accusative first**.",
+    "tr": "*geben, schenken, zeigen, schicken, bringen, erklären* gibi fiillerin iki nesnesi vardır: bir kişi (**dativ** – -e hâli) ve bir şey (**akkusativ** – -i hâli). Sıraları isim mi zamir mi olduklarına bağlıdır:\n\n1. **İki isim** → dativ akkusativden önce:\n   *Ich schenke **meiner Schwester** **ein Buch**.* (Kız kardeşime bir kitap hediye ediyorum.)\n2. **Akkusativ zamirse** → akkusativ zamir önce:\n   *Ich schenke **es** **meiner Schwester**.*\n3. **İki zamir** → akkusativ dativden önce:\n   *Ich schenke **es** **ihr**.* (Onu ona hediye ediyorum.)\n4. **Dativ zamir + akkusativ isim** → zamir önce:\n   *Ich schenke **ihr** **ein Buch**.*\n\nTürkçede bu nesnelerin sırası serbesttir ve hâl ekleri anlamı taşır; Almancada sıra kurallıdır. Kısa kural: **zamirler isimlerden önce**; iki isimde **dativ önce**, iki zamirde **akkusativ önce**.",
+    "bs": "Glagoli poput *geben, schenken, zeigen, schicken, bringen, erklären* imaju dva objekta: osobu (**dativ**) i stvar (**akuzativ**). Red zavisi od toga jesu li imenice ili zamjenice:\n\n1. **Dvije imenice** → dativ ispred akuzativa:\n   *Ich schenke **meiner Schwester** **ein Buch**.* (Poklanjam sestri knjigu.)\n2. **Akuzativ je zamjenica** → zamjenica u akuzativu prva:\n   *Ich schenke **es** **meiner Schwester**.*\n3. **Dvije zamjenice** → akuzativ ispred dativa:\n   *Ich schenke **es** **ihr**.* (Poklanjam je njoj / Poklanjam joj je.)\n4. **Zamjenica u dativu + imenica u akuzativu** → zamjenica prva:\n   *Ich schenke **ihr** **ein Buch**.*\n\nPazite: u bosanskom kratke zamjenice idu obrnutim redom (*poklanjam **joj je*** – dativ pa akuzativ), a u njemačkom je obrnuto: ***es ihr***. Kratko pravilo: **zamjenice ispred imenica**; dvije imenice – **dativ prvi**, dvije zamjenice – **akuzativ prvi**."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Two nouns: dative + accusative",
+        "tr": "İki isim: dativ + akkusativ",
+        "bs": "Dvije imenice: dativ + akuzativ"
+      },
+      "body": {
+        "en": "Person before thing.",
+        "tr": "Kişi şeyden önce.",
+        "bs": "Osoba ispred stvari."
+      },
+      "examples": [
+        {
+          "t": "Der Kellner bringt dem Gast die Rechnung.",
+          "translations": {
+            "en": "The waiter brings the guest the bill.",
+            "tr": "Garson misafire hesabı getiriyor.",
+            "bs": "Konobar donosi gostu račun."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Two pronouns: accusative + dative",
+        "tr": "İki zamir: akkusativ + dativ",
+        "bs": "Dvije zamjenice: akuzativ + dativ"
+      },
+      "body": {
+        "en": "es/ihn/sie before mir/dir/ihm/ihr.",
+        "tr": "es/ihn/sie, mir/dir/ihm/ihr'den önce.",
+        "bs": "es/ihn/sie ispred mir/dir/ihm/ihr."
+      },
+      "examples": [
+        {
+          "t": "Die Rechnung? Er bringt sie ihm sofort.",
+          "translations": {
+            "en": "The bill? He brings it to him right away.",
+            "tr": "Hesap mı? Hemen ona getiriyor.",
+            "bs": "Račun? Odmah mu ga donosi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Pronoun before noun",
+        "tr": "Zamir isimden önce",
+        "bs": "Zamjenica ispred imenice"
+      },
+      "body": {
+        "en": "Whichever object is a pronoun comes first.",
+        "tr": "Hangi nesne zamirse o önce gelir.",
+        "bs": "Objekt koji je zamjenica dolazi prvi."
+      },
+      "examples": [
+        {
+          "t": "Kannst du mir das Salz geben?",
+          "translations": {
+            "en": "Can you give me the salt?",
+            "tr": "Bana tuzu verebilir misin?",
+            "bs": "Možeš li mi dati so?"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ich gebe ihr es.",
+      "right": "Ich gebe es ihr.",
+      "explanation": {
+        "en": "Two pronouns: accusative first.",
+        "tr": "İki zamir: akkusativ önce.",
+        "bs": "Dvije zamjenice: akuzativ prvi."
+      }
+    },
+    {
+      "wrong": "Ich zeige das Foto meinem Vater.",
+      "right": "Ich zeige meinem Vater das Foto.",
+      "explanation": {
+        "en": "Two nouns (neutral order): dative first.",
+        "tr": "İki isim (nötr sıra): dativ önce.",
+        "bs": "Dvije imenice (neutralni red): dativ prvi."
+      }
+    },
+    {
+      "wrong": "Ich schenke meiner Mutter sie.",
+      "right": "Ich schenke sie meiner Mutter.",
+      "explanation": {
+        "en": "Pronoun before noun.",
+        "tr": "Zamir isimden önce.",
+        "bs": "Zamjenica ispred imenice."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Ich",
+        "schicke",
+        "es",
+        "dir",
+        "morgen"
+      ],
+      "question": {
+        "en": "Put the words in order: I'll send it to you tomorrow.",
+        "tr": "Sıraya koyun: Onu sana yarın gönderirim.",
+        "bs": "Poredajte: Poslat ću ti ga sutra."
+      },
+      "alternatives": [
+        [
+          "Ich",
+          "schicke",
+          "es",
+          "dir",
+          "morgen"
+        ],
+        [
+          "Morgen",
+          "schicke",
+          "ich",
+          "es",
+          "dir"
+        ]
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "options": [
+        "Die Lehrerin erklärt ihn den Schülern.",
+        "Die Lehrerin erklärt den Schülern ihn.",
+        "Die Lehrerin erklärt ihn die Schüler."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: Can you show it (das Foto) to me?",
+        "tr": "Çevirin: Onu (das Foto) bana gösterebilir misin?",
+        "bs": "Prevedite: Možeš li mi ga (das Foto) pokazati?"
+      },
+      "answers": [
+        "Kannst du es mir zeigen?"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Hast du Emre das Buch gegeben? — Ja, ich habe ___ ___ gestern gegeben.",
+      "blanks": [
+        {
+          "answers": [
+            "es"
+          ],
+          "options": [
+            "es",
+            "ihm"
+          ]
+        },
+        {
+          "answers": [
+            "ihm"
+          ],
+          "options": [
+            "ihm",
+            "es"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Did you give Emre the book? — Yes, I gave it to him yesterday.",
+        "tr": "Kitabı Emre'ye verdin mi? — Evet, dün ona verdim.",
+        "bs": "Jesi li dao/dala Emreu knjigu? — Da, dao/dala sam mu je jučer."
+      }
+    }
+  ],
+  "related": [
+    "de-g-dative-verbs",
+    "de-g-personal-pronouns-dative",
+    "de-g-accusative-case"
+  ]
+}

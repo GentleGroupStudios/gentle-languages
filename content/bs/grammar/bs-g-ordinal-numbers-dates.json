@@ -1,0 +1,139 @@
+{
+  "id": "bs-g-ordinal-numbers-dates",
+  "targetLanguage": "bs",
+  "level": "A1",
+  "category": "numbers",
+  "title": {
+    "en": "Ordinal numbers and dates",
+    "de": "Ordnungszahlen und Datum",
+    "tr": "Sıra sayıları ve tarihler"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Ordinals** are adjectives and agree with the noun:\n\n| | m | f | n |\n|---|---|---|---|\n| 1st | prvi | prva | prvo |\n| 2nd | drugi | druga | drugo |\n| 3rd | treći | treća | treće |\n| 4th | četvrti | četvrta | četvrto |\n| 5th | peti | peta | peto |\n\nThen: šesti, sedmi, osmi, deveti, deseti, jedanaesti, dvanaesti … dvadeseti, dvadeset prvi … trideseti, trideset prvi. In compounds only the last word is ordinal: *dvadeset prvi*.\n\n**Writing**: a full stop after the number = ordinal: *1. maj, 3. sprat, 21. 6. 2026*.\n\n**Dates**\n- What is the date? – nominative: *Danas je prvi maj. Danas je dvadeset treći oktobar.*\n- When? – genitive: *petog juna, prvog januara, dvadeset osmog marta*.\n- Year: *dvije hiljade dvadeset šeste (godine)* = in 2026.\n\nFloors use the locative: *na drugom spratu, na trećem spratu*.",
+    "de": "**Ordnungszahlen** sind Adjektive und gleichen sich an:\n\n| | m | f | n |\n|---|---|---|---|\n| 1. | prvi | prva | prvo |\n| 2. | drugi | druga | drugo |\n| 3. | treći | treća | treće |\n| 4. | četvrti | četvrta | četvrto |\n| 5. | peti | peta | peto |\n\nDann: šesti, sedmi, osmi, deveti, deseti … dvadeseti, dvadeset prvi. Nur das letzte Wort ist Ordnungszahl.\n\n**Schreibweise**: Punkt wie im Deutschen: *1. maj, 21. 6. 2026*.\n\n**Datum**\n- Welches Datum? – Nominativ: *Danas je prvi maj.*\n- Wann? – Genitiv (wie „am ersten Mai“): *prvog maja, petog juna*.\n\nStockwerke mit Lokativ: *na drugom spratu*.",
+    "tr": "**Sıra sayıları** sıfattır ve isme uyar:\n\n| | eril | dişil | nötr |\n|---|---|---|---|\n| 1. | prvi | prva | prvo |\n| 2. | drugi | druga | drugo |\n| 3. | treći | treća | treće |\n| 4. | četvrti | četvrta | četvrto |\n| 5. | peti | peta | peto |\n\nSonra: šesti, sedmi, osmi, deveti, deseti … dvadeseti, dvadeset prvi. Bileşiklerde yalnızca son sözcük sıra sayısıdır.\n\n**Yazım**: Türkçedeki gibi sayıdan sonra nokta: *1. maj, 21. 6. 2026*.\n\n**Tarihler**\n- Ayın kaçı? – yalın: *Danas je prvi maj.* (Bugün bir mayıs.)\n- Ne zaman? – tamlayan: *prvog maja* (bir mayısta), *petog juna*.\n\nKatlar bulunma hâliyle: *na drugom spratu* (ikinci katta)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Today is …",
+        "de": "Heute ist …",
+        "tr": "Bugün …"
+      },
+      "body": {
+        "en": "Nominative ordinal + month.",
+        "de": "Nominativ.",
+        "tr": "Yalın."
+      },
+      "examples": [
+        {
+          "t": "Danas je četvrti juli.",
+          "translations": {
+            "en": "Today is the fourth of July.",
+            "de": "Heute ist der vierte Juli.",
+            "tr": "Bugün dört temmuz."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "On …",
+        "de": "Am …",
+        "tr": "…-de"
+      },
+      "body": {
+        "en": "Genitive ordinal + genitive month.",
+        "de": "Genitiv.",
+        "tr": "Tamlayan."
+      },
+      "examples": [
+        {
+          "t": "Vjenčanje je dvadesetog augusta.",
+          "translations": {
+            "en": "The wedding is on the twentieth of August.",
+            "de": "Die Hochzeit ist am zwanzigsten August.",
+            "tr": "Düğün yirmi ağustosta."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Danas je pet juni.",
+      "right": "Danas je peti juni.",
+      "explanation": {
+        "en": "Dates use ordinals.",
+        "de": "Daten mit Ordnungszahlen.",
+        "tr": "Tarihler sıra sayısıyla."
+      }
+    },
+    {
+      "wrong": "Rođendan mi je peti juni u.",
+      "right": "Rođendan mi je petog juna.",
+      "explanation": {
+        "en": "“On” a date: genitive.",
+        "de": "„Am“: Genitiv.",
+        "tr": "“-de”: tamlayan."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Danas je ___ (3.) mart. Moj ispit je ___ (10.) marta.",
+      "translation": {
+        "en": "Today is the 3rd of March. My exam is on the 10th of March.",
+        "de": "Heute ist der 3. März. Meine Prüfung ist am 10. März.",
+        "tr": "Bugün 3 mart. Sınavım 10 martta."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "treći"
+          ]
+        },
+        {
+          "answers": [
+            "desetog"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "“on the first floor”",
+        "de": "„im ersten Stock“",
+        "tr": "“birinci katta”"
+      },
+      "options": [
+        "na prvom spratu",
+        "na prvi sprat",
+        "na jedan sprat"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write “twentieth” (masculine).",
+        "de": "Schreib „zwanzigster“.",
+        "tr": "“yirminci” (eril) yazın."
+      },
+      "answers": [
+        "dvadeseti"
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-numbers",
+    "bs-g-time-expressions",
+    "bs-g-genitive"
+  ]
+}

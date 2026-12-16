@@ -1,0 +1,282 @@
+{
+  "id": "de-a2-c03-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a short local radio report about a football match.",
+    "tr": "Bir futbol maçı hakkında kısa bir yerel radyo haberini dinleyin.",
+    "bs": "Slušajte kratak izvještaj lokalnog radija o fudbalskoj utakmici."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-stadion",
+      "t": "Stadion",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Stadien",
+      "translations": {
+        "en": [
+          "stadium"
+        ],
+        "tr": [
+          "stadyum"
+        ],
+        "bs": [
+          "stadion"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fan",
+      "t": "Fan",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Fans",
+      "translations": {
+        "en": [
+          "fan",
+          "supporter"
+        ],
+        "tr": [
+          "taraftar",
+          "hayran"
+        ],
+        "bs": [
+          "navijač",
+          "fan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-halbzeit",
+      "t": "Halbzeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Halbzeiten",
+      "translations": {
+        "en": [
+          "half (time)"
+        ],
+        "tr": [
+          "devre",
+          "ilk/ikinci yarı"
+        ],
+        "bs": [
+          "poluvrijeme"
+        ]
+      }
+    },
+    {
+      "id": "de-v-schiessen",
+      "t": "schießen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "schießt",
+        "perfect": "hat geschossen"
+      },
+      "translations": {
+        "en": [
+          "to shoot",
+          "to score (a goal)"
+        ],
+        "tr": [
+          "şut atmak",
+          "gol atmak"
+        ],
+        "bs": [
+          "pucati",
+          "dati gol"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-spiel",
+    "de-v-tor",
+    "de-v-gewinnen",
+    "de-v-mannschaft"
+  ],
+  "sentences": [
+    {
+      "t": "Fast 50.000 Fans waren im Stadion.",
+      "translations": {
+        "en": [
+          "Almost 50,000 fans were in the stadium."
+        ],
+        "tr": [
+          "Stadyumda neredeyse 50.000 taraftar vardı."
+        ],
+        "bs": [
+          "Skoro 50.000 navijača bilo je na stadionu."
+        ]
+      },
+      "focus": "Stadion"
+    },
+    {
+      "t": "In der zweiten Halbzeit hat Köln ein Tor geschossen.",
+      "translations": {
+        "en": [
+          "In the second half Köln scored a goal."
+        ],
+        "tr": [
+          "İkinci yarıda Köln bir gol attı."
+        ],
+        "bs": [
+          "U drugom poluvremenu Köln je dao gol."
+        ]
+      },
+      "focus": "Halbzeit"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The match on the radio",
+      "tr": "Radyoda maç",
+      "bs": "Utakmica na radiju"
+    },
+    "context": {
+      "en": "Local radio, Saturday evening.",
+      "tr": "Yerel radyo, cumartesi akşamı.",
+      "bs": "Lokalni radio, subota uveče."
+    },
+    "lines": [
+      {
+        "speaker": "Moderatorin",
+        "t": "Und jetzt der Sport. Am Samstagnachmittag hat der 1. FC Köln zu Hause gegen Hertha Berlin gespielt.",
+        "translations": {
+          "en": "And now sport. On Saturday afternoon 1. FC Köln played at home against Hertha Berlin.",
+          "tr": "Ve şimdi spor. Cumartesi öğleden sonra 1. FC Köln evinde Hertha Berlin'e karşı oynadı.",
+          "bs": "A sada sport. U subotu poslijepodne 1. FC Köln je igrao kod kuće protiv Herthe iz Berlina."
+        }
+      },
+      {
+        "speaker": "Reporter",
+        "t": "Genau. 48.000 Fans waren im Stadion, und das Wetter war perfekt. In der ersten Halbzeit ist nicht viel passiert.",
+        "translations": {
+          "en": "That's right. 48,000 fans were in the stadium and the weather was perfect. In the first half not much happened.",
+          "tr": "Evet. Stadyumda 48.000 taraftar vardı ve hava mükemmeldi. İlk yarıda pek bir şey olmadı.",
+          "bs": "Tačno. Na stadionu je bilo 48.000 navijača, a vrijeme je bilo savršeno. U prvom poluvremenu nije se puno desilo."
+        }
+      },
+      {
+        "speaker": "Reporter",
+        "t": "Aber in der 52. Minute hat Berlin das erste Tor geschossen. Die Kölner Fans waren ganz still.",
+        "translations": {
+          "en": "But in the 52nd minute Berlin scored the first goal. The Köln fans went completely quiet.",
+          "tr": "Ama 52. dakikada Berlin ilk golü attı. Kölnlü taraftarlar tamamen sessizleşti.",
+          "bs": "Ali u 52. minuti Berlin je dao prvi gol. Navijači Kölna su potpuno utihnuli."
+        }
+      },
+      {
+        "speaker": "Reporter",
+        "t": "Dann hat Köln gekämpft: In der 70. und in der 88. Minute hat die Mannschaft zwei Tore gemacht!",
+        "translations": {
+          "en": "Then Köln fought back: in the 70th and 88th minutes the team scored two goals!",
+          "tr": "Sonra Köln mücadele etti: 70. ve 88. dakikalarda takım iki gol attı!",
+          "bs": "Onda se Köln borio: u 70. i 88. minuti ekipa je dala dva gola!"
+        }
+      },
+      {
+        "speaker": "Moderatorin",
+        "t": "Also hat Köln zwei zu eins gewonnen. Herzlichen Glückwunsch!",
+        "translations": {
+          "en": "So Köln won two–one. Congratulations!",
+          "tr": "Yani Köln ikiye bir kazandı. Tebrikler!",
+          "bs": "Dakle, Köln je pobijedio dva-jedan. Čestitamo!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What was the final score?",
+        "tr": "Maç sonucu neydi?",
+        "bs": "Kakav je bio konačni rezultat?"
+      },
+      "options": [
+        {
+          "en": "Köln 2 – Berlin 1",
+          "tr": "Köln 2 – Berlin 1",
+          "bs": "Köln 2 – Berlin 1"
+        },
+        {
+          "en": "Köln 1 – Berlin 2",
+          "tr": "Köln 1 – Berlin 2",
+          "bs": "Köln 1 – Berlin 2"
+        },
+        {
+          "en": "1 – 1",
+          "tr": "1 – 1",
+          "bs": "1 – 1"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When did Berlin score?",
+        "tr": "Berlin ne zaman gol attı?",
+        "bs": "Kada je Berlin dao gol?"
+      },
+      "options": [
+        {
+          "en": "in the 52nd minute",
+          "tr": "52. dakikada",
+          "bs": "u 52. minuti"
+        },
+        {
+          "en": "in the first half",
+          "tr": "ilk yarıda",
+          "bs": "u prvom poluvremenu"
+        },
+        {
+          "en": "in the 88th minute",
+          "tr": "88. dakikada",
+          "bs": "u 88. minuti"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "About 48,000 fans were at the match.",
+        "tr": "Maçta yaklaşık 48.000 taraftar vardı.",
+        "bs": "Na utakmici je bilo oko 48.000 navijača."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the sentence.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "Köln hat zwei zu eins gewonnen.",
+        "Köln hat 2:1 gewonnen."
+      ],
+      "audioText": "Köln hat zwei zu eins gewonnen."
+    }
+  ]
+}

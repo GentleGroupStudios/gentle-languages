@@ -1,0 +1,373 @@
+{
+  "id": "bs-a1-c12-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Making an appointment: “Imate li slobodan termin?”",
+    "de": "Einen Termin vereinbaren: „Imate li slobodan termin?“",
+    "tr": "Randevu almak: “Imate li slobodan termin?”"
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-termin",
+      "t": "termin",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "termini",
+      "translations": {
+        "en": [
+          "appointment",
+          "slot"
+        ],
+        "de": [
+          "der Termin",
+          "Termin"
+        ],
+        "tr": [
+          "randevu"
+        ]
+      },
+      "notes": {
+        "en": "Also sastanak (meeting).",
+        "de": "Auch sastanak (Besprechung).",
+        "tr": "sastanak (toplantı) da denir."
+      }
+    },
+    {
+      "id": "bs-v-slobodan",
+      "t": "slobodan",
+      "pos": "adjective",
+      "forms": {
+        "f": "slobodna",
+        "n": "slobodno"
+      },
+      "translations": {
+        "en": [
+          "free",
+          "available"
+        ],
+        "de": [
+          "frei"
+        ],
+        "tr": [
+          "boş",
+          "serbest"
+        ]
+      },
+      "example": {
+        "t": "Jeste li slobodni sutra?",
+        "translations": {
+          "en": "Are you free tomorrow?",
+          "de": "Haben Sie morgen Zeit?",
+          "tr": "Yarın boş musunuz?"
+        }
+      }
+    },
+    {
+      "id": "bs-v-odgovara",
+      "t": "odgovara",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "suits",
+          "is convenient"
+        ],
+        "de": [
+          "passt"
+        ],
+        "tr": [
+          "uygun"
+        ]
+      },
+      "example": {
+        "t": "Da li Vam odgovara u tri?",
+        "translations": {
+          "en": "Does three o’clock suit you?",
+          "de": "Passt Ihnen drei Uhr?",
+          "tr": "Saat üç size uygun mu?"
+        }
+      },
+      "notes": {
+        "en": "From odgovarati (to suit, to answer) + dative: odgovara mi = it suits me.",
+        "de": "odgovara mi = passt mir.",
+        "tr": "odgovara mi = bana uyar."
+      }
+    },
+    {
+      "id": "bs-v-frizer",
+      "t": "frizer",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "frizeri",
+      "translations": {
+        "en": [
+          "hairdresser"
+        ],
+        "de": [
+          "der Friseur",
+          "Friseur"
+        ],
+        "tr": [
+          "kuaför",
+          "berber"
+        ]
+      },
+      "notes": {
+        "en": "Feminine frizerka. Berber = men’s barber.",
+        "de": "Weiblich frizerka.",
+        "tr": "Dişil frizerka. Berber de denir."
+      }
+    },
+    {
+      "id": "bs-v-kasniti",
+      "t": "kasniti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "kasnim",
+        "3pl": "kasne",
+        "perfekat-m": "kasnio"
+      },
+      "translations": {
+        "en": [
+          "to be late"
+        ],
+        "de": [
+          "sich verspäten"
+        ],
+        "tr": [
+          "geç kalmak"
+        ]
+      },
+      "example": {
+        "t": "Izvinite, kasnim deset minuta.",
+        "translations": {
+          "en": "Sorry, I’m ten minutes late.",
+          "de": "Entschuldigung, ich komme zehn Minuten zu spät.",
+          "tr": "Özür dilerim, on dakika geç kalıyorum."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-u-koliko-sati",
+    "bs-v-pola",
+    "bs-v-sutra",
+    "bs-v-ponedjeljak",
+    "bs-v-utorak",
+    "bs-v-popodne",
+    "bs-v-rano",
+    "bs-v-kasno"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Making an appointment",
+      "de": "Einen Termin vereinbaren",
+      "tr": "Randevu almak"
+    },
+    "context": {
+      "en": "Tom calls a hairdresser’s salon in Sarajevo.",
+      "de": "Tom ruft bei einem Friseursalon in Sarajevo an.",
+      "tr": "Tom, Saraybosna’da bir kuaför salonunu arıyor."
+    },
+    "lines": [
+      {
+        "speaker": "Frizerka",
+        "t": "Salon „Lejla“, dobar dan.",
+        "translations": {
+          "en": "Salon “Lejla”, good afternoon.",
+          "de": "Salon „Lejla“, guten Tag.",
+          "tr": "“Lejla” salonu, iyi günler."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobar dan. Imate li slobodan termin sutra?",
+        "translations": {
+          "en": "Hello. Do you have a free appointment tomorrow?",
+          "de": "Guten Tag. Haben Sie morgen einen freien Termin?",
+          "tr": "İyi günler. Yarın boş randevunuz var mı?"
+        }
+      },
+      {
+        "speaker": "Frizerka",
+        "t": "Sutra… imam u deset ujutro ili u pola pet popodne.",
+        "translations": {
+          "en": "Tomorrow… I have ten in the morning or half past four in the afternoon.",
+          "de": "Morgen… ich habe um zehn Uhr morgens oder um halb fünf nachmittags.",
+          "tr": "Yarın… sabah onda ya da öğleden sonra dört buçukta var."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "U deset ne mogu, radim. Pola pet mi odgovara.",
+        "translations": {
+          "en": "I can’t at ten, I’m working. Half past four suits me.",
+          "de": "Um zehn kann ich nicht, ich arbeite. Halb fünf passt mir.",
+          "tr": "Onda olmaz, çalışıyorum. Dört buçuk bana uyar."
+        }
+      },
+      {
+        "speaker": "Frizerka",
+        "t": "Dobro. Kako se zovete?",
+        "translations": {
+          "en": "Fine. What’s your name?",
+          "de": "Gut. Wie heißen Sie?",
+          "tr": "Tamam. Adınız ne?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Tom Clark.",
+        "translations": {
+          "en": "Tom Clark.",
+          "de": "Tom Clark.",
+          "tr": "Tom Clark."
+        }
+      },
+      {
+        "speaker": "Frizerka",
+        "t": "Gospodine Clark, vidimo se sutra u šesnaest i trideset. Molim Vas, nemojte kasniti!",
+        "translations": {
+          "en": "Mr Clark, see you tomorrow at 16:30. Please don’t be late!",
+          "de": "Herr Clark, bis morgen um 16:30. Bitte kommen Sie nicht zu spät!",
+          "tr": "Bay Clark, yarın 16.30’da görüşürüz. Lütfen geç kalmayın!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When is Tom’s appointment?",
+        "de": "Wann ist Toms Termin?",
+        "tr": "Tom’un randevusu ne zaman?"
+      },
+      "options": [
+        {
+          "en": "tomorrow at 16:30",
+          "de": "morgen um 16:30",
+          "tr": "yarın 16.30’da"
+        },
+        {
+          "en": "tomorrow at 10:00",
+          "de": "morgen um 10:00",
+          "tr": "yarın 10.00’da"
+        },
+        {
+          "en": "today at 16:30",
+          "de": "heute um 16:30",
+          "tr": "bugün 16.30’da"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why can’t Tom come at ten?",
+        "de": "Warum kann Tom nicht um zehn?",
+        "tr": "Tom neden onda gelemiyor?"
+      },
+      "options": [
+        {
+          "en": "He’s working.",
+          "de": "Er arbeitet.",
+          "tr": "Çalışıyor."
+        },
+        {
+          "en": "He’s sleeping.",
+          "de": "Er schläft.",
+          "tr": "Uyuyor."
+        },
+        {
+          "en": "He’s in Mostar.",
+          "de": "Er ist in Mostar.",
+          "tr": "Mostar’da."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "“Pola pet mi odgovara.” Tom …",
+        "de": "„Pola pet mi odgovara.“ Tom …",
+        "tr": "“Pola pet mi odgovara.” Tom …"
+      },
+      "options": [
+        {
+          "en": "accepts the time",
+          "de": "nimmt die Zeit an",
+          "tr": "saati kabul ediyor"
+        },
+        {
+          "en": "refuses the time",
+          "de": "lehnt die Zeit ab",
+          "tr": "saati reddediyor"
+        },
+        {
+          "en": "asks for the price",
+          "de": "fragt nach dem Preis",
+          "tr": "fiyatı soruyor"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call the doctor’s office and make an appointment.",
+        "de": "Ruf in der Arztpraxis an und vereinbare einen Termin.",
+        "tr": "Doktor muayenehanesini arayın ve randevu alın."
+      },
+      "turns": [
+        {
+          "speaker": "Sestra",
+          "t": "Ordinacija dr. Hodžić, izvolite.",
+          "translations": {
+            "en": "Dr Hodžić’s practice, how can I help?",
+            "de": "Praxis Dr. Hodžić, bitte?",
+            "tr": "Dr. Hodžić muayenehanesi, buyurun."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Dobar dan. Imate li slobodan termin u ponedjeljak?",
+          "learner": true,
+          "options": [
+            "Dobar dan. Imate li slobodan termin u ponedjeljak?",
+            "Zdravo, koliko imaš godina?",
+            "Dobar dan, ja sam termin."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Sestra",
+          "t": "Imam u devet ili u dva popodne.",
+          "translations": {
+            "en": "I have nine or two in the afternoon.",
+            "de": "Ich habe um neun oder um zwei Uhr nachmittags.",
+            "tr": "Dokuzda ya da öğleden sonra ikide var."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "U devet mi odgovara, hvala.",
+          "learner": true,
+          "options": [
+            "U devet mi odgovara, hvala.",
+            "Devet sam slobodan termin.",
+            "Ne odgovara mi, kasnim."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

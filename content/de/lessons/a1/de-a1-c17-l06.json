@@ -1,0 +1,260 @@
+{
+  "id": "de-a1-c17-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Activities for good and bad weather.",
+    "tr": "İyi ve kötü hava için etkinlikler.",
+    "bs": "Aktivnosti za lijepo i loše vrijeme."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wandern",
+      "t": "wandern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "wandert",
+        "perfect": "ist gewandert"
+      },
+      "translations": {
+        "en": [
+          "to hike",
+          "to go hiking"
+        ],
+        "tr": [
+          "doğa yürüyüşü yapmak"
+        ],
+        "bs": [
+          "planinariti",
+          "pješačiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-grillen",
+      "t": "grillen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "grillt",
+        "perfect": "hat gegrillt"
+      },
+      "translations": {
+        "en": [
+          "to have a barbecue",
+          "to grill"
+        ],
+        "tr": [
+          "mangal yapmak",
+          "ızgara yapmak"
+        ],
+        "bs": [
+          "roštiljati",
+          "praviti roštilj"
+        ]
+      }
+    },
+    {
+      "id": "de-v-spazieren-gehen",
+      "t": "spazieren gehen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to go for a walk"
+        ],
+        "tr": [
+          "yürüyüşe çıkmak",
+          "gezmek"
+        ],
+        "bs": [
+          "šetati",
+          "ići u šetnju"
+        ]
+      },
+      "notes": {
+        "en": "Ich gehe spazieren.",
+        "tr": "Ich gehe spazieren.",
+        "bs": "Ich gehe spazieren."
+      }
+    },
+    {
+      "id": "de-v-picknick",
+      "t": "Picknick",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Picknicks",
+      "translations": {
+        "en": [
+          "picnic"
+        ],
+        "tr": [
+          "piknik"
+        ],
+        "bs": [
+          "piknik"
+        ]
+      }
+    },
+    {
+      "id": "de-v-regenschirm",
+      "t": "Regenschirm",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Regenschirme",
+      "translations": {
+        "en": [
+          "umbrella"
+        ],
+        "tr": [
+          "şemsiye"
+        ],
+        "bs": [
+          "kišobran"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-wollen",
+    "de-v-draussen",
+    "de-v-drinnen",
+    "de-v-fernsehen"
+  ],
+  "sentences": [
+    {
+      "t": "Am Wochenende wandern wir in den Alpen.",
+      "translations": {
+        "en": [
+          "At the weekend we're hiking in the Alps."
+        ],
+        "tr": [
+          "Hafta sonu Alplerde doğa yürüyüşü yapıyoruz."
+        ],
+        "bs": [
+          "Za vikend planinarimo u Alpima."
+        ]
+      },
+      "focus": "wandern"
+    },
+    {
+      "t": "Bei Sonne grillen wir im Garten.",
+      "translations": {
+        "en": [
+          "When it's sunny we have a barbecue in the garden."
+        ],
+        "tr": [
+          "Güneşli havada bahçede mangal yaparız."
+        ],
+        "bs": [
+          "Kad je sunčano, roštiljamo u bašti."
+        ]
+      },
+      "focus": "grillen"
+    },
+    {
+      "t": "Nach dem Essen gehen wir spazieren.",
+      "translations": {
+        "en": [
+          "After the meal we go for a walk."
+        ],
+        "tr": [
+          "Yemekten sonra yürüyüşe çıkarız."
+        ],
+        "bs": [
+          "Poslije jela idemo u šetnju."
+        ]
+      },
+      "focus": "spazieren"
+    },
+    {
+      "t": "Wir machen ein Picknick im Park.",
+      "translations": {
+        "en": [
+          "We are having a picnic in the park."
+        ],
+        "tr": [
+          "Parkta piknik yapıyoruz."
+        ],
+        "bs": [
+          "Pravimo piknik u parku."
+        ]
+      },
+      "focus": "Picknick"
+    },
+    {
+      "t": "Nimm einen Regenschirm mit!",
+      "translations": {
+        "en": [
+          "Take an umbrella with you!"
+        ],
+        "tr": [
+          "Yanına şemsiye al!"
+        ],
+        "bs": [
+          "Ponesi kišobran!"
+        ]
+      },
+      "focus": "Regenschirm",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "good weather",
+            "tr": "iyi hava",
+            "bs": "lijepo vrijeme"
+          },
+          "items": [
+            "wandern",
+            "grillen",
+            "ein Picknick machen",
+            "schwimmen"
+          ]
+        },
+        {
+          "label": {
+            "en": "bad weather",
+            "tr": "kötü hava",
+            "bs": "loše vrijeme"
+          },
+          "items": [
+            "fernsehen",
+            "ins Museum gehen",
+            "ins Kino gehen",
+            "aufräumen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Es regnet. Nimm einen ___ mit!",
+        "tr": "Es regnet. Nimm einen ___ mit!",
+        "bs": "Es regnet. Nimm einen ___ mit!"
+      },
+      "options": [
+        "Regenschirm",
+        "Picknick",
+        "Ausflug"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Was machst du gern bei schönem Wetter? Und bei Regen?",
+      "modelAnswer": "Bei schönem Wetter gehe ich gern spazieren oder grille mit Freunden. Bei Regen sehe ich fern oder lese ein Buch.",
+      "instruction": {
+        "en": "Answer in two sentences.",
+        "tr": "İki cümleyle cevaplayın.",
+        "bs": "Odgovorite u dvije rečenice."
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "en-g-basic-word-order",
+  "targetLanguage": "en",
+  "level": "A1",
+  "category": "word-order",
+  "title": {
+    "en": "Basic word order (SVO)",
+    "de": "Grundwortstellung (S-V-O)",
+    "tr": "Temel sözcük dizimi (Ö-Y-N)",
+    "bs": "Osnovni red riječi (S-G-O)"
+  },
+  "status": "draft",
+  "explanation": {
+    "de": "Der englische Aussagesatz hat eine feste Reihenfolge: **Subjekt – Verb – Objekt** (dann Ort, dann Zeit).\n\n| Subjekt | Verb | Objekt / Rest | Ort | Zeit |\n|---|---|---|---|---|\n| Anna | is | a teacher. | | |\n| I | play | tennis | in the park | on Sundays. |\n\n**Unterschiede zum Deutschen:**\n- Keine Verb-Zweitstellung mit Inversion: *Today I am tired* (nicht *Today am I tired*).\n- Kein Verb am Ende im Nebensatz: *... because I am tired* (nicht *because I tired am*).\n- Das Subjekt fehlt nie.\n- Ort vor Zeit: *I'm at home today.*",
+    "tr": "İngilizce düz cümlenin sırası sabittir: **Özne – Yüklem (fiil) – Nesne** (sonra yer, sonra zaman).\n\n| Özne | Fiil | Nesne / tümleç | Yer | Zaman |\n|---|---|---|---|---|\n| Anna | is | a teacher. | | |\n| I | play | tennis | in the park | on Sundays. |\n\n**Türkçeden farklar:**\n- Türkçede fiil sondadır (*Ben pazar günleri parkta tenis oynarım*). İngilizcede fiil **öznenin hemen arkasında** gelir.\n- Türkçede sıra oldukça serbesttir; İngilizcede sıra anlamı belirler: *The dog sees the cat* ≠ *The cat sees the dog.*\n- Özne asla düşmez.\n- Yer zamandan önce gelir: *I'm at home today.*",
+    "bs": "Engleska izjavna rečenica ima čvrst red: **subjekat – glagol – objekat** (zatim mjesto, zatim vrijeme).\n\n| Subjekat | Glagol | Objekat / ostalo | Mjesto | Vrijeme |\n|---|---|---|---|---|\n| Anna | is | a teacher. | | |\n| I | play | tennis | in the park | on Sundays. |\n\n**Razlike u odnosu na bosanski:**\n- U bosanskom je red riječi slobodan zahvaljujući padežima (*Psa vidi mačka*). Engleski nema padeže, pa red određuje značenje: *The dog sees the cat* ≠ *The cat sees the dog.*\n- Subjekat se ne izostavlja.\n- Enklitike (sam, je, ...) ne postoje; glagol stoji odmah iza subjekta: *I am happy* (ne 'Happy am I').\n- Mjesto prije vremena: *I'm at home today.*"
+  },
+  "rules": [
+    {
+      "title": {
+        "de": "S – V – O",
+        "tr": "Ö – Y – N",
+        "bs": "S – G – O"
+      },
+      "body": {
+        "de": "Subjekt, dann Verb, dann Objekt.",
+        "tr": "Önce özne, sonra fiil, sonra nesne.",
+        "bs": "Prvo subjekat, zatim glagol, pa objekat."
+      },
+      "examples": [
+        {
+          "t": "Tom is my friend.",
+          "translations": {
+            "de": "Tom ist mein Freund.",
+            "tr": "Tom benim arkadaşım.",
+            "bs": "Tom je moj prijatelj."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "de": "Zeitangabe am Anfang",
+        "tr": "Başta zaman ifadesi",
+        "bs": "Vrijeme na početku"
+      },
+      "body": {
+        "de": "Eine Zeitangabe kann vorne stehen, aber danach bleibt Subjekt – Verb.",
+        "tr": "Zaman ifadesi başa gelebilir ama ardından sıra yine özne – fiildir.",
+        "bs": "Vrijeme može stajati na početku, ali iza njega ostaje subjekat – glagol."
+      },
+      "examples": [
+        {
+          "t": "Today I am busy.",
+          "translations": {
+            "de": "Heute bin ich beschäftigt.",
+            "tr": "Bugün meşgulüm.",
+            "bs": "Danas sam zauzet."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "de": "Ort vor Zeit",
+        "tr": "Yer zamandan önce",
+        "bs": "Mjesto prije vremena"
+      },
+      "body": {
+        "de": "Erst wo, dann wann.",
+        "tr": "Önce nerede, sonra ne zaman.",
+        "bs": "Prvo gdje, pa kada."
+      },
+      "examples": [
+        {
+          "t": "We are at school today.",
+          "translations": {
+            "de": "Wir sind heute in der Schule.",
+            "tr": "Bugün okuldayız.",
+            "bs": "Danas smo u školi."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Today am I tired.",
+      "right": "Today I am tired.",
+      "explanation": {
+        "de": "Keine Inversion wie im Deutschen: Subjekt vor Verb.",
+        "tr": "Özne fiilden önce gelir.",
+        "bs": "Subjekat stoji ispred glagola."
+      }
+    },
+    {
+      "wrong": "I a student am.",
+      "right": "I am a student.",
+      "explanation": {
+        "de": "Das Verb kommt nicht ans Ende.",
+        "tr": "Fiil Türkçedeki gibi sona gelmez.",
+        "bs": "Glagol ne ide na kraj."
+      }
+    },
+    {
+      "wrong": "Is my teacher Ms. Clark.",
+      "right": "My teacher is Ms. Clark.",
+      "explanation": {
+        "de": "Aussagesatz beginnt mit dem Subjekt.",
+        "tr": "Düz cümle özneyle başlar.",
+        "bs": "Izjavna rečenica počinje subjektom."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "de": "Bilde den Satz.",
+        "tr": "Cümleyi kurun.",
+        "bs": "Složite rečenicu."
+      },
+      "items": [
+        "My",
+        "brother",
+        "is",
+        "a",
+        "doctor"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "de": "Bilde den Satz (Ort vor Zeit).",
+        "tr": "Cümleyi kurun (yer zamandan önce).",
+        "bs": "Složite rečenicu (mjesto prije vremena)."
+      },
+      "items": [
+        "I",
+        "am",
+        "at",
+        "home",
+        "today"
+      ],
+      "unit": "word",
+      "alternatives": [
+        [
+          "Today",
+          "I",
+          "am",
+          "at",
+          "home"
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "en-g-verb-be",
+    "en-g-personal-pronouns",
+    "en-g-wh-questions"
+  ]
+}

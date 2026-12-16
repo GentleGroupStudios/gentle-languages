@@ -1,0 +1,166 @@
+{
+  "id": "bs-g-noun-gender",
+  "targetLanguage": "bs",
+  "level": "A1",
+  "category": "nouns",
+  "title": {
+    "en": "Noun gender",
+    "de": "Das Genus der Nomen",
+    "tr": "İsimlerde cinsiyet"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Every Bosnian noun has a **grammatical gender**: masculine (m), feminine (f) or neuter (n). Gender matters because adjectives, demonstratives, possessives and past-tense verbs agree with it: *ovaj nov**i** auto*, *ova nov**a** kuća*, *ovo nov**o** selo*.\n\nThe ending usually tells you the gender:\n\n| Gender | Typical ending (nom. sg.) | Examples | Exceptions to watch |\n|---|---|---|---|\n| masculine | consonant | grad, sto, prozor, telefon | male persons in -a: kolega, sudija; loanwords in -o: auto, radio |\n| feminine | -a | knjiga, kuća, torba | some nouns in a consonant: noć, riječ, stvar, ljubav, so, all nouns in -ost (radost) |\n| neuter | -o / -e | pismo, selo, more, ime, dijete | — |\n\nThere are **no articles** in Bosnian (no *a/the*). *Knjiga* = a book or the book; context decides.\n\nSome nouns are **plural only**: *vrata* (door, n. pl.), *naočale* (glasses, f. pl.), *novine* (newspaper, f. pl.).\n\nTest: replace the noun with *on / ona / ono*.",
+    "de": "Jedes bosnische Nomen hat ein **Genus**: maskulin, feminin oder neutral — wie im Deutschen. Aber: Es gibt **keine Artikel**, das Genus zeigt sich an der Endung und an den Wörtern, die sich anpassen (*ovaj nov**i** auto, ova nov**a** kuća, ovo nov**o** selo*).\n\n| Genus | Typische Endung | Beispiele | Ausnahmen |\n|---|---|---|---|\n| maskulin | Konsonant | grad, sto, prozor | männliche Personen auf -a: kolega; auto, radio |\n| feminin | -a | knjiga, kuća, torba | einige auf Konsonant: noć, riječ, stvar, ljubav, alle auf -ost |\n| neutral | -o / -e | pismo, selo, more, ime | — |\n\n**Achtung, das Genus stimmt oft nicht mit dem Deutschen überein**: *prozor* (m) – das Fenster; *kuća* (f) – das Haus; *sto* (m) – der Tisch ✓; *knjiga* (f) – das Buch; *auto* (m) – das Auto. Verlass dich auf die Endung, nicht auf das deutsche Wort!\n\nNur-Plural-Wörter: *vrata* (Tür), *naočale* (Brille — wie im Deutschen „die Brille“ aber Plural), *novine* (Zeitung).",
+    "tr": "Her Boşnakça ismin bir **dilbilgisel cinsiyeti** vardır: eril, dişil ya da nötr. Türkçede cinsiyet olmadığı için bu, Türkçe konuşanlar için en yeni konulardan biridir. Cinsiyet önemlidir çünkü sıfatlar, işaret sözcükleri, iyelik sözcükleri ve geçmiş zaman fiilleri ona uyar: *ovaj nov**i** auto, ova nov**a** kuća, ovo nov**o** selo*.\n\nNeyse ki çoğu zaman ismin sonu cinsiyeti gösterir:\n\n| Cinsiyet | Tipik son | Örnekler | İstisnalar |\n|---|---|---|---|\n| eril | ünsüz | grad, sto, prozor | -a ile biten erkek kişiler: kolega; auto, radio |\n| dişil | -a | knjiga, kuća, torba | ünsüzle bitenler: noć, riječ, stvar, ljubav, -ost ile bitenler |\n| nötr | -o / -e | pismo, selo, more, ime | — |\n\nBoşnakçada **tanımlık yoktur** (Türkçede de “the” yoktur, bu kolay!). *Knjiga* = kitap / bir kitap.\n\n**Yöntem:** her yeni ismi *ovaj/ova/ovo* ile birlikte öğrenin: *ovaj jastuk, ova čarapa, ovo pismo*. Türkçeden gelen kelimelerin de cinsiyeti vardır: *kašika* dişil, *jastuk* eril."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Consonant = masculine",
+        "de": "Konsonant = maskulin",
+        "tr": "Ünsüz = eril"
+      },
+      "body": {
+        "en": "grad, telefon, ključ, prozor.",
+        "de": "grad, telefon, ključ, prozor.",
+        "tr": "grad, telefon, ključ, prozor."
+      },
+      "examples": [
+        {
+          "t": "Ovaj ključ je mali.",
+          "translations": {
+            "en": "This key is small.",
+            "de": "Dieser Schlüssel ist klein.",
+            "tr": "Bu anahtar küçük."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "-a = feminine",
+        "de": "-a = feminin",
+        "tr": "-a = dişil"
+      },
+      "body": {
+        "en": "knjiga, torba, kuća — but kolega, sudija (male people) are masculine.",
+        "de": "knjiga, torba — aber kolega (Mann) ist maskulin.",
+        "tr": "knjiga, torba — ama kolega (erkek) erildir."
+      },
+      "examples": [
+        {
+          "t": "Ova torba je nova.",
+          "translations": {
+            "en": "This bag is new.",
+            "de": "Diese Tasche ist neu.",
+            "tr": "Bu çanta yeni."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "-o/-e = neuter",
+        "de": "-o/-e = neutral",
+        "tr": "-o/-e = nötr"
+      },
+      "body": {
+        "en": "pismo, selo, more, ime.",
+        "de": "pismo, selo, more, ime.",
+        "tr": "pismo, selo, more, ime."
+      },
+      "examples": [
+        {
+          "t": "Ovo selo je lijepo.",
+          "translations": {
+            "en": "This village is beautiful.",
+            "de": "Dieses Dorf ist schön.",
+            "tr": "Bu köy güzel."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ova prozor",
+      "right": "Ovaj prozor",
+      "explanation": {
+        "en": "German speakers: das Fenster, but prozor is masculine.",
+        "de": "prozor ist maskulin.",
+        "tr": "prozor erildir."
+      }
+    },
+    {
+      "wrong": "Ovaj noć",
+      "right": "Ova noć",
+      "explanation": {
+        "en": "Noć is feminine despite the consonant.",
+        "de": "noć ist feminin.",
+        "tr": "noć ünsüzle bitse de dişildir."
+      }
+    },
+    {
+      "wrong": "Ova auto",
+      "right": "Ovaj auto",
+      "explanation": {
+        "en": "Auto is masculine despite -o.",
+        "de": "auto ist maskulin.",
+        "tr": "auto -o ile bitse de erildir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "m",
+          "items": [
+            "sto",
+            "ključ",
+            "auto"
+          ]
+        },
+        {
+          "label": "f",
+          "items": [
+            "torba",
+            "noć",
+            "kašika"
+          ]
+        },
+        {
+          "label": "n",
+          "items": [
+            "pismo",
+            "more",
+            "ime"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?"
+      },
+      "options": [
+        "Ova riječ je duga.",
+        "Ovaj riječ je dug.",
+        "Ovo riječ je dugo."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-demonstratives",
+    "bs-g-adjective-agreement",
+    "bs-g-plural-nouns"
+  ]
+}

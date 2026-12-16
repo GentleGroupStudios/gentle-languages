@@ -1,0 +1,110 @@
+{
+  "id": "en-g-demonstratives",
+  "targetLanguage": "en",
+  "level": "A1",
+  "category": "determiners",
+  "title": {
+    "en": "this/that/these/those",
+    "de": "this/that/these/those",
+    "tr": "this/that/these/those",
+    "bs": "this/that/these/those"
+  },
+  "status": "draft",
+  "explanation": {
+    "de": "| | nah (hier) | fern (dort) |\n|---|---|---|\n| Singular | **this** book | **that** book |\n| Plural | **these** books | **those** books |\n\n- Sie richten sich nur nach **Singular/Plural**, nie nach dem Geschlecht: *this man, this woman, this car*.\n- Allein als Pronomen: *This is my brother. Those are my keys.*\n- Am Telefon: *Hi, this is Anna.* (Hier spricht Anna.)\n- Aussprache: *this* /ðɪs/ (kurz) vs. *these* /ðiz/ (lang, stimmhaft).\n- Deutsch 'das' in *Das sind meine Kinder* → *These/Those are my children* (Plural!).",
+    "tr": "| | yakın (burada) | uzak (orada) |\n|---|---|---|\n| Tekil | **this** book (bu kitap) | **that** book (şu/o kitap) |\n| Çoğul | **these** books (bu kitaplar) | **those** books (şu/o kitaplar) |\n\n- Türkçede 'bu' çoğulda değişmez (*bu kitaplar*); İngilizcede çoğulda **these/those** kullanılır.\n- Tek başına zamir olarak: *This is my brother. Those are my keys.*\n- Telefonda: *Hi, this is Anna.* (Merhaba, ben Anna.)\n- Telaffuz: *this* /ðɪs/ (kısa) – *these* /ðiz/ (uzun).\n- Türkçede 'şu' ile 'o' arasındaki fark İngilizcede yoktur; ikisi de *that*.",
+    "bs": "| | blizu (ovdje) | daleko (tamo) |\n|---|---|---|\n| Jednina | **this** book (ova knjiga) | **that** book (ta/ona knjiga) |\n| Množina | **these** books (ove knjige) | **those** books (te/one knjige) |\n\n- Mijenjaju se samo po broju, ne po rodu ni padežu: *this man, this woman, this car, with this car*.\n- Bosanski ima tri stepena (ovaj – taj – onaj); engleski samo dva (this – that).\n- Kao zamjenica: *This is my brother. Those are my keys.*\n- Na telefonu: *Hi, this is Anna.* (Zdravo, Anna je.)\n- *Ovo su moja djeca* → *These are my children* (ne 'This are')."
+  },
+  "rules": [
+    {
+      "title": {
+        "de": "Nah / fern",
+        "tr": "Yakın / uzak",
+        "bs": "Blizu / daleko"
+      },
+      "body": {
+        "de": "this/these = hier, that/those = dort.",
+        "tr": "this/these = burada, that/those = orada.",
+        "bs": "this/these = ovdje, that/those = tamo."
+      },
+      "examples": [
+        {
+          "t": "This coffee is hot, but that tea is cold.",
+          "translations": {
+            "de": "Dieser Kaffee ist heiß, aber der Tee dort ist kalt.",
+            "tr": "Bu kahve sıcak ama şu çay soğuk.",
+            "bs": "Ova kafa je vruća, ali onaj čaj je hladan."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "de": "Singular / Plural",
+        "tr": "Tekil / çoğul",
+        "bs": "Jednina / množina"
+      },
+      "body": {
+        "de": "this → these, that → those.",
+        "tr": "this → these, that → those.",
+        "bs": "this → these, that → those."
+      },
+      "examples": [
+        {
+          "t": "These are my friends.",
+          "translations": {
+            "de": "Das sind meine Freunde.",
+            "tr": "Bunlar benim arkadaşlarım.",
+            "bs": "Ovo su moji prijatelji."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "This are my books.",
+      "right": "These are my books.",
+      "explanation": {
+        "de": "Plural → these.",
+        "tr": "Çoğul → these.",
+        "bs": "Množina → these."
+      }
+    },
+    {
+      "wrong": "those child",
+      "right": "those children / that child",
+      "explanation": {
+        "de": "Demonstrativ und Nomen müssen zusammenpassen.",
+        "tr": "İşaret sözcüğü ile isim uyumlu olmalı.",
+        "bs": "Pokazna riječ i imenica moraju se slagati u broju."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Those shoes are nice.",
+        "That shoes are nice.",
+        "Those shoes is nice."
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "Plural → those ... are.",
+        "tr": "Çoğul → those ... are.",
+        "bs": "Množina → those ... are."
+      }
+    }
+  ],
+  "related": [
+    "en-g-plural-nouns",
+    "en-g-articles-a-an"
+  ]
+}

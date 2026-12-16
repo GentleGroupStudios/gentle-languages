@@ -1,0 +1,251 @@
+{
+  "id": "de-a1-c20-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Asking for help politely: Können Sie mir bitte helfen? – Entschuldigung, ich habe eine Frage.",
+    "tr": "Kibarca yardım istemek: Können Sie mir bitte helfen? – Entschuldigung, ich habe eine Frage.",
+    "bs": "Ljubazno traženje pomoći: Können Sie mir bitte helfen? – Entschuldigung, ich habe eine Frage."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-helfen",
+      "t": "helfen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "hilft",
+        "perfect": "hat geholfen"
+      },
+      "translations": {
+        "en": [
+          "to help"
+        ],
+        "tr": [
+          "yardım etmek"
+        ],
+        "bs": [
+          "pomoći",
+          "pomagati"
+        ]
+      },
+      "notes": {
+        "en": "helfen + dative: Ich helfe dir. Können Sie mir helfen?",
+        "tr": "helfen + datif: Ich helfe dir. Können Sie mir helfen?",
+        "bs": "helfen + dativ (kao u bosanskom): Ich helfe dir. Können Sie mir helfen?"
+      }
+    },
+    {
+      "id": "de-v-hilfe",
+      "t": "Hilfe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Hilfen",
+      "translations": {
+        "en": [
+          "help"
+        ],
+        "tr": [
+          "yardım"
+        ],
+        "bs": [
+          "pomoć"
+        ]
+      }
+    },
+    {
+      "id": "de-v-erklaeren",
+      "t": "erklären",
+      "pos": "verb",
+      "forms": {
+        "3sg": "erklärt",
+        "perfect": "hat erklärt"
+      },
+      "translations": {
+        "en": [
+          "to explain"
+        ],
+        "tr": [
+          "açıklamak"
+        ],
+        "bs": [
+          "objasniti",
+          "objašnjavati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-information",
+      "t": "Information",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Informationen",
+      "translations": {
+        "en": [
+          "information"
+        ],
+        "tr": [
+          "bilgi",
+          "danışma"
+        ],
+        "bs": [
+          "informacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-entschuldigung",
+    "de-v-frage",
+    "de-v-koennen",
+    "de-v-verstehen"
+  ],
+  "sentences": [
+    {
+      "t": "Können Sie mir bitte helfen?",
+      "translations": {
+        "en": [
+          "Could you help me, please?",
+          "Can you help me, please?"
+        ],
+        "tr": [
+          "Bana yardım edebilir misiniz, lütfen?"
+        ],
+        "bs": [
+          "Možete li mi pomoći, molim vas?"
+        ]
+      },
+      "focus": "helfen",
+      "register": "formal"
+    },
+    {
+      "t": "Ich brauche Hilfe.",
+      "translations": {
+        "en": [
+          "I need help."
+        ],
+        "tr": [
+          "Yardıma ihtiyacım var."
+        ],
+        "bs": [
+          "Treba mi pomoć."
+        ]
+      },
+      "focus": "Hilfe"
+    },
+    {
+      "t": "Können Sie das bitte erklären?",
+      "translations": {
+        "en": [
+          "Could you explain that, please?"
+        ],
+        "tr": [
+          "Bunu açıklayabilir misiniz, lütfen?"
+        ],
+        "bs": [
+          "Možete li to objasniti, molim vas?"
+        ]
+      },
+      "focus": "erklären",
+      "register": "formal"
+    },
+    {
+      "t": "Wo bekomme ich Informationen?",
+      "translations": {
+        "en": [
+          "Where can I get information?"
+        ],
+        "tr": [
+          "Nereden bilgi alabilirim?"
+        ],
+        "bs": [
+          "Gdje mogu dobiti informacije?"
+        ]
+      },
+      "focus": "Informationen"
+    },
+    {
+      "t": "Danke für Ihre Hilfe!",
+      "translations": {
+        "en": [
+          "Thank you for your help!"
+        ],
+        "tr": [
+          "Yardımınız için teşekkürler!"
+        ],
+        "bs": [
+          "Hvala na pomoći!"
+        ]
+      },
+      "focus": "Hilfe",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You don't understand the ticket machine. What do you say to a person nearby?",
+        "tr": "Bilet makinesini anlamıyorsunuz. Yakındaki birine ne dersiniz?",
+        "bs": "Ne razumijete automat za karte. Šta kažete osobi pored vas?"
+      },
+      "options": [
+        "Entschuldigung, können Sie mir bitte helfen?",
+        "Helfen Sie!",
+        "Ich helfe Ihnen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Können",
+        "Sie",
+        "mir",
+        "das",
+        "bitte",
+        "erklären",
+        "?"
+      ],
+      "question": {
+        "en": "Build the polite question.",
+        "tr": "Kibar soruyu kurun.",
+        "bs": "Složite ljubazno pitanje."
+      },
+      "alternatives": [
+        [
+          "Können",
+          "Sie",
+          "mir",
+          "bitte",
+          "das",
+          "erklären",
+          "?"
+        ]
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Ich ___ (helfen) dir gern. ___ (helfen) du mir auch?",
+      "blanks": [
+        {
+          "answers": [
+            "helfe"
+          ]
+        },
+        {
+          "answers": [
+            "Hilfst"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "I'm happy to help you. Will you help me too?",
+        "tr": "Sana seve seve yardım ederim. Sen de bana yardım eder misin?",
+        "bs": "Rado ću ti pomoći. Hoćeš li i ti meni pomoći?"
+      }
+    }
+  ]
+}

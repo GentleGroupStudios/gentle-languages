@@ -1,0 +1,442 @@
+{
+  "id": "bs-a1-c16-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Tickets and timetables: karta, povratna karta, red vožnje, polazak, dolazak.",
+    "de": "Fahrkarten und Fahrpläne: karta, povratna karta, red vožnje, polazak, dolazak.",
+    "tr": "Biletler ve tarifeler: karta, povratna karta, red vožnje, polazak, dolazak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-karta",
+      "t": "karta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "karte",
+      "translations": {
+        "en": [
+          "ticket",
+          "card",
+          "map"
+        ],
+        "de": [
+          "die Fahrkarte",
+          "Fahrkarte",
+          "die Karte",
+          "Karte"
+        ],
+        "tr": [
+          "bilet",
+          "kart",
+          "harita"
+        ]
+      },
+      "example": {
+        "t": "karta za Mostar",
+        "translations": {
+          "en": "a ticket to Mostar",
+          "de": "eine Fahrkarte nach Mostar",
+          "tr": "Mostar’a bilet"
+        }
+      }
+    },
+    {
+      "id": "bs-v-povratni",
+      "t": "povratni",
+      "pos": "adjective",
+      "forms": {
+        "f": "povratna",
+        "n": "povratno"
+      },
+      "translations": {
+        "en": [
+          "return (adj.)"
+        ],
+        "de": [
+          "Rück-"
+        ],
+        "tr": [
+          "gidiş-dönüş"
+        ]
+      },
+      "example": {
+        "t": "povratna karta",
+        "translations": {
+          "en": "return ticket",
+          "de": "Rückfahrkarte",
+          "tr": "gidiş-dönüş bileti"
+        }
+      },
+      "notes": {
+        "en": "One-way: u jednom smjeru.",
+        "de": "Einfach: u jednom smjeru.",
+        "tr": "Tek yön: u jednom smjeru."
+      }
+    },
+    {
+      "id": "bs-v-red-voznje",
+      "t": "red vožnje",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "redovi vožnje",
+      "translations": {
+        "en": [
+          "timetable"
+        ],
+        "de": [
+          "der Fahrplan",
+          "Fahrplan"
+        ],
+        "tr": [
+          "tarife",
+          "sefer çizelgesi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-polazak",
+      "t": "polazak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "polasci",
+      "translations": {
+        "en": [
+          "departure"
+        ],
+        "de": [
+          "die Abfahrt",
+          "Abfahrt"
+        ],
+        "tr": [
+          "kalkış"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dolazak",
+      "t": "dolazak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "dolasci",
+      "translations": {
+        "en": [
+          "arrival"
+        ],
+        "de": [
+          "die Ankunft",
+          "Ankunft"
+        ],
+        "tr": [
+          "varış"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-peron",
+      "t": "peron",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "peroni",
+      "translations": {
+        "en": [
+          "platform"
+        ],
+        "de": [
+          "der Bahnsteig",
+          "Bahnsteig"
+        ],
+        "tr": [
+          "peron"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-putnik",
+      "t": "putnik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "putnici",
+      "translations": {
+        "en": [
+          "passenger",
+          "traveller"
+        ],
+        "de": [
+          "der Fahrgast",
+          "Fahrgast",
+          "der Reisende",
+          "Reisende"
+        ],
+        "tr": [
+          "yolcu"
+        ]
+      },
+      "notes": {
+        "en": "Feminine: putnica.",
+        "de": "Weiblich: putnica.",
+        "tr": "Dişil: putnica."
+      }
+    },
+    {
+      "id": "bs-v-kofer",
+      "t": "kofer",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "koferi",
+      "translations": {
+        "en": [
+          "suitcase"
+        ],
+        "de": [
+          "der Koffer",
+          "Koffer"
+        ],
+        "tr": [
+          "bavul",
+          "valiz"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-polaziti",
+      "t": "polaziti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "polazim",
+        "3pl": "polaze",
+        "perfekat-m": "polazio"
+      },
+      "translations": {
+        "en": [
+          "to depart",
+          "to leave"
+        ],
+        "de": [
+          "abfahren"
+        ],
+        "tr": [
+          "kalkmak",
+          "hareket etmek"
+        ]
+      },
+      "example": {
+        "t": "Voz polazi u osam.",
+        "translations": {
+          "en": "The train leaves at eight.",
+          "de": "Der Zug fährt um acht ab.",
+          "tr": "Tren sekizde kalkıyor."
+        }
+      }
+    },
+    {
+      "id": "bs-v-stizati",
+      "t": "stizati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "stižem",
+        "3pl": "stižu",
+        "perfekat-m": "stizao"
+      },
+      "translations": {
+        "en": [
+          "to arrive"
+        ],
+        "de": [
+          "ankommen"
+        ],
+        "tr": [
+          "varmak",
+          "gelmek"
+        ]
+      },
+      "example": {
+        "t": "Autobus stiže u podne.",
+        "translations": {
+          "en": "The bus arrives at noon.",
+          "de": "Der Bus kommt mittags an.",
+          "tr": "Otobüs öğlen varıyor."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-voz",
+    "bs-v-autobus",
+    "bs-v-stanica",
+    "bs-v-sat",
+    "bs-v-pola"
+  ],
+  "sentences": [
+    {
+      "t": "Jednu povratnu kartu za Mostar, molim.",
+      "translations": {
+        "en": [
+          "One return ticket to Mostar, please."
+        ],
+        "de": [
+          "Eine Rückfahrkarte nach Mostar, bitte."
+        ],
+        "tr": [
+          "Mostar’a bir gidiş-dönüş bileti, lütfen.",
+          "Mostar'a bir gidiş-dönüş bileti, lütfen."
+        ]
+      },
+      "focus": "povratnu kartu"
+    },
+    {
+      "t": "Voz polazi sa drugog perona.",
+      "translations": {
+        "en": [
+          "The train leaves from platform two."
+        ],
+        "de": [
+          "Der Zug fährt von Gleis zwei ab."
+        ],
+        "tr": [
+          "Tren ikinci perondan kalkıyor."
+        ]
+      },
+      "focus": "perona"
+    },
+    {
+      "t": "Kad stiže autobus iz Tuzle?",
+      "translations": {
+        "en": [
+          "When does the bus from Tuzla arrive?"
+        ],
+        "de": [
+          "Wann kommt der Bus aus Tuzla an?"
+        ],
+        "tr": [
+          "Tuzla otobüsü ne zaman varıyor?"
+        ]
+      },
+      "focus": "stiže"
+    },
+    {
+      "t": "Gdje je red vožnje?",
+      "translations": {
+        "en": [
+          "Where is the timetable?",
+          "Where's the timetable?"
+        ],
+        "de": [
+          "Wo ist der Fahrplan?"
+        ],
+        "tr": [
+          "Tarife nerede?"
+        ]
+      },
+      "focus": "red vožnje"
+    },
+    {
+      "t": "Moj kofer je jako težak.",
+      "translations": {
+        "en": [
+          "My suitcase is very heavy."
+        ],
+        "de": [
+          "Mein Koffer ist sehr schwer."
+        ],
+        "tr": [
+          "Bavulum çok ağır."
+        ]
+      },
+      "focus": "kofer"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "polazak",
+          "right": {
+            "en": "departure",
+            "de": "Abfahrt",
+            "tr": "kalkış"
+          }
+        },
+        {
+          "left": "dolazak",
+          "right": {
+            "en": "arrival",
+            "de": "Ankunft",
+            "tr": "varış"
+          }
+        },
+        {
+          "left": "peron",
+          "right": {
+            "en": "platform",
+            "de": "Bahnsteig",
+            "tr": "peron"
+          }
+        },
+        {
+          "left": "karta",
+          "right": {
+            "en": "ticket",
+            "de": "Fahrkarte",
+            "tr": "bilet"
+          }
+        },
+        {
+          "left": "kofer",
+          "right": {
+            "en": "suitcase",
+            "de": "Koffer",
+            "tr": "bavul"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of “polazak”:",
+        "de": "Das Gegenteil von „polazak“:",
+        "tr": "“polazak”ın zıttı:"
+      },
+      "options": [
+        "dolazak",
+        "putnik",
+        "peron"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "RED VOŽNJE: Sarajevo → Mostar, polazak 7:15, dolazak 9:20. Kad stiže voz u Mostar?",
+        "de": "(When does the train arrive in Mostar?)",
+        "tr": "(Wann kommt der Zug in Mostar an?)"
+      },
+      "options": [
+        "9:20",
+        "7:15",
+        "2:05"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “A ticket to Tuzla, please.”",
+        "de": "Übersetze: „Eine Fahrkarte nach Tuzla, bitte.“",
+        "tr": "Çevirin: “Tuzla’ya bir bilet, lütfen.”"
+      },
+      "answers": [
+        "Jednu kartu za Tuzlu, molim.",
+        "Kartu za Tuzlu, molim.",
+        "Jedna karta za Tuzlu, molim.",
+        "Kartu za Tuzlu molim"
+      ]
+    }
+  ]
+}

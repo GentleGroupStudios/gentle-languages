@@ -1,0 +1,215 @@
+{
+  "id": "de-a1-c19-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: talking about the past with the Perfekt, war and hatte.",
+    "tr": "Tekrar: Perfekt, war ve hatte ile geçmişten bahsetmek.",
+    "bs": "Ponavljanje: pričanje o prošlosti s Perfektom, war i hatte."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-gestern",
+    "de-v-vorgestern",
+    "de-v-letzte-woche",
+    "de-v-vor-ago",
+    "de-v-spielen",
+    "de-v-besuchen",
+    "de-v-hoeren",
+    "de-v-fliegen",
+    "de-v-reisen",
+    "de-v-passieren",
+    "de-v-urlaub",
+    "de-v-party",
+    "de-v-tanzen",
+    "de-v-treffen",
+    "de-v-glueck",
+    "de-v-pech",
+    "de-v-sehen",
+    "de-v-lesen"
+  ],
+  "sentences": [
+    {
+      "t": "Vor zwei Wochen sind wir in den Urlaub geflogen.",
+      "translations": {
+        "en": [
+          "Two weeks ago we flew off on holiday.",
+          "We flew on vacation two weeks ago."
+        ],
+        "tr": [
+          "İki hafta önce uçakla tatile gittik."
+        ],
+        "bs": [
+          "Prije dvije sedmice smo otišli avionom na odmor."
+        ]
+      },
+      "focus": "geflogen"
+    },
+    {
+      "t": "Was ist gestern passiert?",
+      "translations": {
+        "en": [
+          "What happened yesterday?"
+        ],
+        "tr": [
+          "Dün ne oldu?"
+        ],
+        "bs": [
+          "Šta se desilo jučer?"
+        ]
+      },
+      "focus": "passiert"
+    },
+    {
+      "t": "Wir hatten Glück und haben noch Karten für das Konzert bekommen.",
+      "translations": {
+        "en": [
+          "We were lucky and still got tickets for the concert."
+        ],
+        "tr": [
+          "Şanslıydık, konser için hâlâ bilet bulabildik."
+        ],
+        "bs": [
+          "Imali smo sreće i još smo dobili karte za koncert."
+        ]
+      },
+      "focus": "hatten"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Gestern ___ ich mit Freunden in die Stadt gefahren. Wir ___ Pizza gegessen und dann ___ wir im Kino. Der Film ___ super!",
+      "blanks": [
+        {
+          "answers": [
+            "bin"
+          ],
+          "options": [
+            "bin",
+            "habe",
+            "war"
+          ]
+        },
+        {
+          "answers": [
+            "haben"
+          ],
+          "options": [
+            "haben",
+            "sind",
+            "hatten"
+          ]
+        },
+        {
+          "answers": [
+            "waren"
+          ],
+          "options": [
+            "waren",
+            "hatten",
+            "sind"
+          ]
+        },
+        {
+          "answers": [
+            "war"
+          ],
+          "options": [
+            "war",
+            "hatte",
+            "ist gewesen"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Yesterday I went into town with friends. We ate pizza and then we were at the cinema. The film was great!",
+        "tr": "Dün arkadaşlarla şehre gittim. Pizza yedik, sonra sinemaya gittik. Film süperdi!",
+        "bs": "Jučer sam s prijateljima otišao u grad. Jeli smo picu, a onda smo bili u kinu. Film je bio super!"
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "gehen",
+          "right": "ist gegangen"
+        },
+        {
+          "left": "essen",
+          "right": "hat gegessen"
+        },
+        {
+          "left": "sehen",
+          "right": "hat gesehen"
+        },
+        {
+          "left": "fahren",
+          "right": "ist gefahren"
+        },
+        {
+          "left": "lesen",
+          "right": "hat gelesen"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Choose the correct sentence.",
+        "tr": "Doğru cümleyi seçin.",
+        "bs": "Odaberite ispravnu rečenicu."
+      },
+      "options": [
+        "Ich bin gestern nach Hause gegangen.",
+        "Ich habe gestern nach Hause gegangen.",
+        "Ich bin gestern gegangen nach Hause."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "A colleague asks about your weekend.",
+        "tr": "Bir iş arkadaşınız hafta sonunuzu soruyor.",
+        "bs": "Kolega vas pita za vikend."
+      },
+      "turns": [
+        {
+          "speaker": "Kollege",
+          "t": "Wie war Ihr Wochenende?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Sehr schön, danke! Ich war in Hamburg.",
+          "options": [
+            "Sehr schön, danke! Ich war in Hamburg.",
+            "Sehr schön, danke! Ich bin in Hamburg gewart.",
+            "Am Wochenende fahre ich."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollege",
+          "t": "Was haben Sie dort gemacht?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich habe meine Schwester besucht.",
+          "options": [
+            "Ich habe meine Schwester besucht.",
+            "Ich bin meine Schwester besucht.",
+            "Ich besuche meine Schwester gestern."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

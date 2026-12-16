@@ -1,0 +1,407 @@
+{
+  "id": "en-a1-c13-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Wann öffnet und schließt das Geschäft? from ... to / until ...",
+    "tr": "Mağaza ne zaman açılıyor, ne zaman kapanıyor? from ... to / until ...",
+    "bs": "Kad se prodavnica otvara i zatvara? from ... to / until ..."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-close",
+      "t": "close",
+      "pos": "verb",
+      "ipa": "/kloʊz/",
+      "forms": {
+        "3sg": "closes",
+        "past": "closed"
+      },
+      "translations": {
+        "de": [
+          "schließen",
+          "zumachen"
+        ],
+        "tr": [
+          "kapanmak",
+          "kapatmak"
+        ],
+        "bs": [
+          "zatvoriti",
+          "zatvarati"
+        ]
+      },
+      "antonyms": [
+        "open-verb"
+      ],
+      "example": {
+        "t": "The bank closes at four.",
+        "translations": {
+          "de": "Die Bank schließt um vier.",
+          "tr": "Banka dörtte kapanıyor.",
+          "bs": "Banka se zatvara u četiri."
+        }
+      },
+      "register": "neutral",
+      "topic": "time"
+    },
+    {
+      "id": "en-v-open-verb",
+      "t": "open",
+      "pos": "verb",
+      "lemma": "open",
+      "ipa": "/ˈoʊpən/",
+      "forms": {
+        "3sg": "opens",
+        "past": "opened"
+      },
+      "translations": {
+        "de": [
+          "öffnen",
+          "aufmachen"
+        ],
+        "tr": [
+          "açılmak",
+          "açmak"
+        ],
+        "bs": [
+          "otvoriti",
+          "otvarati"
+        ]
+      },
+      "example": {
+        "t": "What time does the pharmacy open?",
+        "translations": {
+          "de": "Wann öffnet die Apotheke?",
+          "tr": "Eczane saat kaçta açılıyor?",
+          "bs": "Kad se otvara apoteka?"
+        }
+      },
+      "register": "neutral",
+      "topic": "time"
+    },
+    {
+      "id": "en-v-until",
+      "t": "until",
+      "pos": "preposition",
+      "ipa": "/ənˈtɪl/",
+      "translations": {
+        "de": [
+          "bis"
+        ],
+        "tr": [
+          "-e kadar"
+        ],
+        "bs": [
+          "do"
+        ]
+      },
+      "synonyms": [
+        "till"
+      ],
+      "example": {
+        "t": "We're open until 10 p.m.",
+        "translations": {
+          "de": "Wir haben bis 22 Uhr geöffnet.",
+          "tr": "Akşam 10'a kadar açığız.",
+          "bs": "Otvoreni smo do 22 sata."
+        }
+      },
+      "register": "neutral",
+      "topic": "time"
+    },
+    {
+      "id": "en-v-opening-hours",
+      "t": "opening hours",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Öffnungszeiten"
+        ],
+        "tr": [
+          "çalışma saatleri",
+          "açılış saatleri"
+        ],
+        "bs": [
+          "radno vrijeme"
+        ]
+      },
+      "example": {
+        "t": "What are your opening hours?",
+        "translations": {
+          "de": "Wie sind Ihre Öffnungszeiten?",
+          "tr": "Çalışma saatleriniz nedir?",
+          "bs": "Koje je vaše radno vrijeme?"
+        }
+      },
+      "register": "neutral",
+      "region": "US also: business hours / store hours",
+      "topic": "time"
+    },
+    {
+      "id": "en-v-bank",
+      "t": "bank",
+      "pos": "noun",
+      "ipa": "/bæŋk/",
+      "translations": {
+        "de": [
+          "Bank"
+        ],
+        "tr": [
+          "banka"
+        ],
+        "bs": [
+          "banka"
+        ]
+      },
+      "example": {
+        "t": "The bank is closed on Sundays.",
+        "translations": {
+          "de": "Die Bank ist sonntags geschlossen.",
+          "tr": "Banka pazar günleri kapalı.",
+          "bs": "Banka nedjeljom ne radi."
+        }
+      },
+      "register": "neutral",
+      "topic": "time"
+    },
+    {
+      "id": "en-v-pharmacy",
+      "t": "pharmacy",
+      "pos": "noun",
+      "ipa": "/ˈfɑrməsi/",
+      "translations": {
+        "de": [
+          "Apotheke"
+        ],
+        "tr": [
+          "eczane"
+        ],
+        "bs": [
+          "apoteka",
+          "ljekarna"
+        ]
+      },
+      "example": {
+        "t": "The pharmacy is open 24 hours.",
+        "translations": {
+          "de": "Die Apotheke ist rund um die Uhr geöffnet.",
+          "tr": "Eczane 24 saat açık.",
+          "bs": "Apoteka radi 24 sata."
+        }
+      },
+      "register": "neutral",
+      "region": "US also: drugstore (UK: chemist's)",
+      "topic": "time"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "We're open from 9 to 5.",
+      "alt": [
+        "We are open from 9 to 5."
+      ],
+      "translations": {
+        "de": [
+          "Wir haben von 9 bis 17 Uhr geöffnet."
+        ],
+        "tr": [
+          "9'dan 5'e kadar açığız."
+        ],
+        "bs": [
+          "Radimo od 9 do 17."
+        ]
+      },
+      "focus": "from 9 to 5"
+    },
+    {
+      "t": "What time does the bank open?",
+      "translations": {
+        "de": [
+          "Wann öffnet die Bank?",
+          "Um wie viel Uhr macht die Bank auf?"
+        ],
+        "tr": [
+          "Banka saat kaçta açılıyor?"
+        ],
+        "bs": [
+          "U koliko sati se otvara banka?"
+        ]
+      },
+      "focus": "open"
+    },
+    {
+      "t": "The supermarket closes at 10 p.m.",
+      "translations": {
+        "de": [
+          "Der Supermarkt schließt um 22 Uhr."
+        ],
+        "tr": [
+          "Süpermarket akşam 10'da kapanıyor."
+        ],
+        "bs": [
+          "Supermarket se zatvara u 22 sata."
+        ]
+      },
+      "focus": "closes"
+    },
+    {
+      "t": "The pharmacy is open until midnight.",
+      "translations": {
+        "de": [
+          "Die Apotheke hat bis Mitternacht geöffnet."
+        ],
+        "tr": [
+          "Eczane gece yarısına kadar açık."
+        ],
+        "bs": [
+          "Apoteka radi do ponoći."
+        ]
+      },
+      "focus": "until"
+    },
+    {
+      "t": "What are your opening hours on Saturday?",
+      "translations": {
+        "de": [
+          "Wie sind Ihre Öffnungszeiten am Samstag?"
+        ],
+        "tr": [
+          "Cumartesi çalışma saatleriniz nedir?"
+        ],
+        "bs": [
+          "Koje je vaše radno vrijeme u subotu?"
+        ]
+      },
+      "focus": "opening hours"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "de": "Was ist das Gegenteil von 'open' (Verb)?",
+        "tr": "'open' (fiil) kelimesinin zıttı nedir?",
+        "bs": "Šta je suprotno od 'open' (glagol)?"
+      },
+      "options": [
+        "close",
+        "start",
+        "finish",
+        "until"
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "open ↔ close.",
+        "tr": "open ↔ close.",
+        "bs": "open ↔ close."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "short_reading",
+      "question": {
+        "de": "Kannst du am Sonntag um 11 Uhr zur Bank gehen?",
+        "tr": "Pazar günü saat 11'de bankaya gidebilir misiniz?",
+        "bs": "Možete li u nedjelju u 11 otići u banku?"
+      },
+      "passage": "CITY BANK – Opening hours\nMonday–Friday: 9 a.m. – 4 p.m.\nSaturday: 9 a.m. – 12 p.m.\nSunday: closed",
+      "options": [
+        {
+          "de": "Nein, sie ist geschlossen.",
+          "tr": "Hayır, kapalı.",
+          "bs": "Ne, zatvorena je."
+        },
+        {
+          "de": "Ja, sie ist bis 12 offen.",
+          "tr": "Evet, 12'ye kadar açık.",
+          "bs": "Da, radi do 12."
+        },
+        {
+          "de": "Ja, sie ist bis 4 offen.",
+          "tr": "Evet, 4'e kadar açık.",
+          "bs": "Da, radi do 4."
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "'Sunday: closed'",
+        "tr": "'Sunday: closed'",
+        "bs": "'Sunday: closed'"
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "pharmacy",
+          "right": {
+            "de": "dort kauft man Medikamente",
+            "tr": "ilaç satın alınan yer",
+            "bs": "tu se kupuju lijekovi"
+          }
+        },
+        {
+          "left": "bank",
+          "right": {
+            "de": "dort ist dein Geld",
+            "tr": "paranızın olduğu yer",
+            "bs": "tu je vaš novac"
+          }
+        },
+        {
+          "left": "opening hours",
+          "right": {
+            "de": "wann ein Geschäft offen ist",
+            "tr": "bir yerin açık olduğu saatler",
+            "bs": "kad je radnja otvorena"
+          }
+        },
+        {
+          "left": "until",
+          "right": {
+            "de": "bis zu einer Zeit",
+            "tr": "bir zamana kadar",
+            "bs": "do nekog vremena"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "The café is open ___ 7 a.m. ___ 6 p.m.",
+      "translation": {
+        "de": "Das Café hat von 7 bis 18 Uhr geöffnet.",
+        "tr": "Kafe sabah 7'den akşam 6'ya kadar açık.",
+        "bs": "Kafić radi od 7 do 18 sati."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "from"
+          ],
+          "options": [
+            "from",
+            "at",
+            "on"
+          ]
+        },
+        {
+          "answers": [
+            "to",
+            "until"
+          ],
+          "options": [
+            "to",
+            "in",
+            "on"
+          ]
+        }
+      ]
+    }
+  ]
+}

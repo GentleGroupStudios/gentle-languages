@@ -1,0 +1,264 @@
+{
+  "id": "de-a1-c04-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "ein and eine mean \"a/an\". Masculine and neuter: ein; feminine: eine.",
+    "tr": "ein ve eine \"bir\" demektir. Eril ve nötr: ein; dişil: eine.",
+    "bs": "ein i eine znače \"jedan/neki\". Muški i srednji rod: ein; ženski: eine."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-buch",
+      "t": "Buch",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Bücher",
+      "translations": {
+        "en": [
+          "book"
+        ],
+        "tr": [
+          "kitap"
+        ],
+        "bs": [
+          "knjiga"
+        ]
+      }
+    },
+    {
+      "id": "de-v-stift",
+      "t": "Stift",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Stifte",
+      "translations": {
+        "en": [
+          "pen"
+        ],
+        "tr": [
+          "kalem"
+        ],
+        "bs": [
+          "olovka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-heft",
+      "t": "Heft",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Hefte",
+      "translations": {
+        "en": [
+          "notebook",
+          "exercise book"
+        ],
+        "tr": [
+          "defter"
+        ],
+        "bs": [
+          "sveska"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zeitung",
+      "t": "Zeitung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Zeitungen",
+      "translations": {
+        "en": [
+          "newspaper"
+        ],
+        "tr": [
+          "gazete"
+        ],
+        "bs": [
+          "novine"
+        ]
+      }
+    },
+    {
+      "id": "de-v-uhr",
+      "t": "Uhr",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Uhren",
+      "translations": {
+        "en": [
+          "clock",
+          "watch"
+        ],
+        "tr": [
+          "saat"
+        ],
+        "bs": [
+          "sat"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-tisch",
+    "de-v-lampe",
+    "de-v-das-ist"
+  ],
+  "sentences": [
+    {
+      "t": "Das ist ein Buch.",
+      "translations": {
+        "en": [
+          "That is a book.",
+          "This is a book."
+        ],
+        "tr": [
+          "Bu bir kitap."
+        ],
+        "bs": [
+          "To je knjiga.",
+          "Ovo je knjiga."
+        ]
+      },
+      "focus": "ein"
+    },
+    {
+      "t": "Das ist eine Zeitung.",
+      "translations": {
+        "en": [
+          "That is a newspaper.",
+          "This is a newspaper."
+        ],
+        "tr": [
+          "Bu bir gazete."
+        ],
+        "bs": [
+          "To su novine.",
+          "Ovo su novine."
+        ]
+      },
+      "focus": "eine"
+    },
+    {
+      "t": "Hier ist ein Stift.",
+      "translations": {
+        "en": [
+          "Here is a pen."
+        ],
+        "tr": [
+          "Burada bir kalem var.",
+          "İşte bir kalem."
+        ],
+        "bs": [
+          "Evo olovke.",
+          "Ovdje je olovka."
+        ]
+      },
+      "focus": "ein Stift"
+    },
+    {
+      "t": "Das ist ein Heft. Das Heft ist neu.",
+      "translations": {
+        "en": [
+          "That is a notebook. The notebook is new."
+        ],
+        "tr": [
+          "Bu bir defter. Defter yeni."
+        ],
+        "bs": [
+          "To je sveska. Sveska je nova."
+        ]
+      },
+      "focus": "Das Heft"
+    },
+    {
+      "t": "Ist das eine Uhr?",
+      "translations": {
+        "en": [
+          "Is that a clock?",
+          "Is that a watch?"
+        ],
+        "tr": [
+          "Bu bir saat mi?"
+        ],
+        "bs": [
+          "Je li to sat?"
+        ]
+      },
+      "focus": "eine Uhr"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-indefinite-article",
+    "summary": {
+      "en": "ein (masculine/neuter), eine (feminine), no plural form. First mention: ein Buch; then: das Buch.",
+      "tr": "ein (eril/nötr), eine (dişil), çoğul biçimi yok. İlk anılış: ein Buch; sonra: das Buch.",
+      "bs": "ein (muški/srednji), eine (ženski), nema množine. Prvo spominjanje: ein Buch; zatim: das Buch."
+    },
+    "examples": [
+      {
+        "t": "Das ist eine Uhr. Die Uhr ist alt.",
+        "translations": {
+          "en": "That is a clock. The clock is old.",
+          "tr": "Bu bir saat. Saat eski.",
+          "bs": "To je sat. Sat je star."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "Das ist ___ Zeitung.",
+      "options": [
+        "eine",
+        "ein"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "Das ist ___ Heft.",
+      "options": [
+        "ein",
+        "eine"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Das ist ___ Stift. ___ Stift ist blau.",
+      "blanks": [
+        {
+          "answers": [
+            "ein"
+          ],
+          "options": [
+            "ein",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "Der"
+          ],
+          "options": [
+            "Der",
+            "Ein",
+            "Die"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "That is a pen. The pen is blue.",
+        "tr": "Bu bir kalem. Kalem mavi.",
+        "bs": "To je olovka. Olovka je plava."
+      }
+    }
+  ]
+}

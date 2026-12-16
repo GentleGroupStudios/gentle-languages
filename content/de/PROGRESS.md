@@ -1,0 +1,241 @@
+# German (de) course — progress & master plan
+
+Status of everything in this folder: `"status": "draft"` (AI-authored, awaiting human review).
+
+## 1. Conventions (binding for all de content)
+
+- Lesson ids `de-{level}-cNN-lNN`, units `de-{level}-cNN-u1|u2`, chapters `de-{level}-cNN`.
+- Vocabulary ids `de-v-{slug}`: lowercase ASCII, ä→ae, ö→oe, ü→ue, ß→ss, spaces→`-`, no article
+  (`der Tisch` → `de-v-tisch`, `Guten Morgen` → `de-v-guten-morgen`). Homographs get a suffix
+  (`de-v-bank-bench`, `de-v-bank-finance`). Ids are unique across the whole German course.
+- Nouns: `t` = bare noun ("Tisch"), `gender` m/f/n and `plural` ("die Tische"; use "—" style is not
+  allowed, write `"plural": "(kein Plural)"` only for uncountables) — always present.
+- Verbs: `forms` with at least `3sg`, `perfect` (from A1 c19 on also for earlier verbs where known);
+  irregular/stem-changing verbs also `2sg`.
+- Recurring characters (names identical in all languages): Lena Fischer (student, Berlin), Tom
+  (her friend), Emre Kaya (engineer, from Izmir, lives in Köln), Amra Hodžić (nurse, from Sarajevo,
+  lives in München), Herr Weber / Frau Schmidt (office), Anna & Max (siblings), Familie Becker
+  (Lena's host family in later levels). Learners see all three cultures represented.
+- English: American primary + British alternatives (Mr/Mr., Ms/Mrs, apartment/flat, color/colour).
+  Turkish: Istanbul standard, correct İ/ı ğ ş ç ö ü. Bosnian: ijekavian, Latin script.
+- Register: `register` on vocab and on sentences that use du/Sie (`informal`/`formal`).
+- Reading library: `content/de/reading/{LEVEL}/de-{level}-r-{slug}.json`; dialogue library:
+  `content/de/dialogues/{LEVEL}/de-{level}-d-{slug}.json`.
+- Planning aids (not loaded by the validator): `content/de/plan/*.md` (vocabulary plans per level).
+
+## 2. Master syllabus (chapter → topic → grammar topic ids)
+
+The chapter files in `curriculum/{LEVEL}/cNN.json` are the source of truth for lessons; this table is
+the design intent. Grammar ids are canonical; the grammar file is `grammar/{id}.json`.
+
+### A1 — 20 chapters × 8 lessons (units 4 + 4)
+
+| # | German title | Topic | Grammar topics |
+|---|---|---|---|
+| 01 | Hallo! | greetings, farewells, alphabet, Umlaute, ß, spelling | de-g-alphabet-pronunciation, de-g-personal-pronouns, de-g-verb-sein |
+| 02 | Wer bist du? | introducing yourself, du/Sie, name, origin, residence | de-g-present-regular, de-g-w-questions, de-g-du-sie |
+| 03 | Länder und Sprachen | countries, nationalities, languages | de-g-yes-no-questions, de-g-word-order-v2 |
+| 04 | Was ist das? | everyday objects, classroom, first nouns | de-g-noun-gender, de-g-definite-article, de-g-indefinite-article, de-g-negation-nicht-kein |
+| 05 | Zahlen und Angaben | numbers 0–1000, age, phone, address, forms (personal information) | de-g-verb-haben, de-g-numbers |
+| 06 | Arbeit und Beruf | basic professions, workplaces, feminine -in | de-g-zero-article, de-g-noun-gender |
+| 07 | Meine Familie | family | de-g-possessive-articles, de-g-plural-nouns |
+| 08 | Freunde und Farben | friends, describing people/things, colors | de-g-predicative-adjectives, de-g-pronouns-third-person |
+| 09 | Essen und Trinken | food & drinks, likes, ordering simply | de-g-accusative-case, de-g-moechten, de-g-present-stem-change |
+| 10 | Einkaufen | shopping, money & prices, quantities | de-g-accusative-case, de-g-plural-nouns |
+| 11 | Tage und Monate | days, months, seasons, dates, birthdays | de-g-ordinal-numbers, de-g-prepositions-time |
+| 12 | Wie spät ist es? | clock time, appointments, opening hours | de-g-telling-time, de-g-word-order-v2 |
+| 13 | Mein Alltag | daily routines | de-g-separable-verbs |
+| 14 | Meine Wohnung | home, rooms & furniture | de-g-es-gibt, de-g-prepositions-place |
+| 15 | In der Stadt | places in town, asking the way (basic) | de-g-imperative, de-g-prepositions-place |
+| 16 | Unterwegs | transportation, tickets | de-g-dative-prepositions, de-g-modal-verbs |
+| 17 | Das Wetter | weather, seasons, plans | de-g-impersonal-es, de-g-modal-verbs |
+| 18 | Gesundheit | body, basic health, at the doctor's (simple) | de-g-imperative, de-g-modal-verbs |
+| 19 | Was hast du gemacht? | the weekend, simple past events | de-g-perfekt-intro, de-g-praeteritum-sein-haben |
+| 20 | Fragen und Sätze | simple questions & basic sentence structure, A1 consolidation | de-g-coordinating-conjunctions, de-g-word-order-v2, de-g-w-questions |
+
+### A2 — 25 chapters × 8 lessons (units 4 + 4)
+
+| # | German title | Topic | Grammar topics |
+|---|---|---|---|
+| 01 | Small Talk | everyday conversations | de-g-subordinate-weil |
+| 02 | Hobbys | hobbies, preferences | de-g-gern-lieber-am-liebsten |
+| 03 | Sport und Bewegung | sports | de-g-perfekt-haben |
+| 04 | Erlebnisse | past experiences | de-g-perfekt-sein |
+| 05 | Im Restaurant | restaurants, ordering, paying | de-g-konjunktiv-ii-polite, de-g-dative-case |
+| 06 | Lebensmittel einkaufen | grocery shopping, packaging, quantities | de-g-demonstratives |
+| 07 | Kleidung | clothing, shopping for clothes | de-g-adjective-declension-basic, de-g-demonstratives |
+| 08 | Vergleichen | comparing, preferences | de-g-comparative-superlative |
+| 09 | Wohnen | housing, furnishing, moving | de-g-two-way-prepositions, de-g-positional-verbs |
+| 10 | Wegbeschreibungen | directions | de-g-directional-prepositions |
+| 11 | Mit Bus und Bahn | public transport, tickets, delays | de-g-time-prepositions-dative |
+| 12 | Reisen und Urlaub | travel & holidays | de-g-prepositions-destination |
+| 13 | Im Hotel | hotels, booking, problems | de-g-indirect-questions, de-g-konjunktiv-ii-polite |
+| 14 | Am Telefon | telephone | de-g-personal-pronouns-dative, de-g-dative-verbs |
+| 15 | Beim Arzt | doctor | de-g-reflexive-verbs, de-g-sollen |
+| 16 | In der Apotheke | pharmacy | de-g-wenn-clauses, de-g-sollen |
+| 17 | Schule und Ausbildung | education | de-g-praeteritum-modal-verbs |
+| 18 | Am Arbeitsplatz | workplace | de-g-possession-von-s |
+| 19 | Pläne für die Zukunft | future plans | de-g-futur-i |
+| 20 | Einladungen | invitations, accepting/declining | de-g-connecting-adverbs |
+| 21 | Feste und Feiern | celebrations, gifts | de-g-word-order-objects |
+| 22 | Meinungen | needs & opinions | de-g-subordinate-dass |
+| 23 | Gefühle und Bedürfnisse | feelings, needs | de-g-adjective-endings-dative |
+| 24 | Ausflüge und Natur | trips, nature, telling a short story | de-g-praeteritum-common |
+| 25 | Mein Leben hier | consolidation: life in a German-speaking country | de-g-subordinate-clauses |
+
+### B1 — 30 chapters × 10 lessons (units 5 + 5)
+
+| # | German title | Topic | Grammar topics |
+|---|---|---|---|
+| 01 | Lebenswege | biographies | de-g-praeteritum |
+| 02 | Erinnerungen | storytelling | de-g-plusquamperfekt, de-g-als-wenn |
+| 03 | Beziehungen | relationships, friendship | de-g-verbs-with-prepositions |
+| 04 | Wohnungssuche | apartment search | de-g-relative-clauses |
+| 05 | Mieten und Nachbarschaft | renting, house rules | de-g-passive-present |
+| 06 | Auf dem Amt | Bürgeramt, Anmeldung, residence | de-g-infinitive-with-zu |
+| 07 | Bank und Geld | banking | de-g-genitive-case |
+| 08 | Versicherungen | insurance | de-g-genitive-prepositions |
+| 09 | Die Bewerbung | job search, application | de-g-konjunktiv-ii-present |
+| 10 | Das Vorstellungsgespräch | job interviews | de-g-prepositional-adverbs |
+| 11 | Kommunikation im Beruf | professional communication | de-g-um-zu-damit |
+| 12 | Probleme am Arbeitsplatz | workplace problems | de-g-concessive-obwohl |
+| 13 | Das Gesundheitswesen | healthcare | de-g-adjectives-as-nouns |
+| 14 | Gesund leben | nutrition, fitness | de-g-adjective-declension-full |
+| 15 | Technik im Alltag | technology | de-g-lassen |
+| 16 | Soziale Medien | social media | de-g-relative-clauses-was-wo |
+| 17 | Nachrichten | news | de-g-passive-past |
+| 18 | Umwelt | environment | de-g-futur-i-assumptions |
+| 19 | Ratschläge | advice | de-g-konjunktiv-ii-present, de-g-n-declension |
+| 20 | Beschwerden | complaints | de-g-konjunktiv-ii-past |
+| 21 | Probleme erklären | explaining problems | de-g-temporal-clauses |
+| 22 | E-Mails und Briefe | formal & informal emails | de-g-consecutive-clauses |
+| 23 | Kulturelle Unterschiede | cultural differences | de-g-je-desto |
+| 24 | Pro und Contra | pros & cons | de-g-two-part-conjunctions |
+| 25 | Meinungen und Diskussionen | opinions | de-g-statt-ohne-zu |
+| 26 | Reisen mit Hindernissen | travel problems, storytelling | de-g-local-adverbs |
+| 27 | Lernen und Weiterbildung | lifelong learning | de-g-nominalized-infinitives |
+| 28 | Engagement | volunteering, community | de-g-indefinite-pronouns |
+| 29 | Medien und Unterhaltung | films, books, series | de-g-comparative-attributive |
+| 30 | Leben in Deutschland | B1 consolidation | de-g-sentence-structure-b1 |
+
+### B2 — 35 chapters × 10 lessons (units 5 + 5)
+
+| # | German title | Topic | Grammar topics |
+|---|---|---|---|
+| 01 | Arbeitswelt im Wandel | changing world of work | de-g-modal-verbs-perfect |
+| 02 | Besprechungen | meetings | de-g-modal-particles |
+| 03 | Verhandlungen | negotiations | de-g-conditional-clauses |
+| 04 | Präsentationen | presentations | de-g-nominalization |
+| 05 | Geschäftskorrespondenz | professional emails | de-g-funktionsverbgefuege |
+| 06 | Akademische Diskussion | academic discussion | de-g-konjunktiv-i-indirect-speech |
+| 07 | Aktuelles Geschehen | current affairs | de-g-passive-modal |
+| 08 | Wirtschaft | economics | de-g-participles-as-adjectives |
+| 09 | Konsum und Werbung | consumption, advertising | de-g-als-ob |
+| 10 | Gesellschaft | society | de-g-relative-clauses-advanced |
+| 11 | Migration und Integration | migration | de-g-zwar-aber |
+| 12 | Generationen | generations, demographics | de-g-word-order-midfield |
+| 13 | Wissenschaft | science | de-g-passive-alternatives |
+| 14 | Forschung und Ethik | research ethics | de-g-infinitive-past |
+| 15 | Technologie | technology | de-g-modal-clauses |
+| 16 | Künstliche Intelligenz | technology & AI | de-g-futur-ii |
+| 17 | Klima und Umwelt | environment | de-g-causal-connectors |
+| 18 | Energie und Nachhaltigkeit | sustainability | de-g-adversative-connectors |
+| 19 | Das Bildungssystem | education system | de-g-word-formation-adjectives |
+| 20 | Das Gesundheitssystem | healthcare system | de-g-genitive-prepositions-advanced |
+| 21 | Medienkompetenz | media literacy | de-g-subjective-modal-verbs, de-g-konjunktiv-i-indirect-speech |
+| 22 | Quellen und Fakten | fake news, sources | de-g-correlates-darauf-dass |
+| 23 | Debattieren | debate | de-g-argumentation-connectors |
+| 24 | Komplexe Texte | reading complex texts | de-g-extended-participial-attributes |
+| 25 | Abstrakte Begriffe | abstract concepts | de-g-noun-suffixes |
+| 26 | Nuancierte Meinungen | nuanced opinions | de-g-konjunktiv-ii-hedging |
+| 27 | Redewendungen | idioms | de-g-verb-prefixes |
+| 28 | Kunst und Kultur | art & culture | de-g-relative-clauses-genitive |
+| 29 | Recht im Alltag | everyday law | de-g-zustandspassiv |
+| 30 | Stadt der Zukunft | urban development | de-g-es-functions |
+| 31 | Globalisierung | globalization | de-g-temporal-connectors-advanced |
+| 32 | Freizeit und Konsum | leisure society | de-g-article-words-advanced |
+| 33 | Sprache und Identität | language & identity | de-g-vorfeld-emphasis |
+| 34 | Konflikte lösen | resolving conflicts | de-g-adjectives-with-prepositions |
+| 35 | Rückblick B2 | consolidation | (review of earlier B2 topics) |
+
+### C1 — 40 chapters × 10 lessons (units 5 + 5)
+
+| # | German title | Topic | Grammar topics |
+|---|---|---|---|
+| 01 | Wissenschaftlich schreiben I | academic writing: structure | de-g-nominal-style |
+| 02 | Wissenschaftlich schreiben II | citing, paraphrasing | de-g-indirect-speech-advanced |
+| 03 | Zusammenfassen | summarizing | de-g-textual-cohesion |
+| 04 | Berichte verfassen | formal reports | de-g-passive-advanced |
+| 05 | Professionell kommunizieren | advanced professional communication | de-g-conditional-without-wenn |
+| 06 | Führung und Zusammenarbeit | leadership, teamwork | de-g-modal-verbs-subjective |
+| 07 | Komplexe Verhandlungen | complex negotiation | de-g-concessive-advanced |
+| 08 | Konfliktmanagement | conflict management | de-g-gerundive |
+| 09 | Öffentlich sprechen | public speaking | de-g-rhetorical-structures |
+| 10 | Rhetorik | rhetoric | de-g-stylistic-registers |
+| 11 | Literatur: Prosa | literature (prose) | de-g-participial-clauses |
+| 12 | Literatur: Lyrik und Drama | literature (poetry, drama) | de-g-genitive-objects-archaic |
+| 13 | Journalismus: Nachricht | journalism (news) | de-g-attribute-transformation |
+| 14 | Journalismus: Reportage und Kommentar | journalism (features, opinion) | de-g-ellipsis-headlines |
+| 15 | Philosophie: Grundfragen | philosophy | de-g-word-formation |
+| 16 | Philosophie: Gedankenexperimente | philosophy | de-g-hypothetical-constructions |
+| 17 | Psychologie: Wahrnehmung | psychology | de-g-sich-lassen-reflexive |
+| 18 | Psychologie: Verhalten | psychology | de-g-case-government-advanced |
+| 19 | Wirtschaft: Märkte | economics | de-g-prepositions-formal |
+| 20 | Wirtschaft: Analyse | economics | de-g-proportional-comparison |
+| 21 | Recht und Gesellschaft I | law & society | de-g-modal-passive-sein-zu |
+| 22 | Recht und Gesellschaft II | law & society | de-g-correlates-advanced |
+| 23 | Kulturanalyse I | cultural analysis | de-g-relative-clauses-complex |
+| 24 | Kulturanalyse II | cultural analysis | de-g-appositions-attributes |
+| 25 | Wissenschaftskommunikation I | scientific communication | de-g-hedging-academic |
+| 26 | Wissenschaftskommunikation II | scientific communication | de-g-impersonal-constructions |
+| 27 | Redewendungen und Bilder | advanced idioms | de-g-phraseology |
+| 28 | Feste Verbindungen | collocations, nominal-verb phrases | de-g-funktionsverbgefuege-advanced |
+| 29 | Zwischentöne | nuance | de-g-modal-particles-advanced |
+| 30 | Humor und Ironie | humor & irony | de-g-wordplay-ambiguity |
+| 31 | Argumentieren I | complex argumentation | de-g-argumentation-advanced |
+| 32 | Argumentieren II | complex argumentation | de-g-restrictive-clauses |
+| 33 | Stil: gesprochen und geschrieben | stylistic variation | de-g-spoken-vs-written |
+| 34 | Stil: Präzision | stylistic variation, precision | de-g-verb-prefixes-advanced |
+| 35 | Kritisches Denken I | critical thinking | de-g-epistemic-expressions |
+| 36 | Kritisches Denken II | critical thinking, fallacies | de-g-negation-advanced |
+| 37 | Medien und Öffentlichkeit | media & the public sphere | de-g-demonstratives-advanced |
+| 38 | Globale Herausforderungen | global challenges | de-g-konjunktiv-ii-mixed |
+| 39 | Daten und Berichte | formal reports with data | de-g-describing-data |
+| 40 | Rückblick C1 | consolidation | (review of earlier C1 topics) |
+
+## 3. Status
+
+(updated as work proceeds — see sections below)
+
+### Done
+- Master plan (this file).
+- A1 curriculum blueprint: `curriculum/A1.json` + `A1/c01–c20.json` (20 chapters, 160 lessons).
+- A1 grammar topics: all 35 ids referenced by A1 (`grammar/*.json`).
+- A1 lesson sources: ALL 20 chapters, 160 lessons (760 vocab items, 742 sentences, 486 explicit exercises).
+- Curriculum blueprints A2–C1 (split layout): A2 25 ch/200 lessons, B1 30 ch/300, B2 35 ch/350, C1 40 ch/400. Total A1–C1: 150 chapters, 1,410 lessons.
+- A2 grammar topics: all 30 ids referenced by A2 (incl. extra de-g-verb-mogen), L1-tailored, 3–4 exercises each. Grammar total: 65 topics (A1 35, A2 30), 216 exercises.
+- A2 lesson sources: ALL 25 chapters c01–c25 done (200 of 200 lessons; 655 new vocab items, 709 sentences, 549 explicit exercises, 40 dialogues, 41 readings). Words already taught earlier are listed in reviewVocabulary, never redefined (some lessons — e.g. c10 directions, which A1 c15 already covered — therefore introduce few or no new vocab items and focus on grammar/skills). Course vocab total: 1,415 unique ids.
+- Reading library: 4 texts per level (20) in `reading/{LEVEL}/`; dialogue library: 3 per level (15) in `dialogues/{LEVEL}/`, all with comprehension questions. A1–B1 texts carry full parallel translations (en/tr/bs); B2–C1 texts carry a glossary instead of a full translation (intentional: learners read in German at that level). A1/A2 questions are localized; B1+ questions are in German.
+
+### In progress / next (priority order)
+1. (done) A1 lesson sources.
+2. (done) Curriculum blueprints A2–C1.
+3. (done) Reading/dialogue library.
+4. (done) A2 grammar topics (30).
+5. NEXT: B1+ grammar topics (B1 36, B2 45, C1 61 ids still without files → validator warnings), then B1 lesson sources (`lessons/b1/`, 30 chapters / 300 lessons).
+
+### How the content was produced (for resuming)
+Authoring was done with small Node generator scripts (compact tables → JSON) kept outside the repo;
+the JSON files in this folder are the source of truth. Edit the JSON directly when reviewing.
+Vocabulary ids already used can be listed with:
+`grep -rho '"id": "de-v-[^"]*"' content/de/lessons | sort`
+
+## 4. Known schema/validator notes
+- Listening exercises without a lesson dialogue (identify_spoken_word, listen_select) carry an `audioText`; `dialogue_comprehension` relies on the lesson's dialogue audio. The validator does not check that audio-prompt exercises actually have an audio source.
+- The validator does not check that grammar-topic `related` ids exist (checked manually; currently none dangling).
+- Blueprint grammar ids introduced beyond the section 2 tables (all still without topic files → validator warnings): A2 `de-g-verb-mogen`; B1 `de-g-futur-i`, `de-g-comparison`, `de-g-two-way-prepositions` (reused A1/A2 ids); B2/C1 chapters reuse some earlier ids (e.g. `de-g-separable-verbs`, `de-g-praeteritum`). Run the validator to list all missing ids.
+- `wann` is introduced in A1 c11, not c20 as the original plan table said.
+- Reading `genre` enum has no value for ads/notices/signs/timetables (e.g. apartment ad in de-a1-c14-l07 uses "message" as closest fit). Suggest adding "advertisement"/"notice".
+- Patient information sheets, package inserts and timetables (A2 c15-l05, c16-l03) use genre "professional" for the same reason (no "notice"/"instructions" value).
+- Reading questions only allow true_false / mc_comprehension / main_idea / specific_information / contextual_vocabulary (not match_headings); heading matching is therefore done as a separate `match_headings` exercise (e.g. A2 c21-l02).
+- Vocab ids are one-per-surface-form across the whole course, so homographs collide. The generator keeps the first meaning and moves later ones to reviewVocabulary. Handled explicitly with suffixed ids where the meaning differs: `de-v-arm-poor` (adj.) vs `de-v-arm` (body part), `de-v-als-when` vs `de-v-als-than`, `de-v-gegen-medicine`, `de-v-von-possession`, `de-v-wie-spelling`, `de-v-dann-condition`, `de-v-also-consequence`. Known remaining overlaps where a later sense only appears as review: `de-v-husten` (A1 noun; A2 c15 verb use), `de-v-umzug` (A2 c09 "move house"; c21 "parade" sense explained in sentences only). A schema-level sense/homograph field would help.

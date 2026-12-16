@@ -1,0 +1,215 @@
+{
+  "id": "de-a2-c06-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: food vocabulary, at the counter, dieser/jeder/welcher, offers and labels.",
+    "tr": "Tekrar: gıda sözcükleri, tezgâhta, dieser/jeder/welcher, indirimler ve etiketler.",
+    "bs": "Ponavljanje: vokabular o hrani, za pultom, dieser/jeder/welcher, akcije i oznake."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-lebensmittel",
+    "de-v-wurst",
+    "de-v-joghurt",
+    "de-v-zwiebel",
+    "de-v-knoblauch",
+    "de-v-gurke",
+    "de-v-baeckerei",
+    "de-v-metzgerei",
+    "de-v-scheibe",
+    "de-v-hackfleisch",
+    "de-v-sonst-noch-etwas",
+    "de-v-dieser",
+    "de-v-jeder",
+    "de-v-guenstig",
+    "de-v-rabatt",
+    "de-v-bio",
+    "de-v-zutat",
+    "de-v-probieren",
+    "de-v-oeffnungszeiten"
+  ],
+  "sentences": [
+    {
+      "t": "Welche Gurken sind bio? – Diese hier.",
+      "translations": {
+        "en": [
+          "Which cucumbers are organic? – These here."
+        ],
+        "tr": [
+          "Hangi salatalıklar organik? – Şunlar."
+        ],
+        "bs": [
+          "Koji krastavci su organski? – Ovi ovdje."
+        ]
+      },
+      "focus": "Welche"
+    },
+    {
+      "t": "Ich hätte gern drei Scheiben von diesem Käse.",
+      "translations": {
+        "en": [
+          "I'd like three slices of this cheese."
+        ],
+        "tr": [
+          "Bu peynirden üç dilim rica ediyorum."
+        ],
+        "bs": [
+          "Želio bih tri kriške ovog sira.",
+          "Željela bih tri kriške ovog sira."
+        ]
+      },
+      "focus": "diesem"
+    },
+    {
+      "t": "Jeden Freitag gibt es Rabatt auf Obst.",
+      "translations": {
+        "en": [
+          "Every Friday there's a discount on fruit."
+        ],
+        "tr": [
+          "Her cuma meyvede indirim var."
+        ],
+        "bs": [
+          "Svakog petka ima popusta na voće."
+        ]
+      },
+      "focus": "Jeden"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Was kosten ___ Äpfel? – 1,49 € das Kilo. Sie sind ___ Woche im Angebot. – Gut, ___ nehme ich. Und ___ Brot ist frisch? – ___ hier, von heute Morgen.",
+      "blanks": [
+        {
+          "answers": [
+            "diese"
+          ],
+          "options": [
+            "dieser",
+            "diese",
+            "dieses"
+          ]
+        },
+        {
+          "answers": [
+            "diese"
+          ],
+          "options": [
+            "diese",
+            "diesen",
+            "dieser"
+          ]
+        },
+        {
+          "answers": [
+            "die"
+          ],
+          "options": [
+            "die",
+            "den",
+            "das"
+          ]
+        },
+        {
+          "answers": [
+            "welches"
+          ],
+          "options": [
+            "welcher",
+            "welche",
+            "welches"
+          ]
+        },
+        {
+          "answers": [
+            "Das",
+            "Dieses"
+          ],
+          "options": [
+            "Der",
+            "Das",
+            "Den"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "How much are these apples? – €1.49 a kilo. They're on offer this week. – Good, I'll take them. And which bread is fresh? – This one here, from this morning.",
+        "tr": "Bu elmalar ne kadar? – Kilosu 1,49 €. Bu hafta indirimde. – Güzel, onları alıyorum. Hangi ekmek taze? – Şu, bu sabahtan.",
+        "bs": "Koliko koštaju ove jabuke? – 1,49 € kilogram. Ove sedmice su na akciji. – Dobro, uzimam ih. A koji hljeb je svjež? – Ovaj ovdje, od jutros."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You buy cheese at a market stall.",
+        "tr": "Pazar tezgâhında peynir alıyorsunuz.",
+        "bs": "Kupujete sir na štandu na pijaci."
+      },
+      "turns": [
+        {
+          "speaker": "Verkäuferin",
+          "t": "Guten Tag, was darf es sein?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich hätte gern 200 Gramm von diesem Käse.",
+          "options": [
+            "Ich hätte gern 200 Gramm von diesem Käse.",
+            "Ich hätte gern 200 Gramm von dieser Käse.",
+            "Ich bin 200 Gramm Käse."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Verkäuferin",
+          "t": "Gern. Sonst noch etwas?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Nein, danke, das wär's.",
+          "options": [
+            "Nein, danke, das wär's.",
+            "Ja, sonst.",
+            "Das ist günstig."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a shopping list and a short message (40–60 words) to your flatmate: what do you need for a dinner on Saturday, where should they buy it (bakery, market, supermarket), what is on offer?",
+        "tr": "Ev arkadaşınıza bir alışveriş listesi ve kısa bir mesaj yazın (40–60 sözcük): cumartesi akşam yemeği için ne lazım, nereden almalı (fırın, pazar, süpermarket), ne indirimde?",
+        "bs": "Napišite spisak za kupovinu i kratku poruku (40–60 riječi) cimeru/cimerici: šta vam treba za večeru u subotu, gdje da kupi (pekara, pijaca, supermarket), šta je na akciji?"
+      },
+      "minWords": 40,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Hallo Jana, kannst du am Samstag einkaufen? Wir brauchen für das Abendessen ein Kilo Hackfleisch vom Rind (Metzgerei Huber), Zwiebeln, Knoblauch, zwei Paprika und eine Gurke vom Markt. Beim Bäcker bitte ein großes Brot. Im Frischmarkt ist der Joghurt diese Woche im Angebot – nimm bitte zwei Becher. Danke! Amra",
+      "checklist": [
+        {
+          "en": "I used quantities (Kilo, Gramm, Becher …)",
+          "tr": "Miktar kullandım (Kilo, Gramm, Becher …)",
+          "bs": "Upotrijebio/la sam količine (Kilo, Gramm, Becher …)"
+        },
+        {
+          "en": "I named at least two shops",
+          "tr": "En az iki dükkân adı verdim",
+          "bs": "Naveo/la sam bar dvije prodavnice"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "de-a1-c02-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: introducing yourself, W-questions and du/Sie.",
+    "tr": "Tekrar: kendini tanıtma, W-soruları ve du/Sie.",
+    "bs": "Ponavljanje: predstavljanje, W-pitanja i du/Sie."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-heissen",
+    "de-v-kommen",
+    "de-v-wohnen",
+    "de-v-lernen",
+    "de-v-sie-formal",
+    "de-v-freut-mich",
+    "de-v-woher",
+    "de-v-wo",
+    "de-v-stadt",
+    "de-v-land",
+    "de-v-leben",
+    "de-v-sprache",
+    "de-v-wohnort"
+  ],
+  "sentences": [
+    {
+      "t": "Woher kommt Herr Kaya? — Aus der Türkei.",
+      "translations": {
+        "en": [
+          "Where is Mr Kaya from? — From Turkey.",
+          "Where does Mr. Kaya come from? — From Turkey."
+        ],
+        "tr": [
+          "Bay Kaya nereli? — Türkiyeli.",
+          "Kaya Bey nereli? — Türkiye'den."
+        ],
+        "bs": [
+          "Odakle je gospodin Kaya? — Iz Turske."
+        ]
+      },
+      "focus": "Woher"
+    },
+    {
+      "t": "Wie heißen Sie und wo wohnen Sie?",
+      "translations": {
+        "en": [
+          "What is your name and where do you live?"
+        ],
+        "tr": [
+          "Adınız ne ve nerede oturuyorsunuz?"
+        ],
+        "bs": [
+          "Kako se zovete i gdje živite?"
+        ]
+      },
+      "focus": "wohnen",
+      "register": "formal"
+    },
+    {
+      "t": "Freut mich! Ich bin Tom.",
+      "translations": {
+        "en": [
+          "Nice to meet you! I'm Tom.",
+          "Pleased to meet you! I am Tom."
+        ],
+        "tr": [
+          "Memnun oldum! Ben Tom."
+        ],
+        "bs": [
+          "Drago mi je! Ja sam Tom."
+        ]
+      },
+      "focus": "Freut mich"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "At a language café. Answer the questions about yourself.",
+        "tr": "Bir dil kafesindesiniz. Kendinizle ilgili soruları cevaplayın.",
+        "bs": "U jezičkom kafiću ste. Odgovorite na pitanja o sebi."
+      },
+      "turns": [
+        {
+          "speaker": "Max",
+          "t": "Hallo! Ich bin Max. Wie heißt du?"
+        },
+        {
+          "speaker": "Du",
+          "learner": true,
+          "t": "Ich heiße Emre.",
+          "options": [
+            "Ich heiße Emre.",
+            "Du heißt Emre.",
+            "Ich wohne Emre."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Max",
+          "t": "Freut mich! Woher kommst du?"
+        },
+        {
+          "speaker": "Du",
+          "learner": true,
+          "t": "Ich komme aus Izmir.",
+          "options": [
+            "Ich komme aus Izmir.",
+            "Ich komme in Izmir.",
+            "Ich bin Izmir."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Max",
+          "t": "Und wo wohnst du jetzt?"
+        },
+        {
+          "speaker": "Du",
+          "learner": true,
+          "t": "Jetzt wohne ich in Köln.",
+          "options": [
+            "Jetzt wohne ich in Köln.",
+            "Jetzt ich wohne in Köln.",
+            "Jetzt wohnst du in Köln."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Herr Weber, woher ___ Sie? — Ich ___ aus Bremen. Und ihr, wo ___ ihr?",
+      "blanks": [
+        {
+          "answers": [
+            "kommen"
+          ]
+        },
+        {
+          "answers": [
+            "komme"
+          ]
+        },
+        {
+          "answers": [
+            "wohnt"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Mr Weber, where are you from? — I come from Bremen. And you (all), where do you live?",
+        "tr": "Bay Weber, nerelisiniz? — Bremenliyim. Ya siz, nerede oturuyorsunuz?",
+        "bs": "Gospodine Weber, odakle ste? — Ja sam iz Bremena. A vi, gdje vi živite?"
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which question is correct?",
+        "tr": "Hangi soru doğru?",
+        "bs": "Koje pitanje je ispravno?"
+      },
+      "options": [
+        "Wo wohnen Sie?",
+        "Wo Sie wohnen?",
+        "Wo wohnst Sie?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "wer",
+          "right": {
+            "en": "who",
+            "tr": "kim",
+            "bs": "ko"
+          }
+        },
+        {
+          "left": "wo",
+          "right": {
+            "en": "where",
+            "tr": "nerede",
+            "bs": "gdje"
+          }
+        },
+        {
+          "left": "woher",
+          "right": {
+            "en": "where from",
+            "tr": "nereden",
+            "bs": "odakle"
+          }
+        },
+        {
+          "left": "was",
+          "right": {
+            "en": "what",
+            "tr": "ne",
+            "bs": "šta"
+          }
+        }
+      ]
+    }
+  ]
+}

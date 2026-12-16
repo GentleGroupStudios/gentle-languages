@@ -1,0 +1,260 @@
+{
+  "id": "de-a1-c16-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the station: tickets, timetables, arrival and departure.",
+    "tr": "İstasyonda: biletler, tarifeler, varış ve kalkış.",
+    "bs": "Na stanici: karte, red vožnje, dolazak i polazak."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ankunft",
+      "t": "Ankunft",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Ankünfte",
+      "translations": {
+        "en": [
+          "arrival"
+        ],
+        "tr": [
+          "varış"
+        ],
+        "bs": [
+          "dolazak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fahrkarte",
+      "t": "Fahrkarte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Fahrkarten",
+      "translations": {
+        "en": [
+          "ticket"
+        ],
+        "tr": [
+          "bilet"
+        ],
+        "bs": [
+          "karta",
+          "vozna karta"
+        ]
+      },
+      "notes": {
+        "en": "Also das Ticket; Austria: der Fahrschein.",
+        "tr": "Ayrıca das Ticket; Avusturya: der Fahrschein.",
+        "bs": "Također das Ticket; Austrija: der Fahrschein."
+      }
+    },
+    {
+      "id": "de-v-fahrplan",
+      "t": "Fahrplan",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Fahrpläne",
+      "translations": {
+        "en": [
+          "timetable",
+          "schedule"
+        ],
+        "tr": [
+          "sefer tarifesi"
+        ],
+        "bs": [
+          "red vožnje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-einfach",
+      "t": "einfach",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "one-way",
+          "single",
+          "simple"
+        ],
+        "tr": [
+          "tek yön",
+          "basit"
+        ],
+        "bs": [
+          "u jednom smjeru",
+          "jednostavan"
+        ]
+      },
+      "notes": {
+        "en": "einfach = single ticket; hin und zurück = return",
+        "tr": "einfach = tek yön; hin und zurück = gidiş-dönüş",
+        "bs": "einfach = u jednom smjeru; hin und zurück = povratna"
+      }
+    },
+    {
+      "id": "de-v-hin-und-zurueck",
+      "t": "hin und zurück",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "return",
+          "round trip"
+        ],
+        "tr": [
+          "gidiş-dönüş"
+        ],
+        "bs": [
+          "povratna (karta)",
+          "tamo i nazad"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gleis",
+    "de-v-abfahrt",
+    "de-v-verspaetung",
+    "de-v-zug"
+  ],
+  "sentences": [
+    {
+      "t": "Die Ankunft in Wien ist um 14:20 Uhr.",
+      "translations": {
+        "en": [
+          "The arrival in Vienna is at 14:20.",
+          "We arrive in Vienna at 2:20 p.m."
+        ],
+        "tr": [
+          "Viyana'ya varış saat 14.20'de."
+        ],
+        "bs": [
+          "Dolazak u Beč je u 14:20."
+        ]
+      },
+      "focus": "Ankunft"
+    },
+    {
+      "t": "Eine Fahrkarte nach Graz, bitte.",
+      "translations": {
+        "en": [
+          "A ticket to Graz, please."
+        ],
+        "tr": [
+          "Graz'a bir bilet, lütfen."
+        ],
+        "bs": [
+          "Jednu kartu za Graz, molim."
+        ]
+      },
+      "focus": "Fahrkarte"
+    },
+    {
+      "t": "Der Fahrplan hängt an der Haltestelle.",
+      "translations": {
+        "en": [
+          "The timetable is on the wall at the stop.",
+          "The schedule is posted at the stop."
+        ],
+        "tr": [
+          "Sefer tarifesi durakta asılı."
+        ],
+        "bs": [
+          "Red vožnje visi na stanici."
+        ]
+      },
+      "focus": "Fahrplan"
+    },
+    {
+      "t": "Einfach oder hin und zurück?",
+      "translations": {
+        "en": [
+          "Single or return?",
+          "One-way or round trip?"
+        ],
+        "tr": [
+          "Tek yön mü, gidiş-dönüş mü?"
+        ],
+        "bs": [
+          "U jednom smjeru ili povratnu?"
+        ]
+      },
+      "focus": "hin und zurück"
+    },
+    {
+      "t": "Die Fahrkarte kostet einfach 39 Euro.",
+      "translations": {
+        "en": [
+          "A single ticket costs 39 euros.",
+          "The one-way ticket is 39 euros."
+        ],
+        "tr": [
+          "Tek yön bilet 39 euro."
+        ],
+        "bs": [
+          "Karta u jednom smjeru košta 39 eura."
+        ]
+      },
+      "focus": "einfach"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Abfahrt",
+          "right": "die Ankunft"
+        },
+        {
+          "left": "einsteigen",
+          "right": "aussteigen"
+        },
+        {
+          "left": "einfach",
+          "right": "hin und zurück"
+        }
+      ],
+      "instruction": {
+        "en": "Match the pairs.",
+        "tr": "Çiftleri eşleştirin.",
+        "bs": "Spojite parove."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "Timetable: \"Berlin ab 9:05 – Leipzig an 10:20\". When does the train arrive in Leipzig?",
+        "tr": "Tarife: \"Berlin ab 9:05 – Leipzig an 10:20\". Tren Leipzig'e ne zaman varıyor?",
+        "bs": "Red vožnje: \"Berlin ab 9:05 – Leipzig an 10:20\". Kada voz stiže u Leipzig?"
+      },
+      "options": [
+        "10:20",
+        "9:05",
+        "10:05"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "ab = departure (Abfahrt), an = arrival (Ankunft).",
+        "tr": "ab = kalkış (Abfahrt), an = varış (Ankunft).",
+        "bs": "ab = polazak (Abfahrt), an = dolazak (Ankunft)."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "What do you say for a return ticket?",
+        "tr": "Gidiş-dönüş bilet için ne dersiniz?",
+        "bs": "Kako kažete za povratnu kartu?"
+      },
+      "answers": [
+        "hin und zurück"
+      ]
+    }
+  ]
+}

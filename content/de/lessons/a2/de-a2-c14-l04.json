@@ -1,0 +1,301 @@
+{
+  "id": "de-a2-c14-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Amra calls a company to speak to someone about a job interview and leaves a message.",
+    "tr": "Amra iş görüşmesiyle ilgili biriyle konuşmak için bir şirketi arıyor ve mesaj bırakıyor.",
+    "bs": "Amra zove firmu da razgovara s nekim o razgovoru za posao i ostavlja poruku."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-durchwahl",
+      "t": "Durchwahl",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Durchwahlen",
+      "translations": {
+        "en": [
+          "direct line",
+          "extension"
+        ],
+        "tr": [
+          "dahili numara",
+          "direkt hat"
+        ],
+        "bs": [
+          "direktni broj",
+          "lokal"
+        ]
+      }
+    },
+    {
+      "id": "de-v-worum-geht-es",
+      "t": "Worum geht es?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "What is it about?"
+        ],
+        "tr": [
+          "Konu nedir?",
+          "Ne hakkında?"
+        ],
+        "bs": [
+          "O čemu se radi?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-besprechung",
+      "t": "Besprechung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Besprechungen",
+      "translations": {
+        "en": [
+          "meeting"
+        ],
+        "tr": [
+          "toplantı"
+        ],
+        "bs": [
+          "sastanak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-am-apparat",
+    "de-v-verbinden",
+    "de-v-ausrichten",
+    "de-v-zurueckrufen",
+    "de-v-termin"
+  ],
+  "sentences": [
+    {
+      "t": "Herr Brandt ist gerade in einer Besprechung.",
+      "translations": {
+        "en": [
+          "Mr Brandt is in a meeting at the moment."
+        ],
+        "tr": [
+          "Brandt Bey şu anda toplantıda."
+        ],
+        "bs": [
+          "Gospodin Brandt je trenutno na sastanku."
+        ]
+      },
+      "focus": "Besprechung"
+    },
+    {
+      "t": "Können Sie mir seine Durchwahl geben?",
+      "translations": {
+        "en": [
+          "Can you give me his direct number?"
+        ],
+        "tr": [
+          "Bana onun dahili numarasını verebilir misiniz?"
+        ],
+        "bs": [
+          "Možete li mi dati njegov direktni broj?"
+        ]
+      },
+      "focus": "Durchwahl",
+      "register": "formal"
+    },
+    {
+      "t": "Worum geht es denn?",
+      "translations": {
+        "en": [
+          "What is it about?"
+        ],
+        "tr": [
+          "Konu nedir acaba?"
+        ],
+        "bs": [
+          "O čemu se radi?"
+        ]
+      },
+      "focus": "Worum"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A call to a company",
+      "tr": "Bir şirkete telefon",
+      "bs": "Poziv u firmu"
+    },
+    "context": {
+      "en": "Amra calls a logistics company in Munich.",
+      "tr": "Amra Münih'teki bir lojistik şirketini arıyor.",
+      "bs": "Amra zove logističku firmu u Münchenu."
+    },
+    "lines": [
+      {
+        "speaker": "Empfang",
+        "t": "Firma Lindner Logistik, Sie sprechen mit Petra Vogt. Guten Tag!",
+        "translations": {
+          "en": "Lindner Logistik, you're speaking to Petra Vogt. Good afternoon!",
+          "tr": "Lindner Lojistik, Petra Vogt ile görüşüyorsunuz. İyi günler!",
+          "bs": "Firma Lindner Logistik, razgovarate s Petrom Vogt. Dobar dan!"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Guten Tag, mein Name ist Amra Hadžić. Ich würde gern mit Herrn Brandt sprechen.",
+        "translations": {
+          "en": "Good afternoon, my name is Amra Hadžić. I'd like to speak to Mr Brandt.",
+          "tr": "İyi günler, adım Amra Hadžić. Brandt Bey ile görüşmek istiyorum.",
+          "bs": "Dobar dan, zovem se Amra Hadžić. Željela bih razgovarati s gospodinom Brandtom."
+        }
+      },
+      {
+        "speaker": "Empfang",
+        "t": "Worum geht es denn?",
+        "translations": {
+          "en": "What is it about?",
+          "tr": "Konu nedir?",
+          "bs": "O čemu se radi?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Um mein Vorstellungsgespräch nächste Woche. Er hat mir eine E-Mail geschrieben, und ich habe eine Frage zum Termin.",
+        "translations": {
+          "en": "About my job interview next week. He wrote me an email and I have a question about the date.",
+          "tr": "Gelecek haftaki iş görüşmem hakkında. Bana bir e-posta yazdı ve randevuyla ilgili bir sorum var.",
+          "bs": "O mom razgovoru za posao sljedeće sedmice. Napisao mi je e-mail, a ja imam pitanje u vezi s terminom."
+        }
+      },
+      {
+        "speaker": "Empfang",
+        "t": "Einen Moment, ich verbinde Sie … Hm, Herr Brandt ist leider gerade in einer Besprechung. Kann ich ihm etwas ausrichten?",
+        "translations": {
+          "en": "One moment, I'll put you through… Hm, unfortunately Mr Brandt is in a meeting right now. Can I give him a message?",
+          "tr": "Bir dakika, sizi bağlıyorum … Hmm, Brandt Bey maalesef şu anda toplantıda. Ona bir şey iletebilir miyim?",
+          "bs": "Trenutak, spajam vas … Hm, gospodin Brandt je nažalost trenutno na sastanku. Mogu li mu nešto prenijeti?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ja, bitte. Könnte er mich heute Nachmittag zurückrufen? Meine Nummer ist 0176 52 81 33.",
+        "translations": {
+          "en": "Yes, please. Could he call me back this afternoon? My number is 0176 52 81 33.",
+          "tr": "Evet, lütfen. Beni bu öğleden sonra geri arayabilir mi? Numaram 0176 52 81 33.",
+          "bs": "Da, molim. Bi li me mogao nazvati danas popodne? Moj broj je 0176 52 81 33."
+        }
+      },
+      {
+        "speaker": "Empfang",
+        "t": "Ich wiederhole: 0176 52 81 33. Und wie schreibt man Ihren Nachnamen?",
+        "translations": {
+          "en": "I'll repeat: 0176 52 81 33. And how do you spell your surname?",
+          "tr": "Tekrar ediyorum: 0176 52 81 33. Soyadınız nasıl yazılıyor?",
+          "bs": "Ponavljam: 0176 52 81 33. A kako se piše vaše prezime?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "H-A-D-Ž-I-Ć. Das Ž ist ein Z mit Häkchen, das Ć ein C mit Strich.",
+        "translations": {
+          "en": "H-A-D-Ž-I-Ć. The Ž is a Z with a hook, the Ć a C with an accent.",
+          "tr": "H-A-D-Ž-I-Ć. Ž şapkalı bir Z, Ć ise çizgili bir C.",
+          "bs": "H-A-D-Ž-I-Ć. Ž je Z s kvačicom, Ć je C s crticom."
+        }
+      },
+      {
+        "speaker": "Empfang",
+        "t": "Alles klar, ich gebe ihm Bescheid. Auf Wiederhören, Frau Hadžić!",
+        "translations": {
+          "en": "All right, I'll let him know. Goodbye, Ms Hadžić!",
+          "tr": "Tamam, ona haber veririm. Hoşça kalın, Hadžić Hanım!",
+          "bs": "U redu, javit ću mu. Doviđenja, gospođo Hadžić!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why can't Amra speak to Mr Brandt?",
+        "tr": "Amra neden Brandt Bey ile konuşamıyor?",
+        "bs": "Zašto Amra ne može razgovarati s gospodinom Brandtom?"
+      },
+      "options": [
+        {
+          "en": "He is in a meeting.",
+          "tr": "Toplantıda.",
+          "bs": "Na sastanku je."
+        },
+        {
+          "en": "He is ill.",
+          "tr": "Hasta.",
+          "bs": "Bolestan je."
+        },
+        {
+          "en": "He is on holiday.",
+          "tr": "Tatilde.",
+          "bs": "Na odmoru je."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Amra want?",
+        "tr": "Amra ne istiyor?",
+        "bs": "Šta Amra želi?"
+      },
+      "options": [
+        {
+          "en": "a call back this afternoon",
+          "tr": "bu öğleden sonra geri aranmak",
+          "bs": "da je nazovu danas popodne"
+        },
+        {
+          "en": "a new email",
+          "tr": "yeni bir e-posta",
+          "bs": "novi e-mail"
+        },
+        {
+          "en": "to come by tomorrow",
+          "tr": "yarın uğramak",
+          "bs": "da svrati sutra"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"Auf Wiederhören\" is used …",
+        "tr": "\"Auf Wiederhören\" … kullanılır.",
+        "bs": "\"Auf Wiederhören\" se koristi …"
+      },
+      "options": [
+        {
+          "en": "on the phone",
+          "tr": "telefonda",
+          "bs": "na telefonu"
+        },
+        {
+          "en": "in a letter",
+          "tr": "mektupta",
+          "bs": "u pismu"
+        },
+        {
+          "en": "face to face",
+          "tr": "yüz yüze",
+          "bs": "licem u lice"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

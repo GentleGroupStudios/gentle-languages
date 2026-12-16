@@ -1,0 +1,380 @@
+{
+  "id": "de-a1-c12-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Making an appointment on the phone: Passt Ihnen …? – Ja, das passt. / Nein, da kann ich leider nicht.",
+    "tr": "Telefonda randevu almak: Passt Ihnen …? – Ja, das passt. / Nein, da kann ich leider nicht.",
+    "bs": "Zakazivanje termina telefonom: Passt Ihnen …? – Ja, das passt. / Nein, da kann ich leider nicht."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-vereinbaren",
+      "t": "vereinbaren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "vereinbart",
+        "perfect": "hat vereinbart"
+      },
+      "translations": {
+        "en": [
+          "to arrange",
+          "to make (an appointment)"
+        ],
+        "tr": [
+          "kararlaştırmak",
+          "(randevu) almak"
+        ],
+        "bs": [
+          "dogovoriti",
+          "zakazati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-passen",
+      "t": "passen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "passt",
+        "perfect": "hat gepasst"
+      },
+      "translations": {
+        "en": [
+          "to suit",
+          "to be convenient"
+        ],
+        "tr": [
+          "uymak",
+          "uygun olmak"
+        ],
+        "bs": [
+          "odgovarati",
+          "pasati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-absagen",
+      "t": "absagen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "sagt ab",
+        "perfect": "hat abgesagt"
+      },
+      "translations": {
+        "en": [
+          "to cancel"
+        ],
+        "tr": [
+          "iptal etmek"
+        ],
+        "bs": [
+          "otkazati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zahnarzt",
+      "t": "Zahnarzt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Zahnärzte",
+      "translations": {
+        "en": [
+          "dentist"
+        ],
+        "tr": [
+          "diş hekimi",
+          "dişçi"
+        ],
+        "bs": [
+          "zubar",
+          "stomatolog"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zahnaerztin",
+      "t": "Zahnärztin",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Zahnärztinnen",
+      "translations": {
+        "en": [
+          "dentist (female)"
+        ],
+        "tr": [
+          "diş hekimi (kadın)"
+        ],
+        "bs": [
+          "zubarka",
+          "stomatologinja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-termin",
+    "de-v-praxis",
+    "de-v-um-time",
+    "de-v-leider"
+  ],
+  "sentences": [
+    {
+      "t": "Ich möchte einen Termin vereinbaren.",
+      "translations": {
+        "en": [
+          "I would like to make an appointment.",
+          "I'd like to book an appointment."
+        ],
+        "tr": [
+          "Randevu almak istiyorum."
+        ],
+        "bs": [
+          "Želio bih zakazati termin.",
+          "Željela bih zakazati termin."
+        ]
+      },
+      "focus": "vereinbaren"
+    },
+    {
+      "t": "Passt Ihnen Dienstag um neun Uhr?",
+      "translations": {
+        "en": [
+          "Does Tuesday at nine suit you?",
+          "Is Tuesday at nine OK for you?"
+        ],
+        "tr": [
+          "Salı saat dokuz size uyar mı?"
+        ],
+        "bs": [
+          "Odgovara li vam utorak u devet?"
+        ]
+      },
+      "focus": "Passt",
+      "register": "formal"
+    },
+    {
+      "t": "Ja, das passt gut.",
+      "translations": {
+        "en": [
+          "Yes, that suits me well.",
+          "Yes, that works."
+        ],
+        "tr": [
+          "Evet, uygun.",
+          "Evet, bana uyar."
+        ],
+        "bs": [
+          "Da, to mi odgovara."
+        ]
+      },
+      "focus": "passt"
+    },
+    {
+      "t": "Ich muss den Termin leider absagen.",
+      "translations": {
+        "en": [
+          "Unfortunately I have to cancel the appointment."
+        ],
+        "tr": [
+          "Maalesef randevuyu iptal etmem gerekiyor."
+        ],
+        "bs": [
+          "Nažalost moram otkazati termin."
+        ]
+      },
+      "focus": "absagen"
+    },
+    {
+      "t": "Mein Zahnarzt ist sehr nett.",
+      "translations": {
+        "en": [
+          "My dentist is very nice."
+        ],
+        "tr": [
+          "Diş hekimim çok iyi biri."
+        ],
+        "bs": [
+          "Moj zubar je jako drag."
+        ]
+      },
+      "focus": "Zahnarzt"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Making an appointment",
+      "tr": "Randevu almak",
+      "bs": "Zakazivanje termina"
+    },
+    "context": {
+      "en": "Amra calls a dentist's office.",
+      "tr": "Amra bir diş muayenehanesini arıyor.",
+      "bs": "Amra zove stomatološku ordinaciju."
+    },
+    "lines": [
+      {
+        "speaker": "Praxis",
+        "t": "Zahnarztpraxis Dr. Wolf, guten Tag.",
+        "translations": {
+          "en": "Dr Wolf's dental surgery, good afternoon.",
+          "tr": "Dr. Wolf diş muayenehanesi, iyi günler.",
+          "bs": "Stomatološka ordinacija dr. Wolf, dobar dan."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Guten Tag, hier ist Amra Hodžić. Ich möchte einen Termin vereinbaren.",
+        "translations": {
+          "en": "Hello, this is Amra Hodžić. I'd like to make an appointment.",
+          "tr": "İyi günler, ben Amra Hodžić. Randevu almak istiyorum.",
+          "bs": "Dobar dan, ovdje Amra Hodžić. Željela bih zakazati termin."
+        }
+      },
+      {
+        "speaker": "Praxis",
+        "t": "Gern. Passt Ihnen Montag um halb neun?",
+        "translations": {
+          "en": "Certainly. Does Monday at half past eight suit you?",
+          "tr": "Tabii. Pazartesi sekiz buçuk size uyar mı?",
+          "bs": "Rado. Odgovara li vam ponedjeljak u pola devet?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Nein, am Montag arbeite ich leider. Geht es auch am Nachmittag?",
+        "translations": {
+          "en": "No, unfortunately I work on Monday. Is the afternoon possible too?",
+          "tr": "Hayır, maalesef pazartesi çalışıyorum. Öğleden sonra da olur mu?",
+          "bs": "Ne, u ponedjeljak nažalost radim. Može li i poslijepodne?"
+        }
+      },
+      {
+        "speaker": "Praxis",
+        "t": "Ja, am Donnerstag um Viertel nach vier.",
+        "translations": {
+          "en": "Yes, on Thursday at a quarter past four.",
+          "tr": "Evet, perşembe dördü çeyrek geçe.",
+          "bs": "Da, u četvrtak u četiri i petnaest."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Das passt gut. Vielen Dank!",
+        "translations": {
+          "en": "That suits me well. Thank you very much!",
+          "tr": "Bu bana uyar. Çok teşekkürler!",
+          "bs": "To mi odgovara. Hvala lijepa!"
+        }
+      },
+      {
+        "speaker": "Praxis",
+        "t": "Gern. Also Donnerstag, 16:15 Uhr. Auf Wiederhören!",
+        "translations": {
+          "en": "You're welcome. So Thursday, 16:15. Goodbye!",
+          "tr": "Rica ederim. Yani perşembe, saat 16.15. Hoşça kalın!",
+          "bs": "Nema na čemu. Dakle, četvrtak u 16:15. Doviđenja!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When is Amra's appointment?",
+        "tr": "Amra'nın randevusu ne zaman?",
+        "bs": "Kada je Amrin termin?"
+      },
+      "options": [
+        {
+          "en": "Thursday 16:15",
+          "tr": "perşembe 16.15",
+          "bs": "četvrtak 16:15"
+        },
+        {
+          "en": "Monday 8:30",
+          "tr": "pazartesi 8.30",
+          "bs": "ponedjeljak 8:30"
+        },
+        {
+          "en": "Thursday 8:30",
+          "tr": "perşembe 8.30",
+          "bs": "četvrtak 8:30"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"Auf Wiederhören\" is used …",
+        "tr": "\"Auf Wiederhören\" ne zaman kullanılır?",
+        "bs": "\"Auf Wiederhören\" se koristi …"
+      },
+      "options": [
+        {
+          "en": "on the phone",
+          "tr": "telefonda",
+          "bs": "na telefonu"
+        },
+        {
+          "en": "at a party",
+          "tr": "partide",
+          "bs": "na zabavi"
+        },
+        {
+          "en": "in letters",
+          "tr": "mektuplarda",
+          "bs": "u pismima"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call the doctor's surgery and make an appointment.",
+        "tr": "Muayenehaneyi arayın ve randevu alın.",
+        "bs": "Nazovite ordinaciju i zakažite termin."
+      },
+      "turns": [
+        {
+          "speaker": "Praxis",
+          "t": "Praxis Dr. Becker, guten Tag."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Guten Tag, ich möchte einen Termin vereinbaren.",
+          "options": [
+            "Guten Tag, ich möchte einen Termin vereinbaren.",
+            "Guten Tag, ich bin ein Termin.",
+            "Auf Wiederhören!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Praxis",
+          "t": "Passt Ihnen Freitag um zehn Uhr?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, das passt gut.",
+          "options": [
+            "Ja, das passt gut.",
+            "Ja, ich passe gut.",
+            "Es ist zehn Uhr."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

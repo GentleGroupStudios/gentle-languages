@@ -1,0 +1,158 @@
+{
+  "id": "de-g-pronouns-third-person",
+  "targetLanguage": "de",
+  "level": "A1",
+  "category": "pronouns",
+  "title": {
+    "en": "er, sie, es for things",
+    "tr": "Eşyalar için er, sie, es",
+    "bs": "er, sie, es za stvari"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "In English, things are always *it*. In German, the pronoun follows the **grammatical gender** of the noun:\n- ***Der** Tisch? — **Er** ist neu.* (literally \"he is new\")\n- ***Die** Lampe? — **Sie** ist kaputt.* (\"she is broken\")\n- ***Das** Handy? — **Es** ist teuer.*\n- ***Die** Bücher? — **Sie** sind alt.* (plural → *sie*)\n\nSo *der → er, die → sie, das → es, die (plural) → sie*. The last letters even match: de**r** → e**r**, di**e** → si**e**, da**s** → e**s**. This is another reason to learn every noun with its article.",
+    "tr": "Türkçede \"o\" her şey için kullanılır. Almancada ise eşyalar için zamir, ismin **dilbilgisel cinsiyetine** göre seçilir:\n- ***Der** Tisch? — **Er** ist neu.* (Masa mı? Yeni.)\n- ***Die** Lampe? — **Sie** ist kaputt.* (Lamba mı? Bozuk.)\n- ***Das** Handy? — **Es** ist teuer.*\n- ***Die** Bücher? — **Sie** sind alt.* (çoğul → *sie*)\n\nKural: *der → er, die → sie, das → es, die (çoğul) → sie*. Son harfler bile eşleşir: de**r** → e**r**, di**e** → si**e**, da**s** → e**s**. Yani bir masadan bahsederken Almanca \"**o (erkek)** yeni\" dersiniz — Türkçe konuşanlar için alışılmadık ama düzenli bir kural. Bu yüzden her ismi artikeliyle öğrenmek çok önemlidir.",
+    "bs": "Ovo je za bosanske govornike potpuno prirodno: zamjenica za stvar zavisi od **roda imenice**, baš kao u bosanskom (*Sto? On je nov. Lampa? Ona je pokvarena.*):\n- ***Der** Tisch? — **Er** ist neu.*\n- ***Die** Lampe? — **Sie** ist kaputt.*\n- ***Das** Handy? — **Es** ist teuer.*\n- ***Die** Bücher? — **Sie** sind alt.*\n\nJedina zamka: birajte zamjenicu prema **njemačkom** rodu, ne prema bosanskom. *Die Tür* (vrata) → *sie*; *der Löffel* (kašika, ž. rod u bosanskom) → *er*; *das Auto* → *es*. Pravilo: *der → er, die → sie, das → es, množina → sie*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "der → er, die → sie, das → es",
+        "tr": "der → er, die → sie, das → es",
+        "bs": "der → er, die → sie, das → es"
+      },
+      "body": {
+        "en": "The pronoun repeats the gender of the article.",
+        "tr": "Zamir, artikelin cinsiyetini tekrarlar.",
+        "bs": "Zamjenica ponavlja rod člana."
+      },
+      "examples": [
+        {
+          "t": "Wo ist der Schlüssel? — Er ist in der Tasche.",
+          "translations": {
+            "en": "Where is the key? — It is in the bag.",
+            "tr": "Anahtar nerede? — Çantada.",
+            "bs": "Gdje je ključ? — U torbi je."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Plural → sie",
+        "tr": "Çoğul → sie",
+        "bs": "Množina → sie"
+      },
+      "body": {
+        "en": "All plurals are replaced by sie + plural verb.",
+        "tr": "Tüm çoğullar sie + çoğul fiil ile değiştirilir.",
+        "bs": "Sve množine zamjenjuju se sa sie + glagol u množini."
+      },
+      "examples": [
+        {
+          "t": "Die Äpfel? Sie sind sehr gut.",
+          "translations": {
+            "en": "The apples? They are very good.",
+            "tr": "Elmalar mı? Çok güzeller.",
+            "bs": "Jabuke? Jako su dobre."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Der Tisch? Es ist neu.",
+      "right": "Der Tisch? Er ist neu.",
+      "explanation": {
+        "en": "Things are not automatically \"es\"; Tisch is masculine → er.",
+        "tr": "Eşyalar otomatik olarak \"es\" değildir; Tisch eril → er.",
+        "bs": "Stvari nisu automatski \"es\"; Tisch je muškog roda → er."
+      }
+    },
+    {
+      "wrong": "Die Tür? Es ist offen.",
+      "right": "Die Tür? Sie ist offen.",
+      "explanation": {
+        "en": "Tür is feminine → sie.",
+        "tr": "Tür dişil → sie.",
+        "bs": "Tür je ženskog roda → sie (iako su \"vrata\" u bosanskom množina)."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Das Fenster ist groß. → … ist groß.",
+        "tr": "Das Fenster ist groß. → … ist groß.",
+        "bs": "Das Fenster ist groß. → … ist groß."
+      },
+      "options": [
+        "Es",
+        "Er",
+        "Sie"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Wie ist die Wohnung? — ___ ist hell. Und der Balkon? — ___ ist klein.",
+      "blanks": [
+        {
+          "answers": [
+            "Sie"
+          ],
+          "options": [
+            "Er",
+            "Sie",
+            "Es"
+          ]
+        },
+        {
+          "answers": [
+            "Er"
+          ],
+          "options": [
+            "Er",
+            "Sie",
+            "Es"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "What is the apartment like? — It is bright. And the balcony? — It is small.",
+        "tr": "Daire nasıl? — Aydınlık. Ya balkon? — Küçük.",
+        "bs": "Kakav je stan? — Svijetao je. A balkon? — Mali je."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "der Stuhl",
+          "right": "er"
+        },
+        {
+          "left": "die Tasche",
+          "right": "sie"
+        },
+        {
+          "left": "das Buch",
+          "right": "es"
+        },
+        {
+          "left": "die Stühle",
+          "right": "sie (Plural)"
+        }
+      ]
+    }
+  ],
+  "related": [
+    "de-g-noun-gender",
+    "de-g-personal-pronouns"
+  ]
+}

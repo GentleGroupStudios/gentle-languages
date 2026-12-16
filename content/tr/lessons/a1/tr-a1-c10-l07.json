@@ -1,0 +1,223 @@
+{
+  "id": "tr-a1-c10-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: describe what is happening right now – at home, in the street, in the park.",
+    "de": "Sprechen: Beschreibe, was gerade passiert – zu Hause, auf der Straße, im Park.",
+    "bs": "Govor: opiši šta se trenutno dešava – kod kuće, na ulici, u parku."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-yurumek",
+      "t": "yürümek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "yürüyorum"
+      },
+      "translations": {
+        "en": [
+          "to walk"
+        ],
+        "de": [
+          "gehen (zu Fuß)",
+          "spazieren"
+        ],
+        "bs": [
+          "hodati",
+          "šetati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-pisirmek",
+      "t": "pişirmek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "pişiriyorum"
+      },
+      "translations": {
+        "en": [
+          "to cook"
+        ],
+        "de": [
+          "kochen"
+        ],
+        "bs": [
+          "kuhati",
+          "spremati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-temizlemek",
+      "t": "temizlemek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "temizliyorum"
+      },
+      "translations": {
+        "en": [
+          "to clean"
+        ],
+        "de": [
+          "putzen",
+          "sauber machen"
+        ],
+        "bs": [
+          "čistiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-su-an",
+    "tr-v-simdi",
+    "tr-v-park",
+    "tr-v-bahce",
+    "tr-v-mutfak",
+    "tr-v-oynamak"
+  ],
+  "sentences": [
+    {
+      "t": "Şu an parkta yürüyorum.",
+      "translations": {
+        "en": [
+          "I am walking in the park right now.",
+          "I'm walking in the park right now."
+        ],
+        "de": [
+          "Ich gehe gerade im Park spazieren."
+        ],
+        "bs": [
+          "Trenutno šetam parkom."
+        ]
+      },
+      "focus": "yürüyorum"
+    },
+    {
+      "t": "Babam mutfakta yemek pişiriyor.",
+      "translations": {
+        "en": [
+          "My father is cooking in the kitchen."
+        ],
+        "de": [
+          "Mein Vater kocht in der Küche."
+        ],
+        "bs": [
+          "Otac kuha u kuhinji."
+        ]
+      },
+      "focus": "pişiriyor"
+    },
+    {
+      "t": "Annem evi temizliyor.",
+      "translations": {
+        "en": [
+          "My mother is cleaning the house."
+        ],
+        "de": [
+          "Meine Mutter putzt das Haus."
+        ],
+        "bs": [
+          "Majka čisti kuću."
+        ]
+      },
+      "focus": "temizliyor"
+    },
+    {
+      "t": "Ne oluyor?",
+      "translations": {
+        "en": [
+          "What is happening?",
+          "What's going on?",
+          "What's happening?"
+        ],
+        "de": [
+          "Was ist los?",
+          "Was passiert?"
+        ],
+        "bs": [
+          "Šta se dešava?"
+        ]
+      },
+      "focus": "oluyor"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": "Şu an evinizde kim var? Ne yapıyorlar?",
+      "modelAnswer": "Annem mutfakta yemek pişiriyor. Babam televizyon izliyor. Kardeşim ödev yapıyor. Ben Türkçe öğreniyorum.",
+      "hint": {
+        "en": "Say 3–4 sentences with -Iyor.",
+        "de": "Sag 3–4 Sätze mit -Iyor.",
+        "bs": "Reci 3–4 rečenice s -Iyor."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Bugün çalışıyor musun?",
+      "modelAnswer": "Hayır, bugün çalışmıyorum. Evdeyim, kitap okuyorum."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Şu an ne yapıyorsun? Hiçbir şey yapmıyorum."
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Parkta çocuklar (oynamak) ___ . Bir adam (koşmak) ___ . Ben (yürümek) ___ .",
+      "blanks": [
+        {
+          "answers": [
+            "oynuyor",
+            "oynuyorlar"
+          ],
+          "options": [
+            "oynuyor",
+            "oynamak",
+            "oynuyorum"
+          ]
+        },
+        {
+          "answers": [
+            "koşuyor"
+          ],
+          "options": [
+            "koşuyor",
+            "koşuyorum",
+            "koşmak"
+          ]
+        },
+        {
+          "answers": [
+            "yürüyorum"
+          ],
+          "options": [
+            "yürüyorum",
+            "yürüyor",
+            "yürümek"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: I am not cooking, I am cleaning.",
+        "de": "Übersetze: Ich koche nicht, ich putze.",
+        "bs": "Prevedi: Ne kuham, čistim."
+      },
+      "answers": [
+        "Yemek pişirmiyorum, temizlik yapıyorum.",
+        "Yemek pişirmiyorum, temizliyorum.",
+        "Pişirmiyorum, temizliyorum."
+      ]
+    }
+  ]
+}

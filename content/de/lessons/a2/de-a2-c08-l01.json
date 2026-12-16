@@ -1,0 +1,231 @@
+{
+  "id": "de-a2-c08-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Adjectives for comparing size, price, speed and quality — many of them come in opposite pairs.",
+    "tr": "Boyut, fiyat, hız ve kaliteyi karşılaştırmak için sıfatlar — çoğu zıt çiftler hâlinde gelir.",
+    "bs": "Pridjevi za poređenje veličine, cijene, brzine i kvaliteta — mnogi dolaze u suprotnim parovima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-leicht",
+      "t": "leicht",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "light",
+          "easy"
+        ],
+        "tr": [
+          "hafif",
+          "kolay"
+        ],
+        "bs": [
+          "lagan",
+          "lak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-schwer",
+      "t": "schwer",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "heavy",
+          "difficult"
+        ],
+        "tr": [
+          "ağır",
+          "zor"
+        ],
+        "bs": [
+          "težak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-leise",
+      "t": "leise",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "quiet"
+        ],
+        "tr": [
+          "sessiz",
+          "alçak sesli"
+        ],
+        "bs": [
+          "tih"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gross",
+    "de-v-klein",
+    "de-v-teuer",
+    "de-v-billig",
+    "de-v-alt",
+    "de-v-neu",
+    "de-v-schnell",
+    "de-v-langsam",
+    "de-v-laut",
+    "de-v-modern",
+    "de-v-praktisch"
+  ],
+  "sentences": [
+    {
+      "t": "Der ICE ist sehr schnell, der Regionalzug ist langsam.",
+      "translations": {
+        "en": [
+          "The ICE is very fast, the regional train is slow."
+        ],
+        "tr": [
+          "ICE çok hızlı, bölgesel tren yavaş."
+        ],
+        "bs": [
+          "ICE je jako brz, regionalni voz je spor."
+        ]
+      },
+      "focus": "schnell"
+    },
+    {
+      "t": "Der Koffer ist zu schwer.",
+      "translations": {
+        "en": [
+          "The suitcase is too heavy."
+        ],
+        "tr": [
+          "Bavul çok ağır."
+        ],
+        "bs": [
+          "Kofer je pretežak."
+        ]
+      },
+      "focus": "schwer"
+    },
+    {
+      "t": "Deutsch ist nicht leicht, aber es macht Spaß.",
+      "translations": {
+        "en": [
+          "German isn't easy, but it's fun."
+        ],
+        "tr": [
+          "Almanca kolay değil ama eğlenceli."
+        ],
+        "bs": [
+          "Njemački nije lak, ali je zabavan."
+        ]
+      },
+      "focus": "leicht"
+    },
+    {
+      "t": "Unsere Straße ist leider sehr laut.",
+      "translations": {
+        "en": [
+          "Unfortunately our street is very noisy."
+        ],
+        "tr": [
+          "Sokağımız maalesef çok gürültülü."
+        ],
+        "bs": [
+          "Naša ulica je nažalost jako bučna."
+        ]
+      },
+      "focus": "laut"
+    },
+    {
+      "t": "Ein kleines Auto ist in der Stadt praktisch.",
+      "translations": {
+        "en": [
+          "A small car is practical in the city."
+        ],
+        "tr": [
+          "Şehirde küçük bir araba kullanışlıdır."
+        ],
+        "bs": [
+          "Mali auto je praktičan u gradu."
+        ]
+      },
+      "focus": "praktisch"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "schnell",
+          "right": "langsam"
+        },
+        {
+          "left": "leicht",
+          "right": "schwer"
+        },
+        {
+          "left": "laut",
+          "right": "leise"
+        },
+        {
+          "left": "teuer",
+          "right": "billig"
+        },
+        {
+          "left": "alt",
+          "right": "modern"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of \"laut\" is …",
+        "tr": "\"laut\" sözcüğünün zıttı …",
+        "bs": "Suprotno od \"laut\" je …"
+      },
+      "options": [
+        "leise",
+        "langsam",
+        "leicht"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Mein Rucksack ist ___, aber mein Koffer ist sehr ___.",
+      "blanks": [
+        {
+          "answers": [
+            "leicht"
+          ],
+          "options": [
+            "leicht",
+            "schwer",
+            "laut"
+          ]
+        },
+        {
+          "answers": [
+            "schwer"
+          ],
+          "options": [
+            "leicht",
+            "schwer",
+            "leise"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "My backpack is light, but my suitcase is very heavy.",
+        "tr": "Sırt çantam hafif ama bavulum çok ağır.",
+        "bs": "Moj ranac je lagan, ali moj kofer je jako težak."
+      }
+    }
+  ]
+}

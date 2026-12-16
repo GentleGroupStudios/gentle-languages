@@ -1,0 +1,326 @@
+{
+  "id": "de-a1-c10-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a conversation at the supermarket checkout.",
+    "tr": "Süpermarket kasasında geçen bir konuşmayı dinleyin.",
+    "bs": "Slušajte razgovor na kasi u supermarketu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kasse",
+      "t": "Kasse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kassen",
+      "translations": {
+        "en": [
+          "checkout",
+          "till",
+          "cash register"
+        ],
+        "tr": [
+          "kasa"
+        ],
+        "bs": [
+          "kasa"
+        ]
+      }
+    },
+    {
+      "id": "de-v-karte",
+      "t": "Karte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Karten",
+      "translations": {
+        "en": [
+          "card"
+        ],
+        "tr": [
+          "kart"
+        ],
+        "bs": [
+          "kartica",
+          "karta"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bar",
+      "t": "bar",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "in cash",
+          "cash"
+        ],
+        "tr": [
+          "nakit",
+          "peşin"
+        ],
+        "bs": [
+          "u gotovini",
+          "gotovinom"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kassenbon",
+      "t": "Kassenbon",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Kassenbons",
+      "translations": {
+        "en": [
+          "receipt"
+        ],
+        "tr": [
+          "fiş"
+        ],
+        "bs": [
+          "račun",
+          "fiskalni račun"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zusammen-total",
+      "t": "zusammen",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "altogether",
+          "in total"
+        ],
+        "tr": [
+          "toplam",
+          "hepsi"
+        ],
+        "bs": [
+          "ukupno",
+          "sve zajedno"
+        ]
+      },
+      "notes": {
+        "en": "Das macht zusammen … = That comes to …",
+        "tr": "Das macht zusammen … = Toplam …",
+        "bs": "Das macht zusammen … = Ukupno …"
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-kosten",
+    "de-v-euro",
+    "de-v-cent",
+    "de-v-tuete"
+  ],
+  "sentences": [
+    {
+      "t": "Das macht zusammen elf Euro vierzig.",
+      "translations": {
+        "en": [
+          "That comes to eleven euros forty.",
+          "That's eleven forty altogether."
+        ],
+        "tr": [
+          "Toplam on bir euro kırk sent."
+        ],
+        "bs": [
+          "Ukupno je jedanaest eura i četrdeset centi."
+        ]
+      },
+      "focus": "zusammen"
+    },
+    {
+      "t": "Zahlen Sie bar oder mit Karte?",
+      "translations": {
+        "en": [
+          "Are you paying cash or by card?"
+        ],
+        "tr": [
+          "Nakit mi ödüyorsunuz, kartla mı?"
+        ],
+        "bs": [
+          "Plaćate li gotovinom ili karticom?"
+        ]
+      },
+      "focus": "bar",
+      "register": "formal"
+    },
+    {
+      "t": "Möchten Sie den Kassenbon?",
+      "translations": {
+        "en": [
+          "Would you like the receipt?"
+        ],
+        "tr": [
+          "Fişi ister misiniz?"
+        ],
+        "bs": [
+          "Želite li račun?"
+        ]
+      },
+      "focus": "Kassenbon",
+      "register": "formal"
+    },
+    {
+      "t": "An der Kasse ist eine Schlange.",
+      "translations": {
+        "en": [
+          "There is a queue at the checkout.",
+          "There's a line at the register."
+        ],
+        "tr": [
+          "Kasada kuyruk var."
+        ],
+        "bs": [
+          "Na kasi je red."
+        ]
+      },
+      "focus": "Kasse"
+    },
+    {
+      "t": "Die Karte geht leider nicht.",
+      "translations": {
+        "en": [
+          "The card doesn't work, unfortunately."
+        ],
+        "tr": [
+          "Maalesef kart çalışmıyor.",
+          "Kart geçmiyor maalesef."
+        ],
+        "bs": [
+          "Kartica nažalost ne radi."
+        ]
+      },
+      "focus": "Karte"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the checkout",
+      "tr": "Kasada",
+      "bs": "Na kasi"
+    },
+    "context": {
+      "en": "Tom pays for his shopping in a supermarket in Berlin.",
+      "tr": "Tom Berlin'de bir süpermarkette alışverişinin parasını ödüyor.",
+      "bs": "Tom plaća kupovinu u supermarketu u Berlinu."
+    },
+    "lines": [
+      {
+        "speaker": "Kassierer",
+        "t": "Hallo! Brauchen Sie eine Tüte?",
+        "translations": {
+          "en": "Hello! Do you need a bag?",
+          "tr": "Merhaba! Poşet ister misiniz?",
+          "bs": "Zdravo! Treba li vam kesa?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Ja, eine Tüte, bitte.",
+        "translations": {
+          "en": "Yes, one bag, please.",
+          "tr": "Evet, bir poşet lütfen.",
+          "bs": "Da, jednu kesu, molim."
+        }
+      },
+      {
+        "speaker": "Kassierer",
+        "t": "Gut. Das macht zusammen vierzehn Euro sechzig.",
+        "translations": {
+          "en": "OK. That comes to fourteen euros sixty.",
+          "tr": "Tamam. Toplam on dört euro altmış.",
+          "bs": "Dobro. Ukupno je četrnaest eura i šezdeset centi."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Kann ich mit Karte zahlen?",
+        "translations": {
+          "en": "Can I pay by card?",
+          "tr": "Kartla ödeyebilir miyim?",
+          "bs": "Mogu li platiti karticom?"
+        }
+      },
+      {
+        "speaker": "Kassierer",
+        "t": "Ja, natürlich. … Möchten Sie den Kassenbon?",
+        "translations": {
+          "en": "Yes, of course. … Would you like the receipt?",
+          "tr": "Evet, tabii. … Fişi ister misiniz?",
+          "bs": "Da, naravno. … Želite li račun?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Nein danke. Schönen Tag noch!",
+        "translations": {
+          "en": "No thanks. Have a nice day!",
+          "tr": "Hayır teşekkürler. İyi günler!",
+          "bs": "Ne, hvala. Ugodan dan!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much does Tom pay?",
+        "tr": "Tom ne kadar ödüyor?",
+        "bs": "Koliko Tom plaća?"
+      },
+      "options": [
+        "14,60 €",
+        "40,60 €",
+        "14,16 €"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How does Tom pay?",
+        "tr": "Tom nasıl ödüyor?",
+        "bs": "Kako Tom plaća?"
+      },
+      "options": [
+        {
+          "en": "by card",
+          "tr": "kartla",
+          "bs": "karticom"
+        },
+        {
+          "en": "in cash",
+          "tr": "nakit",
+          "bs": "gotovinom"
+        },
+        {
+          "en": "he does not pay",
+          "tr": "ödemiyor",
+          "bs": "ne plaća"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the sentence.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "Kann ich mit Karte zahlen?"
+      ],
+      "audioText": "Kann ich mit Karte zahlen?"
+    }
+  ]
+}

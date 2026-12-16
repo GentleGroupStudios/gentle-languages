@@ -1,0 +1,251 @@
+{
+  "id": "de-a2-c11-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a timetable and a message from a transport app.",
+    "tr": "Bir tarifeyi ve bir ulaşım uygulamasından gelen mesajı okuyun.",
+    "bs": "Pročitajte red vožnje i poruku iz aplikacije za prevoz."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-anschluss",
+      "t": "Anschluss",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Anschlüsse",
+      "translations": {
+        "en": [
+          "connection (train)"
+        ],
+        "tr": [
+          "aktarma",
+          "bağlantı"
+        ],
+        "bs": [
+          "veza",
+          "presjedanje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-direkt",
+      "t": "direkt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "direct"
+        ],
+        "tr": [
+          "aktarmasız",
+          "direkt"
+        ],
+        "bs": [
+          "direktan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-fahrplan",
+    "de-v-verspaetung",
+    "de-v-zug",
+    "de-v-gleis",
+    "de-v-umsteigen",
+    "de-v-abfahrt",
+    "de-v-ankunft"
+  ],
+  "sentences": [
+    {
+      "t": "Der Zug nach Hamburg fährt heute von Gleis 7 ab.",
+      "translations": {
+        "en": [
+          "The train to Hamburg leaves from platform 7 today."
+        ],
+        "tr": [
+          "Hamburg treni bugün 7. perondan kalkıyor."
+        ],
+        "bs": [
+          "Voz za Hamburg danas polazi s perona 7."
+        ]
+      },
+      "focus": "Gleis"
+    },
+    {
+      "t": "In Hannover müssen Sie umsteigen.",
+      "translations": {
+        "en": [
+          "You have to change in Hanover."
+        ],
+        "tr": [
+          "Hannover'de aktarma yapmanız gerekiyor."
+        ],
+        "bs": [
+          "U Hannoveru morate presjesti."
+        ]
+      },
+      "focus": "umsteigen",
+      "register": "formal"
+    },
+    {
+      "t": "Gibt es auch eine direkte Verbindung?",
+      "translations": {
+        "en": [
+          "Is there a direct connection too?"
+        ],
+        "tr": [
+          "Aktarmasız bir bağlantı da var mı?"
+        ],
+        "bs": [
+          "Ima li i direktna veza?"
+        ]
+      },
+      "focus": "direkte"
+    },
+    {
+      "t": "Wegen der Verspätung habe ich meinen Anschluss verpasst.",
+      "translations": {
+        "en": [
+          "Because of the delay I missed my connection."
+        ],
+        "tr": [
+          "Gecikme yüzünden aktarmamı kaçırdım."
+        ],
+        "bs": [
+          "Zbog kašnjenja sam propustio vezu.",
+          "Zbog kašnjenja sam propustila vezu."
+        ]
+      },
+      "focus": "Anschluss"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "A timetable and an app",
+      "tr": "Bir tarife ve bir uygulama",
+      "bs": "Red vožnje i aplikacija"
+    },
+    "genre": "message",
+    "text": "Ihre Verbindung: Köln Hbf → München Hbf, Freitag, 14.03.\nAbfahrt 08:18, Gleis 4 – ICE 515\nUmstieg in Frankfurt (Main) Hbf: Ankunft 09:22, Gleis 7 → Abfahrt 09:50, Gleis 9 – ICE 627\nAnkunft München Hbf 13:05\nDauer: 4 Std. 47 Min., 1 Umstieg\n\n!! Aktuelle Information: ICE 515 hat ca. 15 Minuten Verspätung. Ihr Anschluss in Frankfurt ist nicht gefährdet. Alternative: ICE 525 um 08:54 ab Köln, direkt nach München, Ankunft 13:31.",
+    "translation": {
+      "en": "Your connection: Cologne Central Station → Munich Central Station, Friday 14 March.\nDeparture 08:18, platform 4 – ICE 515\nChange in Frankfurt (Main) Central Station: arrival 09:22, platform 7 → departure 09:50, platform 9 – ICE 627\nArrival Munich Central Station 13:05\nDuration: 4 hrs 47 mins, 1 change\n\n!! Current information: ICE 515 is about 15 minutes late. Your connection in Frankfurt is not at risk. Alternative: ICE 525 at 08:54 from Cologne, direct to Munich, arrival 13:31.",
+      "tr": "Bağlantınız: Köln Merkez → Münih Merkez, Cuma, 14 Mart.\nKalkış 08:18, peron 4 – ICE 515\nFrankfurt (Main) Merkez'de aktarma: varış 09:22, peron 7 → kalkış 09:50, peron 9 – ICE 627\nMünih Merkez'e varış 13:05\nSüre: 4 sa. 47 dk., 1 aktarma\n\n!! Güncel bilgi: ICE 515 yaklaşık 15 dakika rötarlı. Frankfurt'taki aktarmanız tehlikede değil. Alternatif: Köln'den 08:54'te ICE 525, Münih'e aktarmasız, varış 13:31.",
+      "bs": "Vaša veza: Köln glavna stanica → München glavna stanica, petak, 14. 3.\nPolazak 08:18, peron 4 – ICE 515\nPresjedanje u Frankfurtu (Main) glavna stanica: dolazak 09:22, peron 7 → polazak 09:50, peron 9 – ICE 627\nDolazak u München glavna stanica 13:05\nTrajanje: 4 h 47 min, 1 presjedanje\n\n!! Aktuelna informacija: ICE 515 kasni oko 15 minuta. Vaša veza u Frankfurtu nije ugrožena. Alternativa: ICE 525 u 08:54 iz Kölna, direktno za München, dolazak 13:31."
+    },
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Where do you change trains?",
+          "tr": "Nerede aktarma yapılıyor?",
+          "bs": "Gdje se presjeda?"
+        },
+        "options": [
+          {
+            "en": "in Frankfurt",
+            "tr": "Frankfurt'ta",
+            "bs": "u Frankfurtu"
+          },
+          {
+            "en": "in Hanover",
+            "tr": "Hannover'de",
+            "bs": "u Hannoveru"
+          },
+          {
+            "en": "nowhere",
+            "tr": "hiçbir yerde",
+            "bs": "nigdje"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Because of the delay you will miss the connection in Frankfurt.",
+          "tr": "Gecikme yüzünden Frankfurt'taki aktarma kaçırılacak.",
+          "bs": "Zbog kašnjenja propustit ćete vezu u Frankfurtu."
+        },
+        "options": [
+          {
+            "en": "true",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What is special about ICE 525?",
+          "tr": "ICE 525'in özelliği ne?",
+          "bs": "Šta je posebno kod ICE 525?"
+        },
+        "options": [
+          {
+            "en": "It goes direct to Munich.",
+            "tr": "Münih'e aktarmasız gidiyor.",
+            "bs": "Ide direktno za München."
+          },
+          {
+            "en": "It is faster.",
+            "tr": "Daha hızlı.",
+            "bs": "Brži je."
+          },
+          {
+            "en": "It is cheaper.",
+            "tr": "Daha ucuz.",
+            "bs": "Jeftiniji je."
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Abfahrt",
+          "right": {
+            "en": "departure",
+            "tr": "kalkış",
+            "bs": "polazak"
+          }
+        },
+        {
+          "left": "die Ankunft",
+          "right": {
+            "en": "arrival",
+            "tr": "varış",
+            "bs": "dolazak"
+          }
+        },
+        {
+          "left": "das Gleis",
+          "right": {
+            "en": "platform",
+            "tr": "peron",
+            "bs": "peron"
+          }
+        },
+        {
+          "left": "umsteigen",
+          "right": {
+            "en": "to change trains",
+            "tr": "aktarma yapmak",
+            "bs": "presjesti"
+          }
+        }
+      ]
+    }
+  ]
+}

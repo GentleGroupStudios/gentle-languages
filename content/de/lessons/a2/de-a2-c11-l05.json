@@ -1,0 +1,270 @@
+{
+  "id": "de-a2-c11-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to station announcements: delays, platform changes and cancellations.",
+    "tr": "İstasyon anonslarını dinleyin: gecikmeler, peron değişiklikleri ve iptaller.",
+    "bs": "Slušajte obavještenja na stanici: kašnjenja, promjene perona i otkazivanja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gleiswechsel",
+      "t": "Gleiswechsel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Gleiswechsel",
+      "translations": {
+        "en": [
+          "platform change"
+        ],
+        "tr": [
+          "peron değişikliği"
+        ],
+        "bs": [
+          "promjena perona"
+        ]
+      }
+    },
+    {
+      "id": "de-v-stoerung",
+      "t": "Störung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Störungen",
+      "translations": {
+        "en": [
+          "fault",
+          "disruption"
+        ],
+        "tr": [
+          "arıza",
+          "aksaklık"
+        ],
+        "bs": [
+          "smetnja",
+          "kvar"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-verspaetung",
+    "de-v-gleis",
+    "de-v-in-time",
+    "de-v-anschluss",
+    "de-v-durchsage",
+    "de-v-ausfallen"
+  ],
+  "sentences": [
+    {
+      "t": "Achtung, eine Durchsage!",
+      "translations": {
+        "en": [
+          "Attention, an announcement!"
+        ],
+        "tr": [
+          "Dikkat, bir anons!"
+        ],
+        "bs": [
+          "Pažnja, obavještenje!"
+        ]
+      },
+      "focus": "Durchsage"
+    },
+    {
+      "t": "Der RE 10 fällt heute aus.",
+      "translations": {
+        "en": [
+          "The RE 10 is cancelled today."
+        ],
+        "tr": [
+          "RE 10 bugün iptal."
+        ],
+        "bs": [
+          "RE 10 danas ne vozi."
+        ]
+      },
+      "focus": "fällt"
+    },
+    {
+      "t": "Wegen einer Störung hat der Zug 20 Minuten Verspätung.",
+      "translations": {
+        "en": [
+          "Because of a fault the train is 20 minutes late."
+        ],
+        "tr": [
+          "Bir arıza nedeniyle tren 20 dakika rötarlı."
+        ],
+        "bs": [
+          "Zbog kvara voz kasni 20 minuta."
+        ]
+      },
+      "focus": "Störung"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The train is late",
+      "tr": "Tren rötarlı",
+      "bs": "Voz kasni"
+    },
+    "context": {
+      "en": "Köln Hauptbahnhof, Monday morning.",
+      "tr": "Köln Merkez İstasyonu, pazartesi sabahı.",
+      "bs": "Glavna stanica u Kölnu, ponedjeljak ujutro."
+    },
+    "lines": [
+      {
+        "speaker": "Durchsage",
+        "t": "Achtung an Gleis 3: Der ICE 724 nach Berlin hat heute circa 25 Minuten Verspätung. Grund dafür ist eine Störung am Zug.",
+        "translations": {
+          "en": "Attention on platform 3: ICE 724 to Berlin is about 25 minutes late today. The reason is a fault on the train.",
+          "tr": "3. perona dikkat: Berlin'e giden ICE 724 bugün yaklaşık 25 dakika rötarlı. Bunun sebebi trendeki bir arıza.",
+          "bs": "Pažnja na peronu 3: ICE 724 za Berlin danas kasni oko 25 minuta. Razlog je kvar na vozu."
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Oh nein, 25 Minuten! Dann verpasse ich in Hannover meinen Anschluss.",
+        "translations": {
+          "en": "Oh no, 25 minutes! Then I'll miss my connection in Hanover.",
+          "tr": "Olamaz, 25 dakika! O zaman Hannover'de aktarmamı kaçıracağım.",
+          "bs": "O ne, 25 minuta! Onda ću u Hannoveru propustiti vezu."
+        }
+      },
+      {
+        "speaker": "Durchsage",
+        "t": "Information zum RE 2 nach Münster: Der Zug fährt heute ausnahmsweise von Gleis 8. Ich wiederhole: Gleiswechsel, RE 2 heute von Gleis 8.",
+        "translations": {
+          "en": "Information on the RE 2 to Münster: today the train exceptionally leaves from platform 8. I repeat: platform change, RE 2 today from platform 8.",
+          "tr": "Münster'e giden RE 2 hakkında bilgi: tren bugün istisnai olarak 8. perondan kalkıyor. Tekrarlıyorum: peron değişikliği, RE 2 bugün 8. perondan.",
+          "bs": "Informacija o RE 2 za Münster: voz danas izuzetno polazi s perona 8. Ponavljam: promjena perona, RE 2 danas s perona 8."
+        }
+      },
+      {
+        "speaker": "Herr",
+        "t": "Entschuldigung, haben Sie verstanden, was mit dem ICE nach Berlin ist?",
+        "translations": {
+          "en": "Excuse me, did you understand what's happening with the ICE to Berlin?",
+          "tr": "Affedersiniz, Berlin'e giden ICE'nin durumunu anladınız mı?",
+          "bs": "Izvinite, jeste li razumjeli šta je s ICE-om za Berlin?"
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Ja, er hat 25 Minuten Verspätung, wegen einer Störung.",
+        "translations": {
+          "en": "Yes, it's 25 minutes late because of a fault.",
+          "tr": "Evet, bir arıza yüzünden 25 dakika rötarlı.",
+          "bs": "Da, kasni 25 minuta zbog kvara."
+        }
+      },
+      {
+        "speaker": "Durchsage",
+        "t": "Der RB 48 nach Wuppertal fällt heute leider aus. Bitte nutzen Sie die S-Bahn S8 in zehn Minuten von Gleis 5.",
+        "translations": {
+          "en": "Unfortunately the RB 48 to Wuppertal is cancelled today. Please use the S-Bahn S8 in ten minutes from platform 5.",
+          "tr": "Wuppertal'a giden RB 48 bugün maalesef iptal. Lütfen on dakika sonra 5. perondan kalkacak S8 S-Bahn'ı kullanın.",
+          "bs": "RB 48 za Wuppertal danas nažalost ne vozi. Molimo koristite S-Bahn S8 za deset minuta s perona 5."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why is the ICE to Berlin late?",
+        "tr": "Berlin'e giden ICE neden rötarlı?",
+        "bs": "Zašto ICE za Berlin kasni?"
+      },
+      "options": [
+        {
+          "en": "a fault on the train",
+          "tr": "trendeki bir arıza",
+          "bs": "kvar na vozu"
+        },
+        {
+          "en": "bad weather",
+          "tr": "kötü hava",
+          "bs": "loše vrijeme"
+        },
+        {
+          "en": "a strike",
+          "tr": "grev",
+          "bs": "štrajk"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "From which platform does the RE 2 leave today?",
+        "tr": "RE 2 bugün hangi perondan kalkıyor?",
+        "bs": "S kojeg perona danas polazi RE 2?"
+      },
+      "options": [
+        {
+          "en": "platform 8",
+          "tr": "8. peron",
+          "bs": "peron 8"
+        },
+        {
+          "en": "platform 3",
+          "tr": "3. peron",
+          "bs": "peron 3"
+        },
+        {
+          "en": "platform 5",
+          "tr": "5. peron",
+          "bs": "peron 5"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What should passengers to Wuppertal do?",
+        "tr": "Wuppertal yolcuları ne yapmalı?",
+        "bs": "Šta trebaju uraditi putnici za Wuppertal?"
+      },
+      "options": [
+        {
+          "en": "take the S8 from platform 5",
+          "tr": "5. perondan S8'e binmek",
+          "bs": "uzeti S8 s perona 5"
+        },
+        {
+          "en": "wait for the RB 48",
+          "tr": "RB 48'i beklemek",
+          "bs": "čekati RB 48"
+        },
+        {
+          "en": "take a taxi",
+          "tr": "taksiye binmek",
+          "bs": "uzeti taksi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the sentence.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "Der Zug fällt heute leider aus."
+      ],
+      "audioText": "Der Zug fällt heute leider aus."
+    }
+  ]
+}

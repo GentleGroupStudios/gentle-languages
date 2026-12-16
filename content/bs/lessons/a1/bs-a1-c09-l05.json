@@ -1,0 +1,422 @@
+{
+  "id": "bs-a1-c09-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "In the café: order drinks and something small, ask for the bill.",
+    "de": "Im Café: Getränke und eine Kleinigkeit bestellen, um die Rechnung bitten.",
+    "tr": "Kafede: içecek ve atıştırmalık sipariş edin, hesabı isteyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-kafic",
+      "t": "kafić",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kafići",
+      "translations": {
+        "en": [
+          "café",
+          "coffee bar"
+        ],
+        "de": [
+          "das Café",
+          "Café"
+        ],
+        "tr": [
+          "kafe"
+        ]
+      },
+      "notes": {
+        "en": "Kafana = traditional pub/restaurant; slastičarna = cake shop.",
+        "de": "kafana = traditionelles Lokal; slastičarna = Konditorei.",
+        "tr": "kafana = geleneksel lokanta; slastičarna = pastane."
+      }
+    },
+    {
+      "id": "bs-v-racun",
+      "t": "račun",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "računi",
+      "translations": {
+        "en": [
+          "bill",
+          "check",
+          "receipt"
+        ],
+        "de": [
+          "die Rechnung",
+          "Rechnung"
+        ],
+        "tr": [
+          "hesap",
+          "fiş"
+        ]
+      },
+      "example": {
+        "t": "Račun, molim.",
+        "translations": {
+          "en": "The bill, please.",
+          "de": "Die Rechnung, bitte.",
+          "tr": "Hesap, lütfen."
+        }
+      }
+    },
+    {
+      "id": "bs-v-kolac",
+      "t": "kolač",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kolači",
+      "translations": {
+        "en": [
+          "cake",
+          "pastry"
+        ],
+        "de": [
+          "der Kuchen",
+          "Kuchen"
+        ],
+        "tr": [
+          "pasta",
+          "kek",
+          "tatlı"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian sweets: baklava, tufahija, hurmašice, ružice.",
+        "de": "Bosnische Süßspeisen: baklava, tufahija …",
+        "tr": "Boşnak tatlıları: baklava, tufahija …"
+      }
+    },
+    {
+      "id": "bs-v-bez",
+      "t": "bez",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "without"
+        ],
+        "de": [
+          "ohne"
+        ],
+        "tr": [
+          "-sız",
+          "olmadan"
+        ]
+      },
+      "notes": {
+        "en": "With the genitive: bez šećera, bez mlijeka.",
+        "de": "Mit Genitiv.",
+        "tr": "Tamlayan hâliyle."
+      }
+    },
+    {
+      "id": "bs-v-sa",
+      "t": "sa",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "with"
+        ],
+        "de": [
+          "mit"
+        ],
+        "tr": [
+          "ile",
+          "-lı"
+        ]
+      },
+      "notes": {
+        "en": "Also s. With the instrumental: sa mlijekom (Ch. 16).",
+        "de": "Auch s. Mit Instrumental.",
+        "tr": "s de denir. Araç hâliyle."
+      }
+    },
+    {
+      "id": "bs-v-platiti",
+      "t": "platiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "platim",
+        "3pl": "plate",
+        "perfekat-m": "platio"
+      },
+      "translations": {
+        "en": [
+          "to pay"
+        ],
+        "de": [
+          "bezahlen"
+        ],
+        "tr": [
+          "ödemek"
+        ]
+      },
+      "example": {
+        "t": "Mogu li platiti karticom?",
+        "translations": {
+          "en": "Can I pay by card?",
+          "de": "Kann ich mit Karte zahlen?",
+          "tr": "Kartla ödeyebilir miyim?"
+        }
+      }
+    },
+    {
+      "id": "bs-v-nesto",
+      "t": "nešto",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "something"
+        ],
+        "de": [
+          "etwas"
+        ],
+        "tr": [
+          "bir şey"
+        ]
+      },
+      "example": {
+        "t": "Želite li nešto pojesti?",
+        "translations": {
+          "en": "Would you like something to eat?",
+          "de": "Möchten Sie etwas essen?",
+          "tr": "Bir şey yemek ister misiniz?"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-kahva",
+    "bs-v-caj",
+    "bs-v-sok",
+    "bs-v-voda",
+    "bs-v-zeljeti",
+    "bs-v-izvolite",
+    "bs-v-konobar",
+    "bs-v-molim",
+    "bs-v-hvala",
+    "bs-v-secer",
+    "bs-v-mlijeko"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "In the café",
+      "de": "Im Café",
+      "tr": "Kafede"
+    },
+    "context": {
+      "en": "Lejla and Tom sit down in a café on Ferhadija in Sarajevo.",
+      "de": "Lejla und Tom setzen sich in ein Café in der Ferhadija in Sarajevo.",
+      "tr": "Lejla ile Tom, Saraybosna’da Ferhadija’daki bir kafeye oturuyor."
+    },
+    "lines": [
+      {
+        "speaker": "Konobar",
+        "t": "Dobar dan! Izvolite, šta želite?",
+        "translations": {
+          "en": "Hello! What would you like?",
+          "de": "Guten Tag! Bitte, was möchten Sie?",
+          "tr": "İyi günler! Buyurun, ne arzu edersiniz?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Ja ću jednu bosansku kahvu, molim.",
+        "translations": {
+          "en": "I’ll have a Bosnian coffee, please.",
+          "de": "Ich nehme einen bosnischen Kaffee, bitte.",
+          "tr": "Bir Boşnak kahvesi alayım, lütfen."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "A ja čaj sa limunom. Imate li nešto slatko?",
+        "translations": {
+          "en": "And I’ll have tea with lemon. Do you have anything sweet?",
+          "de": "Und ich einen Tee mit Zitrone. Haben Sie etwas Süßes?",
+          "tr": "Ben de limonlu çay. Tatlı bir şeyiniz var mı?"
+        }
+      },
+      {
+        "speaker": "Konobar",
+        "t": "Imamo baklavu i tufahiju.",
+        "translations": {
+          "en": "We have baklava and tufahija.",
+          "de": "Wir haben Baklava und Tufahija.",
+          "tr": "Baklava ve tufahija var."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Šta je tufahija?",
+        "translations": {
+          "en": "What is tufahija?",
+          "de": "Was ist Tufahija?",
+          "tr": "Tufahija nedir?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "To je jabuka sa orasima i šlagom. Jako je fina!",
+        "translations": {
+          "en": "It’s an apple with walnuts and whipped cream. It’s really delicious!",
+          "de": "Das ist ein Apfel mit Walnüssen und Sahne. Sehr lecker!",
+          "tr": "Cevizli ve kremalı bir elma tatlısı. Çok lezzetli!"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Onda jednu tufahiju, molim.",
+        "translations": {
+          "en": "Then one tufahija, please.",
+          "de": "Dann eine Tufahija, bitte.",
+          "tr": "O zaman bir tufahija, lütfen."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Račun, molim. Ja plaćam danas!",
+        "translations": {
+          "en": "The bill, please. I’m paying today!",
+          "de": "Die Rechnung, bitte. Heute zahle ich!",
+          "tr": "Hesap, lütfen. Bugün ben ödüyorum!"
+        }
+      }
+    ]
+  },
+  "culturalNote": {
+    "en": "“Ja ću …” (I’ll have …) is the most natural way to order. In Bosnia friends often argue about who pays — saying “Ja plaćam!” is a sign of hospitality.",
+    "de": "„Ja ću …“ ist die übliche Bestellform. Freunde streiten oft, wer zahlt – „Ja plaćam!“ ist eine Geste der Gastfreundschaft.",
+    "tr": "Sipariş vermenin en doğal yolu “Ja ću …”dur. Arkadaşlar kimin ödeyeceği konusunda sık sık tartışır; “Ja plaćam!” misafirperverlik göstergesidir."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Lejla order?",
+        "de": "Was bestellt Lejla?",
+        "tr": "Lejla ne sipariş ediyor?"
+      },
+      "options": [
+        {
+          "en": "Bosnian coffee",
+          "de": "bosnischen Kaffee",
+          "tr": "Boşnak kahvesi"
+        },
+        {
+          "en": "tea with lemon",
+          "de": "Tee mit Zitrone",
+          "tr": "limonlu çay"
+        },
+        {
+          "en": "baklava",
+          "de": "Baklava",
+          "tr": "baklava"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is tufahija?",
+        "de": "Was ist Tufahija?",
+        "tr": "Tufahija nedir?"
+      },
+      "options": [
+        {
+          "en": "an apple dessert with walnuts",
+          "de": "ein Apfeldessert mit Walnüssen",
+          "tr": "cevizli bir elma tatlısı"
+        },
+        {
+          "en": "a type of coffee",
+          "de": "eine Kaffeesorte",
+          "tr": "bir kahve türü"
+        },
+        {
+          "en": "a meat pie",
+          "de": "eine Fleischpita",
+          "tr": "etli börek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Who pays?",
+        "de": "Wer zahlt?",
+        "tr": "Kim ödüyor?"
+      },
+      "options": [
+        "Lejla",
+        "Tom",
+        {
+          "en": "the waiter",
+          "de": "der Kellner",
+          "tr": "garson"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are in a café in Mostar. Order a drink.",
+        "de": "Du bist in einem Café in Mostar. Bestell ein Getränk.",
+        "tr": "Mostar’da bir kafedesiniz. Bir içecek sipariş edin."
+      },
+      "turns": [
+        {
+          "speaker": "Konobarica",
+          "t": "Dobro veče! Šta želite?",
+          "translations": {
+            "en": "Good evening! What would you like?",
+            "de": "Guten Abend! Was möchten Sie?",
+            "tr": "İyi akşamlar! Ne arzu edersiniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Jednu limunadu, molim.",
+          "learner": true,
+          "options": [
+            "Jednu limunadu, molim.",
+            "Jedna limunada, hvala ti.",
+            "Limunadu sam."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Konobarica",
+          "t": "Želite li nešto slatko?",
+          "translations": {
+            "en": "Would you like something sweet?",
+            "de": "Möchten Sie etwas Süßes?",
+            "tr": "Tatlı bir şey ister misiniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Ne, hvala. Račun, molim.",
+          "learner": true,
+          "options": [
+            "Ne, hvala. Račun, molim.",
+            "Ne volim račun.",
+            "Da, račun je slatko."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

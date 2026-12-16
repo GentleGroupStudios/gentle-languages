@@ -1,0 +1,175 @@
+{
+  "id": "de-a2-c14-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Spelling names on the phone with the German spelling alphabet: A wie Anton, B wie Berta …",
+    "tr": "Telefonda Alman kodlama alfabesiyle isim kodlamak: A wie Anton, B wie Berta …",
+    "bs": "Sricanje imena na telefonu njemačkom slovnom abecedom: A wie Anton, B wie Berta …"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-umlaut",
+      "t": "Umlaut",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Umlaute",
+      "translations": {
+        "en": [
+          "umlaut (ä, ö, ü)"
+        ],
+        "tr": [
+          "umlaut (ä, ö, ü)"
+        ],
+        "bs": [
+          "umlaut (ä, ö, ü)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wie-spelling",
+      "t": "wie",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "as",
+          "like (A wie Anton)"
+        ],
+        "tr": [
+          "gibi (A wie Anton)"
+        ],
+        "bs": [
+          "kao (A wie Anton)"
+        ]
+      },
+      "notes": {
+        "en": "Used when spelling: \"A wie Anton\" = A as in Anton.",
+        "tr": "Kodlarken kullanılır: \"A wie Anton\" = Anton'daki A.",
+        "bs": "Koristi se pri sricanju: \"A wie Anton\" = A kao Anton."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-buchstabieren",
+    "de-v-buchstabe",
+    "de-v-koennten-sie-das-wiederholen",
+    "de-v-nachname"
+  ],
+  "sentences": [
+    {
+      "t": "Können Sie Ihren Nachnamen bitte buchstabieren?",
+      "translations": {
+        "en": [
+          "Can you spell your surname, please?"
+        ],
+        "tr": [
+          "Soyadınızı kodlayabilir misiniz lütfen?"
+        ],
+        "bs": [
+          "Možete li sricati svoje prezime?"
+        ]
+      },
+      "focus": "Nachnamen",
+      "register": "formal"
+    },
+    {
+      "t": "Yılmaz: Y wie Ypsilon, I ohne Punkt, L wie Ludwig, M wie Martha, A wie Anton, Z wie Zacharias.",
+      "translations": {
+        "en": [
+          "Yılmaz: Y as in Ypsilon, I without a dot, L as in Ludwig, M as in Martha, A as in Anton, Z as in Zacharias."
+        ],
+        "tr": [
+          "Yılmaz: Ypsilon'daki Y, noktasız I, Ludwig'deki L, Martha'daki M, Anton'daki A, Zacharias'taki Z."
+        ],
+        "bs": [
+          "Yılmaz: Y kao Ypsilon, I bez tačke, L kao Ludwig, M kao Martha, A kao Anton, Z kao Zacharias."
+        ]
+      },
+      "focus": "Ludwig"
+    },
+    {
+      "t": "Müller schreibt man mit Ü, also U mit zwei Punkten.",
+      "translations": {
+        "en": [
+          "Müller is spelt with Ü, i.e. U with two dots."
+        ],
+        "tr": [
+          "Müller Ü ile yazılır, yani iki noktalı U ile."
+        ],
+        "bs": [
+          "Müller se piše s Ü, dakle U s dvije tačke."
+        ]
+      },
+      "focus": "Ü"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "A",
+          "right": "Anton"
+        },
+        {
+          "left": "B",
+          "right": "Berta"
+        },
+        {
+          "left": "D",
+          "right": "Dora"
+        },
+        {
+          "left": "K",
+          "right": "Kaufmann"
+        },
+        {
+          "left": "S",
+          "right": "Samuel"
+        },
+        {
+          "left": "N",
+          "right": "Nordpol"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Listen. Which name is spelt?",
+        "tr": "Dinleyin. Hangi isim kodlanıyor?",
+        "bs": "Slušajte. Koje se ime srica?"
+      },
+      "options": [
+        "Kaya",
+        "Kara",
+        "Kayra"
+      ],
+      "correct": 0,
+      "audioText": "K wie Kaufmann, A wie Anton, Y wie Ypsilon, A wie Anton."
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "Hadžić: H wie Heinrich, A wie Anton, D wie Dora, Z mit Häkchen, I wie Ida, C mit Strich.",
+      "instruction": {
+        "en": "Spell the name aloud with the spelling alphabet. Then spell your own name.",
+        "tr": "İsmi kodlama alfabesiyle yüksek sesle kodlayın. Sonra kendi adınızı kodlayın.",
+        "bs": "Glasno sricajte ime slovnom abecedom. Zatim sricajte svoje ime."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Wie ist Ihr Nachname? Können Sie ihn bitte buchstabieren?",
+      "modelAnswer": "Mein Nachname ist Demir. D wie Dora, E wie Emil, M wie Martha, I wie Ida, R wie Richard.",
+      "instruction": {
+        "en": "Say and spell your surname with the spelling alphabet.",
+        "tr": "Soyadınızı söyleyin ve kodlama alfabesiyle kodlayın.",
+        "bs": "Recite i sricajte svoje prezime slovnom abecedom."
+      }
+    }
+  ]
+}

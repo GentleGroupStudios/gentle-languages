@@ -1,0 +1,300 @@
+{
+  "id": "bs-a1-c10-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "After numbers the noun changes: 1 marka, 2–4 marke, 5+ maraka. The same pattern works with godina and sat.",
+    "de": "Nach Zahlen ändert sich das Nomen: 1 marka, 2–4 marke, 5+ maraka. Dasselbe gilt für godina und sat.",
+    "tr": "Sayılardan sonra isim değişir: 1 marka, 2–4 marke, 5+ maraka. Aynı kural godina ve sat için de geçerlidir."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-evro",
+      "t": "evro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "evri",
+      "translations": {
+        "en": [
+          "euro"
+        ],
+        "de": [
+          "der Euro",
+          "Euro"
+        ],
+        "tr": [
+          "avro"
+        ]
+      },
+      "notes": {
+        "en": "Also euro. Pet eura / pet evra.",
+        "de": "Auch euro.",
+        "tr": "euro da denir."
+      }
+    },
+    {
+      "id": "bs-v-ukupno",
+      "t": "ukupno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "in total",
+          "altogether"
+        ],
+        "de": [
+          "insgesamt"
+        ],
+        "tr": [
+          "toplam"
+        ]
+      },
+      "example": {
+        "t": "To je ukupno deset maraka.",
+        "translations": {
+          "en": "That’s ten marks altogether.",
+          "de": "Das macht insgesamt zehn Mark.",
+          "tr": "Toplam on mark."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-marka",
+    "bs-v-fening",
+    "bs-v-godina",
+    "bs-v-jedan",
+    "bs-v-dva",
+    "bs-v-tri",
+    "bs-v-pet",
+    "bs-v-deset",
+    "bs-v-dvadeset"
+  ],
+  "sentences": [
+    {
+      "t": "To košta jednu marku.",
+      "translations": {
+        "en": [
+          "That costs one mark."
+        ],
+        "de": [
+          "Das kostet eine Mark."
+        ],
+        "tr": [
+          "Bu bir mark."
+        ]
+      },
+      "focus": "marku"
+    },
+    {
+      "t": "Banane koštaju tri marke.",
+      "translations": {
+        "en": [
+          "The bananas cost three marks."
+        ],
+        "de": [
+          "Die Bananen kosten drei Mark."
+        ],
+        "tr": [
+          "Muzlar üç mark."
+        ]
+      },
+      "focus": "marke"
+    },
+    {
+      "t": "Ukupno je dvanaest maraka.",
+      "translations": {
+        "en": [
+          "That’s twelve marks altogether.",
+          "That's twelve marks altogether."
+        ],
+        "de": [
+          "Insgesamt sind es zwölf Mark."
+        ],
+        "tr": [
+          "Toplam on iki mark."
+        ]
+      },
+      "focus": "maraka"
+    },
+    {
+      "t": "Imam dva brata i pet rođaka.",
+      "translations": {
+        "en": [
+          "I have two brothers and five cousins."
+        ],
+        "de": [
+          "Ich habe zwei Brüder und fünf Cousins."
+        ],
+        "tr": [
+          "İki erkek kardeşim ve beş kuzenim var."
+        ]
+      },
+      "focus": "rođaka"
+    },
+    {
+      "t": "Dvadeset jedna marka.",
+      "translations": {
+        "en": [
+          "Twenty-one marks."
+        ],
+        "de": [
+          "Einundzwanzig Mark."
+        ],
+        "tr": [
+          "Yirmi bir mark."
+        ]
+      },
+      "focus": "jedna marka",
+      "noOrder": true
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-numbers-genitive",
+    "summary": {
+      "en": "The last digit decides: 1 (also 21, 31…) → nominative singular (jedna marka); 2, 3, 4 (also 22–24…) → a special form = genitive singular (dvije marke, tri brata); 5–20 and 25–30 … → genitive plural (pet maraka, deset gradova). Masculine nouns: jedan grad, dva grada, pet gradova.",
+      "de": "Die letzte Ziffer entscheidet: 1 → Nominativ (jedna marka); 2–4 → Genitiv Singular (dvije marke, tri brata); 5–20 → Genitiv Plural (pet maraka).",
+      "tr": "Son rakam belirler: 1 → yalın (jedna marka); 2–4 → tekil tamlayan (dvije marke, tri brata); 5–20 → çoğul tamlayan (pet maraka)."
+    },
+    "examples": [
+      {
+        "t": "jedna marka, dvije marke, pet maraka",
+        "translations": {
+          "en": "one mark, two marks, five marks",
+          "de": "eine Mark, zwei Mark, fünf Mark",
+          "tr": "bir mark, iki mark, beş mark"
+        }
+      },
+      {
+        "t": "jedan grad, tri grada, šest gradova",
+        "translations": {
+          "en": "one town, three towns, six towns",
+          "de": "eine Stadt, drei Städte, sechs Städte",
+          "tr": "bir şehir, üç şehir, altı şehir"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "marka",
+          "items": [
+            "1",
+            "21",
+            "31"
+          ]
+        },
+        {
+          "label": "marke",
+          "items": [
+            "2",
+            "3",
+            "24"
+          ]
+        },
+        {
+          "label": "maraka",
+          "items": [
+            "5",
+            "11",
+            "20"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Which form after these numbers?",
+        "de": "Welche Form nach diesen Zahlen?",
+        "tr": "Bu sayılardan sonra hangi biçim?"
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "dvije ___, sedam ___, dvadeset jedna ___",
+      "translation": {
+        "en": "2 marks, 7 marks, 21 marks",
+        "de": "2 Mark, 7 Mark, 21 Mark",
+        "tr": "2 mark, 7 mark, 21 mark"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "marke"
+          ],
+          "options": [
+            "marka",
+            "marke",
+            "maraka"
+          ]
+        },
+        {
+          "answers": [
+            "maraka"
+          ],
+          "options": [
+            "marka",
+            "marke",
+            "maraka"
+          ]
+        },
+        {
+          "answers": [
+            "marka"
+          ],
+          "options": [
+            "marka",
+            "marke",
+            "maraka"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Imam tri ___. (brat)",
+        "de": "Imam tri ___. (brat)",
+        "tr": "Imam tri ___. (brat)"
+      },
+      "options": [
+        "brata",
+        "brat",
+        "braće"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "U grupi je dvanaest ___. (student)",
+        "de": "U grupi je dvanaest ___. (student)",
+        "tr": "U grupi je dvanaest ___. (student)"
+      },
+      "options": [
+        "studenata",
+        "studenti",
+        "studenta"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "How much? Write the number of marks.",
+        "de": "Wie viel? Schreib die Zahl.",
+        "tr": "Ne kadar? Mark sayısını yazın."
+      },
+      "answers": [
+        "14",
+        "14 KM"
+      ],
+      "audioText": "Ukupno je četrnaest maraka."
+    }
+  ]
+}

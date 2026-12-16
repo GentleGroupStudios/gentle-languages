@@ -1,0 +1,222 @@
+{
+  "id": "de-a1-c01-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: greetings, goodbyes, sein and spelling.",
+    "tr": "Tekrar: selamlaşma, vedalaşma, sein ve harf harf söyleme.",
+    "bs": "Ponavljanje: pozdravi, oproštaji, sein i sricanje."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-hallo",
+    "de-v-guten-morgen",
+    "de-v-guten-tag",
+    "de-v-guten-abend",
+    "de-v-tschuess",
+    "de-v-auf-wiedersehen",
+    "de-v-gute-nacht",
+    "de-v-bis-morgen",
+    "de-v-sein",
+    "de-v-wie-gehts",
+    "de-v-danke",
+    "de-v-buchstabieren",
+    "de-v-wie-bitte",
+    "de-v-nachname"
+  ],
+  "sentences": [
+    {
+      "t": "Guten Morgen! Wie geht es Ihnen?",
+      "translations": {
+        "en": [
+          "Good morning! How are you?"
+        ],
+        "tr": [
+          "Günaydın! Nasılsınız?"
+        ],
+        "bs": [
+          "Dobro jutro! Kako ste?"
+        ]
+      },
+      "focus": "Ihnen",
+      "register": "formal"
+    },
+    {
+      "t": "Ich bin Emre und das ist Amra.",
+      "translations": {
+        "en": [
+          "I am Emre and this is Amra.",
+          "I'm Emre and this is Amra."
+        ],
+        "tr": [
+          "Ben Emre, bu da Amra.",
+          "Ben Emre'yim, bu da Amra."
+        ],
+        "bs": [
+          "Ja sam Emre, a ovo je Amra."
+        ]
+      },
+      "focus": "das ist"
+    },
+    {
+      "t": "Wir sind sehr müde. Gute Nacht!",
+      "translations": {
+        "en": [
+          "We are very tired. Good night!",
+          "We're very tired. Good night!"
+        ],
+        "tr": [
+          "Çok yorgunuz. İyi geceler!"
+        ],
+        "bs": [
+          "Jako smo umorni. Laku noć!"
+        ]
+      },
+      "focus": "sind"
+    },
+    {
+      "t": "Tschüss, bis später!",
+      "translations": {
+        "en": [
+          "Bye, see you later!"
+        ],
+        "tr": [
+          "Hoşça kal, sonra görüşürüz!",
+          "Görüşürüz!"
+        ],
+        "bs": [
+          "Ćao, vidimo se kasnije!"
+        ]
+      },
+      "focus": "bis später"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Hallo! Ich ___ Tom. Und wer ___ du? — Ich ___ Lena. Wir ___ im Deutschkurs.",
+      "blanks": [
+        {
+          "answers": [
+            "bin"
+          ]
+        },
+        {
+          "answers": [
+            "bist"
+          ]
+        },
+        {
+          "answers": [
+            "bin"
+          ]
+        },
+        {
+          "answers": [
+            "sind"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Hi! I am Tom. And who are you? — I am Lena. We are in the German course.",
+        "tr": "Selam! Ben Tom. Sen kimsin? — Ben Lena. Almanca kursundayız.",
+        "bs": "Zdravo! Ja sam Tom. A ko si ti? — Ja sam Lena. Na kursu njemačkog smo."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Your colleague says: \"Schönen Feierabend!\" (have a nice evening after work). You answer:",
+        "tr": "İş arkadaşınız \"Schönen Feierabend!\" (iş sonrası iyi akşamlar) diyor. Cevabınız:",
+        "bs": "Kolega kaže: \"Schönen Feierabend!\" (ugodno veče poslije posla). Vi odgovarate:"
+      },
+      "options": [
+        "Danke, gleichfalls! Tschüss!",
+        "Guten Morgen!",
+        "Wie bitte? Wie schreibt man das?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "formal",
+            "tr": "resmî",
+            "bs": "formalno"
+          },
+          "items": [
+            "Auf Wiedersehen",
+            "Wie geht es Ihnen?",
+            "Guten Tag"
+          ]
+        },
+        {
+          "label": {
+            "en": "informal",
+            "tr": "samimi",
+            "bs": "neformalno"
+          },
+          "items": [
+            "Tschüss",
+            "Wie geht's?",
+            "Hallo"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Können",
+        "Sie",
+        "das",
+        "bitte",
+        "buchstabieren"
+      ],
+      "question": {
+        "en": "Build the polite question.",
+        "tr": "Kibar soruyu kurun.",
+        "bs": "Složite ljubazno pitanje."
+      },
+      "alternatives": [
+        [
+          "Können",
+          "Sie",
+          "bitte",
+          "das",
+          "buchstabieren"
+        ]
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "open_question",
+      "task": {
+        "en": "Write how you greet a friend in the morning and how you say goodbye to your teacher.",
+        "tr": "Bir arkadaşınızı sabah nasıl selamladığınızı ve öğretmeninizle nasıl vedalaştığınızı yazın.",
+        "bs": "Napišite kako ujutro pozdravljate prijatelja i kako se opraštate od nastavnika."
+      },
+      "minWords": 3,
+      "maxWords": 20,
+      "modelAnswer": "Guten Morgen, Tom! / Hallo, Tom! — Auf Wiedersehen, Frau Schmidt!",
+      "checklist": [
+        {
+          "en": "I used an informal greeting for the friend",
+          "tr": "Arkadaş için samimi bir selam kullandım",
+          "bs": "Za prijatelja sam upotrijebio neformalan pozdrav"
+        },
+        {
+          "en": "I used a formal goodbye with Frau/Herr + surname",
+          "tr": "Frau/Herr + soyad ile resmî bir veda kullandım",
+          "bs": "Upotrijebio sam formalni oproštaj s Frau/Herr + prezime"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "de-a2-c06-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the counter: Amra buys bread at the bakery and meat at the butcher's.",
+    "tr": "Tezgâhta: Amra fırından ekmek, kasaptan et alıyor.",
+    "bs": "Za pultom: Amra kupuje hljeb u pekari i meso u mesnici."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-metzgerei",
+      "t": "Metzgerei",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Metzgereien",
+      "translations": {
+        "en": [
+          "butcher's (shop)"
+        ],
+        "tr": [
+          "kasap (dükkânı)"
+        ],
+        "bs": [
+          "mesnica"
+        ]
+      },
+      "notes": {
+        "en": "Northern Germany: die Fleischerei / der Schlachter.",
+        "tr": "Kuzey Almanya'da: die Fleischerei / der Schlachter.",
+        "bs": "Na sjeveru Njemačke: die Fleischerei / der Schlachter."
+      }
+    },
+    {
+      "id": "de-v-scheibe",
+      "t": "Scheibe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Scheiben",
+      "translations": {
+        "en": [
+          "slice"
+        ],
+        "tr": [
+          "dilim"
+        ],
+        "bs": [
+          "kriška",
+          "šnita"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hackfleisch",
+      "t": "Hackfleisch",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "minced meat",
+          "ground meat"
+        ],
+        "tr": [
+          "kıyma"
+        ],
+        "bs": [
+          "mljeveno meso"
+        ]
+      }
+    },
+    {
+      "id": "de-v-das-waers",
+      "t": "Das wär's.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "That's all.",
+          "That's it."
+        ],
+        "tr": [
+          "Bu kadar.",
+          "Hepsi bu."
+        ],
+        "bs": [
+          "To je sve."
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-broetchen",
+    "de-v-gramm",
+    "de-v-kilo",
+    "de-v-haette-gern",
+    "de-v-baeckerei",
+    "de-v-sonst-noch-etwas"
+  ],
+  "sentences": [
+    {
+      "t": "Ich hätte gern sechs Brötchen und ein Vollkornbrot.",
+      "translations": {
+        "en": [
+          "I'd like six bread rolls and a wholemeal loaf.",
+          "I'd like six rolls and a loaf of whole-grain bread."
+        ],
+        "tr": [
+          "Altı küçük ekmek ve bir tam tahıllı ekmek rica ediyorum."
+        ],
+        "bs": [
+          "Želim šest peciva i jedan integralni hljeb."
+        ]
+      },
+      "focus": "Brötchen"
+    },
+    {
+      "t": "Geben Sie mir bitte 500 Gramm Hackfleisch vom Rind.",
+      "translations": {
+        "en": [
+          "Please give me 500 grams of minced beef.",
+          "Please give me 500 grams of ground beef."
+        ],
+        "tr": [
+          "Bana 500 gram dana kıyma verin, lütfen."
+        ],
+        "bs": [
+          "Dajte mi, molim vas, 500 grama mljevene govedine."
+        ]
+      },
+      "focus": "Hackfleisch",
+      "register": "formal"
+    },
+    {
+      "t": "Darf es eine Scheibe mehr sein?",
+      "translations": {
+        "en": [
+          "Is one slice more OK?",
+          "Can it be one more slice?"
+        ],
+        "tr": [
+          "Bir dilim fazla olabilir mi?"
+        ],
+        "bs": [
+          "Može li jedna kriška više?"
+        ]
+      },
+      "focus": "Scheibe"
+    },
+    {
+      "t": "Sonst noch etwas? – Nein, danke, das wär's.",
+      "translations": {
+        "en": [
+          "Anything else? – No, thanks, that's all."
+        ],
+        "tr": [
+          "Başka bir şey? – Hayır, teşekkürler, bu kadar."
+        ],
+        "bs": [
+          "Još nešto? – Ne, hvala, to je sve."
+        ]
+      },
+      "focus": "das wär's"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the bakery and butcher's",
+      "tr": "Fırında ve kasapta",
+      "bs": "U pekari i mesnici"
+    },
+    "context": {
+      "en": "Saturday morning in München: a bakery and a butcher's next door. \"Grüß Gott\" is the typical greeting in Bavaria and Austria.",
+      "tr": "Münih'te cumartesi sabahı: bir fırın ve yanında bir kasap. \"Grüß Gott\" Bavyera ve Avusturya'da tipik selamlaşmadır.",
+      "bs": "Subota ujutro u Münchenu: pekara i mesnica pored nje. \"Grüß Gott\" je tipičan pozdrav u Bavarskoj i Austriji."
+    },
+    "lines": [
+      {
+        "speaker": "Verkäuferin",
+        "t": "Guten Morgen! Was darf es sein?",
+        "translations": {
+          "en": "Good morning! What can I get you?",
+          "tr": "Günaydın! Ne arzu edersiniz?",
+          "bs": "Dobro jutro! Šta želite?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Guten Morgen! Ich hätte gern vier Brezeln und ein Roggenbrot, bitte.",
+        "translations": {
+          "en": "Good morning! I'd like four pretzels and a rye bread, please.",
+          "tr": "Günaydın! Dört bretzel ve bir çavdar ekmeği rica ediyorum.",
+          "bs": "Dobro jutro! Željela bih četiri pereca i jedan raženi hljeb, molim."
+        }
+      },
+      {
+        "speaker": "Verkäuferin",
+        "t": "Soll ich das Brot schneiden?",
+        "translations": {
+          "en": "Shall I slice the bread?",
+          "tr": "Ekmeği dilimleyeyim mi?",
+          "bs": "Da narežem hljeb?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ja, gern. Sonst nichts, danke.",
+        "translations": {
+          "en": "Yes, please. Nothing else, thanks.",
+          "tr": "Evet, lütfen. Başka bir şey yok, teşekkürler.",
+          "bs": "Da, rado. Ništa više, hvala."
+        }
+      },
+      {
+        "speaker": "Metzger",
+        "t": "(nebenan) Grüß Gott! Bitte schön?",
+        "translations": {
+          "en": "(next door) Hello! What would you like?",
+          "tr": "(yan dükkânda) Merhaba! Buyurun?",
+          "bs": "(pored) Pozdrav! Izvolite?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ich brauche 600 Gramm Hackfleisch, aber nur vom Rind, bitte.",
+        "translations": {
+          "en": "I need 600 grams of minced meat, but beef only, please.",
+          "tr": "600 gram kıyma lazım ama sadece dana, lütfen.",
+          "bs": "Treba mi 600 grama mljevenog mesa, ali samo govedina, molim."
+        }
+      },
+      {
+        "speaker": "Metzger",
+        "t": "Gern. Es sind 650 Gramm geworden. Ist das in Ordnung?",
+        "translations": {
+          "en": "Certainly. It's come to 650 grams. Is that OK?",
+          "tr": "Tabii. 650 gram oldu. Olur mu?",
+          "bs": "Rado. Ispalo je 650 grama. Je li to u redu?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ja, kein Problem. Und dann noch zwei Hähnchenbrustfilets.",
+        "translations": {
+          "en": "Yes, no problem. And then two chicken breast fillets as well.",
+          "tr": "Evet, sorun değil. Bir de iki tavuk göğsü fileto.",
+          "bs": "Da, nema problema. I još dva pileća fileta."
+        }
+      },
+      {
+        "speaker": "Metzger",
+        "t": "Sonst noch etwas?",
+        "translations": {
+          "en": "Anything else?",
+          "tr": "Başka bir şey?",
+          "bs": "Još nešto?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Nein, danke, das wär's.",
+        "translations": {
+          "en": "No, thanks, that's all.",
+          "tr": "Hayır, teşekkürler, bu kadar.",
+          "bs": "Ne, hvala, to je sve."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What kind of minced meat does Amra want?",
+        "tr": "Amra ne tür kıyma istiyor?",
+        "bs": "Kakvo mljeveno meso Amra želi?"
+      },
+      "options": [
+        {
+          "en": "beef only",
+          "tr": "sadece dana",
+          "bs": "samo govedinu"
+        },
+        {
+          "en": "mixed",
+          "tr": "karışık",
+          "bs": "miješano"
+        },
+        {
+          "en": "pork",
+          "tr": "domuz",
+          "bs": "svinjetinu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The butcher gives Amra exactly 600 grams.",
+        "tr": "Kasap Amra'ya tam 600 gram veriyor.",
+        "bs": "Mesar daje Amri tačno 600 grama."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Was darf es sein?",
+          "right": "Ich hätte gern vier Brezeln."
+        },
+        {
+          "left": "Soll ich das Brot schneiden?",
+          "right": "Ja, gern."
+        },
+        {
+          "left": "Sonst noch etwas?",
+          "right": "Nein, danke, das wär's."
+        },
+        {
+          "left": "Ist das in Ordnung?",
+          "right": "Ja, kein Problem."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "tr-g-consonant-assimilation",
+  "targetLanguage": "tr",
+  "level": "A1",
+  "category": "phonology",
+  "title": {
+    "en": "d → t, c → ç after hard consonants",
+    "de": "d → t, c → ç nach harten Konsonanten",
+    "bs": "d → t, c → ç iza bezvučnih suglasnika",
+    "tr": "Ünsüz benzeşmesi (sertleşme)"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## Hard consonants make the suffix hard\n\nThe voiceless (\"hard\") consonants of Turkish are **f s t k ç ş h p**. Turks remember them with the phrase **FıSTıKÇı ŞaHaP** (\"Şahap the pistachio seller\").\n\nWhen a word ends in one of them, a suffix starting with **d** starts with **t**, and a suffix starting with **c** starts with **ç**:\n\n| suffix | after other sounds | after f s t k ç ş h p |\n|---|---|---|\n| locative -DA | ev**de**, okul**da** | iş**te**, park**ta** |\n| ablative -DAn | ev**den** | iş**ten**, park**tan** |\n| past -DI | gel**di** | git**ti**, iç**ti** |\n| -CI (job) | gazete**ci**, yol**cu** | kitap**çı**, balık**çı** |\n\n### Names\nThe rule also applies after an apostrophe: *Paris'**te**, Mehmet'**ten**, Zürih'**te***.\n\n### Don't confuse with softening\nAssimilation changes the **suffix** (park-**t**a). Softening (chapter 11) changes the **word** (kitap → kita**b**ı).",
+    "de": "## Harte Konsonanten machen die Endung hart\n\nDie stimmlosen („harten“) Konsonanten: **f s t k ç ş h p** – Merksatz **FıSTıKÇı ŞaHaP** („Şahap, der Pistazienverkäufer“).\n\nEndet ein Wort auf einen davon, wird **d** am Anfang einer Endung zu **t** und **c** zu **ç**:\n\n| Endung | sonst | nach f s t k ç ş h p |\n|---|---|---|\n| Lokativ -DA | ev**de**, okul**da** | iş**te**, park**ta** |\n| Ablativ -DAn | ev**den** | iş**ten** |\n| Vergangenheit -DI | gel**di** | git**ti** |\n| -CI (Beruf) | gazete**ci**, yol**cu** | kitap**çı**, balık**çı** |\n\n### Namen\nAuch nach Apostroph: *Paris'te, Mehmet'ten.*\n\n### Nicht verwechseln mit Erweichung\nAngleichung ändert die **Endung** (park-**t**a), Erweichung (Kapitel 11) das **Wort** (kitap → kita**b**ı).",
+    "bs": "## Bezvučni suglasnici čine nastavak bezvučnim\n\nBezvučni („tvrdi“) suglasnici turskog: **f s t k ç ş h p** – pravilo **FıSTıKÇı ŞaHaP** („Šahap, prodavač pistacija“). Slično bosanskom jednačenju po zvučnosti (sladak – slatka).\n\nKad riječ završava jednim od njih, **d** na početku nastavka postaje **t**, a **c** postaje **ç**:\n\n| nastavak | inače | iza f s t k ç ş h p |\n|---|---|---|\n| lokativ -DA | ev**de**, okul**da** | iş**te**, park**ta** |\n| ablativ -DAn | ev**den** | iş**ten** |\n| prošlo vrijeme -DI | gel**di** | git**ti** |\n| -CI (zanimanje) | gazete**ci**, yol**cu** | kitap**çı**, balık**çı** |\n\n### Imena\nI iza apostrofa: *Paris'te, Mehmet'ten.*\n\n### Ne miješati s omekšavanjem\nJednačenje mijenja **nastavak** (park-**t**a), omekšavanje (11. poglavlje) mijenja **riječ** (kitap → kita**b**ı)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "The FıSTıKÇı ŞaHaP rule",
+        "de": "Die Regel FıSTıKÇı ŞaHaP",
+        "bs": "Pravilo FıSTıKÇı ŞaHaP"
+      },
+      "body": {
+        "en": "After f s t k ç ş h p: d → t, c → ç.",
+        "de": "Nach f s t k ç ş h p: d → t, c → ç.",
+        "bs": "Iza f s t k ç ş h p: d → t, c → ç."
+      },
+      "examples": [
+        {
+          "t": "sokakta, ofiste, Paris'te",
+          "translations": {
+            "en": "in the street, in the office, in Paris",
+            "de": "auf der Straße, im Büro, in Paris",
+            "bs": "na ulici, u kancelariji, u Parizu"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "işde",
+      "right": "işte",
+      "explanation": {
+        "en": "ş is hard → -te.",
+        "de": "ş ist hart → -te.",
+        "bs": "ş je bezvučan → -te."
+      }
+    },
+    {
+      "wrong": "mutfakda",
+      "right": "mutfakta",
+      "explanation": {
+        "en": "k is hard → -ta.",
+        "de": "k ist hart → -ta.",
+        "bs": "k je bezvučan → -ta."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "hard (f s t k ç ş h p)",
+            "de": "hart",
+            "bs": "bezvučni"
+          },
+          "items": [
+            "park",
+            "ofis",
+            "iş",
+            "sokak"
+          ]
+        },
+        {
+          "label": {
+            "en": "not hard",
+            "de": "nicht hart",
+            "bs": "nisu bezvučni"
+          },
+          "items": [
+            "ev",
+            "okul",
+            "oda",
+            "şehir"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort by the last sound.",
+        "de": "Ordne nach dem letzten Laut.",
+        "bs": "Razvrstaj po zadnjem glasu."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Mehmet'___ · şehir___ · sınıf___",
+      "blanks": [
+        {
+          "answers": [
+            "te"
+          ],
+          "options": [
+            "de",
+            "te"
+          ]
+        },
+        {
+          "answers": [
+            "de"
+          ],
+          "options": [
+            "de",
+            "te"
+          ]
+        },
+        {
+          "answers": [
+            "ta"
+          ],
+          "options": [
+            "da",
+            "ta"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Kitap sepette.",
+        "Kitap sepetde.",
+        "Kitap sepetda."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "tr-g-locative-case",
+    "tr-g-ablative-case",
+    "tr-g-past-tense-di",
+    "tr-g-derivational-ci",
+    "tr-g-consonant-softening"
+  ]
+}

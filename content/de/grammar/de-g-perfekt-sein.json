@@ -1,0 +1,206 @@
+{
+  "id": "de-g-perfekt-sein",
+  "targetLanguage": "de",
+  "level": "A2",
+  "category": "tenses",
+  "title": {
+    "en": "The Perfekt with sein",
+    "tr": "sein ile Perfekt",
+    "bs": "Perfekt s pomoćnim glagolom sein"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Some verbs form the Perfekt with **sein** instead of *haben*. English has nothing similar, so you need a rule of thumb:\n\n**sein** is used with verbs that have **no accusative object** and express\n1. **movement from A to B**: *gehen, fahren, fliegen, kommen, laufen, reisen, umziehen*\n2. **a change of state**: *aufstehen, einschlafen, aufwachen, werden, sterben, wachsen*\n3. plus the exceptions **sein, bleiben, passieren**: *Ich **bin** in Wien **gewesen**. Wir **sind** zu Hause **geblieben**. Was **ist** **passiert**?*\n\n- *Ich **bin** nach Berlin **gefahren**.* (movement)\n- *Lena **ist** um sieben **aufgestanden**.* (change of state)\n\nCompare: *Ich **bin** nach Köln **gefahren**.* (I travelled) but *Ich **habe** das Auto **gefahren**.* (with object → haben).",
+    "tr": "Bazı fiiller Perfekt'i *haben* yerine **sein** ile kurar. Türkçede böyle bir ayrım yok, bu yüzden basit bir kural öğrenmek işinizi kolaylaştırır:\n\nNesne (**akkusativ**) **almayan** ve şunları anlatan fiiller **sein** alır:\n1. **bir yerden bir yere hareket**: *gehen, fahren, fliegen, kommen, laufen, reisen, umziehen*\n2. **durum değişikliği**: *aufstehen (kalkmak), einschlafen (uykuya dalmak), werden, sterben, wachsen*\n3. ve istisnalar: **sein, bleiben, passieren**: *Ich **bin** in Wien **gewesen**.* (Viyana'da bulundum.) *Was **ist** **passiert**?* (Ne oldu?)\n\n- *Ich **bin** nach Berlin **gefahren**.* (Berlin'e gittim.)\n- *Lena **ist** um sieben **aufgestanden**.*\n\nDikkat: Aynı fiil nesne alırsa *haben* kullanılır: *Ich **habe** das Auto **gefahren**.* (Arabayı ben kullandım.)",
+    "bs": "Neki glagoli grade Perfekt sa **sein** umjesto *haben*. Bosanski perfekat uvijek koristi \"biti\" (*išao sam*), pa vas može zavarati — u njemačkom je **sein** samo za određene glagole:\n\n**sein** dobijaju glagoli **bez akuzativnog objekta** koji izražavaju\n1. **kretanje od A do B**: *gehen, fahren, fliegen, kommen, laufen, reisen, umziehen*\n2. **promjenu stanja**: *aufstehen, einschlafen, aufwachen, werden, sterben, wachsen*\n3. i izuzetke **sein, bleiben, passieren**: *Ich **bin** in Wien **gewesen**. Was **ist** **passiert**?*\n\n- *Ich **bin** nach Berlin **gefahren**.* (Otišao sam u Berlin.)\n- *Ich **habe** gegessen* — iako u bosanskom kažemo \"jeo **sam**\", ovdje je **haben**!\n\nIsti glagol s objektom dobija *haben*: *Ich **habe** das Auto **gefahren**.* (Ja sam vozio auto.)"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Movement A → B → sein",
+        "tr": "A → B hareketi → sein",
+        "bs": "Kretanje A → B → sein"
+      },
+      "body": {
+        "en": "gehen, fahren, fliegen, kommen, laufen, reisen.",
+        "tr": "gehen, fahren, fliegen, kommen, laufen, reisen.",
+        "bs": "gehen, fahren, fliegen, kommen, laufen, reisen."
+      },
+      "examples": [
+        {
+          "t": "Wir sind im Sommer nach Spanien geflogen.",
+          "translations": {
+            "en": "We flew to Spain in the summer.",
+            "tr": "Yazın İspanya'ya uçtuk.",
+            "bs": "Ljeti smo letjeli u Španiju."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Change of state → sein",
+        "tr": "Durum değişikliği → sein",
+        "bs": "Promjena stanja → sein"
+      },
+      "body": {
+        "en": "aufstehen, einschlafen, aufwachen, werden, sterben.",
+        "tr": "aufstehen, einschlafen, aufwachen, werden, sterben.",
+        "bs": "aufstehen, einschlafen, aufwachen, werden, sterben."
+      },
+      "examples": [
+        {
+          "t": "Das Baby ist endlich eingeschlafen.",
+          "translations": {
+            "en": "The baby has finally fallen asleep.",
+            "tr": "Bebek sonunda uyudu.",
+            "bs": "Beba je konačno zaspala."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "sein, bleiben, passieren → sein",
+        "tr": "sein, bleiben, passieren → sein",
+        "bs": "sein, bleiben, passieren → sein"
+      },
+      "body": {
+        "en": "These three always use sein.",
+        "tr": "Bu üçü her zaman sein alır.",
+        "bs": "Ova tri uvijek dobijaju sein."
+      },
+      "examples": [
+        {
+          "t": "Ich bin gestern zu Hause geblieben.",
+          "translations": {
+            "en": "I stayed at home yesterday.",
+            "tr": "Dün evde kaldım.",
+            "bs": "Jučer sam ostao kod kuće."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ich habe nach Hamburg gefahren.",
+      "right": "Ich bin nach Hamburg gefahren.",
+      "explanation": {
+        "en": "Movement to a destination → sein.",
+        "tr": "Bir yere hareket → sein.",
+        "bs": "Kretanje prema cilju → sein."
+      }
+    },
+    {
+      "wrong": "Ich bin Pizza gegessen.",
+      "right": "Ich habe Pizza gegessen.",
+      "explanation": {
+        "en": "Bosnian \"jeo sam\" uses biti, but German essen takes haben (accusative object).",
+        "tr": "essen nesne alır → haben.",
+        "bs": "Iako kažemo \"jeo sam\", essen ima akuzativni objekat → haben."
+      }
+    },
+    {
+      "wrong": "Was hat passiert?",
+      "right": "Was ist passiert?",
+      "explanation": {
+        "en": "passieren always takes sein.",
+        "tr": "passieren her zaman sein alır.",
+        "bs": "passieren uvijek dobija sein."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Tom ___ gestern spät nach Hause gekommen.",
+        "tr": "Tom ___ gestern spät nach Hause gekommen.",
+        "bs": "Tom ___ gestern spät nach Hause gekommen."
+      },
+      "options": [
+        "ist",
+        "hat"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "haben",
+          "items": [
+            "gegessen",
+            "gekauft",
+            "geschlafen"
+          ]
+        },
+        {
+          "label": "sein",
+          "items": [
+            "gefahren",
+            "aufgestanden",
+            "geblieben"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Am Montag ___ Emre früh aufgestanden. Er ___ gefrühstückt und ___ dann zur Arbeit gefahren.",
+      "blanks": [
+        {
+          "answers": [
+            "ist"
+          ],
+          "options": [
+            "ist",
+            "hat"
+          ]
+        },
+        {
+          "answers": [
+            "hat"
+          ],
+          "options": [
+            "ist",
+            "hat"
+          ]
+        },
+        {
+          "answers": [
+            "ist"
+          ],
+          "options": [
+            "ist",
+            "hat"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "On Monday Emre got up early. He had breakfast and then drove to work.",
+        "tr": "Pazartesi Emre erken kalktı. Kahvaltı yaptı ve sonra işe gitti.",
+        "bs": "U ponedjeljak je Emre rano ustao. Doručkovao je i onda otišao na posao."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: We stayed in Vienna.",
+        "tr": "Çevirin: Viyana'da kaldık.",
+        "bs": "Prevedite: Ostali smo u Beču."
+      },
+      "answers": [
+        "Wir sind in Wien geblieben."
+      ]
+    }
+  ],
+  "related": [
+    "de-g-perfekt-haben"
+  ]
+}

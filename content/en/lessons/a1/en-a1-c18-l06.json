@@ -1,0 +1,306 @@
+{
+  "id": "en-a1-c18-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Hör den Wetterbericht für drei Städte. Achte auf Wetter und Temperaturen.",
+    "tr": "Üç şehir için hava tahminini dinleyin. Hava ve sıcaklıklara dikkat edin.",
+    "bs": "Slušajte prognozu za tri grada. Pazite na vrijeme i temperature."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-forecast",
+      "t": "forecast",
+      "pos": "noun",
+      "ipa": "/ˈfɔrˌkæst/",
+      "translations": {
+        "de": [
+          "Vorhersage",
+          "Wetterbericht"
+        ],
+        "tr": [
+          "tahmin",
+          "hava tahmini"
+        ],
+        "bs": [
+          "prognoza"
+        ]
+      },
+      "example": {
+        "t": "What's the forecast for tomorrow?",
+        "translations": {
+          "de": "Wie ist die Vorhersage für morgen?",
+          "tr": "Yarın için hava tahmini ne?",
+          "bs": "Kakva je prognoza za sutra?"
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    },
+    {
+      "id": "en-v-temperature",
+      "t": "temperature",
+      "pos": "noun",
+      "ipa": "/ˈtɛmprətʃɚ/",
+      "translations": {
+        "de": [
+          "Temperatur"
+        ],
+        "tr": [
+          "sıcaklık"
+        ],
+        "bs": [
+          "temperatura"
+        ]
+      },
+      "example": {
+        "t": "The temperature is 30 degrees.",
+        "translations": {
+          "de": "Die Temperatur beträgt 30 Grad.",
+          "tr": "Sıcaklık 30 derece.",
+          "bs": "Temperatura je 30 stepeni."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    },
+    {
+      "id": "en-v-storm",
+      "t": "storm",
+      "pos": "noun",
+      "ipa": "/stɔrm/",
+      "translations": {
+        "de": [
+          "Sturm",
+          "Gewitter",
+          "Unwetter"
+        ],
+        "tr": [
+          "fırtına"
+        ],
+        "bs": [
+          "oluja",
+          "nevrijeme"
+        ]
+      },
+      "example": {
+        "t": "There's a big storm in Florida.",
+        "translations": {
+          "de": "In Florida gibt es einen großen Sturm.",
+          "tr": "Florida'da büyük bir fırtına var.",
+          "bs": "Na Floridi je velika oluja."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    },
+    {
+      "id": "en-v-shine",
+      "t": "shine",
+      "pos": "verb",
+      "ipa": "/ʃaɪn/",
+      "forms": {
+        "3sg": "shines",
+        "past": "shone",
+        "ing": "shining"
+      },
+      "translations": {
+        "de": [
+          "scheinen"
+        ],
+        "tr": [
+          "parlamak",
+          "(güneş) açmak"
+        ],
+        "bs": [
+          "sijati"
+        ]
+      },
+      "example": {
+        "t": "The sun is shining.",
+        "translations": {
+          "de": "Die Sonne scheint.",
+          "tr": "Güneş parlıyor.",
+          "bs": "Sunce sija."
+        }
+      },
+      "register": "neutral",
+      "topic": "weather"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Let's check the weather forecast.",
+      "translations": {
+        "de": [
+          "Lass uns den Wetterbericht ansehen."
+        ],
+        "tr": [
+          "Hava tahminine bakalım."
+        ],
+        "bs": [
+          "Pogledajmo vremensku prognozu."
+        ]
+      },
+      "focus": "forecast"
+    },
+    {
+      "t": "The temperature is 30 degrees today.",
+      "translations": {
+        "de": [
+          "Die Temperatur beträgt heute 30 Grad."
+        ],
+        "tr": [
+          "Bugün sıcaklık 30 derece."
+        ],
+        "bs": [
+          "Temperatura je danas 30 stepeni."
+        ]
+      },
+      "focus": "temperature"
+    },
+    {
+      "t": "There's a storm. Stay inside!",
+      "translations": {
+        "de": [
+          "Es gibt einen Sturm. Bleib drinnen!"
+        ],
+        "tr": [
+          "Fırtına var. İçeride kal!"
+        ],
+        "bs": [
+          "Oluja je. Ostani unutra!"
+        ]
+      },
+      "focus": "storm"
+    },
+    {
+      "t": "The sun is shining and the birds are singing.",
+      "translations": {
+        "de": [
+          "Die Sonne scheint und die Vögel singen."
+        ],
+        "tr": [
+          "Güneş parlıyor ve kuşlar ötüyor."
+        ],
+        "bs": [
+          "Sunce sija i ptice pjevaju."
+        ]
+      },
+      "focus": "shining"
+    }
+  ],
+  "culturalNote": {
+    "de": "Die USA messen Temperaturen in Fahrenheit: 32 °F = 0 °C, 68 °F = 20 °C, 86 °F = 30 °C. Großbritannien benutzt meist Celsius.",
+    "tr": "ABD sıcaklığı Fahrenheit ile ölçer: 32 °F = 0 °C, 68 °F = 20 °C, 86 °F = 30 °C. İngiltere genellikle Celsius kullanır.",
+    "bs": "SAD mjeri temperaturu u Fahrenheitima: 32 °F = 0 °C, 68 °F = 20 °C, 86 °F = 30 °C. Britanija uglavnom koristi Celzijuse."
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "New York",
+          "right": {
+            "de": "regnerisch, 12 Grad",
+            "tr": "yağmurlu, 12 derece",
+            "bs": "kišovito, 12 stepeni"
+          }
+        },
+        {
+          "left": "Miami",
+          "right": {
+            "de": "sonnig, 28 Grad",
+            "tr": "güneşli, 28 derece",
+            "bs": "sunčano, 28 stepeni"
+          }
+        },
+        {
+          "left": "Chicago",
+          "right": {
+            "de": "verschneit, minus 5 Grad",
+            "tr": "karlı, eksi 5 derece",
+            "bs": "snježno, minus 5 stepeni"
+          }
+        }
+      ],
+      "instruction": {
+        "de": "Hör zu: Wie ist das Wetter wo?",
+        "tr": "Dinleyin: Nerede hava nasıl?",
+        "bs": "Slušajte: Kakvo je vrijeme gdje?"
+      },
+      "audioText": "Here's today's weather. In New York, it's raining and the temperature is twelve degrees. In Miami, the sun is shining and it's twenty-eight degrees. And in Chicago, it's snowing – minus five degrees!"
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "de": "Wo kann man heute an den Strand gehen?",
+        "tr": "Bugün nerede plaja gidilebilir?",
+        "bs": "Gdje se danas može ići na plažu?"
+      },
+      "options": [
+        "Miami",
+        "New York",
+        "Chicago"
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "'In Miami, the sun is shining and it's twenty-eight degrees.'",
+        "tr": "'In Miami, the sun is shining and it's twenty-eight degrees.'",
+        "bs": "'In Miami, the sun is shining and it's twenty-eight degrees.'"
+      },
+      "audioText": "Here's today's weather. In New York, it's raining and the temperature is twelve degrees. In Miami, the sun is shining and it's twenty-eight degrees. And in Chicago, it's snowing – minus five degrees!"
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "de": "Hör zu: Welche Temperatur hat New York? (Zahl)",
+        "tr": "Dinleyin: New York'ta sıcaklık kaç? (sayı)",
+        "bs": "Slušajte: Kolika je temperatura u New Yorku? (broj)"
+      },
+      "answers": [
+        "12",
+        "twelve",
+        "12 degrees"
+      ],
+      "answerLang": "target",
+      "audioText": "In New York, it's raining and the temperature is twelve degrees."
+    },
+    {
+      "archetype": "choice",
+      "type": "contextual_vocabulary",
+      "question": {
+        "de": "'The sun is shining.' – Was bedeutet 'shine'?",
+        "tr": "'The sun is shining.' – 'shine' ne demek?",
+        "bs": "'The sun is shining.' – Šta znači 'shine'?"
+      },
+      "options": [
+        {
+          "de": "scheinen",
+          "tr": "parlamak",
+          "bs": "sijati"
+        },
+        {
+          "de": "regnen",
+          "tr": "yağmur yağmak",
+          "bs": "padati (kiša)"
+        },
+        {
+          "de": "wehen",
+          "tr": "esmek",
+          "bs": "duvati"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "shine = scheinen.",
+        "tr": "shine = parlamak.",
+        "bs": "shine = sijati."
+      }
+    }
+  ]
+}

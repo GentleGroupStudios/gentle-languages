@@ -1,0 +1,263 @@
+{
+  "id": "bs-a1-c12-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Koliko je sati? (What time is it?) Sat = hour/clock, minuta = minute.",
+    "de": "Koliko je sati? (Wie spät ist es?) sat = Stunde/Uhr, minuta = Minute.",
+    "tr": "Koliko je sati? (Saat kaç?) sat = saat, minuta = dakika."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-minuta",
+      "t": "minuta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "minute",
+      "translations": {
+        "en": [
+          "minute"
+        ],
+        "de": [
+          "die Minute",
+          "Minute"
+        ],
+        "tr": [
+          "dakika"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-sekunda",
+      "t": "sekunda",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "sekunde",
+      "translations": {
+        "en": [
+          "second"
+        ],
+        "de": [
+          "die Sekunde",
+          "Sekunde"
+        ],
+        "tr": [
+          "saniye"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-cetvrt",
+      "t": "četvrt",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "quarter"
+        ],
+        "de": [
+          "das Viertel",
+          "Viertel"
+        ],
+        "tr": [
+          "çeyrek"
+        ]
+      },
+      "notes": {
+        "en": "Also četvrtina. Pet i četvrt = quarter past five.",
+        "de": "pet i četvrt = Viertel nach fünf.",
+        "tr": "pet i četvrt = beşi çeyrek geçiyor."
+      }
+    },
+    {
+      "id": "bs-v-do",
+      "t": "do",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "to",
+          "until",
+          "till"
+        ],
+        "de": [
+          "bis",
+          "vor"
+        ],
+        "tr": [
+          "-e kadar",
+          "kala"
+        ]
+      },
+      "notes": {
+        "en": "With the genitive: do pet (to five), četvrt do šest (quarter to six).",
+        "de": "Mit Genitiv.",
+        "tr": "Tamlayan hâliyle."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-sat",
+    "bs-v-koliko",
+    "bs-v-pola",
+    "bs-v-tacno"
+  ],
+  "sentences": [
+    {
+      "t": "Koliko je sati?",
+      "translations": {
+        "en": [
+          "What time is it?"
+        ],
+        "de": [
+          "Wie spät ist es?"
+        ],
+        "tr": [
+          "Saat kaç?"
+        ]
+      },
+      "focus": "sati"
+    },
+    {
+      "t": "Sada je tri sata.",
+      "translations": {
+        "en": [
+          "It’s three o’clock now.",
+          "It's three o'clock now."
+        ],
+        "de": [
+          "Jetzt ist es drei Uhr."
+        ],
+        "tr": [
+          "Şimdi saat üç."
+        ]
+      },
+      "focus": "tri sata"
+    },
+    {
+      "t": "Sada je deset sati i dvadeset minuta.",
+      "translations": {
+        "en": [
+          "It’s ten twenty now.",
+          "It's ten twenty now."
+        ],
+        "de": [
+          "Jetzt ist es zehn Uhr zwanzig."
+        ],
+        "tr": [
+          "Şimdi saat onu yirmi geçiyor."
+        ]
+      },
+      "focus": "minuta"
+    },
+    {
+      "t": "Čekam te već petnaest minuta!",
+      "translations": {
+        "en": [
+          "I’ve been waiting for you for fifteen minutes!",
+          "I've been waiting for you for fifteen minutes!"
+        ],
+        "de": [
+          "Ich warte schon fünfzehn Minuten auf dich!"
+        ],
+        "tr": [
+          "On beş dakikadır seni bekliyorum!"
+        ]
+      },
+      "focus": "minuta"
+    },
+    {
+      "t": "Sat ima šezdeset minuta.",
+      "translations": {
+        "en": [
+          "An hour has sixty minutes."
+        ],
+        "de": [
+          "Eine Stunde hat sechzig Minuten."
+        ],
+        "tr": [
+          "Bir saatte altmış dakika var."
+        ]
+      },
+      "focus": "Sat"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "sat",
+          "right": {
+            "en": "hour",
+            "de": "Stunde",
+            "tr": "saat"
+          }
+        },
+        {
+          "left": "minuta",
+          "right": {
+            "en": "minute",
+            "de": "Minute",
+            "tr": "dakika"
+          }
+        },
+        {
+          "left": "sekunda",
+          "right": {
+            "en": "second",
+            "de": "Sekunde",
+            "tr": "saniye"
+          }
+        },
+        {
+          "left": "četvrt",
+          "right": {
+            "en": "quarter",
+            "de": "Viertel",
+            "tr": "çeyrek"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": "Koliko je sati?",
+      "options": [
+        {
+          "en": "What time is it?",
+          "de": "Wie spät ist es?",
+          "tr": "Saat kaç?"
+        },
+        {
+          "en": "How many hours?",
+          "de": "Wie viele Stunden?",
+          "tr": "Kaç saat?"
+        },
+        {
+          "en": "Where is the clock?",
+          "de": "Wo ist die Uhr?",
+          "tr": "Saat nerede?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write the time in numbers (e.g. 7:00).",
+        "de": "Schreib die Uhrzeit in Ziffern (z. B. 7:00).",
+        "tr": "Saati rakamla yazın (örn. 7:00)."
+      },
+      "answers": [
+        "3:00",
+        "03:00",
+        "15:00",
+        "3"
+      ],
+      "audioText": "Sada je tri sata."
+    }
+  ]
+}

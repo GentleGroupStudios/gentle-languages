@@ -1,0 +1,273 @@
+{
+  "id": "de-a1-c10-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Prices: 2,50 € = zwei Euro fünfzig. German uses a comma for decimals.",
+    "tr": "Fiyatlar: 2,50 € = zwei Euro fünfzig. Almancada ondalık için virgül kullanılır.",
+    "bs": "Cijene: 2,50 € = zwei Euro fünfzig. Njemački koristi zarez za decimale — kao bosanski."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kosten",
+      "t": "kosten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "kostet",
+        "perfect": "hat gekostet"
+      },
+      "translations": {
+        "en": [
+          "to cost"
+        ],
+        "tr": [
+          "tutmak",
+          "fiyatı olmak"
+        ],
+        "bs": [
+          "koštati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-euro",
+      "t": "Euro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Euro",
+      "translations": {
+        "en": [
+          "euro"
+        ],
+        "tr": [
+          "avro",
+          "euro"
+        ],
+        "bs": [
+          "euro"
+        ]
+      },
+      "notes": {
+        "en": "zehn Euro (no plural ending after numbers)",
+        "tr": "zehn Euro (sayılardan sonra çoğul eki yok)",
+        "bs": "zehn Euro (bez nastavka poslije brojeva)"
+      }
+    },
+    {
+      "id": "de-v-cent",
+      "t": "Cent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Cent",
+      "translations": {
+        "en": [
+          "cent"
+        ],
+        "tr": [
+          "sent"
+        ],
+        "bs": [
+          "cent"
+        ]
+      }
+    },
+    {
+      "id": "de-v-preis",
+      "t": "Preis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Preise",
+      "translations": {
+        "en": [
+          "price"
+        ],
+        "tr": [
+          "fiyat"
+        ],
+        "bs": [
+          "cijena"
+        ]
+      }
+    },
+    {
+      "id": "de-v-angebot",
+      "t": "Angebot",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Angebote",
+      "translations": {
+        "en": [
+          "special offer",
+          "offer"
+        ],
+        "tr": [
+          "indirim",
+          "kampanya",
+          "teklif"
+        ],
+        "bs": [
+          "akcija",
+          "ponuda"
+        ]
+      },
+      "notes": {
+        "en": "im Angebot = on special offer",
+        "tr": "im Angebot = indirimde",
+        "bs": "im Angebot = na akciji"
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-wie-viel",
+    "de-v-teuer",
+    "de-v-billig",
+    "de-v-zahl"
+  ],
+  "sentences": [
+    {
+      "t": "Was kostet das Brot?",
+      "translations": {
+        "en": [
+          "How much is the bread?",
+          "How much does the bread cost?"
+        ],
+        "tr": [
+          "Ekmek ne kadar?"
+        ],
+        "bs": [
+          "Koliko košta hljeb?"
+        ]
+      },
+      "focus": "kostet"
+    },
+    {
+      "t": "Es kostet zwei Euro fünfzig.",
+      "translations": {
+        "en": [
+          "It costs two euros fifty.",
+          "It's two fifty."
+        ],
+        "tr": [
+          "İki euro elli sent."
+        ],
+        "bs": [
+          "Košta dva eura i pedeset centi."
+        ]
+      },
+      "focus": "Euro"
+    },
+    {
+      "t": "Die Äpfel sind heute im Angebot.",
+      "translations": {
+        "en": [
+          "The apples are on special offer today.",
+          "The apples are on sale today."
+        ],
+        "tr": [
+          "Elmalar bugün indirimde."
+        ],
+        "bs": [
+          "Jabuke su danas na akciji."
+        ]
+      },
+      "focus": "Angebot"
+    },
+    {
+      "t": "Wie viel kosten die Bananen? – Neunundneunzig Cent.",
+      "translations": {
+        "en": [
+          "How much are the bananas? – Ninety-nine cents."
+        ],
+        "tr": [
+          "Muzlar ne kadar? – Doksan dokuz sent."
+        ],
+        "bs": [
+          "Koliko koštaju banane? – Devedeset devet centi."
+        ]
+      },
+      "focus": "Cent"
+    },
+    {
+      "t": "Der Preis ist gut.",
+      "translations": {
+        "en": [
+          "The price is good."
+        ],
+        "tr": [
+          "Fiyat iyi.",
+          "Fiyatı uygun."
+        ],
+        "bs": [
+          "Cijena je dobra."
+        ]
+      },
+      "focus": "Preis"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "1,20 €",
+          "right": "ein Euro zwanzig"
+        },
+        {
+          "left": "3,99 €",
+          "right": "drei Euro neunundneunzig"
+        },
+        {
+          "left": "0,50 €",
+          "right": "fünfzig Cent"
+        },
+        {
+          "left": "12,75 €",
+          "right": "zwölf Euro fünfundsiebzig"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Was ___ der Käse? – Er ___ vier Euro. Und was ___ die Eier?",
+      "blanks": [
+        {
+          "answers": [
+            "kostet"
+          ]
+        },
+        {
+          "answers": [
+            "kostet"
+          ]
+        },
+        {
+          "answers": [
+            "kosten"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "How much is the cheese? – It costs four euros. And how much are the eggs?",
+        "tr": "Peynir ne kadar? – Dört euro. Ya yumurtalar ne kadar?",
+        "bs": "Koliko košta sir? – Košta četiri eura. A koliko koštaju jaja?"
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the price in numbers (e.g. 2,50).",
+        "tr": "Dinleyin ve fiyatı rakamla yazın (ör. 2,50).",
+        "bs": "Slušajte i napišite cijenu brojkama (npr. 2,50)."
+      },
+      "answers": [
+        "6,80",
+        "6,80 €",
+        "6,80€"
+      ],
+      "audioText": "sechs Euro achtzig"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "de-a2-c13-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Indirect yes/no questions with ob: Wissen Sie, ob das Hotel einen Parkplatz hat?",
+    "tr": "ob ile dolaylı evet/hayır soruları: Wissen Sie, ob das Hotel einen Parkplatz hat?",
+    "bs": "Indirektna da/ne pitanja s ob: Wissen Sie, ob das Hotel einen Parkplatz hat?"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ob",
+      "t": "ob",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "whether",
+          "if"
+        ],
+        "tr": [
+          "-ip -mediği",
+          "olup olmadığı"
+        ],
+        "bs": [
+          "da li",
+          "je li"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verlaengern",
+      "t": "verlängern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verlängert",
+        "perfect": "hat verlängert"
+      },
+      "translations": {
+        "en": [
+          "to extend"
+        ],
+        "tr": [
+          "uzatmak"
+        ],
+        "bs": [
+          "produžiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-wissen-sie",
+    "de-v-frei",
+    "de-v-aufenthalt",
+    "de-v-moeglich"
+  ],
+  "sentences": [
+    {
+      "t": "Ich möchte wissen, ob noch ein Zimmer frei ist.",
+      "translations": {
+        "en": [
+          "I'd like to know whether a room is still available."
+        ],
+        "tr": [
+          "Hâlâ boş bir oda olup olmadığını öğrenmek istiyorum."
+        ],
+        "bs": [
+          "Želio bih znati ima li još slobodna soba.",
+          "Željela bih znati ima li još slobodna soba."
+        ]
+      },
+      "focus": "ob"
+    },
+    {
+      "t": "Wissen Sie, ob man hier mit Karte zahlen kann?",
+      "translations": {
+        "en": [
+          "Do you know whether you can pay by card here?"
+        ],
+        "tr": [
+          "Burada kartla ödeme yapılıp yapılamadığını biliyor musunuz?"
+        ],
+        "bs": [
+          "Znate li može li se ovdje platiti karticom?"
+        ]
+      },
+      "focus": "ob man",
+      "register": "formal"
+    },
+    {
+      "t": "Ist es möglich, den Aufenthalt um eine Nacht zu verlängern?",
+      "translations": {
+        "en": [
+          "Is it possible to extend the stay by one night?"
+        ],
+        "tr": [
+          "Konaklamayı bir gece uzatmak mümkün mü?"
+        ],
+        "bs": [
+          "Je li moguće produžiti boravak za jednu noć?"
+        ]
+      },
+      "focus": "verlängern"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-indirect-questions",
+    "summary": {
+      "en": "Yes/no questions have no W-word, so the indirect form uses ob (= whether): Hat das Hotel einen Pool? → Wissen Sie, ob das Hotel einen Pool hat? Verb at the end. Do not use wenn here!",
+      "tr": "Evet/hayır sorularında W-sözcüğü yoktur, bu yüzden dolaylı biçim ob (= -ip -mediği) kullanır: Hat das Hotel einen Pool? → Wissen Sie, ob das Hotel einen Pool hat? Fiil sonda. Burada wenn kullanmayın!",
+      "bs": "Da/ne pitanja nemaju upitnu riječ, pa indirektni oblik koristi ob (= da li): Hat das Hotel einen Pool? → Wissen Sie, ob das Hotel einen Pool hat? Glagol na kraju. Ovdje ne koristite wenn!"
+    },
+    "examples": [
+      {
+        "t": "Kann ich später auschecken? → Könnten Sie mir sagen, ob ich später auschecken kann?",
+        "translations": {
+          "en": "Can I check out later? → Could you tell me whether I can check out later?",
+          "tr": "Daha geç çıkış yapabilir miyim? → Daha geç çıkış yapıp yapamayacağımı söyleyebilir misiniz?",
+          "bs": "Mogu li se kasnije odjaviti? → Biste li mi mogli reći mogu li se kasnije odjaviti?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ich weiß nicht, ___ das Restaurant heute geöffnet ist. Können Sie mir sagen, ___ es öffnet?",
+      "blanks": [
+        {
+          "answers": [
+            "ob"
+          ],
+          "options": [
+            "ob",
+            "wann",
+            "wenn"
+          ]
+        },
+        {
+          "answers": [
+            "wann"
+          ],
+          "options": [
+            "ob",
+            "wann",
+            "was"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "I don't know whether the restaurant is open today. Can you tell me when it opens?",
+        "tr": "Restoranın bugün açık olup olmadığını bilmiyorum. Ne zaman açıldığını söyleyebilir misiniz?",
+        "bs": "Ne znam je li restoran danas otvoren. Možete li mi reći kada se otvara?"
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it indirect: Gibt es einen Parkplatz? → Wissen Sie, …",
+        "tr": "Dolaylı yapın: Gibt es einen Parkplatz? → Wissen Sie, …",
+        "bs": "Pretvorite u indirektno: Gibt es einen Parkplatz? → Wissen Sie, …"
+      },
+      "answers": [
+        "Wissen Sie, ob es einen Parkplatz gibt?"
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "needs ob",
+            "tr": "ob gerekir",
+            "bs": "treba ob"
+          },
+          "items": [
+            "Ist das Frühstück inklusive?",
+            "Hat das Zimmer einen Balkon?",
+            "Kann ich hier parken?"
+          ]
+        },
+        {
+          "label": {
+            "en": "keeps the W-word",
+            "tr": "W-sözcüğü kalır",
+            "bs": "zadržava upitnu riječ"
+          },
+          "items": [
+            "Wo ist die Sauna?",
+            "Wann beginnt das Frühstück?",
+            "Wie viel kostet die Nacht?"
+          ]
+        }
+      ]
+    }
+  ]
+}

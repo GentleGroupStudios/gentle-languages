@@ -1,0 +1,184 @@
+{
+  "id": "de-a2-c14-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: phone phrases, dative pronouns and verbs with the dative.",
+    "tr": "Tekrar: telefon kalıpları, datif zamirleri ve datif alan fiiller.",
+    "bs": "Ponavljanje: telefonske fraze, zamjenice u dativu i glagoli s dativom."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-am-apparat",
+    "de-v-verbinden",
+    "de-v-besetzt",
+    "de-v-zurueckrufen",
+    "de-v-nachricht",
+    "de-v-ausrichten",
+    "de-v-erreichen",
+    "de-v-mailbox",
+    "de-v-verschieben",
+    "de-v-dringend",
+    "de-v-mir",
+    "de-v-dir",
+    "de-v-ihm",
+    "de-v-ihnen",
+    "de-v-bescheid-geben",
+    "de-v-durchwahl",
+    "de-v-besprechung",
+    "de-v-gehoeren",
+    "de-v-danken",
+    "de-v-gratulieren",
+    "de-v-fehlen",
+    "de-v-leidtun",
+    "de-v-nachname",
+    "de-v-sich-melden",
+    "de-v-auf-wiederhoeren"
+  ],
+  "sentences": [
+    {
+      "t": "Es tut mir leid, Frau Kaya ist heute nicht im Haus. Soll sie Sie zurückrufen?",
+      "translations": {
+        "en": [
+          "I'm sorry, Ms Kaya isn't in today. Should she call you back?"
+        ],
+        "tr": [
+          "Üzgünüm, Kaya Hanım bugün burada değil. Sizi geri arasın mı?"
+        ],
+        "bs": [
+          "Žao mi je, gospođa Kaya danas nije tu. Da vas nazove?"
+        ]
+      },
+      "focus": "tut mir leid",
+      "register": "formal"
+    },
+    {
+      "t": "Gehört das Handy dir oder ihm?",
+      "translations": {
+        "en": [
+          "Is the phone yours or his?"
+        ],
+        "tr": [
+          "Telefon senin mi, onun mu?"
+        ],
+        "bs": [
+          "Je li mobitel tvoj ili njegov?"
+        ]
+      },
+      "focus": "Gehört",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Hallo Oma, ich gratuliere ___ zum Geburtstag! Wie geht es ___? – Danke, mir geht es gut. Aber du fehlst ___!",
+      "blanks": [
+        {
+          "answers": [
+            "dir"
+          ],
+          "options": [
+            "dir",
+            "dich",
+            "du"
+          ]
+        },
+        {
+          "answers": [
+            "dir"
+          ],
+          "options": [
+            "dir",
+            "dich",
+            "du"
+          ]
+        },
+        {
+          "answers": [
+            "mir"
+          ],
+          "options": [
+            "mir",
+            "mich",
+            "ich"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Hello Grandma, happy birthday! How are you? – Thanks, I'm fine. But I miss you!",
+        "tr": "Merhaba babaanne, doğum gününü kutlarım! Nasılsın? – Teşekkürler, iyiyim. Ama seni özlüyorum!",
+        "bs": "Zdravo nano, čestitam ti rođendan! Kako si? – Hvala, dobro sam. Ali nedostaješ mi!"
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Ich helfe dich gern.",
+        "tr": "Cümleyi düzeltin: Ich helfe dich gern.",
+        "bs": "Ispravite rečenicu: Ich helfe dich gern."
+      },
+      "answers": [
+        "Ich helfe dir gern."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You call a doctor's practice to postpone your appointment.",
+        "tr": "Randevunuzu ertelemek için bir muayenehaneyi arıyorsunuz.",
+        "bs": "Zovete ordinaciju da odgodite termin."
+      },
+      "turns": [
+        {
+          "speaker": "Praxis",
+          "t": "Praxis Dr. Wolf, Sie sprechen mit Frau Kern. Guten Tag!"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Guten Tag, hier ist Yılmaz. Ich habe morgen um 10 Uhr einen Termin, aber ich muss ihn leider verschieben.",
+          "options": [
+            "Guten Tag, hier ist Yılmaz. Ich habe morgen um 10 Uhr einen Termin, aber ich muss ihn leider verschieben.",
+            "Alo, ich nicht kommen morgen.",
+            "Guten Tag, ich verschiebe dir."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Praxis",
+          "t": "Kein Problem. Wie schreibt man Ihren Namen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Y wie Ypsilon, I ohne Punkt, L wie Ludwig, M wie Martha, A wie Anton, Z wie Zacharias.",
+          "options": [
+            "Y wie Ypsilon, I ohne Punkt, L wie Ludwig, M wie Martha, A wie Anton, Z wie Zacharias.",
+            "Wie man schreibt.",
+            "Mein Name gefällt mir."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Praxis",
+          "t": "Danke. Passt Ihnen Freitag um 9 Uhr?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, das passt mir gut. Vielen Dank. Auf Wiederhören!",
+          "options": [
+            "Ja, das passt mir gut. Vielen Dank. Auf Wiederhören!",
+            "Ja, das passt mich gut. Auf Wiedersehen!",
+            "Ja, ich passe."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

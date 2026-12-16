@@ -1,0 +1,163 @@
+{
+  "id": "bs-a1-c14-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: rooms, furniture, ima/nema and the locative.",
+    "de": "Wiederholung: Zimmer, Möbel, ima/nema und Lokativ.",
+    "tr": "Tekrar: odalar, mobilyalar, ima/nema ve bulunma hâli."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "bs-v-stan",
+    "bs-v-soba",
+    "bs-v-kuhinja",
+    "bs-v-kupatilo",
+    "bs-v-balkon",
+    "bs-v-zgrada",
+    "bs-v-lift",
+    "bs-v-krevet",
+    "bs-v-ormar",
+    "bs-v-kauc",
+    "bs-v-polica",
+    "bs-v-frizider",
+    "bs-v-ima",
+    "bs-v-nema",
+    "bs-v-ispod",
+    "bs-v-iznad",
+    "bs-v-iza",
+    "bs-v-kirija",
+    "bs-v-komsija",
+    "bs-v-avlija"
+  ],
+  "sentences": [
+    {
+      "t": "U mom stanu nema balkona, ali ima velika kuhinja.",
+      "translations": {
+        "en": [
+          "There’s no balcony in my flat, but there’s a big kitchen.",
+          "There's no balcony in my flat, but there's a big kitchen."
+        ],
+        "de": [
+          "In meiner Wohnung gibt es keinen Balkon, aber eine große Küche."
+        ],
+        "tr": [
+          "Dairemde balkon yok ama büyük bir mutfak var."
+        ]
+      },
+      "focus": "nema balkona"
+    },
+    {
+      "t": "Moj komšija ima psa i mačku.",
+      "translations": {
+        "en": [
+          "My neighbour has a dog and a cat."
+        ],
+        "de": [
+          "Mein Nachbar hat einen Hund und eine Katze."
+        ],
+        "tr": [
+          "Komşumun bir köpeği ve bir kedisi var."
+        ]
+      },
+      "focus": "komšija"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "U kuhinji ___ frižider, ali nema ___ (šporet). Tanjiri su na ___ (polica).",
+      "translation": {
+        "en": "In the kitchen there’s a fridge, but no stove. The plates are on the shelf.",
+        "de": "In der Küche gibt es einen Kühlschrank, aber keinen Herd. Die Teller sind im Regal.",
+        "tr": "Mutfakta buzdolabı var ama ocak yok. Tabaklar rafta."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "ima"
+          ]
+        },
+        {
+          "answers": [
+            "šporeta"
+          ]
+        },
+        {
+          "answers": [
+            "polici"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Mačka je iza ___. (vrata)",
+        "de": "Mačka je iza ___. (vrata)",
+        "tr": "Mačka je iza ___. (vrata)"
+      },
+      "options": [
+        "vrata",
+        "vratima",
+        "vratu"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Vrata is plural only; genitive is also vrata.",
+        "de": "vrata ist Pluraletantum; Genitiv vrata.",
+        "tr": "vrata yalnızca çoğuldur; tamlayan da vrata."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “There is no lift, but there is parking.”",
+        "de": "Übersetze: „Es gibt keinen Aufzug, aber einen Parkplatz.“",
+        "tr": "Çevirin: “Asansör yok ama otopark var.”"
+      },
+      "answers": [
+        "Nema lifta, ali ima parking.",
+        "Nema lifta, ali ima parkinga.",
+        "Nema lifta ali ima parking."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Where are the keys?",
+        "de": "Wo sind die Schlüssel?",
+        "tr": "Anahtarlar nerede?"
+      },
+      "options": [
+        {
+          "en": "under the sofa",
+          "de": "unter dem Sofa",
+          "tr": "kanepenin altında"
+        },
+        {
+          "en": "on the table",
+          "de": "auf dem Tisch",
+          "tr": "masanın üstünde"
+        },
+        {
+          "en": "in the bag",
+          "de": "in der Tasche",
+          "tr": "çantada"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Ključevi nisu na stolu, ni u torbi. Evo ih, ispod kauča!"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Kakav je tvoj stan? Šta ima, a šta nema?",
+      "modelAnswer": "Moj stan je mali. Ima dvije sobe, kuhinju i kupatilo, ali nema balkona."
+    }
+  ]
+}

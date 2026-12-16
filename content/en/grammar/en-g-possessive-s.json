@@ -1,0 +1,133 @@
+{
+  "id": "en-g-possessive-s",
+  "targetLanguage": "en",
+  "level": "A1",
+  "category": "nouns",
+  "title": {
+    "en": "Possessive 's",
+    "de": "Das Possessiv-'s",
+    "tr": "İyelik 's",
+    "bs": "Prisvojno 's"
+  },
+  "status": "draft",
+  "explanation": {
+    "de": "Mit **'s** zeigt man, wem etwas gehört – vor allem bei Personen und Tieren.\n\n| Besitzer | Form | Beispiel |\n|---|---|---|\n| Singular | **'s** | Anna**'s** brother, my dad**'s** car |\n| Plural auf -s | **'** | my parents**'** house, the girls**'** room |\n| unregelmäßiger Plural | **'s** | the children**'s** toys, women**'s** shoes |\n| Name auf -s | **'s** (oder ') | James**'s** / James**'** bike |\n\n- Ähnlich wie das deutsche *Annas Bruder* – aber **immer mit Apostroph**: *Anna's*.\n- Kein Artikel vor dem Namen: *Tom's bag* (nicht *the Tom's bag*).\n- Bei Dingen meist *of*: *the door of the car* / *the car door*.\n- Nicht verwechseln: *Anna's here* = Anna **is** here.",
+    "tr": "**'s** ile bir şeyin kime ait olduğu gösterilir – özellikle insanlar ve hayvanlar için.\n\n| Sahip | Biçim | Örnek |\n|---|---|---|\n| tekil | **'s** | Anna**'s** brother (Anna'nın erkek kardeşi) |\n| -s ile biten çoğul | **'** | my parents**'** house (annemle babamın evi) |\n| düzensiz çoğul | **'s** | the children**'s** toys (çocukların oyuncakları) |\n\n- Türkçe tamlamada iki ek vardır (*Anna-nın kardeş-i*). İngilizcede yalnızca sahibe **'s** eklenir; sahip olunan şeye ek gelmez: *Anna's brother*.\n- Sıra aynıdır: önce sahip, sonra şey.\n- İsmin önüne 'the' gelmez: *Tom's bag*.\n- Eşyalarda çoğunlukla *of* kullanılır: *the door of the car*.\n- Karıştırmayın: *Anna's here* = Anna **is** here.",
+    "bs": "Sa **'s** se pokazuje čije je nešto – posebno kod osoba i životinja.\n\n| Vlasnik | Oblik | Primjer |\n|---|---|---|\n| jednina | **'s** | Anna**'s** brother (Annin brat) |\n| množina na -s | **'** | my parents**'** house (kuća mojih roditelja) |\n| nepravilna množina | **'s** | the children**'s** toys (dječije igračke) |\n\n- Odgovara bosanskim prisvojnim pridjevima (*Annin, Tomov, mamin*) ili genitivu (*kuća mojih roditelja*).\n- Red: prvo vlasnik, pa stvar: *my father's car* = očev auto / auto mog oca.\n- Bez člana ispred imena: *Tom's bag*.\n- Kod stvari obično *of*: *the door of the car*.\n- Ne miješajte: *Anna's here* = Anna **is** here."
+  },
+  "rules": [
+    {
+      "title": {
+        "de": "Singular + 's",
+        "tr": "Tekil + 's",
+        "bs": "Jednina + 's"
+      },
+      "body": {
+        "de": "Person + 's + Sache.",
+        "tr": "Kişi + 's + şey.",
+        "bs": "Osoba + 's + stvar."
+      },
+      "examples": [
+        {
+          "t": "Ben's sister is a nurse.",
+          "translations": {
+            "de": "Bens Schwester ist Krankenschwester.",
+            "tr": "Ben'in kız kardeşi hemşire.",
+            "bs": "Benova sestra je medicinska sestra."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "de": "Plural + '",
+        "tr": "Çoğul + '",
+        "bs": "Množina + '"
+      },
+      "body": {
+        "de": "Plural auf -s: nur Apostroph.",
+        "tr": "-s ile biten çoğul: sadece kesme işareti.",
+        "bs": "Množina na -s: samo apostrof."
+      },
+      "examples": [
+        {
+          "t": "the students' books",
+          "translations": {
+            "de": "die Bücher der Studenten",
+            "tr": "öğrencilerin kitapları",
+            "bs": "knjige studenata"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "the brother of Anna",
+      "right": "Anna's brother",
+      "explanation": {
+        "de": "Bei Personen klingt 's natürlicher.",
+        "tr": "Kişilerde 's daha doğaldır.",
+        "bs": "Kod osoba 's zvuči prirodnije."
+      }
+    },
+    {
+      "wrong": "Annas car",
+      "right": "Anna's car",
+      "explanation": {
+        "de": "Apostroph nicht vergessen.",
+        "tr": "Kesme işaretini unutmayın.",
+        "bs": "Ne zaboravite apostrof."
+      }
+    },
+    {
+      "wrong": "my parent's house (beide Eltern)",
+      "right": "my parents' house",
+      "explanation": {
+        "de": "Plural → s'.",
+        "tr": "Çoğul → s'.",
+        "bs": "Množina → s'."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "Schreibe mit 's: the toys of the children",
+        "tr": "'s ile yazın: the toys of the children",
+        "bs": "Napišite sa 's: the toys of the children"
+      },
+      "answers": [
+        "the children's toys",
+        "The children's toys"
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "my sister's room",
+        "my sisters room",
+        "the room my sister's"
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "Besitzer + 's + Sache.",
+        "tr": "Sahip + 's + şey.",
+        "bs": "Vlasnik + 's + stvar."
+      }
+    }
+  ],
+  "related": [
+    "en-g-possessive-adjectives",
+    "en-g-have-has"
+  ]
+}

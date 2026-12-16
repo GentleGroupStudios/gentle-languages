@@ -1,0 +1,185 @@
+{
+  "id": "bs-a1-c05-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: numbers, age, contact details, imati and nemati.",
+    "de": "Wiederholung: Zahlen, Alter, Kontaktdaten, imati und nemati.",
+    "tr": "Tekrar: sayılar, yaş, iletişim bilgileri, imati ve nemati."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "bs-v-jedan",
+    "bs-v-dva",
+    "bs-v-tri",
+    "bs-v-pet",
+    "bs-v-deset",
+    "bs-v-dvadeset",
+    "bs-v-sto-hundred",
+    "bs-v-hiljada",
+    "bs-v-imati",
+    "bs-v-nemati",
+    "bs-v-godina",
+    "bs-v-koliko",
+    "bs-v-broj",
+    "bs-v-adresa",
+    "bs-v-ulica",
+    "bs-v-mobitel",
+    "bs-v-mejl",
+    "bs-v-formular"
+  ],
+  "sentences": [
+    {
+      "t": "Imam trideset pet godina i živim u Tuzli.",
+      "translations": {
+        "en": [
+          "I am thirty-five years old and I live in Tuzla.",
+          "I'm thirty-five years old and I live in Tuzla."
+        ],
+        "de": [
+          "Ich bin fünfunddreißig und wohne in Tuzla."
+        ],
+        "tr": [
+          "Otuz beş yaşındayım ve Tuzla’da yaşıyorum.",
+          "Otuz beş yaşındayım ve Tuzla'da yaşıyorum."
+        ]
+      },
+      "focus": "trideset pet godina"
+    },
+    {
+      "t": "Nemamo auto, ali imamo dva bicikla.",
+      "alt": [
+        "Nemamo auta, ali imamo dva bicikla."
+      ],
+      "translations": {
+        "en": [
+          "We do not have a car, but we have two bikes.",
+          "We don't have a car, but we have two bikes."
+        ],
+        "de": [
+          "Wir haben kein Auto, aber zwei Fahrräder."
+        ],
+        "tr": [
+          "Arabamız yok ama iki bisikletimiz var."
+        ]
+      },
+      "focus": "Nemamo"
+    },
+    {
+      "t": "Koliko godina ima tvoja sestra?",
+      "translations": {
+        "en": [
+          "How old is your sister?"
+        ],
+        "de": [
+          "Wie alt ist deine Schwester?"
+        ],
+        "tr": [
+          "Kız kardeşin kaç yaşında?"
+        ]
+      },
+      "focus": "Koliko"
+    },
+    {
+      "t": "Moj broj je nula šezdeset jedan, sto dvadeset tri, četiristo pedeset šest.",
+      "translations": {
+        "en": [
+          "My number is 061 123 456."
+        ],
+        "de": [
+          "Meine Nummer ist 061 123 456."
+        ],
+        "tr": [
+          "Numaram 061 123 456."
+        ]
+      },
+      "focus": "broj",
+      "noOrder": true
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Koliko ___ godina? — ___ dvadeset dvije ___. — Imaš ___ mobitel? — Nemam.",
+      "translation": {
+        "en": "How old are you? — I’m twenty-two. — Do you have a mobile? — No.",
+        "de": "Wie alt bist du? — Ich bin zweiundzwanzig. — Hast du ein Handy? — Nein.",
+        "tr": "Kaç yaşındasın? — Yirmi iki yaşındayım. — Cep telefonun var mı? — Yok."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "imaš"
+          ]
+        },
+        {
+          "answers": [
+            "Imam"
+          ]
+        },
+        {
+          "answers": [
+            "godine"
+          ]
+        },
+        {
+          "answers": [
+            "li"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Ja sam dvadeset godina.”",
+        "de": "Korrigiere: „Ja sam dvadeset godina.“",
+        "tr": "Düzeltin: “Ja sam dvadeset godina.”"
+      },
+      "answers": [
+        "Imam dvadeset godina.",
+        "Ja imam dvadeset godina.",
+        "Imam dvadeset godina"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “I don’t have time.”",
+        "de": "Übersetze: „Ich habe keine Zeit.“",
+        "tr": "Çevirin: “Vaktim yok.”"
+      },
+      "answers": [
+        "Nemam vremena.",
+        "Ja nemam vremena.",
+        "Nemam vremena",
+        "Nemam vrijeme."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "How old is the speaker’s grandfather?",
+        "de": "Wie alt ist der Opa des Sprechers?",
+        "tr": "Konuşmacının dedesi kaç yaşında?"
+      },
+      "options": [
+        "92",
+        "29",
+        "82"
+      ],
+      "correct": 0,
+      "audioText": "Moj djed ima devedeset dvije godine."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Koji je tvoj broj telefona?",
+      "modelAnswer": "Moj broj je nula šezdeset jedan …"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "de-a2-c13-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Make polite requests and complaints at the hotel: Könnten Sie bitte …? Würden Sie …? Wäre es möglich, …?",
+    "tr": "Otelde kibar istek ve şikâyetlerde bulunun: Könnten Sie bitte …? Würden Sie …? Wäre es möglich, …?",
+    "bs": "Ljubazno tražite i žalite se u hotelu: Könnten Sie bitte …? Würden Sie …? Wäre es möglich, …?"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-handtuch",
+      "t": "Handtuch",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Handtücher",
+      "translations": {
+        "en": [
+          "towel"
+        ],
+        "tr": [
+          "havlu"
+        ],
+        "bs": [
+          "peškir",
+          "ručnik"
+        ]
+      }
+    },
+    {
+      "id": "de-v-waere-es-moeglich",
+      "t": "Wäre es möglich, …?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Would it be possible …?"
+        ],
+        "tr": [
+          "… mümkün olur mu?"
+        ],
+        "bs": [
+          "Bi li bilo moguće …?"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "de-v-wecken",
+      "t": "wecken",
+      "pos": "verb",
+      "forms": {
+        "3sg": "weckt",
+        "perfect": "hat geweckt"
+      },
+      "translations": {
+        "en": [
+          "to wake (someone) up"
+        ],
+        "tr": [
+          "uyandırmak"
+        ],
+        "bs": [
+          "probuditi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-koennten",
+    "de-v-moeglich",
+    "de-v-heizung",
+    "de-v-funktionieren"
+  ],
+  "sentences": [
+    {
+      "t": "Könnten Sie mir bitte noch ein Handtuch bringen?",
+      "translations": {
+        "en": [
+          "Could you bring me another towel, please?"
+        ],
+        "tr": [
+          "Bana bir havlu daha getirebilir misiniz lütfen?"
+        ],
+        "bs": [
+          "Biste li mi mogli donijeti još jedan peškir?"
+        ]
+      },
+      "focus": "Handtuch",
+      "register": "formal"
+    },
+    {
+      "t": "Würden Sie mich morgen um sechs Uhr wecken?",
+      "translations": {
+        "en": [
+          "Would you wake me tomorrow at six?"
+        ],
+        "tr": [
+          "Beni yarın saat altıda uyandırır mısınız?"
+        ],
+        "bs": [
+          "Biste li me probudili sutra u šest sati?"
+        ]
+      },
+      "focus": "wecken",
+      "register": "formal"
+    },
+    {
+      "t": "Wäre es möglich, das Zimmer zu wechseln?",
+      "translations": {
+        "en": [
+          "Would it be possible to change rooms?"
+        ],
+        "tr": [
+          "Odayı değiştirmek mümkün olur mu?"
+        ],
+        "bs": [
+          "Bi li bilo moguće promijeniti sobu?"
+        ]
+      },
+      "focus": "Wäre es möglich",
+      "register": "formal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-konjunktiv-ii-polite",
+    "summary": {
+      "en": "The most useful polite forms: könnten (Könnten Sie …?), würden (Würden Sie …?), wäre (Wäre es möglich, … zu …?), hätte (Ich hätte gern …). A complaint sounds friendlier with leider and a polite question: Das WLAN funktioniert leider nicht. Könnten Sie das bitte prüfen?",
+      "tr": "En kullanışlı kibar biçimler: könnten (Könnten Sie …?), würden (Würden Sie …?), wäre (Wäre es möglich, … zu …?), hätte (Ich hätte gern …). Şikâyet leider ve kibar bir soruyla daha dostça duyulur: Das WLAN funktioniert leider nicht. Könnten Sie das bitte prüfen?",
+      "bs": "Najkorisniji ljubazni oblici: könnten (Könnten Sie …?), würden (Würden Sie …?), wäre (Wäre es möglich, … zu …?), hätte (Ich hätte gern …). Prigovor zvuči ljubaznije s leider i ljubaznim pitanjem: Das WLAN funktioniert leider nicht. Könnten Sie das bitte prüfen?"
+    },
+    "examples": [
+      {
+        "t": "Das Zimmer ist leider sehr laut. Hätten Sie vielleicht ein ruhigeres Zimmer?",
+        "translations": {
+          "en": "Unfortunately the room is very noisy. Would you perhaps have a quieter room?",
+          "tr": "Oda maalesef çok gürültülü. Acaba daha sessiz bir odanız var mı?",
+          "bs": "Soba je nažalost jako bučna. Biste li možda imali mirniju sobu?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Ich will ein Handtuch.",
+          "right": "Könnten Sie mir bitte ein Handtuch bringen?"
+        },
+        {
+          "left": "Wecken Sie mich!",
+          "right": "Würden Sie mich bitte wecken?"
+        },
+        {
+          "left": "Ich will ein anderes Zimmer.",
+          "right": "Wäre es möglich, das Zimmer zu wechseln?"
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "The Wi-Fi in your hotel room is not working. Call reception.",
+        "tr": "Otel odanızdaki Wi-Fi çalışmıyor. Resepsiyonu arayın.",
+        "bs": "Wi-Fi u vašoj hotelskoj sobi ne radi. Nazovite recepciju."
+      },
+      "turns": [
+        {
+          "speaker": "Rezeption",
+          "t": "Rezeption, guten Abend. Was kann ich für Sie tun?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Guten Abend, hier ist Zimmer 415. Das WLAN funktioniert leider nicht.",
+          "options": [
+            "Guten Abend, hier ist Zimmer 415. Das WLAN funktioniert leider nicht.",
+            "WLAN kaputt. Machen Sie!",
+            "Ich funktioniere das WLAN nicht."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Oh, das tut mir leid. Haben Sie das neue Passwort probiert?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Nein. Könnten Sie mir bitte sagen, wie das neue Passwort ist?",
+          "options": [
+            "Nein. Könnten Sie mir bitte sagen, wie das neue Passwort ist?",
+            "Nein. Könnten Sie mir bitte sagen, wie ist das neue Passwort?",
+            "Nein. Sagen Sie Passwort."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Natürlich: Elbe2026. Wenn es nicht funktioniert, rufen Sie einfach wieder an."
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Ihr Zimmer ist sehr laut und die Dusche ist kalt. Was sagen Sie an der Rezeption?",
+      "modelAnswer": "Entschuldigung, ich bin in Zimmer 301. Mein Zimmer ist leider sehr laut, und die Dusche hat kein warmes Wasser. Wäre es möglich, ein anderes Zimmer zu bekommen? Oder könnten Sie bitte jemanden schicken?",
+      "instruction": {
+        "en": "Describe both problems with leider and make two polite requests (Konjunktiv II).",
+        "tr": "İki sorunu leider ile anlatın ve iki kibar istekte bulunun (Konjunktiv II).",
+        "bs": "Opišite oba problema s leider i uputite dvije ljubazne molbe (Konjunktiv II)."
+      }
+    }
+  ]
+}

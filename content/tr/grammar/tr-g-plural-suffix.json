@@ -1,0 +1,170 @@
+{
+  "id": "tr-g-plural-suffix",
+  "targetLanguage": "tr",
+  "level": "A1",
+  "category": "nouns",
+  "title": {
+    "en": "The plural -ler / -lar",
+    "de": "Der Plural -ler / -lar",
+    "bs": "Množina -ler / -lar",
+    "tr": "Çoğul eki -lAr"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## -ler / -lar (two-way harmony)\n\n| last vowel | ending | example |\n|---|---|---|\n| e i ö ü | **-ler** | ev**ler**, kişi**ler**, göz**ler** |\n| a ı o u | **-lar** | araba**lar**, kız**lar**, okul**lar** |\n\nA few words with Arabic or French origin break the rule: saat**ler**, harf**ler**, adres**ler**, kalp**ler**.\n\n### No plural after numbers and quantity words\n*iki kitap* (two books), *kaç kişi?* (how many people?), *çok insan* (many people), *birkaç gün* (a few days). The number already shows the plural.\n\n### Generic singular\nFor things in general Turkish often uses the singular: *Kedi severim.* (I like cats.) *Evde kitap var.* (There are books at home.)\n\n### Order of suffixes\nnoun + **plural** + possessive + case: *ev-ler-imiz-de* (in our houses).\n\n### Plural of respect and with verbs\nWith people as subject, the verb can take -lAr: *Onlar geliyor(lar).* With a non-human plural subject the verb stays singular: *Kitaplar masada.*",
+    "de": "## -ler / -lar (zweifache Harmonie)\n\n| letzter Vokal | Endung | Beispiel |\n|---|---|---|\n| e i ö ü | **-ler** | ev**ler**, kişi**ler** |\n| a ı o u | **-lar** | araba**lar**, kız**lar** |\n\nAusnahmen (Lehnwörter): saat**ler**, harf**ler**, adres**ler**.\n\n### Kein Plural nach Zahlen und Mengenwörtern\n*iki kitap* (zwei Bücher), *kaç kişi?*, *çok insan* (viele Menschen). Das ist für Deutschsprachige ungewohnt!\n\n### Allgemeiner Singular\n*Evde kitap var.* (Zu Hause gibt es Bücher.)\n\n### Reihenfolge\nNomen + **Plural** + Possessiv + Kasus: *ev-ler-imiz-de* (in unseren Häusern).\n\n### Verb\nBei nicht-menschlichen Subjekten bleibt das Verb im Singular: *Kitaplar masada.*",
+    "bs": "## -ler / -lar (dvostruka harmonija)\n\n| zadnji vokal | nastavak | primjer |\n|---|---|---|\n| e i ö ü | **-ler** | ev**ler**, kişi**ler** |\n| a ı o u | **-lar** | araba**lar**, kız**lar** |\n\nIzuzeci (posuđenice): saat**ler**, harf**ler**, adres**ler**.\n\n### Nema množine iza brojeva i riječi za količinu\n*iki kitap* (dvije knjige), *beş kitap* (pet knjiga), *çok insan* (mnogo ljudi). U bosanskom se iza brojeva mijenja oblik imenice – u turskom ostaje osnovni oblik jednine.\n\n### Opća jednina\n*Evde kitap var.* (Kod kuće ima knjiga.)\n\n### Redoslijed\nimenica + **množina** + posvojni + padež: *ev-ler-imiz-de* (u našim kućama).\n\n### Glagol\nUz neljudski subjekt glagol ostaje u jednini: *Kitaplar masada.*"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "-ler or -lar",
+        "de": "-ler oder -lar",
+        "bs": "-ler ili -lar"
+      },
+      "body": {
+        "en": "Two-way vowel harmony.",
+        "de": "Zweifache Vokalharmonie.",
+        "bs": "Dvostruka vokalna harmonija."
+      },
+      "examples": [
+        {
+          "t": "öğretmenler, öğrenciler, kadınlar",
+          "translations": {
+            "en": "teachers, students, women",
+            "de": "Lehrer, Schüler, Frauen",
+            "bs": "nastavnici, učenici, žene"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No plural after numbers",
+        "de": "Kein Plural nach Zahlen",
+        "bs": "Bez množine iza brojeva"
+      },
+      "body": {
+        "en": "Numbers, kaç, çok, birkaç + singular.",
+        "de": "Zahlen, kaç, çok, birkaç + Singular.",
+        "bs": "Brojevi, kaç, çok, birkaç + jednina."
+      },
+      "examples": [
+        {
+          "t": "üç kardeş, çok insan",
+          "translations": {
+            "en": "three siblings, many people",
+            "de": "drei Geschwister, viele Menschen",
+            "bs": "troje braće i sestara, mnogo ljudi"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "iki kitaplar",
+      "right": "iki kitap",
+      "explanation": {
+        "en": "No plural after numbers.",
+        "de": "Kein Plural nach Zahlen.",
+        "bs": "Bez množine iza brojeva."
+      }
+    },
+    {
+      "wrong": "arabaler",
+      "right": "arabalar",
+      "explanation": {
+        "en": "Last vowel a → -lar.",
+        "de": "Letzter Vokal a → -lar.",
+        "bs": "Zadnji vokal a → -lar."
+      }
+    },
+    {
+      "wrong": "kardeşimler",
+      "right": "kardeşlerim",
+      "explanation": {
+        "en": "Plural before possessive.",
+        "de": "Plural vor Possessiv.",
+        "bs": "Množina prije posvojnog."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "okul___ · göz___ · kız___ · saat___",
+      "blanks": [
+        {
+          "answers": [
+            "lar"
+          ],
+          "options": [
+            "ler",
+            "lar"
+          ]
+        },
+        {
+          "answers": [
+            "ler"
+          ],
+          "options": [
+            "ler",
+            "lar"
+          ]
+        },
+        {
+          "answers": [
+            "lar"
+          ],
+          "options": [
+            "ler",
+            "lar"
+          ]
+        },
+        {
+          "answers": [
+            "ler"
+          ],
+          "options": [
+            "ler",
+            "lar"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Beş öğrenci var.",
+        "Beş öğrenciler var.",
+        "Beşler öğrenci var."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: The children are at home.",
+        "de": "Übersetze: Die Kinder sind zu Hause.",
+        "bs": "Prevedi: Djeca su kod kuće."
+      },
+      "answers": [
+        "Çocuklar evde."
+      ]
+    }
+  ],
+  "related": [
+    "tr-g-vowel-harmony-two-way",
+    "tr-g-possessive-suffixes",
+    "tr-g-numbers"
+  ]
+}

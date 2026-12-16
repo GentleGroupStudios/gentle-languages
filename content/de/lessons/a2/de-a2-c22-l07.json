@@ -1,0 +1,172 @@
+{
+  "id": "de-a2-c22-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "For or against? Give your opinion on an everyday topic and justify it.",
+    "tr": "Lehinde mi aleyhinde mi? Gündelik bir konuda fikrinizi söyleyin ve gerekçelendirin.",
+    "bs": "Za ili protiv? Iznesite mišljenje o svakodnevnoj temi i obrazložite ga."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-einerseits-andererseits",
+      "t": "einerseits … andererseits",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on the one hand … on the other hand"
+        ],
+        "tr": [
+          "bir yandan … diğer yandan"
+        ],
+        "bs": [
+          "s jedne strane … s druge strane"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ueberzeugt",
+      "t": "überzeugt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "convinced"
+        ],
+        "tr": [
+          "ikna olmuş"
+        ],
+        "bs": [
+          "uvjeren"
+        ]
+      }
+    },
+    {
+      "id": "de-v-argument",
+      "t": "Argument",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Argumente",
+      "translations": {
+        "en": [
+          "argument",
+          "point"
+        ],
+        "tr": [
+          "argüman",
+          "gerekçe"
+        ],
+        "bs": [
+          "argument"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-dass",
+    "de-v-weil",
+    "de-v-dafuer",
+    "de-v-dagegen",
+    "de-v-ausserdem"
+  ],
+  "sentences": [
+    {
+      "t": "Einerseits ist das Auto praktisch, andererseits ist es teuer.",
+      "translations": {
+        "en": [
+          "On the one hand the car is practical; on the other hand it's expensive."
+        ],
+        "tr": [
+          "Bir yandan araba pratik, diğer yandan pahalı."
+        ],
+        "bs": [
+          "S jedne strane auto je praktičan, s druge strane skup je."
+        ]
+      },
+      "focus": "Einerseits"
+    },
+    {
+      "t": "Ich bin überzeugt, dass wir mehr Radwege brauchen.",
+      "translations": {
+        "en": [
+          "I'm convinced that we need more cycle paths."
+        ],
+        "tr": [
+          "Daha çok bisiklet yoluna ihtiyacımız olduğuna inanıyorum."
+        ],
+        "bs": [
+          "Uvjeren sam da nam treba više biciklističkih staza.",
+          "Uvjerena sam da nam treba više biciklističkih staza."
+        ]
+      },
+      "focus": "überzeugt"
+    },
+    {
+      "t": "Das ist ein gutes Argument.",
+      "translations": {
+        "en": [
+          "That's a good point."
+        ],
+        "tr": [
+          "Bu iyi bir argüman."
+        ],
+        "bs": [
+          "To je dobar argument."
+        ]
+      },
+      "focus": "Argument"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A friend thinks that supermarkets should be open on Sundays. You disagree politely.",
+        "tr": "Bir arkadaşınız süpermarketlerin pazar günü açık olması gerektiğini düşünüyor. Siz kibarca katılmıyorsunuz.",
+        "bs": "Prijatelj misli da supermarketi trebaju raditi nedjeljom. Vi se ljubazno ne slažete."
+      },
+      "turns": [
+        {
+          "speaker": "Freund",
+          "t": "Ich finde, dass die Supermärkte auch am Sonntag geöffnet sein sollten."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Das sehe ich anders. Ich glaube, dass die Verkäufer auch einen freien Tag brauchen.",
+          "options": [
+            "Das sehe ich anders. Ich glaube, dass die Verkäufer auch einen freien Tag brauchen.",
+            "Das sehe ich anders. Ich glaube, dass die Verkäufer brauchen auch einen freien Tag.",
+            "Du hast Unrecht, Punkt."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Freund",
+          "t": "Aber viele Leute arbeiten die ganze Woche und haben nur am Sonntag Zeit."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Da hast du recht. Aber man kann ja auch am Samstag einkaufen.",
+          "options": [
+            "Da hast du recht. Aber man kann ja auch am Samstag einkaufen.",
+            "Da hast du recht, weil man kann am Samstag einkaufen.",
+            "Einverstanden nicht."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "instruction": {
+        "en": "Choose a topic (e.g. school uniforms, a car-free city centre, working from home). Give your opinion with dass and weil, name one advantage and one disadvantage (einerseits … andererseits) and finish with your conclusion (about 1 minute).",
+        "tr": "Bir konu seçin (ör. okul forması, arabasız şehir merkezi, evden çalışma). dass ve weil ile fikrinizi söyleyin, bir avantaj ve bir dezavantaj sayın (einerseits … andererseits) ve sonucunuzla bitirin (yaklaşık 1 dakika).",
+        "bs": "Odaberite temu (npr. školske uniforme, centar grada bez automobila, rad od kuće). Iznesite mišljenje s dass i weil, navedite jednu prednost i jedan nedostatak (einerseits … andererseits) i završite zaključkom (oko 1 minute)."
+      },
+      "modelAnswer": "Ich spreche über Schuluniformen. Ich bin dafür. Einerseits finde ich, dass Uniformen praktisch sind, weil die Kinder morgens nicht lange überlegen müssen. Außerdem gibt es keinen Streit über teure Markenkleidung. Andererseits können die Kinder ihren eigenen Stil nicht zeigen. Das ist ein Nachteil. Trotzdem bin ich überzeugt, dass Uniformen mehr Vorteile als Nachteile haben."
+    }
+  ]
+}

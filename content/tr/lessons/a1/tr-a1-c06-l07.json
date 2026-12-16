@@ -1,0 +1,224 @@
+{
+  "id": "tr-a1-c06-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describe objects: colour, size, old or new, heavy or light.",
+    "de": "Gegenstände beschreiben: Farbe, Größe, alt oder neu, schwer oder leicht.",
+    "bs": "Opiši predmete: boja, veličina, staro ili novo, teško ili lagano."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-renkli",
+      "t": "renkli",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "colourful",
+          "colorful"
+        ],
+        "de": [
+          "bunt",
+          "farbig"
+        ],
+        "bs": [
+          "šaren",
+          "šarena",
+          "u boji"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-agir",
+      "t": "ağır",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "heavy"
+        ],
+        "de": [
+          "schwer"
+        ],
+        "bs": [
+          "težak",
+          "teška",
+          "teško"
+        ]
+      },
+      "notes": {
+        "en": "ağır = heavy (weight); zor = difficult.",
+        "de": "ağır = schwer (Gewicht); zor = schwierig.",
+        "bs": "ağır = težak (po težini); zor = težak (zahtjevan)."
+      }
+    },
+    {
+      "id": "tr-v-hafif",
+      "t": "hafif",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "light (weight)"
+        ],
+        "de": [
+          "leicht (Gewicht)"
+        ],
+        "bs": [
+          "lagan",
+          "lagana",
+          "lagano"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-buyuk",
+    "tr-v-kucuk",
+    "tr-v-eski",
+    "tr-v-yeni",
+    "tr-v-kirmizi",
+    "tr-v-mavi",
+    "tr-v-siyah",
+    "tr-v-beyaz",
+    "tr-v-renk",
+    "tr-v-var",
+    "tr-v-yok"
+  ],
+  "sentences": [
+    {
+      "t": "Bu çanta çok ağır.",
+      "translations": {
+        "en": [
+          "This bag is very heavy."
+        ],
+        "de": [
+          "Diese Tasche ist sehr schwer."
+        ],
+        "bs": [
+          "Ova torba je jako teška."
+        ]
+      },
+      "focus": "ağır"
+    },
+    {
+      "t": "Kitap küçük ve hafif.",
+      "translations": {
+        "en": [
+          "The book is small and light."
+        ],
+        "de": [
+          "Das Buch ist klein und leicht."
+        ],
+        "bs": [
+          "Knjiga je mala i lagana."
+        ]
+      },
+      "focus": "hafif"
+    },
+    {
+      "t": "Renkli kalemler var mı?",
+      "translations": {
+        "en": [
+          "Are there coloured pencils?",
+          "Do you have coloured pens?"
+        ],
+        "de": [
+          "Gibt es Buntstifte?"
+        ],
+        "bs": [
+          "Ima li olovaka u boji?",
+          "Imate li bojice?"
+        ]
+      },
+      "focus": "Renkli"
+    },
+    {
+      "t": "Benim çantam siyah ve büyük.",
+      "translations": {
+        "en": [
+          "My bag is black and big."
+        ],
+        "de": [
+          "Meine Tasche ist schwarz und groß."
+        ],
+        "bs": [
+          "Moja torba je crna i velika."
+        ]
+      },
+      "focus": "siyah ve büyük"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": "Bu ne? Ne renk? Büyük mü, küçük mü?",
+      "modelAnswer": "Bu bir çanta. Çanta kırmızı. Büyük ve ağır.",
+      "hint": {
+        "en": "Choose an object near you and describe it in 3 sentences.",
+        "de": "Wähle einen Gegenstand in deiner Nähe und beschreibe ihn in 3 Sätzen.",
+        "bs": "Izaberi predmet pored sebe i opiši ga u 3 rečenice."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "ağır",
+          "right": "hafif"
+        },
+        {
+          "left": "büyük",
+          "right": "küçük"
+        },
+        {
+          "left": "temiz",
+          "right": "kirli"
+        },
+        {
+          "left": "siyah",
+          "right": "beyaz"
+        }
+      ],
+      "instruction": {
+        "en": "Match the opposites.",
+        "de": "Ordne die Gegensätze zu.",
+        "bs": "Spoji suprotnosti."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Bu benim çantam. Çanta siyah ve büyük. İçinde iki kitap, bir defter ve renkli kalemler var."
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Describe your bag or your desk: what is there, what colour, big or small?",
+        "de": "Beschreibe deine Tasche oder deinen Schreibtisch: Was gibt es, welche Farbe, groß oder klein?",
+        "bs": "Opiši svoju torbu ili sto: šta ima, koje boje, veliko ili malo?"
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Benim masam büyük ve beyaz. Masada bir kitap, iki defter ve renkli kalemler var. Silgi yok.",
+      "checklist": [
+        {
+          "en": "I used adjectives before nouns",
+          "de": "Ich habe Adjektive vor Nomen benutzt",
+          "bs": "Pridjeve sam stavio ispred imenica"
+        },
+        {
+          "en": "I used var and yok",
+          "de": "Ich habe var und yok benutzt",
+          "bs": "Upotrijebio sam var i yok"
+        }
+      ]
+    }
+  ]
+}

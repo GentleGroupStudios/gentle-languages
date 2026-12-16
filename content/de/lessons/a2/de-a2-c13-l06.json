@@ -1,0 +1,323 @@
+{
+  "id": "de-a2-c13-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a guest complaining about her room. What is the problem, and what does the hotel offer?",
+    "tr": "Odasından şikâyet eden bir misafiri dinleyin. Sorun ne ve otel ne öneriyor?",
+    "bs": "Slušajte gošću koja se žali na sobu. Šta je problem i šta hotel nudi?"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-heizung",
+      "t": "Heizung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Heizungen",
+      "translations": {
+        "en": [
+          "heating",
+          "radiator"
+        ],
+        "tr": [
+          "kalorifer",
+          "ısıtma"
+        ],
+        "bs": [
+          "grijanje",
+          "radijator"
+        ]
+      }
+    },
+    {
+      "id": "de-v-funktionieren",
+      "t": "funktionieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "funktioniert",
+        "perfect": "hat funktioniert"
+      },
+      "translations": {
+        "en": [
+          "to work",
+          "to function"
+        ],
+        "tr": [
+          "çalışmak (cihaz)"
+        ],
+        "bs": [
+          "raditi",
+          "funkcionisati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sich-entschuldigen",
+      "t": "sich entschuldigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "entschuldigt sich",
+        "perfect": "hat sich entschuldigt"
+      },
+      "translations": {
+        "en": [
+          "to apologise"
+        ],
+        "tr": [
+          "özür dilemek"
+        ],
+        "bs": [
+          "izviniti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-reparieren",
+      "t": "reparieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "repariert",
+        "perfect": "hat repariert"
+      },
+      "translations": {
+        "en": [
+          "to repair",
+          "to fix"
+        ],
+        "tr": [
+          "tamir etmek"
+        ],
+        "bs": [
+          "popraviti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sich-beschweren",
+    "de-v-kaputt",
+    "de-v-laut",
+    "de-v-zimmer"
+  ],
+  "sentences": [
+    {
+      "t": "Die Heizung in meinem Zimmer funktioniert nicht.",
+      "translations": {
+        "en": [
+          "The heating in my room isn't working."
+        ],
+        "tr": [
+          "Odamdaki kalorifer çalışmıyor."
+        ],
+        "bs": [
+          "Grijanje u mojoj sobi ne radi."
+        ]
+      },
+      "focus": "funktioniert"
+    },
+    {
+      "t": "Wir entschuldigen uns für das Problem.",
+      "translations": {
+        "en": [
+          "We apologise for the problem."
+        ],
+        "tr": [
+          "Sorun için özür dileriz."
+        ],
+        "bs": [
+          "Izvinjavamo se zbog problema."
+        ]
+      },
+      "focus": "entschuldigen",
+      "register": "formal"
+    },
+    {
+      "t": "Der Techniker kann die Dusche erst morgen reparieren.",
+      "translations": {
+        "en": [
+          "The technician can only repair the shower tomorrow."
+        ],
+        "tr": [
+          "Teknisyen duşu ancak yarın tamir edebilir."
+        ],
+        "bs": [
+          "Tehničar može popraviti tuš tek sutra."
+        ]
+      },
+      "focus": "reparieren"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A problem with the room",
+      "tr": "Odayla ilgili bir sorun",
+      "bs": "Problem sa sobom"
+    },
+    "context": {
+      "en": "A hotel in Munich, late evening.",
+      "tr": "Münih'te bir otel, akşam geç saat.",
+      "bs": "Hotel u Münchenu, kasno navečer."
+    },
+    "lines": [
+      {
+        "speaker": "Frau Berger",
+        "t": "Entschuldigung, ich bin in Zimmer 208. Ich muss mich leider beschweren.",
+        "translations": {
+          "en": "Excuse me, I'm in room 208. I'm afraid I have to complain.",
+          "tr": "Affedersiniz, 208 numaralı odadayım. Maalesef şikâyet etmem gerekiyor.",
+          "bs": "Izvinite, ja sam u sobi 208. Nažalost moram se požaliti."
+        }
+      },
+      {
+        "speaker": "Rezeptionistin",
+        "t": "Oh, das tut mir leid. Was ist denn das Problem?",
+        "translations": {
+          "en": "Oh, I'm sorry. What's the problem?",
+          "tr": "Ah, üzgünüm. Sorun nedir?",
+          "bs": "Oh, žao mi je. U čemu je problem?"
+        }
+      },
+      {
+        "speaker": "Frau Berger",
+        "t": "Die Heizung funktioniert nicht, und das Zimmer ist sehr kalt. Außerdem ist es sehr laut, das Fenster geht direkt auf die Straße.",
+        "translations": {
+          "en": "The heating isn't working and the room is very cold. Also it's very noisy; the window faces right onto the street.",
+          "tr": "Kalorifer çalışmıyor ve oda çok soğuk. Ayrıca çok gürültülü, pencere doğrudan caddeye bakıyor.",
+          "bs": "Grijanje ne radi i soba je jako hladna. Osim toga jako je bučno, prozor gleda direktno na ulicu."
+        }
+      },
+      {
+        "speaker": "Rezeptionistin",
+        "t": "Das ist natürlich nicht in Ordnung. Unser Techniker ist heute leider nicht mehr im Haus. Aber ich könnte Ihnen ein anderes Zimmer geben – im vierten Stock, zum Hof. Da ist es ganz ruhig.",
+        "translations": {
+          "en": "That's of course not acceptable. Unfortunately our technician has already left for today. But I could give you another room — on the fourth floor, facing the courtyard. It's very quiet there.",
+          "tr": "Bu tabii ki kabul edilemez. Teknisyenimiz maalesef bugün artık burada değil. Ama size başka bir oda verebilirim — dördüncü katta, avluya bakan. Orası çok sessiz.",
+          "bs": "To naravno nije u redu. Naš tehničar danas nažalost više nije tu. Ali mogla bih vam dati drugu sobu — na četvrtom spratu, prema dvorištu. Tamo je sasvim mirno."
+        }
+      },
+      {
+        "speaker": "Frau Berger",
+        "t": "Das wäre sehr nett. Könnten Sie mir vielleicht jemanden für den Koffer schicken?",
+        "translations": {
+          "en": "That would be very kind. Could you perhaps send someone for my suitcase?",
+          "tr": "Çok nazik olur. Bavulum için birini gönderebilir misiniz acaba?",
+          "bs": "To bi bilo jako lijepo. Biste li mi mogli poslati nekoga za kofer?"
+        }
+      },
+      {
+        "speaker": "Rezeptionistin",
+        "t": "Selbstverständlich. Und als Entschuldigung ist das Frühstück morgen für Sie kostenlos.",
+        "translations": {
+          "en": "Of course. And as an apology, breakfast tomorrow is free for you.",
+          "tr": "Elbette. Özür olarak da yarınki kahvaltınız ücretsiz.",
+          "bs": "Naravno. I kao izvinjenje, doručak sutra je za vas besplatan."
+        }
+      },
+      {
+        "speaker": "Frau Berger",
+        "t": "Vielen Dank, das ist sehr freundlich.",
+        "translations": {
+          "en": "Thank you very much, that's very kind.",
+          "tr": "Çok teşekkürler, çok naziksiniz.",
+          "bs": "Hvala lijepa, to je jako ljubazno."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What are Mrs Berger's two problems?",
+        "tr": "Berger Hanım'ın iki sorunu ne?",
+        "bs": "Koja su dva problema gospođe Berger?"
+      },
+      "options": [
+        {
+          "en": "cold room and noise",
+          "tr": "soğuk oda ve gürültü",
+          "bs": "hladna soba i buka"
+        },
+        {
+          "en": "no Wi-Fi and no towels",
+          "tr": "Wi-Fi yok ve havlu yok",
+          "bs": "nema Wi-Fi-ja i nema peškira"
+        },
+        {
+          "en": "a broken shower and a dirty bathroom",
+          "tr": "bozuk duş ve kirli banyo",
+          "bs": "pokvaren tuš i prljavo kupatilo"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why can't the heating be repaired now?",
+        "tr": "Kalorifer neden şimdi tamir edilemiyor?",
+        "bs": "Zašto se grijanje ne može sada popraviti?"
+      },
+      "options": [
+        {
+          "en": "the technician has gone home",
+          "tr": "teknisyen eve gitmiş",
+          "bs": "tehničar je otišao kući"
+        },
+        {
+          "en": "there are no spare parts",
+          "tr": "yedek parça yok",
+          "bs": "nema rezervnih dijelova"
+        },
+        {
+          "en": "it is too late for the guest",
+          "tr": "misafir için çok geç",
+          "bs": "prekasno je za gošću"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Das wäre sehr nett.\" – What does Mrs Berger mean?",
+        "tr": "\"Das wäre sehr nett.\" – Berger Hanım ne demek istiyor?",
+        "bs": "\"Das wäre sehr nett.\" – Šta gospođa Berger misli?"
+      },
+      "options": [
+        {
+          "en": "She accepts the offer.",
+          "tr": "Teklifi kabul ediyor.",
+          "bs": "Prihvata ponudu."
+        },
+        {
+          "en": "She refuses the offer.",
+          "tr": "Teklifi reddediyor.",
+          "bs": "Odbija ponudu."
+        },
+        {
+          "en": "She is angry.",
+          "tr": "Kızgın.",
+          "bs": "Ljuta je."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the sentence.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "Die Heizung funktioniert nicht."
+      ],
+      "audioText": "Die Heizung funktioniert nicht."
+    }
+  ]
+}

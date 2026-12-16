@@ -1,0 +1,155 @@
+{
+  "id": "de-a1-d-am-fahrkartenschalter",
+  "targetLanguage": "de",
+  "level": "A1",
+  "status": "draft",
+  "genre": "dialogue",
+  "title": {
+    "en": "At the ticket counter",
+    "tr": "Bilet gişesinde",
+    "bs": "Na šalteru za karte",
+    "de": "Am Fahrkartenschalter"
+  },
+  "context": {
+    "en": "Emre buys a train ticket to Hamburg (formal Sie).",
+    "tr": "Emre Hamburg'a tren bileti alıyor (resmî Sie).",
+    "bs": "Emre kupuje kartu za voz do Hamburga (formalno Sie)."
+  },
+  "lines": [
+    {
+      "speaker": "Emre",
+      "t": "Guten Morgen. Eine Fahrkarte nach Hamburg, bitte.",
+      "translations": {
+        "en": "Good morning. A ticket to Hamburg, please.",
+        "tr": "Günaydın. Hamburg'a bir bilet, lütfen.",
+        "bs": "Dobro jutro. Jednu kartu za Hamburg, molim."
+      }
+    },
+    {
+      "speaker": "Mitarbeiterin",
+      "t": "Einfach oder hin und zurück?",
+      "translations": {
+        "en": "Single or return?",
+        "tr": "Tek yön mü, gidiş-dönüş mü?",
+        "bs": "U jednom pravcu ili povratnu?"
+      }
+    },
+    {
+      "speaker": "Emre",
+      "t": "Hin und zurück, bitte.",
+      "translations": {
+        "en": "Return, please.",
+        "tr": "Gidiş-dönüş, lütfen.",
+        "bs": "Povratnu, molim."
+      }
+    },
+    {
+      "speaker": "Mitarbeiterin",
+      "t": "Wann möchten Sie fahren?",
+      "translations": {
+        "en": "When would you like to travel?",
+        "tr": "Ne zaman gitmek istiyorsunuz?",
+        "bs": "Kada želite putovati?"
+      }
+    },
+    {
+      "speaker": "Emre",
+      "t": "Heute um zehn Uhr. Und am Sonntag zurück.",
+      "translations": {
+        "en": "Today at ten o'clock. And back on Sunday.",
+        "tr": "Bugün saat onda. Ve pazar günü dönüş.",
+        "bs": "Danas u deset sati. I nazad u nedjelju."
+      }
+    },
+    {
+      "speaker": "Mitarbeiterin",
+      "t": "Der Zug fährt um 10:05 Uhr von Gleis 7. Das kostet 89 Euro.",
+      "translations": {
+        "en": "The train leaves at 10:05 from platform 7. That costs 89 euros.",
+        "tr": "Tren 10.05'te 7. perondan kalkıyor. Fiyatı 89 avro.",
+        "bs": "Voz polazi u 10:05 s perona 7. To košta 89 eura."
+      }
+    },
+    {
+      "speaker": "Emre",
+      "t": "Kann ich mit Karte zahlen?",
+      "translations": {
+        "en": "Can I pay by card?",
+        "tr": "Kartla ödeyebilir miyim?",
+        "bs": "Mogu li platiti karticom?"
+      }
+    },
+    {
+      "speaker": "Mitarbeiterin",
+      "t": "Ja, natürlich. Gute Reise!",
+      "translations": {
+        "en": "Yes, of course. Have a good trip!",
+        "tr": "Evet, tabii. İyi yolculuklar!",
+        "bs": "Da, naravno. Sretan put!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "type": "specific_information",
+      "question": {
+        "en": "From which platform does the train leave?",
+        "tr": "Tren hangi perondan kalkıyor?",
+        "bs": "S kojeg perona polazi voz?"
+      },
+      "options": [
+        "5",
+        "7",
+        "10"
+      ],
+      "correct": 1
+    },
+    {
+      "type": "mc_comprehension",
+      "question": {
+        "en": "What kind of ticket does Emre buy?",
+        "tr": "Emre ne tür bir bilet alıyor?",
+        "bs": "Kakvu kartu Emre kupuje?"
+      },
+      "options": [
+        {
+          "en": "single",
+          "tr": "tek yön",
+          "bs": "u jednom pravcu"
+        },
+        {
+          "en": "return",
+          "tr": "gidiş-dönüş",
+          "bs": "povratnu"
+        },
+        {
+          "en": "monthly ticket",
+          "tr": "aylık bilet",
+          "bs": "mjesečnu kartu"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "type": "true_false",
+      "question": {
+        "en": "Emre pays cash.",
+        "tr": "Emre nakit ödüyor.",
+        "bs": "Emre plaća gotovinom."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 1
+    }
+  ]
+}

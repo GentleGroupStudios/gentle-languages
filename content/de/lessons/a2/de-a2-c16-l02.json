@@ -1,0 +1,315 @@
+{
+  "id": "de-a2-c16-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Asking a pharmacist for advice: Ich brauche etwas gegen …",
+    "tr": "Eczacıdan tavsiye istemek: Ich brauche etwas gegen …",
+    "bs": "Traženje savjeta od farmaceuta: Ich brauche etwas gegen …"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gegen-medicine",
+      "t": "gegen",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "against",
+          "for (a complaint)"
+        ],
+        "tr": [
+          "karşı",
+          "için (bir rahatsızlık)"
+        ],
+        "bs": [
+          "protiv"
+        ]
+      },
+      "notes": {
+        "en": "etwas gegen Kopfschmerzen = something for a headache (+ accusative).",
+        "tr": "etwas gegen Kopfschmerzen = baş ağrısı için bir şey (+ akuzatif).",
+        "bs": "nešto protiv glavobolje (+ akuzativ)."
+      }
+    },
+    {
+      "id": "de-v-nebenwirkung",
+      "t": "Nebenwirkung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Nebenwirkungen",
+      "translations": {
+        "en": [
+          "side effect"
+        ],
+        "tr": [
+          "yan etki"
+        ],
+        "bs": [
+          "nuspojava"
+        ]
+      }
+    },
+    {
+      "id": "de-v-muede-machen",
+      "t": "müde machen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to make (someone) tired",
+          "to cause drowsiness"
+        ],
+        "tr": [
+          "uyku yapmak",
+          "yorgunluk vermek"
+        ],
+        "bs": [
+          "izazivati umor",
+          "uspavljivati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-apotheker",
+      "t": "Apotheker",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Apotheker",
+      "translations": {
+        "en": [
+          "pharmacist (male)"
+        ],
+        "tr": [
+          "eczacı (erkek)"
+        ],
+        "bs": [
+          "farmaceut",
+          "apotekar"
+        ]
+      },
+      "notes": {
+        "en": "Female: die Apothekerin.",
+        "tr": "Kadın: die Apothekerin.",
+        "bs": "Ženski rod: die Apothekerin."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-halsschmerzen",
+    "de-v-schnupfen",
+    "de-v-tropfen",
+    "de-v-allergie"
+  ],
+  "sentences": [
+    {
+      "t": "Ich brauche etwas gegen Halsschmerzen.",
+      "translations": {
+        "en": [
+          "I need something for a sore throat."
+        ],
+        "tr": [
+          "Boğaz ağrısı için bir şeye ihtiyacım var."
+        ],
+        "bs": [
+          "Treba mi nešto protiv bolova u grlu."
+        ]
+      },
+      "focus": "gegen"
+    },
+    {
+      "t": "Hat das Medikament Nebenwirkungen?",
+      "translations": {
+        "en": [
+          "Does the medicine have side effects?"
+        ],
+        "tr": [
+          "İlacın yan etkileri var mı?"
+        ],
+        "bs": [
+          "Ima li lijek nuspojava?"
+        ]
+      },
+      "focus": "Nebenwirkungen"
+    },
+    {
+      "t": "Diese Tabletten können müde machen.",
+      "translations": {
+        "en": [
+          "These tablets can make you drowsy."
+        ],
+        "tr": [
+          "Bu tabletler uyku yapabilir."
+        ],
+        "bs": [
+          "Ove tablete mogu izazvati umor."
+        ]
+      },
+      "focus": "müde machen"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "I need something for …",
+      "tr": "… için bir şeye ihtiyacım var",
+      "bs": "Treba mi nešto protiv …"
+    },
+    "context": {
+      "en": "A pharmacy in Cologne, a spring morning.",
+      "tr": "Köln'de bir eczane, bir bahar sabahı.",
+      "bs": "Apoteka u Kölnu, proljetno jutro."
+    },
+    "lines": [
+      {
+        "speaker": "Apothekerin",
+        "t": "Guten Tag! Was darf es sein?",
+        "translations": {
+          "en": "Hello! What can I get you?",
+          "tr": "İyi günler! Ne arzu edersiniz?",
+          "bs": "Dobar dan! Izvolite?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Guten Tag. Ich brauche etwas gegen Heuschnupfen. Meine Augen jucken, und ich muss die ganze Zeit niesen.",
+        "translations": {
+          "en": "Hello. I need something for hay fever. My eyes are itching and I keep sneezing.",
+          "tr": "İyi günler. Saman nezlesi için bir şeye ihtiyacım var. Gözlerim kaşınıyor ve sürekli hapşırıyorum.",
+          "bs": "Dobar dan. Treba mi nešto protiv polenske alergije. Oči me svrbe i stalno kišem."
+        }
+      },
+      {
+        "speaker": "Apothekerin",
+        "t": "Seit wann haben Sie das?",
+        "translations": {
+          "en": "How long have you had it?",
+          "tr": "Ne zamandan beri var?",
+          "bs": "Od kada to imate?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Seit ungefähr einer Woche. Jedes Jahr im Frühling.",
+        "translations": {
+          "en": "For about a week. Every year in spring.",
+          "tr": "Yaklaşık bir haftadır. Her yıl ilkbaharda.",
+          "bs": "Otprilike sedmicu dana. Svake godine u proljeće."
+        }
+      },
+      {
+        "speaker": "Apothekerin",
+        "t": "Dann empfehle ich Ihnen diese Tabletten. Sie nehmen eine am Abend. Und für die Augen gibt es diese Tropfen.",
+        "translations": {
+          "en": "Then I recommend these tablets. You take one in the evening. And for your eyes there are these drops.",
+          "tr": "O zaman size bu tabletleri öneririm. Akşamları bir tane alırsınız. Gözleriniz için de bu damlalar var.",
+          "bs": "Onda vam preporučujem ove tablete. Uzimate jednu navečer. A za oči postoje ove kapi."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Haben die Tabletten Nebenwirkungen? Ich muss morgen früh Auto fahren.",
+        "translations": {
+          "en": "Do the tablets have side effects? I have to drive tomorrow morning.",
+          "tr": "Tabletlerin yan etkisi var mı? Yarın sabah araba kullanmam gerekiyor.",
+          "bs": "Imaju li tablete nuspojava? Sutra ujutro moram voziti."
+        }
+      },
+      {
+        "speaker": "Apothekerin",
+        "t": "Sie können ein bisschen müde machen. Deshalb nehmen Sie sie am besten abends. Wenn Sie sehr müde sind, fahren Sie bitte nicht.",
+        "translations": {
+          "en": "They can make you a little drowsy. That's why it's best to take them in the evening. If you're very tired, please don't drive.",
+          "tr": "Biraz uyku yapabilirler. Bu yüzden en iyisi akşamları almanız. Çok yorgunsanız lütfen araba kullanmayın.",
+          "bs": "Mogu malo izazvati umor. Zato ih je najbolje uzimati navečer. Ako ste jako umorni, molim vas nemojte voziti."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Gut, dann nehme ich beides. Was macht das?",
+        "translations": {
+          "en": "OK, then I'll take both. How much is that?",
+          "tr": "Peki, o zaman ikisini de alıyorum. Ne kadar tutuyor?",
+          "bs": "Dobro, onda uzimam oboje. Koliko je to?"
+        }
+      },
+      {
+        "speaker": "Apothekerin",
+        "t": "Zusammen 14,80 Euro. Gute Besserung!",
+        "translations": {
+          "en": "14.80 euros altogether. Get well soon!",
+          "tr": "Toplam 14,80 avro. Geçmiş olsun!",
+          "bs": "Ukupno 14,80 eura. Brzo ozdravljenje!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is Emre's problem?",
+        "tr": "Emre'nin sorunu ne?",
+        "bs": "Koji je Emreov problem?"
+      },
+      "options": [
+        {
+          "en": "hay fever",
+          "tr": "saman nezlesi",
+          "bs": "polenska alergija"
+        },
+        {
+          "en": "a cold",
+          "tr": "soğuk algınlığı",
+          "bs": "prehlada"
+        },
+        {
+          "en": "a headache",
+          "tr": "baş ağrısı",
+          "bs": "glavobolja"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why should Emre take the tablets in the evening?",
+        "tr": "Emre tabletleri neden akşam almalı?",
+        "bs": "Zašto Emre treba uzimati tablete navečer?"
+      },
+      "options": [
+        {
+          "en": "They can make him tired.",
+          "tr": "Uyku yapabilirler.",
+          "bs": "Mogu izazvati umor."
+        },
+        {
+          "en": "They work better at night.",
+          "tr": "Gece daha iyi etki ederler.",
+          "bs": "Bolje djeluju noću."
+        },
+        {
+          "en": "He eats in the evening.",
+          "tr": "Akşam yemek yiyor.",
+          "bs": "Navečer jede."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The pharmacist asks: \"Was darf es sein?\" You answer:",
+        "tr": "Eczacı soruyor: \"Was darf es sein?\" Cevabınız:",
+        "bs": "Farmaceutkinja pita: \"Was darf es sein?\" Vi odgovarate:"
+      },
+      "options": [
+        "Ich brauche etwas gegen Kopfschmerzen.",
+        "Ich bin Kopfschmerzen.",
+        "Das darf sein."
+      ],
+      "correct": 0
+    }
+  ]
+}

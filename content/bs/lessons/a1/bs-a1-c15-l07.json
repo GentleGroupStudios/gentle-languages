@@ -1,0 +1,257 @@
+{
+  "id": "bs-a1-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to directions and follow the way.",
+    "de": "Hör dir Wegbeschreibungen an und folge dem Weg.",
+    "tr": "Yol tariflerini dinleyin ve yolu takip edin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pekara",
+      "t": "pekara",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "pekare",
+      "translations": {
+        "en": [
+          "bakery"
+        ],
+        "de": [
+          "die Bäckerei",
+          "Bäckerei"
+        ],
+        "tr": [
+          "fırın",
+          "unlu mamuller dükkânı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-tramvaj",
+      "t": "tramvaj",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "tramvaji",
+      "translations": {
+        "en": [
+          "tram"
+        ],
+        "de": [
+          "die Straßenbahn",
+          "Straßenbahn"
+        ],
+        "tr": [
+          "tramvay"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-drugi-put",
+      "t": "drugi put",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "next time",
+          "another time"
+        ],
+        "de": [
+          "nächstes Mal",
+          "ein anderes Mal"
+        ],
+        "tr": [
+          "bir dahaki sefere",
+          "başka zaman"
+        ]
+      },
+      "notes": {
+        "en": "Also: druga ulica = the second street.",
+        "de": "Auch: druga ulica = zweite Straße.",
+        "tr": "druga ulica = ikinci sokak."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-pravo",
+    "bs-v-lijevo",
+    "bs-v-desno",
+    "bs-v-skrenuti",
+    "bs-v-preci",
+    "bs-v-nastaviti",
+    "bs-v-semafor",
+    "bs-v-raskrsnica",
+    "bs-v-ugao",
+    "bs-v-preko-puta",
+    "bs-v-pored",
+    "bs-v-blizu",
+    "bs-v-daleko",
+    "bs-v-pjeske"
+  ],
+  "sentences": [
+    {
+      "t": "Uzmite drugu ulicu desno.",
+      "translations": {
+        "en": [
+          "Take the second street on the right."
+        ],
+        "de": [
+          "Nehmen Sie die zweite Straße rechts."
+        ],
+        "tr": [
+          "Sağdaki ikinci sokağa girin."
+        ]
+      },
+      "focus": "drugu ulicu"
+    },
+    {
+      "t": "Pekara je na uglu, pored tramvajske stanice.",
+      "translations": {
+        "en": [
+          "The bakery is on the corner, next to the tram stop."
+        ],
+        "de": [
+          "Die Bäckerei ist an der Ecke, neben der Straßenbahnhaltestelle."
+        ],
+        "tr": [
+          "Fırın köşede, tramvay durağının yanında."
+        ]
+      },
+      "focus": "Pekara"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Where is the bakery?",
+        "de": "Wo ist die Bäckerei?",
+        "tr": "Fırın nerede?"
+      },
+      "options": [
+        {
+          "en": "opposite the school",
+          "de": "gegenüber der Schule",
+          "tr": "okulun karşısında"
+        },
+        {
+          "en": "next to the bank",
+          "de": "neben der Bank",
+          "tr": "bankanın yanında"
+        },
+        {
+          "en": "behind the park",
+          "de": "hinter dem Park",
+          "tr": "parkın arkasında"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Idite pravo do semafora i skrenite lijevo. Onda uzmite drugu ulicu desno. Pekara je preko puta škole."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Which direction first?",
+        "de": "Welche Richtung zuerst?",
+        "tr": "Önce hangi yön?"
+      },
+      "options": [
+        {
+          "en": "straight on, then right",
+          "de": "geradeaus, dann rechts",
+          "tr": "düz, sonra sağa"
+        },
+        {
+          "en": "left, then straight on",
+          "de": "links, dann geradeaus",
+          "tr": "sola, sonra düz"
+        },
+        {
+          "en": "right, then left",
+          "de": "rechts, dann links",
+          "tr": "sağa, sonra sola"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Idite pravo, pa na raskrsnici skrenite desno. Hotel je s lijeve strane."
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "How far is the museum?",
+        "de": "Wie weit ist das Museum?",
+        "tr": "Müze ne kadar uzak?"
+      },
+      "options": [
+        {
+          "en": "15 minutes on foot",
+          "de": "15 Minuten zu Fuß",
+          "tr": "yürüyerek 15 dakika"
+        },
+        {
+          "en": "5 minutes by tram",
+          "de": "5 Minuten mit der Straßenbahn",
+          "tr": "tramvayla 5 dakika"
+        },
+        {
+          "en": "very far",
+          "de": "sehr weit",
+          "tr": "çok uzak"
+        }
+      ],
+      "correct": 0,
+      "skill": "listening",
+      "audioText": "Muzej nije daleko, otprilike petnaest minuta pješke. Pređite most i nastavite pravo."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın."
+      },
+      "answers": [
+        "Skrenite lijevo kod pošte.",
+        "Skrenite lijevo kod pošte"
+      ],
+      "audioText": "Skrenite lijevo kod pošte."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Idite ___ do mosta, pa skrenite ___.",
+      "translation": {
+        "en": "Go straight on to the bridge, then turn right.",
+        "de": "Gehen Sie geradeaus bis zur Brücke, dann rechts.",
+        "tr": "Köprüye kadar düz gidin, sonra sağa dönün."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "pravo"
+          ],
+          "options": [
+            "pravo",
+            "lijevo",
+            "desno"
+          ]
+        },
+        {
+          "answers": [
+            "desno"
+          ],
+          "options": [
+            "pravo",
+            "lijevo",
+            "desno"
+          ]
+        }
+      ],
+      "audioText": "Idite pravo do mosta, pa skrenite desno."
+    }
+  ]
+}

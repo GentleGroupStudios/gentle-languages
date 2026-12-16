@@ -1,0 +1,164 @@
+{
+  "id": "de-a2-c20-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: invitations, polite refusals, deshalb and trotzdem.",
+    "tr": "Tekrar: davetler, kibar retler, deshalb ve trotzdem.",
+    "bs": "Ponavljanje: pozivnice, ljubazna odbijanja, deshalb i trotzdem."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-einladung",
+    "de-v-zusagen",
+    "de-v-zusage",
+    "de-v-absage",
+    "de-v-ich-komme-gern",
+    "de-v-schade",
+    "de-v-feiern",
+    "de-v-einweihungsparty",
+    "de-v-grill",
+    "de-v-wie-waere-es-mit",
+    "de-v-nachholen",
+    "de-v-darum",
+    "de-v-deswegen",
+    "de-v-obwohl",
+    "de-v-vorbeikommen",
+    "de-v-ich-freue-mich-darauf",
+    "de-v-viel-spass",
+    "de-v-gastgeber",
+    "de-v-blumenstrauss",
+    "de-v-mitbringsel"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe morgen eine Prüfung, deshalb kann ich leider nicht kommen.",
+      "translations": {
+        "en": [
+          "I have an exam tomorrow, so unfortunately I can't come."
+        ],
+        "tr": [
+          "Yarın sınavım var, bu yüzden maalesef gelemiyorum."
+        ],
+        "bs": [
+          "Sutra imam ispit, zato nažalost ne mogu doći."
+        ]
+      },
+      "focus": "deshalb kann"
+    },
+    {
+      "t": "Der Weg war weit, trotzdem sind alle gekommen.",
+      "translations": {
+        "en": [
+          "It was a long way, but everyone came anyway."
+        ],
+        "tr": [
+          "Yol uzundu, yine de herkes geldi."
+        ],
+        "bs": [
+          "Put je bio dug, ipak su svi došli."
+        ]
+      },
+      "focus": "trotzdem sind"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ich hatte Geburtstag, ___ habe ich alle Freunde eingeladen. Es hat geregnet, ___ haben wir im Garten gefeiert. Emre konnte nicht kommen, ___ er arbeiten musste.",
+      "blanks": [
+        {
+          "answers": [
+            "deshalb",
+            "darum",
+            "deswegen"
+          ],
+          "options": [
+            "deshalb",
+            "trotzdem",
+            "weil"
+          ]
+        },
+        {
+          "answers": [
+            "trotzdem"
+          ],
+          "options": [
+            "trotzdem",
+            "deshalb",
+            "obwohl"
+          ]
+        },
+        {
+          "answers": [
+            "weil"
+          ],
+          "options": [
+            "weil",
+            "deshalb",
+            "trotzdem"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "It was my birthday, so I invited all my friends. It rained, but we celebrated in the garden anyway. Emre couldn't come because he had to work.",
+        "tr": "Doğum günümdü, bu yüzden bütün arkadaşlarımı davet ettim. Yağmur yağdı, yine de bahçede kutladık. Emre gelemedi çünkü çalışmak zorundaydı.",
+        "bs": "Imao sam rođendan, zato sam pozvao sve prijatelje. Padala je kiša, ipak smo slavili u bašti. Emre nije mogao doći jer je morao raditi."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Ich bin müde, deshalb ich gehe nach Hause.",
+        "tr": "Cümleyi düzeltin: Ich bin müde, deshalb ich gehe nach Hause.",
+        "bs": "Ispravite rečenicu: Ich bin müde, deshalb ich gehe nach Hause."
+      },
+      "answers": [
+        "Ich bin müde, deshalb gehe ich nach Hause."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A colleague invites you to a barbecue. You can't come on Saturday.",
+        "tr": "Bir iş arkadaşınız sizi mangala davet ediyor. Cumartesi gelemiyorsunuz.",
+        "bs": "Kolega vas poziva na roštilj. Ne možete doći u subotu."
+      },
+      "turns": [
+        {
+          "speaker": "Kollege",
+          "t": "Wir grillen am Samstag im Garten. Hast du Lust zu kommen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Danke für die Einladung! Ich würde gern kommen, aber am Samstag besuche ich meine Eltern.",
+          "options": [
+            "Danke für die Einladung! Ich würde gern kommen, aber am Samstag besuche ich meine Eltern.",
+            "Nein. Samstag nicht.",
+            "Ich komme gern nicht."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollege",
+          "t": "Schade! Und nächstes Wochenende?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Da habe ich Zeit. Wie wäre es mit Sonntag? Ich bringe einen Salat mit.",
+          "options": [
+            "Da habe ich Zeit. Wie wäre es mit Sonntag? Ich bringe einen Salat mit.",
+            "Da ich habe Zeit, deshalb Sonntag.",
+            "Trotzdem habe ich keine Zeit."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

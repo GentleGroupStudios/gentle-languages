@@ -1,0 +1,26 @@
+const { C, Z, M } = require('../h');
+module.exports = {
+  id: 'bs-g-present-tense', cat: 'verbs',
+  t: 'The present tense: -am, -im and -em verbs // Das Präsens: Verben auf -am, -im und -em // Şimdiki zaman: -am, -im ve -em fiilleri',
+  e: [
+    'Bosnian has **one present tense** for “I work”, “I am working” and often “I have been working (for a while)”. All verbs share the same person endings; what changes is the **vowel** before them:\n\n| | -a type (čitati) | -i type (govoriti) | -e type (pisati) |\n|---|---|---|---|\n| ja | čit**am** | govor**im** | piš**em** |\n| ti | čit**aš** | govor**iš** | piš**eš** |\n| on/ona/ono | čit**a** | govor**i** | piš**e** |\n| mi | čit**amo** | govor**imo** | piš**emo** |\n| vi | čit**ate** | govor**ite** | piš**ete** |\n| oni/one/ona | čit**aju** | govor**e** | piš**u** |\n\n**Tip:** learn every new verb with its **ja** form and its **oni** form (*pisati – pišem – pišu*). The infinitive does not always tell you the type: *pisati* → *pišem* (-e type with a consonant change), *razumjeti* → *razumijem*, *piti* → *pijem*, *ići* → *idem*.\n\nThe infinitive ends in **-ti** (raditi, čitati) or **-ći** (ići, moći).\n\nThe subject pronoun is usually left out: *Radim u Tuzli.* = I work in Tuzla.',
+    'Das Bosnische hat **ein Präsens** für „ich arbeite“ und „ich arbeite gerade“. Alle Verben haben dieselben Personalendungen; es ändert sich nur der **Vokal** davor:\n\n| | a-Typ (čitati) | i-Typ (govoriti) | e-Typ (pisati) |\n|---|---|---|---|\n| ja | čit**am** | govor**im** | piš**em** |\n| ti | čit**aš** | govor**iš** | piš**eš** |\n| on/ona/ono | čit**a** | govor**i** | piš**e** |\n| mi | čit**amo** | govor**imo** | piš**emo** |\n| vi | čit**ate** | govor**ite** | piš**ete** |\n| oni/one/ona | čit**aju** | govor**e** | piš**u** |\n\n**Tipp:** Lerne jedes Verb mit der **ja**- und der **oni**-Form (*pisati – pišem – pišu*). Der Infinitiv verrät den Typ nicht immer: *pisati* → *pišem*, *razumjeti* → *razumijem*, *piti* → *pijem*, *ići* → *idem*.\n\nDer Infinitiv endet auf **-ti** oder **-ći**. Das Pronomen fällt meist weg: *Radim u Tuzli.* = Ich arbeite in Tuzla. Für Deutschsprachige neu: Die Verbform allein zeigt die Person, wie im Lateinischen.',
+    'Boşnakçada “çalışırım” ve “çalışıyorum” için **tek bir şimdiki zaman** vardır. Tüm fiillerin kişi ekleri aynıdır; değişen yalnızca eklerden önceki **ünlüdür** — Türkçedeki ünlü uyumuna benzer ama fiile göre sabittir:\n\n| | -a tipi (čitati) | -i tipi (govoriti) | -e tipi (pisati) |\n|---|---|---|---|\n| ja | čit**am** | govor**im** | piš**em** |\n| ti | čit**aš** | govor**iš** | piš**eš** |\n| on/ona/ono | čit**a** | govor**i** | piš**e** |\n| mi | čit**amo** | govor**imo** | piš**emo** |\n| vi | čit**ate** | govor**ite** | piš**ete** |\n| oni/one/ona | čit**aju** | govor**e** | piš**u** |\n\nKişi ekleri Türkçeye çok benzer: **-m** (-ım), **-š** (-sın), **-mo** (-ız), **-te** (-sınız). Türkçede olduğu gibi zamir çoğu zaman düşer: *Radim u Tuzli.* = Tuzla’da çalışıyorum.\n\n**İpucu:** Her fiili **ja** ve **oni** biçimiyle öğrenin (*pisati – pišem – pišu*). Mastar her zaman tipi göstermez: *pisati* → *pišem*, *piti* → *pijem*, *ići* → *idem*.',
+  ],
+  rules: [
+    ['-a verbs // a-Verben // -a fiilleri', 'čitati, znati, imati, čekati, slušati: -am, -aš, -a, -amo, -ate, -aju. // čitati, znati, imati …: -am … -aju. // čitati, znati, imati …: -am … -aju.', [['Znam, ali ne čitam.', 'I know, but I don’t read. // Ich weiß, aber ich lese nicht. // Biliyorum ama okumuyorum.']]],
+    ['-i verbs // i-Verben // -i fiilleri', 'govoriti, raditi, učiti, živjeti, voljeti: -im … -e. // govoriti, raditi …: -im … -e. // govoriti, raditi …: -im … -e.', [['Oni rade i uče.', 'They work and study. // Sie arbeiten und lernen. // Onlar çalışıyor ve okuyor.']]],
+    ['-e verbs // e-Verben // -e fiilleri', 'pisati (pišem), piti (pijem), ići (idem), razumjeti (razumijem): -em … -u. // pisati (pišem), piti (pijem) …: -em … -u. // pisati (pišem), piti (pijem) …: -em … -u.', [['Pišem i pijem čaj.', 'I am writing and drinking tea. // Ich schreibe und trinke Tee. // Yazıyorum ve çay içiyorum.']]],
+  ],
+  mist: [
+    ['oni govoru', 'oni govore', '-i verbs have -e in the 3rd plural. // i-Verben haben in der 3. Person Plural -e. // -i fiillerinde 3. çoğul şahıs -e’dir.'],
+    ['ja pisam', 'ja pišem', 'pisati is an -e verb with s → š. // pisati ist ein e-Verb mit s → š. // pisati, s → š değişimli bir -e fiilidir.'],
+    ['ja sam radim', 'ja radim', 'English “I am working” is NOT biti + verb in Bosnian. // „Ich arbeite gerade“ ist kein biti + Verb. // “Çalışıyorum” Boşnakçada biti + fiil değildir.'],
+  ],
+  x: [
+    Z('verb_conjugation', 'Ja ___ (čitati), ti ___ (raditi), oni ___ (pisati).', ['čitam', 'radiš', 'pišu'], 'I read, you work, they write. // Ich lese, du arbeitest, sie schreiben. // Okuyorum, çalışıyorsun, yazıyorlar.'),
+    M('word_matching', [['čitati', 'čitam'], ['govoriti', 'govorim'], ['pisati', 'pišem'], ['piti', 'pijem']]),
+    C('correct_sentence_selection', '“I am learning Bosnian.” // „Ich lerne Bosnisch.“ // “Boşnakça öğreniyorum.”', ['Učim bosanski.', 'Ja sam učim bosanski.', 'Ja učiti bosanski.'], 0),
+  ],
+  rel: ['bs-g-biti-present', 'bs-g-negation', 'bs-g-reflexive-verbs'],
+};

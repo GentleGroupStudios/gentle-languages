@@ -1,0 +1,161 @@
+{
+  "id": "bs-g-ima-nema",
+  "targetLanguage": "bs",
+  "level": "A1",
+  "category": "syntax",
+  "title": {
+    "en": "Ima / nema: there is, there isn’t",
+    "de": "ima / nema: es gibt, es gibt nicht",
+    "tr": "ima / nema: var, yok"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Without a personal subject, **ima** means **there is / there are** and **nema** means **there is no / there are no**.\n\n| | example |\n|---|---|\n| ima + nominative (countable) | *U sobi ima krevet.* There is a bed in the room. |\n| ima + genitive (quantity, uncountable) | *Ima hljeba. Ima puno ljudi.* There is bread. There are many people. |\n| nema + **genitive** (always) | *Nema lifta. Nema vode. Nema ljudi.* |\n\nThe verb is **always 3rd person singular**, even with a plural noun: *Ima pet soba.* (not *imaju*).\n\n**Questions**: *Ima li …?* / *Da li ima …?* — short answers *Ima.* / *Nema.*\n\nCompare with possession: *Imam auto* (I have a car) – *U garaži ima auto* (there is a car in the garage) – *Nema auta* (there is no car).\n\nUseful fixed phrases: *Nema problema.* (No problem.) *Nema na čemu.* (You’re welcome.) *Nema ga.* (He isn’t here.)",
+    "de": "Ohne persönliches Subjekt bedeutet **ima** **es gibt** und **nema** **es gibt kein(e)**.\n\n| | Beispiel |\n|---|---|\n| ima + Nominativ (zählbar) | *U sobi ima krevet.* Im Zimmer gibt es ein Bett. |\n| ima + Genitiv (Menge) | *Ima hljeba. Ima puno ljudi.* |\n| nema + **Genitiv** (immer) | *Nema lifta. Nema vode.* |\n\nDas Verb steht **immer im Singular**: *Ima pet soba.*\n\nFragen: *Ima li …?* — *Ima. / Nema.*\n\nVergleich: *Imam auto* (ich habe) – *U garaži ima auto* (es gibt) – *Nema auta* (es gibt keins).\n\nFeste Wendungen: *Nema problema. Nema na čemu. Nema ga.* (Er ist nicht da.)",
+    "tr": "Kişisel bir özne olmadan **ima** **var**, **nema** **yok** demektir – Türkçedeki var/yok yapısına çok benzer!\n\n| | örnek |\n|---|---|\n| ima + yalın (sayılabilen) | *U sobi ima krevet.* Odada bir yatak var. |\n| ima + tamlayan (miktar) | *Ima hljeba. Ima puno ljudi.* Ekmek var. Çok insan var. |\n| nema + **tamlayan** (her zaman) | *Nema lifta. Nema vode.* Asansör yok. Su yok. |\n\nFiil **her zaman tekil**dir: *Ima pet soba.* (Beş oda var.)\n\nSorular: *Ima li …?* (… var mı?) — *Ima. / Nema.*\n\nKarşılaştırın: *Imam auto* (arabam var) – *U garaži ima auto* (garajda araba var) – *Nema auta* (araba yok).\n\nKalıplar: *Nema problema.* (Sorun yok.) *Nema na čemu.* (Rica ederim.) *Nema ga.* (Burada değil.)"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Ima = there is",
+        "de": "ima = es gibt",
+        "tr": "ima = var"
+      },
+      "body": {
+        "en": "Always singular.",
+        "de": "Immer Singular.",
+        "tr": "Her zaman tekil."
+      },
+      "examples": [
+        {
+          "t": "U gradu ima pet kina.",
+          "translations": {
+            "en": "There are five cinemas in the city.",
+            "de": "In der Stadt gibt es fünf Kinos.",
+            "tr": "Şehirde beş sinema var."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Nema + genitive",
+        "de": "nema + Genitiv",
+        "tr": "nema + tamlayan"
+      },
+      "body": {
+        "en": "Nema lifta, nema vremena.",
+        "de": "Nema lifta.",
+        "tr": "Nema lifta."
+      },
+      "examples": [
+        {
+          "t": "Danas nema nastave.",
+          "translations": {
+            "en": "There are no classes today.",
+            "de": "Heute gibt es keinen Unterricht.",
+            "tr": "Bugün ders yok."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Nema lift.",
+      "right": "Nema lifta.",
+      "explanation": {
+        "en": "nema + genitive.",
+        "de": "nema + Genitiv.",
+        "tr": "nema + tamlayan."
+      }
+    },
+    {
+      "wrong": "Imaju tri sobe u stanu.",
+      "right": "U stanu ima tri sobe.",
+      "explanation": {
+        "en": "“There are” = ima (singular).",
+        "de": "„es gibt“ = ima.",
+        "tr": "“var” = ima."
+      }
+    },
+    {
+      "wrong": "Ne ima vode.",
+      "right": "Nema vode.",
+      "explanation": {
+        "en": "Negative is one word.",
+        "de": "Verneinung ist ein Wort.",
+        "tr": "Olumsuz tek kelime."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Nema ___. (problem)",
+        "de": "Nema ___. (problem)",
+        "tr": "Nema ___. (problem)"
+      },
+      "options": [
+        "problema",
+        "problem",
+        "problemu"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "U ovoj ulici ___ pet restorana, ali ___ banke.",
+      "translation": {
+        "en": "In this street there are five restaurants but no bank.",
+        "de": "In dieser Straße gibt es fünf Restaurants, aber keine Bank.",
+        "tr": "Bu sokakta beş restoran var ama banka yok."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "ima"
+          ],
+          "options": [
+            "ima",
+            "imaju",
+            "nema"
+          ]
+        },
+        {
+          "answers": [
+            "nema"
+          ],
+          "options": [
+            "ima",
+            "imaju",
+            "nema"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “Is there a pharmacy here?”",
+        "de": "Übersetze: „Gibt es hier eine Apotheke?“",
+        "tr": "Çevirin: “Burada eczane var mı?”"
+      },
+      "answers": [
+        "Ima li ovdje apoteka?",
+        "Da li ovdje ima apoteka?",
+        "Ima li ovdje apoteke?",
+        "Da li ima apoteka ovdje?"
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-imati-nemati",
+    "bs-g-genitive",
+    "bs-g-locative"
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "tr-a1-c08-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a short description of a person you know: looks, character and family.",
+    "de": "Schreib eine kurze Beschreibung einer Person, die du kennst: Aussehen, Charakter und Familie.",
+    "bs": "Napiši kratak opis osobe koju poznaješ: izgled, karakter i porodica."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-orta-boylu",
+      "t": "orta boylu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "of medium height"
+        ],
+        "de": [
+          "mittelgroß"
+        ],
+        "bs": [
+          "srednje visine"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kivircik",
+      "t": "kıvırcık",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "curly"
+        ],
+        "de": [
+          "lockig"
+        ],
+        "bs": [
+          "kovrdžav",
+          "kovrčav"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-duz",
+      "t": "düz",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "straight",
+          "flat"
+        ],
+        "de": [
+          "glatt",
+          "gerade"
+        ],
+        "bs": [
+          "ravan",
+          "prav"
+        ]
+      },
+      "example": {
+        "t": "düz saç",
+        "translations": {
+          "en": "straight hair",
+          "de": "glatte Haare",
+          "bs": "ravna kosa"
+        }
+      }
+    },
+    {
+      "id": "tr-v-nasil-biri",
+      "t": "nasıl biri",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "what (kind of person) is he/she like"
+        ],
+        "de": [
+          "wie ist er/sie so"
+        ],
+        "bs": [
+          "kakva je to osoba",
+          "kakav je"
+        ]
+      },
+      "example": {
+        "t": "Kardeşin nasıl biri?",
+        "translations": {
+          "en": "What is your sibling like?",
+          "de": "Wie ist dein Bruder so?",
+          "bs": "Kakav je tvoj brat?"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-uzun",
+    "tr-v-kisa",
+    "tr-v-sac",
+    "tr-v-goz",
+    "tr-v-gozluk",
+    "tr-v-kibar",
+    "tr-v-komik",
+    "tr-v-caliskan",
+    "tr-v-en-iyi"
+  ],
+  "sentences": [
+    {
+      "t": "Teyzem nasıl biri?",
+      "translations": {
+        "en": [
+          "What is my aunt like?",
+          "What's my aunt like?"
+        ],
+        "de": [
+          "Wie ist meine Tante so?"
+        ],
+        "bs": [
+          "Kakva je moja tetka?"
+        ]
+      },
+      "focus": "nasıl biri"
+    },
+    {
+      "t": "Teyzem orta boylu, saçı düz ve sarı.",
+      "translations": {
+        "en": [
+          "My aunt is of medium height, her hair is straight and blond."
+        ],
+        "de": [
+          "Meine Tante ist mittelgroß, ihre Haare sind glatt und blond."
+        ],
+        "bs": [
+          "Moja tetka je srednje visine, kosa joj je ravna i plava."
+        ]
+      },
+      "focus": "orta boylu"
+    },
+    {
+      "t": "Kuzenimin saçı kıvırcık.",
+      "translations": {
+        "en": [
+          "My cousin has curly hair."
+        ],
+        "de": [
+          "Mein Cousin hat lockige Haare."
+        ],
+        "bs": [
+          "Moj rođak ima kovrdžavu kosu."
+        ]
+      },
+      "focus": "kıvırcık"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Bu benim arkadaşım Murat. Murat ___ boylu ve zayıf. Saç___ kısa ve siyah. Çok ___ ve komik.",
+      "blanks": [
+        {
+          "answers": [
+            "uzun",
+            "kısa",
+            "orta"
+          ],
+          "options": [
+            "uzun",
+            "çok",
+            "beyaz"
+          ]
+        },
+        {
+          "answers": [
+            "ı"
+          ],
+          "options": [
+            "ı",
+            "i",
+            "sı"
+          ]
+        },
+        {
+          "answers": [
+            "kibar",
+            "akıllı"
+          ],
+          "options": [
+            "kibar",
+            "yaşlı",
+            "kırmızı"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which description is correct?",
+        "de": "Welche Beschreibung ist richtig?",
+        "bs": "Koji opis je tačan?"
+      },
+      "options": [
+        "Onun gözleri mavi.",
+        "Onun gözü maviler.",
+        "O gözleri mavi var."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Describe a person you know (friend, neighbour, family member): appearance, character, one family detail. Use the genitive at least once.",
+        "de": "Beschreibe eine Person, die du kennst: Aussehen, Charakter, ein Detail zur Familie. Benutze mindestens einmal den Genitiv.",
+        "bs": "Opiši osobu koju poznaješ: izgled, karakter, jedan detalj o porodici. Barem jednom upotrijebi genitiv."
+      },
+      "minWords": 30,
+      "maxWords": 80,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "En iyi arkadaşımın adı Elma. Elma Saraybosnalı. Orta boylu ve zayıf. Saçı uzun ve kahverengi, gözleri yeşil. Çok neşeli ve yardımsever. Elma'nın iki kardeşi var. Kardeşlerinin adı Amar ve Lejla.",
+      "checklist": [
+        {
+          "en": "appearance (boy, saç, göz)",
+          "de": "Aussehen",
+          "bs": "izgled"
+        },
+        {
+          "en": "at least two character adjectives",
+          "de": "mindestens zwei Charakteradjektive",
+          "bs": "barem dva pridjeva za karakter"
+        },
+        {
+          "en": "genitive + possessive (…'nin …sı)",
+          "de": "Genitiv + Possessiv",
+          "bs": "genitiv + posvojni nastavak"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Your friend is coming to pick you up at the airport but has never seen your brother, who comes too. Write a short message describing him.",
+        "de": "Dein Freund holt dich am Flughafen ab, kennt deinen Bruder aber nicht. Beschreibe ihn in einer kurzen Nachricht.",
+        "bs": "Prijatelj te čeka na aerodromu, ali ne poznaje tvog brata koji dolazi s tobom. Opiši ga u kratkoj poruci."
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Merhaba Emre! Ağabeyim de geliyor. Uzun boylu ve esmer. Sakalı ve gözlüğü var. Çantası kırmızı.",
+      "checklist": [
+        {
+          "en": "height and hair",
+          "de": "Größe und Haare",
+          "bs": "visina i kosa"
+        },
+        {
+          "en": "one detail (gözlük, sakal, çanta …)",
+          "de": "ein Detail",
+          "bs": "jedan detalj"
+        }
+      ]
+    }
+  ]
+}

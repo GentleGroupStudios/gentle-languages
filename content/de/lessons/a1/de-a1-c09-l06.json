@@ -1,0 +1,407 @@
+{
+  "id": "de-a1-c09-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Ordering and paying in a café. Germans often ask: Zusammen oder getrennt? (one bill or separate?)",
+    "tr": "Kafede sipariş vermek ve ödemek. Almanlar sık sık şunu sorar: Zusammen oder getrennt? (birlikte mi, ayrı mı?)",
+    "bs": "Naručivanje i plaćanje u kafiću. Nijemci često pitaju: Zusammen oder getrennt? (zajedno ili odvojeno?)"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kellner",
+      "t": "Kellner",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Kellner",
+      "translations": {
+        "en": [
+          "waiter"
+        ],
+        "tr": [
+          "garson"
+        ],
+        "bs": [
+          "konobar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kellnerin",
+      "t": "Kellnerin",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kellnerinnen",
+      "translations": {
+        "en": [
+          "waitress"
+        ],
+        "tr": [
+          "garson (kadın)"
+        ],
+        "bs": [
+          "konobarica"
+        ]
+      }
+    },
+    {
+      "id": "de-v-speisekarte",
+      "t": "Speisekarte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Speisekarten",
+      "translations": {
+        "en": [
+          "menu"
+        ],
+        "tr": [
+          "menü",
+          "yemek listesi"
+        ],
+        "bs": [
+          "jelovnik",
+          "meni"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bestellen",
+      "t": "bestellen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "bestellt",
+        "perfect": "hat bestellt"
+      },
+      "translations": {
+        "en": [
+          "to order"
+        ],
+        "tr": [
+          "sipariş vermek",
+          "ısmarlamak"
+        ],
+        "bs": [
+          "naručiti",
+          "naručivati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zahlen",
+      "t": "zahlen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "zahlt",
+        "perfect": "hat gezahlt"
+      },
+      "translations": {
+        "en": [
+          "to pay"
+        ],
+        "tr": [
+          "ödemek"
+        ],
+        "bs": [
+          "platiti",
+          "plaćati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-getrennt",
+      "t": "getrennt",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "separately",
+          "separate"
+        ],
+        "tr": [
+          "ayrı ayrı"
+        ],
+        "bs": [
+          "odvojeno",
+          "posebno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-moechten",
+    "de-v-tasse",
+    "de-v-kuchen",
+    "de-v-cafe"
+  ],
+  "sentences": [
+    {
+      "t": "Die Speisekarte, bitte.",
+      "translations": {
+        "en": [
+          "The menu, please."
+        ],
+        "tr": [
+          "Menü lütfen."
+        ],
+        "bs": [
+          "Jelovnik, molim."
+        ]
+      },
+      "focus": "Speisekarte"
+    },
+    {
+      "t": "Möchten Sie bestellen?",
+      "translations": {
+        "en": [
+          "Would you like to order?",
+          "Are you ready to order?"
+        ],
+        "tr": [
+          "Sipariş vermek ister misiniz?"
+        ],
+        "bs": [
+          "Želite li naručiti?"
+        ]
+      },
+      "focus": "bestellen",
+      "register": "formal"
+    },
+    {
+      "t": "Zusammen oder getrennt?",
+      "translations": {
+        "en": [
+          "Together or separately?",
+          "One bill or separate bills?"
+        ],
+        "tr": [
+          "Birlikte mi, ayrı ayrı mı?"
+        ],
+        "bs": [
+          "Zajedno ili odvojeno?"
+        ]
+      },
+      "focus": "getrennt"
+    },
+    {
+      "t": "Die Kellnerin bringt den Kaffee.",
+      "translations": {
+        "en": [
+          "The waitress brings the coffee."
+        ],
+        "tr": [
+          "Garson kahveyi getiriyor."
+        ],
+        "bs": [
+          "Konobarica donosi kafu."
+        ]
+      },
+      "focus": "Kellnerin"
+    },
+    {
+      "t": "Ich zahle mit Karte.",
+      "translations": {
+        "en": [
+          "I'll pay by card.",
+          "I pay by card."
+        ],
+        "tr": [
+          "Kartla ödüyorum.",
+          "Kartla ödeyeceğim."
+        ],
+        "bs": [
+          "Plaćam karticom."
+        ]
+      },
+      "focus": "zahle"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In the café",
+      "tr": "Kafede",
+      "bs": "U kafiću"
+    },
+    "context": {
+      "en": "Lena and Emre are in a café after the German course.",
+      "tr": "Lena ve Emre Almanca kursundan sonra bir kafedeler.",
+      "bs": "Lena i Emre su u kafiću nakon kursa njemačkog."
+    },
+    "lines": [
+      {
+        "speaker": "Kellner",
+        "t": "Guten Tag! Was möchten Sie?",
+        "translations": {
+          "en": "Hello! What would you like?",
+          "tr": "İyi günler! Ne arzu edersiniz?",
+          "bs": "Dobar dan! Šta želite?"
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Ich möchte einen Cappuccino und ein Stück Apfelkuchen, bitte.",
+        "translations": {
+          "en": "I'd like a cappuccino and a piece of apple cake, please.",
+          "tr": "Bir kapuçino ve bir dilim elmalı kek istiyorum, lütfen.",
+          "bs": "Želim kapućino i komad kolača od jabuka, molim."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Für mich einen Tee, bitte. Haben Sie auch Käsekuchen?",
+        "translations": {
+          "en": "A tea for me, please. Do you have cheesecake too?",
+          "tr": "Bana bir çay lütfen. Cheesecake de var mı?",
+          "bs": "Za mene čaj, molim. Imate li i kolač od sira?"
+        }
+      },
+      {
+        "speaker": "Kellner",
+        "t": "Nein, leider nicht. Aber wir haben Schokoladenkuchen.",
+        "translations": {
+          "en": "No, unfortunately not. But we have chocolate cake.",
+          "tr": "Hayır, maalesef yok. Ama çikolatalı kekimiz var.",
+          "bs": "Nažalost, nemamo. Ali imamo čokoladni kolač."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Gut, dann nehme ich den Schokoladenkuchen.",
+        "translations": {
+          "en": "Good, then I'll take the chocolate cake.",
+          "tr": "Tamam, o zaman çikolatalı keki alayım.",
+          "bs": "Dobro, onda uzimam čokoladni kolač."
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "… Wir möchten zahlen, bitte.",
+        "translations": {
+          "en": "… We'd like to pay, please.",
+          "tr": "… Hesabı alabilir miyiz, lütfen?",
+          "bs": "… Željeli bismo platiti, molim."
+        }
+      },
+      {
+        "speaker": "Kellner",
+        "t": "Zusammen oder getrennt?",
+        "translations": {
+          "en": "Together or separately?",
+          "tr": "Birlikte mi, ayrı mı?",
+          "bs": "Zajedno ili odvojeno?"
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Zusammen. Ich lade dich ein, Emre!",
+        "translations": {
+          "en": "Together. It's my treat, Emre!",
+          "tr": "Birlikte. Benden, Emre!",
+          "bs": "Zajedno. Ja častim, Emre!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Emre eat?",
+        "tr": "Emre ne yiyor?",
+        "bs": "Šta Emre jede?"
+      },
+      "options": [
+        {
+          "en": "chocolate cake",
+          "tr": "çikolatalı kek",
+          "bs": "čokoladni kolač"
+        },
+        {
+          "en": "cheesecake",
+          "tr": "cheesecake",
+          "bs": "kolač od sira"
+        },
+        {
+          "en": "apple cake",
+          "tr": "elmalı kek",
+          "bs": "kolač od jabuka"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Who pays?",
+        "tr": "Kim ödüyor?",
+        "bs": "Ko plaća?"
+      },
+      "options": [
+        "Lena",
+        "Emre",
+        {
+          "en": "both separately",
+          "tr": "ikisi ayrı ayrı",
+          "bs": "oboje odvojeno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are in a café. Answer the waitress.",
+        "tr": "Bir kafedesiniz. Garsona cevap verin.",
+        "bs": "U kafiću ste. Odgovorite konobarici."
+      },
+      "turns": [
+        {
+          "speaker": "Kellnerin",
+          "t": "Was möchten Sie trinken?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ein Glas Orangensaft, bitte.",
+          "options": [
+            "Ein Glas Orangensaft, bitte.",
+            "Ich bin Orangensaft.",
+            "Getrennt, bitte."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kellnerin",
+          "t": "Und zu essen?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich nehme ein Stück Kuchen.",
+          "options": [
+            "Ich nehme ein Stück Kuchen.",
+            "Ich nimmt ein Stück Kuchen.",
+            "Mit Karte."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kellnerin",
+          "t": "Zahlen Sie bar oder mit Karte?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Mit Karte, bitte.",
+          "options": [
+            "Mit Karte, bitte.",
+            "Zusammen, bitte.",
+            "Die Speisekarte, bitte."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

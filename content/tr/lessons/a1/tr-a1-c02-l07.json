@@ -1,0 +1,300 @@
+{
+  "id": "tr-a1-c02-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Put it all together: welcome people, greet them and react naturally.",
+    "de": "Alles zusammen: Leute willkommen heißen, grüßen und natürlich reagieren.",
+    "bs": "Sve zajedno: poželi dobrodošlicu, pozdravi i prirodno reaguj."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-hos-geldin",
+      "t": "hoş geldin",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "welcome"
+        ],
+        "de": [
+          "willkommen"
+        ],
+        "bs": [
+          "dobro došao",
+          "dobro došla"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Polite/plural: hoş geldiniz. The answer is always hoş bulduk.",
+        "de": "Höflich/Plural: hoş geldiniz. Die Antwort ist immer hoş bulduk.",
+        "bs": "Ljubazno/množina: hoş geldiniz. Odgovor je uvijek hoş bulduk."
+      }
+    },
+    {
+      "id": "tr-v-hos-geldiniz",
+      "t": "hoş geldiniz",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "welcome"
+        ],
+        "de": [
+          "herzlich willkommen"
+        ],
+        "bs": [
+          "dobro došli"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "tr-v-hos-bulduk",
+      "t": "hoş bulduk",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "thank you (reply to \"welcome\")"
+        ],
+        "de": [
+          "danke (Antwort auf „willkommen“)"
+        ],
+        "bs": [
+          "hvala (odgovor na „dobro došli“)"
+        ]
+      },
+      "notes": {
+        "en": "Literally \"we found (it) pleasant\".",
+        "de": "Wörtlich „wir haben es angenehm vorgefunden“.",
+        "bs": "Doslovno „lijepo smo zatekli“ – kao bosansko „Bolje vas našli“."
+      }
+    },
+    {
+      "id": "tr-v-ne-haber",
+      "t": "ne haber?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "what's up?",
+          "how's it going?"
+        ],
+        "de": [
+          "was gibt's?",
+          "was geht?"
+        ],
+        "bs": [
+          "šta ima?",
+          "kako ide?"
+        ]
+      },
+      "register": "colloquial"
+    },
+    {
+      "id": "tr-v-pardon",
+      "t": "pardon",
+      "pos": "interjection",
+      "translations": {
+        "en": [
+          "sorry",
+          "pardon",
+          "excuse me"
+        ],
+        "de": [
+          "Entschuldigung",
+          "Verzeihung"
+        ],
+        "bs": [
+          "pardon",
+          "izvini",
+          "izvinite"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-gunaydin",
+    "tr-v-nasilsin",
+    "tr-v-iyiyim",
+    "tr-v-hosca-kal",
+    "tr-v-gule-gule",
+    "tr-v-tesekkurler",
+    "tr-v-rica-ederim"
+  ],
+  "sentences": [
+    {
+      "t": "Hoş geldiniz!",
+      "translations": {
+        "en": [
+          "Welcome!"
+        ],
+        "de": [
+          "Willkommen!",
+          "Herzlich willkommen!"
+        ],
+        "bs": [
+          "Dobro došli!"
+        ]
+      },
+      "focus": "geldiniz",
+      "register": "formal"
+    },
+    {
+      "t": "Hoş bulduk!",
+      "translations": {
+        "en": [
+          "Thank you! (reply to welcome)"
+        ],
+        "de": [
+          "Danke!"
+        ],
+        "bs": [
+          "Bolje vas našli!",
+          "Hvala!"
+        ]
+      },
+      "focus": "bulduk"
+    },
+    {
+      "t": "Selam, ne haber?",
+      "translations": {
+        "en": [
+          "Hi, what's up?"
+        ],
+        "de": [
+          "Hallo, was gibt's?"
+        ],
+        "bs": [
+          "Ćao, šta ima?"
+        ]
+      },
+      "focus": "ne haber",
+      "register": "colloquial"
+    },
+    {
+      "t": "Pardon, tekrar lütfen.",
+      "translations": {
+        "en": [
+          "Sorry, again please."
+        ],
+        "de": [
+          "Entschuldigung, noch einmal bitte."
+        ],
+        "bs": [
+          "Izvinite, još jednom, molim."
+        ]
+      },
+      "focus": "Pardon"
+    },
+    {
+      "t": "Hoş geldin Ayşe!",
+      "translations": {
+        "en": [
+          "Welcome, Ayşe!"
+        ],
+        "de": [
+          "Willkommen, Ayşe!"
+        ],
+        "bs": [
+          "Dobro došla, Ayşe!"
+        ]
+      },
+      "focus": "geldin",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Hoş geldiniz! — …",
+      "options": [
+        "Hoş bulduk!",
+        "Güle güle!",
+        "Rica ederim!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You arrive at your Turkish friend Elif's home.",
+        "de": "Du kommst bei deiner türkischen Freundin Elif an.",
+        "bs": "Dolaziš kući prijateljici Elif."
+      },
+      "turns": [
+        {
+          "speaker": "Elif",
+          "t": "Hoş geldin!",
+          "translations": {
+            "en": "Welcome!",
+            "de": "Willkommen!",
+            "bs": "Dobro došla!"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hoş bulduk!",
+          "learner": true,
+          "options": [
+            "Hoş bulduk!",
+            "Hoş geldin!",
+            "Güle güle!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Elif",
+          "t": "Nasılsın?",
+          "translations": {
+            "en": "How are you?",
+            "de": "Wie geht's?",
+            "bs": "Kako si?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "İyiyim, teşekkürler. Sen nasılsın?",
+          "learner": true,
+          "options": [
+            "İyiyim, teşekkürler. Sen nasılsın?",
+            "Rica ederim.",
+            "İyi geceler."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Elif",
+          "t": "Ben de iyiyim.",
+          "translations": {
+            "en": "I'm fine too.",
+            "de": "Mir geht es auch gut.",
+            "bs": "I ja sam dobro."
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Nasılsın?",
+      "modelAnswer": "İyiyim, teşekkürler. Sen nasılsın?",
+      "expected": [
+        "İyiyim",
+        "İyiyim, teşekkürler",
+        "Fena değil",
+        "İdare eder"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "text": "Hoş geldiniz! — Hoş bulduk!",
+      "hint": {
+        "en": "Say both lines: first the host, then the guest.",
+        "de": "Sprich beide Zeilen: erst den Gastgeber, dann den Gast.",
+        "bs": "Izgovori oba reda: prvo domaćin, pa gost."
+      }
+    }
+  ]
+}

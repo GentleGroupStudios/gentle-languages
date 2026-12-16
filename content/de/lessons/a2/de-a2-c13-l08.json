@@ -1,0 +1,198 @@
+{
+  "id": "de-a2-c13-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: hotel words, indirect questions with W-words and ob, polite Konjunktiv II.",
+    "tr": "Tekrar: otel sözcükleri, W-sözcükleri ve ob ile dolaylı sorular, kibar Konjunktiv II.",
+    "bs": "Ponavljanje: riječi za hotel, indirektna pitanja s upitnim riječima i ob, ljubazni Konjunktiv II."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-hotel",
+    "de-v-rezeption",
+    "de-v-einzelzimmer",
+    "de-v-doppelzimmer",
+    "de-v-uebernachtung",
+    "de-v-halbpension",
+    "de-v-wlan",
+    "de-v-inklusive",
+    "de-v-anreisen",
+    "de-v-abreisen",
+    "de-v-reservierung",
+    "de-v-stock",
+    "de-v-aufenthalt",
+    "de-v-erdgeschoss",
+    "de-v-ob",
+    "de-v-verlaengern",
+    "de-v-heizung",
+    "de-v-funktionieren",
+    "de-v-handtuch",
+    "de-v-wecken"
+  ],
+  "sentences": [
+    {
+      "t": "Könnten Sie mir sagen, bis wann ich das Zimmer verlassen muss?",
+      "translations": {
+        "en": [
+          "Could you tell me by when I have to leave the room?"
+        ],
+        "tr": [
+          "Odayı saat kaça kadar boşaltmam gerektiğini söyleyebilir misiniz?"
+        ],
+        "bs": [
+          "Biste li mi mogli reći do kada moram napustiti sobu?"
+        ]
+      },
+      "focus": "bis wann",
+      "register": "formal"
+    },
+    {
+      "t": "Ich wollte fragen, ob ich meinen Koffer hier lassen kann.",
+      "translations": {
+        "en": [
+          "I wanted to ask whether I can leave my suitcase here."
+        ],
+        "tr": [
+          "Bavulumu burada bırakıp bırakamayacağımı sormak istedim."
+        ],
+        "bs": [
+          "Htio sam pitati mogu li ostaviti kofer ovdje.",
+          "Htjela sam pitati mogu li ostaviti kofer ovdje."
+        ]
+      },
+      "focus": "ob ich"
+    },
+    {
+      "t": "Wir hätten gern ein Zimmer mit Blick aufs Meer.",
+      "translations": {
+        "en": [
+          "We'd like a room with a sea view."
+        ],
+        "tr": [
+          "Deniz manzaralı bir oda istiyoruz."
+        ],
+        "bs": [
+          "Željeli bismo sobu s pogledom na more."
+        ]
+      },
+      "focus": "hätten"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Guten Tag, ___ Sie mir bitte sagen, ___ das Frühstück beginnt? Und ich möchte wissen, ___ das WLAN kostenlos ist.",
+      "blanks": [
+        {
+          "answers": [
+            "könnten"
+          ],
+          "options": [
+            "könnten",
+            "können",
+            "konnten"
+          ]
+        },
+        {
+          "answers": [
+            "wann"
+          ],
+          "options": [
+            "wann",
+            "ob",
+            "wenn"
+          ]
+        },
+        {
+          "answers": [
+            "ob"
+          ],
+          "options": [
+            "ob",
+            "wenn",
+            "dass"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Hello, could you please tell me when breakfast starts? And I'd like to know whether the Wi-Fi is free.",
+        "tr": "Merhaba, kahvaltının ne zaman başladığını söyleyebilir misiniz lütfen? Bir de Wi-Fi'ın ücretsiz olup olmadığını öğrenmek istiyorum.",
+        "bs": "Dobar dan, biste li mi mogli reći kada počinje doručak? I želio bih znati je li Wi-Fi besplatan."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Wissen Sie, wo ist die Sauna?",
+        "tr": "Cümleyi düzeltin: Wissen Sie, wo ist die Sauna?",
+        "bs": "Ispravite rečenicu: Wissen Sie, wo ist die Sauna?"
+      },
+      "answers": [
+        "Wissen Sie, wo die Sauna ist?"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You want to stay one more night. What is the best thing to say?",
+        "tr": "Bir gece daha kalmak istiyorsunuz. En iyi ne söylersiniz?",
+        "bs": "Želite ostati još jednu noć. Šta je najbolje reći?"
+      },
+      "options": [
+        "Wäre es möglich, meinen Aufenthalt um eine Nacht zu verlängern?",
+        "Ich bleibe noch eine Nacht.",
+        "Geben Sie mir noch eine Nacht!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You arrive at a hotel without a reservation. Ask for a room, the price and breakfast.",
+        "tr": "Rezervasyonsuz bir otele geliyorsunuz. Oda, fiyat ve kahvaltıyı sorun.",
+        "bs": "Dolazite u hotel bez rezervacije. Pitajte za sobu, cijenu i doručak."
+      },
+      "turns": [
+        {
+          "speaker": "Rezeption",
+          "t": "Guten Abend! Haben Sie reserviert?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Nein, leider nicht. Hätten Sie noch ein Einzelzimmer für heute Nacht frei?",
+          "options": [
+            "Nein, leider nicht. Hätten Sie noch ein Einzelzimmer für heute Nacht frei?",
+            "Nein. Ich will Zimmer.",
+            "Nein, ich hatte gern Einzelzimmer."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Ja, wir haben noch eins. Es kostet 79 Euro."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Können Sie mir sagen, ob das Frühstück inklusive ist?",
+          "options": [
+            "Können Sie mir sagen, ob das Frühstück inklusive ist?",
+            "Können Sie mir sagen, ob ist das Frühstück inklusive?",
+            "Können Sie mir sagen, wenn das Frühstück inklusive ist?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Ja, das Frühstück ist inklusive."
+        }
+      ]
+    }
+  ]
+}

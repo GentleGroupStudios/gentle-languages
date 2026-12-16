@@ -1,0 +1,170 @@
+{
+  "id": "de-a2-c16-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: medicines, asking for advice, wenn-clauses, sollen.",
+    "tr": "Tekrar: ilaçlar, tavsiye istemek, wenn cümleleri, sollen.",
+    "bs": "Ponavljanje: lijekovi, traženje savjeta, rečenice s wenn, sollen."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-tropfen",
+    "de-v-salbe",
+    "de-v-spray",
+    "de-v-pflaster",
+    "de-v-schmerzmittel",
+    "de-v-rezeptpflichtig",
+    "de-v-packung",
+    "de-v-gegen-medicine",
+    "de-v-nebenwirkung",
+    "de-v-apotheker",
+    "de-v-beipackzettel",
+    "de-v-dosierung",
+    "de-v-hoechstens",
+    "de-v-einnehmen",
+    "de-v-wenn",
+    "de-v-steigen",
+    "de-v-besser-werden",
+    "de-v-anstecken",
+    "de-v-ansteckend",
+    "de-v-antibiotikum",
+    "de-v-drogerie",
+    "de-v-notdienst",
+    "de-v-zuzahlung"
+  ],
+  "sentences": [
+    {
+      "t": "Wenn die Salbe nicht hilft, sollen Sie zum Hautarzt gehen.",
+      "translations": {
+        "en": [
+          "If the ointment doesn't help, you should go to a dermatologist."
+        ],
+        "tr": [
+          "Merhem işe yaramazsa cildiye doktoruna gitmelisiniz."
+        ],
+        "bs": [
+          "Ako mast ne pomogne, trebate ići dermatologu."
+        ]
+      },
+      "focus": "Wenn die Salbe nicht hilft",
+      "register": "formal"
+    },
+    {
+      "t": "Die Apothekerin hat gesagt, ich soll höchstens drei Tabletten am Tag nehmen.",
+      "translations": {
+        "en": [
+          "The pharmacist said I should take no more than three tablets a day."
+        ],
+        "tr": [
+          "Eczacı günde en fazla üç tablet almam gerektiğini söyledi."
+        ],
+        "bs": [
+          "Farmaceutkinja je rekla da trebam uzimati najviše tri tablete dnevno."
+        ]
+      },
+      "focus": "höchstens drei"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Wenn du Kopfschmerzen ___, ___ du eine Tablette nehmen. Aber der Arzt sagt, du ___ höchstens drei am Tag nehmen.",
+      "blanks": [
+        {
+          "answers": [
+            "hast"
+          ],
+          "options": [
+            "hast",
+            "hat",
+            "haben"
+          ]
+        },
+        {
+          "answers": [
+            "kannst"
+          ],
+          "options": [
+            "kannst",
+            "du kannst",
+            "können"
+          ]
+        },
+        {
+          "answers": [
+            "sollst"
+          ],
+          "options": [
+            "sollst",
+            "soll",
+            "sollt"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "If you have a headache, you can take a tablet. But the doctor says you should take no more than three a day.",
+        "tr": "Başın ağrıyorsa bir tablet alabilirsin. Ama doktor günde en fazla üç tane alman gerektiğini söylüyor.",
+        "bs": "Ako imaš glavobolju, možeš uzeti tabletu. Ali doktor kaže da trebaš uzimati najviše tri dnevno."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Wenn ich habe Zeit, ich gehe in die Apotheke.",
+        "tr": "Cümleyi düzeltin: Wenn ich habe Zeit, ich gehe in die Apotheke.",
+        "bs": "Ispravite rečenicu: Wenn ich habe Zeit, ich gehe in die Apotheke."
+      },
+      "answers": [
+        "Wenn ich Zeit habe, gehe ich in die Apotheke."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You have a cold and go to the pharmacy.",
+        "tr": "Soğuk algınlığınız var ve eczaneye gidiyorsunuz.",
+        "bs": "Prehlađeni ste i idete u apoteku."
+      },
+      "turns": [
+        {
+          "speaker": "Apothekerin",
+          "t": "Guten Tag! Was kann ich für Sie tun?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ich habe Schnupfen und Halsschmerzen. Haben Sie etwas dagegen?",
+          "options": [
+            "Ich habe Schnupfen und Halsschmerzen. Haben Sie etwas dagegen?",
+            "Ich bin Schnupfen. Geben!",
+            "Ich habe gegen Schnupfen."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Apothekerin",
+          "t": "Ja, dieses Nasenspray und Lutschtabletten für den Hals."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Wie oft soll ich das Spray nehmen?",
+          "options": [
+            "Wie oft soll ich das Spray nehmen?",
+            "Wie oft sollst ich das Spray nehmen?",
+            "Wie oft ich soll nehmen das Spray?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Apothekerin",
+          "t": "Dreimal am Tag, aber höchstens eine Woche. Wenn es nicht besser wird, gehen Sie bitte zum Arzt."
+        }
+      ]
+    }
+  ]
+}

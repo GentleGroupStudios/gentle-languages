@@ -1,0 +1,331 @@
+{
+  "id": "de-a1-c19-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The Perfekt is the normal spoken past tense: haben + past participle at the end. Regular verbs: ge- + stem + -t (spielen → gespielt).",
+    "tr": "Perfekt, konuşma dilindeki normal geçmiş zamandır: haben + sonda geçmiş zaman ortacı (Partizip). Düzenli fiiller: ge- + kök + -t (spielen → gespielt).",
+    "bs": "Perfekt je uobičajeno prošlo vrijeme u govoru: haben + particip na kraju — slično bosanskom perfektu (sam igrao). Pravilni glagoli: ge- + osnova + -t (spielen → gespielt)."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-spielen",
+      "t": "spielen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "spielt",
+        "perfect": "hat gespielt"
+      },
+      "translations": {
+        "en": [
+          "to play"
+        ],
+        "tr": [
+          "oynamak",
+          "çalmak (enstrüman)"
+        ],
+        "bs": [
+          "igrati",
+          "svirati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fussball",
+      "t": "Fußball",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "football",
+          "soccer"
+        ],
+        "tr": [
+          "futbol"
+        ],
+        "bs": [
+          "nogomet",
+          "fudbal"
+        ]
+      },
+      "notes": {
+        "en": "der Fußball (ball) has the plural die Fußbälle.",
+        "tr": "der Fußball (top) çoğulu die Fußbälle.",
+        "bs": "der Fußball (lopta) ima množinu die Fußbälle."
+      }
+    },
+    {
+      "id": "de-v-besuchen",
+      "t": "besuchen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "besucht",
+        "perfect": "hat besucht"
+      },
+      "translations": {
+        "en": [
+          "to visit"
+        ],
+        "tr": [
+          "ziyaret etmek"
+        ],
+        "bs": [
+          "posjetiti",
+          "posjećivati"
+        ]
+      },
+      "notes": {
+        "en": "be- verbs: no ge- (besucht).",
+        "tr": "be- ile başlayan fiiller ge- almaz (besucht).",
+        "bs": "Glagoli na be- nemaju ge- (besucht)."
+      }
+    },
+    {
+      "id": "de-v-hoeren",
+      "t": "hören",
+      "pos": "verb",
+      "forms": {
+        "3sg": "hört",
+        "perfect": "hat gehört"
+      },
+      "translations": {
+        "en": [
+          "to hear",
+          "to listen to"
+        ],
+        "tr": [
+          "duymak",
+          "dinlemek"
+        ],
+        "bs": [
+          "čuti",
+          "slušati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-musik",
+      "t": "Musik",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "music"
+        ],
+        "tr": [
+          "müzik"
+        ],
+        "bs": [
+          "muzika"
+        ]
+      },
+      "notes": {
+        "en": "Usually no plural.",
+        "tr": "Genellikle çoğulu yoktur.",
+        "bs": "Obično bez množine."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gestern",
+    "de-v-machen",
+    "de-v-kaufen",
+    "de-v-kochen"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe gestern Fußball gespielt.",
+      "translations": {
+        "en": [
+          "I played football yesterday.",
+          "I played soccer yesterday."
+        ],
+        "tr": [
+          "Dün futbol oynadım."
+        ],
+        "bs": [
+          "Jučer sam igrao nogomet."
+        ]
+      },
+      "focus": "gespielt"
+    },
+    {
+      "t": "Wir haben unsere Oma besucht.",
+      "translations": {
+        "en": [
+          "We visited our grandma."
+        ],
+        "tr": [
+          "Büyükannemizi ziyaret ettik."
+        ],
+        "bs": [
+          "Posjetili smo nanu."
+        ]
+      },
+      "focus": "besucht"
+    },
+    {
+      "t": "Hast du die Musik gehört?",
+      "translations": {
+        "en": [
+          "Did you hear the music?",
+          "Have you heard the music?"
+        ],
+        "tr": [
+          "Müziği duydun mu?"
+        ],
+        "bs": [
+          "Jesi li čuo muziku?",
+          "Jesi li čula muziku?"
+        ]
+      },
+      "focus": "gehört",
+      "register": "informal"
+    },
+    {
+      "t": "Lena hat eine Suppe gekocht.",
+      "translations": {
+        "en": [
+          "Lena cooked a soup.",
+          "Lena made soup."
+        ],
+        "tr": [
+          "Lena çorba pişirdi."
+        ],
+        "bs": [
+          "Lena je skuhala supu."
+        ]
+      },
+      "focus": "gekocht"
+    },
+    {
+      "t": "Was hast du am Wochenende gemacht?",
+      "translations": {
+        "en": [
+          "What did you do at the weekend?",
+          "What did you do on the weekend?"
+        ],
+        "tr": [
+          "Hafta sonu ne yaptın?"
+        ],
+        "bs": [
+          "Šta si radio za vikend?",
+          "Šta si radila za vikend?"
+        ]
+      },
+      "focus": "gemacht",
+      "register": "informal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-perfekt-intro",
+    "summary": {
+      "en": "haben (position 2) + participle (end). Regular: ge-…-t (machen → gemacht, kaufen → gekauft). Verbs in -ieren and with be-/ver-/er- have no ge-: studiert, besucht. Irregular verbs: ge-…-en (essen → gegessen) — learn them one by one.",
+      "tr": "haben (2. konum) + ortaç (sonda). Düzenli: ge-…-t (machen → gemacht, kaufen → gekauft). -ieren ile biten ve be-/ver-/er- ön ekli fiiller ge- almaz: studiert, besucht. Düzensiz fiiller: ge-…-en (essen → gegessen) — tek tek öğrenin.",
+      "bs": "haben (drugo mjesto) + particip (kraj). Pravilni: ge-…-t (machen → gemacht, kaufen → gekauft). Glagoli na -ieren i s be-/ver-/er- nemaju ge-: studiert, besucht. Nepravilni glagoli: ge-…-en (essen → gegessen) — učite ih jedan po jedan."
+    },
+    "examples": [
+      {
+        "t": "Ich habe einen Kuchen gekauft und Kaffee gemacht.",
+        "translations": {
+          "en": "I bought a cake and made coffee.",
+          "tr": "Bir kek aldım ve kahve yaptım.",
+          "bs": "Kupio sam kolač i skuhao kafu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "machen",
+          "right": "gemacht"
+        },
+        {
+          "left": "spielen",
+          "right": "gespielt"
+        },
+        {
+          "left": "kaufen",
+          "right": "gekauft"
+        },
+        {
+          "left": "besuchen",
+          "right": "besucht"
+        },
+        {
+          "left": "studieren",
+          "right": "studiert"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Gestern ___ ich Tennis ___ (spielen). Dann ___ wir Musik ___ (hören).",
+      "blanks": [
+        {
+          "answers": [
+            "habe"
+          ]
+        },
+        {
+          "answers": [
+            "gespielt"
+          ]
+        },
+        {
+          "answers": [
+            "haben"
+          ]
+        },
+        {
+          "answers": [
+            "gehört"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Yesterday I played tennis. Then we listened to music.",
+        "tr": "Dün tenis oynadım. Sonra müzik dinledik.",
+        "bs": "Jučer sam igrao tenis. Onda smo slušali muziku."
+      }
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Ich",
+        "habe",
+        "am",
+        "Samstag",
+        "meine",
+        "Eltern",
+        "besucht",
+        "."
+      ],
+      "question": {
+        "en": "Put the words in order.",
+        "tr": "Sözcükleri sıraya koyun.",
+        "bs": "Poredajte riječi."
+      },
+      "alternatives": [
+        [
+          "Am",
+          "Samstag",
+          "habe",
+          "ich",
+          "meine",
+          "Eltern",
+          "besucht",
+          "."
+        ]
+      ]
+    }
+  ]
+}

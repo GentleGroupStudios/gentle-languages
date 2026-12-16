@@ -1,0 +1,146 @@
+// Generates the store listing drafts (store-assets/{ios,android}/{lang}/listing.md) and enforces store length limits.
+//   node store-assets/generate-listings.cjs
+// Claims must stay true to the build being submitted (see STORE_RELEASE_CHECKLIST.md §7).
+const fs = require('fs');
+const path = require('path');
+
+const L = {
+  en: {
+    name: 'Gentle Languages', subtitle: 'Learn 4 languages, A1 to C1',
+    promo: 'Learn English, German, Turkish or Bosnian step by step from A1 to C1 — explained in the language you already speak.',
+    short: 'Learn English, German, Turkish & Bosnian from A1 to C1, at your own pace.',
+    keywords: 'learn german,learn english,turkish,bosnian,vocabulary,grammar,cefr,a1,b1,flashcards,language',
+    whatsNew: 'First release.',
+    desc: `Gentle Languages helps you learn a new language calmly and consistently — with structured lessons, smart reviews and plenty of practice.
+
+LEARN IN YOUR OWN LANGUAGE
+Choose any pair of English, German, Turkish and Bosnian. Explanations, translations and hints appear in the language you already speak.
+
+A CLEAR PATH FROM A1 TO C1
+Lessons follow the levels of the Common European Framework of Reference (CEFR): chapters, units and short lessons of 5–15 minutes with clear goals. Course content is being expanded continuously.
+
+VOCABULARY THAT STICKS
+Spaced repetition (FSRS) schedules each word for review right before you would forget it. Save favorites, build your own word lists and practise difficult words.
+
+PRACTISE EVERY SKILL
+Vocabulary, grammar, reading, listening, writing and speaking exercises — from flashcards and sentence building to dictation and dialogues. Mistakes are explained, not punished.
+
+OPTIONAL AI TUTOR
+Chat, role-play everyday situations and get feedback on your writing — adapted to your level. (Requires an internet connection; availability may depend on your plan.)
+
+LEARN OFFLINE
+Download chapters and keep learning without a connection. Your progress syncs when you are back online.
+
+STAY MOTIVATED, GENTLY
+Daily goals, streaks, achievements and weekly progress — without pressure. Reminders only if you want them.
+
+Certificates in the app confirm completed in-app assessments; they are not official language qualifications.`,
+  },
+  de: {
+    name: 'Gentle Languages', subtitle: '4 Sprachen lernen, A1 bis C1',
+    promo: 'Lerne Englisch, Deutsch, Türkisch oder Bosnisch Schritt für Schritt von A1 bis C1 – erklärt in deiner eigenen Sprache.',
+    short: 'Englisch, Deutsch, Türkisch & Bosnisch lernen – von A1 bis C1, in deinem Tempo.',
+    keywords: 'deutsch lernen,englisch lernen,türkisch,bosnisch,vokabeln,grammatik,ger,a1,b1,karteikarten,sprache',
+    whatsNew: 'Erste Version.',
+    desc: `Mit Gentle Languages lernst du eine neue Sprache ruhig und beständig – mit klar aufgebauten Lektionen, cleveren Wiederholungen und viel Übung.
+
+LERNEN IN DEINER SPRACHE
+Wähle eine beliebige Kombination aus Englisch, Deutsch, Türkisch und Bosnisch. Erklärungen, Übersetzungen und Tipps erscheinen in der Sprache, die du schon sprichst.
+
+EIN KLARER WEG VON A1 BIS C1
+Die Lektionen folgen den Niveaustufen des Gemeinsamen Europäischen Referenzrahmens (GER): Kapitel, Einheiten und kurze Lektionen von 5–15 Minuten mit klaren Zielen. Die Kursinhalte werden laufend erweitert.
+
+WÖRTER, DIE HÄNGEN BLEIBEN
+Verteiltes Wiederholen (FSRS) plant jedes Wort genau dann zur Wiederholung ein, bevor du es vergessen würdest. Speichere Favoriten, lege eigene Wortlisten an und übe schwierige Wörter.
+
+ALLE FERTIGKEITEN ÜBEN
+Wortschatz, Grammatik, Lesen, Hören, Schreiben und Sprechen – von Karteikarten und Satzbau bis zu Diktat und Dialogen. Fehler werden erklärt, nicht bestraft.
+
+OPTIONALER KI-TUTOR
+Chatte, spiele Alltagssituationen durch und erhalte Feedback zu deinen Texten – passend zu deinem Niveau. (Internetverbindung erforderlich; Verfügbarkeit kann vom Tarif abhängen.)
+
+OFFLINE LERNEN
+Lade Kapitel herunter und lerne ohne Verbindung weiter. Dein Fortschritt wird synchronisiert, sobald du wieder online bist.
+
+SANFT MOTIVIERT
+Tagesziele, Serien, Erfolge und Wochenfortschritt – ohne Druck. Erinnerungen nur, wenn du sie möchtest.
+
+Zertifikate in der App bestätigen abgeschlossene In-App-Tests; sie sind keine offiziellen Sprachnachweise.`,
+  },
+  tr: {
+    name: 'Gentle Languages', subtitle: '4 dil öğrenin, A1’den C1’e',
+    promo: 'İngilizce, Almanca, Türkçe veya Boşnakçayı A1’den C1’e adım adım öğrenin – zaten konuştuğunuz dilde açıklamalarla.',
+    short: 'İngilizce, Almanca, Türkçe ve Boşnakça öğrenin – A1’den C1’e, kendi hızınızda.',
+    keywords: 'almanca öğren,ingilizce öğren,boşnakça,türkçe,kelime,dilbilgisi,cefr,a1,b1,dil',
+    whatsNew: 'İlk sürüm.',
+    desc: `Gentle Languages ile yeni bir dili sakin ve düzenli bir şekilde öğrenin – yapılandırılmış dersler, akıllı tekrarlar ve bol alıştırmayla.
+
+KENDİ DİLİNİZDE ÖĞRENİN
+İngilizce, Almanca, Türkçe ve Boşnakça arasından istediğiniz dil çiftini seçin. Açıklamalar, çeviriler ve ipuçları zaten konuştuğunuz dilde gösterilir.
+
+A1’DEN C1’E NET BİR YOL
+Dersler Avrupa Ortak Dil Referans Çerçevesi (CEFR) seviyelerini izler: bölümler, üniteler ve net hedefleri olan 5–15 dakikalık kısa dersler. Kurs içerikleri sürekli genişletilmektedir.
+
+AKILDA KALAN KELİMELER
+Aralıklı tekrar (FSRS), her kelimeyi tam unutmak üzereyken tekrar için planlar. Favorilerinizi kaydedin, kendi kelime listelerinizi oluşturun ve zor kelimeleri çalışın.
+
+TÜM BECERİLERİ GELİŞTİRİN
+Kelime, dilbilgisi, okuma, dinleme, yazma ve konuşma alıştırmaları – kelime kartlarından cümle kurmaya, dikteden diyaloglara kadar. Hatalar cezalandırılmaz, açıklanır.
+
+İSTEĞE BAĞLI YAPAY ZEKÂ ÖĞRETMENİ
+Sohbet edin, günlük durumları canlandırın ve yazdıklarınız hakkında seviyenize uygun geri bildirim alın. (İnternet bağlantısı gerekir; kullanılabilirlik planınıza bağlı olabilir.)
+
+ÇEVRİMDIŞI ÖĞRENİN
+Bölümleri indirin ve bağlantı olmadan öğrenmeye devam edin. İlerlemeniz tekrar çevrimiçi olduğunuzda senkronize edilir.
+
+NAZİKÇE MOTİVE OLUN
+Günlük hedefler, seriler, başarılar ve haftalık ilerleme – baskı olmadan. Hatırlatmalar yalnızca isterseniz.
+
+Uygulamadaki sertifikalar yalnızca uygulama içi değerlendirmelerin tamamlandığını gösterir; resmî dil yeterlilik belgesi değildir.`,
+  },
+  bs: {
+    name: 'Gentle Languages', subtitle: 'Učite 4 jezika, od A1 do C1',
+    promo: 'Učite engleski, njemački, turski ili bosanski korak po korak od A1 do C1 – uz objašnjenja na jeziku koji već govorite.',
+    short: 'Učite engleski, njemački, turski i bosanski – od A1 do C1, svojim tempom.',
+    keywords: 'učiti njemački,učiti engleski,turski,bosanski,riječi,gramatika,a1,b1,kartice,jezik',
+    whatsNew: 'Prva verzija.',
+    desc: `Gentle Languages vam pomaže da novi jezik učite smireno i redovno – uz strukturirane lekcije, pametna ponavljanja i mnogo vježbe.
+
+UČITE NA SVOM JEZIKU
+Odaberite bilo koju kombinaciju engleskog, njemačkog, turskog i bosanskog. Objašnjenja, prijevodi i savjeti prikazuju se na jeziku koji već govorite.
+
+JASAN PUT OD A1 DO C1
+Lekcije prate nivoe Zajedničkog evropskog referentnog okvira za jezike (ZEROJ): poglavlja, cjeline i kratke lekcije od 5 do 15 minuta s jasnim ciljevima. Sadržaj kurseva se stalno proširuje.
+
+RIJEČI KOJE OSTAJU U PAMĆENJU
+Razmaknuto ponavljanje (FSRS) zakazuje svaku riječ za ponavljanje upravo prije nego što biste je zaboravili. Sačuvajte omiljene riječi, napravite vlastite liste i vježbajte teške riječi.
+
+VJEŽBAJTE SVE VJEŠTINE
+Vježbe iz vokabulara, gramatike, čitanja, slušanja, pisanja i govora – od kartica i slaganja rečenica do diktata i dijaloga. Greške se objašnjavaju, a ne kažnjavaju.
+
+OPCIONALNI AI TUTOR
+Razgovarajte, uvježbavajte svakodnevne situacije i dobijte povratnu informaciju o svom pisanju – prilagođenu vašem nivou. (Potrebna je internetska veza; dostupnost može zavisiti od paketa.)
+
+UČITE BEZ INTERNETA
+Preuzmite poglavlja i nastavite učiti bez veze. Vaš napredak se sinhronizuje kada ponovo budete online.
+
+NJEŽNA MOTIVACIJA
+Dnevni ciljevi, nizovi, dostignuća i sedmični napredak – bez pritiska. Podsjetnici samo ako ih želite.
+
+Certifikati u aplikaciji potvrđuju završene provjere u aplikaciji; nisu zvanične jezičke kvalifikacije.`,
+  },
+};
+
+const limits = { name: 30, subtitle: 30, promo: 170, short: 80, desc: 4000 };
+const dir = __dirname;
+for (const [lang, t] of Object.entries(L)) {
+  for (const [k, max] of Object.entries(limits)) if ([...t[k]].length > max) throw new Error(`${lang}.${k} is ${[...t[k]].length} > ${max}`);
+  if (Buffer.byteLength(t.keywords) > 100) throw new Error(`${lang}.keywords is ${Buffer.byteLength(t.keywords)} bytes > 100`);
+  fs.mkdirSync(path.join(dir, 'ios', lang), { recursive: true });
+  fs.mkdirSync(path.join(dir, 'android', lang), { recursive: true });
+  fs.writeFileSync(path.join(dir, 'ios', lang, 'listing.md'),
+    `<!-- DRAFT for App Store Connect (${lang}). Limits: name 30, subtitle 30, promotional text 170, keywords 100 bytes, description 4000. -->\n\n## Name\n${t.name}\n\n## Subtitle\n${t.subtitle}\n\n## Promotional text\n${t.promo}\n\n## Keywords\n${t.keywords}\n\n## What's new\n${t.whatsNew}\n\n## Description\n${t.desc}\n`);
+  fs.writeFileSync(path.join(dir, 'android', lang, 'listing.md'),
+    `<!-- DRAFT for Google Play (${lang}). Limits: title 30, short description 80, full description 4000. -->\n\n## Title\n${t.name}\n\n## Short description\n${t.short}\n\n## Release notes\n${t.whatsNew}\n\n## Full description\n${t.desc}\n`);
+  console.log(`${lang}: ok (description ${t.desc.length} chars, keywords ${Buffer.byteLength(t.keywords)} bytes)`);
+}

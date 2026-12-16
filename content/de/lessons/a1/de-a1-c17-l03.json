@@ -1,0 +1,312 @@
+{
+  "id": "de-a1-c17-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a radio weather forecast. Focus on regions, temperatures and weather words.",
+    "tr": "Radyodaki bir hava durumu tahminini dinleyin. Bölgelere, sıcaklıklara ve hava sözcüklerine odaklanın.",
+    "bs": "Slušajte vremensku prognozu na radiju. Obratite pažnju na regije, temperature i riječi za vrijeme."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wetterbericht",
+      "t": "Wetterbericht",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Wetterberichte",
+      "translations": {
+        "en": [
+          "weather report",
+          "weather forecast"
+        ],
+        "tr": [
+          "hava durumu raporu"
+        ],
+        "bs": [
+          "vremenska prognoza",
+          "izvještaj o vremenu"
+        ]
+      }
+    },
+    {
+      "id": "de-v-temperatur",
+      "t": "Temperatur",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Temperaturen",
+      "translations": {
+        "en": [
+          "temperature"
+        ],
+        "tr": [
+          "sıcaklık"
+        ],
+        "bs": [
+          "temperatura"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gewitter",
+      "t": "Gewitter",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gewitter",
+      "translations": {
+        "en": [
+          "thunderstorm"
+        ],
+        "tr": [
+          "gök gürültülü fırtına"
+        ],
+        "bs": [
+          "grmljavina",
+          "nevrijeme"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nebel",
+      "t": "Nebel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Nebel",
+      "translations": {
+        "en": [
+          "fog",
+          "mist"
+        ],
+        "tr": [
+          "sis"
+        ],
+        "bs": [
+          "magla"
+        ]
+      }
+    },
+    {
+      "id": "de-v-minus",
+      "t": "minus",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "minus",
+          "below zero"
+        ],
+        "tr": [
+          "eksi"
+        ],
+        "bs": [
+          "minus"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-grad",
+    "de-v-bewoelkt",
+    "de-v-regnen",
+    "de-v-morgen-tomorrow"
+  ],
+  "sentences": [
+    {
+      "t": "Hören Sie jetzt den Wetterbericht.",
+      "translations": {
+        "en": [
+          "Now listen to the weather report.",
+          "And now the weather forecast."
+        ],
+        "tr": [
+          "Şimdi hava durumunu dinleyin."
+        ],
+        "bs": [
+          "Slušajte sada vremensku prognozu."
+        ]
+      },
+      "focus": "Wetterbericht",
+      "register": "formal"
+    },
+    {
+      "t": "Die Temperaturen liegen zwischen zehn und fünfzehn Grad.",
+      "translations": {
+        "en": [
+          "Temperatures are between ten and fifteen degrees."
+        ],
+        "tr": [
+          "Sıcaklıklar on ile on beş derece arasında."
+        ],
+        "bs": [
+          "Temperature su između deset i petnaest stepeni."
+        ]
+      },
+      "focus": "Temperaturen"
+    },
+    {
+      "t": "Am Nachmittag gibt es Gewitter.",
+      "translations": {
+        "en": [
+          "There will be thunderstorms in the afternoon."
+        ],
+        "tr": [
+          "Öğleden sonra gök gürültülü sağanak var."
+        ],
+        "bs": [
+          "Poslijepodne će biti grmljavine."
+        ]
+      },
+      "focus": "Gewitter"
+    },
+    {
+      "t": "Am Morgen ist es neblig. Vorsicht im Nebel!",
+      "translations": {
+        "en": [
+          "In the morning it is foggy. Be careful in the fog!"
+        ],
+        "tr": [
+          "Sabah hava sisli. Siste dikkatli olun!"
+        ],
+        "bs": [
+          "Ujutro je maglovito. Oprez u magli!"
+        ]
+      },
+      "focus": "Nebel"
+    },
+    {
+      "t": "In der Nacht minus drei Grad.",
+      "translations": {
+        "en": [
+          "At night minus three degrees.",
+          "Three below zero at night."
+        ],
+        "tr": [
+          "Gece eksi üç derece."
+        ],
+        "bs": [
+          "Noću minus tri stepena."
+        ]
+      },
+      "focus": "minus"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The weather forecast",
+      "tr": "Hava durumu",
+      "bs": "Vremenska prognoza"
+    },
+    "context": {
+      "en": "A weather forecast on the radio on Friday evening.",
+      "tr": "Cuma akşamı radyoda bir hava durumu tahmini.",
+      "bs": "Vremenska prognoza na radiju u petak navečer."
+    },
+    "lines": [
+      {
+        "speaker": "Radio",
+        "t": "Und jetzt das Wetter für morgen, Samstag.",
+        "translations": {
+          "en": "And now the weather for tomorrow, Saturday.",
+          "tr": "Ve şimdi yarın, cumartesi için hava durumu.",
+          "bs": "A sada vrijeme za sutra, subotu."
+        }
+      },
+      {
+        "speaker": "Radio",
+        "t": "Im Norden ist es bewölkt und windig, am Nachmittag regnet es. Höchstwerte zwölf Grad.",
+        "translations": {
+          "en": "In the north it will be cloudy and windy, in the afternoon it will rain. Highs of twelve degrees.",
+          "tr": "Kuzeyde hava bulutlu ve rüzgârlı, öğleden sonra yağmur yağacak. En yüksek sıcaklık on iki derece.",
+          "bs": "Na sjeveru oblačno i vjetrovito, poslijepodne kiša. Najviša temperatura dvanaest stepeni."
+        }
+      },
+      {
+        "speaker": "Radio",
+        "t": "Im Süden scheint die Sonne. Die Temperaturen steigen auf achtzehn Grad.",
+        "translations": {
+          "en": "In the south the sun will shine. Temperatures will rise to eighteen degrees.",
+          "tr": "Güneyde güneş parlayacak. Sıcaklıklar on sekiz dereceye çıkacak.",
+          "bs": "Na jugu će sijati sunce. Temperature rastu do osamnaest stepeni."
+        }
+      },
+      {
+        "speaker": "Radio",
+        "t": "Am Abend gibt es in den Alpen Gewitter. In der Nacht kühlt es ab auf fünf Grad.",
+        "translations": {
+          "en": "In the evening there will be thunderstorms in the Alps. At night it will cool down to five degrees.",
+          "tr": "Akşam Alplerde gök gürültülü sağanak var. Gece sıcaklık beş dereceye düşecek.",
+          "bs": "Navečer grmljavina u Alpima. Noću se rashlađuje na pet stepeni."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How is the weather in the north tomorrow?",
+        "tr": "Yarın kuzeyde hava nasıl?",
+        "bs": "Kakvo je sutra vrijeme na sjeveru?"
+      },
+      "options": [
+        {
+          "en": "cloudy, windy, rain in the afternoon",
+          "tr": "bulutlu, rüzgârlı, öğleden sonra yağmur",
+          "bs": "oblačno, vjetrovito, poslijepodne kiša"
+        },
+        {
+          "en": "sunny and 18 degrees",
+          "tr": "güneşli ve 18 derece",
+          "bs": "sunčano i 18 stepeni"
+        },
+        {
+          "en": "snow",
+          "tr": "kar",
+          "bs": "snijeg"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where is it warmest?",
+        "tr": "En sıcak nerede?",
+        "bs": "Gdje je najtoplije?"
+      },
+      "options": [
+        {
+          "en": "in the south",
+          "tr": "güneyde",
+          "bs": "na jugu"
+        },
+        {
+          "en": "in the north",
+          "tr": "kuzeyde",
+          "bs": "na sjeveru"
+        },
+        {
+          "en": "in the Alps at night",
+          "tr": "gece Alplerde",
+          "bs": "noću u Alpima"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write the temperature as a number.",
+        "tr": "Dinleyin ve sıcaklığı rakamla yazın.",
+        "bs": "Slušajte i napišite temperaturu brojem."
+      },
+      "answers": [
+        "-7",
+        "minus 7",
+        "-7 Grad"
+      ],
+      "audioText": "minus sieben Grad"
+    }
+  ]
+}

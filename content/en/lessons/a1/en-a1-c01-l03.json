@@ -1,0 +1,442 @@
+{
+  "id": "en-a1-c01-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Mit 'I am' (kurz: I'm) sagst du, wer du bist. 'You are' (kurz: you're) bedeutet sowohl 'du bist' als auch 'Sie sind'.",
+    "tr": "'I am' (kısaca I'm) ile kim olduğunuzu söylersiniz. 'You are' (kısaca you're) hem 'sen ...sin' hem 'siz ...siniz' anlamına gelir.",
+    "bs": "Sa 'I am' (kratko: I'm) kažete ko ste. 'You are' (kratko: you're) znači i 'ti si' i 'Vi ste'."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-i",
+      "t": "I",
+      "pos": "pronoun",
+      "ipa": "/aɪ/",
+      "translations": {
+        "de": [
+          "ich"
+        ],
+        "tr": [
+          "ben"
+        ],
+        "bs": [
+          "ja"
+        ]
+      },
+      "example": {
+        "t": "I am Ben.",
+        "translations": {
+          "de": "Ich bin Ben.",
+          "tr": "Ben Ben'im.",
+          "bs": "Ja sam Ben."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "'I' wird immer großgeschrieben – auch mitten im Satz.",
+        "tr": "'I' her zaman büyük harfle yazılır, cümlenin ortasında bile.",
+        "bs": "'I' se uvijek piše velikim slovom, čak i usred rečenice."
+      },
+      "topic": "greetings"
+    },
+    {
+      "id": "en-v-you",
+      "t": "you",
+      "pos": "pronoun",
+      "ipa": "/ju/",
+      "translations": {
+        "de": [
+          "du",
+          "Sie",
+          "ihr"
+        ],
+        "tr": [
+          "sen",
+          "siz"
+        ],
+        "bs": [
+          "ti",
+          "Vi",
+          "vi"
+        ]
+      },
+      "example": {
+        "t": "You are Tom.",
+        "translations": {
+          "de": "Du bist Tom.",
+          "tr": "Sen Tom'sun.",
+          "bs": "Ti si Tom."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "'You' ist gleichzeitig du, Sie und ihr. Höflichkeit zeigt man mit 'please', 'Mr./Ms.' und dem Tonfall.",
+        "tr": "'You' hem sen hem siz demektir. Nezaket 'please', 'Mr./Ms.' ve ses tonuyla gösterilir.",
+        "bs": "'You' znači i ti, i Vi, i vi. Ljubaznost se pokazuje sa 'please', 'Mr./Ms.' i tonom."
+      },
+      "topic": "greetings"
+    },
+    {
+      "id": "en-v-am",
+      "t": "am",
+      "pos": "verb",
+      "lemma": "be",
+      "ipa": "/æm/",
+      "forms": {
+        "I": "am",
+        "you": "are",
+        "he/she/it": "is",
+        "short": "I'm"
+      },
+      "translations": {
+        "de": [
+          "bin"
+        ],
+        "tr": [
+          "-im (ben ...im)"
+        ],
+        "bs": [
+          "sam"
+        ]
+      },
+      "example": {
+        "t": "I am a student.",
+        "translations": {
+          "de": "Ich bin Student.",
+          "tr": "Ben öğrenciyim.",
+          "bs": "Ja sam student."
+        }
+      },
+      "register": "neutral",
+      "topic": "greetings"
+    },
+    {
+      "id": "en-v-are",
+      "t": "are",
+      "pos": "verb",
+      "lemma": "be",
+      "ipa": "/ɑr/",
+      "translations": {
+        "de": [
+          "bist",
+          "sind",
+          "seid"
+        ],
+        "tr": [
+          "-sin",
+          "-siniz"
+        ],
+        "bs": [
+          "si",
+          "ste"
+        ]
+      },
+      "example": {
+        "t": "You are my friend.",
+        "translations": {
+          "de": "Du bist mein Freund.",
+          "tr": "Sen benim arkadaşımsın.",
+          "bs": "Ti si moj prijatelj."
+        }
+      },
+      "register": "neutral",
+      "topic": "greetings"
+    },
+    {
+      "id": "en-v-mr",
+      "t": "Mr.",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Herr"
+        ],
+        "tr": [
+          "Bay",
+          "Bey"
+        ],
+        "bs": [
+          "gospodin"
+        ]
+      },
+      "example": {
+        "t": "Hello, Mr. Brown.",
+        "translations": {
+          "de": "Hallo, Herr Brown.",
+          "tr": "Merhaba Bay Brown.",
+          "bs": "Zdravo, gospodine Brown."
+        }
+      },
+      "register": "neutral",
+      "region": "US (UK: Mr)",
+      "notes": {
+        "de": "Nur mit dem Nachnamen: Mr. Brown, nicht 'Mr. Tom'. Britisch ohne Punkt: Mr Brown.",
+        "tr": "Sadece soyadıyla kullanılır: Mr. Brown ('Mr. Tom' denmez). İngiliz yazımında noktasız: Mr Brown.",
+        "bs": "Samo uz prezime: Mr. Brown, ne 'Mr. Tom'. Britanski bez tačke: Mr Brown."
+      },
+      "topic": "greetings"
+    },
+    {
+      "id": "en-v-ms",
+      "t": "Ms.",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Frau"
+        ],
+        "tr": [
+          "Bayan",
+          "Hanım"
+        ],
+        "bs": [
+          "gospođa"
+        ]
+      },
+      "example": {
+        "t": "Good morning, Ms. Clark.",
+        "translations": {
+          "de": "Guten Morgen, Frau Clark.",
+          "tr": "Günaydın Bayan Clark.",
+          "bs": "Dobro jutro, gospođo Clark."
+        }
+      },
+      "register": "neutral",
+      "region": "US (UK: Ms)",
+      "notes": {
+        "de": "'Ms.' /mɪz/ passt für jede Frau, egal ob verheiratet. 'Mrs.' = verheiratet, 'Miss' = junge, unverheiratete Frau.",
+        "tr": "'Ms.' /mɪz/ her kadın için uygundur, evli olsun olmasın. 'Mrs.' evli, 'Miss' genç ve bekâr kadın içindir.",
+        "bs": "'Ms.' /mɪz/ odgovara svakoj ženi, udatoj ili ne. 'Mrs.' = udata, 'Miss' = mlada, neudata žena."
+      },
+      "topic": "greetings"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "I'm Anna.",
+      "alt": [
+        "I am Anna."
+      ],
+      "translations": {
+        "de": [
+          "Ich bin Anna."
+        ],
+        "tr": [
+          "Ben Anna.",
+          "Ben Anna'yım.",
+          "Anna'yım."
+        ],
+        "bs": [
+          "Ja sam Anna.",
+          "Anna sam."
+        ]
+      },
+      "focus": "I'm"
+    },
+    {
+      "t": "You're Tom.",
+      "alt": [
+        "You are Tom."
+      ],
+      "translations": {
+        "de": [
+          "Du bist Tom.",
+          "Sie sind Tom."
+        ],
+        "tr": [
+          "Sen Tom'sun.",
+          "Siz Tom'sunuz."
+        ],
+        "bs": [
+          "Ti si Tom.",
+          "Vi ste Tom."
+        ]
+      },
+      "focus": "You're"
+    },
+    {
+      "t": "I am Ms. Clark.",
+      "alt": [
+        "I'm Ms. Clark.",
+        "I am Ms Clark.",
+        "I'm Ms Clark."
+      ],
+      "translations": {
+        "de": [
+          "Ich bin Frau Clark."
+        ],
+        "tr": [
+          "Ben Bayan Clark'ım.",
+          "Ben Clark Hanım'ım."
+        ],
+        "bs": [
+          "Ja sam gospođa Clark."
+        ]
+      },
+      "focus": "am"
+    },
+    {
+      "t": "You are Mr. Brown.",
+      "alt": [
+        "You're Mr. Brown.",
+        "You are Mr Brown.",
+        "You're Mr Brown."
+      ],
+      "translations": {
+        "de": [
+          "Sie sind Herr Brown."
+        ],
+        "tr": [
+          "Siz Bay Brown'sunuz."
+        ],
+        "bs": [
+          "Vi ste gospodin Brown."
+        ]
+      },
+      "focus": "are"
+    },
+    {
+      "t": "I'm Sara, and you're Ben.",
+      "alt": [
+        "I am Sara, and you are Ben.",
+        "I'm Sara and you're Ben."
+      ],
+      "translations": {
+        "de": [
+          "Ich bin Sara und du bist Ben."
+        ],
+        "tr": [
+          "Ben Sara'yım, sen de Ben'sin."
+        ],
+        "bs": [
+          "Ja sam Sara, a ti si Ben."
+        ]
+      },
+      "focus": "you're"
+    },
+    {
+      "t": "Hello, I'm Dr. Lee.",
+      "alt": [
+        "Hello, I am Dr. Lee.",
+        "Hello, I'm Dr Lee."
+      ],
+      "translations": {
+        "de": [
+          "Hallo, ich bin Dr. Lee."
+        ],
+        "tr": [
+          "Merhaba, ben Dr. Lee."
+        ],
+        "bs": [
+          "Zdravo, ja sam doktor Lee.",
+          "Zdravo, ja sam doktorica Lee."
+        ]
+      },
+      "focus": "I'm"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "en-g-verb-be",
+    "summary": {
+      "de": "'be' hat im Präsens drei Formen: I **am**, you **are**, he/she/it **is**. Im Gespräch kürzt man fast immer: I'm, you're. 'You are' heißt du bist, Sie sind und ihr seid.",
+      "tr": "'be' fiilinin şimdiki zamanda üç biçimi vardır: I **am**, you **are**, he/she/it **is**. Türkçedeki '-im, -sin' ekleri yerine İngilizcede ayrı bir fiil gelir ve atlanamaz: 'I Anna' değil, 'I am Anna'.",
+      "bs": "Glagol 'be' u sadašnjosti ima tri oblika: I **am**, you **are**, he/she/it **is**. Kao 'sam, si, je' u bosanskom, ali zamjenica se ne izostavlja: ne 'Am Anna', nego 'I am Anna'."
+    },
+    "examples": [
+      {
+        "t": "I'm from London.",
+        "translations": {
+          "de": "Ich bin aus London.",
+          "tr": "Londralıyım.",
+          "bs": "Ja sam iz Londona."
+        }
+      },
+      {
+        "t": "You're very kind.",
+        "translations": {
+          "de": "Du bist sehr nett.",
+          "tr": "Çok naziksin.",
+          "bs": "Jako si ljubazan."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Hello! I ___ Mia. And you ___ Adam.",
+      "translation": {
+        "de": "Hallo! Ich bin Mia. Und du bist Adam.",
+        "tr": "Merhaba! Ben Mia'yım. Sen de Adam'sın.",
+        "bs": "Zdravo! Ja sam Mia. A ti si Adam."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "am"
+          ]
+        },
+        {
+          "answers": [
+            "are"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "I'm Nina.",
+        "I Nina.",
+        "Am Nina.",
+        "I is Nina."
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "Ein englischer Satz braucht Subjekt UND Verb: I + am → I'm.",
+        "tr": "İngilizce cümlede hem özne hem fiil gerekir: 'Nina'yım' → I'm Nina. Fiil ve zamir atlanamaz.",
+        "bs": "Engleska rečenica treba i subjekat i glagol: 'Nina sam' → I'm Nina. Zamjenica se ne izostavlja."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "Schreibe mit Kurzform: I am Lucy.",
+        "tr": "Kısa biçimle yazın: I am Lucy.",
+        "bs": "Napišite sa skraćenim oblikom: I am Lucy."
+      },
+      "answers": [
+        "I'm Lucy.",
+        "I’m Lucy."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "de": "Korrigiere den Satz: i am jack.",
+        "tr": "Cümleyi düzeltin: i am jack.",
+        "bs": "Ispravite rečenicu: i am jack."
+      },
+      "answers": [
+        "I am Jack.",
+        "I'm Jack."
+      ],
+      "answerLang": "target",
+      "explanation": {
+        "de": "'I' und Namen schreibt man groß.",
+        "tr": "'I' ve isimler büyük harfle yazılır.",
+        "bs": "'I' i imena pišu se velikim slovom."
+      }
+    }
+  ]
+}

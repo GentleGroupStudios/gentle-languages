@@ -1,0 +1,295 @@
+{
+  "id": "bs-a1-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Understand announcements at stations and airports.",
+    "de": "Durchsagen an Bahnhöfen und Flughäfen verstehen.",
+    "tr": "İstasyon ve havalimanı anonslarını anlayın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-obavjestenje",
+      "t": "obavještenje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "obavještenja",
+      "translations": {
+        "en": [
+          "announcement",
+          "notice"
+        ],
+        "de": [
+          "die Durchsage",
+          "Durchsage",
+          "die Mitteilung",
+          "Mitteilung"
+        ],
+        "tr": [
+          "anons",
+          "duyuru"
+        ]
+      },
+      "notes": {
+        "en": "Also obavijest (Croatian).",
+        "de": "Auch obavijest.",
+        "tr": "obavijest da denir."
+      }
+    },
+    {
+      "id": "bs-v-kasnjenje",
+      "t": "kašnjenje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "kašnjenja",
+      "translations": {
+        "en": [
+          "delay"
+        ],
+        "de": [
+          "die Verspätung",
+          "Verspätung"
+        ],
+        "tr": [
+          "gecikme",
+          "rötar"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-let",
+      "t": "let",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "letovi",
+      "translations": {
+        "en": [
+          "flight"
+        ],
+        "de": [
+          "der Flug",
+          "Flug"
+        ],
+        "tr": [
+          "uçuş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-otkazan",
+      "t": "otkazan",
+      "pos": "adjective",
+      "forms": {
+        "f": "otkazana",
+        "n": "otkazano"
+      },
+      "translations": {
+        "en": [
+          "cancelled"
+        ],
+        "de": [
+          "gestrichen",
+          "abgesagt"
+        ],
+        "tr": [
+          "iptal edilmiş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-postovani",
+      "t": "poštovani",
+      "pos": "adjective",
+      "forms": {
+        "f": "poštovana",
+        "n": "poštovano"
+      },
+      "translations": {
+        "en": [
+          "dear",
+          "respected (in announcements)"
+        ],
+        "de": [
+          "sehr geehrte"
+        ],
+        "tr": [
+          "sayın",
+          "değerli"
+        ]
+      },
+      "example": {
+        "t": "Poštovani putnici …",
+        "translations": {
+          "en": "Dear passengers …",
+          "de": "Sehr geehrte Fahrgäste …",
+          "tr": "Sayın yolcular …"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-polazak",
+    "bs-v-dolazak",
+    "bs-v-peron",
+    "bs-v-putnik",
+    "bs-v-voz",
+    "bs-v-autobus",
+    "bs-v-avion",
+    "bs-v-kasniti",
+    "bs-v-minuta"
+  ],
+  "sentences": [
+    {
+      "t": "Poštovani putnici, voz za Zenicu kasni dvadeset minuta.",
+      "translations": {
+        "en": [
+          "Dear passengers, the train to Zenica is twenty minutes late."
+        ],
+        "de": [
+          "Sehr geehrte Fahrgäste, der Zug nach Zenica hat zwanzig Minuten Verspätung."
+        ],
+        "tr": [
+          "Sayın yolcular, Zenica treni yirmi dakika rötarlı."
+        ]
+      },
+      "focus": "kasni"
+    },
+    {
+      "t": "Let za Istanbul je otkazan.",
+      "translations": {
+        "en": [
+          "The flight to Istanbul is cancelled."
+        ],
+        "de": [
+          "Der Flug nach Istanbul ist gestrichen."
+        ],
+        "tr": [
+          "İstanbul uçuşu iptal edildi."
+        ]
+      },
+      "focus": "otkazan"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the problem?",
+        "de": "Was ist das Problem?",
+        "tr": "Sorun ne?"
+      },
+      "options": [
+        {
+          "en": "The bus is 30 minutes late.",
+          "de": "Der Bus hat 30 Minuten Verspätung.",
+          "tr": "Otobüs 30 dakika rötarlı."
+        },
+        {
+          "en": "The bus is cancelled.",
+          "de": "Der Bus fällt aus.",
+          "tr": "Otobüs iptal edildi."
+        },
+        {
+          "en": "The platform has changed.",
+          "de": "Der Bahnsteig hat sich geändert.",
+          "tr": "Peron değişti."
+        }
+      ],
+      "correct": 0,
+      "audioText": "Poštovani putnici, autobus za Banju Luku kasni trideset minuta. Hvala na razumijevanju."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "From which platform does the train leave?",
+        "de": "Von welchem Bahnsteig fährt der Zug?",
+        "tr": "Tren hangi perondan kalkıyor?"
+      },
+      "options": [
+        "3",
+        "13",
+        "30"
+      ],
+      "correct": 0,
+      "audioText": "Voz za Mostar polazi sa trećeg perona u osam i dvadeset."
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "Which flight is cancelled?",
+        "de": "Welcher Flug ist gestrichen?",
+        "tr": "Hangi uçuş iptal?"
+      },
+      "options": [
+        {
+          "en": "to Vienna",
+          "de": "nach Wien",
+          "tr": "Viyana uçuşu"
+        },
+        {
+          "en": "to Istanbul",
+          "de": "nach Istanbul",
+          "tr": "İstanbul uçuşu"
+        },
+        {
+          "en": "to Berlin",
+          "de": "nach Berlin",
+          "tr": "Berlin uçuşu"
+        }
+      ],
+      "correct": 0,
+      "skill": "listening",
+      "audioText": "Obavještenje: let za Beč je otkazan. Let za Istanbul polazi na vrijeme."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın."
+      },
+      "answers": [
+        "Voz kasni deset minuta.",
+        "Voz kasni deset minuta"
+      ],
+      "audioText": "Voz kasni deset minuta."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Autobus za ___ polazi u ___ sati.",
+      "translation": {
+        "en": "The bus to Tuzla leaves at nine.",
+        "de": "Der Bus nach Tuzla fährt um neun.",
+        "tr": "Tuzla otobüsü saat dokuzda kalkıyor."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Tuzlu"
+          ],
+          "options": [
+            "Tuzlu",
+            "Tuzla",
+            "Tuzli"
+          ]
+        },
+        {
+          "answers": [
+            "devet"
+          ],
+          "options": [
+            "devet",
+            "deset",
+            "dva"
+          ]
+        }
+      ],
+      "audioText": "Autobus za Tuzlu polazi u devet sati."
+    }
+  ]
+}

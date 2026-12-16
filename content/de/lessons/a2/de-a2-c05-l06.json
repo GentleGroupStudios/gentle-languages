@@ -1,0 +1,324 @@
+{
+  "id": "de-a2-c05-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Something is wrong with the food. Lena complains politely.",
+    "tr": "Yemekte bir sorun var. Lena kibarca şikâyet ediyor.",
+    "bs": "Nešto nije u redu s jelom. Lena se ljubazno žali."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-sich-beschweren",
+      "t": "sich beschweren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "beschwert sich",
+        "perfect": "hat sich beschwert"
+      },
+      "translations": {
+        "en": [
+          "to complain"
+        ],
+        "tr": [
+          "şikâyet etmek"
+        ],
+        "bs": [
+          "žaliti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-versalzen",
+      "t": "versalzen",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "too salty",
+          "oversalted"
+        ],
+        "tr": [
+          "çok tuzlu"
+        ],
+        "bs": [
+          "presoljen"
+        ]
+      }
+    },
+    {
+      "id": "de-v-austauschen",
+      "t": "austauschen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "tauscht aus",
+        "perfect": "hat ausgetauscht"
+      },
+      "translations": {
+        "en": [
+          "to exchange",
+          "to replace"
+        ],
+        "tr": [
+          "değiştirmek"
+        ],
+        "bs": [
+          "zamijeniti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-entschuldigen-sie",
+      "t": "Entschuldigen Sie!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Excuse me!"
+        ],
+        "tr": [
+          "Affedersiniz!",
+          "Bakar mısınız!"
+        ],
+        "bs": [
+          "Izvinite!"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-kalt",
+    "de-v-suppe",
+    "de-v-bringen",
+    "de-v-tut-mir-leid"
+  ],
+  "sentences": [
+    {
+      "t": "Entschuldigen Sie, die Suppe ist leider kalt.",
+      "translations": {
+        "en": [
+          "Excuse me, I'm afraid the soup is cold."
+        ],
+        "tr": [
+          "Affedersiniz, çorba maalesef soğuk."
+        ],
+        "bs": [
+          "Izvinite, supa je nažalost hladna."
+        ]
+      },
+      "focus": "Entschuldigen Sie"
+    },
+    {
+      "t": "Das Fleisch ist versalzen.",
+      "translations": {
+        "en": [
+          "The meat is too salty."
+        ],
+        "tr": [
+          "Et çok tuzlu."
+        ],
+        "bs": [
+          "Meso je presoljeno."
+        ]
+      },
+      "focus": "versalzen"
+    },
+    {
+      "t": "Könnten Sie mir das bitte austauschen?",
+      "translations": {
+        "en": [
+          "Could you replace it for me, please?",
+          "Could you exchange that for me, please?"
+        ],
+        "tr": [
+          "Bunu benim için değiştirebilir misiniz, lütfen?"
+        ],
+        "bs": [
+          "Biste li mi to mogli zamijeniti, molim vas?"
+        ]
+      },
+      "focus": "austauschen",
+      "register": "formal"
+    },
+    {
+      "t": "Ich möchte mich nicht beschweren, aber …",
+      "translations": {
+        "en": [
+          "I don't want to complain, but …"
+        ],
+        "tr": [
+          "Şikâyet etmek istemem ama …"
+        ],
+        "bs": [
+          "Ne želim se žaliti, ali …"
+        ]
+      },
+      "focus": "beschweren"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Excuse me, this soup is cold!",
+      "tr": "Affedersiniz, çorba soğuk!",
+      "bs": "Izvinite, supa je hladna!"
+    },
+    "context": {
+      "en": "Lena and Tom are having dinner in a restaurant in Berlin.",
+      "tr": "Lena ve Tom Berlin'de bir restoranda akşam yemeği yiyor.",
+      "bs": "Lena i Tom večeraju u restoranu u Berlinu."
+    },
+    "lines": [
+      {
+        "speaker": "Lena",
+        "t": "Entschuldigen Sie!",
+        "translations": {
+          "en": "Excuse me!",
+          "tr": "Bakar mısınız!",
+          "bs": "Izvinite!"
+        }
+      },
+      {
+        "speaker": "Kellner",
+        "t": "Ja, bitte?",
+        "translations": {
+          "en": "Yes?",
+          "tr": "Buyurun?",
+          "bs": "Da, izvolite?"
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Die Suppe ist leider kalt. Könnten Sie sie mir bitte noch einmal warm machen?",
+        "translations": {
+          "en": "I'm afraid the soup is cold. Could you heat it up again for me, please?",
+          "tr": "Çorba maalesef soğuk. Benim için tekrar ısıtabilir misiniz, lütfen?",
+          "bs": "Supa je nažalost hladna. Biste li mi je mogli ponovo podgrijati, molim vas?"
+        }
+      },
+      {
+        "speaker": "Kellner",
+        "t": "Oh, das tut mir leid! Natürlich, ich bringe Ihnen sofort eine neue.",
+        "translations": {
+          "en": "Oh, I'm sorry! Of course, I'll bring you a new one right away.",
+          "tr": "Ah, çok özür dilerim! Tabii ki, size hemen yenisini getiriyorum.",
+          "bs": "Oh, žao mi je! Naravno, odmah vam donosim novu."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Und mein Schnitzel ist ein bisschen versalzen …",
+        "translations": {
+          "en": "And my schnitzel is a bit too salty …",
+          "tr": "Benim şnitzelim de biraz tuzlu …",
+          "bs": "A moja šnicla je malo presoljena …"
+        }
+      },
+      {
+        "speaker": "Kellner",
+        "t": "Das sage ich dem Koch. Möchten Sie etwas anderes?",
+        "translations": {
+          "en": "I'll tell the chef. Would you like something else?",
+          "tr": "Aşçıya söylerim. Başka bir şey ister misiniz?",
+          "bs": "Reći ću kuharu. Želite li nešto drugo?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Ja, dann hätte ich gern die Gemüsepfanne.",
+        "translations": {
+          "en": "Yes, then I'd like the vegetable stir-fry.",
+          "tr": "Evet, o zaman sebze tavası rica ediyorum.",
+          "bs": "Da, onda bih želio povrće iz tave."
+        }
+      },
+      {
+        "speaker": "Kellner",
+        "t": "Sehr gern. Die Getränke gehen heute aufs Haus – als Entschuldigung.",
+        "translations": {
+          "en": "Certainly. The drinks are on the house today — as an apology.",
+          "tr": "Memnuniyetle. Özür olarak bugün içecekler bizden.",
+          "bs": "Vrlo rado. Pića su danas na račun kuće — kao izvinjenje."
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Oh, vielen Dank! Das ist sehr nett.",
+        "translations": {
+          "en": "Oh, thank you very much! That's very kind.",
+          "tr": "Ah, çok teşekkürler! Çok naziksiniz.",
+          "bs": "Oh, puno hvala! To je jako lijepo od vas."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is wrong with Tom's food?",
+        "tr": "Tom'un yemeğinde ne sorun var?",
+        "bs": "Šta nije u redu s Tomovim jelom?"
+      },
+      "options": [
+        {
+          "en": "It is too salty.",
+          "tr": "Çok tuzlu.",
+          "bs": "Presoljeno je."
+        },
+        {
+          "en": "It is cold.",
+          "tr": "Soğuk.",
+          "bs": "Hladno je."
+        },
+        {
+          "en": "It is the wrong dish.",
+          "tr": "Yanlış yemek.",
+          "bs": "Pogrešno jelo."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the waiter offer as an apology?",
+        "tr": "Garson özür olarak ne teklif ediyor?",
+        "bs": "Šta konobar nudi kao izvinjenje?"
+      },
+      "options": [
+        {
+          "en": "free drinks",
+          "tr": "ücretsiz içecekler",
+          "bs": "besplatna pića"
+        },
+        {
+          "en": "a free dessert",
+          "tr": "ücretsiz tatlı",
+          "bs": "besplatan desert"
+        },
+        {
+          "en": "a discount",
+          "tr": "indirim",
+          "bs": "popust"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Your pasta is cold. What do you say?",
+        "tr": "Makarnanız soğuk. Ne dersiniz?",
+        "bs": "Tjestenina vam je hladna. Šta kažete?"
+      },
+      "options": [
+        "Entschuldigen Sie, die Nudeln sind leider kalt.",
+        "Die Nudeln sind schlecht, ich gehe!",
+        "Guten Appetit!"
+      ],
+      "correct": 0
+    }
+  ]
+}

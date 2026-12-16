@@ -1,0 +1,165 @@
+{
+  "id": "de-a2-c18-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: work vocabulary, possession with -s and von, du and Sie at work.",
+    "tr": "Tekrar: iş sözcükleri, -s ve von ile aitlik, işte du ve Sie.",
+    "bs": "Ponavljanje: vokabular o poslu, pripadnost s -s i von, du i Sie na poslu."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-schreibtisch",
+    "de-v-drucker",
+    "de-v-aufgabe",
+    "de-v-drucken",
+    "de-v-erledigen",
+    "de-v-unterlagen",
+    "de-v-kantine",
+    "de-v-arbeitstag",
+    "de-v-abteilung",
+    "de-v-einarbeiten",
+    "de-v-von-possession",
+    "de-v-wessen",
+    "de-v-spind",
+    "de-v-dienstplan",
+    "de-v-schicht",
+    "de-v-tauschen",
+    "de-v-zustaendig-fuer",
+    "de-v-sich-kuemmern-um",
+    "de-v-beraten",
+    "de-v-ansprechpartner",
+    "de-v-vertretung",
+    "de-v-anrede",
+    "de-v-branche"
+  ],
+  "sentences": [
+    {
+      "t": "Die Unterlagen liegen auf dem Schreibtisch von Frau Krause.",
+      "translations": {
+        "en": [
+          "The documents are on Ms Krause's desk."
+        ],
+        "tr": [
+          "Belgeler Krause Hanım'ın masasında duruyor."
+        ],
+        "bs": [
+          "Dokumenti su na stolu gospođe Krause."
+        ]
+      },
+      "focus": "von Frau Krause"
+    },
+    {
+      "t": "Wer kümmert sich um die neuen Kollegen?",
+      "translations": {
+        "en": [
+          "Who looks after the new colleagues?"
+        ],
+        "tr": [
+          "Yeni iş arkadaşlarıyla kim ilgileniyor?"
+        ],
+        "bs": [
+          "Ko se brine o novim kolegama?"
+        ]
+      },
+      "focus": "kümmert"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ist das ___ (Jonas) Tasse? – Nein, das ist die Tasse ___ unserer Chefin. Jonas ist für die Schichten ___.",
+      "blanks": [
+        {
+          "answers": [
+            "Jonas'"
+          ],
+          "options": [
+            "Jonas'",
+            "Jonass",
+            "Jonas's"
+          ]
+        },
+        {
+          "answers": [
+            "von"
+          ],
+          "options": [
+            "von",
+            "vom",
+            "der"
+          ]
+        },
+        {
+          "answers": [
+            "zuständig"
+          ],
+          "options": [
+            "zuständig",
+            "erledigt",
+            "getauscht"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "Is that Jonas's cup? – No, that's our boss's cup. Jonas is responsible for the shifts.",
+        "tr": "Bu Jonas'ın fincanı mı? – Hayır, bu müdürümüzün fincanı. Jonas vardiyalardan sorumlu.",
+        "bs": "Je li to Jonasova šolja? – Ne, to je šolja naše šefice. Jonas je zadužen za smjene."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Das ist Lena's Büro.",
+        "tr": "Cümleyi düzeltin: Das ist Lena's Büro.",
+        "bs": "Ispravite rečenicu: Das ist Lena's Büro."
+      },
+      "answers": [
+        "Das ist Lenas Büro."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You want to swap a shift with a colleague.",
+        "tr": "Bir iş arkadaşınızla vardiya değiştirmek istiyorsunuz.",
+        "bs": "Želite zamijeniti smjenu s kolegom."
+      },
+      "turns": [
+        {
+          "speaker": "Kollegin",
+          "t": "Hallo! Was gibt's?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Hallo! Könntest du am Samstag mit mir die Schicht tauschen? Ich habe einen Termin.",
+          "options": [
+            "Hallo! Könntest du am Samstag mit mir die Schicht tauschen? Ich habe einen Termin.",
+            "Du tauschst Samstag!",
+            "Ich tausche dich am Samstag."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollegin",
+          "t": "Hm, ja, das geht. Dann arbeitest du am Sonntag für mich?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, gern. Ich sage Monika Bescheid.",
+          "options": [
+            "Ja, gern. Ich sage Monika Bescheid.",
+            "Ja, gern. Ich sage Monika's Bescheid.",
+            "Nein, Sonntag ist Monikas."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

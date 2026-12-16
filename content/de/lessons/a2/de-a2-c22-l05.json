@@ -1,0 +1,186 @@
+{
+  "id": "de-a2-c22-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Combine opinions and reasons: Ich finde, dass …, weil …",
+    "tr": "Fikir ve gerekçeleri birleştirin: Ich finde, dass …, weil …",
+    "bs": "Kombinujte mišljenja i razloge: Ich finde, dass …, weil …"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ausserdem",
+      "t": "außerdem",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "besides",
+          "moreover",
+          "in addition"
+        ],
+        "tr": [
+          "ayrıca",
+          "bunun yanında"
+        ],
+        "bs": [
+          "osim toga",
+          "pored toga"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zum-beispiel",
+      "t": "zum Beispiel",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "for example"
+        ],
+        "tr": [
+          "örneğin"
+        ],
+        "bs": [
+          "na primjer"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-dass",
+    "de-v-weil",
+    "de-v-meinung",
+    "de-v-denn",
+    "de-v-grund"
+  ],
+  "sentences": [
+    {
+      "t": "Ich finde, dass Fahrradfahren gesund ist, weil man sich bewegt.",
+      "translations": {
+        "en": [
+          "I think cycling is healthy because you get exercise."
+        ],
+        "tr": [
+          "Bisiklete binmenin sağlıklı olduğunu düşünüyorum, çünkü hareket ediliyor."
+        ],
+        "bs": [
+          "Smatram da je vožnja bicikla zdrava jer se čovjek kreće."
+        ]
+      },
+      "focus": "weil man sich bewegt"
+    },
+    {
+      "t": "Es gibt zwei Gründe: Es ist billig, und außerdem ist es gut für die Umwelt.",
+      "translations": {
+        "en": [
+          "There are two reasons: it's cheap, and besides, it's good for the environment."
+        ],
+        "tr": [
+          "İki neden var: ucuz, ayrıca çevre için iyi."
+        ],
+        "bs": [
+          "Postoje dva razloga: jeftino je, a osim toga dobro je za okoliš."
+        ]
+      },
+      "focus": "Gründe"
+    },
+    {
+      "t": "Viele Städte, zum Beispiel Wien, haben ein gutes Radwegnetz.",
+      "translations": {
+        "en": [
+          "Many cities, for example Vienna, have a good network of cycle paths."
+        ],
+        "tr": [
+          "Birçok şehrin, örneğin Viyana'nın, iyi bir bisiklet yolu ağı var."
+        ],
+        "bs": [
+          "Mnogi gradovi, na primjer Beč, imaju dobru mrežu biciklističkih staza."
+        ]
+      },
+      "focus": "zum Beispiel"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-subordinate-weil",
+    "summary": {
+      "en": "Opinion + reason: Ich finde, dass + verb at the end, weil + verb at the end. Both dass and weil are subordinating conjunctions: Ich glaube, dass Homeoffice praktisch ist, weil man keine Zeit im Stau verliert. Alternative: denn + normal word order (verb in position 2): …, denn man verliert keine Zeit. Add arguments with außerdem (verb 2nd): Außerdem spart man Geld.",
+      "tr": "Fikir + gerekçe: Ich finde, dass + fiil sonda, weil + fiil sonda. dass ve weil yan cümle bağlaçlarıdır: Ich glaube, dass Homeoffice praktisch ist, weil man keine Zeit im Stau verliert. Alternatif: denn + normal sözcük sırası (fiil 2. konumda): …, denn man verliert keine Zeit. Argüman eklemek için außerdem (fiil 2. konumda): Außerdem spart man Geld.",
+      "bs": "Mišljenje + razlog: Ich finde, dass + glagol na kraju, weil + glagol na kraju. I dass i weil su zavisni veznici: Ich glaube, dass Homeoffice praktisch ist, weil man keine Zeit im Stau verliert. Alternativa: denn + normalan red riječi (glagol na 2. mjestu): …, denn man verliert keine Zeit. Argumente dodajte s außerdem (glagol na 2. mjestu): Außerdem spart man Geld."
+    },
+    "examples": [
+      {
+        "t": "Ich bin dagegen, dass man im Park grillt, weil es zu viel Müll gibt.",
+        "translations": {
+          "en": "I'm against people having barbecues in the park because there's too much litter.",
+          "tr": "Parkta mangal yapılmasına karşıyım, çünkü çok fazla çöp oluyor.",
+          "bs": "Protiv sam toga da se roštilja u parku jer ima previše smeća."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join: Ich finde. Homeoffice ist gut. (weil) Man spart Zeit. → Ich finde, dass …",
+        "tr": "Birleştirin: Ich finde. Homeoffice ist gut. (weil) Man spart Zeit. → Ich finde, dass …",
+        "bs": "Spojite: Ich finde. Homeoffice ist gut. (weil) Man spart Zeit. → Ich finde, dass …"
+      },
+      "answers": [
+        "Ich finde, dass Homeoffice gut ist, weil man Zeit spart."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ich glaube, ___ Kinder mehr Sport machen sollten, ___ sie zu viel sitzen. ___ ist Sport gut für die Konzentration.",
+      "blanks": [
+        {
+          "answers": [
+            "dass"
+          ],
+          "options": [
+            "dass",
+            "weil",
+            "denn"
+          ]
+        },
+        {
+          "answers": [
+            "weil"
+          ],
+          "options": [
+            "weil",
+            "dass",
+            "deshalb"
+          ]
+        },
+        {
+          "answers": [
+            "Außerdem"
+          ],
+          "options": [
+            "Außerdem",
+            "Weil",
+            "Dass"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "I think children should do more sport because they sit too much. Besides, sport is good for concentration.",
+        "tr": "Bence çocuklar daha çok spor yapmalı, çünkü çok fazla oturuyorlar. Ayrıca spor konsantrasyon için iyi.",
+        "bs": "Mislim da bi se djeca trebala više baviti sportom jer previše sjede. Osim toga, sport je dobar za koncentraciju."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "options": [
+        "Ich denke, dass das Konzert toll war, weil die Band super gespielt hat.",
+        "Ich denke, dass das Konzert war toll, weil die Band hat super gespielt.",
+        "Ich denke, das Konzert toll war, weil die Band super gespielt hat."
+      ],
+      "correct": 0
+    }
+  ]
+}

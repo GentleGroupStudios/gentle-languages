@@ -1,0 +1,296 @@
+{
+  "id": "de-a1-c09-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The direct object is in the accusative. Only masculine changes: der → den, ein → einen, kein → keinen.",
+    "tr": "Belirtili/doğrudan nesne akuzatif hâldedir (Türkçedeki -(y)i hâline benzer). Yalnızca eril değişir: der → den, ein → einen, kein → keinen.",
+    "bs": "Direktni objekat je u akuzativu — kao u bosanskom. Mijenja se samo muški rod: der → den, ein → einen, kein → keinen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-essen",
+      "t": "essen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "isst",
+        "perfect": "hat gegessen"
+      },
+      "translations": {
+        "en": [
+          "to eat"
+        ],
+        "tr": [
+          "yemek"
+        ],
+        "bs": [
+          "jesti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-trinken",
+      "t": "trinken",
+      "pos": "verb",
+      "forms": {
+        "3sg": "trinkt",
+        "perfect": "hat getrunken"
+      },
+      "translations": {
+        "en": [
+          "to drink"
+        ],
+        "tr": [
+          "içmek"
+        ],
+        "bs": [
+          "piti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-apfel",
+      "t": "Apfel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Äpfel",
+      "translations": {
+        "en": [
+          "apple"
+        ],
+        "tr": [
+          "elma"
+        ],
+        "bs": [
+          "jabuka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-saft",
+      "t": "Saft",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Säfte",
+      "translations": {
+        "en": [
+          "juice"
+        ],
+        "tr": [
+          "meyve suyu"
+        ],
+        "bs": [
+          "sok"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wasser",
+      "t": "Wasser",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "water"
+        ],
+        "tr": [
+          "su"
+        ],
+        "bs": [
+          "voda"
+        ]
+      },
+      "notes": {
+        "en": "Usually no plural.",
+        "tr": "Genellikle çoğulu yoktur.",
+        "bs": "Obično bez množine."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-kaffee",
+    "de-v-ei",
+    "de-v-broetchen",
+    "de-v-kein"
+  ],
+  "sentences": [
+    {
+      "t": "Ich esse einen Apfel.",
+      "translations": {
+        "en": [
+          "I am eating an apple.",
+          "I eat an apple.",
+          "I'm eating an apple."
+        ],
+        "tr": [
+          "Bir elma yiyorum."
+        ],
+        "bs": [
+          "Jedem jabuku."
+        ]
+      },
+      "focus": "einen Apfel"
+    },
+    {
+      "t": "Trinkst du einen Saft?",
+      "translations": {
+        "en": [
+          "Are you drinking a juice?",
+          "Will you have a juice?"
+        ],
+        "tr": [
+          "Meyve suyu içiyor musun?",
+          "Bir meyve suyu içer misin?"
+        ],
+        "bs": [
+          "Piješ li sok?"
+        ]
+      },
+      "focus": "einen Saft",
+      "register": "informal"
+    },
+    {
+      "t": "Wir trinken Wasser.",
+      "translations": {
+        "en": [
+          "We drink water.",
+          "We are drinking water."
+        ],
+        "tr": [
+          "Su içiyoruz."
+        ],
+        "bs": [
+          "Pijemo vodu."
+        ]
+      },
+      "focus": "Wasser"
+    },
+    {
+      "t": "Ich nehme den Kaffee und das Brötchen.",
+      "translations": {
+        "en": [
+          "I'll take the coffee and the roll.",
+          "I'll have the coffee and the roll."
+        ],
+        "tr": [
+          "Kahveyi ve küçük ekmeği alıyorum."
+        ],
+        "bs": [
+          "Uzimam kafu i zemičku."
+        ]
+      },
+      "focus": "den Kaffee"
+    },
+    {
+      "t": "Er isst keinen Käse.",
+      "translations": {
+        "en": [
+          "He doesn't eat cheese.",
+          "He does not eat cheese."
+        ],
+        "tr": [
+          "Peynir yemez."
+        ],
+        "bs": [
+          "On ne jede sir."
+        ]
+      },
+      "focus": "keinen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-accusative-case",
+    "summary": {
+      "en": "Nominative: der/ein/kein Apfel → accusative: den/einen/keinen Apfel. die, das and plural stay the same.",
+      "tr": "Yalın: der/ein/kein Apfel → akuzatif: den/einen/keinen Apfel. die, das ve çoğul aynı kalır.",
+      "bs": "Nominativ: der/ein/kein Apfel → akuzativ: den/einen/keinen Apfel. die, das i množina ostaju isti."
+    },
+    "examples": [
+      {
+        "t": "Der Saft ist kalt. → Ich trinke den Saft.",
+        "translations": {
+          "en": "The juice is cold. → I drink the juice.",
+          "tr": "Meyve suyu soğuk. → Meyve suyunu içiyorum.",
+          "bs": "Sok je hladan. → Pijem sok."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ich esse ___ Apfel, ___ Ei und ___ Banane.",
+      "blanks": [
+        {
+          "answers": [
+            "einen"
+          ],
+          "options": [
+            "ein",
+            "einen",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "ein"
+          ],
+          "options": [
+            "ein",
+            "einen",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "eine"
+          ],
+          "options": [
+            "ein",
+            "einen",
+            "eine"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "I eat an apple, an egg and a banana.",
+        "tr": "Bir elma, bir yumurta ve bir muz yiyorum.",
+        "bs": "Jedem jabuku, jaje i bananu."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Ich trinke ___ Kaffee.",
+        "tr": "Ich trinke ___ Kaffee.",
+        "bs": "Ich trinke ___ Kaffee."
+      },
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Kaffee is masculine and the object → den.",
+        "tr": "Kaffee eril ve nesne → den.",
+        "bs": "Kaffee je muškog roda i objekat → den."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: Ich habe kein Saft.",
+        "tr": "Cümleyi düzeltin: Ich habe kein Saft.",
+        "bs": "Ispravite rečenicu: Ich habe kein Saft."
+      },
+      "answers": [
+        "Ich habe keinen Saft."
+      ]
+    }
+  ]
+}

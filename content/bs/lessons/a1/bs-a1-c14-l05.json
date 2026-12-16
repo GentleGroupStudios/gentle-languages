@@ -1,0 +1,376 @@
+{
+  "id": "bs-a1-c14-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Ask about a flat for rent: rooms, price, what there is and isn’t.",
+    "de": "Frag nach einer Mietwohnung: Zimmer, Preis, was es gibt und was nicht.",
+    "tr": "Kiralık bir daire hakkında sorun: odalar, fiyat, ne var ne yok."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-iznajmljivati",
+      "t": "iznajmljivati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "iznajmljujem",
+        "3pl": "iznajmljuju",
+        "perfekat-m": "iznajmljivao"
+      },
+      "translations": {
+        "en": [
+          "to rent (out)",
+          "to let"
+        ],
+        "de": [
+          "vermieten",
+          "mieten"
+        ],
+        "tr": [
+          "kiraya vermek",
+          "kiralamak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kirija",
+      "t": "kirija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "kirije",
+      "translations": {
+        "en": [
+          "rent"
+        ],
+        "de": [
+          "die Miete",
+          "Miete"
+        ],
+        "tr": [
+          "kira"
+        ]
+      },
+      "notes": {
+        "en": "From Turkish kira. Also stanarina.",
+        "de": "Aus dem Türkischen. Auch stanarina.",
+        "tr": "Türkçe kira’dan. stanarina da denir."
+      }
+    },
+    {
+      "id": "bs-v-mjesecno",
+      "t": "mjesečno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "monthly",
+          "per month"
+        ],
+        "de": [
+          "monatlich",
+          "im Monat"
+        ],
+        "tr": [
+          "aylık"
+        ]
+      },
+      "example": {
+        "t": "Kirija je petsto maraka mjesečno.",
+        "translations": {
+          "en": "The rent is 500 marks a month.",
+          "de": "Die Miete beträgt 500 Mark im Monat.",
+          "tr": "Kira aylık beş yüz mark."
+        }
+      }
+    },
+    {
+      "id": "bs-v-namjesten",
+      "t": "namješten",
+      "pos": "adjective",
+      "forms": {
+        "f": "namještena",
+        "n": "namješteno"
+      },
+      "translations": {
+        "en": [
+          "furnished"
+        ],
+        "de": [
+          "möbliert"
+        ],
+        "tr": [
+          "eşyalı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vlasnik",
+      "t": "vlasnik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "vlasnici",
+      "translations": {
+        "en": [
+          "owner",
+          "landlord"
+        ],
+        "de": [
+          "der Eigentümer",
+          "Eigentümer",
+          "der Vermieter",
+          "Vermieter"
+        ],
+        "tr": [
+          "sahip",
+          "ev sahibi"
+        ]
+      },
+      "notes": {
+        "en": "Feminine: vlasnica.",
+        "de": "Weiblich: vlasnica.",
+        "tr": "Dişil: vlasnica."
+      }
+    },
+    {
+      "id": "bs-v-kvadrat",
+      "t": "kvadrat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kvadrati",
+      "translations": {
+        "en": [
+          "square metre (colloquial)"
+        ],
+        "de": [
+          "der Quadratmeter (ugs.)",
+          "Quadratmeter (ugs.)"
+        ],
+        "tr": [
+          "metrekare (günlük)"
+        ]
+      },
+      "notes": {
+        "en": "Short for kvadratni metar (m²).",
+        "de": "Kurz für kvadratni metar.",
+        "tr": "kvadratni metar’ın kısaltması."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-stan",
+    "bs-v-soba",
+    "bs-v-ima",
+    "bs-v-nema",
+    "bs-v-balkon",
+    "bs-v-lift",
+    "bs-v-grijanje",
+    "bs-v-parking",
+    "bs-v-kuhinja",
+    "bs-v-sprat"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "A flat for rent",
+      "de": "Eine Mietwohnung",
+      "tr": "Kiralık daire"
+    },
+    "context": {
+      "en": "Anna calls the owner of a flat she saw in an advert.",
+      "de": "Anna ruft die Vermieterin einer Wohnung aus einer Anzeige an.",
+      "tr": "Anna bir ilanda gördüğü dairenin sahibini arıyor."
+    },
+    "lines": [
+      {
+        "speaker": "Anna",
+        "t": "Dobar dan, zovem zbog oglasa. Da li se stan još iznajmljuje?",
+        "translations": {
+          "en": "Hello, I’m calling about the advert. Is the flat still for rent?",
+          "de": "Guten Tag, ich rufe wegen der Anzeige an. Ist die Wohnung noch zu vermieten?",
+          "tr": "İyi günler, ilan için arıyorum. Daire hâlâ kiralık mı?"
+        }
+      },
+      {
+        "speaker": "Vlasnica",
+        "t": "Jeste. Stan ima dvije sobe, kuhinju, kupatilo i balkon.",
+        "translations": {
+          "en": "Yes. The flat has two rooms, a kitchen, a bathroom and a balcony.",
+          "de": "Ja. Die Wohnung hat zwei Zimmer, Küche, Bad und Balkon.",
+          "tr": "Evet. Dairenin iki odası, mutfağı, banyosu ve balkonu var."
+        }
+      },
+      {
+        "speaker": "Anna",
+        "t": "Na kojem je spratu? Ima li lift?",
+        "translations": {
+          "en": "Which floor is it on? Is there a lift?",
+          "de": "In welchem Stock ist sie? Gibt es einen Aufzug?",
+          "tr": "Kaçıncı katta? Asansör var mı?"
+        }
+      },
+      {
+        "speaker": "Vlasnica",
+        "t": "Na četvrtom. Nažalost, nema lifta, zgrada je stara.",
+        "translations": {
+          "en": "On the fourth. Unfortunately there’s no lift, the building is old.",
+          "de": "Im vierten. Leider gibt es keinen Aufzug, das Gebäude ist alt.",
+          "tr": "Dördüncü katta. Maalesef asansör yok, bina eski."
+        }
+      },
+      {
+        "speaker": "Anna",
+        "t": "Je li stan namješten?",
+        "translations": {
+          "en": "Is the flat furnished?",
+          "de": "Ist die Wohnung möbliert?",
+          "tr": "Daire eşyalı mı?"
+        }
+      },
+      {
+        "speaker": "Vlasnica",
+        "t": "Jeste. Ima krevet, ormar, kauč, frižider i veš-mašinu.",
+        "translations": {
+          "en": "Yes. There’s a bed, a wardrobe, a sofa, a fridge and a washing machine.",
+          "de": "Ja. Es gibt ein Bett, einen Schrank, ein Sofa, einen Kühlschrank und eine Waschmaschine.",
+          "tr": "Evet. Yatak, dolap, kanepe, buzdolabı ve çamaşır makinesi var."
+        }
+      },
+      {
+        "speaker": "Anna",
+        "t": "Kolika je kirija?",
+        "translations": {
+          "en": "How much is the rent?",
+          "de": "Wie hoch ist die Miete?",
+          "tr": "Kira ne kadar?"
+        }
+      },
+      {
+        "speaker": "Vlasnica",
+        "t": "Šeststo maraka mjesečno, sa grijanjem.",
+        "translations": {
+          "en": "Six hundred marks a month, including heating.",
+          "de": "Sechshundert Mark im Monat, mit Heizung.",
+          "tr": "Isınma dahil aylık altı yüz mark."
+        }
+      },
+      {
+        "speaker": "Anna",
+        "t": "Odlično. Mogu li doći da vidim stan sutra?",
+        "translations": {
+          "en": "Excellent. Can I come and see the flat tomorrow?",
+          "de": "Prima. Kann ich morgen kommen und die Wohnung ansehen?",
+          "tr": "Harika. Yarın daireyi görmeye gelebilir miyim?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which floor is the flat on?",
+        "de": "In welchem Stock ist die Wohnung?",
+        "tr": "Daire kaçıncı katta?"
+      },
+      "options": [
+        "4",
+        "2",
+        "6"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is NOT there?",
+        "de": "Was gibt es NICHT?",
+        "tr": "Ne YOK?"
+      },
+      "options": [
+        {
+          "en": "a lift",
+          "de": "einen Aufzug",
+          "tr": "asansör"
+        },
+        {
+          "en": "a balcony",
+          "de": "einen Balkon",
+          "tr": "balkon"
+        },
+        {
+          "en": "a washing machine",
+          "de": "eine Waschmaschine",
+          "tr": "çamaşır makinesi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much is the rent?",
+        "de": "Wie hoch ist die Miete?",
+        "tr": "Kira ne kadar?"
+      },
+      "options": [
+        "600 KM",
+        "500 KM",
+        "400 KM"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You call about a flat. Ask about the rooms and the price.",
+        "de": "Du rufst wegen einer Wohnung an. Frag nach Zimmern und Preis.",
+        "tr": "Bir daire için arıyorsunuz. Odaları ve fiyatı sorun."
+      },
+      "turns": [
+        {
+          "speaker": "Vlasnik",
+          "t": "Halo, izvolite?",
+          "translations": {
+            "en": "Hello?",
+            "de": "Hallo?",
+            "tr": "Alo, buyurun?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Dobar dan, zovem zbog stana. Koliko soba ima?",
+          "learner": true,
+          "options": [
+            "Dobar dan, zovem zbog stana. Koliko soba ima?",
+            "Dobar dan, imam tri sobe.",
+            "Zdravo, nema lifta?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Vlasnik",
+          "t": "Tri sobe i veliku kuhinju.",
+          "translations": {
+            "en": "Three rooms and a big kitchen.",
+            "de": "Drei Zimmer und eine große Küche.",
+            "tr": "Üç oda ve büyük bir mutfak."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Kolika je kirija?",
+          "learner": true,
+          "options": [
+            "Kolika je kirija?",
+            "Koliko imate godina?",
+            "Kirija je u kuhinji?"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

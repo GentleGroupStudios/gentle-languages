@@ -1,0 +1,281 @@
+{
+  "id": "de-a2-c14-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to voicemail messages and note who called, why, and what you should do.",
+    "tr": "Telesekreter mesajlarını dinleyin; kim aradı, neden aradı ve ne yapmanız gerektiğini not edin.",
+    "bs": "Slušajte poruke na govornoj pošti i zabilježite ko je zvao, zašto i šta trebate uraditi."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-mailbox",
+      "t": "Mailbox",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Mailboxen",
+      "translations": {
+        "en": [
+          "voicemail"
+        ],
+        "tr": [
+          "telesekreter",
+          "sesli mesaj kutusu"
+        ],
+        "bs": [
+          "govorna pošta"
+        ]
+      },
+      "notes": {
+        "en": "Also: der Anrufbeantworter (answering machine), in Switzerland also die Combox.",
+        "tr": "Ayrıca: der Anrufbeantworter (telesekreter), İsviçre'de die Combox da denir.",
+        "bs": "Također: der Anrufbeantworter (sekretarica), u Švicarskoj i die Combox."
+      }
+    },
+    {
+      "id": "de-v-verschieben",
+      "t": "verschieben",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verschiebt",
+        "perfect": "hat verschoben"
+      },
+      "translations": {
+        "en": [
+          "to postpone",
+          "to move (an appointment)"
+        ],
+        "tr": [
+          "ertelemek",
+          "başka zamana almak"
+        ],
+        "bs": [
+          "odgoditi",
+          "pomjeriti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-dringend",
+      "t": "dringend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "urgent",
+          "urgently"
+        ],
+        "tr": [
+          "acil"
+        ],
+        "bs": [
+          "hitno",
+          "hitan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-zurueckrufen",
+    "de-v-nachricht",
+    "de-v-erreichen",
+    "de-v-termin"
+  ],
+  "sentences": [
+    {
+      "t": "Bitte hinterlassen Sie eine Nachricht nach dem Signalton.",
+      "translations": {
+        "en": [
+          "Please leave a message after the tone."
+        ],
+        "tr": [
+          "Lütfen sinyal sesinden sonra mesaj bırakın."
+        ],
+        "bs": [
+          "Molimo ostavite poruku nakon zvučnog signala."
+        ]
+      },
+      "focus": "Nachricht",
+      "register": "formal"
+    },
+    {
+      "t": "Ich muss unseren Termin leider verschieben.",
+      "translations": {
+        "en": [
+          "Unfortunately I have to postpone our appointment."
+        ],
+        "tr": [
+          "Maalesef randevumuzu ertelemem gerekiyor."
+        ],
+        "bs": [
+          "Nažalost moram odgoditi naš termin."
+        ]
+      },
+      "focus": "verschieben"
+    },
+    {
+      "t": "Es ist dringend, bitte ruf mich schnell zurück.",
+      "translations": {
+        "en": [
+          "It's urgent, please call me back quickly."
+        ],
+        "tr": [
+          "Acil, lütfen beni hemen geri ara."
+        ],
+        "bs": [
+          "Hitno je, molim te nazovi me brzo."
+        ]
+      },
+      "focus": "dringend",
+      "register": "informal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Three voicemail messages",
+      "tr": "Üç telesekreter mesajı",
+      "bs": "Tri poruke na govornoj pošti"
+    },
+    "context": {
+      "en": "Lena listens to her voicemail after work.",
+      "tr": "Lena işten sonra telesekreterini dinliyor.",
+      "bs": "Lena nakon posla preslušava govornu poštu."
+    },
+    "lines": [
+      {
+        "speaker": "Mailbox",
+        "t": "Hallo, hier ist die Mailbox von Lena Schneider. Ich bin gerade nicht erreichbar. Bitte hinterlassen Sie eine Nachricht nach dem Signalton.",
+        "translations": {
+          "en": "Hello, this is Lena Schneider's voicemail. I'm not available right now. Please leave a message after the tone.",
+          "tr": "Merhaba, burası Lena Schneider'in telesekreteri. Şu an ulaşılamıyorum. Lütfen sinyal sesinden sonra mesaj bırakın.",
+          "bs": "Zdravo, ovo je govorna pošta Lene Schneider. Trenutno nisam dostupna. Molimo ostavite poruku nakon zvučnog signala."
+        }
+      },
+      {
+        "speaker": "Praxis Dr. Wolf",
+        "t": "Guten Tag, Frau Schneider, hier ist die Praxis Dr. Wolf. Wir müssen Ihren Termin am Donnerstag leider verschieben. Die Ärztin ist krank. Könnten Sie uns bitte zurückrufen? Unsere Nummer ist 0221 48 39 70. Danke schön.",
+        "translations": {
+          "en": "Hello Ms Schneider, this is Dr Wolf's practice. Unfortunately we have to postpone your appointment on Thursday. The doctor is ill. Could you please call us back? Our number is 0221 48 39 70. Thank you.",
+          "tr": "İyi günler Schneider Hanım, Dr. Wolf muayenehanesinden arıyoruz. Perşembe günkü randevunuzu maalesef ertelememiz gerekiyor. Doktor hasta. Bizi geri arayabilir misiniz lütfen? Numaramız 0221 48 39 70. Teşekkürler.",
+          "bs": "Dobar dan, gospođo Schneider, ovdje ordinacija dr. Wolf. Nažalost moramo pomjeriti vaš termin u četvrtak. Doktorica je bolesna. Biste li nas mogli nazvati? Naš broj je 0221 48 39 70. Hvala lijepa."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Hi Lena, Emre hier. Hast du heute Abend Zeit? Wir gehen um acht ins Kino, in den neuen Film mit … ach, ich sage es dir später. Schreib mir einfach eine Nachricht. Tschüss!",
+        "translations": {
+          "en": "Hi Lena, it's Emre. Are you free this evening? We're going to the cinema at eight, to the new film with… oh, I'll tell you later. Just send me a message. Bye!",
+          "tr": "Selam Lena, ben Emre. Bu akşam vaktin var mı? Saat sekizde sinemaya gidiyoruz, şu yeni filme, hani … neyse, sonra söylerim. Bana mesaj at yeter. Hoşça kal!",
+          "bs": "Ćao Lena, Emre ovdje. Imaš li večeras vremena? Idemo u osam u kino, na novi film s … ah, reći ću ti kasnije. Samo mi pošalji poruku. Ćao!"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Lena, ich bin's, Tom. Es ist dringend: Ich habe meinen Schlüssel im Büro vergessen und stehe vor der Tür. Bist du bald zu Hause? Ruf mich bitte sofort zurück!",
+        "translations": {
+          "en": "Lena, it's me, Tom. It's urgent: I've left my key at the office and I'm standing outside the door. Will you be home soon? Please call me back right away!",
+          "tr": "Lena, benim, Tom. Acil: Anahtarımı ofiste unuttum ve kapının önünde duruyorum. Yakında evde olur musun? Lütfen beni hemen geri ara!",
+          "bs": "Lena, ja sam, Tom. Hitno je: zaboravio sam ključ u kancelariji i stojim pred vratima. Hoćeš li uskoro biti kući? Molim te nazovi me odmah!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does the doctor's practice call?",
+        "tr": "Muayenehane neden arıyor?",
+        "bs": "Zašto zove ordinacija?"
+      },
+      "options": [
+        {
+          "en": "to move Lena's appointment",
+          "tr": "Lena'nın randevusunu ertelemek için",
+          "bs": "da pomjeri Lenin termin"
+        },
+        {
+          "en": "to send a prescription",
+          "tr": "reçete göndermek için",
+          "bs": "da pošalje recept"
+        },
+        {
+          "en": "to confirm the appointment",
+          "tr": "randevuyu onaylamak için",
+          "bs": "da potvrdi termin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What should Lena do for Emre?",
+        "tr": "Lena Emre için ne yapmalı?",
+        "bs": "Šta Lena treba uraditi za Emrea?"
+      },
+      "options": [
+        {
+          "en": "send him a message",
+          "tr": "ona mesaj atmalı",
+          "bs": "poslati mu poruku"
+        },
+        {
+          "en": "call him back at once",
+          "tr": "onu hemen geri aramalı",
+          "bs": "odmah ga nazvati"
+        },
+        {
+          "en": "buy cinema tickets",
+          "tr": "sinema bileti almalı",
+          "bs": "kupiti karte za kino"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which message is urgent?",
+        "tr": "Hangi mesaj acil?",
+        "bs": "Koja poruka je hitna?"
+      },
+      "options": [
+        {
+          "en": "Tom's",
+          "tr": "Tom'unki",
+          "bs": "Tomova"
+        },
+        {
+          "en": "Emre's",
+          "tr": "Emre'ninki",
+          "bs": "Emreova"
+        },
+        {
+          "en": "the practice's",
+          "tr": "muayenehaneninki",
+          "bs": "ordinacijina"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Listen. Which number do you hear?",
+        "tr": "Dinleyin. Hangi numarayı duyuyorsunuz?",
+        "bs": "Slušajte. Koji broj čujete?"
+      },
+      "options": [
+        "0221 48 39 70",
+        "0221 84 93 70",
+        "0212 48 39 17"
+      ],
+      "correct": 0,
+      "audioText": "Unsere Nummer ist null zwei zwei eins, achtundvierzig, neununddreißig, siebzig."
+    }
+  ]
+}

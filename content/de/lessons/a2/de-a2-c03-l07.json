@@ -1,0 +1,200 @@
+{
+  "id": "de-a2-c03-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Tell someone about your last training session or game — in the Perfekt.",
+    "tr": "Birine son antrenmanınızı veya maçınızı anlatın — Perfekt ile.",
+    "bs": "Ispričajte nekome o svom zadnjem treningu ili utakmici — u Perfektu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-muskelkater",
+      "t": "Muskelkater",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "sore muscles",
+          "muscle soreness"
+        ],
+        "tr": [
+          "kas ağrısı (antrenman sonrası)"
+        ],
+        "bs": [
+          "upala mišića",
+          "bol u mišićima"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fit",
+      "t": "fit",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "fit",
+          "in shape"
+        ],
+        "tr": [
+          "formda",
+          "zinde"
+        ],
+        "bs": [
+          "u formi",
+          "fit"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-trainieren",
+    "de-v-training",
+    "de-v-laufen",
+    "de-v-letzte-woche",
+    "de-v-kaputt"
+  ],
+  "sentences": [
+    {
+      "t": "Nach dem Training war ich total kaputt.",
+      "translations": {
+        "en": [
+          "After training I was completely exhausted."
+        ],
+        "tr": [
+          "Antrenmandan sonra tamamen bitkindim."
+        ],
+        "bs": [
+          "Nakon treninga bio sam potpuno iscrpljen.",
+          "Nakon treninga bila sam potpuno iscrpljena."
+        ]
+      },
+      "focus": "kaputt",
+      "register": "informal"
+    },
+    {
+      "t": "Heute habe ich Muskelkater.",
+      "translations": {
+        "en": [
+          "Today my muscles are sore.",
+          "Today I have sore muscles."
+        ],
+        "tr": [
+          "Bugün kaslarım ağrıyor."
+        ],
+        "bs": [
+          "Danas imam upalu mišića."
+        ]
+      },
+      "focus": "Muskelkater"
+    },
+    {
+      "t": "Ich möchte fit bleiben, deshalb trainiere ich regelmäßig.",
+      "translations": {
+        "en": [
+          "I want to stay fit, so I train regularly."
+        ],
+        "tr": [
+          "Formda kalmak istiyorum, bu yüzden düzenli antrenman yapıyorum."
+        ],
+        "bs": [
+          "Želim ostati u formi, zato redovno treniram."
+        ]
+      },
+      "focus": "fit"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Was hast du bei deinem letzten Training oder Sport gemacht?",
+      "modelAnswer": "Letzte Woche habe ich zwei Stunden Volleyball gespielt. Zuerst haben wir uns aufgewärmt, dann haben wir ein Spiel gemacht. Wir haben gewonnen! Am nächsten Tag hatte ich Muskelkater.",
+      "instruction": {
+        "en": "Answer in 3–4 sentences in the Perfekt.",
+        "tr": "Perfekt ile 3–4 cümleyle cevap verin.",
+        "bs": "Odgovorite u 3–4 rečenice u Perfektu."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A friend asks about your football game.",
+        "tr": "Bir arkadaşınız futbol maçınızı soruyor.",
+        "bs": "Prijatelj vas pita za fudbalsku utakmicu."
+      },
+      "turns": [
+        {
+          "speaker": "Freund",
+          "t": "Na, wie war das Spiel gestern?"
+        },
+        {
+          "speaker": "Du",
+          "learner": true,
+          "t": "Super! Wir haben drei zu null gewonnen.",
+          "options": [
+            "Super! Wir haben drei zu null gewonnen.",
+            "Super! Wir sind drei zu null gewonnen.",
+            "Super! Wir gewinnen drei zu null gestern."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Freund",
+          "t": "Wow! Hast du ein Tor geschossen?"
+        },
+        {
+          "speaker": "Du",
+          "learner": true,
+          "t": "Ja, eins! Aber heute habe ich Muskelkater.",
+          "options": [
+            "Ja, eins! Aber heute habe ich Muskelkater.",
+            "Ja, ich habe ein Tor geschießt.",
+            "Nein, ich bin kein Tor."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "Nach",
+        "dem",
+        "Spiel",
+        "haben",
+        "wir",
+        "Pizza",
+        "gegessen"
+      ],
+      "question": {
+        "en": "Build the sentence: After the match we ate pizza.",
+        "tr": "Cümleyi kurun: Maçtan sonra pizza yedik.",
+        "bs": "Složite rečenicu: Poslije utakmice smo jeli picu."
+      },
+      "alternatives": [
+        [
+          "Nach",
+          "dem",
+          "Spiel",
+          "haben",
+          "wir",
+          "Pizza",
+          "gegessen"
+        ],
+        [
+          "Wir",
+          "haben",
+          "nach",
+          "dem",
+          "Spiel",
+          "Pizza",
+          "gegessen"
+        ]
+      ]
+    }
+  ]
+}

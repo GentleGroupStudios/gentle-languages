@@ -1,0 +1,114 @@
+# Development progress
+
+Last updated: 2026-12-15. Status words in this file:
+
+- **done**: implemented and verified by a build, a test or a manual run.
+- **partial**: works but incomplete.
+- **open**: not started.
+
+The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content counts come from [CONTENT_COVERAGE.md](CONTENT_COVERAGE.md).
+
+## Verified checks (latest run)
+
+| Check | Result |
+|---|---|
+| `dotnet build` (backend) | done: 0 errors, no vulnerable-package warnings |
+| `dotnet test` | done: 55 / 55 pass (unit and in-process API tests on SQLite) |
+| EF migrations | done: `InitialCreate`; `has-pending-model-changes` reports none; idempotent script `scripts/db/migrate-idempotent.sql` (0 DROP statements) |
+| Local SQL Server (LocalDB) | done: migrate, seed and content auto-import for all 4 languages |
+| `node scripts/smoke-test.mjs` | done: guest → enroll → lesson → attempt (idempotent) → bookmark |
+| Admin smoke (scripted) | done: login, refresh via cookie, lesson edit + 409 on a stale version, review, export, system page |
+| Admin `tsc -b` + `vite build` | done |
+| Mobile `tsc` / jest / lint / web export | done: 0 errors · 35/35 tests · 0 lint errors · export OK |
+| TS answer-evaluator tests | done: 30 pass (shared vectors with C#) |
+| Content validation | done: schema and reference checks, plus audio for every listening/speaking prompt (348 such exercises built, 0 without audio) |
+| Self-contained publish (`win-x64`) | done: 149 MB in `artifacts/api`, includes content and legal docs |
+| Production deployment | **not done**: needs the owner's approval and the WebDeploy password |
+| Production DB migration | **not done**: needs approval; the DB is not reachable from the dev machine |
+
+## Completed
+
+- **Repository and security**
+  - Monorepo layout, `.gitignore`, `.env.example` files and CI workflow (`.github/workflows/ci.yml`).
+  - No secrets in tracked files. The publish profile with credentials is gitignored; a password-free `MonsterASP.template.pubxml` is tracked.
+- **Backend**
+  - Built on .NET 10, EF Core and SQL Server, with Clean-architecture projects.
+  - Identity:
+    - Access and refresh tokens with rotation; reuse detection revokes the whole token family.
+    - Guest accounts that upgrade to registered accounts; lockout; email verification and password reset flows.
+  - Platform: role policies, rate limiting, Problem Details errors, Serilog, health checks (`/health`, `/health/ready`), OpenAPI with Scalar docs.
+  - Endpoints for the catalog, learning and progress, practice, FSRS reviews, assessments, gamification (idempotent XP), sync (operation log), AI, speech, commerce (sandbox and RevenueCat webhook), admin and GDPR (data export, account deletion).
+- **Exercise evaluation**: the answer evaluator handles normalization, Turkish/German case rules, optional diacritics, typo tolerance and alternative answers. TypeScript and C# share one set of test vectors.
+- **Content pipeline**: schema, validation, build, coverage report, database import (idempotent, versioned) and an AI draft generator (`generate-ai.ts`, never run without approval).
+- **Admin panel**: dashboard, users and roles, a content editor with versioning and review workflow, vocabulary, duplicate and missing-translation reports, imports, feature flags, settings, audit log, inbox, AI usage, and system diagnostics.
+- **Mobile, web and admin clients**
+  - Expo app with about 60 routes: auth, onboarding, learn, practice, AI tutor, explore and profile/settings.
+  - Light and dark design system; UI in 4 languages; offline outbox.
+- **Legal drafts**: privacy and terms in en/de/tr/bs, marked as drafts that need legal review.
+- **Branding**:
+  - SVG artwork, plus rendered icon, adaptive icon, splash and feature graphic.
+  - Store listing drafts for iOS and Android in 4 languages (`store-assets/`).
+- **Documentation**: README, DEVELOPMENT_PLAN, DEPLOYMENT, CONTENT_GUIDELINES, CONTENT_COVERAGE, STORE_RELEASE_CHECKLIST, docs/API.md.
+
+## In progress
+
+- **Mobile app**
+  - Done:
+    - `tsc` passes. Jest: 6 of 6 suites, 35 tests pass. `expo lint`: 0 errors, 4 warnings, all of the import-style kind. The web export succeeds.
+    - `apps/mobile/vercel.json` and `apps/mobile/README.md` exist. Social sign-in buttons are now shown only if the server lists the provider in `GET /auth/providers`. Changes the server rejected during sync are listed on the Downloads screen and can be dismissed.
+  - Not done:
+    - The app has not been run against a live backend or on a device.
+    - The AI tutor has no voice mode yet; chat replies are played with TTS.
+    - Google sign-in uses `expo-auth-session`; move it to native Google Sign-In later.
+- **German content**: A1 and A2 complete (360 lessons, 1,415 words, 65 grammar topics); all 150 chapter blueprints A1–C1 exist; 20 library readings and 15 dialogues. Next: B1 grammar topics and lessons.
+- **English content**: A1 complete (160 lessons, 793 words, 31 grammar topics, 47 exercise types). Reviewer questions are in content/en/REVIEW_NOTES.md.
+- **Bosnian content**: blueprints and A1 lessons in progress (16 lessons when last built).
+- **Turkish content**: blueprints and A1 lessons in progress.
+
+## Remaining
+
+- **Content (largest gap)**: 536 of 5,640 target lessons exist (see CONTENT_COVERAGE.md).
+
+  | Target language | Status |
+  |---|---|
+  | German | A1–A2 done; B1–C1 open (blueprints exist) |
+  | English | A1 done; A2–C1 open (B2 plan exists) |
+  | Turkish | A1 in progress; B1 plan, 11 grammar topics, 9 readings |
+  | Bosnian | A1 in progress |
+
+  - 31 of the 70 exercise types are not used in content yet.
+  - Paths to scale: run `scripts/content/generate-ai.ts` per language and level (needs an Anthropic API key and cost approval), then native-speaker review. Nothing may be marked `reviewed` without a real review.
+- **Real screenshots**: need the finished mobile build (workflow in `store-assets/README.md`).
+- **End-to-end tests**: no device or browser E2E suite yet (Maestro or Playwright).
+- **External services not configured** (the code paths exist, but nothing has been tested against the real services):
+  - Anthropic (AI tutor and writing feedback)
+  - Azure Speech (STT, pronunciation, TTS)
+  - SMTP (email verification and password reset links are logged in development)
+  - RevenueCat and App Store / Play products
+  - Google/Apple sign-in
+  - Expo push (EAS project id)
+
+## Known issues and technical debt
+
+- No pre-generated audio ships. Playback uses server TTS when configured, otherwise device TTS.
+- Leaderboards are opt-in and only simple weekly XP rankings.
+- Content schema gaps:
+  - No reading genre for notices and ads.
+  - `match_headings` is not allowed as a reading question.
+  - Rubrics accept `formality` but not `register`.
+  - A word form can have only one vocabulary id, so words with two meanings (de-v-husten, de-v-umzug) need a sense field. These changes touch the shared types, the C# DTOs and the importer.
+- Pronunciation scoring stays off until Azure language support is verified per language. Bosnian is likely unsupported, so speech-to-text is used as a fallback and is not labeled as scoring.
+- Pre-release dependency risk: the project is pinned to .NET 10 and Expo SDK 58. Confirm that MonsterASP supports .NET 10. If not, publish self-contained, which is the current setting.
+
+## Blockers (owner actions)
+
+1. Approve the production DB migration and backend deployment. Set the server environment variables:
+   - `ConnectionStrings__Default`
+   - `Jwt__SigningKey`
+   - `Cors__Origins`
+   - `Bootstrap__AdminEmail` / `Bootstrap__AdminPassword` (one-time)
+2. Provide the WebDeploy password in `MONSTERASP_DEPLOY_PASSWORD` when deploying.
+3. Choose the API keys and budgets: Anthropic, Azure Speech, SMTP.
+4. Apple Developer and Google Play Console accounts, signing, RevenueCat project.
+5. Legal review of the privacy policy and terms. Trademark check for the app name.
+6. Native-speaker reviewers for content.

@@ -1,0 +1,126 @@
+{
+  "id": "bs-g-question-words",
+  "targetLanguage": "bs",
+  "level": "A1",
+  "category": "questions",
+  "title": {
+    "en": "Question words",
+    "de": "Fragewörter",
+    "tr": "Soru sözcükleri"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "| Bosnian | English |\n|---|---|\n| ko | who |\n| šta (što) | what |\n| gdje | where |\n| odakle | where from |\n| kuda | where to |\n| kako | how |\n| zašto | why |\n| koliko | how much / how many |\n| kad(a) | when |\n| koji, koja, koje | which |\n\nThe question word comes **first**; clitics (*je, si, sam, se, li* …) come **right after it**; the rest follows as in a statement:\n\n- *Gdje **je** Amra?* — Where is Amra?\n- *Kako **se** zoveš?* — What is your name?\n- *Odakle **ste**?* — Where are you from?\n\nThere is no “do-support” in Bosnian: *Gdje živiš?* = Where do you live? (literally “Where live-you?”).\n\n*Ko* and *šta* are the Bosnian standard forms; Croatian uses *tko* and *što*. *Što* is also correct in Bosnian, especially in the meaning “why” (*Što plačeš?*).",
+    "de": "| Bosnisch | Deutsch |\n|---|---|\n| ko | wer |\n| šta (što) | was |\n| gdje | wo |\n| odakle | woher |\n| kuda | wohin |\n| kako | wie |\n| zašto | warum |\n| koliko | wie viel / wie viele |\n| kad(a) | wann |\n| koji, koja, koje | welcher, welche, welches |\n\nDas Fragewort steht **am Anfang**, die Klitika (*je, si, sam, se, li* …) **direkt danach**:\n\n- *Gdje **je** Amra?* — Wo ist Amra?\n- *Kako **se** zoveš?* — Wie heißt du?\n\nDas Verb muss also nicht an zweiter Stelle stehen wie im Deutschen — an zweiter Stelle stehen die Klitika: *Gdje živiš?* aber *Gdje si bio?* (Wo warst du?).\n\n*Ko* und *šta* sind die bosnischen Standardformen; kroatisch heißt es *tko* und *što*.",
+    "tr": "| Boşnakça | Türkçe |\n|---|---|\n| ko | kim |\n| šta (što) | ne |\n| gdje | nerede |\n| odakle | nereden |\n| kuda | nereye |\n| kako | nasıl |\n| zašto | neden, niçin |\n| koliko | ne kadar, kaç |\n| kad(a) | ne zaman |\n| koji, koja, koje | hangi |\n\nTürkçede soru sözcüğü genellikle fiilden hemen önce, cümlenin içinde durur (*Amra nerede?*). Boşnakçada soru sözcüğü **her zaman başa** gelir, klitikler (*je, si, se, li* …) **hemen ardından** gelir:\n\n- *Gdje **je** Amra?* — Amra nerede?\n- *Kako **se** zoveš?* — Adın ne?\n- *Odakle **ste**?* — Nerelisiniz?\n\n*Ko* ve *šta* Boşnak standardıdır; Hırvatçada *tko* ve *što* denir."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Question word first",
+        "de": "Fragewort zuerst",
+        "tr": "Soru sözcüğü başta"
+      },
+      "body": {
+        "en": "Start the question with the question word.",
+        "de": "Die Frage beginnt mit dem Fragewort.",
+        "tr": "Soru, soru sözcüğüyle başlar."
+      },
+      "examples": [
+        {
+          "t": "Šta radiš?",
+          "translations": {
+            "en": "What are you doing?",
+            "de": "Was machst du?",
+            "tr": "Ne yapıyorsun?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Clitics right after it",
+        "de": "Klitika direkt danach",
+        "tr": "Klitikler hemen ardından"
+      },
+      "body": {
+        "en": "je, si, se, sam … follow the question word.",
+        "de": "je, si, se, sam … folgen dem Fragewort.",
+        "tr": "je, si, se, sam … soru sözcüğünü izler."
+      },
+      "examples": [
+        {
+          "t": "Ko je to?",
+          "translations": {
+            "en": "Who is that?",
+            "de": "Wer ist das?",
+            "tr": "Bu kim?"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Amra gdje je?",
+      "right": "Gdje je Amra?",
+      "explanation": {
+        "en": "Possible for emphasis in speech, but the neutral order puts gdje first.",
+        "de": "Neutral steht gdje am Anfang.",
+        "tr": "Nötr söz diziminde gdje başa gelir."
+      }
+    },
+    {
+      "wrong": "Kako zoveš se?",
+      "right": "Kako se zoveš?",
+      "explanation": {
+        "en": "The clitic se must be in second position.",
+        "de": "se muss an zweiter Stelle stehen.",
+        "tr": "se ikinci sırada olmalıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ je Lejla? — U Mostaru.",
+      "translation": {
+        "en": "Where is Lejla? — In Mostar.",
+        "de": "Wo ist Lejla? — In Mostar.",
+        "tr": "Lejla nerede? — Mostar’da."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Gdje"
+          ],
+          "options": [
+            "Gdje",
+            "Ko",
+            "Kako"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: “Who is she?”",
+        "de": "Ordne: „Wer ist sie?“",
+        "tr": "Sıralayın: “O kim?”"
+      },
+      "items": [
+        "Ko",
+        "je",
+        "ona"
+      ],
+      "unit": "word"
+    }
+  ],
+  "related": [
+    "bs-g-questions-da-li-li",
+    "bs-g-clitic-word-order"
+  ]
+}

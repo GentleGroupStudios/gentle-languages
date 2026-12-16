@@ -1,0 +1,249 @@
+{
+  "id": "tr-a1-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: family words, possessive endings, the plural and \"to have\" with var/yok.",
+    "de": "Wiederholung: Familienwörter, Possessivendungen, Plural und „haben“ mit var/yok.",
+    "bs": "Ponavljanje: riječi za porodicu, posvojni nastavci, množina i „imati“ s var/yok."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-akraba",
+      "t": "akraba",
+      "pos": "noun",
+      "plural": "akrabalar",
+      "translations": {
+        "en": [
+          "relative"
+        ],
+        "de": [
+          "der Verwandte",
+          "Verwandte",
+          "die Verwandte"
+        ],
+        "bs": [
+          "rođak",
+          "rođaka",
+          "rodbina"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-anne",
+    "tr-v-baba",
+    "tr-v-kardes",
+    "tr-v-agabey",
+    "tr-v-es",
+    "tr-v-aile",
+    "tr-v-cocuk",
+    "tr-v-ogul",
+    "tr-v-dede",
+    "tr-v-torun",
+    "tr-v-kiz-kardes",
+    "tr-v-erkek-kardes",
+    "tr-v-tek",
+    "tr-v-amca",
+    "tr-v-dayi",
+    "tr-v-hala",
+    "tr-v-teyze",
+    "tr-v-kuzen",
+    "tr-v-kisi"
+  ],
+  "sentences": [
+    {
+      "t": "Çok akrabam var.",
+      "translations": {
+        "en": [
+          "I have a lot of relatives."
+        ],
+        "de": [
+          "Ich habe viele Verwandte."
+        ],
+        "bs": [
+          "Imam mnogo rodbine."
+        ]
+      },
+      "focus": "akrabam"
+    },
+    {
+      "t": "Annemin iki kardeşi var.",
+      "translations": {
+        "en": [
+          "My mother has two siblings."
+        ],
+        "de": [
+          "Meine Mutter hat zwei Geschwister."
+        ],
+        "bs": [
+          "Moja majka ima brata i sestru.",
+          "Moja majka ima dvoje braće i sestara."
+        ]
+      },
+      "focus": "kardeşi"
+    },
+    {
+      "t": "Sizin çocuklarınız var mı?",
+      "alt": [
+        "Çocuklarınız var mı?",
+        "Çocuğunuz var mı?"
+      ],
+      "translations": {
+        "en": [
+          "Do you have children?"
+        ],
+        "de": [
+          "Haben Sie Kinder?"
+        ],
+        "bs": [
+          "Imate li djece?"
+        ]
+      },
+      "focus": "çocuklarınız",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Biz___ ev___ küçük ama bahçe___ büyük.",
+      "translation": {
+        "en": "Our house is small but our garden is big.",
+        "de": "Unser Haus ist klein, aber unser Garten ist groß.",
+        "bs": "Naša kuća je mala, ali naša bašta je velika."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "im"
+          ],
+          "options": [
+            "im",
+            "in",
+            "iz"
+          ]
+        },
+        {
+          "answers": [
+            "imiz"
+          ],
+          "options": [
+            "imiz",
+            "iniz",
+            "leri"
+          ]
+        },
+        {
+          "answers": [
+            "miz"
+          ],
+          "options": [
+            "miz",
+            "niz",
+            "si"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Change \"my\" to \"our\": Arabam yeni.",
+        "de": "Ändere „mein“ zu „unser“: Arabam yeni.",
+        "bs": "Promijeni „moj“ u „naš“: Arabam yeni."
+      },
+      "answers": [
+        "Arabamız yeni.",
+        "Bizim arabamız yeni."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence means \"I don't have a brother\"?",
+        "de": "Welcher Satz heißt „Ich habe keinen Bruder“?",
+        "bs": "Koja rečenica znači „Nemam brata“?"
+      },
+      "options": [
+        "Erkek kardeşim yok.",
+        "Erkek kardeş değilim.",
+        "Ben erkek kardeş yok."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "babaanne",
+          "right": "babanın annesi"
+        },
+        {
+          "left": "anneanne",
+          "right": "annenin annesi"
+        },
+        {
+          "left": "amca",
+          "right": "babanın erkek kardeşi"
+        },
+        {
+          "left": "teyze",
+          "right": "annenin kız kardeşi"
+        },
+        {
+          "left": "torun",
+          "right": "çocuğun çocuğu"
+        }
+      ],
+      "instruction": {
+        "en": "Match the word and the Turkish definition.",
+        "de": "Ordne Wort und türkische Definition zu.",
+        "bs": "Spoji riječ i tursku definiciju."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Benim ailem büyük. Annem, babam, iki kardeşim ve babaannem var. Amcam ve teyzem Almanya'da."
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a short message to a Turkish friend about your family (who, how many, how old).",
+        "de": "Schreib einer türkischen Freundin eine kurze Nachricht über deine Familie (wer, wie viele, wie alt).",
+        "bs": "Napiši turskom prijatelju kratku poruku o porodici (ko, koliko, koliko godina)."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Merhaba Deniz! Benim ailem küçük. Annem, babam ve bir erkek kardeşim var. Kardeşim on beş yaşında. Dedem ve anneannem Saraybosna'da.",
+      "checklist": [
+        {
+          "en": "I used possessive endings",
+          "de": "Ich habe Possessivendungen benutzt",
+          "bs": "Koristio sam posvojne nastavke"
+        },
+        {
+          "en": "I used var/yok for \"to have\"",
+          "de": "Ich habe var/yok für „haben“ benutzt",
+          "bs": "Koristio sam var/yok za „imati“"
+        },
+        {
+          "en": "No plural after numbers",
+          "de": "Kein Plural nach Zahlen",
+          "bs": "Bez množine iza brojeva"
+        }
+      ]
+    }
+  ]
+}

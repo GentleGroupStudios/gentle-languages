@@ -1,0 +1,203 @@
+{
+  "id": "de-a1-c10-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: shopping, quantities, prices and the accusative.",
+    "tr": "Tekrar: alışveriş, miktarlar, fiyatlar ve akuzatif.",
+    "bs": "Ponavljanje: kupovina, količine, cijene i akuzativ."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-obst",
+    "de-v-gemuese",
+    "de-v-banane",
+    "de-v-tomate",
+    "de-v-zwiebel",
+    "de-v-brauchen",
+    "de-v-kaufen",
+    "de-v-tuete",
+    "de-v-kilo",
+    "de-v-flasche",
+    "de-v-packung",
+    "de-v-markt",
+    "de-v-frisch",
+    "de-v-kosten",
+    "de-v-preis",
+    "de-v-kasse",
+    "de-v-pfand",
+    "de-v-geld"
+  ],
+  "sentences": [
+    {
+      "t": "Ich brauche noch eine Packung Milch und einen Liter Saft.",
+      "translations": {
+        "en": [
+          "I still need a carton of milk and a litre of juice.",
+          "I still need a pack of milk and a liter of juice."
+        ],
+        "tr": [
+          "Bir paket süt ve bir litre meyve suyuna daha ihtiyacım var."
+        ],
+        "bs": [
+          "Treba mi još pakovanje mlijeka i litar soka."
+        ]
+      },
+      "focus": "Packung"
+    },
+    {
+      "t": "Die Orangen kosten heute nur einen Euro.",
+      "translations": {
+        "en": [
+          "The oranges only cost one euro today."
+        ],
+        "tr": [
+          "Portakallar bugün sadece bir euro."
+        ],
+        "bs": [
+          "Narandže danas koštaju samo jedan euro."
+        ]
+      },
+      "focus": "einen Euro"
+    },
+    {
+      "t": "Wo ist die Einkaufsliste?",
+      "translations": {
+        "en": [
+          "Where is the shopping list?"
+        ],
+        "tr": [
+          "Alışveriş listesi nerede?"
+        ],
+        "bs": [
+          "Gdje je spisak za kupovinu?"
+        ]
+      },
+      "focus": "Einkaufsliste"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Auf meiner Einkaufsliste: ___ Kilo Kartoffeln, zwei ___ Wasser, ___ Packung Reis und ___ Käse.",
+      "blanks": [
+        {
+          "answers": [
+            "ein"
+          ],
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ]
+        },
+        {
+          "answers": [
+            "Flaschen"
+          ],
+          "options": [
+            "Flasche",
+            "Flaschen"
+          ]
+        },
+        {
+          "answers": [
+            "eine"
+          ],
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ]
+        },
+        {
+          "answers": [
+            "einen"
+          ],
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "On my shopping list: a kilo of potatoes, two bottles of water, a packet of rice and a cheese.",
+        "tr": "Alışveriş listemde: bir kilo patates, iki şişe su, bir paket pirinç ve bir peynir.",
+        "bs": "Na mom spisku: kilo krompira, dvije flaše vode, pakovanje riže i jedan sir."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Sonst noch etwas?",
+        "tr": "Sonst noch etwas?",
+        "bs": "Sonst noch etwas?"
+      },
+      "options": [
+        "Nein danke, das ist alles.",
+        "Ja, das ist alles.",
+        "Zwei Euro fünfzig."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Was kosten die Tomaten?",
+        "tr": "Was kosten die Tomaten?",
+        "bs": "Was kosten die Tomaten?"
+      },
+      "options": [
+        "Zwei Euro das Kilo.",
+        "Sie sind rot.",
+        "Ja, sehr frisch."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are at the checkout.",
+        "tr": "Kasadasınız.",
+        "bs": "Na kasi ste."
+      },
+      "turns": [
+        {
+          "speaker": "Kassiererin",
+          "t": "Das macht zusammen neun Euro zehn."
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Kann ich mit Karte zahlen?",
+          "options": [
+            "Kann ich mit Karte zahlen?",
+            "Was darf es sein?",
+            "Ich brauche einen Euro."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kassiererin",
+          "t": "Ja, gern. Möchten Sie den Kassenbon?"
+        },
+        {
+          "speaker": "Sie",
+          "learner": true,
+          "t": "Ja, bitte.",
+          "options": [
+            "Ja, bitte.",
+            "Ja, ich bin Kassenbon.",
+            "Sonst noch etwas?"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

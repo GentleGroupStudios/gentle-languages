@@ -1,0 +1,308 @@
+{
+  "id": "de-a2-c11-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Amra buys a train ticket at the DB travel centre.",
+    "tr": "Amra DB seyahat merkezinde tren bileti alıyor.",
+    "bs": "Amra kupuje kartu za voz u putnom centru DB-a."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-reisezentrum",
+      "t": "Reisezentrum",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Reisezentren",
+      "translations": {
+        "en": [
+          "travel centre",
+          "ticket office"
+        ],
+        "tr": [
+          "seyahat merkezi",
+          "bilet gişesi"
+        ],
+        "bs": [
+          "putni centar",
+          "šalter za karte"
+        ]
+      }
+    },
+    {
+      "id": "de-v-platzreservierung",
+      "t": "Platzreservierung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Platzreservierungen",
+      "translations": {
+        "en": [
+          "seat reservation"
+        ],
+        "tr": [
+          "koltuk rezervasyonu"
+        ],
+        "bs": [
+          "rezervacija sjedišta"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bahncard",
+      "t": "Bahncard",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Bahncards",
+      "translations": {
+        "en": [
+          "BahnCard (DB discount card)"
+        ],
+        "tr": [
+          "BahnCard (DB indirim kartı)"
+        ],
+        "bs": [
+          "BahnCard (DB kartica za popust)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-umsteigen",
+    "de-v-gleis",
+    "de-v-seit",
+    "de-v-in-time",
+    "de-v-hin-und-zurueck"
+  ],
+  "sentences": [
+    {
+      "t": "Einmal nach Salzburg, hin und zurück, bitte.",
+      "translations": {
+        "en": [
+          "One return to Salzburg, please.",
+          "One round trip to Salzburg, please."
+        ],
+        "tr": [
+          "Salzburg'a bir gidiş-dönüş, lütfen."
+        ],
+        "bs": [
+          "Jednu povratnu za Salzburg, molim."
+        ]
+      },
+      "focus": "hin und zurück"
+    },
+    {
+      "t": "Möchten Sie eine Platzreservierung?",
+      "translations": {
+        "en": [
+          "Would you like a seat reservation?"
+        ],
+        "tr": [
+          "Koltuk rezervasyonu ister misiniz?"
+        ],
+        "bs": [
+          "Želite li rezervaciju sjedišta?"
+        ]
+      },
+      "focus": "Platzreservierung",
+      "register": "formal"
+    },
+    {
+      "t": "Haben Sie eine Bahncard?",
+      "translations": {
+        "en": [
+          "Do you have a BahnCard?"
+        ],
+        "tr": [
+          "BahnCard'ınız var mı?"
+        ],
+        "bs": [
+          "Imate li BahnCard?"
+        ]
+      },
+      "focus": "Bahncard",
+      "register": "formal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the travel centre",
+      "tr": "Seyahat merkezinde",
+      "bs": "U putnom centru"
+    },
+    "context": {
+      "en": "The travel centre at München Hauptbahnhof.",
+      "tr": "Münih Merkez İstasyonu'ndaki seyahat merkezi.",
+      "bs": "Putni centar na glavnoj stanici u Münchenu."
+    },
+    "lines": [
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Guten Tag, was kann ich für Sie tun?",
+        "translations": {
+          "en": "Good afternoon, what can I do for you?",
+          "tr": "İyi günler, sizin için ne yapabilirim?",
+          "bs": "Dobar dan, šta mogu učiniti za vas?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ich möchte am Samstag nach Salzburg fahren. Hin und zurück, bitte.",
+        "translations": {
+          "en": "I'd like to go to Salzburg on Saturday. Return, please.",
+          "tr": "Cumartesi Salzburg'a gitmek istiyorum. Gidiş-dönüş, lütfen.",
+          "bs": "Želim u subotu ići u Salzburg. Povratnu, molim."
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Um wie viel Uhr möchten Sie fahren?",
+        "translations": {
+          "en": "What time would you like to travel?",
+          "tr": "Saat kaçta gitmek istersiniz?",
+          "bs": "U koliko sati želite putovati?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Am Vormittag, so ab neun Uhr.",
+        "translations": {
+          "en": "In the morning, from about nine o'clock.",
+          "tr": "Öğleden önce, saat dokuzdan itibaren.",
+          "bs": "Prijepodne, od otprilike devet sati."
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Um 9:27 fährt ein Railjet, direkt, ohne Umsteigen. In knapp zwei Stunden sind Sie in Salzburg.",
+        "translations": {
+          "en": "At 9:27 there's a Railjet, direct, no changes. You'll be in Salzburg in just under two hours.",
+          "tr": "Saat 9:27'de aktarmasız bir Railjet var. İki saatten az bir sürede Salzburg'dasınız.",
+          "bs": "U 9:27 ide Railjet, direktno, bez presjedanja. Za nepuna dva sata ste u Salzburgu."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Perfekt. Und zurück am Sonntagabend, nach 18 Uhr.",
+        "translations": {
+          "en": "Perfect. And back on Sunday evening, after 6 pm.",
+          "tr": "Mükemmel. Dönüş de pazar akşamı, saat 18.00'den sonra.",
+          "bs": "Savršeno. A nazad u nedjelju uveče, poslije 18 sati."
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Da gibt es einen Zug um 18:33. Haben Sie eine Bahncard?",
+        "translations": {
+          "en": "There's a train at 18:33. Do you have a BahnCard?",
+          "tr": "Saat 18:33'te bir tren var. BahnCard'ınız var mı?",
+          "bs": "Ima voz u 18:33. Imate li BahnCard?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ja, seit einem Monat – eine Bahncard 25.",
+        "translations": {
+          "en": "Yes, for a month now — a BahnCard 25.",
+          "tr": "Evet, bir aydır var — BahnCard 25.",
+          "bs": "Da, već mjesec dana — BahnCard 25."
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Dann kostet das zusammen 61,80 Euro. Möchten Sie eine Platzreservierung? Am Wochenende sind die Züge oft voll.",
+        "translations": {
+          "en": "Then that's 61.80 euros altogether. Would you like a seat reservation? At weekends the trains are often full.",
+          "tr": "O zaman toplam 61,80 euro. Koltuk rezervasyonu ister misiniz? Hafta sonları trenler genellikle dolu oluyor.",
+          "bs": "Onda ukupno košta 61,80 eura. Želite li rezervaciju sjedišta? Vikendom su vozovi često puni."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ja, gern – am Fenster, bitte.",
+        "translations": {
+          "en": "Yes, please — by the window.",
+          "tr": "Evet, lütfen — cam kenarı.",
+          "bs": "Da, rado — do prozora, molim."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How long does the journey to Salzburg take?",
+        "tr": "Salzburg yolculuğu ne kadar sürüyor?",
+        "bs": "Koliko traje put do Salzburga?"
+      },
+      "options": [
+        {
+          "en": "just under two hours",
+          "tr": "iki saatten biraz az",
+          "bs": "nepuna dva sata"
+        },
+        {
+          "en": "four hours",
+          "tr": "dört saat",
+          "bs": "četiri sata"
+        },
+        {
+          "en": "30 minutes",
+          "tr": "30 dakika",
+          "bs": "30 minuta"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why should Amra reserve a seat?",
+        "tr": "Amra neden koltuk ayırtmalı?",
+        "bs": "Zašto Amra treba rezervisati sjedište?"
+      },
+      "options": [
+        {
+          "en": "The trains are often full at weekends.",
+          "tr": "Hafta sonları trenler genellikle dolu.",
+          "bs": "Vikendom su vozovi često puni."
+        },
+        {
+          "en": "It's free.",
+          "tr": "Ücretsiz.",
+          "bs": "Besplatno je."
+        },
+        {
+          "en": "She has to change trains.",
+          "tr": "Aktarma yapması gerekiyor.",
+          "bs": "Mora presjedati."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Amra has had her BahnCard for a year.",
+        "tr": "Amra'nın BahnCard'ı bir yıldır var.",
+        "bs": "Amra ima BahnCard već godinu dana."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 1
+    }
+  ]
+}

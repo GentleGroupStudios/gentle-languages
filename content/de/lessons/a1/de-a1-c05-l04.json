@@ -1,0 +1,301 @@
+{
+  "id": "de-a1-c05-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Asking for age and phone number. Age uses sein: \"Wie alt bist du? — Ich bin 25.\"",
+    "tr": "Yaş ve telefon numarası sormak. Yaş sein ile söylenir: \"Wie alt bist du? — Ich bin 25.\"",
+    "bs": "Pitanje za godine i broj telefona. Godine se izražavaju sa sein: \"Wie alt bist du? — Ich bin 25.\""
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-alt",
+      "t": "alt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "old"
+        ],
+        "tr": [
+          "yaşlı",
+          "eski"
+        ],
+        "bs": [
+          "star"
+        ]
+      }
+    },
+    {
+      "id": "de-v-jung",
+      "t": "jung",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "young"
+        ],
+        "tr": [
+          "genç"
+        ],
+        "bs": [
+          "mlad"
+        ]
+      }
+    },
+    {
+      "id": "de-v-jahr",
+      "t": "Jahr",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Jahre",
+      "translations": {
+        "en": [
+          "year"
+        ],
+        "tr": [
+          "yıl",
+          "sene"
+        ],
+        "bs": [
+          "godina"
+        ]
+      }
+    },
+    {
+      "id": "de-v-telefonnummer",
+      "t": "Telefonnummer",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Telefonnummern",
+      "translations": {
+        "en": [
+          "phone number",
+          "telephone number"
+        ],
+        "tr": [
+          "telefon numarası"
+        ],
+        "bs": [
+          "broj telefona"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wie-viel",
+      "t": "wie viel",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "how much",
+          "how many"
+        ],
+        "tr": [
+          "ne kadar",
+          "kaç"
+        ],
+        "bs": [
+          "koliko"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sein",
+    "de-v-nummer",
+    "de-v-zwanzig"
+  ],
+  "sentences": [
+    {
+      "t": "Wie alt bist du?",
+      "translations": {
+        "en": [
+          "How old are you?"
+        ],
+        "tr": [
+          "Kaç yaşındasın?"
+        ],
+        "bs": [
+          "Koliko imaš godina?"
+        ]
+      },
+      "focus": "alt",
+      "register": "informal"
+    },
+    {
+      "t": "Ich bin achtundzwanzig Jahre alt.",
+      "translations": {
+        "en": [
+          "I am twenty-eight years old.",
+          "I'm twenty-eight years old."
+        ],
+        "tr": [
+          "Yirmi sekiz yaşındayım."
+        ],
+        "bs": [
+          "Imam dvadeset osam godina."
+        ]
+      },
+      "focus": "Jahre"
+    },
+    {
+      "t": "Wie ist Ihre Telefonnummer?",
+      "translations": {
+        "en": [
+          "What is your phone number?",
+          "What's your phone number?"
+        ],
+        "tr": [
+          "Telefon numaranız kaç?",
+          "Telefon numaranız ne?"
+        ],
+        "bs": [
+          "Koji je Vaš broj telefona?"
+        ]
+      },
+      "focus": "Telefonnummer",
+      "register": "formal"
+    },
+    {
+      "t": "Meine Oma ist alt, aber sehr fit.",
+      "translations": {
+        "en": [
+          "My grandma is old, but very fit."
+        ],
+        "tr": [
+          "Büyükannem yaşlı ama çok formda."
+        ],
+        "bs": [
+          "Moja nana je stara, ali jako je u formi."
+        ]
+      },
+      "focus": "alt"
+    },
+    {
+      "t": "Max ist noch jung, er ist sieben.",
+      "translations": {
+        "en": [
+          "Max is still young, he is seven.",
+          "Max is still young, he's seven."
+        ],
+        "tr": [
+          "Max daha küçük, yedi yaşında.",
+          "Max daha genç, yedi yaşında."
+        ],
+        "bs": [
+          "Max je još mlad, ima sedam godina."
+        ]
+      },
+      "focus": "jung"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A new classmate",
+      "tr": "Yeni bir kurs arkadaşı",
+      "bs": "Novi kolega s kursa"
+    },
+    "lines": [
+      {
+        "speaker": "Nina",
+        "t": "Wie alt bist du, Emre?",
+        "translations": {
+          "en": "How old are you, Emre?",
+          "tr": "Kaç yaşındasın Emre?",
+          "bs": "Koliko imaš godina, Emre?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Ich bin zweiunddreißig. Und du?",
+        "translations": {
+          "en": "I'm thirty-two. And you?",
+          "tr": "Otuz iki yaşındayım. Ya sen?",
+          "bs": "Imam trideset dvije. A ti?"
+        }
+      },
+      {
+        "speaker": "Nina",
+        "t": "Ich bin vierundzwanzig. Wie ist deine Telefonnummer?",
+        "translations": {
+          "en": "I'm twenty-four. What's your phone number?",
+          "tr": "Ben yirmi dört yaşındayım. Telefon numaran kaç?",
+          "bs": "Ja imam dvadeset četiri. Koji je tvoj broj telefona?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Null-eins-sieben-sechs, drei-acht-null, zwo-neun-fünf.",
+        "translations": {
+          "en": "Zero-one-seven-six, three-eight-zero, two-nine-five.",
+          "tr": "Sıfır-bir-yedi-altı, üç-sekiz-sıfır, iki-dokuz-beş.",
+          "bs": "Nula-jedan-sedam-šest, tri-osam-nula, dva-devet-pet."
+        }
+      },
+      {
+        "speaker": "Nina",
+        "t": "Noch einmal, bitte. Langsam!",
+        "translations": {
+          "en": "Again, please. Slowly!",
+          "tr": "Bir kez daha lütfen. Yavaş!",
+          "bs": "Još jednom, molim. Polako!"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "0176 380 295.",
+        "translations": {
+          "en": "0176 380 295.",
+          "tr": "0176 380 295.",
+          "bs": "0176 380 295."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How old is Nina?",
+        "tr": "Nina kaç yaşında?",
+        "bs": "Koliko godina ima Nina?"
+      },
+      "options": [
+        "24",
+        "32",
+        "42"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "„Wie alt sind Sie?\"",
+      "options": [
+        "Ich bin vierzig.",
+        "Ich habe vierzig.",
+        "Vierzig Euro."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "On the phone, \"zwo\" means …",
+        "tr": "Telefonda \"zwo\" ne demektir?",
+        "bs": "Na telefonu \"zwo\" znači …"
+      },
+      "options": [
+        "2",
+        "3",
+        "10"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "\"zwo\" is used instead of \"zwei\" to avoid confusion with \"drei\".",
+        "tr": "\"drei\" ile karışmasın diye \"zwei\" yerine \"zwo\" denir.",
+        "bs": "\"zwo\" se koristi umjesto \"zwei\" da se ne pomiješa s \"drei\"."
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "bs-a1-c12-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a short message to arrange a meeting.",
+    "de": "Schreib eine kurze Nachricht, um ein Treffen zu vereinbaren.",
+    "tr": "Bir buluşma ayarlamak için kısa bir mesaj yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-poruka",
+      "t": "poruka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "poruke",
+      "translations": {
+        "en": [
+          "message",
+          "text"
+        ],
+        "de": [
+          "die Nachricht",
+          "Nachricht"
+        ],
+        "tr": [
+          "mesaj"
+        ]
+      },
+      "example": {
+        "t": "Pošalji mi poruku.",
+        "translations": {
+          "en": "Send me a message.",
+          "de": "Schick mir eine Nachricht.",
+          "tr": "Bana mesaj at."
+        }
+      }
+    },
+    {
+      "id": "bs-v-naci-se",
+      "t": "naći se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "nađem se",
+        "3pl": "nađu se",
+        "perfekat-m": "našao se"
+      },
+      "translations": {
+        "en": [
+          "to meet (up)"
+        ],
+        "de": [
+          "sich treffen"
+        ],
+        "tr": [
+          "buluşmak"
+        ]
+      },
+      "example": {
+        "t": "Hoćemo li se naći u šest?",
+        "translations": {
+          "en": "Shall we meet at six?",
+          "de": "Treffen wir uns um sechs?",
+          "tr": "Altıda buluşalım mı?"
+        }
+      }
+    },
+    {
+      "id": "bs-v-ispred",
+      "t": "ispred",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "in front of"
+        ],
+        "de": [
+          "vor"
+        ],
+        "tr": [
+          "önünde"
+        ]
+      },
+      "notes": {
+        "en": "With the genitive: ispred kina.",
+        "de": "Mit Genitiv.",
+        "tr": "Tamlayan hâliyle."
+      }
+    },
+    {
+      "id": "bs-v-kino",
+      "t": "kino",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "kina",
+      "translations": {
+        "en": [
+          "cinema",
+          "movie theater"
+        ],
+        "de": [
+          "das Kino",
+          "Kino"
+        ],
+        "tr": [
+          "sinema"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-vidimo-se",
+    "bs-v-u-koliko-sati",
+    "bs-v-sutra",
+    "bs-v-kasniti",
+    "bs-v-slobodan",
+    "bs-v-odgovara"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": {
+      "en": "Messages",
+      "de": "Nachrichten",
+      "tr": "Mesajlar"
+    },
+    "genre": "message",
+    "text": "Haris: Ćao Lejla! Jesi li slobodna večeras? Ima novi film u kinu Meeting Point.\nLejla: Ćao! Jesam, poslije sedam. U koliko sati je film?\nHaris: U osam i petnaest. Da se nađemo u pola osam ispred kina?\nLejla: Super, odgovara mi. Vidimo se!\nHaris: Ne kasni 😉\nLejla: Neću! 😄",
+    "translation": {
+      "en": "Haris: Hi Lejla! Are you free tonight? There’s a new film at the Meeting Point cinema.\nLejla: Hi! Yes, after seven. What time is the film?\nHaris: At eight fifteen. Shall we meet at half past seven in front of the cinema?\nLejla: Great, that suits me. See you!\nHaris: Don’t be late 😉\nLejla: I won’t! 😄",
+      "de": "Haris: Hi Lejla! Hast du heute Abend Zeit? Im Kino Meeting Point läuft ein neuer Film.\nLejla: Hi! Ja, nach sieben. Um wie viel Uhr ist der Film?\nHaris: Um Viertel nach acht. Treffen wir uns um halb acht vor dem Kino?\nLejla: Super, passt mir. Bis dann!\nHaris: Komm nicht zu spät 😉\nLejla: Nein! 😄",
+      "tr": "Haris: Selam Lejla! Bu akşam boş musun? Meeting Point sinemasında yeni bir film var.\nLejla: Selam! Evet, yediden sonra. Film saat kaçta?\nHaris: Sekizi çeyrek geçe. Yedi buçukta sinemanın önünde buluşalım mı?\nLejla: Süper, bana uyar. Görüşürüz!\nHaris: Geç kalma 😉\nLejla: Kalmam! 😄"
+    },
+    "glossary": [
+      {
+        "t": "večeras",
+        "translations": {
+          "en": "tonight",
+          "de": "heute Abend",
+          "tr": "bu akşam"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "What time does the film start?",
+          "de": "Wann beginnt der Film?",
+          "tr": "Film saat kaçta başlıyor?"
+        },
+        "options": [
+          "20:15",
+          "19:30",
+          "19:00"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Where do they meet?",
+          "de": "Wo treffen sie sich?",
+          "tr": "Nerede buluşuyorlar?"
+        },
+        "options": [
+          {
+            "en": "in front of the cinema",
+            "de": "vor dem Kino",
+            "tr": "sinemanın önünde"
+          },
+          {
+            "en": "at Lejla’s home",
+            "de": "bei Lejla",
+            "tr": "Lejla’nın evinde"
+          },
+          {
+            "en": "in a café",
+            "de": "in einem Café",
+            "tr": "bir kafede"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a message to a friend: suggest a place, a day and a time to meet, and ask if it suits them.",
+        "de": "Schreib einer Freundin: Schlag Ort, Tag und Uhrzeit vor und frag, ob es passt.",
+        "tr": "Bir arkadaşınıza mesaj yazın: buluşmak için yer, gün ve saat önerin, uygun olup olmadığını sorun."
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Ćao Amra! Hoćemo li se naći u subotu u pola pet ispred Katedrale? Odgovara li ti? Vidimo se!",
+      "checklist": [
+        {
+          "en": "I gave a day and a time (u subotu, u pola pet)",
+          "de": "Ich habe Tag und Uhrzeit genannt",
+          "tr": "Gün ve saat verdim"
+        },
+        {
+          "en": "I suggested a place",
+          "de": "Ich habe einen Ort vorgeschlagen",
+          "tr": "Bir yer önerdim"
+        },
+        {
+          "en": "I asked a question with li",
+          "de": "Ich habe eine Frage mit li gestellt",
+          "tr": "li ile bir soru sordum"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Hoćemo li se naći u šest?",
+        "de": "(Shall we meet at six?)",
+        "tr": "(Treffen wir uns um sechs?)"
+      },
+      "options": [
+        "Može, vidimo se!",
+        "Šest sati je sat.",
+        "Nema na čemu."
+      ],
+      "correct": 0
+    }
+  ]
+}

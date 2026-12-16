@@ -1,0 +1,336 @@
+{
+  "id": "de-a2-c03-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Lena wants to sign up at a gym. She asks about courses, prices and the contract.",
+    "tr": "Lena bir spor salonuna kaydolmak istiyor. Kurslar, fiyatlar ve sözleşme hakkında soru soruyor.",
+    "bs": "Lena se želi upisati u teretanu. Pita za kurseve, cijene i ugovor."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-fitnessstudio",
+      "t": "Fitnessstudio",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Fitnessstudios",
+      "translations": {
+        "en": [
+          "gym",
+          "fitness centre"
+        ],
+        "tr": [
+          "spor salonu",
+          "fitness salonu"
+        ],
+        "bs": [
+          "teretana",
+          "fitnes centar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vertrag",
+      "t": "Vertrag",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Verträge",
+      "translations": {
+        "en": [
+          "contract"
+        ],
+        "tr": [
+          "sözleşme"
+        ],
+        "bs": [
+          "ugovor"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kuendigen",
+      "t": "kündigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "kündigt",
+        "perfect": "hat gekündigt"
+      },
+      "translations": {
+        "en": [
+          "to cancel (a contract)",
+          "to give notice"
+        ],
+        "tr": [
+          "iptal etmek",
+          "feshetmek",
+          "istifa etmek"
+        ],
+        "bs": [
+          "otkazati",
+          "dati otkaz"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sich-anmelden",
+      "t": "sich anmelden",
+      "pos": "verb",
+      "forms": {
+        "3sg": "meldet sich an",
+        "perfect": "hat sich angemeldet"
+      },
+      "translations": {
+        "en": [
+          "to sign up",
+          "to register"
+        ],
+        "tr": [
+          "kaydolmak",
+          "kayıt yaptırmak"
+        ],
+        "bs": [
+          "prijaviti se",
+          "upisati se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-probetraining",
+      "t": "Probetraining",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Probetrainings",
+      "translations": {
+        "en": [
+          "trial session",
+          "free trial workout"
+        ],
+        "tr": [
+          "deneme antrenmanı"
+        ],
+        "bs": [
+          "probni trening"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-kosten",
+    "de-v-monat",
+    "de-v-woche",
+    "de-v-yoga-machen",
+    "de-v-kurs"
+  ],
+  "sentences": [
+    {
+      "t": "Ich möchte mich für den Yogakurs anmelden.",
+      "translations": {
+        "en": [
+          "I'd like to sign up for the yoga class."
+        ],
+        "tr": [
+          "Yoga kursuna kaydolmak istiyorum."
+        ],
+        "bs": [
+          "Želim se prijaviti na kurs joge."
+        ]
+      },
+      "focus": "anmelden"
+    },
+    {
+      "t": "Wie lange läuft der Vertrag?",
+      "translations": {
+        "en": [
+          "How long does the contract run?",
+          "How long is the contract?"
+        ],
+        "tr": [
+          "Sözleşme ne kadar süreli?"
+        ],
+        "bs": [
+          "Koliko traje ugovor?"
+        ]
+      },
+      "focus": "Vertrag"
+    },
+    {
+      "t": "Kann ich monatlich kündigen?",
+      "translations": {
+        "en": [
+          "Can I cancel monthly?",
+          "Can I cancel on a monthly basis?"
+        ],
+        "tr": [
+          "Aylık iptal edebilir miyim?"
+        ],
+        "bs": [
+          "Mogu li otkazati mjesečno?"
+        ]
+      },
+      "focus": "kündigen"
+    },
+    {
+      "t": "Das Probetraining ist kostenlos.",
+      "translations": {
+        "en": [
+          "The trial session is free."
+        ],
+        "tr": [
+          "Deneme antrenmanı ücretsiz."
+        ],
+        "bs": [
+          "Probni trening je besplatan."
+        ]
+      },
+      "focus": "Probetraining"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the gym",
+      "tr": "Spor salonunda",
+      "bs": "U teretani"
+    },
+    "context": {
+      "en": "In German gyms, staff often say \"du\" to customers.",
+      "tr": "Almanya'daki spor salonlarında çalışanlar müşterilere sık sık \"du\" der.",
+      "bs": "U njemačkim teretanama osoblje se mušterijama često obraća s \"du\"."
+    },
+    "lines": [
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Hallo, kann ich dir helfen?",
+        "translations": {
+          "en": "Hi, can I help you?",
+          "tr": "Merhaba, yardımcı olabilir miyim?",
+          "bs": "Zdravo, mogu li ti pomoći?"
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Ja, ich interessiere mich für eine Mitgliedschaft. Was kostet das?",
+        "translations": {
+          "en": "Yes, I'm interested in a membership. How much is it?",
+          "tr": "Evet, üyelikle ilgileniyorum. Ne kadar?",
+          "bs": "Da, zanima me članarina. Koliko košta?"
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Mit einem Vertrag für zwölf Monate kostet es 29 Euro im Monat. Ohne Vertragslaufzeit sind es 39 Euro.",
+        "translations": {
+          "en": "With a twelve-month contract it's 29 euros a month. Without a minimum term it's 39 euros.",
+          "tr": "On iki aylık sözleşmeyle ayda 29 euro. Süresiz olarak 39 euro.",
+          "bs": "S ugovorom na dvanaest mjeseci košta 29 eura mjesečno. Bez minimalnog trajanja je 39 eura."
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Und kann ich mit 39 Euro jeden Monat kündigen?",
+        "translations": {
+          "en": "And with 39 euros can I cancel every month?",
+          "tr": "39 euroluk seçenekte her ay iptal edebilir miyim?",
+          "bs": "A s 39 eura mogu otkazati svaki mjesec?"
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Genau. Kurse wie Yoga und Pilates sind auch dabei. Möchtest du zuerst ein Probetraining machen?",
+        "translations": {
+          "en": "Exactly. Classes like yoga and Pilates are included too. Would you like to do a trial session first?",
+          "tr": "Aynen. Yoga ve pilates gibi kurslar da dahil. Önce bir deneme antrenmanı yapmak ister misin?",
+          "bs": "Tačno. Kursevi kao joga i pilates su također uključeni. Želiš li prvo probni trening?"
+        }
+      },
+      {
+        "speaker": "Lena",
+        "t": "Ja, gern! Geht das heute?",
+        "translations": {
+          "en": "Yes, please! Is today possible?",
+          "tr": "Evet, memnuniyetle! Bugün olur mu?",
+          "bs": "Da, rado! Može li danas?"
+        }
+      },
+      {
+        "speaker": "Mitarbeiter",
+        "t": "Klar. Um 18 Uhr ist ein Yogakurs. Ich melde dich gleich an.",
+        "translations": {
+          "en": "Sure. There's a yoga class at 6 pm. I'll sign you up right away.",
+          "tr": "Tabii. Saat 18.00'de bir yoga dersi var. Seni hemen kaydediyorum.",
+          "bs": "Naravno. U 18 sati je kurs joge. Odmah ću te prijaviti."
+        }
+      }
+    ]
+  },
+  "culturalNote": {
+    "en": "Many German gyms lock you into a 12- or 24-month contract, and you often have to cancel (kündigen) in writing several weeks before the end — otherwise the contract continues automatically. Since 2022, contracts that renew automatically can be cancelled monthly after the first term. Always read the Vertrag before signing!",
+    "tr": "Almanya'daki birçok spor salonu 12 veya 24 aylık sözleşme yapar ve genellikle bitişten birkaç hafta önce yazılı olarak iptal (kündigen) etmeniz gerekir — yoksa sözleşme otomatik olarak uzar. 2022'den beri otomatik uzayan sözleşmeler ilk süreden sonra aylık olarak iptal edilebilir. İmzalamadan önce sözleşmeyi mutlaka okuyun!",
+    "bs": "Mnoge njemačke teretane vežu vas ugovorom na 12 ili 24 mjeseca, a često morate otkazati (kündigen) pismeno nekoliko sedmica prije isteka — inače se ugovor automatski produžava. Od 2022. ugovori koji se automatski produžavaju mogu se nakon prvog perioda otkazati mjesečno. Uvijek pročitajte ugovor prije potpisivanja!"
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much does it cost without a minimum term?",
+        "tr": "Süresiz üyelik ne kadar?",
+        "bs": "Koliko košta bez minimalnog trajanja?"
+      },
+      "options": [
+        {
+          "en": "39 euros a month",
+          "tr": "ayda 39 euro",
+          "bs": "39 eura mjesečno"
+        },
+        {
+          "en": "29 euros a month",
+          "tr": "ayda 29 euro",
+          "bs": "29 eura mjesečno"
+        },
+        {
+          "en": "12 euros a month",
+          "tr": "ayda 12 euro",
+          "bs": "12 eura mjesečno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Yoga classes cost extra.",
+        "tr": "Yoga dersleri ekstra ücretli.",
+        "bs": "Kursevi joge se plaćaju posebno."
+      },
+      "options": [
+        {
+          "en": "true",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Ich ziehe nach Hamburg. Ich muss meinen Vertrag ___.",
+        "tr": "Ich ziehe nach Hamburg. Ich muss meinen Vertrag ___.",
+        "bs": "Ich ziehe nach Hamburg. Ich muss meinen Vertrag ___."
+      },
+      "options": [
+        "kündigen",
+        "anmelden",
+        "trainieren"
+      ],
+      "correct": 0
+    }
+  ]
+}

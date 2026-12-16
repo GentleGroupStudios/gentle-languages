@@ -1,0 +1,228 @@
+{
+  "id": "de-a1-c19-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Time expressions for the past: gestern, vorgestern, letzte Woche, vor zwei Tagen.",
+    "tr": "Geçmiş zaman ifadeleri: gestern (dün), vorgestern (evvelsi gün), letzte Woche (geçen hafta), vor zwei Tagen (iki gün önce).",
+    "bs": "Vremenski izrazi za prošlost: gestern (jučer), vorgestern (prekjučer), letzte Woche (prošle sedmice), vor zwei Tagen (prije dva dana)."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gestern",
+      "t": "gestern",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "yesterday"
+        ],
+        "tr": [
+          "dün"
+        ],
+        "bs": [
+          "jučer",
+          "juče"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vorgestern",
+      "t": "vorgestern",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "the day before yesterday"
+        ],
+        "tr": [
+          "evvelsi gün",
+          "önceki gün"
+        ],
+        "bs": [
+          "prekjučer",
+          "prekjuče"
+        ]
+      }
+    },
+    {
+      "id": "de-v-letzte-woche",
+      "t": "letzte Woche",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "last week"
+        ],
+        "tr": [
+          "geçen hafta"
+        ],
+        "bs": [
+          "prošle sedmice"
+        ]
+      }
+    },
+    {
+      "id": "de-v-letztes-wochenende",
+      "t": "letztes Wochenende",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "last weekend"
+        ],
+        "tr": [
+          "geçen hafta sonu"
+        ],
+        "bs": [
+          "prošlog vikenda"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vor-ago",
+      "t": "vor",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "ago"
+        ],
+        "tr": [
+          "önce"
+        ],
+        "bs": [
+          "prije"
+        ]
+      },
+      "notes": {
+        "en": "vor + dative: vor zwei Tagen, vor einem Jahr. Comes BEFORE the time span (English: two days ago).",
+        "tr": "vor + datif: vor zwei Tagen (iki gün önce), vor einem Jahr (bir yıl önce).",
+        "bs": "vor + dativ: vor zwei Tagen (prije dva dana), vor einem Jahr (prije godinu dana)."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-heute",
+    "de-v-morgen-tomorrow",
+    "de-v-woche",
+    "de-v-jahr"
+  ],
+  "sentences": [
+    {
+      "t": "Gestern war Sonntag.",
+      "translations": {
+        "en": [
+          "Yesterday was Sunday."
+        ],
+        "tr": [
+          "Dün pazardı."
+        ],
+        "bs": [
+          "Jučer je bila nedjelja."
+        ]
+      },
+      "focus": "Gestern"
+    },
+    {
+      "t": "Vorgestern war ich beim Arzt.",
+      "translations": {
+        "en": [
+          "The day before yesterday I was at the doctor's."
+        ],
+        "tr": [
+          "Evvelsi gün doktordaydım."
+        ],
+        "bs": [
+          "Prekjučer sam bio kod doktora.",
+          "Prekjučer sam bila kod doktora."
+        ]
+      },
+      "focus": "Vorgestern"
+    },
+    {
+      "t": "Letzte Woche hatte ich viel Arbeit.",
+      "translations": {
+        "en": [
+          "Last week I had a lot of work."
+        ],
+        "tr": [
+          "Geçen hafta çok işim vardı."
+        ],
+        "bs": [
+          "Prošle sedmice sam imao mnogo posla.",
+          "Prošle sedmice sam imala mnogo posla."
+        ]
+      },
+      "focus": "Letzte Woche"
+    },
+    {
+      "t": "Ich wohne seit drei Jahren in Köln. Ich bin vor drei Jahren gekommen.",
+      "translations": {
+        "en": [
+          "I have lived in Cologne for three years. I came three years ago."
+        ],
+        "tr": [
+          "Üç yıldır Köln'de oturuyorum. Üç yıl önce geldim."
+        ],
+        "bs": [
+          "Živim u Kölnu već tri godine. Došao sam prije tri godine."
+        ]
+      },
+      "focus": "vor drei Jahren"
+    },
+    {
+      "t": "Letztes Wochenende war das Wetter schön.",
+      "translations": {
+        "en": [
+          "Last weekend the weather was nice."
+        ],
+        "tr": [
+          "Geçen hafta sonu hava güzeldi."
+        ],
+        "bs": [
+          "Prošlog vikenda vrijeme je bilo lijepo."
+        ]
+      },
+      "focus": "Letztes Wochenende"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "items": [
+        "vorgestern",
+        "gestern",
+        "heute",
+        "morgen"
+      ],
+      "question": {
+        "en": "Order from past to future.",
+        "tr": "Geçmişten geleceğe doğru sıralayın.",
+        "bs": "Poredajte od prošlosti prema budućnosti."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"seit drei Jahren\" vs. \"vor drei Jahren\" — which means \"three years ago\"?",
+        "tr": "\"seit drei Jahren\" mı, \"vor drei Jahren\" mı — hangisi \"üç yıl önce\" demek?",
+        "bs": "\"seit drei Jahren\" ili \"vor drei Jahren\" — šta znači \"prije tri godine\"?"
+      },
+      "options": [
+        "vor drei Jahren",
+        "seit drei Jahren"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: last week",
+        "tr": "Çevirin: geçen hafta",
+        "bs": "Prevedite: prošle sedmice"
+      },
+      "answers": [
+        "letzte Woche"
+      ]
+    }
+  ]
+}

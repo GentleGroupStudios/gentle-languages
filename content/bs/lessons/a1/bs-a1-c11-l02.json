@@ -1,0 +1,621 @@
+{
+  "id": "bs-a1-c11-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Months (januar … decembar) and the four seasons.",
+    "de": "Monate (januar … decembar) und die vier Jahreszeiten.",
+    "tr": "Aylar (januar … decembar) ve dört mevsim."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-mjesec",
+      "t": "mjesec",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "mjeseci",
+      "translations": {
+        "en": [
+          "month",
+          "moon"
+        ],
+        "de": [
+          "der Monat",
+          "Monat",
+          "der Mond",
+          "Mond"
+        ],
+        "tr": [
+          "ay"
+        ]
+      },
+      "notes": {
+        "en": "Also means the moon.",
+        "de": "Auch „Mond“.",
+        "tr": "“Ay (gök cismi)” anlamına da gelir."
+      }
+    },
+    {
+      "id": "bs-v-januar",
+      "t": "januar",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "January"
+        ],
+        "de": [
+          "der Januar",
+          "Januar"
+        ],
+        "tr": [
+          "ocak"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian/Serbian international names; Croatian siječanj, veljača …",
+        "de": "Kroatisch: siječanj …",
+        "tr": "Hırvatça: siječanj …"
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-februar",
+      "t": "februar",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "February"
+        ],
+        "de": [
+          "der Februar",
+          "Februar"
+        ],
+        "tr": [
+          "şubat"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-mart",
+      "t": "mart",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "March"
+        ],
+        "de": [
+          "der März",
+          "März"
+        ],
+        "tr": [
+          "mart"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-april",
+      "t": "april",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "April"
+        ],
+        "de": [
+          "der April",
+          "April"
+        ],
+        "tr": [
+          "nisan"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-maj",
+      "t": "maj",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "May"
+        ],
+        "de": [
+          "der Mai",
+          "Mai"
+        ],
+        "tr": [
+          "mayıs"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-juni",
+      "t": "juni",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "June"
+        ],
+        "de": [
+          "der Juni",
+          "Juni"
+        ],
+        "tr": [
+          "haziran"
+        ]
+      },
+      "notes": {
+        "en": "Also jun.",
+        "de": "Auch jun.",
+        "tr": "jun da denir."
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-juli",
+      "t": "juli",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "July"
+        ],
+        "de": [
+          "der Juli",
+          "Juli"
+        ],
+        "tr": [
+          "temmuz"
+        ]
+      },
+      "notes": {
+        "en": "Also jul.",
+        "de": "Auch jul.",
+        "tr": "jul da denir."
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-august",
+      "t": "august",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "August"
+        ],
+        "de": [
+          "der August",
+          "August"
+        ],
+        "tr": [
+          "ağustos"
+        ]
+      },
+      "notes": {
+        "en": "Also avgust.",
+        "de": "Auch avgust.",
+        "tr": "avgust da denir."
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-septembar",
+      "t": "septembar",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "September"
+        ],
+        "de": [
+          "der September",
+          "September"
+        ],
+        "tr": [
+          "eylül"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-oktobar",
+      "t": "oktobar",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "October"
+        ],
+        "de": [
+          "der Oktober",
+          "Oktober"
+        ],
+        "tr": [
+          "ekim"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-novembar",
+      "t": "novembar",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "November"
+        ],
+        "de": [
+          "der November",
+          "November"
+        ],
+        "tr": [
+          "kasım"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-decembar",
+      "t": "decembar",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "December"
+        ],
+        "de": [
+          "der Dezember",
+          "Dezember"
+        ],
+        "tr": [
+          "aralık"
+        ]
+      },
+      "topic": "calendar"
+    },
+    {
+      "id": "bs-v-godisnje-doba",
+      "t": "godišnje doba",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "godišnja doba",
+      "translations": {
+        "en": [
+          "season"
+        ],
+        "de": [
+          "die Jahreszeit",
+          "Jahreszeit"
+        ],
+        "tr": [
+          "mevsim"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-proljece",
+      "t": "proljeće",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "spring"
+        ],
+        "de": [
+          "der Frühling",
+          "Frühling"
+        ],
+        "tr": [
+          "ilkbahar"
+        ]
+      },
+      "notes": {
+        "en": "In spring: u proljeće.",
+        "de": "im Frühling: u proljeće.",
+        "tr": "İlkbaharda: u proljeće."
+      }
+    },
+    {
+      "id": "bs-v-ljeto",
+      "t": "ljeto",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "summer"
+        ],
+        "de": [
+          "der Sommer",
+          "Sommer"
+        ],
+        "tr": [
+          "yaz"
+        ]
+      },
+      "notes": {
+        "en": "In summer: ljeti.",
+        "de": "im Sommer: ljeti.",
+        "tr": "Yazın: ljeti."
+      }
+    },
+    {
+      "id": "bs-v-jesen",
+      "t": "jesen",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "autumn",
+          "fall"
+        ],
+        "de": [
+          "der Herbst",
+          "Herbst"
+        ],
+        "tr": [
+          "sonbahar"
+        ]
+      },
+      "notes": {
+        "en": "Feminine ending in a consonant! In autumn: na jesen / u jesen.",
+        "de": "Feminin!",
+        "tr": "Ünsüzle biten dişil isim!"
+      }
+    },
+    {
+      "id": "bs-v-zima",
+      "t": "zima",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "winter"
+        ],
+        "de": [
+          "der Winter",
+          "Winter"
+        ],
+        "tr": [
+          "kış"
+        ]
+      },
+      "notes": {
+        "en": "In winter: zimi.",
+        "de": "im Winter: zimi.",
+        "tr": "Kışın: zimi."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-godina",
+    "bs-v-sedmica"
+  ],
+  "sentences": [
+    {
+      "t": "Januar je prvi mjesec u godini.",
+      "translations": {
+        "en": [
+          "January is the first month of the year."
+        ],
+        "de": [
+          "Der Januar ist der erste Monat des Jahres."
+        ],
+        "tr": [
+          "Ocak yılın ilk ayıdır."
+        ]
+      },
+      "focus": "Januar"
+    },
+    {
+      "t": "Moj omiljeni mjesec je maj.",
+      "translations": {
+        "en": [
+          "My favourite month is May."
+        ],
+        "de": [
+          "Mein Lieblingsmonat ist der Mai."
+        ],
+        "tr": [
+          "En sevdiğim ay mayıs."
+        ]
+      },
+      "focus": "maj"
+    },
+    {
+      "t": "Godina ima četiri godišnja doba.",
+      "translations": {
+        "en": [
+          "A year has four seasons."
+        ],
+        "de": [
+          "Ein Jahr hat vier Jahreszeiten."
+        ],
+        "tr": [
+          "Bir yılın dört mevsimi var."
+        ]
+      },
+      "focus": "godišnja doba"
+    },
+    {
+      "t": "Ljeti je toplo, a zimi je hladno.",
+      "translations": {
+        "en": [
+          "In summer it’s warm and in winter it’s cold.",
+          "In summer it's warm and in winter it's cold."
+        ],
+        "de": [
+          "Im Sommer ist es warm und im Winter kalt."
+        ],
+        "tr": [
+          "Yazın hava sıcak, kışın soğuk."
+        ]
+      },
+      "focus": "zimi"
+    },
+    {
+      "t": "Jesen u Bosni je jako lijepa.",
+      "translations": {
+        "en": [
+          "Autumn in Bosnia is very beautiful."
+        ],
+        "de": [
+          "Der Herbst in Bosnien ist sehr schön."
+        ],
+        "tr": [
+          "Bosna’da sonbahar çok güzel.",
+          "Bosna'da sonbahar çok güzel."
+        ]
+      },
+      "focus": "Jesen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "zima",
+          "items": [
+            "decembar",
+            "januar",
+            "februar"
+          ]
+        },
+        {
+          "label": "proljeće",
+          "items": [
+            "mart",
+            "april",
+            "maj"
+          ]
+        },
+        {
+          "label": "ljeto",
+          "items": [
+            "juni",
+            "juli",
+            "august"
+          ]
+        },
+        {
+          "label": "jesen",
+          "items": [
+            "septembar",
+            "oktobar",
+            "novembar"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the months by season (northern hemisphere).",
+        "de": "Ordne die Monate den Jahreszeiten zu.",
+        "tr": "Ayları mevsimlere göre ayırın."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "proljeće",
+          "right": {
+            "en": "spring",
+            "de": "Frühling",
+            "tr": "ilkbahar"
+          }
+        },
+        {
+          "left": "ljeto",
+          "right": {
+            "en": "summer",
+            "de": "Sommer",
+            "tr": "yaz"
+          }
+        },
+        {
+          "left": "jesen",
+          "right": {
+            "en": "autumn",
+            "de": "Herbst",
+            "tr": "sonbahar"
+          }
+        },
+        {
+          "left": "zima",
+          "right": {
+            "en": "winter",
+            "de": "Winter",
+            "tr": "kış"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": "oktobar",
+      "options": [
+        {
+          "en": "October",
+          "de": "Oktober",
+          "tr": "ekim"
+        },
+        {
+          "en": "August",
+          "de": "August",
+          "tr": "ağustos"
+        },
+        {
+          "en": "November",
+          "de": "November",
+          "tr": "kasım"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?"
+      },
+      "options": [
+        "Jesen je lijepa.",
+        "Jesen je lijep.",
+        "Jesen je lijepo."
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Jesen is feminine although it ends in a consonant.",
+        "de": "jesen ist feminin.",
+        "tr": "jesen dişildir."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Which month comes after “juni”?",
+        "de": "Welcher Monat kommt nach „juni“?",
+        "tr": "“juni”den sonra hangi ay gelir?"
+      },
+      "answers": [
+        "juli",
+        "jul"
+      ]
+    }
+  ]
+}

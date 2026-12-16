@@ -1,0 +1,192 @@
+{
+  "id": "de-a2-c08-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Equality: so … wie (as … as). Negative: nicht so … wie (not as … as).",
+    "tr": "Eşitlik: so … wie (… kadar). Olumsuz: nicht so … wie (… kadar değil).",
+    "bs": "Jednakost: so … wie (tako … kao). Negacija: nicht so … wie (nije tako … kao)."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-so-wie",
+      "t": "so … wie",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "as … as"
+        ],
+        "tr": [
+          "… kadar"
+        ],
+        "bs": [
+          "tako … kao",
+          "isto … kao"
+        ]
+      }
+    },
+    {
+      "id": "de-v-genauso",
+      "t": "genauso",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "just as",
+          "exactly as"
+        ],
+        "tr": [
+          "tam olarak o kadar",
+          "aynı şekilde"
+        ],
+        "bs": [
+          "isto tako",
+          "jednako"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fast",
+      "t": "fast",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "almost",
+          "nearly"
+        ],
+        "tr": [
+          "neredeyse",
+          "hemen hemen"
+        ],
+        "bs": [
+          "skoro",
+          "gotovo"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gross",
+    "de-v-schnell",
+    "de-v-teuer",
+    "de-v-als-than"
+  ],
+  "sentences": [
+    {
+      "t": "Köln ist nicht so groß wie Berlin.",
+      "translations": {
+        "en": [
+          "Cologne isn't as big as Berlin."
+        ],
+        "tr": [
+          "Köln Berlin kadar büyük değil."
+        ],
+        "bs": [
+          "Köln nije tako velik kao Berlin."
+        ]
+      },
+      "focus": "so groß wie"
+    },
+    {
+      "t": "Mein Sohn ist schon fast so groß wie ich.",
+      "translations": {
+        "en": [
+          "My son is already almost as tall as me."
+        ],
+        "tr": [
+          "Oğlum neredeyse benim kadar uzun oldu."
+        ],
+        "bs": [
+          "Moj sin je već skoro visok kao ja."
+        ]
+      },
+      "focus": "fast"
+    },
+    {
+      "t": "Das Hotel ist genauso teuer wie letztes Jahr.",
+      "translations": {
+        "en": [
+          "The hotel is just as expensive as last year."
+        ],
+        "tr": [
+          "Otel geçen yılki kadar pahalı."
+        ],
+        "bs": [
+          "Hotel je jednako skup kao prošle godine."
+        ]
+      },
+      "focus": "genauso"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-comparative-superlative",
+    "summary": {
+      "en": "so + adjective (base form) + wie: so alt wie, so gut wie. Different → comparative + als: älter als. Don't mix them: not \"so älter wie\", not \"größer wie\".",
+      "tr": "so + sıfat (yalın hâl) + wie: so alt wie, so gut wie. Farklı → karşılaştırma + als: älter als. Karıştırmayın: \"so älter wie\" değil, \"größer wie\" değil.",
+      "bs": "so + pridjev (osnovni oblik) + wie: so alt wie, so gut wie. Različito → komparativ + als: älter als. Ne miješajte: ne \"so älter wie\", ne \"größer wie\"."
+    },
+    "examples": [
+      {
+        "t": "Lena ist so alt wie Tom, aber Amra ist älter als beide.",
+        "translations": {
+          "en": "Lena is as old as Tom, but Amra is older than both.",
+          "tr": "Lena Tom kadar yaşlı ama Amra ikisinden de büyük.",
+          "bs": "Lena je stara kao Tom, ali Amra je starija od oboje."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Der Bus ist nicht so schnell ___ die U-Bahn. Die U-Bahn ist schneller ___ der Bus.",
+      "blanks": [
+        {
+          "answers": [
+            "wie"
+          ],
+          "options": [
+            "wie",
+            "als"
+          ]
+        },
+        {
+          "answers": [
+            "als"
+          ],
+          "options": [
+            "wie",
+            "als"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "The bus isn't as fast as the underground. The underground is faster than the bus.",
+        "tr": "Otobüs metro kadar hızlı değil. Metro otobüsten daha hızlı.",
+        "bs": "Autobus nije tako brz kao podzemna. Podzemna je brža od autobusa."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with \"nicht so … wie\": Hamburg ist größer als Köln. → Köln …",
+        "tr": "\"nicht so … wie\" ile yeniden yazın: Hamburg ist größer als Köln. → Köln …",
+        "bs": "Prepišite s \"nicht so … wie\": Hamburg ist größer als Köln. → Köln …"
+      },
+      "answers": [
+        "Köln ist nicht so groß wie Hamburg."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "options": [
+        "Mein Handy ist genauso alt wie deins.",
+        "Mein Handy ist genauso älter wie deins.",
+        "Mein Handy ist genauso alt als deins."
+      ],
+      "correct": 0
+    }
+  ]
+}

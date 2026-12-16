@@ -1,0 +1,471 @@
+{
+  "id": "bs-a1-c18-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Parts of the body. Note the irregular plurals: oko → oči, uho → uši, ruka → ruke.",
+    "de": "Körperteile. Unregelmäßige Plurale: oko → oči, uho → uši.",
+    "tr": "Vücudun bölümleri. Düzensiz çoğullar: oko → oči, uho → uši."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-tijelo",
+      "t": "tijelo",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "tijela",
+      "translations": {
+        "en": [
+          "body"
+        ],
+        "de": [
+          "der Körper",
+          "Körper"
+        ],
+        "tr": [
+          "vücut",
+          "beden"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-glava",
+      "t": "glava",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "glave",
+      "translations": {
+        "en": [
+          "head"
+        ],
+        "de": [
+          "der Kopf",
+          "Kopf"
+        ],
+        "tr": [
+          "baş",
+          "kafa"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ruka",
+      "t": "ruka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "ruke",
+      "translations": {
+        "en": [
+          "hand",
+          "arm"
+        ],
+        "de": [
+          "die Hand",
+          "Hand",
+          "der Arm",
+          "Arm"
+        ],
+        "tr": [
+          "el",
+          "kol"
+        ]
+      },
+      "notes": {
+        "en": "Ruka covers both hand and arm. Šaka = hand (fist).",
+        "de": "ruka = Hand und Arm.",
+        "tr": "ruka hem el hem kol demektir."
+      }
+    },
+    {
+      "id": "bs-v-noga",
+      "t": "noga",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "noge",
+      "translations": {
+        "en": [
+          "leg",
+          "foot"
+        ],
+        "de": [
+          "das Bein",
+          "Bein",
+          "der Fuß",
+          "Fuß"
+        ],
+        "tr": [
+          "bacak",
+          "ayak"
+        ]
+      },
+      "notes": {
+        "en": "Covers leg and foot; stopalo = foot (sole).",
+        "de": "Bein und Fuß.",
+        "tr": "Bacak ve ayak."
+      }
+    },
+    {
+      "id": "bs-v-ledja",
+      "t": "leđa",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "back"
+        ],
+        "de": [
+          "der Rücken",
+          "Rücken"
+        ],
+        "tr": [
+          "sırt"
+        ]
+      },
+      "notes": {
+        "en": "Plural only: leđa su …",
+        "de": "Nur Plural.",
+        "tr": "Yalnızca çoğul."
+      }
+    },
+    {
+      "id": "bs-v-stomak",
+      "t": "stomak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "stomaci",
+      "translations": {
+        "en": [
+          "stomach",
+          "belly"
+        ],
+        "de": [
+          "der Bauch",
+          "Bauch",
+          "der Magen",
+          "Magen"
+        ],
+        "tr": [
+          "mide",
+          "karın"
+        ]
+      },
+      "notes": {
+        "en": "Also trbuh, želudac.",
+        "de": "Auch trbuh, želudac.",
+        "tr": "trbuh, želudac da denir."
+      }
+    },
+    {
+      "id": "bs-v-grlo",
+      "t": "grlo",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "grla",
+      "translations": {
+        "en": [
+          "throat"
+        ],
+        "de": [
+          "der Hals (innen)",
+          "Hals (innen)"
+        ],
+        "tr": [
+          "boğaz"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-uho",
+      "t": "uho",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "uši",
+      "translations": {
+        "en": [
+          "ear"
+        ],
+        "de": [
+          "das Ohr",
+          "Ohr"
+        ],
+        "tr": [
+          "kulak"
+        ]
+      },
+      "notes": {
+        "en": "Also uvo. Plural uši (feminine).",
+        "de": "Auch uvo. Plural uši.",
+        "tr": "uvo da denir. Çoğul uši."
+      }
+    },
+    {
+      "id": "bs-v-nos",
+      "t": "nos",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "nosovi",
+      "translations": {
+        "en": [
+          "nose"
+        ],
+        "de": [
+          "die Nase",
+          "Nase"
+        ],
+        "tr": [
+          "burun"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-usta",
+      "t": "usta",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "mouth"
+        ],
+        "de": [
+          "der Mund",
+          "Mund"
+        ],
+        "tr": [
+          "ağız"
+        ]
+      },
+      "notes": {
+        "en": "Plural only.",
+        "de": "Nur Plural.",
+        "tr": "Yalnızca çoğul."
+      }
+    },
+    {
+      "id": "bs-v-srce",
+      "t": "srce",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "srca",
+      "translations": {
+        "en": [
+          "heart"
+        ],
+        "de": [
+          "das Herz",
+          "Herz"
+        ],
+        "tr": [
+          "kalp",
+          "yürek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-prst",
+      "t": "prst",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "prsti",
+      "translations": {
+        "en": [
+          "finger",
+          "toe"
+        ],
+        "de": [
+          "der Finger",
+          "Finger",
+          "der Zeh",
+          "Zeh"
+        ],
+        "tr": [
+          "parmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-oko",
+    "bs-v-zub",
+    "bs-v-kosa",
+    "bs-v-brada"
+  ],
+  "sentences": [
+    {
+      "t": "Imam dvije ruke i dvije noge.",
+      "translations": {
+        "en": [
+          "I have two hands and two legs."
+        ],
+        "de": [
+          "Ich habe zwei Hände und zwei Beine."
+        ],
+        "tr": [
+          "İki elim ve iki bacağım var."
+        ]
+      },
+      "focus": "ruke"
+    },
+    {
+      "t": "Ruka mi je hladna.",
+      "translations": {
+        "en": [
+          "My hand is cold."
+        ],
+        "de": [
+          "Meine Hand ist kalt."
+        ],
+        "tr": [
+          "Elim soğuk."
+        ]
+      },
+      "focus": "Ruka"
+    },
+    {
+      "t": "Dijete ima plave oči i male uši.",
+      "translations": {
+        "en": [
+          "The child has blue eyes and small ears."
+        ],
+        "de": [
+          "Das Kind hat blaue Augen und kleine Ohren."
+        ],
+        "tr": [
+          "Çocuğun mavi gözleri ve küçük kulakları var."
+        ]
+      },
+      "focus": "uši"
+    },
+    {
+      "t": "Srce mi brzo kuca.",
+      "translations": {
+        "en": [
+          "My heart is beating fast."
+        ],
+        "de": [
+          "Mein Herz schlägt schnell."
+        ],
+        "tr": [
+          "Kalbim hızlı çarpıyor."
+        ]
+      },
+      "focus": "Srce"
+    },
+    {
+      "t": "Leđa su mi umorna.",
+      "translations": {
+        "en": [
+          "My back is tired."
+        ],
+        "de": [
+          "Mein Rücken ist müde."
+        ],
+        "tr": [
+          "Sırtım yorgun."
+        ]
+      },
+      "focus": "Leđa"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "glava",
+          "right": {
+            "en": "head",
+            "de": "Kopf",
+            "tr": "baş"
+          }
+        },
+        {
+          "left": "ruka",
+          "right": {
+            "en": "hand, arm",
+            "de": "Hand, Arm",
+            "tr": "el, kol"
+          }
+        },
+        {
+          "left": "noga",
+          "right": {
+            "en": "leg, foot",
+            "de": "Bein, Fuß",
+            "tr": "bacak, ayak"
+          }
+        },
+        {
+          "left": "grlo",
+          "right": {
+            "en": "throat",
+            "de": "Hals",
+            "tr": "boğaz"
+          }
+        },
+        {
+          "left": "srce",
+          "right": {
+            "en": "heart",
+            "de": "Herz",
+            "tr": "kalp"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "oko",
+          "right": "oči"
+        },
+        {
+          "left": "uho",
+          "right": "uši"
+        },
+        {
+          "left": "ruka",
+          "right": "ruke"
+        },
+        {
+          "left": "prst",
+          "right": "prsti"
+        }
+      ],
+      "instruction": {
+        "en": "Match singular and plural.",
+        "de": "Ordne Singular und Plural zu.",
+        "tr": "Tekil ve çoğulu eşleştirin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "What is this? 👃",
+        "de": "Was ist das? 👃",
+        "tr": "Bu ne? 👃"
+      },
+      "options": [
+        "nos",
+        "uho",
+        "usta"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "Bosnian for “back” (body):",
+        "de": "Bosnisch für „Rücken“:",
+        "tr": "“Sırt” Boşnakçada:"
+      },
+      "answers": [
+        "leđa"
+      ]
+    }
+  ]
+}

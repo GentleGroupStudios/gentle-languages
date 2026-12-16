@@ -1,0 +1,306 @@
+{
+  "id": "bs-a1-c08-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to descriptions and find the right person.",
+    "de": "Hör dir Beschreibungen an und finde die richtige Person.",
+    "tr": "Tanımları dinleyin ve doğru kişiyi bulun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-djevojka",
+      "t": "djevojka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "djevojke",
+      "translations": {
+        "en": [
+          "girl",
+          "young woman",
+          "girlfriend"
+        ],
+        "de": [
+          "das Mädchen",
+          "Mädchen",
+          "die junge Frau",
+          "junge Frau",
+          "die Freundin",
+          "Freundin"
+        ],
+        "tr": [
+          "kız",
+          "genç kadın",
+          "kız arkadaş"
+        ]
+      },
+      "notes": {
+        "en": "Small girl: djevojčica.",
+        "de": "Kleines Mädchen: djevojčica.",
+        "tr": "Küçük kız: djevojčica."
+      }
+    },
+    {
+      "id": "bs-v-momak",
+      "t": "momak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "momci",
+      "translations": {
+        "en": [
+          "young man",
+          "boyfriend"
+        ],
+        "de": [
+          "der junge Mann",
+          "junge Mann",
+          "der Freund",
+          "Freund"
+        ],
+        "tr": [
+          "delikanlı",
+          "genç adam",
+          "erkek arkadaş"
+        ]
+      },
+      "notes": {
+        "en": "Boy (child): dječak.",
+        "de": "Junge (Kind): dječak.",
+        "tr": "Erkek çocuk: dječak."
+      }
+    },
+    {
+      "id": "bs-v-nositi",
+      "t": "nositi",
+      "pos": "verb",
+      "forms": {
+        "1sg": "nosim",
+        "3pl": "nose",
+        "perfekat-m": "nosio"
+      },
+      "translations": {
+        "en": [
+          "to wear",
+          "to carry"
+        ],
+        "de": [
+          "tragen"
+        ],
+        "tr": [
+          "giymek",
+          "taşımak"
+        ]
+      },
+      "example": {
+        "t": "Nosi naočale.",
+        "translations": {
+          "en": "He wears glasses.",
+          "de": "Er trägt eine Brille.",
+          "tr": "Gözlük takıyor."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-visok",
+    "bs-v-nizak",
+    "bs-v-kosa",
+    "bs-v-oko",
+    "bs-v-brada",
+    "bs-v-naocale",
+    "bs-v-plav",
+    "bs-v-crn",
+    "bs-v-smedj",
+    "bs-v-mlad",
+    "bs-v-star",
+    "bs-v-veseo",
+    "bs-v-ozbiljan",
+    "bs-v-izgledati"
+  ],
+  "sentences": [
+    {
+      "t": "Ko je to? — To je Selma, ona djevojka sa dugom kosom.",
+      "translations": {
+        "en": [
+          "Who is that? — That’s Selma, that girl with long hair.",
+          "Who's that? — That’s Selma, that girl with long hair.",
+          "Who is that? — That's Selma, that girl with long hair.",
+          "Who's that? — That's Selma, that girl with long hair."
+        ],
+        "de": [
+          "Wer ist das? — Das ist Selma, das Mädchen mit den langen Haaren."
+        ],
+        "tr": [
+          "O kim? — O Selma, şu uzun saçlı kız."
+        ]
+      },
+      "focus": "djevojka"
+    },
+    {
+      "t": "Onaj momak nosi naočale.",
+      "translations": {
+        "en": [
+          "That young man wears glasses."
+        ],
+        "de": [
+          "Der junge Mann dort trägt eine Brille."
+        ],
+        "tr": [
+          "Şu genç adam gözlük takıyor."
+        ]
+      },
+      "focus": "nosi"
+    },
+    {
+      "t": "Nije visok, ima smeđe oči i kratku kosu.",
+      "translations": {
+        "en": [
+          "He isn’t tall, he has brown eyes and short hair.",
+          "He isn't tall, he has brown eyes and short hair."
+        ],
+        "de": [
+          "Er ist nicht groß, hat braune Augen und kurze Haare."
+        ],
+        "tr": [
+          "Uzun boylu değil, kahverengi gözleri ve kısa saçları var."
+        ]
+      },
+      "focus": "Nije",
+      "noOrder": true
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Who is the speaker describing?",
+        "de": "Wen beschreibt der Sprecher?",
+        "tr": "Konuşmacı kimi anlatıyor?"
+      },
+      "options": [
+        {
+          "en": "a tall young man with a black beard",
+          "de": "einen großen jungen Mann mit schwarzem Bart",
+          "tr": "siyah sakallı, uzun boylu genç bir adam"
+        },
+        {
+          "en": "a short old man with a white beard",
+          "de": "einen kleinen alten Mann mit weißem Bart",
+          "tr": "beyaz sakallı, kısa boylu yaşlı bir adam"
+        },
+        {
+          "en": "a young woman with glasses",
+          "de": "eine junge Frau mit Brille",
+          "tr": "gözlüklü genç bir kadın"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Moj brat Kenan je visok i mlad. Ima crnu bradu i kratku kosu."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What colour is Amra’s hair?",
+        "de": "Welche Farbe haben Amras Haare?",
+        "tr": "Amra’nın saçı ne renk?"
+      },
+      "options": [
+        {
+          "en": "brown",
+          "de": "braun",
+          "tr": "kahverengi"
+        },
+        {
+          "en": "blond",
+          "de": "blond",
+          "tr": "sarı"
+        },
+        {
+          "en": "black",
+          "de": "schwarz",
+          "tr": "siyah"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Amra nije visoka. Ima dugu smeđu kosu i plave oči. Uvijek je vesela."
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "What is true about the teacher?",
+        "de": "Was stimmt über den Lehrer?",
+        "tr": "Öğretmen hakkında hangisi doğru?"
+      },
+      "options": [
+        {
+          "en": "He is serious but kind.",
+          "de": "Er ist ernst, aber freundlich.",
+          "tr": "Ciddi ama nazik."
+        },
+        {
+          "en": "He is young and lazy.",
+          "de": "Er ist jung und faul.",
+          "tr": "Genç ve tembel."
+        },
+        {
+          "en": "He is shy.",
+          "de": "Er ist schüchtern.",
+          "tr": "Utangaç."
+        }
+      ],
+      "correct": 0,
+      "skill": "listening",
+      "audioText": "Naš profesor je stariji gospodin. Nosi naočale. Ozbiljan je, ali je jako ljubazan."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın."
+      },
+      "answers": [
+        "Ona ima zelene oči.",
+        "Ona ima zelene oči"
+      ],
+      "audioText": "Ona ima zelene oči."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Lejla je ___ i ima ___ kosu.",
+      "translation": {
+        "en": "Lejla is short and has short hair.",
+        "de": "Lejla ist klein und hat kurze Haare.",
+        "tr": "Lejla kısa boylu ve kısa saçlı."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "niska"
+          ],
+          "options": [
+            "niska",
+            "visoka",
+            "mlada"
+          ]
+        },
+        {
+          "answers": [
+            "kratku"
+          ],
+          "options": [
+            "kratku",
+            "dugu",
+            "crnu"
+          ]
+        }
+      ],
+      "audioText": "Lejla je niska i ima kratku kosu."
+    }
+  ]
+}

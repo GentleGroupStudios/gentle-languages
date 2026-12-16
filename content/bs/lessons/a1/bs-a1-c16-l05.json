@@ -1,0 +1,337 @@
+{
+  "id": "bs-a1-c16-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the bus station: buy a ticket and ask about departures.",
+    "de": "Am Busbahnhof: eine Fahrkarte kaufen und nach Abfahrten fragen.",
+    "tr": "Otobüs terminalinde: bilet alın ve kalkışları sorun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-autobuski",
+      "t": "autobuski",
+      "pos": "adjective",
+      "forms": {
+        "f": "autobuska",
+        "n": "autobusko"
+      },
+      "translations": {
+        "en": [
+          "bus (adj.)"
+        ],
+        "de": [
+          "Bus-"
+        ],
+        "tr": [
+          "otobüs (sıfat)"
+        ]
+      },
+      "example": {
+        "t": "autobuska stanica",
+        "translations": {
+          "en": "bus station",
+          "de": "Busbahnhof",
+          "tr": "otobüs terminali"
+        }
+      }
+    },
+    {
+      "id": "bs-v-salter",
+      "t": "šalter",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "šalteri",
+      "translations": {
+        "en": [
+          "counter",
+          "ticket window"
+        ],
+        "de": [
+          "der Schalter",
+          "Schalter"
+        ],
+        "tr": [
+          "gişe"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-trajati",
+      "t": "trajati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "trajem",
+        "3pl": "traju",
+        "perfekat-m": "trajao"
+      },
+      "translations": {
+        "en": [
+          "to last",
+          "to take (time)"
+        ],
+        "de": [
+          "dauern"
+        ],
+        "tr": [
+          "sürmek"
+        ]
+      },
+      "example": {
+        "t": "Koliko traje put?",
+        "translations": {
+          "en": "How long does the journey take?",
+          "de": "Wie lange dauert die Fahrt?",
+          "tr": "Yolculuk ne kadar sürüyor?"
+        }
+      }
+    },
+    {
+      "id": "bs-v-put",
+      "t": "put",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "putevi",
+      "translations": {
+        "en": [
+          "journey",
+          "way",
+          "road",
+          "time (occasion)"
+        ],
+        "de": [
+          "die Reise",
+          "Reise",
+          "der Weg",
+          "Weg",
+          "das Mal",
+          "Mal"
+        ],
+        "tr": [
+          "yol",
+          "yolculuk",
+          "kere"
+        ]
+      },
+      "notes": {
+        "en": "Sretan put! = Have a good trip! Prvi put = the first time.",
+        "de": "Sretan put! = Gute Reise!",
+        "tr": "Sretan put! = İyi yolculuklar!"
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-karta",
+    "bs-v-povratni",
+    "bs-v-polazak",
+    "bs-v-dolazak",
+    "bs-v-peron",
+    "bs-v-polaziti",
+    "bs-v-stizati",
+    "bs-v-moci",
+    "bs-v-morati",
+    "bs-v-kofer"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "At the bus station",
+      "de": "Am Busbahnhof",
+      "tr": "Otobüs terminalinde"
+    },
+    "context": {
+      "en": "Tom wants to go to Mostar and asks at the ticket counter in Sarajevo.",
+      "de": "Tom möchte nach Mostar und fragt am Schalter in Sarajevo.",
+      "tr": "Tom Mostar’a gitmek istiyor ve Saraybosna’da gişede soruyor."
+    },
+    "lines": [
+      {
+        "speaker": "Tom",
+        "t": "Dobar dan. Kad ima autobus za Mostar?",
+        "translations": {
+          "en": "Hello. When is there a bus to Mostar?",
+          "de": "Guten Tag. Wann fährt ein Bus nach Mostar?",
+          "tr": "İyi günler. Mostar’a ne zaman otobüs var?"
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Sljedeći polazi u deset i petnaest, a onda u podne.",
+        "translations": {
+          "en": "The next one leaves at ten fifteen, and then at noon.",
+          "de": "Der nächste fährt um zehn Uhr fünfzehn, dann um zwölf.",
+          "tr": "Bir sonraki onu çeyrek geçe, sonra öğlen kalkıyor."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Koliko traje put?",
+        "translations": {
+          "en": "How long does the journey take?",
+          "de": "Wie lange dauert die Fahrt?",
+          "tr": "Yolculuk ne kadar sürüyor?"
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Otprilike dva i po sata.",
+        "translations": {
+          "en": "About two and a half hours.",
+          "de": "Ungefähr zweieinhalb Stunden.",
+          "tr": "Yaklaşık iki buçuk saat."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobro. Jednu povratnu kartu za deset i petnaest, molim. Mogu li platiti karticom?",
+        "translations": {
+          "en": "OK. One return ticket for ten fifteen, please. Can I pay by card?",
+          "de": "Gut. Eine Rückfahrkarte für zehn Uhr fünfzehn, bitte. Kann ich mit Karte zahlen?",
+          "tr": "Tamam. Onu çeyrek geçeye bir gidiş-dönüş bileti, lütfen. Kartla ödeyebilir miyim?"
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Možete. To je trideset maraka. Za kofer morate platiti još dvije marke.",
+        "translations": {
+          "en": "Yes, you can. That’s thirty marks. For the suitcase you have to pay another two marks.",
+          "de": "Ja. Das macht dreißig Mark. Für den Koffer müssen Sie noch zwei Mark zahlen.",
+          "tr": "Ödeyebilirsiniz. Otuz mark. Bavul için iki mark daha ödemeniz gerekiyor."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Sa kojeg perona polazi?",
+        "translations": {
+          "en": "Which platform does it leave from?",
+          "de": "Von welchem Bahnsteig fährt er ab?",
+          "tr": "Hangi perondan kalkıyor?"
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Sa perona pet. Sretan put!",
+        "translations": {
+          "en": "From platform five. Have a good trip!",
+          "de": "Von Bahnsteig fünf. Gute Reise!",
+          "tr": "Beşinci perondan. İyi yolculuklar!"
+        }
+      }
+    ]
+  },
+  "culturalNote": {
+    "en": "At Bosnian bus stations you often pay a small extra fee for luggage in the hold (prtljag). Keep the luggage ticket!",
+    "de": "An bosnischen Busbahnhöfen zahlt man oft eine kleine Gebühr für Gepäck.",
+    "tr": "Bosna’daki otobüs terminallerinde bagaj için genellikle küçük bir ücret ödenir."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How long is the journey to Mostar?",
+        "de": "Wie lange dauert die Fahrt nach Mostar?",
+        "tr": "Mostar yolculuğu ne kadar sürüyor?"
+      },
+      "options": [
+        {
+          "en": "about 2.5 hours",
+          "de": "etwa 2,5 Stunden",
+          "tr": "yaklaşık 2,5 saat"
+        },
+        {
+          "en": "about 1 hour",
+          "de": "etwa 1 Stunde",
+          "tr": "yaklaşık 1 saat"
+        },
+        {
+          "en": "about 5 hours",
+          "de": "etwa 5 Stunden",
+          "tr": "yaklaşık 5 saat"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much does Tom pay in total?",
+        "de": "Wie viel zahlt Tom insgesamt?",
+        "tr": "Tom toplam ne kadar ödüyor?"
+      },
+      "options": [
+        "32 KM",
+        "30 KM",
+        "2 KM"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which platform?",
+        "de": "Welcher Bahnsteig?",
+        "tr": "Hangi peron?"
+      },
+      "options": [
+        "5",
+        "10",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Buy a train ticket to Konjic.",
+        "de": "Kauf eine Zugfahrkarte nach Konjic.",
+        "tr": "Konjic’e tren bileti alın."
+      },
+      "turns": [
+        {
+          "speaker": "Službenik",
+          "t": "Izvolite?",
+          "translations": {
+            "en": "Can I help you?",
+            "de": "Bitte?",
+            "tr": "Buyurun?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Jednu kartu za Konjic, molim.",
+          "learner": true,
+          "options": [
+            "Jednu kartu za Konjic, molim.",
+            "Jedna karta Konjic sam.",
+            "Kartu u Konjicu, hvala ti."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Službenik",
+          "t": "U jednom smjeru ili povratnu?",
+          "translations": {
+            "en": "One-way or return?",
+            "de": "Einfach oder hin und zurück?",
+            "tr": "Tek yön mü, gidiş-dönüş mü?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Povratnu, molim. Kad polazi voz?",
+          "learner": true,
+          "options": [
+            "Povratnu, molim. Kad polazi voz?",
+            "Povratna sam, molim.",
+            "Ne mogu voz."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

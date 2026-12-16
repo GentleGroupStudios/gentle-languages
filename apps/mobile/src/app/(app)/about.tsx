@@ -1,0 +1,39 @@
+import * as Application from 'expo-application';
+import Constants from 'expo-constants';
+import { router } from 'expo-router';
+import * as Updates from 'expo-updates';
+import { Platform, View } from 'react-native';
+import { useTranslation } from 'react-i18next';
+
+import { Card, ListGroup, ListRow, Logo, Screen, Text } from '@/components/ui';
+import { env } from '@/config/env';
+
+/** App identity, version/build/update info and legal links. */
+export default function About() {
+  const { t } = useTranslation();
+  const version = Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? '—';
+  const build = Application.nativeBuildVersion;
+  const updateId = Platform.OS !== 'web' ? Updates.updateId : null;
+  return (
+    <Screen back title={t('about.title')}>
+      <View style={{ alignItems: 'center', gap: 8, paddingVertical: 16 }}>
+        <Logo size={56} />
+        <Text variant="title">{env.appName}</Text>
+        <Text color="textMuted" align="center">{t('about.tagline')}</Text>
+      </View>
+      <Card padded={false}>
+        <ListRow title={t('about.version')} value={build ? `${version} (${build})` : version} />
+        {updateId ? <ListRow title={t('about.update')} value={updateId.slice(0, 8)} /> : null}
+        <ListRow title={t('about.platform')} value={Platform.OS} />
+        <ListRow title={t('about.server')} value={env.apiUrl.replace(/^https?:\/\//, '')} />
+      </Card>
+      <Text color="textMuted">{t('about.body')}</Text>
+      <ListGroup>
+        <ListRow icon="book" title={t('legal.terms')} onPress={() => router.push('/legal/terms')} />
+        <ListRow icon="shield" title={t('legal.privacy')} onPress={() => router.push('/legal/privacy')} />
+        <ListRow icon="help" title={t('help.title')} onPress={() => router.push('/help')} />
+      </ListGroup>
+      <Text variant="caption" color="textSubtle" align="center">{t('about.copyright', { year: new Date().getFullYear() })}</Text>
+    </Screen>
+  );
+}

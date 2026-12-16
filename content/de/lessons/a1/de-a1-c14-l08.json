@@ -1,0 +1,180 @@
+{
+  "id": "de-a1-c14-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: rooms, furniture, es gibt, and where things are.",
+    "tr": "Tekrar: odalar, mobilyalar, es gibt ve eşyaların yeri.",
+    "bs": "Ponavljanje: sobe, namještaj, es gibt i gdje se stvari nalaze."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-haus",
+    "de-v-wohnung",
+    "de-v-zimmer",
+    "de-v-kueche",
+    "de-v-bad",
+    "de-v-schlafzimmer",
+    "de-v-wohnzimmer",
+    "de-v-balkon",
+    "de-v-garten",
+    "de-v-stock",
+    "de-v-gemuetlich",
+    "de-v-miete",
+    "de-v-muell",
+    "de-v-moebel",
+    "de-v-sofa",
+    "de-v-schrank",
+    "de-v-kuehlschrank",
+    "de-v-liegen",
+    "de-v-stehen",
+    "de-v-wand"
+  ],
+  "sentences": [
+    {
+      "t": "Im Wohnzimmer gibt es ein Sofa und zwei Sessel.",
+      "translations": {
+        "en": [
+          "In the living room there is a sofa and two armchairs."
+        ],
+        "tr": [
+          "Oturma odasında bir kanepe ve iki koltuk var."
+        ],
+        "bs": [
+          "U dnevnoj sobi ima kauč i dvije fotelje."
+        ]
+      },
+      "focus": "gibt es"
+    },
+    {
+      "t": "Die Wohnung ist im zweiten Stock und hat einen Balkon.",
+      "translations": {
+        "en": [
+          "The apartment is on the second floor and has a balcony."
+        ],
+        "tr": [
+          "Daire ikinci katta ve balkonu var."
+        ],
+        "bs": [
+          "Stan je na drugom spratu i ima balkon."
+        ]
+      },
+      "focus": "zweiten Stock"
+    },
+    {
+      "t": "Die Gläser stehen im Schrank.",
+      "translations": {
+        "en": [
+          "The glasses are in the cupboard."
+        ],
+        "tr": [
+          "Bardaklar dolapta."
+        ],
+        "bs": [
+          "Čaše su u ormaru."
+        ]
+      },
+      "focus": "stehen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "In meiner Wohnung gibt es ___ Wohnzimmer und ___ Küche. Im Wohnzimmer ___ ein Sofa. Ein Bild ___ an der Wand.",
+      "blanks": [
+        {
+          "answers": [
+            "ein"
+          ],
+          "options": [
+            "ein",
+            "einen",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "eine"
+          ],
+          "options": [
+            "ein",
+            "einen",
+            "eine"
+          ]
+        },
+        {
+          "answers": [
+            "steht"
+          ],
+          "options": [
+            "steht",
+            "hängt",
+            "liegt"
+          ]
+        },
+        {
+          "answers": [
+            "hängt"
+          ],
+          "options": [
+            "steht",
+            "hängt",
+            "liegt"
+          ]
+        }
+      ],
+      "translation": {
+        "en": "In my apartment there is a living room and a kitchen. In the living room there is a sofa. A picture hangs on the wall.",
+        "tr": "Dairemde bir oturma odası ve bir mutfak var. Oturma odasında bir kanepe duruyor. Duvarda bir resim asılı.",
+        "bs": "U mom stanu ima dnevna soba i kuhinja. U dnevnoj sobi stoji kauč. Na zidu visi slika."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Der Schlüssel liegt auf ___ Schrank.",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Describe your home in 4–6 sentences: rooms, size, furniture, what you like.",
+        "tr": "Evinizi 4–6 cümleyle anlatın: odalar, büyüklük, mobilyalar, neyi sevdiğiniz.",
+        "bs": "Opišite svoj stan/kuću u 4–6 rečenica: sobe, veličina, namještaj, šta vam se sviđa."
+      },
+      "minWords": 25,
+      "maxWords": 80,
+      "modelAnswer": "Ich wohne in einer Wohnung in München. Sie hat zwei Zimmer, eine Küche und ein Bad. Die Wohnung ist im dritten Stock. Es gibt leider keinen Balkon. Im Wohnzimmer steht ein großes Sofa. Die Wohnung ist klein, aber sehr gemütlich.",
+      "checklist": [
+        {
+          "en": "I used es gibt + accusative",
+          "tr": "es gibt + akuzatif kullandım",
+          "bs": "Upotrijebio/la sam es gibt + akuzativ"
+        },
+        {
+          "en": "I used in/auf + dative",
+          "tr": "in/auf + datif kullandım",
+          "bs": "Upotrijebio/la sam in/auf + dativ"
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": "Was gibt es in deinem Zimmer?",
+      "modelAnswer": "In meinem Zimmer gibt es ein Bett, einen Schrank und einen Tisch. An der Wand hängt ein Foto.",
+      "instruction": {
+        "en": "Describe the room you are in now.",
+        "tr": "Şu an bulunduğunuz odayı anlatın.",
+        "bs": "Opišite sobu u kojoj se sada nalazite."
+      }
+    }
+  ]
+}
