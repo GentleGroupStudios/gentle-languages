@@ -222,7 +222,8 @@ the design intent. Grammar ids are canonical; the grammar file is `grammar/{id}.
 2. (done) Curriculum blueprints A2–C1.
 3. (done) Reading/dialogue library.
 4. (done) A2 grammar topics (30).
-5. NEXT: B1+ grammar topics (B1 36, B2 45, C1 61 ids still without files → validator warnings), then B1 lesson sources (`lessons/b1/`, 30 chapters / 300 lessons).
+5. (done) B1 grammar topics: all 32 missing ids authored (97 topic files in total). B1 lessons: DONE (300 lessons, c01–c30), see section 5.
+6. NEXT: native review of B1, then B2 grammar topics (45 ids) and C1 (61 ids).
 
 ### How the content was produced (for resuming)
 Authoring was done with small Node generator scripts (compact tables → JSON) kept outside the repo;
@@ -239,3 +240,11 @@ Vocabulary ids already used can be listed with:
 - Patient information sheets, package inserts and timetables (A2 c15-l05, c16-l03) use genre "professional" for the same reason (no "notice"/"instructions" value).
 - Reading questions only allow true_false / mc_comprehension / main_idea / specific_information / contextual_vocabulary (not match_headings); heading matching is therefore done as a separate `match_headings` exercise (e.g. A2 c21-l02).
 - Vocab ids are one-per-surface-form across the whole course, so homographs collide. The generator keeps the first meaning and moves later ones to reviewVocabulary. Handled explicitly with suffixed ids where the meaning differs: `de-v-arm-poor` (adj.) vs `de-v-arm` (body part), `de-v-als-when` vs `de-v-als-than`, `de-v-gegen-medicine`, `de-v-von-possession`, `de-v-wie-spelling`, `de-v-dann-condition`, `de-v-also-consequence`. Known remaining overlaps where a later sense only appears as review: `de-v-husten` (A1 noun; A2 c15 verb use), `de-v-umzug` (A2 c09 "move house"; c21 "parade" sense explained in sentences only). A schema-level sense/homograph field would help.
+
+## 5. B1 (lessons done, draft)
+
+Generator scripts live in `content/de/_src/` (plain Node): `h.js` (compact helpers; translation strings are "en // tr // bs", alternatives with |), `build.js` (`node build.js grammar` rebuilds grammar from `g/*.js`; `node build.js c03` rebuilds lessons of chapter 3 from `c03.js`). The build moves vocab ids that already exist earlier in the course into reviewVocabulary, drops unknown review ids, and refuses Cyrillic. JSON stays the source of truth for review edits — but if you edit JSON by hand, do not re-run the build for that chapter (or port the edit into the cNN.js file).
+
+B1 conventions: lesson readings carry a glossary (not a full parallel translation) and German comprehension questions; dialogues carry full en/tr/bs translations. Exercise instructions/questions are partly German at B1 (Text = target language), tasks of open exercises are always localized and have a model answer + checklist.
+
+Chapters done: c01–c30 (300 lessons) — B1 complete

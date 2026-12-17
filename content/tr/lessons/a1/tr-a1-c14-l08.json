@@ -1,0 +1,230 @@
+{
+  "id": "tr-a1-c14-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: telling the time, at what time, appointments, opening hours.",
+    "de": "Wiederholung: Uhrzeit, um wie viel Uhr, Termine, Öffnungszeiten.",
+    "bs": "Ponavljanje: koliko je sati, u koliko sati, termini, radno vrijeme."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-yarim-saat",
+      "t": "yarım saat",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "half an hour"
+        ],
+        "de": [
+          "eine halbe Stunde"
+        ],
+        "bs": [
+          "pola sata"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-saat",
+    "tr-v-dakika",
+    "tr-v-bucuk",
+    "tr-v-ceyrek",
+    "tr-v-tam",
+    "tr-v-gece-past",
+    "tr-v-kala",
+    "tr-v-gece",
+    "tr-v-saat-kacta",
+    "tr-v-bitmek",
+    "tr-v-randevu",
+    "tr-v-musait",
+    "tr-v-uygun",
+    "tr-v-acik",
+    "tr-v-kapali",
+    "tr-v-kalkmak",
+    "tr-v-varmak",
+    "tr-v-tren",
+    "tr-v-erken",
+    "tr-v-gec",
+    "tr-v-once",
+    "tr-v-sabah",
+    "tr-v-aksam",
+    "tr-v-zaman",
+    "tr-v-gec-kalmak"
+  ],
+  "sentences": [
+    {
+      "t": "Yarım saat sonra geliyorum.",
+      "translations": {
+        "en": [
+          "I'll come in half an hour."
+        ],
+        "de": [
+          "Ich komme in einer halben Stunde."
+        ],
+        "bs": [
+          "Dolazim za pola sata."
+        ]
+      },
+      "focus": "Yarım saat"
+    },
+    {
+      "t": "Ders bir buçuk saat.",
+      "translations": {
+        "en": [
+          "The lesson is an hour and a half."
+        ],
+        "de": [
+          "Der Unterricht dauert anderthalb Stunden."
+        ],
+        "bs": [
+          "Čas traje sat i po."
+        ]
+      },
+      "focus": "bir buçuk saat"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "8:15",
+          "right": "sekizi çeyrek geçiyor"
+        },
+        {
+          "left": "8:45",
+          "right": "dokuza çeyrek var"
+        },
+        {
+          "left": "8:30",
+          "right": "sekiz buçuk"
+        },
+        {
+          "left": "8:05",
+          "right": "sekizi beş geçiyor"
+        },
+        {
+          "left": "8:55",
+          "right": "dokuza beş var"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "bs": "Spoji."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence means \"The shop opens at 9:30\"?",
+        "de": "Welcher Satz heißt „Der Laden öffnet um 9:30“?",
+        "bs": "Koja rečenica znači „Radnja se otvara u 9:30“?"
+      },
+      "options": [
+        "Dükkân dokuz buçukta açılıyor.",
+        "Dükkân dokuz buçuk açılıyor.",
+        "Dükkân dokuzu buçuk geçiyor."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Saat yedi___ kalkıyorum. Sekizi çeyrek ___ evden çıkıyorum. Dokuza on ___ ofisteyim.",
+      "blanks": [
+        {
+          "answers": [
+            "de"
+          ],
+          "options": [
+            "de",
+            "yi",
+            "ye"
+          ]
+        },
+        {
+          "answers": [
+            "geçe"
+          ],
+          "options": [
+            "geçe",
+            "geçiyor",
+            "var"
+          ]
+        },
+        {
+          "answers": [
+            "kala"
+          ],
+          "options": [
+            "kala",
+            "var",
+            "geçe"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: What time does the bank close?",
+        "de": "Übersetze: Um wie viel Uhr schließt die Bank?",
+        "bs": "Prevedi: U koliko sati se zatvara banka?"
+      },
+      "answers": [
+        "Banka saat kaçta kapanıyor?",
+        "Banka kaçta kapanıyor?"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What time is the appointment?",
+        "de": "Um wie viel Uhr ist der Termin?",
+        "bs": "U koliko je sati termin?"
+      },
+      "options": [
+        "10:40",
+        "11:20",
+        "10:20"
+      ],
+      "correct": 0,
+      "audioText": "Randevunuz yarın saat on bire yirmi kala."
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a message to cancel an appointment and suggest a new time.",
+        "de": "Schreib eine Nachricht, sag einen Termin ab und schlag eine neue Zeit vor.",
+        "bs": "Napiši poruku, otkaži termin i predloži novo vrijeme."
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Merhaba Deniz Hanım, maalesef yarın saat ikide müsait değilim. Randevumu değiştirmek istiyorum. Cuma günü saat on buçuk uygun mu? Teşekkürler, Amra",
+      "checklist": [
+        {
+          "en": "polite greeting",
+          "de": "höfliche Anrede",
+          "bs": "pristojan pozdrav"
+        },
+        {
+          "en": "new day and time",
+          "de": "neuer Tag und Uhrzeit",
+          "bs": "novi dan i vrijeme"
+        }
+      ]
+    }
+  ]
+}

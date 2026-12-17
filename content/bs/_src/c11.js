@@ -30,7 +30,7 @@ module.exports = {
     x: [
       O('sentence_ordering', 'Put the days in order. // Bring die Tage in die richtige Reihenfolge. // Günleri sıraya koyun.', 'ponedjeljak || utorak || srijeda || četvrtak || petak'),
       M('word_matching', [['srijeda', 'Wednesday // Mittwoch // çarşamba'], ['četvrtak', 'Thursday // Donnerstag // perşembe'], ['subota', 'Saturday // Samstag // cumartesi'], ['nedjelja', 'Sunday // Sonntag // pazar']]),
-      C('mc_comprehension', 'Danas je srijeda. Koji je dan sutra? // (Today is Wednesday. What day is tomorrow?) // (Heute ist Mittwoch. Welcher Tag ist morgen?)', ['četvrtak', 'utorak', 'petak'], 0),
+      C('mc_comprehension', 'Danas je srijeda. Koji je dan sutra? (Today is Wednesday. What day is tomorrow?) // Danas je srijeda. Koji je dan sutra? (Heute ist Mittwoch. Welcher Tag ist morgen?) // Danas je srijeda. Koji je dan sutra? (Bugün çarşamba. Yarın hangi gün?)', ['četvrtak', 'utorak', 'petak'], 0),
       I('listen_type', 'Write the day you hear. // Schreib den Tag, den du hörst. // Duyduğunuz günü yazın.', 'utorak', { a: 'utorak' }),
       C('true_false', 'Days of the week are written with a capital letter in Bosnian. // Wochentage werden großgeschrieben. // Günler büyük harfle yazılır.', ['true // richtig // doğru', 'false // falsch // yanlış'], 1),
     ],
@@ -150,7 +150,7 @@ module.exports = {
     x: [
       C('dialogue_comprehension', 'When is Anna’s birthday? // Wann hat Anna Geburtstag? // Anna’nın doğum günü ne zaman?', ['28 March // 28. März // 28 mart', '14 June // 14. Juni // 14 haziran', 'next Saturday // nächsten Samstag // gelecek cumartesi'], 0),
       C('dialogue_comprehension', 'Where is Selma’s party? // Wo ist Selmas Feier? // Selma’nın kutlaması nerede?', ['at her home // bei ihr zu Hause // evinde', 'in a café // in einem Café // kafede', 'in Mostar // in Mostar // Mostar’da'], 0),
-      C('appropriate_response', 'Danas mi je rođendan! // (Today is my birthday!) // (Heute ist mein Geburtstag!)', ['Sretan rođendan!', 'Dobar tek!', 'Laku noć!'], 0),
+      C('appropriate_response', 'Danas mi je rođendan! (Today is my birthday!) // Danas mi je rođendan! (Heute ist mein Geburtstag!) // Danas mi je rođendan! (Bugün benim doğum günüm!)', ['Sretan rođendan!', 'Dobar tek!', 'Laku noć!'], 0),
       R('guided_conversation', 'A new friend asks about your birthday. // Eine neue Freundin fragt nach deinem Geburtstag. // Yeni bir arkadaş doğum gününüzü soruyor.', [
         ['Lejla', 'Kad ti je rođendan?', 'When is your birthday? // Wann hast du Geburtstag? // Doğum günün ne zaman?'],
         ['Ti', 'Rođendan mi je …', true],

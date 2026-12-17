@@ -1,0 +1,231 @@
+{
+  "id": "de-b1-c14-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Sleep, stress and relaxation.",
+    "tr": "Uyku, stres ve rahatlama.",
+    "bs": "San, stres i opuštanje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-schlafstoerung",
+      "t": "Schlafstörung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Schlafstörungen",
+      "translations": {
+        "en": [
+          "sleep disorder"
+        ],
+        "tr": [
+          "uyku bozukluğu"
+        ],
+        "bs": [
+          "poremećaj spavanja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-durchschlafen",
+      "t": "durchschlafen",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to sleep through the night"
+        ],
+        "tr": [
+          "deliksiz uyumak"
+        ],
+        "bs": [
+          "prespavati noć bez buđenja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-entspannung",
+      "t": "Entspannung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "relaxation"
+        ],
+        "tr": [
+          "rahatlama"
+        ],
+        "bs": [
+          "opuštanje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-atemuebung",
+      "t": "Atemübung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Atemübungen",
+      "translations": {
+        "en": [
+          "breathing exercise"
+        ],
+        "tr": [
+          "nefes egzersizi"
+        ],
+        "bs": [
+          "vježba disanja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ausgeschlafen",
+      "t": "ausgeschlafen",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "well-rested"
+        ],
+        "tr": [
+          "iyi uyumuş, dinç"
+        ],
+        "bs": [
+          "naspavan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-einschlafen",
+    "de-v-sich-entspannen",
+    "de-v-stress",
+    "de-v-muede",
+    "de-v-erschoepft"
+  ],
+  "sentences": [
+    {
+      "t": "Seit Wochen kann ich nachts nicht durchschlafen.",
+      "translations": {
+        "en": [
+          "For weeks I haven't been able to sleep through the night."
+        ],
+        "tr": [
+          "Haftalardır geceleri deliksiz uyuyamıyorum."
+        ],
+        "bs": [
+          "Sedmicama ne mogu prespavati noć."
+        ]
+      },
+      "focus": "durchschlafen"
+    },
+    {
+      "t": "Eine kurze Atemübung hilft mir, mich zu entspannen.",
+      "translations": {
+        "en": [
+          "A short breathing exercise helps me relax."
+        ],
+        "tr": [
+          "Kısa bir nefes egzersizi rahatlamama yardım ediyor."
+        ],
+        "bs": [
+          "Kratka vježba disanja mi pomaže da se opustim."
+        ]
+      },
+      "focus": "Atemübung"
+    },
+    {
+      "t": "Heute bin ich endlich mal ausgeschlafen.",
+      "translations": {
+        "en": [
+          "Today I'm finally well-rested for once."
+        ],
+        "tr": [
+          "Bugün nihayet dinlenmiş uyandım."
+        ],
+        "bs": [
+          "Danas sam napokon naspavan."
+        ]
+      },
+      "focus": "ausgeschlafen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "einschlafen",
+          "right": {
+            "en": "to fall asleep",
+            "tr": "uykuya dalmak",
+            "bs": "zaspati"
+          }
+        },
+        {
+          "left": "ausgeschlafen",
+          "right": {
+            "en": "well-rested",
+            "tr": "dinç",
+            "bs": "naspavan"
+          }
+        },
+        {
+          "left": "die Entspannung",
+          "right": {
+            "en": "relaxation",
+            "tr": "rahatlama",
+            "bs": "opuštanje"
+          }
+        },
+        {
+          "left": "die Schlafstörung",
+          "right": {
+            "en": "sleep disorder",
+            "tr": "uyku bozukluğu",
+            "bs": "poremećaj spavanja"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "hilft beim Schlafen",
+          "items": [
+            "ein warmes Bad",
+            "ein ruhiger Spaziergang",
+            "eine kurze Atemübung"
+          ]
+        },
+        {
+          "label": "stört den Schlaf",
+          "items": [
+            "starker Kaffee am Abend",
+            "ein helles Handy im Bett",
+            "ein schweres Essen spät"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Wenn ich Stress habe, kann ich abends nicht ___.",
+      "blanks": [
+        {
+          "answers": [
+            "einschlafen"
+          ],
+          "options": [
+            "einschlafen",
+            "ausgeschlafen",
+            "entspannen"
+          ]
+        }
+      ]
+    }
+  ]
+}

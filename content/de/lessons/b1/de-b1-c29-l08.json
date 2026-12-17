@@ -1,0 +1,99 @@
+{
+  "id": "de-b1-c29-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "My recommendation.",
+    "tr": "Benim önerim.",
+    "bs": "Moja preporuka."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-das-musst-du-unbedingt-sehen",
+      "t": "Das musst du unbedingt sehen!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "You absolutely have to see that!"
+        ],
+        "tr": [
+          "Bunu mutlaka izlemelisin!"
+        ],
+        "bs": [
+          "To obavezno moraš pogledati!"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-empfehlen",
+    "de-v-spannend",
+    "de-v-langweilig",
+    "de-v-film",
+    "de-v-serie"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Recommend a film, series or book in 1–2 minutes: what it is about, who plays/wrote it, what is best about it, who it is for. Use comparatives and superlatives.",
+        "tr": "1–2 dakikada bir film, dizi veya kitap önerin: ne hakkında, kim oynuyor/yazdı, en iyi yanı ne, kimler için. Karşılaştırma ve üstünlük kullanın.",
+        "bs": "Za 1–2 minute preporučite film, seriju ili knjigu: o čemu je, ko glumi/ko je napisao, šta je najbolje, za koga je. Koristite komparativ i superlativ."
+      },
+      "modelAnswer": "Ich möchte euch heute die Serie „Dark\" empfehlen. Das ist eine deutsche Science-Fiction-Serie über ein kleines Dorf, in dem Kinder verschwinden. Die Handlung ist eine der kompliziertesten, die ich kenne – es gibt Zeitreisen und vier verschiedene Zeitebenen. Aber genau das macht sie so spannend. Die Schauspieler sind großartig, und die Musik ist sehr düster. Für Leute, die leichtere Unterhaltung suchen, ist die Serie nichts. Aber wer gern nachdenkt, wird sie lieben. Mein Tipp: Schaut sie auf Deutsch mit Untertiteln – und macht euch Notizen!"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A friend asks you for a series tip.",
+        "tr": "Bir arkadaşınız dizi önerisi istiyor.",
+        "bs": "Prijatelj vas pita za preporuku serije."
+      },
+      "turns": [
+        {
+          "speaker": "Freundin",
+          "t": "Ich suche eine neue Serie. Hast du einen Tipp?",
+          "translations": {
+            "en": "I'm looking for a new series. Do you have a tip?",
+            "tr": "Yeni bir dizi arıyorum. Önerin var mı?",
+            "bs": "Tražim novu seriju. Imaš li preporuku?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ja! Das musst du unbedingt sehen: eine Krimiserie aus Wien, die beste, die ich kenne.",
+          "learner": true,
+          "options": [
+            "Ja! Das musst du unbedingt sehen: eine Krimiserie aus Wien, die beste, die ich kenne.",
+            "Ja, Serie.",
+            "Ich sehe nie fern, tschüss."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Freundin",
+          "t": "Ist sie nicht zu brutal? Ich mag lieber etwas Leichteres.",
+          "translations": {
+            "en": "Isn't it too brutal? I prefer something lighter.",
+            "tr": "Çok vahşi değil mi? Daha hafif bir şey tercih ederim.",
+            "bs": "Nije li previše brutalna? Više volim nešto lakše."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Nein, sie ist eher lustig. Aber wenn du eine ruhigere Serie willst, empfehle ich dir eine Komödie.",
+          "learner": true,
+          "options": [
+            "Nein, sie ist eher lustig. Aber wenn du eine ruhigere Serie willst, empfehle ich dir eine Komödie.",
+            "Ja, sehr brutal, das ist gut.",
+            "Leichter ist schlechter."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

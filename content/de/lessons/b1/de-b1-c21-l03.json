@@ -1,0 +1,217 @@
+{
+  "id": "de-b1-c21-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Calling the IT hotline.",
+    "tr": "BT destek hattını aramak.",
+    "bs": "Pozivanje IT podrške."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-fernwartung",
+      "t": "Fernwartung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "remote maintenance"
+        ],
+        "tr": [
+          "uzaktan bakım"
+        ],
+        "bs": [
+          "daljinsko održavanje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-langsam",
+    "de-v-fehlermeldung",
+    "de-v-abstuerzen",
+    "de-v-update",
+    "de-v-hotline"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Bei der IT-Hotline",
+      "tr": "BT destek hattında",
+      "bs": "Na IT podršci"
+    },
+    "context": {
+      "en": "Sabina from accounting calls the company IT support.",
+      "tr": "Muhasebeden Sabina şirketin BT destek hattını arıyor.",
+      "bs": "Sabina iz računovodstva zove IT podršku firme."
+    },
+    "lines": [
+      {
+        "speaker": "IT-Support",
+        "t": "IT-Support, Lukas Brandt. Was kann ich für Sie tun?",
+        "translations": {
+          "en": "IT support, Lukas Brandt. What can I do for you?",
+          "tr": "BT destek, Lukas Brandt. Sizin için ne yapabilirim?",
+          "bs": "IT podrška, Lukas Brandt. Šta mogu učiniti za vas?"
+        }
+      },
+      {
+        "speaker": "Sabina",
+        "t": "Hallo, hier ist Sabina Hadžić aus der Buchhaltung. Ich habe ein Problem mit meinem Laptop. Seit ich gestern das Update installiert habe, stürzt das Buchhaltungsprogramm ständig ab.",
+        "translations": {
+          "en": "Hello, this is Sabina Hadžić from accounting. I have a problem with my laptop. Since I installed the update yesterday, the accounting program keeps crashing.",
+          "tr": "Merhaba, muhasebeden Sabina Hadžić. Dizüstü bilgisayarımla ilgili bir sorunum var. Dün güncellemeyi yüklediğimden beri muhasebe programı sürekli çöküyor.",
+          "bs": "Zdravo, ovdje Sabina Hadžić iz računovodstva. Imam problem s laptopom. Otkako sam juče instalirala ažuriranje, računovodstveni program se stalno ruši."
+        }
+      },
+      {
+        "speaker": "IT-Support",
+        "t": "Okay. Wann genau stürzt es ab?",
+        "translations": {
+          "en": "Okay. When exactly does it crash?",
+          "tr": "Tamam. Tam olarak ne zaman çöküyor?",
+          "bs": "U redu. Kada se tačno ruši?"
+        }
+      },
+      {
+        "speaker": "Sabina",
+        "t": "Immer, sobald ich eine Rechnung drucken will. Dann kommt eine Fehlermeldung: „Fehler 0x80\" oder so ähnlich.",
+        "translations": {
+          "en": "Always as soon as I want to print an invoice. Then there's an error message: \"Error 0x80\" or something like that.",
+          "tr": "Her zaman bir fatura yazdırmak istediğim anda. Sonra bir hata mesajı çıkıyor: \"Fehler 0x80\" ya da buna benzer bir şey.",
+          "bs": "Uvijek čim želim odštampati fakturu. Onda izađe poruka o grešci: \"Fehler 0x80\" ili tako nešto."
+        }
+      },
+      {
+        "speaker": "IT-Support",
+        "t": "Haben Sie den Laptop neu gestartet, nachdem das Update fertig war?",
+        "translations": {
+          "en": "Did you restart the laptop after the update had finished?",
+          "tr": "Güncelleme bittikten sonra bilgisayarı yeniden başlattınız mı?",
+          "bs": "Jeste li ponovo pokrenuli laptop nakon što je ažuriranje završeno?"
+        }
+      },
+      {
+        "speaker": "Sabina",
+        "t": "Hm … nein, ich glaube nicht. Ich habe ihn einfach zugeklappt.",
+        "translations": {
+          "en": "Hm … no, I don't think so. I just closed the lid.",
+          "tr": "Hm… hayır, sanmıyorum. Sadece kapağını kapattım.",
+          "bs": "Hm … ne, mislim da nisam. Samo sam ga zatvorila."
+        }
+      },
+      {
+        "speaker": "IT-Support",
+        "t": "Dann machen wir das jetzt zuerst. Bevor Sie neu starten, speichern Sie bitte alle offenen Dateien. Wenn es danach immer noch nicht geht, verbinde ich mich per Fernwartung mit Ihrem Laptop.",
+        "translations": {
+          "en": "Then let's do that first. Before you restart, please save all open files. If it still doesn't work after that, I'll connect to your laptop by remote maintenance.",
+          "tr": "O zaman önce bunu yapalım. Yeniden başlatmadan önce lütfen açık dosyaları kaydedin. Sonrasında hâlâ çalışmazsa bilgisayarınıza uzaktan bağlanırım.",
+          "bs": "Onda to prvo uradimo. Prije nego što ponovo pokrenete, molim vas sačuvajte sve otvorene datoteke. Ako ni poslije ne bude radilo, povezat ću se na vaš laptop daljinski."
+        }
+      },
+      {
+        "speaker": "Sabina",
+        "t": "Alles klar. Ich rufe zurück, sobald der Laptop wieder an ist.",
+        "translations": {
+          "en": "All right. I'll call back as soon as the laptop is on again.",
+          "tr": "Tamam. Bilgisayar tekrar açılır açılmaz geri ararım.",
+          "bs": "U redu. Nazvat ću čim se laptop ponovo uključi."
+        }
+      }
+    ]
+  },
+  "grammarNote": {
+    "topicId": "de-g-temporal-clauses",
+    "summary": {
+      "en": "When explaining a problem, temporal clauses help to tell the order: Nachdem ich … hatte, … / Seit ich …, … / Sobald ich …, …",
+      "tr": "Bir sorunu anlatırken zaman cümleleri sırayı anlatmaya yardım eder: Nachdem ich … hatte, … / Seit ich …, … / Sobald ich …, …",
+      "bs": "Pri objašnjavanju problema vremenske rečenice pomažu da se ispriča redoslijed: Nachdem ich … hatte, … / Seit ich …, … / Sobald ich …, …"
+    },
+    "examples": [
+      {
+        "t": "Seit ich das neue Programm habe, ist der Computer sehr langsam.",
+        "translations": {
+          "en": "Since I've had the new program the computer has been very slow.",
+          "tr": "Yeni program olduğundan beri bilgisayar çok yavaş.",
+          "bs": "Otkako imam novi program, računar je jako spor."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Wann stürzt das Programm ab?",
+      "options": [
+        "sobald Sabina eine Rechnung drucken will",
+        "jeden Morgen um neun",
+        "wenn Sabina E-Mails schreibt"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Was hat Sabina nach dem Update nicht gemacht?",
+      "options": [
+        "den Laptop neu gestartet",
+        "die Dateien gespeichert",
+        "die Hotline angerufen"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Explain a computer problem to IT support.",
+        "tr": "BT desteğine bir bilgisayar sorununu anlatın.",
+        "bs": "Objasnite IT podršci problem s računarom."
+      },
+      "turns": [
+        {
+          "speaker": "IT-Support",
+          "t": "Was ist das Problem?",
+          "translations": {
+            "en": "What's the problem?",
+            "tr": "Sorun ne?",
+            "bs": "U čemu je problem?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Seit ich das neue Programm installiert habe, ist mein Computer sehr langsam.",
+          "learner": true,
+          "options": [
+            "Seit ich das neue Programm installiert habe, ist mein Computer sehr langsam.",
+            "Computer langsam seit Programm.",
+            "Keine Ahnung, er geht einfach nicht."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "IT-Support",
+          "t": "Was haben Sie schon versucht?",
+          "translations": {
+            "en": "What have you already tried?",
+            "tr": "Neyi denediniz?",
+            "bs": "Šta ste već pokušali?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Nachdem ich ihn neu gestartet hatte, war es kurz besser, aber jetzt ist er wieder langsam.",
+          "learner": true,
+          "options": [
+            "Nachdem ich ihn neu gestartet hatte, war es kurz besser, aber jetzt ist er wieder langsam.",
+            "Ich habe neu gestartet gehabt.",
+            "Nichts. Sie sind doch der Experte."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

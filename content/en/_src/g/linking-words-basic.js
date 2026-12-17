@@ -1,0 +1,33 @@
+// Grammar topic: en-g-linking-words-basic (A2). Strings: title "en // de // tr // bs", others "de // tr // bs".
+'use strict';
+const { C, Z, I } = require('../h');
+
+module.exports = {
+  id: 'en-g-linking-words-basic',
+  title: 'Linking words: and, but, or, so, because // Bindewörter: and, but, or, so, because // Bağlaçlar: and, but, or, so, because // Veznici: and, but, or, so, because',
+  exp: {
+    de: "| Wort | Bedeutung | Beispiel |\n|---|---|---|\n| **and** | und (Zusatz) | *She's tall **and** she has red hair.* |\n| **but** | aber (Gegensatz) | *He's shy, **but** he's friendly.* |\n| **or** | oder (Alternative) | *Tea **or** coffee?* |\n| **so** | also, deshalb (Folge) | *It was late, **so** we took a taxi.* |\n| **because** | weil (Grund) | *We took a taxi **because** it was late.* |\n\n**Wortstellung:** Anders als bei *weil* bleibt die normale Wortstellung (Subjekt + Verb): *because **he is** tired* – nicht *because he tired is*.\n\n**Komma:** meist vor *but* und *so*; vor *because* normalerweise kein Komma. Steht *Because* am Satzanfang, braucht der Satz einen Hauptsatz: *Because it was late, we took a taxi.*\n\n- *so* und *because* nicht zusammen benutzen: ~~Because it rained, so we stayed home.~~\n- *also* ist ein falscher Freund: *also* = auch, nicht 'also'. 'Also' auf Deutsch = *so*.\n- Gleiches Subjekt kann wegfallen: *She sings **and** (she) plays the guitar.*",
+    tr: "| Kelime | Anlamı | Örnek |\n|---|---|---|\n| **and** | ve (ekleme) | *She's tall **and** she has red hair.* |\n| **but** | ama, fakat (zıtlık) | *He's shy, **but** he's friendly.* |\n| **or** | veya, ya da (seçenek) | *Tea **or** coffee?* |\n| **so** | bu yüzden (sonuç) | *It was late, **so** we took a taxi.* |\n| **because** | çünkü, -dığı için (sebep) | *We took a taxi **because** it was late.* |\n\n**Sözcük sırası:** Türkçede sebep cümlesi fiilden önce gelir (*geç olduğu için taksiye bindik*). İngilizcede *because* cümlesi genellikle sonda gelir ve içinde normal sıra vardır: *because **it was** late*.\n\n**Virgül:** *but* ve *so*'dan önce genelde virgül; *because*'dan önce genelde virgül yok. *Because* cümle başındaysa: *Because it was late, we took a taxi.*\n\n- *so* ve *because* birlikte kullanılmaz: ~~Because it rained, so we stayed home.~~\n- Aynı özne tekrar edilmeyebilir: *She sings **and** (she) plays the guitar.*\n- *Ama* ve *fakat*'ın ikisi de *but*'tır.",
+    bs: "| Riječ | Značenje | Primjer |\n|---|---|---|\n| **and** | i, a (dodatak) | *She's tall **and** she has red hair.* |\n| **but** | ali (suprotnost) | *He's shy, **but** he's friendly.* |\n| **or** | ili (izbor) | *Tea **or** coffee?* |\n| **so** | pa, zato (posljedica) | *It was late, **so** we took a taxi.* |\n| **because** | jer, zato što (razlog) | *We took a taxi **because** it was late.* |\n\n**Red riječi:** Poslije *because* ide normalan red: subjekat + glagol: *because **it was** late*.\n\n**Zarez:** obično ispred *but* i *so*; ispred *because* obično ne ide. Ako *Because* stoji na početku, rečenica treba glavnu rečenicu: *Because it was late, we took a taxi.*\n\n- *so* i *because* ne koriste se zajedno: ~~Because it rained, so we stayed home.~~\n- Isti subjekat se može izostaviti: *She sings **and** (she) plays the guitar.*\n- Bosanski 'a' (suprotnost, ali blaga) često je *and* ili *but*: *I'm tired, and he's fresh* / *I'm tired, but he isn't.*",
+  },
+  rules: [
+    ['Zusatz und Gegensatz: and, but // Ekleme ve zıtlık: and, but // Dodatak i suprotnost: and, but', 'and fügt hinzu, but zeigt einen Gegensatz. // and ekler, but zıtlık gösterir. // and dodaje, but pokazuje suprotnost.',
+      [["It's cheap and it's near the station, but it's very small.", 'Es ist billig und liegt nahe am Bahnhof, aber es ist sehr klein. // Ucuz ve istasyona yakın ama çok küçük. // Jeftino je i blizu stanice, ali je jako malo.']]],
+    ['Alternative: or // Seçenek: or // Izbor: or', 'In Fragen und Angeboten; in verneinten Sätzen statt and. // Sorularda ve tekliflerde; olumsuz cümlelerde and yerine. // U pitanjima i ponudama; u odričnim rečenicama umjesto and.',
+      [["I don't eat meat or fish.", 'Ich esse weder Fleisch noch Fisch. // Et de balık da yemem. // Ne jedem ni meso ni ribu.']]],
+    ['Grund und Folge: because, so // Sebep ve sonuç: because, so // Razlog i posljedica: because, so', 'because + Grund; so + Folge. Normale Wortstellung danach. // because + sebep; so + sonuç. Sonrasında normal sıra. // because + razlog; so + posljedica. Poslije normalan red riječi.',
+      [["I'm hungry because I didn't have breakfast.", 'Ich habe Hunger, weil ich nicht gefrühstückt habe. // Kahvaltı yapmadığım için açım. // Gladan sam jer nisam doručkovao.'], ["I didn't have breakfast, so I'm hungry.", 'Ich habe nicht gefrühstückt, deshalb habe ich Hunger. // Kahvaltı yapmadım, bu yüzden açım. // Nisam doručkovao, pa sam gladan.']]],
+  ],
+  mist: [
+    ['I stayed home because I sick was.', 'I stayed home because I was sick.', 'Nach because: Subjekt + Verb (nicht Verb am Ende). // because\'dan sonra: özne + fiil (fiil sonda değil). // Poslije because: subjekat + glagol (glagol ne ide na kraj).'],
+    ['Because it was cold, so we stayed inside.', 'Because it was cold, we stayed inside. / It was cold, so we stayed inside.', 'because ODER so – nicht beides. // because YA DA so – ikisi birden değil. // because ILI so – ne oboje.'],
+    ["I don't like tea and coffee.", "I don't like tea or coffee.", 'In verneinten Sätzen: or. // Olumsuz cümlede: or. // U odričnoj rečenici: or.'],
+    ['I like also pizza.', 'I also like pizza.', "also = auch (steht vor dem Hauptverb); deutsches 'also' = so. // also = de/da (ana fiilden önce). // also = također (ispred glavnog glagola)."],
+  ],
+  x: [
+    Z('fill_blank', "It was raining, ___ I took an umbrella.", [['so', ['so', 'because', 'but']]], 'Es regnete, also habe ich einen Regenschirm mitgenommen. // Yağmur yağıyordu, bu yüzden şemsiye aldım. // Padala je kiša, pa sam uzeo kišobran.'),
+    C('correct_sentence_selection', 'Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ["She's tired because she worked all night.", "She's tired because she all night worked.", "Because she worked all night, so she's tired.", "She's tired so she worked all night."], 0),
+    I('sentence_transformation', "Schreib mit 'so' um: We stayed at home because it was cold. // 'so' ile yeniden yazın: We stayed at home because it was cold. // Prepišite sa 'so': We stayed at home because it was cold.", ['It was cold, so we stayed at home.', 'It was cold so we stayed at home.', 'It was cold, so we stayed home.']),
+  ],
+  rel: ['en-g-basic-word-order', 'en-g-time-clauses'],
+};

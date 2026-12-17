@@ -1,0 +1,235 @@
+{
+  "id": "tr-a1-c11-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The verb comes last: Subject – Object – Verb (SOV). Time and place usually come early: Ben her gün evde kahvaltı yapıyorum.",
+    "de": "Das Verb steht am Ende: Subjekt – Objekt – Verb. Zeit und Ort stehen früh: Ben her gün evde kahvaltı yapıyorum.",
+    "bs": "Glagol ide na kraj: subjekat – objekat – glagol. Vrijeme i mjesto obično idu naprijed: Ben her gün evde kahvaltı yapıyorum."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-her-gun",
+      "t": "her gün",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "every day"
+        ],
+        "de": [
+          "jeden Tag"
+        ],
+        "bs": [
+          "svaki dan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-genellikle",
+      "t": "genellikle",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "usually",
+          "generally"
+        ],
+        "de": [
+          "normalerweise",
+          "meistens"
+        ],
+        "bs": [
+          "obično",
+          "uglavnom"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-almak",
+      "t": "almak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "alıyorum"
+      },
+      "translations": {
+        "en": [
+          "to take",
+          "to buy",
+          "to get"
+        ],
+        "de": [
+          "nehmen",
+          "kaufen",
+          "bekommen"
+        ],
+        "bs": [
+          "uzeti",
+          "kupiti",
+          "dobiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kahvalti",
+    "tr-v-ekmek",
+    "tr-v-peynir",
+    "tr-v-yemek-eat",
+    "tr-v-icmek"
+  ],
+  "sentences": [
+    {
+      "t": "Ben her gün çay içiyorum.",
+      "alt": [
+        "Her gün çay içiyorum."
+      ],
+      "translations": {
+        "en": [
+          "I drink tea every day."
+        ],
+        "de": [
+          "Ich trinke jeden Tag Tee."
+        ],
+        "bs": [
+          "Svaki dan pijem čaj."
+        ]
+      },
+      "focus": "her gün"
+    },
+    {
+      "t": "Annem genellikle evde kahvaltı yapıyor.",
+      "translations": {
+        "en": [
+          "My mother usually has breakfast at home."
+        ],
+        "de": [
+          "Meine Mutter frühstückt meistens zu Hause."
+        ],
+        "bs": [
+          "Majka obično doručkuje kod kuće."
+        ]
+      },
+      "focus": "genellikle"
+    },
+    {
+      "t": "Babam marketten ekmek alıyor.",
+      "translations": {
+        "en": [
+          "My father is buying bread at the supermarket."
+        ],
+        "de": [
+          "Mein Vater kauft im Supermarkt Brot."
+        ],
+        "bs": [
+          "Otac kupuje hljeb u marketu."
+        ]
+      },
+      "focus": "alıyor"
+    },
+    {
+      "t": "Çocuklar bahçede simit yiyor.",
+      "translations": {
+        "en": [
+          "The children are eating simit in the garden."
+        ],
+        "de": [
+          "Die Kinder essen im Garten Simit."
+        ],
+        "bs": [
+          "Djeca jedu simit u bašti."
+        ]
+      },
+      "focus": "simit yiyor"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-word-order-sov",
+    "summary": {
+      "en": "Basic order: subject – (time) – (place) – object – verb. The verb (or var/yok, the predicate) is always last. The word just before the verb is in focus: Ben çay içiyorum (I drink TEA). Question words also stand before the verb: Sen ne içiyorsun?",
+      "de": "Grundordnung: Subjekt – (Zeit) – (Ort) – Objekt – Verb. Das Verb steht immer am Ende. Das Wort direkt vor dem Verb ist betont. Fragewörter stehen vor dem Verb.",
+      "bs": "Osnovni red: subjekat – (vrijeme) – (mjesto) – objekat – glagol. Glagol je uvijek na kraju. Riječ neposredno ispred glagola je naglašena. Upitne riječi stoje ispred glagola."
+    },
+    "examples": [
+      {
+        "t": "Ben her sabah evde kahve içiyorum.",
+        "translations": {
+          "en": "I drink coffee at home every morning.",
+          "de": "Ich trinke jeden Morgen zu Hause Kaffee.",
+          "bs": "Svako jutro pijem kafu kod kuće."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "I eat bread every day.",
+        "de": "Ich esse jeden Tag Brot.",
+        "bs": "Svaki dan jedem hljeb."
+      },
+      "items": [
+        "Ben",
+        "her",
+        "gün",
+        "ekmek",
+        "yiyorum"
+      ],
+      "unit": "word",
+      "alternatives": [
+        [
+          "Her",
+          "gün",
+          "ben",
+          "ekmek",
+          "yiyorum"
+        ]
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "My father is buying cheese at the market.",
+        "de": "Mein Vater kauft auf dem Markt Käse.",
+        "bs": "Otac kupuje sir na pijaci."
+      },
+      "items": [
+        "Babam",
+        "pazarda",
+        "peynir",
+        "alıyor"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which word order is correct?",
+        "de": "Welche Wortstellung ist richtig?",
+        "bs": "Koji red riječi je tačan?"
+      },
+      "options": [
+        "Ayşe çay içiyor.",
+        "Ayşe içiyor çay.",
+        "İçiyor Ayşe çay."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: We usually drink tea at home.",
+        "de": "Übersetze: Wir trinken meistens zu Hause Tee.",
+        "bs": "Prevedi: Obično pijemo čaj kod kuće."
+      },
+      "answers": [
+        "Genellikle evde çay içiyoruz.",
+        "Biz genellikle evde çay içiyoruz.",
+        "Evde genellikle çay içiyoruz."
+      ]
+    }
+  ]
+}

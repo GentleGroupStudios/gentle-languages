@@ -89,7 +89,7 @@ module.exports = {
     x: [
       C('antonym_selection', 'The opposite of “bolestan”: // Das Gegenteil von „bolestan“: // “bolestan”ın zıttı:', ['zdrav', 'prehlađen', 'umoran'], 0),
       M('word_matching', [['prehlada', 'cold // Erkältung // nezle'], ['kašalj', 'cough // Husten // öksürük'], ['lijek', 'medicine // Medikament // ilaç'], ['recept', 'prescription // Rezept // reçete']]),
-      C('appropriate_response', 'Bolesna sam, imam gripu. // (I’m ill, I have the flu.) // (Ich bin krank, ich habe Grippe.)', ['Brzo ozdravi!', 'Dobar tek!', 'Sretan put!'], 0),
+      C('appropriate_response', 'Bolesna sam, imam gripu. (I’m ill, I have the flu.) // Bolesna sam, imam gripu. (Ich bin krank, ich habe Grippe.) // Bolesna sam, imam gripu. (Hastayım, grip oldum.)', ['Brzo ozdravi!', 'Dobar tek!', 'Sretan put!'], 0),
       Z('fill_blank', 'Moja sestra je ___ (ill). Ona ima ___ (flu).', ['bolesna :: bolestan,bolesna,bolesno', 'gripu :: gripa,gripu,gripe'], 'My sister is ill. She has the flu. // Meine Schwester ist krank. Sie hat Grippe. // Kız kardeşim hasta. Grip olmuş.'),
     ],
   },

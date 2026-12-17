@@ -181,7 +181,7 @@ module.exports = {
     x: [
       W('short_message', 'Write a message to a friend: suggest a place, a day and a time to meet, and ask if it suits them. // Schreib einer Freundin: Schlag Ort, Tag und Uhrzeit vor und frag, ob es passt. // Bir arkadaşınıza mesaj yazın: buluşmak için yer, gün ve saat önerin, uygun olup olmadığını sorun.', 15, 50, 'Ćao Amra! Hoćemo li se naći u subotu u pola pet ispred Katedrale? Odgovara li ti? Vidimo se!',
         ['I gave a day and a time (u subotu, u pola pet) // Ich habe Tag und Uhrzeit genannt // Gün ve saat verdim', 'I suggested a place // Ich habe einen Ort vorgeschlagen // Bir yer önerdim', 'I asked a question with li // Ich habe eine Frage mit li gestellt // li ile bir soru sordum']),
-      C('appropriate_response', 'Hoćemo li se naći u šest? // (Shall we meet at six?) // (Treffen wir uns um sechs?)', ['Može, vidimo se!', 'Šest sati je sat.', 'Nema na čemu.'], 0),
+      C('appropriate_response', 'Hoćemo li se naći u šest? (Shall we meet at six?) // Hoćemo li se naći u šest? (Treffen wir uns um sechs?) // Hoćemo li se naći u šest? (Altıda buluşalım mı?)', ['Može, vidimo se!', 'Šest sati je sat.', 'Nema na čemu.'], 0),
     ],
   },
   8: {

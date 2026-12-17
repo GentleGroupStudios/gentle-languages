@@ -1,0 +1,208 @@
+{
+  "id": "tr-a1-c14-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: talk about times – your day, opening hours, being late.",
+    "de": "Sprechen: über Uhrzeiten sprechen – dein Tag, Öffnungszeiten, Verspätung.",
+    "bs": "Govor: o vremenu – tvoj dan, radno vrijeme, kašnjenje."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-zaman",
+      "t": "zaman",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "time"
+        ],
+        "de": [
+          "die Zeit",
+          "Zeit"
+        ],
+        "bs": [
+          "vrijeme",
+          "zeman"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian zeman comes from zaman. Zamanım yok = I have no time.",
+        "de": "Bosnisch zeman kommt von zaman.",
+        "bs": "Bosanski zeman dolazi od zaman."
+      }
+    },
+    {
+      "id": "tr-v-gec-kalmak",
+      "t": "geç kalmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be late"
+        ],
+        "de": [
+          "sich verspäten",
+          "zu spät kommen"
+        ],
+        "bs": [
+          "zakasniti",
+          "kasniti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-acele",
+      "t": "acele",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "hurry",
+          "haste"
+        ],
+        "de": [
+          "die Eile",
+          "Eile"
+        ],
+        "bs": [
+          "žurba"
+        ]
+      },
+      "example": {
+        "t": "Acelem var.",
+        "translations": {
+          "en": "I'm in a hurry.",
+          "de": "Ich habe es eilig.",
+          "bs": "Žurim."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-saat-kacta",
+    "tr-v-erken",
+    "tr-v-gec",
+    "tr-v-sabah",
+    "tr-v-aksam",
+    "tr-v-randevu"
+  ],
+  "sentences": [
+    {
+      "t": "Özür dilerim, geç kalıyorum!",
+      "translations": {
+        "en": [
+          "Sorry, I'm running late!"
+        ],
+        "de": [
+          "Entschuldigung, ich bin spät dran!"
+        ],
+        "bs": [
+          "Izvini, kasnim!"
+        ]
+      },
+      "focus": "geç kalıyorum"
+    },
+    {
+      "t": "Acelem var, zamanım yok.",
+      "translations": {
+        "en": [
+          "I'm in a hurry, I don't have time."
+        ],
+        "de": [
+          "Ich habe es eilig, ich habe keine Zeit."
+        ],
+        "bs": [
+          "Žurim, nemam vremena."
+        ]
+      },
+      "focus": "zamanım"
+    },
+    {
+      "t": "Sorun değil, acele yok.",
+      "translations": {
+        "en": [
+          "No problem, there's no hurry."
+        ],
+        "de": [
+          "Kein Problem, keine Eile."
+        ],
+        "bs": [
+          "Nema problema, ne žuri se."
+        ]
+      },
+      "focus": "acele"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Saat kaçta kalkıyorsun? Saat kaçta işe ya da okula gidiyorsun?",
+      "modelAnswer": "Saat yedide kalkıyorum. Sekizi çeyrek geçe işe gidiyorum.",
+      "expected": [
+        "kalkıyorum",
+        "gidiyorum"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Alo, neredesin? Film başlıyor!",
+      "modelAnswer": "Özür dilerim, geç kalıyorum. Trafikteyim. On dakika sonra oradayım."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Saat dokuza çeyrek kala geliyorum."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are late for a meeting with a friend. Call her.",
+        "de": "Du bist zu spät für ein Treffen. Ruf deine Freundin an.",
+        "bs": "Kasniš na sastanak s prijateljicom. Nazovi je."
+      },
+      "turns": [
+        {
+          "speaker": "Aylin",
+          "t": "Alo? Neredesin? Saat altıyı çeyrek geçiyor!",
+          "translations": {
+            "en": "Hello? Where are you? It's a quarter past six!",
+            "de": "Hallo? Wo bist du? Es ist Viertel nach sechs!",
+            "bs": "Halo? Gdje si? Šest i petnaest je!"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Çok özür dilerim, geç kalıyorum. Otobüsteyim.",
+          "learner": true,
+          "options": [
+            "Çok özür dilerim, geç kalıyorum. Otobüsteyim.",
+            "Saat altı buçuk.",
+            "Acele yok, evdeyim."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Aylin",
+          "t": "Saat kaçta buradasın?",
+          "translations": {
+            "en": "What time will you be here?",
+            "de": "Um wie viel Uhr bist du hier?",
+            "bs": "U koliko sati si ovdje?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Yediye on kala oradayım.",
+          "learner": true,
+          "options": [
+            "Yediye on kala oradayım.",
+            "Yediye on var oradayım.",
+            "Saat yedide geç."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -116,7 +116,7 @@ module.exports = {
     x: [
       K('word_categorization', [['zima', ['kaput', 'kapa', 'rukavice', 'džemper']], ['ljeto', ['majica', 'haljina', 'kratke hlače']]], { i: 'Winter or summer clothes? // Winter- oder Sommerkleidung? // Kışlık mı yazlık mı?' }),
       M('word_matching', [['jakna', 'jacket // Jacke // ceket'], ['cipele', 'shoes // Schuhe // ayakkabı'], ['hlače', 'trousers // Hose // pantolon'], ['džemper', 'sweater // Pullover // kazak']]),
-      C('scenario_decision', 'Pada snijeg i minus deset je. Šta obučeš? // (It’s snowing and −10.) // (Es schneit, −10 Grad.)', ['kaput, kapu i rukavice', 'majicu i kratke hlače', 'haljinu i sandale'], 0),
+      C('scenario_decision', 'Pada snijeg i minus deset je. Šta obučeš? (It’s snowing and −10. What do you put on?) // Pada snijeg i minus deset je. Šta obučeš? (Es schneit, −10 Grad. Was ziehst du an?) // Pada snijeg i minus deset je. Šta obučeš? (Kar yağıyor ve hava eksi on. Ne giyersin?)', ['kaput, kapu i rukavice', 'majicu i kratke hlače', 'haljinu i sandale'], 0),
       C('image_to_word', 'What is this? 🧤 // Was ist das? 🧤 // Bu ne? 🧤', ['rukavice', 'cipele', 'kapa'], 0),
     ],
   },

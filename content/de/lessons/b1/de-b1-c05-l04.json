@@ -1,0 +1,177 @@
+{
+  "id": "de-b1-c05-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Passive with modal verbs: Die Heizung muss repariert werden.",
+    "tr": "Modal fiillerle edilgen.",
+    "bs": "Pasiv s modalnim glagolima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-defekt",
+      "t": "defekt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "defective",
+          "broken"
+        ],
+        "tr": [
+          "arızalı"
+        ],
+        "bs": [
+          "neispravan",
+          "pokvaren"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-austauschen",
+    "de-v-heizung",
+    "de-v-reparieren",
+    "de-v-kaputt",
+    "de-v-hausmeister"
+  ],
+  "sentences": [
+    {
+      "t": "Das Fenster im Bad kann nicht mehr geöffnet werden.",
+      "translations": {
+        "en": [
+          "The bathroom window can no longer be opened."
+        ],
+        "tr": [
+          "Banyo penceresi artık açılamıyor."
+        ],
+        "bs": [
+          "Prozor u kupatilu više se ne može otvoriti."
+        ]
+      },
+      "focus": "kann"
+    },
+    {
+      "t": "Die alte Waschmaschine muss ausgetauscht werden.",
+      "translations": {
+        "en": [
+          "The old washing machine has to be replaced."
+        ],
+        "tr": [
+          "Eski çamaşır makinesinin değiştirilmesi gerekiyor."
+        ],
+        "bs": [
+          "Stara veš-mašina mora se zamijeniti."
+        ]
+      },
+      "focus": "ausgetauscht werden"
+    },
+    {
+      "t": "Hier dürfen keine Autos geparkt werden.",
+      "translations": {
+        "en": [
+          "No cars may be parked here."
+        ],
+        "tr": [
+          "Buraya araba park edilemez."
+        ],
+        "bs": [
+          "Ovdje se ne smiju parkirati automobili."
+        ]
+      },
+      "focus": "dürfen"
+    },
+    {
+      "t": "Ich hoffe, dass der Schaden schnell repariert werden kann.",
+      "translations": {
+        "en": [
+          "I hope the damage can be repaired quickly."
+        ],
+        "tr": [
+          "Hasarın çabuk onarılabileceğini umuyorum."
+        ],
+        "bs": [
+          "Nadam se da se šteta može brzo popraviti."
+        ]
+      },
+      "focus": "repariert werden kann"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-passive-present",
+    "summary": {
+      "en": "Modal verb + passive: the modal is conjugated in position 2; at the end come participle + werden: Die Heizung muss repariert werden. Fahrräder dürfen nicht im Flur abgestellt werden. Kann das Fenster geöffnet werden? In subordinate clauses the modal goes last: …, dass die Heizung repariert werden muss.",
+      "tr": "Modal fiil + edilgen: modal 2. sırada çekimlenir; sonda ortaç + werden gelir: Die Heizung muss repariert werden. — Kaloriferin tamir edilmesi gerekiyor. Yan cümlede modal en sona gider: …, dass die Heizung repariert werden muss.",
+      "bs": "Modalni glagol + pasiv: modal je konjugiran na 2. mjestu; na kraju particip + werden: Die Heizung muss repariert werden. — Grijanje se mora popraviti. U zavisnoj rečenici modal ide na sam kraj: …, dass die Heizung repariert werden muss."
+    },
+    "examples": [
+      {
+        "t": "Der Sperrmüll muss vorher angemeldet werden.",
+        "translations": {
+          "en": "Bulky waste must be registered in advance.",
+          "tr": "Büyük eşya atığı önceden bildirilmelidir.",
+          "bs": "Glomazni otpad mora se prethodno prijaviti."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv mit Modalverb: Man muss die Rechnung bis Freitag bezahlen.",
+      "answers": [
+        "Die Rechnung muss bis Freitag bezahlt werden."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv mit Modalverb: Man darf die Kinderwagen nicht im Flur abstellen.",
+      "answers": [
+        "Die Kinderwagen dürfen nicht im Flur abgestellt werden."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Der Wasserhahn tropft. Er muss repariert ___. Ich glaube, dass die Dichtung ausgetauscht werden ___.",
+      "blanks": [
+        {
+          "answers": [
+            "werden"
+          ],
+          "options": [
+            "werden",
+            "wird",
+            "worden"
+          ]
+        },
+        {
+          "answers": [
+            "muss"
+          ],
+          "options": [
+            "muss",
+            "werden",
+            "wird"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Die Heizung muss dringend repariert werden.",
+        "Die Heizung muss dringend werden repariert.",
+        "Die Heizung wird dringend repariert müssen."
+      ],
+      "correct": 0
+    }
+  ]
+}

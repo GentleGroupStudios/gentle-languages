@@ -1,0 +1,160 @@
+{
+  "id": "de-b1-c22-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Email etiquette in German.",
+    "tr": "Almancada e-posta görgü kuralları.",
+    "bs": "Bonton e-maila na njemačkom."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-hoeflichkeit",
+      "t": "Höflichkeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "politeness"
+        ],
+        "tr": [
+          "nezaket"
+        ],
+        "bs": [
+          "ljubaznost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-duzen",
+    "de-v-siezen",
+    "de-v-anrede",
+    "de-v-grussformel",
+    "de-v-betreff",
+    "de-v-foermlich"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": "E-Mail-Knigge",
+    "genre": "culture",
+    "text": "Sie oder du? Hallo oder Sehr geehrte? Wer auf Deutsch E-Mails schreibt, muss viele kleine Entscheidungen treffen. Hier die wichtigsten Regeln.\n\nDie Anrede: An Behörden, unbekannte Firmen oder in einer Bewerbung schreibt man „Sehr geehrte Frau …\" oder „Sehr geehrter Herr …\". Titel werden genannt: „Sehr geehrte Frau Dr. Kaiser\". Wenn man sich schon kennt, ist „Liebe Frau Kaiser\" oder „Hallo Frau Kaiser\" üblich. „Hallo\" allein, ohne Namen, wirkt etwas unpersönlich.\n\nNach der Anrede steht ein Komma, und der erste Satz beginnt klein: „Sehr geehrte Frau Kaiser, vielen Dank für …\". Viele Lernende schreiben hier einen Großbuchstaben – ein typischer Fehler.\n\nDuzen oder siezen? In Deutschland, Österreich und der Schweiz siezt man im Beruf zunächst. Wer älter oder ranghöher ist, bietet das Du an. In Start-ups, in der IT oder im Sportverein duzt man sich oft sofort. Wenn jemand Ihnen auf Du antwortet, dürfen Sie zurückduzen.\n\nDer Schluss: „Mit freundlichen Grüßen\" ist immer richtig. „Freundliche Grüße\" oder „Beste Grüße\" sind etwas moderner. Nach der Grußformel steht kein Komma!\n\nUnd noch ein Tipp: Schreiben Sie nie in GROSSBUCHSTABEN – das wirkt, als würden Sie schreien.",
+    "glossary": [
+      {
+        "t": "die Behörde",
+        "translations": {
+          "en": "authority, public office",
+          "tr": "resmî kurum",
+          "bs": "nadležni organ, ustanova"
+        }
+      },
+      {
+        "t": "üblich",
+        "translations": {
+          "en": "common, usual",
+          "tr": "olağan",
+          "bs": "uobičajen"
+        }
+      },
+      {
+        "t": "ranghöher",
+        "translations": {
+          "en": "higher in rank",
+          "tr": "rütbece daha yüksek",
+          "bs": "višeg ranga"
+        }
+      },
+      {
+        "t": "wirken",
+        "translations": {
+          "en": "to seem, to come across",
+          "tr": "izlenimi vermek",
+          "bs": "djelovati"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": "Wie beginnt der erste Satz nach der Anrede?",
+        "options": [
+          "mit einem kleinen Buchstaben",
+          "mit einem Großbuchstaben",
+          "mit „Hallo\""
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "Nach „Mit freundlichen Grüßen\" steht ein Komma.",
+        "options": [
+          "richtig",
+          "falsch"
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "Wer bietet normalerweise das Du an?",
+        "options": [
+          "die ältere oder ranghöhere Person",
+          "die jüngere Person",
+          "immer der Mann"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "Was bedeutet „Das wirkt, als würden Sie schreien\"?",
+        "options": [
+          "Es sieht so aus, als würden Sie schreien.",
+          "Sie müssen schreien.",
+          "Das hilft beim Schreien."
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct the 4 etiquette mistakes in this email opening and closing.",
+        "tr": "Bu e-postanın hitap ve kapanışındaki 4 görgü hatasını düzeltin.",
+        "bs": "Ispravite 4 greške bontona u ovom početku i završetku maila."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "formality",
+        "spelling"
+      ],
+      "modelAnswer": "Sehr geehrte Frau Dr. Weiß,\nvielen Dank für Ihre schnelle Antwort. …\nMit freundlichen Grüßen\nIvan Marić",
+      "sourceText": "Sehr geehrter Frau Weiß,\nVielen Dank für Ihre schnelle Antwort. …\nMit freundlichen Grüßen,\nIvan Marić",
+      "checklist": [
+        {
+          "en": "geehrte (feminine)",
+          "tr": "geehrte (dişil)",
+          "bs": "geehrte (ženski rod)"
+        },
+        {
+          "en": "title Dr.",
+          "tr": "unvan Dr.",
+          "bs": "titula Dr."
+        },
+        {
+          "en": "lower case after comma",
+          "tr": "virgülden sonra küçük harf",
+          "bs": "malo slovo poslije zareza"
+        },
+        {
+          "en": "no comma after closing",
+          "tr": "kapanıştan sonra virgül yok",
+          "bs": "bez zareza poslije pozdrava"
+        }
+      ]
+    }
+  ]
+}

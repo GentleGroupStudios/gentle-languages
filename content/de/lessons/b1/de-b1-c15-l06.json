@@ -1,0 +1,214 @@
+{
+  "id": "de-b1-c15-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Calling a support hotline.",
+    "tr": "Bir destek hattını aramak.",
+    "bs": "Pozivanje korisničke podrške."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-hotline",
+      "t": "Hotline",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Hotlines",
+      "translations": {
+        "en": [
+          "hotline"
+        ],
+        "tr": [
+          "destek hattı"
+        ],
+        "bs": [
+          "dežurna linija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-router",
+      "t": "Router",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Router",
+      "translations": {
+        "en": [
+          "router"
+        ],
+        "tr": [
+          "modem, yönlendirici"
+        ],
+        "bs": [
+          "ruter"
+        ]
+      }
+    },
+    {
+      "id": "de-v-neu-starten",
+      "t": "neu starten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "startet neu",
+        "praeteritum": "startete neu",
+        "perfect": "hat neu gestartet"
+      },
+      "translations": {
+        "en": [
+          "to restart"
+        ],
+        "tr": [
+          "yeniden başlatmak"
+        ],
+        "bs": [
+          "ponovo pokrenuti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-einschalten",
+    "de-v-ausschalten",
+    "de-v-taste",
+    "de-v-kaputt"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Die Hotline",
+      "tr": "Destek hattı",
+      "bs": "Korisnička podrška"
+    },
+    "context": {
+      "en": "Yusuf calls his internet provider because the internet isn't working.",
+      "tr": "Yusuf internet çalışmadığı için internet sağlayıcısını arıyor.",
+      "bs": "Yusuf zove internet provajdera jer internet ne radi."
+    },
+    "lines": [
+      {
+        "speaker": "Ansage",
+        "t": "Willkommen bei NetzPlus. Für Fragen zu Ihrer Rechnung drücken Sie die 1. Bei technischen Problemen drücken Sie die 2.",
+        "translations": {
+          "en": "Welcome to NetzPlus. For questions about your bill press 1. For technical problems press 2.",
+          "tr": "NetzPlus'a hoş geldiniz. Faturanızla ilgili sorular için 1'e, teknik sorunlar için 2'ye basın.",
+          "bs": "Dobro došli u NetzPlus. Za pitanja o računu pritisnite 1. Za tehničke probleme pritisnite 2."
+        }
+      },
+      {
+        "speaker": "Frau Wolf",
+        "t": "NetzPlus Technik, Sie sprechen mit Sandra Wolf. Wie kann ich helfen?",
+        "translations": {
+          "en": "NetzPlus technical support, you're speaking to Sandra Wolf. How can I help?",
+          "tr": "NetzPlus teknik destek, Sandra Wolf ile görüşüyorsunuz. Nasıl yardımcı olabilirim?",
+          "bs": "NetzPlus tehnička podrška, razgovarate sa Sandrom Wolf. Kako mogu pomoći?"
+        }
+      },
+      {
+        "speaker": "Yusuf",
+        "t": "Guten Tag, Yusuf Arslan. Seit heute Morgen funktioniert unser Internet nicht.",
+        "translations": {
+          "en": "Good afternoon, Yusuf Arslan. Our internet hasn't been working since this morning.",
+          "tr": "İyi günler, Yusuf Arslan. Bu sabahtan beri internetimiz çalışmıyor.",
+          "bs": "Dobar dan, Yusuf Arslan. Od jutros nam ne radi internet."
+        }
+      },
+      {
+        "speaker": "Frau Wolf",
+        "t": "Das tut mir leid. Welche Lampen leuchten am Router?",
+        "translations": {
+          "en": "I'm sorry. Which lights are on on the router?",
+          "tr": "Üzgünüm. Modemde hangi ışıklar yanıyor?",
+          "bs": "Žao mi je. Koje lampice svijetle na ruteru?"
+        }
+      },
+      {
+        "speaker": "Yusuf",
+        "t": "Die Power-Lampe ist grün, aber die Lampe „Internet\" blinkt rot.",
+        "translations": {
+          "en": "The power light is green, but the \"Internet\" light is flashing red.",
+          "tr": "Güç ışığı yeşil ama \"Internet\" ışığı kırmızı yanıp sönüyor.",
+          "bs": "Lampica za napajanje je zelena, ali lampica \"Internet\" trepće crveno."
+        }
+      },
+      {
+        "speaker": "Frau Wolf",
+        "t": "Bitte schalten Sie den Router aus, warten Sie 30 Sekunden und schalten Sie ihn wieder ein. Ich bleibe dran.",
+        "translations": {
+          "en": "Please switch off the router, wait 30 seconds and switch it on again. I'll stay on the line.",
+          "tr": "Lütfen modemi kapatın, 30 saniye bekleyin ve tekrar açın. Hatta bekliyorum.",
+          "bs": "Molim vas isključite ruter, sačekajte 30 sekundi i ponovo ga uključite. Ostajem na liniji."
+        }
+      },
+      {
+        "speaker": "Yusuf",
+        "t": "… So, jetzt blinkt sie immer noch rot.",
+        "translations": {
+          "en": "… Right, it's still flashing red.",
+          "tr": "… Evet, hâlâ kırmızı yanıp sönüyor.",
+          "bs": "… Evo, i dalje trepće crveno."
+        }
+      },
+      {
+        "speaker": "Frau Wolf",
+        "t": "Dann liegt es nicht an Ihrem Gerät. Ich sehe gerade, dass in Ihrer Straße die Leitung gestört ist. Ein Techniker wird geschickt, die Störung wird bis morgen 12 Uhr behoben.",
+        "translations": {
+          "en": "Then it's not your device. I can see that the line in your street is faulty. A technician is being sent; the fault will be fixed by 12 noon tomorrow.",
+          "tr": "O zaman sorun cihazınızda değil. Şu an sokağınızdaki hatta arıza olduğunu görüyorum. Bir teknisyen gönderiliyor, arıza yarın saat 12'ye kadar giderilecek.",
+          "bs": "Onda nije do vašeg uređaja. Vidim da je u vašoj ulici smetnja na liniji. Šalje se tehničar, smetnja će biti otklonjena do sutra u 12 sati."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Welche Taste drückt man bei technischen Problemen?",
+      "options": [
+        "die 2",
+        "die 1",
+        "die 3"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Was ist die Ursache des Problems?",
+      "options": [
+        "eine Störung der Leitung in der Straße",
+        "ein kaputter Router",
+        "eine unbezahlte Rechnung"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": "Bis wann wird die Störung behoben? (Tag und Uhrzeit)",
+      "answers": [
+        "morgen 12 Uhr",
+        "bis morgen 12 Uhr",
+        "morgen um 12 Uhr"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "Ein Techniker wird geschickt, die Störung wird bis morgen 12 Uhr behoben.",
+      "text": "Ein Techniker wird ___, die Störung wird bis morgen 12 Uhr ___.",
+      "blanks": [
+        {
+          "answers": [
+            "geschickt"
+          ]
+        },
+        {
+          "answers": [
+            "behoben"
+          ]
+        }
+      ]
+    }
+  ]
+}

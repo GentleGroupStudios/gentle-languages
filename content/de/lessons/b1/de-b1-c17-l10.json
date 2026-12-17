@@ -1,0 +1,127 @@
+{
+  "id": "de-b1-c17-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: news and the passive.",
+    "tr": "Tekrar: haberler ve edilgen yapı.",
+    "bs": "Ponavljanje: vijesti i pasiv."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-politik",
+    "de-v-wirtschaft",
+    "de-v-regierung",
+    "de-v-wahl",
+    "de-v-schlagzeile",
+    "de-v-meldung",
+    "de-v-erdbeben",
+    "de-v-ueberschwemmung",
+    "de-v-brand",
+    "de-v-feuerwehr",
+    "de-v-retten",
+    "de-v-taeter",
+    "de-v-streik"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Heute ___ im Rathaus ein neuer Bürgermeister gewählt. Gestern ___ die Hauptstraße gesperrt. Der Dieb ist inzwischen gefasst ___.",
+      "blanks": [
+        {
+          "answers": [
+            "wird"
+          ],
+          "options": [
+            "wird",
+            "wurde",
+            "ist"
+          ]
+        },
+        {
+          "answers": [
+            "wurde"
+          ],
+          "options": [
+            "wurde",
+            "wird",
+            "ist"
+          ]
+        },
+        {
+          "answers": [
+            "worden"
+          ],
+          "options": [
+            "worden",
+            "geworden",
+            "wurde"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv Perfekt: Man hat das Museum renoviert.",
+      "answers": [
+        "Das Museum ist renoviert worden."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv Präteritum: Die Polizei warnte die Autofahrer.",
+      "answers": [
+        "Die Autofahrer wurden von der Polizei gewarnt.",
+        "Die Autofahrer wurden gewarnt."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Welche Zeitform? „Das Spiel ist abgesagt worden.\"",
+      "options": [
+        "Passiv Perfekt",
+        "Passiv Präsens",
+        "Passiv Präteritum"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Find and correct the 3 mistakes.",
+        "tr": "3 hatayı bulun ve düzeltin.",
+        "bs": "Pronađite i ispravite 3 greške."
+      },
+      "minWords": 20,
+      "maxWords": 50,
+      "rubric": [
+        "grammar"
+      ],
+      "modelAnswer": "Gestern wurde in Graz ein neues Museum eröffnet. Es ist von einer jungen Architektin geplant worden. Viele Besucher wurden von der Bürgermeisterin begrüßt.",
+      "sourceText": "Gestern wird in Graz ein neues Museum eröffnet. Es ist von einer jungen Architektin geplant geworden. Viele Besucher wurde von der Bürgermeisterin begrüßt.",
+      "checklist": [
+        {
+          "en": "wurde + participle",
+          "tr": "wurde + ortaç",
+          "bs": "wurde + particip"
+        },
+        {
+          "en": "worden, not geworden",
+          "tr": "geworden değil worden",
+          "bs": "worden, ne geworden"
+        },
+        {
+          "en": "plural: wurden",
+          "tr": "çoğul: wurden",
+          "bs": "množina: wurden"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+const { v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('./h');
+
+module.exports = {
+  1: {
+    i: 'The morning routine: waking up, showering, brushing your teeth, getting dressed. // Die Morgenroutine: aufwachen, duschen, Zähne putzen, sich anziehen. // Jutarnja rutina: buđenje, tuširanje, pranje zuba, oblačenje.',
+    r: 'kalkmak sabah kahvalti erken saat',
+    v: [
+      vb('uyanmak', 'uyanıyorum', 'to wake up // aufwachen // probuditi se|buditi se'),
+      vb('yıkanmak', 'yıkanıyorum', 'to wash (oneself) // sich waschen // umiti se|oprati se', { n: 'yüzümü yıkıyorum = I wash my face. // Ich wasche mein Gesicht. // Umivam lice.' }),
+      n('duş', 'shower // die Dusche // tuš', { n: 'duş almak = to take a shower. // duschen. // tuširati se.' }),
+      n('diş', 'tooth // der Zahn // zub', { pl: 'dişler' }),
+      vb('fırçalamak', 'fırçalıyorum', 'to brush // bürsten|putzen (Zähne) // četkati|prati (zube)', { ex: ['Dişlerimi fırçalıyorum.', 'I brush my teeth. // Ich putze mir die Zähne. // Perem zube.'] }),
+      vb('giyinmek', 'giyiniyorum', 'to get dressed // sich anziehen // obući se|oblačiti se'),
+      ph('tıraş olmak', 'to shave // sich rasieren // brijati se' ),
+      v('sabahleyin', 'adverb', 'in the morning // morgens|am Morgen // ujutro' ),
+    ],
+    s: [
+      s('Sabahleyin saat altıda uyanıyorum.', 'In the morning I wake up at six. // Morgens wache ich um sechs auf. // Ujutro se budim u šest.', 'uyanıyorum'),
+      s('Önce duş alıyorum.', 'First I take a shower. // Zuerst dusche ich. // Prvo se tuširam.', 'duş'),
+      s('Sonra dişlerimi fırçalıyorum.', 'Then I brush my teeth. // Dann putze ich mir die Zähne. // Onda perem zube.', 'dişlerimi'),
+      s('Babam her sabah tıraş oluyor.', 'My father shaves every morning. // Mein Vater rasiert sich jeden Morgen. // Otac se brije svako jutro.', 'tıraş oluyor'),
+      s('Kahvaltıdan sonra giyiniyorum.', 'After breakfast I get dressed. // Nach dem Frühstück ziehe ich mich an. // Poslije doručka se oblačim.', 'giyiniyorum'),
+      s('Çocuklar yüzlerini yıkıyor.', 'The children are washing their faces. // Die Kinder waschen sich das Gesicht. // Djeca umivaju lice.', 'yıkıyor'),
+    ],
+    x: [
+      O('sentence_ordering', 'Put Ali\'s morning in a logical order. // Bring Alis Morgen in eine logische Reihenfolge. // Poredaj Alijevo jutro logičnim redom.', 'Ali uyanıyor. || Ali kalkıyor. || Ali duş alıyor. || Ali giyiniyor. || Ali kahvaltı yapıyor. || Ali evden çıkıyor.'),
+      M('word_matching', [['uyanmak', 'to wake up // aufwachen // probuditi se'], ['giyinmek', 'to get dressed // sich anziehen // obući se'], ['duş almak', 'to shower // duschen // tuširati se'], ['tıraş olmak', 'to shave // sich rasieren // brijati se']]),
+      C('listen_select', 'What is Selma doing? // Was macht Selma? // Šta radi Selma?', ['brushing her teeth // Zähne putzen // pere zube', 'having a shower // duschen // tušira se', 'getting dressed // sich anziehen // oblači se'], 0, { a: 'Selma şimdi dişlerini fırçalıyor.' }),
+      I('translate_sentence', 'Translate: I get dressed and have breakfast. // Übersetze: Ich ziehe mich an und frühstücke. // Prevedi: Oblačim se i doručkujem.', 'Giyiniyorum ve kahvaltı yapıyorum.|Giyiniyorum, kahvaltı yapıyorum.|Giyiniyorum ve kahvaltı ediyorum.'),
+    ],
+  },
+  2: {
+    i: 'In everyday speech -Iyor is also used for habits: Her gün yedide kalkıyorum. Words for "how often": her zaman, genellikle, sık sık, bazen, hiçbir zaman. // Umgangssprachlich wird -Iyor auch für Gewohnheiten benutzt. Häufigkeitswörter: her zaman, genellikle, sık sık, bazen, hiçbir zaman. // U govoru se -Iyor koristi i za navike. Riječi za učestalost: her zaman, genellikle, sık sık, bazen, hiçbir zaman.',
+    r: 'her-zaman genellikle bazen her-gun hic',
+    v: [
+      ph('sık sık', 'often // oft // često' ),
+      ph('hiçbir zaman', 'never // nie|niemals // nikad|nikada', { n: 'With a negative verb: Hiçbir zaman geç kalmıyorum. // Mit verneintem Verb. // Uz odrični glagol.' }),
+      v('nadiren', 'adverb', 'rarely|seldom // selten // rijetko' ),
+      v('hep', 'adverb', 'always|all the time // immer|ständig // uvijek|stalno' ),
+    ],
+    s: [
+      s('Her gün saat yedide kalkıyorum.', 'I get up at seven every day. // Ich stehe jeden Tag um sieben auf. // Svaki dan ustajem u sedam.', 'kalkıyorum'),
+      s('Sık sık annemi arıyorum.', 'I often call my mother. // Ich rufe oft meine Mutter an. // Često zovem majku.', 'Sık sık'),
+      s('Hafta sonu bazen geç kalkıyorum.', 'At the weekend I sometimes get up late. // Am Wochenende stehe ich manchmal spät auf. // Vikendom ponekad kasno ustajem.', 'bazen'),
+      s('Hiçbir zaman kahvaltı yapmıyorum.', 'I never have breakfast. // Ich frühstücke nie. // Nikad ne doručkujem.', 'Hiçbir zaman'),
+      s('Nadiren televizyon izliyoruz.', 'We rarely watch TV. // Wir sehen selten fern. // Rijetko gledamo televiziju.', 'Nadiren'),
+      s('Kardeşim hep telefonda!', 'My brother is always on the phone! // Mein Bruder ist ständig am Handy! // Brat mi je stalno na telefonu!', 'hep'),
+    ],
+    g: gn('tr-g-present-continuous', 'In spoken Turkish -Iyor describes both what is happening now and regular habits: Her sabah koşuyorum (I run every morning). Frequency words go before the verb phrase: her zaman, hep > genellikle > sık sık > bazen > nadiren > hiçbir zaman (+ negative verb). (The aorist -Ir for general habits comes at A2.) // Umgangssprachlich drückt -Iyor auch Gewohnheiten aus: Her sabah koşuyorum. Häufigkeitswörter vor dem Verb. hiçbir zaman + verneintes Verb. (Der Aorist -Ir kommt auf A2.) // U govoru -Iyor izražava i navike: Her sabah koşuyorum. Riječi za učestalost ispred glagola. hiçbir zaman + odrični glagol. (Aorist -Ir dolazi na A2.)', [
+      ['Her zaman / sık sık / bazen / hiçbir zaman (+ -mIyor)', 'always / often / sometimes / never // immer / oft / manchmal / nie // uvijek / često / ponekad / nikad'],
+    ]),
+    x: [
+      O('sentence_ordering', 'Order from "always" to "never". // Ordne von „immer“ bis „nie“. // Poredaj od „uvijek“ do „nikad“.', 'her zaman || genellikle || sık sık || bazen || nadiren || hiçbir zaman'),
+      C('correct_sentence_selection', 'Which is correct? // Was ist richtig? // Šta je tačno?', ['Hiçbir zaman kahve içmiyorum.', 'Hiçbir zaman kahve içiyorum.', 'Hiçbir kahve zaman içiyorum.'], 0),
+      I('translate_sentence', 'Translate: I often go to the park. // Übersetze: Ich gehe oft in den Park. // Prevedi: Često idem u park.', 'Sık sık parka gidiyorum.|Ben sık sık parka gidiyorum.'),
+      P('answer_spoken_question', { q: 'Sabah genellikle saat kaçta kalkıyorsun?', m: 'Genellikle saat yedide kalkıyorum. Hafta sonu bazen dokuzda kalkıyorum.' }),
+    ],
+  },
+  3: {
+    i: 'Postpositions come AFTER the noun: senin için (for you), kedi gibi (like a cat), akşama kadar (until the evening), dersten sonra (after class). // Postpositionen stehen NACH dem Nomen: senin için, kedi gibi, akşama kadar, dersten sonra. // Postpozicije stoje IZA imenice: senin için (za tebe), kedi gibi (kao mačka), akşama kadar (do večeri), dersten sonra (poslije časa).',
+    r: 'sonra once aksam ders benim senin',
+    v: [
+      v('için', 'preposition', 'for|in order to // für|um … zu // za|radi', { ex: ['Bu hediye senin için.', 'This present is for you. // Das Geschenk ist für dich. // Ovaj poklon je za tebe.'] }),
+      v('gibi', 'preposition', 'like|as // wie // kao', { ex: ['kedi gibi', 'like a cat // wie eine Katze // kao mačka'] }),
+      v('kadar', 'preposition', 'until|as … as|as much as // bis|so … wie // do|kao|koliko', { ex: ['akşama kadar', 'until the evening // bis zum Abend // do večeri'] }),
+    ],
+    s: [
+      s('Bu kahve senin için.', 'This coffee is for you. // Dieser Kaffee ist für dich. // Ova kafa je za tebe.', 'için'),
+      s('Annem için bir hediye alıyorum.', 'I\'m buying a present for my mother. // Ich kaufe ein Geschenk für meine Mutter. // Kupujem poklon za majku.', 'Annem için'),
+      s('Ahmet babası gibi uzun boylu.', 'Ahmet is tall like his father. // Ahmet ist groß wie sein Vater. // Ahmet je visok kao njegov otac.', 'gibi'),
+      s('Akşama kadar ofisteyim.', 'I\'m at the office until the evening. // Bis zum Abend bin ich im Büro. // Do večeri sam u kancelariji.', 'kadar'),
+      s('Dersten sonra kütüphaneye gidiyorum.', 'After class I go to the library. // Nach dem Unterricht gehe ich in die Bibliothek. // Poslije časa idem u biblioteku.', 'Dersten sonra'),
+      s('Yatmadan önce kitap okuyorum.', 'Before going to bed I read a book. // Vor dem Schlafengehen lese ich ein Buch. // Prije spavanja čitam knjigu.', 'önce'),
+    ],
+    g: gn('tr-g-postpositions-basic', 'için (for), gibi (like), kadar (as … as) follow a noun in the basic form, but personal pronouns take the genitive: annem için, kedi gibi – benim için, senin gibi, onun kadar (but onlar için). kadar after the dative = until: akşama kadar. sonra / önce take the ablative: dersten sonra, yemekten önce. // için, gibi, kadar nach dem Nomen in Grundform, Personalpronomen im Genitiv: annem için – benim için, senin gibi. kadar + Dativ = bis: akşama kadar. sonra / önce + Ablativ: dersten sonra. // için, gibi, kadar iza imenice u osnovnom obliku, lične zamjenice u genitivu: annem için – benim için, senin gibi. kadar + dativ = do: akşama kadar. sonra / önce + ablativ: dersten sonra.', [
+      ['benim için, senin gibi, onun kadar', 'for me, like you, as … as him // für mich, wie du, so … wie er // za mene, kao ti, kao on'],
+      ['saat beşe kadar – yemekten sonra', 'until five – after the meal // bis fünf – nach dem Essen // do pet – poslije jela'],
+    ]),
+    x: [
+      Z('affix_exercise', 'Bu çiçek sen___ için. Saat altı___ kadar çalışıyorum. Kahvaltı___ sonra çıkıyorum.', ['in :: in,i,e', 'ya :: ya,dan,da', 'dan :: dan,a,da']),
+      C('case_selection', 'Yemek___ önce ellerini yıka. // Vor dem Essen … // Prije jela …', ['Yemekten', 'Yemeğe', 'Yemekte'], 0),
+      M('word_matching', [['için', 'for // für // za'], ['gibi', 'like // wie // kao'], ['kadar', 'until // bis // do'], ['sonra', 'after // nach // poslije'], ['önce', 'before // vor // prije']]),
+      I('translate_sentence', 'Translate: This book is for you (sen). // Übersetze: Dieses Buch ist für dich. // Prevedi: Ova knjiga je za tebe.', 'Bu kitap senin için.'),
+      C('correct_sentence_selection', 'Which is correct? // Was ist richtig? // Šta je tačno?', ['Ben de senin gibi öğrenciyim.', 'Ben de sen gibi öğrenciyim.', 'Ben de gibi senin öğrenciyim.'], 0),
+    ],
+  },
+  4: {
+    i: 'A normal working day – Mirza tells his Turkish colleague about his day. // Ein normaler Arbeitstag – Mirza erzählt seiner türkischen Kollegin von seinem Tag. // Običan radni dan – Mirza priča turskoj kolegici o svom danu.',
+    r: 'kalkmak uyanmak icin kadar sonra once is aksam',
+    v: [
+      vb('dinlenmek', 'dinleniyorum', 'to rest|to relax // sich ausruhen|sich erholen // odmoriti se|odmarati se'),
+      ph('öğle arası', 'lunch break // die Mittagspause // pauza za ručak' ),
+      adj('yorucu', 'tiring // anstrengend|ermüdend // naporan|zamoran' ),
+    ],
+    s: [
+      s('Öğle arasında arkadaşlarımla yemek yiyorum.', 'In the lunch break I eat with my friends. // In der Mittagspause esse ich mit meinen Freunden. // Za pauzu ručam s prijateljima.', 'Öğle arasında'),
+      s('İşten sonra biraz dinleniyorum.', 'After work I rest a bit. // Nach der Arbeit ruhe ich mich ein bisschen aus. // Poslije posla se malo odmorim.', 'dinleniyorum'),
+      s('Pazartesi günleri çok yorucu.', 'Mondays are very tiring. // Montage sind sehr anstrengend. // Ponedjeljkom je jako naporno.', 'yorucu'),
+    ],
+    d: dl('Sıradan bir gün // Ein normaler Tag // Običan dan', 'Mirza and his colleague Ece talk at the coffee machine. // Mirza und seine Kollegin Ece unterhalten sich am Kaffeeautomaten. // Mirza i kolegica Ece razgovaraju kod aparata za kafu.', [
+      ['Ece', 'Mirza, çok yorgun görünüyorsun. Saat kaçta kalkıyorsun?', 'Mirza, you look very tired. What time do you get up? // Mirza, du siehst sehr müde aus. Um wie viel Uhr stehst du auf? // Mirza, izgledaš jako umorno. U koliko sati ustaješ?'],
+      ['Mirza', 'Altıda. Önce köpeğimle yürüyüşe çıkıyorum, sonra duş alıyorum.', 'At six. First I go for a walk with my dog, then I take a shower. // Um sechs. Zuerst gehe ich mit meinem Hund spazieren, dann dusche ich. // U šest. Prvo izvedem psa u šetnju, onda se istuširam.'],
+      ['Ece', 'Kahvaltı yapıyor musun?', 'Do you have breakfast? // Frühstückst du? // Doručkuješ li?'],
+      ['Mirza', 'Hayır, hiçbir zaman. Sadece bir kahve içiyorum. Yedi buçukta evden çıkıyorum.', 'No, never. I just drink a coffee. I leave home at half past seven. // Nein, nie. Ich trinke nur einen Kaffee. Um halb acht gehe ich aus dem Haus. // Ne, nikad. Samo popijem kafu. U sedam i po izlazim iz kuće.'],
+      ['Ece', 'Akşam ne yapıyorsun?', 'What do you do in the evening? // Was machst du am Abend? // Šta radiš navečer?'],
+      ['Mirza', 'İşten sonra spor salonuna gidiyorum. Dokuza kadar oradayım. Sonra yemek yapıyorum ve gece yarısına kadar film izliyorum.', 'After work I go to the gym. I\'m there until nine. Then I cook and watch films until midnight. // Nach der Arbeit gehe ich ins Fitnessstudio. Bis neun bin ich dort. Dann koche ich und schaue bis Mitternacht Filme. // Poslije posla idem u teretanu. Tamo sam do devet. Onda kuham i gledam filmove do ponoći.'],
+      ['Ece', 'Gece yarısına kadar mı? Tabii yorgunsun! Benim gibi erken yat!', 'Until midnight? Of course you\'re tired! Go to bed early like me! // Bis Mitternacht? Klar bist du müde! Geh früh ins Bett wie ich! // Do ponoći? Naravno da si umoran! Liježi rano kao ja!'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'What does Mirza do first in the morning? // Was macht Mirza morgens zuerst? // Šta Mirza radi prvo ujutro?', ['He walks his dog. // Er geht mit dem Hund raus. // Izvede psa.', 'He has breakfast. // Er frühstückt. // Doručkuje.', 'He goes to the gym. // Er geht ins Fitnessstudio. // Ide u teretanu.'], 0),
+      C('dialogue_comprehension', 'Why is Mirza tired? // Warum ist Mirza müde? // Zašto je Mirza umoran?', ['He watches films until midnight. // Er schaut bis Mitternacht Filme. // Gleda filmove do ponoći.', 'He works at night. // Er arbeitet nachts. // Radi noću.', 'He is ill. // Er ist krank. // Bolestan je.'], 0),
+      C('speaker_intention', '"Benim gibi erken yat!" – What does Ece do? // Was tut Ece? // Šta Ece radi?', ['She gives advice. // Sie gibt einen Rat. // Daje savjet.', 'She invites him. // Sie lädt ihn ein. // Poziva ga.', 'She apologises. // Sie entschuldigt sich. // Izvinjava se.'], 0),
+      Z('fill_blank', 'Mirza işten ___ spor salonuna gidiyor. Dokuza ___ orada.', ['sonra :: sonra,önce,için', 'kadar :: kadar,gibi,için']),
+      P('spoken_dialogue', { q: 'İşten ya da okuldan sonra ne yapıyorsun?', m: 'Okuldan sonra eve gidiyorum, biraz dinleniyorum. Sonra ödev yapıyorum.' }),
+    ],
+  },
+  5: {
+    i: 'The evening routine: cooking, housework, relaxing and going to bed. // Die Abendroutine: kochen, Hausarbeit, entspannen und schlafen gehen. // Večernja rutina: kuhanje, kućni poslovi, odmor i odlazak na spavanje.',
+    r: 'aksam aksam-yemegi pisirmek temizlemek uyumak televizyon gece',
+    v: [
+      vb('yatmak', 'yatıyorum', 'to go to bed|to lie down // ins Bett gehen|sich hinlegen // leći|ići na spavanje'),
+      n('bulaşık', 'dirty dishes // das schmutzige Geschirr // suđe (prljavo)', { n: 'bulaşık yıkamak = to do the dishes. // abwaschen. // prati suđe.' }),
+      ph('ev işi', 'housework // die Hausarbeit // kućni posao|kućni poslovi' ),
+      ph('yemek yapmak', 'to cook|to make food // kochen|Essen machen // kuhati|praviti jelo' ),
+      n('çamaşır', 'laundry // die Wäsche // veš|rublje', { n: 'çamaşır yıkamak = to do the laundry. Bosnian čaršaf comes from çarşaf (sheet). // Wäsche waschen. // prati veš.' }),
+    ],
+    s: [
+      s('Akşam yedide yemek yapıyorum.', 'I cook at seven in the evening. // Um sieben Uhr abends koche ich. // U sedam navečer kuham.', 'yemek yapıyorum'),
+      s('Yemekten sonra bulaşık yıkıyorum.', 'After dinner I wash the dishes. // Nach dem Essen spüle ich ab. // Poslije večere perem suđe.', 'bulaşık'),
+      s('Cumartesi günü ev işi yapıyoruz.', 'On Saturday we do the housework. // Am Samstag machen wir Hausarbeit. // U subotu radimo kućne poslove.', 'ev işi'),
+      s('Annem çamaşır yıkıyor.', 'My mother is doing the laundry. // Meine Mutter wäscht Wäsche. // Majka pere veš.', 'çamaşır'),
+      s('Gece on birde yatıyorum.', 'I go to bed at eleven. // Ich gehe um elf ins Bett. // Liježem u jedanaest.', 'yatıyorum'),
+    ],
+    x: [
+      K('word_categorization', [['housework // Hausarbeit // kućni poslovi', ['bulaşık yıkamak', 'çamaşır yıkamak', 'temizlemek']], ['free time // Freizeit // slobodno vrijeme', ['televizyon izlemek', 'kitap okumak', 'dinlenmek']]]),
+      C('vocabulary_in_context', 'Yemekten sonra tabaklar kirli. Ne yapıyorsun? // Nach dem Essen sind die Teller schmutzig. Was machst du? // Poslije jela tanjiri su prljavi. Šta radiš?', ['Bulaşık yıkıyorum.', 'Yatıyorum.', 'Duş alıyorum.'], 0),
+      C('listen_select', 'When does Leyla go to bed? // Wann geht Leyla ins Bett? // Kada Leyla liježe?', ['at 10:30 // um 22:30 // u 22:30', 'at 11:00 // um 23:00 // u 23:00', 'at 9:30 // um 21:30 // u 21:30'], 0, { a: 'Leyla akşam on buçukta yatıyor.' }),
+      I('translate_sentence', 'Translate: In the evening I cook and then I rest. // Übersetze: Abends koche ich und dann ruhe ich mich aus. // Prevedi: Navečer kuham, a onda se odmaram.', 'Akşam yemek yapıyorum, sonra dinleniyorum.|Akşam yemek yapıyorum ve sonra dinleniyorum.|Akşamları yemek yapıyorum, sonra dinleniyorum.'),
+    ],
+  },
+  6: {
+    i: 'Reading: a day in the life of Elif, a nurse in Ankara. // Lesen: ein Tag im Leben von Elif, Krankenpflegerin in Ankara. // Čitanje: dan u životu Elif, medicinske sestre u Ankari.',
+    r: 'hemsire hastane hasta sabah aksam yorgun icin kadar sonra',
+    v: [
+      n('nöbet', 'shift (night duty) // der (Nacht-)Dienst|die Schicht // dežurstvo|smjena', { n: 'Bosnian nobet/nobeta has the same origin. // gleicher Ursprung wie bosnisch nobet. // isto porijeklo kao bosanski nobet.' }),
+      adj('yoğun', 'busy|intense // voll|stressig|intensiv // naporan|pun posla|gust' ),
+      n('mesai', 'working hours|shift // die Arbeitszeit|die Schicht // radno vrijeme' ),
+      n('servis', 'shuttle bus|service // der Shuttlebus|der Dienst // službeni prijevoz|servis' ),
+    ],
+    s: [
+      s('Bu hafta gece nöbetim var.', 'This week I have night shifts. // Diese Woche habe ich Nachtdienst. // Ove sedmice imam noćno dežurstvo.', 'nöbetim'),
+      s('Hastane bugün çok yoğun.', 'The hospital is very busy today. // Im Krankenhaus ist heute sehr viel los. // Bolnica je danas jako puna.', 'yoğun'),
+      s('Mesaim sekizde başlıyor.', 'My shift starts at eight. // Meine Schicht beginnt um acht. // Smjena mi počinje u osam.', 'Mesaim'),
+      s('Servisle işe gidiyorum.', 'I go to work with the shuttle bus. // Ich fahre mit dem Werksbus zur Arbeit. // Na posao idem službenim prijevozom.', 'Servisle'),
+    ],
+    rd: rd('Hemşire Elif\'in günü // Der Tag von Krankenpflegerin Elif // Dan medicinske sestre Elif', 'story',
+      'Elif otuz yaşında. Ankara\'da bir hastanede hemşire olarak çalışıyor.\n\nElif\'in mesaisi sabah sekizde başlıyor. O yüzden her sabah altıda kalkıyor. Önce duş alıyor, sonra hızlıca kahvaltı yapıyor: bir simit ve bir çay. Yedi buçukta servise biniyor.\n\nHastanede gün çok yoğun. Elif hastalar için ilaç hazırlıyor, doktorlarla konuşuyor ve hastaların ailelerine bilgi veriyor. Öğle arası sadece yarım saat. Elif öğle yemeğini hastanenin kafeteryasında yiyor.\n\nMesai akşam dörtte bitiyor ama Elif genellikle beşe kadar hastanede kalıyor. Eve dönmeden önce markete uğruyor.\n\nAkşam Elif çok yorgun. Yemekten sonra biraz televizyon izliyor ya da annesini arıyor. Saat on birde yatıyor.\n\nAyda bir hafta Elif\'in gece nöbeti var. O hafta gündüz uyuyor, gece çalışıyor. "Zor ama işimi çok seviyorum," diyor Elif.',
+      'Elif is thirty years old. She works as a nurse in a hospital in Ankara.\n\nElif\'s shift starts at eight in the morning. That\'s why she gets up at six every morning. First she takes a shower, then she has a quick breakfast: a simit and a tea. At half past seven she gets on the shuttle bus.\n\nThe day at the hospital is very busy. Elif prepares medicine for the patients, talks to the doctors and gives information to the patients\' families. The lunch break is only half an hour. Elif eats lunch in the hospital cafeteria.\n\nThe shift ends at four in the afternoon, but Elif usually stays at the hospital until five. Before going home she stops at the supermarket.\n\nIn the evening Elif is very tired. After dinner she watches a bit of TV or calls her mother. She goes to bed at eleven.\n\nOne week a month Elif has night duty. That week she sleeps during the day and works at night. "It\'s hard, but I love my job," says Elif. // Elif ist dreißig Jahre alt. Sie arbeitet als Krankenpflegerin in einem Krankenhaus in Ankara.\n\nElifs Schicht beginnt um acht Uhr morgens. Deshalb steht sie jeden Morgen um sechs auf. Zuerst duscht sie, dann frühstückt sie schnell: einen Simit und einen Tee. Um halb acht steigt sie in den Werksbus.\n\nIm Krankenhaus ist der Tag sehr stressig. Elif bereitet Medikamente für die Patienten vor, spricht mit den Ärzten und informiert die Familien der Patienten. Die Mittagspause dauert nur eine halbe Stunde. Elif isst in der Cafeteria des Krankenhauses.\n\nDie Schicht endet um vier, aber Elif bleibt meistens bis fünf im Krankenhaus. Bevor sie nach Hause fährt, geht sie noch in den Supermarkt.\n\nAbends ist Elif sehr müde. Nach dem Essen sieht sie ein bisschen fern oder ruft ihre Mutter an. Um elf geht sie ins Bett.\n\nEine Woche im Monat hat Elif Nachtdienst. In dieser Woche schläft sie tagsüber und arbeitet nachts. „Es ist schwer, aber ich liebe meinen Beruf“, sagt Elif. // Elif ima trideset godina. Radi kao medicinska sestra u jednoj bolnici u Ankari.\n\nElifina smjena počinje u osam ujutro. Zato svako jutro ustaje u šest. Prvo se istušira, onda na brzinu doručkuje: simit i čaj. U sedam i po ulazi u službeni autobus.\n\nU bolnici je dan jako naporan. Elif priprema lijekove za pacijente, razgovara s doktorima i daje informacije porodicama pacijenata. Pauza za ručak je samo pola sata. Elif ruča u bolničkoj kafeteriji.\n\nSmjena se završava u četiri, ali Elif obično ostaje u bolnici do pet. Prije povratka kući svrati u market.\n\nNavečer je Elif jako umorna. Poslije večere malo gleda televiziju ili zove majku. Liježe u jedanaest.\n\nJednu sedmicu mjesečno Elif ima noćno dežurstvo. Te sedmice spava danju, a radi noću. „Teško je, ali jako volim svoj posao“, kaže Elif.',
+      [
+        q('specific_information', 'What does Elif eat for breakfast? // Was frühstückt Elif? // Šta Elif doručkuje?', ['a simit and a tea // einen Simit und einen Tee // simit i čaj', 'eggs and cheese // Eier und Käse // jaja i sir', 'nothing // nichts // ništa'], 0),
+        q('true_false', 'Elif usually leaves the hospital at four. // Elif verlässt das Krankenhaus meistens um vier. // Elif obično napušta bolnicu u četiri.', ['true // richtig // tačno', 'false // falsch // netačno'], 1, 'Elif genellikle beşe kadar hastanede kalıyor. // Elif genellikle beşe kadar hastanede kalıyor. // Elif genellikle beşe kadar hastanede kalıyor.'),
+        q('mc_comprehension', 'How long is the lunch break? // Wie lang ist die Mittagspause? // Koliko traje pauza za ručak?', ['half an hour // eine halbe Stunde // pola sata', 'an hour // eine Stunde // sat', 'fifteen minutes // fünfzehn Minuten // petnaest minuta'], 0),
+        q('main_idea', 'What is Elif\'s attitude to her job? // Wie steht Elif zu ihrem Beruf? // Kakav je Elifin stav prema poslu?', ['hard, but she loves it // schwer, aber sie liebt ihn // težak, ali ga voli', 'easy and boring // leicht und langweilig // lagan i dosadan', 'she wants a new job // sie will einen neuen Job // želi novi posao'], 0),
+      ],
+      [['hemşire olarak', 'as a nurse // als Krankenpflegerin // kao medicinska sestra'], ['o yüzden', 'that\'s why // deshalb // zato'], ['hızlıca', 'quickly // schnell // brzo'], ['servise biniyor', 'gets on the shuttle // steigt in den Bus // ulazi u autobus'], ['ilaç hazırlıyor', 'prepares medicine // bereitet Medikamente vor // priprema lijekove'], ['uğruyor', 'stops by // schaut vorbei // svrati'], ['gündüz', 'during the day // tagsüber // danju']]),
+    x: [
+      O('sentence_ordering', 'Put Elif\'s day in order. // Bring Elifs Tag in die richtige Reihenfolge. // Poredaj Elifin dan.', 'Elif altıda kalkıyor. || Duş alıyor. || Servise biniyor. || Hastanede çalışıyor. || Markete uğruyor. || On birde yatıyor.'),
+      Z('fill_blank', 'Elif hastalar ___ ilaç hazırlıyor. Beşe ___ hastanede kalıyor.', ['için :: için,gibi,sonra', 'kadar :: kadar,için,önce']),
+    ],
+  },
+  7: {
+    i: 'Writing: describe one of your days, step by step, with önce, sonra, -DAn sonra and -A kadar. // Schreiben: Beschreibe einen deiner Tage Schritt für Schritt mit önce, sonra, -DAn sonra und -A kadar. // Pisanje: opiši jedan svoj dan korak po korak s önce, sonra, -DAn sonra i -A kadar.',
+    r: 'once sonra kadar icin uyanmak kalkmak yatmak',
+    v: [
+      v('sonunda', 'adverb', 'finally|in the end // schließlich|endlich // na kraju|konačno' ),
+      adj('günlük', 'daily // täglich // dnevni|svakodnevni', { ex: ['günlük hayat', 'daily life // Alltag // svakodnevni život'] }),
+      n('hayat', 'life // das Leben // život|hajat' ),
+    ],
+    s: [
+      s('Günlük hayatım çok sakin.', 'My daily life is very calm. // Mein Alltag ist sehr ruhig. // Moj svakodnevni život je jako miran.', 'Günlük hayatım'),
+      s('Sonunda saat on birde yatıyorum.', 'Finally I go to bed at eleven. // Schließlich gehe ich um elf ins Bett. // Na kraju liježem u jedanaest.', 'Sonunda'),
+    ],
+    x: [
+      W('description', 'Describe a normal weekday from morning to night (6–10 sentences). Use times, önce/sonra, -DAn sonra, -(y)A kadar and frequency words. // Beschreibe einen normalen Wochentag (6–10 Sätze). // Opiši običan radni dan (6–10 rečenica).', 50, 120, 'Hafta içi saat yedide kalkıyorum. Önce duş alıyorum, sonra kahvaltı yapıyorum. Sekizi çeyrek geçe evden çıkıyorum ve tramvayla işe gidiyorum. Saat dokuzdan beşe kadar ofisteyim. Öğle arasında arkadaşlarımla yemek yiyorum. İşten sonra bazen spor yapıyorum. Akşam yemek yapıyorum ve ailemle yiyorum. Yatmadan önce biraz kitap okuyorum. Sonunda on bir buçukta yatıyorum.', [
+        'times (saat …-DA) // Uhrzeiten // vremena',
+        'önce / sonra / sonunda // önce / sonra / sonunda // önce / sonra / sonunda',
+        '-DAn sonra or -(y)A kadar // -DAn sonra oder -(y)A kadar // -DAn sonra ili -(y)A kadar',
+        'a frequency word // ein Häufigkeitswort // riječ za učestalost',
+      ]),
+      W('text_correction', 'Correct the five mistakes in this text. // Korrigiere die fünf Fehler. // Ispravi pet grešaka.', 10, 60, 'Her sabah saat yedide kalkıyorum. Kahvaltıdan sonra işe gidiyorum. Akşama kadar çalışıyorum. Senin için bir hediye alıyorum. Hiçbir zaman geç kalmıyorum.', [
+        'kalkıyorum // kalkıyorum // kalkıyorum',
+        'Kahvaltıdan sonra // Kahvaltıdan sonra // Kahvaltıdan sonra',
+        'Akşama kadar // Akşama kadar // Akşama kadar',
+        'senin için // senin için // senin için',
+        'Hiçbir zaman … -mıyorum // Hiçbir zaman … -mıyorum // Hiçbir zaman … -mıyorum',
+      ], { src: 'Her sabah saat yedi kalkıyorum. Kahvaltıya sonra işe gidiyorum. Akşamda kadar çalışıyorum. Sen için bir hediye alıyorum. Hiçbir zaman geç kalıyorum.' }),
+    ],
+  },
+  8: {
+    i: 'Review: daily routine, -Iyor for habits, frequency words and the postpositions için, gibi, kadar, önce, sonra. // Wiederholung: Tagesablauf, -Iyor für Gewohnheiten, Häufigkeitswörter und die Postpositionen için, gibi, kadar, önce, sonra. // Ponavljanje: dnevna rutina, -Iyor za navike, riječi za učestalost i postpozicije için, gibi, kadar, önce, sonra.',
+    r: 'uyanmak dus dis fircalamak giyinmek sik-sik hicbir-zaman hep icin gibi kadar dinlenmek ogle-arasi yatmak bulasik ev-isi camasir yogun sonunda gunluk hayat',
+    v: [
+      ph('hafta içi', 'on weekdays|during the week // unter der Woche|werktags // radnim danima|tokom sedmice' ),
+    ],
+    s: [
+      s('Hafta içi erken kalkıyorum, hafta sonu geç.', 'On weekdays I get up early, at the weekend late. // Unter der Woche stehe ich früh auf, am Wochenende spät. // Radnim danima ustajem rano, vikendom kasno.', 'Hafta içi'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Sabah___ yedide kalkıyorum. Kahvaltı___ sonra işe gidiyorum. Saat beş___ kadar çalışıyorum. Akşam ailem ___ yemek yapıyorum.', ['leyin|ları :: leyin,da,dan', 'dan :: dan,a,da', 'e :: e,te,ten', 'için :: için,gibi,kadar']),
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist richtig? // Koja rečenica je tačna?', ['Yatmadan önce dişlerimi fırçalıyorum.', 'Yatmaya önce dişlerimi fırçalıyorum.', 'Yatmak önce dişlerim fırçalıyorum.'], 0),
+      I('translate_sentence', 'Translate: I never watch TV in the morning. // Übersetze: Morgens sehe ich nie fern. // Prevedi: Ujutro nikad ne gledam televiziju.', 'Sabah hiçbir zaman televizyon izlemiyorum.|Sabahları hiçbir zaman televizyon izlemiyorum.|Hiçbir zaman sabah televizyon izlemiyorum.|Sabahleyin hiçbir zaman televizyon izlemiyorum.'),
+      C('listen_select', 'What does Kerem do after work? // Was macht Kerem nach der Arbeit? // Šta Kerem radi poslije posla?', ['He goes to the gym. // Er geht ins Fitnessstudio. // Ide u teretanu.', 'He cooks. // Er kocht. // Kuha.', 'He sleeps. // Er schläft. // Spava.'], 0, { a: 'Kerem işten sonra hep spor salonuna gidiyor. Saat dokuza kadar orada.' }),
+      P('presentation', { q: 'Bir gününü anlat: sabah, öğlen, akşam.', m: 'Sabah yedide kalkıyorum. Duş alıyorum, kahvaltı yapıyorum. Sekiz buçukta işe gidiyorum. Öğle arasında arkadaşlarımla yemek yiyorum. Akşam eve dönüyorum, yemek yapıyorum ve dinleniyorum. On birde yatıyorum.' }, { h: 'Speak for about one minute. // Sprich etwa eine Minute. // Govori oko jedne minute.' }),
+    ],
+  },
+};

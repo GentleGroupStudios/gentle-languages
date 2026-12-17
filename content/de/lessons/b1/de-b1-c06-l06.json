@@ -1,0 +1,279 @@
+{
+  "id": "de-b1-c06-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Filling in forms: typical fields.",
+    "tr": "Form doldurmak: tipik alanlar.",
+    "bs": "Popunjavanje formulara: tipična polja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-geburtsname",
+      "t": "Geburtsname",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Geburtsnamen",
+      "translations": {
+        "en": [
+          "maiden name",
+          "name at birth"
+        ],
+        "tr": [
+          "kızlık soyadı"
+        ],
+        "bs": [
+          "djevojačko prezime",
+          "prezime po rođenju"
+        ]
+      }
+    },
+    {
+      "id": "de-v-geburtsort",
+      "t": "Geburtsort",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Geburtsorte",
+      "translations": {
+        "en": [
+          "place of birth"
+        ],
+        "tr": [
+          "doğum yeri"
+        ],
+        "bs": [
+          "mjesto rođenja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-religionszugehoerigkeit",
+      "t": "Religionszugehörigkeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "religious affiliation"
+        ],
+        "tr": [
+          "din bilgisi"
+        ],
+        "bs": [
+          "vjerska pripadnost"
+        ]
+      },
+      "notes": {
+        "en": "Relevant for church tax (Kirchensteuer); \"keine\" or \"–\" if none.",
+        "tr": "Kilise vergisi için önemlidir; yoksa \"keine\".",
+        "bs": "Važno zbog crkvenog poreza; \"keine\" ako nema."
+      }
+    },
+    {
+      "id": "de-v-anschrift",
+      "t": "Anschrift",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Anschriften",
+      "translations": {
+        "en": [
+          "address (formal)"
+        ],
+        "tr": [
+          "adres (resmî)"
+        ],
+        "bs": [
+          "adresa (službeno)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zutreffendes-ankreuzen",
+      "t": "Zutreffendes ankreuzen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "tick where applicable"
+        ],
+        "tr": [
+          "uygun olanı işaretleyin"
+        ],
+        "bs": [
+          "označite što odgovara"
+        ]
+      }
+    },
+    {
+      "id": "de-v-in-druckbuchstaben",
+      "t": "in Druckbuchstaben",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in block capitals"
+        ],
+        "tr": [
+          "büyük harflerle"
+        ],
+        "bs": [
+          "štampanim slovima"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verwitwet",
+      "t": "verwitwet",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "widowed"
+        ],
+        "tr": [
+          "dul"
+        ],
+        "bs": [
+          "udovac",
+          "udovica"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ort-datum",
+      "t": "Ort, Datum",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "place, date"
+        ],
+        "tr": [
+          "yer, tarih"
+        ],
+        "bs": [
+          "mjesto, datum"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-vorname",
+    "de-v-staatsangehoerigkeit",
+    "de-v-ledig",
+    "de-v-verheiratet",
+    "de-v-geschieden",
+    "de-v-unterschrift",
+    "de-v-ausfuellen"
+  ],
+  "sentences": [
+    {
+      "t": "Bitte füllen Sie das Formular in Druckbuchstaben aus.",
+      "translations": {
+        "en": [
+          "Please fill in the form in block capitals."
+        ],
+        "tr": [
+          "Lütfen formu büyük harflerle doldurun."
+        ],
+        "bs": [
+          "Molimo popunite formular štampanim slovima."
+        ]
+      },
+      "focus": "Druckbuchstaben"
+    },
+    {
+      "t": "Kreuzen Sie Zutreffendes an.",
+      "translations": {
+        "en": [
+          "Tick where applicable."
+        ],
+        "tr": [
+          "Uygun olanı işaretleyin."
+        ],
+        "bs": [
+          "Označite što odgovara."
+        ]
+      },
+      "focus": "Zutreffendes"
+    },
+    {
+      "t": "Mein Geburtsname ist Kovačević, mein Familienname jetzt Hodžić.",
+      "translations": {
+        "en": [
+          "My maiden name is Kovačević, my surname now is Hodžić."
+        ],
+        "tr": [
+          "Kızlık soyadım Kovačević, şimdiki soyadım Hodžić."
+        ],
+        "bs": [
+          "Moje djevojačko prezime je Kovačević, a sada se prezivam Hodžić."
+        ]
+      },
+      "focus": "Geburtsname"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Vorname",
+          "right": "Emre"
+        },
+        {
+          "left": "Familienname",
+          "right": "Kaya"
+        },
+        {
+          "left": "Geburtsort",
+          "right": "Izmir"
+        },
+        {
+          "left": "Staatsangehörigkeit",
+          "right": "türkisch"
+        },
+        {
+          "left": "Familienstand",
+          "right": "ledig"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Auf dem Formular steht „Anschrift\". Was schreiben Sie?",
+      "options": [
+        "Lindenstraße 12, 50733 Köln",
+        "Emre Kaya",
+        "12.04.1990"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Fill in a registration form for yourself in German (name, date and place of birth, nationality, marital status, address). You may invent details.",
+        "tr": "Kendiniz için Almanca bir kayıt formu doldurun. Bilgileri uydurabilirsiniz.",
+        "bs": "Popunite prijavni formular za sebe na njemačkom. Možete izmisliti podatke."
+      },
+      "minWords": 15,
+      "maxWords": 40,
+      "rubric": [
+        "spelling",
+        "task"
+      ],
+      "modelAnswer": "Familienname: HODŽIĆ\nGeburtsname: KOVAČEVIĆ\nVorname: AMRA\nGeburtsdatum: 14.03.1994\nGeburtsort: SARAJEVO\nStaatsangehörigkeit: bosnisch-herzegowinisch\nFamilienstand: verheiratet\nAnschrift: Lindenstraße 12, 80331 München"
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "German for \"widowed\":",
+        "tr": "\"dul\" Almancada:",
+        "bs": "\"udovac/udovica\" na njemačkom:"
+      },
+      "answers": [
+        "verwitwet"
+      ]
+    }
+  ]
+}

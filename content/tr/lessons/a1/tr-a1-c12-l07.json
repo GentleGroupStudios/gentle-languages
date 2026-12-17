@@ -1,0 +1,223 @@
+{
+  "id": "tr-a1-c12-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: at the greengrocer's (manav) and the bakery (fırın).",
+    "de": "Sprechen: beim Gemüsehändler (manav) und in der Bäckerei (fırın).",
+    "bs": "Govor: kod piljara (manav) i u pekari (fırın)."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-manav",
+      "t": "manav",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "greengrocer's",
+          "greengrocer"
+        ],
+        "de": [
+          "der Gemüseladen",
+          "Gemüseladen",
+          "der Gemüsehändler",
+          "Gemüsehändler"
+        ],
+        "bs": [
+          "piljara",
+          "piljar",
+          "zelenaš"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-firin",
+      "t": "fırın",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "bakery",
+          "oven"
+        ],
+        "de": [
+          "die Bäckerei",
+          "Bäckerei",
+          "der Ofen",
+          "Ofen"
+        ],
+        "bs": [
+          "pekara",
+          "pećnica",
+          "furuna"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian furuna comes from fırın.",
+        "de": "Bosnisch furuna kommt von fırın.",
+        "bs": "Bosanska furuna dolazi od fırın."
+      }
+    },
+    {
+      "id": "tr-v-kasap",
+      "t": "kasap",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "butcher"
+        ],
+        "de": [
+          "der Metzger",
+          "Metzger"
+        ],
+        "bs": [
+          "mesar",
+          "kasap"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian kasapin comes from kasap.",
+        "de": "Bosnisch kasapin kommt von kasap.",
+        "bs": "Bosanski kasapin dolazi od kasap."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-meyve",
+    "tr-v-sebze",
+    "tr-v-kilo",
+    "tr-v-ne-kadar",
+    "tr-v-yarim",
+    "tr-v-baska",
+    "tr-v-elma",
+    "tr-v-domates",
+    "tr-v-ekmek"
+  ],
+  "sentences": [
+    {
+      "t": "Manavdan domates ve biber alıyorum.",
+      "translations": {
+        "en": [
+          "I'm buying tomatoes and peppers at the greengrocer's."
+        ],
+        "de": [
+          "Ich kaufe beim Gemüsehändler Tomaten und Paprika."
+        ],
+        "bs": [
+          "Kod piljara kupujem paradajz i papriku."
+        ]
+      },
+      "focus": "Manavdan"
+    },
+    {
+      "t": "Fırına gidiyorum, ekmek istiyor musun?",
+      "translations": {
+        "en": [
+          "I'm going to the bakery, do you want bread?"
+        ],
+        "de": [
+          "Ich gehe zur Bäckerei, willst du Brot?"
+        ],
+        "bs": [
+          "Idem u pekaru, hoćeš li hljeba?"
+        ]
+      },
+      "focus": "Fırına"
+    },
+    {
+      "t": "Kasap bugün kapalı.",
+      "translations": {
+        "en": [
+          "The butcher's is closed today."
+        ],
+        "de": [
+          "Der Metzger hat heute zu."
+        ],
+        "bs": [
+          "Mesnica je danas zatvorena."
+        ]
+      },
+      "focus": "Kasap"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "At the manav: buy fruit for a family dinner.",
+        "de": "Beim Gemüsehändler: Kaufe Obst für ein Familienessen.",
+        "bs": "Kod piljara: kupi voće za porodičnu večeru."
+      },
+      "turns": [
+        {
+          "speaker": "Manav",
+          "t": "Hoş geldiniz! Ne istiyorsunuz?",
+          "translations": {
+            "en": "Welcome! What would you like?",
+            "de": "Willkommen! Was möchten Sie?",
+            "bs": "Dobro došli! Šta želite?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Bir kilo elma ve yarım kilo çilek, lütfen.",
+          "learner": true
+        },
+        {
+          "speaker": "Manav",
+          "t": "Başka bir şey?",
+          "translations": {
+            "en": "Anything else?",
+            "de": "Sonst noch etwas?",
+            "bs": "Još nešto?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Portakal ne kadar?",
+          "learner": true
+        },
+        {
+          "speaker": "Manav",
+          "t": "Kilosu kırk lira.",
+          "translations": {
+            "en": "Forty lira a kilo.",
+            "de": "Das Kilo vierzig Lira.",
+            "bs": "Kilo je četrdeset lira."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "İki kilo alıyorum. Toplam ne kadar?",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Nereden alışveriş yapıyorsun? Pazardan mı, marketten mi?",
+      "modelAnswer": "Genellikle pazardan alışveriş yapıyorum. Sebze ve meyve pazarda daha ucuz."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Domatesin kilosu ne kadar?"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The seller says: \"Başka bir şey?\" You don't need anything else.",
+        "de": "Der Verkäufer fragt „Başka bir şey?“. Du brauchst nichts mehr.",
+        "bs": "Prodavač pita „Başka bir şey?“. Ne treba ti ništa više."
+      },
+      "options": [
+        "Hayır, teşekkürler. Ne kadar?",
+        "Evet, başka.",
+        "Afiyet olsun."
+      ],
+      "correct": 0
+    }
+  ]
+}

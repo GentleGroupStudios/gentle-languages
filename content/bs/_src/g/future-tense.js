@@ -1,0 +1,28 @@
+const { C, Z, I, O } = require('../h');
+module.exports = {
+  id: 'bs-g-future-tense', cat: 'verbs',
+  t: 'The future tense (futur I) // Das Futur (Futur I) // Gelecek zaman (futur I)',
+  e: [
+    'The future is built from the **short form of htjeti** + the **infinitive**.\n\n| | short form | example |\n|---|---|---|\n| ja | ću | radit ću / ja ću raditi |\n| ti | ćeš | radit ćeš |\n| on / ona / ono | će | radit će |\n| mi | ćemo | radit ćemo |\n| vi | ćete | radit ćete |\n| oni / one | će | radit će |\n\n**Two word orders**\n1. Something comes first (subject, time word …), then *ću* in **second position**, then the infinitive: *Ja ću raditi. Sutra ću raditi.*\n2. The infinitive comes first, then *ću*: *Radit ću.* With verbs in **-ti** the final **-i is dropped** in writing: *radit ću, učit ćeš, putovat ćemo, bit će*. Verbs in **-ći** keep their form: *ići ću, doći ćeš, pomoći će*.\n\n*ću* is a clitic: it **never starts a sentence** (*Ću raditi* is wrong).\n\n**Questions**: long form + *li*: *Hoćeš li doći?* or *Da li ćeš doći?* Short answers: *Hoću. / Neću.*\n\n**Negation**: one word – *neću, nećeš, neće, nećemo, nećete, neće* + infinitive: *Neću doći.* It can stand first.\n\nAs with modal verbs, *da + present* is also heard: *Ja ću da radim* – common in eastern speech, but in standard Bosnian the infinitive is preferred.\n\nFor fixed, scheduled plans the present is also natural: *Sutra putujem u Mostar.*',
+    'Das Futur = **Kurzform von htjeti** + **Infinitiv**.\n\n| | Kurzform | Beispiel |\n|---|---|---|\n| ja | ću | radit ću / ja ću raditi |\n| ti | ćeš | radit ćeš |\n| on / ona / ono | će | radit će |\n| mi | ćemo | radit ćemo |\n| vi | ćete | radit ćete |\n| oni / one | će | radit će |\n\n**Zwei Wortstellungen**\n1. Etwas steht vorne, dann *ću* an **zweiter Stelle**, dann der Infinitiv: *Ja ću raditi. Sutra ću raditi.*\n2. Infinitiv vorne, dann *ću*: *Radit ću.* Bei Verben auf **-ti** fällt das **-i** weg: *radit ću, bit će*. Verben auf **-ći** bleiben: *ići ću, doći ćeš*.\n\nAnders als im Deutschen steht der Infinitiv **nicht am Satzende**: *Sutra ću raditi u Sarajevu* (Morgen werde ich in Sarajevo arbeiten).\n\n*ću* steht **nie am Satzanfang**.\n\n**Fragen**: *Hoćeš li doći?* / *Da li ćeš doći?* – *Hoću. / Neću.*\n\n**Verneinung** in einem Wort: *neću, nećeš, neće …* + Infinitiv.\n\nWie im Deutschen kann man feste Pläne auch im Präsens ausdrücken: *Sutra putujem u Mostar.*',
+    'Gelecek zaman = **htjeti’nin kısa biçimi** + **mastar**.\n\n| | kısa biçim | örnek |\n|---|---|---|\n| ja | ću | radit ću / ja ću raditi |\n| ti | ćeš | radit ćeš |\n| on / ona / ono | će | radit će |\n| mi | ćemo | radit ćemo |\n| vi | ćete | radit ćete |\n| oni / one | će | radit će |\n\nTürkçede gelecek zaman fiile eklenen **-ecek/-acak** ile yapılır; Boşnakçada ise ayrı bir yardımcı sözcük (*ću, ćeš …*) kullanılır.\n\n**İki söz dizimi**\n1. Başta bir öğe (özne, zaman sözcüğü …), sonra **ikinci sırada** *ću*, sonra mastar: *Ja ću raditi. Sutra ću raditi.*\n2. Önce mastar, sonra *ću*: *Radit ću.* **-ti** ile biten fiillerde son **-i** yazıda düşer: *radit ću, bit će*. **-ći** fiilleri değişmez: *ići ću, doći ćeš*.\n\n*ću* **cümle başında olmaz**.\n\n**Soru**: *Hoćeš li doći?* / *Da li ćeš doći?* – *Hoću. / Neću.*\n\n**Olumsuz** tek kelime: *neću, nećeš, neće …* + mastar.\n\nKesin planlarda şimdiki zaman da kullanılır: *Sutra putujem u Mostar.* (Türkçedeki *Yarın Mostar’a gidiyorum* gibi.)',
+  ],
+  rules: [
+    ['ću in second position // ću an zweiter Stelle // ću ikinci sırada', 'Ja ću raditi. / Sutra ću raditi. // … // …', [['Iduće godine ćemo putovati u Tursku.', 'Next year we will travel to Turkey. // Nächstes Jahr reisen wir in die Türkei. // Seneye Türkiye’ye gideceğiz.']]],
+    ['Verb first: drop -i // Verb zuerst: -i fällt weg // Fiil başta: -i düşer', 'radit ću, učit ćeš; ići ću // … // …', [['Učit ću bosanski svaki dan.', 'I will study Bosnian every day. // Ich werde jeden Tag Bosnisch lernen. // Her gün Boşnakça çalışacağım.']]],
+    ['Questions and negation // Fragen und Verneinung // Soru ve olumsuz', 'Hoćeš li …? Neću. // … // …', [['Hoćete li doći? — Nećemo, nažalost.', 'Will you come? — Unfortunately not. // Kommt ihr? — Leider nicht. // Gelecek misiniz? — Maalesef gelemeyeceğiz.']]],
+  ],
+  mist: [
+    ['Ću raditi sutra.', 'Radit ću sutra. / Sutra ću raditi.', 'ću cannot start a sentence. // ću nicht am Satzanfang. // ću cümle başında olmaz.'],
+    ['Raditi ću.', 'Radit ću.', 'Drop -i when ću follows. // -i fällt vor ću weg. // ću’dan önce -i düşer.'],
+    ['Ne ću doći.', 'Neću doći.', 'Negative future is one word. // Verneintes Futur ist ein Wort. // Olumsuz gelecek zaman tek kelimedir.'],
+    ['Sutra ću u Sarajevu raditi.', 'Sutra ću raditi u Sarajevu.', 'The infinitive does not go to the end as in German. // Der Infinitiv steht nicht am Ende. // Mastar sona gitmez.'],
+  ],
+  x: [
+    Z('verb_conjugation', 'Oni ___ doći. Vi ___ ostati.', ['će', 'ćete'], 'They will come. You will stay. // Sie werden kommen. Ihr werdet bleiben. // Onlar gelecek. Siz kalacaksınız.'),
+    C('correct_sentence_selection', '“I will be at home.” // „Ich werde zu Hause sein.“ // “Evde olacağım.”', ['Bit ću kod kuće.', 'Biti ću kod kuće.', 'Ću biti kod kuće.'], 0),
+    I('sentence_transformation', 'Make it negative: “Doći ćemo.” // Verneine: „Doći ćemo.“ // Olumsuz yapın: “Doći ćemo.”', 'Nećemo doći.|Mi nećemo doći.'),
+    O('word_ordering', 'Order: “Will you travel to Mostar?” // Ordne: „Fährst du nach Mostar?“ // Sıralayın: “Mostar’a gidecek misin?”', 'Hoćeš li putovati u Mostar?'),
+  ],
+  rel: ['bs-g-modal-verbs', 'bs-g-perfekat', 'bs-g-clitic-word-order', 'bs-g-aspect-intro'],
+};

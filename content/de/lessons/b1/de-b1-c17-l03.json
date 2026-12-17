@@ -1,0 +1,188 @@
+{
+  "id": "de-b1-c17-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Passive in the simple past: wurde + participle.",
+    "tr": "Geçmiş zaman edilgen: wurde + ortaç.",
+    "bs": "Pasiv u preteritu: wurde + particip."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-zerstoeren",
+      "t": "zerstören",
+      "pos": "verb",
+      "forms": {
+        "3sg": "zerstört",
+        "praeteritum": "zerstörte",
+        "perfect": "hat zerstört"
+      },
+      "translations": {
+        "en": [
+          "to destroy"
+        ],
+        "tr": [
+          "yıkmak, tahrip etmek"
+        ],
+        "bs": [
+          "uništiti",
+          "srušiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gruenden",
+      "t": "gründen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "gründet",
+        "praeteritum": "gründete",
+        "perfect": "hat gegründet"
+      },
+      "translations": {
+        "en": [
+          "to found"
+        ],
+        "tr": [
+          "kurmak"
+        ],
+        "bs": [
+          "osnovati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Die Brücke wurde 1990 gebaut.",
+      "translations": {
+        "en": [
+          "The bridge was built in 1990."
+        ],
+        "tr": [
+          "Köprü 1990'da inşa edildi."
+        ],
+        "bs": [
+          "Most je izgrađen 1990."
+        ]
+      },
+      "focus": "wurde"
+    },
+    {
+      "t": "Die Firma wurde 1876 von zwei Brüdern gegründet.",
+      "translations": {
+        "en": [
+          "The company was founded in 1876 by two brothers."
+        ],
+        "tr": [
+          "Şirket 1876'da iki kardeş tarafından kuruldu."
+        ],
+        "bs": [
+          "Firmu su 1876. osnovala dva brata."
+        ]
+      },
+      "focus": "gegründet"
+    },
+    {
+      "t": "Viele Häuser wurden durch das Erdbeben zerstört.",
+      "translations": {
+        "en": [
+          "Many houses were destroyed by the earthquake."
+        ],
+        "tr": [
+          "Depremde birçok ev yıkıldı."
+        ],
+        "bs": [
+          "Mnoge kuće su uništene u zemljotresu."
+        ]
+      },
+      "focus": "zerstört"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-passive-past",
+    "summary": {
+      "en": "The passive in the Präteritum is formed with wurde (ich wurde, du wurdest, er wurde, wir wurden …) + past participle at the end: Die Brücke wurde 1990 gebaut. The agent can be added with von + dative (person): Das Bild wurde von Klimt gemalt; the means with durch: durch ein Feuer zerstört. With modal verbs: Die Straße musste gesperrt werden.",
+      "tr": "Präteritum edilgen yapı wurde (ich wurde, du wurdest, er wurde, wir wurden …) + sondaki ortaç ile kurulur: Die Brücke wurde 1990 gebaut. Eylemi yapan von + datif ile eklenir: Das Bild wurde von Klimt gemalt; araç durch ile: durch ein Feuer zerstört. Modal fiillerle: Die Straße musste gesperrt werden.",
+      "bs": "Pasiv u preteritu gradi se s wurde (ich wurde, du wurdest, er wurde, wir wurden …) + particip na kraju: Die Brücke wurde 1990 gebaut. Vršilac radnje dodaje se s von + dativ: Das Bild wurde von Klimt gemalt; sredstvo s durch: durch ein Feuer zerstört. S modalnim glagolima: Die Straße musste gesperrt werden."
+    },
+    "examples": [
+      {
+        "t": "Die Mostarer Brücke wurde 1993 zerstört und 2004 wieder aufgebaut.",
+        "translations": {
+          "en": "The Mostar bridge was destroyed in 1993 and rebuilt in 2004.",
+          "tr": "Mostar Köprüsü 1993'te yıkıldı ve 2004'te yeniden inşa edildi.",
+          "bs": "Mostarski most je srušen 1993. i ponovo izgrađen 2004."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Der Kölner Dom ___ 1248 begonnen und erst 1880 fertig ___. Im Zweiten Weltkrieg ___ er stark beschädigt.",
+      "blanks": [
+        {
+          "answers": [
+            "wurde"
+          ],
+          "options": [
+            "wurde",
+            "wird",
+            "ist"
+          ]
+        },
+        {
+          "answers": [
+            "gebaut"
+          ],
+          "options": [
+            "gebaut",
+            "bauen",
+            "baute"
+          ]
+        },
+        {
+          "answers": [
+            "wurde"
+          ],
+          "options": [
+            "wurde",
+            "wurden",
+            "war"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv Präteritum: Man erfand das Fahrrad in Mannheim.",
+      "answers": [
+        "Das Fahrrad wurde in Mannheim erfunden."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv Präteritum: Die Polizei schloss den Bahnhof.",
+      "answers": [
+        "Der Bahnhof wurde von der Polizei geschlossen.",
+        "Der Bahnhof wurde geschlossen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Das Lied wurde ___ einer jungen Sängerin aus Graz geschrieben.",
+      "options": [
+        "von",
+        "durch",
+        "mit"
+      ],
+      "correct": 0
+    }
+  ]
+}

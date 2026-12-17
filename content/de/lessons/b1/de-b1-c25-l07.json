@@ -1,0 +1,186 @@
+{
+  "id": "de-b1-c25-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "May I interrupt? Taking turns in a discussion.",
+    "tr": "Araya girebilir miyim? Tartışmada söz almak.",
+    "bs": "Smijem li prekinuti? Uzimanje riječi u raspravi."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-darf-ich-kurz-unterbrechen",
+      "t": "Darf ich kurz unterbrechen?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "May I interrupt briefly?"
+        ],
+        "tr": [
+          "Kısaca araya girebilir miyim?"
+        ],
+        "bs": [
+          "Smijem li kratko prekinuti?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-lassen-sie-mich-bitte-ausreden",
+      "t": "Lassen Sie mich bitte ausreden.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Please let me finish."
+        ],
+        "tr": [
+          "Lütfen sözümü bitirmeme izin verin."
+        ],
+        "bs": [
+          "Molim vas, pustite me da završim."
+        ]
+      }
+    },
+    {
+      "id": "de-v-dazu-moechte-ich-etwas-sagen",
+      "t": "Dazu möchte ich etwas sagen.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I'd like to say something about that."
+        ],
+        "tr": [
+          "Buna bir şey eklemek istiyorum."
+        ],
+        "bs": [
+          "O tome bih htio nešto reći."
+        ]
+      }
+    },
+    {
+      "id": "de-v-unterbrechen",
+      "t": "unterbrechen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "unterbricht",
+        "praeteritum": "unterbrach",
+        "perfect": "hat unterbrochen"
+      },
+      "translations": {
+        "en": [
+          "to interrupt"
+        ],
+        "tr": [
+          "sözünü kesmek"
+        ],
+        "bs": [
+          "prekinuti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wie-meinen-sie-das",
+      "t": "Wie meinen Sie das?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "What do you mean by that?"
+        ],
+        "tr": [
+          "Bununla ne demek istiyorsunuz?"
+        ],
+        "bs": [
+          "Kako to mislite?"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-zustimmen",
+    "de-v-widersprechen"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Take part in a discussion about a smoking ban in parks. Use phrases to interrupt, ask and disagree.",
+        "tr": "Parklarda sigara yasağı hakkında bir tartışmaya katılın. Araya girmek, sormak ve itiraz etmek için kalıplar kullanın.",
+        "bs": "Učestvujte u raspravi o zabrani pušenja u parkovima. Koristite fraze za prekidanje, pitanje i neslaganje."
+      },
+      "turns": [
+        {
+          "speaker": "Herr Vogel",
+          "t": "Also, ich finde ein Rauchverbot in Parks völlig übertrieben. Das ist doch frische Luft, da stört der Rauch niemanden, und außerdem …",
+          "translations": {
+            "en": "Well, I find a smoking ban in parks completely exaggerated. That's fresh air, the smoke doesn't bother anyone, and besides …",
+            "tr": "Bence parklarda sigara yasağı tamamen abartı. Orası açık hava, duman kimseyi rahatsız etmez, ayrıca…",
+            "bs": "Pa, meni je zabrana pušenja u parkovima potpuno pretjerana. To je svjež zrak, dim nikome ne smeta, a osim toga …"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Entschuldigung, darf ich kurz unterbrechen? Auf den Spielplätzen liegen sehr viele Zigarettenkippen.",
+          "learner": true,
+          "options": [
+            "Entschuldigung, darf ich kurz unterbrechen? Auf den Spielplätzen liegen sehr viele Zigarettenkippen.",
+            "Stopp! Sie haben unrecht!",
+            "Hm."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Herr Vogel",
+          "t": "Lassen Sie mich bitte ausreden. Dafür gibt es Mülleimer.",
+          "translations": {
+            "en": "Please let me finish. That's what bins are for.",
+            "tr": "Lütfen sözümü bitirmeme izin verin. Bunun için çöp kutuları var.",
+            "bs": "Pustite me da završim, molim vas. Za to postoje kante."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Natürlich, Entschuldigung. Aber dazu möchte ich etwas sagen: Viele benutzen die Mülleimer leider nicht.",
+          "learner": true,
+          "options": [
+            "Natürlich, Entschuldigung. Aber dazu möchte ich etwas sagen: Viele benutzen die Mülleimer leider nicht.",
+            "Nein, ich rede jetzt.",
+            "Okay, dann bin ich still."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Herr Vogel",
+          "t": "Dann muss man eben mehr kontrollieren statt alles zu verbieten.",
+          "translations": {
+            "en": "Then you just need more checks instead of banning everything.",
+            "tr": "O zaman her şeyi yasaklamak yerine daha çok denetlemek gerekir.",
+            "bs": "Onda treba više kontrolisati umjesto da se sve zabranjuje."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Da ist etwas dran. Ein Kompromiss wären vielleicht Raucherzonen weit weg von den Spielplätzen.",
+          "learner": true,
+          "options": [
+            "Da ist etwas dran. Ein Kompromiss wären vielleicht Raucherzonen weit weg von den Spielplätzen.",
+            "Das ist dumm.",
+            "Wie meinen?"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Jemand unterbricht Sie zum dritten Mal. Was sagen Sie höflich, aber bestimmt?",
+      "options": [
+        "Lassen Sie mich bitte ausreden.",
+        "Halten Sie den Mund!",
+        "Na gut, dann reden Sie."
+      ],
+      "correct": 0
+    }
+  ]
+}

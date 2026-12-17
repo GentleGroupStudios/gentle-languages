@@ -1,0 +1,188 @@
+{
+  "id": "de-b1-c07-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Safety tips for online banking from a bank.",
+    "tr": "Bir bankadan internet bankacılığı güvenlik ipuçları.",
+    "bs": "Sigurnosni savjeti banke za online bankarstvo."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-betrug",
+      "t": "Betrug",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "fraud"
+        ],
+        "tr": [
+          "dolandırıcılık"
+        ],
+        "bs": [
+          "prevara"
+        ]
+      }
+    },
+    {
+      "id": "de-v-passwort",
+      "t": "Passwort",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Passwörter",
+      "translations": {
+        "en": [
+          "password"
+        ],
+        "tr": [
+          "şifre",
+          "parola"
+        ],
+        "bs": [
+          "lozinka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sperren",
+      "t": "sperren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "sperrt",
+        "praeteritum": "sperrte",
+        "perfect": "hat gesperrt"
+      },
+      "translations": {
+        "en": [
+          "to block",
+          "to lock"
+        ],
+        "tr": [
+          "bloke etmek",
+          "kapatmak"
+        ],
+        "bs": [
+          "blokirati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-konto",
+    "de-v-geheimzahl",
+    "de-v-kontostand",
+    "de-v-ueberweisen"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": "Sicher im Online-Banking: 6 Tipps Ihrer Bank",
+    "genre": "professional",
+    "text": "Online-Banking ist praktisch – aber auch Betrüger nutzen das Internet. Mit diesen Tipps schützen Sie Ihr Geld:\n\n1. Die Bank fragt nie nach Ihrem Passwort. Weder per E-Mail noch am Telefon werden Sie von Mitarbeitern unserer Bank nach Ihrer PIN oder TAN gefragt. Solche Nachrichten sind immer Betrug („Phishing\").\n\n2. Prüfen Sie die Adresse der Internetseite. Geben Sie die Adresse unserer Bank immer selbst ein, statt auf Links in E-Mails zu klicken.\n\n3. Halten Sie die Software Ihres Smartphones aktuell. Updates schließen Sicherheitslücken.\n\n4. Kontrollieren Sie regelmäßig Ihre Kontoauszüge. Je früher Sie eine falsche Abbuchung bemerken, desto schneller können wir helfen.\n\n5. Benutzen Sie für das Online-Banking kein öffentliches WLAN, zum Beispiel im Café oder am Flughafen.\n\n6. Im Notfall: Wenn Ihre Karte gestohlen wurde oder Sie Betrug vermuten, lassen Sie Ihre Karte sofort sperren. Der zentrale Sperr-Notruf 116 116 ist rund um die Uhr erreichbar – auch aus dem Ausland.",
+    "glossary": [
+      {
+        "t": "der Betrüger",
+        "translations": {
+          "en": "fraudster",
+          "tr": "dolandırıcı",
+          "bs": "prevarant"
+        }
+      },
+      {
+        "t": "die TAN",
+        "translations": {
+          "en": "transaction number (one-time code)",
+          "tr": "tek kullanımlık işlem kodu",
+          "bs": "jednokratni kod za transakciju"
+        }
+      },
+      {
+        "t": "die Sicherheitslücke",
+        "translations": {
+          "en": "security gap",
+          "tr": "güvenlik açığı",
+          "bs": "sigurnosni propust"
+        }
+      },
+      {
+        "t": "die Abbuchung",
+        "translations": {
+          "en": "debit",
+          "tr": "hesaptan çekilen tutar",
+          "bs": "terećenje računa"
+        }
+      },
+      {
+        "t": "vermuten",
+        "translations": {
+          "en": "to suspect",
+          "tr": "şüphelenmek",
+          "bs": "sumnjati"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "true_false",
+        "question": "Die Bank fragt manchmal per E-Mail nach der PIN.",
+        "options": [
+          "richtig",
+          "falsch"
+        ],
+        "correct": 1
+      },
+      {
+        "type": "specific_information",
+        "question": "Was soll man statt eines Links in einer E-Mail tun?",
+        "options": [
+          "die Adresse der Bank selbst eingeben",
+          "den Link schnell öffnen",
+          "die Bank anrufen und das Passwort sagen"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "Warum soll man Kontoauszüge regelmäßig kontrollieren?",
+        "options": [
+          "um falsche Abbuchungen früh zu bemerken",
+          "um Gebühren zu sparen",
+          "weil die Bank es verlangt"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": "Welche Nummer ruft man an, um die Karte zu sperren?",
+        "options": [
+          "116 116",
+          "110",
+          "112"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Genitiv aus dem Text: die Adresse von unserer Bank → die Adresse …",
+      "answers": [
+        "die Adresse unserer Bank"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Sie bekommen eine SMS: „Ihr Konto wird gesperrt. Bestätigen Sie Ihre PIN hier: www.sparkasse-sicher.info\". Was tun Sie?",
+      "options": [
+        "nichts eingeben und die Bank über die offizielle Nummer informieren",
+        "die PIN schnell eingeben",
+        "die SMS an Freunde schicken"
+      ],
+      "correct": 0
+    }
+  ]
+}

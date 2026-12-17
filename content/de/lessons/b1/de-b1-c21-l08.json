@@ -1,0 +1,217 @@
+{
+  "id": "de-b1-c21-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Asking for clarification.",
+    "tr": "Açıklama istemek.",
+    "bs": "Traženje pojašnjenja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-habe-ich-sie-richtig-verstanden",
+      "t": "Habe ich Sie richtig verstanden, dass …?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Did I understand you correctly that …?"
+        ],
+        "tr": [
+          "… doğru mu anladım?"
+        ],
+        "bs": [
+          "Jesam li vas dobro razumio da …?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-koennten-sie-das-bitte-wiederholen",
+      "t": "Könnten Sie das bitte wiederholen?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Could you repeat that, please?"
+        ],
+        "tr": [
+          "Bunu tekrar edebilir misiniz?"
+        ],
+        "bs": [
+          "Možete li to ponoviti?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-was-meinen-sie-mit",
+      "t": "Was meinen Sie mit …?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "What do you mean by …?"
+        ],
+        "tr": [
+          "… ile ne demek istiyorsunuz?"
+        ],
+        "bs": [
+          "Šta mislite pod …?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-koennten-sie-das-buchstabieren",
+      "t": "Könnten Sie das buchstabieren?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Could you spell that?"
+        ],
+        "tr": [
+          "Bunu harf harf söyler misiniz?"
+        ],
+        "bs": [
+          "Možete li to spelovati?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nachfragen",
+      "t": "nachfragen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fragt nach",
+        "praeteritum": "fragte nach",
+        "perfect": "hat nachgefragt"
+      },
+      "translations": {
+        "en": [
+          "to ask again",
+          "to enquire"
+        ],
+        "tr": [
+          "tekrar sormak"
+        ],
+        "bs": [
+          "ponovo pitati",
+          "raspitati se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-klaeren",
+      "t": "klären",
+      "pos": "verb",
+      "forms": {
+        "3sg": "klärt",
+        "praeteritum": "klärte",
+        "perfect": "hat geklärt"
+      },
+      "translations": {
+        "en": [
+          "to clarify"
+        ],
+        "tr": [
+          "açıklığa kavuşturmak"
+        ],
+        "bs": [
+          "razjasniti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-missverstaendnis",
+    "de-v-wie-bitte"
+  ],
+  "sentences": [
+    {
+      "t": "Habe ich Sie richtig verstanden, dass der Termin am Freitag ist?",
+      "translations": {
+        "en": [
+          "Did I understand you correctly that the appointment is on Friday?"
+        ],
+        "tr": [
+          "Randevunun cuma günü olduğunu doğru mu anladım?"
+        ],
+        "bs": [
+          "Jesam li vas dobro razumio da je termin u petak?"
+        ]
+      },
+      "focus": "richtig verstanden"
+    },
+    {
+      "t": "Was meinen Sie mit „zeitnah\"?",
+      "translations": {
+        "en": [
+          "What do you mean by \"promptly\"?"
+        ],
+        "tr": [
+          "\"Zeitnah\" ile ne demek istiyorsunuz?"
+        ],
+        "bs": [
+          "Šta mislite pod \"zeitnah\"?"
+        ]
+      },
+      "focus": "meinen"
+    },
+    {
+      "t": "Wir sollten das kurz klären, bevor wir weitermachen.",
+      "translations": {
+        "en": [
+          "We should clarify that briefly before we continue."
+        ],
+        "tr": [
+          "Devam etmeden önce bunu kısaca netleştirmeliyiz."
+        ],
+        "bs": [
+          "Trebali bismo to kratko razjasniti prije nego nastavimo."
+        ]
+      },
+      "focus": "klären"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Die Mitarbeiterin spricht sehr schnell und Sie verstehen die Nummer nicht. Was sagen Sie?",
+      "options": [
+        "Entschuldigung, könnten Sie die Nummer bitte langsamer wiederholen?",
+        "Was?",
+        "Sprechen Sie Englisch, bitte."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Der Techniker sagt: „Wir kommen zeitnah.\" Sie wissen nicht, was das genau heißt.",
+      "options": [
+        "Was meinen Sie mit „zeitnah\"? Heute oder diese Woche?",
+        "Okay, danke.",
+        "Zeitnah ist schlecht."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Könnten Sie das buchstabieren?",
+          "right": "einen Namen Buchstabe für Buchstabe hören"
+        },
+        {
+          "left": "Habe ich Sie richtig verstanden …?",
+          "right": "prüfen, ob man etwas richtig verstanden hat"
+        },
+        {
+          "left": "Was meinen Sie mit …?",
+          "right": "nach der Bedeutung fragen"
+        },
+        {
+          "left": "Könnten Sie das wiederholen?",
+          "right": "etwas noch einmal hören"
+        }
+      ]
+    }
+  ]
+}

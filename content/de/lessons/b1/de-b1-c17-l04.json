@@ -1,0 +1,219 @@
+{
+  "id": "de-b1-c17-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Passive in the perfect: ist … worden.",
+    "tr": "Perfekt edilgen: ist … worden.",
+    "bs": "Pasiv u perfektu: ist … worden."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-taeter",
+      "t": "Täter",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Täter",
+      "translations": {
+        "en": [
+          "perpetrator",
+          "culprit"
+        ],
+        "tr": [
+          "fail"
+        ],
+        "bs": [
+          "počinilac"
+        ]
+      },
+      "forms": {
+        "0": "T",
+        "1": "ä",
+        "2": "t",
+        "3": "e",
+        "4": "r",
+        "5": "i",
+        "6": "n"
+      }
+    },
+    {
+      "id": "de-v-evakuieren",
+      "t": "evakuieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "evakuiert",
+        "praeteritum": "evakuierte",
+        "perfect": "hat evakuiert"
+      },
+      "translations": {
+        "en": [
+          "to evacuate"
+        ],
+        "tr": [
+          "tahliye etmek"
+        ],
+        "bs": [
+          "evakuisati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-festnehmen",
+    "de-v-sperren"
+  ],
+  "sentences": [
+    {
+      "t": "Der Täter ist gestern Abend gefasst worden.",
+      "translations": {
+        "en": [
+          "The culprit was caught yesterday evening."
+        ],
+        "tr": [
+          "Fail dün akşam yakalandı."
+        ],
+        "bs": [
+          "Počinilac je uhvaćen sinoć."
+        ]
+      },
+      "focus": "worden"
+    },
+    {
+      "t": "Wegen der Bombe sind 3000 Menschen evakuiert worden.",
+      "translations": {
+        "en": [
+          "3,000 people were evacuated because of the bomb."
+        ],
+        "tr": [
+          "Bomba nedeniyle 3000 kişi tahliye edildi."
+        ],
+        "bs": [
+          "Zbog bombe je evakuisano 3000 ljudi."
+        ]
+      },
+      "focus": "evakuiert worden"
+    },
+    {
+      "t": "Mein Fahrrad ist schon wieder gestohlen worden!",
+      "translations": {
+        "en": [
+          "My bike has been stolen again!"
+        ],
+        "tr": [
+          "Bisikletim yine çalındı!"
+        ],
+        "bs": [
+          "Bicikl mi je opet ukraden!"
+        ]
+      },
+      "focus": "gestohlen worden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-passive-past",
+    "summary": {
+      "en": "The passive perfect uses sein + participle + worden (not geworden!): Der Täter ist gefasst worden. Die Häuser sind evakuiert worden. It is common in spoken news and conversation; written news prefers wurde. Plusquamperfekt: war … worden. With a modal verb people use the Präteritum: Das Spiel musste abgesagt werden.",
+      "tr": "Perfekt edilgen yapı sein + ortaç + worden (geworden değil!) ile kurulur: Der Täter ist gefasst worden. Die Häuser sind evakuiert worden. Konuşma dilinde yaygındır; yazılı haberler wurde'yi tercih eder. Plusquamperfekt: war … worden.",
+      "bs": "Pasiv perfekta koristi sein + particip + worden (ne geworden!): Der Täter ist gefasst worden. Die Häuser sind evakuiert worden. Uobičajen je u govoru; pisane vijesti radije koriste wurde. Pluskvamperfekt: war … worden."
+    },
+    "examples": [
+      {
+        "t": "Ist der Dieb schon gefunden worden?",
+        "translations": {
+          "en": "Has the thief been found yet?",
+          "tr": "Hırsız bulundu mu?",
+          "bs": "Je li lopov već pronađen?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Schreiben Sie im Passiv Perfekt: Die Straße wurde gesperrt.",
+      "answers": [
+        "Die Straße ist gesperrt worden."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Das Konzert ist abgesagt worden.",
+        "Das Konzert ist abgesagt geworden.",
+        "Das Konzert hat abgesagt worden."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Hast du gehört? Bei uns ___ eingebrochen worden! Zum Glück ___ nichts gestohlen ___.",
+      "blanks": [
+        {
+          "answers": [
+            "ist"
+          ],
+          "options": [
+            "ist",
+            "hat",
+            "wird"
+          ]
+        },
+        {
+          "answers": [
+            "ist"
+          ],
+          "options": [
+            "ist",
+            "hat",
+            "wurde"
+          ]
+        },
+        {
+          "answers": [
+            "worden"
+          ],
+          "options": [
+            "worden",
+            "geworden",
+            "werden"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Passiv Präteritum",
+          "items": [
+            "Er wurde verletzt.",
+            "Die Tür wurde geöffnet."
+          ]
+        },
+        {
+          "label": "Passiv Perfekt",
+          "items": [
+            "Er ist verletzt worden.",
+            "Die Tür ist geöffnet worden."
+          ]
+        },
+        {
+          "label": "kein Passiv",
+          "items": [
+            "Er ist müde geworden.",
+            "Sie ist Ärztin geworden."
+          ]
+        }
+      ]
+    }
+  ]
+}

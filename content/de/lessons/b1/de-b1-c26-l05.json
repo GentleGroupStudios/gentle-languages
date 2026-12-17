@@ -1,0 +1,253 @@
+{
+  "id": "de-b1-c26-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "oben/unten, drinnen/draußen, rauf/runter.",
+    "tr": "oben/unten, drinnen/draußen, rauf/runter.",
+    "bs": "oben/unten, drinnen/draußen, rauf/runter."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-oben",
+      "t": "oben",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "upstairs",
+          "at the top"
+        ],
+        "tr": [
+          "yukarıda"
+        ],
+        "bs": [
+          "gore"
+        ]
+      }
+    },
+    {
+      "id": "de-v-unten",
+      "t": "unten",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "downstairs",
+          "at the bottom"
+        ],
+        "tr": [
+          "aşağıda"
+        ],
+        "bs": [
+          "dolje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-runter",
+      "t": "runter",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "down (colloquial)"
+        ],
+        "tr": [
+          "aşağı (gündelik)"
+        ],
+        "bs": [
+          "dolje (smjer, razg.)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rauf",
+      "t": "rauf",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "up (colloquial)"
+        ],
+        "tr": [
+          "yukarı (gündelik)"
+        ],
+        "bs": [
+          "gore (smjer, razg.)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-drinnen",
+    "de-v-draussen",
+    "de-v-aufzug"
+  ],
+  "sentences": [
+    {
+      "t": "Die Toiletten sind unten.",
+      "translations": {
+        "en": [
+          "The toilets are downstairs."
+        ],
+        "tr": [
+          "Tuvaletler aşağıda."
+        ],
+        "bs": [
+          "Toaleti su dolje."
+        ]
+      },
+      "focus": "unten"
+    },
+    {
+      "t": "Fahr mit dem Aufzug rauf, die Treppe ist gesperrt.",
+      "translations": {
+        "en": [
+          "Take the lift up, the stairs are closed."
+        ],
+        "tr": [
+          "Asansörle yukarı çık, merdiven kapalı."
+        ],
+        "bs": [
+          "Idi liftom gore, stepenice su zatvorene."
+        ]
+      },
+      "focus": "rauf"
+    },
+    {
+      "t": "Bei dem Wetter bleiben wir lieber drinnen.",
+      "translations": {
+        "en": [
+          "In this weather we'd rather stay inside."
+        ],
+        "tr": [
+          "Bu havada içeride kalalım."
+        ],
+        "bs": [
+          "Po ovom vremenu radije ostajemo unutra."
+        ]
+      },
+      "focus": "drinnen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-local-adverbs",
+    "summary": {
+      "en": "Position (Wo?) vs. direction (Wohin?): oben (upstairs/at the top) – rauf/hinauf (up); unten (downstairs) – runter/hinunter (down); drinnen (inside) – rein/hinein (in); draußen (outside) – raus/hinaus (out); vorne/hinten (at the front/back) – nach vorne/nach hinten. Die Toiletten sind unten. Geh doch runter! Die Kinder spielen draußen. Kommt rein, es regnet!",
+      "tr": "Konum (Wo?) ve yön (Wohin?): oben – rauf/hinauf; unten – runter/hinunter; drinnen – rein/hinein; draußen – raus/hinaus; vorne/hinten – nach vorne/nach hinten. Die Toiletten sind unten. Geh doch runter!",
+      "bs": "Položaj (Wo?) i smjer (Wohin?): oben – rauf/hinauf; unten – runter/hinunter; drinnen – rein/hinein; draußen – raus/hinaus; vorne/hinten – nach vorne/nach hinten. Die Toiletten sind unten. Geh doch runter!"
+    },
+    "examples": [
+      {
+        "t": "Die Toiletten sind unten. Geh die Treppe runter und dann links.",
+        "translations": {
+          "en": "The toilets are downstairs. Go down the stairs and then left.",
+          "tr": "Tuvaletler aşağıda. Merdivenden in, sonra sola.",
+          "bs": "Toaleti su dolje. Siđi niz stepenice pa lijevo."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Wo ist das Café? – ___ im dritten Stock. Fahr mit dem Aufzug ___! Und die Kinder? – Die spielen ___ im Hof.",
+      "blanks": [
+        {
+          "answers": [
+            "Oben"
+          ],
+          "options": [
+            "Oben",
+            "Rauf",
+            "Hinauf"
+          ]
+        },
+        {
+          "answers": [
+            "rauf"
+          ],
+          "options": [
+            "rauf",
+            "oben",
+            "drinnen"
+          ]
+        },
+        {
+          "answers": [
+            "draußen"
+          ],
+          "options": [
+            "draußen",
+            "raus",
+            "hinaus"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Wo? (Position)",
+          "items": [
+            "oben",
+            "unten",
+            "drinnen",
+            "draußen"
+          ]
+        },
+        {
+          "label": "Wohin? (Richtung)",
+          "items": [
+            "rauf",
+            "runter",
+            "rein",
+            "raus"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "instruction": {
+        "en": "Match the opposites.",
+        "tr": "Zıtları eşleştirin.",
+        "bs": "Spojite suprotnosti."
+      },
+      "pairs": [
+        {
+          "left": "oben",
+          "right": "unten"
+        },
+        {
+          "left": "drinnen",
+          "right": "draußen"
+        },
+        {
+          "left": "rauf",
+          "right": "runter"
+        },
+        {
+          "left": "rein",
+          "right": "raus"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Ich gehe kurz runter in den Keller.",
+        "Ich gehe kurz unten in den Keller.",
+        "Ich bin kurz runter im Keller."
+      ],
+      "correct": 0
+    }
+  ]
+}

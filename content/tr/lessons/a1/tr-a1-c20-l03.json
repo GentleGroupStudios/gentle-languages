@@ -1,0 +1,415 @@
+{
+  "id": "tr-a1-c20-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the doctor's: describing symptoms and understanding simple instructions.",
+    "de": "Beim Arzt: Beschwerden beschreiben und einfache Anweisungen verstehen.",
+    "bs": "Kod doktora: opisati simptome i razumjeti jednostavne upute."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-muayene",
+      "t": "muayene",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "examination",
+          "check-up"
+        ],
+        "de": [
+          "die Untersuchung",
+          "Untersuchung"
+        ],
+        "bs": [
+          "pregled"
+        ]
+      },
+      "notes": {
+        "en": "muayene olmak = to be examined.",
+        "de": "untersucht werden.",
+        "bs": "ići na pregled."
+      }
+    },
+    {
+      "id": "tr-v-recete",
+      "t": "reçete",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "prescription"
+        ],
+        "de": [
+          "das Rezept",
+          "Rezept"
+        ],
+        "bs": [
+          "recept"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gecmis-olsun",
+      "t": "geçmiş olsun",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "get well soon"
+        ],
+        "de": [
+          "gute Besserung"
+        ],
+        "bs": [
+          "brzo ozdravi",
+          "neka je prošlo"
+        ]
+      },
+      "notes": {
+        "en": "Said to anyone who is ill or had a misfortune.",
+        "de": "Zu jedem, der krank ist oder Pech hatte.",
+        "bs": "Kaže se bolesnom ili onome ko je imao nezgodu."
+      }
+    },
+    {
+      "id": "tr-v-sikayet",
+      "t": "şikâyet",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "complaint",
+          "symptom"
+        ],
+        "de": [
+          "die Beschwerde",
+          "Beschwerde"
+        ],
+        "bs": [
+          "tegoba",
+          "žalba",
+          "šikajet"
+        ]
+      },
+      "example": {
+        "t": "Şikâyetiniz ne?",
+        "translations": {
+          "en": "What seems to be the problem?",
+          "de": "Was fehlt Ihnen?",
+          "bs": "Šta vas muči?"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-doktor",
+    "tr-v-hastane",
+    "tr-v-agrimak",
+    "tr-v-ates",
+    "tr-v-oksurmek",
+    "tr-v-randevu"
+  ],
+  "sentences": [
+    {
+      "t": "Şikâyetiniz ne?",
+      "alt": [
+        "Şikayetiniz ne?"
+      ],
+      "translations": {
+        "en": [
+          "What seems to be the problem?"
+        ],
+        "de": [
+          "Was fehlt Ihnen?"
+        ],
+        "bs": [
+          "Šta vas muči?"
+        ]
+      },
+      "focus": "Şikâyetiniz",
+      "register": "formal"
+    },
+    {
+      "t": "Muayene için randevum var.",
+      "translations": {
+        "en": [
+          "I have an appointment for a check-up."
+        ],
+        "de": [
+          "Ich habe einen Termin zur Untersuchung."
+        ],
+        "bs": [
+          "Imam termin za pregled."
+        ]
+      },
+      "focus": "Muayene"
+    },
+    {
+      "t": "Bu reçeteyle eczaneye gidin.",
+      "translations": {
+        "en": [
+          "Go to the pharmacy with this prescription."
+        ],
+        "de": [
+          "Gehen Sie mit diesem Rezept zur Apotheke."
+        ],
+        "bs": [
+          "Idite s ovim receptom u apoteku."
+        ]
+      },
+      "focus": "reçeteyle"
+    },
+    {
+      "t": "Geçmiş olsun!",
+      "translations": {
+        "en": [
+          "Get well soon!"
+        ],
+        "de": [
+          "Gute Besserung!"
+        ],
+        "bs": [
+          "Brzo ozdravi!",
+          "Neka je prošlo!"
+        ]
+      },
+      "focus": "Geçmiş olsun"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Doktorda",
+      "de": "Beim Arzt",
+      "bs": "Kod doktora"
+    },
+    "context": {
+      "en": "Mirela is on holiday in Istanbul and feels ill.",
+      "de": "Mirela ist im Urlaub in Istanbul und fühlt sich krank.",
+      "bs": "Mirela je na odmoru u Istanbulu i loše se osjeća."
+    },
+    "lines": [
+      {
+        "speaker": "Doktor",
+        "t": "Buyurun, oturun. Şikâyetiniz ne?",
+        "translations": {
+          "en": "Please sit down. What seems to be the problem?",
+          "de": "Bitte setzen Sie sich. Was fehlt Ihnen?",
+          "bs": "Izvolite, sjednite. Šta vas muči?"
+        }
+      },
+      {
+        "speaker": "Mirela",
+        "t": "Başım ve boğazım çok ağrıyor. Bir de öksürüyorum.",
+        "translations": {
+          "en": "My head and throat hurt a lot. And I'm coughing.",
+          "de": "Mein Kopf und mein Hals tun sehr weh. Und ich huste.",
+          "bs": "Jako me bole glava i grlo. I kašljem."
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Ateşiniz var mı?",
+        "translations": {
+          "en": "Do you have a fever?",
+          "de": "Haben Sie Fieber?",
+          "bs": "Imate li temperaturu?"
+        }
+      },
+      {
+        "speaker": "Mirela",
+        "t": "Evet, dün akşam otuz sekiz buçuktu.",
+        "translations": {
+          "en": "Yes, yesterday evening it was thirty-eight and a half.",
+          "de": "Ja, gestern Abend waren es achtunddreißigeinhalb.",
+          "bs": "Da, sinoć je bila trideset osam i po."
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Ağzınızı açın, lütfen. … Tamam. Grip, ama önemli değil. Size bir reçete yazıyorum.",
+        "translations": {
+          "en": "Open your mouth, please. … OK. It's flu, but nothing serious. I'm writing you a prescription.",
+          "de": "Machen Sie bitte den Mund auf. … Gut. Grippe, aber nichts Schlimmes. Ich schreibe Ihnen ein Rezept.",
+          "bs": "Otvorite usta, molim. … Dobro. Gripa, ali ništa ozbiljno. Pišem vam recept."
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Bu ilacı günde üç kere alın. Bol su için ve evde dinlenin. Dışarı çıkmayın!",
+        "translations": {
+          "en": "Take this medicine three times a day. Drink plenty of water and rest at home. Don't go out!",
+          "de": "Nehmen Sie das Medikament dreimal täglich. Trinken Sie viel Wasser und ruhen Sie sich zu Hause aus. Gehen Sie nicht raus!",
+          "bs": "Uzimajte ovaj lijek tri puta dnevno. Pijte mnogo vode i odmarajte se kod kuće. Ne izlazite!"
+        }
+      },
+      {
+        "speaker": "Mirela",
+        "t": "Teşekkür ederim, doktor bey.",
+        "translations": {
+          "en": "Thank you, doctor.",
+          "de": "Danke, Herr Doktor.",
+          "bs": "Hvala, doktore."
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Rica ederim. Geçmiş olsun!",
+        "translations": {
+          "en": "You're welcome. Get well soon!",
+          "de": "Bitte. Gute Besserung!",
+          "bs": "Nema na čemu. Brzo ozdravite!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Mirela have?",
+        "de": "Was hat Mirela?",
+        "bs": "Šta ima Mirela?"
+      },
+      "options": [
+        {
+          "en": "flu",
+          "de": "Grippe",
+          "bs": "gripu"
+        },
+        {
+          "en": "a stomach ache",
+          "de": "Bauchschmerzen",
+          "bs": "bol u stomaku"
+        },
+        {
+          "en": "a broken leg",
+          "de": "ein gebrochenes Bein",
+          "bs": "slomljenu nogu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How often should she take the medicine?",
+        "de": "Wie oft soll sie das Medikament nehmen?",
+        "bs": "Koliko često treba uzimati lijek?"
+      },
+      "options": [
+        {
+          "en": "three times a day",
+          "de": "dreimal täglich",
+          "bs": "tri puta dnevno"
+        },
+        {
+          "en": "once a day",
+          "de": "einmal täglich",
+          "bs": "jednom dnevno"
+        },
+        {
+          "en": "every hour",
+          "de": "jede Stunde",
+          "bs": "svaki sat"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "symptoms",
+            "de": "Beschwerden",
+            "bs": "simptomi"
+          },
+          "items": [
+            "Başım ağrıyor.",
+            "Öksürüyorum.",
+            "Ateşim var."
+          ]
+        },
+        {
+          "label": {
+            "en": "doctor's instructions",
+            "de": "Anweisungen des Arztes",
+            "bs": "upute doktora"
+          },
+          "items": [
+            "Ağzınızı açın.",
+            "Evde dinlenin.",
+            "Dışarı çıkmayın."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Your colleague says: \"Bugün hastayım.\" You answer:",
+        "de": "Deine Kollegin sagt: „Bugün hastayım.“ Du antwortest:",
+        "bs": "Kolegica kaže: „Bugün hastayım.“ Odgovaraš:"
+      },
+      "options": [
+        "Geçmiş olsun!",
+        "Afiyet olsun!",
+        "Kolay gelsin!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are at the doctor's.",
+        "de": "Du bist beim Arzt.",
+        "bs": "Kod doktora si."
+      },
+      "turns": [
+        {
+          "speaker": "Doktor",
+          "t": "Şikâyetiniz ne?",
+          "translations": {
+            "en": "What seems to be the problem?",
+            "de": "Was fehlt Ihnen?",
+            "bs": "Šta vas muči?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Karnım ağrıyor ve ateşim var.",
+          "learner": true,
+          "options": [
+            "Karnım ağrıyor ve ateşim var.",
+            "Ben karın ağrıyorum.",
+            "Ateş bana var."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Doktor",
+          "t": "Ne zamandan beri?",
+          "translations": {
+            "en": "Since when?",
+            "de": "Seit wann?",
+            "bs": "Od kada?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "İki günden beri.",
+          "learner": true,
+          "options": [
+            "İki günden beri.",
+            "İki gün sonra.",
+            "İki güne kadar."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

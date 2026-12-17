@@ -1,0 +1,157 @@
+{
+  "id": "tr-g-time-expressions",
+  "targetLanguage": "tr",
+  "level": "A1",
+  "category": "time",
+  "title": {
+    "en": "Time expressions: today, on Monday, in May",
+    "de": "Zeitangaben: heute, am Montag, im Mai",
+    "bs": "Vremenski izrazi: danas, u ponedjeljak, u maju",
+    "tr": "Zaman ifadeleri"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## When? – Ne zaman?\n\n| type | form | example |\n|---|---|---|\n| days | no ending (+ günü) | *pazartesi (günü)* – on Monday |\n| parts of the day | -(y)In / akşam | *sabahleyin, akşam* (ch. 15) |\n| months | locative | *mayısta, ekimde* |\n| years | locative | *2026'da* |\n| seasons | locative or -In | *ilkbaharda, sonbaharda* / *yazın, kışın* |\n| last / this / next | no ending | *geçen hafta, bu ay, gelecek yıl* |\n| every | her + noun | *her gün, her hafta* |\n| per | locative | *haftada iki gün* (twice a week) |\n\n### Dates\nDay (cardinal) + month: *1 Ocak* = bir ocak. *Bugün ayın kaçı?* – *On beşi.* Full date: *15 Mayıs 2026*. In a date month names start with a capital letter; otherwise they are lowercase: *mayısta*.\n\n### Relative words\ndün (yesterday), bugün (today), yarın (tomorrow), şimdi (now), sonra (later), önce (before) – no ending.\n\n### Ago / in (preview)\n*iki gün önce* (two days ago), *iki gün sonra* (in two days) – chapter 15.",
+    "de": "## Wann? – Ne zaman?\n\n| Art | Form | Beispiel |\n|---|---|---|\n| Tage | ohne Endung (+ günü) | *pazartesi (günü)* – am Montag |\n| Monate | Lokativ | *mayısta* – im Mai |\n| Jahre | Lokativ | *2026'da* |\n| Jahreszeiten | Lokativ oder -In | *ilkbaharda* / *yazın, kışın* |\n| letzte / diese / nächste | ohne Endung | *geçen hafta, bu ay, gelecek yıl* |\n| jeden | her + Nomen | *her gün* |\n| pro | Lokativ | *haftada iki gün* (zweimal pro Woche) |\n\n### Datum\nGrundzahl + Monat: *1 Ocak* = bir ocak. *Bugün ayın kaçı? – On beşi.* Monatsnamen im Datum groß, sonst klein.\n\n### Relativ\ndün, bugün, yarın, şimdi, sonra, önce – ohne Endung.",
+    "bs": "## Kada? – Ne zaman?\n\n| vrsta | oblik | primjer |\n|---|---|---|\n| dani | bez nastavka (+ günü) | *pazartesi (günü)* – u ponedjeljak |\n| mjeseci | lokativ | *mayısta* – u maju |\n| godine | lokativ | *2026'da* – 2026. godine |\n| godišnja doba | lokativ ili -In | *ilkbaharda* / *yazın* (ljeti), *kışın* (zimi) |\n| prošli / ovaj / sljedeći | bez nastavka | *geçen hafta, bu ay, gelecek yıl* |\n| svaki | her + imenica | *her gün* |\n| po, puta | lokativ | *haftada iki gün* (dva dana sedmično) |\n\n### Datumi\nGlavni broj + mjesec: *1 Ocak* = bir ocak. *Bugün ayın kaçı? – On beşi.* Mjeseci se u datumu pišu velikim, inače malim slovom.\n\n### Relativni izrazi\ndün, bugün, yarın, şimdi, sonra, önce – bez nastavka."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "No ending",
+        "de": "Ohne Endung",
+        "bs": "Bez nastavka"
+      },
+      "body": {
+        "en": "Days, geçen/bu/gelecek, her.",
+        "de": "Tage, geçen/bu/gelecek, her.",
+        "bs": "Dani, geçen/bu/gelecek, her."
+      },
+      "examples": [
+        {
+          "t": "Cuma günü / gelecek hafta / her gün",
+          "translations": {
+            "en": "on Friday / next week / every day",
+            "de": "am Freitag / nächste Woche / jeden Tag",
+            "bs": "u petak / sljedeće sedmice / svaki dan"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Locative",
+        "de": "Lokativ",
+        "bs": "Lokativ"
+      },
+      "body": {
+        "en": "Months, years, seasons.",
+        "de": "Monate, Jahre, Jahreszeiten.",
+        "bs": "Mjeseci, godine, godišnja doba."
+      },
+      "examples": [
+        {
+          "t": "Ağustosta / 2030'da / sonbaharda",
+          "translations": {
+            "en": "in August / in 2030 / in autumn",
+            "de": "im August / 2030 / im Herbst",
+            "bs": "u augustu / 2030. / u jesen"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "geçen haftada",
+      "right": "geçen hafta",
+      "explanation": {
+        "en": "No ending with geçen/bu/gelecek.",
+        "de": "Keine Endung.",
+        "bs": "Bez nastavka."
+      }
+    },
+    {
+      "wrong": "Mayısta 15",
+      "right": "15 Mayıs'ta / 15 mayısta",
+      "explanation": {
+        "en": "Day before month.",
+        "de": "Tag vor Monat.",
+        "bs": "Dan ispred mjeseca."
+      }
+    },
+    {
+      "wrong": "pazartesi'de",
+      "right": "pazartesi (günü)",
+      "explanation": {
+        "en": "Days need no ending.",
+        "de": "Tage ohne Endung.",
+        "bs": "Dani bez nastavka."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "+ -DA",
+          "items": [
+            "mayıs",
+            "ilkbahar",
+            "2026"
+          ]
+        },
+        {
+          "label": {
+            "en": "no ending",
+            "de": "ohne Endung",
+            "bs": "bez nastavka"
+          },
+          "items": [
+            "pazartesi",
+            "geçen hafta",
+            "her gün"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Tatilim ___ başlıyor. (in July) // im Juli // u julu",
+      "blanks": [
+        {
+          "answers": [
+            "temmuzda"
+          ],
+          "options": [
+            "temmuzda",
+            "temmuz",
+            "temmuzu"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: I work every day.",
+        "de": "Übersetze: Ich arbeite jeden Tag.",
+        "bs": "Prevedi: Radim svaki dan."
+      },
+      "answers": [
+        "Her gün çalışıyorum.",
+        "Ben her gün çalışıyorum."
+      ]
+    }
+  ],
+  "related": [
+    "tr-g-locative-case",
+    "tr-g-ordinal-numbers",
+    "tr-g-telling-time",
+    "tr-g-numbers"
+  ]
+}

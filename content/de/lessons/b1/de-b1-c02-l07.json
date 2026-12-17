@@ -1,0 +1,191 @@
+{
+  "id": "de-b1-c02-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "nachdem and bevor: connecting past events in the right order.",
+    "tr": "nachdem ve bevor: geçmiş olayları doğru sırayla bağlamak.",
+    "bs": "nachdem i bevor: povezivanje prošlih događaja pravilnim redom."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nachdem",
+      "t": "nachdem",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "after (conj.)"
+        ],
+        "tr": [
+          "-dıktan sonra"
+        ],
+        "bs": [
+          "nakon što"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bevor",
+      "t": "bevor",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "before (conj.)"
+        ],
+        "tr": [
+          "-meden önce"
+        ],
+        "bs": [
+          "prije nego što"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Nachdem ich angekommen war, rief ich meine Eltern an.",
+      "translations": {
+        "en": [
+          "After I had arrived, I called my parents."
+        ],
+        "tr": [
+          "Vardıktan sonra ailemi aradım."
+        ],
+        "bs": [
+          "Nakon što sam stigao, nazvao sam roditelje."
+        ]
+      },
+      "focus": "Nachdem"
+    },
+    {
+      "t": "Bevor wir losfuhren, packten wir das Auto.",
+      "translations": {
+        "en": [
+          "Before we set off, we packed the car."
+        ],
+        "tr": [
+          "Yola çıkmadan önce arabayı yükledik."
+        ],
+        "bs": [
+          "Prije nego što smo krenuli, spakovali smo auto."
+        ]
+      },
+      "focus": "Bevor"
+    },
+    {
+      "t": "Nachdem er die Prüfung bestanden hatte, feierte er die ganze Nacht.",
+      "translations": {
+        "en": [
+          "After he had passed the exam, he celebrated all night."
+        ],
+        "tr": [
+          "Sınavı geçtikten sonra bütün gece kutladı."
+        ],
+        "bs": [
+          "Nakon što je položio ispit, slavio je cijelu noć."
+        ]
+      },
+      "focus": "bestanden hatte"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-plusquamperfekt",
+    "summary": {
+      "en": "nachdem (after) introduces the EARLIER action: past main clause → Plusquamperfekt after nachdem. Nachdem wir gegessen hatten, gingen wir spazieren. bevor (before) introduces the LATER action and uses the same tense as the main clause: Bevor ich nach Deutschland kam, lernte ich ein Jahr Deutsch. Both send the verb to the end.",
+      "tr": "nachdem (-dıktan sonra) ÖNCEKİ eylemi verir: ana cümle geçmişteyse nachdem'den sonra Plusquamperfekt. bevor (-meden önce) SONRAKİ eylemi verir, ana cümleyle aynı zamanı kullanır. İkisi de fiili sona gönderir.",
+      "bs": "nachdem (nakon što) uvodi RANIJU radnju: glavna u prošlosti → poslije nachdem Plusquamperfekt. bevor (prije nego što) uvodi KASNIJU radnju i koristi isto vrijeme kao glavna rečenica. Oba šalju glagol na kraj."
+    },
+    "examples": [
+      {
+        "t": "Nachdem sie das Abitur gemacht hatte, reiste sie ein Jahr durch Asien.",
+        "translations": {
+          "en": "After she had finished school, she travelled through Asia for a year.",
+          "tr": "Liseyi bitirdikten sonra bir yıl Asya'yı gezdi.",
+          "bs": "Nakon što je završila maturu, godinu dana je putovala po Aziji."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit nachdem: Ich hatte gefrühstückt. Ich ging zur Arbeit.",
+      "answers": [
+        "Nachdem ich gefrühstückt hatte, ging ich zur Arbeit."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit bevor: Ich ging ins Bett. Ich putzte mir die Zähne. → Bevor ich …",
+      "answers": [
+        "Bevor ich ins Bett ging, putzte ich mir die Zähne."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ sie den Brief gelesen hatte, weinte sie. ___ sie antwortete, dachte sie lange nach.",
+      "blanks": [
+        {
+          "answers": [
+            "Nachdem"
+          ],
+          "options": [
+            "Nachdem",
+            "Bevor",
+            "Nach"
+          ]
+        },
+        {
+          "answers": [
+            "Bevor"
+          ],
+          "options": [
+            "Nachdem",
+            "Bevor",
+            "Vor"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "After we had found a flat, we moved.",
+        "tr": "Daire bulduktan sonra taşındık.",
+        "bs": "Nakon što smo našli stan, preselili smo se."
+      },
+      "items": [
+        "Nachdem",
+        "wir",
+        "eine",
+        "Wohnung",
+        "gefunden",
+        "hatten",
+        ",",
+        "zogen",
+        "wir",
+        "um"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Nach dem Essen gingen wir spazieren.",
+        "Nach wir gegessen hatten, gingen wir spazieren.",
+        "Nachdem dem Essen gingen wir spazieren."
+      ],
+      "correct": 0
+    }
+  ]
+}

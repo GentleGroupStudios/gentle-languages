@@ -1,0 +1,264 @@
+{
+  "id": "de-b1-c21-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Faults and breakdowns.",
+    "tr": "Arızalar ve aksaklıklar.",
+    "bs": "Kvarovi i zastoji."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-panne",
+      "t": "Panne",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Pannen",
+      "translations": {
+        "en": [
+          "breakdown",
+          "mishap"
+        ],
+        "tr": [
+          "arıza (araç)",
+          "aksilik"
+        ],
+        "bs": [
+          "kvar",
+          "pehar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fehlermeldung",
+      "t": "Fehlermeldung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Fehlermeldungen",
+      "translations": {
+        "en": [
+          "error message"
+        ],
+        "tr": [
+          "hata mesajı"
+        ],
+        "bs": [
+          "poruka o grešci"
+        ]
+      }
+    },
+    {
+      "id": "de-v-abstuerzen",
+      "t": "abstürzen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "stürzt ab",
+        "praeteritum": "stürzte ab",
+        "perfect": "ist abgestürzt"
+      },
+      "translations": {
+        "en": [
+          "to crash"
+        ],
+        "tr": [
+          "çökmek"
+        ],
+        "bs": [
+          "srušiti se (program)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-undicht",
+      "t": "undicht",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "leaking"
+        ],
+        "tr": [
+          "sızdıran"
+        ],
+        "bs": [
+          "propušta (vodu)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kurzschluss",
+      "t": "Kurzschluss",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Kurzschlüsse",
+      "translations": {
+        "en": [
+          "short circuit"
+        ],
+        "tr": [
+          "kısa devre"
+        ],
+        "bs": [
+          "kratki spoj"
+        ]
+      }
+    },
+    {
+      "id": "de-v-beheben",
+      "t": "beheben",
+      "pos": "verb",
+      "forms": {
+        "3sg": "behebt",
+        "praeteritum": "behob",
+        "perfect": "hat behoben"
+      },
+      "translations": {
+        "en": [
+          "to fix",
+          "to remedy"
+        ],
+        "tr": [
+          "gidermek"
+        ],
+        "bs": [
+          "otkloniti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-defekt",
+    "de-v-stoerung",
+    "de-v-ausfallen",
+    "de-v-tropfen",
+    "de-v-kaputt",
+    "de-v-reparieren"
+  ],
+  "sentences": [
+    {
+      "t": "Mein Computer stürzt ständig ab, und dann kommt eine Fehlermeldung.",
+      "translations": {
+        "en": [
+          "My computer keeps crashing and then there's an error message."
+        ],
+        "tr": [
+          "Bilgisayarım sürekli çöküyor ve sonra bir hata mesajı çıkıyor."
+        ],
+        "bs": [
+          "Računar mi se stalno ruši i onda izađe poruka o grešci."
+        ]
+      },
+      "focus": "stürzt"
+    },
+    {
+      "t": "Der Wasserhahn in der Küche tropft seit Tagen.",
+      "translations": {
+        "en": [
+          "The kitchen tap has been dripping for days."
+        ],
+        "tr": [
+          "Mutfaktaki musluk günlerdir damlıyor."
+        ],
+        "bs": [
+          "Slavina u kuhinji kaplje danima."
+        ]
+      },
+      "focus": "tropft"
+    },
+    {
+      "t": "Wegen eines Kurzschlusses ist im ganzen Haus der Strom ausgefallen.",
+      "translations": {
+        "en": [
+          "Because of a short circuit the power went out in the whole building."
+        ],
+        "tr": [
+          "Kısa devre yüzünden bütün binada elektrik kesildi."
+        ],
+        "bs": [
+          "Zbog kratkog spoja nestalo je struje u cijeloj zgradi."
+        ]
+      },
+      "focus": "ausgefallen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Computer",
+          "items": [
+            "abstürzen",
+            "Fehlermeldung",
+            "Virus"
+          ]
+        },
+        {
+          "label": "Wohnung",
+          "items": [
+            "tropfen",
+            "undicht",
+            "Kurzschluss"
+          ]
+        },
+        {
+          "label": "Auto",
+          "items": [
+            "Panne",
+            "Reifen platt",
+            "Motor springt nicht an"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "abstürzen",
+          "right": {
+            "en": "to crash",
+            "tr": "çökmek",
+            "bs": "srušiti se"
+          }
+        },
+        {
+          "left": "beheben",
+          "right": {
+            "en": "to fix",
+            "tr": "gidermek",
+            "bs": "otkloniti"
+          }
+        },
+        {
+          "left": "undicht",
+          "right": {
+            "en": "leaking",
+            "tr": "sızdıran",
+            "bs": "propušta"
+          }
+        },
+        {
+          "left": "die Panne",
+          "right": {
+            "en": "breakdown",
+            "tr": "arıza",
+            "bs": "kvar"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Der Techniker konnte die Störung schnell ___.",
+      "options": [
+        "beheben",
+        "abstürzen",
+        "tropfen"
+      ],
+      "correct": 0
+    }
+  ]
+}

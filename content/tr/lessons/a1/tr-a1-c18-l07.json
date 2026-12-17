@@ -1,0 +1,209 @@
+{
+  "id": "tr-a1-c18-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: give advice for the weather – what to wear, what to take.",
+    "de": "Sprechen: Ratschläge zum Wetter – was man anziehen und mitnehmen soll.",
+    "bs": "Govor: savjeti za vrijeme – šta obući, šta ponijeti."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-semsiye",
+      "t": "şemsiye",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "umbrella"
+        ],
+        "de": [
+          "der Regenschirm",
+          "Regenschirm"
+        ],
+        "bs": [
+          "kišobran",
+          "šemsija"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian šemsija comes from şemsiye.",
+        "de": "Bosnisch šemsija kommt von şemsiye.",
+        "bs": "Bosanska šemsija dolazi od şemsiye."
+      }
+    },
+    {
+      "id": "tr-v-eldiven",
+      "t": "eldiven",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "glove",
+          "gloves"
+        ],
+        "de": [
+          "der Handschuh",
+          "Handschuh"
+        ],
+        "bs": [
+          "rukavica",
+          "rukavice"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-atki",
+      "t": "atkı",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "scarf"
+        ],
+        "de": [
+          "der Schal",
+          "Schal"
+        ],
+        "bs": [
+          "šal"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gunes-gozlugu",
+      "t": "güneş gözlüğü",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "sunglasses"
+        ],
+        "de": [
+          "die Sonnenbrille"
+        ],
+        "bs": [
+          "naočale za sunce",
+          "sunčane naočale"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-giymek",
+    "tr-v-almak",
+    "tr-v-unutmak",
+    "tr-v-mont",
+    "tr-v-kazak",
+    "tr-v-sapka",
+    "tr-v-yagmur",
+    "tr-v-gunes"
+  ],
+  "sentences": [
+    {
+      "t": "Yağmur yağıyor, şemsiyeni al!",
+      "translations": {
+        "en": [
+          "It's raining, take your umbrella!"
+        ],
+        "de": [
+          "Es regnet, nimm deinen Schirm!"
+        ],
+        "bs": [
+          "Pada kiša, uzmi kišobran!"
+        ]
+      },
+      "focus": "şemsiyeni"
+    },
+    {
+      "t": "Eldivenlerini ve atkını giy!",
+      "translations": {
+        "en": [
+          "Put on your gloves and scarf!"
+        ],
+        "de": [
+          "Zieh Handschuhe und Schal an!"
+        ],
+        "bs": [
+          "Obuci rukavice i šal!"
+        ]
+      },
+      "focus": "atkını"
+    },
+    {
+      "t": "Güneş gözlüğünü unutma!",
+      "translations": {
+        "en": [
+          "Don't forget your sunglasses!"
+        ],
+        "de": [
+          "Vergiss deine Sonnenbrille nicht!"
+        ],
+        "bs": [
+          "Ne zaboravi sunčane naočale!"
+        ]
+      },
+      "focus": "Güneş gözlüğünü"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Bugün hava çok soğuk ve kar yağıyor. Arkadaşına ne söylüyorsun?",
+      "modelAnswer": "Montunu, atkını ve eldivenlerini giy! Dikkat et, yollar buzlu.",
+      "expected": [
+        "giy",
+        "al",
+        "unutma",
+        "dikkat et"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Yarın Antalya'ya gidiyorsun. Hava sıcak. Ne alıyorsun?",
+      "modelAnswer": "Tişört, şapka ve güneş gözlüğü alıyorum. Mayomu da unutmuyorum."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Your Turkish guest is going out. Give advice about the weather.",
+        "de": "Dein türkischer Gast geht raus. Gib Ratschläge zum Wetter.",
+        "bs": "Tvoj turski gost izlazi. Daj savjete o vremenu."
+      },
+      "turns": [
+        {
+          "speaker": "Misafir",
+          "t": "Şehri gezmek istiyorum. Hava nasıl?",
+          "translations": {
+            "en": "I want to see the city. How's the weather?",
+            "de": "Ich möchte die Stadt besichtigen. Wie ist das Wetter?",
+            "bs": "Želim razgledati grad. Kakvo je vrijeme?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hava soğuk ve yağmurlu. Montunu giy!",
+          "learner": true
+        },
+        {
+          "speaker": "Misafir",
+          "t": "Şemsiyem yok.",
+          "translations": {
+            "en": "I don't have an umbrella.",
+            "de": "Ich habe keinen Schirm.",
+            "bs": "Nemam kišobran."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Benim şemsiyemi al. Kapının yanında.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Hava soğuk, kalın giyin ve şemsiyeni unutma!"
+    }
+  ]
+}

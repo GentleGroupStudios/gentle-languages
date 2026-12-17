@@ -10,7 +10,7 @@ Everything is `"status": "draft"`. Validate with `cd scripts && npx tsx content/
   `sh content/tr/_src/run.sh`. Do not hand-edit generated JSON for those parts; edit _src and regenerate.
   B1 curriculum files and the pre-existing grammar/reading JSON are hand-maintained and untouched by gen.js.
 - Blueprints: A1 (20×8), A2 (25×8), B2 (35×10), C1 (40×10) — done. B1 (hand-written) has 10 of 30 chapters.
-- A1 lessons authored: see Log.
+- A1 lessons authored: all 160 (c01–c20). See Log.
 
 ## Design principles of the Turkish syllabus
 
@@ -178,4 +178,5 @@ See curriculum/B2/*.json and curriculum/C1/*.json (chapter topics follow the CEF
 ## Log
 
 - A1 c01–c03 authored (24 lessons). Grammar topics added: alphabet-pronunciation, vowel-harmony-two-way, personal-pronouns, copula-personal-suffixes, vowel-harmony-four-way, buffer-consonants.
-- A1 c04–c09 authored (72 lessons total, 358 vocab). Grammar topics added: apostrophe-proper-nouns, adjectives, var-yok, possessive-suffixes, plural-suffix, genitive-case, locative-case, consonant-assimilation.
+- A1 c04–c16 authored (128 lessons total, 650 vocab). Grammar topics added: apostrophe-proper-nouns, adjectives, var-yok, possessive-suffixes, plural-suffix, genitive-case, locative-case, consonant-assimilation, infinitive-mek, word-order-sov, accusative-case, consonant-softening, dative-case, ablative-case, ordinal-numbers, time-expressions, telling-time, postpositions-basic, noun-compounds.
+- A1 c17–c20 authored — **A1 complete: 160 lessons, 802 vocab, 29 generated grammar topics** (+11 pre-existing). Grammar topics added: instrumental-ile, question-words, imperative, derivational-ci. All A1 grammar refs in curriculum and lessons resolve. Validation: 0 errors, 101 warnings (refs to not-yet-written A2+ grammar topics).

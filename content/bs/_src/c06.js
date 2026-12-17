@@ -143,7 +143,7 @@ module.exports = {
       C('dialogue_comprehension', 'What is Anna’s job? // Was ist Anna von Beruf? // Anna’nın mesleği ne?', ['programmer // Programmiererin // programcı', 'nurse // Krankenschwester // hemşire', 'teacher // Lehrerin // öğretmen'], 0),
       C('dialogue_comprehension', 'Where does Haris work? // Wo arbeitet Haris? // Haris nerede çalışıyor?', ['in a hospital // im Krankenhaus // hastanede', 'in Berlin // in Berlin // Berlin’de', 'at home // zu Hause // evde'], 0),
       C('true_false', 'Haris does not like his job. // Haris mag seine Arbeit nicht. // Haris işini sevmiyor.', ['true // richtig // doğru', 'false // falsch // yanlış'], 1),
-      C('appropriate_response', 'Šta ste po zanimanju? // (What do you do for a living?) // (Was sind Sie von Beruf?)', ['Ja sam inženjer.', 'Ja sam iz Mostara.', 'Imam trideset godina.'], 0),
+      C('appropriate_response', 'Šta ste po zanimanju? (What do you do for a living?) // Šta ste po zanimanju? (Was sind Sie von Beruf?) // Šta ste po zanimanju? (Mesleğiniz ne?)', ['Ja sam inženjer.', 'Ja sam iz Mostara.', 'Imam trideset godina.'], 0),
       R('guided_conversation', 'At a party someone asks about your job. // Auf einer Party fragt dich jemand nach deinem Beruf. // Bir partide biri mesleğinizi soruyor.', [
         ['Lejla', 'Šta si po zanimanju?', 'What do you do? // Was bist du von Beruf? // Mesleğin ne?'],
         ['Ti', 'Ja sam …', true],

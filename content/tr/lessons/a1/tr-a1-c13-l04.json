@@ -1,0 +1,364 @@
+{
+  "id": "tr-a1-c13-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Time expressions: dün (yesterday), bugün, yarın, geçen hafta (last week), gelecek ay (next month), on Monday, in May, in 2027.",
+    "de": "Zeitangaben: dün (gestern), bugün, yarın, geçen hafta, gelecek ay, am Montag, im Mai, 2027.",
+    "bs": "Vremenski izrazi: dün (jučer), bugün, yarın, geçen hafta (prošle sedmice), gelecek ay (sljedećeg mjeseca), u ponedjeljak, u maju, 2027."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-dun",
+      "t": "dün",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "yesterday"
+        ],
+        "de": [
+          "gestern"
+        ],
+        "bs": [
+          "jučer",
+          "juče"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gecen",
+      "t": "geçen",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "last",
+          "past"
+        ],
+        "de": [
+          "letzter",
+          "vergangener"
+        ],
+        "bs": [
+          "prošli"
+        ]
+      },
+      "example": {
+        "t": "geçen hafta",
+        "translations": {
+          "en": "last week",
+          "de": "letzte Woche",
+          "bs": "prošle sedmice"
+        }
+      }
+    },
+    {
+      "id": "tr-v-gelecek",
+      "t": "gelecek",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "next",
+          "coming"
+        ],
+        "de": [
+          "nächster",
+          "kommender"
+        ],
+        "bs": [
+          "sljedeći",
+          "naredni"
+        ]
+      },
+      "example": {
+        "t": "gelecek ay",
+        "translations": {
+          "en": "next month",
+          "de": "nächsten Monat",
+          "bs": "sljedećeg mjeseca"
+        }
+      },
+      "notes": {
+        "en": "Also: önümüzdeki hafta.",
+        "de": "Auch: önümüzdeki hafta.",
+        "bs": "I: önümüzdeki hafta."
+      }
+    },
+    {
+      "id": "tr-v-tarih",
+      "t": "tarih",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "date",
+          "history"
+        ],
+        "de": [
+          "das Datum",
+          "Datum",
+          "die Geschichte",
+          "Geschichte"
+        ],
+        "bs": [
+          "datum",
+          "historija"
+        ]
+      },
+      "example": {
+        "t": "Bugünün tarihi ne?",
+        "translations": {
+          "en": "What's today's date?",
+          "de": "Welches Datum ist heute?",
+          "bs": "Koji je danas datum?"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-bugun",
+    "tr-v-yarin",
+    "tr-v-hafta",
+    "tr-v-ay",
+    "tr-v-yil",
+    "tr-v-hafta-sonu",
+    "tr-v-pazartesi"
+  ],
+  "sentences": [
+    {
+      "t": "Dün değil, yarın geliyorum.",
+      "translations": {
+        "en": [
+          "Not yesterday – I'm coming tomorrow."
+        ],
+        "de": [
+          "Nicht gestern, ich komme morgen."
+        ],
+        "bs": [
+          "Ne jučer, dolazim sutra."
+        ]
+      },
+      "focus": "Dün"
+    },
+    {
+      "t": "Gelecek hafta İzmir'e gidiyorum.",
+      "translations": {
+        "en": [
+          "Next week I'm going to İzmir."
+        ],
+        "de": [
+          "Nächste Woche fahre ich nach İzmir."
+        ],
+        "bs": [
+          "Sljedeće sedmice idem u İzmir."
+        ]
+      },
+      "focus": "Gelecek hafta"
+    },
+    {
+      "t": "Geçen haftanın ödevi çok zor.",
+      "translations": {
+        "en": [
+          "Last week's homework is very hard."
+        ],
+        "de": [
+          "Die Hausaufgabe von letzter Woche ist sehr schwer."
+        ],
+        "bs": [
+          "Zadaća od prošle sedmice je jako teška."
+        ]
+      },
+      "focus": "Geçen haftanın"
+    },
+    {
+      "t": "Bugün ayın kaçı? – On beşi.",
+      "translations": {
+        "en": [
+          "What's the date today? – The fifteenth."
+        ],
+        "de": [
+          "Der Wievielte ist heute? – Der fünfzehnte."
+        ],
+        "bs": [
+          "Koji je danas datum? – Petnaesti."
+        ]
+      },
+      "focus": "ayın kaçı"
+    },
+    {
+      "t": "Bugünün tarihi: 15 Mayıs 2026.",
+      "translations": {
+        "en": [
+          "Today's date: 15 May 2026."
+        ],
+        "de": [
+          "Heutiges Datum: 15. Mai 2026."
+        ],
+        "bs": [
+          "Današnji datum: 15. maj 2026."
+        ]
+      },
+      "focus": "tarihi"
+    },
+    {
+      "t": "Pazartesi günü işe başlıyorum.",
+      "alt": [
+        "Pazartesi işe başlıyorum."
+      ],
+      "translations": {
+        "en": [
+          "On Monday I start work."
+        ],
+        "de": [
+          "Am Montag fange ich mit der Arbeit an."
+        ],
+        "bs": [
+          "U ponedjeljak počinjem raditi."
+        ]
+      },
+      "focus": "Pazartesi günü"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-time-expressions",
+    "summary": {
+      "en": "Days: no ending, often with günü – pazartesi (günü) = on Monday. Months, years and seasons take the locative: mayısta, 2026'da, ilkbaharda; but yazın, kışın (in summer, in winter). geçen / bu / gelecek + hafta, ay, yıl – no ending: geçen hafta (last week). Dates use cardinal numbers: 15 Mayıs = on beş mayıs. Month and day names are written with a small letter, except in a full date (29 Ekim 1923).",
+      "de": "Tage ohne Endung (pazartesi günü = am Montag). Monate, Jahre, Jahreszeiten mit Lokativ: mayısta, 2026'da; aber yazın, kışın. geçen / bu / gelecek + hafta, ay, yıl ohne Endung. Datum mit Grundzahlen: 15 Mayıs = on beş mayıs.",
+      "bs": "Dani bez nastavka (pazartesi günü = u ponedjeljak). Mjeseci, godine i godišnja doba s lokativom: mayısta, 2026'da; ali yazın, kışın. geçen / bu / gelecek + hafta, ay, yıl bez nastavka. Datumi glavnim brojevima: 15 Mayıs = on beş mayıs."
+    },
+    "examples": [
+      {
+        "t": "geçen hafta – bu hafta – gelecek hafta",
+        "translations": {
+          "en": "last week – this week – next week",
+          "de": "letzte – diese – nächste Woche",
+          "bs": "prošle – ove – sljedeće sedmice"
+        }
+      },
+      {
+        "t": "mayısta, 2026'da, yazın",
+        "translations": {
+          "en": "in May, in 2026, in summer",
+          "de": "im Mai, 2026, im Sommer",
+          "bs": "u maju, 2026. godine, ljeti"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "past",
+            "de": "Vergangenheit",
+            "bs": "prošlost"
+          },
+          "items": [
+            "dün",
+            "geçen hafta",
+            "geçen yıl"
+          ]
+        },
+        {
+          "label": {
+            "en": "now",
+            "de": "jetzt",
+            "bs": "sada"
+          },
+          "items": [
+            "bugün",
+            "bu hafta",
+            "şimdi"
+          ]
+        },
+        {
+          "label": {
+            "en": "future",
+            "de": "Zukunft",
+            "bs": "budućnost"
+          },
+          "items": [
+            "yarın",
+            "gelecek hafta",
+            "gelecek ay"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Gelecek hafta İstanbul'a gidiyorum.",
+        "Haftada gelecek İstanbul'a gidiyorum.",
+        "Gelecek hafta İstanbul'da gidiyorum."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Doğum günüm ___ (in March). // im März // u martu",
+      "blanks": [
+        {
+          "answers": [
+            "martta"
+          ],
+          "options": [
+            "martta",
+            "mart",
+            "martda"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: Next month I am going to Bosnia.",
+        "de": "Übersetze: Nächsten Monat fahre ich nach Bosnien.",
+        "bs": "Prevedi: Sljedećeg mjeseca idem u Bosnu."
+      },
+      "answers": [
+        "Gelecek ay Bosna'ya gidiyorum.",
+        "Gelecek ay Bosnaya gidiyorum.",
+        "Önümüzdeki ay Bosna'ya gidiyorum."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What is the date?",
+        "de": "Welches Datum?",
+        "bs": "Koji je datum?"
+      },
+      "options": [
+        {
+          "en": "3 April",
+          "de": "3. April",
+          "bs": "3. april"
+        },
+        {
+          "en": "13 April",
+          "de": "13. April",
+          "bs": "13. april"
+        },
+        {
+          "en": "3 August",
+          "de": "3. August",
+          "bs": "3. august"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Bugün üç nisan."
+    }
+  ]
+}

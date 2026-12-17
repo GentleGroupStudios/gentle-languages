@@ -1,0 +1,160 @@
+{
+  "id": "de-b1-c20-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Staying polite but firm.",
+    "tr": "Kibar ama kararlı olmak.",
+    "bs": "Biti pristojan, ali odlučan."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-das-akzeptiere-ich-nicht",
+      "t": "Das akzeptiere ich nicht.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I don't accept that."
+        ],
+        "tr": [
+          "Bunu kabul etmiyorum."
+        ],
+        "bs": [
+          "To ne prihvatam."
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-bestimmt",
+    "de-v-beschwerde",
+    "de-v-reklamation"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-konjunktiv-ii-present",
+    "summary": {
+      "en": "Konjunktiv II makes complaints polite without being weak: Ich hätte gern … / Könnten Sie bitte … / Ich würde Sie bitten, … / Wäre es möglich, dass …? Combine with clear statements: Das akzeptiere ich nicht.",
+      "tr": "Konjunktiv II şikâyetleri zayıf göstermeden kibar yapar: Ich hätte gern … / Könnten Sie bitte … / Ich würde Sie bitten, … / Wäre es möglich, dass …? Net ifadelerle birleştirin: Das akzeptiere ich nicht.",
+      "bs": "Konjunktiv II čini žalbe pristojnim, a ne slabim: Ich hätte gern … / Könnten Sie bitte … / Ich würde Sie bitten, … / Wäre es möglich, dass …? Kombinujte s jasnim izjavama: Das akzeptiere ich nicht."
+    },
+    "examples": [
+      {
+        "t": "Ich würde Sie bitten, das Problem bis Freitag zu lösen.",
+        "translations": {
+          "en": "I would ask you to solve the problem by Friday.",
+          "tr": "Sorunu cumaya kadar çözmenizi rica ederim.",
+          "bs": "Zamolio bih vas da riješite problem do petka."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "höflich und bestimmt",
+          "items": [
+            "Könnten Sie mir bitte erklären, warum …?",
+            "Ich würde Sie bitten, das zu prüfen.",
+            "Das akzeptiere ich so nicht."
+          ]
+        },
+        {
+          "label": "zu unhöflich",
+          "items": [
+            "Sie sind total inkompetent!",
+            "Das ist mir egal, machen Sie das sofort!",
+            "So ein Mist!"
+          ]
+        },
+        {
+          "label": "zu schwach",
+          "items": [
+            "Ach, ist schon okay …",
+            "Vielleicht, wenn es keine Umstände macht …",
+            "Egal, dann nicht."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Your hotel room is dirty and the air conditioning doesn't work. Complain at reception – politely but firmly.",
+        "tr": "Otel odanız kirli ve klima çalışmıyor. Resepsiyonda kibar ama kararlı bir şekilde şikâyet edin.",
+        "bs": "Hotelska soba je prljava, a klima ne radi. Požalite se na recepciji – pristojno, ali odlučno."
+      },
+      "turns": [
+        {
+          "speaker": "Rezeption",
+          "t": "Guten Abend! Ist alles in Ordnung mit Ihrem Zimmer?",
+          "translations": {
+            "en": "Good evening! Is everything all right with your room?",
+            "tr": "İyi akşamlar! Odanızla ilgili her şey yolunda mı?",
+            "bs": "Dobro veče! Je li sve u redu sa sobom?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Leider nicht. Das Bad ist schmutzig, und die Klimaanlage funktioniert nicht.",
+          "learner": true,
+          "options": [
+            "Leider nicht. Das Bad ist schmutzig, und die Klimaanlage funktioniert nicht.",
+            "Alles schlecht! Furchtbar!",
+            "Ja, ja, alles gut."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Oh, das tut mir leid. Ich schicke morgen früh jemanden.",
+          "translations": {
+            "en": "Oh, I'm sorry. I'll send someone tomorrow morning.",
+            "tr": "Ah, üzgünüm. Yarın sabah birini göndereceğim.",
+            "bs": "Oh, žao mi je. Poslat ću nekoga sutra ujutro."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Das ist mir leider zu spät. Könnten Sie uns bitte heute noch ein anderes Zimmer geben?",
+          "learner": true,
+          "options": [
+            "Das ist mir leider zu spät. Könnten Sie uns bitte heute noch ein anderes Zimmer geben?",
+            "Okay, kein Problem.",
+            "Morgen? Sie sind ja verrückt!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Rezeption",
+          "t": "Hm, wir sind fast ausgebucht …",
+          "translations": {
+            "en": "Hm, we're almost fully booked …",
+            "tr": "Hm, neredeyse tamamen doluyuz…",
+            "bs": "Hm, skoro smo popunjeni …"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich verstehe. Trotzdem würde ich Sie bitten, eine Lösung zu finden. Bei 35 Grad können wir so nicht schlafen.",
+          "learner": true,
+          "options": [
+            "Ich verstehe. Trotzdem würde ich Sie bitten, eine Lösung zu finden. Bei 35 Grad können wir so nicht schlafen.",
+            "Dann eben nicht.",
+            "Ich will den Chef!"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Ich würde Sie bitten, das Problem bis morgen zu lösen."
+    }
+  ]
+}

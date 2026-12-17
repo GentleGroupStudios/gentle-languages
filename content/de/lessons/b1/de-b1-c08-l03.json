@@ -1,0 +1,201 @@
+{
+  "id": "de-b1-c08-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "wegen, trotz, während + genitive.",
+    "tr": "wegen, trotz, während + Genitiv.",
+    "bs": "wegen, trotz, während + genitiv."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wegen",
+      "t": "wegen",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "because of"
+        ],
+        "tr": [
+          "-den dolayı",
+          "yüzünden"
+        ],
+        "bs": [
+          "zbog"
+        ]
+      }
+    },
+    {
+      "id": "de-v-trotz",
+      "t": "trotz",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "despite",
+          "in spite of"
+        ],
+        "tr": [
+          "-e rağmen"
+        ],
+        "bs": [
+          "uprkos"
+        ]
+      }
+    },
+    {
+      "id": "de-v-waehrend",
+      "t": "während",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "during",
+          "while"
+        ],
+        "tr": [
+          "sırasında",
+          "-ken"
+        ],
+        "bs": [
+          "tokom",
+          "dok"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-regen",
+    "de-v-schaden"
+  ],
+  "sentences": [
+    {
+      "t": "Trotz der Versicherung mussten wir 150 Euro selbst bezahlen.",
+      "translations": {
+        "en": [
+          "Despite the insurance we had to pay 150 euros ourselves."
+        ],
+        "tr": [
+          "Sigortaya rağmen 150 euroyu kendimiz ödemek zorunda kaldık."
+        ],
+        "bs": [
+          "Uprkos osiguranju morali smo sami platiti 150 eura."
+        ]
+      },
+      "focus": "Trotz der Versicherung"
+    },
+    {
+      "t": "Während der Fahrt darf man nicht telefonieren.",
+      "translations": {
+        "en": [
+          "You may not phone while driving."
+        ],
+        "tr": [
+          "Sürüş sırasında telefonla konuşulmaz."
+        ],
+        "bs": [
+          "Tokom vožnje ne smije se telefonirati."
+        ]
+      },
+      "focus": "Während der Fahrt"
+    },
+    {
+      "t": "Wegen eines Wasserschadens ist die Küche gesperrt.",
+      "translations": {
+        "en": [
+          "The kitchen is closed off because of water damage."
+        ],
+        "tr": [
+          "Su hasarı yüzünden mutfak kapalı."
+        ],
+        "bs": [
+          "Kuhinja je zatvorena zbog štete od vode."
+        ]
+      },
+      "focus": "Wegen eines Wasserschadens"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-genitive-prepositions",
+    "summary": {
+      "en": "wegen (because of), trotz (despite) and während (during) take the genitive in standard written German: wegen des Unfalls, trotz des Regens, während der Fahrt. In speech you often hear the dative (wegen dem Unfall) – that is informal. Equivalent clauses: wegen → weil, trotz → obwohl, während (prep.) → während (conj.).",
+      "tr": "wegen (-den dolayı), trotz (-e rağmen) ve während (sırasında) standart yazı dilinde Genitiv alır: wegen des Unfalls, trotz des Regens, während der Fahrt. Konuşmada sıkça Dativ duyulur (wegen dem Unfall) – bu gayriresmîdir. Yan cümle karşılıkları: wegen → weil, trotz → obwohl.",
+      "bs": "wegen (zbog), trotz (uprkos) i während (tokom) u standardnom pisanom jeziku traže genitiv: wegen des Unfalls, trotz des Regens, während der Fahrt. U govoru se često čuje dativ (wegen dem Unfall) – to je razgovorno. Ekvivalentne rečenice: wegen → weil, trotz → obwohl."
+    },
+    "examples": [
+      {
+        "t": "Wegen des Sturms wurde das Dach beschädigt.",
+        "translations": {
+          "en": "The roof was damaged because of the storm.",
+          "tr": "Fırtına yüzünden çatı hasar gördü.",
+          "bs": "Krov je oštećen zbog oluje."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ des Glatteises hatte ich einen Unfall. ___ der Reparatur musste ich mit dem Bus fahren. ___ der hohen Kosten bin ich froh, dass ich versichert bin.",
+      "blanks": [
+        {
+          "answers": [
+            "Wegen"
+          ],
+          "options": [
+            "Wegen",
+            "Trotz",
+            "Während"
+          ]
+        },
+        {
+          "answers": [
+            "Während"
+          ],
+          "options": [
+            "Während",
+            "Trotz",
+            "Wegen"
+          ]
+        },
+        {
+          "answers": [
+            "Trotz"
+          ],
+          "options": [
+            "Trotz",
+            "Wegen",
+            "Während"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit wegen: Weil das Wetter schlecht war, fiel der Flug aus.",
+      "answers": [
+        "Wegen des schlechten Wetters fiel der Flug aus."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit trotz: Obwohl er Fieber hatte, ging er arbeiten.",
+      "answers": [
+        "Trotz des Fiebers ging er arbeiten.",
+        "Trotz seines Fiebers ging er arbeiten."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Während ___ Urlaubs wurde bei uns eingebrochen.",
+      "options": [
+        "des",
+        "dem",
+        "den"
+      ],
+      "correct": 0
+    }
+  ]
+}

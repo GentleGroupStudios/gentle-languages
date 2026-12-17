@@ -1,0 +1,263 @@
+{
+  "id": "de-b1-c18-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Energy and transport.",
+    "tr": "Enerji ve ulaşım.",
+    "bs": "Energija i saobraćaj."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-strom",
+      "t": "Strom",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "electricity"
+        ],
+        "tr": [
+          "elektrik"
+        ],
+        "bs": [
+          "struja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-oekostrom",
+      "t": "Ökostrom",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "green electricity"
+        ],
+        "tr": [
+          "yeşil elektrik"
+        ],
+        "bs": [
+          "zelena struja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-windkraft",
+      "t": "Windkraft",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "wind power"
+        ],
+        "tr": [
+          "rüzgâr enerjisi"
+        ],
+        "bs": [
+          "energija vjetra"
+        ]
+      }
+    },
+    {
+      "id": "de-v-solaranlage",
+      "t": "Solaranlage",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Solaranlagen",
+      "translations": {
+        "en": [
+          "solar system",
+          "solar panels"
+        ],
+        "tr": [
+          "güneş enerjisi sistemi"
+        ],
+        "bs": [
+          "solarni sistem"
+        ]
+      }
+    },
+    {
+      "id": "de-v-elektroauto",
+      "t": "Elektroauto",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Elektroautos",
+      "translations": {
+        "en": [
+          "electric car"
+        ],
+        "tr": [
+          "elektrikli araba"
+        ],
+        "bs": [
+          "električni automobil"
+        ]
+      }
+    },
+    {
+      "id": "de-v-waermepumpe",
+      "t": "Wärmepumpe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Wärmepumpen",
+      "translations": {
+        "en": [
+          "heat pump"
+        ],
+        "tr": [
+          "ısı pompası"
+        ],
+        "bs": [
+          "toplotna pumpa"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verbrauch",
+      "t": "Verbrauch",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "consumption"
+        ],
+        "tr": [
+          "tüketim"
+        ],
+        "bs": [
+          "potrošnja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sparen",
+    "de-v-fahrrad"
+  ],
+  "sentences": [
+    {
+      "t": "Seit wir eine Wärmepumpe haben, ist unser Verbrauch deutlich gesunken.",
+      "translations": {
+        "en": [
+          "Since we've had a heat pump our consumption has dropped significantly."
+        ],
+        "tr": [
+          "Isı pompamız olduğundan beri tüketimimiz belirgin şekilde düştü."
+        ],
+        "bs": [
+          "Otkako imamo toplotnu pumpu, potrošnja nam je znatno pala."
+        ]
+      },
+      "focus": "Wärmepumpe"
+    },
+    {
+      "t": "Wir beziehen nur Ökostrom.",
+      "translations": {
+        "en": [
+          "We only buy green electricity."
+        ],
+        "tr": [
+          "Sadece yeşil elektrik kullanıyoruz."
+        ],
+        "bs": [
+          "Koristimo samo zelenu struju."
+        ]
+      },
+      "focus": "Ökostrom"
+    },
+    {
+      "t": "Mit einer Solaranlage auf dem Dach kann man viel Geld sparen.",
+      "translations": {
+        "en": [
+          "With solar panels on the roof you can save a lot of money."
+        ],
+        "tr": [
+          "Çatıda bir güneş enerjisi sistemiyle çok para tasarruf edilebilir."
+        ],
+        "bs": [
+          "Sa solarnim sistemom na krovu može se uštedjeti mnogo novca."
+        ]
+      },
+      "focus": "Solaranlage"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Windkraft",
+          "right": {
+            "en": "wind power",
+            "tr": "rüzgâr enerjisi",
+            "bs": "energija vjetra"
+          }
+        },
+        {
+          "left": "die Wärmepumpe",
+          "right": {
+            "en": "heat pump",
+            "tr": "ısı pompası",
+            "bs": "toplotna pumpa"
+          }
+        },
+        {
+          "left": "der Verbrauch",
+          "right": {
+            "en": "consumption",
+            "tr": "tüketim",
+            "bs": "potrošnja"
+          }
+        },
+        {
+          "left": "der Ökostrom",
+          "right": {
+            "en": "green electricity",
+            "tr": "yeşil elektrik",
+            "bs": "zelena struja"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "erneuerbare Energie",
+          "items": [
+            "Windkraft",
+            "Sonnenenergie",
+            "Wasserkraft"
+          ]
+        },
+        {
+          "label": "fossile Energie",
+          "items": [
+            "Kohle",
+            "Erdöl",
+            "Erdgas"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Ein ___ fährt ohne Benzin, aber man muss es regelmäßig aufladen.",
+      "options": [
+        "Elektroauto",
+        "Wärmepumpe",
+        "Ökostrom"
+      ],
+      "correct": 0
+    }
+  ]
+}

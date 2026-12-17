@@ -1,0 +1,172 @@
+{
+  "id": "de-b1-c22-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dictating a message.",
+    "tr": "Bir mesajı dikte etmek.",
+    "bs": "Diktiranje poruke."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-sprachnachricht",
+      "t": "Sprachnachricht",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Sprachnachrichten",
+      "translations": {
+        "en": [
+          "voice message"
+        ],
+        "tr": [
+          "sesli mesaj"
+        ],
+        "bs": [
+          "glasovna poruka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-satzzeichen",
+      "t": "Satzzeichen",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Satzzeichen",
+      "translations": {
+        "en": [
+          "punctuation mark"
+        ],
+        "tr": [
+          "noktalama işareti"
+        ],
+        "bs": [
+          "interpunkcijski znak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-nachricht"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Eine Nachricht diktieren",
+      "tr": "Bir mesajı dikte etmek",
+      "bs": "Diktiranje poruke"
+    },
+    "context": {
+      "en": "Dr. Weber dictates a short email to her assistant Merve.",
+      "tr": "Dr. Weber asistanı Merve'ye kısa bir e-posta dikte ediyor.",
+      "bs": "Dr. Weber diktira kratak mail asistentici Merve."
+    },
+    "lines": [
+      {
+        "speaker": "Dr. Weber",
+        "t": "Merve, können Sie bitte eine kurze Mail an Herrn Petrović schreiben? Ich diktiere.",
+        "translations": {
+          "en": "Merve, could you please write a short email to Mr Petrović? I'll dictate.",
+          "tr": "Merve, Bay Petrović'e kısa bir e-posta yazabilir misiniz? Ben dikte edeceğim.",
+          "bs": "Merve, možete li napisati kratak mail gospodinu Petroviću? Ja ću diktirati."
+        }
+      },
+      {
+        "speaker": "Merve",
+        "t": "Klar. Ich bin bereit.",
+        "translations": {
+          "en": "Sure. I'm ready.",
+          "tr": "Tabii. Hazırım.",
+          "bs": "Naravno. Spremna sam."
+        }
+      },
+      {
+        "speaker": "Dr. Weber",
+        "t": "Betreff: Verschiebung der Besprechung. Sehr geehrter Herr Petrović, Komma. Leider bin ich am Donnerstag auf einer Konferenz, sodass wir unsere Besprechung verschieben müssen. Punkt.",
+        "translations": {
+          "en": "Subject: Postponement of the meeting. Dear Mr Petrović, comma. Unfortunately I'm at a conference on Thursday, so we have to postpone our meeting. Full stop.",
+          "tr": "Konu: Toplantının ertelenmesi. Sayın Bay Petrović, virgül. Maalesef perşembe günü bir konferanstayım, bu yüzden toplantımızı ertelememiz gerekiyor. Nokta.",
+          "bs": "Predmet: Odgađanje sastanka. Poštovani gospodine Petroviću, zarez. Nažalost, u četvrtak sam na konferenciji, tako da moramo odgoditi naš sastanak. Tačka."
+        }
+      },
+      {
+        "speaker": "Merve",
+        "t": "„… verschieben müssen.\" Okay.",
+        "translations": {
+          "en": "\"… have to postpone.\" Okay.",
+          "tr": "\"… ertelememiz gerekiyor.\" Tamam.",
+          "bs": "\"… odgoditi sastanak.\" U redu."
+        }
+      },
+      {
+        "speaker": "Dr. Weber",
+        "t": "Wäre Ihnen Montag, der 20., um 14 Uhr recht? Fragezeichen. Ich wäre Ihnen dankbar, wenn Sie mir kurz Bescheid geben könnten. Punkt. Mit freundlichen Grüßen, und dann mein Name.",
+        "translations": {
+          "en": "Would Monday the 20th at 2 pm suit you? Question mark. I would be grateful if you could let me know briefly. Full stop. Yours sincerely, and then my name.",
+          "tr": "20'si pazartesi saat 14 size uyar mı? Soru işareti. Kısaca haber verebilirseniz minnettar olurum. Nokta. Saygılarımla, sonra da adım.",
+          "bs": "Da li vam odgovara ponedjeljak, 20., u 14 sati? Upitnik. Bila bih vam zahvalna ako biste mi kratko javili. Tačka. S poštovanjem, i onda moje ime."
+        }
+      },
+      {
+        "speaker": "Merve",
+        "t": "Nach „Mit freundlichen Grüßen\" kein Komma, oder?",
+        "translations": {
+          "en": "No comma after \"Mit freundlichen Grüßen\", right?",
+          "tr": "\"Mit freundlichen Grüßen\"den sonra virgül yok, değil mi?",
+          "bs": "Poslije \"Mit freundlichen Grüßen\" nema zareza, zar ne?"
+        }
+      },
+      {
+        "speaker": "Dr. Weber",
+        "t": "Genau. Sie kennen sich besser aus als ich!",
+        "translations": {
+          "en": "Exactly. You know more about it than I do!",
+          "tr": "Aynen. Siz benden daha iyi biliyorsunuz!",
+          "bs": "Tačno. Vi se bolje razumijete od mene!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "Leider bin ich am Donnerstag auf einer Konferenz, sodass wir unsere Besprechung verschieben müssen.",
+      "question": "Schreiben Sie den diktierten Satz.",
+      "answers": [
+        "Leider bin ich am Donnerstag auf einer Konferenz, sodass wir unsere Besprechung verschieben müssen.",
+        "Leider bin ich am Donnerstag auf einer Konferenz, so dass wir unsere Besprechung verschieben müssen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Welchen neuen Termin schlägt Dr. Weber vor?",
+      "options": [
+        "Montag, den 20., um 14 Uhr",
+        "Donnerstag um 14 Uhr",
+        "Montag, den 12., um 10 Uhr"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "Ich wäre Ihnen dankbar, wenn Sie mir kurz Bescheid geben könnten.",
+      "question": "Schreiben Sie den diktierten Satz.",
+      "answers": [
+        "Ich wäre Ihnen dankbar, wenn Sie mir kurz Bescheid geben könnten."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum muss die Besprechung verschoben werden?",
+      "options": [
+        "Dr. Weber ist auf einer Konferenz.",
+        "Herr Petrović ist krank.",
+        "Merve hat Urlaub."
+      ],
+      "correct": 0
+    }
+  ]
+}

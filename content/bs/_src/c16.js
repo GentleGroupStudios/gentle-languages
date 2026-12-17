@@ -80,7 +80,7 @@ module.exports = {
     x: [
       M('word_matching', [['polazak', 'departure // Abfahrt // kalkış'], ['dolazak', 'arrival // Ankunft // varış'], ['peron', 'platform // Bahnsteig // peron'], ['karta', 'ticket // Fahrkarte // bilet'], ['kofer', 'suitcase // Koffer // bavul']]),
       C('antonym_selection', 'The opposite of “polazak”: // Das Gegenteil von „polazak“: // “polazak”ın zıttı:', ['dolazak', 'putnik', 'peron'], 0),
-      C('mc_comprehension', 'RED VOŽNJE: Sarajevo → Mostar, polazak 7:15, dolazak 9:20. Kad stiže voz u Mostar? // (When does the train arrive in Mostar?) // (Wann kommt der Zug in Mostar an?)', ['9:20', '7:15', '2:05'], 0),
+      C('mc_comprehension', 'RED VOŽNJE: Sarajevo → Mostar, polazak 7:15, dolazak 9:20. Kad stiže voz u Mostar? (When does the train arrive in Mostar?) // RED VOŽNJE: Sarajevo → Mostar, polazak 7:15, dolazak 9:20. Kad stiže voz u Mostar? (Wann kommt der Zug in Mostar an?) // RED VOŽNJE: Sarajevo → Mostar, polazak 7:15, dolazak 9:20. Kad stiže voz u Mostar? (Tren Mostar’a ne zaman varıyor?)', ['9:20', '7:15', '2:05'], 0),
       I('translate_sentence', 'Translate: “A ticket to Tuzla, please.” // Übersetze: „Eine Fahrkarte nach Tuzla, bitte.“ // Çevirin: “Tuzla’ya bir bilet, lütfen.”', 'Jednu kartu za Tuzlu, molim.|Kartu za Tuzlu, molim.|Jedna karta za Tuzlu, molim.|Kartu za Tuzlu molim'),
     ],
   },

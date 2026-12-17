@@ -1,0 +1,134 @@
+{
+  "id": "de-b1-c19-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "What would you do? Discussing dilemmas.",
+    "tr": "Sen ne yapardın? İkilemleri tartışmak.",
+    "bs": "Šta bi ti uradio? Razgovor o dilemama."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-dilemma",
+      "t": "Dilemma",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Dilemmas",
+      "translations": {
+        "en": [
+          "dilemma"
+        ],
+        "tr": [
+          "ikilem"
+        ],
+        "bs": [
+          "dilema"
+        ]
+      }
+    },
+    {
+      "id": "de-v-peinlich",
+      "t": "peinlich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "embarrassing"
+        ],
+        "tr": [
+          "utandırıcı"
+        ],
+        "bs": [
+          "neugodan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-an-deiner-stelle",
+    "de-v-raten"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-konjunktiv-ii-present",
+    "summary": {
+      "en": "For hypothetical situations: Wenn ich …, würde ich … / Was würdest du machen, wenn …? Ich würde … / Ich hätte Angst. / Das wäre mir peinlich.",
+      "tr": "Varsayımsal durumlar için: Wenn ich …, würde ich … / Was würdest du machen, wenn …? Ich hätte Angst. / Das wäre mir peinlich.",
+      "bs": "Za hipotetičke situacije: Wenn ich …, würde ich … / Was würdest du machen, wenn …? Ich hätte Angst. / Das wäre mir peinlich."
+    },
+    "examples": [
+      {
+        "t": "Was würdest du machen, wenn du 100 Euro auf der Straße finden würdest?",
+        "translations": {
+          "en": "What would you do if you found 100 euros in the street?",
+          "tr": "Sokakta 100 Euro bulsan ne yapardın?",
+          "bs": "Šta bi uradio kad bi našao 100 eura na ulici?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Was würden Sie machen, wenn Ihr bester Freund Sie um 2000 Euro bitten würde?",
+      "modelAnswer": "Das wäre schwierig. Ich würde ihn zuerst fragen, wofür er das Geld braucht. Wenn es wirklich wichtig wäre, würde ich ihm vielleicht 1000 Euro leihen."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Was würden Sie tun, wenn Sie sehen würden, dass ein Kollege etwas aus dem Büro mitnimmt?",
+      "modelAnswer": "Ich würde zuerst mit ihm selbst sprechen. Vielleicht gibt es eine Erklärung. Wenn er es wieder tun würde, würde ich mit der Chefin reden."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "Discuss with a partner: You get a great job offer in another city, but your family wants to stay. What would you do?",
+        "tr": "Bir partnerle tartışın: Başka bir şehirde harika bir iş teklifi alıyorsunuz ama aileniz kalmak istiyor. Ne yapardınız?",
+        "bs": "Razgovarajte s partnerom: dobijete odličnu ponudu za posao u drugom gradu, ali porodica želi ostati. Šta biste uradili?"
+      },
+      "turns": [
+        {
+          "speaker": "Partner",
+          "t": "Stell dir vor, du bekommst einen Traumjob in Hamburg, aber deine Familie will in München bleiben. Was würdest du machen?",
+          "translations": {
+            "en": "Imagine you get a dream job in Hamburg but your family wants to stay in Munich. What would you do?",
+            "tr": "Düşün ki Hamburg'da rüya gibi bir iş buluyorsun ama ailen Münih'te kalmak istiyor. Ne yapardın?",
+            "bs": "Zamisli da dobiješ posao iz snova u Hamburgu, ali porodica želi ostati u Münchenu. Šta bi uradio?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich würde zuerst fragen, ob ich teilweise im Homeoffice arbeiten könnte.",
+          "learner": true,
+          "options": [
+            "Ich würde zuerst fragen, ob ich teilweise im Homeoffice arbeiten könnte.",
+            "Ich würde gehen, egal.",
+            "Hamburg ist im Norden."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Partner",
+          "t": "Und wenn das nicht geht?",
+          "translations": {
+            "en": "And if that's not possible?",
+            "tr": "Ya bu mümkün değilse?",
+            "bs": "A ako to ne ide?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Dann würde ich wahrscheinlich bleiben. Die Familie wäre mir wichtiger.",
+          "learner": true,
+          "options": [
+            "Dann würde ich wahrscheinlich bleiben. Die Familie wäre mir wichtiger.",
+            "Dann würde ich wäre gehen.",
+            "Dann nicht."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

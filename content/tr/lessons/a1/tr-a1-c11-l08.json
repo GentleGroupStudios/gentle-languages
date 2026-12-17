@@ -1,0 +1,247 @@
+{
+  "id": "tr-a1-c11-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: food and drink, word order, the accusative and softening.",
+    "de": "Wiederholung: Essen und Trinken, Wortstellung, Akkusativ und Erweichung.",
+    "bs": "Ponavljanje: hrana i piće, red riječi, akuzativ i omekšavanje."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-lezzetli",
+      "t": "lezzetli",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "delicious",
+          "tasty"
+        ],
+        "de": [
+          "lecker"
+        ],
+        "bs": [
+          "ukusan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tok",
+      "t": "tok",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "full (after eating)"
+        ],
+        "de": [
+          "satt"
+        ],
+        "bs": [
+          "sit"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kahvalti",
+    "tr-v-ekmek",
+    "tr-v-peynir",
+    "tr-v-zeytin",
+    "tr-v-yumurta",
+    "tr-v-bal",
+    "tr-v-domates",
+    "tr-v-simit",
+    "tr-v-sut",
+    "tr-v-her-gun",
+    "tr-v-almak",
+    "tr-v-istemek",
+    "tr-v-bardak",
+    "tr-v-tabak",
+    "tr-v-kasik",
+    "tr-v-catal",
+    "tr-v-bicak",
+    "tr-v-tavuk",
+    "tr-v-balik",
+    "tr-v-yogurt",
+    "tr-v-kahve",
+    "tr-v-ayran",
+    "tr-v-corba",
+    "tr-v-et",
+    "tr-v-pilav",
+    "tr-v-salata",
+    "tr-v-tatli",
+    "tr-v-hesap",
+    "tr-v-afiyet-olsun",
+    "tr-v-sicak",
+    "tr-v-soguk",
+    "tr-v-taze"
+  ],
+  "sentences": [
+    {
+      "t": "Çorba çok lezzetli!",
+      "translations": {
+        "en": [
+          "The soup is very tasty!"
+        ],
+        "de": [
+          "Die Suppe ist sehr lecker!"
+        ],
+        "bs": [
+          "Čorba je jako ukusna!"
+        ]
+      },
+      "focus": "lezzetli"
+    },
+    {
+      "t": "Teşekkürler, ben tokum.",
+      "translations": {
+        "en": [
+          "Thank you, I'm full."
+        ],
+        "de": [
+          "Danke, ich bin satt."
+        ],
+        "bs": [
+          "Hvala, sit sam.",
+          "Hvala, sita sam."
+        ]
+      },
+      "focus": "tokum"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Sabah ekme___ ve peynir___ yiyorum. Sonra çay___ içiyorum.",
+      "translation": {
+        "en": "In the morning I eat the bread and the cheese. Then I drink the tea.",
+        "de": "Morgens esse ich das Brot und den Käse. Dann trinke ich den Tee.",
+        "bs": "Ujutro jedem hljeb i sir. Onda pijem čaj."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "ği"
+          ],
+          "options": [
+            "ği",
+            "ki",
+            "gi"
+          ]
+        },
+        {
+          "answers": [
+            "i"
+          ],
+          "options": [
+            "i",
+            "ı",
+            "yi"
+          ]
+        },
+        {
+          "answers": [
+            "ı"
+          ],
+          "options": [
+            "ı",
+            "yı",
+            "i"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Garson ___ getiriyor. (hesap – the bill)",
+        "de": "die Rechnung",
+        "bs": "račun"
+      },
+      "options": [
+        "hesabı",
+        "hesapı",
+        "hesap"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "I eat soup at a restaurant every day.",
+        "de": "Ich esse jeden Tag in einem Restaurant Suppe.",
+        "bs": "Svaki dan jedem čorbu u restoranu."
+      },
+      "items": [
+        "Her",
+        "gün",
+        "restoranda",
+        "çorba",
+        "içiyorum"
+      ],
+      "unit": "word",
+      "alternatives": [
+        [
+          "Ben",
+          "her",
+          "gün",
+          "restoranda",
+          "çorba",
+          "içiyorum"
+        ]
+      ],
+      "hint": {
+        "en": "Turks \"drink\" soup: çorba içmek.",
+        "de": "Suppe „trinkt“ man: çorba içmek.",
+        "bs": "Čorba se „pije“: çorba içmek."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "bardak",
+          "right": "Su içiyoruz."
+        },
+        {
+          "left": "kaşık",
+          "right": "Çorba içiyoruz."
+        },
+        {
+          "left": "bıçak",
+          "right": "Ekmek kesiyoruz."
+        },
+        {
+          "left": "tabak",
+          "right": "Yemek koyuyoruz."
+        }
+      ],
+      "instruction": {
+        "en": "Match the object and what we do with it.",
+        "de": "Ordne Gegenstand und Tätigkeit zu.",
+        "bs": "Spoji predmet i šta radimo s njim."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: Where is the bread? I want the bread.",
+        "de": "Übersetze: Wo ist das Brot? Ich möchte das Brot.",
+        "bs": "Prevedi: Gdje je hljeb? Želim taj hljeb."
+      },
+      "answers": [
+        "Ekmek nerede? Ekmeği istiyorum."
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Hoş geldiniz! Ne alırsınız? – Bir çay, bir simit ve peynir, lütfen. – Afiyet olsun!"
+    }
+  ]
+}

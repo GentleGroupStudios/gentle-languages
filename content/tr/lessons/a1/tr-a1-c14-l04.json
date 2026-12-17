@@ -1,0 +1,404 @@
+{
+  "id": "tr-a1-c14-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Making an appointment at the doctor's or the hairdresser's: Randevu almak istiyorum.",
+    "de": "Einen Termin beim Arzt oder Friseur vereinbaren: Randevu almak istiyorum.",
+    "bs": "Zakazivanje termina kod doktora ili frizera: Randevu almak istiyorum."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-randevu",
+      "t": "randevu",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "appointment"
+        ],
+        "de": [
+          "der Termin",
+          "Termin"
+        ],
+        "bs": [
+          "termin",
+          "sastanak"
+        ]
+      },
+      "notes": {
+        "en": "randevu almak = to make an appointment.",
+        "de": "einen Termin vereinbaren.",
+        "bs": "zakazati termin."
+      }
+    },
+    {
+      "id": "tr-v-musait",
+      "t": "müsait",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "available",
+          "free"
+        ],
+        "de": [
+          "verfügbar",
+          "frei"
+        ],
+        "bs": [
+          "slobodan",
+          "dostupan"
+        ]
+      },
+      "notes": {
+        "en": "Polite: Müsait misiniz? = Are you free?",
+        "de": "Höflich: Haben Sie Zeit?",
+        "bs": "Pristojno: Imate li vremena?"
+      }
+    },
+    {
+      "id": "tr-v-uygun",
+      "t": "uygun",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "suitable",
+          "convenient"
+        ],
+        "de": [
+          "passend"
+        ],
+        "bs": [
+          "odgovarajući",
+          "zgodan"
+        ]
+      },
+      "example": {
+        "t": "Saat üç uygun mu?",
+        "translations": {
+          "en": "Is three o'clock OK?",
+          "de": "Passt drei Uhr?",
+          "bs": "Odgovara li tri sata?"
+        }
+      }
+    },
+    {
+      "id": "tr-v-degistirmek",
+      "t": "değiştirmek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "değiştiriyorum"
+      },
+      "translations": {
+        "en": [
+          "to change"
+        ],
+        "de": [
+          "ändern"
+        ],
+        "bs": [
+          "promijeniti",
+          "mijenjati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-iptal",
+      "t": "iptal",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "cancellation"
+        ],
+        "de": [
+          "die Absage",
+          "Absage",
+          "die Stornierung",
+          "Stornierung"
+        ],
+        "bs": [
+          "otkazivanje"
+        ]
+      },
+      "notes": {
+        "en": "iptal etmek = to cancel.",
+        "de": "absagen.",
+        "bs": "otkazati."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-saat-kacta",
+    "tr-v-gece-past",
+    "tr-v-kala",
+    "tr-v-yarin",
+    "tr-v-pazartesi"
+  ],
+  "sentences": [
+    {
+      "t": "Randevu almak istiyorum.",
+      "translations": {
+        "en": [
+          "I'd like to make an appointment."
+        ],
+        "de": [
+          "Ich möchte einen Termin vereinbaren."
+        ],
+        "bs": [
+          "Želim zakazati termin."
+        ]
+      },
+      "focus": "Randevu"
+    },
+    {
+      "t": "Doktor yarın müsait mi?",
+      "translations": {
+        "en": [
+          "Is the doctor available tomorrow?"
+        ],
+        "de": [
+          "Hat der Arzt morgen Zeit?"
+        ],
+        "bs": [
+          "Je li doktor slobodan sutra?"
+        ]
+      },
+      "focus": "müsait"
+    },
+    {
+      "t": "Saat on bir sizin için uygun mu?",
+      "translations": {
+        "en": [
+          "Is eleven o'clock convenient for you?"
+        ],
+        "de": [
+          "Passt Ihnen elf Uhr?"
+        ],
+        "bs": [
+          "Odgovara li vam jedanaest sati?"
+        ]
+      },
+      "focus": "uygun",
+      "register": "formal"
+    },
+    {
+      "t": "Randevumu değiştirmek istiyorum.",
+      "translations": {
+        "en": [
+          "I'd like to change my appointment."
+        ],
+        "de": [
+          "Ich möchte meinen Termin ändern."
+        ],
+        "bs": [
+          "Želim promijeniti termin."
+        ]
+      },
+      "focus": "değiştirmek"
+    },
+    {
+      "t": "Maalesef randevuyu iptal ediyorum.",
+      "translations": {
+        "en": [
+          "Unfortunately I'm cancelling the appointment."
+        ],
+        "de": [
+          "Leider sage ich den Termin ab."
+        ],
+        "bs": [
+          "Nažalost, otkazujem termin."
+        ]
+      },
+      "focus": "iptal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Randevu almak",
+      "de": "Einen Termin vereinbaren",
+      "bs": "Zakazivanje termina"
+    },
+    "context": {
+      "en": "Emina calls a dental practice in Istanbul.",
+      "de": "Emina ruft eine Zahnarztpraxis in Istanbul an.",
+      "bs": "Emina zove stomatološku ordinaciju u Istanbulu."
+    },
+    "lines": [
+      {
+        "speaker": "Sekreter",
+        "t": "Diş Kliniği, buyurun.",
+        "translations": {
+          "en": "Dental clinic, how can I help?",
+          "de": "Zahnklinik, bitte schön.",
+          "bs": "Stomatološka klinika, izvolite."
+        }
+      },
+      {
+        "speaker": "Emina",
+        "t": "Merhaba, randevu almak istiyorum. Doktor Yılmaz yarın müsait mi?",
+        "translations": {
+          "en": "Hello, I'd like to make an appointment. Is Dr Yılmaz available tomorrow?",
+          "de": "Hallo, ich möchte einen Termin. Hat Dr. Yılmaz morgen Zeit?",
+          "bs": "Dobar dan, želim zakazati termin. Je li doktor Yılmaz slobodan sutra?"
+        }
+      },
+      {
+        "speaker": "Sekreter",
+        "t": "Yarın sabah dolu ama öğleden sonra müsait. Saat üç buçuk uygun mu?",
+        "translations": {
+          "en": "Tomorrow morning is full, but he's free in the afternoon. Is half past three OK?",
+          "de": "Morgen Vormittag ist voll, aber am Nachmittag geht es. Passt halb vier?",
+          "bs": "Sutra ujutro je popunjeno, ali poslijepodne je slobodan. Odgovara li tri i po?"
+        }
+      },
+      {
+        "speaker": "Emina",
+        "t": "Üç buçukta işteyim. Daha geç var mı?",
+        "translations": {
+          "en": "At half past three I'm at work. Is there anything later?",
+          "de": "Um halb vier bin ich bei der Arbeit. Gibt es etwas Späteres?",
+          "bs": "U tri i po sam na poslu. Ima li nešto kasnije?"
+        }
+      },
+      {
+        "speaker": "Sekreter",
+        "t": "Beşe çeyrek kala?",
+        "translations": {
+          "en": "At a quarter to five?",
+          "de": "Um Viertel vor fünf?",
+          "bs": "U petnaest do pet?"
+        }
+      },
+      {
+        "speaker": "Emina",
+        "t": "Tamam, çok iyi. Adım Emina Hodžić.",
+        "translations": {
+          "en": "OK, very good. My name is Emina Hodžić.",
+          "de": "Gut, sehr schön. Ich heiße Emina Hodžić.",
+          "bs": "Dobro, odlično. Zovem se Emina Hodžić."
+        }
+      },
+      {
+        "speaker": "Sekreter",
+        "t": "Tamam Emina Hanım. Yarın beşe çeyrek kala bekliyoruz. İyi günler!",
+        "translations": {
+          "en": "Fine, Ms Emina. We'll see you tomorrow at a quarter to five. Have a nice day!",
+          "de": "Gut, Frau Emina. Wir erwarten Sie morgen um Viertel vor fünf. Schönen Tag!",
+          "bs": "Dobro, gospođo Emina. Očekujemo vas sutra u petnaest do pet. Prijatan dan!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why doesn't 3:30 work for Emina?",
+        "de": "Warum passt Emina 15:30 nicht?",
+        "bs": "Zašto Emini ne odgovara 15:30?"
+      },
+      "options": [
+        {
+          "en": "She is at work.",
+          "de": "Sie ist bei der Arbeit.",
+          "bs": "Na poslu je."
+        },
+        {
+          "en": "She is ill.",
+          "de": "Sie ist krank.",
+          "bs": "Bolesna je."
+        },
+        {
+          "en": "The doctor is not there.",
+          "de": "Der Arzt ist nicht da.",
+          "bs": "Doktor nije tu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When is the appointment?",
+        "de": "Wann ist der Termin?",
+        "bs": "Kada je termin?"
+      },
+      "options": [
+        {
+          "en": "tomorrow, 4:45 pm",
+          "de": "morgen, 16:45",
+          "bs": "sutra, 16:45"
+        },
+        {
+          "en": "tomorrow, 3:30 pm",
+          "de": "morgen, 15:30",
+          "bs": "sutra, 15:30"
+        },
+        {
+          "en": "today, 5:15 pm",
+          "de": "heute, 17:15",
+          "bs": "danas, 17:15"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call the hairdresser and make an appointment.",
+        "de": "Ruf beim Friseur an und vereinbare einen Termin.",
+        "bs": "Nazovi frizera i zakaži termin."
+      },
+      "turns": [
+        {
+          "speaker": "Kuaför",
+          "t": "Alo, buyurun.",
+          "translations": {
+            "en": "Hello, how can I help?",
+            "de": "Hallo, bitte?",
+            "bs": "Halo, izvolite."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Merhaba, cuma günü için randevu almak istiyorum.",
+          "learner": true,
+          "options": [
+            "Merhaba, cuma günü için randevu almak istiyorum.",
+            "Merhaba, randevu iptal.",
+            "Cuma günü müsaitim değil."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kuaför",
+          "t": "Saat on bir uygun mu?",
+          "translations": {
+            "en": "Is eleven OK?",
+            "de": "Passt elf Uhr?",
+            "bs": "Odgovara li jedanaest?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hayır, daha geç var mı? Saat ikide?",
+          "learner": true,
+          "options": [
+            "Hayır, daha geç var mı? Saat ikide?",
+            "Evet, saat kaç?",
+            "Hayır, saat iki var."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Yarın saat üç sizin için uygun mu?",
+      "modelAnswer": "Maalesef saat üçte işteyim. Beşte müsaitim."
+    }
+  ]
+}

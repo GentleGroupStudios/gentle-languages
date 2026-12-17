@@ -1,0 +1,193 @@
+{
+  "id": "de-b1-c18-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Assumptions: Sie wird wohl im Stau stehen.",
+    "tr": "Tahminler: Sie wird wohl im Stau stehen.",
+    "bs": "Pretpostavke: Sie wird wohl im Stau stehen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wohl",
+      "t": "wohl",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "probably (assumption)"
+        ],
+        "tr": [
+          "herhalde"
+        ],
+        "bs": [
+          "vjerovatno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-vermutlich",
+    "de-v-stau",
+    "de-v-wahrscheinlich",
+    "de-v-bestimmt"
+  ],
+  "sentences": [
+    {
+      "t": "Sie wird wohl im Stau stehen.",
+      "translations": {
+        "en": [
+          "She's probably stuck in traffic."
+        ],
+        "tr": [
+          "Herhalde trafiğe takılmıştır."
+        ],
+        "bs": [
+          "Vjerovatno stoji u gužvi."
+        ]
+      },
+      "focus": "wird wohl"
+    },
+    {
+      "t": "Der Fluss ist so niedrig. Es wird wohl lange nicht geregnet haben.",
+      "translations": {
+        "en": [
+          "The river is so low. It probably hasn't rained for a long time."
+        ],
+        "tr": [
+          "Nehir çok alçak. Herhalde uzun süredir yağmur yağmamıştır."
+        ],
+        "bs": [
+          "Rijeka je tako niska. Vjerovatno dugo nije padala kiša."
+        ]
+      },
+      "focus": "wird wohl"
+    },
+    {
+      "t": "Das Licht ist an. Die Nachbarn werden schon zu Hause sein.",
+      "translations": {
+        "en": [
+          "The light is on. The neighbours must be home already."
+        ],
+        "tr": [
+          "Işık açık. Komşular eve gelmiştir."
+        ],
+        "bs": [
+          "Svjetlo je upaljeno. Komšije su sigurno već kod kuće."
+        ]
+      },
+      "focus": "werden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-futur-i-assumptions",
+    "summary": {
+      "en": "Futur I (werden + infinitive) is very often used for assumptions about the present, especially with wohl, wahrscheinlich, sicher, bestimmt, vielleicht: Sie ist noch nicht da. – Sie wird wohl im Stau stehen (= She's probably stuck in traffic). Compare: Sie steht im Stau (fact). The time reference is NOW, not the future.",
+      "tr": "Futur I (werden + mastar) çoğu zaman şimdiki zamanla ilgili tahminler için kullanılır, özellikle wohl, wahrscheinlich, sicher, bestimmt, vielleicht ile: Sie wird wohl im Stau stehen (= Muhtemelen trafikte). Karşılaştırın: Sie steht im Stau (gerçek). Zaman ŞİMDİ'dir, gelecek değil.",
+      "bs": "Futur I (werden + infinitiv) vrlo često izražava pretpostavke o sadašnjosti, posebno uz wohl, wahrscheinlich, sicher, bestimmt, vielleicht: Sie wird wohl im Stau stehen (= Vjerovatno je u gužvi). Uporedite: Sie steht im Stau (činjenica). Vrijeme je SADA, ne budućnost."
+    },
+    "examples": [
+      {
+        "t": "Das Telefon klingelt. – Das wird wohl Mama sein.",
+        "translations": {
+          "en": "The phone is ringing. – That'll be Mum.",
+          "tr": "Telefon çalıyor. – Annemdir herhalde.",
+          "bs": "Telefon zvoni. – To će biti mama."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Was bedeutet „Er wird wohl krank sein\"?",
+      "options": [
+        "Ich vermute, dass er krank ist.",
+        "Er wird morgen krank.",
+        "Ich weiß sicher, dass er krank ist."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Drücken Sie eine Vermutung aus: Vielleicht ist der Zug schon weg. (wohl)",
+      "answers": [
+        "Der Zug wird wohl schon weg sein."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Wo ist Ali? – Er ___ wohl noch in der Arbeit ___. Und die Kinder? – Die ___ bestimmt schon schlafen.",
+      "blanks": [
+        {
+          "answers": [
+            "wird"
+          ]
+        },
+        {
+          "answers": [
+            "sein"
+          ]
+        },
+        {
+          "answers": [
+            "werden"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Make assumptions.",
+        "tr": "Tahminde bulunun.",
+        "bs": "Iznesite pretpostavke."
+      },
+      "turns": [
+        {
+          "speaker": "Freund",
+          "t": "Bei Familie Schneider ist seit einer Woche niemand zu Hause.",
+          "translations": {
+            "en": "Nobody has been home at the Schneiders' for a week.",
+            "tr": "Schneider ailesinde bir haftadır kimse yok.",
+            "bs": "Kod porodice Schneider već sedmicu nema nikoga."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Sie werden wohl im Urlaub sein.",
+          "learner": true,
+          "options": [
+            "Sie werden wohl im Urlaub sein.",
+            "Sie sind wohl im Urlaub gewesen werden.",
+            "Sie werden im Urlaub."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Freund",
+          "t": "Und der Briefkasten ist ganz voll.",
+          "translations": {
+            "en": "And the letterbox is completely full.",
+            "tr": "Posta kutusu da tamamen dolu.",
+            "bs": "A sandučić je skroz pun."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Dann wird wohl niemand die Post holen.",
+          "learner": true,
+          "options": [
+            "Dann wird wohl niemand die Post holen.",
+            "Dann holt wohl werden.",
+            "Egal."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

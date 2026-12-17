@@ -1,0 +1,398 @@
+{
+  "id": "tr-a1-c17-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Buying a ticket at the bus station: single or return, which platform, what time.",
+    "de": "Eine Fahrkarte am Busbahnhof kaufen: einfach oder hin und zurück, welcher Bussteig, welche Uhrzeit.",
+    "bs": "Kupovina karte na autobuskoj stanici: u jednom smjeru ili povratna, koji peron, koje vrijeme."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bilet",
+      "t": "bilet",
+      "pos": "noun",
+      "plural": "biletler",
+      "translations": {
+        "en": [
+          "ticket"
+        ],
+        "de": [
+          "die Fahrkarte",
+          "Fahrkarte",
+          "das Ticket",
+          "Ticket"
+        ],
+        "bs": [
+          "karta"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gidis-donus",
+      "t": "gidiş-dönüş",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "return (ticket)",
+          "round trip"
+        ],
+        "de": [
+          "hin und zurück"
+        ],
+        "bs": [
+          "povratna (karta)"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tek-yon",
+      "t": "tek yön",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "one way",
+          "single"
+        ],
+        "de": [
+          "einfache Fahrt"
+        ],
+        "bs": [
+          "u jednom smjeru"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-peron",
+      "t": "peron",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "platform"
+        ],
+        "de": [
+          "der Bahnsteig",
+          "Bahnsteig",
+          "der Bussteig",
+          "Bussteig"
+        ],
+        "bs": [
+          "peron"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yolcu",
+      "t": "yolcu",
+      "pos": "noun",
+      "plural": "yolcular",
+      "translations": {
+        "en": [
+          "passenger",
+          "traveller"
+        ],
+        "de": [
+          "der Fahrgast",
+          "Fahrgast",
+          "der Reisende",
+          "Reisende"
+        ],
+        "bs": [
+          "putnik"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gise",
+      "t": "gişe",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "ticket office",
+          "counter"
+        ],
+        "de": [
+          "der Schalter",
+          "Schalter"
+        ],
+        "bs": [
+          "šalter",
+          "blagajna"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-otobus",
+    "tr-v-hangi",
+    "tr-v-ne-zaman",
+    "tr-v-ne-kadar",
+    "tr-v-saat-kacta",
+    "tr-v-kalkmak"
+  ],
+  "sentences": [
+    {
+      "t": "Ankara'ya bir bilet, lütfen.",
+      "translations": {
+        "en": [
+          "One ticket to Ankara, please."
+        ],
+        "de": [
+          "Eine Fahrkarte nach Ankara, bitte."
+        ],
+        "bs": [
+          "Jednu kartu za Ankaru, molim."
+        ]
+      },
+      "focus": "bilet"
+    },
+    {
+      "t": "Gidiş-dönüş mü, tek yön mü?",
+      "translations": {
+        "en": [
+          "Return or single?"
+        ],
+        "de": [
+          "Hin und zurück oder einfach?"
+        ],
+        "bs": [
+          "Povratna ili u jednom smjeru?"
+        ]
+      },
+      "focus": "Gidiş-dönüş"
+    },
+    {
+      "t": "Otobüs üç numaralı perondan kalkıyor.",
+      "translations": {
+        "en": [
+          "The bus leaves from platform three."
+        ],
+        "de": [
+          "Der Bus fährt von Bussteig drei ab."
+        ],
+        "bs": [
+          "Autobus polazi s perona broj tri."
+        ]
+      },
+      "focus": "perondan"
+    },
+    {
+      "t": "Otobüste kırk yolcu var.",
+      "translations": {
+        "en": [
+          "There are forty passengers on the bus."
+        ],
+        "de": [
+          "Im Bus sind vierzig Fahrgäste."
+        ],
+        "bs": [
+          "U autobusu je četrdeset putnika."
+        ]
+      },
+      "focus": "yolcu"
+    },
+    {
+      "t": "Gişe nerede?",
+      "translations": {
+        "en": [
+          "Where is the ticket office?",
+          "Where's the ticket office?"
+        ],
+        "de": [
+          "Wo ist der Schalter?"
+        ],
+        "bs": [
+          "Gdje je šalter?"
+        ]
+      },
+      "focus": "Gişe"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Bilet almak",
+      "de": "Eine Fahrkarte kaufen",
+      "bs": "Kupovina karte"
+    },
+    "context": {
+      "en": "At the bus station (otogar) in Istanbul. Damir wants to go to Bursa.",
+      "de": "Am Busbahnhof in Istanbul. Damir möchte nach Bursa.",
+      "bs": "Na autobuskoj stanici u Istanbulu. Damir želi ići u Bursu."
+    },
+    "lines": [
+      {
+        "speaker": "Görevli",
+        "t": "Buyurun, nereye?",
+        "translations": {
+          "en": "Yes, please – where to?",
+          "de": "Bitte, wohin?",
+          "bs": "Izvolite, kamo?"
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Bursa'ya bir bilet istiyorum. Bir sonraki otobüs ne zaman?",
+        "translations": {
+          "en": "I'd like a ticket to Bursa. When is the next bus?",
+          "de": "Ich möchte eine Fahrkarte nach Bursa. Wann fährt der nächste Bus?",
+          "bs": "Želim kartu za Bursu. Kada je sljedeći autobus?"
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "On bir buçukta. Gidiş-dönüş mü, tek yön mü?",
+        "translations": {
+          "en": "At half past eleven. Return or single?",
+          "de": "Um halb zwölf. Hin und zurück oder einfach?",
+          "bs": "U jedanaest i po. Povratna ili u jednom smjeru?"
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Gidiş-dönüş, lütfen. Ne kadar?",
+        "translations": {
+          "en": "Return, please. How much?",
+          "de": "Hin und zurück, bitte. Was kostet das?",
+          "bs": "Povratna, molim. Koliko košta?"
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Altı yüz lira. Nakit mi, kartla mı?",
+        "translations": {
+          "en": "Six hundred lira. Cash or card?",
+          "de": "Sechshundert Lira. Bar oder mit Karte?",
+          "bs": "Šesto lira. Gotovinom ili karticom?"
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Kartla. Otobüs hangi perondan kalkıyor?",
+        "translations": {
+          "en": "By card. Which platform does the bus leave from?",
+          "de": "Mit Karte. Von welchem Bussteig fährt der Bus?",
+          "bs": "Karticom. S kojeg perona polazi autobus?"
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Yirmi iki numaralı perondan. İyi yolculuklar!",
+        "translations": {
+          "en": "From platform twenty-two. Have a good trip!",
+          "de": "Von Bussteig zweiundzwanzig. Gute Reise!",
+          "bs": "S perona broj dvadeset dva. Sretan put!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When does the bus to Bursa leave?",
+        "de": "Wann fährt der Bus nach Bursa?",
+        "bs": "Kada polazi autobus za Bursu?"
+      },
+      "options": [
+        "11:30",
+        "12:30",
+        "11:00"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which platform?",
+        "de": "Welcher Bussteig?",
+        "bs": "Koji peron?"
+      },
+      "options": [
+        "22",
+        "12",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How does Damir pay?",
+        "de": "Wie bezahlt Damir?",
+        "bs": "Kako Damir plaća?"
+      },
+      "options": [
+        {
+          "en": "by card",
+          "de": "mit Karte",
+          "bs": "karticom"
+        },
+        {
+          "en": "in cash",
+          "de": "bar",
+          "bs": "gotovinom"
+        },
+        {
+          "en": "he doesn't pay",
+          "de": "gar nicht",
+          "bs": "ne plaća"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Buy a train ticket to Eskişehir.",
+        "de": "Kaufe eine Zugfahrkarte nach Eskişehir.",
+        "bs": "Kupi kartu za voz za Eskişehir."
+      },
+      "turns": [
+        {
+          "speaker": "Görevli",
+          "t": "Buyurun, nereye?",
+          "translations": {
+            "en": "Where to?",
+            "de": "Wohin?",
+            "bs": "Kamo?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Eskişehir'e bir bilet, lütfen.",
+          "learner": true,
+          "options": [
+            "Eskişehir'e bir bilet, lütfen.",
+            "Eskişehir'de bir bilet var.",
+            "Eskişehir'den bilet ne?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Gidiş-dönüş mü?",
+          "translations": {
+            "en": "Return?",
+            "de": "Hin und zurück?",
+            "bs": "Povratna?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hayır, tek yön. Tren saat kaçta kalkıyor?",
+          "learner": true,
+          "options": [
+            "Hayır, tek yön. Tren saat kaçta kalkıyor?",
+            "Hayır, tek yön. Tren saat kaç?",
+            "Evet, tek. Hangi saat tren?"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

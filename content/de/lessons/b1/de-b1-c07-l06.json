@@ -1,0 +1,141 @@
+{
+  "id": "de-b1-c07-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A problem with a card: a call to the bank hotline.",
+    "tr": "Kartla ilgili bir sorun: banka çağrı merkezine telefon.",
+    "bs": "Problem s karticom: poziv banci."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-sperren",
+    "de-v-geheimzahl",
+    "de-v-karte",
+    "de-v-geldautomat",
+    "de-v-kontostand"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Meine Karte ist gesperrt!",
+      "tr": "Kartım bloke oldu!",
+      "bs": "Kartica mi je blokirana!"
+    },
+    "context": {
+      "en": "Emre calls the hotline of his bank.",
+      "tr": "Emre bankasının çağrı merkezini arıyor.",
+      "bs": "Emre zove korisnički servis svoje banke."
+    },
+    "lines": [
+      {
+        "speaker": "Hotline",
+        "t": "Willkommen beim Kundenservice der Rheinbank. Mein Name ist Schulz. Wie kann ich helfen?",
+        "translations": {
+          "en": "Welcome to Rheinbank customer service. My name is Schulz. How can I help?",
+          "tr": "Rheinbank müşteri hizmetlerine hoş geldiniz. Adım Schulz. Nasıl yardımcı olabilirim?",
+          "bs": "Dobro došli u korisnički servis Rheinbanke. Moje ime je Schulz. Kako mogu pomoći?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Guten Tag. Der Geldautomat hat meine Karte nicht akzeptiert. Da steht „Karte gesperrt\".",
+        "translations": {
+          "en": "Hello. The cash machine didn't accept my card. It says \"card blocked\".",
+          "tr": "İyi günler. Bankamatik kartımı kabul etmedi. \"Kart bloke\" yazıyor.",
+          "bs": "Dobar dan. Bankomat nije prihvatio moju karticu. Piše \"kartica blokirana\"."
+        }
+      },
+      {
+        "speaker": "Hotline",
+        "t": "Haben Sie vielleicht dreimal die falsche Geheimzahl eingegeben?",
+        "translations": {
+          "en": "Did you perhaps enter the wrong PIN three times?",
+          "tr": "Belki üç kez yanlış şifre mi girdiniz?",
+          "bs": "Jeste li možda tri puta unijeli pogrešan PIN?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Hm, ja, das kann sein. Ich habe eine neue Karte und habe die Nummern verwechselt.",
+        "translations": {
+          "en": "Hmm, yes, that may be. I have a new card and mixed up the numbers.",
+          "tr": "Hmm, evet, olabilir. Yeni bir kartım var ve numaraları karıştırdım.",
+          "bs": "Hm, da, moguće je. Imam novu karticu i pomiješao sam brojeve."
+        }
+      },
+      {
+        "speaker": "Hotline",
+        "t": "Für die Entsperrung muss ich zuerst Ihre Identität prüfen. Wie lautet Ihr Geburtsdatum und die Postleitzahl Ihrer Adresse?",
+        "translations": {
+          "en": "To unblock it I first need to check your identity. What is your date of birth and the postcode of your address?",
+          "tr": "Kilidi açmak için önce kimliğinizi doğrulamam gerekiyor. Doğum tarihiniz ve adresinizin posta kodu nedir?",
+          "bs": "Za deblokadu prvo moram provjeriti vaš identitet. Koji je vaš datum rođenja i poštanski broj vaše adrese?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "12. April 1990, und die Postleitzahl ist 50733.",
+        "translations": {
+          "en": "12 April 1990, and the postcode is 50733.",
+          "tr": "12 Nisan 1990, posta kodu da 50733.",
+          "bs": "12. april 1990., a poštanski broj je 50733."
+        }
+      },
+      {
+        "speaker": "Hotline",
+        "t": "Danke. Die Sperre wird in etwa einer Stunde aufgehoben. Ab morgen können Sie wieder ganz normal bezahlen und abheben.",
+        "translations": {
+          "en": "Thank you. The block will be lifted in about an hour. From tomorrow you can pay and withdraw as usual again.",
+          "tr": "Teşekkürler. Bloke yaklaşık bir saat içinde kaldırılacak. Yarından itibaren yine normal şekilde ödeme yapıp para çekebilirsiniz.",
+          "bs": "Hvala. Blokada će biti uklonjena za otprilike sat vremena. Od sutra možete ponovo normalno plaćati i podizati novac."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Warum ist Emres Karte gesperrt?",
+      "options": [
+        "Er hat dreimal die falsche PIN eingegeben.",
+        "Die Karte wurde gestohlen.",
+        "Sein Konto ist leer."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Was fragt die Hotline, um die Identität zu prüfen?",
+      "options": [
+        "Geburtsdatum und Postleitzahl",
+        "PIN und Passwort",
+        "Kontostand und Gehalt"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "Ab morgen können Sie wieder ganz normal bezahlen und abheben.",
+      "question": "Ab wann kann Emre wieder normal bezahlen? (ein Wort)",
+      "answers": [
+        "morgen",
+        "ab morgen"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Was meint Emre mit „Das kann sein\"?",
+      "options": [
+        "Er gibt zu, dass er vielleicht einen Fehler gemacht hat.",
+        "Er ist sicher, dass alles richtig war.",
+        "Er ist verärgert."
+      ],
+      "correct": 0
+    }
+  ]
+}

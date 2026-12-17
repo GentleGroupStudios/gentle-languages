@@ -1,0 +1,238 @@
+{
+  "id": "de-b1-c28-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Volunteering.",
+    "tr": "Gönüllülük.",
+    "bs": "Volontiranje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ehrenamtlich",
+      "t": "ehrenamtlich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "voluntary",
+          "unpaid"
+        ],
+        "tr": [
+          "gönüllü"
+        ],
+        "bs": [
+          "volonterski"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sich-engagieren",
+      "t": "sich engagieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "engagiert sich",
+        "praeteritum": "engagierte sich",
+        "perfect": "hat sich engagiert"
+      },
+      "translations": {
+        "en": [
+          "to get involved"
+        ],
+        "tr": [
+          "aktif olarak katılmak"
+        ],
+        "bs": [
+          "angažovati se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-spenden",
+      "t": "spenden",
+      "pos": "verb",
+      "forms": {
+        "3sg": "spendet",
+        "praeteritum": "spendete",
+        "perfect": "hat gespendet"
+      },
+      "translations": {
+        "en": [
+          "to donate"
+        ],
+        "tr": [
+          "bağışlamak"
+        ],
+        "bs": [
+          "donirati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-freiwillige",
+      "t": "Freiwillige",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Freiwilligen",
+      "translations": {
+        "en": [
+          "volunteer"
+        ],
+        "tr": [
+          "gönüllü"
+        ],
+        "bs": [
+          "volonter"
+        ]
+      }
+    },
+    {
+      "id": "de-v-unterstuetzen",
+      "t": "unterstützen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "unterstützt",
+        "praeteritum": "unterstützte",
+        "perfect": "hat unterstützt"
+      },
+      "translations": {
+        "en": [
+          "to support"
+        ],
+        "tr": [
+          "desteklemek"
+        ],
+        "bs": [
+          "podržati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ehrenamt",
+    "de-v-verein",
+    "de-v-tafel",
+    "de-v-mitglied",
+    "de-v-helfen",
+    "de-v-nachbar"
+  ],
+  "sentences": [
+    {
+      "t": "Sie engagiert sich seit Jahren ehrenamtlich bei der Tafel.",
+      "translations": {
+        "en": [
+          "She has been volunteering at the food bank for years."
+        ],
+        "tr": [
+          "Yıllardır gıda bankasında gönüllü olarak çalışıyor."
+        ],
+        "bs": [
+          "Godinama volontira u banci hrane."
+        ]
+      },
+      "focus": "engagiert"
+    },
+    {
+      "t": "Meine Nachbarin ist seit zwanzig Jahren Mitglied im Kirchenchor.",
+      "translations": {
+        "en": [
+          "My neighbour has been a member of the church choir for twenty years."
+        ],
+        "tr": [
+          "Komşum yirmi yıldır kilise korosunun üyesi."
+        ],
+        "bs": [
+          "Moja komšinica je već dvadeset godina članica crkvenog hora."
+        ]
+      },
+      "focus": "Mitglied"
+    },
+    {
+      "t": "Die Freiwilligen helfen beim Sortieren der Spenden.",
+      "translations": {
+        "en": [
+          "The volunteers help sort the donations."
+        ],
+        "tr": [
+          "Gönüllüler bağışları ayırmaya yardım ediyor."
+        ],
+        "bs": [
+          "Volonteri pomažu u sortiranju donacija."
+        ]
+      },
+      "focus": "Freiwilligen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "das Ehrenamt",
+          "right": {
+            "en": "voluntary work",
+            "tr": "gönüllü iş",
+            "bs": "volonterski rad"
+          }
+        },
+        {
+          "left": "der Verein",
+          "right": {
+            "en": "club",
+            "tr": "dernek",
+            "bs": "udruženje"
+          }
+        },
+        {
+          "left": "spenden",
+          "right": {
+            "en": "to donate",
+            "tr": "bağışlamak",
+            "bs": "donirati"
+          }
+        },
+        {
+          "left": "das Mitglied",
+          "right": {
+            "en": "member",
+            "tr": "üye",
+            "bs": "član"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Bei der ___ bekommen Menschen mit wenig Geld günstige Lebensmittel.",
+      "options": [
+        "Tafel",
+        "Feuerwehr",
+        "Volkshochschule"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Ehrenamt",
+          "items": [
+            "Trainer im Fußballverein",
+            "Hausaufgabenhilfe",
+            "Freiwillige Feuerwehr"
+          ]
+        },
+        {
+          "label": "bezahlte Arbeit",
+          "items": [
+            "Verkäuferin im Supermarkt",
+            "Busfahrer",
+            "Lehrerin an der Schule"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "de-b1-c06-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "zu + infinitive after adjectives and nouns: Es ist nötig, einen Termin zu machen.",
+    "tr": "Sıfat ve isimlerden sonra zu'lu mastar.",
+    "bs": "zu + infinitiv poslije pridjeva i imenica."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-noetig",
+      "t": "nötig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "necessary"
+        ],
+        "tr": [
+          "gerekli"
+        ],
+        "bs": [
+          "potreban"
+        ]
+      }
+    },
+    {
+      "id": "de-v-moeglichkeit",
+      "t": "Möglichkeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Möglichkeiten",
+      "translations": {
+        "en": [
+          "possibility",
+          "opportunity"
+        ],
+        "tr": [
+          "olanak",
+          "imkân"
+        ],
+        "bs": [
+          "mogućnost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-wichtig",
+    "de-v-moeglich",
+    "de-v-verboten",
+    "de-v-lust",
+    "de-v-zeit"
+  ],
+  "sentences": [
+    {
+      "t": "Es ist nötig, alle Dokumente übersetzen zu lassen.",
+      "translations": {
+        "en": [
+          "It's necessary to have all documents translated."
+        ],
+        "tr": [
+          "Tüm belgeleri tercüme ettirmek gerekli."
+        ],
+        "bs": [
+          "Potrebno je dati prevesti sve dokumente."
+        ]
+      },
+      "focus": "übersetzen zu lassen"
+    },
+    {
+      "t": "Ich habe keine Lust, schon wieder drei Stunden zu warten.",
+      "translations": {
+        "en": [
+          "I don't feel like waiting three hours again."
+        ],
+        "tr": [
+          "Yine üç saat beklemeye hiç hevesim yok."
+        ],
+        "bs": [
+          "Nemam volje opet čekati tri sata."
+        ]
+      },
+      "focus": "zu warten"
+    },
+    {
+      "t": "Gibt es die Möglichkeit, das Formular online auszufüllen?",
+      "translations": {
+        "en": [
+          "Is it possible to fill in the form online?"
+        ],
+        "tr": [
+          "Formu çevrimiçi doldurma imkânı var mı?"
+        ],
+        "bs": [
+          "Postoji li mogućnost da se formular popuni online?"
+        ]
+      },
+      "focus": "auszufüllen"
+    },
+    {
+      "t": "Es ist schwierig, beim Amt jemanden telefonisch zu erreichen.",
+      "translations": {
+        "en": [
+          "It's difficult to reach anyone at the office by phone."
+        ],
+        "tr": [
+          "Dairede telefonla birine ulaşmak zor."
+        ],
+        "bs": [
+          "Teško je dobiti nekoga u uredu telefonom."
+        ]
+      },
+      "focus": "zu erreichen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-infinitive-with-zu",
+    "summary": {
+      "en": "Typical patterns: Es ist wichtig/nötig/schwierig/möglich/verboten/erlaubt, … zu … ; Ich habe Zeit/Lust/Angst/die Möglichkeit, … zu … ; Es macht Spaß, … zu … . The zu-clause comes after the comma. Es ist nicht erlaubt, ohne Termin zu kommen.",
+      "tr": "Tipik kalıplar: Es ist wichtig/nötig/schwierig/möglich/verboten, … zu …; Ich habe Zeit/Lust/Angst/die Möglichkeit, … zu …; Es macht Spaß, … zu … . zu'lu kısım virgülden sonra gelir.",
+      "bs": "Tipični obrasci: Es ist wichtig/nötig/schwierig/möglich/verboten, … zu …; Ich habe Zeit/Lust/Angst/die Möglichkeit, … zu …; Es macht Spaß, … zu … . zu-dio dolazi iza zareza."
+    },
+    "examples": [
+      {
+        "t": "Es ist nicht möglich, ohne Termin zu kommen.",
+        "translations": {
+          "en": "It's not possible to come without an appointment.",
+          "tr": "Randevusuz gelmek mümkün değil.",
+          "bs": "Nije moguće doći bez termina."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Es ist wichtig, …: Man bringt alle Unterlagen mit.",
+      "answers": [
+        "Es ist wichtig, alle Unterlagen mitzubringen."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Ich habe Angst, …: Ich mache Fehler im Formular.",
+      "answers": [
+        "Ich habe Angst, Fehler im Formular zu machen."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Es ist verboten, im Wartebereich ___. Haben Sie Zeit, kurz ___?",
+      "blanks": [
+        {
+          "answers": [
+            "zu telefonieren"
+          ],
+          "options": [
+            "zu telefonieren",
+            "telefonieren",
+            "telefonieren zu"
+          ]
+        },
+        {
+          "answers": [
+            "zu warten"
+          ],
+          "options": [
+            "zu warten",
+            "warten",
+            "gewartet"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "It is not easy to get an appointment.",
+        "tr": "Randevu almak kolay değil.",
+        "bs": "Nije lako dobiti termin."
+      },
+      "items": [
+        "Es",
+        "ist",
+        "nicht",
+        "leicht",
+        ",",
+        "einen",
+        "Termin",
+        "zu",
+        "bekommen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "de-b1-c25-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Finding a compromise.",
+    "tr": "Uzlaşma bulmak.",
+    "bs": "Pronalaženje kompromisa."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kompromiss",
+      "t": "Kompromiss",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Kompromisse",
+      "translations": {
+        "en": [
+          "compromise"
+        ],
+        "tr": [
+          "uzlaşma"
+        ],
+        "bs": [
+          "kompromis"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sich-einigen",
+      "t": "sich einigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "einigt sich",
+        "praeteritum": "einigte sich",
+        "perfect": "hat sich geeinigt"
+      },
+      "translations": {
+        "en": [
+          "to agree (on)"
+        ],
+        "tr": [
+          "anlaşmak"
+        ],
+        "bs": [
+          "dogovoriti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nachgeben",
+      "t": "nachgeben",
+      "pos": "verb",
+      "forms": {
+        "3sg": "gibt nach",
+        "praeteritum": "gab nach",
+        "perfect": "hat nachgegeben"
+      },
+      "translations": {
+        "en": [
+          "to give in"
+        ],
+        "tr": [
+          "boyun eğmek, taviz vermek"
+        ],
+        "bs": [
+          "popustiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-loesung",
+      "t": "Lösung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Lösungen",
+      "translations": {
+        "en": [
+          "solution"
+        ],
+        "tr": [
+          "çözüm"
+        ],
+        "bs": [
+          "rješenje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-damit-koennte-ich-leben",
+      "t": "Damit könnte ich leben.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I could live with that."
+        ],
+        "tr": [
+          "Buna razı olabilirim."
+        ],
+        "bs": [
+          "S tim bih mogao živjeti."
+        ]
+      }
+    },
+    {
+      "id": "de-v-wie-waere-es-wenn-wir",
+      "t": "Wie wäre es, wenn wir …?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "How about if we …?"
+        ],
+        "tr": [
+          "… yapsak nasıl olur?"
+        ],
+        "bs": [
+          "Kako bi bilo da mi …?"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-standpunkt",
+    "de-v-zustimmen"
+  ],
+  "sentences": [
+    {
+      "t": "Nach langer Diskussion haben wir uns auf einen Kompromiss geeinigt.",
+      "translations": {
+        "en": [
+          "After a long discussion we agreed on a compromise."
+        ],
+        "tr": [
+          "Uzun bir tartışmadan sonra bir uzlaşmada anlaştık."
+        ],
+        "bs": [
+          "Nakon duge rasprave dogovorili smo se o kompromisu."
+        ]
+      },
+      "focus": "Kompromiss"
+    },
+    {
+      "t": "Wie wäre es, wenn wir uns die Kosten teilen?",
+      "translations": {
+        "en": [
+          "How about splitting the costs?"
+        ],
+        "tr": [
+          "Masrafları paylaşsak nasıl olur?"
+        ],
+        "bs": [
+          "Kako bi bilo da podijelimo troškove?"
+        ]
+      },
+      "focus": "Wie wäre es"
+    },
+    {
+      "t": "Diesmal gebe ich nach, aber nächstes Mal entscheide ich.",
+      "translations": {
+        "en": [
+          "This time I'll give in, but next time I decide."
+        ],
+        "tr": [
+          "Bu sefer taviz veriyorum ama bir dahaki sefere ben karar veririm."
+        ],
+        "bs": [
+          "Ovaj put popuštam, ali sljedeći put ja odlučujem."
+        ]
+      },
+      "focus": "gebe"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Bringen Sie das Gespräch in eine logische Reihenfolge.",
+      "items": [
+        "Ich möchte im Urlaub ans Meer.",
+        "Und ich lieber in die Berge.",
+        "Wie wäre es, wenn wir beides machen?",
+        "Eine Woche Meer und eine Woche Berge?",
+        "Damit könnte ich leben."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "sich einigen",
+          "right": {
+            "en": "to agree",
+            "tr": "anlaşmak",
+            "bs": "dogovoriti se"
+          }
+        },
+        {
+          "left": "nachgeben",
+          "right": {
+            "en": "to give in",
+            "tr": "taviz vermek",
+            "bs": "popustiti"
+          }
+        },
+        {
+          "left": "der Kompromiss",
+          "right": {
+            "en": "compromise",
+            "tr": "uzlaşma",
+            "bs": "kompromis"
+          }
+        },
+        {
+          "left": "die Lösung",
+          "right": {
+            "en": "solution",
+            "tr": "çözüm",
+            "bs": "rješenje"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Sie und Ihr Mitbewohner streiten über das Putzen. Welcher Vorschlag ist ein Kompromiss?",
+      "options": [
+        "Wir machen einen Putzplan: Jeder putzt abwechselnd eine Woche.",
+        "Ab jetzt putzt du alles.",
+        "Wir putzen gar nicht mehr."
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -168,7 +168,7 @@ module.exports = {
     ],
     x: [
       M('word_matching', [['kasa', 'till // Kasse // kasa'], ['kartica', 'card // Karte // kart'], ['gotovina', 'cash // Bargeld // nakit'], ['kesa', 'bag // Tüte // poşet'], ['kusur', 'change // Wechselgeld // para üstü']]),
-      C('appropriate_response', 'Trebate li kesu? // (Do you need a bag?) // (Brauchen Sie eine Tüte?)', ['Ne, hvala, imam torbu.', 'Da, plaćam kesom.', 'Kesa je skupa, izvinite.'], 0),
+      C('appropriate_response', 'Trebate li kesu? (Do you need a bag?) // Trebate li kesu? (Brauchen Sie eine Tüte?) // Trebate li kesu? (Poşet ister misiniz?)', ['Ne, hvala, imam torbu.', 'Da, plaćam kesom.', 'Kesa je skupa, izvinite.'], 0),
       C('correct_sentence_selection', 'You want to pay by card. // Du willst mit Karte zahlen. // Kartla ödemek istiyorsunuz.', ['Mogu li platiti karticom?', 'Mogu li platiti kartica?', 'Kartica mogu li?'], 0),
       I('vocabulary_recall', 'Bosnian for “shop”: // Bosnisch für „Laden“: // “Dükkân” Boşnakçada:', 'prodavnica|trgovina|radnja|dućan'),
     ],

@@ -1,0 +1,188 @@
+{
+  "id": "de-b1-c12-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Workers' rights in Germany, Austria and Switzerland.",
+    "tr": "Almanya, Avusturya ve İsviçre'de çalışan hakları.",
+    "bs": "Prava radnika u Njemačkoj, Austriji i Švicarskoj."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kuendigungsschutz",
+      "t": "Kündigungsschutz",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "protection against dismissal"
+        ],
+        "tr": [
+          "işten çıkarılmaya karşı koruma"
+        ],
+        "bs": [
+          "zaštita od otkaza"
+        ]
+      }
+    },
+    {
+      "id": "de-v-mindestlohn",
+      "t": "Mindestlohn",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Mindestlöhne",
+      "translations": {
+        "en": [
+          "minimum wage"
+        ],
+        "tr": [
+          "asgari ücret"
+        ],
+        "bs": [
+          "minimalna plata"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gewerkschaft",
+      "t": "Gewerkschaft",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Gewerkschaften",
+      "translations": {
+        "en": [
+          "trade union"
+        ],
+        "tr": [
+          "sendika"
+        ],
+        "bs": [
+          "sindikat"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anspruch",
+      "t": "Anspruch",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Ansprüche",
+      "translations": {
+        "en": [
+          "entitlement",
+          "claim"
+        ],
+        "tr": [
+          "hak"
+        ],
+        "bs": [
+          "pravo (na nešto)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-arbeitsvertrag",
+    "de-v-krankmeldung",
+    "de-v-urlaub"
+  ],
+  "sentences": [
+    {
+      "t": "Jeder Arbeitnehmer hat Anspruch auf mindestens vier Wochen Urlaub.",
+      "translations": {
+        "en": [
+          "Every employee is entitled to at least four weeks of holiday."
+        ],
+        "tr": [
+          "Her çalışanın en az dört hafta izin hakkı vardır."
+        ],
+        "bs": [
+          "Svaki radnik ima pravo na najmanje četiri sedmice godišnjeg odmora."
+        ]
+      },
+      "focus": "Anspruch"
+    },
+    {
+      "t": "Ab dem vierten Krankheitstag brauchen Sie eine Krankmeldung vom Arzt.",
+      "translations": {
+        "en": [
+          "From the fourth day of illness you need a sick note from a doctor."
+        ],
+        "tr": [
+          "Hastalığın dördüncü gününden itibaren doktordan rapor gerekir."
+        ],
+        "bs": [
+          "Od četvrtog dana bolesti treba vam potvrda o bolovanju od doktora."
+        ]
+      },
+      "focus": "Krankmeldung"
+    },
+    {
+      "t": "Sie ist Mitglied in der Gewerkschaft.",
+      "translations": {
+        "en": [
+          "She is a member of the trade union."
+        ],
+        "tr": [
+          "Sendika üyesi."
+        ],
+        "bs": [
+          "Ona je članica sindikata."
+        ]
+      },
+      "focus": "Gewerkschaft"
+    }
+  ],
+  "culturalNote": {
+    "en": "In Germany the legal minimum is 20 holiday days for a five-day week (most contracts give 25–30); Austria guarantees 25 working days (five weeks), Switzerland four weeks. Many employers want a sick note (\"Krankschreibung\", in Austria \"Krankenstandsbestätigung\") from day 1 – check your contract.",
+    "tr": "Almanya'da yasal asgari izin beş günlük haftada 20 gündür (çoğu sözleşme 25–30 gün verir); Avusturya 25 iş günü (beş hafta), İsviçre dört hafta garanti eder. Birçok işveren ilk günden rapor ister – sözleşmenize bakın.",
+    "bs": "U Njemačkoj je zakonski minimum 20 dana odmora za petodnevnu sedmicu (većina ugovora daje 25–30); Austrija garantuje 25 radnih dana (pet sedmica), Švicarska četiri sedmice. Mnogi poslodavci traže potvrdu o bolovanju od prvog dana – provjerite ugovor."
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "der Mindestlohn",
+          "right": "der niedrigste Lohn, den man pro Stunde zahlen darf"
+        },
+        {
+          "left": "die Gewerkschaft",
+          "right": "eine Organisation, die die Interessen der Arbeitnehmer vertritt"
+        },
+        {
+          "left": "der Arbeitsvertrag",
+          "right": "ein Dokument mit Gehalt, Arbeitszeit und Urlaub"
+        },
+        {
+          "left": "die Krankmeldung",
+          "right": "die Information an den Arbeitgeber, dass man krank ist"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Sie sind am Montagmorgen krank. Was machen Sie zuerst?",
+      "options": [
+        "Ich informiere sofort meinen Arbeitgeber und gehe zum Arzt.",
+        "Ich bleibe zu Hause und sage nichts.",
+        "Ich schreibe am Freitag eine Mail."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Wer lange in einer Firma arbeitet, hat einen besseren ___.",
+      "options": [
+        "Kündigungsschutz",
+        "Mindestlohn",
+        "Schichtplan"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "de-b1-c11-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: communication at work, um … zu and damit.",
+    "tr": "Tekrar: iş yerinde iletişim, um … zu ve damit.",
+    "bs": "Ponavljanje: komunikacija na poslu, um … zu i damit."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-besprechung",
+    "de-v-rueckmeldung",
+    "de-v-anhang",
+    "de-v-frist",
+    "de-v-weiterleiten",
+    "de-v-bestaetigen",
+    "de-v-ausrichten",
+    "de-v-dringend",
+    "de-v-tagesordnung",
+    "de-v-protokoll",
+    "de-v-gefallen"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ich rufe an, ___ einen Termin ___ vereinbaren. Ich schicke Ihnen meine Unterlagen, ___ Sie sich vorbereiten können.",
+      "blanks": [
+        {
+          "answers": [
+            "um"
+          ],
+          "options": [
+            "um",
+            "damit",
+            "dass"
+          ]
+        },
+        {
+          "answers": [
+            "zu"
+          ],
+          "options": [
+            "zu",
+            "um",
+            "–"
+          ]
+        },
+        {
+          "answers": [
+            "damit"
+          ],
+          "options": [
+            "damit",
+            "um",
+            "zu"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie: Sie macht Überstunden. Sie will das Projekt rechtzeitig beenden.",
+      "answers": [
+        "Sie macht Überstunden, um das Projekt rechtzeitig zu beenden."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie: Ich spreche langsam. Die Praktikantin soll alles verstehen.",
+      "answers": [
+        "Ich spreche langsam, damit die Praktikantin alles versteht."
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Find and correct the 3 mistakes.",
+        "tr": "3 hatayı bulun ve düzeltin.",
+        "bs": "Pronađite i ispravite 3 greške."
+      },
+      "minWords": 30,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "spelling"
+      ],
+      "modelAnswer": "Hallo Herr Weber,\nich schreibe Ihnen, um Sie an die Frist am Freitag zu erinnern. Bitte schicken Sie mir die Zahlen, damit ich den Bericht fertigstellen kann. Die Tabelle finden Sie im Anhang.\nViele Grüße\nSelma",
+      "sourceText": "Hallo Herr Weber,\nich schreibe Ihnen, um Sie an die Frist am Freitag erinnern. Bitte schicken Sie mir die Zahlen, damit ich kann den Bericht fertigstellen. Die Tabelle finden Sie im Anhag.\nViele Grüße\nSelma",
+      "checklist": [
+        {
+          "en": "um … zu + infinitive",
+          "tr": "um … zu + mastar",
+          "bs": "um … zu + infinitiv"
+        },
+        {
+          "en": "damit: verb at the end",
+          "tr": "damit: fiil sonda",
+          "bs": "damit: glagol na kraju"
+        },
+        {
+          "en": "spelling: Anhang",
+          "tr": "yazım: Anhang",
+          "bs": "pravopis: Anhang"
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Tagesordnung",
+          "right": {
+            "en": "agenda",
+            "tr": "gündem",
+            "bs": "dnevni red"
+          }
+        },
+        {
+          "left": "das Protokoll",
+          "right": {
+            "en": "minutes",
+            "tr": "tutanak",
+            "bs": "zapisnik"
+          }
+        },
+        {
+          "left": "ausrichten",
+          "right": {
+            "en": "to pass on a message",
+            "tr": "mesaj iletmek",
+            "bs": "prenijeti poruku"
+          }
+        },
+        {
+          "left": "bestätigen",
+          "right": {
+            "en": "to confirm",
+            "tr": "onaylamak",
+            "bs": "potvrditi"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -182,7 +182,7 @@ module.exports = {
         ['Garson', 'Başka bir şey?', 'Anything else? // Sonst noch etwas? // Još nešto?'],
         ['Sen', 'Hayır, teşekkürler. Hesap, lütfen.', { o: ['Hayır, teşekkürler. Hesap, lütfen.', 'Evet, hesap yok.', 'Hayır, menü.'], c: 0 }],
       ]),
-      P('guided_conversation', { q: 'Ne alırsınız?', m: 'Bir Türk kahvesi ve bir su, lütfen.', e: ['lütfen', 'istiyorum'] }),
+      P('answer_spoken_question', { q: 'Ne alırsınız?', m: 'Bir Türk kahvesi ve bir su, lütfen.', e: ['lütfen', 'istiyorum'] }),
     ],
   },
   7: {

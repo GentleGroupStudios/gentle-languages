@@ -1,0 +1,113 @@
+{
+  "id": "tr-g-word-order-sov",
+  "targetLanguage": "tr",
+  "level": "A1",
+  "category": "syntax",
+  "title": {
+    "en": "Word order: the verb comes last (SOV)",
+    "de": "Wortstellung: Das Verb steht am Ende (SOV)",
+    "bs": "Red riječi: glagol ide na kraj (SOV)",
+    "tr": "Cümlede sıra: özne – nesne – yüklem"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## Subject – Object – Verb\n\n| subject | time | place | object | verb |\n|---|---|---|---|---|\n| Ben | her sabah | evde | çay | içiyorum. |\n| Annem | bugün | markette | ekmek | alıyor. |\n\nThe **predicate is always last** – a verb, var/yok, or a noun/adjective with its ending (*Ali öğretmen.*).\n\n### Focus position\nThe word **directly before the verb** carries the emphasis:\n*Ben çay**ı** **annemle** içiyorum.* (I drink the tea WITH MY MOTHER.)\n*Annemle **çay** içiyorum.* (With my mother I drink TEA.)\n\n### Question words\nQuestion words usually go in the focus position: *Sen **ne** içiyorsun? Ali **nerede** çalışıyor?*\n\n### Modifiers before what they modify\nAdjectives before nouns (*büyük ev*), owners before things (*Ali'nin evi*), postpositions after nouns (*ev için*) – Turkish is consistently \"head-last\".\n\n### Flexible, but…\nIn speech the order can change for effect (*Geliyorum ben!*), but as a learner keep SOV.",
+    "de": "## Subjekt – Objekt – Verb\n\n| Subjekt | Zeit | Ort | Objekt | Verb |\n|---|---|---|---|---|\n| Ben | her sabah | evde | çay | içiyorum. |\n| Annem | bugün | markette | ekmek | alıyor. |\n\nDas **Prädikat steht immer am Ende** – wie im deutschen Nebensatz („…, dass ich jeden Morgen Tee trinke“).\n\n### Fokusposition\nDas Wort **direkt vor dem Verb** ist betont: *Annemle **çay** içiyorum.* (Mit meiner Mutter trinke ich TEE.)\n\n### Fragewörter\nMeist vor dem Verb: *Sen **ne** içiyorsun?*\n\n### Bestimmendes vor Bestimmtem\nAdjektiv vor Nomen, Besitzer vor Sache, Postposition nach dem Nomen (*ev için*).\n\n### Flexibel, aber …\nIn der gesprochenen Sprache ist die Stellung freier – als Lernender bleib bei SOV.",
+    "bs": "## Subjekat – objekat – glagol\n\n| subjekat | vrijeme | mjesto | objekat | glagol |\n|---|---|---|---|---|\n| Ben | her sabah | evde | çay | içiyorum. |\n| Annem | bugün | markette | ekmek | alıyor. |\n\n**Predikat je uvijek na kraju.** Bosanski red riječi je slobodan, turski je mnogo stroži.\n\n### Mjesto naglaska\nRiječ **neposredno ispred glagola** je naglašena: *Annemle **çay** içiyorum.* (S majkom pijem ČAJ.)\n\n### Upitne riječi\nObično ispred glagola: *Sen **ne** içiyorsun?*\n\n### Odredba ispred onoga što određuje\nPridjev ispred imenice, vlasnik ispred stvari, postpozicija iza imenice (*ev için* = za kuću).\n\n### Fleksibilno, ali …\nU govoru je red slobodniji – kao učenik drži se SOV."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Predicate last",
+        "de": "Prädikat zuletzt",
+        "bs": "Predikat na kraju"
+      },
+      "body": {
+        "en": "Subject – time – place – object – verb.",
+        "de": "Subjekt – Zeit – Ort – Objekt – Verb.",
+        "bs": "Subjekat – vrijeme – mjesto – objekat – glagol."
+      },
+      "examples": [
+        {
+          "t": "Kardeşim her gün okulda futbol oynuyor.",
+          "translations": {
+            "en": "My brother plays football at school every day.",
+            "de": "Mein Bruder spielt jeden Tag in der Schule Fußball.",
+            "bs": "Moj brat svaki dan igra fudbal u školi."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ben içiyorum çay.",
+      "right": "Ben çay içiyorum.",
+      "explanation": {
+        "en": "Object before the verb.",
+        "de": "Objekt vor dem Verb.",
+        "bs": "Objekat ispred glagola."
+      }
+    },
+    {
+      "wrong": "Ne sen içiyorsun?",
+      "right": "Sen ne içiyorsun?",
+      "explanation": {
+        "en": "Question word before the verb.",
+        "de": "Fragewort vor dem Verb.",
+        "bs": "Upitna riječ ispred glagola."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Ayşe is reading a book in the library.",
+        "de": "Ayşe liest in der Bibliothek ein Buch.",
+        "bs": "Ayşe čita knjigu u biblioteci."
+      },
+      "items": [
+        "Ayşe",
+        "kütüphanede",
+        "kitap",
+        "okuyor"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Biz akşam film izliyoruz.",
+        "Biz izliyoruz akşam film.",
+        "İzliyoruz biz film akşam."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: What are you eating?",
+        "de": "Übersetze: Was isst du?",
+        "bs": "Prevedi: Šta jedeš?"
+      },
+      "answers": [
+        "Ne yiyorsun?",
+        "Sen ne yiyorsun?"
+      ]
+    }
+  ],
+  "related": [
+    "tr-g-accusative-case",
+    "tr-g-question-words",
+    "tr-g-present-continuous"
+  ]
+}

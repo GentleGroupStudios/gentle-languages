@@ -1,0 +1,151 @@
+{
+  "id": "de-b1-c26-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Announcements at the station.",
+    "tr": "İstasyonda anonslar.",
+    "bs": "Obavještenja na stanici."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bahnsteig",
+      "t": "Bahnsteig",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Bahnsteige",
+      "translations": {
+        "en": [
+          "platform"
+        ],
+        "tr": [
+          "peron"
+        ],
+        "bs": [
+          "peron"
+        ]
+      }
+    },
+    {
+      "id": "de-v-voraussichtlich",
+      "t": "voraussichtlich",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "expected",
+          "probably"
+        ],
+        "tr": [
+          "tahminen"
+        ],
+        "bs": [
+          "predviđeno",
+          "vjerovatno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-durchsage",
+    "de-v-gleiswechsel",
+    "de-v-ausfall",
+    "de-v-verspaetung",
+    "de-v-ersatzverkehr"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Durchsagen am Bahnhof",
+      "tr": "İstasyonda anonslar",
+      "bs": "Obavještenja na stanici"
+    },
+    "context": {
+      "en": "Announcements at Frankfurt main station on a Friday afternoon.",
+      "tr": "Cuma öğleden sonra Frankfurt merkez istasyonunda anonslar.",
+      "bs": "Obavještenja na glavnoj stanici u Frankfurtu u petak popodne."
+    },
+    "lines": [
+      {
+        "speaker": "Durchsage",
+        "t": "Achtung an Gleis 7: ICE 593 nach München, planmäßige Abfahrt 15:20 Uhr, hat heute voraussichtlich 25 Minuten Verspätung. Grund dafür ist eine Störung am Zug.",
+        "translations": {
+          "en": "Attention at platform 7: ICE 593 to Munich, scheduled departure 3:20 pm, is expected to be 25 minutes late today. The reason is a fault on the train.",
+          "tr": "7. perondakilerin dikkatine: Münih'e giden ICE 593, planlanan kalkış 15.20, bugün tahminen 25 dakika rötarlı. Nedeni trendeki bir arıza.",
+          "bs": "Pažnja na peronu 7: ICE 593 za München, planirani polazak 15:20, danas će predviđeno kasniti 25 minuta. Razlog je kvar na vozu."
+        }
+      },
+      {
+        "speaker": "Durchsage",
+        "t": "Information zu RE 4250 nach Fulda: Der Zug fällt heute aus. Bitte nutzen Sie die S-Bahn bis Hanau und von dort den Ersatzverkehr mit Bussen.",
+        "translations": {
+          "en": "Information about RE 4250 to Fulda: the train is cancelled today. Please take the S-Bahn to Hanau and from there the replacement bus service.",
+          "tr": "Fulda'ya giden RE 4250 hakkında bilgi: Tren bugün iptal. Lütfen Hanau'ya kadar S-Bahn'ı, oradan da yedek otobüs servisini kullanın.",
+          "bs": "Informacija o RE 4250 za Fuldu: voz danas ne saobraća. Molimo koristite S-Bahn do Hanaua, a odatle zamjenski prevoz autobusima."
+        }
+      },
+      {
+        "speaker": "Durchsage",
+        "t": "Gleiswechsel! IC 2025 nach Hamburg fährt heute nicht von Gleis 9, sondern von Gleis 12 ab. Ich wiederhole: IC 2025 nach Hamburg heute von Gleis 12.",
+        "translations": {
+          "en": "Platform change! IC 2025 to Hamburg departs today not from platform 9 but from platform 12. I repeat: IC 2025 to Hamburg today from platform 12.",
+          "tr": "Peron değişikliği! Hamburg'a giden IC 2025 bugün 9. perondan değil, 12. perondan kalkıyor. Tekrar ediyorum: Hamburg'a giden IC 2025 bugün 12. perondan.",
+          "bs": "Promjena perona! IC 2025 za Hamburg danas ne polazi s perona 9, nego s perona 12. Ponavljam: IC 2025 za Hamburg danas s perona 12."
+        }
+      },
+      {
+        "speaker": "Durchsage",
+        "t": "Reisende mit Anschluss in Würzburg: Ihr Anschlusszug wartet heute nicht. Bitte informieren Sie sich im Zug über Alternativen.",
+        "translations": {
+          "en": "Passengers with a connection in Würzburg: your connecting train will not wait today. Please find out about alternatives on the train.",
+          "tr": "Würzburg'da aktarması olan yolcular: Aktarma treniniz bugün beklemeyecek. Lütfen trende alternatifler hakkında bilgi alın.",
+          "bs": "Putnici s presjedanjem u Würzburgu: vaš priključni voz danas neće čekati. Molimo informišite se u vozu o alternativama."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Wie viel Verspätung hat der ICE nach München?",
+      "options": [
+        "etwa 25 Minuten",
+        "15 Minuten",
+        "eine Stunde"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Was müssen Reisende nach Fulda tun?",
+      "options": [
+        "mit der S-Bahn nach Hanau und dann mit dem Bus weiter",
+        "auf den nächsten RE warten",
+        "mit dem ICE fahren"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": "Von welchem Gleis fährt der IC nach Hamburg heute ab? (Zahl)",
+      "answers": [
+        "12",
+        "Gleis 12",
+        "zwölf"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "Was gilt für Reisende mit Anschluss in Würzburg?",
+      "options": [
+        "Der Anschlusszug wartet nicht.",
+        "Der Anschlusszug wartet 10 Minuten.",
+        "Sie müssen in Frankfurt aussteigen."
+      ],
+      "correct": 0
+    }
+  ]
+}

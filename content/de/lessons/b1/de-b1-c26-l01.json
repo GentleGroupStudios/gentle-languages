@@ -1,0 +1,231 @@
+{
+  "id": "de-b1-c26-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Travel problems.",
+    "tr": "Seyahat sorunları.",
+    "bs": "Problemi na putovanju."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ausfall",
+      "t": "Ausfall",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Ausfälle",
+      "translations": {
+        "en": [
+          "cancellation",
+          "failure"
+        ],
+        "tr": [
+          "iptal",
+          "arıza"
+        ],
+        "bs": [
+          "otkazivanje",
+          "ispad"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ersatzverkehr",
+      "t": "Ersatzverkehr",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "replacement service"
+        ],
+        "tr": [
+          "yedek ulaşım (otobüs)"
+        ],
+        "bs": [
+          "zamjenski prevoz"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gestrichen",
+      "t": "gestrichen",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "cancelled"
+        ],
+        "tr": [
+          "iptal edilmiş"
+        ],
+        "bs": [
+          "otkazan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fundbuero",
+      "t": "Fundbüro",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Fundbüros",
+      "translations": {
+        "en": [
+          "lost property office"
+        ],
+        "tr": [
+          "kayıp eşya bürosu"
+        ],
+        "bs": [
+          "ured za izgubljene stvari"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ueberbucht",
+      "t": "überbucht",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "overbooked"
+        ],
+        "tr": [
+          "fazla rezervasyonlu"
+        ],
+        "bs": [
+          "prebukiran"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-anschluss",
+    "de-v-gepaeck",
+    "de-v-gleiswechsel",
+    "de-v-verpassen",
+    "de-v-verspaetung",
+    "de-v-gleis",
+    "de-v-bahnhof",
+    "de-v-koffer"
+  ],
+  "sentences": [
+    {
+      "t": "Wegen der Verspätung in Nürnberg habe ich meinen Anschluss verpasst.",
+      "translations": {
+        "en": [
+          "Because of the delay in Nuremberg I missed my connection."
+        ],
+        "tr": [
+          "Nürnberg'deki rötar yüzünden aktarmamı kaçırdım."
+        ],
+        "bs": [
+          "Zbog kašnjenja u Nürnbergu sam propustio presjedanje."
+        ]
+      },
+      "focus": "Anschluss"
+    },
+    {
+      "t": "Zwischen Linz und Salzburg gibt es Schienenersatzverkehr mit Bussen.",
+      "translations": {
+        "en": [
+          "Between Linz and Salzburg there's a rail replacement bus service."
+        ],
+        "tr": [
+          "Linz ile Salzburg arasında otobüslerle yedek ulaşım var."
+        ],
+        "bs": [
+          "Između Linza i Salzburga postoji zamjenski prevoz autobusima."
+        ]
+      },
+      "focus": "Schienenersatzverkehr"
+    },
+    {
+      "t": "Der Flug war überbucht, deshalb mussten wir einen Tag warten.",
+      "translations": {
+        "en": [
+          "The flight was overbooked, so we had to wait a day."
+        ],
+        "tr": [
+          "Uçuş fazla rezervasyonluydu, bu yüzden bir gün beklemek zorunda kaldık."
+        ],
+        "bs": [
+          "Let je bio prebukiran, pa smo morali čekati jedan dan."
+        ]
+      },
+      "focus": "überbucht"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Bahn",
+          "items": [
+            "Gleiswechsel",
+            "Ersatzverkehr",
+            "Anschluss verpasst"
+          ]
+        },
+        {
+          "label": "Flugzeug",
+          "items": [
+            "überbucht",
+            "Gepäck verloren",
+            "Gate geändert"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "verpassen",
+          "right": {
+            "en": "to miss",
+            "tr": "kaçırmak",
+            "bs": "propustiti"
+          }
+        },
+        {
+          "left": "das Fundbüro",
+          "right": {
+            "en": "lost property office",
+            "tr": "kayıp eşya bürosu",
+            "bs": "ured za izgubljene stvari"
+          }
+        },
+        {
+          "left": "gestrichen",
+          "right": {
+            "en": "cancelled",
+            "tr": "iptal",
+            "bs": "otkazan"
+          }
+        },
+        {
+          "left": "der Ausfall",
+          "right": {
+            "en": "cancellation",
+            "tr": "iptal",
+            "bs": "otkazivanje"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Ich habe meinen Schal im Zug vergessen. Ich frage mal im ___.",
+      "options": [
+        "Fundbüro",
+        "Ersatzverkehr",
+        "Gleiswechsel"
+      ],
+      "correct": 0
+    }
+  ]
+}

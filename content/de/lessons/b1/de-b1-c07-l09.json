@@ -1,0 +1,85 @@
+{
+  "id": "de-b1-c07-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Talking about your money habits.",
+    "tr": "Para alışkanlıklarınız hakkında konuşmak.",
+    "bs": "Razgovor o navikama s novcem."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-sparsam",
+    "de-v-ausgeben",
+    "de-v-sich-leisten",
+    "de-v-haushaltsbuch",
+    "de-v-ersparnisse",
+    "de-v-bargeld"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Wie gehen Sie mit Geld um? Sparen Sie oder geben Sie Ihr Geld lieber aus?",
+      "modelAnswer": "Ich bin ziemlich sparsam. Am Anfang des Monats überweise ich hundert Euro auf mein Sparkonto. Den Rest meines Gehalts gebe ich für Miete, Essen und Freizeit aus. Manchmal leiste ich mir etwas Schönes, zum Beispiel ein Konzert."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Wofür würden Sie gern sparen?",
+      "modelAnswer": "Ich spare für eine Reise nach Japan. Das ist der Traum meines Lebens."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A friend asks you for money-saving tips. Answer.",
+        "tr": "Bir arkadaşınız para biriktirme ipuçları soruyor. Cevap verin.",
+        "bs": "Prijatelj vas pita za savjete o štednji. Odgovorite."
+      },
+      "turns": [
+        {
+          "speaker": "Tom",
+          "t": "Am Ende des Monats ist mein Konto immer leer. Hast du einen Tipp?",
+          "translations": {
+            "en": "At the end of the month my account is always empty. Do you have a tip?",
+            "tr": "Ay sonunda hesabım hep boş. Bir tavsiyen var mı?",
+            "bs": "Na kraju mjeseca račun mi je uvijek prazan. Imaš li savjet?"
+          }
+        },
+        {
+          "speaker": "Du",
+          "t": "Schreib doch alle Ausgaben in ein Haushaltsbuch. Dann siehst du, wofür du dein Geld ausgibst.",
+          "learner": true,
+          "options": [
+            "Schreib doch alle Ausgaben in ein Haushaltsbuch. Dann siehst du, wofür du dein Geld ausgibst.",
+            "Kauf dir einfach ein neues Auto.",
+            "Nimm einen Kredit mit hohen Zinsen."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Tom",
+          "t": "Gute Idee. Und sonst?",
+          "translations": {
+            "en": "Good idea. Anything else?",
+            "tr": "İyi fikir. Başka?",
+            "bs": "Dobra ideja. Još nešto?"
+          }
+        },
+        {
+          "speaker": "Du",
+          "t": "Richte am Anfang des Monats einen Dauerauftrag auf ein Sparkonto ein.",
+          "learner": true,
+          "options": [
+            "Richte am Anfang des Monats einen Dauerauftrag auf ein Sparkonto ein.",
+            "Heb jeden Tag Geld am Automaten ab.",
+            "Gib mehr Geld im Restaurant aus."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

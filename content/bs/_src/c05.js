@@ -83,7 +83,7 @@ module.exports = {
       I('sentence_transformation', 'Make it negative: “Imam vremena.” // Verneine: „Imam vremena.“ // Olumsuz yapın: “Imam vremena.”', 'Nemam vremena.|Ja nemam vremena.|Nemam vremena'),
       C('correct_sentence_selection', 'Which is correct? // Was ist richtig? // Hangisi doğru?', ['Nemam kišobran.', 'Ne imam kišobran.', 'Nisam kišobran.'], 0, { x: 'Imati has the one-word negative nemam. Nisam = I am not. // imati verneint man mit nemam; nisam = ich bin nicht. // imati’nin olumsuzu nemam’dır; nisam = değilim.' }),
       M('word_matching', [['ja', 'nemam'], ['ti', 'nemaš'], ['on', 'nema'], ['mi', 'nemamo'], ['oni', 'nemaju']]),
-      C('appropriate_response', 'Hvala puno! Izvini zbog problema. // (Thanks a lot! Sorry for the trouble.) // (Danke! Entschuldige die Umstände.)', ['Nema problema!', 'Nemam sat.', 'Imam pitanje.'], 0),
+      C('appropriate_response', 'Hvala puno! Izvini zbog problema. (Thanks a lot! Sorry for the trouble.) // Hvala puno! Izvini zbog problema. (Danke! Entschuldige die Umstände.) // Hvala puno! Izvini zbog problema. (Çok teşekkürler! Zahmet için kusura bakma.)', ['Nema problema!', 'Nemam sat.', 'Imam pitanje.'], 0),
     ],
   },
   4: {

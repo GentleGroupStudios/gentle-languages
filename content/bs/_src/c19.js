@@ -26,7 +26,7 @@ module.exports = {
     x: [
       O('sentence_ordering', 'Order from most recent to longest ago. // Ordne von kürzlich bis lange her. // En yakından en uzağa sıralayın.', 'sinoć || jučer || prekjučer || prošle sedmice || prije godinu dana'),
       M('word_matching', [['sinoć', 'last night // gestern Abend // dün akşam'], ['prekjučer', 'the day before yesterday // vorgestern // evvelsi gün'], ['izlet', 'trip // Ausflug // gezi'], ['odmor', 'holiday // Urlaub // tatil']]),
-      C('vocabulary_in_context', 'Prije tri dana = ? // (three days ago) // (vor drei Tagen)', ['three days ago // vor drei Tagen // üç gün önce', 'in three days // in drei Tagen // üç gün sonra', 'every three days // alle drei Tage // üç günde bir'], 0),
+      C('vocabulary_in_context', 'What does “prije tri dana” mean? // Was bedeutet „prije tri dana“? // “prije tri dana” ne demek?', ['three days ago // vor drei Tagen // üç gün önce', 'in three days // in drei Tagen // üç gün sonra', 'every three days // alle drei Tage // üç günde bir'], 0),
       I('vocabulary_recall', 'Bosnian for “sea”: // Bosnisch für „Meer“: // “Deniz” Boşnakçada:', 'more'),
     ],
   },
@@ -84,7 +84,7 @@ module.exports = {
   },
   4: {
     i: 'Tell a friend about your weekend: “Kako je bilo za vikend?” // Erzähl vom Wochenende: „Kako je bilo za vikend?“ // Bir arkadaşa hafta sonunu anlatın: “Kako je bilo za vikend?”',
-    r: 'vikend bio izlet posjetiti upoznati jeo isao bilo-je-lijepo',
+    r: 'vikend bio izlet posjetiti upoznati jeo isao',
     v: [
       v('za vikend', 'phrase', 'at the weekend|over the weekend // am Wochenende // hafta sonu'),
       vb('provesti', 'provedem,provedu,proveo', 'to spend (time) // verbringen // geçirmek (zaman)', { ex: ['Kako si proveo vikend?', 'How did you spend the weekend? // Wie hast du das Wochenende verbracht? // Hafta sonunu nasıl geçirdin?'] }),
@@ -114,7 +114,7 @@ module.exports = {
   },
   5: {
     i: 'Questions and negation in the past: Jesi li bio? — Jesam. / Nisam (bio). // Fragen und Verneinung im Perfekt: Jesi li bio? — Jesam. / Nisam (bio). // Geçmişte soru ve olumsuz: Jesi li bio? — Jesam. / Nisam (bio).',
-    r: 'bio nisam jesam li biti',
+    r: 'bio nisam li biti',
     v: [
       v('još nisam', 'phrase', 'not yet (I haven’t yet) // noch nicht // henüz değil|daha … -medim', { ex: ['Još nisam jeo.', 'I haven’t eaten yet. // Ich habe noch nicht gegessen. // Henüz yemedim.'] }),
       v('već', 'adverb', 'already // schon|bereits // zaten|çoktan'),
@@ -134,7 +134,7 @@ module.exports = {
       O('word_ordering', 'Order: “Have you ever been to Sarajevo?” (ti, m) // Ordne: „Warst du schon einmal in Sarajevo?“ // Sıralayın: “Hiç Saraybosna’ya gittin mi?”', 'Jesi li ikad bio u Sarajevu?', { alts: [['Jesi', 'li', 'bio', 'ikad', 'u', 'Sarajevu?']] }),
       C('correct_sentence_selection', '“I didn’t work yesterday.” (woman) // „Ich habe gestern nicht gearbeitet.“ (Frau) // “Dün çalışmadım.” (kadın)', ['Jučer nisam radila.', 'Jučer ne sam radila.', 'Jučer nisam radio.'], 0),
       I('sentence_transformation', 'Make it negative: “Bila sam u Tuzli.” // Verneine: „Bila sam u Tuzli.“ // Olumsuz yapın: “Bila sam u Tuzli.”', 'Nisam bila u Tuzli.|Nisam bila u Tuzli'),
-      C('appropriate_response', 'Jesi li jeo? // (Have you eaten?) // (Hast du gegessen?)', ['Nisam još.', 'Ne jedem još.', 'Jesam li?'], 0),
+      C('appropriate_response', 'Jesi li jeo? (Have you eaten?) // Jesi li jeo? (Hast du gegessen?) // Jesi li jeo? (Yemek yedin mi?)', ['Nisam još.', 'Ne jedem još.', 'Jesam li?'], 0),
       I('translate_sentence', 'Translate: “Did she come?” // Übersetze: „Ist sie gekommen?“ // Çevirin: “O geldi mi?”', 'Je li došla?|Da li je došla?|Je li ona došla?|Da li je ona došla?'),
     ],
   },
@@ -161,15 +161,15 @@ module.exports = {
       [['Dugo sam pisao, i na kraju sam napisao pismo.', 'I wrote for a long time, and in the end I finished the letter. // Ich habe lange geschrieben und am Ende den Brief fertig gehabt. // Uzun süre yazdım ve sonunda mektubu bitirdim.']]),
     x: [
       M('word_matching', [['čitati', 'pročitati'], ['pisati', 'napisati'], ['piti', 'popiti'], ['jesti', 'pojesti'], ['kupovati', 'kupiti']], { i: 'Match imperfective and perfective. // Ordne imperfektiv und perfektiv zu. // Bitmemiş ve bitmiş biçimleri eşleştirin.' }),
-      C('tense_selection', 'Cijeli dan sam ___ (I was reading, process). // (den ganzen Tag gelesen) // (bütün gün okudum)', ['čitao', 'pročitao', 'čitam'], 0),
-      C('tense_selection', 'Konačno sam ___ knjigu! (finished) // (endlich fertig gelesen) // (nihayet bitirdim)', ['pročitao', 'čitao', 'čitati'], 0),
+      C('tense_selection', 'Cijeli dan sam ___. (I was reading all day – process.) // Cijeli dan sam ___. (Ich habe den ganzen Tag gelesen – Verlauf.) // Cijeli dan sam ___. (Bütün gün okudum – süreç.)', ['čitao', 'pročitao', 'čitam'], 0),
+      C('tense_selection', 'Konačno sam ___ knjigu! (I finally finished it.) // Konačno sam ___ knjigu! (Endlich ausgelesen.) // Konačno sam ___ knjigu! (Sonunda bitirdim.)', ['pročitao', 'čitao', 'čitati'], 0),
       Z('fill_blank', 'Dva sata sam ___ (pisati) zadaću i konačno sam je ___ (napisati).', ['pisala|pisao', 'napisala|napisao'], 'I was writing my homework for two hours and finally finished it. // Ich habe zwei Stunden an den Hausaufgaben geschrieben und sie endlich fertig. // İki saat ödev yazdım ve sonunda bitirdim.'),
       C('true_false', '“Pojeo sam pitu” means the pita is finished. // „Pojeo sam pitu“ heißt, die Pita ist aufgegessen. // “Pojeo sam pitu” böreğin bittiği anlamına gelir.', ['true // richtig // doğru', 'false // falsch // yanlış'], 0),
     ],
   },
   7: {
     i: 'Write a postcard from a trip in the past tense. // Schreib eine Postkarte von einer Reise im Perfekt. // Bir geziden geçmiş zamanda kartpostal yazın.',
-    r: 'most bio isao vidjeti jeo posjetiti upoznati vrijeme vruce odmor pozdrav',
+    r: 'most bio isao vidjeti jeo posjetiti upoznati vrijeme vruce odmor',
     v: [
       n('razglednica', 'f', 'razglednice', 'postcard // die Postkarte // kartpostal'),
       n('pozdrav', 'm', 'pozdravi', 'greeting|regards // der Gruß // selam', { ex: ['Puno pozdrava iz Mostara!', 'Greetings from Mostar! // Viele Grüße aus Mostar! // Mostar’dan çok selamlar!'] }),
@@ -177,7 +177,7 @@ module.exports = {
       n('kupanje', 'n', '', 'swimming|bathing // das Baden // yüzme|denize girme', { n: 'From kupati se (to swim, to bathe). // Von kupati se. // kupati se fiilinden.' }),
     ],
     rd: rd('A postcard from Mostar // Eine Postkarte aus Mostar // Mostar’dan bir kartpostal', 'message',
-      'Draga Lejla,\n\npuno pozdrava iz Mostara! Ovdje smo već tri dana. Vrijeme je bilo jako vruće — juče je bilo 38 stepeni! Prvi dan smo vidjeli Stari most i gledali kako mladići skaču u Neretvu. Ja nisam skočila, naravno! 😄 U subotu smo išli na izlet u Blagaj i Počitelj. U Blagaju smo jeli pastrmku pored rijeke Bune. Upoznali smo i jednu simpatičnu porodicu iz Turske.\n\nSutra se vraćamo u Sarajevo. Vidimo se u ponedjeljak!\n\nVoli te,\nAnna',
+      'Draga Lejla,\n\npuno pozdrava iz Mostara! Ovdje smo već tri dana. Vrijeme je bilo jako vruće — jučer je bilo 38 stepeni! Prvi dan smo vidjeli Stari most i gledali kako mladići skaču u Neretvu. Ja nisam skočila, naravno! 😄 U subotu smo išli na izlet u Blagaj i Počitelj. U Blagaju smo jeli pastrmku pored rijeke Bune. Upoznali smo i jednu simpatičnu porodicu iz Turske.\n\nSutra se vraćamo u Sarajevo. Vidimo se u ponedjeljak!\n\nVoli te,\nAnna',
       'Dear Lejla,\n\nlots of greetings from Mostar! We’ve been here for three days already. The weather has been very hot — yesterday it was 38 degrees! On the first day we saw the Old Bridge and watched young men jumping into the Neretva. I didn’t jump, of course! 😄 On Saturday we went on a trip to Blagaj and Počitelj. In Blagaj we ate trout by the river Buna. We also met a nice family from Turkey.\n\nTomorrow we’re going back to Sarajevo. See you on Monday!\n\nLove,\nAnna // Liebe Lejla,\n\nviele Grüße aus Mostar! Wir sind schon drei Tage hier. Das Wetter war sehr heiß — gestern waren es 38 Grad! Am ersten Tag haben wir die Alte Brücke gesehen und zugeschaut, wie junge Männer in die Neretva springen. Ich bin natürlich nicht gesprungen! 😄 Am Samstag haben wir einen Ausflug nach Blagaj und Počitelj gemacht. In Blagaj haben wir am Fluss Buna Forelle gegessen. Wir haben auch eine nette Familie aus der Türkei kennengelernt.\n\nMorgen fahren wir zurück nach Sarajevo. Bis Montag!\n\nAlles Liebe,\nAnna // Sevgili Lejla,\n\nMostar’dan çok selamlar! Üç gündür buradayız. Hava çok sıcaktı — dün 38 dereceydi! İlk gün Eski Köprü’yü gördük ve gençlerin Neretva’ya atlayışını izledik. Ben atlamadım tabii ki! 😄 Cumartesi Blagaj ve Počitelj’e geziye gittik. Blagaj’da Buna nehrinin kıyısında alabalık yedik. Türkiye’den sevimli bir aileyle de tanıştık.\n\nYarın Saraybosna’ya dönüyoruz. Pazartesi görüşürüz!\n\nSevgiler,\nAnna',
       [
         q('specific_information', 'How hot was it yesterday? // Wie heiß war es gestern? // Dün hava kaç dereceydi?', ['38 °C', '28 °C', '18 °C'], 0),

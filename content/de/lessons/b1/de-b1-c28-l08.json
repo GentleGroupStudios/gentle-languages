@@ -1,0 +1,137 @@
+{
+  "id": "de-b1-c28-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Who will join in? Asking for volunteers.",
+    "tr": "Kim katılır? Gönüllü aramak.",
+    "bs": "Ko će se priključiti? Traženje volontera."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wer-macht-mit",
+      "t": "Wer macht mit?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Who's joining in?"
+        ],
+        "tr": [
+          "Kim katılıyor?"
+        ],
+        "bs": [
+          "Ko se priključuje?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ich-bin-dabei",
+      "t": "Ich bin dabei!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I'm in!"
+        ],
+        "tr": [
+          "Ben varım!"
+        ],
+        "bs": [
+          "Ja sam za!"
+        ]
+      }
+    },
+    {
+      "id": "de-v-helfer",
+      "t": "Helfer",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Helfer",
+      "translations": {
+        "en": [
+          "helper"
+        ],
+        "tr": [
+          "yardımcı"
+        ],
+        "bs": [
+          "pomagač"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-freiwillige",
+    "de-v-sich-engagieren"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "You organize a clean-up day in your neighbourhood. Ask your neighbours to join.",
+        "tr": "Mahallenizde bir temizlik günü düzenliyorsunuz. Komşularınızı katılmaya davet edin.",
+        "bs": "Organizujete dan čišćenja u komšiluku. Pozovite komšije da se priključe."
+      },
+      "turns": [
+        {
+          "speaker": "Sie",
+          "t": "Hallo zusammen! Am Samstag räumen wir den Spielplatz auf. Wer macht mit?",
+          "learner": true,
+          "options": [
+            "Hallo zusammen! Am Samstag räumen wir den Spielplatz auf. Wer macht mit?",
+            "Samstag Spielplatz. Alle kommen!",
+            "Hat jemand nichts zu tun?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Nachbarin",
+          "t": "Gute Idee! Um wie viel Uhr? Und brauchen wir etwas?",
+          "translations": {
+            "en": "Good idea! What time? And do we need anything?",
+            "tr": "İyi fikir! Saat kaçta? Bir şey gerekiyor mu?",
+            "bs": "Dobra ideja! U koliko sati? Treba li nam nešto?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Um zehn. Wenn jemand Handschuhe hat, bitte mitbringen. Müllsäcke haben wir schon.",
+          "learner": true,
+          "options": [
+            "Um zehn. Wenn jemand Handschuhe hat, bitte mitbringen. Müllsäcke haben wir schon.",
+            "Um zehn. Bringt nichts mit, außer alles.",
+            "Zehn. Ja."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Nachbar",
+          "t": "Ich habe keine Handschuhe, aber ich kann Kaffee für alle mitbringen.",
+          "translations": {
+            "en": "I don't have gloves, but I can bring coffee for everyone.",
+            "tr": "Eldivenim yok ama herkese kahve getirebilirim.",
+            "bs": "Nemam rukavice, ali mogu donijeti kafu za sve."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Super, danke! Ich habe noch welche übrig, die kann ich dir geben.",
+          "learner": true,
+          "options": [
+            "Super, danke! Ich habe noch welche übrig, die kann ich dir geben.",
+            "Super, danke! Ich habe noch einen übrig Handschuhe.",
+            "Kaffee ist nicht nötig."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Sie suchen Helfer für ein Straßenfest. Wie fragen Sie Ihre Nachbarn?",
+      "modelAnswer": "Liebe Nachbarn, am 15. Juni feiern wir unser Straßenfest. Wir suchen noch jemanden, der beim Aufbau hilft, und Leute, die einen Kuchen backen. Wer macht mit?"
+    }
+  ]
+}

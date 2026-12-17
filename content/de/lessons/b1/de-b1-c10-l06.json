@@ -1,0 +1,200 @@
+{
+  "id": "de-b1-c10-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Tell me about yourself: answering typical interview questions.",
+    "tr": "Bize kendinizden bahsedin: tipik görüşme sorularını cevaplamak.",
+    "bs": "Recite nešto o sebi: odgovori na tipična pitanja."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-staerke",
+    "de-v-schwaeche",
+    "de-v-verantwortung",
+    "de-v-sich-interessieren-fuer",
+    "de-v-sich-freuen"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Erzählen Sie etwas über sich.",
+      "tr": "Bize biraz kendinizden bahsedin.",
+      "bs": "Recite nešto o sebi."
+    },
+    "context": {
+      "en": "Amra in an interview for a position as ward manager.",
+      "tr": "Amra, servis sorumlusu pozisyonu için bir görüşmede.",
+      "bs": "Amra na razgovoru za mjesto glavne sestre odjela."
+    },
+    "lines": [
+      {
+        "speaker": "Herr Becker",
+        "t": "Frau Hodžić, erzählen Sie doch bitte etwas über sich.",
+        "translations": {
+          "en": "Ms Hodžić, please tell us a bit about yourself.",
+          "tr": "Hodžić Hanım, lütfen bize biraz kendinizden bahsedin.",
+          "bs": "Gospođo Hodžić, recite nam nešto o sebi."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Gern. Ich bin Krankenpflegerin und arbeite seit fünf Jahren auf einer internistischen Station in München. Davor habe ich sechs Jahre in Sarajevo gearbeitet.",
+        "translations": {
+          "en": "Sure. I'm a nurse and have been working on an internal medicine ward in Munich for five years. Before that I worked in Sarajevo for six years.",
+          "tr": "Tabii. Hemşireyim ve beş yıldır Münih'te dahiliye servisinde çalışıyorum. Ondan önce altı yıl Saraybosna'da çalıştım.",
+          "bs": "Rado. Medicinska sestra sam i već pet godina radim na internom odjelu u Münchenu. Prije toga sam šest godina radila u Sarajevu."
+        }
+      },
+      {
+        "speaker": "Herr Becker",
+        "t": "Warum möchten Sie Stationsleitung werden?",
+        "translations": {
+          "en": "Why do you want to become ward manager?",
+          "tr": "Neden servis sorumlusu olmak istiyorsunuz?",
+          "bs": "Zašto želite postati glavna sestra odjela?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ich übernehme gern Verantwortung. In den letzten zwei Jahren habe ich neue Kolleginnen eingearbeitet, und dabei habe ich gemerkt, wie viel Spaß mir das macht.",
+        "translations": {
+          "en": "I like taking on responsibility. In the last two years I've trained new colleagues, and I noticed how much I enjoy it.",
+          "tr": "Sorumluluk almayı severim. Son iki yılda yeni meslektaşları işe alıştırdım ve bundan ne kadar keyif aldığımı fark ettim.",
+          "bs": "Rado preuzimam odgovornost. Posljednje dvije godine uvodila sam nove kolegice u posao i tada sam primijetila koliko u tome uživam."
+        }
+      },
+      {
+        "speaker": "Herr Becker",
+        "t": "Wie gehen Sie mit Konflikten im Team um?",
+        "translations": {
+          "en": "How do you deal with conflicts in the team?",
+          "tr": "Ekipteki çatışmalarla nasıl başa çıkarsınız?",
+          "bs": "Kako se nosite s konfliktima u timu?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ich spreche sie früh an, und zwar unter vier Augen. Ich höre beiden Seiten zu und suche dann mit ihnen eine Lösung.",
+        "translations": {
+          "en": "I address them early, in private. I listen to both sides and then look for a solution with them.",
+          "tr": "Onları erken ve baş başa konuşurum. İki tarafı da dinler, sonra onlarla birlikte çözüm ararım.",
+          "bs": "Rano ih otvorim, i to u četiri oka. Saslušam obje strane i onda s njima tražim rješenje."
+        }
+      },
+      {
+        "speaker": "Herr Becker",
+        "t": "Und worauf freuen Sie sich bei dieser Stelle am meisten?",
+        "translations": {
+          "en": "And what are you most looking forward to in this position?",
+          "tr": "Peki bu pozisyonda en çok neyi bekliyorsunuz?",
+          "bs": "A čemu se u ovom poslu najviše radujete?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Darauf, ein Team zu führen und neue Ideen für die Pflege umzusetzen.",
+        "translations": {
+          "en": "To leading a team and implementing new ideas for nursing care.",
+          "tr": "Bir ekibi yönetmeyi ve bakım için yeni fikirleri hayata geçirmeyi.",
+          "bs": "Vođenju tima i provođenju novih ideja u njezi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Wie lange arbeitet Amra schon in München?",
+      "options": [
+        "fünf Jahre",
+        "sechs Jahre",
+        "zwei Jahre"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Wie löst Amra Konflikte?",
+      "options": [
+        "Sie spricht früh und unter vier Augen mit beiden Seiten.",
+        "Sie wartet, bis der Konflikt vorbei ist.",
+        "Sie informiert sofort den Chef."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Answer the interviewer's questions.",
+        "tr": "Görüşmecinin sorularını cevaplayın.",
+        "bs": "Odgovorite na pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Personalerin",
+          "t": "Was sind Ihre größten Stärken?",
+          "translations": {
+            "en": "What are your greatest strengths?",
+            "tr": "En büyük güçlü yönleriniz neler?",
+            "bs": "Koje su vaše najveće prednosti?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich bin sehr zuverlässig. In meiner letzten Firma habe ich zum Beispiel nie eine Frist verpasst.",
+          "learner": true,
+          "options": [
+            "Ich bin sehr zuverlässig. In meiner letzten Firma habe ich zum Beispiel nie eine Frist verpasst.",
+            "Ich habe keine Stärken.",
+            "Stärken? Das weiß ich nicht."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Personalerin",
+          "t": "Und wo sehen Sie sich in fünf Jahren?",
+          "translations": {
+            "en": "And where do you see yourself in five years?",
+            "tr": "Beş yıl sonra kendinizi nerede görüyorsunuz?",
+            "bs": "A gdje se vidite za pet godina?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich würde gern mehr Verantwortung übernehmen, vielleicht als Teamleiter.",
+          "learner": true,
+          "options": [
+            "Ich würde gern mehr Verantwortung übernehmen, vielleicht als Teamleiter.",
+            "Im Urlaub.",
+            "Das ist mir egal."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Personalerin",
+          "t": "Worauf legen Sie bei einem Arbeitgeber Wert?",
+          "translations": {
+            "en": "What is important to you in an employer?",
+            "tr": "Bir işverende neye önem verirsiniz?",
+            "bs": "Šta vam je važno kod poslodavca?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Darauf, dass man sich weiterbilden kann und das Team gut zusammenarbeitet.",
+          "learner": true,
+          "options": [
+            "Darauf, dass man sich weiterbilden kann und das Team gut zusammenarbeitet.",
+            "Auf es, dass das Gehalt hoch ist.",
+            "Worauf, dass ich Urlaub habe."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

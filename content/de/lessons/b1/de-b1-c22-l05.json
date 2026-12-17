@@ -1,0 +1,166 @@
+{
+  "id": "de-b1-c22-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "sodass, folglich, deshalb: different ways to show consequences.",
+    "tr": "sodass, folglich, deshalb: sonuç göstermenin farklı yolları.",
+    "bs": "sodass, folglich, deshalb: različiti načini izražavanja posljedice."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-folglich",
+      "t": "folglich",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "consequently"
+        ],
+        "tr": [
+          "dolayısıyla"
+        ],
+        "bs": [
+          "shodno tome"
+        ]
+      }
+    },
+    {
+      "id": "de-v-infolgedessen",
+      "t": "infolgedessen",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "as a result"
+        ],
+        "tr": [
+          "bunun sonucunda"
+        ],
+        "bs": [
+          "uslijed toga"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-deshalb",
+    "de-v-deswegen"
+  ],
+  "sentences": [
+    {
+      "t": "Es regnete stark, folglich fiel das Konzert aus.",
+      "translations": {
+        "en": [
+          "It rained heavily; consequently the concert was cancelled."
+        ],
+        "tr": [
+          "Şiddetli yağmur yağdı, dolayısıyla konser iptal oldu."
+        ],
+        "bs": [
+          "Jako je padala kiša, shodno tome koncert je otkazan."
+        ]
+      },
+      "focus": "folglich"
+    },
+    {
+      "t": "Die Lieferung kam zu spät. Infolgedessen konnten wir nicht pünktlich eröffnen.",
+      "translations": {
+        "en": [
+          "The delivery came too late. As a result we couldn't open on time."
+        ],
+        "tr": [
+          "Teslimat çok geç geldi. Bunun sonucunda zamanında açamadık."
+        ],
+        "bs": [
+          "Isporuka je stigla prekasno. Uslijed toga nismo mogli otvoriti na vrijeme."
+        ]
+      },
+      "focus": "Infolgedessen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-consecutive-clauses",
+    "summary": {
+      "en": "sodass is a conjunction (verb at the end). deshalb, deswegen, daher, darum and the more formal folglich and infolgedessen are adverbs: they start the next main clause and the verb follows directly (position 2): Es regnete stark, folglich fiel das Konzert aus. Es regnete stark. Deshalb ist das Konzert ausgefallen. The adverb can also come after the verb: Das Konzert ist deshalb ausgefallen.",
+      "tr": "sodass bir bağlaçtır (fiil sonda). deshalb, deswegen, daher, darum ve daha resmî folglich, infolgedessen zarftır: bir sonraki ana cümleyi başlatır ve fiil hemen arkasından gelir (2. pozisyon): Es regnete stark, folglich fiel das Konzert aus.",
+      "bs": "sodass je veznik (glagol na kraju). deshalb, deswegen, daher, darum i formalniji folglich, infolgedessen su prilozi: počinju sljedeću glavnu rečenicu, a glagol slijedi odmah (2. pozicija): Es regnete stark, folglich fiel das Konzert aus."
+    },
+    "examples": [
+      {
+        "t": "Der Server war überlastet. Infolgedessen kamen viele Mails nicht an.",
+        "translations": {
+          "en": "The server was overloaded. As a result many emails didn't arrive.",
+          "tr": "Sunucu aşırı yüklenmişti. Bunun sonucunda birçok e-posta ulaşmadı.",
+          "bs": "Server je bio preopterećen. Zbog toga mnogi mailovi nisu stigli."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Verb am Ende",
+          "items": [
+            "sodass",
+            "so … dass"
+          ]
+        },
+        {
+          "label": "Verb auf Position 2",
+          "items": [
+            "deshalb",
+            "folglich",
+            "infolgedessen",
+            "daher"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Schreiben Sie mit folglich: Der Drucker war kaputt, sodass ich die Unterlagen nicht drucken konnte.",
+      "answers": [
+        "Der Drucker war kaputt, folglich konnte ich die Unterlagen nicht drucken.",
+        "Der Drucker war kaputt. Folglich konnte ich die Unterlagen nicht drucken."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ich war krank, ___ ich nicht zur Arbeit gehen konnte. Ich war krank, ___ bin ich zu Hause geblieben.",
+      "blanks": [
+        {
+          "answers": [
+            "sodass"
+          ],
+          "options": [
+            "sodass",
+            "deshalb",
+            "folglich"
+          ]
+        },
+        {
+          "answers": [
+            "deshalb"
+          ],
+          "options": [
+            "deshalb",
+            "sodass",
+            "dass"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": "Korrigieren Sie: Es gab viel Schnee, folglich die Schule blieb geschlossen.",
+      "answers": [
+        "Es gab viel Schnee, folglich blieb die Schule geschlossen."
+      ]
+    }
+  ]
+}

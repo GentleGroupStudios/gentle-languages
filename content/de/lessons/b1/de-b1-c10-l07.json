@@ -1,0 +1,138 @@
+{
+  "id": "de-b1-c10-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Asking your own good questions at the end of an interview.",
+    "tr": "Görüşmenin sonunda kendi iyi sorularınızı sormak.",
+    "bs": "Postavljanje vlastitih dobrih pitanja na kraju razgovora."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-einarbeitung",
+      "t": "Einarbeitung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Einarbeitungen",
+      "translations": {
+        "en": [
+          "induction",
+          "onboarding"
+        ],
+        "tr": [
+          "işe alıştırma"
+        ],
+        "bs": [
+          "uvođenje u posao"
+        ]
+      }
+    },
+    {
+      "id": "de-v-probezeit",
+      "t": "Probezeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Probezeiten",
+      "translations": {
+        "en": [
+          "probation period"
+        ],
+        "tr": [
+          "deneme süresi"
+        ],
+        "bs": [
+          "probni rad"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-homeoffice",
+    "de-v-weiterbildung",
+    "de-v-gehalt"
+  ],
+  "sentences": [
+    {
+      "t": "Wie lange dauert die Probezeit?",
+      "translations": {
+        "en": [
+          "How long is the probation period?"
+        ],
+        "tr": [
+          "Deneme süresi ne kadar?"
+        ],
+        "bs": [
+          "Koliko traje probni rad?"
+        ]
+      },
+      "focus": "Probezeit"
+    },
+    {
+      "t": "Gibt es die Möglichkeit, teilweise im Homeoffice zu arbeiten?",
+      "translations": {
+        "en": [
+          "Is it possible to work partly from home?"
+        ],
+        "tr": [
+          "Kısmen evden çalışma imkânı var mı?"
+        ],
+        "bs": [
+          "Postoji li mogućnost djelimičnog rada od kuće?"
+        ]
+      },
+      "focus": "Homeoffice"
+    },
+    {
+      "t": "Wie sieht ein typischer Arbeitstag bei Ihnen aus?",
+      "translations": {
+        "en": [
+          "What does a typical working day look like at your company?"
+        ],
+        "tr": [
+          "Sizde tipik bir iş günü nasıl geçer?"
+        ],
+        "bs": [
+          "Kako kod vas izgleda tipičan radni dan?"
+        ]
+      },
+      "focus": "typischer Arbeitstag"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Which question is NOT a good idea at the end of an interview?",
+        "tr": "Görüşmenin sonunda hangi soru iyi bir fikir DEĞİL?",
+        "bs": "Koje pitanje NIJE dobra ideja na kraju razgovora?"
+      },
+      "options": [
+        "Wie viele Tage kann ich krank sein, ohne dass es auffällt?",
+        "Wie sieht die Einarbeitung aus?",
+        "Welche Weiterbildungen bieten Sie an?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Haben Sie noch Fragen an uns?",
+      "modelAnswer": "Ja, gern. Wie sieht die Einarbeitung in den ersten Wochen aus? Und gibt es die Möglichkeit, an Weiterbildungen teilzunehmen?"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Wann könnten Sie bei uns anfangen?",
+      "modelAnswer": "Meine Kündigungsfrist beträgt einen Monat. Ich könnte also ab dem ersten April anfangen."
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Höfliche indirekte Frage: Wie lange dauert die Probezeit? → Darf ich fragen, …",
+      "answers": [
+        "Darf ich fragen, wie lange die Probezeit dauert?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "de-b1-c11-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A short team meeting: giving updates and agreeing on next steps.",
+    "tr": "Kısa bir ekip toplantısı: bilgi vermek ve sonraki adımlarda anlaşmak.",
+    "bs": "Kratak sastanak tima: izvještavanje i dogovor o sljedećim koracima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-tagesordnung",
+      "t": "Tagesordnung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Tagesordnungen",
+      "translations": {
+        "en": [
+          "agenda"
+        ],
+        "tr": [
+          "gündem"
+        ],
+        "bs": [
+          "dnevni red"
+        ]
+      }
+    },
+    {
+      "id": "de-v-protokoll",
+      "t": "Protokoll",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Protokolle",
+      "translations": {
+        "en": [
+          "minutes",
+          "record"
+        ],
+        "tr": [
+          "tutanak"
+        ],
+        "bs": [
+          "zapisnik"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wer-uebernimmt-das",
+      "t": "Wer übernimmt das?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Who'll take care of that?"
+        ],
+        "tr": [
+          "Bunu kim üstleniyor?"
+        ],
+        "bs": [
+          "Ko će to preuzeti?"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-besprechung",
+    "de-v-frist",
+    "de-v-vereinbaren"
+  ],
+  "sentences": [
+    {
+      "t": "Der erste Punkt auf der Tagesordnung ist das neue Projekt.",
+      "translations": {
+        "en": [
+          "The first item on the agenda is the new project."
+        ],
+        "tr": [
+          "Gündemdeki ilk madde yeni proje."
+        ],
+        "bs": [
+          "Prva tačka dnevnog reda je novi projekat."
+        ]
+      },
+      "focus": "Tagesordnung"
+    },
+    {
+      "t": "Wer schreibt heute das Protokoll?",
+      "translations": {
+        "en": [
+          "Who is taking the minutes today?"
+        ],
+        "tr": [
+          "Bugün tutanağı kim yazıyor?"
+        ],
+        "bs": [
+          "Ko danas piše zapisnik?"
+        ]
+      },
+      "focus": "Protokoll"
+    },
+    {
+      "t": "Ich kann kurz berichten, wie weit wir sind.",
+      "translations": {
+        "en": [
+          "I can briefly report how far we've got."
+        ],
+        "tr": [
+          "Ne aşamada olduğumuzu kısaca anlatabilirim."
+        ],
+        "bs": [
+          "Mogu ukratko izvijestiti dokle smo stigli."
+        ]
+      },
+      "focus": "berichten"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Give a one-minute update on your work this week: what you did, a problem, and the next step (use um … zu once).",
+        "tr": "Bu haftaki işiniz hakkında bir dakikalık bilgi verin: ne yaptınız, bir sorun ve sonraki adım (bir kez um … zu kullanın).",
+        "bs": "Dajte jednominutni izvještaj o svom radu ove sedmice: šta ste uradili, jedan problem i sljedeći korak (jednom koristite um … zu)."
+      },
+      "modelAnswer": "Diese Woche habe ich die Kundendaten aktualisiert. Ein Problem war, dass viele Adressen alt waren. Ich habe deshalb zwanzig Kunden angerufen, um die Daten zu prüfen. Nächste Woche schicke ich allen den Newsletter."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "You lead a short team meeting.",
+        "tr": "Kısa bir ekip toplantısını yönetiyorsunuz.",
+        "bs": "Vodite kratak sastanak tima."
+      },
+      "turns": [
+        {
+          "speaker": "Jonas",
+          "t": "Also, worüber sprechen wir heute?",
+          "translations": {
+            "en": "So, what are we talking about today?",
+            "tr": "Evet, bugün ne konuşuyoruz?",
+            "bs": "Dakle, o čemu danas razgovaramo?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Wir haben zwei Punkte auf der Tagesordnung: die Messe und die Urlaubsplanung.",
+          "learner": true,
+          "options": [
+            "Wir haben zwei Punkte auf der Tagesordnung: die Messe und die Urlaubsplanung.",
+            "Ich weiß nicht, sag du.",
+            "Über nichts."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Jonas",
+          "t": "Für die Messe brauchen wir noch jemanden, der den Stand organisiert.",
+          "translations": {
+            "en": "For the trade fair we still need someone to organize the stand.",
+            "tr": "Fuar için standı organize edecek birine daha ihtiyacımız var.",
+            "bs": "Za sajam nam još treba neko ko će organizovati štand."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Gut. Wer übernimmt das? Jonas, hättest du Zeit?",
+          "learner": true,
+          "options": [
+            "Gut. Wer übernimmt das? Jonas, hättest du Zeit?",
+            "Das ist nicht mein Problem.",
+            "Stand? Was ist das?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Jonas",
+          "t": "Ja, das kann ich machen. Bis wann?",
+          "translations": {
+            "en": "Yes, I can do that. By when?",
+            "tr": "Evet, yapabilirim. Ne zamana kadar?",
+            "bs": "Da, mogu. Do kada?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Bis Ende des Monats, damit wir noch genug Zeit für die Bestellung haben.",
+          "learner": true,
+          "options": [
+            "Bis Ende des Monats, damit wir noch genug Zeit für die Bestellung haben.",
+            "Irgendwann.",
+            "Gestern."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Am Ende der Besprechung sagt die Chefin: „Gibt es noch Fragen?\" Sie haben keine. Was sagen Sie?",
+      "options": [
+        "Nein, von meiner Seite ist alles klar.",
+        "Endlich vorbei!",
+        "Fragen? Nein, danke, ich esse nichts."
+      ],
+      "correct": 0
+    }
+  ]
+}

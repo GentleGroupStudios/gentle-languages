@@ -40,7 +40,7 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 
 | Level | Blueprint | Lessons authored |
 |---|---|---|
-| A1 | 20 chapters × 8 lessons, authored objectives | see table below |
+| A1 | 20 chapters × 8 lessons, authored objectives | 160/160 (818 words, 38 grammar topics) — complete, all draft |
 | A2 | 25 × 8 (titles authored, objectives templated by lesson kind) | 0 |
 | B1 | 30 × 10 | 0 |
 | B2 | 35 × 10 | 0 |
@@ -68,3 +68,10 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 | c16 | Putovanje i prevoz | 8/8 | instrumental, modal-verbs | 0 errors |
 | c17 | Vrijeme i godišnja doba | 8/8 | impersonal-sentences, dative | 0 errors |
 | c18 | Zdravlje | 8/8 | pronoun-clitics (imperative, modal-verbs extended) | 0 errors |
+| c19 | Šta si radio? | 8/8 | perfekat, aspect-intro | 0 errors |
+| c20 | Planovi | 8/8 | future-tense | 0 errors |
+
+**A1 complete**: 160/160 lessons, 818 vocabulary items, 640 sentences, 680 explicit exercises,
+19 dialogues, 20 readings, 38 grammar topics. Validator: 0 errors; the remaining warnings are all
+references from the A2–C1 blueprints to grammar topics that are not authored yet.
+Next step: A2 lessons (outline in `_src/outline-a2.js`), starting with A2 grammar topics.

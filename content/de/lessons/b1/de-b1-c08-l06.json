@@ -1,0 +1,113 @@
+{
+  "id": "de-b1-c08-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "An accident report: understand what happened.",
+    "tr": "Bir kaza raporu: ne olduğunu anlayın.",
+    "bs": "Izvještaj o nesreći: razumjeti šta se desilo."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-unfallbericht",
+      "t": "Unfallbericht",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Unfallberichte",
+      "translations": {
+        "en": [
+          "accident report"
+        ],
+        "tr": [
+          "kaza raporu"
+        ],
+        "bs": [
+          "izvještaj o nesreći"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zeuge",
+      "t": "Zeuge",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Zeugen",
+      "translations": {
+        "en": [
+          "witness"
+        ],
+        "tr": [
+          "tanık"
+        ],
+        "bs": [
+          "svjedok"
+        ]
+      },
+      "notes": {
+        "en": "n-noun: den Zeugen.",
+        "tr": "n-ismi: den Zeugen.",
+        "bs": "n-imenica: den Zeugen."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-wegen",
+    "de-v-waehrend",
+    "de-v-trotz",
+    "de-v-versicherung"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Am Montag, dem 4. März, gegen 8 Uhr morgens fuhr ich mit dem Fahrrad auf dem Radweg der Bergstraße. Während der Fahrt parkte plötzlich ein Auto rückwärts aus und fuhr gegen mein Fahrrad. Wegen des Zusammenstoßes stürzte ich. Trotz des Helms habe ich mich am Arm verletzt. Das Vorderrad meines Fahrrads ist kaputt. Eine Zeugin, Frau Lange, hat den Unfall gesehen. Der Autofahrer hat sich sofort entschuldigt und mir die Daten seiner Versicherung gegeben.",
+      "question": "Was ist passiert?",
+      "options": [
+        "Ein Auto ist beim Ausparken gegen Toms Fahrrad gefahren.",
+        "Tom ist mit dem Fahrrad gegen ein Auto gefahren.",
+        "Toms Fahrrad wurde gestohlen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Trotz des Helms habe ich mich am Arm verletzt.",
+      "question": "Wo wurde Tom verletzt?",
+      "options": [
+        "am Arm",
+        "am Kopf",
+        "am Bein"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "Während der Fahrt parkte plötzlich ein Auto rückwärts aus und fuhr gegen mein Fahrrad. Wegen des Zusammenstoßes stürzte ich.",
+      "text": "___ der Fahrt parkte plötzlich ein Auto aus. ___ des Zusammenstoßes stürzte ich.",
+      "blanks": [
+        {
+          "answers": [
+            "Während"
+          ]
+        },
+        {
+          "answers": [
+            "Wegen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "Eine Zeugin hat den Unfall gesehen.",
+      "question": "Schreiben Sie den Satz.",
+      "answers": [
+        "Eine Zeugin hat den Unfall gesehen."
+      ]
+    }
+  ]
+}

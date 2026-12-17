@@ -1,0 +1,231 @@
+{
+  "id": "de-b1-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Internet and apps.",
+    "tr": "İnternet ve uygulamalar.",
+    "bs": "Internet i aplikacije."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-update",
+      "t": "Update",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Updates",
+      "translations": {
+        "en": [
+          "update"
+        ],
+        "tr": [
+          "güncelleme"
+        ],
+        "bs": [
+          "ažuriranje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-benutzerkonto",
+      "t": "Benutzerkonto",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Benutzerkonten",
+      "translations": {
+        "en": [
+          "user account"
+        ],
+        "tr": [
+          "kullanıcı hesabı"
+        ],
+        "bs": [
+          "korisnički račun"
+        ]
+      }
+    },
+    {
+      "id": "de-v-herunterladen",
+      "t": "herunterladen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "lädt herunter",
+        "praeteritum": "lud herunter",
+        "perfect": "hat heruntergeladen"
+      },
+      "translations": {
+        "en": [
+          "to download"
+        ],
+        "tr": [
+          "indirmek"
+        ],
+        "bs": [
+          "preuzeti (s interneta)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-datenvolumen",
+      "t": "Datenvolumen",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "data allowance"
+        ],
+        "tr": [
+          "veri miktarı (internet paketi)"
+        ],
+        "bs": [
+          "količina podataka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-speichern",
+      "t": "speichern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "speichert",
+        "praeteritum": "speicherte",
+        "perfect": "hat gespeichert"
+      },
+      "translations": {
+        "en": [
+          "to save"
+        ],
+        "tr": [
+          "kaydetmek"
+        ],
+        "bs": [
+          "sačuvati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-passwort",
+    "de-v-sich-anmelden",
+    "de-v-wlan",
+    "de-v-installieren"
+  ],
+  "sentences": [
+    {
+      "t": "Ich habe mein Passwort vergessen und kann mich nicht anmelden.",
+      "translations": {
+        "en": [
+          "I've forgotten my password and can't log in."
+        ],
+        "tr": [
+          "Şifremi unuttum ve giriş yapamıyorum."
+        ],
+        "bs": [
+          "Zaboravio sam lozinku i ne mogu se prijaviti."
+        ]
+      },
+      "focus": "Passwort"
+    },
+    {
+      "t": "Lade die App lieber im WLAN herunter, sonst ist dein Datenvolumen weg.",
+      "translations": {
+        "en": [
+          "Better download the app on Wi-Fi, otherwise your data allowance will be gone."
+        ],
+        "tr": [
+          "Uygulamayı Wi-Fi'de indirsen iyi olur, yoksa internet paketin biter."
+        ],
+        "bs": [
+          "Radije preuzmi aplikaciju na WiFi-ju, inače ćeš potrošiti podatke."
+        ]
+      },
+      "focus": "Datenvolumen"
+    },
+    {
+      "t": "Das Update wird heute Nacht automatisch installiert.",
+      "translations": {
+        "en": [
+          "The update will be installed automatically tonight."
+        ],
+        "tr": [
+          "Güncelleme bu gece otomatik olarak yüklenecek."
+        ],
+        "bs": [
+          "Ažuriranje će se noćas automatski instalirati."
+        ]
+      },
+      "focus": "Update"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "herunterladen",
+          "right": {
+            "en": "to download",
+            "tr": "indirmek",
+            "bs": "preuzeti"
+          }
+        },
+        {
+          "left": "speichern",
+          "right": {
+            "en": "to save",
+            "tr": "kaydetmek",
+            "bs": "sačuvati"
+          }
+        },
+        {
+          "left": "das Passwort",
+          "right": {
+            "en": "password",
+            "tr": "şifre",
+            "bs": "lozinka"
+          }
+        },
+        {
+          "left": "das Benutzerkonto",
+          "right": {
+            "en": "user account",
+            "tr": "kullanıcı hesabı",
+            "bs": "korisnički račun"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Vergiss nicht, das Dokument zu ___, bevor du den Computer ausschaltest.",
+      "options": [
+        "speichern",
+        "herunterladen",
+        "anmelden"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Please log in with your password.",
+        "tr": "Lütfen şifrenizle giriş yapın.",
+        "bs": "Molim vas prijavite se svojom lozinkom."
+      },
+      "items": [
+        "Bitte",
+        "melden",
+        "Sie",
+        "sich",
+        "mit",
+        "Ihrem",
+        "Passwort",
+        "an"
+      ]
+    }
+  ]
+}

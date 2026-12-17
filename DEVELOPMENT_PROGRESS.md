@@ -60,21 +60,22 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
     - The app has not been run against a live backend or on a device.
     - The AI tutor has no voice mode yet; chat replies are played with TTS.
     - Google sign-in uses `expo-auth-session`; move it to native Google Sign-In later.
-- **German content**: A1 and A2 complete (360 lessons, 1,415 words, 65 grammar topics); all 150 chapter blueprints A1–C1 exist; 20 library readings and 15 dialogues. Next: B1 grammar topics and lessons.
+- **German content**: A1, A2 and B1 complete (660 lessons, 2,065 words, 97 grammar topics); all 150 chapter blueprints A1–C1 exist; 20 library readings and 15 dialogues. B1 sources are in content/de/_src (run `node build.js cNN`); reviewer questions are in content/de/REVIEW_NOTES.md. Next: B2 grammar topics (45) and lessons.
 - **English content**: A1 complete (160 lessons, 793 words, 31 grammar topics, 47 exercise types). Reviewer questions are in content/en/REVIEW_NOTES.md.
-- **Bosnian content**: blueprints and A1 lessons in progress (16 lessons when last built).
-- **Turkish content**: blueprints and A1 lessons in progress.
+- **Bosnian content**: A1 complete (160 lessons, 818 words, 38 grammar topics, 51 exercise types); blueprints A1–C1 exist. Sources are in content/bs/_src (run `node gen.js`); reviewer questions are in content/bs/REVIEW_NOTES.md.
+- **Turkish content**: A1 complete (160 lessons, 802 words, 40 grammar topics, 53 exercise types); blueprints A1–C1 exist. Sources are in content/tr/_src (run `./run.sh`); reviewer questions are in content/tr/REVIEW_NOTES.md.
+- **English A2**: in progress (curriculum, 27 grammar topics, 200 lessons).
 
 ## Remaining
 
-- **Content (largest gap)**: 536 of 5,640 target lessons exist (see CONTENT_COVERAGE.md).
+- **Content (largest gap)**: 1,140 of 5,640 target lessons exist (see CONTENT_COVERAGE.md).
 
   | Target language | Status |
   |---|---|
-  | German | A1–A2 done; B1–C1 open (blueprints exist) |
+  | German | A1–B1 done; B2–C1 open (blueprints exist) |
   | English | A1 done; A2–C1 open (B2 plan exists) |
-  | Turkish | A1 in progress; B1 plan, 11 grammar topics, 9 readings |
-  | Bosnian | A1 in progress |
+  | Turkish | A1 done; A2–C1 open (blueprints exist; B1 partly planned) |
+  | Bosnian | A1 done; A2–C1 open (blueprints exist) |
 
   - 31 of the 70 exercise types are not used in content yet.
   - Paths to scale: run `scripts/content/generate-ai.ts` per language and level (needs an Anthropic API key and cost approval), then native-speaker review. Nothing may be marked `reviewed` without a real review.

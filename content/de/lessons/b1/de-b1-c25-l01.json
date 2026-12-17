@@ -1,0 +1,251 @@
+{
+  "id": "de-b1-c25-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Agreeing and disagreeing.",
+    "tr": "Katılmak ve itiraz etmek.",
+    "bs": "Slaganje i neslaganje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-da-haben-sie-recht",
+      "t": "Da haben Sie recht.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "You're right there."
+        ],
+        "tr": [
+          "Bu konuda haklısınız."
+        ],
+        "bs": [
+          "Tu ste u pravu."
+        ]
+      }
+    },
+    {
+      "id": "de-v-da-bin-ich-mir-nicht-so-sicher",
+      "t": "Da bin ich mir nicht so sicher.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I'm not so sure about that."
+        ],
+        "tr": [
+          "Bundan pek emin değilim."
+        ],
+        "bs": [
+          "Nisam baš siguran u to."
+        ]
+      }
+    },
+    {
+      "id": "de-v-genau-ausruf",
+      "t": "Genau!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "Exactly!"
+        ],
+        "tr": [
+          "Aynen!"
+        ],
+        "bs": [
+          "Tačno!"
+        ]
+      }
+    },
+    {
+      "id": "de-v-im-gegenteil",
+      "t": "Im Gegenteil!",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "On the contrary!"
+        ],
+        "tr": [
+          "Tam tersine!"
+        ],
+        "bs": [
+          "Naprotiv!"
+        ]
+      }
+    },
+    {
+      "id": "de-v-standpunkt",
+      "t": "Standpunkt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Standpunkte",
+      "translations": {
+        "en": [
+          "point of view"
+        ],
+        "tr": [
+          "bakış açısı"
+        ],
+        "bs": [
+          "stav",
+          "gledište"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ueberzeugen",
+      "t": "überzeugen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "überzeugt",
+        "praeteritum": "überzeugte",
+        "perfect": "hat überzeugt"
+      },
+      "translations": {
+        "en": [
+          "to convince"
+        ],
+        "tr": [
+          "ikna etmek"
+        ],
+        "bs": [
+          "uvjeriti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-zustimmen",
+    "de-v-das-sehe-ich-anders",
+    "de-v-widersprechen",
+    "de-v-meinung",
+    "de-v-argument"
+  ],
+  "sentences": [
+    {
+      "t": "Da haben Sie recht, das habe ich nicht bedacht.",
+      "translations": {
+        "en": [
+          "You're right there, I hadn't considered that."
+        ],
+        "tr": [
+          "Bu konuda haklısınız, bunu düşünmemiştim."
+        ],
+        "bs": [
+          "Tu ste u pravu, to nisam uzeo u obzir."
+        ]
+      },
+      "focus": "recht"
+    },
+    {
+      "t": "Das sehe ich anders: Für mich ist Sicherheit wichtiger.",
+      "translations": {
+        "en": [
+          "I see it differently: for me safety is more important."
+        ],
+        "tr": [
+          "Ben farklı görüyorum: Benim için güvenlik daha önemli."
+        ],
+        "bs": [
+          "Ja to vidim drugačije: meni je sigurnost važnija."
+        ]
+      },
+      "focus": "anders"
+    },
+    {
+      "t": "Ihre Argumente haben mich nicht überzeugt.",
+      "translations": {
+        "en": [
+          "Your arguments didn't convince me."
+        ],
+        "tr": [
+          "Argümanlarınız beni ikna etmedi."
+        ],
+        "bs": [
+          "Vaši argumenti me nisu uvjerili."
+        ]
+      },
+      "focus": "überzeugt"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "zustimmen",
+          "items": [
+            "Genau!",
+            "Da haben Sie recht.",
+            "Das finde ich auch."
+          ]
+        },
+        {
+          "label": "teilweise zustimmen",
+          "items": [
+            "Da ist etwas dran, aber …",
+            "Im Prinzip ja, aber …",
+            "Das stimmt zum Teil."
+          ]
+        },
+        {
+          "label": "widersprechen",
+          "items": [
+            "Das sehe ich anders.",
+            "Im Gegenteil!",
+            "Da bin ich mir nicht so sicher."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ihr Kollege sagt: „Meetings am Freitagnachmittag sind sinnlos.\" Sie sind seiner Meinung. Was sagen Sie?",
+      "options": [
+        "Genau! Da denkt sowieso jeder ans Wochenende.",
+        "Das sehe ich anders.",
+        "Im Gegenteil!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "zustimmen",
+          "right": {
+            "en": "to agree",
+            "tr": "katılmak",
+            "bs": "složiti se"
+          }
+        },
+        {
+          "left": "widersprechen",
+          "right": {
+            "en": "to disagree",
+            "tr": "itiraz etmek",
+            "bs": "proturječiti"
+          }
+        },
+        {
+          "left": "überzeugen",
+          "right": {
+            "en": "to convince",
+            "tr": "ikna etmek",
+            "bs": "uvjeriti"
+          }
+        },
+        {
+          "left": "der Standpunkt",
+          "right": {
+            "en": "point of view",
+            "tr": "bakış açısı",
+            "bs": "stav"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Content coverage
 
-Generated 2026-12-16 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
+Generated 2026-12-17 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
 
 **Review status:** all content is AI-assisted and has the status `draft` unless shown otherwise. Nothing has been professionally reviewed yet. Planning targets are the project targets per target language, not CEFR requirements.
 
@@ -9,11 +9,11 @@ Generated 2026-12-16 by `scripts/content/coverage-report.ts` from `content/dist`
 | Target language | Chapters planned | Lessons authored / planned / target | Vocabulary (target) | Exercises | Grammar topics | Readings | Dialogues | L10n maps complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | English | 27 / 150 | 160 / 230 / 1,410 | 793 (7,800) | 2986 | 31 | 0 | 0 | 100% |
-| German (Deutsch) | 150 / 150 | 360 / 1410 / 1,410 | 1415 (7,800) | 6238 | 65 | 20 | 15 | 100% |
-| Turkish (Türkçe) | 10 / 150 | 0 / 100 / 1,410 | 0 (7,800) | 0 | 11 | 9 | 0 | 100% |
-| Bosnian (Bosanski) | 150 / 150 | 16 / 1410 / 1,410 | 82 (7,800) | 305 | 6 | 0 | 0 | 100% |
+| German (Deutsch) | 150 / 150 | 660 / 1410 / 1,410 | 2065 (7,800) | 10089 | 97 | 20 | 15 | 100% |
+| Turkish (Türkçe) | 130 / 150 | 160 / 1210 / 1,410 | 802 (7,800) | 3070 | 40 | 9 | 0 | 100% |
+| Bosnian (Bosanski) | 150 / 150 | 160 / 1410 / 1,410 | 818 (7,800) | 3054 | 38 | 0 | 0 | 100% |
 
-**Totals:** 536 of 3150 planned lesson slots authored (project target 5,640); 2290 vocabulary entries (target 31,200); 9529 exercises; 113 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 1140 of 4260 planned lesson slots authored (project target 5,640); 4478 vocabulary entries (target 31,200); 19199 exercises; 206 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
 
@@ -21,17 +21,15 @@ Course pairs: all 12 directed combinations are served from these 4 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 6037 |
-| grammar | 1472 |
-| listening | 856 |
-| speaking | 381 |
-| writing | 327 |
-| reading | 285 |
-| communication | 171 |
+| vocabulary | 11770 |
+| grammar | 2926 |
+| listening | 1804 |
+| speaking | 809 |
+| writing | 762 |
+| reading | 677 |
+| communication | 451 |
 
-Exercise types used in content: 60 of 70 types in the engine catalog.
-
-Not yet used in content: image_to_word, word_to_image, long_reading, missing_paragraph, summarization, essay, argument, spoken_dialogue, free_conversation, interactive_conversation.
+Exercise types used in content: 70 of 70 types in the engine catalog.
 
 ## Audio
 
@@ -82,11 +80,11 @@ Translation completeness: 9226 of 9226 multilingual text fields have all instruc
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | A1 | 20 (20) | 160 / 160 (160) | 760 (800) | 2808 | 1912 | 407 | 58 | 79 | 231 | 58 | 63 | 35 | 4 | 3 | draft: 160 |
 | A2 | 25 (25) | 200 / 200 (200) | 655 (1000) | 3430 | 1983 | 585 | 138 | 161 | 313 | 214 | 36 | 30 | 4 | 3 | draft: 200 |
-| B1 | 30 (30) | 0 / 300 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | — |
+| B1 | 30 (30) | 300 / 300 (300) | 650 (1500) | 3851 | 2014 | 674 | 256 | 154 | 380 | 210 | 163 | 32 | 4 | 3 | draft: 300 |
 | B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | — |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | — |
 
-Translation completeness: 18223 of 18223 multilingual text fields have all instruction languages (100%).
+Translation completeness: 25173 of 25173 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -137,6 +135,36 @@ Translation completeness: 18223 of 18223 multilingual text fields have all instr
 | de-a2-c23 | feelings-needs | 8 / 8 | 133 |
 | de-a2-c24 | trips-nature | 8 / 8 | 135 |
 | de-a2-c25 | life-here | 8 / 8 | 132 |
+| de-b1-c01 | biographies | 10 / 10 | 154 |
+| de-b1-c02 | storytelling | 10 / 10 | 130 |
+| de-b1-c03 | relationships | 10 / 10 | 141 |
+| de-b1-c04 | apartment-search | 10 / 10 | 130 |
+| de-b1-c05 | renting-neighbours | 10 / 10 | 136 |
+| de-b1-c06 | government-offices | 10 / 10 | 145 |
+| de-b1-c07 | banking | 10 / 10 | 138 |
+| de-b1-c08 | insurance | 10 / 10 | 134 |
+| de-b1-c09 | job-application | 10 / 10 | 134 |
+| de-b1-c10 | job-interview | 10 / 10 | 131 |
+| de-b1-c11 | professional-communication | 10 / 10 | 125 |
+| de-b1-c12 | workplace-problems | 10 / 10 | 119 |
+| de-b1-c13 | healthcare-system | 10 / 10 | 137 |
+| de-b1-c14 | healthy-living | 10 / 10 | 125 |
+| de-b1-c15 | technology | 10 / 10 | 133 |
+| de-b1-c16 | social-media | 10 / 10 | 135 |
+| de-b1-c17 | news | 10 / 10 | 128 |
+| de-b1-c18 | environment | 10 / 10 | 147 |
+| de-b1-c19 | advice | 10 / 10 | 119 |
+| de-b1-c20 | complaints | 10 / 10 | 116 |
+| de-b1-c21 | explaining-problems | 10 / 10 | 104 |
+| de-b1-c22 | emails-letters | 10 / 10 | 115 |
+| de-b1-c23 | cultural-differences | 10 / 10 | 108 |
+| de-b1-c24 | pros-cons | 10 / 10 | 130 |
+| de-b1-c25 | opinions-discussions | 10 / 10 | 128 |
+| de-b1-c26 | travel-problems | 10 / 10 | 134 |
+| de-b1-c27 | further-education | 10 / 10 | 117 |
+| de-b1-c28 | volunteering | 10 / 10 | 121 |
+| de-b1-c29 | media-entertainment | 10 / 10 | 112 |
+| de-b1-c30 | life-in-germany | 10 / 10 | 125 |
 
 </details>
 
@@ -144,25 +172,52 @@ Translation completeness: 18223 of 18223 multilingual text fields have all instr
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| A1 | 0 (20) | 0 / 0 (160) | 0 (800) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 4 | 0 | — |
-| A2 | 0 (25) | 0 / 0 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 2 | 0 | — |
+| A1 | 20 (20) | 160 / 160 (160) | 802 (800) | 3070 | 1936 | 393 | 63 | 181 | 305 | 130 | 62 | 35 | 4 | 0 | draft: 160 |
+| A2 | 25 (25) | 0 / 200 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 2 | 0 | — |
 | B1 | 10 (30) | 0 / 100 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| B2 | 0 (35) | 0 / 0 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | — |
-| C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | — |
+| C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 936 of 936 multilingual text fields have all instruction languages (100%).
+Translation completeness: 11124 of 11124 multilingual text fields have all instruction languages (100%).
+
+<details><summary>Per chapter</summary>
+
+| Chapter | Topic | Lessons authored / planned | Exercises |
+|---|---|---:|---:|
+| tr-a1-c01 | alphabet | 8 / 8 | 153 |
+| tr-a1-c02 | greetings | 8 / 8 | 153 |
+| tr-a1-c03 | introductions | 8 / 8 | 149 |
+| tr-a1-c04 | countries | 8 / 8 | 147 |
+| tr-a1-c05 | numbers | 8 / 8 | 153 |
+| tr-a1-c06 | objects | 8 / 8 | 151 |
+| tr-a1-c07 | family | 8 / 8 | 148 |
+| tr-a1-c08 | people | 8 / 8 | 159 |
+| tr-a1-c09 | places | 8 / 8 | 161 |
+| tr-a1-c10 | actions | 8 / 8 | 160 |
+| tr-a1-c11 | food | 8 / 8 | 160 |
+| tr-a1-c12 | shopping | 8 / 8 | 159 |
+| tr-a1-c13 | calendar | 8 / 8 | 158 |
+| tr-a1-c14 | time | 8 / 8 | 153 |
+| tr-a1-c15 | routine | 8 / 8 | 142 |
+| tr-a1-c16 | home | 8 / 8 | 154 |
+| tr-a1-c17 | transport | 8 / 8 | 155 |
+| tr-a1-c18 | weather | 8 / 8 | 156 |
+| tr-a1-c19 | work | 8 / 8 | 144 |
+| tr-a1-c20 | health | 8 / 8 | 155 |
+
+</details>
 
 ## Bosnian (Bosanski) (target `bs`, instruction languages: en, de, tr)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| A1 | 20 (20) | 16 / 160 (160) | 82 (800) | 305 | 197 | 38 | 6 | 10 | 31 | 9 | 14 | 6 | 0 | 0 | draft: 16 |
+| A1 | 20 (20) | 160 / 160 (160) | 818 (800) | 3054 | 1980 | 425 | 79 | 110 | 294 | 97 | 69 | 38 | 0 | 0 | draft: 160 |
 | A2 | 25 (25) | 0 / 200 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | B1 | 30 (30) | 0 / 300 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 4590 of 4590 multilingual text fields have all instruction languages (100%).
+Translation completeness: 11539 of 11539 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -170,5 +225,23 @@ Translation completeness: 4590 of 4590 multilingual text fields have all instruc
 |---|---|---:|---:|
 | bs-a1-c01 | greetings | 8 / 8 | 155 |
 | bs-a1-c02 | introductions | 8 / 8 | 150 |
+| bs-a1-c03 | countries-languages | 8 / 8 | 153 |
+| bs-a1-c04 | objects | 8 / 8 | 145 |
+| bs-a1-c05 | numbers | 8 / 8 | 154 |
+| bs-a1-c06 | work | 8 / 8 | 163 |
+| bs-a1-c07 | family | 8 / 8 | 149 |
+| bs-a1-c08 | describing-people | 8 / 8 | 163 |
+| bs-a1-c09 | food | 8 / 8 | 161 |
+| bs-a1-c10 | shopping | 8 / 8 | 155 |
+| bs-a1-c11 | calendar | 8 / 8 | 160 |
+| bs-a1-c12 | time | 8 / 8 | 147 |
+| bs-a1-c13 | daily-routine | 8 / 8 | 148 |
+| bs-a1-c14 | home | 8 / 8 | 149 |
+| bs-a1-c15 | town | 8 / 8 | 150 |
+| bs-a1-c16 | transport | 8 / 8 | 146 |
+| bs-a1-c17 | weather | 8 / 8 | 154 |
+| bs-a1-c18 | health | 8 / 8 | 148 |
+| bs-a1-c19 | past | 8 / 8 | 150 |
+| bs-a1-c20 | future | 8 / 8 | 154 |
 
 </details>

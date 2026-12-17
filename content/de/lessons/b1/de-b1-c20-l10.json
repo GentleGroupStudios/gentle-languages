@@ -1,0 +1,133 @@
+{
+  "id": "de-b1-c20-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: complaints and Konjunktiv II.",
+    "tr": "Tekrar: şikâyetler ve Konjunktiv II.",
+    "bs": "Ponavljanje: žalbe i konjunktiv II."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-beschwerde",
+    "de-v-reklamation",
+    "de-v-reklamieren",
+    "de-v-umtauschen",
+    "de-v-erstattung",
+    "de-v-mangel",
+    "de-v-quittung",
+    "de-v-widerrufsrecht",
+    "de-v-gewaehrleistung",
+    "de-v-verbraucherzentrale",
+    "de-v-bereuen",
+    "de-v-pauschalreise"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Wenn ich die Quittung nicht verloren ___, ___ ich die Jacke umtauschen können. Ich ___ besser aufpassen sollen!",
+      "blanks": [
+        {
+          "answers": [
+            "hätte"
+          ],
+          "options": [
+            "hätte",
+            "wäre",
+            "würde"
+          ]
+        },
+        {
+          "answers": [
+            "hätte"
+          ],
+          "options": [
+            "hätte",
+            "wäre",
+            "würde"
+          ]
+        },
+        {
+          "answers": [
+            "hätte"
+          ],
+          "options": [
+            "hätte",
+            "wäre",
+            "habe"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Irrealer Satz: Wir sind nicht pünktlich losgefahren. Wir haben den Flug verpasst.",
+      "answers": [
+        "Wenn wir pünktlich losgefahren wären, hätten wir den Flug nicht verpasst.",
+        "Wären wir pünktlich losgefahren, hätten wir den Flug nicht verpasst."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Wenn ich das gewusst hätte, wäre ich nicht gekommen.",
+        "Wenn ich das gewusst wäre, hätte ich nicht gekommen.",
+        "Wenn ich das wissen hätte, wäre ich nicht kommen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Find and correct the 4 mistakes.",
+        "tr": "4 hatayı bulun ve düzeltin.",
+        "bs": "Pronađite i ispravite 4 greške."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar"
+      ],
+      "modelAnswer": "Sehr geehrte Damen und Herren, das Paket hätte am Montag kommen sollen. Wenn Sie mich informiert hätten, wäre ich nicht zu Hause geblieben. Ich hätte gern mein Geld zurück.",
+      "sourceText": "Sehr geehrte Damen und Herren, das Paket wäre am Montag kommen sollen. Wenn Sie mich informiert wären, hätte ich nicht zu Hause geblieben. Ich würde gern mein Geld zurück.",
+      "checklist": [
+        {
+          "en": "hätte … sollen",
+          "tr": "hätte … sollen",
+          "bs": "hätte … sollen"
+        },
+        {
+          "en": "hätten, not wären",
+          "tr": "wären değil hätten",
+          "bs": "hätten, ne wären"
+        },
+        {
+          "en": "wäre … geblieben",
+          "tr": "wäre … geblieben",
+          "bs": "wäre … geblieben"
+        },
+        {
+          "en": "hätte gern",
+          "tr": "hätte gern",
+          "bs": "hätte gern"
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Worüber haben Sie sich zuletzt beschwert? Was ist passiert?",
+      "modelAnswer": "Ich habe mich letzten Monat beim Internetanbieter beschwert, weil das Internet eine Woche nicht funktioniert hat. Ich hätte erwartet, dass sie schneller reagieren."
+    }
+  ]
+}

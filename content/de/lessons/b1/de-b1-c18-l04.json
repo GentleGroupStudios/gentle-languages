@@ -1,0 +1,183 @@
+{
+  "id": "de-b1-c18-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Predictions and promises: In 30 Jahren wird es wärmer sein.",
+    "tr": "Öngörüler ve sözler: In 30 Jahren wird es wärmer sein.",
+    "bs": "Prognoze i obećanja: In 30 Jahren wird es wärmer sein."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-prognose",
+      "t": "Prognose",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Prognosen",
+      "translations": {
+        "en": [
+          "forecast"
+        ],
+        "tr": [
+          "öngörü, tahmin"
+        ],
+        "bs": [
+          "prognoza"
+        ]
+      }
+    },
+    {
+      "id": "de-v-klimaneutral",
+      "t": "klimaneutral",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "climate-neutral"
+        ],
+        "tr": [
+          "iklim nötr"
+        ],
+        "bs": [
+          "klimatski neutralan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-steigen",
+    "de-v-klimawandel",
+    "de-v-duerre"
+  ],
+  "sentences": [
+    {
+      "t": "Experten sagen, dass der Meeresspiegel weiter steigen wird.",
+      "translations": {
+        "en": [
+          "Experts say that sea level will continue to rise."
+        ],
+        "tr": [
+          "Uzmanlar deniz seviyesinin yükselmeye devam edeceğini söylüyor."
+        ],
+        "bs": [
+          "Stručnjaci kažu da će nivo mora i dalje rasti."
+        ]
+      },
+      "focus": "steigen wird"
+    },
+    {
+      "t": "Ich verspreche dir, ich werde weniger Fleisch essen.",
+      "translations": {
+        "en": [
+          "I promise you, I will eat less meat."
+        ],
+        "tr": [
+          "Sana söz veriyorum, daha az et yiyeceğim."
+        ],
+        "bs": [
+          "Obećavam ti, jest ću manje mesa."
+        ]
+      },
+      "focus": "werde"
+    },
+    {
+      "t": "Die Sommer werden immer heißer werden.",
+      "translations": {
+        "en": [
+          "Summers will get hotter and hotter."
+        ],
+        "tr": [
+          "Yazlar giderek daha sıcak olacak."
+        ],
+        "bs": [
+          "Ljeta će biti sve toplija."
+        ]
+      },
+      "focus": "werden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-futur-i",
+    "summary": {
+      "en": "Futur I is used for predictions (Experten sagen, dass es in 30 Jahren wärmer sein wird), plans and promises (Ich werde ab morgen mit dem Rad fahren – versprochen!), and serious announcements. For normal plans with a time expression, German prefers the present: Morgen fahre ich mit dem Rad. In a subordinate clause, wird goes to the end: …, dass es wärmer sein wird.",
+      "tr": "Futur I öngörüler (… dass es in 30 Jahren wärmer sein wird), planlar ve sözler (Ich werde ab morgen mit dem Rad fahren – söz!) için kullanılır. Zaman ifadesi olan normal planlarda Almanca şimdiki zamanı tercih eder: Morgen fahre ich mit dem Rad. Yan cümlede wird sona gider.",
+      "bs": "Futur I se koristi za prognoze (… dass es in 30 Jahren wärmer sein wird), planove i obećanja (Ich werde ab morgen mit dem Rad fahren – obećavam!). Za obične planove s vremenskom odrednicom njemački radije koristi prezent: Morgen fahre ich mit dem Rad. U zavisnoj rečenici wird ide na kraj."
+    },
+    "examples": [
+      {
+        "t": "Bis 2045 wird Deutschland klimaneutral sein – das ist zumindest das Ziel.",
+        "translations": {
+          "en": "Germany will be climate neutral by 2045 – that's the goal at least.",
+          "tr": "Almanya 2045'e kadar iklim nötr olacak – en azından hedef bu.",
+          "bs": "Njemačka će do 2045. biti klimatski neutralna – barem je to cilj."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Vermutung (jetzt)",
+          "items": [
+            "Er wird wohl schlafen.",
+            "Das wird der Postbote sein."
+          ]
+        },
+        {
+          "label": "Prognose / Versprechen (Zukunft)",
+          "items": [
+            "In 50 Jahren wird es keine Gletscher mehr geben.",
+            "Ich werde dich nie vergessen."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Futur I im Nebensatz: Man glaubt: Die Preise steigen. → Man glaubt, dass …",
+      "answers": [
+        "Man glaubt, dass die Preise steigen werden."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "In 30 years it will be warmer in Vienna.",
+        "tr": "30 yıl sonra Viyana'da hava daha sıcak olacak.",
+        "bs": "Za 30 godina u Beču će biti toplije."
+      },
+      "items": [
+        "In",
+        "30",
+        "Jahren",
+        "wird",
+        "es",
+        "in",
+        "Wien",
+        "wärmer",
+        "sein"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Wir ___ ab nächstem Jahr nur noch Ökostrom nutzen. ___ du mitmachen?",
+      "blanks": [
+        {
+          "answers": [
+            "werden"
+          ]
+        },
+        {
+          "answers": [
+            "Wirst"
+          ]
+        }
+      ]
+    }
+  ]
+}

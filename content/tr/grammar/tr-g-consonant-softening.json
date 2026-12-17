@@ -1,0 +1,183 @@
+{
+  "id": "tr-g-consonant-softening",
+  "targetLanguage": "tr",
+  "level": "A1",
+  "category": "phonology",
+  "title": {
+    "en": "Softening: kitap → kitabı",
+    "de": "Erweichung: kitap → kitabı",
+    "bs": "Omekšavanje: kitap → kitabı",
+    "tr": "Ünsüz yumuşaması"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## p ç t k → b c d ğ before a vowel\n\n| ending | + vowel | example |\n|---|---|---|\n| p → **b** | kitap → kita**b**ı | dolap → dola**b**ım |\n| ç → **c** | ağaç → ağa**c**ı | ilaç → ila**c**ı |\n| t → **d** | yoğurt → yoğur**d**u | kanat → kana**d**ı |\n| k → **ğ** | ekmek → ekme**ğ**i | çocuk → çocu**ğ**um |\n| nk → **ng** | renk → ren**g**i | |\n\nIt happens when a **vowel-initial suffix** is added: accusative -(y)I, possessive -Im/-I, dative -(y)A, -Iyor etc. Consonant-initial suffixes don't trigger it: kitap**ta**, kitap**lar**.\n\n### Who softens?\n- Most words of **two or more syllables**: kitap, ekmek, çocuk, ağaç.\n- Most **one-syllable** words don't: süt → süt**ü**, top → top**u**, at → at**ı**, saç → saç**ı**. Exceptions exist: renk → rengi, kap → kabı.\n- Some longer words don't either (often loanwords): saat → saat**i**, bisiklet → bisiklet**i**, millet → millet**i**.\n- **Names** keep their spelling: *Mehmet'i, Burak'ı* (pronunciation may soften).\n\n### Verbs\nSome verb stems in -t soften too: git → **gid**iyorum, et → **ed**iyorum.\n\nThe dictionary always shows the softened form: *kitap (-bı)*.",
+    "de": "## p ç t k → b c d ğ vor Vokal\n\n| Ende | + Vokal | Beispiel |\n|---|---|---|\n| p → **b** | kitap → kita**b**ı | |\n| ç → **c** | ağaç → ağa**c**ı | |\n| t → **d** | yoğurt → yoğur**d**u | |\n| k → **ğ** | ekmek → ekme**ğ**i | |\n| nk → **ng** | renk → ren**g**i | |\n\nNur vor **vokalisch anlautenden Endungen** (Akkusativ, Possessiv, Dativ, -Iyor). Nicht vor Konsonant: kitap**ta**, kitap**lar**.\n\n### Wer erweicht?\n- Meist **mehrsilbige** Wörter.\n- **Einsilbige** meist nicht: sütü, topu, saçı (Ausnahmen: rengi).\n- Manche Lehnwörter nicht: saati, bisikleti.\n- **Namen** behalten die Schreibung: *Mehmet'i*.\n\n### Verben\ngit → **gid**iyorum, et → **ed**iyorum.\n\nIm Wörterbuch steht die erweichte Form dabei: *kitap (-bı)*.",
+    "bs": "## p ç t k → b c d ğ ispred vokala\n\n| kraj | + vokal | primjer |\n|---|---|---|\n| p → **b** | kitap → kita**b**ı | |\n| ç → **c** | ağaç → ağa**c**ı | |\n| t → **d** | yoğurt → yoğur**d**u | |\n| k → **ğ** | ekmek → ekme**ğ**i | |\n| nk → **ng** | renk → ren**g**i | |\n\nSamo ispred **nastavaka koji počinju vokalom** (akuzativ, posvojni, dativ, -Iyor). Ne ispred suglasnika: kitap**ta**, kitap**lar**.\n\n### Ko omekšava?\n- Uglavnom **višesložne** riječi.\n- **Jednosložne** uglavnom ne: sütü, topu, saçı (izuzeci: rengi).\n- Neke posuđenice ne: saati, bisikleti.\n- **Imena** zadržavaju pisanje: *Mehmet'i*.\n\n### Glagoli\ngit → **gid**iyorum, et → **ed**iyorum.\n\nU rječniku stoji omekšani oblik: *kitap (-bı)*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Before a vowel",
+        "de": "Vor Vokal",
+        "bs": "Ispred vokala"
+      },
+      "body": {
+        "en": "p→b, ç→c, t→d, k→ğ in longer words.",
+        "de": "In mehrsilbigen Wörtern.",
+        "bs": "U višesložnim riječima."
+      },
+      "examples": [
+        {
+          "t": "kitabım, ağacı, yoğurdu, çocuğu",
+          "translations": {
+            "en": "my book, its tree, his yoghurt, her child",
+            "de": "mein Buch, sein Baum, sein Joghurt, ihr Kind",
+            "bs": "moja knjiga, njegovo drvo, njegov jogurt, njeno dijete"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No softening",
+        "de": "Keine Erweichung",
+        "bs": "Bez omekšavanja"
+      },
+      "body": {
+        "en": "One syllable, some loanwords, names, before consonants.",
+        "de": "Einsilbig, Lehnwörter, Namen, vor Konsonant.",
+        "bs": "Jednosložne, neke posuđenice, imena, ispred suglasnika."
+      },
+      "examples": [
+        {
+          "t": "sütü, saati, Mehmet'i, kitapta",
+          "translations": {
+            "en": "the milk, the hour, Mehmet, in the book",
+            "de": "die Milch, die Stunde, Mehmet, im Buch",
+            "bs": "mlijeko, sat, Mehmeta, u knjizi"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "kitapı",
+      "right": "kitabı",
+      "explanation": {
+        "en": "p → b before a vowel.",
+        "de": "p → b vor Vokal.",
+        "bs": "p → b ispred vokala."
+      }
+    },
+    {
+      "wrong": "kitablar",
+      "right": "kitaplar",
+      "explanation": {
+        "en": "No softening before a consonant.",
+        "de": "Keine Erweichung vor Konsonant.",
+        "bs": "Nema omekšavanja ispred suglasnika."
+      }
+    },
+    {
+      "wrong": "südü",
+      "right": "sütü",
+      "explanation": {
+        "en": "One syllable → no softening.",
+        "de": "Einsilbig → keine Erweichung.",
+        "bs": "Jednosložno → bez omekšavanja."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "çocuk + um → ___ · ağaç + ı → ___ · kitap + ta → ___",
+      "blanks": [
+        {
+          "answers": [
+            "çocuğum"
+          ],
+          "options": [
+            "çocuğum",
+            "çocukum",
+            "çocugum"
+          ]
+        },
+        {
+          "answers": [
+            "ağacı"
+          ],
+          "options": [
+            "ağacı",
+            "ağaçı",
+            "ağağı"
+          ]
+        },
+        {
+          "answers": [
+            "kitapta"
+          ],
+          "options": [
+            "kitapta",
+            "kitabta",
+            "kitabda"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "softens",
+            "de": "erweicht",
+            "bs": "omekšava"
+          },
+          "items": [
+            "ekmek",
+            "kitap",
+            "ağaç"
+          ]
+        },
+        {
+          "label": {
+            "en": "does not",
+            "de": "erweicht nicht",
+            "bs": "ne omekšava"
+          },
+          "items": [
+            "süt",
+            "saat",
+            "saç"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Rengi mavi.",
+        "Renki mavi.",
+        "Renği mavi."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "tr-g-accusative-case",
+    "tr-g-possessive-suffixes",
+    "tr-g-consonant-assimilation",
+    "tr-g-dative-case"
+  ]
+}

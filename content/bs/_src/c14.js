@@ -26,7 +26,7 @@ module.exports = {
     ],
     x: [
       M('word_matching', [['kuhinja', 'kitchen // Küche // mutfak'], ['kupatilo', 'bathroom // Bad // banyo'], ['spavaća soba', 'bedroom // Schlafzimmer // yatak odası'], ['dnevna soba', 'living room // Wohnzimmer // oturma odası'], ['hodnik', 'hallway // Flur // koridor']]),
-      C('vocabulary_in_context', 'Kuham u ___. // (I cook in the …) // (Ich koche in der …)', ['kuhinji', 'kupatilu', 'hodniku'], 0),
+      C('vocabulary_in_context', 'Kuham u ___. (I cook in the …) // Kuham u ___. (Ich koche in der …) // Kuham u ___. (… pişiriyorum (nerede?))', ['kuhinji', 'kupatilu', 'hodniku'], 0),
       I('vocabulary_recall', 'Bosnian for “flat / apartment”: // Bosnisch für „Wohnung“: // “Daire” Boşnakçada:', 'stan'),
       C('identify_spoken_word', 'Which word do you hear? // Welches Wort hörst du? // Hangi kelimeyi duyuyorsunuz?', ['kupatilo', 'kuhinja', 'balkon'], 0, { a: 'kupatilo' }),
     ],

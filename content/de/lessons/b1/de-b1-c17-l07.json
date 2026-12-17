@@ -1,0 +1,268 @@
+{
+  "id": "de-b1-c17-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Events and disasters.",
+    "tr": "Olaylar ve felaketler.",
+    "bs": "Događaji i nesreće."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-erdbeben",
+      "t": "Erdbeben",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Erdbeben",
+      "translations": {
+        "en": [
+          "earthquake"
+        ],
+        "tr": [
+          "deprem"
+        ],
+        "bs": [
+          "zemljotres"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ueberschwemmung",
+      "t": "Überschwemmung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Überschwemmungen",
+      "translations": {
+        "en": [
+          "flood"
+        ],
+        "tr": [
+          "sel, su baskını"
+        ],
+        "bs": [
+          "poplava"
+        ]
+      }
+    },
+    {
+      "id": "de-v-brand",
+      "t": "Brand",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Brände",
+      "translations": {
+        "en": [
+          "fire"
+        ],
+        "tr": [
+          "yangın"
+        ],
+        "bs": [
+          "požar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-opfer",
+      "t": "Opfer",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Opfer",
+      "translations": {
+        "en": [
+          "victim"
+        ],
+        "tr": [
+          "kurban, mağdur"
+        ],
+        "bs": [
+          "žrtva"
+        ]
+      }
+    },
+    {
+      "id": "de-v-feuerwehr",
+      "t": "Feuerwehr",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Feuerwehren",
+      "translations": {
+        "en": [
+          "fire brigade"
+        ],
+        "tr": [
+          "itfaiye"
+        ],
+        "bs": [
+          "vatrogasci"
+        ]
+      }
+    },
+    {
+      "id": "de-v-retten",
+      "t": "retten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "rettet",
+        "praeteritum": "rettete",
+        "perfect": "hat gerettet"
+      },
+      "translations": {
+        "en": [
+          "to rescue",
+          "to save"
+        ],
+        "tr": [
+          "kurtarmak"
+        ],
+        "bs": [
+          "spasiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verletzt",
+      "t": "verletzt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "injured"
+        ],
+        "tr": [
+          "yaralı"
+        ],
+        "bs": [
+          "povrijeđen"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hilfsorganisation",
+      "t": "Hilfsorganisation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Hilfsorganisationen",
+      "translations": {
+        "en": [
+          "aid organization"
+        ],
+        "tr": [
+          "yardım kuruluşu"
+        ],
+        "bs": [
+          "humanitarna organizacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-krankenwagen"
+  ],
+  "sentences": [
+    {
+      "t": "Bei der Überschwemmung wurden viele Keller zerstört.",
+      "translations": {
+        "en": [
+          "Many cellars were destroyed in the flood."
+        ],
+        "tr": [
+          "Selde birçok bodrum katı zarar gördü."
+        ],
+        "bs": [
+          "U poplavi su uništeni mnogi podrumi."
+        ]
+      },
+      "focus": "Überschwemmung"
+    },
+    {
+      "t": "Die Feuerwehr hat alle Bewohner gerettet.",
+      "translations": {
+        "en": [
+          "The fire brigade rescued all residents."
+        ],
+        "tr": [
+          "İtfaiye tüm sakinleri kurtardı."
+        ],
+        "bs": [
+          "Vatrogasci su spasili sve stanare."
+        ]
+      },
+      "focus": "gerettet"
+    },
+    {
+      "t": "Nach dem Erdbeben haben viele Menschen Geld an Hilfsorganisationen gespendet.",
+      "translations": {
+        "en": [
+          "After the earthquake many people donated money to aid organizations."
+        ],
+        "tr": [
+          "Depremden sonra birçok kişi yardım kuruluşlarına para bağışladı."
+        ],
+        "bs": [
+          "Nakon zemljotresa mnogi ljudi su donirali novac humanitarnim organizacijama."
+        ]
+      },
+      "focus": "Erdbeben"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "das Erdbeben",
+          "right": {
+            "en": "earthquake",
+            "tr": "deprem",
+            "bs": "zemljotres"
+          }
+        },
+        {
+          "left": "die Überschwemmung",
+          "right": {
+            "en": "flood",
+            "tr": "sel",
+            "bs": "poplava"
+          }
+        },
+        {
+          "left": "der Brand",
+          "right": {
+            "en": "fire",
+            "tr": "yangın",
+            "bs": "požar"
+          }
+        },
+        {
+          "left": "retten",
+          "right": {
+            "en": "to rescue",
+            "tr": "kurtarmak",
+            "bs": "spasiti"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Nach dem starken Regen stand das ganze Dorf unter Wasser. Es gab eine ___.",
+      "options": [
+        "Überschwemmung",
+        "Erdbeben",
+        "Brand"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv Präteritum: Die Feuerwehr rettete zwei Kinder.",
+      "answers": [
+        "Zwei Kinder wurden von der Feuerwehr gerettet.",
+        "Zwei Kinder wurden gerettet."
+      ]
+    }
+  ]
+}

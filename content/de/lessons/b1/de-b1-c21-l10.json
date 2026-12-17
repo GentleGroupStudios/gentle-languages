@@ -1,0 +1,137 @@
+{
+  "id": "de-b1-c21-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: explaining problems, temporal clauses and Plusquamperfekt.",
+    "tr": "Tekrar: sorunları açıklamak, zaman cümleleri ve Plusquamperfekt.",
+    "bs": "Ponavljanje: objašnjavanje problema, vremenske rečenice i pluskvamperfekt."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-panne",
+    "de-v-defekt",
+    "de-v-fehlermeldung",
+    "de-v-stoerung",
+    "de-v-abstuerzen",
+    "de-v-beheben",
+    "de-v-schadensmeldung",
+    "de-v-missverstaendnis",
+    "de-v-nachfragen",
+    "de-v-klaeren"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-plusquamperfekt",
+    "summary": {
+      "en": "Plusquamperfekt (hatte/war + participle) shows that something happened before another past event – typically with nachdem: Nachdem der Akku leer gewesen war, ging das Handy aus.",
+      "tr": "Plusquamperfekt (hatte/war + ortaç) bir şeyin geçmişteki başka bir olaydan önce olduğunu gösterir – tipik olarak nachdem ile.",
+      "bs": "Pluskvamperfekt (hatte/war + particip) pokazuje da se nešto desilo prije drugog prošlog događaja – tipično s nachdem."
+    },
+    "examples": [
+      {
+        "t": "Als ich ankam, war der Techniker schon gegangen.",
+        "translations": {
+          "en": "When I arrived, the technician had already left.",
+          "tr": "Vardığımda teknisyen çoktan gitmişti.",
+          "bs": "Kad sam stigao, tehničar je već bio otišao."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Nachdem der Strom ___ (ausfallen), funktionierte der Kühlschrank nicht mehr. ___ der Elektriker kam, war das Eis geschmolzen. ___ ich auf ihn wartete, räumte ich den Kühlschrank aus.",
+      "blanks": [
+        {
+          "answers": [
+            "ausgefallen war"
+          ]
+        },
+        {
+          "answers": [
+            "Bis"
+          ],
+          "options": [
+            "Bis",
+            "Seit",
+            "Nachdem"
+          ]
+        },
+        {
+          "answers": [
+            "Während"
+          ],
+          "options": [
+            "Während",
+            "Seit",
+            "Bevor"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit nachdem: Ich habe den Router neu gestartet. Das Internet ging wieder.",
+      "answers": [
+        "Nachdem ich den Router neu gestartet hatte, ging das Internet wieder."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Sobald ich Zeit habe, rufe ich Sie an.",
+        "Sobald ich habe Zeit, rufe ich Sie an.",
+        "Sobald ich Zeit habe, ich rufe Sie an."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "vorher",
+          "items": [
+            "bevor"
+          ]
+        },
+        {
+          "label": "gleichzeitig",
+          "items": [
+            "während"
+          ]
+        },
+        {
+          "label": "nachher",
+          "items": [
+            "nachdem",
+            "sobald"
+          ]
+        },
+        {
+          "label": "Zeitraum",
+          "items": [
+            "seit",
+            "bis"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Erzählen Sie von einer Panne, die Sie erlebt haben. Was ist passiert, nachdem …?",
+      "modelAnswer": "Letzten Winter ist mein Auto auf der Autobahn stehen geblieben. Nachdem ich den Pannendienst angerufen hatte, musste ich eine Stunde warten. Bis er kam, war mir furchtbar kalt."
+    }
+  ]
+}

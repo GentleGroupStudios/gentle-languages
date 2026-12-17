@@ -1,0 +1,309 @@
+{
+  "id": "de-b1-c11-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Office communication: requests, reminders and confirmations.",
+    "tr": "Ofis iletişimi: ricalar, hatırlatmalar ve onaylar.",
+    "bs": "Kancelarijska komunikacija: zahtjevi, podsjetnici i potvrde."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-rueckmeldung",
+      "t": "Rückmeldung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Rückmeldungen",
+      "translations": {
+        "en": [
+          "feedback",
+          "reply"
+        ],
+        "tr": [
+          "geri bildirim"
+        ],
+        "bs": [
+          "povratna informacija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anhang",
+      "t": "Anhang",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Anhänge",
+      "translations": {
+        "en": [
+          "attachment"
+        ],
+        "tr": [
+          "ek (dosya)"
+        ],
+        "bs": [
+          "prilog"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rueckruf",
+      "t": "Rückruf",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Rückrufe",
+      "translations": {
+        "en": [
+          "call back"
+        ],
+        "tr": [
+          "geri arama"
+        ],
+        "bs": [
+          "povratni poziv"
+        ]
+      }
+    },
+    {
+      "id": "de-v-weiterleiten",
+      "t": "weiterleiten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "leitet weiter",
+        "praeteritum": "leitete weiter",
+        "perfect": "hat weitergeleitet"
+      },
+      "translations": {
+        "en": [
+          "to forward"
+        ],
+        "tr": [
+          "iletmek"
+        ],
+        "bs": [
+          "proslijediti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bestaetigen",
+      "t": "bestätigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "bestätigt",
+        "praeteritum": "bestätigte",
+        "perfect": "hat bestätigt"
+      },
+      "translations": {
+        "en": [
+          "to confirm"
+        ],
+        "tr": [
+          "onaylamak"
+        ],
+        "bs": [
+          "potvrditi"
+        ]
+      }
+    },
+    {
+      "id": "de-v-erinnern-an",
+      "t": "erinnern an",
+      "pos": "verb",
+      "forms": {
+        "3sg": "erinnert an",
+        "praeteritum": "erinnerte an",
+        "perfect": "hat erinnert an"
+      },
+      "translations": {
+        "en": [
+          "to remind of"
+        ],
+        "tr": [
+          "hatırlatmak"
+        ],
+        "bs": [
+          "podsjetiti na"
+        ]
+      }
+    },
+    {
+      "id": "de-v-frist",
+      "t": "Frist",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Fristen",
+      "translations": {
+        "en": [
+          "deadline"
+        ],
+        "tr": [
+          "son tarih"
+        ],
+        "bs": [
+          "rok"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-besprechung",
+    "de-v-erinnerung",
+    "de-v-ausrichten",
+    "de-v-dringend",
+    "de-v-termin",
+    "de-v-kollege",
+    "de-v-kollegin"
+  ],
+  "sentences": [
+    {
+      "t": "Könnten Sie mir die Datei bitte weiterleiten?",
+      "translations": {
+        "en": [
+          "Could you please forward me the file?"
+        ],
+        "tr": [
+          "Dosyayı bana iletebilir misiniz?"
+        ],
+        "bs": [
+          "Možete li mi, molim vas, proslijediti datoteku?"
+        ]
+      },
+      "focus": "weiterleiten"
+    },
+    {
+      "t": "Ich wollte Sie kurz an die Frist am Freitag erinnern.",
+      "translations": {
+        "en": [
+          "I just wanted to remind you of the deadline on Friday."
+        ],
+        "tr": [
+          "Size cuma günkü son tarihi kısaca hatırlatmak istedim."
+        ],
+        "bs": [
+          "Htio sam vas samo podsjetiti na rok u petak."
+        ]
+      },
+      "focus": "erinnern"
+    },
+    {
+      "t": "Können Sie ihr ausrichten, dass ich angerufen habe?",
+      "translations": {
+        "en": [
+          "Can you tell her that I called?"
+        ],
+        "tr": [
+          "Ona aradığımı iletebilir misiniz?"
+        ],
+        "bs": [
+          "Možete li joj prenijeti da sam zvao?"
+        ]
+      },
+      "focus": "ausrichten"
+    },
+    {
+      "t": "Ich bestätige hiermit den Termin am Dienstag.",
+      "translations": {
+        "en": [
+          "I hereby confirm the appointment on Tuesday."
+        ],
+        "tr": [
+          "Salı günkü randevuyu bu vesileyle onaylıyorum."
+        ],
+        "bs": [
+          "Ovim potvrđujem termin u utorak."
+        ]
+      },
+      "focus": "bestätige"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Rückmeldung",
+          "right": {
+            "en": "feedback",
+            "tr": "geri bildirim",
+            "bs": "povratna informacija"
+          }
+        },
+        {
+          "left": "der Anhang",
+          "right": {
+            "en": "attachment",
+            "tr": "ek",
+            "bs": "prilog"
+          }
+        },
+        {
+          "left": "die Frist",
+          "right": {
+            "en": "deadline",
+            "tr": "son tarih",
+            "bs": "rok"
+          }
+        },
+        {
+          "left": "der Rückruf",
+          "right": {
+            "en": "call back",
+            "tr": "geri arama",
+            "bs": "povratni poziv"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Die Datei ist im ___ der E-Mail.",
+      "options": [
+        "Anhang",
+        "Rückruf",
+        "Frist"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "bitten",
+          "items": [
+            "Könnten Sie …?",
+            "Wären Sie so nett …?",
+            "Ich hätte eine Bitte."
+          ]
+        },
+        {
+          "label": "bestätigen",
+          "items": [
+            "Geht in Ordnung.",
+            "Ich bestätige den Termin.",
+            "Alles klar, mache ich."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Das ist ___! Wir brauchen die Zahlen noch heute.",
+      "blanks": [
+        {
+          "answers": [
+            "dringend"
+          ],
+          "options": [
+            "dringend",
+            "pünktlich",
+            "freiwillig"
+          ]
+        }
+      ]
+    }
+  ]
+}

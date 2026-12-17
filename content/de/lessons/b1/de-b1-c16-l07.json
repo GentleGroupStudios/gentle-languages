@@ -1,0 +1,272 @@
+{
+  "id": "de-b1-c16-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Privacy and data protection.",
+    "tr": "Gizlilik ve veri koruma.",
+    "bs": "Privatnost i zaštita podataka."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-datenschutz",
+      "t": "Datenschutz",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "data protection"
+        ],
+        "tr": [
+          "veri koruma"
+        ],
+        "bs": [
+          "zaštita podataka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-privatsphaere",
+      "t": "Privatsphäre",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "privacy"
+        ],
+        "tr": [
+          "özel hayat, mahremiyet"
+        ],
+        "bs": [
+          "privatnost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-einstellung",
+      "t": "Einstellung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Einstellungen",
+      "translations": {
+        "en": [
+          "setting",
+          "attitude"
+        ],
+        "tr": [
+          "ayar",
+          "tutum"
+        ],
+        "bs": [
+          "postavka",
+          "stav"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zustimmen",
+      "t": "zustimmen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "stimmt zu",
+        "praeteritum": "stimmte zu",
+        "perfect": "hat zugestimmt"
+      },
+      "translations": {
+        "en": [
+          "to agree",
+          "to consent"
+        ],
+        "tr": [
+          "onaylamak, kabul etmek"
+        ],
+        "bs": [
+          "pristati",
+          "složiti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-cookie",
+      "t": "Cookie",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Cookies",
+      "translations": {
+        "en": [
+          "cookie (web)"
+        ],
+        "tr": [
+          "çerez"
+        ],
+        "bs": [
+          "kolačić (web)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-loeschen",
+      "t": "löschen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "löscht",
+        "praeteritum": "löschte",
+        "perfect": "hat gelöscht"
+      },
+      "translations": {
+        "en": [
+          "to delete"
+        ],
+        "tr": [
+          "silmek"
+        ],
+        "bs": [
+          "izbrisati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-oeffentlich",
+      "t": "öffentlich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "public"
+        ],
+        "tr": [
+          "herkese açık, kamusal"
+        ],
+        "bs": [
+          "javan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-profil",
+    "de-v-passwort",
+    "de-v-benutzerkonto"
+  ],
+  "sentences": [
+    {
+      "t": "Ändere die Einstellungen, damit dein Profil nicht öffentlich ist.",
+      "translations": {
+        "en": [
+          "Change the settings so that your profile isn't public."
+        ],
+        "tr": [
+          "Profilin herkese açık olmasın diye ayarları değiştir."
+        ],
+        "bs": [
+          "Promijeni postavke da tvoj profil ne bude javan."
+        ]
+      },
+      "focus": "Einstellungen"
+    },
+    {
+      "t": "Ich stimme nicht allen Cookies zu.",
+      "translations": {
+        "en": [
+          "I don't accept all cookies."
+        ],
+        "tr": [
+          "Tüm çerezleri kabul etmiyorum."
+        ],
+        "bs": [
+          "Ne prihvatam sve kolačiće."
+        ]
+      },
+      "focus": "stimme"
+    },
+    {
+      "t": "Wie kann ich mein Konto endgültig löschen?",
+      "translations": {
+        "en": [
+          "How can I permanently delete my account?"
+        ],
+        "tr": [
+          "Hesabımı kalıcı olarak nasıl silebilirim?"
+        ],
+        "bs": [
+          "Kako mogu trajno izbrisati svoj račun?"
+        ]
+      },
+      "focus": "löschen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "der Datenschutz",
+          "right": {
+            "en": "data protection",
+            "tr": "veri koruma",
+            "bs": "zaštita podataka"
+          }
+        },
+        {
+          "left": "die Privatsphäre",
+          "right": {
+            "en": "privacy",
+            "tr": "mahremiyet",
+            "bs": "privatnost"
+          }
+        },
+        {
+          "left": "löschen",
+          "right": {
+            "en": "to delete",
+            "tr": "silmek",
+            "bs": "izbrisati"
+          }
+        },
+        {
+          "left": "öffentlich",
+          "right": {
+            "en": "public",
+            "tr": "herkese açık",
+            "bs": "javan"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Eine Webseite fragt: „Alle Cookies akzeptieren?\" Sie möchten möglichst wenige Daten teilen. Was klicken Sie?",
+      "options": [
+        "„Nur notwendige Cookies\"",
+        "„Alle akzeptieren\"",
+        "Ich klicke nichts und schließe den Computer."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "sicher",
+          "items": [
+            "ein starkes Passwort",
+            "ein privates Profil",
+            "Zwei-Faktor-Anmeldung"
+          ]
+        },
+        {
+          "label": "riskant",
+          "items": [
+            "das Geburtsdatum als Passwort",
+            "die Adresse öffentlich posten",
+            "allen Cookies zustimmen"
+          ]
+        }
+      ]
+    }
+  ]
+}

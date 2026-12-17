@@ -1,0 +1,205 @@
+{
+  "id": "de-b1-c15-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Understanding user instructions.",
+    "tr": "Kullanım kılavuzunu anlamak.",
+    "bs": "Razumijevanje uputstva za upotrebu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bedienungsanleitung",
+      "t": "Bedienungsanleitung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Bedienungsanleitungen",
+      "translations": {
+        "en": [
+          "user manual"
+        ],
+        "tr": [
+          "kullanım kılavuzu"
+        ],
+        "bs": [
+          "uputstvo za upotrebu"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wassertank",
+      "t": "Wassertank",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Wassertanks",
+      "translations": {
+        "en": [
+          "water tank"
+        ],
+        "tr": [
+          "su haznesi"
+        ],
+        "bs": [
+          "rezervoar za vodu"
+        ]
+      }
+    },
+    {
+      "id": "de-v-entkalken",
+      "t": "entkalken",
+      "pos": "verb",
+      "forms": {
+        "3sg": "entkalkt",
+        "praeteritum": "entkalkte",
+        "perfect": "hat entkalkt"
+      },
+      "translations": {
+        "en": [
+          "to descale"
+        ],
+        "tr": [
+          "kireçten arındırmak"
+        ],
+        "bs": [
+          "očistiti od kamenca"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-geraet",
+    "de-v-einschalten",
+    "de-v-ausschalten",
+    "de-v-taste"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": "Die Bedienungsanleitung",
+    "genre": "professional",
+    "text": "Kaffeemaschine „Aroma Easy\" – Kurzanleitung\n\nVor dem ersten Gebrauch\nDie Maschine wird ausgepackt und auf eine gerade, trockene Fläche gestellt. Der Wassertank wird herausgenommen, mit klarem Wasser gespült und bis zur Markierung „MAX\" gefüllt.\n\nKaffee zubereiten\n1. Die Maschine wird mit der Taste ⏻ eingeschaltet. Nach etwa 30 Sekunden leuchtet die grüne Lampe.\n2. Eine Kapsel wird in die Öffnung oben eingelegt und der Hebel wird geschlossen.\n3. Eine Tasse wird unter den Auslauf gestellt.\n4. Für einen Espresso wird die kleine Taste gedrückt, für einen großen Kaffee die große Taste.\n\nReinigung und Pflege\nDie Kapselbox muss täglich geleert werden. Alle drei Monate muss die Maschine entkalkt werden; dann blinkt die orange Lampe. Das Gerät darf nicht in die Spülmaschine gestellt werden!\n\nProbleme?\nEs kommt kein Kaffee: Ist genug Wasser im Tank? Wurde die Kapsel richtig eingelegt?\nDie Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät automatisch ausgeschaltet, um Energie zu sparen.",
+    "glossary": [
+      {
+        "t": "der Gebrauch",
+        "translations": {
+          "en": "use",
+          "tr": "kullanım",
+          "bs": "upotreba"
+        }
+      },
+      {
+        "t": "spülen",
+        "translations": {
+          "en": "to rinse",
+          "tr": "durulamak",
+          "bs": "isprati"
+        }
+      },
+      {
+        "t": "der Hebel",
+        "translations": {
+          "en": "lever",
+          "tr": "kol",
+          "bs": "ručica"
+        }
+      },
+      {
+        "t": "der Auslauf",
+        "translations": {
+          "en": "spout",
+          "tr": "akıtma ağzı",
+          "bs": "izljev"
+        }
+      },
+      {
+        "t": "leeren",
+        "translations": {
+          "en": "to empty",
+          "tr": "boşaltmak",
+          "bs": "isprazniti"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": "Wie oft muss die Maschine entkalkt werden?",
+        "options": [
+          "alle drei Monate",
+          "täglich",
+          "einmal im Jahr"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "Die Maschine darf in die Spülmaschine.",
+        "options": [
+          "richtig",
+          "falsch"
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "Warum schaltet sich die Maschine nach 9 Minuten aus?",
+        "options": [
+          "um Energie zu sparen",
+          "weil sie kaputt ist",
+          "weil der Tank leer ist"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "Was bedeutet „Die grüne Lampe leuchtet\"?",
+        "options": [
+          "Die grüne Lampe ist an.",
+          "Die grüne Lampe ist kaputt.",
+          "Die grüne Lampe ist aus."
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "grammarNote": {
+    "topicId": "de-g-passive-present",
+    "summary": {
+      "en": "Instructions often use the passive (werden + participle), because the action matters, not the person: Das Gerät wird eingeschaltet. Die Kapsel wird eingelegt. With modal verbs: Der Filter muss regelmäßig gereinigt werden.",
+      "tr": "Kılavuzlar sık sık edilgen yapı kullanır (werden + ortaç), çünkü önemli olan eylemdir, kişi değil: Das Gerät wird eingeschaltet. Modal fiillerle: Der Filter muss regelmäßig gereinigt werden.",
+      "bs": "Uputstva često koriste pasiv (werden + particip), jer je važna radnja, a ne osoba: Das Gerät wird eingeschaltet. S modalnim glagolima: Der Filter muss regelmäßig gereinigt werden."
+    },
+    "examples": [
+      {
+        "t": "Der Wassertank wird bis zur Markierung gefüllt.",
+        "translations": {
+          "en": "The water tank is filled up to the mark.",
+          "tr": "Su haznesi işarete kadar doldurulur.",
+          "bs": "Rezervoar za vodu puni se do oznake."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Bringen Sie die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Der Wassertank wird gefüllt.",
+        "Die Maschine wird eingeschaltet.",
+        "Eine Kapsel wird eingelegt.",
+        "Eine Tasse wird unter den Auslauf gestellt.",
+        "Die Taste wird gedrückt."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Schreiben Sie im Passiv: Man leert die Kapselbox täglich.",
+      "answers": [
+        "Die Kapselbox wird täglich geleert."
+      ]
+    }
+  ]
+}

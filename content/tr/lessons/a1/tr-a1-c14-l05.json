@@ -1,0 +1,300 @@
+{
+  "id": "tr-a1-c14-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: opening hours, timetables and short announcements with times.",
+    "de": "Hören: Öffnungszeiten, Fahrpläne und kurze Durchsagen mit Uhrzeiten.",
+    "bs": "Slušanje: radno vrijeme, redovi vožnje i kratka obavještenja s vremenom."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-acik",
+      "t": "açık",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "open",
+          "light (colour)"
+        ],
+        "de": [
+          "offen",
+          "geöffnet",
+          "hell"
+        ],
+        "bs": [
+          "otvoren",
+          "svijetao"
+        ]
+      },
+      "example": {
+        "t": "Banka açık mı?",
+        "translations": {
+          "en": "Is the bank open?",
+          "de": "Ist die Bank geöffnet?",
+          "bs": "Je li banka otvorena?"
+        }
+      }
+    },
+    {
+      "id": "tr-v-kapali",
+      "t": "kapalı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "closed",
+          "cloudy"
+        ],
+        "de": [
+          "geschlossen",
+          "bewölkt"
+        ],
+        "bs": [
+          "zatvoren",
+          "oblačan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kalkmak",
+      "t": "kalkmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "kalkıyorum"
+      },
+      "translations": {
+        "en": [
+          "to depart",
+          "to get up"
+        ],
+        "de": [
+          "abfahren",
+          "aufstehen"
+        ],
+        "bs": [
+          "polaziti",
+          "ustati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-varmak",
+      "t": "varmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "varıyorum"
+      },
+      "translations": {
+        "en": [
+          "to arrive (at)"
+        ],
+        "de": [
+          "ankommen"
+        ],
+        "bs": [
+          "stići",
+          "stizati"
+        ]
+      },
+      "notes": {
+        "en": "With the dative: İstanbul'a varıyoruz.",
+        "de": "Mit Dativ.",
+        "bs": "S dativom."
+      }
+    },
+    {
+      "id": "tr-v-tren",
+      "t": "tren",
+      "pos": "noun",
+      "plural": "trenler",
+      "translations": {
+        "en": [
+          "train"
+        ],
+        "de": [
+          "der Zug",
+          "Zug"
+        ],
+        "bs": [
+          "voz"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-saat-kacta",
+    "tr-v-bitmek",
+    "tr-v-baslamak",
+    "tr-v-kala",
+    "tr-v-gece-past",
+    "tr-v-banka",
+    "tr-v-muze"
+  ],
+  "sentences": [
+    {
+      "t": "Müze saat dokuzdan beşe kadar açık.",
+      "translations": {
+        "en": [
+          "The museum is open from nine to five."
+        ],
+        "de": [
+          "Das Museum ist von neun bis fünf geöffnet."
+        ],
+        "bs": [
+          "Muzej je otvoren od devet do pet."
+        ]
+      },
+      "focus": "açık"
+    },
+    {
+      "t": "Pazartesi günleri kapalı.",
+      "translations": {
+        "en": [
+          "It's closed on Mondays."
+        ],
+        "de": [
+          "Montags ist geschlossen."
+        ],
+        "bs": [
+          "Ponedjeljkom je zatvoreno."
+        ]
+      },
+      "focus": "kapalı"
+    },
+    {
+      "t": "Tren saat kaçta kalkıyor?",
+      "translations": {
+        "en": [
+          "What time does the train leave?"
+        ],
+        "de": [
+          "Wann fährt der Zug ab?"
+        ],
+        "bs": [
+          "U koliko sati polazi voz?"
+        ]
+      },
+      "focus": "kalkıyor"
+    },
+    {
+      "t": "Ankara'ya saat on dörtte varıyoruz.",
+      "translations": {
+        "en": [
+          "We arrive in Ankara at 14:00."
+        ],
+        "de": [
+          "Wir kommen um 14 Uhr in Ankara an."
+        ],
+        "bs": [
+          "U Ankaru stižemo u 14 sati."
+        ]
+      },
+      "focus": "varıyoruz"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "When is the pharmacy open?",
+        "de": "Wann hat die Apotheke geöffnet?",
+        "bs": "Kada je apoteka otvorena?"
+      },
+      "options": [
+        "8:30–19:00",
+        "9:00–17:30",
+        "8:00–18:30"
+      ],
+      "correct": 0,
+      "audioText": "Eczanemiz sekiz buçuktan akşam yediye kadar açık."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Listen to the announcement. Which statement is true?",
+        "de": "Hör die Durchsage. Was stimmt?",
+        "bs": "Slušaj obavještenje. Šta je tačno?"
+      },
+      "options": [
+        {
+          "en": "The train to İzmir leaves at 10:15 from platform 3.",
+          "de": "Der Zug nach İzmir fährt um 10:15 von Gleis 3.",
+          "bs": "Voz za İzmir polazi u 10:15 s perona 3."
+        },
+        {
+          "en": "The train to İzmir arrives at 10:15.",
+          "de": "Der Zug nach İzmir kommt um 10:15 an.",
+          "bs": "Voz za İzmir stiže u 10:15."
+        },
+        {
+          "en": "The train to Ankara leaves at 10:50.",
+          "de": "Der Zug nach Ankara fährt um 10:50.",
+          "bs": "Voz za Ankaru polazi u 10:50."
+        }
+      ],
+      "correct": 0,
+      "audioText": "Sayın yolcular, İzmir treni saat onu çeyrek geçe üç numaralı perondan kalkıyor. İyi yolculuklar!"
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "When is the bank closed?",
+        "de": "Wann ist die Bank geschlossen?",
+        "bs": "Kada je banka zatvorena?"
+      },
+      "options": [
+        {
+          "en": "Saturday and Sunday",
+          "de": "Samstag und Sonntag",
+          "bs": "subota i nedjelja"
+        },
+        {
+          "en": "Monday",
+          "de": "Montag",
+          "bs": "ponedjeljak"
+        },
+        {
+          "en": "Friday afternoon",
+          "de": "Freitagnachmittag",
+          "bs": "petak poslijepodne"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Banka hafta içi dokuzdan beşe kadar açık. Cumartesi ve pazar kapalı."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Müze saat ___ altıya kadar açık.",
+      "blanks": [
+        {
+          "answers": [
+            "ondan"
+          ],
+          "options": [
+            "ondan",
+            "onda",
+            "ona"
+          ]
+        }
+      ],
+      "audioText": "Müze saat ondan altıya kadar açık."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "bs": "Napiši šta čuješ."
+      },
+      "answers": [
+        "Tren saat sekizde kalkıyor."
+      ],
+      "audioText": "Tren saat sekizde kalkıyor."
+    }
+  ]
+}

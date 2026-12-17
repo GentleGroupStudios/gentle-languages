@@ -1,0 +1,335 @@
+{
+  "id": "tr-a1-c17-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At stations and stops: bus stop, airport, coach station, pier, changing lines.",
+    "de": "An Bahnhöfen und Haltestellen: Bushaltestelle, Flughafen, Busbahnhof, Anleger, Umsteigen.",
+    "bs": "Na stanicama: autobuska stanica, aerodrom, autobuski kolodvor, pristanište, presjedanje."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-durak",
+      "t": "durak",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "stop (bus, tram)"
+        ],
+        "de": [
+          "die Haltestelle",
+          "Haltestelle"
+        ],
+        "bs": [
+          "stanica (autobuska, tramvajska)"
+        ]
+      },
+      "notes": {
+        "en": "otobüs durağı = bus stop.",
+        "de": "Bushaltestelle.",
+        "bs": "autobuska stanica."
+      }
+    },
+    {
+      "id": "tr-v-havalimani",
+      "t": "havalimanı",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "airport"
+        ],
+        "de": [
+          "der Flughafen",
+          "Flughafen"
+        ],
+        "bs": [
+          "aerodrom"
+        ]
+      },
+      "notes": {
+        "en": "Also havaalanı.",
+        "de": "Auch havaalanı.",
+        "bs": "I havaalanı."
+      }
+    },
+    {
+      "id": "tr-v-otogar",
+      "t": "otogar",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "coach station",
+          "bus terminal"
+        ],
+        "de": [
+          "der Busbahnhof",
+          "Busbahnhof"
+        ],
+        "bs": [
+          "autobuski kolodvor",
+          "autobuska stanica (međugradska)"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-iskele",
+      "t": "iskele",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "pier",
+          "landing stage"
+        ],
+        "de": [
+          "der Anleger",
+          "Anleger",
+          "die Schiffsanlegestelle",
+          "Schiffsanlegestelle"
+        ],
+        "bs": [
+          "pristanište",
+          "skela"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian skela comes from iskele.",
+        "de": "Bosnisch skela kommt von iskele.",
+        "bs": "Bosanska skela dolazi od iskele."
+      }
+    },
+    {
+      "id": "tr-v-aktarma",
+      "t": "aktarma",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "change",
+          "transfer (between lines)"
+        ],
+        "de": [
+          "das Umsteigen",
+          "Umsteigen"
+        ],
+        "bs": [
+          "presjedanje"
+        ]
+      },
+      "example": {
+        "t": "Taksim'de aktarma yapıyoruz.",
+        "translations": {
+          "en": "We change at Taksim.",
+          "de": "Am Taksim steigen wir um.",
+          "bs": "Na Taksimu presjedamo."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-istasyon",
+    "tr-v-otobus",
+    "tr-v-vapur",
+    "tr-v-ucak",
+    "tr-v-binmek",
+    "tr-v-inmek"
+  ],
+  "sentences": [
+    {
+      "t": "Otobüs durağı köşede.",
+      "translations": {
+        "en": [
+          "The bus stop is on the corner."
+        ],
+        "de": [
+          "Die Bushaltestelle ist an der Ecke."
+        ],
+        "bs": [
+          "Autobuska stanica je na ćošku."
+        ]
+      },
+      "focus": "durağı"
+    },
+    {
+      "t": "Havalimanına metroyla gidiyorum.",
+      "translations": {
+        "en": [
+          "I'm going to the airport by metro."
+        ],
+        "de": [
+          "Ich fahre mit der U-Bahn zum Flughafen."
+        ],
+        "bs": [
+          "Na aerodrom idem metroom."
+        ]
+      },
+      "focus": "Havalimanına"
+    },
+    {
+      "t": "Otogardan Bursa'ya otobüs var.",
+      "translations": {
+        "en": [
+          "There's a bus to Bursa from the coach station."
+        ],
+        "de": [
+          "Vom Busbahnhof fährt ein Bus nach Bursa."
+        ],
+        "bs": [
+          "S autobuskog kolodvora ima autobus za Bursu."
+        ]
+      },
+      "focus": "Otogardan"
+    },
+    {
+      "t": "Vapur iskeleden kalkıyor.",
+      "translations": {
+        "en": [
+          "The ferry leaves from the pier."
+        ],
+        "de": [
+          "Die Fähre legt am Anleger ab."
+        ],
+        "bs": [
+          "Trajekt polazi s pristaništa."
+        ]
+      },
+      "focus": "iskeleden"
+    },
+    {
+      "t": "Bir kere aktarma yapıyorsunuz.",
+      "translations": {
+        "en": [
+          "You change once."
+        ],
+        "de": [
+          "Sie steigen einmal um."
+        ],
+        "bs": [
+          "Presjedate jednom."
+        ]
+      },
+      "focus": "aktarma"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "durak",
+          "right": {
+            "en": "bus stop",
+            "de": "Haltestelle",
+            "bs": "stanica"
+          }
+        },
+        {
+          "left": "havalimanı",
+          "right": {
+            "en": "airport",
+            "de": "Flughafen",
+            "bs": "aerodrom"
+          }
+        },
+        {
+          "left": "otogar",
+          "right": {
+            "en": "coach station",
+            "de": "Busbahnhof",
+            "bs": "autobuski kolodvor"
+          }
+        },
+        {
+          "left": "iskele",
+          "right": {
+            "en": "pier",
+            "de": "Anleger",
+            "bs": "pristanište"
+          }
+        },
+        {
+          "left": "aktarma",
+          "right": {
+            "en": "change",
+            "de": "Umsteigen",
+            "bs": "presjedanje"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Where do you take a plane?",
+        "de": "Wo nimmst du das Flugzeug?",
+        "bs": "Gdje se ide na avion?"
+      },
+      "options": [
+        "havalimanında",
+        "iskelede",
+        "durakta"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Where do you get on the ferry?",
+        "de": "Wo steigst du in die Fähre?",
+        "bs": "Gdje se ulazi na trajekt?"
+      },
+      "options": [
+        "iskelede",
+        "otogarda",
+        "havalimanında"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Metro___ iniyorum, sonra tramvay___ biniyorum.",
+      "translation": {
+        "en": "I get off the metro, then I get on the tram.",
+        "de": "Ich steige aus der U-Bahn aus und dann in die Straßenbahn.",
+        "bs": "Izlazim iz metroa, pa ulazim u tramvaj."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "dan"
+          ],
+          "options": [
+            "dan",
+            "a",
+            "da"
+          ]
+        },
+        {
+          "answers": [
+            "a"
+          ],
+          "options": [
+            "a",
+            "dan",
+            "da"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: Where is the bus stop?",
+        "de": "Übersetze: Wo ist die Bushaltestelle?",
+        "bs": "Prevedi: Gdje je autobuska stanica?"
+      },
+      "answers": [
+        "Otobüs durağı nerede?",
+        "Durak nerede?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "de-b1-c27-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Courses and certificates.",
+    "tr": "Kurslar ve sertifikalar.",
+    "bs": "Kursevi i certifikati."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-zertifikat",
+      "t": "Zertifikat",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Zertifikate",
+      "translations": {
+        "en": [
+          "certificate"
+        ],
+        "tr": [
+          "sertifika"
+        ],
+        "bs": [
+          "certifikat"
+        ]
+      }
+    },
+    {
+      "id": "de-v-volkshochschule",
+      "t": "Volkshochschule",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Volkshochschulen",
+      "translations": {
+        "en": [
+          "adult education centre"
+        ],
+        "tr": [
+          "halk eğitim merkezi"
+        ],
+        "bs": [
+          "narodni univerzitet"
+        ]
+      }
+    },
+    {
+      "id": "de-v-teilnahmebestaetigung",
+      "t": "Teilnahmebestätigung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Teilnahmebestätigungen",
+      "translations": {
+        "en": [
+          "certificate of attendance"
+        ],
+        "tr": [
+          "katılım belgesi"
+        ],
+        "bs": [
+          "potvrda o učešću"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fernkurs",
+      "t": "Fernkurs",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Fernkurse",
+      "translations": {
+        "en": [
+          "distance learning course"
+        ],
+        "tr": [
+          "uzaktan eğitim kursu"
+        ],
+        "bs": [
+          "kurs na daljinu"
+        ]
+      }
+    },
+    {
+      "id": "de-v-umschulung",
+      "t": "Umschulung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Umschulungen",
+      "translations": {
+        "en": [
+          "retraining"
+        ],
+        "tr": [
+          "meslek değiştirme eğitimi"
+        ],
+        "bs": [
+          "prekvalifikacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-weiterbildung",
+    "de-v-abschluss",
+    "de-v-sich-anmelden",
+    "de-v-gebuehr",
+    "de-v-kurs",
+    "de-v-pruefung",
+    "de-v-lernen"
+  ],
+  "sentences": [
+    {
+      "t": "Nach dem Kurs bekommen Sie ein Zertifikat.",
+      "translations": {
+        "en": [
+          "After the course you'll receive a certificate."
+        ],
+        "tr": [
+          "Kurstan sonra bir sertifika alacaksınız."
+        ],
+        "bs": [
+          "Nakon kursa dobit ćete certifikat."
+        ]
+      },
+      "focus": "Zertifikat"
+    },
+    {
+      "t": "Die Agentur für Arbeit hat meine Umschulung zur Erzieherin bezahlt.",
+      "translations": {
+        "en": [
+          "The employment agency paid for my retraining as a nursery teacher."
+        ],
+        "tr": [
+          "İş ajansı benim çocuk eğitmenliği eğitimimi ödedi."
+        ],
+        "bs": [
+          "Zavod za zapošljavanje platio je moju prekvalifikaciju za odgajateljicu."
+        ]
+      },
+      "focus": "Umschulung"
+    },
+    {
+      "t": "Wie hoch ist die Kursgebühr?",
+      "translations": {
+        "en": [
+          "How much is the course fee?"
+        ],
+        "tr": [
+          "Kurs ücreti ne kadar?"
+        ],
+        "bs": [
+          "Kolika je naknada za kurs?"
+        ]
+      },
+      "focus": "Kursgebühr"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "die Weiterbildung",
+          "right": {
+            "en": "further training",
+            "tr": "mesleki gelişim",
+            "bs": "usavršavanje"
+          }
+        },
+        {
+          "left": "das Zertifikat",
+          "right": {
+            "en": "certificate",
+            "tr": "sertifika",
+            "bs": "certifikat"
+          }
+        },
+        {
+          "left": "die Umschulung",
+          "right": {
+            "en": "retraining",
+            "tr": "meslek değiştirme eğitimi",
+            "bs": "prekvalifikacija"
+          }
+        },
+        {
+          "left": "die Gebühr",
+          "right": {
+            "en": "fee",
+            "tr": "ücret",
+            "bs": "naknada"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Ich arbeite Vollzeit und lerne deshalb mit einem ___ – online und von zu Hause.",
+      "options": [
+        "Fernkurs",
+        "Abschluss",
+        "Zertifikat"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Kursarten",
+          "items": [
+            "Fernkurs",
+            "Abendkurs",
+            "Intensivkurs"
+          ]
+        },
+        {
+          "label": "Dokumente",
+          "items": [
+            "Zertifikat",
+            "Teilnahmebestätigung",
+            "Zeugnis"
+          ]
+        }
+      ]
+    }
+  ]
+}
