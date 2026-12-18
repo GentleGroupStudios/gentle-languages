@@ -146,13 +146,13 @@ module.exports = {
       i: "going to auch für Vorhersagen: Man sieht schon jetzt, was gleich passiert. // going to tahmin için de kullanılır: Olacak şeyin işareti şimdiden görülüyor. // going to i za predviđanja: već sada se vidi šta će se desiti.",
       v: [
         w('watch out', 'phrase', 'Pass auf!|Vorsicht! // Dikkat et!|Dikkat! // Pazi!|Oprez!', { id: 'watch-out', ex: ["Watch out! You're going to fall!", 'Pass auf! Du fällst gleich! // Dikkat et! Düşeceksin! // Pazi! Pašćeš!'], n: 'Auch: Look out! / Be careful! // Ayrıca: Look out! / Be careful! // Također: Look out! / Be careful!' }),
-        vb('slip', 'slips|slipped|slipped|slipping', 'ausrutschen // kaymak // okliznuti se|poskliznuti se', { ipa: '/slɪp/', ex: ['The floor is wet. You might slip.', 'Der Boden ist nass. Du könntest ausrutschen. // Yer ıslak. Kayabilirsin. // Pod je mokar. Mogao bi se okliznuti.'] }),
-        vb('spill', 'spills|spilled|spilled|spilling', 'verschütten // dökmek // proliti', { ipa: '/spɪl/', ex: ["Careful! You're going to spill your coffee.", 'Vorsicht! Du verschüttest gleich deinen Kaffee. // Dikkat! Kahveni dökeceksin. // Pazi! Prolićeš kafu.'], n: 'BrE auch: spilt. // BrE: spilt de olur. // BrE i: spilt.' }),
-        vb('drop', 'drops|dropped|dropped|dropping', 'fallen lassen // düşürmek // ispustiti', { id: 'drop-let-fall', ipa: '/drɑp/', ex: ["Don't drop the plates!", 'Lass die Teller nicht fallen! // Tabakları düşürme! // Nemoj ispustiti tanjire!'] }),
+        vb('knock over', 'knocks over|knocked over|knocked over|knocking over', 'umstoßen|umwerfen // devirmek // prevrnuti|oboriti', { ex: ["Careful! You're going to knock over the vase.", 'Vorsicht! Du stößt gleich die Vase um. // Dikkat! Vazoyu devireceksin. // Pazi! Prevrnućeš vazu.'] }),
+        vb('fall asleep', 'falls asleep|fell asleep|fallen asleep|falling asleep', 'einschlafen // uykuya dalmak // zaspati', { ex: ["The movie is so boring. I'm going to fall asleep.", 'Der Film ist so langweilig. Ich schlafe gleich ein. // Film çok sıkıcı. Uyuyacağım. // Film je tako dosadan. Zaspaću.'] }),
+        vb('break down', 'breaks down|broke down|broken down|breaking down', 'eine Panne haben|kaputtgehen // bozulmak (araç) // pokvariti se (vozilo)', { ex: ['Our old car is going to break down.', 'Unser altes Auto gibt bald den Geist auf. // Eski arabamız bozulacak. // Naš stari auto će se pokvariti.'], n: 'Für Autos und Maschinen. // Araba ve makineler için. // Za auta i mašine.' }),
         vb('run out of', 'runs out of|ran out of|run out of|running out of', 'ausgehen (Vorrat)|keine … mehr haben // bitmek|tükenmek // ostati bez|ponestati', { ex: ["We're going to run out of gas!", 'Uns geht gleich das Benzin aus! // Benzinimiz bitecek! // Ostaćemo bez benzina!'], n: 'Person + run out of + Sache: We ran out of milk. // Kişi + run out of + şey: We ran out of milk (sütümüz bitti). // Osoba + run out of + stvar: We ran out of milk (nestalo nam je mlijeka).' }),
         n('cloud', 'Wolke // bulut // oblak', { ipa: '/klaʊd/', ex: ['There are dark clouds over the city.', 'Über der Stadt sind dunkle Wolken. // Şehrin üzerinde kara bulutlar var. // Nad gradom su tamni oblaci.'] }),
       ],
-      r: 'rain cloudy be-careful wet storm',
+      r: 'rain cloudy be-careful wet storm slip spill',
       s: [
         s("Look at those clouds. It's going to rain.", 'Schau dir die Wolken an. Es wird gleich regnen. // Şu bulutlara bak. Yağmur yağacak. // Pogledaj te oblake. Padaće kiša.', "It's going to rain", { alt: ['Look at those clouds. It is going to rain.'] }),
         s("Watch out! You're going to slip!", 'Pass auf! Du rutschst gleich aus! // Dikkat et! Kayacaksın! // Pazi! Okliznućeš se!', 'Watch out', { alt: ['Watch out! You are going to slip!', "Look out! You're going to slip!"] }),
@@ -225,7 +225,7 @@ module.exports = {
         w('local', 'adjective', 'örtlich|aus der Gegend|einheimisch // yerel // lokalni|mjesni', { ipa: '/ˈloʊkəl/', ex: ['We buy vegetables from local farmers.', 'Wir kaufen Gemüse von Bauern aus der Gegend. // Sebzeleri yerel çiftçilerden alıyoruz. // Povrće kupujemo od lokalnih farmera.'] }),
       ],
       r: 'trip nervous dream save-up',
-      rd: rd('My gap year starts next month!', 'blog', `
+      rd: rd('My gap year starts next month!', 'article', `
 Next month I'm going to fly to Costa Rica! I finished high school in June, and I'm not going to start college until next fall. So I'm going to take a gap year.
 
 First, I'm going to live with a host family in a small town on the coast. I'm going to take a Spanish course in the mornings because my Spanish is terrible. In the afternoons, I'm going to volunteer at a sea turtle project. Volunteers protect the beach at night and help local scientists, so I'm not going to get much sleep!
@@ -264,18 +264,18 @@ I'm going to write here every week, so follow my blog!
       gt: ['en-g-future-going-to'],
       i: 'Was willst du im Leben unbedingt machen? Schreib darüber. // Hayatta mutlaka ne yapmak istiyorsunuz? Bunun hakkında yazın. // Šta svakako želite uraditi u životu? Pišite o tome.',
       v: [
-        n('bucket list', 'Löffelliste|Liste der Lebensträume // ölmeden önce yapılacaklar listesi // lista želja (za život)', { id: 'bucket-list', ex: ['Skydiving is on my bucket list.', 'Fallschirmspringen steht auf meiner Löffelliste. // Paraşütle atlamak yapılacaklar listemde. // Skok padobranom je na mojoj listi želja.'], reg: 'informal' }),
+        w('once in a lifetime', 'phrase', 'einmal im Leben|einmalig // hayatta bir kez|ömürde bir // jednom u životu', { id: 'once-in-a-lifetime', ex: ['Seeing the Northern Lights is a once-in-a-lifetime experience.', 'Das Nordlicht zu sehen ist ein einmaliges Erlebnis. // Kuzey ışıklarını görmek ömürde bir kez yaşanacak bir deneyim. // Vidjeti polarnu svjetlost je iskustvo jednom u životu.'], n: 'Vor einem Nomen mit Bindestrichen: a once-in-a-lifetime trip. // İsimden önce tirelerle: a once-in-a-lifetime trip. // Ispred imenice s crticama: a once-in-a-lifetime trip.' }),
         vb('achieve', 'achieves|achieved|achieved|achieving', 'erreichen // başarmak|ulaşmak // postići|ostvariti', { ipa: '/əˈtʃiv/', ex: ['You can achieve your goals.', 'Du kannst deine Ziele erreichen. // Hedeflerine ulaşabilirsin. // Možeš postići svoje ciljeve.'], n: 'achieve a goal (nicht: reach a dream). // achieve a goal. // achieve a goal.' }),
         w('hopefully', 'adverb', 'hoffentlich // umarım|inşallah // nadam se|nadamo se', { ipa: '/ˈhoʊpfəli/', ex: ["Hopefully, it's going to be sunny tomorrow.", 'Hoffentlich wird es morgen sonnig. // Umarım yarın güneşli olur. // Nadam se da će sutra biti sunčano.'] }),
         n('challenge', 'Herausforderung // meydan okuma|zorluk // izazov', { ipa: '/ˈtʃælɪndʒ/', ex: ['Learning a new language is a big challenge.', 'Eine neue Sprache zu lernen ist eine große Herausforderung. // Yeni bir dil öğrenmek büyük bir zorluk. // Učenje novog jezika je veliki izazov.'] }),
-        n('marathon', 'Marathon // maraton // maraton', { ipa: '/ˈmɛrəˌθɑn/', ex: ['She is going to run a marathon in October.', 'Sie läuft im Oktober einen Marathon. // Ekimde maraton koşacak. // U oktobru će trčati maraton.'] }),
+        vb('take part in', 'takes part in|took part in|taken part in|taking part in', 'teilnehmen an // katılmak // učestvovati u', { id: 'take-part-in', ex: ['She is going to take part in a marathon in October.', 'Sie nimmt im Oktober an einem Marathon teil. // Ekimde bir maratona katılacak. // U oktobru će učestvovati na maratonu.'], n: 'take part IN (nicht: at). // take part IN. // take part IN.' }),
         w('by the end of', 'phrase', 'bis Ende // …-in sonuna kadar // do kraja', { id: 'by-the-end-of', ex: ["By the end of the year, I'm going to speak better English.", 'Bis Ende des Jahres werde ich besser Englisch sprechen. // Yıl sonuna kadar daha iyi İngilizce konuşacağım. // Do kraja godine ću bolje govoriti engleski.'] }),
       ],
-      r: 'goal dream someday achieve',
+      r: 'goal dream someday',
       s: [
         s("Hopefully, I'm going to run a marathon.", 'Hoffentlich laufe ich einen Marathon. // Umarım bir maraton koşacağım. // Nadam se da ću istrčati maraton.', 'Hopefully', { alt: ['Hopefully, I am going to run a marathon.', "Hopefully I'm going to run a marathon."] }),
         s("By the end of the year, I'm going to have my own apartment.", 'Bis Ende des Jahres werde ich meine eigene Wohnung haben. // Yıl sonuna kadar kendi dairem olacak. // Do kraja godine ću imati svoj stan.', 'By the end of', { alt: ['By the end of the year, I am going to have my own apartment.', "By the end of the year, I'm going to have my own flat."] }),
-        s('Swimming with dolphins is on my bucket list.', 'Mit Delfinen schwimmen steht auf meiner Löffelliste. // Yunuslarla yüzmek yapılacaklar listemde. // Plivanje s delfinima je na mojoj listi želja.', 'bucket list'),
+        s('Swimming with dolphins is a once-in-a-lifetime experience.', 'Mit Delfinen zu schwimmen ist ein einmaliges Erlebnis. // Yunuslarla yüzmek ömürde bir kez yaşanacak bir deneyim. // Plivanje s delfinima je iskustvo jednom u životu.', 'once-in-a-lifetime'),
         s("It's a big challenge, but I'm going to achieve it.", 'Es ist eine große Herausforderung, aber ich werde es schaffen. // Büyük bir zorluk ama başaracağım. // To je veliki izazov, ali ću to postići.', 'challenge', { alt: ['It is a big challenge, but I am going to achieve it.'] }),
       ],
       x: [
@@ -298,7 +298,7 @@ I'm going to write here every week, so follow my blog!
         w('ambitious', 'adjective', 'ehrgeizig // hırslı // ambiciozan', { ipa: '/æmˈbɪʃəs/', ex: ["She's very ambitious. She wants to be a manager.", 'Sie ist sehr ehrgeizig. Sie will Managerin werden. // Çok hırslı. Müdür olmak istiyor. // Jako je ambiciozna. Želi biti menadžerica.'] }),
         w('motivated', 'adjective', 'motiviert // motive|istekli // motivisan', { ipa: '/ˈmoʊtəˌveɪtɪd/', ex: ["I'm really motivated this year.", 'Ich bin dieses Jahr richtig motiviert. // Bu yıl gerçekten çok istekliyim. // Ove godine sam stvarno motivisan.'] }),
       ],
-      r: 'plan goal dream save-up someday future come-true get-fit quit take-up resolution give-up stick-to sign-up slip spill run-out-of drivers-license settle-down volunteer achieve hopefully challenge bucket-list',
+      r: 'plan goal dream save-up someday future come-true get-fit quit take-up resolution give-up stick-to sign-up knock-over fall-asleep run-out-of drivers-license settle-down volunteer achieve hopefully challenge once-in-a-lifetime take-part-in',
       s: [
         s("She's very ambitious. She's going to start her own business.", 'Sie ist sehr ehrgeizig. Sie gründet ihr eigenes Unternehmen. // Çok hırslı. Kendi işini kuracak. // Jako je ambiciozna. Pokrenuće vlastiti posao.', 'ambitious', { alt: ['She is very ambitious. She is going to start her own business.'] }),
         s("I'm not going to give up. I'm really motivated.", 'Ich gebe nicht auf. Ich bin richtig motiviert. // Vazgeçmeyeceğim. Gerçekten çok istekliyim. // Neću odustati. Stvarno sam motivisan.', 'motivated', { alt: ['I am not going to give up. I am really motivated.'] }),
