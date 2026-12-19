@@ -1,0 +1,176 @@
+{
+  "id": "en-b2-c31-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Moralische Dilemmas diskutieren, begründen und auf andere Meinungen reagieren.",
+    "tr": "Ahlaki ikilemleri tartışmak, gerekçelendirmek ve diğer görüşlere yanıt vermek.",
+    "bs": "Raspravljati o moralnim dilemama, obrazlagati i reagovati na druga mišljenja."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-it-depends-on",
+      "t": "it depends on",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "es kommt darauf an"
+        ],
+        "tr": [
+          "...e bağlı"
+        ],
+        "bs": [
+          "zavisi od"
+        ]
+      },
+      "example": {
+        "t": "It depends on how serious the situation is.",
+        "translations": {
+          "de": "Es kommt darauf an, wie ernst die Lage ist.",
+          "tr": "Durumun ne kadar ciddi olduğuna bağlı.",
+          "bs": "Zavisi od toga koliko je situacija ozbiljna."
+        }
+      },
+      "register": "neutral",
+      "topic": "ethics"
+    },
+    {
+      "id": "en-v-lesser-of-two-evils",
+      "t": "the lesser of two evils",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "das kleinere Übel"
+        ],
+        "tr": [
+          "ehven-i şer",
+          "iki kötüden daha az kötüsü"
+        ],
+        "bs": [
+          "manje zlo"
+        ]
+      },
+      "example": {
+        "t": "Lying to protect him seemed like the lesser of two evils.",
+        "translations": {
+          "de": "Ihn durch eine Lüge zu schützen, schien das kleinere Übel.",
+          "tr": "Onu korumak için yalan söylemek ehven-i şer gibi görünüyordu.",
+          "bs": "Lagati da ga zaštitim činilo se kao manje zlo."
+        }
+      },
+      "register": "neutral",
+      "topic": "ethics"
+    },
+    {
+      "id": "en-v-draw-the-line",
+      "t": "draw the line",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "eine Grenze ziehen"
+        ],
+        "tr": [
+          "sınır çizmek"
+        ],
+        "bs": [
+          "povući granicu"
+        ]
+      },
+      "example": {
+        "t": "I help my friends, but I draw the line at lying to the police.",
+        "translations": {
+          "de": "Ich helfe meinen Freunden, aber bei Lügen gegenüber der Polizei ziehe ich die Grenze.",
+          "tr": "Arkadaşlarıma yardım ederim ama polise yalan söylemekte sınırı çizerim.",
+          "bs": "Pomažem prijateljima, ali povlačim granicu kod laganja policiji."
+        }
+      },
+      "register": "neutral",
+      "topic": "ethics"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-dilemma",
+    "en-v-principle",
+    "en-v-conscience",
+    "en-v-in-someones-shoes"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "It depends on the situation. If a friend had made a small mistake, I'd probably stay quiet. But if someone could get hurt, I'd draw the line – I would have to say something."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Diskutiere ein Dilemma: Du findest eine Brieftasche mit 500 Euro und einem Ausweis.",
+        "tr": "Bir ikilemi tartışın: 500 euro ve kimlik kartı olan bir cüzdan buluyorsunuz.",
+        "bs": "Raspravite dilemu: pronalazite novčanik s 500 eura i ličnom kartom."
+      },
+      "turns": [
+        {
+          "speaker": "Partner",
+          "t": "What would you do if you found a wallet with 500 euros in it?"
+        },
+        {
+          "speaker": "You",
+          "t": "I'd return it with all the money. If I had lost my wallet, I'd hope someone would do the same.",
+          "learner": true,
+          "options": [
+            "I'd return it with all the money. If I had lost my wallet, I'd hope someone would do the same.",
+            "I would keep the money, obviously.",
+            "I find wallets every day."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Partner",
+          "t": "Even if you were really short of money?"
+        },
+        {
+          "speaker": "You",
+          "t": "It would be tempting, I admit. But the owner might need that money just as much as I do.",
+          "learner": true,
+          "options": [
+            "It would be tempting, I admit. But the owner might need that money just as much as I do.",
+            "Money is money.",
+            "Yes, I would keep it then."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Partner",
+          "t": "What if there was no ID inside?"
+        },
+        {
+          "speaker": "You",
+          "t": "Then I'd take it to the police or the lost property office. I'd feel terrible if I'd kept it.",
+          "learner": true,
+          "options": [
+            "Then I'd take it to the police or the lost property office. I'd feel terrible if I'd kept it.",
+            "Then it's mine.",
+            "Nobody would know."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "de": "Wähle ein Dilemma und sprich 90 Sekunden darüber: (a) Würdest du einen Freund anzeigen, der Steuern hinterzieht? (b) Würdest du einer kranken Freundin sagen, dass ihr Geschäftsplan schlecht ist? Erkläre, was du tun würdest, was die Folgen wären, und verwende gemischte und dritte Konditionalsätze.",
+        "tr": "Bir ikilem seçin ve 90 saniye konuşun: (a) Vergi kaçıran bir arkadaşınızı ihbar eder miydiniz? (b) Hasta bir arkadaşınıza iş planının kötü olduğunu söyler miydiniz? Ne yapacağınızı, sonuçlarının ne olacağını anlatın ve karışık ve üçüncü tip koşul cümleleri kullanın.",
+        "bs": "Izaberite dilemu i govorite 90 sekundi: (a) Biste li prijavili prijatelja koji utaji porez? (b) Biste li bolesnoj prijateljici rekli da joj je poslovni plan loš? Objasnite šta biste uradili, kakve bi bile posljedice i koristite miješane i treće kondicionale."
+      },
+      "modelAnswer": "I'd like to talk about the second dilemma: telling a sick friend that her business plan is bad. My first instinct would be to protect her feelings. She's going through a difficult time, and I wouldn't want to make it worse. However, if I stayed quiet and she lost all her savings, I'd feel responsible. Actually, something similar happened to my uncle. He opened a restaurant, and none of us told him the location was terrible. If we had been more honest, he might not have lost so much money – and he might still be running a business today. So I think I would tell her, but very carefully. I'd focus on the specific problems, not on her, and offer to help her improve the plan. Honesty doesn't have to be cruel."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "If I had been more honest, my friend might not have lost so much money."
+    }
+  ]
+}

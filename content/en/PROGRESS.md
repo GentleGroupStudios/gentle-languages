@@ -32,7 +32,7 @@ Files are generated from a compact authoring source (one module per chapter) and
 
 - 20 chapters, 160 lessons, 793 vocabulary items, 31 grammar topics (all A1 topics in `_plan/grammar-registry.json`).
 - 719 exercises across 47 exercise types.
-- `validate.ts --lang en`: 0 errors. The only warnings are 13 B2 grammar topics that the existing B2 curriculum references but that aren't authored yet.
+- `validate.ts --lang en`: 0 errors (at the time of A1; since B2 was completed there are 0 warnings for en).
 - Everything is `status: "draft"` and needs review by a native speaker or teacher, especially the Bosnian and Turkish translations and the L1-specific notes.
 
 ---
@@ -75,7 +75,7 @@ Plan: `_plan/A2-PLAN.md`.
 
 - 25 chapters, 200 lessons, 1,083 new vocabulary items (unique ids, none redefining A1), 1,007 sentences, 25 dialogues, 25 readings, 1,175 exercises using 59 exercise types.
 - Grammar: all 27 A2 registry topics authored (`_src/g/*.js` → `grammar/en-g-*.json`).
-- `validate.ts --lang en`: 0 errors, 13 warnings (all B1/B2 topics referenced by the existing B2 curriculum and not authored yet).
+- `validate.ts --lang en`: 0 errors (at the time of A2; since B2 was completed there are 0 warnings for en).
 - Not used: flashcards (the schema has no flashcard exercise), image_to_word/word_to_image (no image assets), essay/argument (B1+).
 - Everything is `status: "draft"` and needs native/teacher review.
 
@@ -119,8 +119,8 @@ All content status: `draft`. Plan: `_plan/B2-PLAN.md`. Outlines c08–c35: `_src
 Lesson sources: `_src/b2/cNN.js` → `cd content/en/_src && node build.js b2 cNN`. Grammar: `_src/g/b2-*.js` → `node build.js grammar <id> <id> …` (always pass ids so A1–B1 files are not rewritten).
 B2 readings have a glossary and English comprehension questions instead of a full translation.
 
-**Status:** 19 of 35 chapters built (190 lessons); 25 of 25 B2 grammar topics authored.
-Totals so far: 581 new vocabulary items, 272 example sentences, 949 exercises, 61 distinct exercise types.
+**Status:** 35 of 35 chapters built (350 lessons); 25 of 25 B2 grammar topics authored.
+Totals so far: 1054 new vocabulary items, 441 example sentences, 1761 exercises, 63 distinct exercise types.
 Grammar still open: none.
 
 | Chapter | Title | Grammar | Status |
@@ -144,20 +144,20 @@ Grammar still open: none.
 | c17 | Artificial Intelligence | hedging, mixed-conditionals | done (10 lessons, 27 new words, 49 exercises, 28 types) |
 | c18 | Halfway There | reporting-verbs, modals-past, mixed-conditionals, passive-advanced | done (10 lessons, 17 new words, 58 exercises, 29 types) |
 | c19 | A Planet Under Pressure | articles-advanced, advanced-connectors | done (10 lessons, 35 new words, 50 exercises, 27 types) |
-| c20 | Sustainable Living | causative-have-get, participle-clauses | open |
-| c21 | Cities of Tomorrow | future-continuous-perfect, comparatives-advanced | open |
-| c22 | Lifelong Learning | articles-advanced, gerund-infinitive-meaning-change | open |
-| c23 | Society Today | noun-clauses, quantifiers-advanced | open |
-| c24 | Language and Identity | relative-clauses-non-defining, be-get-used-to | open |
-| c25 | Generations | past-habits-would, wish-if-only | open |
-| c26 | Art and Culture | gradable-adjectives, participle-clauses | open |
-| c27 | The Power of Stories | future-in-the-past, narrative-tenses | open |
-| c28 | Say It Like a Native | idiomatic-expressions, phrasal-verbs-advanced | open |
-| c29 | Know Your Rights | passive-advanced, impersonal-passive | open |
-| c30 | Crime and Justice | modals-past, reporting-verbs | open |
-| c31 | Ethical Dilemmas | mixed-conditionals, third-conditional | open |
-| c32 | The Art of Argument | advanced-connectors, hedging | open |
-| c33 | Academic Writing | word-formation, noun-clauses | open |
-| c34 | A Global World | comparatives-advanced, relative-clauses-non-defining | open |
-| c35 | Final Review and Exam Practice | third-conditional, mixed-conditionals, wish-if-only, passive-advanced, impersonal-passive, causative-have-get, reporting-verbs, modals-past, participle-clauses, noun-clauses | open |
+| c20 | Sustainable Living | causative-have-get, participle-clauses | done (10 lessons, 33 new words, 50 exercises, 32 types) |
+| c21 | Cities of Tomorrow | future-continuous-perfect, comparatives-advanced | done (10 lessons, 32 new words, 50 exercises, 29 types) |
+| c22 | Lifelong Learning | articles-advanced, gerund-infinitive-meaning-change | done (10 lessons, 30 new words, 50 exercises, 30 types) |
+| c23 | Society Today | noun-clauses, quantifiers-advanced | done (10 lessons, 27 new words, 51 exercises, 33 types) |
+| c24 | Language and Identity | relative-clauses-non-defining, be-get-used-to | done (10 lessons, 25 new words, 51 exercises, 32 types) |
+| c25 | Generations | past-habits-would, wish-if-only | done (10 lessons, 25 new words, 49 exercises, 33 types) |
+| c26 | Art and Culture | gradable-adjectives, participle-clauses | done (10 lessons, 38 new words, 50 exercises, 29 types) |
+| c27 | The Power of Stories | future-in-the-past, narrative-tenses | done (10 lessons, 24 new words, 50 exercises, 32 types) |
+| c28 | Say It Like a Native | idiomatic-expressions, phrasal-verbs-advanced | done (10 lessons, 40 new words, 51 exercises, 27 types) |
+| c29 | Know Your Rights | passive-advanced, impersonal-passive | done (10 lessons, 30 new words, 51 exercises, 27 types) |
+| c30 | Crime and Justice | modals-past, reporting-verbs | done (10 lessons, 31 new words, 49 exercises, 28 types) |
+| c31 | Ethical Dilemmas | mixed-conditionals, third-conditional | done (10 lessons, 24 new words, 49 exercises, 29 types) |
+| c32 | The Art of Argument | advanced-connectors, hedging | done (10 lessons, 31 new words, 49 exercises, 29 types) |
+| c33 | Academic Writing | word-formation, noun-clauses | done (10 lessons, 34 new words, 52 exercises, 31 types) |
+| c34 | A Global World | comparatives-advanced, relative-clauses-non-defining | done (10 lessons, 28 new words, 49 exercises, 30 types) |
+| c35 | Final Review and Exam Practice | third-conditional, mixed-conditionals, wish-if-only, passive-advanced, impersonal-passive, causative-have-get, reporting-verbs, modals-past, participle-clauses, noun-clauses | done (10 lessons, 21 new words, 61 exercises, 34 types) |
 <!-- B2-STATUS-END -->

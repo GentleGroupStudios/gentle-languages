@@ -1,0 +1,196 @@
+{
+  "id": "en-b2-c26-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein Museums-Audioguide: einer Bildbeschreibung folgen.",
+    "tr": "Bir müze sesli rehberi: bir tablonun tasvirini takip etmek.",
+    "bs": "Audiovodič u muzeju: pratiti opis slike."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-foreground",
+      "t": "foreground",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Vordergrund"
+        ],
+        "tr": [
+          "ön plan"
+        ],
+        "bs": [
+          "prvi plan"
+        ]
+      },
+      "ipa": "/ˈfɔrˌɡraʊnd/",
+      "example": {
+        "t": "In the foreground, two fishermen are pulling in a net.",
+        "translations": {
+          "de": "Im Vordergrund ziehen zwei Fischer ein Netz ein.",
+          "tr": "Ön planda iki balıkçı ağ çekiyor.",
+          "bs": "U prvom planu dva ribara izvlače mrežu."
+        }
+      },
+      "register": "neutral",
+      "topic": "arts"
+    },
+    {
+      "id": "en-v-background-art",
+      "t": "background",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Hintergrund"
+        ],
+        "tr": [
+          "arka plan"
+        ],
+        "bs": [
+          "pozadina"
+        ]
+      },
+      "example": {
+        "t": "In the background, you can see the old lighthouse.",
+        "translations": {
+          "de": "Im Hintergrund sieht man den alten Leuchtturm.",
+          "tr": "Arka planda eski deniz fenerini görebilirsiniz.",
+          "bs": "U pozadini se vidi stari svjetionik."
+        }
+      },
+      "register": "neutral",
+      "topic": "arts"
+    },
+    {
+      "id": "en-v-palette",
+      "t": "palette",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Farbpalette"
+        ],
+        "tr": [
+          "renk paleti"
+        ],
+        "bs": [
+          "paleta boja"
+        ]
+      },
+      "ipa": "/ˈpælət/",
+      "example": {
+        "t": "The artist uses a palette of soft blues and pinks.",
+        "translations": {
+          "de": "Die Künstlerin verwendet eine Palette aus sanften Blau- und Rosatönen.",
+          "tr": "Sanatçı yumuşak mavi ve pembelerden oluşan bir palet kullanıyor.",
+          "bs": "Umjetnica koristi paletu nježnih plavih i ružičastih tonova."
+        }
+      },
+      "register": "neutral",
+      "topic": "arts"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-canvas",
+    "en-v-brushstroke",
+    "en-v-striking",
+    "en-v-portray"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional audio guide for a fictional painting. Welcome to Room Four. In front of you is 'The Harbor at Dawn', painted by Elena Varga in 1986. Measuring almost five meters across, it is the largest canvas in the exhibition. Varga painted it outdoors, standing on the harbor wall at five o'clock in the morning, over eleven mornings in a row. Look first at the foreground: two fishermen, seen from behind, are pulling in their nets. Notice how their figures are almost dark shapes – the light is behind them. Now let your eyes travel to the background, where the old lighthouse rises out of the mist. The palette is surprisingly limited: soft blues, grey and a single line of pink where the sun touches the water. Varga once said that she was not painting a harbor, but 'the moment just before the day begins'. Press number five to hear an interview with the artist.",
+      "question": "What is special about how the painting was made?",
+      "options": [
+        "It was painted outdoors at dawn over several mornings.",
+        "It was painted from a photograph.",
+        "It was painted in one hour.",
+        "It was painted by several artists."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "Now let your eyes travel to the background, where the old lighthouse rises out of the mist.",
+      "question": "What can you see in the background?",
+      "options": [
+        "an old lighthouse rising out of the mist",
+        "two fishermen",
+        "a crowded market",
+        "a large ship"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "Measuring almost five meters across, it is the largest canvas in the exhibition.",
+      "text": "___ almost five meters across, it is the ___ canvas in the exhibition.",
+      "blanks": [
+        {
+          "answers": [
+            "Measuring"
+          ]
+        },
+        {
+          "answers": [
+            "largest"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "Varga painted it outdoors, standing on the harbor wall at five o'clock in the morning, over eleven mornings in a row.",
+      "question": {
+        "de": "Hör zu: An wie vielen Morgen hat Varga das Bild gemalt? Schreib die Zahl als Wort.",
+        "tr": "Dinleyin: Varga tabloyu kaç sabah boyunca boyadı? Sayıyı kelimeyle yazın.",
+        "bs": "Slušajte: koliko jutara je Varga slikala sliku? Napišite broj riječju."
+      },
+      "answers": [
+        "eleven",
+        "11"
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Varga once said that she was not painting a harbor, but 'the moment just before the day begins'.",
+      "question": "Why does the guide quote the artist at the end?",
+      "options": [
+        "To explain what Varga wanted to capture in the painting.",
+        "To complain about the artist.",
+        "To advertise the café.",
+        "To tell visitors to leave."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Look first at the foreground: two fishermen are pulling in their nets. In the background, the old lighthouse rises out of the mist. The palette is soft blues, grey and a single line of pink. The canvas measures almost five meters across.",
+      "pairs": [
+        {
+          "left": "foreground",
+          "right": "two fishermen pulling in nets"
+        },
+        {
+          "left": "background",
+          "right": "a lighthouse in the mist"
+        },
+        {
+          "left": "palette",
+          "right": "soft blues, grey and a line of pink"
+        },
+        {
+          "left": "size",
+          "right": "almost five meters across"
+        }
+      ]
+    }
+  ]
+}

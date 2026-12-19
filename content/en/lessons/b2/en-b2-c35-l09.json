@@ -1,0 +1,162 @@
+{
+  "id": "en-b2-c35-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Die mündliche B2-Prüfung: Interview, langer Redebeitrag und Diskussion.",
+    "tr": "B2 konuşma sınavı: mülakat, uzun konuşma ve tartışma.",
+    "bs": "Usmeni B2 ispit: intervju, duži monolog i diskusija."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-long-turn",
+      "t": "long turn",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "langer Redebeitrag (Monolog in der Prüfung)"
+        ],
+        "tr": [
+          "uzun konuşma bölümü"
+        ],
+        "bs": [
+          "duži monolog (na ispitu)"
+        ]
+      },
+      "example": {
+        "t": "In the long turn, you speak alone for about a minute.",
+        "translations": {
+          "de": "Beim langen Redebeitrag sprichst du etwa eine Minute allein.",
+          "tr": "Uzun konuşma bölümünde yaklaşık bir dakika tek başına konuşursun.",
+          "bs": "U dužem monologu govoriš sam oko jedne minute."
+        }
+      },
+      "register": "neutral",
+      "topic": "exam-practice"
+    },
+    {
+      "id": "en-v-examiner",
+      "t": "examiner",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Prüfer/in"
+        ],
+        "tr": [
+          "sınav görevlisi"
+        ],
+        "bs": [
+          "ispitivač"
+        ]
+      },
+      "ipa": "/ɪɡˈzæmɪnɚ/",
+      "example": {
+        "t": "The examiner will ask you a few questions about yourself.",
+        "translations": {
+          "de": "Der Prüfer stellt dir ein paar Fragen zu deiner Person.",
+          "tr": "Sınav görevlisi sana kendinle ilgili birkaç soru soracak.",
+          "bs": "Ispitivač će ti postaviti nekoliko pitanja o tebi."
+        }
+      },
+      "register": "neutral",
+      "topic": "exam-practice"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-stall-for-time",
+    "en-v-thats-a-good-question",
+    "en-v-rephrase",
+    "en-v-to-some-extent",
+    "en-v-tend-to",
+    "en-v-fluency",
+    "en-v-accuracy"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Part 1 (Interview): What do you enjoy most about learning English, and what do you find most difficult?",
+      "modelAnswer": "What I enjoy most is being able to understand films and podcasts without subtitles – that still feels like a small miracle sometimes. The most difficult thing for me is probably speaking spontaneously. When I have time to prepare, I'm fine, but in a fast conversation I tend to translate in my head, which slows me down. I've been trying to practise speaking more, and I think it's slowly getting better."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Part 2 (Long turn, 1 minute): Compare two ways of spending a holiday – a city trip and a camping trip. What might people enjoy about each? Which would you choose, and why?",
+      "modelAnswer": "Both of these holidays could be great, but in very different ways. A city trip is probably ideal for people who love culture – museums, restaurants, architecture. You can see a great deal in a short time, although it can be quite tiring and considerably more expensive. A camping trip, on the other hand, is about slowing down. You're much closer to nature, and it's a lot cheaper, but you're more dependent on the weather – if it rains for three days, it might not be nearly as relaxing as you'd hoped! Personally, I'd choose camping, because I spend most of my year in a city anyway. If I'd been asked this ten years ago, though, I would definitely have chosen the city."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Part 3 (Diskussion): Diskutiere mit dem Prüfer: „Will people still need to learn foreign languages in the future?“",
+        "tr": "Bölüm 3 (Tartışma): Sınav görevlisiyle tartışın: \"Will people still need to learn foreign languages in the future?\"",
+        "bs": "Dio 3 (Diskusija): razgovarajte s ispitivačem: „Will people still need to learn foreign languages in the future?“"
+      },
+      "turns": [
+        {
+          "speaker": "Examiner",
+          "t": "Some people say translation apps will make language learning unnecessary. What do you think?"
+        },
+        {
+          "speaker": "You",
+          "t": "That's a good question. To some extent, apps will make travel easier. But I'd argue that you can't really build relationships through an app.",
+          "learner": true,
+          "options": [
+            "That's a good question. To some extent, apps will make travel easier. But I'd argue that you can't really build relationships through an app.",
+            "Yes.",
+            "Apps are bad."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Examiner",
+          "t": "Why not?"
+        },
+        {
+          "speaker": "You",
+          "t": "Well, a lot of communication is about humor, tone and culture, which are much harder to translate. And people tend to trust you more if you've made the effort to learn their language.",
+          "learner": true,
+          "options": [
+            "Well, a lot of communication is about humor, tone and culture, which are much harder to translate. And people tend to trust you more if you've made the effort to learn their language.",
+            "Because I said so.",
+            "I don't know."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Examiner",
+          "t": "So should schools spend less time on languages?"
+        },
+        {
+          "speaker": "You",
+          "t": "I don't think so. If anything, schools might focus more on speaking and less on memorizing grammar tables – but learning a language also teaches you how other people think.",
+          "learner": true,
+          "options": [
+            "I don't think so. If anything, schools might focus more on speaking and less on memorizing grammar tables – but learning a language also teaches you how other people think.",
+            "Yes, languages are useless.",
+            "Schools should close."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "In the exam, you don't understand the examiner's question. What is the best thing to say?",
+      "options": [
+        "Sorry, could you repeat the question, please?",
+        "What?",
+        "I pass.",
+        "(Say nothing.)"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "That's an interesting question – let me think about it for a moment."
+    }
+  ]
+}

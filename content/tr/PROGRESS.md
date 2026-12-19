@@ -201,3 +201,27 @@ See curriculum/B2/*.json and curriculum/C1/*.json (chapter topics follow the CEF
 - Schema workarounds (B1): `üzere` tagged pos `preposition` (no postposition in the enum); reading question types limited to the 5-value enum; describe_image uses a scene described in the prompt (no image assets).
 - Native-review points (B1): (1) legal/administrative facts – Labour Law 4857 leave, kıdem tazminatı, SGK, FAST, DASK, e-Devlet, MHRS, IMEI registration, emlakçı fee/deposit, Law 6502 (14-day withdrawal, 2-year warranty, tüketici hakem heyeti), residence-permit 60-day window, dilekçe format; (2) emergency numbers 112 (old 155/156/110), jandarma, kaza tespit tutanağı, BiH 122/123/124; (3) passenger-rights article (c26 l4) kept deliberately general – check against SHY-YOLCU; (4) culture facts – 11 Nov afforestation day, meddah (UNESCO), Hıdrellez (UNESCO, North Macedonia + Türkiye), Gaziantep/Hatay UNESCO gastronomy cities, YKS/ÖSYM, otogar/muavin/seat customs, tersine göç; (5) recipes (mercimek çorbası, yayla çorbası, kısır, gözleme) – measures and steps; (6) colloquial spellings and `reg` tags (gelcem, napıyosun, kanka, harbi, trip atmak); (7) Turkish–Bosnian false friends and turcisms (merak, bayağı/bajagi, gübre/đubre, inšallah, kismet, mašallah, nafaka, hajir); (8) proverbs and tekerlemeler; (9) -DIr supposition vs. factual -DIr, -mAyAbilir vs. -(y)AmAz, keşke + -sA / -sAydI, -mAlIydI; (10) accepted alternatives in free-order input exercises; (11) Bosnian (Latin, ijekavian) and German translations overall.
 - Open: B2/C1 grammar topics referenced by the B2/C1 blueprints are not authored (validator warnings). Nothing in B1 is reviewed; all files status "draft".
+
+## B2 log
+
+- Sources: `_src/b2/cNN.js` (same compact format as B1; `_src/b2/_x.js` helper builds the review-lesson vocab list), grammar in `_src/g/*.js` (level B2). gen.js reads `_src/b2/` → `lessons/b2/`. A1–B1 output is unchanged by the B2 additions.
+- Lesson pattern per chapter (from outline-b2.js): v r g l w d g c s x. B2 readings: Turkish text + glossary (en/de/bs) + comprehension questions in Turkish, no full parallel translation. Fictional texts say so in the Turkish text ("kurgusal") and in the intro.
+- New vocabulary is checked against all A1–B1 ids and forms; words already taught are listed as review vocabulary instead.
+
+| # | Chapter | Grammar topic | Status |
+|---|---|---|---|
+| 01 | Medya ve Basın | reported-speech-advanced | done |
+| 02 | Şehir Hayatı ve Kentsel Dönüşüm | nominalization-advanced | done |
+| 03 | Uzaktan Çalışma ve Denge | concessive-clauses | done |
+| 04 | Eğitim Sistemleri | converb-dikce | done |
+| 05 | Bilim, Teknoloji ve Yapay Zekâ | impersonal-passive | done |
+| 06 | Çevre ve İklim | irrealis-conditional | done |
+| 07 | Sağlık ve Yaşam Tarzı | necessity-past | done |
+| 08 | Ekonomi ve Tüketim | numbers-statistics | done |
+| 09 | Göç ve Diaspora | compound-tenses | done |
+| 10 | Sinema ve Televizyon | mis-gibi | done |
+| 11 | Edebiyat | complex-relative-clauses | done |
+| 12 | Müzik ve Gelenekler | emphatic-reduplication | done |
+| 13 | Günlük Hayatta Deyimler | idioms-deyimler | done |
+| 14 | Atasözleri | proverbs-atasozleri | done |
+| 15 | Aile ve Toplumsal Cinsiyet | ki-clauses | done |

@@ -38,7 +38,7 @@ module.exports = {
         n('feedback loop', 'Rückkopplungsschleife // geri besleme döngüsü // povratna sprega', { id: 'feedback-loop', ex: ['Melting ice creates a feedback loop: less ice means more warming.', 'Schmelzendes Eis erzeugt eine Rückkopplungsschleife: weniger Eis bedeutet mehr Erwärmung. // Eriyen buz bir geri besleme döngüsü yaratır: daha az buz daha fazla ısınma demektir. // Topljenje leda stvara povratnu spregu: manje leda znači više zagrijavanja.'] }),
       ],
       r: 'atmosphere carbon-dioxide methane fossil-fuels global-warming',
-      rd: rd('A Blanket Around the Earth', 'explanatory article', `
+      rd: rd('A Blanket Around the Earth', 'article', `
 This article was written for this course. It gives a simplified explanation of well-established science; numbers are rounded.
 
 Imagine sleeping outside on a cold night. With no blanket, the heat from your body escapes quickly, and you get cold. With a thin blanket, you stay comfortable. With three thick blankets, you start to overheat. The Earth's atmosphere works in a similar way – and that, in simple terms, is the greenhouse effect.

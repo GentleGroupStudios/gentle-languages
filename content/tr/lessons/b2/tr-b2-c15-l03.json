@@ -1,0 +1,203 @@
+{
+  "id": "tr-b2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "ki-clauses: Biliyorum ki…, Görüyorum ki…, Umarım ki…, Öyle görünüyor ki…",
+    "de": "ki-Sätze.",
+    "bs": "Rečenice s ki."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-umarim-ki",
+      "t": "umarım ki",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I hope that"
+        ],
+        "de": [
+          "ich hoffe, dass"
+        ],
+        "bs": [
+          "nadam se da"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gorunen-o-ki",
+      "t": "görünen o ki",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it seems that",
+          "apparently"
+        ],
+        "de": [
+          "offenbar",
+          "es scheint, dass"
+        ],
+        "bs": [
+          "izgleda da"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-anlasilan",
+    "tr-v-meger"
+  ],
+  "sentences": [
+    {
+      "t": "Umarım ki bu karar herkes için hayırlı olur.",
+      "translations": {
+        "en": [
+          "I hope this decision will be good for everyone."
+        ],
+        "de": [
+          "Ich hoffe, diese Entscheidung ist für alle gut."
+        ],
+        "bs": [
+          "Nadam se da će ova odluka biti dobra za sve."
+        ]
+      },
+      "focus": "Umarım ki"
+    },
+    {
+      "t": "Görünen o ki toplantı bugün de yapılmayacak.",
+      "translations": {
+        "en": [
+          "It seems the meeting won't take place today either."
+        ],
+        "de": [
+          "Offenbar findet das Meeting auch heute nicht statt."
+        ],
+        "bs": [
+          "Izgleda da ni danas neće biti sastanka."
+        ]
+      },
+      "focus": "Görünen o ki"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-ki-clauses",
+    "summary": {
+      "en": "ki (from Persian) links a main clause to a following full clause, like \"that\" in English – the opposite of the usual Turkish order (-DIğI clause first). Main verb + ki + finite clause: Biliyorum ki haklısın (= Haklı olduğunu biliyorum). Görüyorum ki çok yorgunsun. Umarım ki gelirsin. Anlaşılan o ki / Görünen o ki … (it seems that). Duydum ki taşınıyormuşsun. Use: it puts emphasis on the main statement and sounds a bit more emotional or rhetorical; it is common in speech and in persuasive writing. Pronunciation: ki is never stressed and is written separately (but: hâlbuki, oysaki, mademki, sanki are written together).",
+      "de": "ki (aus dem Persischen) verbindet einen Hauptsatz mit einem folgenden vollständigen Satz, wie „dass“ – gegen die übliche Wortfolge. Biliyorum ki haklısın (= Haklı olduğunu biliyorum). Görüyorum ki …, Umarım ki …, Anlaşılan o ki …, Duydum ki … Betont die Hauptaussage, klingt emotionaler/rhetorischer. ki wird getrennt geschrieben (aber: hâlbuki, oysaki, mademki, sanki).",
+      "bs": "ki (iz perzijskog) povezuje glavnu rečenicu s potpunom rečenicom koja slijedi, kao „da“ – suprotno uobičajenom redu. Biliyorum ki haklısın (= Haklı olduğunu biliyorum). Görüyorum ki …, Umarım ki …, Anlaşılan o ki …, Duydum ki … Naglašava glavnu tvrdnju, zvuči emotivnije/retorički. ki se piše odvojeno (ali: hâlbuki, oysaki, mademki, sanki)."
+    },
+    "examples": [
+      {
+        "t": "Biliyorum ki bu iş kolay olmayacak.",
+        "translations": {
+          "en": "I know this won't be easy.",
+          "de": "Ich weiß, dass das nicht leicht wird.",
+          "bs": "Znam da ovo neće biti lako."
+        }
+      },
+      {
+        "t": "Duydum ki yeni bir işe başlamışsın.",
+        "translations": {
+          "en": "I heard that you've started a new job.",
+          "de": "Ich habe gehört, du hast einen neuen Job.",
+          "bs": "Čuo sam da si počeo novi posao."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with ki: Haklı olduğunu biliyorum. → Biliyorum ki …",
+        "de": "Mit ki umformen.",
+        "bs": "Preoblikuj s ki."
+      },
+      "answers": [
+        "Biliyorum ki haklısın."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite without ki: Görüyorum ki çok yorgunsun. → …",
+        "de": "Ohne ki.",
+        "bs": "Bez ki."
+      },
+      "answers": [
+        "Çok yorgun olduğunu görüyorum."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Umarım ki yarın gelirsin.",
+        "Umarım ki yarın geldiğini.",
+        "Umarım yarın gelmeni ki."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Duydum ___ İzmir'e taşınıyormuşsun. · Görünen o ___ herkes bu karardan memnun değil.",
+      "blanks": [
+        {
+          "answers": [
+            "ki"
+          ],
+          "options": [
+            "ki",
+            "de",
+            "mi"
+          ]
+        },
+        {
+          "answers": [
+            "ki"
+          ],
+          "options": [
+            "ki",
+            "da",
+            "mı"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "What effect does \"Biliyorum ki…\" have compared to \"…olduğunu biliyorum\"?",
+        "de": "Welche Wirkung hat „Biliyorum ki“?",
+        "bs": "Kakav efekat ima „Biliyorum ki“?"
+      },
+      "options": [
+        {
+          "en": "It emphasises the main statement and sounds more rhetorical.",
+          "de": "Es betont und klingt rhetorischer.",
+          "bs": "Naglašava tvrdnju i zvuči retoričnije."
+        },
+        {
+          "en": "It is more formal and neutral.",
+          "de": "Es ist neutraler.",
+          "bs": "Neutralnije je."
+        },
+        {
+          "en": "It changes the meaning to a question.",
+          "de": "Es wird zur Frage.",
+          "bs": "Postaje pitanje."
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

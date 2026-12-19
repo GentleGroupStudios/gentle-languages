@@ -1,0 +1,162 @@
+{
+  "id": "tr-b2-c07-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: giving health advice tactfully.",
+    "de": "Sprechen: taktvoll Gesundheitsratschläge geben.",
+    "bs": "Govor: taktično davanje zdravstvenih savjeta."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-nacizane",
+      "t": "naçizane",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "humbly",
+          "in my humble opinion"
+        ],
+        "de": [
+          "bescheiden",
+          "meiner bescheidenen Meinung nach"
+        ],
+        "bs": [
+          "po mom skromnom mišljenju"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-bir-oneride-bulunmak",
+      "t": "bir öneride bulunmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to make a suggestion"
+        ],
+        "de": [
+          "einen Vorschlag machen"
+        ],
+        "bs": [
+          "dati prijedlog"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kirmadan-soylemek",
+      "t": "kırmadan söylemek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to say without hurting"
+        ],
+        "de": [
+          "ohne zu kränken sagen"
+        ],
+        "bs": [
+          "reći bez vrijeđanja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tavsiye",
+    "tr-v-makul",
+    "tr-v-kucuk-adimlar"
+  ],
+  "sentences": [
+    {
+      "t": "Naçizane fikrim, biraz daha dinlenmen gerektiği.",
+      "translations": {
+        "en": [
+          "In my humble opinion you need to rest a bit more."
+        ],
+        "de": [
+          "Meiner bescheidenen Meinung nach solltest du dich mehr ausruhen."
+        ],
+        "bs": [
+          "Po mom skromnom mišljenju, trebaš se malo više odmarati."
+        ]
+      },
+      "focus": "Naçizane"
+    },
+    {
+      "t": "İzin verirseniz bir öneride bulunmak istiyorum.",
+      "translations": {
+        "en": [
+          "If you allow me, I'd like to make a suggestion."
+        ],
+        "de": [
+          "Wenn Sie erlauben, möchte ich einen Vorschlag machen."
+        ],
+        "bs": [
+          "Ako dozvolite, želio bih dati prijedlog."
+        ]
+      },
+      "focus": "bir öneride bulunmak"
+    },
+    {
+      "t": "Bunu onu kırmadan söylemek zor.",
+      "translations": {
+        "en": [
+          "It's hard to say this without hurting him."
+        ],
+        "de": [
+          "Das zu sagen, ohne ihn zu kränken, ist schwer."
+        ],
+        "bs": [
+          "Teško je to reći a da ga ne povrijediš."
+        ]
+      },
+      "focus": "kırmadan söylemek"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Your older colleague often skips lunch. Which advice is most tactful?",
+        "de": "Welcher Rat ist am taktvollsten?",
+        "bs": "Koji savjet je najtaktičniji?"
+      },
+      "options": [
+        "Yanlış anlamayın ama öğle yemeğini atlamamanız daha iyi olabilir; isterseniz birlikte yiyelim.",
+        "Öğle yemeği yememek çok aptalca.",
+        "Böyle devam ederseniz hasta olacaksınız, söylemedi demeyin."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Arkadaşınız her gece saat üçe kadar dizi izliyor ve sabahları çok yorgun. Ona ne tavsiye edersiniz?",
+      "modelAnswer": "Yanlış anlama ama biraz daha erken yatsan çok daha dinç olursun. Ben de geçen yıl aynı şeyi yapıyordum; daha önce bırakmalıydım. İstersen her akşam saat on ikide birbirimize \"iyi geceler\" mesajı atalım.",
+      "expected": [
+        "yanlış anlama ama",
+        "-sAn … olursun",
+        "-mAlIydIm"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Your parent says: \"Doktora gitmeme gerek yok, kendi kendine geçer.\" Persuade them gently.",
+        "de": "Dein Elternteil will nicht zum Arzt.",
+        "bs": "Roditelj neće ići doktoru."
+      },
+      "modelAnswer": "Anneciğim, belki haklısın ama bir kontrol yaptırmanın zararı olmaz. Geçen sefer de çok bekledik ve geç kaldık; daha erken gitmemiz gerekirdi. Yarın ben seni götüreyim, olur mu?",
+      "expected": [
+        "belki haklısın ama",
+        "zararı olmaz",
+        "ben seni götüreyim"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Ağrı başladığında hemen doktora gitmeliydim."
+    }
+  ]
+}

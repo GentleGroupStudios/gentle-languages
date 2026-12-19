@@ -1,0 +1,220 @@
+{
+  "id": "tr-b2-c16-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "-DIr for assumption vs. fact: \"Şimdi evdedir\" (he's probably home) vs \"Toplantı saat ondadır\" (official fact).",
+    "de": "-DIr: Vermutung vs. Tatsache.",
+    "bs": "-DIr: pretpostavka vs. činjenica."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-vaat-etmek",
+      "t": "vaat etmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to promise (esp. in politics)"
+        ],
+        "de": [
+          "versprechen"
+        ],
+        "bs": [
+          "obećati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-secim-kampanyasi",
+      "t": "seçim kampanyası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "election campaign"
+        ],
+        "de": [
+          "der Wahlkampf"
+        ],
+        "bs": [
+          "izborna kampanja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-bakan",
+    "tr-v-hukumet",
+    "tr-v-secim-b1"
+  ],
+  "sentences": [
+    {
+      "t": "Adaylar seçimden önce çok şey vaat eder.",
+      "translations": {
+        "en": [
+          "Candidates promise a lot before elections."
+        ],
+        "de": [
+          "Kandidaten versprechen vor der Wahl viel."
+        ],
+        "bs": [
+          "Kandidati prije izbora obećavaju mnogo."
+        ]
+      },
+      "focus": "vaat eder"
+    },
+    {
+      "t": "Seçim kampanyası resmen başladı.",
+      "translations": {
+        "en": [
+          "The election campaign has officially begun."
+        ],
+        "de": [
+          "Der Wahlkampf hat offiziell begonnen."
+        ],
+        "bs": [
+          "Izborna kampanja je zvanično počela."
+        ]
+      },
+      "focus": "Seçim kampanyası"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-sentence-final-dir",
+    "summary": {
+      "en": "The same -DIr has two uses, and context decides. 1) Formal statement / fact (written, official): Müze pazartesi günleri kapalıdır. Toplantı saat ondadır. 2) Assumption / probability (spoken, about a person or situation you can't see): Ali şimdi evdedir (Ali is probably at home now). Yorulmuşsundur (You must be tired). Çoktan varmışlardır (They've probably arrived by now). Bilirsin (You probably know). Clues for assumption: a person subject, şimdi / çoktan / herhalde / muhtemelen, 2nd person, spoken context. Compare: Ankara Türkiye'nin başkentidir (fact) vs Annen merak etmiştir (your mum must be worried – assumption). With -mIştIr: in a report = fact (Belediye parkı açmıştır); in conversation = guess (Otobüs kalkmıştır = the bus has probably left).",
+      "de": "Dasselbe -DIr hat zwei Funktionen. 1) Formelle Aussage/Tatsache: Müze pazartesi günleri kapalıdır. 2) Vermutung (gesprochen): Ali şimdi evdedir (ist wohl zu Hause). Yorulmuşsundur (du bist sicher müde). Hinweise: Person als Subjekt, şimdi/çoktan/herhalde, 2. Person. Ankara Türkiye'nin başkentidir (Tatsache) vs. Annen merak etmiştir (Vermutung). -mIştIr im Bericht = Tatsache, im Gespräch = Vermutung.",
+      "bs": "Isto -DIr ima dvije funkcije. 1) Formalna izjava/činjenica: Müze pazartesi günleri kapalıdır. 2) Pretpostavka (govorno): Ali şimdi evdedir (vjerovatno je kod kuće). Yorulmuşsundur (sigurno si umoran). Znakovi: osoba kao subjekat, şimdi/çoktan/herhalde, 2. lice. Ankara Türkiye'nin başkentidir (činjenica) vs. Annen merak etmiştir (pretpostavka). -mIştIr u izvještaju = činjenica, u razgovoru = pretpostavka."
+    },
+    "examples": [
+      {
+        "t": "Saat on bir oldu, çocuklar çoktan uyumuştur.",
+        "translations": {
+          "en": "It's eleven, the children have surely fallen asleep by now.",
+          "de": "Es ist elf, die Kinder schlafen sicher schon.",
+          "bs": "Jedanaest je sati, djeca su sigurno već zaspala."
+        }
+      },
+      {
+        "t": "Bu kural bütün öğrenciler için geçerlidir.",
+        "translations": {
+          "en": "This rule applies to all students.",
+          "de": "Diese Regel gilt für alle Studierenden.",
+          "bs": "Ovo pravilo važi za sve studente."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "fact / formal",
+            "de": "Tatsache",
+            "bs": "činjenica"
+          },
+          "items": [
+            "Ankara Türkiye'nin başkentidir.",
+            "Müze pazartesi kapalıdır.",
+            "Seçimler beş yılda bir yapılır."
+          ]
+        },
+        {
+          "label": {
+            "en": "assumption",
+            "de": "Vermutung",
+            "bs": "pretpostavka"
+          },
+          "items": [
+            "Annen merak etmiştir.",
+            "Şimdi evdedir.",
+            "Yorulmuşsundur."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"Otobüs kalkmıştır\" said by a friend at the stop means…",
+        "de": "Was bedeutet das?",
+        "bs": "Šta znači?"
+      },
+      "options": [
+        {
+          "en": "The bus has probably left.",
+          "de": "Der Bus ist wohl weg.",
+          "bs": "Autobus je vjerovatno otišao."
+        },
+        {
+          "en": "The bus left (official report).",
+          "de": "Offizieller Bericht.",
+          "bs": "Službeni izvještaj."
+        },
+        {
+          "en": "The bus will leave.",
+          "de": "Der Bus fährt gleich.",
+          "bs": "Autobus će krenuti."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Express an assumption with -DIr: Herhalde çok yoruldun. → …",
+        "de": "Vermutung mit -DIr.",
+        "bs": "Pretpostavka s -DIr."
+      },
+      "answers": [
+        "Çok yorulmuşsundur.",
+        "Herhalde çok yorulmuşsundur."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Saat gece yarısı; komşular çoktan uyu___. · Annen seni merak et___, onu ara.",
+      "blanks": [
+        {
+          "answers": [
+            "muştur"
+          ],
+          "options": [
+            "muştur",
+            "yor",
+            "du"
+          ]
+        },
+        {
+          "answers": [
+            "miştir"
+          ],
+          "options": [
+            "miştir",
+            "ti",
+            "iyor"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate (assumption): They have probably arrived by now.",
+        "de": "Übersetze.",
+        "bs": "Prevedi."
+      },
+      "answers": [
+        "Çoktan varmışlardır.",
+        "Şimdiye kadar varmışlardır.",
+        "Çoktan gelmişlerdir."
+      ]
+    }
+  ]
+}

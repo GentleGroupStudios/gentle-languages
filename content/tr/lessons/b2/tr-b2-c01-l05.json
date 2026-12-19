@@ -1,0 +1,243 @@
+{
+  "id": "tr-b2-c01-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: summarising a news story in your own words.",
+    "de": "Schreiben: eine Nachricht mit eigenen Worten zusammenfassen.",
+    "bs": "Pisanje: sažimanje vijesti vlastitim riječima."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-nesnel",
+      "t": "nesnel",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "objective"
+        ],
+        "de": [
+          "objektiv"
+        ],
+        "bs": [
+          "objektivan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kendi-cumleleriyle",
+      "t": "kendi cümleleriyle",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in one's own words"
+        ],
+        "de": [
+          "mit eigenen Worten"
+        ],
+        "bs": [
+          "vlastitim riječima"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ana-hatlariyla",
+      "t": "ana hatlarıyla",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in outline",
+          "broadly"
+        ],
+        "de": [
+          "in groben Zügen"
+        ],
+        "bs": [
+          "u glavnim crtama"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kim-ne-nerede-ne-zaman",
+      "t": "kim, ne, nerede, ne zaman",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "who, what, where, when (the 5W of news)"
+        ],
+        "de": [
+          "wer, was, wo, wann"
+        ],
+        "bs": [
+          "ko, šta, gdje, kada"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-belirtmek",
+    "tr-v-aktarmak",
+    "tr-v-vurgulamak",
+    "tr-v-iddia-etmek",
+    "tr-v-ozet"
+  ],
+  "sentences": [
+    {
+      "t": "Haberi kendi cümlelerinizle yeniden yazın.",
+      "translations": {
+        "en": [
+          "Rewrite the news story in your own words."
+        ],
+        "de": [
+          "Schreiben Sie die Nachricht mit eigenen Worten neu."
+        ],
+        "bs": [
+          "Prepišite vijest vlastitim riječima."
+        ]
+      },
+      "focus": "kendi cümlelerinizle"
+    },
+    {
+      "t": "Projeyi ana hatlarıyla anlatır mısınız?",
+      "translations": {
+        "en": [
+          "Could you describe the project in outline?"
+        ],
+        "de": [
+          "Könnten Sie das Projekt in groben Zügen beschreiben?"
+        ],
+        "bs": [
+          "Možete li ukratko opisati projekat u glavnim crtama?"
+        ]
+      },
+      "focus": "ana hatlarıyla"
+    },
+    {
+      "t": "Haber metni nesnel olmalı, yorum içermemeli.",
+      "translations": {
+        "en": [
+          "A news text should be objective and contain no commentary."
+        ],
+        "de": [
+          "Ein Nachrichtentext sollte objektiv sein und keinen Kommentar enthalten."
+        ],
+        "bs": [
+          "Tekst vijesti treba biti objektivan i ne smije sadržavati komentar."
+        ]
+      },
+      "focus": "nesnel"
+    },
+    {
+      "t": "İyi bir özet gereksiz ayrıntılara yer vermez.",
+      "translations": {
+        "en": [
+          "A good summary leaves out unnecessary details."
+        ],
+        "de": [
+          "Eine gute Zusammenfassung lässt unnötige Details weg."
+        ],
+        "bs": [
+          "Dobar sažetak ne sadrži nepotrebne detalje."
+        ]
+      },
+      "focus": "özet"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is the best opening for a news summary?",
+        "de": "Welcher Satz eröffnet eine Zusammenfassung am besten?",
+        "bs": "Koja je rečenica najbolji početak sažetka?"
+      },
+      "options": [
+        "Deniz Belediyesi, eski otobüs terminalinin parka dönüştürüleceğini açıkladı.",
+        "Bence bu çok güzel bir proje, herkes sevinmeli.",
+        "Dün çok yağmur yağdı ve ben gazete aldım."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "belongs in a summary",
+            "de": "gehört hinein",
+            "bs": "ide u sažetak"
+          },
+          "items": [
+            "ana olay",
+            "kim açıkladı",
+            "ne zaman olacak",
+            "önemli tepkiler"
+          ]
+        },
+        {
+          "label": {
+            "en": "leave out",
+            "de": "weglassen",
+            "bs": "izostaviti"
+          },
+          "items": [
+            "kişisel yorum",
+            "gereksiz ayrıntı",
+            "uzun alıntılar"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Summarise the news text in 60–80 words in Turkish. Use at least two verbs of reporting (açıkladı, belirtti, iddia etti …) and no personal opinion.",
+        "de": "Fasse den Text in 60–80 Wörtern auf Türkisch zusammen.",
+        "bs": "Sažmi tekst na turskom u 60–80 riječi."
+      },
+      "minWords": 60,
+      "maxWords": 80,
+      "rubric": [
+        "task",
+        "coherence",
+        "grammar",
+        "vocabulary"
+      ],
+      "modelAnswer": "Kurgusal Deniz Belediyesi, şehir merkezindeki eski otobüs terminalinin kapatılacağını ve yerine bir park yapılacağını açıkladı. Belediye başkanı, projenin iki yıl süreceğini ve otobüslerin şehir dışındaki yeni terminale taşınacağını belirtti. Terminal çevresindeki esnaf ise müşterilerini kaybetmekten korktuğunu dile getirdi. Bir şehir plancısı, yeni terminale ulaşım iyi planlanmazsa yolcuların mağdur olabileceğini vurguladı.",
+      "sourceText": "Deniz Belediyesi (kurgusal), şehir merkezindeki eski otobüs terminalinin kapatılacağını ve yerine büyük bir park yapılacağını açıkladı. Belediye başkanı, projenin iki yıl içinde tamamlanacağını ve otobüslerin şehir dışındaki yeni terminale taşınacağını söyledi. Terminalin çevresinde çalışan dükkân sahipleri işlerini kaybetmekten korktuklarını anlattı. Bir şehir plancısı ise yeni terminale ulaşımın iyi planlanmazsa yolcuların mağdur olabileceğini belirtti. Belediye, esnafla bir toplantı yapılacağını da duyurdu.",
+      "checklist": [
+        {
+          "en": "5W: who, what, where, when",
+          "de": "wer, was, wo, wann",
+          "bs": "ko, šta, gdje, kada"
+        },
+        {
+          "en": "2+ verbs of reporting",
+          "de": "2+ Redeverben",
+          "bs": "2+ glagola govorenja"
+        },
+        {
+          "en": "no opinion",
+          "de": "keine Meinung",
+          "bs": "bez mišljenja"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the summary sentence: Başkan proje iki yıl süreceğini söyledi.",
+        "de": "Korrigiere.",
+        "bs": "Ispravi."
+      },
+      "answers": [
+        "Başkan projenin iki yıl süreceğini söyledi.",
+        "Başkan, projenin iki yıl süreceğini söyledi."
+      ]
+    }
+  ]
+}

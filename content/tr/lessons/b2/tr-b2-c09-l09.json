@@ -1,0 +1,221 @@
+{
+  "id": "tr-b2-c09-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: interviewing someone about their migration experience.",
+    "de": "Sprechen: ein Interview über Migration.",
+    "bs": "Govor: intervju o migraciji."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-multeci",
+      "t": "mülteci",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "refugee"
+        ],
+        "de": [
+          "der Flüchtling",
+          "Flüchtling"
+        ],
+        "bs": [
+          "izbjeglica"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-siginmaci",
+      "t": "sığınmacı",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "asylum seeker"
+        ],
+        "de": [
+          "der Asylsuchende",
+          "Asylsuchende"
+        ],
+        "bs": [
+          "tražilac azila"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-beyin-gocu",
+      "t": "beyin göçü",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "brain drain"
+        ],
+        "de": [
+          "die Abwanderung von Fachkräften"
+        ],
+        "bs": [
+          "odliv mozgova"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-gocmen",
+    "tr-v-anavatan",
+    "tr-v-ozlem",
+    "tr-v-bag",
+    "tr-v-ayak-uydurmak"
+  ],
+  "sentences": [
+    {
+      "t": "Savaş yüzünden milyonlarca insan mülteci durumuna düştü.",
+      "translations": {
+        "en": [
+          "Because of war, millions of people became refugees."
+        ],
+        "de": [
+          "Durch den Krieg wurden Millionen zu Flüchtlingen."
+        ],
+        "bs": [
+          "Zbog rata su milioni ljudi postali izbjeglice."
+        ]
+      },
+      "focus": "mülteci"
+    },
+    {
+      "t": "Sığınmacıların başvuruları aylarca sürebiliyor.",
+      "translations": {
+        "en": [
+          "Asylum seekers' applications can take months."
+        ],
+        "de": [
+          "Asylanträge können monatelang dauern."
+        ],
+        "bs": [
+          "Zahtjevi tražilaca azila mogu trajati mjesecima."
+        ]
+      },
+      "focus": "Sığınmacıların"
+    },
+    {
+      "t": "Beyin göçü, genç ve eğitimli insanların ülkeden ayrılması demek.",
+      "translations": {
+        "en": [
+          "Brain drain means young, educated people leaving the country."
+        ],
+        "de": [
+          "Brain-Drain heißt, dass junge Gebildete das Land verlassen."
+        ],
+        "bs": [
+          "Odliv mozgova znači da mladi i obrazovani napuštaju zemlju."
+        ]
+      },
+      "focus": "Beyin göçü"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Build a polite interview question.",
+        "de": "Bilde eine höfliche Interviewfrage.",
+        "bs": "Složi pristojno pitanje."
+      },
+      "items": [
+        "İlk",
+        "geldiğiniz",
+        "günü",
+        "hatırlıyor",
+        "musunuz?"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The interviewee becomes emotional. What do you say?",
+        "de": "Die Person wird emotional. Was sagst du?",
+        "bs": "Sagovornik postane emotivan. Šta kažeš?"
+      },
+      "options": [
+        "İsterseniz biraz ara verelim, acelemiz yok.",
+        "Hızlı cevap verin lütfen.",
+        "Bu konu önemli değil."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Interview an older neighbour (fictional) who migrated decades ago. Ask about arrival, difficulties and what they miss.",
+        "de": "Interviewe einen älteren Nachbarn.",
+        "bs": "Intervjuiši starijeg komšiju."
+      },
+      "turns": [
+        {
+          "speaker": "Sen",
+          "t": "İlk geldiğinizde neler hissettiniz?",
+          "learner": true,
+          "options": [
+            "İlk geldiğinizde neler hissettiniz?",
+            "Neden geldin ki?",
+            "Bu hikâye uzun mu?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Komşu",
+          "t": "Çok korkmuştum. Dil bilmiyordum, kimseyi tanımıyordum. Bir hemşehrim olmasa ne yapardım, bilmiyorum.",
+          "translations": {
+            "en": "I was very scared. I didn't know the language or anyone. If I hadn't had a fellow townsman, I don't know what I'd have done.",
+            "de": "Ich hatte große Angst. Ohne einen Landsmann wüsste ich nicht, was ich getan hätte.",
+            "bs": "Bio sam jako uplašen. Da nije bilo jednog zemljaka, ne znam šta bih radio."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Peki en çok neyi özlüyordunuz?",
+          "learner": true,
+          "options": [
+            "Peki en çok neyi özlüyordunuz?",
+            "Hemşehri ne demek?",
+            "Tamam, sonraki soru."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Komşu",
+          "t": "Annemin ekmeğini ve köyün sesini… Hâlâ da özlüyorum aslında.",
+          "translations": {
+            "en": "My mother's bread and the sound of the village… I still miss it, actually.",
+            "de": "Mutters Brot und die Geräusche des Dorfes … Ich vermisse es noch.",
+            "bs": "Majčin hljeb i zvuke sela… Još mi nedostaju, zapravo."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Present (1–2 min) a short report on the interview: who, when they came, the main difficulty, and one quote. Use reported forms (-mIş, -IyormuŞ).",
+        "de": "Berichte über das Interview.",
+        "bs": "Izvijesti o intervjuu."
+      },
+      "modelAnswer": "Komşumuz Hasan Bey (kurgusal bir kişi) 1975'te Ankara'ya gelmiş. O zamanlar on sekiz yaşındaymış ve hiç kimseyi tanımıyormuş. İlk yıl bir lokantada bulaşıkçı olarak çalışıyormuş. En büyük zorluğun yalnızlık olduğunu söyledi. Bir hemşehrisi ona iş bulmuş, evini açmış. Hasan Bey'in en sevdiğim cümlesi şuydu: \"Gurbet, insanı ya kırar ya güçlendirir.\"",
+      "expected": [
+        "gelmiş",
+        "tanımıyormuş",
+        "çalışıyormuş"
+      ]
+    }
+  ]
+}

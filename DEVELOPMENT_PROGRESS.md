@@ -61,18 +61,18 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
     - The AI tutor has no voice mode yet; chat replies are played with TTS.
     - Google sign-in uses `expo-auth-session`; move it to native Google Sign-In later.
 - **German content**: A1, A2, B1 and B2 complete (1,010 lessons, 3,287 words, 131 grammar topics); all 150 chapter blueprints A1–C1 exist; 20 library readings and 15 dialogues. B1 sources are in content/de/_src, B2 sources in content/de/_src/b2 (run `node build.js cNN`); reviewer questions are in content/de/REVIEW_NOTES.md. Next: C1 grammar topics and lessons.
-- **English content**: A1, A2 and B1 complete (660 lessons, 3,090 words, 83 grammar topics, 60 exercise types). Sources are in content/en/_src (run `node build.js all`). Reviewer questions are in content/en/REVIEW_NOTES.md.
+- **English content**: A1, A2, B1 and B2 complete (1,010 lessons, 4,144 words, 108 grammar topics, 63 B2 exercise types). Sources are in content/en/_src (run `node build.js all`). Reviewer questions are in content/en/REVIEW_NOTES.md.
 - **Bosnian content**: A1, A2 and B1 complete (660 lessons, 3,006 words, 121 grammar topics, 52 B1 exercise types); blueprints A1–C1 exist. Sources are in content/bs/_src (run `node gen.js`); reviewer questions are in content/bs/REVIEW_NOTES.md.
 - **Turkish content**: A1, A2 and B1 complete (660 lessons, 3,013 words, 104 grammar topics, 66 exercise types); blueprints A1–C1 exist. Sources are in content/tr/_src (run `./run.sh`); reviewer questions are in content/tr/REVIEW_NOTES.md.
 
 ## Remaining
 
-- **Content (largest gap)**: 2,990 of 5,640 target lessons exist (see CONTENT_COVERAGE.md).
+- **Content (largest gap)**: 3,340 of 5,640 target lessons exist (see CONTENT_COVERAGE.md).
 
   | Target language | Status |
   |---|---|
   | German | A1–B2 done; C1 open (blueprints exist) |
-  | English | A1–B1 done; B2–C1 open (B2 plan exists) |
+  | English | A1–B2 done; C1 open |
   | Turkish | A1–B1 done; B2–C1 open (blueprints exist) |
   | Bosnian | A1–B1 done; B2–C1 open (blueprints exist; A2 readings have no parallel translation yet) |
 

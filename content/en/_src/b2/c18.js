@@ -35,7 +35,7 @@ module.exports = {
         n('withdrawal symptoms', 'Entzugserscheinungen // yoksunluk belirtileri // apstinencijski simptomi', { id: 'withdrawal-symptoms', ex: ['In the first week, some teenagers had real withdrawal symptoms.', 'In der ersten Woche hatten einige Jugendliche echte Entzugserscheinungen. // İlk hafta bazı gençlerde gerçek yoksunluk belirtileri vardı. // Prve sedmice neki tinejdžeri imali su prave apstinencijske simptome.'] }),
       ],
       r: 'offline digital-detox landline screen-time nostalgic',
-      rd: rd('The Town That Went Offline', 'feature article', `
+      rd: rd('The Town That Went Offline', 'article', `
 This is a fictional feature article written for this course. The town of Elmbrook and all the people in it are invented.
 
 When the town council of Elmbrook, a community of about 4,000 people, announced a "Month Offline" last spring, the reaction was not exactly enthusiastic. "People thought we'd lost our minds," admits Mayor Carol Hughes. "Someone even started an online petition against it – which was a bit ironic."

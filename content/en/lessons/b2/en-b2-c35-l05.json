@@ -1,0 +1,161 @@
+{
+  "id": "en-b2-c35-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Prüfungshören: kurze und lange Aufnahmen.",
+    "tr": "Sınav dinlemesi: kısa ve uzun kayıtlar.",
+    "bs": "Ispitno slušanje: kratki i dugi snimci."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-time-limit",
+      "t": "time limit",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zeitlimit"
+        ],
+        "tr": [
+          "süre sınırı"
+        ],
+        "bs": [
+          "vremensko ograničenje"
+        ]
+      },
+      "example": {
+        "t": "There is a time limit of 40 minutes for this part.",
+        "translations": {
+          "de": "Für diesen Teil gibt es ein Zeitlimit von 40 Minuten.",
+          "tr": "Bu bölüm için 40 dakikalık süre sınırı var.",
+          "bs": "Za ovaj dio postoji vremensko ograničenje od 40 minuta."
+        }
+      },
+      "register": "neutral",
+      "topic": "exam-practice"
+    },
+    {
+      "id": "en-v-eliminate",
+      "t": "eliminate",
+      "pos": "verb",
+      "forms": {
+        "3sg": "eliminates",
+        "past": "eliminated",
+        "pp": "eliminated",
+        "ing": "eliminating"
+      },
+      "translations": {
+        "de": [
+          "ausschließen",
+          "eliminieren"
+        ],
+        "tr": [
+          "elemek"
+        ],
+        "bs": [
+          "eliminisati",
+          "isključiti"
+        ]
+      },
+      "ipa": "/ɪˈlɪməˌneɪt/",
+      "example": {
+        "t": "First eliminate the answers that are clearly wrong.",
+        "translations": {
+          "de": "Schließe zuerst die Antworten aus, die eindeutig falsch sind.",
+          "tr": "Önce açıkça yanlış olan cevapları ele.",
+          "bs": "Prvo isključi odgovore koji su očito pogrešni."
+        }
+      },
+      "register": "neutral",
+      "topic": "exam-practice"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-distractor"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "This is a fictional recording. I'd looked at several courses, and to be honest, the online ones were cheaper. But a colleague of mine had done this one the year before and said it had completely changed how she gave presentations. So in the end, that's what made me sign up – even though it meant travelling into the city every Saturday.",
+      "question": "You will hear a woman talking about a course. Why did she choose it?",
+      "options": [
+        "Because a colleague recommended it.",
+        "Because it was the cheapest.",
+        "Because it was online.",
+        "Because her boss told her to."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "This is a fictional recording. Hi Sara, it's Tom. I'm really sorry, but I won't be able to make it on Thursday after all – something's come up at work. Would next Monday or Tuesday work for you instead? Let me know.",
+      "question": "You will hear a man leaving a message. What is he doing?",
+      "options": [
+        "Apologizing and suggesting a new date.",
+        "Complaining about a service.",
+        "Inviting someone to a party.",
+        "Asking for directions."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "audioText": "This is a fictional recording. Woman: So, what did you think? Man: Honestly? The acting was brilliant – especially the lead. Woman: Absolutely. But it could have been half an hour shorter. Man: Oh, definitely. I checked my watch at least three times.",
+      "question": "You will hear two friends talking about a film. What do they agree on?",
+      "options": [
+        "The acting was excellent, but the film was too long.",
+        "The film was boring.",
+        "The ending was perfect.",
+        "The book was worse than the film."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional interview. Interviewer: People always ask how many hours they should sleep. Researcher: They do, and of course duration matters. But what our research seems to suggest is that regularity may matter just as much. People who go to bed and get up at very different times each day tend to report feeling more tired, even when their total sleep is the same. Interviewer: So the weekend lie-in is a bad idea? Researcher: I wouldn't go that far. An occasional lie-in is fine. But if your sleep times shift by three or four hours every weekend, it's a bit like flying to another time zone and back.",
+      "question": "You will hear part of an interview with a sleep researcher. What is her main message?",
+      "options": [
+        "Regular sleep times may matter as much as the number of hours.",
+        "Everyone needs exactly eight hours of sleep.",
+        "Naps are always harmful.",
+        "Teenagers sleep too much."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": "What does the researcher compare irregular weekend sleep to?",
+      "options": [
+        "Flying to another time zone and back.",
+        "Running a marathon.",
+        "Drinking too much coffee.",
+        "Working a night shift."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "What our research seems to suggest is that regularity may matter just as much.",
+      "text": "What our research seems to ___ is that regularity may ___ just as much.",
+      "blanks": [
+        {
+          "answers": [
+            "suggest"
+          ]
+        },
+        {
+          "answers": [
+            "matter"
+          ]
+        }
+      ]
+    }
+  ]
+}

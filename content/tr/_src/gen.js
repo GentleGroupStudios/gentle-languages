@@ -97,8 +97,8 @@ function genCurriculum() {
 const vocabSeen = new Map();
 let lessonCount = 0;
 const perLevel = {};
-// A1 modules live in _src/cNN.js, A2 in _src/a2/cNN.js, B1 in _src/b1/cNN.js (same compact format).
-const LESSON_DIRS = [['a1', HERE], ['a2', path.join(HERE, 'a2')], ['b1', path.join(HERE, 'b1')]];
+// A1 modules live in _src/cNN.js, A2 in _src/a2/cNN.js, B1 in _src/b1/cNN.js, B2 in _src/b2/cNN.js (same compact format).
+const LESSON_DIRS = [['a1', HERE], ['a2', path.join(HERE, 'a2')], ['b1', path.join(HERE, 'b1')], ['b2', path.join(HERE, 'b2')]];
 function genLessons() {
   for (const [lv, dir] of LESSON_DIRS) {
   if (!fs.existsSync(dir)) continue;

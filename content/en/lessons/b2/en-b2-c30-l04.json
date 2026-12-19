@@ -1,0 +1,172 @@
+{
+  "id": "en-b2-c30-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Zeugenaussagen vergleichen und Widersprüche finden.",
+    "tr": "Tanık ifadelerini karşılaştırmak ve çelişkileri bulmak.",
+    "bs": "Porediti izjave svjedoka i pronaći protivrječnosti."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-witness-statement",
+      "t": "witness statement",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zeugenaussage"
+        ],
+        "tr": [
+          "tanık ifadesi"
+        ],
+        "bs": [
+          "izjava svjedoka"
+        ]
+      },
+      "example": {
+        "t": "Three people gave witness statements to the police.",
+        "translations": {
+          "de": "Drei Personen machten Zeugenaussagen bei der Polizei.",
+          "tr": "Üç kişi polise tanık ifadesi verdi.",
+          "bs": "Tri osobe su dale izjave policiji."
+        }
+      },
+      "register": "neutral",
+      "topic": "crime"
+    },
+    {
+      "id": "en-v-getaway-car",
+      "t": "getaway car",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Fluchtwagen"
+        ],
+        "tr": [
+          "kaçış arabası"
+        ],
+        "bs": [
+          "vozilo za bijeg"
+        ]
+      },
+      "example": {
+        "t": "The getaway car was found two streets away.",
+        "translations": {
+          "de": "Der Fluchtwagen wurde zwei Straßen weiter gefunden.",
+          "tr": "Kaçış arabası iki sokak ötede bulundu.",
+          "bs": "Vozilo za bijeg pronađeno je dvije ulice dalje."
+        }
+      },
+      "register": "neutral",
+      "topic": "crime"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-in-his-thirties",
+    "en-v-witness",
+    "en-v-suspect",
+    "en-v-robbery",
+    "en-v-contradiction"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "These are fictional witness statements. Witness one, Mrs. Green: I was walking my dog past the jewelry shop at about half past nine. A man ran out with a black bag. He was tall, in his thirties, I'd say, wearing a red jacket. He jumped into a blue car, and it drove off towards the station. Witness two, Mr. Ali: I was waiting at the bus stop opposite. I'm quite sure it was about a quarter to ten, because my bus had just left. The man wasn't very tall – medium height – and his jacket was dark, maybe brown. There was a woman driving the car. It was silver, I think. Witness three, Ben, aged fourteen: I saw it from my window. The car was definitely blue – a small blue hatchback. The man was wearing a red hoodie, not a jacket. And he didn't run towards the car. He walked, really calmly, like nothing had happened.",
+      "question": "What crime are the witnesses describing?",
+      "options": [
+        "A robbery at a jewelry shop.",
+        "A car accident.",
+        "A burglary at a house.",
+        "A fight in a park."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Mrs. Green",
+          "items": [
+            "about 9:30",
+            "tall man in a red jacket",
+            "blue car"
+          ]
+        },
+        {
+          "label": "Mr. Ali",
+          "items": [
+            "about 9:45",
+            "medium height, dark jacket",
+            "silver car with a woman driving"
+          ]
+        },
+        {
+          "label": "Ben",
+          "items": [
+            "red hoodie",
+            "small blue hatchback",
+            "the man walked calmly"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": "Which detail do Mrs. Green and Ben agree on?",
+      "options": [
+        "The car was blue and the man wore red.",
+        "The time was 9:45.",
+        "A woman was driving.",
+        "The man was short."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "What contradicts Mrs. Green's statement that the man ran?",
+      "options": [
+        "Ben says he walked calmly.",
+        "Mr. Ali says he ran very fast.",
+        "Ben says he drove.",
+        "Nobody saw him."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "He was tall, in his thirties, I'd say, wearing a red jacket.",
+      "text": "He was tall, in his ___, I'd say, wearing a red ___.",
+      "blanks": [
+        {
+          "answers": [
+            "thirties"
+          ]
+        },
+        {
+          "answers": [
+            "jacket"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "I'm quite sure it was about a quarter to ten, because my bus had just left.",
+      "question": "Why does Mr. Ali mention his bus?",
+      "options": [
+        "To explain why he is sure about the time.",
+        "To complain about public transport.",
+        "To say he was late.",
+        "To describe the getaway car."
+      ],
+      "correct": 0
+    }
+  ]
+}

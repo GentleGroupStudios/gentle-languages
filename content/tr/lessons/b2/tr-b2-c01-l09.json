@@ -1,0 +1,134 @@
+{
+  "id": "tr-b2-c01-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: presenting a news item like a newsreader.",
+    "de": "Sprechen: eine Nachricht wie ein Nachrichtensprecher präsentieren.",
+    "bs": "Govor: predstaviti vijest kao spiker."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-iyi-aksamlar-sayin-seyirciler",
+      "t": "iyi akşamlar, sayın seyirciler",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "good evening, viewers"
+        ],
+        "de": [
+          "guten Abend, liebe Zuschauer"
+        ],
+        "bs": [
+          "dobro veče, poštovani gledaoci"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-haberin-devaminda",
+      "t": "haberin devamında",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "later in the report",
+          "in the rest of the story"
+        ],
+        "de": [
+          "im weiteren Verlauf der Meldung"
+        ],
+        "bs": [
+          "u nastavku vijesti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-spiker",
+    "tr-v-gundem",
+    "tr-v-son-dakika",
+    "tr-v-ayrintilar-birazdan",
+    "tr-v-belirtmek",
+    "tr-v-vurgulamak",
+    "tr-v-ote-yandan"
+  ],
+  "sentences": [
+    {
+      "t": "İyi akşamlar, sayın seyirciler, ana haber bültenine hoş geldiniz.",
+      "translations": {
+        "en": [
+          "Good evening, viewers, and welcome to the main news bulletin."
+        ],
+        "de": [
+          "Guten Abend, liebe Zuschauer, willkommen zu den Hauptnachrichten."
+        ],
+        "bs": [
+          "Dobro veče, poštovani gledaoci, dobro došli u centralni dnevnik."
+        ]
+      },
+      "focus": "İyi akşamlar, sayın seyirciler"
+    },
+    {
+      "t": "Haberin devamında uzmanların görüşlerine yer vereceğiz.",
+      "translations": {
+        "en": [
+          "Later in the report we will hear experts' opinions."
+        ],
+        "de": [
+          "Im weiteren Verlauf hören wir Expertenmeinungen."
+        ],
+        "bs": [
+          "U nastavku vijesti donijet ćemo mišljenja stručnjaka."
+        ]
+      },
+      "focus": "Haberin devamında"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "İyi akşamlar, sayın seyirciler. Gündemin ilk maddesi ulaşım. Belediye, yeni metro hattının gelecek yıl açılacağını açıkladı. Yetkililer, hattın şehir merkezini havalimanına bağlayacağını belirtti. Ayrıntılar birazdan.",
+      "instruction": {
+        "en": "Read the news item aloud like a newsreader: calm, clear, with pauses at commas.",
+        "de": "Lies die Meldung wie ein Sprecher vor.",
+        "bs": "Pročitaj vijest naglas kao spiker."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Present a short (fictional or real, but checked) news item from your town in 1 minute. Use at least three verbs of reporting and one -mAsInI istedi.",
+        "de": "Präsentiere eine kurze Meldung aus deiner Stadt (1 Min.).",
+        "bs": "Predstavi kratku vijest iz svog grada (1 min)."
+      },
+      "modelAnswer": "İyi akşamlar, sayın seyirciler. Bu haber kurgusaldır. Şehrimizde bu hafta yeni bir bisiklet yolu açıldı. Belediye başkanı, yolun on iki kilometre uzunluğunda olduğunu açıkladı. Başkan, bisiklet kullananların sayısının artacağını umduğunu belirtti. Öte yandan bazı sürücüler, park yerlerinin azaldığını iddia etti. Belediye, vatandaşlardan görüşlerini çevrim içi bir ankete yazmalarını istedi. Haberin devamında hava durumu var.",
+      "expected": [
+        "açıkladı / belirtti / iddia etti",
+        "-mAsInI istedi",
+        "öte yandan"
+      ],
+      "skill": "speaking"
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You are presenting the news and you are not sure a claim is true. Which sentence is the most responsible?",
+        "de": "Du bist nicht sicher, ob eine Behauptung stimmt. Welcher Satz ist am verantwortungsvollsten?",
+        "bs": "Nisi siguran je li tvrdnja tačna. Koja je rečenica najodgovornija?"
+      },
+      "options": [
+        "Bazı kaynaklar fabrikanın kapanacağını öne sürdü; bu bilgi henüz doğrulanmadı.",
+        "Fabrika kesinlikle kapanıyor.",
+        "Fabrikanın kapanacağını herkes biliyor."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Yetkililer, can kaybı olmadığını bildirdi."
+    }
+  ]
+}

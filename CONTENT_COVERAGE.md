@@ -8,12 +8,12 @@ Generated 2026-12-19 by `scripts/content/coverage-report.ts` from `content/dist`
 
 | Target language | Chapters planned | Lessons authored / planned / target | Vocabulary (target) | Exercises | Grammar topics | Readings | Dialogues | L10n maps complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| English | 82 / 150 | 660 / 730 / 1,410 | 3090 (7,800) | 12677 | 83 | 0 | 0 | 100% |
+| English | 110 / 150 | 1010 / 1010 / 1,410 | 4144 (7,800) | 18616 | 108 | 0 | 0 | 100% |
 | German (Deutsch) | 150 / 150 | 1010 / 1410 / 1,410 | 3287 (7,800) | 15423 | 131 | 20 | 15 | 100% |
 | Turkish (Türkçe) | 150 / 150 | 660 / 1410 / 1,410 | 3013 (7,800) | 12724 | 104 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 660 / 1410 / 1,410 | 3006 (7,800) | 12355 | 121 | 0 | 0 | 100% |
 
-**Totals:** 2990 of 4960 planned lesson slots authored (project target 5,640); 12396 vocabulary entries (target 31,200); 53179 exercises; 439 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 3340 of 5240 planned lesson slots authored (project target 5,640); 13450 vocabulary entries (target 31,200); 59118 exercises; 464 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
 
@@ -21,13 +21,13 @@ Course pairs: all 12 directed combinations are served from these 4 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 32427 |
-| grammar | 7420 |
-| listening | 5276 |
-| reading | 2393 |
-| speaking | 2277 |
-| writing | 2069 |
-| communication | 1317 |
+| vocabulary | 35651 |
+| grammar | 8300 |
+| listening | 5831 |
+| reading | 2875 |
+| speaking | 2646 |
+| writing | 2338 |
+| communication | 1477 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -42,10 +42,10 @@ No pre-recorded or pre-generated audio files are shipped. Exercises carry `audio
 | A1 | 20 (20) | 160 / 160 (160) | 793 (800) | 2986 | 1945 | 442 | 83 | 77 | 281 | 100 | 58 | 31 | 0 | 0 | draft: 160 |
 | A2 | 25 (25) | 200 / 200 (200) | 1083 (1000) | 4127 | 2567 | 528 | 223 | 154 | 416 | 126 | 113 | 27 | 0 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1214 (1500) | 5564 | 3274 | 761 | 311 | 240 | 561 | 291 | 126 | 25 | 0 | 0 | draft: 300 |
-| B2 | 7 (35) | 0 / 70 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B2 | 35 (35) | 350 / 350 (350) | 1054 (2000) | 5939 | 3224 | 880 | 482 | 269 | 555 | 369 | 160 | 25 | 0 | 0 | draft: 350 |
 | C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 36579 of 36579 multilingual text fields have all instruction languages (100%).
+Translation completeness: 49590 of 49590 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -126,6 +126,41 @@ Translation completeness: 36579 of 36579 multilingual text fields have all instr
 | en-b1-c28 | society | 10 / 10 | 182 |
 | en-b1-c29 | entertainment | 10 / 10 | 188 |
 | en-b1-c30 | education | 10 / 10 | 184 |
+| en-b2-c01 | adapting-to-change | 10 / 10 | 178 |
+| en-b2-c02 | memories-and-past-habits | 10 / 10 | 173 |
+| en-b2-c03 | meetings | 10 / 10 | 178 |
+| en-b2-c04 | negotiations | 10 / 10 | 176 |
+| en-b2-c05 | presentations | 10 / 10 | 174 |
+| en-b2-c06 | professional-emails | 10 / 10 | 165 |
+| en-b2-c07 | decisions-and-regrets | 10 / 10 | 163 |
+| en-b2-c08 | news-media | 10 / 10 | 177 |
+| en-b2-c09 | misinformation | 10 / 10 | 171 |
+| en-b2-c10 | workplace | 10 / 10 | 181 |
+| en-b2-c11 | careers | 10 / 10 | 168 |
+| en-b2-c12 | money | 10 / 10 | 182 |
+| en-b2-c13 | consumerism | 10 / 10 | 176 |
+| en-b2-c14 | science | 10 / 10 | 173 |
+| en-b2-c15 | health | 10 / 10 | 168 |
+| en-b2-c16 | digital-life | 10 / 10 | 168 |
+| en-b2-c17 | artificial-intelligence | 10 / 10 | 164 |
+| en-b2-c18 | review | 10 / 10 | 165 |
+| en-b2-c19 | climate | 10 / 10 | 182 |
+| en-b2-c20 | sustainability | 10 / 10 | 183 |
+| en-b2-c21 | cities | 10 / 10 | 175 |
+| en-b2-c22 | education | 10 / 10 | 173 |
+| en-b2-c23 | society | 10 / 10 | 169 |
+| en-b2-c24 | identity | 10 / 10 | 166 |
+| en-b2-c25 | generations | 10 / 10 | 150 |
+| en-b2-c26 | arts | 10 / 10 | 182 |
+| en-b2-c27 | literature | 10 / 10 | 147 |
+| en-b2-c28 | idioms | 10 / 10 | 175 |
+| en-b2-c29 | law | 10 / 10 | 167 |
+| en-b2-c30 | crime | 10 / 10 | 172 |
+| en-b2-c31 | ethics | 10 / 10 | 151 |
+| en-b2-c32 | argument | 10 / 10 | 167 |
+| en-b2-c33 | academic-english | 10 / 10 | 169 |
+| en-b2-c34 | globalization | 10 / 10 | 158 |
+| en-b2-c35 | exam-practice | 10 / 10 | 153 |
 
 </details>
 
