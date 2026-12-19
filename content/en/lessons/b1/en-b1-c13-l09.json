@@ -1,0 +1,244 @@
+{
+  "id": "en-b1-c13-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Wer hat was gesagt, wer macht was bis wann? So schreibst du eine gute Zusammenfassung.",
+    "tr": "Kim ne dedi, kim neyi ne zamana kadar yapacak? İyi bir özet böyle yazılır.",
+    "bs": "Ko je šta rekao, ko šta radi do kada? Ovako se piše dobar sažetak."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-attendee",
+      "t": "attendee",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Teilnehmer(in)"
+        ],
+        "tr": [
+          "katılımcı"
+        ],
+        "bs": [
+          "učesnik"
+        ]
+      },
+      "ipa": "/əˌtɛnˈdi/",
+      "example": {
+        "t": "There were twelve attendees at the meeting.",
+        "translations": {
+          "de": "Es gab zwölf Teilnehmer beim Meeting.",
+          "tr": "Toplantıda on iki katılımcı vardı.",
+          "bs": "Na sastanku je bilo dvanaest učesnika."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    },
+    {
+      "id": "en-v-recap",
+      "t": "recap",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "kurze Zusammenfassung"
+        ],
+        "tr": [
+          "kısa özet"
+        ],
+        "bs": [
+          "kratak rezime"
+        ]
+      },
+      "ipa": "/ˈriˌkæp/",
+      "example": {
+        "t": "Here is a quick recap of today's meeting.",
+        "translations": {
+          "de": "Hier ist eine kurze Zusammenfassung des heutigen Meetings.",
+          "tr": "İşte bugünkü toplantının kısa bir özeti.",
+          "bs": "Evo kratkog rezimea današnjeg sastanka."
+        }
+      },
+      "register": "informal",
+      "topic": "work"
+    },
+    {
+      "id": "en-v-next-steps",
+      "t": "next steps",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "nächste Schritte"
+        ],
+        "tr": [
+          "sonraki adımlar"
+        ],
+        "bs": [
+          "sljedeći koraci"
+        ]
+      },
+      "example": {
+        "t": "At the end, we agreed on the next steps.",
+        "translations": {
+          "de": "Am Ende haben wir uns auf die nächsten Schritte geeinigt.",
+          "tr": "Sonunda sonraki adımlar üzerinde anlaştık.",
+          "bs": "Na kraju smo se dogovorili o sljedećim koracima."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-summary",
+    "en-v-action-item",
+    "en-v-minutes",
+    "en-v-agenda"
+  ],
+  "sentences": [
+    {
+      "t": "Here is a quick recap of today's meeting.",
+      "translations": {
+        "de": [
+          "Hier ist eine kurze Zusammenfassung des heutigen Meetings."
+        ],
+        "tr": [
+          "İşte bugünkü toplantının kısa bir özeti."
+        ],
+        "bs": [
+          "Evo kratkog rezimea današnjeg sastanka."
+        ]
+      },
+      "focus": "recap"
+    },
+    {
+      "t": "Martina explained that the deadline had moved to the 20th.",
+      "translations": {
+        "de": [
+          "Martina erklärte, dass die Frist auf den 20. verschoben worden sei."
+        ],
+        "tr": [
+          "Martina teslim tarihinin 20'sine alındığını açıkladı."
+        ],
+        "bs": [
+          "Martina je objasnila da je rok pomjeren na 20."
+        ]
+      },
+      "focus": "explained"
+    },
+    {
+      "t": "Please let me know if I missed anything.",
+      "translations": {
+        "de": [
+          "Bitte sagt mir Bescheid, wenn ich etwas vergessen habe."
+        ],
+        "tr": [
+          "Bir şeyi atladıysam lütfen bana haber verin."
+        ],
+        "bs": [
+          "Javite mi ako sam nešto propustio."
+        ]
+      },
+      "focus": "missed anything"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Einleitung",
+            "tr": "giriş",
+            "bs": "uvod"
+          },
+          "items": [
+            "Here is a quick recap of today's meeting.",
+            "Attendees: Martina, Priya, Tom, Jonas"
+          ]
+        },
+        {
+          "label": {
+            "de": "Was gesagt wurde",
+            "tr": "ne söylendi",
+            "bs": "šta je rečeno"
+          },
+          "items": [
+            "Martina said the client had moved the deadline.",
+            "Tom pointed out that we needed more testers."
+          ]
+        },
+        {
+          "label": {
+            "de": "Nächste Schritte",
+            "tr": "sonraki adımlar",
+            "bs": "sljedeći koraci"
+          },
+          "items": [
+            "Priya will contact the Berlin office by Friday.",
+            "Jonas will update the plan."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Bring die Zusammenfassung in eine logische Reihenfolge.",
+        "tr": "Özeti mantıklı bir sıraya koyun.",
+        "bs": "Poredajte sažetak logičnim redom."
+      },
+      "items": [
+        "Hi everyone,",
+        "Here is a quick recap of today's meeting.",
+        "Martina told us the client had moved the deadline to the 20th.",
+        "She said we could get extra help from the Berlin office.",
+        "Next steps: Priya will contact Berlin, and Jonas will update the plan by Wednesday.",
+        "Please let me know if I missed anything. – Tom"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "de": "Schreib eine Zusammenfassung (110–140 Wörter) eines Meetings (echt oder erfunden: Arbeit, Elternabend, Hausversammlung, Verein). Nenne die Teilnehmer, gib in indirekter Rede wieder, was mindestens drei Personen gesagt haben, und liste die nächsten Schritte auf (wer, was, bis wann).",
+        "tr": "Bir toplantının özetini yazın (110–140 kelime) (gerçek ya da hayalî: iş, veli toplantısı, apartman toplantısı, dernek). Katılımcıları belirtin, en az üç kişinin söylediklerini dolaylı anlatımla aktarın ve sonraki adımları listeleyin (kim, ne, ne zamana kadar).",
+        "bs": "Napišite sažetak sastanka (110–140 riječi) (stvarnog ili izmišljenog: posao, roditeljski sastanak, sastanak stanara, udruženje). Navedite učesnike, neupravnim govorom prenesite šta su rekle najmanje tri osobe i nabrojite sljedeće korake (ko, šta, do kada)."
+      },
+      "minWords": 110,
+      "maxWords": 140,
+      "rubric": [
+        "task",
+        "grammar",
+        "structure",
+        "formality"
+      ],
+      "modelAnswer": "Subject: Recap – Building meeting, March 3\n\nHi everyone,\n\nHere is a quick recap of Monday's residents' meeting.\n\nAttendees: Mr. Patel (owner), Grace Kim, David Okafor, Selin Aydın and eight other residents.\n\nMr. Patel said the roof would be repaired in April and that the work would take about two weeks. He told us he had already found a company.\n\nGrace pointed out that the bike room was often unlocked and that two bikes had been stolen. Mr. Patel said he would install a new lock.\n\nDavid explained that the residents' garden group needed new members, and he said anyone could join.\n\nNext steps:\n- Mr. Patel: new lock on the bike room by March 15\n- David: send garden group details by Friday\n\nPlease let me know if I missed anything.\n\nBest,\nSelin",
+      "checklist": [
+        {
+          "de": "Teilnehmer genannt",
+          "tr": "Katılımcılar belirtilmiş",
+          "bs": "Navedeni učesnici"
+        },
+        {
+          "de": "Mindestens drei Aussagen in indirekter Rede",
+          "tr": "En az üç ifade dolaylı anlatımla",
+          "bs": "Najmanje tri izjave u neupravnom govoru"
+        },
+        {
+          "de": "Nächste Schritte mit wer/was/wann",
+          "tr": "Kim/ne/ne zaman ile sonraki adımlar",
+          "bs": "Sljedeći koraci s ko/šta/kada"
+        },
+        {
+          "de": "Klare Struktur",
+          "tr": "Net yapı",
+          "bs": "Jasna struktura"
+        }
+      ]
+    }
+  ]
+}

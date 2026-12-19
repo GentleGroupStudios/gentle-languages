@@ -1,0 +1,174 @@
+{
+  "id": "en-b2-c08-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Radionachrichtensendung: die wichtigsten Fakten heraushören.",
+    "tr": "Bir radyo haber bülteni: temel bilgileri yakalamak.",
+    "bs": "Radijske vijesti: izdvojiti ključne činjenice."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-bulletin",
+      "t": "bulletin",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Nachrichtensendung",
+          "Bulletin"
+        ],
+        "tr": [
+          "haber bülteni"
+        ],
+        "bs": [
+          "vijesti",
+          "bilten"
+        ]
+      },
+      "ipa": "/ˈbʊlətɪn/",
+      "example": {
+        "t": "Here is the six o'clock news bulletin.",
+        "translations": {
+          "de": "Hier ist die Nachrichtensendung um sechs Uhr.",
+          "tr": "Saat altı haber bülteni.",
+          "bs": "Slijede vijesti u šest sati."
+        }
+      },
+      "register": "neutral",
+      "topic": "news-media"
+    },
+    {
+      "id": "en-v-developing-story",
+      "t": "developing story",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Meldung, die sich noch entwickelt"
+        ],
+        "tr": [
+          "gelişmekte olan haber"
+        ],
+        "bs": [
+          "vijest u razvoju"
+        ]
+      },
+      "example": {
+        "t": "This is a developing story, and we will bring you updates.",
+        "translations": {
+          "de": "Dies ist eine sich entwickelnde Meldung; wir halten Sie auf dem Laufenden.",
+          "tr": "Bu gelişmekte olan bir haber, sizi bilgilendirmeye devam edeceğiz.",
+          "bs": "Ovo je vijest u razvoju i donosit ćemo vam novosti."
+        }
+      },
+      "register": "neutral",
+      "topic": "news-media"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-update",
+    "en-v-weather",
+    "en-v-traffic",
+    "en-v-announce"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional news bulletin. Good evening. Here are today's top stories. First, the city council has voted to keep the Riverside Library open after a week of protests. More than five thousand residents signed a petition, and the mayor admitted that the original plan had been a mistake. In business news, the electronics company Novatech has announced that it will create three hundred new jobs at its factory in the east of the city. The company is believed to have received financial support from the regional government. Turning to transport, a section of Highway 9 remains closed after a truck overturned early this morning. Nobody was seriously injured, but police are urging drivers to use alternative routes. This is a developing story. And finally, the weather: after a week of heavy rain, it's going to be dry and sunny tomorrow, with temperatures reaching twenty-four degrees.",
+      "question": "How many news items are in the bulletin?",
+      "options": [
+        "Four.",
+        "Two.",
+        "Six.",
+        "One."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "instruction": {
+        "de": "Verbinde die Themen mit den Fakten.",
+        "tr": "Konuları bilgilerle eşleştirin.",
+        "bs": "Povežite teme s činjenicama."
+      },
+      "pairs": [
+        {
+          "left": "the library",
+          "right": "will stay open after protests"
+        },
+        {
+          "left": "Novatech",
+          "right": "will create 300 jobs"
+        },
+        {
+          "left": "Highway 9",
+          "right": "is closed after an accident"
+        },
+        {
+          "left": "the weather",
+          "right": "will be dry and sunny tomorrow"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "More than five thousand residents signed a petition, and the mayor admitted that the original plan had been a mistake.",
+      "question": "How many residents signed the petition?",
+      "options": [
+        "More than five thousand.",
+        "Three hundred.",
+        "Twenty-four.",
+        "Two thousand."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "The company is believed to have received financial support from the regional government.",
+      "text": "The company is ___ to have received financial support from the regional ___.",
+      "blanks": [
+        {
+          "answers": [
+            "believed"
+          ]
+        },
+        {
+          "answers": [
+            "government"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "audioText": "Nobody was seriously injured, but police are urging drivers to use alternative routes.",
+      "question": "Several people were seriously injured on Highway 9.",
+      "options": [
+        "true",
+        "false"
+      ],
+      "correct": 1
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "Police are urging drivers to use alternative routes.",
+      "question": {
+        "de": "Hör zu und schreib, was die Polizei rät.",
+        "tr": "Dinleyin ve polisin ne önerdiğini yazın.",
+        "bs": "Slušajte i napišite šta policija savjetuje."
+      },
+      "answers": [
+        "use alternative routes",
+        "to use alternative routes",
+        "Use alternative routes."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

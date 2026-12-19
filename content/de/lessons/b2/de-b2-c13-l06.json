@@ -1,0 +1,170 @@
+{
+  "id": "de-b2-c13-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "In the lab: discussing an experiment and its results (fictional students).",
+    "tr": "Laboratuvarda: bir deneyi ve sonuçlarını tartışmak (kurgusal öğrenciler).",
+    "bs": "U laboratoriji: diskusija o eksperimentu i rezultatima (izmišljeni studenti)."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-messfehler",
+      "t": "Messfehler",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Messfehler",
+      "translations": {
+        "en": [
+          "measurement error"
+        ],
+        "tr": [
+          "ölçüm hatası"
+        ],
+        "bs": [
+          "greška mjerenja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-abweichung",
+      "t": "Abweichung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Abweichungen",
+      "translations": {
+        "en": [
+          "deviation"
+        ],
+        "tr": [
+          "sapma"
+        ],
+        "bs": [
+          "odstupanje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-signifikant",
+    "de-v-messung",
+    "de-v-probe-sample",
+    "de-v-auswerten",
+    "de-v-widerlegen"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Im Labor",
+      "tr": "Laboratuvarda",
+      "bs": "U laboratoriji"
+    },
+    "context": {
+      "en": "Two biology students, Selin and Tobias, look at the results of their experiment on plant growth.",
+      "tr": "İki biyoloji öğrencisi Selin ve Tobias, bitki büyümesi üzerine yaptıkları deneyin sonuçlarına bakıyor.",
+      "bs": "Dvoje studenata biologije, Selin i Tobias, gledaju rezultate svog eksperimenta o rastu biljaka."
+    },
+    "lines": [
+      {
+        "speaker": "Tobias",
+        "t": "Schau mal, die Pflanzen mit dem neuen Dünger sind im Schnitt nur zwei Millimeter größer. Das ist doch enttäuschend.",
+        "translations": {
+          "en": "Look, the plants with the new fertiliser are on average only two millimetres taller. That's disappointing.",
+          "tr": "Bak, yeni gübreli bitkiler ortalama sadece iki milimetre daha uzun. Hayal kırıklığı.",
+          "bs": "Pogledaj, biljke s novim gnojivom su u prosjeku samo dva milimetra veće. To je razočaravajuće."
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Ist der Unterschied überhaupt signifikant? Bei nur zwölf Pflanzen pro Gruppe kann das auch ein Zufall sein.",
+        "translations": {
+          "en": "Is the difference even significant? With only twelve plants per group it could be chance.",
+          "tr": "Fark anlamlı mı ki? Grup başına sadece on iki bitkiyle bu tesadüf de olabilir.",
+          "bs": "Je li razlika uopće značajna? Sa samo dvanaest biljaka po grupi to može biti i slučajnost."
+        }
+      },
+      {
+        "speaker": "Tobias",
+        "t": "Stimmt. Und bei Pflanze sieben gibt es eine starke Abweichung. Vielleicht ein Messfehler?",
+        "translations": {
+          "en": "True. And there's a big deviation for plant seven. Maybe a measurement error?",
+          "tr": "Doğru. Yedinci bitkide de büyük bir sapma var. Belki ölçüm hatası?",
+          "bs": "Tačno. A kod biljke sedam ima veliko odstupanje. Možda greška mjerenja?"
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Möglich. Die dürfen wir aber nicht einfach rausnehmen, nur weil sie nicht passt. Das wäre unsauber. Wir müssen sie im Bericht erwähnen und begründen.",
+        "translations": {
+          "en": "Possibly. But we can't just remove it because it doesn't fit. That would be sloppy. We have to mention it in the report and explain it.",
+          "tr": "Olabilir. Ama sadece uymuyor diye onu çıkaramayız. Bu düzgün olmaz. Raporda belirtip gerekçelendirmeliyiz.",
+          "bs": "Moguće. Ali ne smijemo je jednostavno izbaciti samo zato što ne odgovara. To bi bilo nekorektno. Moramo je spomenuti u izvještaju i obrazložiti."
+        }
+      },
+      {
+        "speaker": "Tobias",
+        "t": "Also ist unsere Hypothese widerlegt?",
+        "translations": {
+          "en": "So our hypothesis has been refuted?",
+          "tr": "Yani hipotezimiz çürütüldü mü?",
+          "bs": "Znači, naša hipoteza je opovrgnuta?"
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Widerlegt würde ich nicht sagen. Sie lässt sich mit diesen Daten einfach weder bestätigen noch widerlegen. Wir bräuchten eine größere Stichprobe.",
+        "translations": {
+          "en": "I wouldn't say refuted. It simply can be neither confirmed nor refuted with this data. We'd need a bigger sample.",
+          "tr": "Çürütüldü demezdim. Bu verilerle ne doğrulanabilir ne de çürütülebilir. Daha büyük bir örneklem gerekirdi.",
+          "bs": "Ne bih rekla opovrgnuta. Ona se s ovim podacima jednostavno ne može ni potvrditi ni opovrgnuti. Trebao bi nam veći uzorak."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum ist Selin vorsichtig mit dem Ergebnis?",
+      "options": [
+        "Die Stichprobe ist klein, der Unterschied könnte Zufall sein.",
+        "Der Dünger ist zu teuer.",
+        "Die Pflanzen sind gestorben."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Was wollen sie mit dem Wert von Pflanze sieben machen?",
+      "options": [
+        "ihn im Bericht erwähnen und begründen",
+        "ihn löschen",
+        "ihn verdoppeln"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Was drückt Selin mit „Widerlegt würde ich nicht sagen“ aus?",
+      "options": [
+        "Sie korrigiert Tobias’ Schlussfolgerung vorsichtig.",
+        "Sie stimmt Tobias voll zu.",
+        "Sie will nicht mehr reden."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ein Kommilitone schlägt vor, „störende“ Messwerte einfach zu löschen. Was antworten Sie?",
+      "options": [
+        "Das wäre unsauber – wir sollten die Abweichung dokumentieren und erklären.",
+        "Gute Idee, dann sieht es schöner aus.",
+        "Dann löschen wir am besten alle Daten."
+      ],
+      "correct": 0
+    }
+  ]
+}

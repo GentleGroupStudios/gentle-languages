@@ -1,0 +1,402 @@
+{
+  "id": "en-b2-c16-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Privatsphäre und Sicherheit im Netz: Cookies, Datenlecks, Verschlüsselung.",
+    "tr": "İnternette gizlilik ve güvenlik: çerezler, veri sızıntıları, şifreleme.",
+    "bs": "Privatnost i sigurnost na internetu: kolačići, curenje podataka, enkripcija."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-data-breach",
+      "t": "data breach",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Datenleck",
+          "Datenpanne"
+        ],
+        "tr": [
+          "veri sızıntısı",
+          "veri ihlali"
+        ],
+        "bs": [
+          "curenje podataka"
+        ]
+      },
+      "example": {
+        "t": "After the data breach, millions of passwords were published online.",
+        "translations": {
+          "de": "Nach dem Datenleck wurden Millionen Passwörter online veröffentlicht.",
+          "tr": "Veri sızıntısından sonra milyonlarca şifre internette yayımlandı.",
+          "bs": "Nakon curenja podataka, miliona lozinki objavljeno je na internetu."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-encryption",
+      "t": "encryption",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Verschlüsselung"
+        ],
+        "tr": [
+          "şifreleme"
+        ],
+        "bs": [
+          "enkripcija",
+          "šifriranje"
+        ]
+      },
+      "ipa": "/ɪnˈkrɪpʃən/",
+      "example": {
+        "t": "End-to-end encryption means only you and the receiver can read the messages.",
+        "translations": {
+          "de": "Ende-zu-Ende-Verschlüsselung bedeutet, dass nur du und der Empfänger die Nachrichten lesen könnt.",
+          "tr": "Uçtan uca şifreleme, mesajları yalnızca senin ve alıcının okuyabileceği anlamına gelir.",
+          "bs": "Enkripcija s kraja na kraj znači da poruke možete čitati samo ti i primalac."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-consent",
+      "t": "consent",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Einwilligung",
+          "Zustimmung"
+        ],
+        "tr": [
+          "onay",
+          "rıza"
+        ],
+        "bs": [
+          "pristanak",
+          "saglasnost"
+        ]
+      },
+      "ipa": "/kənˈsɛnt/",
+      "example": {
+        "t": "Websites need your consent before they use certain cookies.",
+        "translations": {
+          "de": "Websites brauchen deine Einwilligung, bevor sie bestimmte Cookies verwenden.",
+          "tr": "Web siteleri bazı çerezleri kullanmadan önce onayına ihtiyaç duyar.",
+          "bs": "Web stranice trebaju tvoj pristanak prije korištenja određenih kolačića."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-two-factor-authentication",
+      "t": "two-factor authentication",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zwei-Faktor-Authentifizierung"
+        ],
+        "tr": [
+          "iki faktörlü kimlik doğrulama"
+        ],
+        "bs": [
+          "dvofaktorska autentifikacija"
+        ]
+      },
+      "example": {
+        "t": "Turn on two-factor authentication for your email account.",
+        "translations": {
+          "de": "Aktiviere die Zwei-Faktor-Authentifizierung für dein E-Mail-Konto.",
+          "tr": "E-posta hesabın için iki faktörlü kimlik doğrulamayı aç.",
+          "bs": "Uključi dvofaktorsku autentifikaciju za svoj e-mail račun."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Kurz: 2FA.",
+        "tr": "Kısaca: 2FA.",
+        "bs": "Skraćeno: 2FA."
+      },
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-cookie-web",
+      "t": "cookie",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Cookie"
+        ],
+        "tr": [
+          "çerez"
+        ],
+        "bs": [
+          "kolačić"
+        ]
+      },
+      "example": {
+        "t": "Do you always click \"Accept all cookies\"?",
+        "translations": {
+          "de": "Klickst du immer auf „Alle Cookies akzeptieren“?",
+          "tr": "Hep \"Tüm çerezleri kabul et\"e mi tıklıyorsun?",
+          "bs": "Klikneš li uvijek na „Prihvati sve kolačiće“?"
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Im Web: kleine Datei, die Informationen speichert.",
+        "tr": "Web'de: bilgi saklayan küçük dosya.",
+        "bs": "Na webu: mala datoteka koja čuva podatke."
+      },
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-opt-out",
+      "t": "opt out",
+      "pos": "verb",
+      "forms": {
+        "3sg": "opts out",
+        "past": "opted out",
+        "pp": "opted out",
+        "ing": "opting out"
+      },
+      "translations": {
+        "de": [
+          "widersprechen",
+          "sich abmelden"
+        ],
+        "tr": [
+          "çıkmak",
+          "katılmamayı seçmek"
+        ],
+        "bs": [
+          "odjaviti se",
+          "isključiti se"
+        ]
+      },
+      "example": {
+        "t": "You can opt out of personalized ads in the settings.",
+        "translations": {
+          "de": "Du kannst personalisierter Werbung in den Einstellungen widersprechen.",
+          "tr": "Ayarlardan kişiselleştirilmiş reklamlardan çıkabilirsin.",
+          "bs": "U postavkama se možeš isključiti iz personalizovanih reklama."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Gegenteil: opt in.",
+        "tr": "Zıttı: opt in.",
+        "bs": "Suprotno: opt in."
+      },
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-terms-and-conditions",
+      "t": "terms and conditions",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Allgemeine Geschäftsbedingungen"
+        ],
+        "tr": [
+          "şartlar ve koşullar"
+        ],
+        "bs": [
+          "uslovi korištenja"
+        ]
+      },
+      "example": {
+        "t": "Almost nobody reads the terms and conditions.",
+        "translations": {
+          "de": "Kaum jemand liest die AGB.",
+          "tr": "Neredeyse kimse şartları ve koşulları okumuyor.",
+          "bs": "Gotovo niko ne čita uslove korištenja."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-password-manager",
+      "t": "password manager",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Passwort-Manager"
+        ],
+        "tr": [
+          "şifre yöneticisi"
+        ],
+        "bs": [
+          "menadžer lozinki"
+        ]
+      },
+      "example": {
+        "t": "A password manager creates and remembers strong passwords for you.",
+        "translations": {
+          "de": "Ein Passwort-Manager erstellt und merkt sich sichere Passwörter für dich.",
+          "tr": "Şifre yöneticisi senin için güçlü şifreler oluşturur ve hatırlar.",
+          "bs": "Menadžer lozinki pravi i pamti jake lozinke za tebe."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-digital-footprint",
+    "en-v-privacy",
+    "en-v-password",
+    "en-v-update",
+    "en-v-malware",
+    "en-v-identity-theft"
+  ],
+  "sentences": [
+    {
+      "t": "Clicking \"Accept all\" gives the website your consent to track you.",
+      "translations": {
+        "de": [
+          "Wenn du auf „Alle akzeptieren“ klickst, gibst du der Website deine Einwilligung, dich zu verfolgen."
+        ],
+        "tr": [
+          "\"Tümünü kabul et\"e tıklamak web sitesine seni takip etme onayı verir."
+        ],
+        "bs": [
+          "Klikom na „Prihvati sve“ daješ web stranici pristanak da te prati."
+        ]
+      },
+      "focus": "consent"
+    },
+    {
+      "t": "The company only noticed the data breach months later.",
+      "translations": {
+        "de": [
+          "Das Unternehmen bemerkte das Datenleck erst Monate später."
+        ],
+        "tr": [
+          "Şirket veri sızıntısını ancak aylar sonra fark etti."
+        ],
+        "bs": [
+          "Kompanija je curenje podataka primijetila tek mjesecima kasnije."
+        ]
+      },
+      "focus": "data breach"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "encryption",
+          "right": "turning data into a code so others can't read it"
+        },
+        {
+          "left": "data breach",
+          "right": "when private data is stolen or leaked"
+        },
+        {
+          "left": "two-factor authentication",
+          "right": "logging in with a password and a second check, e.g. a code"
+        },
+        {
+          "left": "opt out",
+          "right": "choose not to take part"
+        },
+        {
+          "left": "consent",
+          "right": "permission"
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "schützt dich",
+            "tr": "seni korur",
+            "bs": "štiti te"
+          },
+          "items": [
+            "encryption",
+            "two-factor authentication",
+            "a password manager",
+            "regular updates"
+          ]
+        },
+        {
+          "label": {
+            "de": "Risiko",
+            "tr": "risk",
+            "bs": "rizik"
+          },
+          "items": [
+            "a data breach",
+            "malware",
+            "reusing the same password",
+            "accepting all cookies without reading"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Use a ___ manager so you don't have to remember fifty passwords. And always turn on two-factor ___.",
+      "translation": {
+        "de": "Benutze einen Passwort-Manager, damit du dir nicht fünfzig Passwörter merken musst. Und aktiviere immer die Zwei-Faktor-Authentifizierung.",
+        "tr": "Elli şifreyi hatırlamak zorunda kalmamak için bir şifre yöneticisi kullan. Ve her zaman iki faktörlü kimlik doğrulamayı aç.",
+        "bs": "Koristi menadžer lozinki da ne moraš pamtiti pedeset lozinki. I uvijek uključi dvofaktorsku autentifikaciju."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "password"
+          ],
+          "options": [
+            "password",
+            "cookie",
+            "consent"
+          ]
+        },
+        {
+          "answers": [
+            "authentication"
+          ],
+          "options": [
+            "authentication",
+            "encryption",
+            "breach"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "A website shows a cookie banner. You only want necessary cookies. What do you do?",
+      "options": [
+        "Click \"Manage settings\" and opt out of everything except necessary cookies.",
+        "Click \"Accept all\" to close it quickly.",
+        "Leave the website forever.",
+        "Turn off your computer."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "How careful are you about your privacy online? What do you do to protect your accounts?",
+      "modelAnswer": "To be honest, I'm not as careful as I should be. I usually click \"Accept all\" on cookie banners because it's faster. But I do take passwords seriously: I use a password manager, and I've turned on two-factor authentication for my email and my bank account. After a friend's account was hacked last year, I realized how important that is."
+    }
+  ]
+}

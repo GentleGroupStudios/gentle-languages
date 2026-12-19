@@ -1,0 +1,184 @@
+{
+  "id": "en-b1-c21-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Hitzewellen, Dürren, Überschwemmungen – was hast du erlebt?",
+    "tr": "Sıcak hava dalgaları, kuraklıklar, seller – sen neler yaşadın?",
+    "bs": "Toplotni talasi, suše, poplave – šta ste vi doživjeli?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-drought",
+      "t": "drought",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Dürre"
+        ],
+        "tr": [
+          "kuraklık"
+        ],
+        "bs": [
+          "suša"
+        ]
+      },
+      "ipa": "/draʊt/",
+      "example": {
+        "t": "The drought destroyed most of the harvest.",
+        "translations": {
+          "de": "Die Dürre zerstörte den größten Teil der Ernte.",
+          "tr": "Kuraklık hasadın çoğunu yok etti.",
+          "bs": "Suša je uništila većinu ljetine."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Aussprache: /draʊt/ – wie out.",
+        "tr": "Telaffuz: /draʊt/ – out gibi.",
+        "bs": "Izgovor: /draʊt/ – kao out."
+      },
+      "topic": "environment"
+    },
+    {
+      "id": "en-v-heatwave",
+      "t": "heatwave",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Hitzewelle"
+        ],
+        "tr": [
+          "sıcak hava dalgası"
+        ],
+        "bs": [
+          "toplotni talas"
+        ]
+      },
+      "ipa": "/ˈhitˌweɪv/",
+      "example": {
+        "t": "The heatwave lasted two weeks, so many people stayed indoors.",
+        "translations": {
+          "de": "Die Hitzewelle dauerte zwei Wochen, deshalb blieben viele Menschen drinnen.",
+          "tr": "Sıcak hava dalgası iki hafta sürdü, bu yüzden birçok insan evde kaldı.",
+          "bs": "Toplotni talas je trajao dvije sedmice, pa su mnogi ljudi ostali unutra."
+        }
+      },
+      "register": "neutral",
+      "topic": "environment"
+    },
+    {
+      "id": "en-v-sea-level",
+      "t": "sea level",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Meeresspiegel"
+        ],
+        "tr": [
+          "deniz seviyesi"
+        ],
+        "bs": [
+          "nivo mora"
+        ]
+      },
+      "example": {
+        "t": "Rising sea levels are a danger for coastal cities.",
+        "translations": {
+          "de": "Steigende Meeresspiegel sind eine Gefahr für Küstenstädte.",
+          "tr": "Yükselen deniz seviyesi kıyı şehirleri için bir tehlikedir.",
+          "bs": "Porast nivoa mora je opasnost za obalne gradove."
+        }
+      },
+      "register": "neutral",
+      "topic": "environment"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-storm",
+    "en-v-flood",
+    "en-v-wildfire",
+    "en-v-global-warming"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Last summer, there was a terrible heatwave in our region. Temperatures were above forty degrees for ten days. As a result, many older people had to go to the hospital. The city opened cool public buildings so that people could escape the heat."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "There was no rain all summer, so the farmers lost their crops."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Describe an experience with extreme weather (heat, storm, snow, flood). What happened, and what were the results?",
+      "modelAnswer": "Two years ago, we had a huge snowstorm in my town. It snowed for two days without stopping. As a result, the schools were closed and the roads were blocked. My neighbors and I cleared the street together so that the ambulance could get through. It was hard work, but it was also a nice community moment."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What can ordinary people do to reduce their carbon footprint? Give three ideas and explain why.",
+      "modelAnswer": "First, people can use public transportation or cycle in order to reduce emissions from cars. Second, they can eat less meat, because producing meat uses a lot of energy and water. Third, they can insulate their homes so that they need less heating in winter. These things also save money, so they're good for everyone."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Diskutiere mit einem Nachbarn, wie man sich auf Hitzewellen vorbereiten kann.",
+        "tr": "Bir komşunuzla sıcak hava dalgalarına nasıl hazırlanılacağını tartışın.",
+        "bs": "Razgovarajte s komšijom o tome kako se pripremiti za toplotne talase."
+      },
+      "turns": [
+        {
+          "speaker": "Neighbor",
+          "t": "They say there's going to be another heatwave next week."
+        },
+        {
+          "speaker": "You",
+          "t": "Oh no. We should check on old Mrs. Green so that she's not alone in the heat.",
+          "learner": true,
+          "options": [
+            "Oh no. We should check on old Mrs. Green so that she's not alone in the heat.",
+            "Heatwave is a result.",
+            "For check her."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Neighbor",
+          "t": "Good idea. Her apartment gets really hot."
+        },
+        {
+          "speaker": "You",
+          "t": "Maybe we could take her to the library. It has air conditioning, so she'd be comfortable.",
+          "learner": true,
+          "options": [
+            "Maybe we could take her to the library. It has air conditioning, so she'd be comfortable.",
+            "Therefore library.",
+            "She must to go library."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Neighbor",
+          "t": "I'll ask her tomorrow."
+        },
+        {
+          "speaker": "You",
+          "t": "Great. And let's remind her to drink enough water.",
+          "learner": true,
+          "options": [
+            "Great. And let's remind her to drink enough water.",
+            "OK, as a result.",
+            "Remind for drink."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

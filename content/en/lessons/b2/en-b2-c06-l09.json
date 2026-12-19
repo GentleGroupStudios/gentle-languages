@@ -1,0 +1,162 @@
+{
+  "id": "en-b2-c06-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Gute und schlechte E-Mail-Gewohnheiten diskutieren und Teamregeln vereinbaren.",
+    "tr": "İyi ve kötü e-posta alışkanlıklarını tartışmak ve ekip kuralları belirlemek.",
+    "bs": "Raspravljati o dobrim i lošim navikama u e-mailovima i dogovoriti pravila tima."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-subject-line",
+      "t": "subject line",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Betreffzeile"
+        ],
+        "tr": [
+          "konu satırı"
+        ],
+        "bs": [
+          "naslov",
+          "polje predmeta"
+        ]
+      },
+      "example": {
+        "t": "Write a clear subject line so people know what the email is about.",
+        "translations": {
+          "de": "Schreib eine klare Betreffzeile, damit man weiß, worum es geht.",
+          "tr": "İnsanlar e-postanın ne hakkında olduğunu bilsin diye açık bir konu satırı yaz.",
+          "bs": "Napiši jasan naslov da ljudi znaju o čemu je e-mail."
+        }
+      },
+      "register": "neutral",
+      "topic": "professional-emails"
+    },
+    {
+      "id": "en-v-email-overload",
+      "t": "email overload",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "E-Mail-Flut"
+        ],
+        "tr": [
+          "e-posta yükü",
+          "bombardımanı"
+        ],
+        "bs": [
+          "poplava e-mailova"
+        ]
+      },
+      "example": {
+        "t": "Many employees suffer from email overload.",
+        "translations": {
+          "de": "Viele Angestellte leiden unter der E-Mail-Flut.",
+          "tr": "Pek çok çalışan e-posta bombardımanından şikâyetçi.",
+          "bs": "Mnogi zaposlenici pate od poplave e-mailova."
+        }
+      },
+      "register": "neutral",
+      "topic": "professional-emails"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-reply-all",
+    "en-v-cc",
+    "en-v-inbox",
+    "en-v-thread",
+    "en-v-rule",
+    "en-v-agree",
+    "en-v-disagree"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Is it OK to send work emails late at night or at the weekend? Give your opinion with reasons.",
+      "modelAnswer": "I think it depends. Sometimes it's the only time people have to catch up, so I wouldn't say it's always wrong. However, if a manager sends emails at eleven at night, the team might feel they have to reply immediately, which creates stress. What I'd suggest is writing the email in the evening but scheduling it to be sent the next morning. That way, nobody feels pressure to work late."
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "de": "Sprich mit einem Partner/einer Partnerin: Einigt euch auf fünf E-Mail-Regeln für euer Team (z. B. Reply All, Betreffzeilen, Antwortzeiten).",
+        "tr": "Bir partnerle konuşun: Ekibiniz için beş e-posta kuralında anlaşın (ör. tümünü yanıtla, konu satırları, yanıt süreleri).",
+        "bs": "Razgovarajte s partnerom: dogovorite pet pravila za e-mailove u vašem timu (npr. odgovori svima, naslovi, rokovi za odgovor)."
+      },
+      "modelAnswer": "A: I think our first rule should be about reply all. People use it far too often.\nB: Agreed. Let's say: only use reply all if everyone really needs the information.\nA: Good. What about subject lines?\nB: They should be clear and specific – for example, \"Budget approval needed by Friday\" instead of just \"Question\".\nA: And response times? I don't think we need to reply within an hour.\nB: No, but within one working day seems fair.\nA: OK. Number four: no emails after 8 p.m. unless it's urgent.\nB: Fine by me. And finally, if a thread gets longer than five emails, we pick up the phone.\nA: Perfect – that would save us a lot of time."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "de": "Deine Kollegin findet, dass E-Mails immer sehr formell sein sollten. Du siehst das anders. Diskutiert.",
+        "tr": "İş arkadaşınız e-postaların her zaman çok resmî olması gerektiğini düşünüyor. Siz farklı düşünüyorsunuz. Tartışın.",
+        "bs": "Vaša kolegica misli da e-mailovi uvijek trebaju biti vrlo formalni. Vi mislite drugačije. Raspravljajte."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "I really think every work email should start with \"Dear\" and end with \"Yours sincerely\". It's more professional."
+        },
+        {
+          "speaker": "You",
+          "t": "I see your point, but with people I work with every day, that might sound a bit cold. I'd adapt the tone to the person.",
+          "learner": true,
+          "options": [
+            "I see your point, but with people I work with every day, that might sound a bit cold. I'd adapt the tone to the person.",
+            "That's stupid.",
+            "Yes, always. You are right."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "But isn't it safer to be too formal than too informal?"
+        },
+        {
+          "speaker": "You",
+          "t": "With new clients, definitely. But inside the team, a friendly \"Hi\" can actually make communication easier.",
+          "learner": true,
+          "options": [
+            "With new clients, definitely. But inside the team, a friendly \"Hi\" can actually make communication easier.",
+            "No.",
+            "I never write emails."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Hmm. Maybe we could agree on different rules for internal and external emails?"
+        },
+        {
+          "speaker": "You",
+          "t": "That sounds like a good compromise.",
+          "learner": true,
+          "options": [
+            "That sounds like a good compromise.",
+            "Whatever you want.",
+            "I don't care."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "You receive an email sent to the whole department (80 people) asking who wants to join the summer party. What do you do?",
+      "options": [
+        "Reply only to the sender.",
+        "Click reply all and say \"Yes, me!\"",
+        "Forward it to your friends outside the company.",
+        "Ignore it and complain later."
+      ],
+      "correct": 0
+    }
+  ]
+}

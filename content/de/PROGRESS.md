@@ -223,7 +223,8 @@ the design intent. Grammar ids are canonical; the grammar file is `grammar/{id}.
 3. (done) Reading/dialogue library.
 4. (done) A2 grammar topics (30).
 5. (done) B1 grammar topics: all 32 missing ids authored (97 topic files in total). B1 lessons: DONE (300 lessons, c01–c30), see section 5.
-6. NEXT: native review of B1, then B2 grammar topics (45 ids) and C1 (61 ids).
+6. (done) B2: 34 new grammar topics + 350 lessons (c01–c35), validator 0 errors, build.ts OK — see section 6.
+7. NEXT: native/expert review of B1 and B2 (REVIEW_NOTES.md, section B2), then C1 grammar topics and lessons.
 
 ### How the content was produced (for resuming)
 Authoring was done with small Node generator scripts (compact tables → JSON) kept outside the repo;
@@ -248,3 +249,53 @@ Generator scripts live in `content/de/_src/` (plain Node): `h.js` (compact helpe
 B1 conventions: lesson readings carry a glossary (not a full parallel translation) and German comprehension questions; dialogues carry full en/tr/bs translations. Exercise instructions/questions are partly German at B1 (Text = target language), tasks of open exercises are always localized and have a model answer + checklist.
 
 Chapters done: c01–c30 (300 lessons) — B1 complete
+
+## 6. B2 (lessons done, draft)
+
+Status: ALL 35 chapters built (350 lessons, all status draft). 34 new B2 grammar topic files (g/g01–g34). New vocab ≈1,220 ids; ≈1,225 explicit lesson exercises + 310 reading questions; 68 dialogues, 66 readings; 64 exercise types used. `cd scripts && npx tsx content/validate.ts --lang de`: 0 errors (remaining warnings concern C1/blueprint grammar ids without topic files and review-vocab notes). `npx tsx content/build.ts --lang de` succeeds.
+
+Generator: `content/de/_src/b2/` — `build.js` (own B2 build, reuses `../h.js`), `cNN.js` (one file per chapter), `g/gNN.js` (grammar topic(s) introduced in chapter NN, written with level B2).
+- `node content/de/_src/b2/build.js grammar` → `grammar/de-g-*.json` (only the B2 topics from `b2/g/`)
+- `node content/de/_src/b2/build.js c07` → `lessons/b2/de-b2-c07-l01…l10.json`
+- `node content/de/_src/b2/build.js stats` → counts (lessons, vocab, exercises, exercise types)
+The B2 build treats every vocab id from A1–B1 and from earlier B2 chapters as known: duplicates move to reviewVocabulary, unknown review ids are dropped, repeated sentences (vs. A1–B2) are reported as `DUP SENTENCE`, Cyrillic is refused. A1–B1 output is never touched by it.
+
+B2 conventions: readings carry a glossary + German comprehension questions (no parallel translation); dialogues carry full en/tr/bs translations; open tasks are localized and have a model answer (+ checklist where useful). Fictional companies, studies, people and figures are marked as fictional in the German text ("fiktiv", "fiktives Beispiel") and in the intro/context. Real facts are listed in REVIEW_NOTES.md (section B2).
+
+| # | Chapter | Grammar topic file | Status |
+|---|---|---|---|
+| 01 | Arbeitswelt im Wandel | de-g-modal-verbs-perfect | done |
+| 02 | Besprechungen | de-g-modal-particles | done |
+| 03 | Verhandlungen | de-g-conditional-clauses | done |
+| 04 | Präsentationen | de-g-nominalization | done |
+| 05 | Geschäftskorrespondenz | de-g-funktionsverbgefuege | done |
+| 06 | Akademische Diskussion | de-g-konjunktiv-i-indirect-speech | done |
+| 07 | Aktuelles Geschehen | de-g-passive-modal | done |
+| 08 | Wirtschaft | de-g-participles-as-adjectives | done |
+| 09 | Konsum und Werbung | de-g-als-ob | done |
+| 10 | Gesellschaft | de-g-relative-clauses-advanced | done |
+| 11 | Migration und Integration | de-g-zwar-aber | done |
+| 12 | Generationen | de-g-word-order-midfield | done |
+| 13 | Wissenschaft | de-g-passive-alternatives | done |
+| 14 | Forschung und Ethik | de-g-infinitive-past | done |
+| 15 | Technologie | de-g-modal-clauses | done |
+| 16 | Künstliche Intelligenz | de-g-futur-ii | done |
+| 17 | Klima und Umwelt | de-g-causal-connectors | done |
+| 18 | Energie und Nachhaltigkeit | de-g-adversative-connectors | done |
+| 19 | Das Bildungssystem | de-g-word-formation-adjectives | done |
+| 20 | Das Gesundheitssystem | de-g-genitive-prepositions-advanced | done |
+| 21 | Medienkompetenz | de-g-subjective-modal-verbs | done |
+| 22 | Quellen und Fakten | de-g-correlates-darauf-dass | done |
+| 23 | Debattieren | de-g-argumentation-connectors | done |
+| 24 | Komplexe Texte | de-g-extended-participial-attributes | done |
+| 25 | Abstrakte Begriffe | de-g-noun-suffixes | done |
+| 26 | Nuancierte Meinungen | de-g-konjunktiv-ii-hedging | done |
+| 27 | Redewendungen | de-g-verb-prefixes | done |
+| 28 | Kunst und Kultur | de-g-relative-clauses-genitive | done |
+| 29 | Recht im Alltag | de-g-zustandspassiv | done |
+| 30 | Stadt der Zukunft | de-g-es-functions | done |
+| 31 | Globalisierung | de-g-temporal-connectors-advanced | done |
+| 32 | Freizeit und Konsum | de-g-article-words-advanced | done |
+| 33 | Sprache und Identität | de-g-vorfeld-emphasis | done |
+| 34 | Konflikte lösen | de-g-adjectives-with-prepositions | done |
+| 35 | Rückblick B2 | (review: indirect speech, passive, nominal style, connectors) | done |

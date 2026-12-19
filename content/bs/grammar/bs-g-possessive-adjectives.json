@@ -1,0 +1,144 @@
+{
+  "id": "bs-g-possessive-adjectives",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "adjectives",
+  "title": {
+    "en": "Amrin, Emirov: possessive adjectives",
+    "de": "Amrin, Emirov: Possessivadjektive",
+    "tr": "Amrin, Emirov: iyelik sıfatları"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "To say **whose** something is when the owner is **one person** (usually a name or a family word), Bosnian prefers a **possessive adjective** to the genitive.\n\n| owner | suffix | example |\n|---|---|---|\n| masc. (consonant) | **-ov** | Emir → **Emirov** auto, direktor → **direktorov** sto |\n| masc. (soft consonant: j, lj, nj, č, ć, š, ž, dž, đ, c) | **-ev** | prijatelj → **prijateljev**, muž → **mužev** |\n| fem. and masc. in **-a** | **-in** | Amra → **Amrin**, mama → **mamin**, tata → **tatin**, Mujo → **Mujin** |\n\nIn **-in** words, k/g/h before -in change: *baka → **bakin***, *seka → sekin* (usually kept), *Olga → Olgin*.\n\nThe possessive adjective **declines like an indefinite adjective** and agrees with the **owned thing**:\n- *Amrin brat, Amrina sestra, Amrino dijete*\n- *u Amrinoj kući, s Emirovim prijateljima, kod tatinog brata*\n\nWith **more than one word** or with **plural owners**, use the genitive: *auto mog brata, kuća mojih roditelja*.",
+    "de": "Gehört etwas **einer Person**, nimmt man ein **Possessivadjektiv**: Mask. **-ov/-ev** (*Emirov, prijateljev*), Fem. und Mask. auf -a **-in** (*Amrin, mamin, tatin*). Es kongruiert mit dem Besitz: *Amrin brat, Amrina sestra, u Amrinoj kući*. Bei mehreren Wörtern oder mehreren Besitzern Genitiv: *auto mog brata*.",
+    "tr": "Bir şey **tek bir kişiye** aitse **iyelik sıfatı** kullanılır: eril **-ov/-ev** (*Emirov, prijateljev*), dişil ve -a ile biten eril **-in** (*Amrin, mamin, tatin*). Sahip olunan şeyle uyuşur: *Amrin brat, Amrina sestra, u Amrinoj kući*. Birden fazla kelime veya sahip varsa tamlayan: *auto mog brata*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "-ov / -ev",
+        "de": "-ov / -ev",
+        "tr": "-ov / -ev"
+      },
+      "body": {
+        "en": "Tarikov, Tomov, direktorov; prijateljev, mužev",
+        "de": "Tarikov, Tomov, direktorov; prijateljev, mužev",
+        "tr": "Tarikov, Tomov, direktorov; prijateljev, mužev"
+      },
+      "examples": [
+        {
+          "t": "Tomova mama je iz Londona.",
+          "translations": {
+            "en": "Tom’s mum is from London.",
+            "de": "Toms Mutter ist aus London.",
+            "tr": "Tom’un annesi Londralı."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "-in",
+        "de": "-in",
+        "tr": "-in"
+      },
+      "body": {
+        "en": "Amrin, Lejlin, mamin, tatin, bakin",
+        "de": "Amrin, Lejlin, mamin, tatin, bakin",
+        "tr": "Amrin, Lejlin, mamin, tatin, bakin"
+      },
+      "examples": [
+        {
+          "t": "Sjedili smo u bakinoj bašti.",
+          "translations": {
+            "en": "We sat in Grandma’s garden.",
+            "de": "Wir saßen in Omas Garten.",
+            "tr": "Büyükannemin bahçesinde oturduk."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Amrov sto",
+      "right": "Amrin sto",
+      "explanation": {
+        "en": "Names in -a take -in.",
+        "de": "Namen auf -a → -in.",
+        "tr": "-a ile biten adlar -in alır."
+      }
+    },
+    {
+      "wrong": "Mojeg bratov auto",
+      "right": "Auto mog brata",
+      "explanation": {
+        "en": "With more than one word, use the genitive.",
+        "de": "Bei mehreren Wörtern Genitiv.",
+        "tr": "Birden fazla kelimede tamlayan."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "To je Lejl___ kuća, a ovo je Haris___ auto.",
+      "translation": {
+        "en": "That’s Lejla’s house and this is Haris’s car.",
+        "de": "Das ist Lejlas Haus, und das ist Haris’ Auto.",
+        "tr": "Bu Lejla’nın evi, bu da Haris’in arabası."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "ina"
+          ]
+        },
+        {
+          "answers": [
+            "ov"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Idemo kod ___ roditelja. (Emir)",
+        "de": "Idemo kod ___ roditelja.",
+        "tr": "Idemo kod ___ roditelja."
+      },
+      "options": [
+        "Emirovih",
+        "Emirovi",
+        "Emirovim"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "“knjiga od mame” → possessive adjective",
+        "de": "→ Possessivadjektiv",
+        "tr": "→ iyelik sıfatı"
+      },
+      "answers": [
+        "mamina knjiga"
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-possessives",
+    "bs-g-genitive",
+    "bs-g-svoj"
+  ]
+}

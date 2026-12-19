@@ -1,0 +1,202 @@
+{
+  "id": "en-b1-c19-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Von der Bohne bis zur Tasse – erkläre einen Ablauf mit dem Passiv.",
+    "tr": "Çekirdekten fincana – bir süreci edilgen çatıyla açıklayın.",
+    "bs": "Od zrna do šoljice – objasnite proces pasivom."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-import",
+      "t": "import",
+      "pos": "verb",
+      "forms": {
+        "3sg": "imports",
+        "past": "imported",
+        "pp": "imported",
+        "ing": "importing"
+      },
+      "translations": {
+        "de": [
+          "importieren"
+        ],
+        "tr": [
+          "ithal etmek"
+        ],
+        "bs": [
+          "uvoziti"
+        ]
+      },
+      "ipa": "/ɪmˈpɔrt/",
+      "antonyms": [
+        "export"
+      ],
+      "example": {
+        "t": "The coffee beans are imported from Ethiopia.",
+        "translations": {
+          "de": "Die Kaffeebohnen werden aus Äthiopien importiert.",
+          "tr": "Kahve çekirdekleri Etiyopya'dan ithal ediliyor.",
+          "bs": "Zrna kafe se uvoze iz Etiopije."
+        }
+      },
+      "register": "neutral",
+      "topic": "media"
+    },
+    {
+      "id": "en-v-translate",
+      "t": "translate",
+      "pos": "verb",
+      "forms": {
+        "3sg": "translates",
+        "past": "translated",
+        "pp": "translated",
+        "ing": "translating"
+      },
+      "translations": {
+        "de": [
+          "übersetzen"
+        ],
+        "tr": [
+          "çevirmek"
+        ],
+        "bs": [
+          "prevesti"
+        ]
+      },
+      "ipa": "/trænsˈleɪt/",
+      "example": {
+        "t": "The book was translated into thirty languages.",
+        "translations": {
+          "de": "Das Buch wurde in dreißig Sprachen übersetzt.",
+          "tr": "Kitap otuz dile çevrildi.",
+          "bs": "Knjiga je prevedena na trideset jezika."
+        }
+      },
+      "register": "neutral",
+      "topic": "media"
+    },
+    {
+      "id": "en-v-deliver",
+      "t": "deliver",
+      "pos": "verb",
+      "forms": {
+        "3sg": "delivers",
+        "past": "delivered",
+        "pp": "delivered",
+        "ing": "delivering"
+      },
+      "translations": {
+        "de": [
+          "liefern",
+          "zustellen"
+        ],
+        "tr": [
+          "teslim etmek"
+        ],
+        "bs": [
+          "dostaviti"
+        ]
+      },
+      "ipa": "/dɪˈlɪvɚ/",
+      "example": {
+        "t": "The newspapers are delivered before six a.m.",
+        "translations": {
+          "de": "Die Zeitungen werden vor sechs Uhr morgens zugestellt.",
+          "tr": "Gazeteler sabah altıdan önce dağıtılıyor.",
+          "bs": "Novine se dostavljaju prije šest ujutro."
+        }
+      },
+      "register": "neutral",
+      "topic": "media"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-produce",
+    "en-v-export",
+    "en-v-harvest",
+    "en-v-manufacture"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Our coffee beans are imported from small farms in Ethiopia and Colombia. They are roasted here in the shop every Monday. Then they are packed in paper bags and delivered to cafés all over the city. Nothing is wasted – the old coffee grounds are given to a community garden."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "The bread is baked fresh every morning."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Describe how a typical food or drink from your country is made. Use the passive at least three times.",
+      "modelAnswer": "Turkish tea is grown in the north-east, near the Black Sea. The leaves are picked in spring and summer. Then they are dried, and the tea is sold in big packets. At home, it is made in a special double teapot, and it is served in small glasses."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Talk about a famous building in your country. When and why was it built?",
+      "modelAnswer": "The Old Bridge in Mostar is very famous. It was built in the sixteenth century by the Ottomans. It was destroyed during the war in 1993, but it was rebuilt, and it was opened again in 2004. Today it is visited by thousands of tourists every year."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du führst Besucher durch eine kleine Käserei. Beantworte ihre Fragen.",
+        "tr": "Ziyaretçilere küçük bir peynir mandırasını gezdiriyorsunuz. Sorularını cevaplayın.",
+        "bs": "Vodite posjetioce kroz malu sirarnu. Odgovorite na njihova pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Visitor",
+          "t": "Where does the milk come from?"
+        },
+        {
+          "speaker": "You",
+          "t": "The milk is delivered every morning by three local farms.",
+          "learner": true,
+          "options": [
+            "The milk is delivered every morning by three local farms.",
+            "The milk delivers by farms.",
+            "Farms is delivered milk."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Visitor",
+          "t": "And how long is the cheese kept before it's sold?"
+        },
+        {
+          "speaker": "You",
+          "t": "It's kept in the cellar for about six months.",
+          "learner": true,
+          "options": [
+            "It's kept in the cellar for about six months.",
+            "It keeps six months the cellar.",
+            "It was keep for six months."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Visitor",
+          "t": "Is it sold only here?"
+        },
+        {
+          "speaker": "You",
+          "t": "No, it's also exported to Germany and Austria.",
+          "learner": true,
+          "options": [
+            "No, it's also exported to Germany and Austria.",
+            "No, it exports Germany.",
+            "No, it is export."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

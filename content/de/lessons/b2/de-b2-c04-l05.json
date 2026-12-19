@@ -1,0 +1,163 @@
+{
+  "id": "de-b2-c04-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Turning clauses into prepositional phrases: Nach der Prüfung der Daten …",
+    "tr": "Yan cümleleri edatlı öbeklere dönüştürmek.",
+    "bs": "Pretvaranje rečenica u prijedložne fraze."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-senkung",
+      "t": "Senkung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Senkungen",
+      "translations": {
+        "en": [
+          "reduction, lowering"
+        ],
+        "tr": [
+          "düşürme, indirim"
+        ],
+        "bs": [
+          "smanjenje",
+          "sniženje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-aufgrund"
+  ],
+  "sentences": [
+    {
+      "t": "Aufgrund der hohen Nachfrage haben wir das Lager erweitert.",
+      "translations": {
+        "en": [
+          "Due to the high demand we have expanded the warehouse."
+        ],
+        "tr": [
+          "Yüksek talep nedeniyle depoyu genişlettik."
+        ],
+        "bs": [
+          "Zbog velike potražnje proširili smo skladište."
+        ]
+      },
+      "focus": "Aufgrund"
+    },
+    {
+      "t": "Zur Senkung der Kosten wird die Produktion umgestellt.",
+      "translations": {
+        "en": [
+          "Production is being reorganized to reduce costs."
+        ],
+        "tr": [
+          "Maliyetleri düşürmek için üretim yeniden düzenleniyor."
+        ],
+        "bs": [
+          "Radi smanjenja troškova proizvodnja se mijenja."
+        ]
+      },
+      "focus": "Zur Senkung"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-nominalization",
+    "summary": {
+      "en": "nachdem → nach + dative, während → während + genitive, weil → wegen/aufgrund + genitive, obwohl → trotz + genitive, wenn → bei + dative, um … zu → zur/zum + dative, bevor → vor + dative. The verb becomes a noun, its object a genitive attribute.",
+      "tr": "nachdem → nach + datif, während → während + genitif, weil → wegen/aufgrund + genitif, obwohl → trotz + genitif, wenn → bei + datif, um … zu → zur/zum + datif, bevor → vor + datif. Fiil ad olur, nesnesi genitif tamlayan olur.",
+      "bs": "nachdem → nach + dativ, während → während + genitiv, weil → wegen/aufgrund + genitiv, obwohl → trotz + genitiv, wenn → bei + dativ, um … zu → zur/zum + dativ, bevor → vor + dativ. Glagol postaje imenica, njegov objekat genitivni atribut."
+    },
+    "examples": [
+      {
+        "t": "Nachdem wir die Daten geprüft hatten, … → Nach der Prüfung der Daten …",
+        "translations": {
+          "en": "After we had checked the data … → After checking the data …",
+          "tr": "Verileri inceledikten sonra … → Verilerin incelenmesinden sonra …",
+          "bs": "Nakon što smo provjerili podatke … → Nakon provjere podataka …"
+        }
+      },
+      {
+        "t": "Obwohl es Kritik gab, … → Trotz der Kritik …",
+        "translations": {
+          "en": "Although there was criticism … → Despite the criticism …",
+          "tr": "Eleştiri olmasına rağmen … → Eleştiriye rağmen …",
+          "bs": "Iako je bilo kritike … → Uprkos kritici …"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "nachdem",
+          "right": "nach"
+        },
+        {
+          "left": "während",
+          "right": "während"
+        },
+        {
+          "left": "obwohl",
+          "right": "trotz"
+        },
+        {
+          "left": "wenn",
+          "right": "bei"
+        },
+        {
+          "left": "um … zu",
+          "right": "zur / zum"
+        },
+        {
+          "left": "bevor",
+          "right": "vor"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Bevor das Produkt eingeführt wird, testen wir es gründlich.",
+      "answers": [
+        "Vor der Einführung des Produkts testen wir es gründlich.",
+        "Vor der Einführung des Produktes testen wir es gründlich."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Obwohl die Preise gestiegen sind, ist der Umsatz stabil.",
+      "answers": [
+        "Trotz der gestiegenen Preise ist der Umsatz stabil.",
+        "Trotz des Preisanstiegs ist der Umsatz stabil.",
+        "Trotz des Anstiegs der Preise ist der Umsatz stabil."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbalisieren Sie (zurück in den Nebensatz): Bei schlechtem Wetter fällt die Veranstaltung aus.",
+      "answers": [
+        "Wenn das Wetter schlecht ist, fällt die Veranstaltung aus.",
+        "Falls das Wetter schlecht ist, fällt die Veranstaltung aus."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Während ___ Messe ist unser Büro nur vormittags besetzt.",
+      "options": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "en-b2-c17-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Vorsichtig formulieren: seem, appear, tend to, likely, arguably.",
+    "tr": "Temkinli ifade etmek: seem, appear, tend to, likely, arguably.",
+    "bs": "Oprezno formulisati: seem, appear, tend to, likely, arguably."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "en-v-to-some-extent",
+    "en-v-likely",
+    "en-v-arguably"
+  ],
+  "sentences": [
+    {
+      "t": "AI appears to be changing almost every industry.",
+      "translations": {
+        "de": [
+          "KI scheint fast jede Branche zu verändern."
+        ],
+        "tr": [
+          "YZ neredeyse her sektörü değiştiriyor gibi görünüyor."
+        ],
+        "bs": [
+          "Čini se da VI mijenja gotovo svaku industriju."
+        ]
+      },
+      "focus": "appears to be changing"
+    },
+    {
+      "t": "Younger employees tend to use AI tools more often.",
+      "translations": {
+        "de": [
+          "Jüngere Beschäftigte nutzen KI-Tools tendenziell häufiger."
+        ],
+        "tr": [
+          "Genç çalışanlar YZ araçlarını daha sık kullanma eğiliminde."
+        ],
+        "bs": [
+          "Mlađi zaposlenici češće koriste alate VI."
+        ]
+      },
+      "focus": "tend to use"
+    },
+    {
+      "t": "It is likely that some jobs will change rather than disappear.",
+      "translations": {
+        "de": [
+          "Es ist wahrscheinlich, dass sich manche Jobs eher verändern als verschwinden."
+        ],
+        "tr": [
+          "Bazı işlerin yok olmaktan çok değişmesi muhtemel."
+        ],
+        "bs": [
+          "Vjerovatno je da će se neki poslovi prije promijeniti nego nestati."
+        ]
+      },
+      "focus": "It is likely that"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "en-g-hedging",
+    "summary": {
+      "de": "Hedging = Aussagen vorsichtig formulieren, um nicht zu übertreiben (typisch für Wissenschaft, Journalismus, Beruf). Verben: seem/appear to (be) – AI seems to be improving. tend to – People tend to trust machines. Modalverben: may, might, could – This could lead to problems. Adjektive/Adverbien: likely/unlikely, possibly, probably, arguably – It is likely that …; He is unlikely to agree. Mengen: some, many, in most cases, to some extent. Unpersönlich: It is thought/believed that … Einleitungen: There is evidence that …, It could be argued that … Nicht übertreiben: statt „AI will destroy all jobs“ → „AI may lead to significant changes in some jobs.“",
+      "tr": "Hedging = abartmamak için ifadeleri temkinli kurmak (bilim, gazetecilik ve iş hayatında tipik). Fiiller: seem/appear to (be) – AI seems to be improving. tend to – People tend to trust machines. Kipler: may, might, could – This could lead to problems. Sıfat/zarflar: likely/unlikely, possibly, probably, arguably – It is likely that …; He is unlikely to agree. Miktarlar: some, many, in most cases, to some extent. Kişisiz yapılar: It is thought/believed that … Girişler: There is evidence that …, It could be argued that … Abartma: \"AI will destroy all jobs\" yerine → \"AI may lead to significant changes in some jobs.\"",
+      "bs": "Hedging = oprezno formulisati tvrdnje da se ne pretjeruje (tipično za nauku, novinarstvo, posao). Glagoli: seem/appear to (be) – AI seems to be improving. tend to – People tend to trust machines. Modalni glagoli: may, might, could – This could lead to problems. Pridjevi/prilozi: likely/unlikely, possibly, probably, arguably – It is likely that …; He is unlikely to agree. Količine: some, many, in most cases, to some extent. Bezlično: It is thought/believed that … Uvodi: There is evidence that …, It could be argued that … Ne pretjerivati: umjesto „AI will destroy all jobs“ → „AI may lead to significant changes in some jobs.“"
+    },
+    "examples": [
+      {
+        "t": "There is some evidence that AI tools can make beginners more productive.",
+        "translations": {
+          "de": "Es gibt Hinweise darauf, dass KI-Tools Anfänger produktiver machen können.",
+          "tr": "YZ araçlarının yeni başlayanları daha verimli yapabileceğine dair bazı kanıtlar var.",
+          "bs": "Postoje neki dokazi da alati VI mogu učiniti početnike produktivnijima."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "AI will replace all translators. (Mach die Aussage vorsichtiger mit \"may\" und \"some\".)",
+        "tr": "AI will replace all translators. (\"may\" ve \"some\" ile daha temkinli yapın.)",
+        "bs": "AI will replace all translators. (Učinite tvrdnju opreznijom s \"may\" i \"some\".)"
+      },
+      "answers": [
+        "AI may replace some translators.",
+        "AI may replace some of the translators.",
+        "AI may replace some translators in the future."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "The new system is more accurate. → The new system appears …",
+        "tr": "The new system is more accurate. → The new system appears …",
+        "bs": "The new system is more accurate. → The new system appears …"
+      },
+      "answers": [
+        "The new system appears to be more accurate."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "vorsichtig",
+            "tr": "temkinli",
+            "bs": "oprezno"
+          },
+          "items": [
+            "It seems that …",
+            "This could lead to …",
+            "Many experts believe …",
+            "It is unlikely that …"
+          ]
+        },
+        {
+          "label": {
+            "de": "absolut",
+            "tr": "kesin",
+            "bs": "apsolutno"
+          },
+          "items": [
+            "This will definitely …",
+            "Everybody knows that …",
+            "It is impossible that …",
+            "AI always …"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Teenagers ___ to spend more time online than adults. It is ___ that this trend will continue.",
+      "translation": {
+        "de": "Jugendliche verbringen tendenziell mehr Zeit online als Erwachsene. Es ist wahrscheinlich, dass dieser Trend anhält.",
+        "tr": "Gençler yetişkinlerden daha fazla zaman çevrimiçi geçirme eğiliminde. Bu eğilimin devam etmesi muhtemel.",
+        "bs": "Tinejdžeri obično provode više vremena online od odraslih. Vjerovatno je da će se taj trend nastaviti."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "tend"
+          ],
+          "options": [
+            "tend",
+            "appear",
+            "likely"
+          ]
+        },
+        {
+          "answers": [
+            "likely"
+          ],
+          "options": [
+            "likely",
+            "tend",
+            "seem"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Welcher Satz ist am vorsichtigsten formuliert?",
+        "tr": "Hangi cümle en temkinli?",
+        "bs": "Koja rečenica je najopreznije formulisana?"
+      },
+      "options": [
+        "The results seem to suggest that the tool may be useful in some cases.",
+        "The results prove that the tool is perfect.",
+        "The tool is useful.",
+        "Everyone should use the tool."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "He is unlikely to accept the offer.",
+        "He is unlikely accepting the offer.",
+        "He unlikely to accept the offer.",
+        "It is unlikely him to accept the offer."
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "tr-a2-c09-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: at the checkout – card or cash, instalments, PIN, gift wrapping.",
+    "de": "Hören: an der Kasse – Karte oder bar, Raten, PIN, Geschenkverpackung.",
+    "bs": "Slušanje: na kasi – kartica ili gotovina, rate, PIN, poklon-pakovanje."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-kasa",
+      "t": "kasa",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "checkout",
+          "till"
+        ],
+        "de": [
+          "die Kasse",
+          "Kasse"
+        ],
+        "bs": [
+          "kasa"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kasiyer",
+      "t": "kasiyer",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "cashier"
+        ],
+        "de": [
+          "der Kassierer",
+          "Kassierer",
+          "die Kassiererin",
+          "Kassiererin"
+        ],
+        "bs": [
+          "kasir",
+          "kasirka"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-taksit",
+      "t": "taksit",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "instalment"
+        ],
+        "de": [
+          "die Rate",
+          "Rate"
+        ],
+        "bs": [
+          "rata"
+        ]
+      },
+      "example": {
+        "t": "Üç taksit yapabilir misiniz?",
+        "translations": {
+          "en": "Can you split it into three instalments?",
+          "de": "Können Sie drei Raten machen?",
+          "bs": "Možete li na tri rate?"
+        }
+      },
+      "notes": {
+        "en": "Paying in taksit by credit card is very common in Türkiye.",
+        "de": "Ratenzahlung per Kreditkarte ist in der Türkei sehr üblich.",
+        "bs": "Plaćanje na rate kreditnom karticom vrlo je uobičajeno u Turskoj."
+      }
+    },
+    {
+      "id": "tr-v-hediye-paketi",
+      "t": "hediye paketi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "gift wrapping"
+        ],
+        "de": [
+          "die Geschenkverpackung"
+        ],
+        "bs": [
+          "poklon-pakovanje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-temassiz",
+      "t": "temassız",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "contactless"
+        ],
+        "de": [
+          "kontaktlos"
+        ],
+        "bs": [
+          "beskontaktno"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sifre",
+      "t": "şifre",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "PIN",
+          "password"
+        ],
+        "de": [
+          "die PIN",
+          "PIN",
+          "das Passwort",
+          "Passwort"
+        ],
+        "bs": [
+          "PIN",
+          "šifra"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-nakit",
+    "tr-v-kredi-karti",
+    "tr-v-odemek",
+    "tr-v-poset",
+    "tr-v-fis",
+    "tr-v-hediye"
+  ],
+  "sentences": [
+    {
+      "t": "Kasada uzun bir kuyruk var.",
+      "translations": {
+        "en": [
+          "There's a long queue at the checkout."
+        ],
+        "de": [
+          "An der Kasse ist eine lange Schlange."
+        ],
+        "bs": [
+          "Na kasi je dug red."
+        ]
+      },
+      "focus": "Kasada"
+    },
+    {
+      "t": "Peşin mi, taksitle mi?",
+      "translations": {
+        "en": [
+          "In one payment or in instalments?"
+        ],
+        "de": [
+          "In einer Summe oder in Raten?"
+        ],
+        "bs": [
+          "Jednokratno ili na rate?"
+        ]
+      },
+      "focus": "taksitle"
+    },
+    {
+      "t": "Hediye paketi yapabilir misiniz?",
+      "translations": {
+        "en": [
+          "Could you gift-wrap it?"
+        ],
+        "de": [
+          "Könnten Sie es als Geschenk einpacken?"
+        ],
+        "bs": [
+          "Možete li zapakovati kao poklon?"
+        ]
+      },
+      "focus": "Hediye paketi"
+    },
+    {
+      "t": "Temassız ödeyebilirsiniz.",
+      "translations": {
+        "en": [
+          "You can pay contactless."
+        ],
+        "de": [
+          "Sie können kontaktlos zahlen."
+        ],
+        "bs": [
+          "Možete platiti beskontaktno."
+        ]
+      },
+      "focus": "Temassız"
+    },
+    {
+      "t": "Şifrenizi girer misiniz?",
+      "translations": {
+        "en": [
+          "Would you enter your PIN?"
+        ],
+        "de": [
+          "Würden Sie Ihre PIN eingeben?"
+        ],
+        "bs": [
+          "Hoćete li unijeti PIN?"
+        ]
+      },
+      "focus": "Şifrenizi"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Kasada",
+      "de": "An der Kasse",
+      "bs": "Na kasi"
+    },
+    "context": {
+      "en": "Edin pays for a jacket and a scarf in a department store in Ankara.",
+      "de": "Edin bezahlt in einem Kaufhaus in Ankara eine Jacke und einen Schal.",
+      "bs": "Edin u robnoj kući u Ankari plaća jaknu i šal."
+    },
+    "lines": [
+      {
+        "speaker": "Kasiyer",
+        "t": "Merhaba. Ceket ve atkı, toplam 3.600 lira.",
+        "translations": {
+          "en": "Hello. A jacket and a scarf, 3,600 lira in total.",
+          "de": "Hallo. Jacke und Schal, insgesamt 3.600 Lira.",
+          "bs": "Zdravo. Jakna i šal, ukupno 3.600 lira."
+        }
+      },
+      {
+        "speaker": "Edin",
+        "t": "Kartla ödeyebilir miyim?",
+        "translations": {
+          "en": "Can I pay by card?",
+          "de": "Kann ich mit Karte zahlen?",
+          "bs": "Mogu li platiti karticom?"
+        }
+      },
+      {
+        "speaker": "Kasiyer",
+        "t": "Tabii. Tek çekim mi, taksit mi?",
+        "translations": {
+          "en": "Of course. One payment or instalments?",
+          "de": "Natürlich. Einmalig oder in Raten?",
+          "bs": "Naravno. Jednokratno ili na rate?"
+        }
+      },
+      {
+        "speaker": "Edin",
+        "t": "Tek çekim, lütfen. Bir de atkı hediye, hediye paketi yapabilir misiniz?",
+        "translations": {
+          "en": "One payment, please. And the scarf is a present – could you gift-wrap it?",
+          "de": "Einmalig, bitte. Und der Schal ist ein Geschenk – könnten Sie ihn einpacken?",
+          "bs": "Jednokratno, molim. A šal je poklon – možete li ga zapakovati?"
+        }
+      },
+      {
+        "speaker": "Kasiyer",
+        "t": "Elbette. Kartınızı yaklaştırın… Tutar yüksek, şifrenizi girer misiniz?",
+        "translations": {
+          "en": "Certainly. Hold your card near… The amount is high, would you enter your PIN?",
+          "de": "Gern. Halten Sie Ihre Karte dran … Der Betrag ist hoch, würden Sie Ihre PIN eingeben?",
+          "bs": "Svakako. Prinesite karticu… Iznos je visok, hoćete li unijeti PIN?"
+        }
+      },
+      {
+        "speaker": "Edin",
+        "t": "Tamam. Poşet alabilir miyim?",
+        "translations": {
+          "en": "OK. Can I have a bag?",
+          "de": "Okay. Kann ich eine Tüte haben?",
+          "bs": "U redu. Mogu li dobiti kesu?"
+        }
+      },
+      {
+        "speaker": "Kasiyer",
+        "t": "Poşet ücretli, iki lira. Fişiniz poşetin içinde. İyi günler!",
+        "translations": {
+          "en": "Bags cost two lira. Your receipt is in the bag. Have a nice day!",
+          "de": "Die Tüte kostet zwei Lira. Ihr Bon ist in der Tüte. Schönen Tag!",
+          "bs": "Kesa se plaća dvije lire. Račun je u kesi. Prijatan dan!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much does Edin pay in total?",
+        "de": "Wie viel zahlt Edin insgesamt?",
+        "bs": "Koliko Edin ukupno plaća?"
+      },
+      "options": [
+        {
+          "en": "3,600 lira",
+          "de": "3.600 Lira",
+          "bs": "3.600 lira"
+        },
+        {
+          "en": "6,300 lira",
+          "de": "6.300 Lira",
+          "bs": "6.300 lira"
+        },
+        {
+          "en": "360 lira",
+          "de": "360 Lira",
+          "bs": "360 lira"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How does Edin pay?",
+        "de": "Wie zahlt Edin?",
+        "bs": "Kako Edin plaća?"
+      },
+      "options": [
+        {
+          "en": "by card, in one payment",
+          "de": "mit Karte, einmalig",
+          "bs": "karticom, jednokratno"
+        },
+        {
+          "en": "in cash",
+          "de": "bar",
+          "bs": "gotovinom"
+        },
+        {
+          "en": "in instalments",
+          "de": "in Raten",
+          "bs": "na rate"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does he need his PIN?",
+        "de": "Warum braucht er seine PIN?",
+        "bs": "Zašto mu treba PIN?"
+      },
+      "options": [
+        {
+          "en": "The amount is high.",
+          "de": "Der Betrag ist hoch.",
+          "bs": "Iznos je visok."
+        },
+        {
+          "en": "The card is new.",
+          "de": "Die Karte ist neu.",
+          "bs": "Kartica je nova."
+        },
+        {
+          "en": "Contactless doesn't work.",
+          "de": "Kontaktlos geht nicht.",
+          "bs": "Beskontaktno ne radi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is gift-wrapped?",
+        "de": "Was wird als Geschenk verpackt?",
+        "bs": "Šta se pakuje kao poklon?"
+      },
+      "options": [
+        {
+          "en": "the scarf",
+          "de": "der Schal",
+          "bs": "šal"
+        },
+        {
+          "en": "the jacket",
+          "de": "die Jacke",
+          "bs": "jakna"
+        },
+        {
+          "en": "both",
+          "de": "beides",
+          "bs": "oboje"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "How much is a bag? Write the number in Turkish.",
+        "de": "Wie viel kostet eine Tüte? Schreib die Zahl auf Türkisch.",
+        "bs": "Koliko košta kesa? Napiši broj na turskom."
+      },
+      "answers": [
+        "iki",
+        "iki lira",
+        "2",
+        "2 lira"
+      ],
+      "audioText": "Poşet ücretli, iki lira."
+    }
+  ]
+}

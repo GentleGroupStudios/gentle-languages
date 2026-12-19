@@ -1,0 +1,189 @@
+{
+  "id": "de-b2-c35-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Connectors overview: deshalb, dennoch, folglich, wohingegen, zumal.",
+    "tr": "Bağlaçlara genel bakış.",
+    "bs": "Pregled veznika."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gleichwohl",
+      "t": "gleichwohl",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "nevertheless (formal)"
+        ],
+        "tr": [
+          "yine de (resmî)"
+        ],
+        "bs": [
+          "ipak",
+          "uprkos tome (formalno)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-demzufolge",
+      "t": "demzufolge",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "consequently, accordingly"
+        ],
+        "tr": [
+          "bunun sonucunda"
+        ],
+        "bs": [
+          "shodno tome"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-dennoch",
+    "de-v-folglich",
+    "de-v-wohingegen",
+    "de-v-zumal",
+    "de-v-infolgedessen"
+  ],
+  "sentences": [
+    {
+      "t": "Die Umfrage war nicht repräsentativ; gleichwohl liefert sie interessante Hinweise.",
+      "translations": {
+        "en": [
+          "The survey was not representative; nevertheless it provides interesting indications."
+        ],
+        "tr": [
+          "Anket temsil edici değildi; yine de ilginç ipuçları veriyor."
+        ],
+        "bs": [
+          "Anketa nije bila reprezentativna; ipak pruža zanimljive naznake."
+        ]
+      },
+      "focus": "gleichwohl"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-argumentation-connectors",
+    "summary": {
+      "en": "Position matters: adverbs (deshalb, dennoch, folglich) take position 1 with inversion; subordinating conjunctions (wohingegen, zumal, obwohl) send the verb to the end.",
+      "tr": "Konum önemlidir: zarflar 1. konumda devrik; yan cümle bağlaçları fiili sona gönderir.",
+      "bs": "Pozicija je važna: prilozi na prvom mjestu s inverzijom; veznici zavisnih rečenica šalju glagol na kraj."
+    },
+    "examples": [
+      {
+        "t": "Die Kosten sind gestiegen; dennoch halten wir am Projekt fest, zumal die Nachfrage groß ist.",
+        "translations": {
+          "en": "Costs have risen; nevertheless we're sticking to the project, especially as demand is high.",
+          "tr": "Maliyetler arttı; yine de projeye bağlı kalıyoruz, üstelik talep büyük.",
+          "bs": "Troškovi su porasli; ipak se držimo projekta, pogotovo što je potražnja velika."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Grund",
+          "items": [
+            "zumal",
+            "da",
+            "weil"
+          ]
+        },
+        {
+          "label": "Folge",
+          "items": [
+            "deshalb",
+            "folglich",
+            "demzufolge"
+          ]
+        },
+        {
+          "label": "Gegensatz / Einschränkung",
+          "items": [
+            "dennoch",
+            "wohingegen",
+            "gleichwohl"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Das Angebot ist günstig; ___ lehnen wir es ab, ___ die Qualität nicht stimmt.",
+      "blanks": [
+        {
+          "answers": [
+            "dennoch"
+          ],
+          "options": [
+            "dennoch",
+            "folglich",
+            "zumal"
+          ]
+        },
+        {
+          "answers": [
+            "zumal"
+          ],
+          "options": [
+            "zumal",
+            "dennoch",
+            "deshalb"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Er arbeitet gern im Team, wohingegen sie lieber allein arbeitet.",
+        "Er arbeitet gern im Team, wohingegen arbeitet sie lieber allein.",
+        "Er arbeitet gern im Team, wohingegen sie arbeitet lieber allein."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „folglich“: Der Zug hatte Verspätung. Wir haben den Anschluss verpasst.",
+      "answers": [
+        "Der Zug hatte Verspätung, folglich haben wir den Anschluss verpasst.",
+        "Der Zug hatte Verspätung; folglich haben wir den Anschluss verpasst.",
+        "Der Zug hatte Verspätung. Folglich haben wir den Anschluss verpasst."
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "deshalb",
+          "right": "aus diesem Grund"
+        },
+        {
+          "left": "dennoch",
+          "right": "trotzdem"
+        },
+        {
+          "left": "zumal",
+          "right": "besonders weil"
+        },
+        {
+          "left": "wohingegen",
+          "right": "während dagegen"
+        }
+      ]
+    }
+  ]
+}

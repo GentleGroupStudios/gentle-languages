@@ -1,0 +1,349 @@
+{
+  "id": "bs-a2-c11-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Delays and connections: missing the bus, being late, a cancelled train.",
+    "de": "Verspätungen und Anschlüsse: den Bus verpassen, zu spät kommen, ein ausgefallener Zug.",
+    "tr": "Gecikmeler ve aktarmalar: otobüsü kaçırmak, geç kalmak, iptal edilen tren."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-zakasniti",
+      "t": "zakasniti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "zakasnim",
+        "3pl": "zakasne",
+        "perfekat-m": "zakasnio"
+      },
+      "translations": {
+        "en": [
+          "to be late (once)"
+        ],
+        "de": [
+          "sich verspäten",
+          "zu spät kommen"
+        ],
+        "tr": [
+          "geç kalmak"
+        ]
+      },
+      "notes": {
+        "en": "Perfective of kasniti.",
+        "de": "Perfektiv zu kasniti.",
+        "tr": "kasniti’nin bitmişlik biçimi."
+      }
+    },
+    {
+      "id": "bs-v-propustiti",
+      "t": "propustiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "propustim",
+        "3pl": "propuste",
+        "perfekat-m": "propustio"
+      },
+      "translations": {
+        "en": [
+          "to miss (a bus, a chance)"
+        ],
+        "de": [
+          "verpassen"
+        ],
+        "tr": [
+          "kaçırmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-veza",
+      "t": "veza",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "veze",
+      "translations": {
+        "en": [
+          "connection",
+          "link"
+        ],
+        "de": [
+          "die Verbindung",
+          "Verbindung",
+          "der Anschluss",
+          "Anschluss"
+        ],
+        "tr": [
+          "bağlantı",
+          "aktarma"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-otkazati",
+      "t": "otkazati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "otkažem",
+        "3pl": "otkažu",
+        "perfekat-m": "otkazao"
+      },
+      "translations": {
+        "en": [
+          "to cancel"
+        ],
+        "de": [
+          "absagen",
+          "streichen"
+        ],
+        "tr": [
+          "iptal etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kvar",
+      "t": "kvar",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kvarovi",
+      "translations": {
+        "en": [
+          "breakdown",
+          "fault"
+        ],
+        "de": [
+          "die Panne",
+          "Panne",
+          "der Defekt",
+          "Defekt"
+        ],
+        "tr": [
+          "arıza"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-strajk",
+      "t": "štrajk",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "štrajkovi",
+      "translations": {
+        "en": [
+          "strike"
+        ],
+        "de": [
+          "der Streik",
+          "Streik"
+        ],
+        "tr": [
+          "grev"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-na-vrijeme",
+      "t": "na vrijeme",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on time"
+        ],
+        "de": [
+          "pünktlich",
+          "rechtzeitig"
+        ],
+        "tr": [
+          "zamanında"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-kasniti",
+    "bs-v-kasnjenje",
+    "bs-v-otkazan",
+    "bs-v-polazak",
+    "bs-v-stizati"
+  ],
+  "sentences": [
+    {
+      "t": "Propustio sam autobus i zakasnio na posao.",
+      "alt": [
+        "Propustila sam autobus i zakasnila na posao."
+      ],
+      "translations": {
+        "en": [
+          "I missed the bus and was late for work."
+        ],
+        "de": [
+          "Ich habe den Bus verpasst und bin zu spät zur Arbeit gekommen."
+        ],
+        "tr": [
+          "Otobüsü kaçırdım ve işe geç kaldım."
+        ]
+      },
+      "focus": "Propustio"
+    },
+    {
+      "t": "Voz za Mostar je otkazan zbog kvara.",
+      "translations": {
+        "en": [
+          "The train to Mostar has been cancelled because of a breakdown."
+        ],
+        "de": [
+          "Der Zug nach Mostar fällt wegen einer Panne aus."
+        ],
+        "tr": [
+          "Mostar treni arıza nedeniyle iptal edildi."
+        ]
+      },
+      "focus": "kvara"
+    },
+    {
+      "t": "Ako voz kasni, propustit ću vezu u Zagrebu.",
+      "translations": {
+        "en": [
+          "If the train is late, I’ll miss my connection in Zagreb.",
+          "If the train is late, I'll miss my connection in Zagreb."
+        ],
+        "de": [
+          "Wenn der Zug Verspätung hat, verpasse ich meinen Anschluss in Zagreb."
+        ],
+        "tr": [
+          "Tren gecikirse Zagreb’deki aktarmamı kaçıracağım.",
+          "Tren gecikirse Zagreb'deki aktarmamı kaçıracağım."
+        ]
+      },
+      "focus": "vezu"
+    },
+    {
+      "t": "Autobusi danas ne voze zbog štrajka.",
+      "translations": {
+        "en": [
+          "The buses aren’t running today because of a strike.",
+          "The buses aren't running today because of a strike."
+        ],
+        "de": [
+          "Die Busse fahren heute wegen eines Streiks nicht."
+        ],
+        "tr": [
+          "Otobüsler bugün grev yüzünden çalışmıyor."
+        ]
+      },
+      "focus": "štrajka"
+    },
+    {
+      "t": "Hvala Bogu, stigli smo na vrijeme!",
+      "translations": {
+        "en": [
+          "Thank God, we arrived on time!"
+        ],
+        "de": [
+          "Gott sei Dank, wir sind pünktlich angekommen!"
+        ],
+        "tr": [
+          "Allah’a şükür, zamanında vardık!",
+          "Allah'a şükür, zamanında vardık!"
+        ]
+      },
+      "focus": "na vrijeme"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Tramvaj ne ide jer ima ___ .",
+        "de": "Tramvaj ne ide jer ima ___ .",
+        "tr": "Tramvaj ne ide jer ima ___ ."
+      },
+      "options": [
+        "kvar",
+        "vezu",
+        "sjedište"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Let je otkazan zbog ___ . (magla)",
+        "de": "Let je otkazan zbog ___ . (magla)",
+        "tr": "Let je otkazan zbog ___ . (magla)"
+      },
+      "options": [
+        "magle",
+        "maglu",
+        "maglom"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      },
+      "explanation": {
+        "en": "zbog + genitive = because of.",
+        "de": "zbog + Genitiv = wegen.",
+        "tr": "zbog + tamlayan = yüzünden."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "zakasniti",
+          "right": {
+            "en": "to be late",
+            "de": "sich verspäten",
+            "tr": "geç kalmak"
+          }
+        },
+        {
+          "left": "propustiti",
+          "right": {
+            "en": "to miss",
+            "de": "verpassen",
+            "tr": "kaçırmak"
+          }
+        },
+        {
+          "left": "otkazati",
+          "right": {
+            "en": "to cancel",
+            "de": "absagen",
+            "tr": "iptal etmek"
+          }
+        },
+        {
+          "left": "na vrijeme",
+          "right": {
+            "en": "on time",
+            "de": "pünktlich",
+            "tr": "zamanında"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “I missed the train.”",
+        "de": "Übersetze: „Ich habe den Zug verpasst.“",
+        "tr": "Çevirin: “Treni kaçırdım.”"
+      },
+      "answers": [
+        "Propustio sam voz.",
+        "Propustila sam voz.",
+        "Zakasnio sam na voz.",
+        "Zakasnila sam na voz."
+      ]
+    }
+  ]
+}

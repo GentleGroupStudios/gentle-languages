@@ -1,0 +1,340 @@
+{
+  "id": "de-b2-c01-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Work models: part-time, flexitime, the four-day week and hybrid work.",
+    "tr": "Çalışma modelleri: yarı zamanlı, esnek mesai, dört günlük hafta ve hibrit çalışma.",
+    "bs": "Modeli rada: skraćeno radno vrijeme, klizno radno vrijeme, četverodnevna sedmica i hibridni rad."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gleitzeit",
+      "t": "Gleitzeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "flexitime"
+        ],
+        "tr": [
+          "esnek mesai"
+        ],
+        "bs": [
+          "klizno radno vrijeme"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kernarbeitszeit",
+      "t": "Kernarbeitszeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kernarbeitszeiten",
+      "translations": {
+        "en": [
+          "core working hours"
+        ],
+        "tr": [
+          "zorunlu çalışma saatleri"
+        ],
+        "bs": [
+          "obavezno radno vrijeme"
+        ]
+      },
+      "notes": {
+        "en": "The hours within flexitime when everyone must be present.",
+        "tr": "Esnek mesaide herkesin bulunması gereken saatler.",
+        "bs": "Sati u kliznom radnom vremenu kada svi moraju biti prisutni."
+      }
+    },
+    {
+      "id": "de-v-viertagewoche",
+      "t": "Viertagewoche",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Viertagewochen",
+      "translations": {
+        "en": [
+          "four-day week"
+        ],
+        "tr": [
+          "dört günlük çalışma haftası"
+        ],
+        "bs": [
+          "četverodnevna radna sedmica"
+        ]
+      }
+    },
+    {
+      "id": "de-v-arbeitszeitmodell",
+      "t": "Arbeitszeitmodell",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Arbeitszeitmodelle",
+      "translations": {
+        "en": [
+          "working-time model"
+        ],
+        "tr": [
+          "çalışma süresi modeli"
+        ],
+        "bs": [
+          "model radnog vremena"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vertrauensarbeitszeit",
+      "t": "Vertrauensarbeitszeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "trust-based working hours"
+        ],
+        "tr": [
+          "güvene dayalı çalışma süresi"
+        ],
+        "bs": [
+          "radno vrijeme zasnovano na povjerenju"
+        ]
+      },
+      "notes": {
+        "en": "No time recording; only results count.",
+        "tr": "Mesai kaydı yok; yalnızca sonuç önemli.",
+        "bs": "Nema evidencije vremena; računaju se samo rezultati."
+      }
+    },
+    {
+      "id": "de-v-jobsharing",
+      "t": "Jobsharing",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "job sharing"
+        ],
+        "tr": [
+          "iş paylaşımı"
+        ],
+        "bs": [
+          "dijeljenje radnog mjesta"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sabbatical",
+      "t": "Sabbatical",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Sabbaticals",
+      "translations": {
+        "en": [
+          "sabbatical"
+        ],
+        "tr": [
+          "uzun süreli izin"
+        ],
+        "bs": [
+          "sabatikal",
+          "duži plaćeni ili neplaćeni odmor"
+        ]
+      }
+    },
+    {
+      "id": "de-v-praesenzpflicht",
+      "t": "Präsenzpflicht",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "obligation to be present in the office"
+        ],
+        "tr": [
+          "ofiste bulunma zorunluluğu"
+        ],
+        "bs": [
+          "obaveza prisustva u kancelariji"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hybrid",
+      "t": "hybrid",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "hybrid"
+        ],
+        "tr": [
+          "hibrit"
+        ],
+        "bs": [
+          "hibridni"
+        ]
+      }
+    },
+    {
+      "id": "de-v-arbeitszeiterfassung",
+      "t": "Arbeitszeiterfassung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "time recording"
+        ],
+        "tr": [
+          "mesai kaydı"
+        ],
+        "bs": [
+          "evidencija radnog vremena"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-teilzeit",
+    "de-v-vollzeit",
+    "de-v-homeoffice",
+    "de-v-ueberstunde"
+  ],
+  "sentences": [
+    {
+      "t": "Bei uns gilt Gleitzeit mit einer Kernarbeitszeit von zehn bis fünfzehn Uhr.",
+      "translations": {
+        "en": [
+          "We have flexitime with core hours from ten to three."
+        ],
+        "tr": [
+          "Bizde onla on beş arası zorunlu saatlerle esnek mesai var."
+        ],
+        "bs": [
+          "Kod nas važi klizno radno vrijeme s obaveznim vremenom od deset do petnaest sati."
+        ]
+      },
+      "focus": "Kernarbeitszeit"
+    },
+    {
+      "t": "Seit dem Frühjahr arbeitet das ganze Team hybrid: drei Tage im Büro, zwei zu Hause.",
+      "translations": {
+        "en": [
+          "Since spring the whole team has worked hybrid: three days in the office, two at home."
+        ],
+        "tr": [
+          "İlkbahardan beri tüm ekip hibrit çalışıyor: üç gün ofiste, iki gün evde."
+        ],
+        "bs": [
+          "Od proljeća cijeli tim radi hibridno: tri dana u kancelariji, dva kod kuće."
+        ]
+      },
+      "focus": "hybrid"
+    },
+    {
+      "t": "Mit Jobsharing teilen sich zwei Personen eine Führungsstelle.",
+      "translations": {
+        "en": [
+          "With job sharing two people share a management position."
+        ],
+        "tr": [
+          "İş paylaşımında iki kişi bir yönetici pozisyonunu paylaşır."
+        ],
+        "bs": [
+          "Kod dijeljenja radnog mjesta dvije osobe dijele jedno rukovodeće mjesto."
+        ]
+      },
+      "focus": "Jobsharing"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "Gleitzeit",
+          "right": "Man bestimmt Beginn und Ende der Arbeit innerhalb fester Grenzen selbst."
+        },
+        {
+          "left": "Vertrauensarbeitszeit",
+          "right": "Niemand kontrolliert die Stunden, wichtig ist das Ergebnis."
+        },
+        {
+          "left": "Sabbatical",
+          "right": "eine längere Auszeit vom Job, oft mehrere Monate"
+        },
+        {
+          "left": "Jobsharing",
+          "right": "Zwei Personen teilen sich eine Stelle."
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Montags und freitags arbeite ich zu Hause, sonst im Büro. Ich arbeite also ___.",
+      "options": [
+        "hybrid",
+        "in Vollzeit",
+        "im Sabbatical"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "mehr Flexibilität beim Ort",
+          "items": [
+            "Homeoffice",
+            "hybrides Arbeiten",
+            "mobiles Arbeiten"
+          ]
+        },
+        {
+          "label": "mehr Flexibilität bei der Zeit",
+          "items": [
+            "Gleitzeit",
+            "Vertrauensarbeitszeit",
+            "Viertagewoche"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": "die Präsenzpflicht",
+      "options": [
+        {
+          "en": "obligation to be present in the office",
+          "tr": "ofiste bulunma zorunluluğu",
+          "bs": "obaveza prisustva u kancelariji"
+        },
+        {
+          "en": "duty to give presents",
+          "tr": "hediye verme zorunluluğu",
+          "bs": "obaveza davanja poklona"
+        },
+        {
+          "en": "time recording",
+          "tr": "mesai kaydı",
+          "bs": "evidencija radnog vremena"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Welches Arbeitszeitmodell würden Sie wählen, wenn Sie frei entscheiden könnten? Warum?",
+      "modelAnswer": "Ich würde Gleitzeit mit zwei Tagen Homeoffice wählen. So kann ich konzentriert arbeiten und trotzdem regelmäßig mit dem Team im Büro sein."
+    }
+  ]
+}

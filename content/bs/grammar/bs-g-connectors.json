@@ -1,0 +1,161 @@
+{
+  "id": "bs-g-connectors",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "syntax",
+  "title": {
+    "en": "Connectors: zato, ipak, nego, osim toga",
+    "de": "Konnektoren: zato, ipak, nego, osim toga",
+    "tr": "Bağlaçlar: zato, ipak, nego, osim toga"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Connectors make texts flow. The most important at A2:\n\n| meaning | connector | example |\n|---|---|---|\n| cause | **jer** (because) | *Ne idem, **jer** sam umoran.* |\n| result | **zato, zbog toga, stoga** (that’s why) | *Umoran sam, **zato** ne idem.* |\n| contrast | **ali, a, međutim** (but, however) | *Lijepo je, **ali** skupo.* |\n| concession | **ipak** (still), **iako** (although) | *Kiša pada, **ipak** idemo.* |\n| correction | **nego** (but rather – after a negative) | *Nije skupo, **nego** jeftino.* |\n| addition | **i, osim toga, također** | ***Osim toga**, hotel ima bazen.* |\n| alternative | **ili … ili**, **ni … ni** | ***Ni** jedem **ni** pijem.* |\n\n**ali vs. nego:** use **nego** to replace a denied element (*ne X nego Y*); use **ali** to add a contrast (*nije skupo, ali nije ni dobro*).\n\n**zato vs. jer:** *jer* gives the reason, *zato* the consequence: *Ne dolazim **jer** radim. = Radim, **zato** ne dolazim.*",
+    "de": "Wichtigste Konnektoren: Grund **jer**; Folge **zato, zbog toga, stoga**; Gegensatz **ali, a, međutim**; Einräumung **ipak, iako**; Korrektur nach Verneinung **nego** (*ne X nego Y*); Zusatz **osim toga, također**; Alternative **ili … ili, ni … ni**. *jer* = Grund, *zato* = Folge.",
+    "tr": "Önemli bağlaçlar: neden **jer**; sonuç **zato, zbog toga, stoga**; karşıtlık **ali, a, međutim**; kabul **ipak, iako**; olumsuzdan sonra düzeltme **nego** (*ne X nego Y*); ekleme **osim toga, također**; seçenek **ili … ili, ni … ni**. *jer* = neden, *zato* = sonuç."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "ne … nego",
+        "de": "ne … nego",
+        "tr": "ne … nego"
+      },
+      "body": {
+        "en": "Ne idem autobusom, nego pješke.",
+        "de": "Ne idem autobusom, nego pješke.",
+        "tr": "Ne idem autobusom, nego pješke."
+      },
+      "examples": [
+        {
+          "t": "To nije moj, nego tvoj ključ.",
+          "translations": {
+            "en": "That’s not my key, it’s yours.",
+            "de": "Das ist nicht mein, sondern dein Schlüssel.",
+            "tr": "Bu benim değil, senin anahtarın."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "jer ↔ zato",
+        "de": "jer ↔ zato",
+        "tr": "jer ↔ zato"
+      },
+      "body": {
+        "en": "Ostajem kod kuće jer sam bolestan. = Bolestan sam, zato ostajem kod kuće.",
+        "de": "Ostajem kod kuće jer sam bolestan. = Bolestan sam, zato ostajem kod kuće.",
+        "tr": "Ostajem kod kuće jer sam bolestan. = Bolestan sam, zato ostajem kod kuće."
+      },
+      "examples": [
+        {
+          "t": "Nisam spavala, zato sam umorna.",
+          "translations": {
+            "en": "I didn’t sleep, that’s why I’m tired.",
+            "de": "Ich habe nicht geschlafen, deshalb bin ich müde.",
+            "tr": "Uyumadım, bu yüzden yorgunum."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Nije hladno, ali toplo.",
+      "right": "Nije hladno, nego toplo.",
+      "explanation": {
+        "en": "Correction after a negative → nego.",
+        "de": "Korrektur nach Verneinung → nego.",
+        "tr": "Olumsuzdan sonra düzeltme → nego."
+      }
+    },
+    {
+      "wrong": "Umoran sam, jer ne idem.",
+      "right": "Umoran sam, zato ne idem.",
+      "explanation": {
+        "en": "zato introduces the result.",
+        "de": "zato leitet die Folge ein.",
+        "tr": "zato sonucu başlatır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Volim more, ___ ove godine idemo na planinu.",
+        "de": "Volim more, ___ ove godine idemo na planinu.",
+        "tr": "Volim more, ___ ove godine idemo na planinu."
+      },
+      "options": [
+        "ali",
+        "nego",
+        "jer"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the connector.",
+        "de": "Wähle den Konnektor.",
+        "tr": "Bağlacı seçin."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": {
+            "en": "cause",
+            "de": "Grund",
+            "tr": "neden"
+          },
+          "right": "jer"
+        },
+        {
+          "left": {
+            "en": "result",
+            "de": "Folge",
+            "tr": "sonuç"
+          },
+          "right": "zato"
+        },
+        {
+          "left": {
+            "en": "concession",
+            "de": "Einräumung",
+            "tr": "kabul"
+          },
+          "right": "ipak"
+        },
+        {
+          "left": {
+            "en": "addition",
+            "de": "Zusatz",
+            "tr": "ekleme"
+          },
+          "right": "osim toga"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with zato: “Ne idem na posao jer sam bolestan.”",
+        "de": "Mit zato umformen.",
+        "tr": "zato ile yeniden yazın."
+      },
+      "answers": [
+        "Bolestan sam, zato ne idem na posao.",
+        "Bolestan sam i zato ne idem na posao."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-conjunctions-jer-ali",
+    "bs-g-time-conjunctions",
+    "bs-g-purpose-clauses-da"
+  ]
+}

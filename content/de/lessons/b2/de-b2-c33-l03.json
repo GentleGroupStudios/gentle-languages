@@ -1,0 +1,143 @@
+{
+  "id": "de-b2-c33-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "What goes first? Emphasis through the Vorfeld.",
+    "tr": "Önce ne gelir? Ön alan ile vurgu.",
+    "bs": "Šta ide prvo? Naglašavanje preko predpolja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-vorfeld",
+      "t": "Vorfeld",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "prefield (position 1 in the sentence)"
+        ],
+        "tr": [
+          "ön alan (cümlede 1. konum)"
+        ],
+        "bs": [
+          "predpolje (prvo mjesto u rečenici)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hervorheben",
+      "t": "hervorheben",
+      "pos": "verb",
+      "forms": {
+        "3sg": "hebt hervor",
+        "praeteritum": "hob hervor",
+        "perfect": "hat hervorgehoben"
+      },
+      "translations": {
+        "en": [
+          "to emphasise, to highlight"
+        ],
+        "tr": [
+          "vurgulamak"
+        ],
+        "bs": [
+          "istaknuti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-dialekt",
+    "de-v-hochdeutsch",
+    "de-v-akzent"
+  ],
+  "sentences": [
+    {
+      "t": "Gerade diesen Akzent mögen viele besonders gern.",
+      "translations": {
+        "en": [
+          "It's precisely this accent that many people especially like."
+        ],
+        "tr": [
+          "Birçok kişi özellikle tam da bu aksanı seviyor."
+        ],
+        "bs": [
+          "Upravo ovaj akcenat mnogi posebno vole."
+        ]
+      },
+      "focus": "Gerade diesen Akzent"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-vorfeld-emphasis",
+    "summary": {
+      "en": "Any single element can go in position 1 to emphasise it or link to the previous sentence; the verb stays in position 2: Diesen Film habe ich nie verstanden. Nie habe ich so gelacht.",
+      "tr": "Vurgu için herhangi bir öğe 1. konuma gelebilir; fiil 2. konumda kalır.",
+      "bs": "Svaki element može doći na prvo mjesto radi naglaska; glagol ostaje drugi."
+    },
+    "examples": [
+      {
+        "t": "Schwäbisch habe ich erst in Stuttgart richtig verstanden.",
+        "translations": {
+          "en": "Swabian I only really understood in Stuttgart.",
+          "tr": "Şvabcayı ancak Stuttgart'ta gerçekten anladım.",
+          "bs": "Švapski sam tek u Stuttgartu stvarno razumio."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Heben Sie „im Urlaub“ hervor: Ich habe den Dialekt im Urlaub gelernt.",
+      "answers": [
+        "Im Urlaub habe ich den Dialekt gelernt."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Heben Sie „nie“ hervor: Ich habe so viele Dialekte nie gehört.",
+      "answers": [
+        "Nie habe ich so viele Dialekte gehört."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Betonen Sie das Objekt.",
+      "items": [
+        "Dieses Wort",
+        "habe",
+        "ich",
+        "noch nie",
+        "gehört"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Seit drei Jahren lerne ich Deutsch.",
+        "Seit drei Jahren ich lerne Deutsch.",
+        "Seit drei Jahren Deutsch lerne ich."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Was wird in „Den Dialekt verstehe ich, die Leute nicht immer.“ betont?",
+      "options": [
+        "der Kontrast zwischen Dialekt und Leuten",
+        "die Zeit",
+        "der Sprecher"
+      ],
+      "correct": 0
+    }
+  ]
+}

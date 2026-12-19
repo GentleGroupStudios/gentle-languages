@@ -1,0 +1,188 @@
+const { v, n, vb, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF, tr, ord, WHICH, FORM, CASE, END, LISTEN, DICT, READ, REPEAT, CORR, RESP, MEAN } = require('./x');
+
+module.exports = {
+  1: {
+    i: 'Life plans: graduate, get married, move out, start a family. // Lebenspläne: Abschluss machen, heiraten, ausziehen, eine Familie gründen. // Hayat planları: mezun olmak, evlenmek, evden ayrılmak, aile kurmak.',
+    r: 'diplomirati posao stan djeca',
+    v: [
+      vb('oženiti se', 'oženim se,ožene se,oženio se', 'to get married (of a man) // heiraten (Mann) // evlenmek (erkek)', { n: 'A woman: udati se (za + acc.). Both: vjenčati se. // Frau: udati se. Beide: vjenčati se. // Kadın: udati se. İkisi: vjenčati se.' }),
+      vb('udati se', 'udam se,udaju se,udala se', 'to get married (of a woman) // heiraten (Frau) // evlenmek (kadın)'),
+      vb('vjenčati se', 'vjenčam se,vjenčaju se,vjenčao se', 'to get married (wedding ceremony) // sich trauen lassen|heiraten // nikâh kıymak|evlenmek'),
+      vb('osamostaliti se', 'osamostalim se,osamostale se,osamostalio se', 'to become independent // selbstständig werden // bağımsız olmak'),
+      v('osnovati porodicu', 'phrase', 'to start a family // eine Familie gründen // aile kurmak'),
+      vb('zaposliti se', 'zaposlim se,zaposle se,zaposlio se', 'to get a job // eine Stelle finden|angestellt werden // işe girmek'),
+      n('karijera', 'f', 'karijere', 'career // die Karriere // kariyer'),
+      v('u inostranstvu', 'phrase', 'abroad // im Ausland // yurt dışında'),
+    ],
+    s: [
+      s('Kad diplomiram, želim se zaposliti u inostranstvu.', 'When I graduate, I want to get a job abroad. // Wenn ich meinen Abschluss habe, will ich im Ausland arbeiten. // Mezun olunca yurt dışında işe girmek istiyorum.', 'zaposliti'),
+      s('Moja sestra se udaje u septembru.', 'My sister is getting married in September. // Meine Schwester heiratet im September. // Kız kardeşim eylülde evleniyor.', 'udaje'),
+      s('Haris se oženio prošle godine, a sad se sele u Mostar.', 'Haris got married last year, and now they’re moving to Mostar. // Haris hat letztes Jahr geheiratet, und jetzt ziehen sie nach Mostar. // Haris geçen yıl evlendi, şimdi de Mostar’a taşınıyorlar.', 'oženio'),
+      s('Moj cilj je da se osamostalim i nađem svoj stan.', 'My goal is to become independent and find my own flat. // Mein Ziel ist, selbstständig zu werden und eine eigene Wohnung zu finden. // Hedefim bağımsız olmak ve kendi evimi bulmak.', 'cilj'),
+    ],
+    x: [
+      M('word_matching', [['oženiti se', 'to get married (man) // heiraten (Mann) // evlenmek (erkek)'], ['udati se', 'to get married (woman) // heiraten (Frau) // evlenmek (kadın)'], ['preseliti se', 'to move house // umziehen // taşınmak'], ['zaposliti se', 'to get a job // eine Stelle finden // işe girmek']]),
+      C('vocabulary_in_context', 'Lejla se ___ za Tarika. // Lejla se ___ za Tarika. // Lejla se ___ za Tarika.', ['udala', 'oženila', 'zaposlila'], 0, { x: 'A woman “udati se za”, a man “oženiti se”. // Frau: udati se za, Mann: oženiti se. // Kadın: udati se za, erkek: oženiti se.' }),
+      O('sentence_ordering', 'Put the life plan in a typical order. // Bring den Lebensplan in eine typische Reihenfolge. // Hayat planını tipik sıraya koyun.', ['diplomirati', 'zaposliti se', 'preseliti se u svoj stan', 'osnovati porodicu']),
+      I('vocabulary_recall', 'Bosnian for “abroad”: u ___ // Bosnisch für „im Ausland“: u ___ // “Yurt dışında” Boşnakçada: u ___', 'inostranstvu|u inostranstvu'),
+    ],
+  },
+  2: {
+    i: 'Aspect in the future: pročitat ću (finish) vs. čitat ću (be doing). // Aspekt im Futur: pročitat ću (abschließen) vs. čitat ću (dabei sein). // Gelecekte görünüş: pročitat ću (bitirmek) / čitat ću (yapıyor olmak).',
+    r: 'citati procitati pisati napisati',
+    v: [
+      vb('uštedjeti', 'uštedim,uštede,uštedio', 'to save (money) // sparen // biriktirmek'),
+      vb('štedjeti', 'štedim,štede,štedio', 'to save (habitually) // sparen // tasarruf etmek'),
+    ],
+    s: [
+      s('Ovog ljeta ću pročitati tri knjige.', 'This summer I’ll read (finish) three books. // Diesen Sommer werde ich drei Bücher lesen. // Bu yaz üç kitap okuyacağım.', 'pročitati'),
+      s('Cijelo ljeto ću čitati na plaži.', 'All summer I’ll be reading on the beach. // Den ganzen Sommer werde ich am Strand lesen. // Bütün yaz plajda kitap okuyacağım.', 'čitati'),
+      s('Štedjet ću svaki mjesec, pa ću za dvije godine uštedjeti za auto.', 'I’ll save every month, so in two years I’ll have saved for a car. // Ich werde jeden Monat sparen und in zwei Jahren genug für ein Auto haben. // Her ay biriktireceğim, böylece iki yılda araba parası biriktirmiş olacağım.', 'uštedjeti'),
+      s('Do kraja godine ću naučiti bosanski!', 'By the end of the year I will have learned Bosnian! // Bis Ende des Jahres werde ich Bosnisch gelernt haben! // Yıl sonuna kadar Boşnakçayı öğrenmiş olacağım!', 'naučiti'),
+    ],
+    g: gn('bs-g-aspect-future', 'In the future, as in the past, aspect matters. Perfective future = a single complete result: Napisat ću mejl (I’ll write it, finish it). Imperfective future = process, duration or repetition: Pisat ću mejlove cijeli dan; Svaki dan ću vježbati. Time markers help: do (by), za dva sata (in two hours) → perfective; cijeli dan, svaki dan, često → imperfective. // Im Futur zählt der Aspekt: perfektiv = abgeschlossenes Ergebnis (Napisat ću mejl), imperfektiv = Verlauf/Wiederholung (Pisat ću cijeli dan; Svaki dan ću vježbati). Signale: do, za dva sata → pf.; cijeli dan, svaki dan → ipf. // Gelecekte de görünüş önemlidir: bitmiş = tamamlanmış sonuç (Napisat ću mejl), bitmemiş = süreç/tekrar (Pisat ću cijeli dan; Svaki dan ću vježbati). İpuçları: do, za dva sata → bitmiş; cijeli dan, svaki dan → bitmemiş.',
+      [['Za sat vremena ću završiti izvještaj.', 'In an hour I’ll finish the report. // In einer Stunde bin ich mit dem Bericht fertig. // Bir saat içinde raporu bitireceğim.']]),
+    x: [
+      C('tense_selection', 'Svaki dan ću ___ pola sata. // Svaki dan ću ___ pola sata. // Svaki dan ću ___ pola sata.', ['vježbati', 'izvježbati', 'uvježbati'], 0, { i: FORM, x: 'svaki dan = repetition → imperfective. // Wiederholung → imperfektiv. // Tekrar → bitmemiş.' }),
+      C('tense_selection', 'Do petka ću ___ cijelu knjigu. // Do petka ću ___ cijelu knjigu. // Do petka ću ___ cijelu knjigu.', ['pročitati', 'čitati', 'čitam'], 0, { i: FORM }),
+      K('word_categorization', [['perfective // perfektiv // bitmiş', ['naučiti', 'uštedjeti', 'pročitati']], ['imperfective // imperfektiv // bitmemiş', ['učiti', 'štedjeti', 'čitati']]], { i: 'Sort by aspect. // Nach Aspekt sortieren. // Görünüşe göre sınıflandırın.' }),
+      Z('multiple_blanks', 'Sutra ću ___ (pisati/napisati) cijeli dan, ali mislim da ću ___ (pisati/napisati) samo dva poglavlja.', ['pisati', 'napisati'], 'Tomorrow I’ll write all day, but I think I’ll only finish two chapters. // Morgen schreibe ich den ganzen Tag, aber ich schaffe wohl nur zwei Kapitel. // Yarın bütün gün yazacağım ama sanırım sadece iki bölüm bitireceğim.'),
+      I('translate_sentence', tr('I will save money every month.', 'Ich werde jeden Monat Geld sparen.', 'Her ay para biriktireceğim.'), 'Štedjet ću novac svaki mjesec.|Svaki mjesec ću štedjeti novac.|Štedjet ću svaki mjesec novac.|Ja ću štedjeti novac svaki mjesec.'),
+    ],
+  },
+  3: {
+    i: 'When I finish …: kad / čim / dok ne + perfective present or future II. // Wenn ich fertig bin …: kad / čim / dok ne + perfektives Präsens oder Futur II. // Bitirince …: kad / čim / dok ne + bitmiş şimdiki zaman ya da Futur II.',
+    r: 'kad zavrsiti diplomirati zaposliti-se cim nakon-sto prije-nego-sto',
+    v: [
+      v('kad porastem', 'phrase', 'when I grow up // wenn ich groß bin // büyüyünce', { ex: ['Šta ćeš biti kad porasteš?', 'What will you be when you grow up? // Was wirst du, wenn du groß bist? // Büyüyünce ne olacaksın?'] }),
+      v('u penziji', 'phrase', 'retired // in Rente // emekli'),
+    ],
+    s: [
+      s('Kad završim fakultet, otići ću na put oko svijeta.', 'When I finish university, I’ll go on a trip around the world. // Wenn ich mit dem Studium fertig bin, mache ich eine Weltreise. // Üniversiteyi bitirince dünya turuna çıkacağım.', 'Kad završim'),
+      s('Čim uštedim dovoljno, kupit ću auto.', 'As soon as I’ve saved enough, I’ll buy a car. // Sobald ich genug gespart habe, kaufe ich ein Auto. // Yeterince biriktirir biriktirmez araba alacağım.', 'Čim uštedim'),
+      s('Kad budem imala djecu, radit ću manje.', 'When I have children, I’ll work less. // Wenn ich Kinder habe, werde ich weniger arbeiten. // Çocuklarım olunca daha az çalışacağım.', 'Kad budem imala', { alt: ['Kad budem imao djecu, radit ću manje.'] }),
+      s('Prije nego što se oženim, želim putovati.', 'Before I get married I want to travel. // Bevor ich heirate, will ich reisen. // Evlenmeden önce seyahat etmek istiyorum.', 'Prije nego što'),
+      s('Nakon što diplomira, Selma će se preseliti u Beč.', 'After she graduates, Selma will move to Vienna. // Nachdem sie den Abschluss gemacht hat, zieht Selma nach Wien. // Selma mezun olduktan sonra Viyana’ya taşınacak.', 'Nakon što diplomira'),
+    ],
+    g: gn('bs-g-future-exact-intro', 'In time clauses about the future (kad, čim, nakon što, prije nego što, dok ne), Bosnian does not use the future I. It uses the perfective present (Kad završim…, Čim stignem…) or, with biti and imperfective verbs, the future II: budem + participle (Kad budem imao vremena…, Kad budem radila u Beču…). The main clause is in the future I: Kad završim, nazvat ću te. // In Zeitsätzen über die Zukunft kein Futur I: perfektives Präsens (Kad završim …) oder Futur II = budem + Partizip (Kad budem imao vremena …). Hauptsatz im Futur I. // Gelecekle ilgili zaman cümlelerinde Futur I kullanılmaz: bitmiş şimdiki zaman (Kad završim …) ya da Futur II = budem + ortaç (Kad budem imao vremena …). Ana cümle Futur I.',
+      [['Kad budeš bio u Sarajevu, posjeti me.', 'When you’re in Sarajevo, visit me. // Wenn du in Sarajevo bist, besuch mich. // Saraybosna’da olduğunda beni ziyaret et.']]),
+    x: [
+      C('correct_sentence_selection', WHICH, ['Kad završim posao, nazvat ću te.', 'Kad ću završiti posao, nazvat ću te.', 'Kad završio posao, nazvat ću te.'], 0),
+      C('tense_selection', 'Kad ___ veliki, bit ću pilot. // Kad ___ veliki, bit ću pilot. // Kad ___ veliki, bit ću pilot.', ['budem', 'ću biti', 'sam bio'], 0, { i: FORM }),
+      Z('verb_conjugation', 'Čim ___ (stići) kući, javit ću ti se.', ['stignem'], 'As soon as I get home, I’ll call you. // Sobald ich zu Hause bin, melde ich mich. // Eve varır varmaz sana haber vereceğim.', { i: FORM }),
+      M('word_matching', [['Kad diplomiram,', 'zaposlit ću se.'], ['Čim uštedim novac,', 'kupit ću stan.'], ['Prije nego što odem,', 'pozdravit ću se s vama.']], { i: 'Match the halves. // Ordne die Satzhälften zu. // Cümle yarılarını eşleştirin.' }),
+      I('grammar_correction', CORR('Kad ću imati vremena, posjetit ću te.'), 'Kad budem imao vremena, posjetit ću te.|Kad budem imala vremena, posjetit ću te.'),
+    ],
+  },
+  4: {
+    i: 'What will you be? Amra and her younger cousin talk about the future. // Was wirst du? Amra und ihr jüngerer Cousin sprechen über die Zukunft. // Ne olacaksın? Amra ve küçük kuzeni gelecek hakkında konuşuyor.',
+    r: 'buducnost cilj karijera kad cim',
+    v: [
+      vb('upisati', 'upišem,upišu,upisao', 'to enrol (in) // sich einschreiben // kaydolmak'),
+      v('nemam pojma', 'phrase', 'I have no idea // keine Ahnung // hiçbir fikrim yok', { reg: 'informal' }),
+      vb('odlučiti', 'odlučim,odluče,odlučio', 'to decide // entscheiden // karar vermek'),
+    ],
+    d: dl('What will you be? // Was wirst du werden? // Ne olacaksın?', 'Amra with her cousin Tarik (17) on the balcony. // Amra mit ihrem Cousin Tarik (17) auf dem Balkon. // Amra kuzeni Tarik (17) ile balkonda.', [
+      ['Amra', 'Tariče, sljedeće godine završavaš srednju školu. Šta ćeš biti kad porasteš?', 'Tarik, next year you’re finishing secondary school. What will you be when you grow up? // Tarik, nächstes Jahr bist du mit der Schule fertig. Was wirst du, wenn du groß bist? // Tarik, seneye liseyi bitiriyorsun. Büyüyünce ne olacaksın?'],
+      ['Tarik', 'Nemam pojma. Mama hoće da upišem medicinu, a ja bih radije bio programer.', 'No idea. Mum wants me to do medicine, but I’d rather be a programmer. // Keine Ahnung. Mama will, dass ich Medizin studiere, aber ich wäre lieber Programmierer. // Hiçbir fikrim yok. Annem tıbba yazılmamı istiyor ama ben yazılımcı olmayı tercih ederim.'],
+      ['Amra', 'Pa šta te sprečava?', 'So what’s stopping you? // Und was hält dich ab? // Peki seni ne engelliyor?'],
+      ['Tarik', 'Ne znam da li ću naći posao ovdje. Mnogi moji prijatelji žele otići u inostranstvo čim završe fakultet.', 'I don’t know if I’ll find a job here. Many of my friends want to go abroad as soon as they finish university. // Ich weiß nicht, ob ich hier Arbeit finde. Viele meiner Freunde wollen ins Ausland, sobald sie mit dem Studium fertig sind. // Burada iş bulup bulamayacağımı bilmiyorum. Birçok arkadaşım üniversiteyi bitirir bitirmez yurt dışına gitmek istiyor.'],
+      ['Amra', 'Programeri mogu raditi od kuće, za firme iz cijelog svijeta. Ne moraš se seliti.', 'Programmers can work from home for companies all over the world. You don’t have to move. // Programmierer können von zu Hause für Firmen aus aller Welt arbeiten. Du musst nicht umziehen. // Yazılımcılar evden, dünyanın her yerinden şirketler için çalışabilir. Taşınmak zorunda değilsin.'],
+      ['Tarik', 'Istina. Kad budem imao svoju firmu, zaposlit ću i tebe!', 'True. When I have my own company, I’ll hire you too! // Stimmt. Wenn ich meine eigene Firma habe, stelle ich dich auch ein! // Doğru. Kendi şirketim olunca seni de işe alacağım!'],
+      ['Amra', 'Dogovoreno! Ali prvo moraš položiti maturu.', 'Deal! But first you have to pass your school-leaving exam. // Abgemacht! Aber zuerst musst du die Matura bestehen. // Anlaştık! Ama önce bitirme sınavını geçmelisin.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'What does Tarik’s mother want? // Was will Tariks Mutter? // Tarik’in annesi ne istiyor?', ['that he studies medicine // dass er Medizin studiert // tıp okumasını', 'that he moves abroad // dass er ins Ausland geht // yurt dışına gitmesini', 'that he becomes a programmer // dass er Programmierer wird // yazılımcı olmasını'], 0),
+      C('dialogue_comprehension', 'What is Tarik worried about? // Worüber macht sich Tarik Sorgen? // Tarik neyden endişeli?', ['finding a job in BiH // in BiH Arbeit zu finden // BiH’de iş bulmak', 'his exams // seine Prüfungen // sınavları', 'money for a car // Geld für ein Auto // araba parası'], 0),
+      C('true_false', 'Amra says programmers must move abroad. // Amra sagt, Programmierer müssen ins Ausland. // Amra yazılımcıların yurt dışına taşınması gerektiğini söylüyor.', TF, 1),
+      C('contextual_vocabulary', '“Dogovoreno!” means … // „Dogovoreno!“ bedeutet … // “Dogovoreno!” … demektir.', ['Deal! / Agreed! // Abgemacht! // Anlaştık!', 'Goodbye! // Tschüss! // Hoşça kal!', 'I don’t believe you! // Das glaube ich nicht! // Sana inanmıyorum!'], 0),
+      P('answer_spoken_question', { q: 'Šta si htio biti kad si bio dijete? A šta želiš raditi kad budeš imao više vremena?', m: 'Kao dijete sam htjela biti pilotkinja. Kad budem imala više vremena, naučit ću svirati gitaru i putovat ću po Balkanu.' }, { i: 'Answer the question. // Beantworte die Frage. // Soruyu cevaplayın.' }),
+    ],
+  },
+  5: {
+    i: 'Read an article about young people’s plans in BiH. // Lies einen Artikel über die Pläne junger Menschen in BiH. // BiH’deki gençlerin planları hakkında bir makale okuyun.',
+    r: 'buducnost u-inostranstvu zaposliti-se karijera osnovati-porodicu',
+    v: [
+      n('mladi', 'm', 'mladi', 'young people // die Jugend|junge Leute // gençler', { n: 'Plural adjectival noun. // Substantiviertes Adjektiv im Plural. // Çoğul sıfat kökenli isim.' }),
+      n('anketa', 'f', 'ankete', 'survey|poll // die Umfrage // anket'),
+      vb('ostati', 'ostanem,ostanu,ostao', 'to stay|to remain // bleiben // kalmak', { id: 'ostati-remain' }),
+      n('poduzetnik', 'm', 'poduzetnici', 'entrepreneur // der Unternehmer // girişimci'),
+    ],
+    rd: rd('Young people and the future // Jugend und Zukunft // Gençler ve gelecek', 'news',
+      'Mladi i budućnost: otići ili ostati?\n\nPrema novoj anketi, više od pedeset posto mladih u BiH razmišlja o odlasku u inostranstvo. Najčešće žele ići u Njemačku, Austriju i Sloveniju. Kao razloge navode niske plate, mali izbor poslova i spore promjene.\n\nAli nisu svi isti. „Kad završim fakultet, ostat ću u Mostaru“, kaže Ajla (22), studentica turizma. „Turizam ovdje raste i želim otvoriti svoju agenciju.“\n\nIrfan (25) iz Zenice je programer. „Radim od kuće za jednu firmu iz Holandije. Plata mi je dobra, a živim blizu roditelja. Za mene je to idealno.“\n\nNeki su već otišli, ali planiraju se vratiti. Lamija (28) radi kao medicinska sestra u Beču. „Uštedjet ću novac pa ću se za pet godina vratiti kući. Kad budem imala djecu, želim da odrastaju uz baku i djeda.“\n\nStručnjaci kažu da mladi poduzetnici mogu promijeniti zemlju, ako dobiju više podrške.',
+      null,
+      [
+        q('main_idea', 'What is the article about? // Worum geht es im Artikel? // Makale ne hakkında?', ['whether young people stay in BiH or leave // ob junge Leute in BiH bleiben oder gehen // gençlerin BiH’de kalıp kalmayacağı', 'tourism in Mostar // Tourismus in Mostar // Mostar’da turizm', 'salaries in Germany // Gehälter in Deutschland // Almanya’da maaşlar'], 0),
+        q('specific_information', 'What reasons for leaving are mentioned? // Welche Gründe für das Weggehen werden genannt? // Hangi gitme nedenleri belirtiliyor?', ['low salaries, few jobs, slow change // niedrige Löhne, wenige Jobs, langsamer Wandel // düşük maaş, az iş, yavaş değişim', 'bad weather // schlechtes Wetter // kötü hava', 'expensive universities // teure Unis // pahalı üniversiteler'], 0),
+        q('mc_comprehension', 'Why does Irfan stay? // Warum bleibt Irfan? // Irfan neden kalıyor?', ['He works from home with a good salary. // Er arbeitet von zu Hause mit gutem Gehalt. // Evden iyi maaşla çalışıyor.', 'He owns a travel agency. // Er hat ein Reisebüro. // Seyahat acentesi var.', 'He can’t get a visa. // Er bekommt kein Visum. // Vize alamıyor.'], 0),
+        q('true_false', 'Lamija wants to stay in Vienna forever. // Lamija will für immer in Wien bleiben. // Lamija sonsuza kadar Viyana’da kalmak istiyor.', TF, 1),
+        q('contextual_vocabulary', '“uz baku i djeda” means … // „uz baku i djeda“ bedeutet … // “uz baku i djeda” … demektir.', ['near / with their grandparents // bei den Großeltern // büyükanne ve büyükbabalarının yanında', 'without grandparents // ohne Großeltern // büyükanne ve büyükbabasız', 'for the grandparents // für die Großeltern // büyükanne ve büyükbaba için'], 0),
+      ],
+      [['razmišljati o', 'to think about // nachdenken über // … hakkında düşünmek'], ['navoditi', 'to state|to cite // angeben // belirtmek'], ['rasti', 'to grow // wachsen // büyümek'], ['odrastati', 'to grow up // aufwachsen // büyümek (çocuk)'], ['podrška', 'support // die Unterstützung // destek']]),
+    x: [
+      W('open_question', 'Would you stay in your country or move abroad? Give two reasons (40–60 words). // Würdest du in deinem Land bleiben oder ins Ausland gehen? Zwei Gründe (40–60 Wörter). // Ülkenizde mi kalırdınız yoksa yurt dışına mı giderdiniz? İki neden verin (40–60 kelime).', 40, 60,
+        'Ja bih ostala u svojoj zemlji, ali bih neko vrijeme radila u inostranstvu. Prvo, želim naučiti novi jezik i upoznati drugu kulturu. Drugo, mislim da ću tamo uštedjeti više novca. Kad se vratim, otvorit ću svoj mali kafić.',
+        ['I gave two reasons (prvo, drugo). // Zwei Gründe genannt. // İki neden verdim.', 'I used kad / čim + perfective present. // kad/čim + perfektives Präsens. // kad/čim + bitmiş şimdiki zaman kullandım.']),
+    ],
+  },
+  6: {
+    i: 'Listen to a radio interview about plans after university. // Hör ein Radiointerview über Pläne nach dem Studium. // Üniversite sonrası planlar hakkında bir radyo röportajı dinleyin.',
+    r: 'diplomirati zaposliti-se cim kad buducnost',
+    v: [
+      n('intervju', 'm', 'intervjui', 'interview // das Interview // röportaj|mülakat'),
+      n('volontiranje', 'n', 'volontiranja', 'volunteering // die Freiwilligenarbeit // gönüllülük'),
+      n('iskustvo', 'n', 'iskustva', 'experience // die Erfahrung // deneyim', { id: 'iskustvo-work' }),
+      n('pripravnik', 'm', 'pripravnici', 'trainee|intern // der Praktikant // stajyer', { n: 'Female: pripravnica. // Weiblich: pripravnica. // Kadın: pripravnica.' }),
+    ],
+    s: [
+      s('Prvo ću raditi kao pripravnica, da steknem iskustvo.', 'First I’ll work as a trainee to gain experience. // Zuerst arbeite ich als Praktikantin, um Erfahrung zu sammeln. // Önce deneyim kazanmak için stajyer olarak çalışacağım.', 'pripravnica'),
+    ],
+    x: [
+      C('extended_listening', 'What will Selma do first after graduating? // Was macht Selma zuerst nach dem Abschluss? // Selma mezun olduktan sonra önce ne yapacak?', ['volunteer for a year // ein Jahr Freiwilligenarbeit // bir yıl gönüllü çalışmak', 'start a company // eine Firma gründen // şirket kurmak', 'get married // heiraten // evlenmek'], 0, { i: LISTEN, a: 'Novinar: Selma, za mjesec dana diplomirate. Kakvi su vam planovi? Selma: Prvo ću godinu dana volontirati u jednoj organizaciji koja pomaže djeci u Africi. Kad se vratim, tražit ću posao kao pripravnica u nekoj bolnici, da steknem iskustvo. Novinar: A dugoročno? Selma: Za deset godina želim imati svoju ordinaciju. I, naravno, porodicu – ali bez žurbe!' }),
+      C('listen_select', 'Where will she look for a traineeship? // Wo sucht sie ein Praktikum? // Stajı nerede arayacak?', ['in a hospital // in einem Krankenhaus // bir hastanede', 'in a school // in einer Schule // bir okulda', 'in a bank // in einer Bank // bir bankada'], 0, { i: LISTEN, a: 'Kad se vratim, tražit ću posao kao pripravnica u nekoj bolnici, da steknem iskustvo.' }),
+      I('listen_type', 'In how many years does she want her own practice? (number) // In wie vielen Jahren will sie eine eigene Praxis? (Zahl) // Kaç yıl içinde kendi muayenehanesini istiyor? (sayı)', '10|deset', { a: 'Za deset godina želim imati svoju ordinaciju.' }),
+      C('speaker_intention', 'Selma says “ali bez žurbe”. She means … // Selma sagt „ali bez žurbe“. Sie meint … // Selma “ali bez žurbe” diyor. Demek istediği …', ['there’s no hurry to have a family // keine Eile mit der Familie // aile kurmakta acelesi yok', 'she is always late // sie kommt immer zu spät // hep geç kalıyor', 'she doesn’t want a family // sie will keine Familie // aile istemiyor'], 0, { a: 'I, naravno, porodicu – ali bez žurbe!' }),
+      Z('listen_complete', 'Kad se ___ , tražit ću posao kao pripravnica, da ___ iskustvo.', ['vratim', 'steknem'], 'When I come back, I’ll look for a job as a trainee to gain experience. // Wenn ich zurückkomme, suche ich eine Stelle als Praktikantin, um Erfahrung zu sammeln. // Döndüğümde deneyim kazanmak için stajyer olarak iş arayacağım.', { a: 'Kad se vratim, tražit ću posao kao pripravnica, da steknem iskustvo.' }),
+    ],
+  },
+  7: {
+    i: 'Write about your life in ten years. // Schreib über dein Leben in zehn Jahren. // On yıl sonraki hayatınızı anlatın.',
+    r: 'kad cim cilj buducnost ustedjeti',
+    v: [
+      v('za deset godina', 'phrase', 'in ten years // in zehn Jahren // on yıl sonra'),
+      v('nadam se da', 'phrase', 'I hope that // ich hoffe, dass // umarım'),
+      n('san', 'm', 'snovi', 'dream // der Traum // rüya|hayal', { id: 'san-dream' }),
+    ],
+    s: [
+      s('Nadam se da ću za deset godina živjeti na moru.', 'I hope that in ten years I’ll live by the sea. // Ich hoffe, dass ich in zehn Jahren am Meer lebe. // Umarım on yıl sonra deniz kenarında yaşarım.', 'Nadam se da'),
+      s('Moj san je da otvorim svoj restoran.', 'My dream is to open my own restaurant. // Mein Traum ist, ein eigenes Restaurant zu eröffnen. // Hayalim kendi restoranımı açmak.', 'san'),
+    ],
+    x: [
+      W('description', 'Describe your life in ten years (80–110 words): where you will live, work, family, hobbies, one dream. Use both aspects in the future and at least two time clauses (kad, čim, prije nego što). // Beschreibe dein Leben in zehn Jahren (80–110 Wörter): Wohnort, Arbeit, Familie, Hobbys, ein Traum. Beide Aspekte im Futur und mindestens zwei Zeitsätze. // On yıl sonraki hayatınızı anlatın (80–110 kelime): nerede yaşayacağınız, iş, aile, hobiler, bir hayal. Gelecekte iki görünüşü ve en az iki zaman cümlesi kullanın.', 80, 110,
+        'Za deset godina imat ću trideset pet godina. Nadam se da ću živjeti u Sarajevu, u malom stanu s pogledom na Baščaršiju. Radit ću kao prevoditeljica i često ću putovati. Kad uštedim dovoljno novca, kupit ću kuću na selu. Svakog vikenda ću planinariti na Bjelašnici. Možda ću se i udati, ali prije nego što osnujem porodicu, želim obići cijelu Južnu Ameriku. Moj najveći san je da napišem knjigu o životu na Balkanu. Čim je završim, poslat ću vam je!',
+        ['I used the future I with both aspects. // Futur I mit beiden Aspekten. // Futur I’i iki görünüşle kullandım.', 'I used kad / čim / prije nego što correctly (no future I after them). // Zeitsätze korrekt. // Zaman cümlelerini doğru kullandım.', 'I covered home, work, family and a dream. // Wohnen, Arbeit, Familie, Traum. // Ev, iş, aile ve hayal.'], { rubric: ['task', 'grammar', 'vocabulary', 'coherence'] }),
+      P('presentation', { q: 'Ispričaj u jednoj minuti: gdje ćeš biti i šta ćeš raditi za deset godina?', m: 'Za deset godina živjet ću u Ankari. Radit ću kao inženjer i imat ću dvoje djece. Kad budem imao više vremena, naučit ću bosanski do kraja.' }, { i: 'Speak for about one minute. // Sprich etwa eine Minute. // Yaklaşık bir dakika konuşun.' }),
+    ],
+  },
+  8: {
+    i: 'Review: life plans, aspect in the future, time clauses. // Wiederholung: Lebenspläne, Aspekt im Futur, Zeitsätze. // Tekrar: hayat planları, gelecekte görünüş, zaman cümleleri.',
+    r: '*', xm: 6,
+    s: [
+      s('Kad budem u penziji, svaki dan ću ići u šetnju uz Miljacku.', 'When I’m retired, I’ll walk along the Miljacka every day. // Wenn ich in Rente bin, gehe ich jeden Tag an der Miljacka spazieren. // Emekli olunca her gün Miljacka boyunca yürüyüşe çıkacağım.', 'Kad budem'),
+    ],
+    x: [
+      C('tense_selection', 'Čim ___ posao, idemo na kafu. // Čim ___ posao, idemo na kafu. // Čim ___ posao, idemo na kafu.', ['završim', 'ću završiti', 'završavam'], 0, { i: FORM }),
+      C('tense_selection', 'Sljedeće godine ću ___ njemački dva puta sedmično. // Sljedeće godine ću ___ njemački dva puta sedmično. // Sljedeće godine ću ___ njemački dva puta sedmično.', ['učiti', 'naučiti', 'učim'], 0, { i: FORM }),
+      I('sentence_transformation', 'Join with “kad”: “Diplomirat ću. Onda ću se zaposliti.” // Mit „kad“ verbinden. // “kad” ile birleştirin.', 'Kad diplomiram, zaposlit ću se.|Zaposlit ću se kad diplomiram.'),
+      C('correct_sentence_selection', WHICH, ['Amra se udala za Emira.', 'Amra se oženila za Emira.', 'Amra je oženila Emira.'], 0),
+      R('free_conversation', 'Talk with a friend about your plans for the next five years. Ask about theirs too. // Sprich mit einer Freundin über eure Pläne für die nächsten fünf Jahre. // Bir arkadaşınızla önümüzdeki beş yıl için planlarınızı konuşun.', [
+        ['Elif', 'Šta planiraš raditi sljedećih pet godina?', 'What do you plan to do in the next five years? // Was planst du in den nächsten fünf Jahren? // Önümüzdeki beş yıl ne yapmayı planlıyorsun?'],
+        ['Ti', '…', true],
+        ['Elif', 'Super! A kad ćeš to početi?', 'Great! And when will you start? // Super! Und wann fängst du an? // Süper! Peki ne zaman başlayacaksın?'],
+        ['Ti', '…', true],
+        ['Elif', 'Ja ću se, nadam se, preseliti u Sarajevo čim nađem posao.', 'I’ll hopefully move to Sarajevo as soon as I find a job. // Ich ziehe hoffentlich nach Sarajevo, sobald ich Arbeit finde. // Umarım iş bulur bulmaz Saraybosna’ya taşınacağım.'],
+        ['Ti', '…', true],
+      ]),
+    ],
+  },
+};

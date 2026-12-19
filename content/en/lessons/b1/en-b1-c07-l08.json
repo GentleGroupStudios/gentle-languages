@@ -1,0 +1,153 @@
+{
+  "id": "en-b1-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Im Hausflur, im Aufzug, beim Briefkasten: kurze, freundliche Gespräche.",
+    "tr": "Koridorda, asansörde, posta kutusunun yanında: kısa, samimi sohbetler.",
+    "bs": "U hodniku, liftu, kod poštanskog sandučića: kratki, prijateljski razgovori."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-small-talk",
+      "t": "small talk",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Smalltalk"
+        ],
+        "tr": [
+          "havadan sudan sohbet"
+        ],
+        "bs": [
+          "ćaskanje",
+          "kratak razgovor"
+        ]
+      },
+      "example": {
+        "t": "I'm not very good at small talk.",
+        "translations": {
+          "de": "Ich bin nicht sehr gut im Smalltalk.",
+          "tr": "Havadan sudan konuşmakta pek iyi değilim.",
+          "bs": "Nisam baš dobar u ćaskanju."
+        }
+      },
+      "register": "neutral",
+      "topic": "community"
+    },
+    {
+      "id": "en-v-break-the-ice",
+      "t": "break the ice",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "das Eis brechen"
+        ],
+        "tr": [
+          "buzları kırmak"
+        ],
+        "bs": [
+          "probiti led"
+        ]
+      },
+      "example": {
+        "t": "A question about the weather is a good way to break the ice.",
+        "translations": {
+          "de": "Eine Frage zum Wetter ist eine gute Möglichkeit, das Eis zu brechen.",
+          "tr": "Hava hakkında bir soru buzları kırmanın iyi bir yoludur.",
+          "bs": "Pitanje o vremenu dobar je način da se probije led."
+        }
+      },
+      "register": "neutral",
+      "topic": "community"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-chat",
+    "en-v-neighbor",
+    "en-v-newcomer",
+    "en-v-welcoming"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Hi! You're the new neighbor in 2A, aren't you? I'm Rosa. Welcome to the building! It's a nice place to live, isn't it? Most people here are really friendly. If you need anything, just knock on my door."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "You meet a neighbor in the elevator. Start a conversation using a question tag.",
+      "modelAnswer": "Hi! It's really cold today, isn't it? You live on the fourth floor, don't you? I'm Emir, from 3C."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "A neighbor says: \"You're not from here, are you?\" Answer and ask a question back.",
+      "modelAnswer": "No, I'm not. I'm from Bosnia, but I've lived here for two years. What about you? You've been here a long time, haven't you?"
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Have a short conversation with a neighbor about the block party next Saturday. Use at least three question tags.",
+      "modelAnswer": "A: The block party is next Saturday, isn't it?\nB: Yes, it starts at four, doesn't it?\nA: I think so. You're bringing your famous baklava, aren't you?\nB: Of course! And you'll bring some music, won't you?"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du triffst eine Nachbarin beim Briefkasten. Führe ein kurzes Gespräch.",
+        "tr": "Posta kutusunun yanında bir komşuyla karşılaşıyorsunuz. Kısa bir sohbet edin.",
+        "bs": "Kod poštanskog sandučića srećete komšinicu. Vodite kratak razgovor."
+      },
+      "turns": [
+        {
+          "speaker": "Neighbor",
+          "t": "Morning! Lovely weather, isn't it?"
+        },
+        {
+          "speaker": "You",
+          "t": "It really is. Finally some sun, isn't it?",
+          "learner": true,
+          "options": [
+            "It really is. Finally some sun, isn't it?",
+            "Yes. Bye.",
+            "It isn't, is it?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Neighbor",
+          "t": "You moved in last month, didn't you? How do you like it?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, I did. I love it – everyone's so welcoming.",
+          "learner": true,
+          "options": [
+            "Yes, I did. I love it – everyone's so welcoming.",
+            "Yes, I move.",
+            "No, didn't I."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Neighbor",
+          "t": "Oh good. You know there's a block party on Saturday, don't you?"
+        },
+        {
+          "speaker": "You",
+          "t": "No, I didn't! That sounds fun. Can I bring something?",
+          "learner": true,
+          "options": [
+            "No, I didn't! That sounds fun. Can I bring something?",
+            "Yes, I don't.",
+            "I hate parties."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

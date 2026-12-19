@@ -1,5 +1,5 @@
 // node content/tr/_src/gen.js [--only c05]  -> writes content/tr/** from the compact sources in this folder.
-// B1 curriculum files are hand-maintained and NOT regenerated here.
+// B1: curriculum/B1.json and B1/c01–c10 are hand-maintained; c11–c30 come from outline-b1.js ({start, chapters}).
 const fs = require('fs');
 const path = require('path');
 const { L, slug } = require('./h');
@@ -11,6 +11,9 @@ function write(rel, obj) {
   const json = JSON.stringify(obj, null, 2) + '\n';
   const m = json.match(CYR);
   if (m) throw new Error(`Cyrillic char ${m[0]} in ${rel}: …${json.slice(Math.max(0, m.index - 40), m.index + 10)}`);
+  // guard: generated content is never marked reviewed/approved/published
+  const st = [...json.matchAll(/"status":\s*"([^"]*)"/g)].map((x) => x[1]).filter((x) => x !== 'draft');
+  if (st.length) throw new Error(`status "${st[0]}" in ${rel}: only "draft" is allowed`);
   const f = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, json, 'utf8');
@@ -78,18 +81,35 @@ function genCurriculum() {
       write(`curriculum/${level}/c${pad(i + 1)}.json`, chapterOut(level, i, c));
     });
   }
+  // B1 extension: hand-written c01–c10 are kept; the outline adds chapters from `start` on.
+  const b1 = path.join(HERE, 'outline-b1.js');
+  if (fs.existsSync(b1)) {
+    const { start, chapters } = require(b1);
+    for (let k = 1; k < start; k++) if (!fs.existsSync(path.join(ROOT, `curriculum/B1/c${pad(k)}.json`))) throw new Error(`B1 c${pad(k)} missing`);
+    chapters.forEach((c, i) => {
+      if (c.l.length !== 10) throw new Error(`B1 c${start + i}: needs 10 lessons`);
+      write(`curriculum/B1/c${pad(start + i)}.json`, chapterOut('B1', start - 1 + i, c));
+    });
+  }
 }
 
 // ------------------------------------------------------------- lessons
 const vocabSeen = new Map();
 let lessonCount = 0;
+const perLevel = {};
+// A1 modules live in _src/cNN.js, A2 in _src/a2/cNN.js, B1 in _src/b1/cNN.js (same compact format).
+const LESSON_DIRS = [['a1', HERE], ['a2', path.join(HERE, 'a2')], ['b1', path.join(HERE, 'b1')]];
 function genLessons() {
-  const files = fs.readdirSync(HERE).filter((f) => /^c\d\d\.js$/.test(f)).sort();
+  for (const [lv, dir] of LESSON_DIRS) {
+  if (!fs.existsSync(dir)) continue;
+  const files = fs.readdirSync(dir).filter((f) => /^c\d\d\.js$/.test(f)).sort();
   for (const f of files) {
     const cn = f.slice(1, 3);
-    const mod = require(path.join(HERE, f));
+    const mod = require(path.join(dir, f));
     for (const [num, x] of Object.entries(mod)) {
-      const id = `tr-a1-c${cn}-l${pad(num)}`;
+      const id = `tr-${lv}-c${cn}-l${pad(num)}`;
+      perLevel[lv] = perLevel[lv] || { lessons: 0, vocab: 0 };
+      perLevel[lv].lessons++; perLevel[lv].vocab += (x.v || []).length;
       for (const it of x.v || []) {
         if (vocabSeen.has(it.id)) throw new Error(`dup vocab ${it.id} in ${id} (first ${vocabSeen.get(it.id)})`);
         vocabSeen.set(it.id, id);
@@ -108,9 +128,10 @@ function genLessons() {
       out.exercises = x.x || [];
       if (out.exercises.length < 2) throw new Error(`${id}: fewer than 2 exercises`);
       for (const st of out.sentences) if (st.focus && !st.t.includes(st.focus)) throw new Error(`focus "${st.focus}" not in "${st.t}" (${id})`);
-      write(`lessons/a1/${id}.json`, out);
+      write(`lessons/${lv}/${id}.json`, out);
       lessonCount++;
     }
+  }
   }
 }
 
@@ -124,7 +145,7 @@ function genGrammar() {
     const out = {
       id: g.id, targetLanguage: 'tr', level: g.level || 'A1', category: g.cat, title: L(g.t, g.tr), status: 'draft',
       explanation: { en: g.e.en, de: g.e.de, bs: g.e.bs },
-      rules: (g.rules || []).map(([title, body, exs]) => ({ title: title.includes(' // ') ? L(title) : { en: title, de: title, bs: title }, body: L(body), examples: (exs || []).map(([t, tr]) => ({ t, translations: L(tr) })) })),
+      rules: (g.rules || []).map(([title, body, exs]) => ({ title: title.includes(' // ') ? L(title) : { en: title, de: title, bs: title }, body: body.includes(' // ') ? L(body) : { en: body, de: body, bs: body }, examples: (exs || []).map(([t, tr]) => ({ t, translations: L(tr) })) })),
       commonMistakes: (g.mist || []).map(([wrong, right, e]) => ({ wrong, right, explanation: L(e) })),
       exercises: g.x || [],
       related: (g.rel || '').split(/\s+/).filter(Boolean).map((r) => 'tr-g-' + r),
@@ -138,4 +159,4 @@ function genGrammar() {
 genCurriculum();
 genLessons();
 const gcount = genGrammar();
-console.log(`ok: lessons ${lessonCount}, vocab ${vocabSeen.size}, grammar files ${gcount}`);
+console.log(`ok: lessons ${lessonCount}, vocab ${vocabSeen.size}, grammar files ${gcount}`, JSON.stringify(perLevel));

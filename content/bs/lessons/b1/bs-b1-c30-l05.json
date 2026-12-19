@@ -1,0 +1,245 @@
+{
+  "id": "bs-b1-c30-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: verbal aspect in requests and stories.",
+    "de": "Wiederholung: Verbalaspekt bei Bitten und Erzählungen.",
+    "tr": "Tekrar: rica ve anlatılarda fiil görünüşü."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-nemoj-zaboraviti",
+      "t": "nemoj zaboraviti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "don’t forget",
+          "don't forget"
+        ],
+        "de": [
+          "vergiss nicht"
+        ],
+        "tr": [
+          "unutma"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dok-je-odjednom",
+      "t": "dok je …, odjednom",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "while … suddenly"
+        ],
+        "de": [
+          "während …, plötzlich"
+        ],
+        "tr": [
+          "… iken birden"
+        ]
+      },
+      "notes": {
+        "en": "Background (impf.) + event (pf.).",
+        "de": "Hintergrund (ipf.) + Ereignis (pf.).",
+        "tr": "Arka plan (bitmemiş) + olay (bitmiş)."
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Dok sam čitala, odjednom je nestalo struje.",
+      "alt": [
+        "Dok sam čitao, odjednom je nestalo struje."
+      ],
+      "translations": {
+        "en": [
+          "While I was reading, the power suddenly went out."
+        ],
+        "de": [
+          "Während ich las, fiel plötzlich der Strom aus."
+        ],
+        "tr": [
+          "Ben okurken birden elektrik kesildi."
+        ]
+      },
+      "focus": "Dok sam čitala"
+    },
+    {
+      "t": "Nemoj zaboraviti ključ!",
+      "translations": {
+        "en": [
+          "Don’t forget the key!",
+          "Don't forget the key!"
+        ],
+        "de": [
+          "Vergiss den Schlüssel nicht!"
+        ],
+        "tr": [
+          "Anahtarı unutma!"
+        ]
+      },
+      "focus": "Nemoj zaboraviti"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-aspect-advanced",
+    "summary": {
+      "en": "Review of aspect: perfective = one complete action / result (napisati, pročitati, doći), imperfective = process, repetition, background (pisati, čitati, dolaziti). In stories: background imperfective + events perfective (Padala je kiša kad je ušao.). In requests: perfective for one concrete action (Pošaljite mi …), imperfective for general invitations (Sjedite! Uzimajte!). Negative imperative usually imperfective (Ne zaboravljaj!), but nemoj + perfective infinitive for warnings (Nemoj zaboraviti!). After kad / ako / čim / dok ne a perfective present refers to the future: Čim završim, javim ti se.",
+      "de": "Wiederholung Aspekt: vollendet = abgeschlossene Handlung; unvollendet = Verlauf, Wiederholung, Hintergrund. Erzählung: Hintergrund ipf. + Ereignisse pf. Bitten: pf. für eine konkrete Handlung, ipf. für allgemeine Einladungen. Verneinter Imperativ meist ipf.; nemoj + pf. Infinitiv bei Warnungen. Nach kad/ako/čim/dok ne: pf. Präsens mit Zukunftsbezug.",
+      "tr": "Görünüş tekrarı: bitmiş = tamamlanmış eylem; bitmemiş = süreç, tekrar, arka plan. Anlatı: arka plan bitmemiş + olaylar bitmiş. Rica: somut tek eylem için bitmiş, genel davet için bitmemiş. Olumsuz emir çoğunlukla bitmemiş; uyarılarda nemoj + bitmiş mastar. kad/ako/čim/dok ne’den sonra bitmiş şimdiki zaman gelecek anlamı taşır."
+    },
+    "examples": [
+      {
+        "t": "Čitala sam knjigu cijelo veče i konačno sam je pročitala.",
+        "translations": {
+          "en": "I was reading the book all evening and finally finished it.",
+          "de": "Ich las den ganzen Abend und habe das Buch endlich ausgelesen.",
+          "tr": "Bütün akşam kitabı okudum ve sonunda bitirdim."
+        }
+      },
+      {
+        "t": "Uzimajte, ima još!",
+        "translations": {
+          "en": "Help yourselves, there’s more!",
+          "de": "Greift zu, es ist noch mehr da!",
+          "tr": "Alın, daha var!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Dok smo ___ (sjediti) u bašti, odjednom je ___ (početi) kiša.",
+      "translation": {
+        "en": "While we were sitting in the garden, it suddenly started to rain.",
+        "de": "Während wir im Garten saßen, fing es plötzlich an zu regnen.",
+        "tr": "Bahçede otururken birden yağmur başladı."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "sjedili"
+          ]
+        },
+        {
+          "answers": [
+            "počela"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "One concrete request: “___ mi, molim Vas, račun.”",
+        "de": "Eine konkrete Bitte:",
+        "tr": "Tek somut rica:"
+      },
+      "options": [
+        "Pošaljite",
+        "Šaljite",
+        "Slali"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Hospitality: “Sjedite, ___ kolače!”",
+        "de": "Gastfreundschaft:",
+        "tr": "Misafirperverlik:"
+      },
+      "options": [
+        "uzimajte",
+        "uzmite jedan put",
+        "uzeli"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Čim završim, javit ću ti se.",
+        "Čim završavam, javit ću ti se.",
+        "Čim završim, javim se ti."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the story in order (background first).",
+        "de": "Ordne die Geschichte (zuerst Hintergrund).",
+        "tr": "Hikâyeyi sıralayın (önce arka plan)."
+      },
+      "items": [
+        "Bilo je hladno jutro i padao je snijeg.",
+        "Odjednom je neko pozvonio na vrata.",
+        "Otvorila sam i ugledala starog prijatelja.",
+        "Zagrlili smo se i skuhala sam kahvu."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “While I was reading, the power suddenly went out.”",
+        "de": "Ordne: „Während ich las, fiel plötzlich der Strom aus.“",
+        "tr": "Sıralayın: “Ben okurken birden elektrik kesildi.”"
+      },
+      "items": [
+        "Dok",
+        "sam",
+        "čitala,",
+        "odjednom",
+        "je",
+        "nestalo",
+        "struje."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “While I was reading, the power suddenly went out.”",
+        "de": "Übersetze: „Während ich las, fiel plötzlich der Strom aus.“",
+        "tr": "Çevirin: “Ben okurken birden elektrik kesildi.”"
+      },
+      "answers": [
+        "Dok sam čitala, odjednom je nestalo struje.",
+        "Dok sam čitao, odjednom je nestalo struje."
+      ]
+    }
+  ]
+}

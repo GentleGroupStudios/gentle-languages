@@ -1,0 +1,147 @@
+{
+  "id": "de-b2-c14-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The past infinitive with haben and sein: geprüft zu haben, gekommen zu sein.",
+    "tr": "haben ve sein ile geçmiş mastar.",
+    "bs": "Prošli infinitiv s haben i sein."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bedauern",
+      "t": "bedauern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "bedauert",
+        "praeteritum": "bedauerte",
+        "perfect": "hat bedauert"
+      },
+      "translations": {
+        "en": [
+          "to regret"
+        ],
+        "tr": [
+          "pişman olmak, üzülmek"
+        ],
+        "bs": [
+          "žaliti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bestreiten",
+      "t": "bestreiten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "bestreitet",
+        "praeteritum": "bestritt",
+        "perfect": "hat bestritten"
+      },
+      "translations": {
+        "en": [
+          "to deny, to dispute"
+        ],
+        "tr": [
+          "inkâr etmek"
+        ],
+        "bs": [
+          "poricati",
+          "osporavati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-behaupten"
+  ],
+  "sentences": [
+    {
+      "t": "Die Firma bestreitet, von den Risiken gewusst zu haben.",
+      "translations": {
+        "en": [
+          "The company denies having known about the risks."
+        ],
+        "tr": [
+          "Şirket risklerden haberdar olduğunu inkâr ediyor."
+        ],
+        "bs": [
+          "Firma poriče da je znala za rizike."
+        ]
+      },
+      "focus": "gewusst zu haben"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-infinitive-past",
+    "summary": {
+      "en": "Participle II + zu haben/sein expresses an action that happened before the main verb: Er bedauert, die Daten nicht geprüft zu haben. Use sein with verbs that take sein in the perfect.",
+      "tr": "Ortaç + zu haben/sein, ana fiilden önce olmuş bir eylemi anlatır. Perfekt'te sein alan fiillerle sein.",
+      "bs": "Particip II + zu haben/sein izražava radnju koja se desila prije glavnog glagola. Sa glagolima koji u perfektu idu sa sein – sein."
+    },
+    "examples": [
+      {
+        "t": "Er bedauert, die Daten nicht geprüft zu haben.",
+        "translations": {
+          "en": "He regrets not having checked the data.",
+          "tr": "Verileri kontrol etmemiş olmaktan pişman.",
+          "bs": "Žali što nije provjerio podatke."
+        }
+      },
+      {
+        "t": "Sie ist stolz, als Erste in ihrer Familie promoviert zu haben.",
+        "translations": {
+          "en": "She is proud to have been the first in her family to get a doctorate.",
+          "tr": "Ailesinde doktora yapan ilk kişi olmaktan gurur duyuyor.",
+          "bs": "Ponosna je što je prva u porodici doktorirala."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formen Sie um: Ich bin froh, dass ich das Studium abgeschlossen habe.",
+      "answers": [
+        "Ich bin froh, das Studium abgeschlossen zu haben."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formen Sie um: Er erinnert sich nicht, dass er die Mail gelesen hat.",
+      "answers": [
+        "Er erinnert sich nicht, die Mail gelesen zu haben."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Sie bedauert, nicht früher nach Hause ___ zu sein.",
+      "blanks": [
+        {
+          "answers": [
+            "gegangen"
+          ],
+          "options": [
+            "gegangen",
+            "gehen",
+            "gegangenen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Was passt? „Er gibt zu, …“ (Die Handlung ist vorbei.)",
+      "options": [
+        "einen Fehler gemacht zu haben",
+        "einen Fehler zu machen",
+        "einen Fehler gemacht zu sein"
+      ],
+      "correct": 0
+    }
+  ]
+}

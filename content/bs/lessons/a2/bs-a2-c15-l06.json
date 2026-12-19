@@ -1,0 +1,250 @@
+{
+  "id": "bs-a2-c15-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to health advice on a radio programme.",
+    "de": "Hör Gesundheitstipps in einer Radiosendung.",
+    "tr": "Bir radyo programında sağlık tavsiyelerini dinleyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-imunitet",
+      "t": "imunitet",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "imuniteti",
+      "translations": {
+        "en": [
+          "immunity",
+          "immune system"
+        ],
+        "de": [
+          "das Immunsystem",
+          "Immunsystem"
+        ],
+        "tr": [
+          "bağışıklık"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vitamin",
+      "t": "vitamin",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "vitamini",
+      "translations": {
+        "en": [
+          "vitamin"
+        ],
+        "de": [
+          "das Vitamin",
+          "Vitamin"
+        ],
+        "tr": [
+          "vitamin"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vakcinisati-se",
+      "t": "vakcinisati se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "vakcinišem se",
+        "3pl": "vakcinišu se",
+        "perfekat-m": "vakcinisao se"
+      },
+      "translations": {
+        "en": [
+          "to get vaccinated"
+        ],
+        "de": [
+          "sich impfen lassen"
+        ],
+        "tr": [
+          "aşı olmak"
+        ]
+      },
+      "notes": {
+        "en": "Also: cijepiti se.",
+        "de": "Auch: cijepiti se.",
+        "tr": "cijepiti se de denir."
+      }
+    },
+    {
+      "id": "bs-v-sprijeciti",
+      "t": "spriječiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "spriječim",
+        "3pl": "spriječe",
+        "perfekat-m": "spriječio"
+      },
+      "translations": {
+        "en": [
+          "to prevent"
+        ],
+        "de": [
+          "verhindern",
+          "vorbeugen"
+        ],
+        "tr": [
+          "önlemek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-provjetravati",
+      "t": "provjetravati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "provjetravam",
+        "3pl": "provjetravaju",
+        "perfekat-m": "provjetravao"
+      },
+      "translations": {
+        "en": [
+          "to air (a room)"
+        ],
+        "de": [
+          "lüften"
+        ],
+        "tr": [
+          "havalandırmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-gripa",
+    "bs-v-prehlada",
+    "bs-v-trebati",
+    "bs-v-piti-puno-tecnosti"
+  ],
+  "sentences": [
+    {
+      "t": "Redovno perite ruke i provjetravajte prostorije.",
+      "translations": {
+        "en": [
+          "Wash your hands regularly and air the rooms."
+        ],
+        "de": [
+          "Waschen Sie regelmäßig die Hände und lüften Sie die Räume."
+        ],
+        "tr": [
+          "Ellerinizi düzenli yıkayın ve odaları havalandırın."
+        ]
+      },
+      "focus": "provjetravajte"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the programme about?",
+        "de": "Worum geht es in der Sendung?",
+        "tr": "Program ne hakkında?"
+      },
+      "options": [
+        {
+          "en": "how to prevent flu in winter",
+          "de": "wie man im Winter Grippe vorbeugt",
+          "tr": "kışın gripten nasıl korunulur"
+        },
+        {
+          "en": "allergies in spring",
+          "de": "Allergien im Frühling",
+          "tr": "ilkbaharda alerjiler"
+        },
+        {
+          "en": "sport injuries",
+          "de": "Sportverletzungen",
+          "tr": "spor yaralanmaları"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Dobro jutro, dragi slušaoci. Danas je s nama doktorica Selma Begić, a tema je gripa. Doktorice, kako da spriječimo gripu ove zime? – Najvažnije je redovno prati ruke i provjetravati prostorije. Jedite puno voća i povrća, jer vitamin C jača imunitet. Spavajte dovoljno, najmanje sedam sati. Ako ste ipak bolesni, ostanite kod kuće i ne idite na posao, da ne zarazite kolege. Starije osobe treba da se vakcinišu već u oktobru."
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "vitamin C",
+          "right": "jača imunitet"
+        },
+        {
+          "left": "spavati",
+          "right": "najmanje sedam sati"
+        },
+        {
+          "left": "ako ste bolesni",
+          "right": "ostanite kod kuće"
+        },
+        {
+          "left": "ruke",
+          "right": "redovno prati"
+        }
+      ],
+      "instruction": {
+        "en": "Listen and match what belongs together.",
+        "de": "Hör zu und ordne zu.",
+        "tr": "Dinleyin ve eşleştirin."
+      },
+      "audioText": "Najvažnije je redovno prati ruke i provjetravati prostorije. Jedite puno voća i povrća. Spavajte dovoljno, najmanje sedam sati. Ako ste bolesni, ostanite kod kuće i ne idite na posao, da ne zarazite kolege."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "When should older people get vaccinated? (month in Bosnian)",
+        "de": "Wann sollen sich ältere Menschen impfen lassen? (Monat auf Bosnisch)",
+        "tr": "Yaşlılar ne zaman aşı olmalı? (Boşnakça ay)"
+      },
+      "answers": [
+        "oktobar",
+        "u oktobru",
+        "oktobru"
+      ],
+      "audioText": "Starije osobe treba da se vakcinišu već u oktobru."
+    },
+    {
+      "archetype": "choice",
+      "type": "identify_spoken_word",
+      "question": {
+        "en": "Which word did you hear?",
+        "de": "Welches Wort hast du gehört?",
+        "tr": "Hangi kelimeyi duydunuz?"
+      },
+      "options": [
+        "imunitet",
+        "infekcija",
+        "injekcija"
+      ],
+      "correct": 0,
+      "audioText": "Vitamin C jača imunitet."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "answers": [
+        "Spavajte dovoljno i jedite puno voća."
+      ],
+      "audioText": "Spavajte dovoljno i jedite puno voća."
+    }
+  ]
+}

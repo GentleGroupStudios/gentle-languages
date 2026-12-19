@@ -1,0 +1,277 @@
+{
+  "id": "bs-b1-c13-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to short TV news reports (fictional).",
+    "de": "Hör kurze Fernsehnachrichten (fiktiv).",
+    "tr": "Kısa televizyon haberlerini dinleyin (kurgusal)."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-voditeljica",
+      "t": "voditeljica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "voditeljice",
+      "translations": {
+        "en": [
+          "presenter (female)",
+          "anchor"
+        ],
+        "de": [
+          "die Moderatorin",
+          "Moderatorin"
+        ],
+        "tr": [
+          "sunucu (kadın)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-prenos-uzivo",
+      "t": "prenos uživo",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "live broadcast"
+        ],
+        "de": [
+          "die Live-Übertragung",
+          "Live-Übertragung"
+        ],
+        "tr": [
+          "canlı yayın"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dopisnik",
+      "t": "dopisnik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "dopisnici",
+      "translations": {
+        "en": [
+          "correspondent"
+        ],
+        "de": [
+          "der Korrespondent",
+          "Korrespondent"
+        ],
+        "tr": [
+          "muhabir"
+        ]
+      },
+      "notes": {
+        "en": "Female: dopisnica.",
+        "de": "Weiblich: dopisnica.",
+        "tr": "Kadın: dopisnica."
+      }
+    },
+    {
+      "id": "bs-v-poplava",
+      "t": "poplava",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "poplave",
+      "translations": {
+        "en": [
+          "flood"
+        ],
+        "de": [
+          "die Überschwemmung",
+          "Überschwemmung"
+        ],
+        "tr": [
+          "sel"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dogoditi-se",
+      "t": "dogoditi se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "dogodim se",
+        "3pl": "dogode se",
+        "perfekat-m": "dogodio se"
+      },
+      "translations": {
+        "en": [
+          "to happen"
+        ],
+        "de": [
+          "passieren",
+          "geschehen"
+        ],
+        "tr": [
+          "olmak",
+          "meydana gelmek"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Dobro veče, ovo je Dnevnik.",
+      "translations": {
+        "en": [
+          "Good evening, this is the evening news."
+        ],
+        "de": [
+          "Guten Abend, hier sind die Abendnachrichten."
+        ],
+        "tr": [
+          "İyi akşamlar, akşam haberlerindesiniz."
+        ]
+      },
+      "focus": "Dnevnik"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the first report about?",
+        "de": "Worum geht es in der ersten Meldung?",
+        "tr": "İlk haber ne hakkında?"
+      },
+      "options": [
+        {
+          "en": "heavy rain and floods",
+          "de": "Starkregen und Überschwemmungen",
+          "tr": "şiddetli yağmur ve sel"
+        },
+        {
+          "en": "a football match",
+          "de": "ein Fußballspiel",
+          "tr": "bir futbol maçı"
+        },
+        {
+          "en": "elections",
+          "de": "Wahlen",
+          "tr": "seçimler"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Dobro veče, ovo je Dnevnik. Zbog obilnih padavina u posljednja dva dana, rijeka je u nekoliko naselja izašla iz korita. Više porodica je evakuisano, a škole u tom području sutra neće raditi. Naša dopisnica javlja se uživo s mjesta događaja. (Izmišljen primjer.)"
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What will happen tomorrow?",
+        "de": "Was passiert morgen?",
+        "tr": "Yarın ne olacak?"
+      },
+      "options": [
+        {
+          "en": "Schools will be closed.",
+          "de": "Die Schulen bleiben geschlossen.",
+          "tr": "Okullar kapalı olacak."
+        },
+        {
+          "en": "Families will return home.",
+          "de": "Die Familien kehren nach Hause zurück.",
+          "tr": "Aileler evlerine dönecek."
+        },
+        {
+          "en": "The rain will stop.",
+          "de": "Der Regen hört auf.",
+          "tr": "Yağmur duracak."
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Više porodica je evakuisano, a škole u tom području sutra neće raditi."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Nova linija tramvaja bit će ___ u septembru, ___ je danas gradonačelnik.",
+      "translation": {
+        "en": "The new tram line will be put into service in September, the mayor stated today.",
+        "de": "Die neue Straßenbahnlinie wird im September in Betrieb genommen, erklärte heute der Bürgermeister.",
+        "tr": "Yeni tramvay hattı eylülde hizmete girecek, dedi belediye başkanı bugün."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "puštena u promet"
+          ]
+        },
+        {
+          "answers": [
+            "izjavio"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Nova linija tramvaja bit će puštena u promet u septembru, izjavio je danas gradonačelnik."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What does the sports report say?",
+        "de": "Was sagt die Sportmeldung?",
+        "tr": "Spor haberi ne diyor?"
+      },
+      "options": [
+        {
+          "en": "The local team won 2:1 at home.",
+          "de": "Die Heimmannschaft gewann 2:1.",
+          "tr": "Ev sahibi takım 2-1 kazandı."
+        },
+        {
+          "en": "The match was cancelled.",
+          "de": "Das Spiel wurde abgesagt.",
+          "tr": "Maç iptal edildi."
+        },
+        {
+          "en": "The team lost 2:1.",
+          "de": "Die Mannschaft verlor 2:1.",
+          "tr": "Takım 2-1 kaybetti."
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "I na kraju sport: domaći tim je sinoć pred svojim navijačima pobijedio rezultatom dva-jedan. Pobjednički gol postignut je u posljednjoj minuti."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın."
+      },
+      "answers": [
+        "Pobjednički gol postignut je u posljednjoj minuti.",
+        "Pobjednički gol je postignut u posljednjoj minuti."
+      ],
+      "audioText": "Pobjednički gol postignut je u posljednjoj minuti."
+    }
+  ]
+}

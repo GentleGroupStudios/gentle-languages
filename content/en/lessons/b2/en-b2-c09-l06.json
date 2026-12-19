@@ -1,0 +1,321 @@
+{
+  "id": "en-b2-c09-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine verdächtige Nachricht: höflich nachfragen und vorschlagen, sie zu überprüfen.",
+    "tr": "Şüpheli bir mesaj: kibarca sorgulamak ve kontrol etmeyi önermek.",
+    "bs": "Sumnjiva poruka: ljubazno propitivati i predložiti provjeru."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-chain-message",
+      "t": "chain message",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Kettenbrief",
+          "Kettennachricht"
+        ],
+        "tr": [
+          "zincir mesaj"
+        ],
+        "bs": [
+          "lančana poruka"
+        ]
+      },
+      "example": {
+        "t": "My aunt keeps forwarding chain messages.",
+        "translations": {
+          "de": "Meine Tante leitet ständig Kettennachrichten weiter.",
+          "tr": "Teyzem sürekli zincir mesajlar iletiyor.",
+          "bs": "Moja tetka stalno prosljeđuje lančane poruke."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    },
+    {
+      "id": "en-v-plausible",
+      "t": "plausible",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "plausibel",
+          "glaubhaft"
+        ],
+        "tr": [
+          "akla yatkın"
+        ],
+        "bs": [
+          "uvjerljiv",
+          "vjerovatan"
+        ]
+      },
+      "ipa": "/ˈplɔzəbəl/",
+      "example": {
+        "t": "It sounds plausible, but is it true?",
+        "translations": {
+          "de": "Es klingt plausibel, aber ist es wahr?",
+          "tr": "Akla yatkın görünüyor ama doğru mu?",
+          "bs": "Zvuči uvjerljivo, ali je li istina?"
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    },
+    {
+      "id": "en-v-far-fetched",
+      "t": "far-fetched",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "weit hergeholt"
+        ],
+        "tr": [
+          "akıl almaz",
+          "zorlama"
+        ],
+        "bs": [
+          "nategnut",
+          "neuvjerljiv"
+        ]
+      },
+      "ipa": "/ˌfɑrˈfɛtʃt/",
+      "example": {
+        "t": "The explanation seems a bit far-fetched.",
+        "translations": {
+          "de": "Die Erklärung scheint etwas weit hergeholt.",
+          "tr": "Açıklama biraz zorlama görünüyor.",
+          "bs": "Objašnjenje se čini malo nategnutim."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-suspicious",
+    "en-v-source",
+    "en-v-scam"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "de": "Ist das echt?",
+      "tr": "Bu gerçek mi?",
+      "bs": "Je li ovo stvarno?"
+    },
+    "context": {
+      "de": "Emir zeigt Selin eine Nachricht, die er bekommen hat (erfundene Nachricht).",
+      "tr": "Emir, Selin'e aldığı bir mesajı gösteriyor (kurgusal mesaj).",
+      "bs": "Emir pokazuje Selin poruku koju je dobio (izmišljena poruka)."
+    },
+    "lines": [
+      {
+        "speaker": "Emir",
+        "t": "Selin, look at this. My cousin just forwarded it: \"Drinking hot water every fifteen minutes kills all viruses. Doctors confirm. Share with everyone you love!\"",
+        "translations": {
+          "de": "Selin, schau mal. Mein Cousin hat das gerade weitergeleitet: „Alle fünfzehn Minuten heißes Wasser trinken tötet alle Viren. Ärzte bestätigen es. Teile es mit allen, die du liebst!“",
+          "tr": "Selin, şuna bak. Kuzenim az önce iletti: \"Her on beş dakikada bir sıcak su içmek tüm virüsleri öldürür. Doktorlar doğruluyor. Sevdiğin herkesle paylaş!\"",
+          "bs": "Selin, pogledaj ovo. Rođak mi je upravo proslijedio: „Pijenje tople vode svakih petnaest minuta ubija sve viruse. Doktori potvrđuju. Podijeli sa svima koje voliš!“"
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Hmm. Is this for real? It sounds a bit far-fetched to me.",
+        "translations": {
+          "de": "Hm. Ist das echt? Das klingt für mich etwas weit hergeholt.",
+          "tr": "Hmm. Bu gerçek mi? Bana biraz zorlama geldi.",
+          "bs": "Hm. Je li ovo stvarno? Meni zvuči malo nategnuto."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "I know, but he says a doctor posted it. And it sounds plausible – hot water is healthy, isn't it?",
+        "translations": {
+          "de": "Ich weiß, aber er sagt, ein Arzt hat es gepostet. Und es klingt plausibel – heißes Wasser ist doch gesund, oder?",
+          "tr": "Biliyorum ama bir doktorun paylaştığını söylüyor. Hem akla yatkın – sıcak su sağlıklıdır, değil mi?",
+          "bs": "Znam, ali kaže da je to objavio neki doktor. A i zvuči uvjerljivo – topla voda je zdrava, zar ne?"
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Which doctor, though? It just says \"doctors confirm\". That's usually a warning sign. If a real doctor had said it, they would have given a name.",
+        "translations": {
+          "de": "Aber welcher Arzt? Da steht nur „Ärzte bestätigen“. Das ist meistens ein Warnzeichen. Wenn ein echter Arzt das gesagt hätte, hätten sie einen Namen genannt.",
+          "tr": "Peki hangi doktor? Sadece \"doktorlar doğruluyor\" yazıyor. Bu genellikle bir uyarı işaretidir. Gerçek bir doktor söyleseydi isim verirlerdi.",
+          "bs": "Ali koji doktor? Piše samo „doktori potvrđuju“. To je obično znak upozorenja. Da je pravi doktor to rekao, naveli bi ime."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "Fair point. And I'm a nurse – I should have noticed that myself!",
+        "translations": {
+          "de": "Berechtigter Einwand. Und ich bin Krankenpfleger – das hätte mir selbst auffallen müssen!",
+          "tr": "Haklısın. Üstelik ben hemşireyim, bunu kendim fark etmeliydim!",
+          "bs": "Imaš pravo. A ja sam medicinski tehničar – trebao sam to i sam primijetiti!"
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Don't worry, it's easy to miss. Why don't we search for it? If it's a hoax, a fact-checking site will probably have debunked it already.",
+        "translations": {
+          "de": "Keine Sorge, das übersieht man leicht. Warum suchen wir nicht danach? Wenn es eine Falschmeldung ist, hat eine Faktencheck-Seite sie wahrscheinlich schon widerlegt.",
+          "tr": "Merak etme, gözden kaçması kolay. Neden aramıyoruz? Aldatmacaysa bir doğrulama sitesi muhtemelen çoktan çürütmüştür.",
+          "bs": "Ne brini, lako je to previdjeti. Zašto ne bismo potražili? Ako je podvala, neka stranica za provjeru činjenica vjerovatno ju je već razotkrila."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "OK … here it is. \"Claim: hot water kills viruses. Rating: false.\" It's been going around for years, apparently, in different languages.",
+        "translations": {
+          "de": "Okay … hier. „Behauptung: Heißes Wasser tötet Viren. Bewertung: falsch.“ Anscheinend geht das schon seit Jahren in verschiedenen Sprachen herum.",
+          "tr": "Tamam … işte. \"İddia: sıcak su virüsleri öldürür. Değerlendirme: yanlış.\" Anlaşılan yıllardır farklı dillerde dolaşıyormuş.",
+          "bs": "Dobro … evo ga. „Tvrdnja: topla voda ubija viruse. Ocjena: netačno.“ Izgleda da kruži godinama, na različitim jezicima."
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "There you go. Your cousin must have shared it in good faith, though.",
+        "translations": {
+          "de": "Na bitte. Dein Cousin hat es aber sicher in gutem Glauben geteilt.",
+          "tr": "İşte. Ama kuzenin bunu iyi niyetle paylaşmış olmalı.",
+          "bs": "Eto vidiš. Mada je tvoj rođak to sigurno podijelio u dobroj vjeri."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "Definitely. I'll send him the link – nicely. I don't want him to feel stupid.",
+        "translations": {
+          "de": "Bestimmt. Ich schicke ihm den Link – freundlich. Ich will nicht, dass er sich dumm fühlt.",
+          "tr": "Kesinlikle. Ona bağlantıyı göndereceğim, nazikçe. Kendini aptal hissetmesini istemem.",
+          "bs": "Sigurno. Poslat ću mu link – lijepo. Ne želim da se osjeća glupo."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Why does Selin think the message might be false?",
+      "options": [
+        "It says \"doctors confirm\" without naming any doctor.",
+        "It is written in a foreign language.",
+        "Emir's cousin is always wrong.",
+        "It is too short."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "What do they find out?",
+      "options": [
+        "A fact-checking site has rated the claim as false.",
+        "The claim is true.",
+        "A famous doctor wrote it.",
+        "Nobody knows anything about it."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "A friend sends you a message that you think is false. What is the most tactful reply?",
+      "options": [
+        "Thanks for sharing! I looked it up, and it seems it's an old hoax – here's the link.",
+        "You are so gullible!",
+        "Stop sending me stupid things.",
+        "Ignore it completely forever."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Zweifel höflich äußern",
+            "tr": "kibarca şüphe belirtmek",
+            "bs": "ljubazno izraziti sumnju"
+          },
+          "items": [
+            "Is this for real?",
+            "It sounds a bit far-fetched to me.",
+            "Which doctor, though?"
+          ]
+        },
+        {
+          "label": {
+            "de": "vorschlagen, es zu prüfen",
+            "tr": "kontrol etmeyi önermek",
+            "bs": "predložiti provjeru"
+          },
+          "items": [
+            "Why don't we search for it?",
+            "Let's check a fact-checking site."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "de": "Ein Kollege erzählt begeistert von einer Nachricht: „Die Regierung schenkt allen Bürgern 1.000 Dollar – einfach auf diesen Link klicken!“ Reagiere höflich skeptisch.",
+        "tr": "Bir iş arkadaşınız heyecanla bir mesajdan bahsediyor: \"Hükümet tüm vatandaşlara 1.000 dolar veriyor, sadece bu bağlantıya tıkla!\" Kibarca şüpheci tepki verin.",
+        "bs": "Kolega oduševljeno priča o poruci: „Vlada svim građanima poklanja 1.000 dolara – samo kliknite na ovaj link!“ Reagujte ljubazno skeptično."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "Look! The government is giving everyone a thousand dollars. You just need to click this link and enter your bank details."
+        },
+        {
+          "speaker": "You",
+          "t": "Hmm, that sounds too good to be true. Who sent it?",
+          "learner": true,
+          "options": [
+            "Hmm, that sounds too good to be true. Who sent it?",
+            "Great, let me click!",
+            "I never have any money."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "I don't know – it came from an unknown number."
+        },
+        {
+          "speaker": "You",
+          "t": "Then I'd be very careful. It might be a scam. The government wouldn't ask for bank details by text.",
+          "learner": true,
+          "options": [
+            "Then I'd be very careful. It might be a scam. The government wouldn't ask for bank details by text.",
+            "It's probably fine.",
+            "Send it to everyone."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "You're right. I almost entered my details!"
+        },
+        {
+          "speaker": "You",
+          "t": "Good thing you didn't. Let's check the official government website instead.",
+          "learner": true,
+          "options": [
+            "Good thing you didn't. Let's check the official government website instead.",
+            "You should have, it's free money.",
+            "Whatever."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

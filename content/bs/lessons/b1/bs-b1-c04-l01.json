@@ -1,0 +1,464 @@
+{
+  "id": "bs-b1-c04-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Job ads: position, employer, requirements, full-time, part-time …",
+    "de": "Stellenanzeigen: Stelle, Arbeitgeber, Voraussetzungen, Vollzeit, Teilzeit …",
+    "tr": "İş ilanları: pozisyon, işveren, şartlar, tam zamanlı, yarı zamanlı …"
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-radno-mjesto",
+      "t": "radno mjesto",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "radna mjesta",
+      "translations": {
+        "en": [
+          "position",
+          "job"
+        ],
+        "de": [
+          "die Stelle",
+          "Stelle",
+          "der Arbeitsplatz",
+          "Arbeitsplatz"
+        ],
+        "tr": [
+          "pozisyon",
+          "iş yeri"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-poslodavac",
+      "t": "poslodavac",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "poslodavci",
+      "translations": {
+        "en": [
+          "employer"
+        ],
+        "de": [
+          "der Arbeitgeber",
+          "Arbeitgeber"
+        ],
+        "tr": [
+          "işveren"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kandidat",
+      "t": "kandidat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kandidati",
+      "translations": {
+        "en": [
+          "candidate",
+          "applicant"
+        ],
+        "de": [
+          "der Kandidat",
+          "Kandidat",
+          "der Bewerber",
+          "Bewerber"
+        ],
+        "tr": [
+          "aday"
+        ]
+      },
+      "notes": {
+        "en": "Female: kandidatkinja.",
+        "de": "Weiblich: kandidatkinja.",
+        "tr": "Kadın: kandidatkinja."
+      }
+    },
+    {
+      "id": "bs-v-prijava",
+      "t": "prijava",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "prijave",
+      "translations": {
+        "en": [
+          "application (for a job)"
+        ],
+        "de": [
+          "die Bewerbung",
+          "Bewerbung"
+        ],
+        "tr": [
+          "başvuru"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-uslov",
+      "t": "uslov",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "uslovi",
+      "translations": {
+        "en": [
+          "requirement",
+          "condition"
+        ],
+        "de": [
+          "die Voraussetzung",
+          "Voraussetzung",
+          "die Bedingung",
+          "Bedingung"
+        ],
+        "tr": [
+          "şart",
+          "koşul"
+        ]
+      },
+      "notes": {
+        "en": "Also: uvjet.",
+        "de": "Auch: uvjet.",
+        "tr": "uvjet de denir."
+      }
+    },
+    {
+      "id": "bs-v-puno-radno-vrijeme",
+      "t": "puno radno vrijeme",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "full-time"
+        ],
+        "de": [
+          "Vollzeit"
+        ],
+        "tr": [
+          "tam zamanlı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pola-radnog-vremena",
+      "t": "pola radnog vremena",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "part-time (half time)"
+        ],
+        "de": [
+          "Teilzeit (halbtags)"
+        ],
+        "tr": [
+          "yarı zamanlı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-honorarno",
+      "t": "honorarno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "freelance",
+          "on a fee basis"
+        ],
+        "de": [
+          "freiberuflich",
+          "auf Honorarbasis"
+        ],
+        "tr": [
+          "serbest",
+          "ücret karşılığı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-napredovati",
+      "t": "napredovati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "napredujem",
+        "3pl": "napreduju",
+        "perfekat-m": "napredovao"
+      },
+      "translations": {
+        "en": [
+          "to advance",
+          "to make progress"
+        ],
+        "de": [
+          "vorankommen",
+          "aufsteigen"
+        ],
+        "tr": [
+          "ilerlemek",
+          "terfi etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-otkaz",
+      "t": "otkaz",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "otkazi",
+      "translations": {
+        "en": [
+          "dismissal",
+          "resignation"
+        ],
+        "de": [
+          "die Kündigung",
+          "Kündigung"
+        ],
+        "tr": [
+          "işten çıkarma",
+          "istifa"
+        ]
+      },
+      "example": {
+        "t": "Dala je otkaz i otvorila firmu.",
+        "translations": {
+          "en": "She quit and opened a company.",
+          "de": "Sie hat gekündigt und eine Firma gegründet.",
+          "tr": "İstifa edip şirket açtı."
+        }
+      }
+    },
+    {
+      "id": "bs-v-rok-za-prijavu",
+      "t": "rok za prijavu",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "application deadline"
+        ],
+        "de": [
+          "die Bewerbungsfrist",
+          "Bewerbungsfrist"
+        ],
+        "tr": [
+          "başvuru son tarihi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-radni-staz",
+      "t": "radni staž",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "years of service",
+          "work experience (formal)"
+        ],
+        "de": [
+          "die Berufsjahre",
+          "Berufsjahre"
+        ],
+        "tr": [
+          "hizmet süresi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Tražimo kandidata s najmanje dvije godine iskustva.",
+      "translations": {
+        "en": [
+          "We are looking for a candidate with at least two years of experience.",
+          "We're looking for a candidate with at least two years of experience."
+        ],
+        "de": [
+          "Wir suchen einen Bewerber mit mindestens zwei Jahren Erfahrung."
+        ],
+        "tr": [
+          "En az iki yıl deneyimli bir aday arıyoruz."
+        ]
+      },
+      "focus": "kandidata"
+    },
+    {
+      "t": "Posao je na puno radno vrijeme, s mogućnošću napredovanja.",
+      "translations": {
+        "en": [
+          "The job is full-time, with the possibility of promotion."
+        ],
+        "de": [
+          "Die Stelle ist Vollzeit, mit Aufstiegsmöglichkeiten."
+        ],
+        "tr": [
+          "İş tam zamanlı, terfi imkânıyla."
+        ]
+      },
+      "focus": "puno radno vrijeme"
+    },
+    {
+      "t": "Rok za prijavu je petnaest dana od objave oglasa.",
+      "translations": {
+        "en": [
+          "The application deadline is fifteen days from publication of the ad."
+        ],
+        "de": [
+          "Die Bewerbungsfrist beträgt fünfzehn Tage ab Veröffentlichung der Anzeige."
+        ],
+        "tr": [
+          "Başvuru süresi ilanın yayımlanmasından itibaren on beş gündür."
+        ]
+      },
+      "focus": "Rok za prijavu"
+    },
+    {
+      "t": "Moj poslodavac mi je ponudio ugovor na neodređeno.",
+      "translations": {
+        "en": [
+          "My employer offered me a permanent contract."
+        ],
+        "de": [
+          "Mein Arbeitgeber hat mir einen unbefristeten Vertrag angeboten."
+        ],
+        "tr": [
+          "İşverenim bana süresiz sözleşme teklif etti."
+        ]
+      },
+      "focus": "poslodavac"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "poslodavac",
+          "right": {
+            "en": "employer",
+            "de": "Arbeitgeber",
+            "tr": "işveren"
+          }
+        },
+        {
+          "left": "prijava",
+          "right": {
+            "en": "application",
+            "de": "Bewerbung",
+            "tr": "başvuru"
+          }
+        },
+        {
+          "left": "uslov",
+          "right": {
+            "en": "requirement",
+            "de": "Voraussetzung",
+            "tr": "şart"
+          }
+        },
+        {
+          "left": "napredovati",
+          "right": {
+            "en": "to advance",
+            "de": "aufsteigen",
+            "tr": "ilerlemek"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": {
+        "en": "uslov = ?",
+        "de": "uslov = ?",
+        "tr": "uslov = ?"
+      },
+      "options": [
+        "uvjet",
+        "otkaz",
+        "staž"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Ne radim stalno u firmi, radim ___.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "honorarno",
+        "puno radno vrijeme",
+        "otkaz"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "in a job ad",
+            "de": "in einer Anzeige",
+            "tr": "ilanda"
+          },
+          "items": [
+            "uslovi",
+            "rok za prijavu",
+            "radno mjesto"
+          ]
+        },
+        {
+          "label": {
+            "en": "when you leave",
+            "de": "wenn man geht",
+            "tr": "ayrılırken"
+          },
+          "items": [
+            "otkaz",
+            "dati otkaz",
+            "otkazni rok"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “We are looking for a candidate with at least two years of experience.”",
+        "de": "Ordne: „Wir suchen einen Bewerber mit mindestens zwei Jahren Erfahrung.“",
+        "tr": "Sıralayın: “En az iki yıl deneyimli bir aday arıyoruz.”"
+      },
+      "items": [
+        "Tražimo",
+        "kandidata",
+        "s",
+        "najmanje",
+        "dvije",
+        "godine",
+        "iskustva."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “My employer offered me a permanent contract.”",
+        "de": "Übersetze: „Mein Arbeitgeber hat mir einen unbefristeten Vertrag angeboten.“",
+        "tr": "Çevirin: “İşverenim bana süresiz sözleşme teklif etti.”"
+      },
+      "answers": [
+        "Moj poslodavac mi je ponudio ugovor na neodređeno."
+      ]
+    }
+  ]
+}

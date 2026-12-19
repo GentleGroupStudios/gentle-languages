@@ -1,0 +1,162 @@
+{
+  "id": "en-b2-c02-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Erzähl von deiner Kindheit und reagiere auf die Erinnerungen anderer.",
+    "tr": "Çocukluğunuzu anlatın ve başkalarının anılarına tepki verin.",
+    "bs": "Pričajte o djetinjstvu i reagujte na tuđa sjećanja."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-mischievous",
+      "t": "mischievous",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "frech",
+          "schelmisch"
+        ],
+        "tr": [
+          "yaramaz",
+          "haylaz"
+        ],
+        "bs": [
+          "nestašan"
+        ]
+      },
+      "ipa": "/ˈmɪstʃɪvəs/",
+      "example": {
+        "t": "I was a mischievous child who always got into trouble.",
+        "translations": {
+          "de": "Ich war ein freches Kind, das ständig Ärger bekam.",
+          "tr": "Başı hep belada olan yaramaz bir çocuktum.",
+          "bs": "Bio sam nestašno dijete koje je stalno upadalo u nevolje."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Aussprache: drei Silben, MIS-chi-vous (nicht mis-CHEE-vee-ous).",
+        "tr": "Telaffuz: üç hece, MIS-chi-vous.",
+        "bs": "Izgovor: tri sloga, MIS-chi-vous."
+      },
+      "topic": "memories-and-past-habits"
+    },
+    {
+      "id": "en-v-curfew",
+      "t": "curfew",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Ausgangssperre",
+          "Uhrzeit, zu der man zu Hause sein muss"
+        ],
+        "tr": [
+          "eve dönüş saati",
+          "sokağa çıkma yasağı"
+        ],
+        "bs": [
+          "vrijeme do kojeg se mora biti kući",
+          "policijski sat"
+        ]
+      },
+      "ipa": "/ˈkɝfju/",
+      "example": {
+        "t": "As teenagers, our curfew was ten o'clock.",
+        "translations": {
+          "de": "Als Teenager mussten wir um zehn Uhr zu Hause sein.",
+          "tr": "Gençken eve dönüş saatimiz ondu.",
+          "bs": "Kao tinejdžeri smo morali biti kući do deset."
+        }
+      },
+      "register": "neutral",
+      "topic": "memories-and-past-habits"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-childhood",
+    "en-v-strict",
+    "en-v-naughty"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "When I was a kid, I used to live next to a forest. Every afternoon, my friends and I would build huts and pretend we were explorers. We'd stay out until it got dark, and my mother would shout our names from the window."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Did you use to have a curfew when you were a teenager?"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What did you use to do after school when you were about ten years old?",
+      "modelAnswer": "When I was about ten, I used to go straight to my grandmother's flat after school, because my parents were working. She would always make me a snack – usually bread with jam – and then I'd do my homework at her kitchen table. After that, I'd play football in the courtyard with the neighbors' kids until my mother picked me up."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Were you a well-behaved or a mischievous child? Give an example.",
+      "modelAnswer": "I was quite a mischievous child, to be honest. I remember once I hid my brother's shoes in the freezer because he wouldn't let me play with his toys. He couldn't find them for hours! My parents weren't very happy, but now it's one of our favorite family stories."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Du sprichst mit einer neuen Freundin über eure Kindheit. Reagiere auf ihre Erinnerungen und erzähle eigene.",
+        "tr": "Yeni bir arkadaşınızla çocukluğunuz hakkında konuşuyorsunuz. Onun anılarına tepki verin ve kendi anılarınızı anlatın.",
+        "bs": "S novom prijateljicom pričate o djetinjstvu. Reagujte na njena sjećanja i ispričajte svoja."
+      },
+      "turns": [
+        {
+          "speaker": "Friend",
+          "t": "When I was little, my grandparents had a farm. We'd spend every summer there."
+        },
+        {
+          "speaker": "You",
+          "t": "That sounds wonderful! What would you do all day?",
+          "learner": true,
+          "options": [
+            "That sounds wonderful! What would you do all day?",
+            "I would have a farm too.",
+            "Farms is boring."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Oh, we'd help with the animals and swim in the river. What about you?"
+        },
+        {
+          "speaker": "You",
+          "t": "We used to live in the city, so I'd spend most summers at the public pool with my friends.",
+          "learner": true,
+          "options": [
+            "We used to live in the city, so I'd spend most summers at the public pool with my friends.",
+            "I am used to swim in the pool.",
+            "I would live in the city."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Did you have a curfew?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, I had to be home by eight – and my mother would wait at the window!",
+          "learner": true,
+          "options": [
+            "Yes, I had to be home by eight – and my mother would wait at the window!",
+            "Yes, I use to have.",
+            "Curfew was in the city, yes."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

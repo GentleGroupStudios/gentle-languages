@@ -1,0 +1,160 @@
+{
+  "id": "en-b1-c26-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Abenteuer oder Entspannung? Ferne Länder oder Ausflüge in der Nähe?",
+    "tr": "Macera mı dinlenme mi? Uzak ülkeler mi yakın geziler mi?",
+    "bs": "Avantura ili opuštanje? Daleke zemlje ili izleti u blizini?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-adventurous",
+      "t": "adventurous",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "abenteuerlustig"
+        ],
+        "tr": [
+          "maceraperest"
+        ],
+        "bs": [
+          "avanturistički nastrojen"
+        ]
+      },
+      "ipa": "/ədˈvɛntʃərəs/",
+      "example": {
+        "t": "I'm not very adventurous – I prefer a quiet beach.",
+        "translations": {
+          "de": "Ich bin nicht sehr abenteuerlustig – ich bevorzuge einen ruhigen Strand.",
+          "tr": "Pek maceraperest değilim – sakin bir plajı tercih ederim.",
+          "bs": "Nisam baš avanturista – više volim mirnu plažu."
+        }
+      },
+      "register": "neutral",
+      "topic": "travel"
+    },
+    {
+      "id": "en-v-remote",
+      "t": "remote",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "abgelegen"
+        ],
+        "tr": [
+          "ıssız",
+          "uzak"
+        ],
+        "bs": [
+          "udaljen",
+          "zabačen"
+        ]
+      },
+      "ipa": "/rɪˈmoʊt/",
+      "example": {
+        "t": "They stayed in a remote cabin with no internet.",
+        "translations": {
+          "de": "Sie wohnten in einer abgelegenen Hütte ohne Internet.",
+          "tr": "İnterneti olmayan ıssız bir kulübede kaldılar.",
+          "bs": "Boravili su u zabačenoj kolibi bez interneta."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Auch: remote work = Fernarbeit.",
+        "tr": "Ayrıca: remote work = uzaktan çalışma.",
+        "bs": "Također: remote work = rad na daljinu."
+      },
+      "topic": "travel"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-adventure",
+    "en-v-road-trip",
+    "en-v-campsite",
+    "en-v-explore"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Next summer, my brother and I are going to do something adventurous. We're flying to Norway, and we're going to hike for a week in a remote area in the mountains. Our flight leaves on July third. I'm a little nervous, but I think it'll be an amazing experience."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "We're meeting the tour guide at the hotel at eight."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Tell me about your next trip or vacation. Where are you going, what are you going to do, and what arrangements have you already made?",
+      "modelAnswer": "In October, I'm visiting my best friend in Berlin. I've already booked the flight – it leaves on a Friday evening. We're going to visit some museums and walk around the city. On Saturday night, we're going to a concert – she bought the tickets months ago. I think the weather will be cold, so I'm going to pack my warm jacket."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Are you an adventurous traveler or do you prefer comfort? Describe the most adventurous or the most relaxing trip you have ever taken.",
+      "modelAnswer": "I'm quite adventurous. The most exciting trip I've ever taken was to a remote part of Turkey, near the Iranian border. We traveled by bus, slept in small guesthouses and ate with local families. Nobody spoke English, so I had to use my very basic Turkish! It wasn't comfortable, but it was unforgettable."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Plane mit einem Freund einen Wochenendausflug.",
+        "tr": "Bir arkadaşınla bir hafta sonu gezisi planla.",
+        "bs": "Planiraj s prijateljem vikend-izlet."
+      },
+      "turns": [
+        {
+          "speaker": "Friend",
+          "t": "So, what are we going to do this weekend?"
+        },
+        {
+          "speaker": "You",
+          "t": "How about a road trip to the lake? I've heard the drive is really scenic.",
+          "learner": true,
+          "options": [
+            "How about a road trip to the lake? I've heard the drive is really scenic.",
+            "We will going lake.",
+            "Lake we go yesterday."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Good idea! But my car is at the mechanic's until Monday."
+        },
+        {
+          "speaker": "You",
+          "t": "No problem, I'll drive. What time should I pick you up?",
+          "learner": true,
+          "options": [
+            "No problem, I'll drive. What time should I pick you up?",
+            "I'm going to drive since you told me now.",
+            "I drive tomorrow last week."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Is eight too early?"
+        },
+        {
+          "speaker": "You",
+          "t": "Eight is fine. I'll bring coffee!",
+          "learner": true,
+          "options": [
+            "Eight is fine. I'll bring coffee!",
+            "Eight is fine. I'm bring coffee.",
+            "Eight. I going to bring."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "bs-g-passive-se",
+  "targetLanguage": "bs",
+  "level": "B1",
+  "category": "syntax",
+  "title": {
+    "en": "The se-passive: Plaća se na šalteru",
+    "de": "Das se-Passiv: Plaća se na šalteru",
+    "tr": "se edilgeni: Plaća se na šalteru"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "The most frequent passive in Bosnian is **se + active verb form**. The thing affected becomes the subject, and the verb agrees with it. The doer is not mentioned.\n\n- *Taksa se plaća na šalteru.* (The fee is paid at the counter.)\n- *Obrasci se preuzimaju na internetu.* (Forms are downloaded online.)\n- *Kuća se gradila dvije godine.* (The house was being built for two years.)\n\nIn the perfekat, the participle agrees with the subject: *Zahtjev se predao* → more often *Zahtjev je predan* (participle passive, chapter 9). With modal verbs: *To se mora uraditi danas.* *Ovdje se ne smije pušiti.*\n\nWithout a subject, se + 3rd sg. neuter is impersonal (A2): *Ovdje se dobro jede.*",
+    "de": "Das häufigste Passiv ist **se + aktive Verbform**. Das Betroffene wird Subjekt, das Verb richtet sich danach; der Handelnde wird nicht genannt.\n\n- *Taksa se plaća na šalteru.* (Die Gebühr wird am Schalter bezahlt.)\n- *Obrasci se preuzimaju na internetu.* (Formulare werden online heruntergeladen.)\n- *Kuća se gradila dvije godine.*\n\nMit Modalverben: *To se mora uraditi danas.* *Ovdje se ne smije pušiti.* Ohne Subjekt ist se + 3. Sg. neutrum unpersönlich: *Ovdje se dobro jede* (vgl. dt. „man“).",
+    "tr": "Boşnakçada en sık edilgen yapı **se + etken fiil**dir. Etkilenen şey özne olur, fiil ona uyar; eylemi yapan söylenmez.\n\n- *Taksa se plaća na šalteru.* (Harç gişede ödenir.)\n- *Obrasci se preuzimaju na internetu.* (Formlar internetten indirilir.)\n- *Kuća se gradila dvije godine.* (Ev iki yıl boyunca yapıldı.)\n\nKiplik fiillerle: *To se mora uraditi danas.* *Ovdje se ne smije pušiti.* Öznesiz kullanımda se + 3. tekil nötr kişisizdir: *Ovdje se dobro jede.* Türkçedeki *-ilir/-ınır* ekine benzer."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Agreement",
+        "de": "Kongruenz",
+        "tr": "Uyum"
+      },
+      "body": {
+        "en": "The verb agrees with the new subject: Prodaje se stan. / Prodaju se stanovi.",
+        "de": "Das Verb richtet sich nach dem Subjekt.",
+        "tr": "Fiil yeni özneyle uyuşur."
+      },
+      "examples": [
+        {
+          "t": "Ovdje se prodaju karte.",
+          "translations": {
+            "en": "Tickets are sold here.",
+            "de": "Hier werden Karten verkauft.",
+            "tr": "Biletler burada satılır."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "With modals",
+        "de": "Mit Modalverben",
+        "tr": "Kiplik fiillerle"
+      },
+      "body": {
+        "en": "se goes with the modal: Mora se platiti. Ne smije se parkirati.",
+        "de": "se beim Modalverb.",
+        "tr": "se kiplik fiille: Mora se platiti."
+      },
+      "examples": [
+        {
+          "t": "Zahtjev se može predati i poštom.",
+          "translations": {
+            "en": "The application can also be submitted by post.",
+            "de": "Der Antrag kann auch per Post eingereicht werden.",
+            "tr": "Başvuru posta ile de yapılabilir."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ovdje se prodaje karte.",
+      "right": "Ovdje se prodaju karte.",
+      "explanation": {
+        "en": "karte is plural, so the verb is plural.",
+        "de": "karte ist Plural → Verb im Plural.",
+        "tr": "karte çoğul, fiil de çoğul."
+      }
+    },
+    {
+      "wrong": "Se plaća na šalteru.",
+      "right": "Plaća se na šalteru.",
+      "explanation": {
+        "en": "se cannot start the sentence.",
+        "de": "se nie am Satzanfang.",
+        "tr": "se cümle başında olmaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Na ovom šalteru se ___ lične karte.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "izdaju",
+        "izdaje",
+        "izdajem"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it se-passive: “Ljudi plaćaju račune u banci.” →",
+        "de": "Ins se-Passiv:",
+        "tr": "se edilgenine çevirin:"
+      },
+      "answers": [
+        "Računi se plaćaju u banci.",
+        "U banci se plaćaju računi."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Formular se mora popuniti latinicom.",
+        "Formular se moraju popuniti latinicom.",
+        "Se formular mora popuniti latinicom."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-impersonal-se",
+    "bs-g-passive-participle"
+  ]
+}

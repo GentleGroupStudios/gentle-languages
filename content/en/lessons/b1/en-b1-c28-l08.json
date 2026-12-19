@@ -1,0 +1,157 @@
+{
+  "id": "en-b1-c28-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Stellung beziehen, begründen, auf Gegenargumente reagieren.",
+    "tr": "Tavır almak, gerekçelendirmek, karşı argümanlara cevap vermek.",
+    "bs": "Zauzeti stav, obrazložiti ga, reagovati na protuargumente."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-stance",
+      "t": "stance",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Haltung",
+          "Standpunkt"
+        ],
+        "tr": [
+          "tutum"
+        ],
+        "bs": [
+          "stav"
+        ]
+      },
+      "ipa": "/stæns/",
+      "example": {
+        "t": "What's your stance on remote work?",
+        "translations": {
+          "de": "Was ist deine Haltung zum Homeoffice?",
+          "tr": "Uzaktan çalışma konusundaki tutumun ne?",
+          "bs": "Kakav je tvoj stav o radu na daljinu?"
+        }
+      },
+      "register": "neutral",
+      "topic": "society"
+    },
+    {
+      "id": "en-v-on-balance",
+      "t": "on balance",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "alles in allem"
+        ],
+        "tr": [
+          "her şey göz önüne alındığında"
+        ],
+        "bs": [
+          "sve u svemu"
+        ]
+      },
+      "example": {
+        "t": "On balance, I think the advantages are greater.",
+        "translations": {
+          "de": "Alles in allem denke ich, dass die Vorteile größer sind.",
+          "tr": "Her şey göz önüne alındığında avantajların daha büyük olduğunu düşünüyorum.",
+          "bs": "Sve u svemu, mislim da su prednosti veće."
+        }
+      },
+      "register": "neutral",
+      "topic": "society"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-advantage",
+    "en-v-disadvantage",
+    "en-v-overall",
+    "en-v-opinion"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "In my view, the four-day work week is a good idea. Firstly, people would have more time for their families. Furthermore, rested employees often make fewer mistakes. However, it might not work for every job – for example, in hospitals. On balance, I think the advantages are greater, so companies should at least test it."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "That's a fair point, but I see it a bit differently."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Should fast food be taxed to help people eat more healthily? Give your stance, two reasons and one counterargument.",
+      "modelAnswer": "My stance is that a small tax could help. Firstly, if fast food were more expensive, people might choose healthier food more often. Secondly, the money could be used for sports programs in schools. However, a counterargument is that it's unfair for poor families, because fast food is often the cheapest option. On balance, I'd support the tax only if healthy food became cheaper at the same time."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "de": "Halte eine 1–2-minütige Rede für oder gegen eine der folgenden Aussagen: „Homework should be banned in primary schools.“ / „Everyone should do one year of community service.“ / „Cities should be car-free.“ Nenne mindestens zwei Argumente, ein Gegenargument und einen Schluss.",
+        "tr": "Şu ifadelerden birinin lehinde veya aleyhinde 1–2 dakikalık bir konuşma yapın: \"Homework should be banned in primary schools.\" / \"Everyone should do one year of community service.\" / \"Cities should be car-free.\" En az iki argüman, bir karşı argüman ve bir sonuç belirtin.",
+        "bs": "Održite govor od 1–2 minute za ili protiv jedne od sljedećih izjava: „Homework should be banned in primary schools.“ / „Everyone should do one year of community service.“ / „Cities should be car-free.“ Navedite najmanje dva argumenta, jedan protuargument i zaključak."
+      },
+      "modelAnswer": "I'd like to argue that everyone should do one year of community service. Firstly, it would help society. Young people could work in hospitals, schools or parks, so that services that need more staff get support. Furthermore, it would teach young people important skills, like teamwork and responsibility. In addition, people from different backgrounds would meet and understand each other better. Of course, some people say that a year is too long, and that young people should start their studies or careers as soon as possible. That's a fair point. However, I believe one year is a small investment for a lifetime of experience. On balance, I'm convinced that community service would make our society stronger and kinder. Thank you."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Debattiere mit einem Kollegen: Sollte es im Büro feste Sitzplätze geben oder sollte jeder sitzen, wo er will? Vertritt deine Meinung höflich.",
+        "tr": "Bir iş arkadaşınla tartış: Ofiste sabit oturma yerleri mi olmalı, yoksa herkes istediği yere mi oturmalı? Görüşünü kibarca savun.",
+        "bs": "Raspravljaj s kolegom: treba li u kancelariji biti fiksna mjesta ili svako da sjedi gdje hoće? Ljubazno brani svoje mišljenje."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "I think everyone should sit wherever they want. It's more flexible."
+        },
+        {
+          "speaker": "You",
+          "t": "I see your point, but in my view fixed desks are better for teamwork.",
+          "learner": true,
+          "options": [
+            "I see your point, but in my view fixed desks are better for teamwork.",
+            "No, that's a terrible idea.",
+            "Moreover, no desks."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "But with flexible seating, you meet more people from other teams."
+        },
+        {
+          "speaker": "You",
+          "t": "That's a fair point. However, people waste time looking for a free desk every morning.",
+          "learner": true,
+          "options": [
+            "That's a fair point. However, people waste time looking for a free desk every morning.",
+            "You are always wrong.",
+            "Therefore although."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Hmm. What about fixed desks for each team, but flexible inside the team area?"
+        },
+        {
+          "speaker": "You",
+          "t": "On balance, that sounds like a good compromise.",
+          "learner": true,
+          "options": [
+            "On balance, that sounds like a good compromise.",
+            "I don't care.",
+            "Otherwise, furthermore."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "bs-b1-c29-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: a parking fine.",
+    "de": "Dialog: ein Strafzettel.",
+    "tr": "Diyalog: park cezası."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-kazna-za-parkiranje",
+      "t": "kazna za parkiranje",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "kazne za parkiranje",
+      "translations": {
+        "en": [
+          "parking ticket",
+          "fine"
+        ],
+        "de": [
+          "der Strafzettel",
+          "Strafzettel"
+        ],
+        "tr": [
+          "park cezası"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-parkirati",
+      "t": "parkirati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "parkiram",
+        "3pl": "parkiraju",
+        "perfekat-m": "parkirao"
+      },
+      "translations": {
+        "en": [
+          "to park"
+        ],
+        "de": [
+          "parken"
+        ],
+        "tr": [
+          "park etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-odslepati",
+      "t": "odšlepati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "odšlepam",
+        "3pl": "odšlepaju",
+        "perfekat-m": "odšlepao"
+      },
+      "translations": {
+        "en": [
+          "to tow away"
+        ],
+        "de": [
+          "abschleppen"
+        ],
+        "tr": [
+          "çekiciyle çekmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-parking-automat",
+      "t": "parking-automat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "parking-automati",
+      "translations": {
+        "en": [
+          "parking meter",
+          "ticket machine"
+        ],
+        "de": [
+          "der Parkautomat",
+          "Parkautomat"
+        ],
+        "tr": [
+          "park ödeme makinesi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-osporiti",
+      "t": "osporiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "osporim",
+        "3pl": "ospore",
+        "perfekat-m": "osporio"
+      },
+      "translations": {
+        "en": [
+          "to dispute",
+          "to contest"
+        ],
+        "de": [
+          "anfechten"
+        ],
+        "tr": [
+          "itiraz etmek"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-parking"
+  ],
+  "sentences": [
+    {
+      "t": "Da li imam pravo da osporim kaznu?",
+      "translations": {
+        "en": [
+          "Do I have the right to contest the fine?"
+        ],
+        "de": [
+          "Habe ich das Recht, die Strafe anzufechten?"
+        ],
+        "tr": [
+          "Cezaya itiraz etme hakkım var mı?"
+        ]
+      },
+      "focus": "imam pravo"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The ticket",
+      "de": "Der Strafzettel",
+      "tr": "Ceza makbuzu"
+    },
+    "context": {
+      "en": "Tom finds a parking ticket on his car. A parking officer is still nearby (fictional situation).",
+      "de": "Tom findet einen Strafzettel an seinem Auto. Ein Parkwächter ist noch in der Nähe (fiktive Situation).",
+      "tr": "Tom arabasında park cezası buluyor. Park görevlisi hâlâ yakında (kurgusal durum)."
+    },
+    "lines": [
+      {
+        "speaker": "Tom",
+        "t": "Izvinite! Je li ovo Vaša kazna? Platio sam parking preko SMS-a, evo, imam potvrdu.",
+        "translations": {
+          "en": "Excuse me! Is this your ticket? I paid for parking by SMS, look, I have the confirmation.",
+          "de": "Entschuldigung! Ist das Ihr Strafzettel? Ich habe das Parken per SMS bezahlt, hier ist die Bestätigung.",
+          "tr": "Afedersiniz! Bu sizin cezanız mı? Park ücretini SMS ile ödedim, işte onayı."
+        }
+      },
+      {
+        "speaker": "Kontrolorka",
+        "t": "Da vidim … Platili ste za zonu dva, a ovo je zona jedan. Ovdje se mora platiti zona jedan.",
+        "translations": {
+          "en": "Let me see … You paid for zone two, but this is zone one. Here you have to pay for zone one.",
+          "de": "Lassen Sie sehen … Sie haben für Zone zwei bezahlt, aber das ist Zone eins. Hier muss man Zone eins bezahlen.",
+          "tr": "Bakayım … İkinci bölge için ödemişsiniz, ama burası birinci bölge. Burada birinci bölge ücreti ödenmeli."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Ali nigdje nisam vidio tablu s oznakom zone!",
+        "translations": {
+          "en": "But I didn’t see a sign with the zone anywhere!",
+          "de": "Aber ich habe nirgends ein Schild mit der Zone gesehen!",
+          "tr": "Ama hiçbir yerde bölge levhası görmedim!"
+        }
+      },
+      {
+        "speaker": "Kontrolorka",
+        "t": "Tabla je na početku ulice, pored parking-automata. Razumijem da ste stranac, ali pravila važe za sve.",
+        "translations": {
+          "en": "The sign is at the start of the street, next to the parking meter. I understand you’re a foreigner, but the rules apply to everyone.",
+          "de": "Das Schild steht am Anfang der Straße, neben dem Parkautomaten. Ich verstehe, dass Sie Ausländer sind, aber die Regeln gelten für alle.",
+          "tr": "Levha sokağın başında, park makinesinin yanında. Yabancı olduğunuzu anlıyorum ama kurallar herkes için geçerli."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobro. Da li imam pravo da osporim kaznu?",
+        "translations": {
+          "en": "OK. Do I have the right to contest the fine?",
+          "de": "Gut. Habe ich das Recht, die Strafe anzufechten?",
+          "tr": "Peki. Cezaya itiraz etme hakkım var mı?"
+        }
+      },
+      {
+        "speaker": "Kontrolorka",
+        "t": "Naravno. Na poleđini piše kako se podnosi prigovor i u kojem roku. Ali ako platite u roku od osam dana, kazna je manja.",
+        "translations": {
+          "en": "Of course. On the back it says how to file an objection and within what deadline. But if you pay within eight days, the fine is smaller.",
+          "de": "Natürlich. Auf der Rückseite steht, wie und bis wann man Einspruch einlegt. Aber wenn Sie innerhalb von acht Tagen zahlen, ist die Strafe niedriger.",
+          "tr": "Tabii. Arkasında itirazın nasıl ve hangi süre içinde yapılacağı yazıyor. Ama sekiz gün içinde öderseniz ceza daha az."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "A ako ne platim? Hoće li mi odšlepati auto?",
+        "translations": {
+          "en": "And if I don’t pay? Will they tow my car away?",
+          "de": "Und wenn ich nicht zahle? Wird mein Auto abgeschleppt?",
+          "tr": "Peki ödemezsem? Arabamı çekecekler mi?"
+        }
+      },
+      {
+        "speaker": "Kontrolorka",
+        "t": "Ne zbog ovoga. Ali da ste parkirali na mjestu za invalide, auto bi već bio odšlepan.",
+        "translations": {
+          "en": "Not because of this. But if you had parked in a disabled space, the car would already have been towed.",
+          "de": "Nicht deswegen. Aber wenn Sie auf einem Behindertenparkplatz geparkt hätten, wäre das Auto schon abgeschleppt.",
+          "tr": "Bunun için değil. Ama engelli yerine park etmiş olsaydınız araba çoktan çekilmişti."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Razumijem. Hvala Vam na objašnjenju – mislim da ću ipak platiti.",
+        "translations": {
+          "en": "I understand. Thank you for the explanation – I think I’ll just pay.",
+          "de": "Ich verstehe. Danke für die Erklärung – ich glaube, ich zahle doch.",
+          "tr": "Anlıyorum. Açıklamanız için teşekkürler – sanırım yine de ödeyeceğim."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why did Tom get a fine?",
+        "de": "Warum hat Tom einen Strafzettel bekommen?",
+        "tr": "Tom neden ceza aldı?"
+      },
+      "options": [
+        {
+          "en": "He paid for the wrong zone.",
+          "de": "Er hat für die falsche Zone bezahlt.",
+          "tr": "Yanlış bölge için ödedi."
+        },
+        {
+          "en": "He didn’t pay at all.",
+          "de": "Er hat gar nicht bezahlt.",
+          "tr": "Hiç ödemedi."
+        },
+        {
+          "en": "He parked in a disabled space.",
+          "de": "Er parkte auf einem Behindertenparkplatz.",
+          "tr": "Engelli yerine park etti."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What happens if he pays within eight days?",
+        "de": "Was passiert, wenn er innerhalb von acht Tagen zahlt?",
+        "tr": "Sekiz gün içinde öderse ne olur?"
+      },
+      "options": [
+        {
+          "en": "The fine is smaller.",
+          "de": "Die Strafe ist niedriger.",
+          "tr": "Ceza daha az olur."
+        },
+        {
+          "en": "The car is towed.",
+          "de": "Das Auto wird abgeschleppt.",
+          "tr": "Araba çekilir."
+        },
+        {
+          "en": "Nothing.",
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "“Razumijem da ste stranac, ali pravila važe za sve.” – The officer …",
+        "de": "Die Kontrolleurin …",
+        "tr": "Görevli …"
+      },
+      "options": [
+        {
+          "en": "is polite but firm",
+          "de": "ist höflich, aber bestimmt",
+          "tr": "kibar ama kararlı"
+        },
+        {
+          "en": "is rude",
+          "de": "ist unhöflich",
+          "tr": "kaba"
+        },
+        {
+          "en": "cancels the fine",
+          "de": "storniert die Strafe",
+          "tr": "cezayı iptal ediyor"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete: “Da ste parkirali na mjestu za invalide, auto bi već bio …”",
+        "de": "Ergänze:",
+        "tr": "Tamamlayın:"
+      },
+      "answers": [
+        "odšlepan"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Da li imam pravo da osporim kaznu?"
+    }
+  ]
+}

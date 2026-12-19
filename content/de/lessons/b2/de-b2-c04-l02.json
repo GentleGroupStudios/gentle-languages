@@ -1,0 +1,195 @@
+{
+  "id": "de-b2-c04-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Nominalization: entwickeln → die Entwicklung, sicher → die Sicherheit.",
+    "tr": "Adlaştırma: entwickeln → die Entwicklung, sicher → die Sicherheit.",
+    "bs": "Nominalizacija: entwickeln → die Entwicklung, sicher → die Sicherheit."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-einfuehrung",
+      "t": "Einführung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Einführungen",
+      "translations": {
+        "en": [
+          "introduction, launch"
+        ],
+        "tr": [
+          "kullanıma sunma, getirme"
+        ],
+        "bs": [
+          "uvođenje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-auswertung",
+      "t": "Auswertung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Auswertungen",
+      "translations": {
+        "en": [
+          "evaluation, analysis"
+        ],
+        "tr": [
+          "değerlendirme, analiz"
+        ],
+        "bs": [
+          "analiza",
+          "evaluacija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anstieg",
+      "t": "Anstieg",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Anstiege",
+      "translations": {
+        "en": [
+          "rise, increase"
+        ],
+        "tr": [
+          "artış"
+        ],
+        "bs": [
+          "porast"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Die Auswertung der Umfrage dauert noch zwei Wochen.",
+      "translations": {
+        "en": [
+          "The evaluation of the survey will take another two weeks."
+        ],
+        "tr": [
+          "Anketin değerlendirmesi iki hafta daha sürecek."
+        ],
+        "bs": [
+          "Analiza ankete trajat će još dvije sedmice."
+        ]
+      },
+      "focus": "Auswertung"
+    },
+    {
+      "t": "Der Anstieg der Energiepreise belastet viele Betriebe.",
+      "translations": {
+        "en": [
+          "The rise in energy prices is a burden for many businesses."
+        ],
+        "tr": [
+          "Enerji fiyatlarındaki artış birçok işletmeyi zorluyor."
+        ],
+        "bs": [
+          "Porast cijena energije opterećuje mnoge firme."
+        ]
+      },
+      "focus": "Anstieg"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-nominalization",
+    "summary": {
+      "en": "Verbs often become nouns with -ung (feminine), with the infinitive (neuter) or with a vowel change (masculine: steigen → der Anstieg). Adjectives take -heit/-keit (feminine). The subject or object becomes a genitive attribute: Die Preise steigen → der Anstieg der Preise.",
+      "tr": "Fiiller çoğunlukla -ung (dişil), mastar (nötr) ya da ünlü değişimi (eril: steigen → der Anstieg) ile ad olur. Sıfatlar -heit/-keit alır (dişil). Özne ya da nesne genitif tamlayan olur: Die Preise steigen → der Anstieg der Preise.",
+      "bs": "Glagoli često postaju imenice s -ung (ž. rod), infinitivom (sr. rod) ili promjenom samoglasnika (m. rod: steigen → der Anstieg). Pridjevi dobijaju -heit/-keit (ž. rod). Subjekat ili objekat postaje genitivni atribut: Die Preise steigen → der Anstieg der Preise."
+    },
+    "examples": [
+      {
+        "t": "Die Firma führt ein neues System ein. → die Einführung eines neuen Systems",
+        "translations": {
+          "en": "The company is introducing a new system. → the introduction of a new system",
+          "tr": "Şirket yeni bir sistem getiriyor. → yeni bir sistemin getirilmesi",
+          "bs": "Firma uvodi novi sistem. → uvođenje novog sistema"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Bilden Sie Nomen: erreichbar → die Erreichbar___; zuverlässig → die Zuverlässig___; frei → die Frei___",
+      "blanks": [
+        {
+          "answers": [
+            "keit"
+          ]
+        },
+        {
+          "answers": [
+            "keit"
+          ]
+        },
+        {
+          "answers": [
+            "heit"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "einführen",
+          "right": "die Einführung"
+        },
+        {
+          "left": "verkaufen",
+          "right": "der Verkauf"
+        },
+        {
+          "left": "beschließen",
+          "right": "der Beschluss"
+        },
+        {
+          "left": "ankommen",
+          "right": "die Ankunft"
+        },
+        {
+          "left": "wachsen",
+          "right": "das Wachstum"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Die Kunden sind zufrieden. → die … der Kunden",
+      "answers": [
+        "die Zufriedenheit der Kunden"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Wir erweitern das Lager. → die … des Lagers",
+      "answers": [
+        "die Erweiterung des Lagers"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ Verkauf der Produkte läuft gut.",
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "correct": 0
+    }
+  ]
+}

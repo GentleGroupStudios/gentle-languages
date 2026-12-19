@@ -1,0 +1,127 @@
+{
+  "id": "de-b2-c18-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Contrasting two facts in one sentence: während, wohingegen.",
+    "tr": "İki olguyu tek cümlede karşılaştırmak: während, wohingegen.",
+    "bs": "Suprotstavljanje dvije činjenice u jednoj rečenici: während, wohingegen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wohingegen",
+      "t": "wohingegen",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "whereas"
+        ],
+        "tr": [
+          "oysa ki"
+        ],
+        "bs": [
+          "dok",
+          "a nasuprot tome"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-stromspeicher",
+    "de-v-erzeugen"
+  ],
+  "sentences": [
+    {
+      "t": "Meine Eltern heizen noch mit Öl, während wir seit letztem Jahr eine Wärmepumpe haben.",
+      "translations": {
+        "en": [
+          "My parents still heat with oil, whereas we've had a heat pump since last year."
+        ],
+        "tr": [
+          "Ailem hâlâ petrolle ısınıyor, biz ise geçen yıldan beri ısı pompası kullanıyoruz."
+        ],
+        "bs": [
+          "Moji roditelji još griju na naftu, dok mi od prošle godine imamo toplotnu pumpu."
+        ]
+      },
+      "focus": "während"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-adversative-connectors",
+    "summary": {
+      "en": "während / wohingegen + verb at the end contrast two facts. wohingegen is formal and follows the main clause.",
+      "tr": "während / wohingegen + fiil sonda iki olguyu karşılaştırır; wohingegen resmîdir ve ana cümleden sonra gelir.",
+      "bs": "während / wohingegen + glagol na kraju suprotstavljaju dvije činjenice; wohingegen je formalno i dolazi iza glavne rečenice."
+    },
+    "examples": [
+      {
+        "t": "Während Solarstrom billig ist, bleibt die Speicherung teuer.",
+        "translations": {
+          "en": "While solar power is cheap, storage remains expensive.",
+          "tr": "Güneş elektriği ucuzken depolama pahalı kalıyor.",
+          "bs": "Dok je solarna struja jeftina, skladištenje ostaje skupo."
+        }
+      },
+      {
+        "t": "Windräder erzeugen keine Abgase, wohingegen Kohlekraftwerke viel CO₂ ausstoßen.",
+        "translations": {
+          "en": "Wind turbines produce no exhaust gases, whereas coal power plants emit a lot of CO₂.",
+          "tr": "Rüzgâr türbinleri egzoz gazı üretmez, oysa kömür santralleri çok CO₂ salar.",
+          "bs": "Vjetroturbine ne proizvode ispušne plinove, dok termoelektrane na ugalj ispuštaju mnogo CO₂."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „wohingegen“: Ein Windrad ist in wenigen Monaten gebaut. Ein Atomkraftwerk braucht viele Jahre.",
+      "answers": [
+        "Ein Windrad ist in wenigen Monaten gebaut, wohingegen ein Atomkraftwerk viele Jahre braucht."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "In welchem Satz ist „während“ adversativ (nicht temporal)?",
+      "options": [
+        "Während die Stadt investiert, spart das Land.",
+        "Während des Vortrags klingelte ein Handy.",
+        "Während ich koche, hörst du Musik?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie den Satz.",
+      "items": [
+        "Während",
+        "Gas",
+        "teurer geworden ist,",
+        "sind",
+        "die Preise für Solarmodule",
+        "gesunken."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Die Stadt baut Radwege aus, ___ das Umland weiter aufs Auto setzt.",
+      "blanks": [
+        {
+          "answers": [
+            "wohingegen"
+          ],
+          "options": [
+            "wohingegen",
+            "stattdessen",
+            "trotzdem"
+          ]
+        }
+      ]
+    }
+  ]
+}

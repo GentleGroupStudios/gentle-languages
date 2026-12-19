@@ -1,0 +1,435 @@
+{
+  "id": "tr-b1-c20-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: returning a faulty product.",
+    "de": "Dialog: ein defektes Produkt zurückgeben.",
+    "bs": "Dijalog: vraćanje neispravnog proizvoda."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-teknik-servis",
+      "t": "teknik servis",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "technical service",
+          "repair service"
+        ],
+        "de": [
+          "der technische Kundendienst"
+        ],
+        "bs": [
+          "servis"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-garanti-suresi",
+      "t": "garanti süresi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "warranty period"
+        ],
+        "de": [
+          "die Garantiezeit"
+        ],
+        "bs": [
+          "garantni rok"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-magaza-muduru",
+      "t": "mağaza müdürü",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "store manager"
+        ],
+        "de": [
+          "der Filialleiter"
+        ],
+        "bs": [
+          "šef prodavnice"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kabul-edilemez",
+      "t": "kabul edilemez",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "unacceptable"
+        ],
+        "de": [
+          "inakzeptabel"
+        ],
+        "bs": [
+          "neprihvatljivo"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ilgisiz",
+      "t": "ilgisiz",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "indifferent",
+          "unhelpful"
+        ],
+        "de": [
+          "gleichgültig",
+          "desinteressiert"
+        ],
+        "bs": [
+          "nezainteresovan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-arizali",
+    "tr-v-iade-etmek",
+    "tr-v-fis",
+    "tr-v-garanti-belgesi",
+    "tr-v-degisim",
+    "tr-v-para-iadesi"
+  ],
+  "sentences": [
+    {
+      "t": "Cihazı teknik servise göndermemiz gerekiyor.",
+      "translations": {
+        "en": [
+          "We need to send the device to the repair service."
+        ],
+        "de": [
+          "Wir müssen das Gerät zum Kundendienst schicken."
+        ],
+        "bs": [
+          "Moramo poslati uređaj u servis."
+        ]
+      },
+      "focus": "teknik servise"
+    },
+    {
+      "t": "Garanti süresi henüz bitmedi.",
+      "translations": {
+        "en": [
+          "The warranty period hasn't ended yet."
+        ],
+        "de": [
+          "Die Garantiezeit ist noch nicht abgelaufen."
+        ],
+        "bs": [
+          "Garantni rok još nije istekao."
+        ]
+      },
+      "focus": "Garanti süresi"
+    },
+    {
+      "t": "Mağaza müdürüyle görüşmek istiyorum.",
+      "translations": {
+        "en": [
+          "I'd like to speak to the store manager."
+        ],
+        "de": [
+          "Ich möchte den Filialleiter sprechen."
+        ],
+        "bs": [
+          "Želim razgovarati sa šefom prodavnice."
+        ]
+      },
+      "focus": "Mağaza müdürüyle"
+    },
+    {
+      "t": "Üç hafta beklemek kabul edilemez.",
+      "translations": {
+        "en": [
+          "Waiting three weeks is unacceptable."
+        ],
+        "de": [
+          "Drei Wochen zu warten ist inakzeptabel."
+        ],
+        "bs": [
+          "Čekati tri sedmice je neprihvatljivo."
+        ]
+      },
+      "focus": "kabul edilemez"
+    },
+    {
+      "t": "Satış görevlisi çok ilgisizdi.",
+      "translations": {
+        "en": [
+          "The salesperson was very unhelpful."
+        ],
+        "de": [
+          "Der Verkäufer war sehr desinteressiert."
+        ],
+        "bs": [
+          "Prodavač je bio jako nezainteresovan."
+        ]
+      },
+      "focus": "ilgisizdi"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Arızalı kulaklık",
+      "de": "Defekte Kopfhörer",
+      "bs": "Neispravne slušalice"
+    },
+    "context": {
+      "en": "Kenan returns wireless headphones to an electronics shop.",
+      "de": "Kenan bringt kabellose Kopfhörer zurück.",
+      "bs": "Kenan vraća bežične slušalice u prodavnicu elektronike."
+    },
+    "lines": [
+      {
+        "speaker": "Görevli",
+        "t": "Buyurun, nasıl yardımcı olabilirim?",
+        "translations": {
+          "en": "Hello, how can I help you?",
+          "de": "Bitte, wie kann ich helfen?",
+          "bs": "Izvolite, kako vam mogu pomoći?"
+        }
+      },
+      {
+        "speaker": "Kenan",
+        "t": "Geçen hafta bu kulaklığı buradan aldım. Sol taraftan ses gelmiyor. Değiştirmek ya da iade etmek istiyorum.",
+        "translations": {
+          "en": "I bought these headphones here last week. There's no sound on the left side. I'd like to exchange or return them.",
+          "de": "Ich habe diese Kopfhörer letzte Woche hier gekauft. Links kommt kein Ton. Ich möchte sie umtauschen oder zurückgeben.",
+          "bs": "Prošle sedmice sam ovdje kupio ove slušalice. Na lijevoj strani nema zvuka. Želim ih zamijeniti ili vratiti."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Fişiniz var mı?",
+        "translations": {
+          "en": "Do you have the receipt?",
+          "de": "Haben Sie den Kassenbon?",
+          "bs": "Imate li račun?"
+        }
+      },
+      {
+        "speaker": "Kenan",
+        "t": "Evet, burada. Kutusu ve garanti belgesi de var.",
+        "translations": {
+          "en": "Yes, here. I have the box and the warranty card too.",
+          "de": "Ja, hier. Den Karton und den Garantieschein auch.",
+          "bs": "Da, evo. Imam i kutiju i garantni list."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Maalesef açılmış ürünleri değiştirmiyoruz. Teknik servise göndermemiz gerekiyor, iki üç hafta sürer.",
+        "translations": {
+          "en": "Unfortunately we don't exchange opened products. We have to send it to the repair service; it takes two or three weeks.",
+          "de": "Leider tauschen wir geöffnete Waren nicht um. Wir müssen es zum Kundendienst schicken, das dauert zwei, drei Wochen.",
+          "bs": "Nažalost, otvorene proizvode ne mijenjamo. Moramo ga poslati u servis, to traje dvije-tri sedmice."
+        }
+      },
+      {
+        "speaker": "Kenan",
+        "t": "Ama ürün arızalı! Bir haftalık olmasına rağmen çalışmıyor. Açmadan arızayı nasıl anlayacaktım?",
+        "translations": {
+          "en": "But the product is faulty! Although it's only a week old, it doesn't work. How was I supposed to notice the fault without opening it?",
+          "de": "Aber das Produkt ist defekt! Obwohl es erst eine Woche alt ist, funktioniert es nicht. Wie sollte ich den Fehler bemerken, ohne es zu öffnen?",
+          "bs": "Ali proizvod je neispravan! Iako je star sedmicu, ne radi. Kako sam mogao primijetiti kvar a da ga ne otvorim?"
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Kural böyle beyefendi, benim yapabileceğim bir şey yok.",
+        "translations": {
+          "en": "That's the rule, sir; there's nothing I can do.",
+          "de": "So ist die Regel, mein Herr, ich kann nichts tun.",
+          "bs": "Takvo je pravilo, gospodine, ja tu ne mogu ništa."
+        }
+      },
+      {
+        "speaker": "Kenan",
+        "t": "Üç hafta kulaklıksız beklemek kabul edilemez. Mağaza müdürüyle görüşebilir miyim lütfen?",
+        "translations": {
+          "en": "Waiting three weeks without headphones is unacceptable. Could I speak to the store manager, please?",
+          "de": "Drei Wochen ohne Kopfhörer zu warten ist inakzeptabel. Kann ich bitte den Filialleiter sprechen?",
+          "bs": "Čekati tri sedmice bez slušalica je neprihvatljivo. Mogu li razgovarati sa šefom prodavnice, molim vas?"
+        }
+      },
+      {
+        "speaker": "Müdür",
+        "t": "Merhaba, durumu duydum. Haklısınız; ürün yeni ve arızalı. Size hemen yenisini verelim.",
+        "translations": {
+          "en": "Hello, I heard the situation. You're right: the product is new and faulty. Let's give you a new one straight away.",
+          "de": "Hallo, ich habe es gehört. Sie haben recht: Das Produkt ist neu und defekt. Wir geben Ihnen sofort ein neues.",
+          "bs": "Zdravo, čuo sam o čemu se radi. U pravu ste: proizvod je nov i neispravan. Odmah ćemo vam dati novi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is wrong with the headphones?",
+        "de": "Was ist mit den Kopfhörern?",
+        "bs": "Šta nije u redu sa slušalicama?"
+      },
+      "options": [
+        {
+          "en": "no sound on the left side",
+          "de": "links kein Ton",
+          "bs": "nema zvuka na lijevoj strani"
+        },
+        {
+          "en": "they are scratched",
+          "de": "sie sind zerkratzt",
+          "bs": "izgrebane su"
+        },
+        {
+          "en": "the box is missing",
+          "de": "der Karton fehlt",
+          "bs": "nema kutije"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How does the problem end?",
+        "de": "Wie endet das Problem?",
+        "bs": "Kako se problem završava?"
+      },
+      "options": [
+        {
+          "en": "the manager gives him a new pair",
+          "de": "der Filialleiter gibt ihm neue",
+          "bs": "šef mu daje nove"
+        },
+        {
+          "en": "he waits three weeks",
+          "de": "er wartet drei Wochen",
+          "bs": "čeka tri sedmice"
+        },
+        {
+          "en": "he gets nothing",
+          "de": "er bekommt nichts",
+          "bs": "ne dobije ništa"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Why does Kenan ask for the manager?",
+        "de": "Warum verlangt Kenan den Filialleiter?",
+        "bs": "Zašto Kenan traži šefa?"
+      },
+      "options": [
+        {
+          "en": "the employee only repeats the rule",
+          "de": "der Mitarbeiter wiederholt nur die Regel",
+          "bs": "radnik samo ponavlja pravilo"
+        },
+        {
+          "en": "he wants a discount on other products",
+          "de": "er will Rabatt",
+          "bs": "želi popust"
+        },
+        {
+          "en": "he knows the manager personally",
+          "de": "er kennt ihn persönlich",
+          "bs": "lično ga poznaje"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Bir haftalık ol___ rağmen çalışmıyor. · Aç___ arızayı nasıl anlayacaktım?",
+      "translation": {
+        "en": "Although it's a week old, it doesn't work. · How was I supposed to notice the fault without opening it?",
+        "de": "Obwohl es eine Woche alt ist, funktioniert es nicht. · Wie sollte ich den Fehler bemerken, ohne es zu öffnen?",
+        "bs": "Iako je star sedmicu, ne radi. · Kako sam mogao primijetiti kvar a da ga ne otvorim?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "masına"
+          ],
+          "options": [
+            "masına",
+            "duğu",
+            "arak"
+          ]
+        },
+        {
+          "answers": [
+            "madan"
+          ],
+          "options": [
+            "madan",
+            "ıp",
+            "arak"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Return a faulty kettle. Explain the problem and ask for a solution.",
+        "de": "Gib einen defekten Wasserkocher zurück.",
+        "bs": "Vrati neispravno kuhalo za vodu."
+      },
+      "turns": [
+        {
+          "speaker": "Görevli",
+          "t": "Buyurun, bir sorun mu var?",
+          "translations": {
+            "en": "Hello, is there a problem?",
+            "de": "Bitte, gibt es ein Problem?",
+            "bs": "Izvolite, ima li neki problem?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Bu su ısıtıcısını dün aldım ama hiç çalışmıyor.",
+          "learner": true,
+          "options": [
+            "Bu su ısıtıcısını dün aldım ama hiç çalışmıyor.",
+            "Bu su ısıtıcısı dün aldım ama hiç çalışmadan.",
+            "Bu su ısıtıcısını dün alacağım ama çalışıyor."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Fişiniz yanınızda mı?",
+          "translations": {
+            "en": "Do you have the receipt with you?",
+            "de": "Haben Sie den Bon dabei?",
+            "bs": "Imate li račun kod sebe?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

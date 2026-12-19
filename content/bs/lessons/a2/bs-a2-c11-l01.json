@@ -1,0 +1,350 @@
+{
+  "id": "bs-a2-c11-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Getting around by tram and bus: lines, tickets, seats, changing.",
+    "de": "Mit Straßenbahn und Bus unterwegs: Linien, Fahrkarten, Plätze, Umsteigen.",
+    "tr": "Tramvay ve otobüsle dolaşmak: hatlar, biletler, koltuklar, aktarma."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-linija",
+      "t": "linija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "linije",
+      "translations": {
+        "en": [
+          "line",
+          "route"
+        ],
+        "de": [
+          "die Linie",
+          "Linie"
+        ],
+        "tr": [
+          "hat"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kontrolor",
+      "t": "kontrolor",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kontrolori",
+      "translations": {
+        "en": [
+          "ticket inspector"
+        ],
+        "de": [
+          "der Kontrolleur",
+          "Kontrolleur"
+        ],
+        "tr": [
+          "kontrolör"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ponistiti",
+      "t": "poništiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "poništim",
+        "3pl": "ponište",
+        "perfekat-m": "poništio"
+      },
+      "translations": {
+        "en": [
+          "to validate (a ticket)",
+          "to cancel"
+        ],
+        "de": [
+          "entwerten",
+          "annullieren"
+        ],
+        "tr": [
+          "bileti onaylatmak",
+          "iptal etmek"
+        ]
+      },
+      "example": {
+        "t": "Poništite kartu u tramvaju.",
+        "translations": {
+          "en": "Validate your ticket in the tram.",
+          "de": "Entwerten Sie die Fahrkarte in der Straßenbahn.",
+          "tr": "Bileti tramvayda onaylatın."
+        }
+      }
+    },
+    {
+      "id": "bs-v-sjediste",
+      "t": "sjedište",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "sjedišta",
+      "translations": {
+        "en": [
+          "seat"
+        ],
+        "de": [
+          "der Sitzplatz",
+          "Sitzplatz"
+        ],
+        "tr": [
+          "koltuk",
+          "oturacak yer"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-presjedati",
+      "t": "presjedati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "presjedam",
+        "3pl": "presjedaju",
+        "perfekat-m": "presjedao"
+      },
+      "translations": {
+        "en": [
+          "to change (trains/buses)"
+        ],
+        "de": [
+          "umsteigen"
+        ],
+        "tr": [
+          "aktarma yapmak"
+        ]
+      },
+      "notes": {
+        "en": "Perfective presjesti.",
+        "de": "Perfektiv presjesti.",
+        "tr": "Bitmiş: presjesti."
+      }
+    },
+    {
+      "id": "bs-v-smjer",
+      "t": "smjer",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "smjerovi",
+      "translations": {
+        "en": [
+          "direction"
+        ],
+        "de": [
+          "die Richtung",
+          "Richtung"
+        ],
+        "tr": [
+          "yön"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pojedinacna-karta",
+      "t": "pojedinačna karta",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "single ticket"
+        ],
+        "de": [
+          "der Einzelfahrschein"
+        ],
+        "tr": [
+          "tek yön bileti",
+          "tek biniş"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-tramvaj",
+    "bs-v-autobus",
+    "bs-v-trolejbus",
+    "bs-v-karta",
+    "bs-v-stanica",
+    "bs-v-putnik",
+    "bs-v-prevoz"
+  ],
+  "sentences": [
+    {
+      "t": "Koja linija ide do Ilidže? — Trojka.",
+      "translations": {
+        "en": [
+          "Which line goes to Ilidža? — Number three."
+        ],
+        "de": [
+          "Welche Linie fährt nach Ilidža? — Die Drei."
+        ],
+        "tr": [
+          "Ilidža’ya hangi hat gidiyor? — Üç numara.",
+          "Ilidža'ya hangi hat gidiyor? — Üç numara."
+        ]
+      },
+      "focus": "linija"
+    },
+    {
+      "t": "Jedna pojedinačna karta košta 1,80 KM.",
+      "translations": {
+        "en": [
+          "A single ticket costs 1.80 KM."
+        ],
+        "de": [
+          "Ein Einzelfahrschein kostet 1,80 KM."
+        ],
+        "tr": [
+          "Tek biniş bileti 1,80 KM."
+        ]
+      },
+      "focus": "pojedinačna karta"
+    },
+    {
+      "t": "Kontrolor je ušao na sljedećoj stanici.",
+      "translations": {
+        "en": [
+          "The ticket inspector got on at the next stop."
+        ],
+        "de": [
+          "Der Kontrolleur ist an der nächsten Haltestelle eingestiegen."
+        ],
+        "tr": [
+          "Kontrolör bir sonraki durakta bindi."
+        ]
+      },
+      "focus": "Kontrolor"
+    },
+    {
+      "t": "Je li ovo sjedište slobodno?",
+      "translations": {
+        "en": [
+          "Is this seat free?"
+        ],
+        "de": [
+          "Ist dieser Platz frei?"
+        ],
+        "tr": [
+          "Bu koltuk boş mu?"
+        ]
+      },
+      "focus": "sjedište"
+    },
+    {
+      "t": "Na Marijin Dvoru presjedam na autobus.",
+      "translations": {
+        "en": [
+          "At Marijin Dvor I change to the bus."
+        ],
+        "de": [
+          "Am Marijin Dvor steige ich in den Bus um."
+        ],
+        "tr": [
+          "Marijin Dvor’da otobüse aktarma yapıyorum.",
+          "Marijin Dvor'da otobüse aktarma yapıyorum."
+        ]
+      },
+      "focus": "presjedam"
+    },
+    {
+      "t": "U kojem smjeru ide ovaj autobus?",
+      "translations": {
+        "en": [
+          "In which direction is this bus going?"
+        ],
+        "de": [
+          "In welche Richtung fährt dieser Bus?"
+        ],
+        "tr": [
+          "Bu otobüs hangi yöne gidiyor?"
+        ]
+      },
+      "focus": "smjeru"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "linija",
+          "right": {
+            "en": "line",
+            "de": "Linie",
+            "tr": "hat"
+          }
+        },
+        {
+          "left": "sjedište",
+          "right": {
+            "en": "seat",
+            "de": "Sitzplatz",
+            "tr": "koltuk"
+          }
+        },
+        {
+          "left": "presjedati",
+          "right": {
+            "en": "to change",
+            "de": "umsteigen",
+            "tr": "aktarma yapmak"
+          }
+        },
+        {
+          "left": "poništiti kartu",
+          "right": {
+            "en": "to validate the ticket",
+            "de": "Fahrschein entwerten",
+            "tr": "bileti onaylatmak"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Choose the best reply: “Je li ovo sjedište slobodno?”",
+        "de": "Wähle die beste Antwort: „Je li ovo sjedište slobodno?“",
+        "tr": "En iyi cevabı seçin: “Je li ovo sjedište slobodno?”"
+      },
+      "options": [
+        "Jeste, izvolite.",
+        "Linija tri.",
+        "Kontrolor je tu."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Ovaj autobus ne ide do aerodroma, morate ___ u centru.",
+        "de": "Ovaj autobus ne ide do aerodroma, morate ___ u centru.",
+        "tr": "Ovaj autobus ne ide do aerodroma, morate ___ u centru."
+      },
+      "options": [
+        "presjesti",
+        "poništiti",
+        "sjediti"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "Bosnian for “ticket inspector”:",
+        "de": "Bosnisch für „Kontrolleur“:",
+        "tr": "“Kontrolör” Boşnakçada:"
+      },
+      "answers": [
+        "kontrolor"
+      ]
+    }
+  ]
+}

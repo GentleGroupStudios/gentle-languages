@@ -1,0 +1,232 @@
+{
+  "id": "tr-a2-c14-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: leaving a clear message – say who you are, why you're calling, spell your name, repeat your number.",
+    "de": "Sprechen: eine klare Nachricht hinterlassen – sag, wer du bist und warum du anrufst, buchstabiere deinen Namen, wiederhole deine Nummer.",
+    "bs": "Govor: ostaviti jasnu poruku – reci ko si, zašto zoveš, spelaj ime, ponovi broj."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-not-birakmak",
+      "t": "not bırakmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to leave a note"
+        ],
+        "de": [
+          "eine Notiz hinterlassen"
+        ],
+        "bs": [
+          "ostaviti poruku (pisanu)"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tekrar-etmek",
+      "t": "tekrar etmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to repeat"
+        ],
+        "de": [
+          "wiederholen"
+        ],
+        "bs": [
+          "ponoviti"
+        ]
+      },
+      "example": {
+        "t": "Tekrar eder misiniz?",
+        "translations": {
+          "en": "Could you repeat that?",
+          "de": "Können Sie das wiederholen?",
+          "bs": "Možete li ponoviti?"
+        }
+      }
+    },
+    {
+      "id": "tr-v-hecelemek",
+      "t": "hecelemek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "heceliyorum"
+      },
+      "translations": {
+        "en": [
+          "to spell",
+          "to syllabify"
+        ],
+        "de": [
+          "buchstabieren"
+        ],
+        "bs": [
+          "spelovati",
+          "slovkati"
+        ]
+      },
+      "example": {
+        "t": "Soyadınızı heceler misiniz?",
+        "translations": {
+          "en": "Could you spell your surname?",
+          "de": "Können Sie Ihren Nachnamen buchstabieren?",
+          "bs": "Možete li spelovati prezime?"
+        }
+      },
+      "notes": {
+        "en": "Turks often spell with city names: A – Adana, B – Bolu, C – Ceyhan …",
+        "de": "Türken buchstabieren oft mit Städtenamen: A wie Adana …",
+        "bs": "Turci često spelaju imenima gradova: A – Adana, B – Bolu…"
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-mesaj",
+    "tr-v-telefon-numarasi",
+    "tr-v-isim",
+    "tr-v-soyadi"
+  ],
+  "sentences": [
+    {
+      "t": "Masanıza bir not bıraktım.",
+      "translations": {
+        "en": [
+          "I left a note on your desk."
+        ],
+        "de": [
+          "Ich habe Ihnen eine Notiz auf den Tisch gelegt."
+        ],
+        "bs": [
+          "Ostavio sam vam poruku na stolu."
+        ]
+      },
+      "focus": "not bıraktım"
+    },
+    {
+      "t": "Numaranızı tekrar eder misiniz?",
+      "translations": {
+        "en": [
+          "Could you repeat your number?"
+        ],
+        "de": [
+          "Können Sie Ihre Nummer wiederholen?"
+        ],
+        "bs": [
+          "Možete li ponoviti broj?"
+        ]
+      },
+      "focus": "tekrar eder misiniz"
+    },
+    {
+      "t": "Adımı heceleyeyim: H-A-S-A-N.",
+      "translations": {
+        "en": [
+          "Let me spell my name: H-A-S-A-N."
+        ],
+        "de": [
+          "Ich buchstabiere meinen Namen: H-A-S-A-N."
+        ],
+        "bs": [
+          "Da spelujem ime: H-A-S-A-N."
+        ]
+      },
+      "focus": "heceleyeyim"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Merhaba, ben Alma Softić. Kurs kaydı için arıyorum. Beni geri arayabilir misiniz? Numaram sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi. Teşekkürler, iyi günler."
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "Soyadım Hodžić: H, O, D, Z, İ, C. Sonda C'nin üstünde işaret var.",
+      "hint": {
+        "en": "Turkish has no ž or ć – explain them with letters close to them.",
+        "de": "Türkisch hat kein ž oder ć – erkläre sie mit ähnlichen Buchstaben.",
+        "bs": "Turski nema ž ni ć – objasni ih sličnim slovima."
+      }
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Sinyal sesinden sonra mesajınızı bırakın."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Alo, ben Mehmet. Kim arıyor?",
+      "modelAnswer": "Merhaba Mehmet Bey, ben Lejla Kovačević. Yarınki toplantı için arıyorum.",
+      "expected": [
+        "ben",
+        "için arıyorum"
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "The secretary takes your message. Answer her questions.",
+        "de": "Die Sekretärin nimmt deine Nachricht auf. Beantworte ihre Fragen.",
+        "bs": "Sekretarica bilježi tvoju poruku. Odgovori na njena pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Sekreter",
+          "t": "Adınızı alabilir miyim?",
+          "translations": {
+            "en": "May I have your name?",
+            "de": "Darf ich Ihren Namen haben?",
+            "bs": "Mogu li dobiti vaše ime?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Tabii, Edin Mujić. Soyadımı heceleyeyim mi?",
+          "learner": true,
+          "options": [
+            "Tabii, Edin Mujić. Soyadımı heceleyeyim mi?",
+            "Tabii, Edin Mujić. Soyadımı heceleyelim mi misiniz?",
+            "Tabii, Edin Mujić. Soyadım hecele."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Sekreter",
+          "t": "Evet, lütfen. Ne için aramıştınız?",
+          "translations": {
+            "en": "Yes, please. What were you calling about?",
+            "de": "Ja, bitte. Worum ging es?",
+            "bs": "Da, molim. Zbog čega ste zvali?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Fatura için arıyorum. Beni geri arayabilir mi?",
+          "learner": true,
+          "options": [
+            "Fatura için arıyorum. Beni geri arayabilir mi?",
+            "Fatura için aradım mı. Bana geri arar mı?",
+            "Faturayı arıyorum. Ben geri arayabilir?"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Leave a voicemail (about 30 seconds) for a Turkish landlord: who you are, why you are calling (a broken heater), when you are free, your number.",
+        "de": "Hinterlasse eine Sprachnachricht (ca. 30 Sekunden) für einen türkischen Vermieter: wer du bist, warum du anrufst (kaputte Heizung), wann du Zeit hast, deine Nummer.",
+        "bs": "Ostavi glasovnu poruku (oko 30 sekundi) turskom stanodavcu: ko si, zašto zoveš (pokvareno grijanje), kad si slobodan, tvoj broj."
+      },
+      "modelAnswer": "İyi günler Hasan Bey, ben Amra Delić, üçüncü kattaki kiracınız. Kombi bozuk, evde sıcak su yok. Yarın sabah evdeyim, saat ona kadar müsaitim. Bir usta gönderebilir misiniz? Numaram sıfır beş yüz kırk bir, iki yüz otuz dört, elli altı, yetmiş sekiz. En kısa zamanda dönüş yaparsanız sevinirim. Teşekkürler!"
+    }
+  ]
+}

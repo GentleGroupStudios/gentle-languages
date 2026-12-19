@@ -1,0 +1,175 @@
+{
+  "id": "de-b2-c16-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "When the computer reads X-rays: an article on AI in medicine (fictional clinic).",
+    "tr": "Bilgisayar röntgen okuyunca: tıpta yapay zekâ üzerine bir makale (kurgusal klinik).",
+    "bs": "Kad računar čita rendgenske snimke: članak o UI u medicini (izmišljena klinika)."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-zweitmeinung",
+      "t": "Zweitmeinung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Zweitmeinungen",
+      "translations": {
+        "en": [
+          "second opinion"
+        ],
+        "tr": [
+          "ikinci görüş"
+        ],
+        "bs": [
+          "drugo mišljenje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-uebersehen",
+      "t": "übersehen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "übersieht",
+        "praeteritum": "übersah",
+        "perfect": "hat übersehen"
+      },
+      "translations": {
+        "en": [
+          "to overlook"
+        ],
+        "tr": [
+          "gözden kaçırmak"
+        ],
+        "bs": [
+          "previdjeti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-roentgenbild",
+    "de-v-mustererkennung",
+    "de-v-trainingsdaten",
+    "de-v-fehleranfaellig"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": "Wenn der Computer Röntgenbilder liest",
+    "genre": "article",
+    "text": "In der Radiologie der fiktiven Klinik am Stadtpark (fiktives Beispiel) beginnt der Tag für Dr. Anna Weiß wie immer: mit Bildern. Hunderte Röntgen- und CT-Aufnahmen müssen jeden Tag befundet werden. Seit einiger Zeit hilft ihr dabei ein KI-System. Es wurde mit sehr vielen Bildern trainiert und markiert Stellen, die auffällig sein könnten – etwa einen kleinen Bruch oder einen verdächtigen Schatten in der Lunge.\n\n„Die KI ist für mich wie eine Zweitmeinung, die nie müde wird“, sagt Weiß. Gerade am Ende eines langen Dienstes könne man etwas übersehen. Das System sortiert außerdem die Bilder vor, sodass dringende Fälle schneller bearbeitet werden.\n\nSolche Anwendungen gibt es inzwischen in vielen Bereichen der Medizin, und Studien deuten darauf hin, dass KI bei bestimmten, klar umrissenen Aufgaben sehr gute Ergebnisse erzielen kann. Doch die Technik hat Grenzen. Ein System ist nur so gut wie seine Trainingsdaten: Wurde es vor allem mit Bildern einer bestimmten Patientengruppe trainiert, arbeitet es bei anderen womöglich schlechter. Zudem lässt sich oft schwer nachvollziehen, warum die KI eine Stelle markiert hat.\n\nDie Verantwortung trägt deshalb weiterhin der Mensch. „Die Diagnose stelle ich“, betont Weiß. „Die KI wird mich nicht ersetzen. Aber in zehn Jahren werden wir uns daran gewöhnt haben, mit ihr zu arbeiten – so wie heute mit dem Ultraschall.“",
+    "glossary": [
+      {
+        "t": "befunden",
+        "translations": {
+          "en": "to report on (medical images)",
+          "tr": "(tıbbi görüntüyü) raporlamak",
+          "bs": "dati nalaz"
+        }
+      },
+      {
+        "t": "auffällig",
+        "translations": {
+          "en": "conspicuous, abnormal",
+          "tr": "dikkat çekici, anormal",
+          "bs": "upadljiv|sumnjiv"
+        }
+      },
+      {
+        "t": "verdächtig",
+        "translations": {
+          "en": "suspicious",
+          "tr": "şüpheli",
+          "bs": "sumnjiv"
+        }
+      },
+      {
+        "t": "klar umrissen",
+        "translations": {
+          "en": "clearly defined",
+          "tr": "net tanımlı",
+          "bs": "jasno određen"
+        }
+      },
+      {
+        "t": "womöglich",
+        "translations": {
+          "en": "possibly",
+          "tr": "muhtemelen",
+          "bs": "možda|eventualno"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": "Was ist die Hauptaussage?",
+        "options": [
+          "KI kann Ärzte in der Radiologie unterstützen, die Verantwortung bleibt aber beim Menschen.",
+          "KI ersetzt bald alle Radiologen.",
+          "KI ist in der Medizin verboten."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "Warum vergleicht Dr. Weiß die KI mit einer Zweitmeinung?",
+        "options": [
+          "Sie prüft die Bilder zusätzlich und wird nie müde.",
+          "Sie entscheidet allein über die Diagnose.",
+          "Sie kostet nichts."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": "Welche Grenze der Technik nennt der Text?",
+        "options": [
+          "Ein System ist nur so gut wie seine Trainingsdaten.",
+          "KI kann keine Bilder lesen.",
+          "KI arbeitet nur nachts."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "Die Klinik am Stadtpark ist eine reale Klinik.",
+        "options": [
+          "richtig",
+          "falsch"
+        ],
+        "correct": 1
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "„Studien deuten darauf hin, dass …“ bedeutet:",
+        "options": [
+          "Studien geben Hinweise darauf, dass …",
+          "Studien beweisen sicher, dass …",
+          "Studien widerlegen, dass …"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Summarize the advantages and limits of AI in radiology mentioned in the text (50–70 words).",
+        "tr": "Metinde geçen radyolojide yapay zekânın avantajlarını ve sınırlarını özetleyin (50–70 sözcük).",
+        "bs": "Sažmite prednosti i ograničenja UI u radiologiji navedene u tekstu (50–70 riječi)."
+      },
+      "minWords": 50,
+      "maxWords": 70,
+      "rubric": [
+        "task",
+        "coherence",
+        "grammar"
+      ],
+      "modelAnswer": "Laut Text unterstützt KI Radiologen, indem sie auffällige Stellen auf Bildern markiert und dringende Fälle vorsortiert. Sie wird nicht müde und kann helfen, dass weniger übersehen wird. Allerdings hängt ihre Qualität von den Trainingsdaten ab, und ihre Entscheidungen sind oft schwer nachvollziehbar. Deshalb bleibt die Verantwortung für die Diagnose beim Arzt."
+    }
+  ]
+}

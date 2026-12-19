@@ -1,0 +1,149 @@
+{
+  "id": "bs-g-conjunctions-jer-ali",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "conjunctions",
+  "title": {
+    "en": "Because, but, and, so: jer, ali, a, pa",
+    "de": "Weil, aber, und, also: jer, ali, a, pa",
+    "tr": "Çünkü, ama, ise, bu yüzden: jer, ali, a, pa"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Conjunctions join clauses. **The word order does not change after them** – unlike German *weil* or *dass*.\n\n| conjunction | meaning | example |\n|---|---|---|\n| **i** | and (adds) | Čitam i pišem. |\n| **a** | and / whereas (contrasts two things) | Ja pijem čaj, a on kahvu. |\n| **ali** | but (unexpected) | Umoran sam, ali idem. |\n| **nego** | but rather (after a negation) | Nije Turčin, nego Bosanac. |\n| **jer / zato što** | because | Ne idem jer sam bolestan. |\n| **zato** | that’s why | Bolestan sam, zato ne idem. |\n| **pa** | so, and then | Bio sam umoran, pa sam legao. |\n| **iako** | although | Iako je kasno, radim. |\n\n**jer** cannot start a sentence in neutral style; use **zato što** or **pošto** instead: *Zato što pada kiša, ostajemo kod kuće.*\n\nAnswer to *Zašto?* → *Zato što …* (or colloquially *Jer …*).",
+    "de": "Konjunktionen verbinden Sätze. **Die Wortstellung ändert sich danach nicht** – anders als bei „weil“ oder „dass“.\n\n| Konjunktion | Bedeutung | Beispiel |\n|---|---|---|\n| **i** | und | Čitam i pišem. |\n| **a** | und / während (Gegenüberstellung) | Ja pijem čaj, a on kahvu. |\n| **ali** | aber | Umoran sam, ali idem. |\n| **nego** | sondern | Nije Turčin, nego Bosanac. |\n| **jer / zato što** | weil, denn | Ne idem jer sam bolestan. |\n| **zato** | deshalb | Bolestan sam, zato ne idem. |\n| **pa** | also, und dann | Bio sam umoran, pa sam legao. |\n| **iako** | obwohl | Iako je kasno, radim. |\n\nAm Satzanfang lieber **zato što** statt *jer*.",
+    "tr": "Bağlaçlar cümleleri birleştirir. Türkçede *-dığı için* gibi fiil değişir; **Boşnakçada sözcük sırası değişmez**.\n\n| bağlaç | anlam | örnek |\n|---|---|---|\n| **i** | ve | Čitam i pišem. |\n| **a** | ise, oysa (karşılaştırma) | Ja pijem čaj, a on kahvu. |\n| **ali** | ama | Umoran sam, ali idem. |\n| **nego** | -değil, … (bilakis) | Nije Turčin, nego Bosanac. |\n| **jer / zato što** | çünkü | Ne idem jer sam bolestan. |\n| **zato** | bu yüzden | Bolestan sam, zato ne idem. |\n| **pa** | o yüzden, sonra | Bio sam umoran, pa sam legao. |\n| **iako** | -e rağmen | Iako je kasno, radim. |\n\nCümle başında *jer* yerine **zato što** kullanın."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "a vs. i",
+        "de": "a oder i",
+        "tr": "a mı i mi"
+      },
+      "body": {
+        "en": "i adds, a contrasts two subjects or facts.",
+        "de": "i fügt hinzu, a stellt gegenüber.",
+        "tr": "i ekler, a karşılaştırır."
+      },
+      "examples": [
+        {
+          "t": "Emir je inženjer, a Amra je medicinska sestra.",
+          "translations": {
+            "en": "Emir is an engineer and Amra is a nurse.",
+            "de": "Emir ist Ingenieur, Amra dagegen Krankenschwester.",
+            "tr": "Emir mühendis, Amra ise hemşire."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "ali vs. nego",
+        "de": "ali oder nego",
+        "tr": "ali mi nego mu"
+      },
+      "body": {
+        "en": "nego follows a negation: not X but Y.",
+        "de": "nego nach Verneinung: nicht X, sondern Y.",
+        "tr": "nego olumsuzdan sonra gelir: X değil, Y."
+      },
+      "examples": [
+        {
+          "t": "Ne idem autobusom, nego pješke.",
+          "translations": {
+            "en": "I’m not going by bus but on foot.",
+            "de": "Ich fahre nicht mit dem Bus, sondern gehe zu Fuß.",
+            "tr": "Otobüsle değil, yürüyerek gidiyorum."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ne dolazim jer posla imam.",
+      "right": "Ne dolazim jer imam posla.",
+      "explanation": {
+        "en": "No verb-final order after jer.",
+        "de": "Kein Verb am Ende nach jer.",
+        "tr": "jer’den sonra fiil sona gitmez."
+      }
+    },
+    {
+      "wrong": "Nije skupo, ali jeftino.",
+      "right": "Nije skupo, nego jeftino.",
+      "explanation": {
+        "en": "After a negation use nego.",
+        "de": "Nach Verneinung nego.",
+        "tr": "Olumsuzdan sonra nego."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ne pijem kahvu, ___ čaj.",
+      "translation": {
+        "en": "I don’t drink coffee but tea.",
+        "de": "Ich trinke keinen Kaffee, sondern Tee.",
+        "tr": "Kahve değil, çay içerim."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "nego"
+          ],
+          "options": [
+            "nego",
+            "ali",
+            "jer"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ostajem kod kuće ___ pada kiša.",
+      "translation": {
+        "en": "I’m staying at home because it’s raining.",
+        "de": "Ich bleibe zu Hause, weil es regnet.",
+        "tr": "Yağmur yağdığı için evde kalıyorum."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "jer",
+            "zato što"
+          ],
+          "options": [
+            "jer",
+            "a",
+            "nego"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Ja sam iz Berlina, a Mehmet je iz Istanbula.",
+        "Ja sam iz Berlina, nego Mehmet je iz Istanbula.",
+        "Ja sam iz Berlina, jer Mehmet je iz Istanbula."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-connectors",
+    "bs-g-negation"
+  ]
+}

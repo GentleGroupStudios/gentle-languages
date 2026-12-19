@@ -1,0 +1,237 @@
+// B1 c28 Knjige i čitanje – Books and reading
+const { v, n, vb, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF, WHICH, FORM, LISTEN, ck } = require('./x');
+
+module.exports = {
+  1: {
+    i: 'Literary genres and words about books. // Literarische Gattungen und Wörter rund ums Buch. // Edebî türler ve kitaplarla ilgili kelimeler.',
+    r: 'pisac lik radnja naslov citalac',
+    v: [
+      n('roman', 'm', 'romani', 'novel // der Roman // roman'),
+      n('pripovijetka', 'f', 'pripovijetke', 'short story // die Erzählung|Kurzgeschichte // öykü|hikâye', { n: 'Gen. pl. pripovijedaka. // Gen. Pl. pripovijedaka. // Çoğul -in hâli: pripovijedaka.' }),
+      n('zbirka', 'f', 'zbirke', 'collection (of poems, stories) // die Sammlung // derleme|seçki'),
+      n('pjesnik', 'm', 'pjesnici', 'poet // der Dichter // şair', { n: 'f. pjesnikinja // weibl. pjesnikinja // kadın: pjesnikinja' }),
+      n('književnost', 'f', null, 'literature // die Literatur // edebiyat'),
+      n('poglavlje', 'n', 'poglavlja', 'chapter // das Kapitel // bölüm'),
+      n('odlomak', 'm', 'odlomci', 'excerpt|paragraph // der Auszug|Absatz // pasaj|paragraf'),
+      n('izdavač', 'm', 'izdavači', 'publisher // der Verlag|Herausgeber // yayınevi|yayıncı'),
+      n('žanr', 'm', 'žanrovi', 'genre // das Genre|die Gattung // tür'),
+      n('poezija', 'f', null, 'poetry // die Poesie|Lyrik // şiir (sanatı)'),
+    ],
+    s: [
+      s('Njegov prvi roman ima dvadeset kratkih poglavlja.', 'His first novel has twenty short chapters. // Sein erster Roman hat zwanzig kurze Kapitel. // İlk romanı yirmi kısa bölümden oluşuyor.', 'poglavlja'),
+      s('Ova zbirka pripovijedaka dobila je nagradu izdavača.', 'This short-story collection received the publisher’s award. // Diese Erzählsammlung erhielt den Verlagspreis. // Bu öykü derlemesi yayınevinin ödülünü aldı.', 'zbirka pripovijedaka'),
+      s('Koji žanr najviše voliš – poeziju ili kriminalističke romane?', 'Which genre do you like best – poetry or crime novels? // Welches Genre magst du am liebsten – Lyrik oder Krimis? // En çok hangi türü seversin – şiir mi, polisiye roman mı?', 'žanr'),
+      s('Pročitajte ovaj odlomak naglas.', 'Read this excerpt aloud. // Lesen Sie diesen Auszug laut vor. // Bu pasajı sesli okuyun.', 'odlomak'),
+    ],
+    xa: 'o0 t1 d2',
+    x: [
+      M('word_matching', [['roman', 'novel // Roman // roman'], ['pripovijetka', 'short story // Erzählung // öykü'], ['poglavlje', 'chapter // Kapitel // bölüm'], ['izdavač', 'publisher // Verlag // yayınevi']]),
+      K('word_categorization', [['texts // Texte // metinler', ['roman', 'pripovijetka', 'pjesma']], ['parts of a book // Teile eines Buches // kitabın bölümleri', ['poglavlje', 'odlomak', 'naslov']], ['people // Personen // kişiler', ['pisac', 'pjesnik', 'izdavač']]]),
+      C('vocabulary_in_context', 'Mak Dizdar je bio ___ – pisao je pjesme. // … // …', ['pjesnik', 'izdavač', 'odlomak'], 0),
+    ],
+  },
+  2: {
+    i: 'Dialogue: in a bookshop. // Dialog: in einer Buchhandlung. // Diyalog: kitapçıda.',
+    r: 'preporuciti-b1 napet',
+    v: [
+      n('knjižara', 'f', 'knjižare', 'bookshop // die Buchhandlung // kitapçı'),
+      n('prevod', 'm', 'prevodi', 'translation // die Übersetzung // çeviri', { n: 'Also: prijevod (Croatian). // Auch: prijevod. // Ayrıca: prijevod.' }),
+      v('progutati knjigu', 'phrase', 'to devour a book // ein Buch verschlingen // kitabı bir solukta okumak'),
+      n('korice', 'f', null, 'cover (of a book) // der Einband // kapak', { n: 'Plural only. // Nur Plural. // Yalnız çoğul.' }),
+    ],
+    d: dl('A recommendation // Eine Empfehlung // Bir öneri', 'Tom is in a bookshop in Sarajevo. He wants a book in Bosnian that isn’t too difficult (fictional). // Tom ist in einer Buchhandlung in Sarajevo. Er sucht ein nicht zu schweres Buch auf Bosnisch (fiktiv). // Tom Saraybosna’da bir kitapçıda. Boşnakça, çok zor olmayan bir kitap arıyor (kurgusal).', [
+      ['Prodavačica', 'Dobar dan, mogu li Vam pomoći?', 'Hello, can I help you? // Guten Tag, kann ich Ihnen helfen? // İyi günler, yardımcı olabilir miyim?'],
+      ['Tom', 'Da, molim Vas. Učim bosanski i tražim prvi pravi roman koji bih mogao pročitati u originalu. Nešto ne preteško.', 'Yes, please. I’m learning Bosnian and I’m looking for my first real novel that I could read in the original. Something not too hard. // Ja, bitte. Ich lerne Bosnisch und suche meinen ersten richtigen Roman, den ich im Original lesen könnte. Nichts zu Schweres. // Evet, lütfen. Boşnakça öğreniyorum ve orijinalinden okuyabileceğim ilk gerçek romanı arıyorum. Çok zor olmayan bir şey.'],
+      ['Prodavačica', 'Hm. Klasici su često teški zbog starijeg jezika. Šta inače volite čitati?', 'Hmm. The classics are often hard because of the older language. What do you usually like to read? // Hm. Klassiker sind wegen der älteren Sprache oft schwer. Was lesen Sie sonst gern? // Hmm. Klasikler eski dil yüzünden genellikle zordur. Genelde ne okumayı seversiniz?'],
+      ['Tom', 'Kriminalističke romane, i knjige o historiji.', 'Crime novels, and books about history. // Krimis und Bücher über Geschichte. // Polisiye romanlar ve tarih kitapları.'],
+      ['Prodavačica', 'Onda bih Vam preporučila ovu zbirku pripovijedaka jednog mladog domaćeg autora. Priče su kratke, napete i dešavaju se u Sarajevu. Mnogi je progutaju za dva dana.', 'Then I would recommend this collection of short stories by a young local author. The stories are short, gripping and take place in Sarajevo. Many people devour it in two days. // Dann würde ich Ihnen diese Erzählsammlung eines jungen einheimischen Autors empfehlen. Die Geschichten sind kurz, spannend und spielen in Sarajevo. Viele verschlingen sie in zwei Tagen. // O zaman size genç bir yerli yazarın bu öykü derlemesini öneririm. Öyküler kısa, sürükleyici ve Saraybosna’da geçiyor. Birçok kişi iki günde bitiriyor.'],
+      ['Tom', 'Zvuči dobro. A imate li i „Na Drini ćupriju“? Čuo sam da je obavezna.', 'Sounds good. And do you also have “The Bridge on the Drina”? I heard it’s a must. // Klingt gut. Und haben Sie auch „Die Brücke über die Drina“? Ich habe gehört, das ist ein Muss. // Kulağa hoş geliyor. “Drina Köprüsü” de var mı? Mutlaka okunması gerektiğini duydum.'],
+      ['Prodavačica', 'Naravno. Ali savjetujem Vam da je prvo pročitate u prevodu na engleski, pa onda u originalu. Tako ćete lakše pratiti radnju.', 'Of course. But I advise you to read it first in English translation and then in the original. That way you’ll follow the plot more easily. // Natürlich. Aber ich rate Ihnen, es zuerst in der englischen Übersetzung zu lesen und dann im Original. So können Sie der Handlung leichter folgen. // Tabii. Ama önce İngilizce çevirisini, sonra orijinalini okumanızı tavsiye ederim. Böylece olay örgüsünü daha kolay takip edersiniz.'],
+      ['Tom', 'Odlična ideja. Uzet ću obje. Je li ovo izdanje s tvrdim koricama?', 'Great idea. I’ll take both. Is this a hardcover edition? // Tolle Idee. Ich nehme beide. Ist das eine gebundene Ausgabe? // Harika fikir. İkisini de alacağım. Bu ciltli baskı mı?'],
+      ['Prodavačica', 'Jeste. Ako Vam treba jeftinije, imamo i džepno izdanje.', 'Yes. If you need something cheaper, we also have a paperback edition. // Ja. Wenn Sie es günstiger brauchen, haben wir auch eine Taschenbuchausgabe. // Evet. Daha ucuzunu isterseniz cep boyu baskısı da var.'],
+    ]),
+    s: [
+      s('Šta biste mi preporučili za početak?', 'What would you recommend to me to start with? // Was würden Sie mir für den Anfang empfehlen? // Başlangıç için bana ne önerirsiniz?', 'preporučili'),
+    ],
+    xa: 'r0',
+    x: [
+      C('dialogue_comprehension', 'What does Tom want? // Was möchte Tom? // Tom ne istiyor?', ['a novel in Bosnian that isn’t too difficult // einen nicht zu schweren Roman auf Bosnisch // çok zor olmayan Boşnakça bir roman', 'a dictionary // ein Wörterbuch // bir sözlük', 'a book in English only // nur ein englisches Buch // sadece İngilizce bir kitap'], 0),
+      C('dialogue_comprehension', 'Why are classics difficult, according to the seller? // Warum sind Klassiker laut der Verkäuferin schwer? // Satıcıya göre klasikler neden zor?', ['because of the older language // wegen der älteren Sprache // eski dil yüzünden', 'because they are long // weil sie lang sind // uzun oldukları için', 'because they are expensive // weil sie teuer sind // pahalı oldukları için'], 0),
+      C('dialogue_comprehension', 'What advice does she give about “Na Drini ćuprija”? // Welchen Rat gibt sie zu „Na Drini ćuprija“? // “Na Drini ćuprija” için ne tavsiye ediyor?', ['first read it in translation, then in the original // erst in Übersetzung, dann im Original // önce çeviride, sonra orijinalinde okumak', 'don’t read it // es nicht lesen // okumamak', 'listen to the audiobook // das Hörbuch hören // sesli kitabı dinlemek'], 0),
+      C('appropriate_response', 'The seller asks: “Šta inače volite čitati?” Good answer: // Gute Antwort: // İyi cevap:', ['Najviše volim historijske romane.', 'Volim knjižaru.', 'Čitam se dobro.'], 0),
+    ],
+  },
+  3: {
+    i: 'Read a simplified retelling: the legend of the bridge on the Drina. // Lies eine vereinfachte Nacherzählung: die Legende der Brücke über die Drina. // Basitleştirilmiş bir anlatım okuyun: Drina Köprüsü efsanesi.',
+    r: 'cuprija vezir legenda graditelj blizanci prema-legendi',
+    v: [
+      n('splav', 'm', 'splavovi', 'raft // das Floß // sal'),
+      n('skela', 'f', 'skele', 'ferry (river) // die Fähre // nehir salı|feribot'),
+      vb('zidati', 'zidam,zidaju,zidao', 'to build (with stone or brick) // mauern|bauen // (taşla) inşa etmek|örmek'),
+      n('vila', 'f', 'vile', 'fairy (in folklore) // die Fee (Volksglaube) // peri'),
+      n('stub', 'm', 'stubovi', 'pillar // der Pfeiler // ayak|sütun'),
+    ],
+    rd: rd('The bridge and the boy (retold) // Die Brücke und der Junge (nacherzählt) // Köprü ve çocuk (yeniden anlatım)', 'story',
+      'Ovo je kratko i pojednostavljeno prepričavanje nekoliko legendi s kojima počinje roman „Na Drini ćuprija“ Ive Andrića. Nije Andrićev tekst – to su naše riječi.\n\nDavno, u šesnaestom vijeku, kod Višegrada na Drini nije bilo mosta. Ljudi su rijeku prelazili skelom, a skela je bila spora i opasna.\n\nJednog dana kroz to mjesto prođe kolona dječaka iz okolnih sela. Vojnici ih odvedoše daleko, u Carigrad, da tamo postanu vojnici i službenici sultana. Među njima je bio i jedan dječak koji nikad ne zaboravi tu obalu i bol koju je tada osjetio. Kasnije postade moćni vezir – Mehmed-paša Sokolović. Kad je ostario, sjeti se Drine i naredi da se na tom mjestu sagradi kameni most.\n\nPrema legendi, gradnja nije išla lako. Što bi radnici danju sagradili, to bi noću neko srušio. Ljudi su govorili da to radi vila koja ne dâ da se rijeka „veže“ mostom. Legenda kaže da je graditelj morao pronaći dvoje male djece, blizance Stoju i Ostoju, i uzidati ih u most – a da su otvori u stubovima ostavljeni da bi majka mogla dojiti djecu. Narod je vjerovao da i danas iz zidova teče mlijeko.\n\nMost ipak bi završen. Bio je dug, bijel i lijep, i stoljećima je spajao dvije obale – i ljude koji su živjeli na njima.',
+      'This is a short, simplified retelling of some legends with which Ivo Andrić’s novel “The Bridge on the Drina” begins. It is not Andrić’s text – these are our own words.\n\nLong ago, in the sixteenth century, there was no bridge on the Drina near Višegrad. People crossed the river by ferry, and the ferry was slow and dangerous.\n\nOne day a column of boys from the surrounding villages passed through the place. Soldiers took them far away, to Constantinople, to become soldiers and servants of the sultan there. Among them was a boy who never forgot that riverbank and the pain he felt then. Later he became a powerful vizier – Mehmed Pasha Sokolović. When he grew old, he remembered the Drina and ordered a stone bridge to be built at that spot.\n\nAccording to legend, the building did not go easily. Whatever the workers built by day, someone tore down at night. People said it was a fairy who would not let the river be “tied” by a bridge. The legend says that the builder had to find two small children, the twins Stoja and Ostoja, and wall them into the bridge – and that openings were left in the pillars so that their mother could nurse the children. People believed that milk still flows from the walls today.\n\nNevertheless, the bridge was finished. It was long, white and beautiful, and for centuries it connected the two banks – and the people who lived on them. // Dies ist eine kurze, vereinfachte Nacherzählung einiger Legenden, mit denen Ivo Andrićs Roman „Die Brücke über die Drina“ beginnt. Es ist nicht Andrićs Text – es sind unsere eigenen Worte.\n\nVor langer Zeit, im 16. Jahrhundert, gab es bei Višegrad keine Brücke über die Drina. Die Menschen setzten mit einer Fähre über, und die Fähre war langsam und gefährlich.\n\nEines Tages zog eine Kolonne von Jungen aus den umliegenden Dörfern durch den Ort. Soldaten brachten sie weit weg, nach Konstantinopel, damit sie dort Soldaten und Diener des Sultans würden. Unter ihnen war ein Junge, der dieses Ufer und den Schmerz, den er damals fühlte, nie vergaß. Später wurde er ein mächtiger Wesir – Mehmed-Pascha Sokolović. Als er alt wurde, erinnerte er sich an die Drina und befahl, an dieser Stelle eine Steinbrücke zu bauen.\n\nDer Legende nach ging der Bau nicht leicht voran. Was die Arbeiter tagsüber bauten, riss nachts jemand ein. Die Leute sagten, es sei eine Fee, die nicht zulassen wollte, dass der Fluss durch eine Brücke „gebunden“ werde. Die Legende erzählt, dass der Baumeister zwei kleine Kinder finden musste, die Zwillinge Stoja und Ostoja, und sie in die Brücke einmauern – und dass in den Pfeilern Öffnungen gelassen wurden, damit die Mutter die Kinder stillen konnte. Das Volk glaubte, dass bis heute Milch aus den Mauern fließt.\n\nDie Brücke wurde dennoch fertig. Sie war lang, weiß und schön und verband jahrhundertelang die beiden Ufer – und die Menschen, die an ihnen lebten. // Bu, Ivo Andrić’in “Drina Köprüsü” romanının başındaki bazı efsanelerin kısa ve basitleştirilmiş bir yeniden anlatımıdır. Andrić’in metni değildir – bunlar bizim sözlerimizdir.\n\nÇok eskiden, on altıncı yüzyılda, Višegrad yakınlarında Drina üzerinde köprü yoktu. İnsanlar nehri salla geçerdi; sal yavaş ve tehlikeliydi.\n\nBir gün oradan çevre köylerden toplanmış çocuklardan oluşan bir kafile geçti. Askerler onları uzaklara, İstanbul’a götürdü; orada padişahın askerleri ve hizmetkârları olsunlar diye. Aralarında o kıyıyı ve o zaman hissettiği acıyı hiç unutmayan bir çocuk vardı. Sonra güçlü bir vezir oldu – Sokollu Mehmed Paşa. Yaşlanınca Drina’yı hatırladı ve o yere taş bir köprü yapılmasını emretti.\n\nEfsaneye göre inşaat kolay gitmedi. İşçilerin gündüz yaptığını gece biri yıkıyordu. İnsanlar bunu nehrin bir köprüyle “bağlanmasına” izin vermeyen bir perinin yaptığını söylüyordu. Efsaneye göre usta, iki küçük çocuğu, ikizler Stoja ile Ostoja’yı bulup köprüye örmek zorunda kaldı – ve annenin çocukları emzirebilmesi için ayaklarda delikler bırakıldı. Halk, bugün bile duvarlardan süt aktığına inanırdı.\n\nKöprü yine de bitirildi. Uzun, beyaz ve güzeldi; yüzyıllar boyunca iki kıyıyı – ve o kıyılarda yaşayan insanları – birbirine bağladı.',
+      [
+        q('main_idea', 'What is the text? // Was ist der Text? // Metin nedir?', ['a simplified retelling of legends from the beginning of Andrić’s novel // eine vereinfachte Nacherzählung von Legenden vom Anfang des Romans // romanın başındaki efsanelerin basitleştirilmiş yeniden anlatımı', 'an original chapter by Andrić // ein Originalkapitel von Andrić // Andrić’in orijinal bir bölümü', 'a news report // eine Nachricht // bir haber'], 0),
+        q('specific_information', 'Who ordered the bridge to be built? // Wer befahl den Bau der Brücke? // Köprünün yapılmasını kim emretti?', ['the vizier Mehmed-paša Sokolović // der Wesir Mehmed-Pascha Sokolović // vezir Sokollu Mehmed Paşa', 'the sultan’s soldiers // die Soldaten des Sultans // padişahın askerleri', 'a fairy // eine Fee // bir peri'], 0),
+        q('mc_comprehension', 'Why did the vizier want a bridge there? // Warum wollte der Wesir dort eine Brücke? // Vezir neden orada bir köprü istedi?', ['He remembered the place and his pain as a boy. // Er erinnerte sich an den Ort und seinen Schmerz als Junge. // Çocukken o yeri ve hissettiği acıyı hatırladı.', 'He wanted to tax travellers. // Er wollte Reisende besteuern. // Yolculardan vergi almak istedi.', 'The sultan asked him to. // Der Sultan bat ihn darum. // Padişah istedi.'], 0),
+        q('true_false', 'According to legend, work destroyed at night was blamed on a fairy. // Der Legende nach wurde eine Fee für die nächtliche Zerstörung verantwortlich gemacht. // Efsaneye göre gece yıkılan işten bir peri sorumlu tutuldu.', TF, 0),
+        q('contextual_vocabulary', 'The aorist “postade” corresponds to … // Der Aorist „postade“ entspricht … // “postade” aoristi … karşılık gelir', ['je postao (he became) // je postao (er wurde) // je postao (oldu)', 'postaje (he becomes) // postaje (er wird) // postaje (oluyor)', 'će postati (he will become) // će postati (er wird werden) // će postati (olacak)'], 0),
+      ],
+      [['kolona', 'column (of people) // die Kolonne // kafile'], ['Carigrad', 'Constantinople (old name for Istanbul) // Konstantinopel // İstanbul’un eski adı'], ['uzidati', 'to wall in // einmauern // duvara örmek'], ['stub', 'pillar // der Pfeiler // ayak|sütun'], ['dojiti', 'to breastfeed|to nurse // stillen // emzirmek']]),
+    x: [
+      M('word_matching', [['prođe', 'je prošla'], ['odvedoše', 'su odveli'], ['postade', 'je postao'], ['naredi', 'je naredio']], { i: 'Match the aorist with the perfect. // Ordne Aorist und Perfekt zu. // Aoristi perfekatla eşleştirin.' }),
+      O('sentence_ordering', 'Put the story in order. // Bring die Geschichte in die richtige Reihenfolge. // Hikâyeyi sıraya koyun.', 'Dječaka odvedoše u Carigrad. || Postade moćni vezir. || Sjeti se Drine i naredi gradnju mosta. || Što bi radnici danju sagradili, noću bi se srušilo. || Most ipak bi završen.'),
+    ],
+  },
+  4: {
+    i: 'Grammar: recognising the aorist in texts. // Grammatik: den Aorist in Texten erkennen. // Dilbilgisi: metinlerde aoristi tanımak.',
+    r: 'rece-aorist odoh',
+    v: [
+      v('rekoh ti', 'phrase', 'I told you (so)! (aorist) // hab ich dir doch gesagt! // sana demiştim! (aorist)', { reg: 'colloquial' }),
+      v('bi', 'verb', 'was (aorist of biti, in narration: bi završen) // wurde (Aorist von biti) // oldu (biti’nin aoristi, anlatıda)', { id: 'bi-aorist', n: 'Not to be confused with conditional bi. // Nicht mit Konditional bi verwechseln. // Şart kipi bi ile karıştırmayın.' }),
+    ],
+    s: [
+      s('Reče to i ode bez pozdrava.', 'He said that and left without saying goodbye. // Er sagte das und ging ohne Gruß. // Bunu dedi ve selam vermeden gitti.', 'Reče'),
+      s('Kasno je, odoh ja kući.', 'It’s late, I’m off home. // Es ist spät, ich geh dann nach Hause. // Geç oldu, ben eve kaçtım.', 'odoh'),
+      s('Most bi završen u šesnaestom vijeku.', 'The bridge was completed in the sixteenth century. // Die Brücke wurde im 16. Jahrhundert fertiggestellt. // Köprü on altıncı yüzyılda tamamlandı.', 'bi završen'),
+    ],
+    g: gn('bs-g-aorist-recognition', 'You don’t need to produce the aorist at B1, but you must recognise it in literature, folk songs, history texts and some set phrases. Endings: 1sg -h (rekoh, dođoh), 2/3sg – (reče, dođe, ode), 1pl -smo (rekosmo), 2pl -ste (rekoste), 3pl -še / -še (rekoše, dođoše, odvedoše). Translate it as a simple past (he said, they came). Watch out: bi završen (aorist of biti = was finished) ≠ bi završio (conditional). Set phrases: Odoh! (I’m off), Rekoh ti! (I told you!), Šta reče? (What did you say?). // Auf B1 muss man den Aorist nur erkennen: Endungen 1Sg -h, 2/3Sg –, 1Pl -smo, 2Pl -ste, 3Pl -še. Als Präteritum übersetzen. Achtung: bi završen (Aorist von biti) ≠ bi završio (Konditional). Wendungen: Odoh!, Rekoh ti!, Šta reče? // B1’de aoristi yalnızca tanımak yeterli: 1. tekil -h, 2/3. tekil –, 1. çoğul -smo, 2. çoğul -ste, 3. çoğul -še. Di’li geçmişle çevrilir. Dikkat: bi završen (biti’nin aoristi) ≠ bi završio (şart). Kalıplar: Odoh!, Rekoh ti!, Šta reče?',
+      [['Rekoh ti da će padati kiša!', 'I told you it would rain! // Ich hab dir doch gesagt, dass es regnen wird! // Sana yağmur yağacak demiştim!'], ['Dođoše gosti, sjedoše i počeše pričati.', 'The guests came, sat down and began to talk. // Die Gäste kamen, setzten sich und begannen zu erzählen. // Misafirler geldi, oturdu ve sohbete başladı.']]),
+    xa: 'o0 t1',
+    x: [
+      I('sentence_transformation', 'Rewrite in the perfect: “Dođoše gosti i sjedoše.” → // Ins Perfekt: // Perfekata çevirin:', 'Došli su gosti i sjeli su.|Gosti su došli i sjeli.|Došli su gosti i sjeli.|Gosti su došli i sjeli su.'),
+      C('correct_sentence_selection', 'Which sentence contains an aorist? // Welcher Satz enthält einen Aorist? // Hangi cümlede aorist var?', ['Reče mi da dolazi sutra.', 'Rekao mi je da dolazi sutra.', 'Reći ću mu sutra.'], 0),
+      M('word_matching', [['rekoh', 'I said // ich sagte // dedim'], ['rekoše', 'they said // sie sagten // dediler'], ['rekosmo', 'we said // wir sagten // dedik'], ['reče', 'he/she said // er/sie sagte // dedi']]),
+      C('tense_selection', '“Most bi završen.” – Here bi is … // Hier ist bi … // Burada bi …', ['an aorist of biti (was) // Aorist von biti (wurde) // biti’nin aoristi (oldu)', 'a conditional (would) // Konditional (würde) // şart kipi (-ardı)', 'a mistake // ein Fehler // bir hata'], 0),
+      C('appropriate_response', 'Your friend says “E, odoh ja!” at the door. What does it mean? // Was bedeutet das? // Ne demek?', ['He’s leaving now. // Er geht jetzt. // Şimdi gidiyor.', 'He just arrived. // Er ist gerade gekommen. // Az önce geldi.', 'He will come tomorrow. // Er kommt morgen. // Yarın gelecek.'], 0),
+    ],
+  },
+  5: {
+    i: 'Listen: an interview with a young writer (fictional). // Hör zu: ein Interview mit einer jungen Autorin (fiktiv). // Dinleyin: genç bir yazarla röportaj (kurgusal).',
+    r: 'intervju objaviti',
+    v: [
+      n('inspiracija', 'f', null, 'inspiration // die Inspiration // ilham', { n: 'Also: nadahnuće. // Auch: nadahnuće. // Ayrıca: nadahnuće.' }),
+      n('čitateljka', 'f', 'čitateljke', 'reader (female) // die Leserin // kadın okur'),
+      v('na prvi pogled', 'phrase', 'at first sight // auf den ersten Blick // ilk bakışta'),
+      vb('prevesti', 'prevedem,prevedu,preveo', 'to translate // übersetzen // çevirmek', { id: 'prevesti-b1' }),
+    ],
+    s: [
+      s('Inspiraciju nalazim u svakodnevnim razgovorima.', 'I find inspiration in everyday conversations. // Inspiration finde ich in Alltagsgesprächen. // İlhamı günlük konuşmalarda buluyorum.', 'Inspiraciju'),
+    ],
+    xa: 'd0',
+    x: [
+      C('extended_listening', 'Where does the writer find inspiration? // Wo findet die Autorin Inspiration? // Yazar ilhamı nerede buluyor?', ['in conversations she hears on the tram and in cafés // in Gesprächen in der Straßenbahn und in Cafés // tramvayda ve kafelerde duyduğu konuşmalarda', 'in old books only // nur in alten Büchern // sadece eski kitaplarda', 'in films // in Filmen // filmlerde'], 0, { i: LISTEN, a: '– Vaša prva zbirka pripovijedaka objavljena je prošle godine i već je prevedena na njemački. Kako se osjećate? – Iskreno, još ne mogu vjerovati. Pisala sam pet godina, uglavnom noću, poslije posla. – Odakle dolazi inspiracija? – Iz razgovora. Volim slušati ljude u tramvaju, na pijaci, u kafiću. Rekavši nešto sasvim obično, ljudi često kažu mnogo više nego što misle. – Ko su Vaši uzori? – Kao dijete sam čitala Andrića i Selimovića, ali najviše su me formirale bake koje su pričale priče. – Šta biste poručili mladim čitateljkama i čitaocima? – Čitajte sve, i ono što vam na prvi pogled nije zanimljivo. (spisateljica i knjiga su izmišljeni)' }),
+      C('listen_select', 'When did she write? // Wann hat sie geschrieben? // Ne zaman yazdı?', ['mostly at night, after work // meist nachts, nach der Arbeit // çoğunlukla geceleri, işten sonra', 'in the mornings // morgens // sabahları', 'only on holidays // nur im Urlaub // sadece tatilde'], 0, { i: LISTEN, a: 'Pisala sam pet godina, uglavnom noću, poslije posla.' }),
+      C('listen_select', 'Who influenced her most? // Wer hat sie am meisten geprägt? // Onu en çok kim etkiledi?', ['grandmothers who told stories // Großmütter, die Geschichten erzählten // hikâye anlatan büyükanneler', 'her teachers // ihre Lehrer // öğretmenleri', 'foreign writers // ausländische Autoren // yabancı yazarlar'], 0, { i: LISTEN, a: 'Kao dijete sam čitala Andrića i Selimovića, ali najviše su me formirale bake koje su pričale priče.' }),
+      Z('listen_complete', 'Čitajte sve, i ono što vam na prvi ___ nije ___.', ['pogled', 'zanimljivo'], 'Read everything, even what doesn’t seem interesting at first sight. // Lest alles, auch das, was auf den ersten Blick nicht interessant ist. // Her şeyi okuyun, ilk bakışta ilginç gelmeyeni de.', { i: LISTEN, a: 'Čitajte sve, i ono što vam na prvi pogled nije zanimljivo.' }),
+    ],
+  },
+  6: {
+    i: 'Grammar: the past verbal adverb – rekavši, pročitavši. // Grammatik: das Adverbialpartizip der Vergangenheit – rekavši, pročitavši. // Dilbilgisi: geçmiş zarf-fiil – rekavši, pročitavši.',
+    v: [
+      v('rekavši', 'verb', 'having said // nachdem er/sie gesagt hatte // dedikten sonra', { n: 'From reći (rekao). // Von reći. // reći fiilinden.' }),
+      v('pročitavši', 'verb', 'having read // nachdem er/sie gelesen hatte // okuduktan sonra'),
+      v('zatvorivši', 'verb', 'having closed // nachdem er/sie geschlossen hatte // kapattıktan sonra'),
+    ],
+    s: [
+      s('Pročitavši posljednju stranicu, zatvorila je knjigu i zaplakala.', 'Having read the last page, she closed the book and cried. // Nachdem sie die letzte Seite gelesen hatte, schloss sie das Buch und weinte. // Son sayfayı okuduktan sonra kitabı kapattı ve ağladı.', 'Pročitavši'),
+      s('Rekavši to, izašao je iz sobe.', 'Having said that, he left the room. // Nachdem er das gesagt hatte, verließ er das Zimmer. // Bunu söyledikten sonra odadan çıktı.', 'Rekavši'),
+      s('Zatvorivši prozor, sjela je da čita.', 'Having closed the window, she sat down to read. // Nachdem sie das Fenster geschlossen hatte, setzte sie sich zum Lesen. // Pencereyi kapattıktan sonra okumak için oturdu.', 'Zatvorivši'),
+    ],
+    g: gn('bs-g-verbal-adverb-past', 'The past verbal adverb (glagolski prilog prošli) = “having done”: a completed action before the main action, same subject. Formed from perfective verbs: l-participle stem + -vši (vowel) / -avši (consonant): pročitao → pročitavši, uradio → uradivši, rekao → rekavši, došao → došavši. It never changes. It belongs to written, literary style; in speech say Kad je pročitala … / Nakon što je pročitala … // Adverbialpartizip der Vergangenheit = „nachdem … hatte“, gleiches Subjekt, von perfektiven Verben: pročitavši, uradivši, rekavši, došavši. Unveränderlich, schriftsprachlich; mündlich: Kad je pročitala … / Nakon što je … // Geçmiş zarf-fiil = “-dıktan sonra”, aynı özne, bitmiş görünüşlü fiillerden: pročitavši, uradivši, rekavši, došavši. Çekilmez; yazı dilidir. Konuşmada: Kad je pročitala … / Nakon što je …',
+      [['Došavši kući, odmah je legao.', 'Having come home, he went straight to bed. // Zu Hause angekommen, legte er sich sofort hin. // Eve gelince hemen yattı.'], ['Završivši knjigu, napisala je recenziju.', 'Having finished the book, she wrote a review. // Nachdem sie das Buch beendet hatte, schrieb sie eine Rezension. // Kitabı bitirdikten sonra bir eleştiri yazdı.']]),
+    xa: 'o0 t2',
+    x: [
+      I('sentence_transformation', 'Rewrite with nakon što: “Pročitavši pismo, nasmijala se.” → // Umformen mit nakon što: // nakon što ile yeniden yazın:', 'Nakon što je pročitala pismo, nasmijala se.|Kad je pročitala pismo, nasmijala se.'),
+      Z('affix_exercise', 'uraditi → uradi___', ['vši :: vši,avši,jući'], 'having done // nachdem … getan hatte // yaptıktan sonra'),
+      Z('affix_exercise', 'reći → rek___', ['avši :: avši,vši,ući'], 'having said // nachdem … gesagt hatte // dedikten sonra'),
+      C('correct_sentence_selection', WHICH, ['Završivši posao, otišao je kući.', 'Završivši posao, autobus je stigao.', 'Završavši posao, otišao je kući.'], 0, { x: 'Same subject in both parts; form: završi-vši. // Gleiches Subjekt; Form: završi-vši. // Aynı özne; biçim: završi-vši.' }),
+      C('scenario_decision', 'You tell a friend over coffee what happened. Which version is more natural? // Du erzählst einem Freund beim Kaffee. Was ist natürlicher? // Kahvede arkadaşınıza anlatıyorsunuz. Hangisi daha doğal?', ['Kad sam pročitao poruku, odmah sam te nazvao.', 'Pročitavši poruku, odmah sam te nazvao.', 'Pročitavši poruku, odmah sam te nazvavši.'], 0, { x: 'The verbal adverb is correct but bookish; in speech a kad-clause is more natural. // Korrekt, aber schriftsprachlich. // Doğru ama yazı diline ait.' }),
+    ],
+  },
+  7: {
+    i: 'Culture: writers from Bosnia and Herzegovina. // Kultur: Schriftsteller aus Bosnien und Herzegowina. // Kültür: Bosna-Hersekli yazarlar.',
+    r: 'stecak tekija',
+    v: [
+      n('književnik', 'm', 'književnici', 'writer|man of letters // der Schriftsteller // edebiyatçı|yazar', { n: 'f. književnica // weibl. književnica // kadın: književnica' }),
+      n('djelo', 'n', 'djela', 'work (of art, literature) // das Werk // eser'),
+      n('derviš', 'm', 'derviši', 'dervish // der Derwisch // derviş'),
+      v('prevođen na', 'phrase', 'translated into // übersetzt in // … diline çevrilmiş'),
+      n('savjest', 'f', null, 'conscience // das Gewissen // vicdan'),
+      n('nadgrobni spomenik', 'm', 'nadgrobni spomenici', 'tombstone // der Grabstein // mezar taşı'),
+    ],
+    rd: rd('Four writers // Vier Schriftsteller // Dört yazar', 'culture',
+      'IVO ANDRIĆ (1892–1975) rođen je u Docu kod Travnika. Najpoznatiji je po romanima „Na Drini ćuprija“, „Travnička hronika“ i „Prokleta avlija“. Za svoje djelo dobio je 1961. godine Nobelovu nagradu za književnost. Njegovi romani prevođeni su na mnogo jezika, a u njima je Bosna mjesto gdje se susreću različiti svjetovi.\n\nMEŠA SELIMOVIĆ (1910–1982) rođen je u Tuzli. Njegov roman „Derviš i smrt“ priča o dervišu Ahmedu Nurudinu, koji se, nakon što mu uhapse brata, mora suočiti s vlašću, strahom i vlastitom savješću. Mnogi ga smatraju jednim od najvažnijih romana napisanih na ovom jeziku.\n\nMAK DIZDAR (1917–1971) rođen je u Stocu. Bio je pjesnik. U zbirci „Kameni spavač“ inspiraciju je našao u stećcima – srednjovjekovnim nadgrobnim spomenicima – i u starim bosanskim natpisima.\n\nALEKSANDAR HEMON rođen je 1964. u Sarajevu. Početkom devedesetih ostao je u Sjedinjenim Američkim Državama, gdje je počeo pisati na engleskom. Njegove knjige govore o izbjeglištvu, sjećanju i životu između dva svijeta.\n\nOvo je samo mali izbor. Bosanskohercegovačka književnost ima mnogo više imena – od usmenih sevdalinki do savremenih pisaca i pjesnikinja.\n\n(Podatke treba provjeriti prije objave.)',
+      'IVO ANDRIĆ (1892–1975) was born in Dolac near Travnik. He is best known for the novels “The Bridge on the Drina”, “Bosnian Chronicle” (Travnička hronika) and “The Damned Yard” (Prokleta avlija). For his work he received the Nobel Prize in Literature in 1961. His novels have been translated into many languages, and in them Bosnia is a place where different worlds meet.\n\nMEŠA SELIMOVIĆ (1910–1982) was born in Tuzla. His novel “Death and the Dervish” tells of the dervish Ahmed Nurudin who, after his brother is arrested, has to face power, fear and his own conscience. Many consider it one of the most important novels written in this language.\n\nMAK DIZDAR (1917–1971) was born in Stolac. He was a poet. In the collection “Stone Sleeper” (Kameni spavač) he found inspiration in stećci – medieval tombstones – and in old Bosnian inscriptions.\n\nALEKSANDAR HEMON was born in 1964 in Sarajevo. At the beginning of the nineties he stayed in the United States, where he started writing in English. His books are about exile, memory and life between two worlds.\n\nThis is only a small selection. The literature of Bosnia and Herzegovina has many more names – from oral sevdalinkas to contemporary writers and poets.\n\n(The facts should be checked before publication.) // IVO ANDRIĆ (1892–1975) wurde in Dolac bei Travnik geboren. Am bekanntesten sind seine Romane „Die Brücke über die Drina“, „Wesire und Konsuln“ (Travnička hronika) und „Der verdammte Hof“ (Prokleta avlija). Für sein Werk erhielt er 1961 den Nobelpreis für Literatur. Seine Romane wurden in viele Sprachen übersetzt, und in ihnen ist Bosnien ein Ort, an dem sich verschiedene Welten begegnen.\n\nMEŠA SELIMOVIĆ (1910–1982) wurde in Tuzla geboren. Sein Roman „Der Derwisch und der Tod“ erzählt vom Derwisch Ahmed Nurudin, der sich, nachdem man seinen Bruder verhaftet hat, der Macht, der Angst und seinem eigenen Gewissen stellen muss. Viele halten ihn für einen der wichtigsten Romane in dieser Sprache.\n\nMAK DIZDAR (1917–1971) wurde in Stolac geboren. Er war Dichter. In der Sammlung „Der steinerne Schläfer“ (Kameni spavač) fand er Inspiration in den Stećci – mittelalterlichen Grabsteinen – und in alten bosnischen Inschriften.\n\nALEKSANDAR HEMON wurde 1964 in Sarajevo geboren. Anfang der Neunzigerjahre blieb er in den USA, wo er begann, auf Englisch zu schreiben. Seine Bücher handeln von Exil, Erinnerung und dem Leben zwischen zwei Welten.\n\nDas ist nur eine kleine Auswahl. Die Literatur Bosniens und Herzegowinas hat viel mehr Namen – von mündlich überlieferten Sevdalinkas bis zu zeitgenössischen Autorinnen und Autoren.\n\n(Die Angaben sollten vor der Veröffentlichung überprüft werden.) // IVO ANDRIĆ (1892–1975) Travnik yakınlarındaki Dolac’ta doğdu. En çok “Drina Köprüsü”, “Travnik Günlüğü” (Travnička hronika) ve “Lanetli Avlu” (Prokleta avlija) romanlarıyla tanınır. Eserleri için 1961’de Nobel Edebiyat Ödülü’nü aldı. Romanları birçok dile çevrildi; bu romanlarda Bosna, farklı dünyaların buluştuğu bir yerdir.\n\nMEŠA SELIMOVIĆ (1910–1982) Tuzla’da doğdu. “Derviş ve Ölüm” romanı, kardeşi tutuklandıktan sonra iktidarla, korkuyla ve kendi vicdanıyla yüzleşmek zorunda kalan derviş Ahmed Nurudin’i anlatır. Birçokları onu bu dilde yazılmış en önemli romanlardan biri sayar.\n\nMAK DIZDAR (1917–1971) Stolac’ta doğdu. Şairdi. “Taş Uyuyan” (Kameni spavač) adlı derlemesinde ilhamı stećci’de – Orta Çağ mezar taşlarında – ve eski Bosna yazıtlarında buldu.\n\nALEKSANDAR HEMON 1964’te Saraybosna’da doğdu. Doksanların başında Amerika Birleşik Devletleri’nde kaldı ve orada İngilizce yazmaya başladı. Kitapları sürgünü, hafızayı ve iki dünya arasındaki hayatı anlatır.\n\nBu sadece küçük bir seçki. Bosna-Hersek edebiyatında çok daha fazla isim var – sözlü sevdalinkalardan çağdaş yazar ve şairlere kadar.\n\n(Bilgiler yayımlanmadan önce kontrol edilmelidir.)',
+      [
+        q('main_idea', 'What does the text present? // Was stellt der Text vor? // Metin neyi tanıtıyor?', ['four writers from BiH and their best-known works // vier Autoren aus BiH und ihre bekanntesten Werke // BiH’den dört yazarı ve en bilinen eserlerini', 'the history of the Nobel Prize // die Geschichte des Nobelpreises // Nobel Ödülü’nün tarihi', 'how to write a novel // wie man einen Roman schreibt // roman nasıl yazılır'], 0),
+        q('specific_information', 'Who wrote “Derviš i smrt”? // Wer schrieb „Derviš i smrt“? // “Derviš i smrt”i kim yazdı?', ['Meša Selimović // Meša Selimović // Meša Selimović', 'Ivo Andrić // Ivo Andrić // Ivo Andrić', 'Mak Dizdar // Mak Dizdar // Mak Dizdar'], 0),
+        q('mc_comprehension', 'What inspired Mak Dizdar’s “Kameni spavač”? // Was inspirierte „Kameni spavač“? // “Kameni spavač”a ne ilham verdi?', ['medieval tombstones and old inscriptions // mittelalterliche Grabsteine und alte Inschriften // Orta Çağ mezar taşları ve eski yazıtlar', 'the sea // das Meer // deniz', 'life in America // das Leben in Amerika // Amerika’daki hayat'], 0),
+        q('true_false', 'Aleksandar Hemon writes mainly in English. // Aleksandar Hemon schreibt vor allem auf Englisch. // Aleksandar Hemon çoğunlukla İngilizce yazıyor.', TF, 0),
+      ],
+      [['savjest', 'conscience // das Gewissen // vicdan'], ['suočiti se', 'to face // sich stellen // yüzleşmek'], ['nadgrobni spomenik', 'tombstone // der Grabstein // mezar taşı'], ['natpis', 'inscription // die Inschrift // yazıt'], ['izbjeglištvo', 'exile|life as a refugee // das Exil|Flüchtlingsdasein // sürgün|mültecilik']]),
+    x: [
+      M('word_matching', [['Ivo Andrić', 'Na Drini ćuprija'], ['Meša Selimović', 'Derviš i smrt'], ['Mak Dizdar', 'Kameni spavač'], ['Aleksandar Hemon', 'writes in English // schreibt auf Englisch // İngilizce yazıyor']]),
+      Z('fill_blank', 'Andrić je ___ (roditi) kod Travnika, a Nobelova nagrada mu je ___ (dodijeliti) 1961.', ['rođen', 'dodijeljena'], 'Andrić was born near Travnik, and he was awarded the Nobel Prize in 1961. // Andrić wurde bei Travnik geboren, der Nobelpreis wurde ihm 1961 verliehen. // Andrić Travnik yakınlarında doğdu, Nobel Ödülü ona 1961’de verildi.', { i: FORM }),
+    ],
+  },
+  8: {
+    i: 'Write: recommend a book to a friend. // Schreib: Empfiehl einer Freundin ein Buch. // Yazın: bir arkadaşınıza kitap önerin.',
+    v: [
+      v('ne mogu ti opisati', 'phrase', 'I can’t describe to you // ich kann dir nicht beschreiben // sana anlatamam'),
+      v('bez spojlera', 'phrase', 'without spoilers // ohne Spoiler // spoiler vermeden', { reg: 'colloquial' }),
+    ],
+    s: [
+      s('Ne mogu ti opisati koliko me ova knjiga dirnula.', 'I can’t describe to you how much this book moved me. // Ich kann dir nicht beschreiben, wie sehr mich dieses Buch berührt hat. // Bu kitabın beni ne kadar etkilediğini sana anlatamam.', 'Ne mogu ti opisati'),
+    ],
+    xa: 't0',
+    x: [
+      W('informal_email', 'Write an email to a Bosnian friend (100–140 words) recommending a book: title and author, genre, what it’s about (bez spojlera!), why you liked it, who it is for. Use at least one past verbal adverb (pročitavši …) and one relative clause. // Schreib einer bosnischen Freundin eine Mail (100–140 Wörter) und empfiehl ein Buch. // Boşnak bir arkadaşınıza kitap öneren bir e-posta yazın (100–140 kelime).', 100, 140,
+        'Draga Lejla,\n\nkako si? Moram ti preporučiti knjigu koju sam upravo završila: „Kürk Mantolu Madonna“ turskog pisca Sabahattina Alija. To je kratak ljubavni roman. Radnja se dešava u Berlinu dvadesetih godina, gdje mladi Turčin upoznaje jednu neobičnu slikaricu. Više ti ne smijem reći – bez spojlera!\nPročitavši posljednju stranicu, dugo nisam mogla ništa raditi. Knjiga je tužna, ali jako lijepa, a jezik je jednostavan. Mislim da bi ti se svidjela, jer i ti voliš priče o ljudima koji se ne usuđuju reći šta osjećaju.\n\nJavi mi kad je pročitaš!\n\nPuno pozdrava,\nElif',
+        ck('Title, author, genre, plot without spoilers. // Titel, Autor, Genre, Handlung ohne Spoiler. // Başlık, yazar, tür, spoiler’sız konu.', 'Why I liked it and who it’s for. // Warum es mir gefiel und für wen. // Neden beğendim ve kime uygun.', 'I used a past verbal adverb and a relative clause. // Adverbialpartizip und Relativsatz verwendet. // Geçmiş zarf-fiil ve ilgi cümlesi kullandım.', 'len'), { rubric: ['task', 'vocabulary', 'grammar', 'coherence'] }),
+    ],
+  },
+  9: {
+    i: 'Speaking: talk about a book you love. // Sprechen: über ein Lieblingsbuch reden. // Konuşma: sevdiğiniz bir kitaptan söz edin.',
+    v: [
+      v('radnja se dešava', 'phrase', 'the story takes place // die Handlung spielt // olaylar … geçiyor'),
+      v('glavni lik', 'phrase', 'main character // die Hauptfigur // ana karakter'),
+    ],
+    s: [
+      s('Radnja se dešava u Sarajevu tokom jedne zime.', 'The story takes place in Sarajevo during one winter. // Die Handlung spielt in Sarajevo während eines Winters. // Olaylar bir kış boyunca Saraybosna’da geçiyor.', 'Radnja se dešava'),
+      s('Glavni lik je mlada ljekarka koja se vraća iz Beča.', 'The main character is a young doctor returning from Vienna. // Die Hauptfigur ist eine junge Ärztin, die aus Wien zurückkehrt. // Ana karakter Viyana’dan dönen genç bir doktor.', 'Glavni lik'),
+    ],
+    xa: 'r0 r1',
+    x: [
+      P('presentation', { q: 'Talk about a book you love (1–2 minutes): title, author, genre, where and when the story takes place, the main character, what you liked, and whether you would recommend it. // Sprich über ein Buch, das du liebst (1–2 Minuten). // Sevdiğiniz bir kitabı anlatın (1–2 dakika).', m: 'Moja omiljena knjiga je „Sto godina samoće“ Gabriela Garcíje Márqueza. To je dug roman, pomalo fantastičan. Radnja se dešava u izmišljenom gradu Macondu, a prati nekoliko generacija jedne porodice. Glavnih likova ima mnogo, pa sam na početku morao crtati porodično stablo! Sviđa mi se što se u knjizi obične i čudne stvari dešavaju kao da je sve normalno. Pročitavši je, imao sam osjećaj da sam živio s tom porodicom. Preporučio bih je svima koji imaju strpljenja – nije knjiga za plažu.' }),
+      R('interactive_conversation', 'Selma asks you about your reading habits. Answer. // Selma fragt dich nach deinen Lesegewohnheiten. // Selma okuma alışkanlıklarınızı soruyor.', [
+        ['Selma', 'Čitaš li više papirne knjige ili e-knjige?', 'Do you read more paper books or e-books? // Liest du mehr gedruckte Bücher oder E-Books? // Daha çok basılı kitap mı, e-kitap mı okursun?'],
+        ['Ti', '…', { o: ['Više volim papirne, ali na putovanjima čitam e-knjige.', 'Čitam se svaki dan.', 'Knjiga je na stolu.'], c: 0 }],
+        ['Selma', 'Koju knjigu si zadnju pročitao ili pročitala?', 'Which book did you read last? // Welches Buch hast du zuletzt gelesen? // En son hangi kitabı okudun?'],
+        ['Ti', '…', true],
+        ['Selma', 'Bi li mi je preporučio, odnosno preporučila?', 'Would you recommend it to me? // Würdest du es mir empfehlen? // Bana önerir misin?'],
+        ['Ti', '…', true],
+      ]),
+    ],
+  },
+  10: {
+    i: 'Review: books, aorist recognition, past verbal adverb. // Wiederholung: Bücher, Aorist erkennen, Adverbialpartizip. // Tekrar: kitaplar, aoristi tanıma, geçmiş zarf-fiil.',
+    r: '*', xm: 6,
+    s: [
+      s('Pročitavši roman, odlučila je posjetiti Višegrad.', 'Having read the novel, she decided to visit Višegrad. // Nachdem sie den Roman gelesen hatte, beschloss sie, Višegrad zu besuchen. // Romanı okuduktan sonra Višegrad’ı ziyaret etmeye karar verdi.', 'Pročitavši'),
+    ],
+    xa: 'o0 t0',
+    x: [
+      C('correct_sentence_selection', 'Which sentence contains an aorist? // Welcher Satz enthält einen Aorist? // Hangi cümlede aorist var?', ['Dođoše i odoše bez riječi.', 'Došli su i otišli bez riječi.', 'Doći će i otići bez riječi.'], 0),
+      C('vocabulary_in_context', 'Knjiga ima petnaest ___. // … // …', ['poglavlja', 'izdavača', 'žanrova'], 0),
+      Z('fill_blank', '___ (završiti) knjigu, napisao je recenziju.', ['Završivši'], 'Having finished the book, he wrote a review. // Nachdem er das Buch beendet hatte, schrieb er eine Rezension. // Kitabı bitirdikten sonra bir eleştiri yazdı.', { i: FORM }),
+      I('translate_sentence', 'Translate: “The novel has been translated into many languages.” // Übersetze: „Der Roman wurde in viele Sprachen übersetzt.“ // Çevirin: “Roman birçok dile çevrildi.”', 'Roman je preveden na mnogo jezika.|Roman je preveden na mnoge jezike.|Roman je prevođen na mnogo jezika.'),
+      C('listen_select', 'What does Emir say about the book? // Was sagt Emir über das Buch? // Emir kitap hakkında ne diyor?', ['He devoured it in two days. // Er hat es in zwei Tagen verschlungen. // İki günde bitirdi.', 'He found it boring. // Er fand es langweilig. // Sıkıcı buldu.', 'He didn’t finish it. // Er hat es nicht beendet. // Bitirmedi.'], 0, { i: LISTEN, a: 'Rekoh ti da će ti se svidjeti! Ja sam je progutao za dva dana. Kad sam pročitao zadnje poglavlje, htio sam odmah početi ispočetka.' }),
+      K('word_categorization', [['aorist', ['reče', 'dođoše', 'rekoh']], ['past verbal adverb // Adverbialpartizip // geçmiş zarf-fiil', ['rekavši', 'pročitavši', 'došavši']]]),
+    ],
+  },
+};

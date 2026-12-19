@@ -1,0 +1,218 @@
+{
+  "id": "de-b2-c03-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A price negotiation with a supplier.",
+    "tr": "Bir tedarikçiyle fiyat pazarlığı.",
+    "bs": "Pregovori o cijeni s dobavljačem."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bestellmenge",
+      "t": "Bestellmenge",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Bestellmengen",
+      "translations": {
+        "en": [
+          "order quantity"
+        ],
+        "tr": [
+          "sipariş miktarı"
+        ],
+        "bs": [
+          "naručena količina"
+        ]
+      }
+    },
+    {
+      "id": "de-v-mengenrabatt",
+      "t": "Mengenrabatt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Mengenrabatte",
+      "translations": {
+        "en": [
+          "volume discount"
+        ],
+        "tr": [
+          "miktar indirimi"
+        ],
+        "bs": [
+          "količinski popust"
+        ]
+      }
+    },
+    {
+      "id": "de-v-lieferzeit",
+      "t": "Lieferzeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Lieferzeiten",
+      "translations": {
+        "en": [
+          "delivery time"
+        ],
+        "tr": [
+          "teslim süresi"
+        ],
+        "bs": [
+          "rok isporuke"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-lieferant",
+    "de-v-zugestaendnis",
+    "de-v-konditionen",
+    "de-v-zahlungsziel",
+    "de-v-einigung"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Preisverhandlung mit einem Lieferanten",
+      "tr": "Bir tedarikçiyle fiyat pazarlığı",
+      "bs": "Pregovori o cijeni s dobavljačem"
+    },
+    "context": {
+      "en": "Emre (purchasing for a solar project) negotiates with Ms Berger from a (fictional) cable manufacturer.",
+      "tr": "Emre (bir güneş enerjisi projesi için satın alma) (kurgusal) bir kablo üreticisinden Berger Hanım'la pazarlık ediyor.",
+      "bs": "Emre (nabavka za solarni projekat) pregovara s gospođom Berger iz (izmišljene) firme za proizvodnju kablova."
+    },
+    "lines": [
+      {
+        "speaker": "Frau Berger",
+        "t": "Herr Kaya, Sie haben unser Angebot ja schon gesehen. Was sagen Sie?",
+        "translations": {
+          "en": "Mr Kaya, you've already seen our offer. What do you think?",
+          "tr": "Bay Kaya, teklifimizi zaten gördünüz. Ne diyorsunuz?",
+          "bs": "Gospodine Kaya, već ste vidjeli našu ponudu. Šta kažete?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Die Qualität überzeugt uns. Beim Preis liegen wir aber noch auseinander. Ein Mitbewerber bietet ähnliche Kabel acht Prozent günstiger an.",
+        "translations": {
+          "en": "The quality convinces us. But we're still apart on price. A competitor offers similar cables eight per cent cheaper.",
+          "tr": "Kalite bizi ikna ediyor. Ama fiyatta hâlâ anlaşamıyoruz. Bir rakip benzer kabloları yüzde sekiz daha ucuza sunuyor.",
+          "bs": "Kvalitet nas uvjerava. Ali kod cijene se još razilazimo. Jedan konkurent nudi slične kablove osam posto jeftinije."
+        }
+      },
+      {
+        "speaker": "Frau Berger",
+        "t": "Acht Prozent sind für uns nicht machbar. Sofern Sie die Bestellmenge auf 5.000 Meter erhöhen, könnten wir Ihnen einen Mengenrabatt von vier Prozent anbieten.",
+        "translations": {
+          "en": "Eight per cent isn't feasible for us. Provided you increase the order quantity to 5,000 metres, we could offer you a volume discount of four per cent.",
+          "tr": "Yüzde sekiz bizim için mümkün değil. Sipariş miktarını 5.000 metreye çıkarmanız şartıyla size yüzde dört miktar indirimi sunabiliriz.",
+          "bs": "Osam posto za nas nije izvodljivo. Ukoliko povećate naručenu količinu na 5.000 metara, mogli bismo vam ponuditi količinski popust od četiri posto."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Das ist ein Schritt. Allerdings brauchen wir die Ware spätestens in drei Wochen. Wie sieht es mit der Lieferzeit aus?",
+        "translations": {
+          "en": "That's a step. However, we need the goods in three weeks at the latest. What about the delivery time?",
+          "tr": "Bu bir adım. Ancak mallara en geç üç hafta içinde ihtiyacımız var. Teslim süresi nasıl?",
+          "bs": "To je korak. Međutim, robu nam treba najkasnije za tri sedmice. Kako stoji s rokom isporuke?"
+        }
+      },
+      {
+        "speaker": "Frau Berger",
+        "t": "Normalerweise vier Wochen. Drei Wochen schaffen wir, vorausgesetzt, Sie bestätigen den Auftrag bis Freitag.",
+        "translations": {
+          "en": "Normally four weeks. We can manage three weeks, provided you confirm the order by Friday.",
+          "tr": "Normalde dört hafta. Siparişi cumaya kadar onaylamanız koşuluyla üç hafta yetiştirebiliriz.",
+          "bs": "Obično četiri sedmice. Tri sedmice možemo, pod uslovom da potvrdite narudžbu do petka."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Gut. Und beim Zahlungsziel? Wir würden gern 60 Tage vereinbaren.",
+        "translations": {
+          "en": "Good. And the payment term? We'd like to agree on 60 days.",
+          "tr": "Güzel. Peki ödeme vadesi? 60 gün üzerinde anlaşmak isteriz.",
+          "bs": "Dobro. A rok plaćanja? Htjeli bismo dogovoriti 60 dana."
+        }
+      },
+      {
+        "speaker": "Frau Berger",
+        "t": "60 Tage gewähren wir nur Stammkunden. Ich kann Ihnen 45 Tage anbieten – es sei denn, Sie zahlen innerhalb von zehn Tagen, dann gibt es zusätzlich zwei Prozent Skonto.",
+        "translations": {
+          "en": "We only grant 60 days to regular customers. I can offer you 45 days – unless you pay within ten days, in which case there's an additional two per cent cash discount.",
+          "tr": "60 günü yalnızca daimi müşterilere veriyoruz. Size 45 gün önerebilirim – on gün içinde öderseniz ayrıca yüzde iki peşin ödeme indirimi var.",
+          "bs": "60 dana odobravamo samo stalnim kupcima. Mogu vam ponuditi 45 dana – osim ako platite u roku od deset dana, onda dobijate dodatno dva posto popusta."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Das klingt fair. Dann fasse ich zusammen: 5.000 Meter, vier Prozent Rabatt, Lieferung in drei Wochen, 45 Tage Zahlungsziel. Ich bespreche das intern und melde mich bis Donnerstag.",
+        "translations": {
+          "en": "That sounds fair. Let me summarize: 5,000 metres, four per cent discount, delivery in three weeks, 45-day payment term. I'll discuss it internally and get back to you by Thursday.",
+          "tr": "Kulağa adil geliyor. Özetliyorum: 5.000 metre, yüzde dört indirim, üç haftada teslim, 45 gün vade. Bunu şirket içinde konuşup perşembeye kadar size dönerim.",
+          "bs": "To zvuči fer. Da sažmem: 5.000 metara, četiri posto popusta, isporuka za tri sedmice, rok plaćanja 45 dana. Razgovarat ću o tome interno i javiti se do četvrtka."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Unter welcher Bedingung gibt es vier Prozent Rabatt?",
+      "options": [
+        "wenn die Bestellmenge 5.000 Meter beträgt",
+        "wenn Emre sofort bezahlt",
+        "wenn die Lieferung vier Wochen dauert"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum bekommt Emre kein Zahlungsziel von 60 Tagen?",
+      "options": [
+        "Das gibt es nur für Stammkunden.",
+        "Die Firma hat finanzielle Probleme.",
+        "Emre hat zu spät gefragt."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Dann fasse ich zusammen: 5.000 Meter, vier Prozent Rabatt, Lieferung in drei Wochen, 45 Tage Zahlungsziel.",
+      "pairs": [
+        {
+          "left": "Menge",
+          "right": "5.000 Meter"
+        },
+        {
+          "left": "Rabatt",
+          "right": "4 Prozent"
+        },
+        {
+          "left": "Lieferzeit",
+          "right": "drei Wochen"
+        },
+        {
+          "left": "Zahlungsziel",
+          "right": "45 Tage"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Warum erwähnt Emre den Mitbewerber?",
+      "options": [
+        "um Druck auf den Preis zu machen",
+        "um Frau Berger zu beleidigen",
+        "um das Gespräch zu beenden"
+      ],
+      "correct": 0
+    }
+  ]
+}

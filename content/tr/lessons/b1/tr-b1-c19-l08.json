@@ -1,0 +1,146 @@
+{
+  "id": "tr-b1-c19-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: giving advice to a friend.",
+    "de": "Sprechen: einer Freundin Rat geben.",
+    "bs": "Govor: dati savjet prijateljici."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-cesaret-vermek",
+      "t": "cesaret vermek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to encourage"
+        ],
+        "de": [
+          "ermutigen"
+        ],
+        "bs": [
+          "ohrabriti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-pes-etmek",
+      "t": "pes etmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to give up"
+        ],
+        "de": [
+          "aufgeben"
+        ],
+        "bs": [
+          "predati se",
+          "odustati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kendini-zorlamak",
+      "t": "kendini zorlamak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to push oneself (too hard)"
+        ],
+        "de": [
+          "sich (zu sehr) anstrengen"
+        ],
+        "bs": [
+          "forsirati se"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-senin-yerinde-olsam",
+    "tr-v-se-iyi-olur",
+    "tr-v-moral-vermek"
+  ],
+  "sentences": [
+    {
+      "t": "Öğretmenimin sözleri bana cesaret verdi.",
+      "translations": {
+        "en": [
+          "My teacher's words encouraged me."
+        ],
+        "de": [
+          "Die Worte meiner Lehrerin ermutigten mich."
+        ],
+        "bs": [
+          "Riječi moje učiteljice su me ohrabrile."
+        ]
+      },
+      "focus": "cesaret verdi"
+    },
+    {
+      "t": "Hemen pes etme, bir daha dene!",
+      "translations": {
+        "en": [
+          "Don't give up straight away, try again!"
+        ],
+        "de": [
+          "Gib nicht gleich auf, versuch es nochmal!"
+        ],
+        "bs": [
+          "Nemoj odmah odustati, probaj opet!"
+        ]
+      },
+      "focus": "pes etme"
+    },
+    {
+      "t": "Hasta olduğun için kendini zorlama.",
+      "translations": {
+        "en": [
+          "Since you're ill, don't push yourself."
+        ],
+        "de": [
+          "Da du krank bist, überanstreng dich nicht."
+        ],
+        "bs": [
+          "Pošto si bolestan, nemoj se forsirati."
+        ]
+      },
+      "focus": "kendini zorlama"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Arkadaşınız sınavdan kaldı ve çok üzgün. Ona ne tavsiye edersiniz?",
+      "modelAnswer": "Üzülme, herkesin başına gelebilir. Sakın pes etme! Senin yerinde olsam önce hocayla konuşurdum, hatalarımı öğrenmek isterdim. Bir de bir çalışma grubu bulsan iyi olur. Bir dahaki sefere kesin geçersin.",
+      "expected": [
+        "sakın",
+        "senin yerinde olsam",
+        "-sA iyi olur"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Your friend wants to quit her job without having a new one. Give advice: one soft piece, one \"if I were you\", one warning.",
+        "de": "Deine Freundin will kündigen.",
+        "bs": "Prijateljica želi dati otkaz."
+      },
+      "modelAnswer": "Seni anlıyorum, işin çok yorucu. Ama senin yerinde olsam yeni bir iş bulmadan istifa etmezdim. Önce birkaç yere başvursan iyi olur. Sakın acele karar verme, para biriktirmeden işten çıkmak zor olabilir.",
+      "expected": [
+        "-sA iyi olur",
+        "senin yerinde olsam",
+        "sakın"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Senin yerinde olsam biraz daha beklerdim."
+    }
+  ]
+}

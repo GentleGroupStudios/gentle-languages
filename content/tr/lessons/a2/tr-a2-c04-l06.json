@@ -1,0 +1,419 @@
+{
+  "id": "tr-a2-c04-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: three friends ask for the bill, discuss who pays and leave a tip.",
+    "de": "Hören: Drei Freunde verlangen die Rechnung, besprechen, wer zahlt, und geben Trinkgeld.",
+    "bs": "Slušanje: tri prijatelja traže račun, dogovaraju ko plaća i ostavljaju napojnicu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bahsis",
+      "t": "bahşiş",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "tip (money)"
+        ],
+        "de": [
+          "das Trinkgeld",
+          "Trinkgeld"
+        ],
+        "bs": [
+          "napojnica",
+          "bakšiš"
+        ]
+      },
+      "notes": {
+        "en": "Bosnian bakšiš comes from bahşiş. About 10% is normal.",
+        "de": "Bosnisch bakšiš kommt von bahşiş. Etwa 10 % sind üblich.",
+        "bs": "Bosanska riječ bakšiš dolazi od bahşiş. Oko 10 % je uobičajeno."
+      }
+    },
+    {
+      "id": "tr-v-odemek",
+      "t": "ödemek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "ödüyorum"
+      },
+      "translations": {
+        "en": [
+          "to pay"
+        ],
+        "de": [
+          "bezahlen"
+        ],
+        "bs": [
+          "platiti"
+        ]
+      },
+      "notes": {
+        "en": "ödemek → ödüyorum (e drops).",
+        "de": "e fällt weg.",
+        "bs": "e otpada."
+      }
+    },
+    {
+      "id": "tr-v-ayri-ayri",
+      "t": "ayrı ayrı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "separately"
+        ],
+        "de": [
+          "getrennt"
+        ],
+        "bs": [
+          "odvojeno",
+          "posebno"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-fis",
+      "t": "fiş",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "receipt"
+        ],
+        "de": [
+          "der Kassenbon",
+          "Kassenbon",
+          "die Quittung",
+          "Quittung"
+        ],
+        "bs": [
+          "račun",
+          "fiskalni račun"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-benden-olsun",
+      "t": "benden olsun",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it's on me",
+          "my treat"
+        ],
+        "de": [
+          "das geht auf mich"
+        ],
+        "bs": [
+          "ja častim"
+        ]
+      },
+      "register": "informal"
+    },
+    {
+      "id": "tr-v-ustu-kalsin",
+      "t": "üstü kalsın",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "keep the change"
+        ],
+        "de": [
+          "stimmt so"
+        ],
+        "bs": [
+          "zadržite kusur"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-hesap",
+    "tr-v-nakit",
+    "tr-v-kredi-karti",
+    "tr-v-para-ustu",
+    "tr-v-lira"
+  ],
+  "sentences": [
+    {
+      "t": "Hesabı alabilir miyiz?",
+      "translations": {
+        "en": [
+          "Can we have the bill?"
+        ],
+        "de": [
+          "Können wir die Rechnung haben?"
+        ],
+        "bs": [
+          "Možemo li dobiti račun?"
+        ]
+      },
+      "focus": "Hesabı"
+    },
+    {
+      "t": "Ayrı ayrı ödeyebilir miyiz?",
+      "translations": {
+        "en": [
+          "Can we pay separately?"
+        ],
+        "de": [
+          "Können wir getrennt zahlen?"
+        ],
+        "bs": [
+          "Možemo li platiti odvojeno?"
+        ]
+      },
+      "focus": "Ayrı ayrı"
+    },
+    {
+      "t": "Bugün benden olsun!",
+      "translations": {
+        "en": [
+          "Today it's on me!"
+        ],
+        "de": [
+          "Heute geht es auf mich!"
+        ],
+        "bs": [
+          "Danas ja častim!"
+        ]
+      },
+      "focus": "benden olsun"
+    },
+    {
+      "t": "Fiş alabilir miyim?",
+      "translations": {
+        "en": [
+          "Can I have a receipt?"
+        ],
+        "de": [
+          "Kann ich eine Quittung haben?"
+        ],
+        "bs": [
+          "Mogu li dobiti račun?"
+        ]
+      },
+      "focus": "Fiş"
+    },
+    {
+      "t": "Buyurun, üstü kalsın.",
+      "translations": {
+        "en": [
+          "Here you are, keep the change."
+        ],
+        "de": [
+          "Bitte, stimmt so."
+        ],
+        "bs": [
+          "Izvolite, zadržite kusur."
+        ]
+      },
+      "focus": "üstü kalsın"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Hesabı istemek",
+      "de": "Nach der Rechnung fragen",
+      "bs": "Traženje računa"
+    },
+    "context": {
+      "en": "Three friends – Selma, Can and Deniz – after dinner in a café in Kadıköy.",
+      "de": "Drei Freunde nach dem Abendessen in einem Café in Kadıköy.",
+      "bs": "Tri prijatelja poslije večere u kafiću u Kadıköyu."
+    },
+    "lines": [
+      {
+        "speaker": "Can",
+        "t": "Bakar mısınız? Hesabı alabilir miyiz?",
+        "translations": {
+          "en": "Excuse me! Can we have the bill?",
+          "de": "Entschuldigung! Können wir die Rechnung haben?",
+          "bs": "Izvinite! Možemo li dobiti račun?"
+        }
+      },
+      {
+        "speaker": "Garson",
+        "t": "Tabii, hemen getiriyorum.",
+        "translations": {
+          "en": "Of course, I'll bring it right away.",
+          "de": "Natürlich, ich bringe sie sofort.",
+          "bs": "Naravno, odmah donosim."
+        }
+      },
+      {
+        "speaker": "Selma",
+        "t": "Ayrı ayrı ödeyelim mi?",
+        "translations": {
+          "en": "Shall we pay separately?",
+          "de": "Sollen wir getrennt zahlen?",
+          "bs": "Hoćemo li platiti odvojeno?"
+        }
+      },
+      {
+        "speaker": "Can",
+        "t": "Yok, yok! Bugün benim doğum günüm. Benden olsun!",
+        "translations": {
+          "en": "No, no! It's my birthday today. It's on me!",
+          "de": "Nein, nein! Heute ist mein Geburtstag. Das geht auf mich!",
+          "bs": "Ne, ne! Danas mi je rođendan. Ja častim!"
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Olmaz! Doğum gününde sen ödemezsin. Biz ödüyoruz.",
+        "translations": {
+          "en": "No way! You don't pay on your birthday. We're paying.",
+          "de": "Kommt nicht in Frage! An deinem Geburtstag zahlst du nicht. Wir zahlen.",
+          "bs": "Nema šanse! Na rođendan ti ne plaćaš. Mi plaćamo."
+        }
+      },
+      {
+        "speaker": "Garson",
+        "t": "Buyurun, hesap 1.350 lira.",
+        "translations": {
+          "en": "Here you are, the bill is 1,350 lira.",
+          "de": "Bitte, die Rechnung macht 1.350 Lira.",
+          "bs": "Izvolite, račun je 1.350 lira."
+        }
+      },
+      {
+        "speaker": "Selma",
+        "t": "Kartla ödeyebilir miyim? Bir de bahşiş için nakit bırakıyorum.",
+        "translations": {
+          "en": "Can I pay by card? And I'll leave cash for the tip.",
+          "de": "Kann ich mit Karte zahlen? Und fürs Trinkgeld lasse ich Bargeld da.",
+          "bs": "Mogu li platiti karticom? A za napojnicu ostavljam gotovinu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Can want to pay?",
+        "de": "Warum will Can bezahlen?",
+        "bs": "Zašto Can želi platiti?"
+      },
+      "options": [
+        {
+          "en": "It's his birthday.",
+          "de": "Er hat Geburtstag.",
+          "bs": "Rođendan mu je."
+        },
+        {
+          "en": "He has more money.",
+          "de": "Er hat mehr Geld.",
+          "bs": "Ima više novca."
+        },
+        {
+          "en": "He lost a bet.",
+          "de": "Er hat eine Wette verloren.",
+          "bs": "Izgubio je opkladu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Who pays in the end?",
+        "de": "Wer zahlt am Ende?",
+        "bs": "Ko na kraju plaća?"
+      },
+      "options": [
+        {
+          "en": "Selma and Deniz",
+          "de": "Selma und Deniz",
+          "bs": "Selma i Deniz"
+        },
+        {
+          "en": "Can",
+          "de": "Can",
+          "bs": "Can"
+        },
+        {
+          "en": "everybody separately",
+          "de": "alle getrennt",
+          "bs": "svako posebno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much is the bill?",
+        "de": "Wie hoch ist die Rechnung?",
+        "bs": "Koliki je račun?"
+      },
+      "options": [
+        {
+          "en": "1,350 lira",
+          "de": "1.350 Lira",
+          "bs": "1.350 lira"
+        },
+        {
+          "en": "350 lira",
+          "de": "350 Lira",
+          "bs": "350 lira"
+        },
+        {
+          "en": "1,530 lira",
+          "de": "1.530 Lira",
+          "bs": "1.530 lira"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Olmaz!\" – Deniz …",
+        "de": "Deniz …",
+        "bs": "Deniz …"
+      },
+      "options": [
+        {
+          "en": "refuses Can's offer",
+          "de": "lehnt Cans Angebot ab",
+          "bs": "odbija Canovu ponudu"
+        },
+        {
+          "en": "agrees",
+          "de": "stimmt zu",
+          "bs": "pristaje"
+        },
+        {
+          "en": "asks a question",
+          "de": "stellt eine Frage",
+          "bs": "postavlja pitanje"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Kartla ___ miyim? Bir de ___ için nakit bırakıyorum.",
+      "blanks": [
+        {
+          "answers": [
+            "ödeyebilir"
+          ]
+        },
+        {
+          "answers": [
+            "bahşiş"
+          ]
+        }
+      ],
+      "audioText": "Kartla ödeyebilir miyim? Bir de bahşiş için nakit bırakıyorum."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "bs-b1-c07-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Giving advice orally: Ja bih na tvom mjestu …, Probaj …, Zašto ne bi …?",
+    "de": "Mündlich Rat geben",
+    "tr": "Sözlü tavsiye vermek"
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-zasto-ne-bi",
+      "t": "zašto ne bi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "why don’t you … (suggestion)",
+          "why don't you … (suggestion)"
+        ],
+        "de": [
+          "warum … du nicht"
+        ],
+        "tr": [
+          "neden … -mıyorsun (öneri)"
+        ]
+      },
+      "example": {
+        "t": "Zašto ne bi probala jogu?",
+        "translations": {
+          "en": "Why don’t you try yoga?",
+          "de": "Warum probierst du nicht Yoga?",
+          "tr": "Neden yoga denemiyorsun?"
+        }
+      }
+    },
+    {
+      "id": "bs-v-probaj",
+      "t": "probaj",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "try (imperative)"
+        ],
+        "de": [
+          "versuch"
+        ],
+        "tr": [
+          "dene"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-savjetovati-se",
+      "t": "savjetovati se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "savjetujem se",
+        "3pl": "savjetuju se",
+        "perfekat-m": "savjetovao se"
+      },
+      "translations": {
+        "en": [
+          "to consult",
+          "to seek advice"
+        ],
+        "de": [
+          "sich beraten"
+        ],
+        "tr": [
+          "danışmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Zašto ne bi probao plivati dva puta sedmično?",
+      "translations": {
+        "en": [
+          "Why don’t you try swimming twice a week?",
+          "Why don't you try swimming twice a week?"
+        ],
+        "de": [
+          "Warum versuchst du nicht, zweimal pro Woche zu schwimmen?"
+        ],
+        "tr": [
+          "Neden haftada iki kez yüzmeyi denemiyorsun?"
+        ]
+      },
+      "focus": "Zašto ne bi"
+    },
+    {
+      "t": "Ja bih se na tvom mjestu savjetovala s ljekarom.",
+      "alt": [
+        "Ja bih se na tvom mjestu savjetovao s ljekarom."
+      ],
+      "translations": {
+        "en": [
+          "If I were you, I’d consult a doctor.",
+          "If I were you, I'd consult a doctor."
+        ],
+        "de": [
+          "An deiner Stelle würde ich einen Arzt fragen."
+        ],
+        "tr": [
+          "Senin yerinde olsam bir doktora danışırdım."
+        ]
+      },
+      "focus": "savjetovala"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-conditional-advice",
+    "summary": {
+      "en": "Ways of giving advice, from soft to strong: Zašto ne bi …? (why don’t you) → Ja bih na tvom mjestu … (if I were you) → Bilo bi dobro da … → Trebao/Trebala bi … (you should) → Moraš … (you must). The conditional makes advice polite and less direct.",
+      "de": "Ratschläge von sanft bis stark: Zašto ne bi …? → Ja bih na tvom mjestu … → Bilo bi dobro da … → Trebao bi … → Moraš …",
+      "tr": "Yumuşaktan güçlüye tavsiye: Zašto ne bi …? → Ja bih na tvom mjestu … → Bilo bi dobro da … → Trebao bi … → Moraš …"
+    },
+    "examples": [
+      {
+        "t": "Ja na tvom mjestu ne bih pila toliko kahve.",
+        "translations": {
+          "en": "If I were you, I wouldn’t drink so much coffee.",
+          "de": "An deiner Stelle würde ich nicht so viel Kaffee trinken.",
+          "tr": "Senin yerinde olsam o kadar kahve içmezdim."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Lejla can’t sleep before exams. Choose good pieces of advice.",
+        "de": "Lejla kann vor Prüfungen nicht schlafen. Wähle gute Ratschläge.",
+        "tr": "Lejla sınavlardan önce uyuyamıyor. İyi tavsiyeleri seçin."
+      },
+      "turns": [
+        {
+          "speaker": "Lejla",
+          "t": "Pred ispite uopće ne mogu spavati. Šta da radim?",
+          "translations": {
+            "en": "Before exams I can’t sleep at all. What should I do?",
+            "de": "Vor Prüfungen kann ich überhaupt nicht schlafen. Was soll ich tun?",
+            "tr": "Sınavlardan önce hiç uyuyamıyorum. Ne yapayım?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Zašto ne bi navečer prošetala umjesto da učiš do ponoći?",
+            "Zašto ne bi navečer pila još kahve?",
+            "Ne bi trebala spavati."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Lejla",
+          "t": "A ako se i dalje budem budila noću?",
+          "translations": {
+            "en": "And if I keep waking up at night?",
+            "de": "Und wenn ich trotzdem nachts aufwache?",
+            "tr": "Peki ya hâlâ gece uyanırsam?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Onda bih se na tvom mjestu savjetovala s ljekarom.",
+            "Onda bih na tvom mjestu gledala filmove do jutra.",
+            "Onda moraš preskočiti ispit."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Your colleague says: “Stalno sam pod stresom i ne mogu se isključiti.” Give two pieces of advice.",
+        "de": "Dein Kollege sagt: „Stalno sam pod stresom …“ Gib zwei Ratschläge.",
+        "tr": "İş arkadaşınız diyor ki: “Stalno sam pod stresom …” İki tavsiye verin."
+      },
+      "modelAnswer": "Razumijem te. Ja bih na tvom mjestu poslije posla isključio mobitel. A zašto ne bi probao trčati ili plivati? Kretanje jako pomaže kod stresa."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Zašto ne bi probao plivati dva puta sedmično?"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "de-b2-c05-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A phone call with a customer: taking notes on an order.",
+    "tr": "Bir müşteriyle telefon görüşmesi: sipariş için not almak.",
+    "bs": "Telefonski razgovor s kupcem: bilješke o narudžbi."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kundennummer",
+      "t": "Kundennummer",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kundennummern",
+      "translations": {
+        "en": [
+          "customer number"
+        ],
+        "tr": [
+          "müşteri numarası"
+        ],
+        "bs": [
+          "broj kupca"
+        ]
+      }
+    },
+    {
+      "id": "de-v-lieferadresse",
+      "t": "Lieferadresse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Lieferadressen",
+      "translations": {
+        "en": [
+          "delivery address"
+        ],
+        "tr": [
+          "teslimat adresi"
+        ],
+        "bs": [
+          "adresa za isporuku"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-notieren",
+    "de-v-bestellung",
+    "de-v-auftrag",
+    "de-v-lieferbedingungen",
+    "de-v-auftragsbestaetigung"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Telefonat mit einer Kundin",
+      "tr": "Bir müşteriyle telefon görüşmesi",
+      "bs": "Telefonski razgovor s kupcem"
+    },
+    "context": {
+      "en": "Mr Lindner (fictional print shop) takes an order by phone from Ms Hodžić. Amra works part-time in the office of a language school.",
+      "tr": "Bay Lindner (kurgusal matbaa) Hodžić Hanım'dan telefonla sipariş alıyor. Amra yarı zamanlı olarak bir dil okulunun ofisinde çalışıyor.",
+      "bs": "Gospodin Lindner (izmišljena štamparija) telefonom prima narudžbu od gospođe Hodžić. Amra skraćeno radi u kancelariji škole jezika."
+    },
+    "lines": [
+      {
+        "speaker": "Herr Lindner",
+        "t": "Druckerei Lindner, guten Tag, Sie sprechen mit Jörg Lindner.",
+        "translations": {
+          "en": "Lindner Print Shop, good afternoon, Jörg Lindner speaking.",
+          "tr": "Lindner Matbaası, iyi günler, Jörg Lindner ile görüşüyorsunuz.",
+          "bs": "Štamparija Lindner, dobar dan, Jörg Lindner pri telefonu."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Guten Tag, Herr Lindner, hier Hodžić von der Sprachschule Wortwerk. Ich rufe wegen Ihres Angebots Nummer 2025-117 an. Wir möchten gern bestellen.",
+        "translations": {
+          "en": "Good afternoon, Mr Lindner, this is Hodžić from the Wortwerk language school. I'm calling about your offer number 2025-117. We'd like to place an order.",
+          "tr": "İyi günler Bay Lindner, Wortwerk dil okulundan Hodžić. 2025-117 numaralı teklifiniz için arıyorum. Sipariş vermek istiyoruz.",
+          "bs": "Dobar dan, gospodine Lindner, ovdje Hodžić iz škole jezika Wortwerk. Zovem zbog vaše ponude broj 2025-117. Željeli bismo naručiti."
+        }
+      },
+      {
+        "speaker": "Herr Lindner",
+        "t": "Das freut mich. Haben Sie Ihre Kundennummer zur Hand?",
+        "translations": {
+          "en": "I'm glad to hear it. Do you have your customer number to hand?",
+          "tr": "Buna sevindim. Müşteri numaranız yanınızda mı?",
+          "bs": "Drago mi je. Imate li pri ruci svoj broj kupca?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Ja, K-4471. Wir nehmen die 300 Kursbücher wie angeboten. Bei den Flyern brauchen wir allerdings nur 1.000 Stück. Ändert sich dann der Preis?",
+        "translations": {
+          "en": "Yes, K-4471. We'll take the 300 coursebooks as offered. But we only need 1,000 flyers. Does the price change then?",
+          "tr": "Evet, K-4471. 300 ders kitabını teklif edildiği gibi alıyoruz. Ama broşürlerden sadece 1.000 adet lazım. O zaman fiyat değişiyor mu?",
+          "bs": "Da, K-4471. Uzimamo 300 udžbenika kako je ponuđeno. Ali letaka nam treba samo 1.000 komada. Mijenja li se onda cijena?"
+        }
+      },
+      {
+        "speaker": "Herr Lindner",
+        "t": "Ja, 1.000 Flyer kosten pauschal 120 Euro statt 180. Ich notiere: 300 Bücher, 1.000 Flyer. Ist die Lieferadresse dieselbe wie die Rechnungsadresse?",
+        "translations": {
+          "en": "Yes, 1,000 flyers cost a flat 120 euros instead of 180. I'll note: 300 books, 1,000 flyers. Is the delivery address the same as the billing address?",
+          "tr": "Evet, 1.000 broşür 180 yerine götürü 120 Euro. Not alıyorum: 300 kitap, 1.000 broşür. Teslimat adresi fatura adresiyle aynı mı?",
+          "bs": "Da, 1.000 letaka košta paušalno 120 eura umjesto 180. Bilježim: 300 knjiga, 1.000 letaka. Je li adresa za isporuku ista kao adresa za račun?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Nein, bitte liefern Sie an unsere Filiale in der Bahnhofstraße 5, zweiter Stock. Und könnten wir die Bücher schon bis zum 28. Februar bekommen? Unser Kurs beginnt am 3. März.",
+        "translations": {
+          "en": "No, please deliver to our branch at Bahnhofstraße 5, second floor. And could we get the books by 28 February? Our course starts on 3 March.",
+          "tr": "Hayır, lütfen Bahnhofstraße 5, ikinci kattaki şubemize teslim edin. Kitapları 28 Şubat'a kadar alabilir miyiz? Kursumuz 3 Mart'ta başlıyor.",
+          "bs": "Ne, molim vas isporučite u našu filijalu u Bahnhofstraße 5, drugi sprat. I možemo li dobiti knjige do 28. februara? Naš kurs počinje 3. marta."
+        }
+      },
+      {
+        "speaker": "Herr Lindner",
+        "t": "Das ist knapp, aber machbar – vorausgesetzt, Sie geben die Druckdaten bis Freitag frei. Sie bekommen heute noch die Auftragsbestätigung per E-Mail.",
+        "translations": {
+          "en": "That's tight but doable – provided you approve the print files by Friday. You'll get the order confirmation by email today.",
+          "tr": "Bu sıkışık ama yapılabilir – baskı dosyalarını cumaya kadar onaylamanız koşuluyla. Sipariş onayını bugün e-postayla alacaksınız.",
+          "bs": "To je tijesno, ali izvodljivo – pod uslovom da odobrite podatke za štampu do petka. Potvrdu narudžbe dobit ćete danas e-mailom."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "Kundennummer",
+          "right": "K-4471"
+        },
+        {
+          "left": "Kursbücher",
+          "right": "300 Stück"
+        },
+        {
+          "left": "Flyer",
+          "right": "1.000 Stück, 120 Euro"
+        },
+        {
+          "left": "Lieferadresse",
+          "right": "Bahnhofstraße 5, 2. Stock"
+        },
+        {
+          "left": "Liefertermin",
+          "right": "bis 28. Februar"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Was muss Amra tun, damit der Termin klappt?",
+      "options": [
+        "die Druckdaten bis Freitag freigeben",
+        "mehr Flyer bestellen",
+        "sofort bezahlen"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum braucht Amra die Bücher bis 28. Februar?",
+      "options": [
+        "Der Kurs beginnt am 3. März.",
+        "Die Schule zieht um.",
+        "Das Angebot ist dann nicht mehr gültig."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "Sie bekommen heute noch die Auftragsbestätigung per E-Mail.",
+      "question": {
+        "en": "Write what you hear.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete."
+      },
+      "answers": [
+        "Sie bekommen heute noch die Auftragsbestätigung per E-Mail."
+      ]
+    }
+  ]
+}

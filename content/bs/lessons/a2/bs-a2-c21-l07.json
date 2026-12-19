@@ -1,0 +1,136 @@
+{
+  "id": "bs-a2-c21-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a greeting card.",
+    "de": "Schreib eine Glückwunschkarte.",
+    "tr": "Bir tebrik kartı yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-cestitka",
+      "t": "čestitka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "čestitke",
+      "translations": {
+        "en": [
+          "greeting card"
+        ],
+        "de": [
+          "die Glückwunschkarte",
+          "Glückwunschkarte"
+        ],
+        "tr": [
+          "tebrik kartı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-mnogo-zdravlja",
+      "t": "mnogo zdravlja",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "lots of health"
+        ],
+        "de": [
+          "viel Gesundheit"
+        ],
+        "tr": [
+          "bol sağlık"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-da-ti-se-ispune-sve-zelje",
+      "t": "da ti se ispune sve želje",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "may all your wishes come true"
+        ],
+        "de": [
+          "mögen alle deine Wünsche in Erfüllung gehen"
+        ],
+        "tr": [
+          "tüm dileklerin gerçekleşsin"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-cestitka",
+    "bs-v-cestitam",
+    "bs-v-sve-najbolje",
+    "bs-v-puno-srece",
+    "bs-v-sretan-rodjendan"
+  ],
+  "sentences": [
+    {
+      "t": "Draga Amra, želim ti mnogo zdravlja i da ti se ispune sve želje!",
+      "translations": {
+        "en": [
+          "Dear Amra, I wish you lots of health and may all your wishes come true!"
+        ],
+        "de": [
+          "Liebe Amra, ich wünsche dir viel Gesundheit, und mögen alle deine Wünsche in Erfüllung gehen!"
+        ],
+        "tr": [
+          "Sevgili Amra, sana bol sağlık diliyorum, tüm dileklerin gerçekleşsin!"
+        ]
+      },
+      "focus": "da ti se ispune sve želje"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a greeting card (30–50 words) for one occasion: a birthday, a wedding, Bajram, Christmas or a graduation. Address the person, congratulate, give two wishes and sign.",
+        "de": "Schreib eine Glückwunschkarte (30–50 Wörter) zu einem Anlass. Anrede, Glückwunsch, zwei Wünsche, Unterschrift.",
+        "tr": "Bir durum için tebrik kartı yazın (30–50 kelime). Hitap, tebrik, iki dilek ve imza."
+      },
+      "minWords": 30,
+      "maxWords": 50,
+      "rubric": [
+        "task",
+        "vocabulary",
+        "spelling"
+      ],
+      "modelAnswer": "Dragi Tariče i draga Lejla,\nod srca vam čestitamo vjenčanje! Želimo vam puno ljubavi, zdravlja i sreće, i da vam se ispune sve želje. Uživajte u Japanu!\nVaši Anna i Tom",
+      "checklist": [
+        {
+          "en": "I addressed the person (Dragi/Draga …).",
+          "de": "Anrede.",
+          "tr": "Hitap ettim."
+        },
+        {
+          "en": "I congratulated (Čestitam …).",
+          "de": "Gratuliert.",
+          "tr": "Tebrik ettim."
+        },
+        {
+          "en": "I gave two wishes.",
+          "de": "Zwei Wünsche.",
+          "tr": "İki dilek verdim."
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the card: “Draga Emir, sretna rođendan! Želim ti puno sreća.”",
+        "de": "Korrigiere die Karte.",
+        "tr": "Kartı düzeltin."
+      },
+      "answers": [
+        "Dragi Emire, sretan rođendan! Želim ti puno sreće.",
+        "Dragi Emir, sretan rođendan! Želim ti puno sreće."
+      ]
+    }
+  ]
+}

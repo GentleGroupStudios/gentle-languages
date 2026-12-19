@@ -1,0 +1,363 @@
+{
+  "id": "tr-a2-c13-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Booking online: availability, prepayment, free cancellation, confirm, per night, included.",
+    "de": "Online buchen: Verfügbarkeit, Vorauszahlung, kostenlose Stornierung, bestätigen, pro Nacht, inbegriffen.",
+    "bs": "Rezervacija preko interneta: dostupnost, avans, besplatno otkazivanje, potvrditi, po noći, uključeno."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-musaitlik",
+      "t": "müsaitlik",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "availability"
+        ],
+        "de": [
+          "die Verfügbarkeit",
+          "Verfügbarkeit"
+        ],
+        "bs": [
+          "dostupnost",
+          "slobodni kapaciteti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-on-odeme",
+      "t": "ön ödeme",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "prepayment",
+          "deposit"
+        ],
+        "de": [
+          "die Vorauszahlung",
+          "die Anzahlung"
+        ],
+        "bs": [
+          "avans",
+          "plaćanje unaprijed"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ucretsiz-iptal",
+      "t": "ücretsiz iptal",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "free cancellation"
+        ],
+        "de": [
+          "kostenlose Stornierung"
+        ],
+        "bs": [
+          "besplatno otkazivanje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-onaylamak",
+      "t": "onaylamak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "onaylıyorum"
+      },
+      "translations": {
+        "en": [
+          "to confirm",
+          "to approve"
+        ],
+        "de": [
+          "bestätigen",
+          "genehmigen"
+        ],
+        "bs": [
+          "potvrditi",
+          "odobriti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gecelik",
+      "t": "gecelik",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "per night",
+          "nightly"
+        ],
+        "de": [
+          "pro Nacht"
+        ],
+        "bs": [
+          "po noći",
+          "noćni"
+        ]
+      },
+      "example": {
+        "t": "Gecelik fiyat 2.000 lira.",
+        "translations": {
+          "en": "The price per night is 2,000 lira.",
+          "de": "Der Preis pro Nacht beträgt 2.000 Lira.",
+          "bs": "Cijena po noći je 2.000 lira."
+        }
+      }
+    },
+    {
+      "id": "tr-v-dahil",
+      "t": "dahil",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "included"
+        ],
+        "de": [
+          "inbegriffen",
+          "inklusive"
+        ],
+        "bs": [
+          "uključen"
+        ]
+      },
+      "example": {
+        "t": "KDV dahil",
+        "translations": {
+          "en": "VAT included",
+          "de": "inkl. MwSt.",
+          "bs": "PDV uključen"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-rezervasyon",
+    "tr-v-fiyat",
+    "tr-v-odemek",
+    "tr-v-kredi-karti",
+    "tr-v-iptal",
+    "tr-v-tarih"
+  ],
+  "sentences": [
+    {
+      "t": "Bu tarihlerde müsaitlik var mı?",
+      "translations": {
+        "en": [
+          "Is there availability on these dates?"
+        ],
+        "de": [
+          "Ist zu diesen Daten etwas frei?"
+        ],
+        "bs": [
+          "Ima li slobodnih mjesta za ove datume?"
+        ]
+      },
+      "focus": "müsaitlik"
+    },
+    {
+      "t": "Yüzde otuz ön ödeme gerekiyor.",
+      "translations": {
+        "en": [
+          "A thirty per cent prepayment is required."
+        ],
+        "de": [
+          "Eine Anzahlung von dreißig Prozent ist erforderlich."
+        ],
+        "bs": [
+          "Potreban je avans od trideset posto."
+        ]
+      },
+      "focus": "ön ödeme"
+    },
+    {
+      "t": "Üç gün öncesine kadar ücretsiz iptal.",
+      "translations": {
+        "en": [
+          "Free cancellation up to three days before."
+        ],
+        "de": [
+          "Kostenlose Stornierung bis drei Tage vorher."
+        ],
+        "bs": [
+          "Besplatno otkazivanje do tri dana prije."
+        ]
+      },
+      "focus": "ücretsiz iptal"
+    },
+    {
+      "t": "Rezervasyonunuz onaylandı.",
+      "translations": {
+        "en": [
+          "Your booking has been confirmed."
+        ],
+        "de": [
+          "Ihre Buchung wurde bestätigt."
+        ],
+        "bs": [
+          "Vaša rezervacija je potvrđena."
+        ]
+      },
+      "focus": "onaylandı"
+    },
+    {
+      "t": "Gecelik fiyata kahvaltı dahil mi?",
+      "translations": {
+        "en": [
+          "Is breakfast included in the price per night?"
+        ],
+        "de": [
+          "Ist das Frühstück im Preis pro Nacht inbegriffen?"
+        ],
+        "bs": [
+          "Je li doručak uključen u cijenu po noći?"
+        ]
+      },
+      "focus": "Gecelik"
+    },
+    {
+      "t": "Fiyata vergiler dahil değil.",
+      "translations": {
+        "en": [
+          "Taxes are not included in the price.",
+          "Taxes aren't included in the price."
+        ],
+        "de": [
+          "Steuern sind nicht im Preis inbegriffen."
+        ],
+        "bs": [
+          "Porezi nisu uključeni u cijenu."
+        ]
+      },
+      "focus": "dahil değil"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "short_reading",
+      "question": {
+        "en": "Read the booking info: \"Deniz manzaralı çift kişilik oda – gecelik 2.400 TL, kahvaltı dahil. %20 ön ödeme. Girişten 48 saat öncesine kadar ücretsiz iptal.\" – What is true?",
+        "de": "Lies die Buchungsinfo. Was stimmt?",
+        "bs": "Pročitaj informacije o rezervaciji. Šta je tačno?"
+      },
+      "options": [
+        {
+          "en": "You can cancel for free two days before.",
+          "de": "Man kann zwei Tage vorher kostenlos stornieren.",
+          "bs": "Može se besplatno otkazati dva dana prije."
+        },
+        {
+          "en": "Breakfast costs extra.",
+          "de": "Frühstück kostet extra.",
+          "bs": "Doručak se plaća posebno."
+        },
+        {
+          "en": "You pay everything in advance.",
+          "de": "Man zahlt alles im Voraus.",
+          "bs": "Sve se plaća unaprijed."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "Three nights in that room cost…",
+        "de": "Drei Nächte in dem Zimmer kosten …",
+        "bs": "Tri noći u toj sobi koštaju…"
+      },
+      "options": [
+        "7.200 TL",
+        "2.400 TL",
+        "4.800 TL"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "ön ödeme",
+          "right": {
+            "en": "paying part of the price before",
+            "de": "vorher einen Teil zahlen",
+            "bs": "platiti dio cijene unaprijed"
+          }
+        },
+        {
+          "left": "ücretsiz iptal",
+          "right": {
+            "en": "cancelling without paying",
+            "de": "stornieren ohne zu zahlen",
+            "bs": "otkazati bez plaćanja"
+          }
+        },
+        {
+          "left": "müsaitlik",
+          "right": {
+            "en": "free rooms on a date",
+            "de": "freie Zimmer an einem Datum",
+            "bs": "slobodne sobe za datum"
+          }
+        },
+        {
+          "left": "onaylamak",
+          "right": {
+            "en": "to say \"yes, it's OK\"",
+            "de": "„ja, in Ordnung“ sagen",
+            "bs": "reći „da, u redu je“"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Rezervasyonunuz ___. Fiyata kahvaltı ___.",
+      "blanks": [
+        {
+          "answers": [
+            "onaylandı"
+          ],
+          "options": [
+            "onaylandı",
+            "iptal",
+            "doldurdu"
+          ]
+        },
+        {
+          "answers": [
+            "dahil"
+          ],
+          "options": [
+            "dahil",
+            "gecelik",
+            "ön ödeme"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "Your plans might change. Which offer is best for you?",
+        "de": "Deine Pläne könnten sich ändern. Welches Angebot ist am besten?",
+        "bs": "Planovi ti se mogu promijeniti. Koja ponuda je najbolja?"
+      },
+      "options": [
+        "\"Ücretsiz iptal, ön ödeme yok\"",
+        "\"İade edilmez, %100 ön ödeme\"",
+        "\"İptal ücreti: 1 gece\""
+      ],
+      "correct": 0
+    }
+  ]
+}

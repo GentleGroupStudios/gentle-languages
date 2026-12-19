@@ -1,0 +1,144 @@
+{
+  "id": "bs-g-relative-koji-intro",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "syntax",
+  "title": {
+    "en": "Relative clauses with koji (intro)",
+    "de": "Relativsätze mit koji (Einführung)",
+    "tr": "koji ile ilgi cümleleri (giriş)"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**koji, koja, koje** (who, which, that) introduces a relative clause. It declines like an adjective.\n\n- **Gender and number** come from the noun it refers to.\n- **Case** comes from its role in the relative clause.\n\n| role | masc. | fem. | neut. |\n|---|---|---|---|\n| subject (nom.) | čovjek **koji** radi | žena **koja** radi | dijete **koje** spava |\n| object (acc.) | film **koji** gledam (inanim.) / čovjek **kojeg** znam (anim.) | knjiga **koju** čitam | pismo **koje** pišem |\n\nPlural nominative: *koji* (m.), *koje* (f.), *koja* (n.): *studenti koji…, knjige koje…*\n\n**Rules:**\n1. The relative pronoun can **never be left out**: English *the book I read* = *knjiga **koju** čitam*.\n2. A **comma** usually separates the clause: *Djevojka, koja…* – in practice, a defining clause in the middle of a sentence is often written without commas.\n3. Clitics come right after koji: *knjiga koju **sam** kupio*.",
+    "de": "**koji, koja, koje** leitet Relativsätze ein, dekliniert wie ein Adjektiv. **Genus/Numerus** vom Bezugswort, **Fall** von der Funktion im Relativsatz: *čovjek koji radi, knjiga koju čitam, čovjek kojeg znam*. Darf **nie** wegfallen. Klitika direkt nach koji: *knjiga koju sam kupio*.",
+    "tr": "**koji, koja, koje** ilgi cümlesi başlatır, sıfat gibi çekimlenir. **Cins/sayı** ilgili isimden, **hâl** ilgi cümlesindeki görevden gelir: *čovjek koji radi, knjiga koju čitam, čovjek kojeg znam*. **Asla** atlanmaz. Klitikler koji’den hemen sonra: *knjiga koju sam kupio*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Subject: koji/koja/koje",
+        "de": "Subjekt: koji/koja/koje",
+        "tr": "Özne: koji/koja/koje"
+      },
+      "body": {
+        "en": "Profesorica koja predaje …",
+        "de": "Profesorica koja predaje …",
+        "tr": "Profesorica koja predaje …"
+      },
+      "examples": [
+        {
+          "t": "Grad koji najviše volim je Mostar.",
+          "translations": {
+            "en": "The city I love most is Mostar.",
+            "de": "Die Stadt, die ich am meisten liebe, ist Mostar.",
+            "tr": "En sevdiğim şehir Mostar."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Object: koju / kojeg",
+        "de": "Objekt: koju / kojeg",
+        "tr": "Nesne: koju / kojeg"
+      },
+      "body": {
+        "en": "knjiga koju čitam, prijatelj kojeg čekam",
+        "de": "knjiga koju čitam, prijatelj kojeg čekam",
+        "tr": "knjiga koju čitam, prijatelj kojeg čekam"
+      },
+      "examples": [
+        {
+          "t": "To je kolega kojeg sam upoznala na sastanku.",
+          "translations": {
+            "en": "That’s the colleague I met at the meeting.",
+            "de": "Das ist der Kollege, den ich in der Besprechung kennengelernt habe.",
+            "tr": "Bu, toplantıda tanıştığım iş arkadaşı."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Knjiga koja čitam …",
+      "right": "Knjiga koju čitam …",
+      "explanation": {
+        "en": "Object → accusative koju.",
+        "de": "Objekt → Akkusativ koju.",
+        "tr": "Nesne → belirtme koju."
+      }
+    },
+    {
+      "wrong": "Film sam gledao je dobar.",
+      "right": "Film koji sam gledao je dobar.",
+      "explanation": {
+        "en": "koji cannot be omitted.",
+        "de": "koji darf nicht fehlen.",
+        "tr": "koji atlanamaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Žena ___ si vidio je moja tetka.",
+        "de": "Žena ___ si vidio je moja tetka.",
+        "tr": "Žena ___ si vidio je moja tetka."
+      },
+      "options": [
+        "koju",
+        "koja",
+        "kojoj"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Djeca koj___ se igraju u parku su moji unuci.",
+      "translation": {
+        "en": "The children who are playing in the park are my grandchildren.",
+        "de": "Die Kinder, die im Park spielen, sind meine Enkel.",
+        "tr": "Parkta oynayan çocuklar benim torunlarım."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "a"
+          ]
+        }
+      ],
+      "explanation": {
+        "en": "djeca is grammatically feminine singular → koja.",
+        "de": "djeca ist grammatisch fem. Sg. → koja.",
+        "tr": "djeca dilbilgisel olarak dişil tekil → koja."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with koji: “Imam prijateljicu. Ona živi u Banjoj Luci.”",
+        "de": "Mit koji verbinden.",
+        "tr": "koji ile birleştirin."
+      },
+      "answers": [
+        "Imam prijateljicu koja živi u Banjoj Luci."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-relative-koji",
+    "bs-g-adjective-declension",
+    "bs-g-accusative"
+  ]
+}

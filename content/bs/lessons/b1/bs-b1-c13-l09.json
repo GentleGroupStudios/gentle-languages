@@ -1,0 +1,172 @@
+{
+  "id": "bs-b1-c13-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Report an event you witnessed, like a reporter.",
+    "de": "Berichte wie ein Reporter über ein Ereignis.",
+    "tr": "Tanık olduğunuz bir olayı muhabir gibi aktarın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ocevidac",
+      "t": "očevidac",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "očevici",
+      "translations": {
+        "en": [
+          "eyewitness"
+        ],
+        "de": [
+          "der Augenzeuge",
+          "Augenzeuge"
+        ],
+        "tr": [
+          "görgü tanığı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-prisustvovati",
+      "t": "prisustvovati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "prisustvujem",
+        "3pl": "prisustvuju",
+        "perfekat-m": "prisustvovao"
+      },
+      "translations": {
+        "en": [
+          "to attend",
+          "to be present at"
+        ],
+        "de": [
+          "teilnehmen an",
+          "beiwohnen"
+        ],
+        "tr": [
+          "katılmak",
+          "hazır bulunmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Prisustvovala sam otvorenju nove biblioteke.",
+      "alt": [
+        "Prisustvovao sam otvorenju nove biblioteke."
+      ],
+      "translations": {
+        "en": [
+          "I attended the opening of the new library."
+        ],
+        "de": [
+          "Ich war bei der Eröffnung der neuen Bibliothek."
+        ],
+        "tr": [
+          "Yeni kütüphanenin açılışına katıldım."
+        ]
+      },
+      "focus": "Prisustvovala"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Report (1–2 minutes) on an event you attended or saw (a concert, an opening, a demonstration, an accident …). Say what happened, where and when, what people said. Use passive participles and reported speech.",
+        "de": "Berichte (1–2 Minuten) über ein Ereignis.",
+        "tr": "Katıldığınız ya da gördüğünüz bir olayı aktarın (1–2 dakika)."
+      },
+      "modelAnswer": "Prošle subote prisustvovao sam otvorenju novog trga u mom gradu. Trg je potpuno obnovljen: postavljene su nove klupe, a posađeno je i dvadesetak drveta. Na otvorenju je bilo mnogo ljudi. Gradonačelnik je rekao da je to najveći projekat ove godine. Jedna starija gospođa mi je rekla da je trg sada ljepši nego ikad, ali da nema dovoljno hlada. Ukratko, svi su bili zadovoljni."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Odakle ti najčešće saznaješ vijesti i zašto?",
+      "modelAnswer": "Vijesti najčešće čitam na portalima, ali provjeravam važne stvari na javnom servisu jer mi je to pouzdaniji izvor."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A radio reporter interviews you as an eyewitness of a small traffic accident.",
+        "de": "Ein Radioreporter interviewt dich als Augenzeugen eines kleinen Unfalls.",
+        "tr": "Bir radyo muhabiri küçük bir trafik kazasının görgü tanığı olarak sizinle konuşuyor."
+      },
+      "turns": [
+        {
+          "speaker": "Reporter",
+          "t": "Dobar dan, vi ste vidjeli nesreću? Šta se dogodilo?",
+          "translations": {
+            "en": "Hello, you saw the accident? What happened?",
+            "de": "Guten Tag, Sie haben den Unfall gesehen? Was ist passiert?",
+            "tr": "İyi günler, kazayı siz mi gördünüz? Ne oldu?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Jedan auto nije stao na semaforu i udario je u drugi auto.",
+            "Ne znam, nisam bio tu.",
+            "Hvala, dobro sam."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Reporter",
+          "t": "Je li neko povrijeđen?",
+          "translations": {
+            "en": "Was anyone injured?",
+            "de": "Wurde jemand verletzt?",
+            "tr": "Yaralanan var mı?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Mislim da niko nije povrijeđen, ali je vozač bio u šoku.",
+            "Da, povrijeđen sam juče.",
+            "Policija je objavljena."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Prisustvovala sam otvorenju nove biblioteke."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I attended the opening of the new library.”",
+        "de": "Ordne: „Ich war bei der Eröffnung der neuen Bibliothek.“",
+        "tr": "Sıralayın: “Yeni kütüphanenin açılışına katıldım.”"
+      },
+      "items": [
+        "Prisustvovala",
+        "sam",
+        "otvorenju",
+        "nove",
+        "biblioteke."
+      ],
+      "unit": "word"
+    }
+  ]
+}

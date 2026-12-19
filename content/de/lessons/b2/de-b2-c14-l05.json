@@ -1,0 +1,141 @@
+{
+  "id": "de-b2-c14-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reporting claims: modal verb + past infinitive (soll … gefälscht haben, will … gewusst haben).",
+    "tr": "İddiaları aktarmak: kiplik fiil + geçmiş mastar.",
+    "bs": "Prenošenje tvrdnji: modalni glagol + prošli infinitiv."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-faelschen",
+      "t": "fälschen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fälscht",
+        "praeteritum": "fälschte",
+        "perfect": "hat gefälscht"
+      },
+      "translations": {
+        "en": [
+          "to falsify, to forge"
+        ],
+        "tr": [
+          "tahrif etmek, sahtesini yapmak"
+        ],
+        "bs": [
+          "krivotvoriti",
+          "falsificirati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-angeblich",
+      "t": "angeblich",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "allegedly"
+        ],
+        "tr": [
+          "iddiaya göre"
+        ],
+        "bs": [
+          "navodno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Der Doktorand will die Fehler in der Tabelle nicht bemerkt haben.",
+      "translations": {
+        "en": [
+          "The doctoral student claims not to have noticed the errors in the table."
+        ],
+        "tr": [
+          "Doktora öğrencisi tablodaki hataları fark etmediğini iddia ediyor."
+        ],
+        "bs": [
+          "Doktorand tvrdi da nije primijetio greške u tabeli."
+        ]
+      },
+      "focus": "will"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-infinitive-past",
+    "summary": {
+      "en": "sollen + past infinitive = it is said that (others claim); wollen + past infinitive = the subject claims it (doubtfully). Typical in the news: Der Forscher soll Daten gefälscht haben.",
+      "tr": "sollen + geçmiş mastar = söylendiğine göre (-mış); wollen + geçmiş mastar = kendisi iddia ediyor.",
+      "bs": "sollen + prošli inf. = navodno (tvrde drugi); wollen + prošli inf. = sam tvrdi."
+    },
+    "examples": [
+      {
+        "t": "Er soll die Ergebnisse gefälscht haben.",
+        "translations": {
+          "en": "He is said to have falsified the results.",
+          "tr": "Sonuçları tahrif ettiği söyleniyor.",
+          "bs": "Navodno je krivotvorio rezultate."
+        }
+      },
+      {
+        "t": "Sie will von nichts gewusst haben.",
+        "translations": {
+          "en": "She claims to have known nothing.",
+          "tr": "Hiçbir şey bilmediğini iddia ediyor.",
+          "bs": "Tvrdi da ništa nije znala."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „sollen“: Man berichtet, dass die Professorin Teile der Arbeit abgeschrieben hat.",
+      "answers": [
+        "Die Professorin soll Teile der Arbeit abgeschrieben haben."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „wollen“: Er behauptet, dass er die Proben korrekt gelagert hat.",
+      "answers": [
+        "Er will die Proben korrekt gelagert haben."
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Er soll gelogen haben.",
+          "right": "Andere sagen, dass er gelogen hat."
+        },
+        {
+          "left": "Er will nicht gelogen haben.",
+          "right": "Er selbst behauptet, nicht gelogen zu haben."
+        },
+        {
+          "left": "Er muss gelogen haben.",
+          "right": "Ich bin mir fast sicher, dass er gelogen hat."
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz bedeutet „Angeblich ist sie gestern abgereist“?",
+      "options": [
+        "Sie soll gestern abgereist sein.",
+        "Sie will gestern abreisen.",
+        "Sie soll gestern abreisen haben."
+      ],
+      "correct": 0
+    }
+  ]
+}

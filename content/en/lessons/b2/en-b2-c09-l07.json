@@ -1,0 +1,126 @@
+{
+  "id": "en-b2-c09-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Was muss passiert sein? Über vergangene Ereignisse anhand von Hinweisen spekulieren.",
+    "tr": "Ne olmuş olmalı? İpuçlarına bakarak geçmiş olaylar hakkında tahmin yürütmek.",
+    "bs": "Šta se moralo desiti? Spekulisati o prošlim događajima na osnovu tragova."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-deduce",
+      "t": "deduce",
+      "pos": "verb",
+      "forms": {
+        "3sg": "deduces",
+        "past": "deduced",
+        "pp": "deduced",
+        "ing": "deducing"
+      },
+      "translations": {
+        "de": [
+          "folgern",
+          "ableiten"
+        ],
+        "tr": [
+          "çıkarmak",
+          "sonuç çıkarmak"
+        ],
+        "bs": [
+          "zaključiti",
+          "izvesti"
+        ]
+      },
+      "ipa": "/dɪˈdus/",
+      "example": {
+        "t": "From the evidence, we can deduce that the window was open.",
+        "translations": {
+          "de": "Aus den Beweisen können wir folgern, dass das Fenster offen war.",
+          "tr": "Kanıtlardan pencerenin açık olduğu sonucunu çıkarabiliriz.",
+          "bs": "Iz dokaza možemo zaključiti da je prozor bio otvoren."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    },
+    {
+      "id": "en-v-judging-by",
+      "t": "judging by",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "nach … zu urteilen"
+        ],
+        "tr": [
+          "… bakılırsa"
+        ],
+        "bs": [
+          "sudeći po"
+        ]
+      },
+      "example": {
+        "t": "Judging by the mess, there must have been a party.",
+        "translations": {
+          "de": "Nach dem Chaos zu urteilen, muss es eine Party gegeben haben.",
+          "tr": "Dağınıklığa bakılırsa parti yapılmış olmalı.",
+          "bs": "Sudeći po neredu, mora da je bila zabava."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-clue",
+    "en-v-evidence",
+    "en-v-must",
+    "en-v-cant"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Judging by the footprints, someone must have come in through the back door."
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "de": "Stell dir vor: Du kommst in die Küche. Auf dem Boden liegt ein zerbrochener Teller, das Fenster ist offen, es gibt Pfotenabdrücke auf dem Tisch, und ein Stück Fisch fehlt. Was muss passiert sein? Verwende must have, might have, can't have.",
+        "tr": "Mutfağa girdiğinizi düşünün. Yerde kırık bir tabak var, pencere açık, masada pati izleri var ve bir parça balık eksik. Ne olmuş olmalı? must have, might have, can't have kullanın.",
+        "bs": "Zamislite: ulazite u kuhinju. Na podu je razbijen tanjir, prozor je otvoren, na stolu su tragovi šapa, a nedostaje komad ribe. Šta se moralo desiti? Koristite must have, might have, can't have."
+      },
+      "modelAnswer": "Judging by the paw prints on the table, an animal must have been in the kitchen. It was probably a cat, because the fish is missing. It must have come in through the open window. It might have been the neighbor's cat – I know it's very curious. The plate must have fallen off the table when the cat jumped down. It can't have been the dog, because the dog was outside all morning."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Your colleague, who is never late, hasn't arrived at a meeting, and her phone is switched off. What might have happened? Give at least three possibilities.",
+      "modelAnswer": "Well, she might have overslept, but that seems unlikely, because she's always so punctual. Her train could have been delayed – there were problems on the line yesterday. She may also have forgotten to charge her phone, which would explain why it's switched off. I don't think she can have forgotten the meeting, because she sent me the agenda last night. Maybe we should send her an email just in case."
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "de": "Spekuliert zu zweit (erfundene Situation): Ein berühmtes Gemälde ist über Nacht aus einem kleinen Museum verschwunden. Die Alarmanlage hat nicht reagiert, und es gibt keine Einbruchsspuren. Was muss/könnte passiert sein?",
+        "tr": "İkili olarak tahmin yürütün (kurgusal durum): Ünlü bir tablo bir gecede küçük bir müzeden kayboldu. Alarm çalmadı ve zorla girildiğine dair iz yok. Ne olmuş olmalı/olabilir?",
+        "bs": "Spekulišite u paru (izmišljena situacija): poznata slika preko noći je nestala iz malog muzeja. Alarm se nije oglasio i nema tragova provale. Šta se moralo/moglo desiti?"
+      },
+      "modelAnswer": "A: If there are no signs of a break-in, the thief must have had a key.\nB: Or someone might have hidden inside the museum before it closed.\nA: True. But then the alarm should have gone off when they moved.\nB: Unless someone switched it off. It can't have been a stranger – they wouldn't have known the code.\nA: So it must have been someone who works there.\nB: Or someone who was given the code. The police should have checked the cleaning company, too."
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which sentence shows the speaker is almost certain?",
+      "options": [
+        "She must have left already – her coat is gone.",
+        "She might have left already.",
+        "She could have left already.",
+        "Maybe she left already."
+      ],
+      "correct": 0
+    }
+  ]
+}

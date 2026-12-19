@@ -1,0 +1,275 @@
+{
+  "id": "bs-a2-c10-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to instructions from a car navigation system.",
+    "de": "Hör Anweisungen eines Navigationsgeräts.",
+    "tr": "Bir araç navigasyon cihazının talimatlarını dinleyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-navigacija",
+      "t": "navigacija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "navigacije",
+      "translations": {
+        "en": [
+          "satnav",
+          "navigation"
+        ],
+        "de": [
+          "das Navi",
+          "Navi"
+        ],
+        "tr": [
+          "navigasyon"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-odrediste",
+      "t": "odredište",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "odredišta",
+      "translations": {
+        "en": [
+          "destination"
+        ],
+        "de": [
+          "das Ziel",
+          "Ziel"
+        ],
+        "tr": [
+          "varış yeri"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izlaz",
+      "t": "izlaz",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "izlazi",
+      "translations": {
+        "en": [
+          "exit"
+        ],
+        "de": [
+          "die Ausfahrt",
+          "Ausfahrt",
+          "der Ausgang",
+          "Ausgang"
+        ],
+        "tr": [
+          "çıkış"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-drzite-se",
+      "t": "držite se",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "keep (to)"
+        ],
+        "de": [
+          "halten Sie sich"
+        ],
+        "tr": [
+          "… takip edin",
+          "… tarafında kalın"
+        ]
+      },
+      "example": {
+        "t": "Držite se desne trake.",
+        "translations": {
+          "en": "Keep to the right lane.",
+          "de": "Halten Sie sich rechts.",
+          "tr": "Sağ şeritte kalın."
+        }
+      }
+    },
+    {
+      "id": "bs-v-traka",
+      "t": "traka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "trake",
+      "translations": {
+        "en": [
+          "lane"
+        ],
+        "de": [
+          "die Spur",
+          "Spur"
+        ],
+        "tr": [
+          "şerit"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-stigli-ste",
+      "t": "stigli ste",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "you have arrived"
+        ],
+        "de": [
+          "Sie sind angekommen"
+        ],
+        "tr": [
+          "vardınız"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-skrenuti",
+    "bs-v-kruzni-tok",
+    "bs-v-metar",
+    "bs-v-nastaviti",
+    "bs-v-nakon"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "At the roundabout, which exit should you take?",
+        "de": "Welche Ausfahrt im Kreisverkehr?",
+        "tr": "Göbekte hangi çıkış?"
+      },
+      "options": [
+        {
+          "en": "the third",
+          "de": "die dritte",
+          "tr": "üçüncü"
+        },
+        {
+          "en": "the first",
+          "de": "die erste",
+          "tr": "birinci"
+        },
+        {
+          "en": "the second",
+          "de": "die zweite",
+          "tr": "ikinci"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Nakon dvjesto metara skrenite desno. Nastavite pravo dva kilometra. Na kružnom toku izađite na treći izlaz. Držite se lijeve trake. Nakon petsto metara skrenite lijevo. Stigli ste na odredište. Odredište je s desne strane."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "How far should you go straight on?",
+        "de": "Wie weit geradeaus?",
+        "tr": "Ne kadar düz gitmeli?"
+      },
+      "options": [
+        "2 km",
+        "200 m",
+        "500 m"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Nastavite pravo dva kilometra."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "On which side is the destination?",
+        "de": "Auf welcher Seite ist das Ziel?",
+        "tr": "Varış yeri hangi tarafta?"
+      },
+      "options": [
+        {
+          "en": "on the right",
+          "de": "rechts",
+          "tr": "sağda"
+        },
+        {
+          "en": "on the left",
+          "de": "links",
+          "tr": "solda"
+        },
+        {
+          "en": "straight ahead",
+          "de": "geradeaus",
+          "tr": "tam karşıda"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Stigli ste na odredište. Odredište je s desne strane."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Nakon dvjesto ___ skrenite ___ .",
+      "translation": {
+        "en": "After two hundred metres turn right.",
+        "de": "Nach zweihundert Metern rechts abbiegen.",
+        "tr": "İki yüz metre sonra sağa dönün."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "metara"
+          ]
+        },
+        {
+          "answers": [
+            "desno"
+          ]
+        }
+      ],
+      "audioText": "Nakon dvjesto metara skrenite desno."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "answers": [
+        "Držite se lijeve trake."
+      ],
+      "audioText": "Držite se lijeve trake."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Na kružnom toku izađite na treći izlaz.",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      }
+    }
+  ]
+}

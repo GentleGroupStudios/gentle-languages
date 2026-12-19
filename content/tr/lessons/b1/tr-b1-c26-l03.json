@@ -1,0 +1,428 @@
+{
+  "id": "tr-b1-c26-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: at the lost-luggage desk.",
+    "de": "Dialog: am Gepäckermittlungsschalter.",
+    "bs": "Dijalog: na šalteru za izgubljeni prtljag."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bagaj-fisi",
+      "t": "bagaj fişi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "baggage tag",
+          "claim tag"
+        ],
+        "de": [
+          "der Gepäckschein"
+        ],
+        "bs": [
+          "potvrda za prtljag"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-bagaj-teslim-bandi",
+      "t": "bagaj teslim bandı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "baggage carousel"
+        ],
+        "de": [
+          "das Gepäckband"
+        ],
+        "bs": [
+          "traka za prtljag"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ayirt-edici-ozellik",
+      "t": "ayırt edici özellik",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "distinguishing feature"
+        ],
+        "de": [
+          "das Erkennungsmerkmal"
+        ],
+        "bs": [
+          "prepoznatljiva osobina"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-takip-numarasi",
+      "t": "takip numarası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "tracking",
+          "reference number"
+        ],
+        "de": [
+          "die Vorgangsnummer"
+        ],
+        "bs": [
+          "broj za praćenje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kisisel-esya",
+      "t": "kişisel eşya",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "personal belongings"
+        ],
+        "de": [
+          "persönliche Gegenstände"
+        ],
+        "bs": [
+          "lične stvari"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kayip-bagaj",
+    "tr-v-bavul",
+    "tr-v-aktarmayi-kacirmak",
+    "tr-v-teslim-etmek",
+    "tr-v-tarif-etmek",
+    "tr-v-etiket"
+  ],
+  "sentences": [
+    {
+      "t": "Bagaj fişinizi kaybetmeyin, bavulunuzu onunla bulacağız.",
+      "translations": {
+        "en": [
+          "Don't lose your baggage tag; we'll find your suitcase with it."
+        ],
+        "de": [
+          "Verlieren Sie den Gepäckschein nicht."
+        ],
+        "bs": [
+          "Ne gubite potvrdu za prtljag, pomoću nje ćemo naći kofer."
+        ]
+      },
+      "focus": "Bagaj fişinizi"
+    },
+    {
+      "t": "Bir saattir bagaj teslim bandının başında bekliyoruz.",
+      "translations": {
+        "en": [
+          "We've been waiting at the baggage carousel for an hour."
+        ],
+        "de": [
+          "Wir warten seit einer Stunde am Gepäckband."
+        ],
+        "bs": [
+          "Već sat vremena čekamo kod trake za prtljag."
+        ]
+      },
+      "focus": "bagaj teslim bandının"
+    },
+    {
+      "t": "Bavulun ayırt edici bir özelliği var mı?",
+      "translations": {
+        "en": [
+          "Does the suitcase have a distinguishing feature?"
+        ],
+        "de": [
+          "Hat der Koffer ein Erkennungsmerkmal?"
+        ],
+        "bs": [
+          "Ima li kofer neku prepoznatljivu osobinu?"
+        ]
+      },
+      "focus": "ayırt edici"
+    },
+    {
+      "t": "Takip numaranızla durumu internetten kontrol edebilirsiniz.",
+      "translations": {
+        "en": [
+          "You can check the status online with your reference number."
+        ],
+        "de": [
+          "Mit der Vorgangsnummer können Sie den Status online prüfen."
+        ],
+        "bs": [
+          "S brojem za praćenje status možete provjeriti na internetu."
+        ]
+      },
+      "focus": "Takip numaranızla"
+    },
+    {
+      "t": "Kişisel eşyalarınızı koltukta bırakmayın.",
+      "translations": {
+        "en": [
+          "Don't leave your personal belongings on the seat."
+        ],
+        "de": [
+          "Lassen Sie Ihre persönlichen Gegenstände nicht auf dem Sitz."
+        ],
+        "bs": [
+          "Ne ostavljajte lične stvari na sjedištu."
+        ]
+      },
+      "focus": "Kişisel eşyalarınızı"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Bavulum gelmedi",
+      "de": "Mein Koffer ist nicht gekommen",
+      "bs": "Kofer mi nije stigao"
+    },
+    "context": {
+      "en": "Amra has flown from Sarajevo to Izmir via Istanbul. Her suitcase is missing.",
+      "de": "Amra ist über Istanbul nach Izmir geflogen. Ihr Koffer fehlt.",
+      "bs": "Amra je letjela iz Sarajeva u Izmir preko Istanbula. Kofer joj nedostaje."
+    },
+    "lines": [
+      {
+        "speaker": "Görevli",
+        "t": "İyi akşamlar, buyurun. Nasıl yardımcı olabilirim?",
+        "translations": {
+          "en": "Good evening, how can I help you?",
+          "de": "Guten Abend, wie kann ich helfen?",
+          "bs": "Dobro veče, izvolite. Kako mogu pomoći?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "İyi akşamlar. Saraybosna'dan İstanbul aktarmalı geldim ama bavulum banttan çıkmadı.",
+        "translations": {
+          "en": "Good evening. I came from Sarajevo with a connection in Istanbul, but my suitcase didn't come out on the carousel.",
+          "de": "Guten Abend. Ich kam aus Sarajevo mit Umstieg in Istanbul, aber mein Koffer kam nicht aufs Band.",
+          "bs": "Dobro veče. Došla sam iz Sarajeva s presjedanjem u Istanbulu, ali kofer mi nije izašao na traci."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Çok üzgünüm. Biniş kartınızı ve bagaj fişinizi görebilir miyim?",
+        "translations": {
+          "en": "I'm very sorry. May I see your boarding pass and baggage tag?",
+          "de": "Das tut mir leid. Darf ich Bordkarte und Gepäckschein sehen?",
+          "bs": "Žao mi je. Mogu li vidjeti kartu za ukrcavanje i potvrdu za prtljag?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Tabii, buyurun. İstanbul'da uçağımız rötar yaptı, aktarmaya koşarak yetiştim. Herhalde bavul yetişemedi.",
+        "translations": {
+          "en": "Of course, here you are. Our plane was delayed in Istanbul, I only made the connection by running. The suitcase probably didn't make it.",
+          "de": "Natürlich. In Istanbul hatte unser Flug Verspätung, ich habe den Anschluss nur rennend erreicht. Der Koffer wohl nicht.",
+          "bs": "Naravno, izvolite. U Istanbulu je avion kasnio, na presjedanje sam stigla trčeći. Kofer valjda nije stigao."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Evet, sistemde görünüyor: Bavulunuz İstanbul'da kalmış. Yarın sabahki ilk uçakla gönderilecek. Bavulu tarif eder misiniz?",
+        "translations": {
+          "en": "Yes, it shows in the system: your suitcase stayed in Istanbul. It'll be sent on tomorrow morning's first flight. Could you describe the suitcase?",
+          "de": "Ja, im System sieht man: Ihr Koffer ist in Istanbul geblieben. Er wird morgen mit dem ersten Flug geschickt. Können Sie ihn beschreiben?",
+          "bs": "Da, vidi se u sistemu: kofer je ostao u Istanbulu. Bit će poslan sutra prvim jutarnjim letom. Možete li opisati kofer?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Orta boy, lacivert, tekerlekli bir bavul. Ayırt edici özelliği de sapında sarı bir kurdele var.",
+        "translations": {
+          "en": "A medium-sized navy-blue suitcase on wheels. Its distinguishing feature is a yellow ribbon on the handle.",
+          "de": "Ein mittelgroßer, dunkelblauer Rollkoffer. Erkennungsmerkmal: ein gelbes Band am Griff.",
+          "bs": "Srednji, tamnoplavi kofer na točkiće. Prepoznatljiv je po žutoj traci na ručki."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Tamam. Bavul gelince otelinize teslim edilecek. Adresinizi ve telefonunuzu yazar mısınız?",
+        "translations": {
+          "en": "Fine. When the suitcase arrives, it will be delivered to your hotel. Could you write down your address and phone number?",
+          "de": "Gut. Wenn der Koffer da ist, wird er ins Hotel geliefert. Schreiben Sie bitte Adresse und Telefonnummer auf?",
+          "bs": "U redu. Kad kofer stigne, bit će dostavljen u vaš hotel. Možete li napisati adresu i broj telefona?"
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Tabii. Peki bu gece ne yapacağım? İlaçlarım ve kişisel eşyalarım bavulda.",
+        "translations": {
+          "en": "Sure. But what will I do tonight? My medicine and personal things are in the suitcase.",
+          "de": "Klar. Aber was mache ich heute Nacht? Meine Medikamente und persönlichen Sachen sind im Koffer.",
+          "bs": "Naravno. A šta ću noćas? Lijekovi i lične stvari su mi u koferu."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Zorunlu ihtiyaçlarınız için harcama yapabilirsiniz; fişlerini saklarsanız havayoluna başvurabilirsiniz. Bu da takip numaranız.",
+        "translations": {
+          "en": "You can buy what you urgently need; if you keep the receipts, you can apply to the airline. And this is your reference number.",
+          "de": "Sie können das Nötigste kaufen; mit den Belegen können Sie sich an die Airline wenden. Und das ist Ihre Vorgangsnummer.",
+          "bs": "Možete kupiti ono što vam je hitno potrebno; ako sačuvate račune, možete se obratiti aviokompaniji. A ovo je vaš broj za praćenje."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Çok teşekkürler. Keşke ilaçlarımı el çantama koysaydım!",
+        "translations": {
+          "en": "Thank you very much. If only I had put my medicine in my hand luggage!",
+          "de": "Vielen Dank. Hätte ich bloß meine Medikamente ins Handgepäck gepackt!",
+          "bs": "Hvala puno. Da sam bar lijekove stavila u ručnu torbu!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where is Amra's suitcase?",
+        "de": "Wo ist Amras Koffer?",
+        "bs": "Gdje je Amrin kofer?"
+      },
+      "options": [
+        {
+          "en": "in Istanbul",
+          "de": "in Istanbul",
+          "bs": "u Istanbulu"
+        },
+        {
+          "en": "in Sarajevo",
+          "de": "in Sarajevo",
+          "bs": "u Sarajevu"
+        },
+        {
+          "en": "at her hotel",
+          "de": "im Hotel",
+          "bs": "u hotelu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the agent advise for tonight?",
+        "de": "Was rät der Mitarbeiter für heute Nacht?",
+        "bs": "Šta službenik savjetuje za noćas?"
+      },
+      "options": [
+        {
+          "en": "buy essentials and keep the receipts",
+          "de": "Nötiges kaufen, Belege aufheben",
+          "bs": "kupiti potrebno i sačuvati račune"
+        },
+        {
+          "en": "wait at the airport",
+          "de": "am Flughafen warten",
+          "bs": "čekati na aerodromu"
+        },
+        {
+          "en": "fly back to Istanbul",
+          "de": "nach Istanbul zurückfliegen",
+          "bs": "vratiti se u Istanbul"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the steps in order.",
+        "de": "Ordne die Schritte.",
+        "bs": "Poredaj korake."
+      },
+      "items": [
+        "Bavul banttan çıkmadı.",
+        "Kayıp bagaj ofisine gidildi.",
+        "Biniş kartı ve bagaj fişi gösterildi.",
+        "Bavul tarif edildi.",
+        "Takip numarası alındı."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Bavulunuz yarın otelinize teslim ___ . · Fişlerini ___ havayoluna başvurabilirsiniz.",
+      "blanks": [
+        {
+          "answers": [
+            "edilecek"
+          ],
+          "options": [
+            "edilecek",
+            "edecek",
+            "etti"
+          ]
+        },
+        {
+          "answers": [
+            "saklarsanız"
+          ],
+          "options": [
+            "saklarsanız",
+            "saklasaydınız",
+            "sakladınız"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Report a missing suitcase at the lost-luggage desk.",
+        "de": "Melde einen fehlenden Koffer.",
+        "bs": "Prijavi kofer koji nedostaje."
+      },
+      "turns": [
+        {
+          "speaker": "Görevli",
+          "t": "Buyurun, nasıl yardımcı olabilirim?",
+          "translations": {
+            "en": "How can I help?",
+            "de": "Wie kann ich helfen?",
+            "bs": "Kako mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Bavulum banttan çıkmadı. Bagaj fişim burada.",
+          "learner": true,
+          "options": [
+            "Bavulum banttan çıkmadı. Bagaj fişim burada.",
+            "Bavulumu banttan çıktı, bagaj fişi oldu.",
+            "Bavul fişte çıkmadım."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Bavulunuzu tarif eder misiniz?",
+          "translations": {
+            "en": "Could you describe your suitcase?",
+            "de": "Können Sie ihn beschreiben?",
+            "bs": "Možete li opisati kofer?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "bs-a2-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen: the pharmacist explains how to take medicines.",
+    "de": "Hör zu: Die Apothekerin erklärt die Einnahme.",
+    "tr": "Dinleyin: eczacı ilaçların nasıl kullanılacağını anlatıyor."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-tri-puta-dnevno",
+      "t": "tri puta dnevno",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "three times a day"
+        ],
+        "de": [
+          "dreimal täglich"
+        ],
+        "tr": [
+          "günde üç kez"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-po-potrebi",
+      "t": "po potrebi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "as needed"
+        ],
+        "de": [
+          "bei Bedarf"
+        ],
+        "tr": [
+          "gerektiğinde"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-prije-spavanja",
+      "t": "prije spavanja",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "before bed"
+        ],
+        "de": [
+          "vor dem Schlafengehen"
+        ],
+        "tr": [
+          "yatmadan önce"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-namazati",
+      "t": "namazati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "namažem",
+        "3pl": "namažu",
+        "perfekat-m": "namazao"
+      },
+      "translations": {
+        "en": [
+          "to apply",
+          "to spread"
+        ],
+        "de": [
+          "auftragen",
+          "bestreichen"
+        ],
+        "tr": [
+          "sürmek"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-poslije-jela",
+    "bs-v-kapi",
+    "bs-v-sirup",
+    "bs-v-mast",
+    "bs-v-kasika"
+  ],
+  "sentences": [
+    {
+      "t": "Uzimajte jednu kašiku sirupa tri puta dnevno.",
+      "translations": {
+        "en": [
+          "Take one spoonful of syrup three times a day."
+        ],
+        "de": [
+          "Nehmen Sie dreimal täglich einen Löffel Sirup."
+        ],
+        "tr": [
+          "Günde üç kez bir kaşık şurup alın."
+        ]
+      },
+      "focus": "tri puta dnevno"
+    },
+    {
+      "t": "Mast namažite prije spavanja.",
+      "translations": {
+        "en": [
+          "Apply the ointment before bed."
+        ],
+        "de": [
+          "Tragen Sie die Salbe vor dem Schlafengehen auf."
+        ],
+        "tr": [
+          "Merhemi yatmadan önce sürün."
+        ]
+      },
+      "focus": "prije spavanja"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "sirup",
+          "right": "tri puta dnevno"
+        },
+        {
+          "left": "kapi za nos",
+          "right": "ujutro i navečer"
+        },
+        {
+          "left": "mast",
+          "right": "prije spavanja"
+        }
+      ],
+      "instruction": {
+        "en": "Listen and match the medicine and when to take it.",
+        "de": "Hör zu und ordne Medikament und Zeitpunkt zu.",
+        "tr": "Dinleyin, ilacı ve kullanım zamanını eşleştirin."
+      },
+      "audioText": "Dakle, ovaj sirup uzimate tri puta dnevno, po jednu kašiku, poslije jela. Kapi za nos stavljate ujutro i navečer, najviše pet dana. A mast namažite prije spavanja, na suhu kožu."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "How long may you use the nose drops?",
+        "de": "Wie lange darf man die Nasentropfen nehmen?",
+        "tr": "Burun damlası ne kadar kullanılabilir?"
+      },
+      "options": [
+        {
+          "en": "five days at most",
+          "de": "höchstens fünf Tage",
+          "tr": "en fazla beş gün"
+        },
+        {
+          "en": "one week",
+          "de": "eine Woche",
+          "tr": "bir hafta"
+        },
+        {
+          "en": "until it’s finished",
+          "de": "bis sie leer sind",
+          "tr": "bitene kadar"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Kapi za nos stavljate ujutro i navečer, najviše pet dana."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "How many spoonfuls of syrup each time? (number)",
+        "de": "Wie viele Löffel Sirup jeweils? (Zahl)",
+        "tr": "Her seferinde kaç kaşık şurup? (sayı)"
+      },
+      "answers": [
+        "1",
+        "jednu",
+        "jedna",
+        "jedan"
+      ],
+      "audioText": "Ovaj sirup uzimate tri puta dnevno, po jednu kašiku, poslije jela."
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does the customer ask about alcohol?",
+        "de": "Warum fragt der Kunde nach Alkohol?",
+        "tr": "Müşteri neden alkolü soruyor?"
+      },
+      "options": [
+        {
+          "en": "He is going to a wedding on Saturday.",
+          "de": "Er geht am Samstag auf eine Hochzeit.",
+          "tr": "Cumartesi düğüne gidiyor."
+        },
+        {
+          "en": "He works in a bar.",
+          "de": "Er arbeitet in einer Bar.",
+          "tr": "Barda çalışıyor."
+        },
+        {
+          "en": "He doesn’t drink.",
+          "de": "Er trinkt nicht.",
+          "tr": "İçki içmiyor."
+        }
+      ],
+      "correct": 0,
+      "audioText": "Kupac: U subotu idem na svadbu. Smijem li popiti malo alkohola uz ove tablete? Farmaceutkinja: Nemojte, molim vas. Uz antibiotik nikako ne pijte alkohol. Terapiju završite do kraja, i ako se osjećate bolje."
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "The pharmacist says “Terapiju završite do kraja”. She wants to …",
+        "de": "Die Apothekerin sagt „Terapiju završite do kraja“. Sie will …",
+        "tr": "Eczacı “Terapiju završite do kraja” diyor. … istiyor."
+      },
+      "options": [
+        {
+          "en": "make sure he takes all the tablets",
+          "de": "dass er alle Tabletten nimmt",
+          "tr": "tüm tabletleri almasını"
+        },
+        {
+          "en": "end the conversation",
+          "de": "das Gespräch beenden",
+          "tr": "konuşmayı bitirmek"
+        },
+        {
+          "en": "sell more medicine",
+          "de": "mehr verkaufen",
+          "tr": "daha çok ilaç satmak"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Terapiju završite do kraja, i ako se osjećate bolje."
+    }
+  ]
+}

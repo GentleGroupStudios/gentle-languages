@@ -1,0 +1,405 @@
+{
+  "id": "bs-b1-c24-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The rental contract: rent, deposit, notice period, tenant …",
+    "de": "Der Mietvertrag: Miete, Kaution, Kündigungsfrist, Mieter …",
+    "tr": "Kira sözleşmesi: kira, depozito, fesih süresi, kiracı …"
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-najam",
+      "t": "najam",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "rent",
+          "lease (the arrangement)"
+        ],
+        "de": [
+          "die Miete",
+          "Miete",
+          "Vermietung"
+        ],
+        "tr": [
+          "kira",
+          "kiralama"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zakupac",
+      "t": "zakupac",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "zakupci",
+      "translations": {
+        "en": [
+          "tenant",
+          "lessee (contract term)"
+        ],
+        "de": [
+          "der Mieter",
+          "Mieter",
+          "Pächter"
+        ],
+        "tr": [
+          "kiracı (sözleşme dili)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-stanar",
+      "t": "stanar",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "stanari",
+      "translations": {
+        "en": [
+          "resident",
+          "occupant (of a building)"
+        ],
+        "de": [
+          "der Bewohner",
+          "Bewohner",
+          "Hausbewohner"
+        ],
+        "tr": [
+          "sakin",
+          "apartman sakini"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-otkazni-rok",
+      "t": "otkazni rok",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "otkazni rokovi",
+      "translations": {
+        "en": [
+          "notice period"
+        ],
+        "de": [
+          "die Kündigungsfrist",
+          "Kündigungsfrist"
+        ],
+        "tr": [
+          "fesih bildirim süresi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kaucija",
+      "t": "kaucija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "kaucije",
+      "translations": {
+        "en": [
+          "deposit",
+          "security"
+        ],
+        "de": [
+          "die Kaution",
+          "Kaution"
+        ],
+        "tr": [
+          "depozito",
+          "teminat"
+        ]
+      },
+      "notes": {
+        "en": "Synonym: depozit.",
+        "de": "Synonym: depozit.",
+        "tr": "Eş anlamlı: depozit."
+      }
+    },
+    {
+      "id": "bs-v-iseliti-se",
+      "t": "iseliti se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "iselim se",
+        "3pl": "isele se",
+        "perfekat-m": "iselio se"
+      },
+      "translations": {
+        "en": [
+          "to move out"
+        ],
+        "de": [
+          "ausziehen"
+        ],
+        "tr": [
+          "taşınıp çıkmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-odrzavanje",
+      "t": "održavanje",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "maintenance"
+        ],
+        "de": [
+          "die Instandhaltung",
+          "Instandhaltung",
+          "Wartung"
+        ],
+        "tr": [
+          "bakım"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-upravnik-zgrade",
+      "t": "upravnik zgrade",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "upravnici zgrade",
+      "translations": {
+        "en": [
+          "building manager"
+        ],
+        "de": [
+          "der Hausverwalter",
+          "Hausverwalter"
+        ],
+        "tr": [
+          "apartman yöneticisi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-stanarina",
+      "t": "stanarina",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "stanarine",
+      "translations": {
+        "en": [
+          "rent (amount, colloquial)"
+        ],
+        "de": [
+          "die Miete (Betrag)",
+          "Miete (Betrag)"
+        ],
+        "tr": [
+          "kira (bedeli)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-stanodavac",
+    "bs-v-kirija",
+    "bs-v-ugovor-o-najmu",
+    "bs-v-depozit",
+    "bs-v-rezije"
+  ],
+  "sentences": [
+    {
+      "t": "Otkazni rok je mjesec dana, a kaucija se vraća kad se zakupac iseli.",
+      "translations": {
+        "en": [
+          "The notice period is one month, and the deposit is returned when the tenant moves out."
+        ],
+        "de": [
+          "Die Kündigungsfrist beträgt einen Monat, und die Kaution wird zurückgezahlt, wenn der Mieter auszieht."
+        ],
+        "tr": [
+          "Fesih süresi bir ay; depozito kiracı taşınınca iade edilir."
+        ]
+      },
+      "focus": "Otkazni rok"
+    },
+    {
+      "t": "Ko plaća održavanje – stanodavac ili zakupac?",
+      "translations": {
+        "en": [
+          "Who pays for maintenance – the landlord or the tenant?"
+        ],
+        "de": [
+          "Wer zahlt die Instandhaltung – Vermieter oder Mieter?"
+        ],
+        "tr": [
+          "Bakımı kim öder – ev sahibi mi, kiracı mı?"
+        ]
+      },
+      "focus": "održavanje"
+    },
+    {
+      "t": "Svi stanari su dobili obavijest od upravnika zgrade.",
+      "translations": {
+        "en": [
+          "All residents received a notice from the building manager."
+        ],
+        "de": [
+          "Alle Bewohner haben eine Mitteilung vom Hausverwalter bekommen."
+        ],
+        "tr": [
+          "Bütün sakinler apartman yöneticisinden bir duyuru aldı."
+        ]
+      },
+      "focus": "upravnika zgrade"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "otkazni rok",
+          "right": {
+            "en": "notice period",
+            "de": "Kündigungsfrist",
+            "tr": "fesih süresi"
+          }
+        },
+        {
+          "left": "kaucija",
+          "right": {
+            "en": "deposit",
+            "de": "Kaution",
+            "tr": "depozito"
+          }
+        },
+        {
+          "left": "stanar",
+          "right": {
+            "en": "resident",
+            "de": "Bewohner",
+            "tr": "sakin"
+          }
+        },
+        {
+          "left": "održavanje",
+          "right": {
+            "en": "maintenance",
+            "de": "Instandhaltung",
+            "tr": "bakım"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Prije nego što se ___, moraš očistiti stan i vratiti ključeve.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "iseliš",
+        "useliš",
+        "zadužiš"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": {
+        "en": "kaucija ≈ ?",
+        "de": "kaucija ≈ ?",
+        "tr": "kaucija ≈ ?"
+      },
+      "options": [
+        "depozit",
+        "kirija",
+        "režije"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "short_reading",
+      "question": {
+        "en": "„Zakupac je dužan stanodavcu najaviti iseljenje najkasnije 30 dana unaprijed.“ – What does this mean?",
+        "de": "Was bedeutet das?",
+        "tr": "Bu ne anlama geliyor?"
+      },
+      "options": [
+        {
+          "en": "The tenant must give at least 30 days’ notice before moving out.",
+          "de": "Der Mieter muss mindestens 30 Tage vorher kündigen.",
+          "tr": "Kiracı taşınmadan en az 30 gün önce haber vermeli."
+        },
+        {
+          "en": "The tenant can stay 30 days for free.",
+          "de": "Der Mieter darf 30 Tage gratis bleiben.",
+          "tr": "Kiracı 30 gün bedava kalabilir."
+        },
+        {
+          "en": "The landlord must repair everything within 30 days.",
+          "de": "Der Vermieter muss alles in 30 Tagen reparieren.",
+          "tr": "Ev sahibi her şeyi 30 günde onarmalı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The notice period is one month, and the deposit is returned when the tenant moves out.”",
+        "de": "Ordne: „Die Kündigungsfrist beträgt einen Monat, und die Kaution wird zurückgezahlt, wenn der Mieter auszieht.“",
+        "tr": "Sıralayın: “Fesih süresi bir ay; depozito kiracı taşınınca iade edilir.”"
+      },
+      "items": [
+        "Otkazni",
+        "rok",
+        "je",
+        "mjesec",
+        "dana,",
+        "a",
+        "kaucija",
+        "se",
+        "vraća",
+        "kad",
+        "se",
+        "zakupac",
+        "iseli."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Who pays for maintenance – the landlord or the tenant?”",
+        "de": "Übersetze: „Wer zahlt die Instandhaltung – Vermieter oder Mieter?“",
+        "tr": "Çevirin: “Bakımı kim öder – ev sahibi mi, kiracı mı?”"
+      },
+      "answers": [
+        "Ko plaća održavanje – stanodavac ili zakupac?"
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın."
+      },
+      "answers": [
+        "Svi stanari su dobili obavijest od upravnika zgrade."
+      ],
+      "audioText": "Svi stanari su dobili obavijest od upravnika zgrade."
+    }
+  ]
+}

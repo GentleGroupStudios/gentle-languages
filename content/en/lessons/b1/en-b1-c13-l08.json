@@ -1,0 +1,132 @@
+{
+  "id": "en-b1-c13-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Jemand ruft an, der Kollege ist nicht da – du gibst die Nachricht weiter.",
+    "tr": "Biri arıyor, iş arkadaşınız yok – mesajı siz iletiyorsunuz.",
+    "bs": "Neko zove, kolege nema – vi prenosite poruku."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-pass-on",
+      "t": "pass on",
+      "pos": "verb",
+      "forms": {
+        "3sg": "passes on",
+        "past": "passed on",
+        "pp": "passed on",
+        "ing": "passing on"
+      },
+      "translations": {
+        "de": [
+          "weitergeben",
+          "ausrichten"
+        ],
+        "tr": [
+          "iletmek"
+        ],
+        "bs": [
+          "prenijeti"
+        ]
+      },
+      "example": {
+        "t": "Could you pass on a message to Jonas?",
+        "translations": {
+          "de": "Könnten Sie Jonas etwas ausrichten?",
+          "tr": "Jonas'a bir mesaj iletebilir misiniz?",
+          "bs": "Možete li prenijeti poruku Jonasu?"
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-get-back-to",
+    "en-v-message",
+    "en-v-voicemail"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Hi Jonas, while you were out, Sarah from the marketing department called. She said she had looked at your slides and she liked them a lot. She told me she had a few small questions and she'd get back to you after lunch."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Your colleague says: \"Tell Mark I can't come to the meeting because my train is late. I'll be there at eleven.\" Pass the message on to Mark.",
+      "modelAnswer": "Mark, Lisa called. She said she couldn't come to the meeting because her train was late. She told me she'd be here at eleven."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What did your manager or teacher tell you last week? Report two things.",
+      "modelAnswer": "My teacher said our tests had been very good. She also told us we would start a new chapter the following week."
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Take a phone message for a colleague. Ask for the caller's name, number and message.",
+      "modelAnswer": "A: Good morning, Jonas Becker's phone. He's not at his desk right now. Can I take a message?\nB: Yes, please. This is Anna Fischer from Fischer Logistics.\nA: Could you spell your last name?\nB: F-I-S-C-H-E-R.\nA: And what's the message?\nB: Please tell him the delivery will be on Wednesday, not Tuesday.\nA: OK. I'll pass it on. Could I have your number?"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du nimmst am Telefon eine Nachricht für deine Chefin entgegen.",
+        "tr": "Telefonda müdürünüz için bir mesaj alıyorsunuz.",
+        "bs": "Na telefonu primate poruku za šeficu."
+      },
+      "turns": [
+        {
+          "speaker": "Caller",
+          "t": "Hi, can I speak to Ms. Ortiz, please?"
+        },
+        {
+          "speaker": "You",
+          "t": "I'm sorry, she's in a meeting. Can I take a message?",
+          "learner": true,
+          "options": [
+            "I'm sorry, she's in a meeting. Can I take a message?",
+            "She is not. Bye.",
+            "Ms. Ortiz is meeting."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Caller",
+          "t": "Yes. Tell her the client meeting is moved to Friday at two."
+        },
+        {
+          "speaker": "You",
+          "t": "OK, so the client meeting is now on Friday at two. Can I have your name?",
+          "learner": true,
+          "options": [
+            "OK, so the client meeting is now on Friday at two. Can I have your name?",
+            "OK. Friday. Name?",
+            "Why?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Caller",
+          "t": "It's David Kim from Brightline."
+        },
+        {
+          "speaker": "You",
+          "t": "Thank you, Mr. Kim. I'll pass on the message as soon as she's free.",
+          "learner": true,
+          "options": [
+            "Thank you, Mr. Kim. I'll pass on the message as soon as she's free.",
+            "I pass on.",
+            "OK, I will tell that to her."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

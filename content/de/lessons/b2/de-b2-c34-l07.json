@@ -1,0 +1,207 @@
+{
+  "id": "de-b2-c34-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "I-messages instead of you-messages.",
+    "tr": "'Sen' mesajları yerine 'ben' mesajları.",
+    "bs": "Ja-poruke umjesto ti-poruka."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ich-botschaft",
+      "t": "Ich-Botschaft",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Ich-Botschaften",
+      "translations": {
+        "en": [
+          "I-message"
+        ],
+        "tr": [
+          "ben mesajı"
+        ],
+        "bs": [
+          "ja-poruka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-du-botschaft",
+      "t": "Du-Botschaft",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Du-Botschaften",
+      "translations": {
+        "en": [
+          "you-message"
+        ],
+        "tr": [
+          "sen mesajı"
+        ],
+        "bs": [
+          "ti-poruka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verallgemeinernd",
+      "t": "verallgemeinernd",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "generalizing"
+        ],
+        "tr": [
+          "genelleyici"
+        ],
+        "bs": [
+          "uopštavajući"
+        ]
+      }
+    },
+    {
+      "id": "de-v-beschuldigen",
+      "t": "beschuldigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "beschuldigt",
+        "praeteritum": "beschuldigte",
+        "perfect": "hat beschuldigt"
+      },
+      "translations": {
+        "en": [
+          "to blame, to accuse"
+        ],
+        "tr": [
+          "suçlamak"
+        ],
+        "bs": [
+          "okriviti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verletzend",
+      "t": "verletzend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "hurtful"
+        ],
+        "tr": [
+          "incitici"
+        ],
+        "bs": [
+          "uvredljiv",
+          "povređujući"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-vorwurf",
+    "de-v-gefuehl",
+    "de-v-beduerfnis"
+  ],
+  "sentences": [
+    {
+      "t": "Statt „Du hörst mir nie zu!“ kann man sagen: „Ich fühle mich nicht gehört, wenn du beim Reden aufs Handy schaust.“",
+      "translations": {
+        "en": [
+          "Instead of 'You never listen to me!' you can say: 'I don't feel heard when you look at your phone while I'm talking.'"
+        ],
+        "tr": [
+          "'Beni hiç dinlemiyorsun!' yerine şöyle denebilir: 'Konuşurken telefonuna baktığında dinlenmediğimi hissediyorum.'"
+        ],
+        "bs": [
+          "Umjesto 'Nikad me ne slušaš!' može se reći: 'Ne osjećam se saslušano kad dok pričam gledaš u mobitel.'"
+        ]
+      },
+      "focus": "Ich fühle mich"
+    },
+    {
+      "t": "Wörter wie „immer“ und „nie“ wirken oft verallgemeinernd und verletzend.",
+      "translations": {
+        "en": [
+          "Words like 'always' and 'never' often sound generalizing and hurtful."
+        ],
+        "tr": [
+          "'Her zaman' ve 'asla' gibi sözcükler çoğu zaman genelleyici ve incitici gelir."
+        ],
+        "bs": [
+          "Riječi poput 'uvijek' i 'nikad' često djeluju uopštavajuće i povređujuće."
+        ]
+      },
+      "focus": "verallgemeinernd"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Ich-Botschaft",
+          "items": [
+            "Ich bin enttäuscht, weil …",
+            "Mir ist wichtig, dass …",
+            "Ich wünsche mir …"
+          ]
+        },
+        {
+          "label": "Du-Botschaft",
+          "items": [
+            "Du bist so egoistisch!",
+            "Du machst nie etwas!",
+            "Immer musst du …"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formulieren Sie als Ich-Botschaft: Du kommst immer zu spät!",
+      "answers": [
+        "Ich ärgere mich, wenn du zu spät kommst.",
+        "Ich bin verärgert, wenn du zu spät kommst.",
+        "Ich bin enttäuscht, wenn du zu spät kommst.",
+        "Ich fühle mich nicht respektiert, wenn du zu spät kommst."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ihr Mitbewohner lässt oft Geschirr stehen. Welche Aussage ist eine Ich-Botschaft?",
+      "options": [
+        "Ich ärgere mich, wenn abends noch Geschirr in der Spüle steht.",
+        "Du bist total unordentlich!",
+        "Nie räumst du auf!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Ich-Botschaft",
+          "right": "beschreibt eigene Gefühle und Wünsche"
+        },
+        {
+          "left": "die Du-Botschaft",
+          "right": "macht dem anderen einen Vorwurf"
+        },
+        {
+          "left": "verallgemeinernd",
+          "right": "mit „immer“ oder „nie“"
+        },
+        {
+          "left": "beschuldigen",
+          "right": "jemandem die Schuld geben"
+        }
+      ]
+    }
+  ]
+}

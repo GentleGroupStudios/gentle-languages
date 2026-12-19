@@ -1,0 +1,246 @@
+{
+  "id": "bs-a2-c16-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Conditional clauses with ako: Ako imaš temperaturu, uzmi tabletu. Ako ne bude bolje, idi doktoru.",
+    "de": "Bedingungssätze mit ako: Wenn du Fieber hast, nimm eine Tablette.",
+    "tr": "ako ile koşul cümleleri: Ateşin varsa tablet al."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ako-cond",
+      "t": "ako",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "if"
+        ],
+        "de": [
+          "wenn",
+          "falls"
+        ],
+        "tr": [
+          "eğer",
+          "-se"
+        ]
+      },
+      "notes": {
+        "en": "Real conditions: ako + present (or future II for the future).",
+        "de": "Reale Bedingung: ako + Präsens.",
+        "tr": "Gerçek koşul: ako + şimdiki zaman."
+      }
+    },
+    {
+      "id": "bs-v-ako-ne",
+      "t": "ako ne",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "if not",
+          "otherwise"
+        ],
+        "de": [
+          "wenn nicht",
+          "sonst"
+        ],
+        "tr": [
+          "değilse",
+          "yoksa"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-temperatura",
+    "bs-v-tableta",
+    "bs-v-uzimati",
+    "bs-v-ljekar"
+  ],
+  "sentences": [
+    {
+      "t": "Ako imaš temperaturu, popij jednu tabletu.",
+      "translations": {
+        "en": [
+          "If you have a fever, take one tablet."
+        ],
+        "de": [
+          "Wenn du Fieber hast, nimm eine Tablette."
+        ],
+        "tr": [
+          "Ateşin varsa bir tablet iç."
+        ]
+      },
+      "focus": "Ako imaš"
+    },
+    {
+      "t": "Ako bol ne prođe za dva dana, idite doktoru.",
+      "translations": {
+        "en": [
+          "If the pain doesn’t go away in two days, go to the doctor.",
+          "If the pain doesn't go away in two days, go to the doctor."
+        ],
+        "de": [
+          "Wenn der Schmerz in zwei Tagen nicht vergeht, gehen Sie zum Arzt."
+        ],
+        "tr": [
+          "Ağrı iki günde geçmezse doktora gidin."
+        ]
+      },
+      "focus": "Ako bol ne prođe"
+    },
+    {
+      "t": "Ako budeš imao vremena, svrati u apoteku.",
+      "alt": [
+        "Ako budeš imala vremena, svrati u apoteku."
+      ],
+      "translations": {
+        "en": [
+          "If you have time, drop by the pharmacy."
+        ],
+        "de": [
+          "Wenn du Zeit hast, geh kurz in die Apotheke."
+        ],
+        "tr": [
+          "Vaktin olursa eczaneye uğra."
+        ]
+      },
+      "focus": "Ako budeš imao"
+    },
+    {
+      "t": "Ne uzimaj antibiotik ako ti ga doktor nije prepisao.",
+      "translations": {
+        "en": [
+          "Don’t take an antibiotic if the doctor hasn’t prescribed it.",
+          "Don't take an antibiotic if the doctor hasn't prescribed it."
+        ],
+        "de": [
+          "Nimm kein Antibiotikum, wenn der Arzt es nicht verschrieben hat."
+        ],
+        "tr": [
+          "Doktor yazmadıysa antibiyotik alma."
+        ]
+      },
+      "focus": "ako"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-conditional-clauses-ako",
+    "summary": {
+      "en": "Real conditions use ako + present, main clause in present, imperative or future: Ako pada kiša, ostajemo kod kuće. Ako imaš temperaturu, uzmi tabletu. For the future, more formal speech uses future II (budem + participle): Ako budeš imao vremena, nazovi me. Unreal conditions (if I were…) use kad bi / da + present – that comes at B1.",
+      "de": "Reale Bedingungen: ako + Präsens; Hauptsatz Präsens, Imperativ oder Futur. Für die Zukunft auch Futur II: Ako budeš imao vremena, nazovi me.",
+      "tr": "Gerçek koşul: ako + şimdiki zaman; ana cümle şimdiki zaman, emir ya da gelecek. Gelecek için Futur II de kullanılır: Ako budeš imao vremena, nazovi me."
+    },
+    "examples": [
+      {
+        "t": "Ako ne budeš pio vode, boljet će te glava.",
+        "translations": {
+          "en": "If you don’t drink water, you’ll get a headache.",
+          "de": "Wenn du kein Wasser trinkst, bekommst du Kopfschmerzen.",
+          "tr": "Su içmezsen başın ağrıyacak."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Ako te boli glava,",
+          "right": "popij tabletu."
+        },
+        {
+          "left": "Ako imaš kašalj,",
+          "right": "uzmi sirup."
+        },
+        {
+          "left": "Ako se posiječeš,",
+          "right": "stavi flaster."
+        },
+        {
+          "left": "Ako ne bude bolje,",
+          "right": "idi doktoru."
+        }
+      ],
+      "instruction": {
+        "en": "Match the halves.",
+        "de": "Ordne die Satzhälften zu.",
+        "tr": "Cümle yarılarını eşleştirin."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ te boli grlo, pij čaj s medom.",
+      "translation": {
+        "en": "If your throat hurts, drink tea with honey.",
+        "de": "Wenn dir der Hals wehtut, trink Tee mit Honig.",
+        "tr": "Boğazın ağrıyorsa ballı çay iç."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Ako"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Ako ___ vremena sutra, doći ću.",
+        "de": "Ako ___ vremena sutra, doći ću.",
+        "tr": "Ako ___ vremena sutra, doći ću."
+      },
+      "options": [
+        "budem imao",
+        "sam imao",
+        "bih imao"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      },
+      "explanation": {
+        "en": "Future condition: ako + future II (or present: ako imam).",
+        "de": "Zukunft: ako + Futur II.",
+        "tr": "Gelecek koşulu: ako + Futur II."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with ako: “Imaš temperaturu. Ostani kod kuće.”",
+        "de": "Mit ako verbinden.",
+        "tr": "ako ile birleştirin."
+      },
+      "answers": [
+        "Ako imaš temperaturu, ostani kod kuće.",
+        "Ostani kod kuće ako imaš temperaturu."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Put in order: “If it doesn’t pass, call me.”",
+        "de": "Ordne: „Wenn es nicht vergeht, ruf mich an.“",
+        "tr": "Sıralayın: “Geçmezse beni ara.”"
+      },
+      "items": [
+        "Ako",
+        "ne",
+        "prođe,",
+        "nazovi",
+        "me."
+      ],
+      "unit": "word"
+    }
+  ]
+}

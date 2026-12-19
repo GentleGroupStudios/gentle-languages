@@ -1,0 +1,226 @@
+{
+  "id": "en-b1-c17-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "First, then, after that, finally – so werden Anweisungen klar.",
+    "tr": "First, then, after that, finally – talimatlar böyle netleşir.",
+    "bs": "First, then, after that, finally – tako upute postaju jasne."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-click",
+      "t": "click",
+      "pos": "verb",
+      "forms": {
+        "3sg": "clicks",
+        "past": "clicked",
+        "pp": "clicked",
+        "ing": "clicking"
+      },
+      "translations": {
+        "de": [
+          "klicken"
+        ],
+        "tr": [
+          "tıklamak"
+        ],
+        "bs": [
+          "kliknuti"
+        ]
+      },
+      "ipa": "/klɪk/",
+      "example": {
+        "t": "Click on the link in the email.",
+        "translations": {
+          "de": "Klicke auf den Link in der E-Mail.",
+          "tr": "E-postadaki bağlantıya tıkla.",
+          "bs": "Klikni na link u e-mailu."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology"
+    },
+    {
+      "id": "en-v-save",
+      "t": "save",
+      "pos": "verb",
+      "forms": {
+        "3sg": "saves",
+        "past": "saved",
+        "pp": "saved",
+        "ing": "saving"
+      },
+      "translations": {
+        "de": [
+          "speichern"
+        ],
+        "tr": [
+          "kaydetmek"
+        ],
+        "bs": [
+          "sačuvati",
+          "spremiti"
+        ]
+      },
+      "ipa": "/seɪv/",
+      "example": {
+        "t": "Don't forget to save the document.",
+        "translations": {
+          "de": "Vergiss nicht, das Dokument zu speichern.",
+          "tr": "Belgeyi kaydetmeyi unutma.",
+          "bs": "Ne zaboravi sačuvati dokument."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology"
+    },
+    {
+      "id": "en-v-delete",
+      "t": "delete",
+      "pos": "verb",
+      "forms": {
+        "3sg": "deletes",
+        "past": "deleted",
+        "pp": "deleted",
+        "ing": "deleting"
+      },
+      "translations": {
+        "de": [
+          "löschen"
+        ],
+        "tr": [
+          "silmek"
+        ],
+        "bs": [
+          "obrisati"
+        ]
+      },
+      "ipa": "/dɪˈlit/",
+      "example": {
+        "t": "I accidentally deleted all my photos.",
+        "translations": {
+          "de": "Ich habe aus Versehen alle meine Fotos gelöscht.",
+          "tr": "Yanlışlıkla bütün fotoğraflarımı sildim.",
+          "bs": "Slučajno sam obrisao sve fotografije."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology"
+    },
+    {
+      "id": "en-v-folder",
+      "t": "folder",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Ordner"
+        ],
+        "tr": [
+          "klasör"
+        ],
+        "bs": [
+          "folder",
+          "fascikla"
+        ]
+      },
+      "ipa": "/ˈfoʊldɚ/",
+      "example": {
+        "t": "Save the photos in a new folder.",
+        "translations": {
+          "de": "Speichere die Fotos in einem neuen Ordner.",
+          "tr": "Fotoğrafları yeni bir klasöre kaydet.",
+          "bs": "Sačuvaj fotografije u novi folder."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-download",
+    "en-v-attachment",
+    "en-v-password"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "First, open the email and click on the attachment. Then click \"Download\". After that, open your Downloads folder and find the file. Finally, move it to a new folder called \"Taxes\" so you can find it again later."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "If the app freezes, close it and open it again."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Explain to a friend how to take a screenshot on your phone or computer. Use first, then, after that and finally.",
+      "modelAnswer": "First, open the page you want to save. Then press the power button and the volume-up button at the same time. After that, you'll see a small picture in the corner of the screen. Finally, tap it if you want to edit it, or just find it later in your photos."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What was the last tech problem you had? How did you sort it out?",
+      "modelAnswer": "Last week my laptop wouldn't connect to the Wi-Fi. First I restarted it, but that didn't help. Then I unplugged the router and plugged it in again. After two minutes, everything worked. I didn't have to call tech support."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein Kollege hat eine Datei gelöscht. Hilf ihm, sie wiederzufinden.",
+        "tr": "Bir iş arkadaşınız bir dosyayı sildi. Onu bulmasına yardım edin.",
+        "bs": "Kolega je obrisao fajl. Pomozite mu da ga pronađe."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "Help! I deleted the presentation by mistake!"
+        },
+        {
+          "speaker": "You",
+          "t": "Don't panic. First, open the trash folder on your desktop.",
+          "learner": true,
+          "options": [
+            "Don't panic. First, open the trash folder on your desktop.",
+            "Delete it again.",
+            "Oh no. Bye."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "OK, I'm in the trash. I can see it!"
+        },
+        {
+          "speaker": "You",
+          "t": "Great. Right-click on it and choose 'Restore'.",
+          "learner": true,
+          "options": [
+            "Great. Right-click on it and choose 'Restore'.",
+            "Click it out.",
+            "Restore up it."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "It's back! Thank you so much."
+        },
+        {
+          "speaker": "You",
+          "t": "No problem. And next time, back it up in the cloud too.",
+          "learner": true,
+          "options": [
+            "No problem. And next time, back it up in the cloud too.",
+            "Back up it.",
+            "Save away it."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

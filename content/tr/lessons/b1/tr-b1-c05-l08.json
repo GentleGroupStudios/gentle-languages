@@ -1,0 +1,231 @@
+{
+  "id": "tr-b1-c05-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: \"I've lost my credit card!\" – reporting a lost card and suspicious payments.",
+    "de": "Sprechen: „Meine Kreditkarte ist weg!“ – Kartenverlust und verdächtige Zahlungen melden.",
+    "bs": "Govor: „Izgubio sam kreditnu karticu!“ – prijava gubitka i sumnjivih plaćanja."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-kaybolmak-b1",
+      "t": "kaybolmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "kayboluyorum"
+      },
+      "translations": {
+        "en": [
+          "to get lost",
+          "to go missing"
+        ],
+        "de": [
+          "verloren gehen"
+        ],
+        "bs": [
+          "izgubiti se",
+          "nestati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-calinmak",
+      "t": "çalınmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "çalınıyor",
+        "present-3sg": "çalınıyor"
+      },
+      "translations": {
+        "en": [
+          "to be stolen"
+        ],
+        "de": [
+          "gestohlen werden"
+        ],
+        "bs": [
+          "biti ukraden"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-supheli-islem",
+      "t": "şüpheli işlem",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "suspicious transaction"
+        ],
+        "de": [
+          "die verdächtige Transaktion"
+        ],
+        "bs": [
+          "sumnjiva transakcija"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-itiraz-kaydi",
+      "t": "itiraz kaydı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "dispute record",
+          "complaint file"
+        ],
+        "de": [
+          "der Widerspruchsvorgang"
+        ],
+        "bs": [
+          "evidentirani prigovor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kayip-kart",
+    "tr-v-bloke-etmek",
+    "tr-v-musteri-temsilcisi"
+  ],
+  "sentences": [
+    {
+      "t": "Kredi kartım kayboldu, hemen bloke edilmesini istiyorum.",
+      "translations": {
+        "en": [
+          "My credit card is lost – I want it blocked immediately."
+        ],
+        "de": [
+          "Meine Kreditkarte ist weg, ich möchte sie sofort sperren lassen."
+        ],
+        "bs": [
+          "Izgubio sam kreditnu karticu, želim da se odmah blokira."
+        ]
+      },
+      "focus": "kayboldu"
+    },
+    {
+      "t": "Çantam metroda çalındı.",
+      "translations": {
+        "en": [
+          "My bag was stolen on the metro."
+        ],
+        "de": [
+          "Meine Tasche wurde in der U-Bahn gestohlen."
+        ],
+        "bs": [
+          "Torba mi je ukradena u metrou."
+        ]
+      },
+      "focus": "çalındı"
+    },
+    {
+      "t": "Hesabımda şüpheli bir işlem var.",
+      "translations": {
+        "en": [
+          "There is a suspicious transaction on my account.",
+          "There's a suspicious transaction on my account."
+        ],
+        "de": [
+          "Auf meinem Konto gibt es eine verdächtige Transaktion."
+        ],
+        "bs": [
+          "Na računu imam sumnjivu transakciju."
+        ]
+      },
+      "focus": "şüpheli bir işlem"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Kartınız ne zaman ve nerede kayboldu?",
+      "modelAnswer": "Dün akşam Kadıköy'de kayboldu. Bir kafede ödeme yaptım, sonra kartı göremedim.",
+      "expected": [
+        "kayboldu",
+        "dün"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Kartınızla bu sabah iki ödeme yapılmış. Bunları siz mi yaptınız?",
+      "modelAnswer": "Hayır, ben yapmadım. Bu ödemeler benim tarafımdan yapılmadı, lütfen itiraz kaydı açın.",
+      "expected": [
+        "yapmadım",
+        "itiraz"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Kartım çalındı, lütfen hemen bloke edin."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Call the bank: your card was stolen and there is a payment you didn't make.",
+        "de": "Ruf die Bank an: Deine Karte wurde gestohlen, und es gibt eine Zahlung, die du nicht gemacht hast.",
+        "bs": "Nazovi banku: kartica ti je ukradena, a postoji plaćanje koje nisi napravio."
+      },
+      "turns": [
+        {
+          "speaker": "Temsilci",
+          "t": "Deniz Bank, ben Ayça, nasıl yardımcı olabilirim?",
+          "translations": {
+            "en": "Deniz Bank, this is Ayça, how can I help?",
+            "de": "Deniz Bank, hier ist Ayça, wie kann ich helfen?",
+            "bs": "Deniz Bank, ovdje Ayça, kako mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Merhaba, kredi kartım çalındı. Kartın hemen bloke edilmesini istiyorum.",
+          "learner": true,
+          "options": [
+            "Merhaba, kredi kartım çalındı. Kartın hemen bloke edilmesini istiyorum.",
+            "Merhaba, kredi kartım çaldı. Kartı bloke edildim.",
+            "Merhaba, kart çalınmak istiyorum."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Temsilci",
+          "t": "Geçmiş olsun. Kartınız şu an bloke edildi. Başka bir sorun var mı?",
+          "translations": {
+            "en": "I'm sorry to hear that. Your card has now been blocked. Is there anything else?",
+            "de": "Das tut mir leid. Ihre Karte ist jetzt gesperrt. Gibt es noch etwas?",
+            "bs": "Žao mi je. Kartica vam je sada blokirana. Ima li još nešto?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Evet, bu sabah benim yapmadığım bir ödeme görünüyor.",
+          "learner": true,
+          "options": [
+            "Evet, bu sabah benim yapmadığım bir ödeme görünüyor.",
+            "Evet, bu sabah ben ödendim.",
+            "Evet, ödeme yapılacaktım."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Temsilci",
+          "t": "Hemen bir itiraz kaydı açıyorum. Size SMS ile bilgi verilecek.",
+          "translations": {
+            "en": "I'll open a dispute right away. You'll be informed by SMS.",
+            "de": "Ich eröffne sofort einen Widerspruch. Sie werden per SMS informiert.",
+            "bs": "Odmah otvaram prigovor. Bit ćete obaviješteni SMS-om."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

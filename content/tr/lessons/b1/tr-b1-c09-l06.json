@@ -1,0 +1,268 @@
+{
+  "id": "tr-b1-c09-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Causative with the doer: Musluğu tesisatçıya tamir ettirdim; verbs without object: bekletmek, güldürmek.",
+    "de": "Kausativ mit Ausführendem.",
+    "bs": "Kauzativ s vršiocem."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bekletmek",
+      "t": "bekletmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to keep (someone) waiting"
+        ],
+        "de": [
+          "warten lassen"
+        ],
+        "bs": [
+          "pustiti (nekoga) da čeka"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kontrol-ettirmek",
+      "t": "kontrol ettirmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to have checked"
+        ],
+        "de": [
+          "prüfen lassen"
+        ],
+        "bs": [
+          "dati provjeriti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-taktirmak",
+      "t": "taktırmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to have installed",
+          "fitted"
+        ],
+        "de": [
+          "anbringen lassen"
+        ],
+        "bs": [
+          "dati montirati",
+          "postaviti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tesisatci",
+    "tr-v-elektrikci",
+    "tr-v-tamir-ettirmek"
+  ],
+  "sentences": [
+    {
+      "t": "Elektrikçiye yeni bir priz taktırdık.",
+      "translations": {
+        "en": [
+          "We had the electrician fit a new socket."
+        ],
+        "de": [
+          "Wir haben vom Elektriker eine neue Steckdose anbringen lassen."
+        ],
+        "bs": [
+          "Dali smo električaru da postavi novu utičnicu."
+        ]
+      },
+      "focus": "taktırdık"
+    },
+    {
+      "t": "Usta bizi iki saat bekletti.",
+      "translations": {
+        "en": [
+          "The craftsman kept us waiting for two hours."
+        ],
+        "de": [
+          "Der Handwerker ließ uns zwei Stunden warten."
+        ],
+        "bs": [
+          "Majstor nas je pustio da čekamo dva sata."
+        ]
+      },
+      "focus": "bekletti"
+    },
+    {
+      "t": "Kombiyi servise kontrol ettirdik.",
+      "translations": {
+        "en": [
+          "We had the boiler checked by the service technician."
+        ],
+        "de": [
+          "Wir haben die Therme vom Kundendienst prüfen lassen."
+        ],
+        "bs": [
+          "Dali smo servisu da provjeri kombi."
+        ]
+      },
+      "focus": "kontrol ettirdik"
+    },
+    {
+      "t": "Çocuklara odalarını toplattım.",
+      "translations": {
+        "en": [
+          "I made the children tidy their rooms."
+        ],
+        "de": [
+          "Ich habe die Kinder ihre Zimmer aufräumen lassen."
+        ],
+        "bs": [
+          "Natjerao sam djecu da pospreme sobe."
+        ]
+      },
+      "focus": "toplattım"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-causative",
+    "summary": {
+      "en": "The person who does the work is in the dative: Duvarı ustaya boyattık (we had the craftsman paint the wall). If the basic verb has no object, the person is in the accusative: Usta bizi bekletti (kept us waiting), Film beni güldürdü (made me laugh).",
+      "de": "Der Ausführende steht im Dativ: ustaya boyattık. Hat das Grundverb kein Objekt, steht die Person im Akkusativ: bizi bekletti.",
+      "bs": "Vršilac je u dativu: ustaya boyattık. Ako osnovni glagol nema objekat, osoba je u akuzativu: bizi bekletti."
+    },
+    "examples": [
+      {
+        "t": "Bu mektubu bir tercümana çevirttim.",
+        "translations": {
+          "en": "I had a translator translate this letter.",
+          "de": "Ich ließ diesen Brief von einem Übersetzer übersetzen.",
+          "bs": "Ovo pismo sam dao prevodiocu da prevede."
+        }
+      },
+      {
+        "t": "Doktor beni bir saat bekletti.",
+        "translations": {
+          "en": "The doctor kept me waiting an hour.",
+          "de": "Der Arzt ließ mich eine Stunde warten.",
+          "bs": "Doktor me je pustio da čekam sat vremena."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Musluğu ___ tamir ettirdim.",
+        "de": "Ich ließ den Hahn vom Installateur reparieren.",
+        "bs": "Dao sam vodoinstalateru da popravi slavinu."
+      },
+      "options": [
+        "tesisatçıya",
+        "tesisatçıyı",
+        "tesisatçıda"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Trafik ___ yarım saat bekletti.",
+        "de": "Der Verkehr ließ uns eine halbe Stunde warten.",
+        "bs": "Saobraćaj nas je zadržao pola sata."
+      },
+      "options": [
+        "bizi",
+        "bize",
+        "bizde"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Elektrikçi lambayı taktı. → (Ben) … (causative with doer)",
+        "de": "Kausativ mit Ausführendem.",
+        "bs": "Kauzativ s vršiocem."
+      },
+      "answers": [
+        "Elektrikçiye lambayı taktırdım.",
+        "Lambayı elektrikçiye taktırdım."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Film hepimizi gül___. (past) · Garson bizi çok bekle___. (past) · Anne çocuğa ilacı iç___. (past)",
+      "blanks": [
+        {
+          "answers": [
+            "dürdü"
+          ],
+          "options": [
+            "dürdü",
+            "dü",
+            "tırdı"
+          ]
+        },
+        {
+          "answers": [
+            "tti"
+          ],
+          "options": [
+            "tti",
+            "di",
+            "dirdi"
+          ]
+        },
+        {
+          "answers": [
+            "irdi"
+          ],
+          "options": [
+            "irdi",
+            "ti",
+            "tirdi"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "gülmek",
+          "right": "güldürmek"
+        },
+        {
+          "left": "beklemek",
+          "right": "bekletmek"
+        },
+        {
+          "left": "içmek",
+          "right": "içirmek"
+        },
+        {
+          "left": "görmek",
+          "right": "göstermek"
+        },
+        {
+          "left": "gelmek",
+          "right": "getirmek"
+        }
+      ],
+      "instruction": {
+        "en": "Match the verb and its causative.",
+        "de": "Ordne Verb und Kausativ zu.",
+        "bs": "Poveži glagol i kauzativ."
+      }
+    }
+  ]
+}

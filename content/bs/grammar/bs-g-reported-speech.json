@@ -1,0 +1,151 @@
+{
+  "id": "bs-g-reported-speech",
+  "targetLanguage": "bs",
+  "level": "B1",
+  "category": "syntax",
+  "title": {
+    "en": "Reported speech: statements, questions, requests",
+    "de": "Indirekte Rede: Aussagen, Fragen, Bitten",
+    "tr": "Dolaylı anlatım: ifadeler, sorular, ricalar"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Reported speech in Bosnian is simple: **the tense of the original sentence stays the same** (no backshift as in English).\n\n| direct | reported |\n|---|---|\n| „Umoran sam.“ | Rekao je **da je** umoran. |\n| „Doći ću sutra.“ | Rekla je **da će doći** sutra. |\n| „Jesi li gladan?“ | Pitala me **da li sam** gladan. / … **jesam li** gladan. |\n| „Gdje živiš?“ | Pitao me **gdje živim**. |\n| „Zatvori prozor!“ | Rekla mi je **da zatvorim** prozor. |\n\n- statements → **da** + same tense\n- yes/no questions → **da li** or **li** after the verb\n- wh-questions → keep the question word\n- commands/requests → **da + present**\n\nPersons and pronouns change logically: *„Volim te“* → *Rekao je da me voli.*\n\nIn news language you often find **kaže da**, **navodi da**, **ističe da**, **prema riječima …**.",
+    "de": "Indirekte Rede ist einfach: **Die Zeitform bleibt gleich** (keine Zeitverschiebung, kein Konjunktiv).\n\n- Aussage → **da** + gleiche Zeit: *Rekao je da je umoran.*\n- Ja/Nein-Frage → **da li** / **li**: *Pitala me da li sam gladan.*\n- W-Frage → Fragewort bleibt: *Pitao me gdje živim.*\n- Aufforderung → **da + Präsens**: *Rekla mi je da zatvorim prozor.*\n\nPersonen und Pronomen ändern sich logisch. In Nachrichten: *kaže da, navodi da, ističe da, prema riječima …*.",
+    "tr": "Dolaylı anlatım kolaydır: **asıl cümlenin zamanı aynı kalır**.\n\n- İfade → **da** + aynı zaman: *Rekao je da je umoran.* (Yorgun olduğunu söyledi.)\n- Evet/hayır sorusu → **da li** / **li**: *Pitala me da li sam gladan.*\n- Soru kelimeli soru → soru kelimesi kalır: *Pitao me gdje živim.*\n- Emir/rica → **da + şimdiki zaman**: *Rekla mi je da zatvorim prozor.*\n\nKişiler ve zamirler mantıklı biçimde değişir. Haberlerde: *kaže da, navodi da, ističe da, prema riječima …*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "No backshift",
+        "de": "Keine Zeitverschiebung",
+        "tr": "Zaman kaydırma yok"
+      },
+      "body": {
+        "en": "„Radim.“ → Rekao je da radi.",
+        "de": "…",
+        "tr": "…"
+      },
+      "examples": [
+        {
+          "t": "Ministar je rekao da će nova cesta biti gotova iduće godine.",
+          "translations": {
+            "en": "The minister said the new road would be finished next year.",
+            "de": "Der Minister sagte, die neue Straße werde nächstes Jahr fertig sein.",
+            "tr": "Bakan yeni yolun gelecek yıl biteceğini söyledi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Questions",
+        "de": "Fragen",
+        "tr": "Sorular"
+      },
+      "body": {
+        "en": "da li / question word",
+        "de": "da li / Fragewort",
+        "tr": "da li / soru kelimesi"
+      },
+      "examples": [
+        {
+          "t": "Novinarka ga je pitala zašto je dao ostavku.",
+          "translations": {
+            "en": "The journalist asked him why he had resigned.",
+            "de": "Die Journalistin fragte ihn, warum er zurückgetreten sei.",
+            "tr": "Gazeteci ona neden istifa ettiğini sordu."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Requests",
+        "de": "Bitten",
+        "tr": "Ricalar"
+      },
+      "body": {
+        "en": "reći / zamoliti + da + present",
+        "de": "…",
+        "tr": "…"
+      },
+      "examples": [
+        {
+          "t": "Zamolio me da mu pošaljem tekst.",
+          "translations": {
+            "en": "He asked me to send him the text.",
+            "de": "Er bat mich, ihm den Text zu schicken.",
+            "tr": "Ona metni göndermemi rica etti."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Rekao je da je bio umoran. (for „Umoran sam.“)",
+      "right": "Rekao je da je umoran.",
+      "explanation": {
+        "en": "Keep the original tense.",
+        "de": "Zeit beibehalten.",
+        "tr": "Asıl zamanı koruyun."
+      }
+    },
+    {
+      "wrong": "Pitala me gdje živim li.",
+      "right": "Pitala me gdje živim.",
+      "explanation": {
+        "en": "No li with question words.",
+        "de": "Kein li bei Fragewörtern.",
+        "tr": "Soru kelimesiyle li yok."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Amra: „Kasnim deset minuta.“ →",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "Amra je rekla da kasni deset minuta.",
+        "Amra je rekla da je kasnila deset minuta.",
+        "Amra je rekla da kasnim deset minuta."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Report: Tarik me pitao: „Gdje radiš?“ →",
+        "de": "Indirekt:",
+        "tr": "Dolaylı:"
+      },
+      "answers": [
+        "Tarik me pitao gdje radim."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Report: Mama mi je rekla: „Kupi hljeb!“ →",
+        "de": "Indirekt:",
+        "tr": "Dolaylı:"
+      },
+      "answers": [
+        "Mama mi je rekla da kupim hljeb."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-indirect-speech-intro",
+    "bs-g-indirect-questions",
+    "bs-g-subordinate-da-clauses"
+  ]
+}

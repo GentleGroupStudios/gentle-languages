@@ -1,0 +1,123 @@
+{
+  "id": "de-b2-c02-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing results minutes.",
+    "tr": "Sonuç tutanağı yazmak.",
+    "bs": "Pisanje zapisnika s rezultatima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-festlegen",
+      "t": "festlegen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "legt fest",
+        "praeteritum": "legte fest",
+        "perfect": "hat festgelegt"
+      },
+      "translations": {
+        "en": [
+          "to determine, to set"
+        ],
+        "tr": [
+          "belirlemek"
+        ],
+        "bs": [
+          "utvrditi",
+          "odrediti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zustaendigkeit",
+      "t": "Zuständigkeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Zuständigkeiten",
+      "translations": {
+        "en": [
+          "responsibility, competence"
+        ],
+        "tr": [
+          "yetki alanı, sorumluluk"
+        ],
+        "bs": [
+          "nadležnost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ergebnisprotokoll",
+    "de-v-beschluss",
+    "de-v-verantwortlich",
+    "de-v-vertagen",
+    "de-v-anwesend"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Schreiben Sie im Protokollstil (Präsens, sachlich): Lukas hat gesagt: „Ich mache die Liste bis Freitag.“",
+      "answers": [
+        "Lukas erstellt die Liste bis Freitag.",
+        "Herr Lukas erstellt die Liste bis Freitag.",
+        "Lukas macht die Liste bis Freitag."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz passt in ein Ergebnisprotokoll?",
+      "options": [
+        "Frau Lang übernimmt die Planung der Schulung bis 20. Mai.",
+        "Frau Lang hat dann, glaube ich, gesagt, dass sie das vielleicht machen kann.",
+        "Frau Lang war doch mal wieder total motiviert!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write results minutes (100–130 words) for this meeting: Team of four, topic 'summer party'. Decisions: date 12 July, budget €600, Ms Arslan books the location by 1 June; the music question is postponed. One person absent (excused). Use a clear structure (date, present, TOPs, results, next meeting).",
+        "tr": "Bu toplantı için sonuç tutanağı yazın (100–130 sözcük): Dört kişilik ekip, konu 'yaz partisi'. Kararlar: tarih 12 Temmuz, bütçe 600 €, Arslan Hanım mekânı 1 Haziran'a kadar ayarlıyor; müzik meselesi erteleniyor. Bir kişi mazeretli. Net bir yapı kullanın.",
+        "bs": "Napišite zapisnik s rezultatima (100–130 riječi) za ovaj sastanak: tim od četiri osobe, tema 'ljetna zabava'. Odluke: datum 12. juli, budžet 600 €, gđa Arslan rezerviše prostor do 1. juna; pitanje muzike se odgađa. Jedna osoba opravdano odsutna. Koristite jasnu strukturu."
+      },
+      "minWords": 100,
+      "maxWords": 130,
+      "rubric": [
+        "structure",
+        "formality",
+        "task",
+        "clarity"
+      ],
+      "modelAnswer": "Ergebnisprotokoll – Teambesprechung Sommerfest\nDatum: 14. Mai, 14:00–14:40 Uhr\nAnwesend: Frau Arslan, Herr Kaya, Frau Lang (Leitung), Herr Lorenz\nEntschuldigt: Frau Yilmaz\nProtokoll: Herr Lorenz\n\nTOP 1: Termin\nDas Sommerfest findet am 12. Juli statt.\n\nTOP 2: Budget und Ort\nDas Budget beträgt 600 Euro. Frau Arslan reserviert bis 1. Juni einen geeigneten Ort und informiert das Team per E-Mail.\n\nTOP 3: Musik\nVertagt auf die nächste Sitzung. Alle sammeln bis dahin Ideen.\n\nNächste Sitzung: 28. Mai, 14:00 Uhr",
+      "checklist": [
+        {
+          "en": "header with date, present, excused",
+          "tr": "tarih, katılanlar, mazeretliler",
+          "bs": "zaglavlje s datumom, prisutnima, odsutnima"
+        },
+        {
+          "en": "results, not discussion",
+          "tr": "tartışma değil sonuçlar",
+          "bs": "rezultati, ne diskusija"
+        },
+        {
+          "en": "who does what by when",
+          "tr": "kim neyi ne zamana kadar yapıyor",
+          "bs": "ko šta radi do kada"
+        },
+        {
+          "en": "present tense, neutral style",
+          "tr": "şimdiki zaman, nesnel üslup",
+          "bs": "prezent, neutralan stil"
+        }
+      ]
+    }
+  ]
+}

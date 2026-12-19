@@ -1,0 +1,241 @@
+// B1 c05 Pričanje priča – Telling stories
+const { v, n, vb, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF, WHICH, FORM, LISTEN, CORR, RESP, ck } = require('./x');
+
+module.exports = {
+  1: {
+    i: 'Prefixes change meaning: pisati, napisati, potpisati, prepisati, opisati … // Präfixe verändern die Bedeutung // Önekler anlamı değiştirir',
+    v: [
+      vb('potpisati', 'potpišem,potpišu,potpisao', 'to sign // unterschreiben // imzalamak'),
+      vb('prepisati', 'prepišem,prepišu,prepisao', 'to copy (in writing) // abschreiben // kopya etmek|yeniden yazmak'),
+      vb('opisati', 'opišem,opišu,opisao', 'to describe // beschreiben // betimlemek|anlatmak'),
+      vb('zapisati', 'zapišem,zapišu,zapisao', 'to write down|to note // aufschreiben|notieren // not etmek'),
+      vb('prepričati', 'prepričam,prepričaju,prepričao', 'to retell // nacherzählen // yeniden anlatmak'),
+      vb('dopisati', 'dopišem,dopišu,dopisao', 'to add (in writing) // hinzuschreiben|ergänzen // ekleyerek yazmak'),
+    ],
+    s: [
+      s('Potpišite ovdje, molim Vas.', 'Sign here, please. // Unterschreiben Sie hier, bitte. // Lütfen buraya imza atın.', 'Potpišite', { reg: 'formal' }),
+      s('Zapisala sam njegov broj na papirić.', 'I wrote his number down on a slip of paper. // Ich habe seine Nummer auf einen Zettel geschrieben. // Numarasını bir kâğıda not ettim.', 'Zapisala', { alt: ['Zapisao sam njegov broj na papirić.'] }),
+      s('Možeš li mi opisati kako izgleda?', 'Can you describe to me what he looks like? // Kannst du mir beschreiben, wie er aussieht? // Bana neye benzediğini anlatabilir misin?', 'opisati'),
+      s('Prepričaj mi ukratko šta se desilo.', 'Retell briefly what happened. // Erzähl mir kurz nach, was passiert ist. // Bana olanları kısaca anlat.', 'Prepričaj'),
+    ],
+    g: gn('bs-g-verbal-prefixes', 'A prefix makes the verb perfective and often changes its meaning: pisati → napisati (finish writing), potpisati (sign), prepisati (copy), opisati (describe), zapisati (write down), dopisati (add). With a suffix they become imperfective again: potpisivati, prepisivati, opisivati, zapisivati. // Präfixe machen das Verb vollendet und ändern oft die Bedeutung: napisati, potpisati, prepisati, opisati, zapisati, dopisati. Mit Suffix wieder unvollendet: potpisivati … // Önek fiili bitmiş yapar ve çoğu zaman anlamını değiştirir: napisati, potpisati, prepisati, opisati, zapisati, dopisati. Ekle yeniden bitmemiş olur: potpisivati …',
+      [['Učenik je prepisao zadaću, a nastavnica je to zapisala u dnevnik.', 'The pupil copied the homework, and the teacher wrote it in the register. // Der Schüler hat die Hausaufgabe abgeschrieben, und die Lehrerin hat es ins Klassenbuch eingetragen. // Öğrenci ödevi kopya etti, öğretmen de bunu sınıf defterine yazdı.']]),
+    xa: 'o3',
+    x: [
+      M('word_matching', [['potpisati', 'to sign // unterschreiben // imzalamak'], ['opisati', 'to describe // beschreiben // betimlemek'], ['prepričati', 'to retell // nacherzählen // yeniden anlatmak'], ['dopisati', 'to add in writing // hinzuschreiben // ekleyerek yazmak']]),
+      Z('affix_exercise', 'Na kraju pisma sam ___pisala još jednu rečenicu.', ['do :: do,pot,pre'], 'At the end of the letter I added one more sentence. // Am Ende des Briefes habe ich noch einen Satz hinzugeschrieben. // Mektubun sonuna bir cümle daha ekledim.'),
+      Z('affix_exercise', 'Molim vas, ___pišite svoju sobu u tri rečenice.', ['o :: o,za,pot'], 'Please describe your room in three sentences. // Beschreiben Sie bitte Ihr Zimmer in drei Sätzen. // Lütfen odanızı üç cümleyle anlatın.'),
+      C('vocabulary_in_context', 'Ne zaboravi ___ ugovor prije nego što ga pošalješ. // … // …', ['potpisati', 'prepisati', 'opisati'], 0),
+      I('sentence_transformation', 'Make it imperfective (habit): “Svaki dan ___ (potpisati) desetine dokumenata.” // Unvollendet (Gewohnheit): // Bitmemiş (alışkanlık):', 'potpisujem|Svaki dan potpisujem desetine dokumenata.'),
+    ],
+  },
+  2: {
+    i: 'Story connectors: once upon a time, suddenly, at that moment, finally … // Erzählkonnektoren: es war einmal, plötzlich, in dem Moment, schließlich … // Hikâye bağlaçları: bir varmış bir yokmuş, aniden, o anda, sonunda …',
+    r: 'cim',
+    v: [
+      v('bio jednom', 'phrase', 'once upon a time (there was) // es war einmal // bir varmış bir yokmuş', { ex: ['Bio jednom jedan siromašan mlinar.', 'Once upon a time there was a poor miller. // Es war einmal ein armer Müller. // Bir varmış bir yokmuş, fakir bir değirmenci varmış.'] }),
+      v('iznenada', 'adverb', 'suddenly|unexpectedly // plötzlich|unerwartet // aniden|beklenmedik şekilde'),
+      v('u tom trenutku', 'phrase', 'at that moment // in diesem Moment // o anda'),
+      v('konačno', 'adverb', 'finally|at last // endlich|schließlich // sonunda|nihayet'),
+      v('uto', 'adverb', 'just then // in dem Augenblick|da // tam o sırada', { reg: 'literary' }),
+      v('nakon nekog vremena', 'phrase', 'after a while // nach einer Weile // bir süre sonra'),
+      v('dok', 'conjunction', 'while // während // -ken', { id: 'dok-while' }),
+    ],
+    s: [
+      s('Iznenada je nestalo struje i sve je utihnulo.', 'Suddenly the power went off and everything went quiet. // Plötzlich fiel der Strom aus und alles wurde still. // Aniden elektrik kesildi ve her şey sustu.', 'Iznenada'),
+      s('U tom trenutku je neko pokucao na vrata.', 'At that moment someone knocked on the door. // In diesem Moment klopfte jemand an die Tür. // O anda biri kapıyı çaldı.', 'U tom trenutku'),
+      s('Nakon nekog vremena smo konačno našli put.', 'After a while we finally found the way. // Nach einer Weile fanden wir endlich den Weg. // Bir süre sonra nihayet yolu bulduk.', 'konačno'),
+    ],
+    xa: 'o1 t2',
+    x: [
+      O('sentence_ordering', 'Put the story in order. // Ordne die Geschichte. // Hikâyeyi sıralayın.', 'Bio jednom jedan mladić koji je volio putovati. || Jednog dana je krenuo preko planine. || Iznenada je počela oluja. || U tom trenutku je ugledao malu kuću. || Konačno je bio na suhom i toplom.'),
+      C('vocabulary_in_context', 'Sjedili smo u bašti, ___ je počela kiša. // … // …', ['kad', 'konačno', 'bio jednom'], 0),
+      K('word_categorization', [['beginning // Anfang // başlangıç', ['Bio jednom …', 'Jednog dana …', 'Prije mnogo godina …']], ['turn // Wendung // dönüm', ['Iznenada …', 'U tom trenutku …', 'Odjednom …']], ['end // Ende // son', ['Konačno …', 'Na kraju …', 'I tako …']]]),
+    ],
+  },
+  3: {
+    i: 'Read a short folk-style tale (written for this course). // Lies ein kurzes Märchen (für diesen Kurs geschrieben). // Kısa bir masal okuyun (bu kurs için yazıldı).',
+    v: [
+      n('mlinar', 'm', 'mlinari', 'miller // der Müller // değirmenci'),
+      n('car', 'm', 'carevi', 'emperor|tsar // der Kaiser // imparator|padişah'),
+      n('zagonetka', 'f', 'zagonetke', 'riddle // das Rätsel // bilmece'),
+      v('mudar', 'adjective', 'wise // weise|klug // bilge|akıllı', { f: { f: 'mudra', n: 'mudro' } }),
+      n('blago', 'n', null, 'treasure // der Schatz // hazine'),
+      n('savjetnik', 'm', 'savjetnici', 'adviser // der Berater // danışman'),
+      v('naljutiti se', 'verb', 'to get angry // zornig werden // kızmak'),
+      n('misao', 'f', 'misli', 'thought // der Gedanke // düşünce'),
+      n('istina', 'f', 'istine', 'truth // die Wahrheit // gerçek'),
+      n('gnjev', 'm', null, 'anger|wrath // der Zorn // öfke'),
+    ],
+    rd: rd('The miller’s wise daughter // Die kluge Müllerstochter // Değirmencinin akıllı kızı', 'story',
+      'Bio jednom jedan siromašan mlinar koji je imao mudru kćerku. Jednog dana car je prolazio pored mlina i čuo kako mlinar govori: „Moja kćerka je pametnija od svih careva savjetnika!“\n\nCar se naljutio i rekao: „Ako je tvoja kćerka tako mudra, neka mi odgovori na tri zagonetke. Ako ne odgovori, izgubit ćeš mlin.“\n\nDjevojka je mirno došla pred cara. „Šta je brže od konja?“ pitao je car. „Misao“, odgovorila je. „Šta je slađe od meda?“ „San poslije teškog dana.“ „A šta je najveće blago?“ Djevojka je malo razmislila pa rekla: „Prijatelj koji ti kaže istinu, čak i kad je ne želiš čuti.“\n\nU tom trenutku su svi savjetnici utihnuli. Car se nasmijao, poklonio mlinaru novi mlin, a djevojku je postavio za svoju savjetnicu. I tako je mudrost pobijedila gnjev.',
+      'Once upon a time there was a poor miller who had a wise daughter. One day the emperor was passing by the mill and heard the miller saying: “My daughter is cleverer than all the emperor’s advisers!”\n\nThe emperor got angry and said: “If your daughter is so wise, let her answer three riddles. If she doesn’t answer, you will lose the mill.”\n\nThe girl calmly came before the emperor. “What is faster than a horse?” asked the emperor. “A thought,” she answered. “What is sweeter than honey?” “Sleep after a hard day.” “And what is the greatest treasure?” The girl thought for a moment and said: “A friend who tells you the truth, even when you don’t want to hear it.”\n\nAt that moment all the advisers fell silent. The emperor laughed, gave the miller a new mill, and made the girl his adviser. And so wisdom defeated anger. // Es war einmal ein armer Müller, der eine kluge Tochter hatte. Eines Tages kam der Kaiser an der Mühle vorbei und hörte den Müller sagen: „Meine Tochter ist klüger als alle Berater des Kaisers!“\n\nDer Kaiser wurde zornig und sagte: „Wenn deine Tochter so klug ist, soll sie mir drei Rätsel beantworten. Antwortet sie nicht, verlierst du die Mühle.“\n\nDas Mädchen trat ruhig vor den Kaiser. „Was ist schneller als ein Pferd?“, fragte der Kaiser. „Der Gedanke“, antwortete sie. „Was ist süßer als Honig?“ „Der Schlaf nach einem schweren Tag.“ „Und was ist der größte Schatz?“ Das Mädchen überlegte kurz und sagte: „Ein Freund, der dir die Wahrheit sagt, auch wenn du sie nicht hören willst.“\n\nIn diesem Moment verstummten alle Berater. Der Kaiser lachte, schenkte dem Müller eine neue Mühle und machte das Mädchen zu seiner Beraterin. Und so besiegte die Weisheit den Zorn. // Bir varmış bir yokmuş, akıllı bir kızı olan fakir bir değirmenci varmış. Bir gün padişah değirmenin yanından geçerken değirmencinin şöyle dediğini duymuş: “Kızım padişahın bütün danışmanlarından daha akıllı!”\n\nPadişah kızmış ve demiş ki: “Kızın o kadar akıllıysa üç bilmecemi cevaplasın. Cevaplayamazsa değirmenini kaybedersin.”\n\nKız sakin sakin padişahın huzuruna gelmiş. “Attan hızlı olan nedir?” diye sormuş padişah. “Düşünce,” diye cevap vermiş kız. “Baldan tatlı olan nedir?” “Zor bir günün ardından gelen uyku.” “Peki en büyük hazine nedir?” Kız biraz düşünmüş ve demiş ki: “Duymak istemediğinde bile sana doğruyu söyleyen dost.”\n\nO anda bütün danışmanlar susmuş. Padişah gülmüş, değirmenciye yeni bir değirmen hediye etmiş, kızı da kendine danışman yapmış. Ve böylece akıl öfkeyi yenmiş.',
+      [
+        q('main_idea', 'What is the message of the tale? // Was ist die Botschaft des Märchens? // Masalın mesajı ne?', ['Wisdom is stronger than anger. // Weisheit ist stärker als Zorn. // Akıl öfkeden güçlüdür.', 'Emperors are always right. // Kaiser haben immer recht. // Padişahlar hep haklıdır.', 'Millers are rich. // Müller sind reich. // Değirmenciler zengindir.'], 0),
+        q('specific_information', 'What is “sweeter than honey”? // Was ist „süßer als Honig“? // “Baldan tatlı” olan ne?', ['sleep after a hard day // Schlaf nach einem schweren Tag // zor bir günden sonraki uyku', 'a thought // ein Gedanke // düşünce', 'a true friend // ein wahrer Freund // gerçek dost'], 0),
+        q('true_false', 'The emperor punished the miller. // Der Kaiser bestrafte den Müller. // Padişah değirmenciyi cezalandırdı.', TF, 1),
+        q('contextual_vocabulary', '“utihnuli” means … // „utihnuli“ bedeutet … // “utihnuli” … demek.', ['fell silent // verstummten // sustular', 'laughed // lachten // güldüler', 'left // gingen // gittiler'], 0),
+      ],
+      [['savjetnik', 'adviser // der Berater // danışman'], ['naljutiti se', 'to get angry // zornig werden // kızmak'], ['misao', 'thought // der Gedanke // düşünce'], ['istina', 'truth // die Wahrheit // gerçek'], ['gnjev', 'anger|wrath // der Zorn // öfke']]),
+    x: [
+      I('complete_sentence', 'Complete in your own words: “Najveće blago je …” // Ergänze mit eigenen Worten. // Kendi sözlerinizle tamamlayın.', 'zdravlje|porodica|prijatelj|ljubav|mir|vrijeme|znanje'),
+    ],
+  },
+  4: {
+    i: 'Imperfective for background, perfective for events: Dok je padala kiša, neko je pokucao. // Unvollendet für Hintergrund, vollendet für Ereignisse. // Arka plan için bitmemiş, olaylar için bitmiş fiil.',
+    v: [
+      vb('pokucati', 'pokucam,pokucaju,pokucao', 'to knock (once) // anklopfen // kapıyı çalmak'),
+      vb('ugledati', 'ugledam,ugledaju,ugledao', 'to catch sight of // erblicken // gözüne ilişmek|görmek'),
+      vb('primijetiti', 'primijetim,primijete,primijetio', 'to notice // bemerken // fark etmek'),
+    ],
+    s: [
+      s('Dok je padala kiša, neko je pokucao na vrata.', 'While it was raining, someone knocked on the door. // Während es regnete, klopfte jemand an die Tür. // Yağmur yağarken biri kapıyı çaldı.', 'Dok je padala'),
+      s('Šetali smo pored Miljacke kad smo ugledali staru prijateljicu.', 'We were walking along the Miljacka when we caught sight of an old friend. // Wir gingen an der Miljacka spazieren, als wir eine alte Freundin erblickten. // Miljacka kıyısında yürürken eski bir arkadaşımızı gördük.', 'ugledali'),
+      s('Niko nije primijetio da je vani već pao mrak.', 'Nobody noticed that it had already got dark outside. // Niemand bemerkte, dass es draußen schon dunkel geworden war. // Kimse dışarıda havanın çoktan karardığını fark etmedi.', 'primijetio'),
+    ],
+    g: gn('bs-g-aspect-advanced', 'In narration the imperfective describes the scene, ongoing actions and states (padala je kiša, ljudi su sjedili), the perfective the events that move the story forward (neko je pokucao, ušao je, sjeo je). Typical pattern: Dok + imperfective, … perfective. // Beim Erzählen beschreibt das Unvollendete Szene und laufende Handlungen (padala je kiša), das Vollendete die Ereignisse (neko je pokucao). Muster: Dok + unvollendet, … vollendet. // Anlatıda bitmemiş fiil sahneyi ve süren eylemleri (padala je kiša), bitmiş fiil olayı ilerleten eylemleri anlatır (neko je pokucao). Kalıp: Dok + bitmemiş, … bitmiş.',
+      [['Dok sam čitala, mačka je skočila na stol.', 'While I was reading, the cat jumped onto the table. // Während ich las, sprang die Katze auf den Tisch. // Ben okurken kedi masaya atladı.']]),
+    xa: 'o0 t1',
+    x: [
+      Z('multiple_blanks', 'Dok smo ___ (večerati / impf.), ___ (zazvoniti / pf.) je telefon.', ['večerali', 'zazvonio'], 'While we were having dinner, the phone rang. // Während wir zu Abend aßen, klingelte das Telefon. // Akşam yemeği yerken telefon çaldı.', { i: FORM }),
+      C('tense_selection', 'Sunce je ___, ptice su pjevale, a ljudi su sjedili u bašti. // … // …', ['sijalo', 'zasijalo', 'sija'], 0, { i: FORM, x: 'Background description → imperfective. // Hintergrund → unvollendet. // Arka plan → bitmemiş.' }),
+      C('tense_selection', 'Odjednom je neko ___ na vrata. // … // …', ['pokucao', 'kucao', 'kuca'], 0, { i: FORM }),
+      K('word_categorization', [['background (impf.) // Hintergrund // arka plan', ['padala je kiša', 'ljudi su žurili', 'bilo je hladno']], ['event (pf.) // Ereignis // olay', ['zazvonio je telefon', 'ušao je čovjek', 'pala je čaša']]]),
+    ],
+  },
+  5: {
+    i: 'Listen to a short story on the radio (fictional). // Hör eine kurze Radiogeschichte (fiktiv). // Radyoda kısa bir hikâye dinleyin (kurgusal).',
+    r: 'kisobran',
+    v: [
+      n('pripovjedač', 'm', 'pripovjedači', 'narrator|storyteller // der Erzähler // anlatıcı'),
+      vb('pozajmiti', 'pozajmim,pozajme,pozajmio', 'to lend|to borrow // leihen|ausleihen // ödünç vermek|almak'),
+    ],
+    s: [
+      s('Možete li mi pozajmiti kišobran?', 'Could you lend me an umbrella? // Können Sie mir einen Regenschirm leihen? // Bana bir şemsiye ödünç verebilir misiniz?', 'pozajmiti'),
+    ],
+    xa: 'd0',
+    x: [
+      C('extended_listening', 'Why did the old man return the umbrella after a year? // Warum gab der alte Mann den Schirm nach einem Jahr zurück? // Yaşlı adam şemsiyeyi neden bir yıl sonra geri getirdi?', ['He wanted to keep a promise. // Er wollte ein Versprechen halten. // Bir sözünü tutmak istedi.', 'He needed money. // Er brauchte Geld. // Paraya ihtiyacı vardı.', 'The umbrella was broken. // Der Schirm war kaputt. // Şemsiye kırıktı.'], 0, { i: LISTEN, a: 'Bila je jesen i padala je kiša. U maloj knjižari u Tuzli Amra je slagala knjige kad je ušao jedan stariji gospodin, sav mokar. „Izvinite, da li biste mi mogli pozajmiti kišobran? Vratit ću ga, obećavam.“ Amra mu je dala svoj stari crveni kišobran i zaboravila na to. Prošla je zima, prošlo je proljeće i ljeto. Jednog kišnog dana, tačno godinu kasnije, vrata su se otvorila. Ušao je isti gospodin s crvenim kišobranom u ruci. „Obećao sam“, rekao je i nasmijao se. „A obećanje je obećanje.“ (Priča je izmišljena.)' }),
+      C('listen_select', 'Where does Amra work in the story? // Wo arbeitet Amra in der Geschichte? // Hikâyede Amra nerede çalışıyor?', ['in a bookshop // in einer Buchhandlung // bir kitapçıda', 'in a café // in einem Café // bir kafede', 'in a hospital // in einem Krankenhaus // bir hastanede'], 0, { i: LISTEN, a: 'U maloj knjižari u Tuzli Amra je slagala knjige kad je ušao jedan stariji gospodin.' }),
+      O('sentence_ordering', 'Put the events of the story in order. // Ordne die Ereignisse. // Olayları sıralayın.', 'Gospodin je ušao u knjižaru mokar. || Zamolio je Amru za kišobran. || Amra je zaboravila na to. || Godinu kasnije gospodin je vratio kišobran.', { a: 'Ušao je jedan stariji gospodin, sav mokar. Zamolio je Amru za kišobran. Amra je zaboravila na to. Godinu kasnije gospodin je vratio kišobran.' }),
+      Z('listen_complete', '„Obećao sam“, rekao je. „A ___ je ___.“', ['obećanje', 'obećanje'], '“I promised,” he said. “And a promise is a promise.” // „Ich habe es versprochen“, sagte er. „Und Versprechen ist Versprechen.“ // “Söz vermiştim,” dedi. “Söz de sözdür.”', { i: LISTEN, a: '„Obećao sam“, rekao je i nasmijao se. „A obećanje je obećanje.“' }),
+    ],
+  },
+  6: {
+    i: 'Selma tells Emir about her strange day – “And then what happened?” // Selma erzählt Emir von ihrem seltsamen Tag – „Und was war dann?“ // Selma Emir’e garip gününü anlatıyor – “Sonra ne oldu?”',
+    r: 'zamisli',
+    v: [
+      v('i šta je onda bilo', 'phrase', 'and what happened then // und was war dann // sonra ne oldu'),
+      v('ne mogu vjerovati', 'phrase', 'I can’t believe it // ich kann es nicht glauben // inanamıyorum'),
+      vb('zaglaviti se', 'zaglavim se,zaglave se,zaglavio se', 'to get stuck // stecken bleiben // sıkışıp kalmak'),
+    ],
+    d: dl('And then what happened? // Und was war dann? // Sonra ne oldu?', 'Selma meets Emir in a café and tells him about her morning. // Selma trifft Emir im Café und erzählt von ihrem Morgen. // Selma kafede Emir’le buluşuyor ve ona sabahını anlatıyor.', [
+      ['Selma', 'Nećeš vjerovati šta mi se jutros desilo!', 'You won’t believe what happened to me this morning! // Du wirst nicht glauben, was mir heute Morgen passiert ist! // Bu sabah başıma geleni inanmayacaksın!'],
+      ['Emir', 'Pričaj!', 'Tell me! // Erzähl! // Anlat!'],
+      ['Selma', 'Dakle, kasnila sam na sastanak i trčala sam prema liftu. Ušla sam, pritisnula dugme za deveti sprat i – lift se zaglavio između petog i šestog.', 'So, I was late for a meeting and I was running towards the lift. I got in, pressed the button for the ninth floor and – the lift got stuck between the fifth and the sixth. // Also, ich war spät dran für ein Meeting und rannte zum Aufzug. Ich stieg ein, drückte den Knopf für den neunten Stock und – der Aufzug blieb zwischen dem fünften und sechsten stecken. // Toplantıya geç kalmıştım ve asansöre doğru koşuyordum. Bindim, dokuzuncu katın düğmesine bastım ve – asansör beşinci ile altıncı kat arasında sıkıştı.'],
+      ['Emir', 'Ma nemoj! I šta je onda bilo?', 'No way! And then what happened? // Nein! Und was war dann? // Yok artık! Sonra ne oldu?'],
+      ['Selma', 'U liftu je bio još jedan čovjek. Dok smo čekali majstora, počeli smo pričati. Zamisli – ispostavilo se da je on novi direktor s kojim sam trebala imati sastanak!', 'There was another man in the lift. While we were waiting for the technician, we started talking. Imagine – it turned out he was the new director I was supposed to have the meeting with! // Im Aufzug war noch ein Mann. Während wir auf den Techniker warteten, fingen wir an zu reden. Stell dir vor – es stellte sich heraus, dass er der neue Direktor war, mit dem ich das Meeting haben sollte! // Asansörde bir adam daha vardı. Tamirciyi beklerken konuşmaya başladık. Düşünebiliyor musun – meğer toplantı yapacağım yeni müdürmüş!'],
+      ['Emir', 'Ne mogu vjerovati! Pa sastanak ste održali u liftu?', 'I can’t believe it! So you held the meeting in the lift? // Ich kann es nicht glauben! Ihr habt das Meeting also im Aufzug gemacht? // İnanamıyorum! Yani toplantıyı asansörde mi yaptınız?'],
+      ['Selma', 'Praktično da! Kad su nas konačno izvukli, rekao je: „Ovo je bio najkraći i najbolji sastanak u mom životu.“', 'Practically, yes! When they finally got us out, he said: “This was the shortest and best meeting of my life.” // Praktisch ja! Als sie uns endlich herausgeholt hatten, sagte er: „Das war das kürzeste und beste Meeting meines Lebens.“ // Neredeyse evet! Sonunda bizi çıkardıklarında dedi ki: “Bu hayatımın en kısa ve en iyi toplantısıydı.”'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Why was Selma running? // Warum rannte Selma? // Selma neden koşuyordu?', ['She was late for a meeting. // Sie war spät dran für ein Meeting. // Toplantıya geç kalmıştı.', 'She wanted to catch a bus. // Sie wollte einen Bus erwischen. // Otobüse yetişmek istiyordu.', 'It was raining. // Es regnete. // Yağmur yağıyordu.'], 0),
+      C('dialogue_comprehension', 'Who was the man in the lift? // Wer war der Mann im Aufzug? // Asansördeki adam kimdi?', ['the new director // der neue Direktor // yeni müdür', 'the technician // der Techniker // tamirci', 'her neighbour // ihr Nachbar // komşusu'], 0),
+      C('speaker_intention', '“Ma nemoj!” – Emir expresses … // Emir drückt aus … // Emir … ifade ediyor.', ['surprise // Überraschung // şaşkınlık', 'a prohibition // ein Verbot // yasak', 'boredom // Langeweile // sıkıntı'], 0),
+      C('appropriate_response', RESP('Jučer sam na ulici našla novčanik pun para.'), ['Ma nemoj! I šta je onda bilo?', 'Nema na čemu.', 'Drago mi je.'], 0),
+      R('roleplay', 'Tell a friend about something surprising that happened to you. Your friend reacts. // Erzähl einem Freund etwas Überraschendes. Er reagiert. // Bir arkadaşınıza başınıza gelen şaşırtıcı bir şeyi anlatın. O tepki veriyor.', [
+        ['Haris', 'Šta ima? Izgledaš kao da ti se nešto desilo.', 'What’s up? You look as if something happened to you. // Was gibt’s? Du siehst aus, als wäre dir etwas passiert. // Ne var ne yok? Başına bir şey gelmiş gibi görünüyorsun.'],
+        ['Ti', '…', true],
+        ['Haris', 'Ma nemoj! I šta je onda bilo?', 'No way! And then what happened? // Nein! Und was war dann? // Yok artık! Sonra ne oldu?'],
+        ['Ti', '…', true],
+        ['Haris', 'Ne mogu vjerovati! A kako se sve završilo?', 'I can’t believe it! And how did it all end? // Unglaublich! Und wie ging alles aus? // İnanamıyorum! Peki her şey nasıl bitti?'],
+        ['Ti', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: 'Anecdotes about Nasreddin Hodža, popular in Bosnia as in Turkey. // Anekdoten über Nasreddin Hodscha, in Bosnien wie in der Türkei beliebt. // Bosna’da da Türkiye’deki gibi sevilen Nasreddin Hoca fıkraları.',
+    v: [
+      n('anegdota', 'f', 'anegdote', 'anecdote // die Anekdote // fıkra|anekdot'),
+      n('hodža', 'm', 'hodže', 'hodja (Muslim cleric, teacher) // der Hodscha // hoca'),
+      n('bunda', 'f', 'bunde', 'fur coat // der Pelzmantel // kürk'),
+      n('šala', 'f', 'šale', 'joke // der Witz|der Scherz // şaka'),
+      n('gozba', 'f', 'gozbe', 'feast // das Festmahl // ziyafet'),
+      n('rukav', 'm', 'rukavi', 'sleeve // der Ärmel // yen|kol'),
+      v('začuditi se', 'verb', 'to be astonished // sich wundern // şaşırmak'),
+    ],
+    c: 'Nasreddin Hodža (Nasrudin hodža) is a folk figure known from Turkey to the Balkans and the Middle East. In Bosnia and Herzegovina his anecdotes have been told for centuries and are found in school readers and collections. They are short, end with a witty line and often criticise vanity, greed or foolishness. Turkish-speaking learners will recognise many of them. // Nasreddin Hodscha ist eine Volksfigur, die von der Türkei bis zum Balkan und Nahen Osten bekannt ist. In Bosnien und Herzegowina werden seine Anekdoten seit Jahrhunderten erzählt und stehen in Lesebüchern und Sammlungen. Sie sind kurz, enden mit einer Pointe und kritisieren oft Eitelkeit, Gier oder Dummheit. // Nasreddin Hoca, Türkiye’den Balkanlar’a ve Orta Doğu’ya kadar bilinen bir halk figürüdür. Bosna-Hersek’te fıkraları yüzyıllardır anlatılır, okuma kitaplarında ve derlemelerde yer alır. Kısadır, esprili bir sözle biter ve çoğu zaman kibri, açgözlülüğü ya da aptallığı eleştirir. Türkçe konuşan öğrenciler birçoğunu tanıyacaktır.',
+    rd: rd('“Eat, my fur coat!” // „Iss, mein Pelz!“ // “Ye kürküm ye!”', 'culture',
+      'Jednom je hodža bio pozvan na veliku gozbu. Došao je u svojoj staroj, jednostavnoj odjeći. Niko ga nije ni pogledao, niko mu nije ponudio mjesto ni jelo.\n\nHodža je tiho otišao kući, obukao svoju najljepšu bundu i vratio se. Sada su ga domaćini dočekali s osmijehom, posjeli ga na najbolje mjesto i odmah mu donijeli čorbu.\n\nHodža je uzeo rukav bunde i počeo ga umakati u čorbu: „Jedi, bundo moja, jedi!“\n\nLjudi su se začudili: „Hodža, šta to radiš?“\n\n„Pa“, rekao je hodža, „kad sam došao u staroj odjeći, niko me nije primijetio. Kad sam došao u bundi, dobio sam sve. Znači, ovo jelo nije za mene, nego za bundu!“',
+      'Once the Hodja was invited to a big feast. He came in his old, simple clothes. Nobody even looked at him, nobody offered him a seat or food.\n\nThe Hodja quietly went home, put on his finest fur coat and came back. Now the hosts welcomed him with a smile, seated him in the best place and immediately brought him soup.\n\nThe Hodja took the sleeve of the coat and began dipping it into the soup: “Eat, my fur coat, eat!”\n\nPeople were astonished: “Hodja, what are you doing?”\n\n“Well,” said the Hodja, “when I came in old clothes, nobody noticed me. When I came in the fur coat, I got everything. So this food isn’t for me, it’s for the fur coat!” // Einmal war der Hodscha zu einem großen Festmahl eingeladen. Er kam in seiner alten, einfachen Kleidung. Niemand sah ihn auch nur an, niemand bot ihm einen Platz oder Essen an.\n\nDer Hodscha ging leise nach Hause, zog seinen schönsten Pelzmantel an und kam zurück. Jetzt empfingen ihn die Gastgeber mit einem Lächeln, setzten ihn auf den besten Platz und brachten ihm sofort Suppe.\n\nDer Hodscha nahm den Ärmel des Pelzes und tauchte ihn in die Suppe: „Iss, mein Pelz, iss!“\n\nDie Leute wunderten sich: „Hodscha, was machst du da?“\n\n„Nun“, sagte der Hodscha, „als ich in alter Kleidung kam, bemerkte mich niemand. Als ich im Pelz kam, bekam ich alles. Also ist dieses Essen nicht für mich, sondern für den Pelz!“ // Bir gün Hoca büyük bir ziyafete davet edilmiş. Eski, sade kıyafetleriyle gitmiş. Kimse ona bakmamış bile, kimse yer ya da yemek ikram etmemiş.\n\nHoca sessizce eve gitmiş, en güzel kürkünü giyip geri dönmüş. Bu kez ev sahipleri onu gülümseyerek karşılamış, en iyi yere oturtmuş ve hemen çorba getirmiş.\n\nHoca kürkün yenini çorbaya batırmaya başlamış: “Ye kürküm ye!”\n\nİnsanlar şaşırmış: “Hoca, ne yapıyorsun?”\n\n“E,” demiş Hoca, “eski kıyafetle geldiğimde kimse beni fark etmedi. Kürkle gelince her şeyi aldım. Demek ki bu yemek benim için değil, kürk için!”',
+      [
+        q('main_idea', 'What does the anecdote criticise? // Was kritisiert die Anekdote? // Fıkra neyi eleştiriyor?', ['judging people by their clothes // Menschen nach der Kleidung beurteilen // insanları kıyafetlerine göre yargılamayı', 'eating too much // zu viel essen // çok yemeyi', 'arriving late // zu spät kommen // geç kalmayı'], 0),
+        q('true_false', 'The first time, the hosts offered the Hodža the best seat. // Beim ersten Mal bekam der Hodscha den besten Platz. // İlk seferinde Hoca’ya en iyi yer verildi.', TF, 1),
+      ],
+      [['gozba', 'feast // das Festmahl // ziyafet'], ['rukav', 'sleeve // der Ärmel // yen|kol'], ['umakati', 'to dip // eintauchen // batırmak'], ['začuditi se', 'to be astonished // sich wundern // şaşırmak']]),
+    x: [
+      W('story', 'Retell another Nasreddin Hodža anecdote you know (or one from your culture) in Bosnian (60–90 words). Use the perfekat and at least two story connectors. // Erzähl eine andere Anekdote (60–90 Wörter), Perfekt und mindestens zwei Erzählkonnektoren. // Bildiğiniz başka bir fıkrayı Boşnakça anlatın (60–90 kelime), perfekat ve en az iki bağlaç kullanın.', 60, 90,
+        'Jednog dana je hodžin komšija došao i tražio da mu posudi magarca. Hodža je rekao: „Žao mi je, magarac nije tu.“ U tom trenutku magarac je zarevao u štali. Komšija se naljutio: „Hodža, čujem magarca!“ A hodža je odgovorio: „Pa kome ćeš vjerovati – meni ili magarcu?“',
+        ck('past', 'Story connectors (jednog dana, u tom trenutku …). // Erzählkonnektoren. // Hikâye bağlaçları.', 'A clear punchline at the end. // Eine klare Pointe am Ende. // Sonda net bir espri.', 'len'), { rubric: ['task', 'grammar', 'coherence'] }),
+    ],
+  },
+  8: {
+    i: 'Write a short story (with a beginning, a turn and an end). // Schreib eine kurze Geschichte (Anfang, Wendung, Ende). // Kısa bir öykü yazın (başlangıç, dönüm, son).',
+    v: [
+      n('kraj', 'm', 'krajevi', 'end // das Ende // son', { id: 'kraj-end' }),
+      n('lik', 'm', 'likovi', 'character (in a story) // die Figur // karakter (öyküde)'),
+      n('radnja', 'f', 'radnje', 'plot // die Handlung // olay örgüsü'),
+    ],
+    s: [
+      s('Glavni lik ove priče je jedan stari ribar.', 'The main character of this story is an old fisherman. // Die Hauptfigur dieser Geschichte ist ein alter Fischer. // Bu öykünün ana karakteri yaşlı bir balıkçı.', 'Glavni lik'),
+    ],
+    xa: 't0',
+    x: [
+      W('story', 'Write a short story (100–140 words) that begins with: “Bila je ponoć i u zgradi je nestalo struje …” Use imperfective verbs for the background, perfective verbs for events and at least three story connectors. // Schreib eine Geschichte (100–140 Wörter), die beginnt mit: „Bila je ponoć i u zgradi je nestalo struje …“ // Şöyle başlayan bir öykü yazın (100–140 kelime): “Bila je ponoć i u zgradi je nestalo struje …”', 100, 140,
+        'Bila je ponoć i u zgradi je nestalo struje. Sjedila sam u mraku i čitala uz svijeću, a vani je puhao jak vjetar. Iznenada sam čula neki čudan zvuk na hodniku. Neko je polako hodao i kucao na sva vrata. Srce mi je jako lupalo. U tom trenutku je neko pokucao i na moja vrata. Otvorila sam ih vrlo polako… Ispred mene je stajala gospođa Hodžić, naša komšinica od osamdeset godina, sa svijećom u ruci. „Dušo, imaš li šibice? Moje su se smočile!“ Obje smo se nasmijale. Konačno sam shvatila da u mraku sve izgleda strašnije nego što jeste.',
+        ck('Imperfective for background, perfective for events. // Unvollendet für Hintergrund, vollendet für Ereignisse. // Arka plan için bitmemiş, olaylar için bitmiş fiil.', 'At least three story connectors. // Mindestens drei Erzählkonnektoren. // En az üç hikâye bağlacı.', 'The story has a turn and an ending. // Die Geschichte hat eine Wendung und ein Ende. // Öykünün bir dönüm noktası ve sonu var.', 'len'), { rubric: ['task', 'grammar', 'vocabulary', 'coherence'] }),
+    ],
+  },
+  9: {
+    i: 'Retell a story: a film, a book or something that happened to you. // Eine Geschichte nacherzählen. // Bir hikâyeyi yeniden anlatın.',
+    r: 'na-pocetku',
+    v: [
+      v('radi se o', 'phrase', 'it’s about // es geht um // … hakkında', { ex: ['Radi se o jednoj porodici iz Mostara.', 'It’s about a family from Mostar. // Es geht um eine Familie aus Mostar. // Mostarlı bir aile hakkında.'] }),
+    ],
+    s: [
+      s('Radi se o djevojci koja odlazi u Pariz.', 'It’s about a girl who goes to Paris. // Es geht um ein Mädchen, das nach Paris geht. // Paris’e giden bir kız hakkında.', 'Radi se o'),
+    ],
+    xa: 'r0',
+    x: [
+      P('presentation', { q: 'Prepričaj film, knjigu ili događaj (1–2 minute): o čemu se radi, ko su likovi, šta se desilo, kako se završilo.', m: 'Prepričat ću vam film koji sam gledao prošle sedmice. Radi se o jednom starom učitelju koji živi sam u planini. Na početku je vrlo povučen i ne razgovara ni s kim. Jednog dana u selo dolazi mlada doktorica. Dok ona pokušava otvoriti ambulantu, učitelj joj iznenada počinje pomagati. Nakon nekog vremena postaju prijatelji. Na kraju učitelj ponovo otvara staru školu. Film je jednostavan, ali jako dirljiv.' }),
+      R('guided_conversation', 'Your friend asks about a film you saw. Choose the best answers. // Ein Freund fragt nach einem Film. Wähle die besten Antworten. // Bir arkadaşınız izlediğiniz filmi soruyor. En iyi cevapları seçin.', [
+        ['Lejla', 'O čemu se radi u filmu?', 'What is the film about? // Worum geht es im Film? // Film ne hakkında?'],
+        ['Ti', '…', { o: ['Radi se o jednom mladiću koji traži oca.', 'Radi se o jedan mladić.', 'Radim o mladiću.'], c: 0 }],
+        ['Lejla', 'A kako se završava?', 'And how does it end? // Und wie endet er? // Peki nasıl bitiyor?'],
+        ['Ti', '…', { o: ['Na kraju ga konačno pronalazi.', 'Na kraju ga konačno pronalazio.', 'Kraj je pronalaziti.'], c: 0 }],
+      ]),
+    ],
+  },
+  10: {
+    i: 'Review: prefixes, story connectors, aspect in narration. // Wiederholung: Präfixe, Erzählkonnektoren, Aspekt beim Erzählen. // Tekrar: önekler, hikâye bağlaçları, anlatıda görünüş.',
+    r: '*', xm: 6,
+    s: [
+      s('Dok smo pričali, iznenada je počela oluja.', 'While we were talking, a storm suddenly started. // Während wir redeten, begann plötzlich ein Sturm. // Konuşurken aniden fırtına başladı.', 'iznenada'),
+    ],
+    xa: 'o0 d0',
+    x: [
+      C('vocabulary_in_context', 'Molim te, ___ mi šta se desilo, nisam bila tu. // … // …', ['prepričaj', 'potpiši', 'prepiši'], 0),
+      C('tense_selection', 'Dok je ___, djeca su se igrala u sobi. // … // …', ['padao snijeg', 'pao snijeg', 'pada snijeg'], 0, { i: FORM }),
+      I('grammar_correction', CORR('Dok sam spremila ručak, zazvonio je telefon.'), 'Dok sam spremala ručak, zazvonio je telefon.|Dok sam spremao ručak, zazvonio je telefon.'),
+      C('listen_select', 'How does the story end? // Wie endet die Geschichte? // Hikâye nasıl bitiyor?', ['The dog comes home by itself. // Der Hund kommt allein nach Hause. // Köpek kendiliğinden eve dönüyor.', 'They buy a new dog. // Sie kaufen einen neuen Hund. // Yeni bir köpek alıyorlar.', 'The police find the dog. // Die Polizei findet den Hund. // Polis köpeği buluyor.'], 0, { i: LISTEN, a: 'Prošle zime nam je pobjegao pas, Žućo. Tražili smo ga tri dana po cijelom naselju. Djeca su plakala, a ja sam već izgubila nadu. Četvrtog jutra, dok smo doručkovali, neko je zagrebao na vrata. Otvorili smo – i tamo je stajao Žućo, prljav, gladan, ali sretan.' }),
+      R('interactive_conversation', 'Tell Tarik about a memorable trip. He asks questions. // Erzähl Tarik von einer unvergesslichen Reise. Er fragt nach. // Tarik’e unutulmaz bir seyahati anlatın. O sorular soruyor.', [
+        ['Tarik', 'Koje ti je putovanje ostalo najviše u sjećanju?', 'Which trip do you remember most? // An welche Reise erinnerst du dich am meisten? // En çok hangi seyahat aklında kaldı?'],
+        ['Ti', '…', true],
+        ['Tarik', 'A je li se desilo nešto neočekivano?', 'And did anything unexpected happen? // Und ist etwas Unerwartetes passiert? // Beklenmedik bir şey oldu mu?'],
+        ['Ti', '…', true],
+        ['Tarik', 'I šta je onda bilo?', 'And then what happened? // Und was war dann? // Sonra ne oldu?'],
+        ['Ti', '…', true],
+      ]),
+    ],
+  },
+};

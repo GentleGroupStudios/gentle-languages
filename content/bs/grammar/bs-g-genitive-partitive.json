@@ -1,0 +1,138 @@
+{
+  "id": "bs-g-genitive-partitive",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "cases",
+  "title": {
+    "en": "Some bread: the partitive genitive",
+    "de": "Etwas Brot: der partitive Genitiv",
+    "tr": "Biraz ekmek: kısmi tamlayan"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "The genitive expresses **an unspecified part or amount** of something – English “some”, German “etwas”, Turkish “biraz”.\n\n| accusative (the whole / specific) | genitive (some) |\n|---|---|\n| *Daj mi **vodu**.* – Give me the water. | *Daj mi **vode**.* – Give me some water. |\n| *Kupio sam **hljeb**.* – I bought the bread. | *Ima li **hljeba**?* – Is there any bread? |\n\n**Always genitive after quantity words**: *malo, puno, mnogo, dovoljno, previše, nešto, koliko* and measures: *čaša vode, šoljica kahve, kilo jabuka, komad pite, kriška hljeba, litar mlijeka, tegla meda*.\n\n**After negated existence** (*nema*): *Nema mlijeka.* – There’s no milk.\n\nThe partitive is typical for mass nouns (food, liquids, materials).",
+    "de": "Der Genitiv drückt eine **unbestimmte Menge** aus („etwas“): *Daj mi vode* (etwas Wasser) vs. *Daj mi vodu* (das Wasser). Immer Genitiv nach Mengenwörtern (*malo, puno, dovoljno, čaša, kilo, komad*) und nach *nema*: *Nema mlijeka.*",
+    "tr": "Tamlayan hâli **belirsiz bir miktarı** (“biraz”) anlatır: *Daj mi vode* (biraz su) – *Daj mi vodu* (suyu). Miktar sözcüklerinden (*malo, puno, dovoljno, čaša, kilo, komad*) ve *nema*’dan sonra her zaman tamlayan: *Nema mlijeka.*"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Quantities",
+        "de": "Mengen",
+        "tr": "Miktarlar"
+      },
+      "body": {
+        "en": "čaša vode, komad pite, malo šećera.",
+        "de": "čaša vode, komad pite, malo šećera.",
+        "tr": "čaša vode, komad pite, malo šećera."
+      },
+      "examples": [
+        {
+          "t": "Stavi malo soli i puno bibera.",
+          "translations": {
+            "en": "Add a little salt and lots of pepper.",
+            "de": "Gib etwas Salz und viel Pfeffer dazu.",
+            "tr": "Biraz tuz ve bolca karabiber koy."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "nema + genitive",
+        "de": "nema + Genitiv",
+        "tr": "nema + tamlayan"
+      },
+      "body": {
+        "en": "Nema hljeba. Nema vremena.",
+        "de": "Nema hljeba. Nema vremena.",
+        "tr": "Nema hljeba. Nema vremena."
+      },
+      "examples": [
+        {
+          "t": "Danas nema svježe ribe.",
+          "translations": {
+            "en": "There’s no fresh fish today.",
+            "de": "Heute gibt es keinen frischen Fisch.",
+            "tr": "Bugün taze balık yok."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "čaša voda",
+      "right": "čaša vode",
+      "explanation": {
+        "en": "Measure + genitive.",
+        "de": "Maß + Genitiv.",
+        "tr": "Ölçü + tamlayan."
+      }
+    },
+    {
+      "wrong": "Nema mlijeko.",
+      "right": "Nema mlijeka.",
+      "explanation": {
+        "en": "nema + genitive.",
+        "de": "nema + Genitiv.",
+        "tr": "nema + tamlayan."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Imaš li malo ___ ? (vrijeme)",
+        "de": "Imaš li malo ___ ? (vrijeme)",
+        "tr": "Imaš li malo ___ ? (vrijeme)"
+      },
+      "options": [
+        "vremena",
+        "vrijeme",
+        "vremenom"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "some (genitive)",
+            "de": "etwas (Genitiv)",
+            "tr": "biraz (tamlayan)"
+          },
+          "items": [
+            "Daj mi vode.",
+            "Kupi sira."
+          ]
+        },
+        {
+          "label": {
+            "en": "the whole (accusative)",
+            "de": "das Ganze (Akkusativ)",
+            "tr": "tamamı (belirtme)"
+          },
+          "items": [
+            "Popij vodu.",
+            "Pojeo sam sir."
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-genitive",
+    "bs-g-genitive-plural",
+    "bs-g-numbers-genitive"
+  ]
+}

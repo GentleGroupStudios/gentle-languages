@@ -1,0 +1,158 @@
+{
+  "id": "tr-b1-c23-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: explaining an accident or incident.",
+    "de": "Sprechen: einen Unfall erklären.",
+    "bs": "Govor: objasniti nesreću."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-kusur",
+      "t": "kusur",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "fault",
+          "defect"
+        ],
+        "de": [
+          "die Schuld",
+          "Schuld",
+          "der Fehler",
+          "Fehler"
+        ],
+        "bs": [
+          "krivica",
+          "greška"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-suclu",
+      "t": "suçlu",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "guilty",
+          "to blame"
+        ],
+        "de": [
+          "schuldig"
+        ],
+        "bs": [
+          "kriv"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-dava",
+      "t": "dava",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "lawsuit",
+          "court case"
+        ],
+        "de": [
+          "der Prozess",
+          "Prozess",
+          "die Klage",
+          "Klage"
+        ],
+        "bs": [
+          "sudski spor",
+          "tužba"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-carpmak",
+    "tr-v-fren-yapmak",
+    "tr-v-kirmizi-isik",
+    "tr-v-hasar-gormek"
+  ],
+  "sentences": [
+    {
+      "t": "Kazada benim hiçbir kusurum yoktu.",
+      "translations": {
+        "en": [
+          "The accident wasn't my fault at all."
+        ],
+        "de": [
+          "Ich hatte keinerlei Schuld an dem Unfall."
+        ],
+        "bs": [
+          "Nisam bio nimalo kriv za nesreću."
+        ]
+      },
+      "focus": "kusurum"
+    },
+    {
+      "t": "Kimin suçlu olduğuna mahkeme karar verecek.",
+      "translations": {
+        "en": [
+          "The court will decide who is to blame.",
+          "The court will decide who's to blame."
+        ],
+        "de": [
+          "Das Gericht entscheidet, wer schuld ist."
+        ],
+        "bs": [
+          "Sud će odlučiti ko je kriv."
+        ]
+      },
+      "focus": "suçlu"
+    },
+    {
+      "t": "Sigorta şirketine dava açtılar.",
+      "translations": {
+        "en": [
+          "They sued the insurance company."
+        ],
+        "de": [
+          "Sie verklagten die Versicherung."
+        ],
+        "bs": [
+          "Tužili su osiguravajuću kuću."
+        ]
+      },
+      "focus": "dava"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Bir trafik kazasına tanık oldunuz. Polise ne gördüğünüzü anlatın.",
+      "modelAnswer": "Ben kaldırımda yürüdüğüm sırada kırmızı bir araba çok hızlı geldi. Işık kırmızı olduğu halde durmadı ve karşıdan gelen taksiye çarptı. Taksi şoförü fren yaptığında çok geçti. Ambulans gelene kadar şoförle konuştum, bilinci açıktı.",
+      "expected": [
+        "-DIğI sırada",
+        "-DIğIndA",
+        "-(y)AnA kadar"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "You had a small accident: you were parking and a car hit yours from behind. Explain to the other driver calmly what happened and suggest filling in the accident report.",
+        "de": "Erkläre einen kleinen Unfall.",
+        "bs": "Objasni manju nesreću."
+      },
+      "modelAnswer": "Kusura bakmayın ama ben park ettiğim sırada siz arkadan çarptınız. Ben durmuştum, sinyal de veriyordum. Neyse ki kimse yaralanmadı, sadece tampon hasar gördü. Kaza tespit tutanağını birlikte dolduralım mı? Sigortalarımız ilgilenir.",
+      "expected": [
+        "-DIğI sırada",
+        "calm tone // ruhiger Ton // miran ton",
+        "tutanak"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Polis gelene kadar kimse bir şeye dokunmasın."
+    }
+  ]
+}

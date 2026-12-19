@@ -1,0 +1,150 @@
+{
+  "id": "de-b2-c35-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "All forms of the passive at a glance.",
+    "tr": "Edilgenin tüm biçimleri bir bakışta.",
+    "bs": "Svi oblici pasiva na jedan pogled."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-pruefbar",
+      "t": "prüfbar",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "checkable, verifiable"
+        ],
+        "tr": [
+          "kontrol edilebilir"
+        ],
+        "bs": [
+          "provjerljiv"
+        ]
+      }
+    },
+    {
+      "id": "de-v-umsetzbar",
+      "t": "umsetzbar",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "feasible, implementable"
+        ],
+        "tr": [
+          "uygulanabilir"
+        ],
+        "bs": [
+          "provodiv",
+          "izvodljiv"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-genehmigen",
+    "de-v-untersagt",
+    "de-v-gestattet"
+  ],
+  "sentences": [
+    {
+      "t": "Der Vorschlag ist kurzfristig kaum umsetzbar.",
+      "translations": {
+        "en": [
+          "The proposal is hardly feasible in the short term."
+        ],
+        "tr": [
+          "Öneri kısa vadede pek uygulanabilir değil."
+        ],
+        "bs": [
+          "Prijedlog je kratkoročno teško provodiv."
+        ]
+      },
+      "focus": "umsetzbar"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-passive-modal",
+    "summary": {
+      "en": "Vorgangspassiv: wird geprüft; Zustandspassiv: ist geprüft; with modal: muss geprüft werden; alternatives: lässt sich prüfen, ist zu prüfen, ist prüfbar.",
+      "tr": "Süreç: wird geprüft; durum: ist geprüft; modal: muss geprüft werden; alternatifler: lässt sich prüfen, ist zu prüfen.",
+      "bs": "Radnja: wird geprüft; stanje: ist geprüft; modal: muss geprüft werden; alternative: lässt sich prüfen, ist zu prüfen."
+    },
+    "examples": [
+      {
+        "t": "Der Antrag muss bis Freitag geprüft werden. – Er ist schon geprüft. – Das lässt sich schnell prüfen.",
+        "translations": {
+          "en": "The application must be checked by Friday. – It has already been checked. – That can be checked quickly.",
+          "tr": "Başvuru cumaya kadar incelenmeli. – Zaten incelendi. – Bu hızlıca incelenebilir.",
+          "bs": "Zahtjev mora biti provjeren do petka. – Već je provjeren. – To se može brzo provjeriti."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Vorgang",
+          "items": [
+            "Die Straße wird gesperrt.",
+            "Die Daten wurden geprüft."
+          ]
+        },
+        {
+          "label": "Zustand",
+          "items": [
+            "Die Straße ist gesperrt.",
+            "Die Daten sind geprüft."
+          ]
+        },
+        {
+          "label": "Passiv-Alternative",
+          "items": [
+            "Das lässt sich ändern.",
+            "Die Frist ist einzuhalten.",
+            "Das ist machbar."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv mit Modalverb: Man muss die Rechnung bis Montag bezahlen. → Die Rechnung …",
+      "answers": [
+        "Die Rechnung muss bis Montag bezahlt werden."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Alternative mit „sich lassen“: Das Problem kann gelöst werden. → Das Problem …",
+      "answers": [
+        "Das Problem lässt sich lösen."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Alternative mit „sein + zu“: Die Regeln müssen beachtet werden. → Die Regeln …",
+      "answers": [
+        "Die Regeln sind zu beachten."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Die Unterlagen hätten früher eingereicht werden müssen.",
+        "Die Unterlagen hätten früher eingereicht müssen werden.",
+        "Die Unterlagen hätten früher eingereicht worden müssen."
+      ],
+      "correct": 0
+    }
+  ]
+}

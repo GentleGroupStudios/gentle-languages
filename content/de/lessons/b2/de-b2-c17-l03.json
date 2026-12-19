@@ -1,0 +1,141 @@
+{
+  "id": "de-b2-c17-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Distinguishing causal conjunctions: weil, da, zumal, denn, nämlich.",
+    "tr": "Neden bağlaçlarını ayırt etmek: weil, da, zumal, denn, nämlich.",
+    "bs": "Razlikovanje uzročnih veznika: weil, da, zumal, denn, nämlich."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-draengen",
+      "t": "drängen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "drängt",
+        "praeteritum": "drängte",
+        "perfect": "hat gedrängt"
+      },
+      "translations": {
+        "en": [
+          "to press, to be urgent"
+        ],
+        "tr": [
+          "sıkıştırmak, acil olmak"
+        ],
+        "bs": [
+          "pritiskati",
+          "biti hitno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zumal",
+      "t": "zumal",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "especially since"
+        ],
+        "tr": [
+          "hele ki, üstelik … olduğundan"
+        ],
+        "bs": [
+          "tim prije što",
+          "pogotovo što"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Ich fahre im Winter auch mit dem Rad, die Wege sind hier nämlich gut geräumt.",
+      "translations": {
+        "en": [
+          "I cycle in winter too – the paths here are well cleared, you see."
+        ],
+        "tr": [
+          "Kışın da bisiklete binerim, çünkü buradaki yollar iyi temizleniyor."
+        ],
+        "bs": [
+          "I zimi vozim bicikl, naime, staze su ovdje dobro očišćene."
+        ]
+      },
+      "focus": "nämlich"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-causal-connectors",
+    "summary": {
+      "en": "da = known reason (often at the start); zumal = additional, reinforcing reason; denn (position 0) and nämlich (middle field) in main clauses.",
+      "tr": "da = bilinen neden; zumal = ek, güçlendirici neden; denn (0. konum) ve nämlich (orta alan) ana cümlede.",
+      "bs": "da = poznat razlog; zumal = dodatni razlog; denn (pozicija 0) i nämlich (srednje polje) u glavnoj rečenici."
+    },
+    "examples": [
+      {
+        "t": "Wir müssen handeln, zumal die Zeit drängt.",
+        "translations": {
+          "en": "We must act, especially since time is running out.",
+          "tr": "Harekete geçmeliyiz, hele ki zaman daralıyor.",
+          "bs": "Moramo djelovati, tim prije što vrijeme pritišće."
+        }
+      },
+      {
+        "t": "Da die Preise für Strom gestiegen sind, sparen viele Haushalte.",
+        "translations": {
+          "en": "Since electricity prices have risen, many households are saving.",
+          "tr": "Elektrik fiyatları arttığından birçok hane tasarruf ediyor.",
+          "bs": "Budući da su cijene struje porasle, mnoga domaćinstva štede."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „zumal“: Ich nehme die Bahn. Sie ist auch noch schneller.",
+      "answers": [
+        "Ich nehme die Bahn, zumal sie auch noch schneller ist."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formen Sie mit „nämlich“ um: Wir bleiben zu Hause, denn es gibt eine Unwetterwarnung.",
+      "answers": [
+        "Wir bleiben zu Hause. Es gibt nämlich eine Unwetterwarnung."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Er kommt nicht, er ist nämlich krank.",
+        "Er kommt nicht, nämlich er ist krank.",
+        "Er kommt nicht, nämlich ist er krank."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ das Thema alle betrifft, sollten auch alle mitreden dürfen.",
+      "blanks": [
+        {
+          "answers": [
+            "Da"
+          ],
+          "options": [
+            "Da",
+            "Denn",
+            "Nämlich"
+          ]
+        }
+      ]
+    }
+  ]
+}

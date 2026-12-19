@@ -1,0 +1,140 @@
+{
+  "id": "bs-g-conditional-polite",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "verbs",
+  "title": {
+    "en": "The conditional for polite requests: htio bih",
+    "de": "Der Konditional für höfliche Bitten: htio bih",
+    "tr": "Kibar ricalarda şart kipi: htio bih"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "The **conditional (kondicional I)** = clitic form of *biti* in the conditional + **l-participle**.\n\n| | bi- | example (htjeti) |\n|---|---|---|\n| ja | **bih** | htio / htjela bih |\n| ti | **bi** | htio / htjela bi |\n| on/ona/ono | **bi** | htio / htjela / htjelo bi |\n| mi | **bismo** | htjeli / htjele bismo |\n| vi | **biste** | htjeli / htjele biste |\n| oni/one | **bi** | htjeli / htjele bi |\n\nAt A2 its main use is **politeness**:\n- *Htio / Htjela bih kahvu.* – I would like a coffee.\n- *Molio / Molila bih račun.* – I would like the bill, please.\n- *Biste li mogli …?* / *Da li biste mogli …?* – Could you …?\n- *Mogao / Mogla bih …* – I could …\n- *Trebao / Trebala bih …* – I should …\n\n*bih, biste …* are clitics → second position: *Ja **bih** htio …* / *Htio **bih** …*. In colloquial speech *bi* is often used for all persons (*ja bi*), but standard Bosnian keeps *bih, bismo, biste*.",
+    "de": "**Konditional I** = Konditionalform von *biti* (*bih, bi, bi, bismo, biste, bi*) + **l-Partizip**: *Htio/Htjela bih kahvu* – ich hätte gern einen Kaffee. *Biste li mogli …?* – Könnten Sie …? *Trebao bih …* – Ich sollte …\n\n*bih* ist ein Klitikon (zweite Stelle). Umgangssprachlich hört man *ja bi*; standardsprachlich *bih*. Das Partizip richtet sich nach dem Geschlecht: Frauen sagen *htjela bih*.",
+    "tr": "**Şart kipi I** = *biti*’nin şart biçimi (*bih, bi, bi, bismo, biste, bi*) + **l-ortacı**: *Htio/Htjela bih kahvu* – bir kahve isterdim. *Biste li mogli …?* – … -abilir misiniz? *Trebao bih …* – … -meliyim.\n\n*bih* klitiktir (ikinci sıra). Ortaç cinsiyete uyar: kadın *htjela bih*, erkek *htio bih* der. Türkçedeki *-ir miydiniz / isterdim* kibarlığına benzer."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Speaker’s gender",
+        "de": "Geschlecht des Sprechers",
+        "tr": "Konuşanın cinsiyeti"
+      },
+      "body": {
+        "en": "Htio bih (m) / Htjela bih (f).",
+        "de": "Htio bih (m) / Htjela bih (f).",
+        "tr": "Htio bih (e) / Htjela bih (k)."
+      },
+      "examples": [
+        {
+          "t": "Htjela bih rezervisati sobu.",
+          "translations": {
+            "en": "I would like to book a room.",
+            "de": "Ich möchte ein Zimmer reservieren.",
+            "tr": "Bir oda ayırtmak isterdim."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Polite questions",
+        "de": "Höfliche Fragen",
+        "tr": "Kibar sorular"
+      },
+      "body": {
+        "en": "Biste li mogli …? Da li biste mogli …?",
+        "de": "Biste li mogli …?",
+        "tr": "Biste li mogli …?"
+      },
+      "examples": [
+        {
+          "t": "Biste li mi mogli pomoći?",
+          "translations": {
+            "en": "Could you help me?",
+            "de": "Könnten Sie mir helfen?",
+            "tr": "Bana yardım edebilir misiniz?"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ja bi htio kahvu.",
+      "right": "Ja bih htio kahvu.",
+      "explanation": {
+        "en": "Standard 1st person: bih.",
+        "de": "Standard: bih.",
+        "tr": "Standart 1. tekil: bih."
+      }
+    },
+    {
+      "wrong": "Bih htjela vodu.",
+      "right": "Htjela bih vodu.",
+      "explanation": {
+        "en": "bih cannot stand first.",
+        "de": "bih nicht am Anfang.",
+        "tr": "bih başta olamaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Mi ___ htjeli platiti. ___ li mi mogli dati jelovnik?",
+      "translation": {
+        "en": "We would like to pay. Could you give me the menu?",
+        "de": "Wir würden gern zahlen. Könnten Sie mir die Speisekarte geben?",
+        "tr": "Ödemek isteriz. Bana menüyü verebilir misiniz?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "bismo"
+          ]
+        },
+        {
+          "answers": [
+            "Biste"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "A woman asks politely for water:",
+        "de": "Eine Frau bittet höflich um Wasser:",
+        "tr": "Bir kadın kibarca su istiyor:"
+      },
+      "options": [
+        "Molila bih čašu vode.",
+        "Molio bih čašu vode.",
+        "Bih molila čašu vode."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it polite: “Možete li mi pomoći?”",
+        "de": "Mach es höflicher.",
+        "tr": "Daha kibar yapın."
+      },
+      "answers": [
+        "Biste li mi mogli pomoći?",
+        "Da li biste mi mogli pomoći?"
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-modal-verbs",
+    "bs-g-conditional-wishes",
+    "bs-g-conditional-clauses-ako"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "bs-b1-c17-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Lejla calls technical support: she can’t log in.",
+    "de": "Lejla ruft den technischen Support an: Sie kann sich nicht anmelden.",
+    "tr": "Lejla teknik desteği arıyor: giriş yapamıyor."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-tehnicka-podrska",
+      "t": "tehnička podrška",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "technical support"
+        ],
+        "de": [
+          "der technische Support",
+          "technische Support"
+        ],
+        "tr": [
+          "teknik destek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-poruka-o-gresci",
+      "t": "poruka o grešci",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "poruke o grešci",
+      "translations": {
+        "en": [
+          "error message"
+        ],
+        "de": [
+          "die Fehlermeldung",
+          "Fehlermeldung"
+        ],
+        "tr": [
+          "hata mesajı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-restartovati",
+      "t": "restartovati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "restartujem",
+        "3pl": "restartuju",
+        "perfekat-m": "restartovao"
+      },
+      "translations": {
+        "en": [
+          "to restart"
+        ],
+        "de": [
+          "neu starten"
+        ],
+        "tr": [
+          "yeniden başlatmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ne-reaguje",
+      "t": "ne reaguje",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "doesn’t respond",
+          "is frozen",
+          "doesn't respond"
+        ],
+        "de": [
+          "reagiert nicht"
+        ],
+        "tr": [
+          "yanıt vermiyor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "I can’t log in",
+      "de": "Ich kann mich nicht anmelden",
+      "tr": "Giriş yapamıyorum"
+    },
+    "context": {
+      "en": "Lejla calls the support line of her internet bank (fictional bank).",
+      "de": "Lejla ruft den Support ihrer Onlinebank an (fiktive Bank).",
+      "tr": "Lejla internet bankasının destek hattını arıyor (kurgusal banka)."
+    },
+    "lines": [
+      {
+        "speaker": "Operater",
+        "t": "Tehnička podrška, dobar dan. Kako vam mogu pomoći?",
+        "translations": {
+          "en": "Technical support, good afternoon. How can I help you?",
+          "de": "Technischer Support, guten Tag. Wie kann ich Ihnen helfen?",
+          "tr": "Teknik destek, iyi günler. Size nasıl yardımcı olabilirim?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Dobar dan. Ne mogu se prijaviti u aplikaciju. Svaki put dobijem poruku o grešci.",
+        "translations": {
+          "en": "Hello. I can’t log into the app. Every time I get an error message.",
+          "de": "Guten Tag. Ich kann mich nicht in der App anmelden. Jedes Mal bekomme ich eine Fehlermeldung.",
+          "tr": "İyi günler. Uygulamaya giriş yapamıyorum. Her seferinde hata mesajı alıyorum."
+        }
+      },
+      {
+        "speaker": "Operater",
+        "t": "Šta tačno piše u poruci?",
+        "translations": {
+          "en": "What exactly does the message say?",
+          "de": "Was steht genau in der Meldung?",
+          "tr": "Mesajda tam olarak ne yazıyor?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "„Pogrešno korisničko ime ili lozinka.“ Ali sigurna sam da je lozinka tačna.",
+        "translations": {
+          "en": "“Wrong username or password.” But I’m sure the password is correct.",
+          "de": "„Falscher Benutzername oder Passwort.“ Aber ich bin sicher, dass das Passwort stimmt.",
+          "tr": "“Kullanıcı adı veya şifre yanlış.” Ama şifrenin doğru olduğundan eminim."
+        }
+      },
+      {
+        "speaker": "Operater",
+        "t": "Jeste li u posljednje vrijeme mijenjali lozinku? Ili ažurirali aplikaciju?",
+        "translations": {
+          "en": "Have you changed your password recently? Or updated the app?",
+          "de": "Haben Sie in letzter Zeit das Passwort geändert? Oder die App aktualisiert?",
+          "tr": "Son zamanlarda şifrenizi değiştirdiniz mi? Ya da uygulamayı güncellediniz mi?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Lozinku nisam, ali aplikacija se jučer ažurirala. Od tada ne radi.",
+        "translations": {
+          "en": "Not the password, but the app updated yesterday. It hasn’t worked since.",
+          "de": "Das Passwort nicht, aber die App hat sich gestern aktualisiert. Seitdem geht sie nicht.",
+          "tr": "Şifreyi değiştirmedim ama uygulama dün güncellendi. O zamandan beri çalışmıyor."
+        }
+      },
+      {
+        "speaker": "Operater",
+        "t": "Razumijem. Molim vas, obrišite aplikaciju, restartujte telefon i ponovo je instalirajte. Ako ni to ne pomogne, lozinku možete resetovati klikom na „Zaboravljena lozinka“.",
+        "translations": {
+          "en": "I understand. Please delete the app, restart your phone and install it again. If that doesn’t help either, you can reset your password by clicking “Forgotten password”.",
+          "de": "Verstehe. Bitte löschen Sie die App, starten Sie das Handy neu und installieren Sie sie erneut. Wenn das auch nicht hilft, können Sie das Passwort mit einem Klick auf „Passwort vergessen“ zurücksetzen.",
+          "tr": "Anlıyorum. Lütfen uygulamayı silin, telefonu yeniden başlatın ve tekrar yükleyin. O da işe yaramazsa “Şifremi unuttum”a tıklayarak şifrenizi sıfırlayabilirsiniz."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "U redu, probat ću. Hvala vam na strpljenju.",
+        "translations": {
+          "en": "OK, I’ll try. Thank you for your patience.",
+          "de": "In Ordnung, ich probiere es. Danke für Ihre Geduld.",
+          "tr": "Tamam, deneyeceğim. Sabrınız için teşekkürler."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When did the problem start?",
+        "de": "Wann begann das Problem?",
+        "tr": "Sorun ne zaman başladı?"
+      },
+      "options": [
+        {
+          "en": "after the app updated",
+          "de": "nach dem Update der App",
+          "tr": "uygulama güncellendikten sonra"
+        },
+        {
+          "en": "after she changed the password",
+          "de": "nachdem sie das Passwort geändert hatte",
+          "tr": "şifreyi değiştirdikten sonra"
+        },
+        {
+          "en": "when she bought a new phone",
+          "de": "als sie ein neues Handy kaufte",
+          "tr": "yeni telefon aldığında"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the operator’s instructions in order.",
+        "de": "Bring die Anweisungen in die richtige Reihenfolge.",
+        "tr": "Operatörün talimatlarını sıraya koyun."
+      },
+      "items": [
+        "Obrišite aplikaciju.",
+        "Restartujte telefon.",
+        "Ponovo instalirajte aplikaciju.",
+        "Ako ne pomogne, resetujte lozinku."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Operater: „Šta tačno piše u poruci?“ – Best answer:",
+        "de": "Beste Antwort:",
+        "tr": "En iyi cevap:"
+      },
+      "options": [
+        "Piše da je lozinka pogrešna.",
+        "Pišem poruku.",
+        "Ne znam pisati."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call tech support: your laptop is frozen and doesn’t respond. Describe the problem and follow the advice.",
+        "de": "Ruf den Support an: Dein Laptop reagiert nicht.",
+        "tr": "Teknik desteği arayın: dizüstü bilgisayarınız donmuş, yanıt vermiyor."
+      },
+      "turns": [
+        {
+          "speaker": "Operaterka",
+          "t": "Podrška, izvolite.",
+          "translations": {
+            "en": "Support, go ahead.",
+            "de": "Support, bitte.",
+            "tr": "Destek, buyurun."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Operaterka",
+          "t": "Jeste li ga probali restartovati?",
+          "translations": {
+            "en": "Have you tried restarting it?",
+            "de": "Haben Sie versucht, ihn neu zu starten?",
+            "tr": "Yeniden başlatmayı denediniz mi?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "bs-a2-c15-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The examination: the doctor asks questions and gives advice.",
+    "de": "Die Untersuchung: Die Ärztin stellt Fragen und gibt Rat.",
+    "tr": "Muayene: doktor sorular soruyor ve tavsiye veriyor."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pregledati",
+      "t": "pregledati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pregledam",
+        "3pl": "pregledaju",
+        "perfekat-m": "pregledao"
+      },
+      "translations": {
+        "en": [
+          "to examine"
+        ],
+        "de": [
+          "untersuchen"
+        ],
+        "tr": [
+          "muayene etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-recept-medical",
+      "t": "recept",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "recepti",
+      "translations": {
+        "en": [
+          "prescription"
+        ],
+        "de": [
+          "das Rezept",
+          "Rezept"
+        ],
+        "tr": [
+          "reçete"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-antibiotik",
+      "t": "antibiotik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "antibiotici",
+      "translations": {
+        "en": [
+          "antibiotic"
+        ],
+        "de": [
+          "das Antibiotikum",
+          "Antibiotikum"
+        ],
+        "tr": [
+          "antibiyotik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-infekcija",
+      "t": "infekcija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "infekcije",
+      "translations": {
+        "en": [
+          "infection"
+        ],
+        "de": [
+          "die Infektion",
+          "Infektion"
+        ],
+        "tr": [
+          "enfeksiyon"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-disati",
+      "t": "disati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "dišem",
+        "3pl": "dišu",
+        "perfekat-m": "disao"
+      },
+      "translations": {
+        "en": [
+          "to breathe"
+        ],
+        "de": [
+          "atmen"
+        ],
+        "tr": [
+          "nefes almak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pritisak",
+      "t": "pritisak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "pritisci",
+      "translations": {
+        "en": [
+          "blood pressure",
+          "pressure"
+        ],
+        "de": [
+          "der Blutdruck",
+          "Blutdruck",
+          "der Druck",
+          "Druck"
+        ],
+        "tr": [
+          "tansiyon",
+          "basınç"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-osjecati-se",
+    "bs-v-kasalj",
+    "bs-v-temperatura",
+    "bs-v-trebati",
+    "bs-v-tableta"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "The examination",
+      "de": "Die Untersuchung",
+      "tr": "Muayene"
+    },
+    "context": {
+      "en": "Haris is with Dr Hadžić.",
+      "de": "Haris ist bei Dr. Hadžić.",
+      "tr": "Haris Doktor Hadžić’in yanında."
+    },
+    "lines": [
+      {
+        "speaker": "doktorica",
+        "t": "Izvolite, sjednite. Šta vas muči?",
+        "translations": {
+          "en": "Please sit down. What’s troubling you?",
+          "de": "Bitte setzen Sie sich. Was fehlt Ihnen?",
+          "tr": "Buyurun, oturun. Şikâyetiniz nedir?"
+        }
+      },
+      {
+        "speaker": "Haris",
+        "t": "Od jučer imam temperaturu, boli me grlo i stalno kašljem.",
+        "translations": {
+          "en": "Since yesterday I’ve had a fever, my throat hurts and I cough all the time.",
+          "de": "Seit gestern habe ich Fieber, Halsschmerzen und huste ständig.",
+          "tr": "Dünden beri ateşim var, boğazım ağrıyor ve sürekli öksürüyorum."
+        }
+      },
+      {
+        "speaker": "doktorica",
+        "t": "Da vidimo. Otvorite usta… Sad duboko dišite… Još jednom.",
+        "translations": {
+          "en": "Let’s see. Open your mouth… Now breathe deeply… Once more.",
+          "de": "Mal sehen. Mund auf… Jetzt tief atmen… Noch einmal.",
+          "tr": "Bakalım. Ağzınızı açın… Şimdi derin nefes alın… Bir kez daha."
+        }
+      },
+      {
+        "speaker": "Haris",
+        "t": "Je li nešto ozbiljno?",
+        "translations": {
+          "en": "Is it something serious?",
+          "de": "Ist es etwas Ernstes?",
+          "tr": "Ciddi bir şey mi?"
+        }
+      },
+      {
+        "speaker": "doktorica",
+        "t": "Nije, to je virusna infekcija. Ne treba vam antibiotik. Treba da ležite, pijete čaj s medom i uzimate ove tablete za temperaturu.",
+        "translations": {
+          "en": "No, it’s a viral infection. You don’t need an antibiotic. You should stay in bed, drink tea with honey and take these tablets for the fever.",
+          "de": "Nein, es ist eine Virusinfektion. Sie brauchen kein Antibiotikum. Sie sollten liegen, Tee mit Honig trinken und diese Fiebertabletten nehmen.",
+          "tr": "Hayır, viral enfeksiyon. Antibiyotiğe gerek yok. Yatmanız, ballı çay içmeniz ve bu ateş düşürücüleri almanız gerek."
+        }
+      },
+      {
+        "speaker": "Haris",
+        "t": "Treba li mi bolovanje? Radim u kancelariji.",
+        "translations": {
+          "en": "Do I need sick leave? I work in an office.",
+          "de": "Brauche ich eine Krankschreibung? Ich arbeite im Büro.",
+          "tr": "Rapor gerekiyor mu? Ofiste çalışıyorum."
+        }
+      },
+      {
+        "speaker": "doktorica",
+        "t": "Da, dat ću vam bolovanje do petka. Ako vam ne bude bolje za tri dana, dođite ponovo.",
+        "translations": {
+          "en": "Yes, I’ll give you sick leave until Friday. If you’re not better in three days, come again.",
+          "de": "Ja, ich schreibe Sie bis Freitag krank. Wenn es in drei Tagen nicht besser ist, kommen Sie wieder.",
+          "tr": "Evet, cumaya kadar rapor vereceğim. Üç gün içinde iyileşmezseniz tekrar gelin."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the doctor say?",
+        "de": "Was sagt die Ärztin?",
+        "tr": "Doktor ne diyor?"
+      },
+      "options": [
+        {
+          "en": "It’s a viral infection, no antibiotic needed.",
+          "de": "Virusinfektion, kein Antibiotikum.",
+          "tr": "Viral enfeksiyon, antibiyotik gerekmez."
+        },
+        {
+          "en": "He needs an antibiotic.",
+          "de": "Er braucht ein Antibiotikum.",
+          "tr": "Antibiyotik gerekli."
+        },
+        {
+          "en": "He must go to hospital.",
+          "de": "Er muss ins Krankenhaus.",
+          "tr": "Hastaneye gitmeli."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Until when is he on sick leave?",
+        "de": "Bis wann ist er krankgeschrieben?",
+        "tr": "Ne zamana kadar raporlu?"
+      },
+      "options": [
+        {
+          "en": "until Friday",
+          "de": "bis Freitag",
+          "tr": "cumaya kadar"
+        },
+        {
+          "en": "for three days",
+          "de": "drei Tage",
+          "tr": "üç gün"
+        },
+        {
+          "en": "until Monday",
+          "de": "bis Montag",
+          "tr": "pazartesiye kadar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "“Šta vas muči?” – the doctor wants to …",
+        "de": "„Šta vas muči?“ – die Ärztin will …",
+        "tr": "“Šta vas muči?” – doktor … istiyor."
+      },
+      "options": [
+        {
+          "en": "know your symptoms",
+          "de": "die Symptome wissen",
+          "tr": "belirtileri öğrenmek"
+        },
+        {
+          "en": "know your name",
+          "de": "den Namen wissen",
+          "tr": "adınızı öğrenmek"
+        },
+        {
+          "en": "send you home",
+          "de": "dich nach Hause schicken",
+          "tr": "sizi eve göndermek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "pregled",
+          "right": {
+            "en": "examination",
+            "de": "Untersuchung",
+            "tr": "muayene"
+          }
+        },
+        {
+          "left": "bolovanje",
+          "right": {
+            "en": "sick leave",
+            "de": "Krankschreibung",
+            "tr": "rapor"
+          }
+        },
+        {
+          "left": "pritisak",
+          "right": {
+            "en": "blood pressure",
+            "de": "Blutdruck",
+            "tr": "tansiyon"
+          }
+        },
+        {
+          "left": "recept",
+          "right": {
+            "en": "prescription",
+            "de": "Rezept",
+            "tr": "reçete"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Šta vas muči?",
+      "modelAnswer": "Već dva dana me boli glava i imam temperaturu. Noću ne mogu spavati od kašlja.",
+      "instruction": {
+        "en": "Answer the doctor. Describe two symptoms and since when you have them.",
+        "de": "Antworte der Ärztin: zwei Symptome und seit wann.",
+        "tr": "Doktora cevap verin: iki belirti ve ne zamandan beri."
+      }
+    }
+  ]
+}

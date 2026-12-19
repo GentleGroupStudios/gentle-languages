@@ -1,0 +1,197 @@
+{
+  "id": "en-b1-c23-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Zu klein, eingelaufen, kaputt – du gehst zurück in den Laden.",
+    "tr": "Çok küçük, çekmiş, bozuk – mağazaya geri gidiyorsun.",
+    "bs": "Premalo, skupilo se, pokvareno – vraćaš se u prodavnicu."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-wrong-size",
+      "t": "wrong size",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "falsche Größe"
+        ],
+        "tr": [
+          "yanlış beden"
+        ],
+        "bs": [
+          "pogrešna veličina"
+        ]
+      },
+      "example": {
+        "t": "They sent me the wrong size.",
+        "translations": {
+          "de": "Sie haben mir die falsche Größe geschickt.",
+          "tr": "Bana yanlış beden gönderdiler.",
+          "bs": "Poslali su mi pogrešnu veličinu."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-shrink",
+      "t": "shrink",
+      "pos": "verb",
+      "forms": {
+        "3sg": "shrinks",
+        "past": "shrank",
+        "pp": "shrunk",
+        "ing": "shrinking"
+      },
+      "translations": {
+        "de": [
+          "einlaufen",
+          "schrumpfen"
+        ],
+        "tr": [
+          "çekmek (kumaş)",
+          "küçülmek"
+        ],
+        "bs": [
+          "skupiti se",
+          "smanjiti se"
+        ]
+      },
+      "ipa": "/ʃrɪŋk/",
+      "example": {
+        "t": "My new sweater shrank in the wash.",
+        "translations": {
+          "de": "Mein neuer Pullover ist in der Wäsche eingelaufen.",
+          "tr": "Yeni kazağım yıkamada çekti.",
+          "bs": "Moj novi džemper se skupio u pranju."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Unregelmäßig: shrink – shrank – shrunk.",
+        "tr": "Düzensiz: shrink – shrank – shrunk.",
+        "bs": "Nepravilan: shrink – shrank – shrunk."
+      },
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-broken",
+      "t": "broken",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "kaputt",
+          "gebrochen"
+        ],
+        "tr": [
+          "bozuk",
+          "kırık"
+        ],
+        "bs": [
+          "pokvaren",
+          "slomljen"
+        ]
+      },
+      "ipa": "/ˈbroʊkən/",
+      "example": {
+        "t": "The zipper was broken when I opened the box.",
+        "translations": {
+          "de": "Der Reißverschluss war kaputt, als ich die Schachtel öffnete.",
+          "tr": "Kutuyu açtığımda fermuar bozuktu.",
+          "bs": "Rajsferšlus je bio pokvaren kad sam otvorio kutiju."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-refund",
+    "en-v-receipt",
+    "en-v-exchange",
+    "en-v-fade",
+    "en-v-damaged"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Hi, I bought this sweater here last week. I washed it once, exactly like the label said, but it shrank so much that it doesn't fit me anymore. Here's my receipt. Could I exchange it or get a refund, please?"
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "I'm afraid it was already broken when I opened the box."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "You bought headphones online. When they arrived, one side didn't work. Call the shop and explain the problem. Say what you want.",
+      "modelAnswer": "Hello, I ordered a pair of headphones from your website last week. My order number is 2-9-1-5-0. When they arrived, the right side didn't work at all. I tried them with two different phones, so I'm sure they're faulty. I'd like a replacement, please. If that's not possible, I'd like a full refund. Could you also send me a free return label?"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Tell a friend about the worst service you have ever had – in a shop, restaurant, hotel or on the phone. Use so and such.",
+      "modelAnswer": "The worst service I've ever had was in a phone shop. I waited for such a long time – almost an hour – and then the salesman was so rude that I just left. He didn't even look at me while I was talking! I was so annoyed that I wrote a review that evening. A week later, the manager called me and apologized, which was nice."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "de": "Du bringst eine Jacke zurück. Der Reißverschluss ist nach zwei Tagen kaputtgegangen.",
+        "tr": "Bir ceketi iade ediyorsun. Fermuar iki gün sonra bozuldu.",
+        "bs": "Vraćaš jaknu. Rajsferšlus se pokvario nakon dva dana."
+      },
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "t": "Hi there. How can I help?"
+        },
+        {
+          "speaker": "You",
+          "t": "Hi. I bought this jacket on Saturday, and the zipper is already broken.",
+          "learner": true,
+          "options": [
+            "Hi. I bought this jacket on Saturday, and the zipper is already broken.",
+            "Jacket broken. Money.",
+            "You sell such bad jackets!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Clerk",
+          "t": "Oh, I'm sorry. Do you have the receipt?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, here it is. I'd prefer an exchange, if you have the same one.",
+          "learner": true,
+          "options": [
+            "Yes, here it is. I'd prefer an exchange, if you have the same one.",
+            "No. Give money.",
+            "Such a receipt."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Clerk",
+          "t": "We don't have your size right now, I'm afraid."
+        },
+        {
+          "speaker": "You",
+          "t": "Then I'd like a refund, please.",
+          "learner": true,
+          "options": [
+            "Then I'd like a refund, please.",
+            "So I am furious!",
+            "OK, I keep the broken one."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

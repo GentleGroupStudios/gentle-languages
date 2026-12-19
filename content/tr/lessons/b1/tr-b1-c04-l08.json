@@ -1,0 +1,204 @@
+{
+  "id": "tr-b1-c04-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: an email to your manager explaining a problem, its cause and a possible solution.",
+    "de": "Schreiben: eine E-Mail an den Chef – Problem, Ursache, Lösungsvorschlag.",
+    "bs": "Pisanje: e-mail šefu – problem, uzrok, prijedlog rješenja."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bilginize-sunmak",
+      "t": "bilginize sunmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to bring to your attention"
+        ],
+        "de": [
+          "Ihnen mitteilen"
+        ],
+        "bs": [
+          "obavijestiti vas"
+        ]
+      },
+      "example": {
+        "t": "Bir sorunu bilginize sunmak istiyorum.",
+        "translations": {
+          "en": "I would like to bring a problem to your attention.",
+          "de": "Ich möchte Sie auf ein Problem hinweisen.",
+          "bs": "Želim vas obavijestiti o jednom problemu."
+        }
+      },
+      "register": "formal"
+    },
+    {
+      "id": "tr-v-cozum-onerisi",
+      "t": "çözüm önerisi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "proposed solution"
+        ],
+        "de": [
+          "der Lösungsvorschlag"
+        ],
+        "bs": [
+          "prijedlog rješenja"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-magdur-olmak",
+      "t": "mağdur olmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be harmed",
+          "to suffer (from a situation)"
+        ],
+        "de": [
+          "benachteiligt werden",
+          "geschädigt werden"
+        ],
+        "bs": [
+          "biti oštećen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-nedeniyle",
+    "tr-v-digi-icin",
+    "tr-v-yuzunden",
+    "tr-v-is-yuku"
+  ],
+  "sentences": [
+    {
+      "t": "Önemli bir sorunu bilginize sunmak istiyorum.",
+      "translations": {
+        "en": [
+          "I would like to bring an important problem to your attention.",
+          "I'd like to bring an important problem to your attention."
+        ],
+        "de": [
+          "Ich möchte Sie auf ein wichtiges Problem hinweisen."
+        ],
+        "bs": [
+          "Želim vas obavijestiti o važnom problemu."
+        ]
+      },
+      "focus": "bilginize sunmak"
+    },
+    {
+      "t": "Bir çözüm önerim var.",
+      "translations": {
+        "en": [
+          "I have a suggestion for a solution."
+        ],
+        "de": [
+          "Ich habe einen Lösungsvorschlag."
+        ],
+        "bs": [
+          "Imam prijedlog rješenja."
+        ]
+      },
+      "focus": "çözüm önerim"
+    },
+    {
+      "t": "Gecikme yüzünden müşteri mağdur oldu.",
+      "translations": {
+        "en": [
+          "The customer suffered because of the delay."
+        ],
+        "de": [
+          "Der Kunde wurde durch die Verzögerung geschädigt."
+        ],
+        "bs": [
+          "Klijent je oštećen zbog kašnjenja."
+        ]
+      },
+      "focus": "mağdur oldu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the email in order: problem → cause → consequence → solution → closing.",
+        "de": "Ordne: Problem → Ursache → Folge → Lösung → Schluss.",
+        "bs": "Poredaj: problem → uzrok → posljedica → rješenje → završetak."
+      },
+      "items": [
+        "Murat Bey merhaba, bir sorunu bilginize sunmak istiyorum.",
+        "Yazıcı iki haftadır bozuk.",
+        "Teknik servisin gelmemesi nedeniyle faturaları zamanında gönderemiyoruz.",
+        "Bu yüzden bazı müşteriler şikâyet ediyor.",
+        "Yeni bir yazıcı kiralamamızı öneriyorum.",
+        "İyi çalışmalar, Selma"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence gives the reason correctly?",
+        "de": "Welcher Satz nennt den Grund korrekt?",
+        "bs": "Koja rečenica tačno navodi razlog?"
+      },
+      "options": [
+        "Sunucunun çökmesi nedeniyle siparişler kaydedilmedi.",
+        "Sunucunun çökmesi sayesinde siparişler kaydedilmedi.",
+        "Sunucu çökmesi için çünkü siparişler kaydedilmedi."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write an email to your manager (80–120 words): describe a problem at work (e.g. broken equipment, too much overtime, a delayed delivery), give its cause with two different causal structures, describe the consequence and propose a solution.",
+        "de": "Schreib eine E-Mail an deinen Chef (80–120 Wörter): Problem, Ursache (zwei verschiedene Strukturen), Folge, Lösungsvorschlag.",
+        "bs": "Napiši e-mail šefu (80–120 riječi): problem, uzrok (dvije različite strukture), posljedica, prijedlog rješenja."
+      },
+      "minWords": 80,
+      "maxWords": 120,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Konu: Depodaki gecikmeler hakkında\n\nKaan Bey merhaba,\n\nDepoyla ilgili bir sorunu bilginize sunmak istiyorum. Son iki haftadır siparişler müşterilere iki üç gün geç ulaşıyor. Forklift operatörlerimizden ikisi izinde olduğu için depoda yeterli eleman yok. Ayrıca yeni yazılımın sık sık çökmesi nedeniyle siparişleri elle girmek zorunda kalıyoruz. Bu yüzden bazı müşteriler şikâyet etmeye başladı.\n\nÇözüm önerim şu: İki ay için geçici iki eleman almamız ve yazılım firmasından acil destek istememiz. Uygun görürseniz bu hafta bir toplantı yapabiliriz.\n\nSaygılarımla,\nHaris Kovač",
+      "checklist": [
+        {
+          "en": "problem",
+          "de": "Problem",
+          "bs": "problem"
+        },
+        {
+          "en": "two causal structures (-DIğI için, nedeniyle, yüzünden …)",
+          "de": "zwei Kausalstrukturen",
+          "bs": "dvije uzročne strukture"
+        },
+        {
+          "en": "consequence (bu yüzden)",
+          "de": "Folge",
+          "bs": "posljedica"
+        },
+        {
+          "en": "solution (öneriyorum)",
+          "de": "Lösung",
+          "bs": "rješenje"
+        },
+        {
+          "en": "polite register",
+          "de": "höfliches Register",
+          "bs": "ljubazan registar"
+        }
+      ]
+    }
+  ]
+}

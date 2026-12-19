@@ -1,0 +1,141 @@
+{
+  "id": "de-b2-c05-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: business correspondence, Funktionsverbgefüge and nominal style.",
+    "tr": "Tekrar: iş yazışmaları, Funktionsverbgefüge ve ad üslubu.",
+    "bs": "Ponavljanje: poslovna korespondencija, Funktionsverbgefüge i nominalni stil."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-auftrag",
+    "de-v-auftragsbestaetigung",
+    "de-v-unverbindlich",
+    "de-v-mahnung",
+    "de-v-lieferverzug",
+    "de-v-nachfrist",
+    "de-v-gutschrift",
+    "de-v-kulanz",
+    "de-v-zur-verfuegung-stellen",
+    "de-v-in-auftrag-geben",
+    "de-v-in-frage-kommen",
+    "de-v-bescheid-geben",
+    "de-v-unter-druck-setzen",
+    "de-v-in-gang-kommen"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Wir haben 300 Bücher in Auftrag ___. Wegen eines Engpasses ist die Lieferung in Verzug ___. Eine Stornierung kommt für uns jedoch nicht in Frage, sofern Sie uns bis Freitag Bescheid ___.",
+      "blanks": [
+        {
+          "answers": [
+            "gegeben"
+          ],
+          "options": [
+            "gegeben",
+            "gestellt",
+            "genommen"
+          ]
+        },
+        {
+          "answers": [
+            "geraten"
+          ],
+          "options": [
+            "geraten",
+            "gesetzt",
+            "gestellt"
+          ]
+        },
+        {
+          "answers": [
+            "geben"
+          ],
+          "options": [
+            "geben",
+            "sagen",
+            "stellen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalstil: Wenn Sie zu spät zahlen, berechnen wir Mahngebühren.",
+      "answers": [
+        "Bei Zahlungsverzug berechnen wir Mahngebühren.",
+        "Bei verspäteter Zahlung berechnen wir Mahngebühren."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "„umgehend“ bedeutet:",
+      "options": [
+        "sofort",
+        "ungefähr",
+        "umständlich"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "eine Mahnung",
+          "right": "schicken"
+        },
+        {
+          "left": "eine Nachfrist",
+          "right": "setzen"
+        },
+        {
+          "left": "einen Auftrag",
+          "right": "erteilen"
+        },
+        {
+          "left": "eine Gutschrift",
+          "right": "ausstellen"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this email in a formal business style.",
+        "tr": "Bu e-postayı resmî iş üslubunda yeniden yazın.",
+        "bs": "Prepišite ovaj e-mail u formalnom poslovnom stilu."
+      },
+      "rubric": [
+        "formality",
+        "grammar"
+      ],
+      "modelAnswer": "Sehr geehrte Damen und Herren,\n\nleider ist unsere Bestellung Nr. 4471 vom 2. Mai bis heute nicht eingetroffen. Wir bitten Sie, uns umgehend einen verbindlichen Liefertermin mitzuteilen. Sollte die Lieferung nicht bis zum 20. Mai erfolgen, müssen wir vom Vertrag zurücktreten.\n\nMit freundlichen Grüßen",
+      "sourceText": "Hallo Leute, unsere Bestellung (Nr. 4471, 2.5.) ist immer noch nicht da!!! Was ist denn da los? Schickt mal endlich, sonst bestellen wir halt woanders. Tschüss",
+      "checklist": [
+        {
+          "en": "formal greeting and closing",
+          "tr": "resmî hitap ve kapanış",
+          "bs": "formalni pozdrav i završetak"
+        },
+        {
+          "en": "reference number and date",
+          "tr": "referans numarası ve tarih",
+          "bs": "broj i datum"
+        },
+        {
+          "en": "no colloquial words",
+          "tr": "gündelik sözcük yok",
+          "bs": "bez kolokvijalnih riječi"
+        }
+      ]
+    }
+  ]
+}

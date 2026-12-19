@@ -1,0 +1,121 @@
+{
+  "id": "bs-b1-c22-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Discuss language and identity.",
+    "de": "Über Sprache und Identität diskutieren.",
+    "tr": "Dil ve kimliği tartışın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-sredstvo-komunikacije",
+      "t": "sredstvo komunikacije",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "means of communication"
+        ],
+        "de": [
+          "das Kommunikationsmittel"
+        ],
+        "tr": [
+          "iletişim aracı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-po-mom-misljenju",
+    "bs-v-s-jedne-strane-s-druge-strane"
+  ],
+  "sentences": [
+    {
+      "t": "Po mom mišljenju, jezik nije samo sredstvo komunikacije nego i dio identiteta.",
+      "translations": {
+        "en": [
+          "In my opinion, language is not only a means of communication but also part of identity.",
+          "In my opinion, language isn't only a means of communication but also part of identity."
+        ],
+        "de": [
+          "Meiner Meinung nach ist Sprache nicht nur ein Kommunikationsmittel, sondern auch Teil der Identität."
+        ],
+        "tr": [
+          "Bence dil sadece bir iletişim aracı değil, aynı zamanda kimliğin bir parçası."
+        ]
+      },
+      "focus": "Po mom mišljenju"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "Discuss with Emir: should children of the diaspora learn their parents’ language, even if they live abroad forever?",
+        "de": "Diskutiere mit Emir: Sollen Kinder der Diaspora die Sprache ihrer Eltern lernen?",
+        "tr": "Emir’le tartışın: diaspora çocukları anne babalarının dilini öğrenmeli mi?"
+      },
+      "turns": [
+        {
+          "speaker": "Emir",
+          "t": "Moja sestrična u Švedskoj ne zna ni riječ bosanskog. Mislim da to nije ni potrebno – živi tamo.",
+          "translations": {
+            "en": "My cousin in Sweden doesn’t know a word of Bosnian. I don’t think it’s even necessary – she lives there.",
+            "de": "Meine Cousine in Schweden kann kein Wort Bosnisch. Ich finde das auch nicht nötig – sie lebt dort.",
+            "tr": "İsveç’teki kuzenim tek kelime Boşnakça bilmiyor. Bence gerek de yok – orada yaşıyor."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Emir",
+          "t": "Možda. Ali zar nije teško djeci učiti dva jezika?",
+          "translations": {
+            "en": "Maybe. But isn’t it hard for children to learn two languages?",
+            "de": "Vielleicht. Aber ist es nicht schwer für Kinder, zwei Sprachen zu lernen?",
+            "tr": "Belki. Ama çocukların iki dil öğrenmesi zor değil mi?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Emir",
+          "t": "Dobro, možda si u pravu – bar djelimično.",
+          "translations": {
+            "en": "OK, maybe you’re right – at least partly.",
+            "de": "Gut, vielleicht hast du recht – zumindest teilweise.",
+            "tr": "Tamam, belki haklısın – en azından kısmen."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Koja ti je najdraža bosanska riječ i zašto?",
+      "modelAnswer": "Najdraža riječ mi je „merak“, jer nema tačan prevod – to je posebna vrsta užitka."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Po mom mišljenju, jezik nije samo sredstvo komunikacije nego i dio identiteta."
+    }
+  ]
+}

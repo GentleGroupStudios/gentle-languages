@@ -1,0 +1,238 @@
+{
+  "id": "tr-b1-c26-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: rebooking at the counter.",
+    "de": "Sprechen: am Schalter umbuchen.",
+    "bs": "Govor: promjena rezervacije na šalteru."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-ucret-farki",
+      "t": "ücret farkı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "fare difference"
+        ],
+        "de": [
+          "die Preisdifferenz"
+        ],
+        "bs": [
+          "razlika u cijeni"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sonraki-ucus",
+      "t": "sonraki uçuş",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "the next flight"
+        ],
+        "de": [
+          "der nächste Flug"
+        ],
+        "bs": [
+          "sljedeći let"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-direkt-ucus",
+      "t": "direkt uçuş",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "direct flight"
+        ],
+        "de": [
+          "der Direktflug"
+        ],
+        "bs": [
+          "direktan let"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-aktarmali",
+      "t": "aktarmalı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "with a connection",
+          "with a stopover"
+        ],
+        "de": [
+          "mit Umstieg"
+        ],
+        "bs": [
+          "s presjedanjem"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-rezervasyon",
+    "tr-v-bos-yer",
+    "tr-v-koltuk",
+    "tr-v-iade"
+  ],
+  "sentences": [
+    {
+      "t": "Bileti değiştirirsem ücret farkı öder miyim?",
+      "translations": {
+        "en": [
+          "If I change the ticket, do I pay a fare difference?"
+        ],
+        "de": [
+          "Zahle ich beim Umbuchen eine Preisdifferenz?"
+        ],
+        "bs": [
+          "Ako promijenim kartu, plaćam li razliku u cijeni?"
+        ]
+      },
+      "focus": "ücret farkı"
+    },
+    {
+      "t": "Sonraki uçuşta boş yer var mı?",
+      "translations": {
+        "en": [
+          "Is there a free seat on the next flight?"
+        ],
+        "de": [
+          "Gibt es auf dem nächsten Flug einen freien Platz?"
+        ],
+        "bs": [
+          "Ima li slobodnog mjesta na sljedećem letu?"
+        ]
+      },
+      "focus": "Sonraki uçuşta"
+    },
+    {
+      "t": "Direkt uçuş daha pahalı ama daha rahat.",
+      "translations": {
+        "en": [
+          "A direct flight is more expensive but more comfortable."
+        ],
+        "de": [
+          "Ein Direktflug ist teurer, aber bequemer."
+        ],
+        "bs": [
+          "Direktan let je skuplji, ali udobniji."
+        ]
+      },
+      "focus": "Direkt uçuş"
+    },
+    {
+      "t": "Aktarmalı bir uçuş buldum, Münih üzerinden.",
+      "translations": {
+        "en": [
+          "I found a flight with a connection, via Munich."
+        ],
+        "de": [
+          "Ich habe einen Flug mit Umstieg in München gefunden."
+        ],
+        "bs": [
+          "Našao sam let s presjedanjem, preko Minhena."
+        ]
+      },
+      "focus": "Aktarmalı"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You missed your connection in Istanbul because the first flight was late. Ask for the next flight to Sarajevo.",
+        "de": "Anschluss verpasst – nach dem nächsten Flug fragen.",
+        "bs": "Propustio/la si presjedanje – pitaj za sljedeći let."
+      },
+      "turns": [
+        {
+          "speaker": "Görevli",
+          "t": "Buyurun, nasıl yardımcı olabilirim?",
+          "translations": {
+            "en": "How can I help?",
+            "de": "Wie kann ich helfen?",
+            "bs": "Kako mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "İlk uçuşum rötar yaptı ve aktarmamı kaçırdım. Saraybosna'ya sonraki uçuşta yer var mı?",
+          "learner": true,
+          "options": [
+            "İlk uçuşum rötar yaptı ve aktarmamı kaçırdım. Saraybosna'ya sonraki uçuşta yer var mı?",
+            "Aktarmam rötar kaçırdı, sonraki yer misiniz?",
+            "Saraybosna uçuşu kaçırsaydım yer var."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Bu akşamki uçuş dolu, ama yarın sabah 09.15'te yer var. Ücret farkı yok, çünkü gecikme bizden kaynaklandı.",
+          "translations": {
+            "en": "Tonight's flight is full, but there's a seat tomorrow at 9:15. No fare difference, because the delay was our fault.",
+            "de": "Heute Abend voll, aber morgen 9:15 frei. Keine Preisdifferenz, da die Verspätung von uns kam.",
+            "bs": "Večerašnji let je pun, ali ima mjesta sutra u 9:15. Nema razlike u cijeni jer je kašnjenje naša krivica."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Size bu gece için otel ve yemek kuponu da veriyoruz.",
+          "translations": {
+            "en": "We're also giving you a hotel and meal voucher for tonight.",
+            "de": "Sie bekommen auch Hotel- und Essensgutschein.",
+            "bs": "Dajemo vam i hotel i bon za obrok za noćas."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Biletinizi değiştirmeniz gerekirse görevliye ne söylersiniz?",
+      "modelAnswer": "Önce sorunu anlatırım: Uçuşum iptal edildi ya da aktarmamı kaçırdım. Sonra sonraki uçuşta yer olup olmadığını sorarım. Ücret farkı ödeyip ödemeyeceğimi de öğrenirim. Mümkünse direkt uçuş isterim.",
+      "expected": [
+        "sorunu anlatmak",
+        "sonraki uçuş",
+        "ücret farkı",
+        "nazik rica: … mümkün mü?"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "en": "Describe a crowded check-in hall after a cancellation: what do people do, how do they feel, what would you do in their place?",
+        "de": "Beschreibe eine volle Halle nach einer Annullierung.",
+        "bs": "Opiši punu halu nakon otkazivanja."
+      },
+      "modelAnswer": "Resimde çok kalabalık bir havalimanı salonu görüyorum. Ekranda bütün uçuşların iptal edildiği yazıyor. İnsanlar uzun bir kuyrukta bekliyor; bazıları telefonla konuşuyor, bazıları bavullarının üstünde oturuyor. Çoğu yorgun ve sinirli görünüyor. Ben onların yerinde olsam önce havayolunun uygulamasından yeni bir uçuş arardım.",
+      "expected": [
+        "görüyorum / görünüyor",
+        "bazıları … bazıları",
+        "yerinde olsam …-ırdım"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Sonraki uçuşta boş yer var mı acaba?"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "en-b1-c13-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Drei Nachrichten auf der Mailbox im Büro. Wer hat was gesagt?",
+    "tr": "Ofisteki telesekreterde üç mesaj. Kim ne dedi?",
+    "bs": "Tri poruke na govornoj pošti u kancelariji. Ko je šta rekao?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-admit",
+      "t": "admit",
+      "pos": "verb",
+      "forms": {
+        "3sg": "admits",
+        "past": "admitted",
+        "pp": "admitted",
+        "ing": "admitting"
+      },
+      "translations": {
+        "de": [
+          "zugeben"
+        ],
+        "tr": [
+          "kabul etmek",
+          "itiraf etmek"
+        ],
+        "bs": [
+          "priznati"
+        ]
+      },
+      "ipa": "/ədˈmɪt/",
+      "example": {
+        "t": "He admitted that he had made a mistake.",
+        "translations": {
+          "de": "Er gab zu, dass er einen Fehler gemacht habe.",
+          "tr": "Bir hata yaptığını kabul etti.",
+          "bs": "Priznao je da je napravio grešku."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    },
+    {
+      "id": "en-v-deny",
+      "t": "deny",
+      "pos": "verb",
+      "forms": {
+        "3sg": "denies",
+        "past": "denied",
+        "pp": "denied",
+        "ing": "denying"
+      },
+      "translations": {
+        "de": [
+          "bestreiten",
+          "leugnen"
+        ],
+        "tr": [
+          "inkâr etmek",
+          "yalanlamak"
+        ],
+        "bs": [
+          "poreći",
+          "negirati"
+        ]
+      },
+      "ipa": "/dɪˈnaɪ/",
+      "antonyms": [
+        "admit"
+      ],
+      "example": {
+        "t": "She denied that she had seen the email.",
+        "translations": {
+          "de": "Sie bestritt, die E-Mail gesehen zu haben.",
+          "tr": "E-postayı gördüğünü inkâr etti.",
+          "bs": "Porekla je da je vidjela e-mail."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    },
+    {
+      "id": "en-v-point-out",
+      "t": "point out",
+      "pos": "verb",
+      "forms": {
+        "3sg": "points out",
+        "past": "pointed out",
+        "pp": "pointed out",
+        "ing": "pointing out"
+      },
+      "translations": {
+        "de": [
+          "darauf hinweisen"
+        ],
+        "tr": [
+          "dikkat çekmek",
+          "belirtmek"
+        ],
+        "bs": [
+          "ukazati na",
+          "istaknuti"
+        ]
+      },
+      "example": {
+        "t": "She pointed out that the numbers were wrong.",
+        "translations": {
+          "de": "Sie wies darauf hin, dass die Zahlen falsch seien.",
+          "tr": "Rakamların yanlış olduğuna dikkat çekti.",
+          "bs": "Ukazala je na to da su brojevi pogrešni."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-voicemail",
+    "en-v-message",
+    "en-v-apparently"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Message one: Hi, this is Greg from Steelworks Supply. I'm calling about your order from last week. I'm afraid we sent you the wrong parts – that was our mistake, and I'm really sorry. The correct parts will arrive on Thursday. You don't need to send the others back; our driver will pick them up. Call me if you have any questions. Message two: Hello, it's Dr. Weber's office. Mr. Becker, your appointment is on Monday at 8:30, not 9:30 as we said in our letter. Please call us if that's a problem. Message three: Hi Jonas, it's Martina. Just a quick heads-up: the client called. They aren't happy with the color of the prototype, but they said the design was great. I'll be in meetings all afternoon, so let's talk tomorrow morning.",
+      "question": "What did the supplier admit?",
+      "options": [
+        "They had sent the wrong parts.",
+        "They had lost the order.",
+        "They had raised their prices.",
+        "They had closed the factory."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "Mr. Becker, your appointment is on Monday at 8:30, not 9:30 as we said in our letter.",
+      "question": "What did the doctor's office say?",
+      "options": [
+        "The appointment was at 8:30, not 9:30.",
+        "The appointment was cancelled.",
+        "The doctor was sick.",
+        "Jonas had missed his appointment."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "They aren't happy with the color of the prototype, but they said the design was great.",
+      "question": "What did the client say about the prototype?",
+      "options": [
+        "The design was great, but they didn't like the color.",
+        "They loved everything.",
+        "They wanted a new design.",
+        "It arrived too late."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "audioText": "The correct parts will arrive on Thursday.",
+      "question": {
+        "de": "Gib Gregs Nachricht wieder: \"The correct parts will arrive on Thursday.\" → Greg said …",
+        "tr": "Greg'in mesajını aktarın: \"The correct parts will arrive on Thursday.\" → Greg said …",
+        "bs": "Prenesite Gregovu poruku: \"The correct parts will arrive on Thursday.\" → Greg said …"
+      },
+      "answers": [
+        "Greg said the correct parts would arrive on Thursday.",
+        "Greg said that the correct parts would arrive on Thursday."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Greg from Steelworks Supply said they had sent the wrong parts. Dr. Weber's office said the appointment was at 8:30. Martina said the client wasn't happy with the color.",
+      "pairs": [
+        {
+          "left": "Greg",
+          "right": "apologized for the wrong parts"
+        },
+        {
+          "left": "Dr. Weber's office",
+          "right": "corrected the appointment time"
+        },
+        {
+          "left": "Martina",
+          "right": "gave a heads-up about the client"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "I'm afraid we sent you the wrong parts – that was our mistake.",
+      "text": "I'm afraid we sent you the ___ parts – that was our ___.",
+      "blanks": [
+        {
+          "answers": [
+            "wrong"
+          ]
+        },
+        {
+          "answers": [
+            "mistake"
+          ]
+        }
+      ]
+    }
+  ]
+}

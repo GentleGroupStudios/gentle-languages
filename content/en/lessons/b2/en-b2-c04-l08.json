@@ -1,0 +1,180 @@
+{
+  "id": "en-b2-c04-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein Rollenspiel: Verhandle einen Vertrag und finde einen Kompromiss.",
+    "tr": "Bir rol yapma: bir sözleşmeyi müzakere edin ve uzlaşma bulun.",
+    "bs": "Igra uloga: pregovarajte o ugovoru i nađite kompromis."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-minimum-order",
+      "t": "minimum order",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Mindestbestellmenge"
+        ],
+        "tr": [
+          "asgari sipariş"
+        ],
+        "bs": [
+          "minimalna narudžba"
+        ]
+      },
+      "example": {
+        "t": "The minimum order is two hundred units.",
+        "translations": {
+          "de": "Die Mindestbestellmenge liegt bei zweihundert Stück.",
+          "tr": "Asgari sipariş iki yüz adet.",
+          "bs": "Minimalna narudžba je dvjesto komada."
+        }
+      },
+      "register": "neutral",
+      "topic": "negotiations"
+    },
+    {
+      "id": "en-v-concede",
+      "t": "concede",
+      "pos": "verb",
+      "forms": {
+        "3sg": "concedes",
+        "past": "conceded",
+        "pp": "conceded",
+        "ing": "conceding"
+      },
+      "translations": {
+        "de": [
+          "einräumen",
+          "nachgeben"
+        ],
+        "tr": [
+          "kabul etmek",
+          "taviz vermek"
+        ],
+        "bs": [
+          "priznati",
+          "popustiti"
+        ]
+      },
+      "ipa": "/kənˈsid/",
+      "example": {
+        "t": "In the end, they conceded that our price was fair.",
+        "translations": {
+          "de": "Am Ende räumten sie ein, dass unser Preis fair war.",
+          "tr": "Sonunda fiyatımızın adil olduğunu kabul ettiler.",
+          "bs": "Na kraju su priznali da je naša cijena fer."
+        }
+      },
+      "register": "neutral",
+      "topic": "negotiations"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-concession",
+    "en-v-counteroffer",
+    "en-v-meet-halfway",
+    "en-v-compromise"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Thank you for your offer. We appreciate the quality of your products. However, the price is a little higher than we expected. If you could lower it by five percent, we would be happy to increase our order, provided that delivery stays within four weeks."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "That's not quite what we had in mind, but I'm sure we can find a solution."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "A supplier says their minimum order is 1,000 units, but you only need 600. Make a proposal.",
+      "modelAnswer": "I understand that your minimum order is a thousand units. However, we only need six hundred at the moment. Would it be possible to order six hundred now and another four hundred within three months, provided that we sign a contract for the full thousand today? That way, you get the full order, and we don't have to store products we don't need yet."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Du verhandelst mit einem Catering-Unternehmen über ein Firmenfest für 120 Personen. Dein Budget: 3.000 Dollar. Ihr Angebot: 4.200 Dollar.",
+        "tr": "Bir catering şirketiyle 120 kişilik bir şirket partisi için pazarlık ediyorsunuz. Bütçeniz: 3.000 dolar. Onların teklifi: 4.200 dolar.",
+        "bs": "Pregovarate s firmom za ketering o zabavi za 120 osoba. Vaš budžet: 3.000 dolara. Njihova ponuda: 4.200 dolara."
+      },
+      "turns": [
+        {
+          "speaker": "Caterer",
+          "t": "Our price for 120 guests, with three courses and drinks, is $4,200."
+        },
+        {
+          "speaker": "You",
+          "t": "Thank you. The menu sounds great, but that's well above our budget. We were thinking of around $3,000.",
+          "learner": true,
+          "options": [
+            "Thank you. The menu sounds great, but that's well above our budget. We were thinking of around $3,000.",
+            "OK, we accept.",
+            "$4,200 is crazy."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Caterer",
+          "t": "$3,000 would be very difficult. What if we removed the dessert?"
+        },
+        {
+          "speaker": "You",
+          "t": "We'd prefer to keep the dessert. Could we meet halfway if we served a buffet instead of table service?",
+          "learner": true,
+          "options": [
+            "We'd prefer to keep the dessert. Could we meet halfway if we served a buffet instead of table service?",
+            "No dessert, no party.",
+            "Remove everything."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Caterer",
+          "t": "A buffet would save us staff costs. We could do $3,500 with a buffet."
+        },
+        {
+          "speaker": "You",
+          "t": "$3,500 is closer. We could agree to that, provided that the drinks are included.",
+          "learner": true,
+          "options": [
+            "$3,500 is closer. We could agree to that, provided that the drinks are included.",
+            "Still too much. Goodbye.",
+            "Why not $2,000?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Caterer",
+          "t": "Drinks included at $3,500 – I can concede that. Do we have a deal?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, we have a deal. Could you send the details in writing?",
+          "learner": true,
+          "options": [
+            "Yes, we have a deal. Could you send the details in writing?",
+            "Maybe, maybe not.",
+            "Deal, but now $3,000."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "de": "Fasse in etwa einer Minute zusammen, wie die Catering-Verhandlung gelaufen ist: Ausgangslage, Zugeständnisse beider Seiten, Ergebnis.",
+        "tr": "Catering pazarlığının nasıl geçtiğini yaklaşık bir dakikada özetleyin: başlangıç durumu, iki tarafın tavizleri, sonuç.",
+        "bs": "Sažmite za otprilike minutu kako su tekli pregovori o keteringu: početna situacija, ustupci obje strane, rezultat."
+      },
+      "modelAnswer": "The caterer's first offer was forty-two hundred dollars for a three-course meal with drinks, while our budget was three thousand. At first, there was a big gap. The caterer suggested removing the dessert, but we wanted to keep it. Instead, we proposed a buffet, which saved the caterer staff costs. As a result, they went down to thirty-five hundred. We agreed to that price on condition that the drinks were included, and the caterer conceded. So in the end, we paid a little more than planned, but we kept the full menu – I think it was a fair compromise for both sides."
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "bs-b1-c27-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Grammar: concession – iako … ipak, mada, i pored toga, uprkos.",
+    "de": "Grammatik: Einräumung – iako … ipak, mada, i pored toga, uprkos.",
+    "tr": "Dilbilgisi: taviz – iako … ipak, mada, i pored toga, uprkos."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-mada",
+      "t": "mada",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "although (= iako)"
+        ],
+        "de": [
+          "obwohl"
+        ],
+        "tr": [
+          "-sa da",
+          "her ne kadar"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-uprkos-tome",
+      "t": "uprkos tome",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "despite that"
+        ],
+        "de": [
+          "trotzdem",
+          "dennoch"
+        ],
+        "tr": [
+          "buna rağmen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-uprkos",
+    "bs-v-ipak",
+    "bs-v-iako",
+    "bs-v-bez-obzira-na"
+  ],
+  "sentences": [
+    {
+      "t": "Iako je posao bio dobro plaćen, ipak ga je napustila.",
+      "translations": {
+        "en": [
+          "Although the job was well paid, she still left it."
+        ],
+        "de": [
+          "Obwohl die Arbeit gut bezahlt war, hat sie sie trotzdem aufgegeben."
+        ],
+        "tr": [
+          "İş iyi ücretli olsa da yine de bıraktı."
+        ]
+      },
+      "focus": "Iako"
+    },
+    {
+      "t": "Uprkos krizi, udruženje je nastavilo raditi.",
+      "translations": {
+        "en": [
+          "Despite the crisis, the association continued to work."
+        ],
+        "de": [
+          "Trotz der Krise arbeitete der Verein weiter."
+        ],
+        "tr": [
+          "Krize rağmen dernek çalışmaya devam etti."
+        ]
+      },
+      "focus": "Uprkos"
+    },
+    {
+      "t": "Bez obzira na to šta drugi misle, ja ostajem.",
+      "translations": {
+        "en": [
+          "Regardless of what others think, I’m staying.",
+          "Regardless of what others think, I'm staying."
+        ],
+        "de": [
+          "Egal, was andere denken, ich bleibe."
+        ],
+        "tr": [
+          "Başkaları ne düşünürse düşünsün, ben kalıyorum."
+        ]
+      },
+      "focus": "Bez obzira na"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-conjunctions-advanced",
+    "summary": {
+      "en": "Concession: iako / mada / premda + clause, often with ipak in the main clause: Iako je teško, ipak ne odustajem. Prepositions: uprkos + dat. (uprkos krizi), bez obzira na + acc. (bez obzira na cijenu). Linking two sentences: i pored toga / uprkos tome / ipak / međutim: Plata je mala. I pored toga, volim ovaj posao. Don’t combine iako with ali in the same sentence (*Iako je skupo, ali …).",
+      "de": "Einräumung: iako / mada / premda + Satz, oft mit ipak im Hauptsatz. Präpositionen: uprkos + Dat., bez obzira na + Akk. Satzverbindung: i pored toga / uprkos tome / ipak / međutim. Nicht iako und ali kombinieren.",
+      "tr": "Taviz: iako / mada / premda + cümle, ana cümlede çoğunlukla ipak. Edatlar: uprkos + yönelme, bez obzira na + belirtme. Cümleleri bağlama: i pored toga / uprkos tome / ipak / međutim. iako ile ali aynı cümlede birlikte kullanılmaz."
+    },
+    "examples": [
+      {
+        "t": "Mada živi u Švedskoj već dvadeset godina, govori bosanski bez akcenta.",
+        "translations": {
+          "en": "Although she has lived in Sweden for twenty years, she speaks Bosnian without an accent.",
+          "de": "Obwohl sie seit zwanzig Jahren in Schweden lebt, spricht sie akzentfrei Bosnisch.",
+          "tr": "Yirmi yıldır İsveç’te yaşamasına rağmen Boşnakçayı aksansız konuşuyor."
+        }
+      },
+      {
+        "t": "Plata je mala. I pored toga, volim ovaj posao.",
+        "translations": {
+          "en": "The salary is low. Despite that, I love this job.",
+          "de": "Das Gehalt ist niedrig. Trotzdem liebe ich diese Arbeit.",
+          "tr": "Maaş düşük. Buna rağmen bu işi seviyorum."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Iako je padala kiša, ipak smo izašli.",
+        "Iako je padala kiša, ali smo izašli.",
+        "Iako je padala kiša, iako smo izašli."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Uprkos ___, nastavili su raditi.",
+      "options": [
+        "problemima",
+        "probleme",
+        "problema"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      },
+      "explanation": {
+        "en": "uprkos + dative.",
+        "de": "uprkos + Dativ.",
+        "tr": "uprkos + yönelme hâli."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with iako … ipak: “Selma zna da su plate male. Ona ostaje.” →",
+        "de": "Verbinde mit iako … ipak:",
+        "tr": "iako … ipak ile birleştirin:"
+      },
+      "answers": [
+        "Iako Selma zna da su plate male, ipak ostaje.",
+        "Iako zna da su plate male, Selma ipak ostaje.",
+        "Iako Selma zna da su plate male, ona ipak ostaje."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Plata je bila dobra. I pored ___, Amar je otišao.",
+      "translation": {
+        "en": "The salary was good. In spite of that, Amar left.",
+        "de": "Das Gehalt war gut. Trotzdem ging Amar.",
+        "tr": "Maaş iyiydi. Buna rağmen Amar gitti."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "toga"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Mada je bio umoran, ali je došao.”",
+        "de": "Korrigiere:",
+        "tr": "Düzeltin:"
+      },
+      "answers": [
+        "Mada je bio umoran, ipak je došao.",
+        "Mada je bio umoran, došao je.",
+        "Iako je bio umoran, ipak je došao."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Although the job was well paid, she still left it.”",
+        "de": "Ordne: „Obwohl die Arbeit gut bezahlt war, hat sie sie trotzdem aufgegeben.“",
+        "tr": "Sıralayın: “İş iyi ücretli olsa da yine de bıraktı.”"
+      },
+      "items": [
+        "Iako",
+        "je",
+        "posao",
+        "bio",
+        "dobro",
+        "plaćen,",
+        "ipak",
+        "ga",
+        "je",
+        "napustila."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Despite the crisis, the association continued to work.”",
+        "de": "Ordne: „Trotz der Krise arbeitete der Verein weiter.“",
+        "tr": "Sıralayın: “Krize rağmen dernek çalışmaya devam etti.”"
+      },
+      "items": [
+        "Uprkos",
+        "krizi,",
+        "udruženje",
+        "je",
+        "nastavilo",
+        "raditi."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Although the job was well paid, she still left it.”",
+        "de": "Übersetze: „Obwohl die Arbeit gut bezahlt war, hat sie sie trotzdem aufgegeben.“",
+        "tr": "Çevirin: “İş iyi ücretli olsa da yine de bıraktı.”"
+      },
+      "answers": [
+        "Iako je posao bio dobro plaćen, ipak ga je napustila."
+      ]
+    }
+  ]
+}

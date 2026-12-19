@@ -1,0 +1,298 @@
+{
+  "id": "bs-a2-c20-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a wedding invitation.",
+    "de": "Lies eine Hochzeitseinladung.",
+    "tr": "Bir düğün davetiyesi okuyun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-svadba",
+      "t": "svadba",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "svadbe",
+      "translations": {
+        "en": [
+          "wedding party",
+          "wedding"
+        ],
+        "de": [
+          "die Hochzeitsfeier",
+          "Hochzeitsfeier"
+        ],
+        "tr": [
+          "düğün"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-mladenci",
+      "t": "mladenci",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "mladenci",
+      "translations": {
+        "en": [
+          "the bride and groom",
+          "newlyweds"
+        ],
+        "de": [
+          "das Brautpaar",
+          "Brautpaar"
+        ],
+        "tr": [
+          "gelin ve damat"
+        ]
+      },
+      "notes": {
+        "en": "Plural only. Bride: mlada (nevjesta); groom: mladoženja.",
+        "de": "Nur Plural. Braut: mlada; Bräutigam: mladoženja.",
+        "tr": "Yalnız çoğul. Gelin: mlada; damat: mladoženja."
+      }
+    },
+    {
+      "id": "bs-v-potvrditi-dolazak",
+      "t": "potvrditi dolazak",
+      "pos": "verb",
+      "forms": {
+        "1sg": "potvrdim dolazak",
+        "3pl": "potvrde dolazak",
+        "perfekat-m": "potvrdio dolazak"
+      },
+      "translations": {
+        "en": [
+          "to RSVP",
+          "to confirm attendance"
+        ],
+        "de": [
+          "die Teilnahme bestätigen"
+        ],
+        "tr": [
+          "katılımı onaylamak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vjencani-dar",
+      "t": "vjenčani dar",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "vjenčani darovi",
+      "translations": {
+        "en": [
+          "wedding present"
+        ],
+        "de": [
+          "das Hochzeitsgeschenk",
+          "Hochzeitsgeschenk"
+        ],
+        "tr": [
+          "düğün hediyesi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-pozivnica",
+    "bs-v-vjencati-se",
+    "bs-v-udati-se",
+    "bs-v-ozeniti-se",
+    "bs-v-gost-invited"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": {
+      "en": "A wedding invitation",
+      "de": "Eine Hochzeitseinladung",
+      "tr": "Bir düğün davetiyesi"
+    },
+    "genre": "message",
+    "text": "POZIVNICA\n\nS radošću vas pozivamo na naše vjenčanje\n\nLEJLA HODŽIĆ i TARIK BEGIĆ\n\nkoje će se održati u subotu, 14. septembra, u 16 sati,\nu Vijećnici u Sarajevu.\n\nNakon vjenčanja, svadba će biti u restoranu „Kibe“ na Vratniku, od 19 sati.\n\nMolimo vas da svoj dolazak potvrdite do 15. augusta, porukom ili telefonom:\nLejla 061 123 456 · Tarik 062 654 321\n\nUmjesto poklona, mladenci bi bili sretni ako biste dali prilog za njihovo putovanje u Japan. 🎌\n\nRadujemo se vašem dolasku!",
+    "glossary": [
+      {
+        "t": "s radošću",
+        "translations": {
+          "en": "with joy",
+          "de": "mit Freude",
+          "tr": "sevinçle"
+        }
+      },
+      {
+        "t": "održati se",
+        "translations": {
+          "en": "to take place",
+          "de": "stattfinden",
+          "tr": "yapılmak|gerçekleşmek"
+        }
+      },
+      {
+        "t": "umjesto",
+        "translations": {
+          "en": "instead of",
+          "de": "statt",
+          "tr": "yerine"
+        }
+      },
+      {
+        "t": "prilog",
+        "translations": {
+          "en": "contribution",
+          "de": "der Beitrag",
+          "tr": "katkı"
+        }
+      },
+      {
+        "t": "radovati se",
+        "translations": {
+          "en": "to look forward to",
+          "de": "sich freuen auf",
+          "tr": "sabırsızlıkla beklemek"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Where is the wedding ceremony?",
+          "de": "Wo ist die Trauung?",
+          "tr": "Nikâh nerede?"
+        },
+        "options": [
+          {
+            "en": "in the City Hall (Vijećnica)",
+            "de": "im Rathaus (Vijećnica)",
+            "tr": "Vijećnica’da (Belediye Sarayı)"
+          },
+          {
+            "en": "in the restaurant Kibe",
+            "de": "im Restaurant Kibe",
+            "tr": "Kibe restoranında"
+          },
+          {
+            "en": "in a mosque",
+            "de": "in einer Moschee",
+            "tr": "camide"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "By when must guests confirm?",
+          "de": "Bis wann sollen die Gäste zusagen?",
+          "tr": "Misafirler ne zamana kadar onaylamalı?"
+        },
+        "options": [
+          {
+            "en": "15 August",
+            "de": "15. August",
+            "tr": "15 Ağustos"
+          },
+          {
+            "en": "14 September",
+            "de": "14. September",
+            "tr": "14 Eylül"
+          },
+          {
+            "en": "1 September",
+            "de": "1. September",
+            "tr": "1 Eylül"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What would the couple like instead of presents?",
+          "de": "Was wünscht sich das Paar statt Geschenken?",
+          "tr": "Çift hediye yerine ne istiyor?"
+        },
+        "options": [
+          {
+            "en": "a contribution to their trip to Japan",
+            "de": "einen Beitrag zur Japanreise",
+            "tr": "Japonya seyahatlerine katkı"
+          },
+          {
+            "en": "flowers",
+            "de": "Blumen",
+            "tr": "çiçek"
+          },
+          {
+            "en": "nothing at all",
+            "de": "gar nichts",
+            "tr": "hiçbir şey"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "The party starts right after the ceremony at 16:00.",
+          "de": "Die Feier beginnt direkt nach der Trauung um 16 Uhr.",
+          "tr": "Eğlence saat 16:00’daki nikâhtan hemen sonra başlıyor."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış"
+          }
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "mladenci",
+          "right": {
+            "en": "bride and groom",
+            "de": "Brautpaar",
+            "tr": "gelin ve damat"
+          }
+        },
+        {
+          "left": "svadba",
+          "right": {
+            "en": "wedding party",
+            "de": "Hochzeitsfeier",
+            "tr": "düğün"
+          }
+        },
+        {
+          "left": "vjenčani dar",
+          "right": {
+            "en": "wedding present",
+            "de": "Hochzeitsgeschenk",
+            "tr": "düğün hediyesi"
+          }
+        },
+        {
+          "left": "potvrditi dolazak",
+          "right": {
+            "en": "RSVP",
+            "de": "zusagen",
+            "tr": "katılımı onaylamak"
+          }
+        }
+      ]
+    }
+  ]
+}

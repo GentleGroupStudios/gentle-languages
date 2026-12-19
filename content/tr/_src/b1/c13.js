@@ -1,0 +1,246 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+
+module.exports = {
+  1: {
+    i: 'The news: headline, source, statement, claim, breaking news, witness. // Nachrichten: Schlagzeile, Quelle, Erklärung, Behauptung, Eilmeldung, Zeuge. // Vijesti: naslov, izvor, izjava, tvrdnja, udarna vijest, svjedok.',
+    r: 'muhabir gazeteci yetkili gundem roportaj',
+    v: [
+      n('manşet', 'headline (front page) // die Schlagzeile // naslov (na naslovnici)'),
+      n('kaynak', 'source // die Quelle // izvor', { id: 'kaynak-haber' }),
+      ph('açıklama yapmak', 'to make a statement // eine Erklärung abgeben // dati izjavu'),
+      n('iddia', 'claim|allegation // die Behauptung // tvrdnja'),
+      ph('son dakika', 'breaking news // die Eilmeldung // udarna vijest|najnovije'),
+      ph('haber ajansı', 'news agency // die Nachrichtenagentur // novinska agencija'),
+      n('tanık', 'witness // der Zeuge // svjedok'),
+      ph('sahte haber', 'fake news // die Falschmeldung // lažna vijest'),
+    ],
+    s: [
+      s('Bütün gazeteler aynı manşeti attı.', 'All the newspapers ran the same headline. // Alle Zeitungen hatten dieselbe Schlagzeile. // Sve novine su imale isti naslov.', 'manşeti'),
+      s('Bu haberin kaynağı ne?', 'What is the source of this news? // Was ist die Quelle dieser Nachricht? // Koji je izvor ove vijesti?', 'kaynağı'),
+      s('Belediye kısa bir açıklama yaptı.', 'The municipality made a short statement. // Die Stadtverwaltung gab eine kurze Erklärung ab. // Općina je dala kratku izjavu.', 'açıklama yaptı'),
+      s('Bu iddia henüz doğrulanmadı.', 'This claim hasn\'t been confirmed yet. // Diese Behauptung ist noch nicht bestätigt. // Ova tvrdnja još nije potvrđena.', 'iddia'),
+      s('Son dakika: İstanbul\'da şiddetli yağış bekleniyor.', 'Breaking news: heavy rain is expected in Istanbul. // Eilmeldung: In Istanbul wird starker Regen erwartet. // Najnovije: u Istanbulu se očekuju jake padavine.', 'Son dakika'),
+      s('Haber ajansının muhabiri olay yerindeydi.', 'The news agency\'s reporter was at the scene. // Der Reporter der Nachrichtenagentur war vor Ort. // Reporter novinske agencije bio je na mjestu događaja.', 'Haber ajansının'),
+      s('Bir tanık her şeyi gördüğünü söyledi.', 'A witness said he had seen everything. // Ein Zeuge sagte, er habe alles gesehen. // Svjedok je rekao da je sve vidio.', 'tanık'),
+      s('Sahte haberleri paylaşmadan önce kontrol edin.', 'Check fake news before sharing it. // Prüfen Sie Falschmeldungen, bevor Sie sie teilen. // Provjerite lažne vijesti prije dijeljenja.', 'Sahte haberleri'),
+    ],
+    x: [
+      M('word_matching', [['manşet', 'headline // Schlagzeile // naslov'], ['kaynak', 'source // Quelle // izvor'], ['tanık', 'witness // Zeuge // svjedok'], ['iddia', 'claim // Behauptung // tvrdnja'], ['son dakika', 'breaking news // Eilmeldung // udarna vijest']]),
+      K('word_categorization', [['people // Personen // ljudi', ['muhabir', 'tanık', 'gazeteci', 'yetkili']], ['texts // Texte // tekstovi', ['manşet', 'açıklama', 'iddia', 'röportaj']]]),
+      C('vocabulary_in_context', 'Bu haber doğru değil, ___ haber! // Diese Nachricht stimmt nicht, eine … // Ova vijest nije tačna, … vijest!', ['sahte', 'son dakika', 'manşet'], 0),
+      I('vocabulary_recall', 'Turkish for "witness"? // Türkisch für „Zeuge“? // Turski za „svjedok“?', 'tanık|şahit'),
+    ],
+  },
+  2: {
+    i: 'Reporting with -mIş: Dün gece deprem olmuş – what you heard but didn\'t see. // Berichten mit -mIş. // Prenošenje s -mIş.',
+    v: [
+      ph('duyduğuma göre', 'from what I\'ve heard // wie ich gehört habe // koliko sam čuo'),
+      ph('söylentiye göre', 'according to rumour // Gerüchten zufolge // prema glasinama'),
+      vb('yaralanmak', 'yaralanıyor', 'to be injured // verletzt werden // povrijediti se|biti povrijeđen'),
+    ],
+    s: [
+      s('Dün gece Ankara\'da küçük bir deprem olmuş.', 'Apparently there was a small earthquake in Ankara last night. // Gestern Nacht soll es in Ankara ein kleines Erdbeben gegeben haben. // Navodno je sinoć u Ankari bio mali zemljotres.', 'olmuş'),
+      s('Duyduğuma göre kimse yaralanmamış.', 'From what I\'ve heard, nobody was injured. // Wie ich gehört habe, wurde niemand verletzt. // Koliko sam čuo, niko nije povrijeđen.', 'yaralanmamış'),
+      s('Söylentiye göre yeni müdür yabancıymış.', 'Rumour has it the new director is a foreigner. // Gerüchten zufolge ist der neue Direktor Ausländer. // Prema glasinama, novi direktor je stranac.', 'yabancıymış'),
+      s('Yarın metro çalışmayacakmış.', 'Apparently the metro won\'t run tomorrow. // Morgen soll die U-Bahn nicht fahren. // Navodno sutra metro neće raditi.', 'çalışmayacakmış'),
+      s('Belediye yeni bir park yapıyormuş.', 'They say the municipality is building a new park. // Die Stadt soll einen neuen Park bauen. // Kažu da općina gradi novi park.', 'yapıyormuş'),
+    ],
+    g: gn('tr-g-mis-reporting', '-mIş = reported / not seen myself: deprem olmuş (apparently there was an earthquake). With other tenses and nouns: -(y)mIş – gelecekmiş, yapıyormuş, yabancıymış. Typical openers: duyduğuma göre, söylentiye göre, haberlere göre. // -mIş = berichtet, nicht selbst gesehen. Mit anderen Zeiten und Nomen: -(y)mIş. Typisch: duyduğuma göre, haberlere göre. // -mIş = preneseno, nisam sam vidio. S drugim vremenima i imenicama: -(y)mIş. Tipično: duyduğuma göre, haberlere göre.', [
+      ['Haberlere göre yollar kapalıymış.', 'According to the news the roads are closed. // Laut Nachrichten sind die Straßen gesperrt. // Prema vijestima putevi su zatvoreni.'],
+      ['Ali\'nin işi değişecekmiş.', 'Ali\'s job is apparently going to change. // Alis Job soll sich ändern. // Navodno će se Alijev posao promijeniti.'],
+    ]),
+    x: [
+      Z('affix_exercise', 'Dün çok kar yağ___. · Toplantı yarın ol___ (future, reported). · Müdür çok kızgın___.', ['mış :: mış,dı,mişti', 'acakmış :: acakmış,acak,muş', 'mış :: mış,dı,ymış']),
+      I('sentence_transformation', 'Report (you heard it): Yeni bir otel açıldı. → … // Berichte. // Prenesi.', 'Yeni bir otel açılmış.'),
+      I('sentence_transformation', 'Report: Elif yarın geliyor. → … // Berichte. // Prenesi.', 'Elif yarın geliyormuş.|Elif yarın gelecekmiş.'),
+      C('correct_sentence_selection', 'You saw the accident yourself. Which sentence? // Du hast den Unfall selbst gesehen. // Sam si vidio nesreću.', ['Köprüde bir kaza oldu.', 'Köprüde bir kaza olmuş.', 'Köprüde bir kaza olacakmış.'], 0, { x: 'Seen yourself → -DI. // Selbst gesehen → -DI. // Lično viđeno → -DI.' }),
+      K('word_categorization', [['seen myself // selbst gesehen // lično viđeno', ['kaza oldu', 'yağmur yağdı']], ['heard / reported // gehört // čuo sam', ['kaza olmuş', 'yağmur yağmış', 'yollar kapalıymış']]]),
+    ],
+  },
+  3: {
+    i: 'Reading: a local news item. // Lesen: eine Lokalnachricht. // Čitanje: lokalna vijest.',
+    r: 'kaynak-haber aciklama-yapmak tanik ekip',
+    v: [
+      n('itfaiye', 'fire brigade // die Feuerwehr // vatrogasci'),
+      ph('kontrol altına almak', 'to bring under control // unter Kontrolle bringen // staviti pod kontrolu'),
+      ph('maddi hasar', 'material damage // der Sachschaden // materijalna šteta'),
+      ph('soruşturma başlatmak', 'to open an investigation // Ermittlungen einleiten // pokrenuti istragu'),
+    ],
+    s: [
+      s('İtfaiye on dakikada geldi.', 'The fire brigade came in ten minutes. // Die Feuerwehr kam in zehn Minuten. // Vatrogasci su stigli za deset minuta.', 'İtfaiye'),
+      s('Yangın bir saat sonra kontrol altına alındı.', 'The fire was brought under control an hour later. // Das Feuer wurde eine Stunde später unter Kontrolle gebracht. // Požar je stavljen pod kontrolu sat kasnije.', 'kontrol altına'),
+      s('Olayda sadece maddi hasar oluştu.', 'There was only material damage in the incident. // Bei dem Vorfall entstand nur Sachschaden. // U incidentu je nastala samo materijalna šteta.', 'maddi hasar'),
+      s('Polis olayla ilgili soruşturma başlattı.', 'The police opened an investigation into the incident. // Die Polizei leitete Ermittlungen ein. // Policija je pokrenula istragu o događaju.', 'soruşturma'),
+    ],
+    rd: rd('Kadıköy\'de restoranda yangın // Brand in einem Restaurant in Kadıköy // Požar u restoranu u Kadıköyu', 'news',
+      'KADIKÖY\'DE RESTORANDA YANGIN: YARALI YOK\n\nİstanbul Kadıköy\'de dün akşam saatlerinde bir restoranın mutfağında yangın çıktı. Olay yerine gelen itfaiye ekipleri yangını yaklaşık kırk dakikada kontrol altına aldı.\n\nEdinilen bilgiye göre yangın, mutfaktaki bir ocaktan başladı. Restoranda o sırada yaklaşık otuz müşteri bulunuyordu. Çalışanlar müşterileri hızla dışarı çıkardı. Olayda yaralanan olmadığı, ancak restoranın mutfağında büyük maddi hasar oluştuğu bildirildi.\n\nOlayı gören bir tanık, "Önce bir patlama sesi duyduk, sonra mutfaktan duman çıktığını gördük. Garsonlar \'Sakin olun, hemen dışarı çıkın\' diye bağırdı" dedi.\n\nRestoranın sahibi yaptığı açıklamada, herkesin güvende olmasının en önemli şey olduğunu söyledi ve restoranın tamir için bir ay kapalı kalacağını belirtti.\n\nPolis, yangının çıkış nedeniyle ilgili soruşturma başlattı.\n\n(Bu haber ders için yazılmış kurgusal bir haberdir.)',
+      'FIRE AT A RESTAURANT IN KADIKÖY: NO ONE INJURED\n\nIn Kadıköy, Istanbul, a fire broke out in the kitchen of a restaurant yesterday evening. Fire crews who came to the scene brought the fire under control in about forty minutes.\n\nAccording to information obtained, the fire started from a stove in the kitchen. About thirty customers were in the restaurant at the time. The staff quickly got the customers outside. It was reported that no one was injured, but that there was major material damage in the restaurant\'s kitchen.\n\nA witness who saw the incident said: "First we heard a bang, then we saw smoke coming out of the kitchen. The waiters shouted, \'Stay calm, go outside immediately.\'"\n\nIn a statement, the restaurant owner said that everyone being safe was the most important thing, and stated that the restaurant would remain closed for a month for repairs.\n\nThe police have opened an investigation into the cause of the fire.\n\n(This is a fictional news item written for the lesson.) // BRAND IN EINEM RESTAURANT IN KADIKÖY: KEINE VERLETZTEN\n\nIn Istanbul-Kadıköy brach gestern Abend in der Küche eines Restaurants ein Feuer aus. Die Feuerwehr brachte den Brand in etwa vierzig Minuten unter Kontrolle.\n\nNach vorliegenden Informationen begann das Feuer an einem Herd in der Küche. Im Restaurant befanden sich zu dem Zeitpunkt etwa dreißig Gäste. Das Personal brachte die Gäste schnell nach draußen. Es wurde berichtet, dass niemand verletzt wurde, in der Küche aber großer Sachschaden entstand.\n\nEin Zeuge sagte: „Zuerst hörten wir einen Knall, dann sahen wir Rauch aus der Küche kommen. Die Kellner riefen: ‚Bleiben Sie ruhig, gehen Sie sofort hinaus.‘“\n\nDer Besitzer erklärte, das Wichtigste sei, dass alle in Sicherheit seien, und das Restaurant bleibe für Reparaturen einen Monat geschlossen.\n\nDie Polizei hat Ermittlungen zur Brandursache eingeleitet.\n\n(Fiktive Nachricht, für die Lektion geschrieben.) // POŽAR U RESTORANU U KADIKÖYU: NEMA POVRIJEĐENIH\n\nU istanbulskom Kadıköyu jučer je u večernjim satima izbio požar u kuhinji jednog restorana. Vatrogasne ekipe koje su došle na mjesto događaja stavile su požar pod kontrolu za oko četrdeset minuta.\n\nPrema dobijenim informacijama, požar je počeo od šporeta u kuhinji. U restoranu je u tom trenutku bilo tridesetak gostiju. Osoblje je brzo izvelo goste napolje. Javljeno je da niko nije povrijeđen, ali da je u kuhinji nastala velika materijalna šteta.\n\nJedan svjedok je rekao: „Prvo smo čuli prasak, a onda smo vidjeli dim iz kuhinje. Konobari su vikali: ‚Ostanite mirni, odmah izađite.‘“\n\nVlasnik restorana je u izjavi rekao da je najvažnije da su svi sigurni i naveo da će restoran biti zatvoren mjesec dana zbog popravki.\n\nPolicija je pokrenula istragu o uzroku požara.\n\n(Ovo je izmišljena vijest napisana za lekciju.)',
+      [
+        q('main_idea', 'What is the news about? // Worum geht es? // O čemu je vijest?', ['a kitchen fire with no injuries // ein Küchenbrand ohne Verletzte // požar u kuhinji bez povrijeđenih', 'a robbery // ein Raub // pljačka', 'an earthquake // ein Erdbeben // zemljotres'], 0),
+        q('specific_information', 'How long did it take to control the fire? // Wie lange dauerte es? // Koliko je trajalo?', ['about 40 minutes // etwa 40 Minuten // oko 40 minuta', 'ten minutes // zehn Minuten // deset minuta', 'three hours // drei Stunden // tri sata'], 0),
+        q('true_false', 'The restaurant will open again next week. // Das Restaurant öffnet nächste Woche wieder. // Restoran se ponovo otvara sljedeće sedmice.', TF, 1, 'Bir ay kapalı kalacak. // Einen Monat geschlossen. // Zatvoren mjesec dana.'),
+        q('mc_comprehension', 'What did the waiters shout? // Was riefen die Kellner? // Šta su vikali konobari?', ['stay calm and go outside // ruhig bleiben und hinausgehen // ostanite mirni i izađite', 'call the fire brigade // ruft die Feuerwehr // zovite vatrogasce', 'pay the bill // zahlt die Rechnung // platite račun'], 0),
+        q('contextual_vocabulary', '"edinilen bilgiye göre" means… // „edinilen bilgiye göre“ bedeutet … // „edinilen bilgiye göre“ znači…', ['according to information obtained // nach vorliegenden Informationen // prema dobijenim informacijama', 'according to the owner // laut Besitzer // prema vlasniku', 'as we saw // wie wir sahen // kako smo vidjeli'], 0),
+      ],
+      [['yangın çıkmak', 'a fire breaks out // ein Feuer bricht aus // izbiti (požar)'], ['olay yeri', 'scene of the incident // Ort des Geschehens // mjesto događaja'], ['edinilen bilgi', 'information obtained // vorliegende Information // dobijena informacija'], ['ocak', 'stove|hob // Herd // šporet'], ['bildirilmek', 'to be reported // gemeldet werden // biti javljen'], ['patlama', 'explosion|bang // Explosion|Knall // eksplozija|prasak'], ['belirtmek', 'to state // angeben // navesti'], ['kurgusal', 'fictional // fiktiv // izmišljen']]),
+    x: [
+      O('sentence_ordering', 'Order the events. // Ordne die Ereignisse. // Poredaj događaje.', 'Ocaktan yangın çıktı. || Çalışanlar müşterileri dışarı çıkardı. || İtfaiye geldi. || Yangın kontrol altına alındı. || Polis soruşturma başlattı.'),
+      I('complete_sentence', 'From the text: Olayda yaralanan olmadığı … bildiril___. // Aus dem Text. // Iz teksta.', 'di'),
+      C('scenario_decision', 'Which sentence would a friend use to tell you this news? // Wie würde eine Freundin es erzählen? // Kako bi ti prijatelj ispričao?', ['Kadıköy\'de bir restoranda yangın çıkmış, ama kimse yaralanmamış.', 'Kadıköy\'de bir restoranda yangın çıktığı bildirildi.', 'Kadıköy\'de yangın çıkacak.'], 0),
+    ],
+  },
+  4: {
+    i: 'Listening: the radio news – short news items. // Hören: Radionachrichten. // Slušanje: radio vijesti.',
+    r: 'son-dakika itfaiye yaralanmak',
+    v: [
+      ph('haber bülteni', 'news bulletin // die Nachrichtensendung // informativni program'),
+      ph('trafiğe kapatmak', 'to close to traffic // für den Verkehr sperren // zatvoriti za saobraćaj'),
+      ph('hava durumu', 'weather forecast // der Wetterbericht // vremenska prognoza', { id: 'hava-durumu-b1' }),
+      n('seçim', 'election // die Wahl // izbori', { id: 'secim-b1' }),
+    ],
+    s: [
+      s('Akşam haber bülteni saat yedide başlıyor.', 'The evening news bulletin starts at seven. // Die Abendnachrichten beginnen um sieben. // Večernje vijesti počinju u sedam.', 'haber bülteni'),
+      s('Köprü bakım için trafiğe kapatılacak.', 'The bridge will be closed to traffic for maintenance. // Die Brücke wird wegen Wartung gesperrt. // Most će biti zatvoren za saobraćaj zbog održavanja.', 'trafiğe kapatılacak'),
+      s('Hava durumuna göre yarın kar yağacak.', 'According to the weather forecast it will snow tomorrow. // Laut Wetterbericht schneit es morgen. // Prema prognozi, sutra će padati snijeg.', 'Hava durumuna'),
+    ],
+    x: [
+      M('listen_match', [['1. haber', 'a bridge closure // Brückensperrung // zatvaranje mosta'], ['2. haber', 'a football result // Fußballergebnis // fudbalski rezultat'], ['3. haber', 'the weather // das Wetter // vrijeme']], { a: 'Birinci haber: Boğaziçi Köprüsü hafta sonu bakım nedeniyle iki gün trafiğe kapatılacak. İkinci haber: Dün akşamki maçta ev sahibi takım rakibini iki-bir yendi. Üçüncü haber: Meteoroloji, yarın İstanbul\'da kuvvetli yağış beklendiğini açıkladı.' }),
+      C('listen_select', 'Why will the bridge be closed? // Warum wird die Brücke gesperrt? // Zašto će most biti zatvoren?', ['for maintenance // wegen Wartung // zbog održavanja', 'because of an accident // wegen eines Unfalls // zbog nesreće', 'because of a marathon // wegen eines Marathons // zbog maratona'], 0, { a: 'Boğaziçi Köprüsü hafta sonu bakım nedeniyle iki gün trafiğe kapatılacak.' }),
+      C('listen_select', 'What was the score? // Wie ging das Spiel aus? // Kakav je bio rezultat?', ['2–1', '1–1', '3–0'], 0, { a: 'Dün akşamki maçta ev sahibi takım rakibini iki-bir yendi.' }),
+      Z('listen_complete', 'Meteoroloji, yarın İstanbul\'da kuvvetli yağış ___ açıkladı.', ['beklendiğini'], 'The meteorological service announced that heavy rain is expected in Istanbul tomorrow. // Der Wetterdienst gab bekannt, dass morgen starker Regen erwartet wird. // Meteorološka služba je objavila da se sutra očekuju jake padavine.', { a: 'Meteoroloji, yarın İstanbul\'da kuvvetli yağış beklendiğini açıkladı.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Köprü iki gün trafiğe kapatılacak.', { a: 'Köprü iki gün trafiğe kapatılacak.' }),
+    ],
+  },
+  5: {
+    i: 'Culture: the language of Turkish headlines. // Kultur: die Sprache der türkischen Schlagzeilen. // Kultura: jezik turskih naslova.',
+    r: 'manset haber-ajansi gazeteci',
+    v: [
+      ph('köşe yazısı', 'newspaper column // die Kolumne // kolumna'),
+      ph('flaş haber', 'flash news (sensational) // die Sensationsmeldung // senzacionalna vijest'),
+    ],
+    s: [
+      s('Babam her sabah köşe yazılarını okur.', 'My father reads the columns every morning. // Mein Vater liest jeden Morgen die Kolumnen. // Otac svako jutro čita kolumne.', 'köşe yazılarını'),
+      s('Ekranda "flaş haber" yazısı çıktı.', '"Flash news" appeared on the screen. // Auf dem Bildschirm erschien „Eilmeldung“. // Na ekranu se pojavilo „flaš vijest“.', 'flaş haber'),
+    ],
+    c: 'Turkish headlines have their own grammar. To save space they often drop endings and use the verb stem or a noun form: "Benzine zam" (petrol price rise – lit. "rise to petrol"), "İstanbul\'da kar alarmı" (snow alert in Istanbul), "Köprü trafiğe kapanıyor". Exclamation marks and words like flaş (flash), şok (shock), müjde (good news!) or son dakika (breaking) are typical of popular papers and news websites. Many headlines are questions: "Kira artışında yeni dönem mi?" (A new era in rent rises?). In the body of the text journalists avoid saying things as certain unless confirmed: they use -DIğI bildirildi (it was reported that), -DIğI öğrenildi (it was learned that), iddia edildi (it was claimed), and quote people with "…" dedi or "… diye konuştu". Columnists (köşe yazarı) write opinion pieces, which are separate from news. Reading headlines is a good daily exercise – but as everywhere, compare several sources and check where a story comes from. // Türkische Schlagzeilen haben ihre eigene Grammatik. Um Platz zu sparen, lassen sie Endungen weg und nutzen den Verbstamm oder ein Nomen: „Benzine zam“ (Benzinpreiserhöhung), „İstanbul\'da kar alarmı“ (Schneealarm in Istanbul), „Köprü trafiğe kapanıyor“. Ausrufezeichen und Wörter wie flaş, şok, müjde (frohe Botschaft!) oder son dakika sind typisch für Boulevardblätter und Nachrichtenportale. Viele Schlagzeilen sind Fragen: „Kira artışında yeni dönem mi?“. Im Text vermeiden Journalisten Sicherheit, solange nichts bestätigt ist: -DIğI bildirildi (es wurde berichtet, dass), -DIğI öğrenildi (es wurde bekannt, dass), iddia edildi (es wurde behauptet), und sie zitieren mit „…“ dedi oder „…“ diye konuştu. Kolumnisten (köşe yazarı) schreiben Meinungstexte, getrennt von den Nachrichten. Schlagzeilen lesen ist eine gute tägliche Übung – aber wie überall: mehrere Quellen vergleichen und die Herkunft prüfen. // Turski naslovi imaju svoju gramatiku. Da uštede prostor, često izostavljaju nastavke i koriste glagolsku osnovu ili imenicu: „Benzine zam“ (poskupljenje benzina), „İstanbul\'da kar alarmı“ (snježna uzbuna u Istanbulu), „Köprü trafiğe kapanıyor“. Uzvičnici i riječi poput flaş, şok, müjde (dobra vijest!) ili son dakika tipični su za tabloide i portale. Mnogi naslovi su pitanja: „Kira artışında yeni dönem mi?“. U tekstu novinari izbjegavaju sigurnost dok nešto nije potvrđeno: -DIğI bildirildi (javljeno je da), -DIğI öğrenildi (saznaje se da), iddia edildi (tvrdi se), a ljude citiraju s „…“ dedi ili „…“ diye konuştu. Kolumnisti (köşe yazarı) pišu tekstove mišljenja, odvojene od vijesti. Čitanje naslova je dobra svakodnevna vježba – ali kao i svugdje, uporedite više izvora i provjerite odakle priča dolazi.',
+    x: [
+      M('word_matching', [['Benzine zam', 'petrol price rise // Benzinpreiserhöhung // poskupljenje benzina'], ['Kar alarmı', 'snow alert // Schneealarm // snježna uzbuna'], ['Müjde!', 'good news! // frohe Botschaft! // dobra vijest!'], ['… iddia edildi', 'it was claimed // es wurde behauptet // tvrdi se']]),
+      C('true_false', 'Columns (köşe yazısı) are opinion pieces. // Kolumnen sind Meinungstexte. // Kolumne su tekstovi mišljenja.', TF, 0),
+      I('sentence_transformation', 'Turn into a full sentence with -DI: "Benzine zam" → Benzine … // Mach einen Satz. // Napravi rečenicu.', 'Benzine zam geldi.|Benzine zam yapıldı.'),
+    ],
+  },
+  6: {
+    i: 'Reported speech: "…" diye sordu, -DIğInI söyledi, -mAsInI istedi. // Indirekte Rede. // Neupravni govor.',
+    r: 'duyduguma-gore aciklama-yapmak',
+    v: [
+      ph('diye sormak', 'to ask ("…") // fragen („…“) // upitati („…“)'),
+      vb('açıklamak', 'açıklıyorum', 'to announce|to explain // bekanntgeben|erklären // objaviti|objasniti', { id: 'aciklamak-b1' }),
+      vb('uyarmak', 'uyarıyorum', 'to warn // warnen // upozoriti'),
+    ],
+    s: [
+      s('"Ne zaman geliyorsun?" diye sordu.', '"When are you coming?" she asked. // „Wann kommst du?“, fragte sie. // „Kada dolaziš?“, upitala je.', 'diye sordu'),
+      s('Bakan yeni bir yasa hazırlandığını açıkladı.', 'The minister announced that a new law has been prepared. // Der Minister gab bekannt, dass ein neues Gesetz vorbereitet wurde. // Ministar je objavio da je pripremljen novi zakon.', 'açıkladı'),
+      s('Polis sürücüleri buzlu yollara karşı uyardı.', 'The police warned drivers about icy roads. // Die Polizei warnte die Fahrer vor glatten Straßen. // Policija je upozorila vozače na zaleđene puteve.', 'uyardı'),
+      s('Müdür herkesin saat dokuzda toplantıda olmasını istedi.', 'The manager asked everyone to be at the meeting at nine. // Der Chef wollte, dass alle um neun im Meeting sind. // Direktor je tražio da svi budu na sastanku u devet.', 'olmasını istedi'),
+      s('Ayşe yarın geleceğini söyledi.', 'Ayşe said she\'ll come tomorrow. // Ayşe sagte, sie komme morgen. // Ayşe je rekla da će doći sutra.', 'geleceğini'),
+    ],
+    g: gn('tr-g-mis-reporting', 'Direct: "…" dedi / "…" diye sordu (uyardı, bağırdı). Indirect statement: -DIğInI / -(y)AcAğInI söyledi (açıkladı, belirtti). Indirect command/request: -mAsInI söyledi / istedi. Yes/no question: -Ip -mAdIğInI sordu. // Direkt: „…“ dedi / diye sordu. Indirekt: -DIğInI söyledi. Aufforderung: -mAsInI istedi. Ja/Nein: -Ip -mAdIğInI sordu. // Upravno: „…“ dedi / diye sordu. Neupravno: -DIğInI söyledi. Zahtjev: -mAsInI istedi. Da/ne: -Ip -mAdIğInI sordu.', [
+      ['Annem eve erken gelmemi söyledi.', 'My mother told me to come home early. // Meine Mutter sagte, ich solle früh heimkommen. // Mama mi je rekla da dođem kući rano.'],
+      ['Garson yemeği beğenip beğenmediğimizi sordu.', 'The waiter asked whether we liked the food. // Der Kellner fragte, ob uns das Essen schmeckt. // Konobar je pitao je li nam se svidjela hrana.'],
+    ]),
+    x: [
+      I('sentence_transformation', 'Indirect: Emre: "Çok yorgunum." → Emre çok … // Indirekt. // Neupravno.', 'Emre çok yorgun olduğunu söyledi.'),
+      I('sentence_transformation', 'Indirect command: Öğretmen: "Kitaplarınızı açın." → Öğretmen kitaplarımızı … // Indirekt. // Neupravno.', 'Öğretmen kitaplarımızı açmamızı söyledi.|Öğretmen kitaplarımızı açmamızı istedi.'),
+      C('correct_sentence_selection', 'He asked whether I was coming. // Er fragte, ob ich komme. // Pitao je dolazim li.', ['Gelip gelmediğimi sordu.', 'Gelip gelmediğimi dedi.', 'Geliyor muyum diye söyledi.'], 0),
+      Z('fill_blank', '"Dikkat et!" ___ uyardı. · Doktor dinlenmem ___ söyledi.', ['diye :: diye,dedi,ki', 'gerektiğini :: gerektiğini,gerekiyor,gerekti']),
+      M('word_matching', [['"Geç kalma!"', 'Geç kalmamamı söyledi.'], ['"Geç kaldım."', 'Geç kaldığını söyledi.'], ['"Geç mi kaldın?"', 'Geç kalıp kalmadığımı sordu.']]),
+    ],
+  },
+  7: {
+    i: 'Dialogue: "Did you hear the news?" – passing on news among neighbours. // Dialog: „Hast du die Nachricht gehört?“ // Dijalog: „Jesi li čuo vijest?“',
+    r: 'duyduguma-gore soylentiye-gore iddia',
+    v: [
+      ph('haberin var mı', 'have you heard? // hast du schon gehört? // jesi li čuo?', { id: 'haberin-var-mi' }),
+      ph('inanmıyorum', 'I can\'t believe it // ich glaub\'s nicht // ne mogu vjerovati', { id: 'inanmiyorum' }),
+      ph('kim bilir', 'who knows // wer weiß // ko zna'),
+    ],
+    s: [
+      s('Haberin var mı? Fırın kapanıyormuş.', 'Have you heard? The bakery is apparently closing. // Schon gehört? Die Bäckerei soll schließen. // Jesi li čuo? Pekara se navodno zatvara.', 'Haberin var mı'),
+      s('İnanmıyorum, gerçekten mi?', 'I can\'t believe it – really? // Ich glaub\'s nicht, wirklich? // Ne mogu vjerovati, stvarno?', 'İnanmıyorum'),
+      s('Kim bilir, belki de doğru değildir.', 'Who knows, maybe it isn\'t true. // Wer weiß, vielleicht stimmt es nicht. // Ko zna, možda nije ni tačno.', 'Kim bilir'),
+    ],
+    d: dl('Haberi duydun mu? // Hast du es gehört? // Jesi li čuo vijest?', 'Two neighbours, Nermin Hanım and Senad, meet in front of the building. // Zwei Nachbarn, Nermin Hanım und Senad, treffen sich vor dem Haus. // Dvoje komšija, Nermin-hanuma i Senad, sretnu se ispred zgrade.', [
+      ['Nermin Hanım', 'Senad, haberin var mı? Köşedeki fırın kapanıyormuş!', 'Senad, have you heard? The bakery on the corner is apparently closing! // Senad, schon gehört? Die Bäckerei an der Ecke soll schließen! // Senade, jesi li čuo? Pekara na ćošku se navodno zatvara!'],
+      ['Senad', 'İnanmıyorum! Kim söyledi?', 'I can\'t believe it! Who said so? // Ich glaub\'s nicht! Wer hat das gesagt? // Ne mogu vjerovati! Ko je to rekao?'],
+      ['Nermin Hanım', 'Kapıcı Hasan Efendi söyledi. Kira çok artmış, fırıncı ödeyemiyormuş.', 'Hasan Efendi the caretaker said so. The rent has apparently gone up a lot and the baker can\'t pay it. // Der Hausmeister Hasan Efendi. Die Miete soll stark gestiegen sein, der Bäcker kann sie nicht zahlen. // Domar Hasan-efendija. Kirija je navodno puno porasla, pekar je ne može plaćati.'],
+      ['Senad', 'Çok yazık. Dün ekmek alırken bir şey demedi ama.', 'What a shame. But he didn\'t say anything when I was buying bread yesterday. // Schade. Aber gestern beim Brotkaufen hat er nichts gesagt. // Šteta. Ali jučer kad sam kupovao hljeb nije ništa rekao.'],
+      ['Nermin Hanım', 'Belki de yeri değişecekmiş, kim bilir. Hasan Efendi her şeyi tam bilmez.', 'Maybe he\'s just moving, who knows. Hasan Efendi doesn\'t always know everything exactly. // Vielleicht zieht er nur um, wer weiß. Hasan Efendi weiß nicht alles genau. // Možda se samo seli, ko zna. Hasan-efendija ne zna baš sve tačno.'],
+      ['Senad', 'Yarın sabah gidip kendisine sorarım. Sonra size ne dediğini anlatırım.', 'I\'ll go and ask him myself tomorrow morning. Then I\'ll tell you what he said. // Ich frage ihn morgen früh selbst. Dann erzähle ich Ihnen, was er gesagt hat. // Sutra ujutro ću otići i pitati ga lično. Onda ću vam reći šta je rekao.'],
+      ['Nermin Hanım', 'İyi olur. Sahte haber yaymayalım!', 'Good idea. Let\'s not spread fake news! // Gute Idee. Verbreiten wir keine Falschmeldungen! // Dobra ideja. Nemojmo širiti lažne vijesti!'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Where did Nermin Hanım hear the news? // Woher hat Nermin Hanım die Nachricht? // Odakle je Nermin-hanuma čula vijest?', ['from the caretaker // vom Hausmeister // od domara', 'from the baker // vom Bäcker // od pekara', 'from the newspaper // aus der Zeitung // iz novina'], 0),
+      C('dialogue_comprehension', 'Why is the bakery closing, according to the rumour? // Warum soll die Bäckerei schließen? // Zašto se pekara navodno zatvara?', ['the rent went up // die Miete stieg // kirija je porasla', 'the baker is ill // der Bäcker ist krank // pekar je bolestan', 'nobody buys bread // niemand kauft Brot // niko ne kupuje hljeb'], 0),
+      C('speaker_intention', 'Why does Senad want to ask the baker himself? // Warum will Senad selbst fragen? // Zašto Senad želi sam pitati?', ['to check if the rumour is true // um das Gerücht zu prüfen // da provjeri je li glasina tačna', 'to buy the bakery // um die Bäckerei zu kaufen // da kupi pekaru', 'to complain // um sich zu beschweren // da se žali'], 0),
+      Z('fill_blank', 'Kira çok art___, fırıncı ödeyemiyor___.', ['mış :: mış,tı,acak', 'muş :: muş,du,mıştı'], 'The rent has apparently gone up a lot; the baker apparently can\'t pay. // Die Miete soll stark gestiegen sein; der Bäcker kann angeblich nicht zahlen. // Kirija je navodno puno porasla; pekar navodno ne može platiti.'),
+      R('roleplay', 'Pass on a piece of news you heard to a neighbour. // Gib eine gehörte Nachricht an eine Nachbarin weiter. // Prenesi komšiji vijest koju si čuo.', [
+        ['Komşu', 'Günaydın! Ne var ne yok?', 'Good morning! What\'s new? // Guten Morgen! Was gibt\'s Neues? // Dobro jutro! Šta ima novo?'],
+        ['Sen', 'Haberin var mı? Yarın sular kesilecekmiş.', { o: ['Haberin var mı? Yarın sular kesilecekmiş.', 'Haberin var mı? Yarın sular kesildi.', 'Haber var mısın? Sular kesecekmiş.'], c: 0 }],
+        ['Komşu', 'Öyle mi? Kim söyledi?', 'Really? Who said so? // Ach so? Wer hat das gesagt? // Je li? Ko je rekao?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  8: {
+    i: 'Speaking: retelling a news story you read or heard. // Sprechen: eine Nachricht nacherzählen. // Govor: prepričavanje vijesti.',
+    r: 'haberlere-gore aciklamak-b1 tanik',
+    v: [
+      ph('haberlere göre', 'according to the news // laut Nachrichten // prema vijestima'),
+      ph('bildirildiğine göre', 'as was reported // wie berichtet wurde // kako je javljeno'),
+    ],
+    s: [
+      s('Haberlere göre yeni metro hattı yıl sonunda açılacakmış.', 'According to the news, the new metro line will open at the end of the year. // Laut Nachrichten soll die neue U-Bahn-Linie Ende des Jahres öffnen. // Prema vijestima, nova linija metroa otvorit će se krajem godine.', 'Haberlere göre'),
+      s('Bildirildiğine göre kimse yaralanmamış.', 'As was reported, nobody was injured. // Wie berichtet wurde, gab es keine Verletzten. // Kako je javljeno, niko nije povrijeđen.', 'Bildirildiğine göre'),
+    ],
+    x: [
+      P('answer_spoken_question', { q: 'Bu hafta ilginç bir haber okudunuz mu ya da duydunuz mu? Anlatır mısınız?', m: 'Evet, ilginç bir haber okudum. Haberlere göre bir köyde bir köpek her gün okul servisini bekliyormuş ve çocuklarla okula gidiyormuş. Öğretmenler onun için okulda küçük bir ev yapmışlar. Çok hoşuma gitti.', e: ['-mIş', 'haberlere göre'] }),
+      P('read_aloud', { t: 'Bildirildiğine göre yangın gece yarısı başlamış. İtfaiye ekipleri yangını iki saatte kontrol altına almış.' }),
+      P('presentation', { q: 'Retell the Kadıköy restaurant fire (lesson 3) to a friend in 5–6 sentences, using -mIş and one -DIğInI söyledi. // Erzähle die Nachricht aus Lektion 3 nach (5–6 Sätze). // Prepričaj vijest iz lekcije 3 (5–6 rečenica).', m: 'Dün akşam Kadıköy\'de bir restoranda yangın çıkmış. Yangın mutfaktaki bir ocaktan başlamış. İçeride otuz kadar müşteri varmış ama çalışanlar herkesi hemen dışarı çıkarmış. Neyse ki kimse yaralanmamış. Restoranın sahibi bir ay kapalı kalacaklarını söylemiş. Polis de bir soruşturma başlatmış.', e: ['çıkmış', 'söylemiş'] }),
+    ],
+  },
+  9: {
+    i: 'Writing: a short news report in neutral, written style. // Schreiben: eine kurze Nachricht im neutralen Stil. // Pisanje: kratka vijest u neutralnom stilu.',
+    r: 'bildirildigine-gore manset kaynak-haber',
+    v: [
+      ph('olay yeri', 'scene (of an incident) // der Tatort|Ort des Geschehens // mjesto događaja'),
+      ph('… diye konuştu', '… he/she said (news style) // … sagte er/sie // … rekao je (novinski stil)', { id: 'diye-konustu' }),
+    ],
+    s: [
+      s('Ekipler kısa sürede olay yerine ulaştı.', 'The teams reached the scene quickly. // Die Teams waren schnell vor Ort. // Ekipe su brzo stigle na mjesto događaja.', 'olay yerine'),
+      s('Muhtar, "Herkes çok yardımcı oldu" diye konuştu.', '"Everyone was very helpful," the muhtar said. // „Alle haben sehr geholfen“, sagte der Muhtar. // „Svi su jako pomogli“, rekao je muhtar.', 'diye konuştu'),
+    ],
+    x: [
+      K('word_categorization', [['news style // Nachrichtenstil // novinski stil', ['… olduğu bildirildi.', '… diye konuştu.', 'Edinilen bilgiye göre …']], ['chatty style // Plauderstil // razgovorni stil', ['Duydun mu?', 'İnanmıyorum!', '… olmuş ya!']]]),
+      O('sentence_ordering', 'Put the news report in order. // Ordne die Nachricht. // Poredaj vijest.', 'ŞEHİR MERKEZİNDE SU BASKINI || Dün sabah şehir merkezinde bir su borusu patladı. || Birkaç dükkânı su bastı. || Belediye ekipleri sorunu üç saatte çözdü. || Bir esnaf, "Mallarımızın çoğu ıslandı" diye konuştu.'),
+      W('short_message', 'Write a short news report (70–110 words) about a (fictional) local event: a festival, an accident, a new park, a lost dog that was found… Give a headline, use passive/-DIğI bildirildi, one quotation with "…" dedi / diye konuştu, and write that the story is fictional. // Schreib eine kurze (fiktive) Lokalnachricht (70–110 Wörter). // Napiši kratku (izmišljenu) lokalnu vijest (70–110 riječi).', 70, 110, 'KAYIP KÖPEK SAHİBİNE KAVUŞTU\n\nÜsküdar\'da üç gün önce kaybolan Pamuk adlı köpek dün sahibine kavuştu. Edinilen bilgiye göre köpek, evden yaklaşık iki kilometre uzaktaki bir parkta bulundu. Köpeği gören bir öğrencinin sosyal medyada fotoğraf paylaştığı ve sahibinin fotoğrafı görünce hemen parka gittiği bildirildi. Köpeğin sahibi Ayla Hanım, "Herkese çok teşekkür ediyorum, mahallemiz harika" diye konuştu. Pamuk\'un sağlık durumunun iyi olduğu öğrenildi.\n\n(Bu haber kurgusaldır.)', ['headline // Schlagzeile // naslov', '-DIğI bildirildi / öğrenildi', 'a quotation // ein Zitat // citat', 'marked as fictional // als fiktiv gekennzeichnet // označeno kao izmišljeno']),
+    ],
+  },
+  10: {
+    i: 'Chapter review: news vocabulary, -mIş and reported speech. // Kapitelwiederholung: Nachrichten, -mIş und indirekte Rede. // Ponavljanje: vijesti, -mIş i neupravni govor.',
+    r: 'manset kaynak-haber aciklama-yapmak iddia son-dakika haber-ajansi tanik sahte-haber duyduguma-gore soylentiye-gore yaralanmak itfaiye kontrol-altina-almak maddi-hasar sorusturma-baslatmak haber-bulteni trafige-kapatmak kose-yazisi diye-sormak aciklamak-b1 uyarmak haberin-var-mi kim-bilir haberlere-gore bildirildigine-gore olay-yeri',
+    v: [],
+    s: [
+      s('Bakan, yeni okulların eylülde açılacağını açıkladı.', 'The minister announced that the new schools will open in September. // Der Minister gab bekannt, dass die neuen Schulen im September öffnen. // Ministar je objavio da će se nove škole otvoriti u septembru.', 'açılacağını'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Duyduğuma göre dün gece köprüde bir kaza ol___. Polis sürücülerin yavaş git___ istedi. Bir tanık, "Çok korktum" ___ konuştu.', ['muş :: muş,du,acak', 'mesini :: mesini,tiğini,mek', 'diye :: diye,dedi,ki'], 'From what I heard, there was an accident on the bridge last night. The police asked drivers to go slowly. A witness said, "I was very scared." // Wie ich hörte, gab es gestern Nacht einen Unfall auf der Brücke. Die Polizei bat die Fahrer, langsam zu fahren. Ein Zeuge sagte: „Ich hatte große Angst.“ // Koliko sam čuo, sinoć je bila nesreća na mostu. Policija je tražila od vozača da voze polako. Svjedok je rekao: „Jako sam se uplašio.“'),
+      C('correct_sentence_selection', 'Which sentence reports something you only heard? // Welcher Satz gibt Gehörtes wieder? // Koja rečenica prenosi nešto što si samo čuo?', ['Müzeye yeni bir bölüm eklenmiş.', 'Müzeye yeni bir bölüm eklendi, gördüm.', 'Müzeye gidelim.'], 0),
+      I('sentence_transformation', 'Indirect: Polis: "Evden çıkmayın." → Polis evden … // Indirekt. // Neupravno.', 'Polis evden çıkmamamızı söyledi.|Polis evden çıkmamamızı istedi.|Polis evden çıkmamızı istemedi.'),
+      I('translate_sentence', 'Translate: She asked when the bus comes. // Übersetze. // Prevedi.', 'Otobüsün ne zaman geldiğini sordu.|Otobüsün ne zaman geleceğini sordu.|"Otobüs ne zaman geliyor?" diye sordu.'),
+      C('vocabulary_in_context', 'Bu haberin ___ belli değil, paylaşmayalım. // Die … dieser Nachricht ist unklar. // … ove vijesti nije poznat.', ['kaynağı', 'manşeti', 'tanığı'], 0),
+      C('listen_select', 'What did the speaker hear about the concert? // Was hat die Sprecherin über das Konzert gehört? // Šta je govornica čula o koncertu?', ['it was cancelled because of rain // wegen Regen abgesagt // otkazan zbog kiše', 'it will be free // es ist kostenlos // bit će besplatan', 'it was moved to Ankara // nach Ankara verlegt // premješten u Ankaru'], 0, { a: 'Yarınki açık hava konseri iptal edilmiş. Hava durumuna göre çok yağmur yağacakmış.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Yetkililer yolun yarın açılacağını söyledi.', { a: 'Yetkililer yolun yarın açılacağını söyledi.' }),
+      W('informal_email', 'Write a message to a friend (50–80 words) passing on two pieces of news you heard (use -mIş) and one thing someone told you (-DIğInI söyledi / -mAsInI istedi). // Schreib einer Freundin (50–80 Wörter) zwei Neuigkeiten. // Napiši prijatelju (50–80 riječi) dvije vijesti.', 50, 80, 'Selam Aylin,\n\nHaberin var mı? Bizim eski okulumuz yıkılacakmış, yerine bir park yapılacakmış. Bir de Mert evleniyormuş! Dün annesiyle karşılaştım, düğünün haziranda olacağını söyledi. Annesi bize de davetiye göndereceklerini ve mutlaka gelmemizi istediğini söyledi. Birlikte gidelim mi?\n\nGörüşürüz,\nAjla', ['-mIş ×2', '-DIğInI / -(y)AcAğInI söyledi', '-mAsInI istedi']),
+    ],
+  },
+};

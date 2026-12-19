@@ -1,0 +1,210 @@
+{
+  "id": "bs-b1-c30-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: a B1-style oral exam (simulation).",
+    "de": "Sprechen: eine mündliche Prüfung im B1-Stil (Simulation).",
+    "tr": "Konuşma: B1 tarzı sözlü sınav (simülasyon)."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ispitivac",
+      "t": "ispitivač",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "ispitivači",
+      "translations": {
+        "en": [
+          "examiner"
+        ],
+        "de": [
+          "der Prüfer",
+          "Prüfer"
+        ],
+        "tr": [
+          "sınav görevlisi",
+          "sınav yapan"
+        ]
+      },
+      "notes": {
+        "en": "f. ispitivačica",
+        "de": "weibl. ispitivačica",
+        "tr": "kadın: ispitivačica"
+      }
+    },
+    {
+      "id": "bs-v-mozete-li-ponoviti-pitanje",
+      "t": "možete li ponoviti pitanje",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "could you repeat the question"
+        ],
+        "de": [
+          "könnten Sie die Frage wiederholen"
+        ],
+        "tr": [
+          "soruyu tekrarlar mısınız"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dajte-da-razmislim",
+      "t": "dajte da razmislim",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "let me think"
+        ],
+        "de": [
+          "lassen Sie mich nachdenken"
+        ],
+        "tr": [
+          "bir düşüneyim"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-usmeni-ispit",
+    "bs-v-nervozan"
+  ],
+  "sentences": [
+    {
+      "t": "Izvinite, možete li ponoviti pitanje?",
+      "translations": {
+        "en": [
+          "Sorry, could you repeat the question?"
+        ],
+        "de": [
+          "Entschuldigung, könnten Sie die Frage wiederholen?"
+        ],
+        "tr": [
+          "Pardon, soruyu tekrarlar mısınız?"
+        ]
+      },
+      "focus": "ponoviti pitanje"
+    },
+    {
+      "t": "Hm, dajte da razmislim …",
+      "translations": {
+        "en": [
+          "Hmm, let me think …"
+        ],
+        "de": [
+          "Hm, lassen Sie mich nachdenken …"
+        ],
+        "tr": [
+          "Hmm, bir düşüneyim …"
+        ]
+      },
+      "focus": "dajte da razmislim"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "An examiner asks you typical B1 questions. Answer in full sentences.",
+        "de": "Eine Prüferin stellt typische B1-Fragen. Antworte in ganzen Sätzen.",
+        "tr": "Sınav görevlisi tipik B1 soruları soruyor. Tam cümlelerle cevap verin."
+      },
+      "turns": [
+        {
+          "speaker": "Ispitivačica",
+          "t": "Dobar dan. Za početak, recite mi nešto o sebi – odakle ste i čime se bavite?",
+          "translations": {
+            "en": "Good afternoon. To start, tell me something about yourself – where are you from and what do you do?",
+            "de": "Guten Tag. Erzählen Sie zuerst etwas über sich – woher kommen Sie und was machen Sie beruflich?",
+            "tr": "İyi günler. Önce bana biraz kendinizden bahsedin – nerelisiniz ve ne iş yapıyorsunuz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Ja sam Elif, iz Istanbula sam i studiram historiju umjetnosti.",
+            "Dobro sam, hvala.",
+            "Moje ime je Istanbul."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Ispitivačica",
+          "t": "Zašto učite bosanski?",
+          "translations": {
+            "en": "Why are you learning Bosnian?",
+            "de": "Warum lernen Sie Bosnisch?",
+            "tr": "Neden Boşnakça öğreniyorsunuz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Ispitivačica",
+          "t": "Opišite jedno putovanje koje Vam je ostalo u lijepom sjećanju.",
+          "translations": {
+            "en": "Describe a trip you remember fondly.",
+            "de": "Beschreiben Sie eine Reise, an die Sie sich gern erinnern.",
+            "tr": "Güzel bir anı olarak kalan bir yolculuğunuzu anlatın."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Ispitivačica",
+          "t": "I za kraj: šta biste uradili da dobijete godinu dana slobodno?",
+          "translations": {
+            "en": "And finally: what would you do if you got a year off?",
+            "de": "Und zum Schluss: Was würden Sie tun, wenn Sie ein Jahr frei bekämen?",
+            "tr": "Son olarak: bir yıl izin alsanız ne yapardınız?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Exam task (2 minutes): present the topic “Jezik otvara vrata” – why learning languages is important, your own experience, one problem, and your opinion.",
+        "de": "Prüfungsaufgabe (2 Minuten): „Sprache öffnet Türen“.",
+        "tr": "Sınav görevi (2 dakika): “Dil kapıları açar”."
+      },
+      "modelAnswer": "Želio bih govoriti o temi „Jezik otvara vrata“. Po mom mišljenju, učenje jezika je jedna od najkorisnijih stvari koje čovjek može uraditi. Kad sam počeo učiti bosanski, mislio sam samo na posao. Međutim, jezik mi je otvorio mnogo više vrata: upoznao sam ljude, razumio njihove šale i pjesme, i osjetio se kao kod kuće. Naravno, postoji i problem – učenje traži mnogo vremena i strpljenja, a odrasli često nemaju ni jedno ni drugo. Ipak, mislim da se isplati. Na kraju, rekao bih da svaki novi jezik znači i novi pogled na svijet."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Izvinite, možete li ponoviti pitanje?"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Hm, dajte da razmislim …"
+    }
+  ]
+}

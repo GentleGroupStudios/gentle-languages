@@ -1,0 +1,164 @@
+{
+  "id": "en-b1-c27-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Was hast du zuletzt gelernt? Was fällt dir schwer?",
+    "tr": "En son ne öğrendin? Sana ne zor geliyor?",
+    "bs": "Šta si zadnje naučio? Šta ti je teško?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-improvement",
+      "t": "improvement",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Verbesserung"
+        ],
+        "tr": [
+          "gelişme",
+          "iyileşme"
+        ],
+        "bs": [
+          "poboljšanje",
+          "napredak"
+        ]
+      },
+      "ipa": "/ɪmˈpruvmənt/",
+      "example": {
+        "t": "There's been a big improvement in your pronunciation.",
+        "translations": {
+          "de": "Deine Aussprache hat sich sehr verbessert.",
+          "tr": "Telaffuzunda büyük bir gelişme var.",
+          "bs": "Tvoj izgovor se mnogo poboljšao."
+        }
+      },
+      "register": "neutral",
+      "topic": "education"
+    },
+    {
+      "id": "en-v-procrastination",
+      "t": "procrastination",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Aufschieberitis",
+          "Prokrastination"
+        ],
+        "tr": [
+          "erteleme alışkanlığı"
+        ],
+        "bs": [
+          "odugovlačenje",
+          "prokrastinacija"
+        ]
+      },
+      "ipa": "/proʊˌkræstəˈneɪʃən/",
+      "example": {
+        "t": "Procrastination is my biggest problem.",
+        "translations": {
+          "de": "Aufschieberitis ist mein größtes Problem.",
+          "tr": "Erteleme alışkanlığı en büyük sorunum.",
+          "bs": "Odugovlačenje je moj najveći problem."
+        }
+      },
+      "register": "neutral",
+      "topic": "education"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-procrastinate",
+    "en-v-skill",
+    "en-v-practice",
+    "en-v-goal",
+    "en-v-achieve"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Last year, I decided to learn how to swim. I was thirty-five and a little embarrassed, but I made an effort and went to lessons twice a week. At first, I made a lot of mistakes, but my teacher was patient. After three months, there was a big improvement. Now I can swim a whole kilometer!"
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Don't make excuses. Just do your best."
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "procrastination – perseverance – apprenticeship – lecturer – scholarship",
+      "modelAnswer": "/proʊˌkræstəˈneɪʃən/ – /ˌpɝsəˈvɪrəns/ – /əˈprɛntɪsˌʃɪp/ – /ˈlɛktʃərɚ/ – /ˈskɑlɚˌʃɪp/"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Describe a skill you learned as an adult. How did you learn it, what problems did you have, and how much progress did you make?",
+      "modelAnswer": "Two years ago, I learned to drive. I was twenty-eight, so I was a bit nervous. I took lessons with a driving instructor every Saturday. My biggest problem was parking – I made the same mistake again and again! But I practiced with my brother in an empty parking lot, and slowly I made progress. I passed the test on my second try, and now I drive to work every day."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What are your biggest problems when you learn something new – for example, procrastination, distractions or lack of time? What helps you?",
+      "modelAnswer": "My biggest problem is procrastination. I always tell myself, \"I'll do it tomorrow.\" What helps me is a fixed routine: I study English for twenty minutes every morning before work, when the house is quiet. I also turn off my phone, because it's my biggest distraction. When I see my improvement, I feel motivated to continue."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein Kollege will eine neue Fähigkeit lernen, findet aber keine Zeit. Gib Tipps.",
+        "tr": "Bir iş arkadaşın yeni bir beceri öğrenmek istiyor ama zaman bulamıyor. İpuçları ver.",
+        "bs": "Kolega želi naučiti novu vještinu, ali ne nalazi vremena. Daj savjete."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "I really want to learn Spanish, but I never have time."
+        },
+        {
+          "speaker": "You",
+          "t": "What about fifteen minutes a day? Short sessions can make a big difference.",
+          "learner": true,
+          "options": [
+            "What about fifteen minutes a day? Short sessions can make a big difference.",
+            "You must make Spanish.",
+            "Do a decision!"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Maybe. But I always find an excuse not to start."
+        },
+        {
+          "speaker": "You",
+          "t": "Then stop making excuses! Do your first lesson tonight – just ten minutes.",
+          "learner": true,
+          "options": [
+            "Then stop making excuses! Do your first lesson tonight – just ten minutes.",
+            "Make your homework.",
+            "Do an excuse."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "OK. Will you check on me next week?"
+        },
+        {
+          "speaker": "You",
+          "t": "Sure! I'll ask you every Monday how you're doing.",
+          "learner": true,
+          "options": [
+            "Sure! I'll ask you every Monday how you're doing.",
+            "I'll make you a favor.",
+            "Yes, I do you check."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "id": "bs-a2-c13-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Tom checks in at a hotel in Sarajevo.",
+    "de": "Tom checkt in einem Hotel in Sarajevo ein.",
+    "tr": "Tom Saraybosna’da bir otele giriş yapıyor."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-na-ime",
+      "t": "na ime",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in the name of"
+        ],
+        "de": [
+          "auf den Namen"
+        ],
+        "tr": [
+          "… adına"
+        ]
+      },
+      "example": {
+        "t": "Imam rezervaciju na ime Smith.",
+        "translations": {
+          "en": "I have a reservation in the name of Smith.",
+          "de": "Ich habe eine Reservierung auf den Namen Smith.",
+          "tr": "Smith adına rezervasyonum var."
+        }
+      }
+    },
+    {
+      "id": "bs-v-prijaviti-se",
+      "t": "prijaviti se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "prijavim se",
+        "3pl": "prijave se",
+        "perfekat-m": "prijavio se"
+      },
+      "translations": {
+        "en": [
+          "to check in",
+          "to register"
+        ],
+        "de": [
+          "einchecken",
+          "sich anmelden"
+        ],
+        "tr": [
+          "giriş yapmak",
+          "kaydolmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-odjaviti-se",
+      "t": "odjaviti se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "odjavim se",
+        "3pl": "odjave se",
+        "perfekat-m": "odjavio se"
+      },
+      "translations": {
+        "en": [
+          "to check out"
+        ],
+        "de": [
+          "auschecken",
+          "sich abmelden"
+        ],
+        "tr": [
+          "çıkış yapmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-potvrda",
+      "t": "potvrda",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "potvrde",
+      "translations": {
+        "en": [
+          "confirmation",
+          "certificate"
+        ],
+        "de": [
+          "die Bestätigung",
+          "Bestätigung"
+        ],
+        "tr": [
+          "onay",
+          "belge"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-do-kada",
+      "t": "do kada",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "until when"
+        ],
+        "de": [
+          "bis wann"
+        ],
+        "tr": [
+          "ne zamana kadar"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-recepcija",
+    "bs-v-rezervacija",
+    "bs-v-pasos",
+    "bs-v-dorucak",
+    "bs-v-sprat",
+    "bs-v-lift",
+    "bs-v-kljuc"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Checking in",
+      "de": "Einchecken",
+      "tr": "Otele giriş"
+    },
+    "context": {
+      "en": "Tom arrives at the reception desk.",
+      "de": "Tom kommt an die Rezeption.",
+      "tr": "Tom resepsiyona geliyor."
+    },
+    "lines": [
+      {
+        "speaker": "recepcionerka",
+        "t": "Dobro veče, dobro došli. Izvolite?",
+        "translations": {
+          "en": "Good evening, welcome. How can I help?",
+          "de": "Guten Abend, willkommen. Bitte?",
+          "tr": "İyi akşamlar, hoş geldiniz. Buyurun?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobro veče. Imam rezervaciju na ime Tom Smith, za tri noći.",
+        "translations": {
+          "en": "Good evening. I have a reservation in the name of Tom Smith, for three nights.",
+          "de": "Guten Abend. Ich habe eine Reservierung auf den Namen Tom Smith, für drei Nächte.",
+          "tr": "İyi akşamlar. Tom Smith adına üç gecelik rezervasyonum var."
+        }
+      },
+      {
+        "speaker": "recepcionerka",
+        "t": "Da, evo vas. Jednokrevetna soba s doručkom. Mogu li dobiti vaš pasoš?",
+        "translations": {
+          "en": "Yes, here you are. Single room with breakfast. May I have your passport?",
+          "de": "Ja, hier sind Sie. Einzelzimmer mit Frühstück. Darf ich Ihren Pass haben?",
+          "tr": "Evet, işte. Kahvaltı dahil tek kişilik oda. Pasaportunuzu alabilir miyim?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Izvolite. Od kada do kada je doručak?",
+        "translations": {
+          "en": "Here you are. From when until when is breakfast?",
+          "de": "Bitte. Von wann bis wann gibt es Frühstück?",
+          "tr": "Buyurun. Kahvaltı saat kaçtan kaça kadar?"
+        }
+      },
+      {
+        "speaker": "recepcionerka",
+        "t": "Od sedam do deset, u restoranu u prizemlju. Vaša soba je 304, na trećem spratu. Lift je lijevo.",
+        "translations": {
+          "en": "From seven to ten, in the restaurant on the ground floor. Your room is 304, on the third floor. The lift is on the left.",
+          "de": "Von sieben bis zehn im Restaurant im Erdgeschoss. Ihr Zimmer ist 304 im dritten Stock. Der Aufzug ist links.",
+          "tr": "Yediden ona kadar, zemin kattaki restoranda. Odanız 304, üçüncü katta. Asansör solda."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Hvala. A do kada se moram odjaviti?",
+        "translations": {
+          "en": "Thanks. And by when do I have to check out?",
+          "de": "Danke. Und bis wann muss ich auschecken?",
+          "tr": "Teşekkürler. Saat kaça kadar çıkış yapmam gerekiyor?"
+        }
+      },
+      {
+        "speaker": "recepcionerka",
+        "t": "Do podne. Evo vam ključ i šifra za internet. Ugodan boravak!",
+        "translations": {
+          "en": "By noon. Here’s your key and the Wi-Fi password. Enjoy your stay!",
+          "de": "Bis Mittag. Hier sind Ihr Schlüssel und das WLAN-Passwort. Angenehmen Aufenthalt!",
+          "tr": "Öğlene kadar. İşte anahtarınız ve internet şifresi. İyi konaklamalar!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How many nights is Tom staying?",
+        "de": "Wie viele Nächte bleibt Tom?",
+        "tr": "Tom kaç gece kalıyor?"
+      },
+      "options": [
+        {
+          "en": "three",
+          "de": "drei",
+          "tr": "üç"
+        },
+        {
+          "en": "two",
+          "de": "zwei",
+          "tr": "iki"
+        },
+        {
+          "en": "four",
+          "de": "vier",
+          "tr": "dört"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where is breakfast?",
+        "de": "Wo gibt es Frühstück?",
+        "tr": "Kahvaltı nerede?"
+      },
+      "options": [
+        {
+          "en": "in the restaurant on the ground floor",
+          "de": "im Restaurant im Erdgeschoss",
+          "tr": "zemin kattaki restoranda"
+        },
+        {
+          "en": "in the room",
+          "de": "im Zimmer",
+          "tr": "odada"
+        },
+        {
+          "en": "on the third floor",
+          "de": "im dritten Stock",
+          "tr": "üçüncü katta"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "By when must Tom check out?",
+        "de": "Bis wann muss Tom auschecken?",
+        "tr": "Tom saat kaça kadar çıkış yapmalı?"
+      },
+      "options": [
+        {
+          "en": "by noon",
+          "de": "bis Mittag",
+          "tr": "öğlene kadar"
+        },
+        {
+          "en": "by ten",
+          "de": "bis zehn",
+          "tr": "ona kadar"
+        },
+        {
+          "en": "by seven",
+          "de": "bis sieben",
+          "tr": "yediye kadar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Check in at a hotel.",
+        "de": "Checke in einem Hotel ein.",
+        "tr": "Bir otele giriş yapın."
+      },
+      "turns": [
+        {
+          "speaker": "recepcioner",
+          "t": "Dobar dan, izvolite?",
+          "translations": {
+            "en": "Good afternoon, can I help you?",
+            "de": "Guten Tag, bitte?",
+            "tr": "İyi günler, buyurun?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Imam rezervaciju na ime …",
+            "Imam rezervacija na ime …",
+            "Ja sam rezervacija."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "recepcioner",
+          "t": "Mogu li dobiti vašu ličnu kartu ili pasoš?",
+          "translations": {
+            "en": "May I have your ID or passport?",
+            "de": "Darf ich Ihren Ausweis oder Pass haben?",
+            "tr": "Kimliğinizi veya pasaportunuzu alabilir miyim?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "Izvolite.",
+          "learner": true
+        },
+        {
+          "speaker": "recepcioner",
+          "t": "Hvala. Imate li još pitanja?",
+          "translations": {
+            "en": "Thanks. Any other questions?",
+            "de": "Danke. Haben Sie noch Fragen?",
+            "tr": "Teşekkürler. Başka sorunuz var mı?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

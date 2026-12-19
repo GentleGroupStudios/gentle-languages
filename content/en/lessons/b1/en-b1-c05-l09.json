@@ -1,0 +1,244 @@
+{
+  "id": "en-b1-c05-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein Leser schreibt an eine Ratgeberkolumne. Du antwortest als Kolumnist.",
+    "tr": "Bir okuyucu danışma köşesine yazıyor. Siz köşe yazarı olarak cevap veriyorsunuz.",
+    "bs": "Čitalac piše savjetodavnoj rubrici. Vi odgovarate kao kolumnista."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-point-of-view",
+      "t": "point of view",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Standpunkt",
+          "Sichtweise"
+        ],
+        "tr": [
+          "bakış açısı"
+        ],
+        "bs": [
+          "tačka gledišta"
+        ]
+      },
+      "example": {
+        "t": "Try to see it from her point of view.",
+        "translations": {
+          "de": "Versuch, es aus ihrer Sicht zu sehen.",
+          "tr": "Olaya onun bakış açısından bakmaya çalış.",
+          "bs": "Pokušaj to vidjeti iz njene tačke gledišta."
+        }
+      },
+      "register": "neutral",
+      "topic": "relationships"
+    },
+    {
+      "id": "en-v-on-your-own",
+      "t": "on your own",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "allein"
+        ],
+        "tr": [
+          "tek başına"
+        ],
+        "bs": [
+          "sam",
+          "sama"
+        ]
+      },
+      "synonyms": [
+        "by yourself"
+      ],
+      "example": {
+        "t": "You don't have to deal with this on your own.",
+        "translations": {
+          "de": "Du musst das nicht allein bewältigen.",
+          "tr": "Bununla tek başına uğraşmak zorunda değilsin.",
+          "bs": "Ne moraš se s tim nositi sam."
+        }
+      },
+      "register": "neutral",
+      "topic": "relationships"
+    },
+    {
+      "id": "en-v-reconcile",
+      "t": "reconcile",
+      "pos": "verb",
+      "forms": {
+        "3sg": "reconciles",
+        "past": "reconciled",
+        "pp": "reconciled",
+        "ing": "reconciling"
+      },
+      "translations": {
+        "de": [
+          "sich versöhnen",
+          "aussöhnen"
+        ],
+        "tr": [
+          "barışmak",
+          "uzlaşmak"
+        ],
+        "bs": [
+          "pomiriti se"
+        ]
+      },
+      "ipa": "/ˈrɛkənˌsaɪl/",
+      "synonyms": [
+        "make up"
+      ],
+      "example": {
+        "t": "After ten years, the two brothers reconciled.",
+        "translations": {
+          "de": "Nach zehn Jahren haben sich die beiden Brüder versöhnt.",
+          "tr": "On yıl sonra iki kardeş barıştı.",
+          "bs": "Nakon deset godina, dva brata su se pomirila."
+        }
+      },
+      "register": "formal",
+      "topic": "relationships"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-misunderstanding",
+    "en-v-compromise",
+    "en-v-blame"
+  ],
+  "sentences": [
+    {
+      "t": "Try to see it from her point of view.",
+      "translations": {
+        "de": [
+          "Versuch, es aus ihrer Sicht zu sehen."
+        ],
+        "tr": [
+          "Olaya onun bakış açısından bakmaya çalış."
+        ],
+        "bs": [
+          "Pokušaj to vidjeti iz njene perspektive."
+        ]
+      },
+      "focus": "point of view"
+    },
+    {
+      "t": "Don't blame yourself. It wasn't your fault.",
+      "alt": [
+        "Don't blame yourself. It was not your fault.",
+        "Do not blame yourself. It was not your fault."
+      ],
+      "translations": {
+        "de": [
+          "Gib dir nicht selbst die Schuld. Es war nicht deine Schuld."
+        ],
+        "tr": [
+          "Kendini suçlama. Senin suçun değildi."
+        ],
+        "bs": [
+          "Nemoj kriviti sebe. Nije bila tvoja krivica."
+        ]
+      },
+      "focus": "yourself"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "de": "Welcher Satz ist ein guter Ratschlag in einer Antwort?",
+        "tr": "Hangisi bir cevapta iyi bir tavsiyedir?",
+        "bs": "Koja rečenica je dobar savjet u odgovoru?"
+      },
+      "options": [
+        "Why don't you invite her for coffee and talk to each other honestly?",
+        "Forget her. She is selfish.",
+        "You must never talk to her again.",
+        "It is all your fault."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "de": "Korrigiere die 4 Fehler im Antwortbrief.",
+        "tr": "Cevap mektubundaki 4 hatayı düzeltin.",
+        "bs": "Ispravite 4 greške u odgovoru."
+      },
+      "minWords": 30,
+      "maxWords": 90,
+      "rubric": [
+        "grammar"
+      ],
+      "modelAnswer": "Dear Lonely,\n\nI'm sorry you feel so alone. Moving to a new city is hard, and it's normal to feel lonely at first. Don't blame yourself. Try to relax and enjoy yourself a little. Join a club or a class where people meet regularly. You will soon get to know each other. And remember: you don't have to do everything on your own.\n\nGood luck!\nAnna",
+      "sourceText": "Dear Lonely,\n\nI'm sorry you feel so alone. Moving to a new city is hard, and it's normal to feel lonely at first. Don't blame you. Try to relax yourself and enjoy yourself a little. Join a club or a class where people meet themselves regularly. You will soon get to know yourselves. And remember: you don't have to do everything on your own.\n\nGood luck!\nAnna",
+      "checklist": [
+        {
+          "de": "blame you → blame yourself",
+          "tr": "blame you → blame yourself",
+          "bs": "blame you → blame yourself"
+        },
+        {
+          "de": "relax yourself → relax",
+          "tr": "relax yourself → relax",
+          "bs": "relax yourself → relax"
+        },
+        {
+          "de": "meet themselves → meet",
+          "tr": "meet themselves → meet",
+          "bs": "meet themselves → meet"
+        },
+        {
+          "de": "know yourselves → know each other",
+          "tr": "know yourselves → know each other",
+          "bs": "know yourselves → know each other"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "informal_email",
+      "task": {
+        "de": "Antworte auf diesen Brief an eine Ratgeberkolumne (120–150 Wörter): „Meine beste Freundin hat einen neuen Partner und hat keine Zeit mehr für mich. Ich bin traurig und ein bisschen eifersüchtig. Was soll ich tun? – Left Out“. Zeig Verständnis, gib 2–3 konkrete Ratschläge und verwende Reflexivpronomen und each other.",
+        "tr": "Bir danışma köşesine gelen bu mektuba cevap yazın (120–150 kelime): \"En yakın arkadaşımın yeni bir sevgilisi var ve artık bana vakti yok. Üzgünüm ve biraz kıskanıyorum. Ne yapmalıyım? – Left Out\". Anlayış gösterin, 2–3 somut tavsiye verin, dönüşlü zamirler ve each other kullanın.",
+        "bs": "Odgovorite na ovo pismo savjetodavnoj rubrici (120–150 riječi): „Moja najbolja prijateljica ima novog partnera i više nema vremena za mene. Tužna sam i malo ljubomorna. Šta da radim? – Left Out“. Pokažite razumijevanje, dajte 2–3 konkretna savjeta i upotrijebite povratne zamjenice i each other."
+      },
+      "minWords": 120,
+      "maxWords": 150,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task",
+        "coherence"
+      ],
+      "modelAnswer": "Dear Left Out,\n\nI'm sorry you feel this way. It's completely normal to feel a little jealous when a close friend falls in love. Don't blame yourself for these feelings, and try not to blame her either.\n\nFirst, talk to her yourself. Tell her honestly that you miss her, but don't make her feel guilty. She may not realize how you feel.\n\nSecond, suggest a regular plan. Maybe you can meet for breakfast every Sunday, just the two of you. Friends who see each other regularly stay close.\n\nThird, try to get to know her partner. If you like each other, it will be easier for everyone.\n\nFinally, spend some time on yourself. Join a class or call other friends. A good friendship can survive changes, but it needs effort from both sides.\n\nGood luck!\nThe Advice Team",
+      "checklist": [
+        {
+          "de": "Verständnis zeigen am Anfang",
+          "tr": "Başta anlayış gösterin",
+          "bs": "Pokazati razumijevanje na početku"
+        },
+        {
+          "de": "2–3 klare Ratschläge (First, Second …)",
+          "tr": "2–3 net tavsiye (First, Second …)",
+          "bs": "2–3 jasna savjeta (First, Second …)"
+        },
+        {
+          "de": "Reflexivpronomen und each other richtig",
+          "tr": "Dönüşlü zamirler ve each other doğru",
+          "bs": "Povratne zamjenice i each other pravilno"
+        },
+        {
+          "de": "Freundlicher Schluss",
+          "tr": "Samimi kapanış",
+          "bs": "Prijatan završetak"
+        }
+      ]
+    }
+  ]
+}

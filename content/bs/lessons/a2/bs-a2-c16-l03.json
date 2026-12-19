@@ -1,0 +1,350 @@
+{
+  "id": "bs-a2-c16-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the pharmacy: buying medicine without a prescription.",
+    "de": "In der Apotheke: Medikamente ohne Rezept kaufen.",
+    "tr": "Eczanede: reçetesiz ilaç almak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-bez-recepta",
+      "t": "bez recepta",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "without a prescription",
+          "over the counter"
+        ],
+        "de": [
+          "rezeptfrei"
+        ],
+        "tr": [
+          "reçetesiz"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-farmaceut",
+      "t": "farmaceut",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "farmaceuti",
+      "translations": {
+        "en": [
+          "pharmacist"
+        ],
+        "de": [
+          "der Apotheker",
+          "Apotheker"
+        ],
+        "tr": [
+          "eczacı"
+        ]
+      },
+      "notes": {
+        "en": "Female: farmaceutkinja.",
+        "de": "Weiblich: farmaceutkinja.",
+        "tr": "Kadın: farmaceutkinja."
+      }
+    },
+    {
+      "id": "bs-v-na-prazan-stomak",
+      "t": "na prazan stomak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on an empty stomach"
+        ],
+        "de": [
+          "auf nüchternen Magen"
+        ],
+        "tr": [
+          "aç karnına"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-poslije-jela",
+      "t": "poslije jela",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "after meals"
+        ],
+        "de": [
+          "nach dem Essen"
+        ],
+        "tr": [
+          "yemekten sonra"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dezurna-apoteka",
+      "t": "dežurna apoteka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "dežurne apoteke",
+      "translations": {
+        "en": [
+          "pharmacy on duty (night)"
+        ],
+        "de": [
+          "die Notdienstapotheke",
+          "Notdienstapotheke"
+        ],
+        "tr": [
+          "nöbetçi eczane"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-sirup",
+    "bs-v-tableta",
+    "bs-v-protiv-bolova",
+    "bs-v-kutija",
+    "bs-v-recept-medical"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Without a prescription",
+      "de": "Ohne Rezept",
+      "tr": "Reçetesiz"
+    },
+    "context": {
+      "en": "Tom goes into a pharmacy in Tuzla.",
+      "de": "Tom geht in eine Apotheke in Tuzla.",
+      "tr": "Tom Tuzla’da bir eczaneye giriyor."
+    },
+    "lines": [
+      {
+        "speaker": "farmaceutkinja",
+        "t": "Dobar dan, izvolite.",
+        "translations": {
+          "en": "Good afternoon, can I help you?",
+          "de": "Guten Tag, bitte?",
+          "tr": "İyi günler, buyurun."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobar dan. Imate li nešto protiv bolova u leđima? Nemam recept.",
+        "translations": {
+          "en": "Good afternoon. Do you have something for back pain? I don’t have a prescription.",
+          "de": "Guten Tag. Haben Sie etwas gegen Rückenschmerzen? Ich habe kein Rezept.",
+          "tr": "İyi günler. Sırt ağrısı için bir şeyiniz var mı? Reçetem yok."
+        }
+      },
+      {
+        "speaker": "farmaceutkinja",
+        "t": "Imamo ove tablete, one su bez recepta. Uzimajte jednu tabletu dva puta dnevno, poslije jela. Nemojte ih piti na prazan stomak.",
+        "translations": {
+          "en": "We have these tablets, they’re over the counter. Take one tablet twice a day, after meals. Don’t take them on an empty stomach.",
+          "de": "Wir haben diese Tabletten, die sind rezeptfrei. Nehmen Sie zweimal täglich eine Tablette nach dem Essen. Nicht auf nüchternen Magen.",
+          "tr": "Bu tabletler var, reçetesiz. Günde iki kez yemekten sonra bir tablet alın. Aç karnına almayın."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Mogu li ih uzimati ako pijem i lijek za pritisak?",
+        "translations": {
+          "en": "Can I take them if I also take medicine for blood pressure?",
+          "de": "Kann ich sie nehmen, wenn ich auch Blutdruckmedikamente nehme?",
+          "tr": "Tansiyon ilacı da kullanıyorsam bunları alabilir miyim?"
+        }
+      },
+      {
+        "speaker": "farmaceutkinja",
+        "t": "Koji lijek pijete? … Taj je u redu. Ali ako bol ne prođe za pet dana, morate ići doktoru.",
+        "translations": {
+          "en": "Which medicine do you take? … That one is fine. But if the pain doesn’t go in five days, you must see a doctor.",
+          "de": "Welches Medikament nehmen Sie? … Das ist in Ordnung. Aber wenn der Schmerz in fünf Tagen nicht vergeht, müssen Sie zum Arzt.",
+          "tr": "Hangi ilacı kullanıyorsunuz? … O sorun değil. Ama ağrı beş günde geçmezse doktora gitmelisiniz."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobro. Koliko košta kutija?",
+        "translations": {
+          "en": "OK. How much is a box?",
+          "de": "Gut. Was kostet eine Packung?",
+          "tr": "Tamam. Kutusu ne kadar?"
+        }
+      },
+      {
+        "speaker": "farmaceutkinja",
+        "t": "Osam maraka i pedeset feninga. Trebate li još nešto?",
+        "translations": {
+          "en": "Eight marks fifty. Do you need anything else?",
+          "de": "Acht Mark fünfzig. Brauchen Sie noch etwas?",
+          "tr": "Sekiz mark elli fening. Başka bir şey lazım mı?"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Ne, hvala. Samo još jedno pitanje: koja apoteka je dežurna noćas?",
+        "translations": {
+          "en": "No, thanks. Just one more question: which pharmacy is on duty tonight?",
+          "de": "Nein, danke. Nur noch eine Frage: Welche Apotheke hat heute Nacht Notdienst?",
+          "tr": "Hayır, teşekkürler. Bir soru daha: bu gece hangi eczane nöbetçi?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Tom need?",
+        "de": "Was braucht Tom?",
+        "tr": "Tom’un neye ihtiyacı var?"
+      },
+      "options": [
+        {
+          "en": "something for back pain",
+          "de": "etwas gegen Rückenschmerzen",
+          "tr": "sırt ağrısı için bir şey"
+        },
+        {
+          "en": "cough syrup",
+          "de": "Hustensaft",
+          "tr": "öksürük şurubu"
+        },
+        {
+          "en": "a thermometer",
+          "de": "ein Thermometer",
+          "tr": "termometre"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How should he take the tablets?",
+        "de": "Wie soll er die Tabletten nehmen?",
+        "tr": "Tabletleri nasıl almalı?"
+      },
+      "options": [
+        {
+          "en": "twice a day after meals",
+          "de": "zweimal täglich nach dem Essen",
+          "tr": "günde iki kez yemekten sonra"
+        },
+        {
+          "en": "once a day on an empty stomach",
+          "de": "einmal täglich nüchtern",
+          "tr": "günde bir kez aç karnına"
+        },
+        {
+          "en": "three times a day before meals",
+          "de": "dreimal täglich vor dem Essen",
+          "tr": "günde üç kez yemekten önce"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The tablets cost 8.50 KM.",
+        "de": "Die Tabletten kosten 8,50 KM.",
+        "tr": "Tabletler 8,50 KM."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Choose the best reply: “Imate li recept?”",
+        "de": "Wähle die beste Antwort: „Imate li recept?“",
+        "tr": "En iyi cevabı seçin: “Imate li recept?”"
+      },
+      "options": [
+        "Nemam, treba mi nešto bez recepta.",
+        "Imam, hvala, ne trebam.",
+        "Recept je kutija."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Buy something for a cold at the pharmacy. Ask how to take it.",
+        "de": "Kauf in der Apotheke etwas gegen Erkältung. Frag, wie man es nimmt.",
+        "tr": "Eczaneden soğuk algınlığı için bir şey alın. Nasıl kullanılacağını sorun."
+      },
+      "turns": [
+        {
+          "speaker": "farmaceut",
+          "t": "Izvolite?",
+          "translations": {
+            "en": "Can I help you?",
+            "de": "Bitte?",
+            "tr": "Buyurun?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "farmaceut",
+          "t": "Preporučujem ovaj sirup. On je bez recepta.",
+          "translations": {
+            "en": "I recommend this syrup. It’s over the counter.",
+            "de": "Ich empfehle diesen Sirup. Er ist rezeptfrei.",
+            "tr": "Bu şurubu öneririm. Reçetesiz."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Kako ga trebam uzimati?",
+            "Kako ga treba mi uzimati?",
+            "Kako je on uzimati?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "farmaceut",
+          "t": "Jednu kašiku tri puta dnevno.",
+          "translations": {
+            "en": "One spoonful three times a day.",
+            "de": "Einen Löffel dreimal täglich.",
+            "tr": "Günde üç kez bir kaşık."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

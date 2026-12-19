@@ -1,0 +1,127 @@
+{
+  "id": "en-b1-c09-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Gibst du gern Geld aus oder sparst du lieber?",
+    "tr": "Para harcamayı mı seversin, biriktirmeyi mi?",
+    "bs": "Voliš li trošiti ili radije štediš?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-waste-of-money",
+      "t": "waste of money",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Geldverschwendung"
+        ],
+        "tr": [
+          "para israfı"
+        ],
+        "bs": [
+          "bacanje novca"
+        ]
+      },
+      "example": {
+        "t": "Expensive water is a waste of money.",
+        "translations": {
+          "de": "Teures Wasser ist Geldverschwendung.",
+          "tr": "Pahalı su para israfı.",
+          "bs": "Skupa voda je bacanje novca."
+        }
+      },
+      "register": "neutral",
+      "topic": "money"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-worth-it",
+    "en-v-value-for-money",
+    "en-v-spend",
+    "en-v-save-up",
+    "en-v-budget"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "I'm definitely a saver. If I want something expensive, I wait a few weeks. If I still want it, I buy it – but only if it's in my budget. I think brand-name clothes are a waste of money, but good shoes are worth it, because you wear them every day."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Are you a spender or a saver? Give an example.",
+      "modelAnswer": "I'm more of a spender, to be honest. When I see something nice, I usually buy it. Last month I bought a jacket I didn't need. I'm trying to change, though."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What do you think is a waste of money? What is worth it?",
+      "modelAnswer": "I think expensive cars are a waste of money, because they lose value very quickly. But traveling is worth it. If you travel, you remember it for the rest of your life."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Finish the sentence in three different ways: \"If I save some money this year, …\"",
+      "modelAnswer": "If I save some money this year, I'll visit my family in Bosnia. If I save some money this year, I'll take a computer course. If I save some money this year, I won't need a loan for a new car."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein Freund will sich ein sehr teures Handy kaufen. Gib ihm Rat.",
+        "tr": "Bir arkadaşınız çok pahalı bir telefon almak istiyor. Ona tavsiye verin.",
+        "bs": "Prijatelj želi kupiti vrlo skup telefon. Dajte mu savjet."
+      },
+      "turns": [
+        {
+          "speaker": "Friend",
+          "t": "I'm going to buy the new phone. It's only $1,200!"
+        },
+        {
+          "speaker": "You",
+          "t": "Wow, that's a lot. If you buy it now, will you have enough for rent?",
+          "learner": true,
+          "options": [
+            "Wow, that's a lot. If you buy it now, will you have enough for rent?",
+            "Buy it, buy it!",
+            "If you will buy it, you won't have money."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Well … I'll put it on my credit card."
+        },
+        {
+          "speaker": "You",
+          "t": "Be careful. Unless you pay it off right away, you'll pay a lot of interest.",
+          "learner": true,
+          "options": [
+            "Be careful. Unless you pay it off right away, you'll pay a lot of interest.",
+            "Unless you don't pay it off, it's OK.",
+            "Credit card good."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Hmm. Maybe I should wait."
+        },
+        {
+          "speaker": "You",
+          "t": "I think so. Wait until the price goes down – it'll be worth it.",
+          "learner": true,
+          "options": [
+            "I think so. Wait until the price goes down – it'll be worth it.",
+            "Wait until the price will go down.",
+            "No."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

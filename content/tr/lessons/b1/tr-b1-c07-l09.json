@@ -1,0 +1,209 @@
+{
+  "id": "tr-b1-c07-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: reporting a change of address – what you need to do and when.",
+    "de": "Sprechen: eine Adressänderung melden.",
+    "bs": "Govor: prijava promjene adrese."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-adres-degisikligi",
+      "t": "adres değişikliği",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "change of address"
+        ],
+        "de": [
+          "die Adressänderung"
+        ],
+        "bs": [
+          "promjena adrese"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-bildirmek-b1",
+      "t": "bildirmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to report",
+          "to notify"
+        ],
+        "de": [
+          "melden",
+          "mitteilen"
+        ],
+        "bs": [
+          "prijaviti",
+          "obavijestiti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sure-b1",
+      "t": "süre",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "period",
+          "deadline"
+        ],
+        "de": [
+          "die Frist"
+        ],
+        "bs": [
+          "rok"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-nufus-mudurlugu",
+    "tr-v-e-devlet",
+    "tr-v-kira-sozlesmesi",
+    "tr-v-gerek-yok"
+  ],
+  "sentences": [
+    {
+      "t": "Adres değişikliğini nereye bildirmem gerekiyor?",
+      "translations": {
+        "en": [
+          "Where do I need to report a change of address?"
+        ],
+        "de": [
+          "Wo muss ich eine Adressänderung melden?"
+        ],
+        "bs": [
+          "Gdje trebam prijaviti promjenu adrese?"
+        ]
+      },
+      "focus": "Adres değişikliğini"
+    },
+    {
+      "t": "Taşındıktan sonra belli bir süre içinde bildirmeniz gerekir.",
+      "translations": {
+        "en": [
+          "After moving you have to report it within a certain period."
+        ],
+        "de": [
+          "Nach dem Umzug müssen Sie es innerhalb einer bestimmten Frist melden."
+        ],
+        "bs": [
+          "Nakon selidbe to morate prijaviti u određenom roku."
+        ]
+      },
+      "focus": "bildirmeniz"
+    },
+    {
+      "t": "Süreyi kaçırırsanız ceza ödeyebilirsiniz.",
+      "translations": {
+        "en": [
+          "If you miss the deadline, you may have to pay a fine."
+        ],
+        "de": [
+          "Wenn Sie die Frist verpassen, müssen Sie eventuell eine Strafe zahlen."
+        ],
+        "bs": [
+          "Ako propustite rok, možda ćete platiti kaznu."
+        ]
+      },
+      "focus": "Süreyi"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Yeni bir eve taşındınız. Ne yapmanız gerekiyor?",
+      "modelAnswer": "Önce nüfus müdürlüğüne gidip adres değişikliğini bildirmem gerekiyor. Kira sözleşmemi ve kimliğimi götürmem lazım. Sonra bankaya ve işyerime de yeni adresimi bildirmem gerekecek.",
+      "expected": [
+        "gerekiyor",
+        "bildirmem"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Bu işlem için randevu almanız gerekiyor mu?",
+      "modelAnswer": "Bazı yerlerde randevu almam gerekiyor, ama e-Devlet'ten randevu almak kolay. Sıra beklememe gerek kalmıyor.",
+      "expected": [
+        "randevu",
+        "gerek"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Yabancıların adres değişikliğini belli bir süre içinde bildirmesi gerekiyor. Aksi takdirde idari para cezası uygulanabilir."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "At the registry office: report your new address.",
+        "de": "Im Meldeamt: Melde deine neue Adresse.",
+        "bs": "U matičnom uredu: prijavi novu adresu."
+      },
+      "turns": [
+        {
+          "speaker": "Memur",
+          "t": "Buyurun, hangi işlem için geldiniz?",
+          "translations": {
+            "en": "Yes, what are you here for?",
+            "de": "Bitte, weswegen sind Sie hier?",
+            "bs": "Izvolite, zbog čega ste došli?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Geçen hafta taşındım, adres değişikliği bildirmem gerekiyor.",
+          "learner": true,
+          "options": [
+            "Geçen hafta taşındım, adres değişikliği bildirmem gerekiyor.",
+            "Geçen hafta taşınacağım, adres bildirmemi gerekiyor.",
+            "Taşındım geçen hafta, adres bildirmek gerekiyorum."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Memur",
+          "t": "Kira sözleşmeniz yanınızda mı?",
+          "translations": {
+            "en": "Do you have your lease with you?",
+            "de": "Haben Sie Ihren Mietvertrag dabei?",
+            "bs": "Imate li kod sebe ugovor o najmu?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Evet, burada. Noter onaylı olması gerekiyor mu?",
+          "learner": true,
+          "options": [
+            "Evet, burada. Noter onaylı olması gerekiyor mu?",
+            "Evet, burada. Noter onaylı olmasına gerekiyor mu?",
+            "Evet. Noter onaylamam gerek yok mu ki?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Memur",
+          "t": "Hayır, gerek yok. Ev sahibinin kimlik fotokopisi yeterli.",
+          "translations": {
+            "en": "No, there's no need. A copy of the landlord's ID is enough.",
+            "de": "Nein, nicht nötig. Eine Kopie des Ausweises des Vermieters genügt.",
+            "bs": "Ne, nema potrebe. Dovoljna je kopija lične karte stanodavca."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "en-b2-c16-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Beratungshotline für IT-Sicherheit: Was tun nach einem verdächtigen Link?",
+    "tr": "Bir siber güvenlik danışma hattı: Şüpheli bir linkten sonra ne yapmalı?",
+    "bs": "Savjetodavna linija za sajber sigurnost: šta uraditi nakon sumnjivog linka?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-phishing",
+      "t": "phishing",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Phishing"
+        ],
+        "tr": [
+          "oltalama",
+          "kimlik avı"
+        ],
+        "bs": [
+          "phishing",
+          "pecanje"
+        ]
+      },
+      "ipa": "/ˈfɪʃɪŋ/",
+      "example": {
+        "t": "The email looked real, but it was a phishing attempt.",
+        "translations": {
+          "de": "Die E-Mail sah echt aus, war aber ein Phishing-Versuch.",
+          "tr": "E-posta gerçek görünüyordu ama bir oltalama girişimiydi.",
+          "bs": "E-mail je izgledao stvarno, ali bio je pokušaj phishinga."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-hacked",
+      "t": "hacked",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "gehackt"
+        ],
+        "tr": [
+          "hacklenmiş"
+        ],
+        "bs": [
+          "hakovan"
+        ]
+      },
+      "ipa": "/hækt/",
+      "example": {
+        "t": "My social media account was hacked last night.",
+        "translations": {
+          "de": "Mein Social-Media-Konto wurde letzte Nacht gehackt.",
+          "tr": "Sosyal medya hesabım dün gece hacklendi.",
+          "bs": "Moj račun na društvenim mrežama hakovan je sinoć."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    },
+    {
+      "id": "en-v-log-out-of",
+      "t": "log out of",
+      "pos": "verb",
+      "forms": {
+        "3sg": "logs out of",
+        "past": "logged out of",
+        "pp": "logged out of",
+        "ing": "logging out of"
+      },
+      "translations": {
+        "de": [
+          "sich abmelden von"
+        ],
+        "tr": [
+          "oturumu kapatmak"
+        ],
+        "bs": [
+          "odjaviti se s"
+        ]
+      },
+      "example": {
+        "t": "Log out of all devices and change your password.",
+        "translations": {
+          "de": "Melde dich von allen Geräten ab und ändere dein Passwort.",
+          "tr": "Tüm cihazlardan oturumu kapat ve şifreni değiştir.",
+          "bs": "Odjavi se sa svih uređaja i promijeni lozinku."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-suspicious",
+    "en-v-scam",
+    "en-v-malware",
+    "en-v-password-manager",
+    "en-v-two-factor-authentication"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional helpline call. Advisor: CyberSafe Helpline, this is Dan. How can I help? Caller: Hi. I think I've done something stupid. I got an email this morning that looked like it was from my bank. It said my account had been locked, so I clicked the link and typed in my email password. Then I realized the address was strange. Advisor: OK, don't panic – you've done the right thing by calling quickly. First, change your email password right now, ideally from a different device, like your phone. Make it a new password you haven't used anywhere else. Caller: OK. Advisor: Second, if you use the same password on other accounts, change those too. Third, turn on two-factor authentication if you haven't already. Then log out of all devices in your email settings. Caller: Should I contact my bank? Advisor: Yes, it's a good idea to tell them about the phishing email, and keep an eye on your account for the next few weeks. And in future: if an email asks you to click a link and log in, go to the website directly instead. Caller: If I'd known that this morning, I wouldn't be in this mess now! Advisor: Don't be too hard on yourself. It happens to a lot of people.",
+      "question": "What is the FIRST thing the advisor tells the caller to do?",
+      "options": [
+        "Change her email password from a different, safe device.",
+        "Call the police.",
+        "Buy a new laptop.",
+        "Reply to the email."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Ordne die Schritte nach dem Rat des Beraters.",
+        "tr": "Danışmanın tavsiyesine göre adımları sıralayın.",
+        "bs": "Poredajte korake prema savjetu savjetnika."
+      },
+      "items": [
+        "Change your email password from a different device.",
+        "Change the password on other accounts that use it.",
+        "Turn on two-factor authentication.",
+        "Log out of all devices.",
+        "Tell your bank and watch your account."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "It said my account had been locked, so I clicked the link and typed in my email password.",
+      "question": "Why did the caller click the link?",
+      "options": [
+        "The email said her bank account had been locked.",
+        "She had won a prize.",
+        "A friend asked her to.",
+        "She wanted to buy something."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "If an email asks you to click a link and log in, go to the website directly instead.",
+      "text": "If an email asks you to click a link and log in, go to the ___ directly ___.",
+      "blanks": [
+        {
+          "answers": [
+            "website"
+          ]
+        },
+        {
+          "answers": [
+            "instead"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Don't be too hard on yourself. It happens to a lot of people.",
+      "question": "Why does the advisor say \"Don't be too hard on yourself\"?",
+      "options": [
+        "To comfort the caller and show that it is a common mistake.",
+        "To criticize her.",
+        "To end the call quickly.",
+        "To tell her to be more careful with money."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "If I'd known that this morning, I wouldn't be in this mess now!",
+      "question": {
+        "de": "Hör zu und schreib.",
+        "tr": "Dinleyin ve yazın.",
+        "bs": "Slušajte i pišite."
+      },
+      "answers": [
+        "If I'd known that this morning, I wouldn't be in this mess now!",
+        "If I had known that this morning, I wouldn't be in this mess now!",
+        "If I'd known that this morning, I wouldn't be in this mess now."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

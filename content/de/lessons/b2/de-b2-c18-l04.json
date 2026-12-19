@@ -1,0 +1,145 @@
+{
+  "id": "de-b2-c18-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Prepositional and adverbial contrast: im Gegensatz zu, stattdessen, vielmehr.",
+    "tr": "Edat ve zarflarla karşıtlık: im Gegensatz zu, stattdessen, vielmehr.",
+    "bs": "Suprotnost prijedlozima i prilozima: im Gegensatz zu, stattdessen, vielmehr."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-stattdessen",
+      "t": "stattdessen",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "instead"
+        ],
+        "tr": [
+          "bunun yerine"
+        ],
+        "bs": [
+          "umjesto toga"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vielmehr",
+      "t": "vielmehr",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "rather, on the contrary"
+        ],
+        "tr": [
+          "aksine, daha çok"
+        ],
+        "bs": [
+          "naprotiv",
+          "prije"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Entgegen allen Prognosen ist der Stromverbrauch im letzten Winter gesunken.",
+      "translations": {
+        "en": [
+          "Contrary to all forecasts, electricity consumption fell last winter."
+        ],
+        "tr": [
+          "Tüm tahminlerin aksine geçen kış elektrik tüketimi düştü."
+        ],
+        "bs": [
+          "Suprotno svim prognozama, potrošnja struje je prošle zime pala."
+        ]
+      },
+      "focus": "Entgegen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-adversative-connectors",
+    "summary": {
+      "en": "im Gegensatz zu / anders als (+ Dat) in nominal style; adverbs dagegen, stattdessen, vielmehr with inversion in position 1; sondern after a negation.",
+      "tr": "im Gegensatz zu / anders als nominal üslupta; dagegen, stattdessen, vielmehr zarfları 1. konumda devrikle; olumsuzluktan sonra sondern.",
+      "bs": "im Gegensatz zu / anders als u nominalnom stilu; prilozi dagegen, stattdessen, vielmehr s inverzijom; nakon negacije sondern."
+    },
+    "examples": [
+      {
+        "t": "Im Gegensatz zu Kohle ist Wind sauber.",
+        "translations": {
+          "en": "Unlike coal, wind is clean.",
+          "tr": "Kömürün aksine rüzgâr temizdir.",
+          "bs": "Za razliku od uglja, vjetar je čist."
+        }
+      },
+      {
+        "t": "Das ist kein Verzicht, sondern vielmehr ein Gewinn an Lebensqualität.",
+        "translations": {
+          "en": "That isn't going without – it's rather a gain in quality of life.",
+          "tr": "Bu bir vazgeçiş değil, aksine yaşam kalitesinde bir kazanç.",
+          "bs": "To nije odricanje, nego prije dobitak u kvalitetu života."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „stattdessen“: Wir haben kein neues Auto gekauft. Wir haben ein Lastenrad angeschafft.",
+      "answers": [
+        "Wir haben kein neues Auto gekauft. Stattdessen haben wir ein Lastenrad angeschafft."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „anders als“: Wasserkraft ist nicht so wetterabhängig wie Solarenergie.",
+      "answers": [
+        "Anders als Solarenergie ist Wasserkraft nicht so wetterabhängig."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Die Anlage ist nicht teuer, ___ langfristig sogar günstig. ___ zum Gasanschluss gibt es keine Grundgebühr.",
+      "blanks": [
+        {
+          "answers": [
+            "sondern"
+          ],
+          "options": [
+            "sondern",
+            "aber",
+            "vielmehr"
+          ]
+        },
+        {
+          "answers": [
+            "Im Gegensatz"
+          ],
+          "options": [
+            "Im Gegensatz",
+            "Stattdessen",
+            "Während"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Im Gegensatz zum Vorjahr ist der Preis gesunken.",
+        "Im Gegensatz des Vorjahres ist der Preis gesunken.",
+        "Im Gegensatz zum Vorjahr der Preis ist gesunken."
+      ],
+      "correct": 0
+    }
+  ]
+}

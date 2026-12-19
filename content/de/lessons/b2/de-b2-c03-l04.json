@@ -1,0 +1,206 @@
+{
+  "id": "de-b2-c03-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Exceptions and negative conditions: es sei denn, außer wenn, im Falle.",
+    "tr": "İstisnalar ve olumsuz koşullar: es sei denn, außer wenn, im Falle.",
+    "bs": "Izuzeci i negativni uslovi: es sei denn, außer wenn, im Falle."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-es-sei-denn",
+      "t": "es sei denn",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "unless"
+        ],
+        "tr": [
+          "-medikçe, meğer ki"
+        ],
+        "bs": [
+          "osim ako"
+        ]
+      }
+    },
+    {
+      "id": "de-v-im-falle",
+      "t": "im Falle",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "in the event of (+ genitive)"
+        ],
+        "tr": [
+          "… durumunda"
+        ],
+        "bs": [
+          "u slučaju (+ genitiv)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ausnahme",
+      "t": "Ausnahme",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Ausnahmen",
+      "translations": {
+        "en": [
+          "exception"
+        ],
+        "tr": [
+          "istisna"
+        ],
+        "bs": [
+          "izuzetak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Der Preis gilt bis Jahresende, es sei denn, die Rohstoffkosten steigen stark.",
+      "translations": {
+        "en": [
+          "The price is valid until the end of the year unless raw material costs rise sharply."
+        ],
+        "tr": [
+          "Hammadde maliyetleri çok artmadıkça fiyat yıl sonuna kadar geçerli."
+        ],
+        "bs": [
+          "Cijena važi do kraja godine, osim ako troškovi sirovina snažno ne porastu."
+        ]
+      },
+      "focus": "es sei denn"
+    },
+    {
+      "t": "Im Falle eines Mangels haben Sie zwei Jahre Gewährleistung.",
+      "translations": {
+        "en": [
+          "In the event of a defect you have a two-year warranty."
+        ],
+        "tr": [
+          "Bir kusur durumunda iki yıllık garanti hakkınız var."
+        ],
+        "bs": [
+          "U slučaju nedostatka imate dvije godine garancije."
+        ]
+      },
+      "focus": "Im Falle"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-conditional-clauses",
+    "summary": {
+      "en": "es sei denn = unless. After it: comma + main clause (verb 2nd) or dass + verb at the end; no extra negation. Formal nominal variants: im Falle + genitive, bei + dative.",
+      "tr": "es sei denn = -medikçe, meğer ki. Ardından virgül + ana cümle (fiil 2. konumda) ya da dass + fiil sonda; ek olumsuzluk yok. Resmî ad yapıları: im Falle + genitif, bei + datif.",
+      "bs": "es sei denn = osim ako. Iza njega: zarez + glavna rečenica (glagol na drugom mjestu) ili dass + glagol na kraju; bez dodatne negacije. Formalne nominalne varijante: im Falle + genitiv, bei + dativ."
+    },
+    "examples": [
+      {
+        "t": "Wir liefern pünktlich, es sei denn, es kommt zu einem Streik.",
+        "translations": {
+          "en": "We'll deliver on time unless there's a strike.",
+          "tr": "Grev olmadıkça zamanında teslim ederiz.",
+          "bs": "Isporučit ćemo na vrijeme, osim ako ne dođe do štrajka."
+        }
+      },
+      {
+        "t": "Im Falle einer Verspätung erstatten wir die Versandkosten.",
+        "translations": {
+          "en": "In the event of a delay we'll refund the shipping costs.",
+          "tr": "Gecikme durumunda kargo ücretini iade ederiz.",
+          "bs": "U slučaju kašnjenja vraćamo troškove dostave."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formulieren Sie mit „es sei denn“: Wir kommen morgen, außer wenn es stark schneit.",
+      "answers": [
+        "Wir kommen morgen, es sei denn, es schneit stark.",
+        "Wir kommen morgen, es sei denn, dass es stark schneit."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": "Korrigieren Sie: Der Vertrag verlängert sich automatisch, es sei denn, Sie kündigen nicht.",
+      "answers": [
+        "Der Vertrag verlängert sich automatisch, es sei denn, Sie kündigen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Im Falle ___ Lieferverzugs zahlen wir eine Vertragsstrafe.",
+      "options": [
+        "eines",
+        "einem",
+        "einen"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Nebensatz (Verb am Ende)",
+          "items": [
+            "falls",
+            "sofern",
+            "vorausgesetzt, dass"
+          ]
+        },
+        {
+          "label": "Hauptsatz folgt",
+          "items": [
+            "es sei denn",
+            "vorausgesetzt (ohne dass)"
+          ]
+        },
+        {
+          "label": "mit Nomen",
+          "items": [
+            "im Falle",
+            "bei"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ Rückfragen wenden Sie sich bitte an Frau Berger. ___ sie nicht erreichbar ist, rufen Sie die Zentrale an.",
+      "blanks": [
+        {
+          "answers": [
+            "Bei"
+          ],
+          "options": [
+            "Bei",
+            "Im Falle",
+            "Falls"
+          ]
+        },
+        {
+          "answers": [
+            "Falls"
+          ],
+          "options": [
+            "Falls",
+            "Bei",
+            "Es sei denn"
+          ]
+        }
+      ]
+    }
+  ]
+}

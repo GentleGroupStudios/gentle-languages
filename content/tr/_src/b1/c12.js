@@ -1,0 +1,253 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+
+module.exports = {
+  1: {
+    i: 'Social media: post, like, follower, share, comment, block. // Soziale Medien: Beitrag, Like, Follower, teilen, kommentieren, blockieren. // Društvene mreže: objava, lajk, pratilac, dijeljenje, komentar, blokiranje.',
+    r: 'sosyal-medya paylasmak yorum hesap etiket',
+    v: [
+      n('gönderi', 'post // der Beitrag|Post // objava'),
+      n('beğeni', 'like // das Like|Gefällt mir // lajk|sviđanje'),
+      n('takipçi', 'follower // der Follower // pratilac'),
+      ph('takip etmek', 'to follow // folgen // pratiti'),
+      ph('yorum yapmak', 'to comment // kommentieren // komentarisati'),
+      vb('engellemek', 'engelliyorum', 'to block // blockieren // blokirati'),
+      ph('kullanıcı adı', 'username // der Benutzername // korisničko ime'),
+      ph('canlı yayın', 'live stream|live broadcast // der Livestream // prijenos uživo'),
+    ],
+    s: [
+      s('Dünkü gönderin çok beğeni aldı.', 'Your post yesterday got a lot of likes. // Dein gestriger Beitrag hat viele Likes bekommen. // Tvoja jučerašnja objava dobila je puno lajkova.', 'gönderin'),
+      s('Bin takipçim oldu!', 'I\'ve got a thousand followers! // Ich habe tausend Follower! // Imam hiljadu pratilaca!', 'takipçim'),
+      s('Ünlüleri takip etmiyorum, sadece arkadaşlarımı.', 'I don\'t follow celebrities, only my friends. // Ich folge keinen Promis, nur Freunden. // Ne pratim poznate, samo prijatelje.', 'takip etmiyorum'),
+      s('Kötü yorum yapan hesabı engelledim.', 'I blocked the account that wrote nasty comments. // Ich habe das Konto blockiert, das böse kommentiert hat. // Blokirao sam nalog koji je pisao ružne komentare.', 'engelledim'),
+      s('Kullanıcı adın ne? Seni bulamadım.', 'What\'s your username? I couldn\'t find you. // Wie ist dein Benutzername? Ich habe dich nicht gefunden. // Koje ti je korisničko ime? Nisam te našao.', 'Kullanıcı adın'),
+      s('Akşam sekizde canlı yayın yapacağım.', 'I\'ll do a live stream at eight this evening. // Um acht mache ich einen Livestream. // U osam uveče imat ću prijenos uživo.', 'canlı yayın'),
+    ],
+    x: [
+      M('word_matching', [['gönderi', 'post // Beitrag // objava'], ['beğeni', 'like // Like // lajk'], ['takipçi', 'follower // Follower // pratilac'], ['engellemek', 'to block // blockieren // blokirati'], ['canlı yayın', 'live stream // Livestream // prijenos uživo']]),
+      K('word_categorization', [['things // Dinge // stvari', ['gönderi', 'beğeni', 'kullanıcı adı']], ['actions // Handlungen // radnje', ['takip etmek', 'yorum yapmak', 'engellemek']]]),
+      C('vocabulary_in_context', 'Bu hesap bana sürekli spam atıyor, onu ___. // Dieses Konto spammt mich, ich … es. // Ovaj nalog mi stalno šalje spam, …', ['engelleyeceğim', 'takip edeceğim', 'beğeneceğim'], 0),
+      I('vocabulary_recall', 'Turkish for "follower"? // Türkisch für „Follower“? // Turski za „pratilac“?', 'takipçi'),
+      C('multiple_choice_translation', 'yorum yapmak', ['to comment // kommentieren // komentarisati', 'to follow // folgen // pratiti', 'to share // teilen // dijeliti'], 0),
+    ],
+  },
+  2: {
+    i: 'While: -(y)ken – Yemek yerken telefona bakma; çocukken, öğrenciyken. // Während: -(y)ken. // Dok: -(y)ken.',
+    v: [
+      ph('yemek yerken', 'while eating // beim Essen // dok jedeš', { id: 'yemek-yerken' }),
+      ph('öğrenciyken', 'when I was a student // als ich Student war // dok sam bio student'),
+      ph('tam … -AcAkken', 'just as (I) was about to // gerade als (ich) wollte // baš kad (sam) htio', { id: 'tam-acakken' }),
+    ],
+    s: [
+      s('Yemek yerken telefona bakma!', 'Don\'t look at your phone while eating! // Schau beim Essen nicht aufs Handy! // Ne gledaj u telefon dok jedeš!', 'yerken'),
+      s('Çocukken hiç telefonum yoktu.', 'As a child I had no phone at all. // Als Kind hatte ich gar kein Handy. // Kao dijete uopće nisam imao telefon.', 'Çocukken'),
+      s('Otobüsü beklerken haberleri okudum.', 'While waiting for the bus I read the news. // Während ich auf den Bus wartete, las ich die Nachrichten. // Dok sam čekao autobus, čitao sam vijesti.', 'beklerken'),
+      s('Öğrenciyken her gün saatlerce internette gezinirdim.', 'When I was a student I used to surf the internet for hours every day. // Als Student surfte ich täglich stundenlang im Internet. // Dok sam bio student, svaki dan sam satima surfao internetom.', 'Öğrenciyken'),
+      s('Tam uyuyacakken telefonum titredi.', 'Just as I was about to fall asleep, my phone vibrated. // Gerade als ich einschlafen wollte, vibrierte mein Handy. // Baš kad sam htio zaspati, telefon mi je zavibrirao.', 'uyuyacakken'),
+    ],
+    g: gn('tr-g-converb-ken', '-(y)ken = while / when (I was). Always -ken (no vowel harmony), -yken after a vowel. Verb: aorist + ken (yazarken, gelmezken); -AcAkken = just about to. Noun/adjective: çocukken, öğrenciyken, evdeyken. Main verb gives person and tense. // -(y)ken = während / als. Immer -ken, nach Vokal -yken. Verb: Aorist + ken; -AcAkken = gerade als … wollte. Nomen: çocukken, öğrenciyken. // -(y)ken = dok / kad sam bio. Uvijek -ken, iza vokala -yken. Glagol: aorist + ken; -AcAkken = baš kad je htio. Imenica: çocukken, öğrenciyken.', [
+      ['Araba kullanırken mesaj yazmak çok tehlikeli.', 'Texting while driving is very dangerous. // SMS schreiben beim Autofahren ist sehr gefährlich. // Pisanje poruka dok voziš je jako opasno.'],
+      ['Hastayken bütün gün dizi izledim.', 'When I was ill I watched series all day. // Als ich krank war, schaute ich den ganzen Tag Serien. // Dok sam bio bolestan, cijeli dan sam gledao serije.'],
+    ]),
+    x: [
+      Z('affix_exercise', 'Ders çalış___ müzik dinlerim. · Genç___ çok spor yapardım. · Hasta___ evden çıkmadım.', ['ırken :: ırken,ırkan,ınca', 'ken :: ken,yken,kan', 'yken :: yken,ken,ykan']),
+      I('sentence_transformation', 'Use -ken: Araba kullanıyordum. Telefon çaldı. → … // Mit -ken. // S -ken.', 'Araba kullanırken telefon çaldı.'),
+      C('correct_sentence_selection', 'When I was a child, I lived in Mostar. // Als Kind lebte ich in Mostar. // Kao dijete živio sam u Mostaru.', ['Çocukken Mostar\'da yaşıyordum.', 'Çocukkenim Mostar\'da yaşıyordum.', 'Çocukkan Mostar\'da yaşıyordum.'], 0),
+      O('word_ordering', 'Order: Don\'t use your phone while driving. // Ordne. // Poredaj.', 'Araba kullanırken telefonu kullanma'),
+      M('word_matching', [['yürürken', 'while walking // beim Gehen // dok hodam'], ['öğrenciyken', 'as a student // als Student // dok sam bio student'], ['çıkacakken', 'just about to leave // gerade gehen wollend // baš kad je htio izaći'], ['bakmazken', 'while not looking // während niemand schaut // dok ne gleda']]),
+    ],
+  },
+  3: {
+    i: 'Reading: a blog post – a week without social media. // Lesen: ein Blogeintrag – eine Woche ohne soziale Medien. // Čitanje: blog – sedmica bez društvenih mreža.',
+    r: 'gonderi begeni takipci bildirim',
+    v: [
+      ph('ekran süresi', 'screen time // die Bildschirmzeit // vrijeme pred ekranom'),
+      n('bağımlılık', 'addiction // die Sucht|Abhängigkeit // ovisnost'),
+      vb('kaydırmak', 'kaydırıyorum', 'to scroll // scrollen|wischen // skrolati'),
+      ph('dijital detoks', 'digital detox // der Digital Detox // digitalni detoks'),
+    ],
+    s: [
+      s('Telefonum günlük ekran süremi gösteriyor.', 'My phone shows my daily screen time. // Mein Handy zeigt meine tägliche Bildschirmzeit. // Telefon mi pokazuje dnevno vrijeme pred ekranom.', 'ekran süremi'),
+      s('Bazı uzmanlar bunun bir tür bağımlılık olduğunu söylüyor.', 'Some experts say it is a kind of addiction. // Manche Experten sagen, das sei eine Art Sucht. // Neki stručnjaci kažu da je to vrsta ovisnosti.', 'bağımlılık'),
+      s('Yatakta saatlerce ekranı kaydırıyorum.', 'I scroll the screen in bed for hours. // Ich scrolle stundenlang im Bett. // Satima skrolam u krevetu.', 'kaydırıyorum'),
+      s('Bu yaz bir hafta dijital detoks yapacağım.', 'This summer I\'ll do a week of digital detox. // Diesen Sommer mache ich eine Woche Digital Detox. // Ovog ljeta ću sedmicu dana raditi digitalni detoks.', 'dijital detoks'),
+    ],
+    rd: rd('Sosyal medyasız bir hafta // Eine Woche ohne soziale Medien // Sedmica bez društvenih mreža', 'essay',
+      'Sosyal medyasız bir hafta\n\nGeçen ay telefonumun ekran süresine bakınca şok oldum: günde ortalama dört saat! Bu sürenin çoğu sosyal medyada, anlamsızca ekranı kaydırırken geçiyordu. Bir karar verdim: Bir hafta boyunca hiçbir sosyal medya uygulamasını açmayacaktım.\n\nİlk iki gün çok zordu. Otobüs beklerken, yemek yerken, hatta dişlerimi fırçalarken elim otomatik olarak telefona gidiyordu. Uygulamaları sildiğim için ekranda sadece saat ve hava durumu vardı. Kendimi biraz yalnız hissettim; sanki herkes bir şey paylaşıyordu ve ben kaçırıyordum.\n\nÜçüncü günden sonra bir şey değişti. Metroda giderken yeniden kitap okumaya başladım. Akşam yemek yerken ailemle daha çok konuştum. Uyumadan önce ekrana bakmadığım için daha çabuk uyudum. Bir arkadaşım beni aradı – mesaj değil, gerçek bir telefon görüşmesi! – ve bir saat sohbet ettik.\n\nHaftanın sonunda uygulamaları geri yükledim, ama kurallarım var artık: Yemek yerken telefon masada yok, yatak odasında şarj etmiyorum ve bildirimleri kapattım. Sosyal medyayı bırakmadım, ama artık o beni değil, ben onu kullanıyorum.\n\nSiz de denemek ister misiniz?',
+      'A week without social media\n\nLast month, when I looked at my phone\'s screen time, I was shocked: an average of four hours a day! Most of that time went on social media, scrolling the screen pointlessly. I made a decision: for one week I would not open any social media app.\n\nThe first two days were very hard. While waiting for the bus, while eating, even while brushing my teeth, my hand went automatically to the phone. Because I had deleted the apps, there was only the time and the weather on the screen. I felt a bit lonely, as if everyone was sharing something and I was missing it.\n\nAfter the third day something changed. I started reading books again on the metro. In the evening, while eating, I talked more with my family. Because I didn\'t look at a screen before sleeping, I fell asleep faster. A friend called me – not a message, a real phone call! – and we chatted for an hour.\n\nAt the end of the week I reinstalled the apps, but now I have rules: no phone on the table while eating, I don\'t charge it in the bedroom, and I\'ve turned off notifications. I haven\'t given up social media, but now I use it, not the other way round.\n\nWould you like to try it too? // Eine Woche ohne soziale Medien\n\nAls ich letzten Monat auf die Bildschirmzeit meines Handys sah, war ich schockiert: durchschnittlich vier Stunden am Tag! Den Großteil davon verbrachte ich in sozialen Medien, sinnlos scrollend. Ich traf eine Entscheidung: Eine Woche lang würde ich keine Social-Media-App öffnen.\n\nDie ersten zwei Tage waren sehr schwer. Beim Warten auf den Bus, beim Essen, sogar beim Zähneputzen griff meine Hand automatisch zum Handy. Da ich die Apps gelöscht hatte, zeigte der Bildschirm nur Uhrzeit und Wetter. Ich fühlte mich etwas einsam, als ob alle etwas teilten und ich es verpasste.\n\nNach dem dritten Tag änderte sich etwas. In der U-Bahn las ich wieder Bücher. Abends beim Essen redete ich mehr mit meiner Familie. Weil ich vor dem Schlafen nicht auf einen Bildschirm schaute, schlief ich schneller ein. Eine Freundin rief mich an – keine Nachricht, ein echtes Telefonat! – und wir plauderten eine Stunde.\n\nAm Ende der Woche installierte ich die Apps wieder, aber jetzt habe ich Regeln: Beim Essen liegt kein Handy auf dem Tisch, ich lade es nicht im Schlafzimmer, und die Benachrichtigungen sind aus. Ich habe soziale Medien nicht aufgegeben, aber jetzt benutze ich sie, nicht sie mich.\n\nMöchten Sie es auch versuchen? // Sedmica bez društvenih mreža\n\nKad sam prošlog mjeseca pogledao vrijeme pred ekranom na telefonu, bio sam šokiran: prosječno četiri sata dnevno! Većina tog vremena odlazila je na društvene mreže, na besmisleno skrolanje. Donio sam odluku: sedmicu dana neću otvarati nijednu aplikaciju društvenih mreža.\n\nPrva dva dana bila su jako teška. Dok sam čekao autobus, dok sam jeo, čak i dok sam prao zube, ruka mi je automatski išla prema telefonu. Pošto sam obrisao aplikacije, na ekranu su bili samo sat i vremenska prognoza. Osjećao sam se pomalo usamljeno, kao da svi nešto dijele, a ja to propuštam.\n\nNakon trećeg dana nešto se promijenilo. U metrou sam ponovo počeo čitati knjige. Uveče sam za večerom više razgovarao s porodicom. Pošto nisam gledao u ekran prije spavanja, brže sam zaspao. Nazvala me prijateljica – ne poruka, pravi telefonski razgovor! – i pričali smo sat vremena.\n\nNa kraju sedmice ponovo sam instalirao aplikacije, ali sada imam pravila: dok jedem, telefona nema na stolu, ne punim ga u spavaćoj sobi i isključio sam obavještenja. Nisam ostavio društvene mreže, ali sada ja koristim njih, a ne one mene.\n\nŽelite li i vi probati?',
+      [
+        q('specific_information', 'How much time did the writer spend on the phone per day? // Wie viel Zeit verbrachte der Autor täglich am Handy? // Koliko vremena je autor provodio na telefonu dnevno?', ['about four hours // etwa vier Stunden // oko četiri sata', 'one hour // eine Stunde // sat vremena', 'eight hours // acht Stunden // osam sati'], 0),
+        q('mc_comprehension', 'How did the writer feel in the first days? // Wie fühlte sich der Autor an den ersten Tagen? // Kako se autor osjećao prvih dana?', ['a bit lonely, as if missing something // etwas einsam // pomalo usamljeno', 'relaxed // entspannt // opušteno', 'angry with friends // wütend auf Freunde // ljuto na prijatelje'], 0),
+        q('true_false', 'The writer deleted social media for ever. // Der Autor hat soziale Medien für immer gelöscht. // Autor je zauvijek obrisao društvene mreže.', TF, 1, 'Uygulamaları geri yükledim. // Er hat sie wieder installiert. // Ponovo ih je instalirao.'),
+        q('main_idea', 'What is the main message? // Was ist die Hauptaussage? // Koja je glavna poruka?', ['use social media consciously, with rules // soziale Medien bewusst nutzen // svjesno koristiti društvene mreže', 'social media is dangerous for everyone // soziale Medien sind für alle gefährlich // društvene mreže su opasne za sve', 'phones are too expensive // Handys sind zu teuer // telefoni su preskupi'], 0),
+        q('contextual_vocabulary', '"anlamsızca" means… // „anlamsızca“ bedeutet … // „anlamsızca“ znači…', ['pointlessly // sinnlos // besmisleno', 'quickly // schnell // brzo', 'secretly // heimlich // tajno'], 0),
+      ],
+      [['şok olmak', 'to be shocked // schockiert sein // biti šokiran'], ['ortalama', 'on average // durchschnittlich // prosječno'], ['anlamsızca', 'pointlessly // sinnlos // besmisleno'], ['diş fırçalamak', 'to brush teeth // Zähne putzen // prati zube'], ['kaçırmak', 'to miss // verpassen // propustiti'], ['geri yüklemek', 'to reinstall // neu installieren // ponovo instalirati'], ['bırakmak', 'to give up|quit // aufgeben // ostaviti']]),
+    x: [
+      K('word_categorization', [['before the week // vor der Woche // prije sedmice', ['günde dört saat', 'yatakta kaydırmak']], ['after the week // nach der Woche // nakon sedmice', ['bildirimler kapalı', 'yemekte telefon yok', 'yatak odasında şarj yok']]]),
+      I('complete_sentence', 'From the text: Otobüs bekle___, yemek ye___ elim telefona gidiyordu. (one word for the first blank) // Aus dem Text. // Iz teksta.', 'beklerken'),
+      W('open_question', 'Could you live a week without social media? Why (not)? Use -ken at least twice. (3–5 sentences) // Könntest du eine Woche ohne soziale Medien leben? // Možeš li sedmicu bez društvenih mreža?', 30, 70, 'Bence yapabilirim ama zor olur. Otobüs beklerken ve yatmadan önce hep telefona bakıyorum. Ama tatildeyken bazen iki gün hiç bakmıyorum ve kendimi çok iyi hissediyorum.', ['-ken ×2', 'reason // Begründung // razlog']),
+    ],
+  },
+  4: {
+    i: 'Dialogue: "Did you see my post?" – talking about social media with a friend. // Dialog: „Hast du meinen Post gesehen?“ // Dijalog: „Jesi li vidio moju objavu?“',
+    r: 'gonderi begeni yorum-yapmak takip-etmek',
+    v: [
+      n('paylaşım', 'post|share // der Post|das Geteilte // objava|podijeljeno'),
+      ph('hikâye atmak', 'to post a story // eine Story posten // objaviti priču (story)'),
+      ph('gizli hesap', 'private account // privates Konto // privatni profil'),
+    ],
+    s: [
+      s('Paylaşımımı gördün mü?', 'Did you see my post? // Hast du meinen Post gesehen? // Jesi li vidio moju objavu?', 'Paylaşımımı'),
+      s('Tatildeyken her gün hikâye attım.', 'While on holiday I posted a story every day. // Im Urlaub habe ich jeden Tag eine Story gepostet. // Dok sam bio na odmoru, svaki dan sam objavljivao priču.', 'hikâye attım'),
+      s('Hesabım gizli, sadece arkadaşlarım görebiliyor.', 'My account is private; only my friends can see it. // Mein Konto ist privat, nur Freunde sehen es. // Profil mi je privatan, vide ga samo prijatelji.', 'gizli'),
+    ],
+    d: dl('Paylaşımımı gördün mü? // Hast du meinen Post gesehen? // Jesi li vidio moju objavu?', 'Merve and Emina are having coffee after class. // Merve und Emina trinken nach dem Unterricht Kaffee. // Merve i Emina piju kafu poslije predavanja.', [
+      ['Merve', 'Dün akşam paylaşımımı gördün mü? Kapadokya\'dan balon fotoğrafı.', 'Did you see my post last night? The balloon photo from Cappadocia. // Hast du gestern Abend meinen Post gesehen? Das Ballonfoto aus Kappadokien. // Jesi li sinoć vidjela moju objavu? Fotografija balona iz Kapadokije.'],
+      ['Emina', 'Gördüm, harikaydı! Ama yorum yapamadım, otobüsteyken şarjım bitti.', 'I saw it – it was great! But I couldn\'t comment; my battery died while I was on the bus. // Ja, toll! Aber ich konnte nicht kommentieren, im Bus war mein Akku leer. // Vidjela sam, bila je super! Ali nisam mogla komentarisati, baterija mi se ispraznila u autobusu.'],
+      ['Merve', 'Sabah kalkınca baktım, iki yüz beğeni almış! Hiç bu kadar çok olmamıştı.', 'When I got up this morning I looked – it had got two hundred likes! It\'s never been that many. // Heute Morgen sah ich: zweihundert Likes! So viele hatte ich noch nie. // Ujutro kad sam ustala, pogledala sam – dobila je dvjesto lajkova! Nikad nije bilo toliko.'],
+      ['Emina', 'Ben pek paylaşmıyorum aslında. Hesabım da gizli.', 'Actually I don\'t post much. And my account is private. // Ich poste eigentlich kaum. Und mein Konto ist privat. // Ja zapravo ne objavljujem puno. I profil mi je privatan.'],
+      ['Merve', 'Neden? Tatildeyken hiç hikâye atmadın mı?', 'Why? Didn\'t you post any stories while you were on holiday? // Warum? Hast du im Urlaub keine Storys gepostet? // Zašto? Zar nisi objavljivala priče na odmoru?'],
+      ['Emina', 'Yok. Gezerken telefona bakmak istemiyorum, anı yaşamak istiyorum. Fotoğrafları sonra aileme gönderiyorum.', 'No. While travelling I don\'t want to look at my phone; I want to live the moment. I send the photos to my family later. // Nein. Beim Reisen will ich nicht aufs Handy schauen, ich will den Moment erleben. Die Fotos schicke ich später meiner Familie. // Ne. Dok putujem, ne želim gledati u telefon, želim živjeti trenutak. Fotografije poslije šaljem porodici.'],
+      ['Merve', 'Haklısın aslında. Balona binerken ben de sadece fotoğraf çektim, manzaraya doğru dürüst bakmadım bile!', 'You\'re actually right. In the balloon I only took photos – I didn\'t even look at the view properly! // Eigentlich hast du recht. Im Ballon habe ich nur fotografiert und die Aussicht nicht mal richtig angesehen! // Zapravo si u pravu. Dok sam bila u balonu, samo sam slikala, nisam ni pogledala pogled kako treba!'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Why couldn\'t Emina comment? // Warum konnte Emina nicht kommentieren? // Zašto Emina nije mogla komentarisati?', ['her battery died on the bus // ihr Akku war im Bus leer // ispraznila joj se baterija u autobusu', 'she didn\'t like the photo // das Foto gefiel ihr nicht // nije joj se svidjela slika', 'she blocked Merve // sie hat Merve blockiert // blokirala je Merve'], 0),
+      C('dialogue_comprehension', 'Why doesn\'t Emina post while travelling? // Warum postet Emina auf Reisen nicht? // Zašto Emina ne objavljuje dok putuje?', ['she wants to live the moment // sie will den Moment erleben // želi živjeti trenutak', 'she has no internet // sie hat kein Internet // nema interneta', 'her parents don\'t allow it // die Eltern erlauben es nicht // roditelji ne dozvoljavaju'], 0),
+      C('speaker_intention', 'What does Merve realise at the end? // Was wird Merve am Ende klar? // Šta Merve shvati na kraju?', ['she was too busy taking photos // sie war zu sehr mit Fotos beschäftigt // previše je bila zauzeta slikanjem', 'she should delete her account // sie sollte ihr Konto löschen // treba obrisati profil', 'she wants more likes // sie will mehr Likes // želi više lajkova'], 0),
+      Z('fill_blank', 'Otobüste___ şarjım bitti. · Gez___ telefona bakmak istemiyorum.', ['yken :: yken,ken,ince', 'erken :: erken,ince,ip'], 'My battery died while I was on the bus. · While travelling I don\'t want to look at my phone. // Im Bus war mein Akku leer. · Beim Reisen will ich nicht aufs Handy schauen. // Baterija mi se ispraznila u autobusu. · Dok putujem, ne želim gledati u telefon.'),
+      R('roleplay', 'Talk to a friend about a photo you posted. // Sprich mit einer Freundin über ein gepostetes Foto. // Razgovaraj s prijateljem o objavljenoj fotografiji.', [
+        ['Arkadaş', 'Dünkü paylaşımın çok güzeldi! Neredeydin?', 'Your post yesterday was lovely! Where were you? // Dein Post gestern war toll! Wo warst du? // Tvoja jučerašnja objava bila je lijepa! Gdje si bio?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Orada yürürken telefonu hiç bıraktın mı?', 'While walking there, did you ever put your phone away? // Hast du beim Spazieren das Handy mal weggelegt? // Dok si šetao tamo, jesi li ikad ostavio telefon?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  5: {
+    i: 'Culture: memes (caps), hashtags and Turkish internet slang. // Kultur: Memes (caps), Hashtags und türkischer Internetslang. // Kultura: memovi (caps), heštegovi i turski internetski sleng.',
+    r: 'etiket gundem sosyal-medya',
+    v: [
+      n('caps', 'meme (image with text) // das Meme // mem', { n: 'From English "caps", used in Turkish for internet memes. // Aus dem Englischen, für Memes. // Iz engleskog, za memove.' }),
+      ph('gündeme oturmak', 'to become a trending topic // zum Trendthema werden // postati glavna tema', { id: 'gundeme-oturmak' }),
+      n('kısaltma', 'abbreviation // die Abkürzung // skraćenica'),
+    ],
+    s: [
+      s('Bu caps çok komik, herkes paylaşıyor.', 'This meme is very funny; everyone\'s sharing it. // Dieses Meme ist sehr lustig, alle teilen es. // Ovaj mem je jako smiješan, svi ga dijele.', 'caps'),
+      s('Maçtan sonra bir etiket gündeme oturdu.', 'After the match a hashtag became a trending topic. // Nach dem Spiel wurde ein Hashtag zum Trend. // Nakon utakmice jedan hešteg je postao glavna tema.', 'gündeme oturdu'),
+      s('"slm" "selam"ın kısaltması.', '"slm" is the abbreviation of "selam". // „slm“ ist die Abkürzung für „selam“. // „slm“ je skraćenica za „selam“.', 'kısaltması'),
+    ],
+    c: 'Turkish social media has its own language. A meme is usually called caps (from English "caption"), and funny posts often "go to the agenda" – gündeme oturmak means to become a trending topic. Hashtags are called etiket or simply hashtag. In chats people shorten words, often dropping vowels: slm (selam), nbr (ne haber – what\'s up), tşk (teşekkürler), kib (kendine iyi bak – take care), cnm (canım – dear), hçbr (hiçbir). Many people also write without Turkish letters (s for ş, i for ı) because of keyboards, e.g. "tesekkurler". Laughter is written as a random string of letters, like "ksjdhfksjd" or "jsjsjs", or as "sjsjs". Some words come from English: story, like, takipleşmek (to follow each other), trollemek (to troll). This style is fine with friends, but in emails to teachers or offices, use full words and Turkish letters. // In türkischen sozialen Medien gibt es eine eigene Sprache. Ein Meme heißt meist caps (vom englischen „caption“), und lustige Posts „landen auf der Agenda“ – gündeme oturmak heißt, ein Trendthema zu werden. Hashtags heißen etiket oder einfach hashtag. Im Chat kürzt man Wörter, oft ohne Vokale: slm (selam), nbr (ne haber – was geht), tşk (teşekkürler), kib (kendine iyi bak – pass auf dich auf), cnm (canım – Liebes), hçbr (hiçbir). Viele schreiben wegen der Tastatur ohne türkische Buchstaben (s statt ş, i statt ı), z. B. „tesekkurler“. Lachen schreibt man als zufällige Buchstabenfolge wie „ksjdhfksjd“ oder „sjsjs“. Manche Wörter kommen aus dem Englischen: story, like, takipleşmek (sich gegenseitig folgen), trollemek. Unter Freunden ist das in Ordnung, aber in E-Mails an Lehrer oder Behörden schreibt man ganze Wörter mit türkischen Buchstaben. // Turske društvene mreže imaju svoj jezik. Mem se obično zove caps (od engleskog „caption“), a smiješne objave često „sjednu na dnevni red“ – gündeme oturmak znači postati glavna tema. Heštegovi se zovu etiket ili jednostavno hashtag. U četu se riječi skraćuju, često bez vokala: slm (selam), nbr (ne haber – šta ima), tşk (teşekkürler), kib (kendine iyi bak – čuvaj se), cnm (canım – dragi/draga), hçbr (hiçbir). Mnogi pišu bez turskih slova (s umjesto ş, i umjesto ı) zbog tastature, npr. „tesekkurler“. Smijeh se piše kao nasumičan niz slova, poput „ksjdhfksjd“ ili „sjsjs“. Neke riječi dolaze iz engleskog: story, like, takipleşmek (međusobno se pratiti), trollemek (trolati). S prijateljima je to u redu, ali u mejlovima nastavnicima ili uredima pišite pune riječi i turska slova.',
+    x: [
+      M('word_matching', [['slm', 'selam'], ['nbr', 'ne haber'], ['tşk', 'teşekkürler'], ['kib', 'kendine iyi bak'], ['cnm', 'canım']], { i: 'Match the abbreviation and the full form. // Ordne Abkürzung und Langform zu. // Poveži skraćenicu i puni oblik.' }),
+      C('appropriate_response', 'Where is "slm nbr" NOT appropriate? // Wo passt „slm nbr“ NICHT? // Gdje „slm nbr“ NE odgovara?', ['in an email to your professor // in einer E-Mail an die Professorin // u mejlu profesoru', 'in a chat with a friend // im Chat mit einem Freund // u četu s prijateljem', 'in a comment under a meme // unter einem Meme // u komentaru ispod mema'], 0),
+      I('write_word', 'Write "tesekkurler" with Turkish letters. // Schreib es mit türkischen Buchstaben. // Napiši turskim slovima.', 'teşekkürler'),
+    ],
+  },
+  6: {
+    i: 'The verbal noun -(y)Iş: geliş, gidiş, bakış açısı, onun konuşuşu. // Das Verbalnomen -(y)Iş. // Glagolska imenica -(y)Iş.',
+    v: [
+      ph('bakış açısı', 'point of view // die Sichtweise // stanovište|ugao gledanja'),
+      n('davranış', 'behaviour // das Verhalten // ponašanje'),
+      n('gülüş', 'laugh|smile (the way someone laughs) // das Lachen // osmijeh|smijeh'),
+      ph('ilk geliş', 'first visit|first arrival // der erste Besuch // prvi dolazak'),
+    ],
+    s: [
+      s('Her olaya farklı bir bakış açısıyla bakmak lazım.', 'You have to look at every event from a different point of view. // Man muss jedes Ereignis aus einer anderen Sicht betrachten. // Na svaki događaj treba gledati iz drugog ugla.', 'bakış açısıyla'),
+      s('İnternetteki davranışımız da önemli.', 'Our behaviour on the internet matters too. // Auch unser Verhalten im Internet ist wichtig. // I naše ponašanje na internetu je važno.', 'davranışımız'),
+      s('Onun gülüşü çok güzel.', 'Her laugh is lovely. // Ihr Lachen ist sehr schön. // Njen osmijeh je jako lijep.', 'gülüşü'),
+      s('İstanbul\'a ilk gelişimde her şeyin fotoğrafını çektim.', 'On my first visit to Istanbul I photographed everything. // Bei meinem ersten Istanbul-Besuch fotografierte ich alles. // Pri prvom dolasku u Istanbul slikao sam sve.', 'ilk gelişimde'),
+      s('Bu youtuber\'ın konuşuşu çok samimi.', 'This YouTuber\'s way of talking is very warm. // Die Art, wie dieser YouTuber spricht, ist sehr herzlich. // Način na koji ovaj jutjuber govori je jako srdačan.', 'konuşuşu'),
+    ],
+    g: gn('tr-g-verbal-noun-is', '-(y)Iş makes a noun from a verb: the event or the manner. Learn common ones as words: giriş, çıkış, gidiş, geliş, bakış, davranış, yağış, alışveriş. With possessive = way of doing: konuşuşu (the way he talks), gülüşün (your laugh). For "that …" use -mA, not -Iş. // -(y)Iş: Ereignis oder Art und Weise. Häufige als Vokabeln lernen. Mit Possessiv = die Art, wie … Für „dass …“ -mA. // -(y)Iş: događaj ili način. Česte učiti kao riječi. S posvojnim = način na koji … Za „da …“ koristi -mA.', [
+      ['Gidiş-dönüş bileti ne kadar?', 'How much is the return ticket? // Was kostet die Hin- und Rückfahrt? // Koliko košta povratna karta?'],
+      ['Yürüyüşünden hemen tanıdım.', 'I recognised him at once by his walk. // Ich erkannte ihn sofort am Gang. // Odmah sam ga prepoznao po hodu.'],
+    ]),
+    x: [
+      M('word_matching', [['gülmek', 'gülüş'], ['davranmak', 'davranış'], ['bakmak', 'bakış'], ['yürümek', 'yürüyüş'], ['girmek', 'giriş']], { i: 'Match the verb and the -Iş noun. // Verb und Nomen zuordnen. // Poveži glagol i imenicu.' }),
+      Z('affix_exercise', 'Onun konuş___ çok komik. · Ankara\'ya ilk gel___ kar yağıyordu (benim, -DA).', ['uşu :: uşu,ması,mak', 'işimde :: işimde,diğim,mekte']),
+      C('correct_sentence_selection', 'It\'s important that you come. // Es ist wichtig, dass du kommst. // Važno je da dođeš.', ['Gelmen önemli.', 'Gelişin önemli.', 'Gelmek önemlisin.'], 0, { x: '"that …" = -mA. // „dass …“ = -mA. // „da …“ = -mA.' }),
+      I('vocabulary_recall', 'Turkish for "point of view"? // Türkisch für „Sichtweise“? // Turski za „stanovište“?', 'bakış açısı'),
+    ],
+  },
+  7: {
+    i: 'Listening: a podcast about screen time. // Hören: ein Podcast über Bildschirmzeit. // Slušanje: podkast o vremenu pred ekranom.',
+    r: 'ekran-suresi bagimlilik kaydirmak bildirim davranis',
+    v: [
+      n('uzman', 'expert // der Experte // stručnjak', { id: 'uzman-b1' }),
+      ph('dikkat dağınıklığı', 'distraction|lack of concentration // die Ablenkung|Konzentrationsschwäche // rasutost pažnje'),
+      ph('mavi ışık', 'blue light // das blaue Licht // plavo svjetlo'),
+    ],
+    s: [
+      s('Uzmanlar yatmadan önce ekrana bakmamamızı öneriyor.', 'Experts recommend that we don\'t look at screens before bed. // Experten empfehlen, vor dem Schlafen nicht auf Bildschirme zu schauen. // Stručnjaci preporučuju da ne gledamo u ekran prije spavanja.', 'Uzmanlar'),
+      s('Sürekli bildirim gelince dikkat dağınıklığı oluyor.', 'When notifications keep coming, you get distracted. // Wenn ständig Benachrichtigungen kommen, ist man abgelenkt. // Kad stalno stižu obavještenja, pažnja se rasipa.', 'dikkat dağınıklığı'),
+      s('Mavi ışık uykuyu etkileyebilir.', 'Blue light can affect sleep. // Blaues Licht kann den Schlaf beeinflussen. // Plavo svjetlo može uticati na san.', 'Mavi ışık'),
+    ],
+    x: [
+      C('extended_listening', 'What is the podcast guest\'s main advice? // Was rät der Gast hauptsächlich? // Koji je glavni savjet gosta?', ['small rules, not a total ban // kleine Regeln statt Totalverbot // mala pravila, ne potpuna zabrana', 'throw your phone away // das Handy wegwerfen // baciti telefon', 'use the phone only at work // nur bei der Arbeit nutzen // koristiti telefon samo na poslu'], 0, { a: 'Sunucu: Bugünkü konuğumuz psikolog Elif Hanım. Elif Hanım, ekran süresi neden bu kadar arttı? Konuk: Telefon artık her şey: harita, banka, oyun, haber. Sorun şu: Bir işe odaklanmışken bildirim gelince dikkatimiz dağılıyor ve geri dönmek zaman alıyor. Sunucu: Peki ne yapalım, telefonu atalım mı? Konuk: Hayır, gerek yok. Küçük kurallar daha etkili. Mesela yemek yerken telefonu başka odaya bırakın, yatmadan bir saat önce ekrana bakmayın. Bir de önemli olmayan bildirimleri kapatın. Sunucu: Siz kendiniz uyguluyor musunuz? Konuk: Çalışırken telefonum hep çantamda. Herkesin bakışı farklı ama bu bana çok iyi geldi.' }),
+      C('listen_select', 'What happens when a notification comes while we are focused? // Was passiert bei einer Benachrichtigung, wenn wir konzentriert sind? // Šta se desi kad stigne obavještenje dok smo koncentrisani?', ['we get distracted // wir werden abgelenkt // pažnja nam se rasipa', 'we work faster // wir arbeiten schneller // radimo brže', 'nothing // nichts // ništa'], 0, { a: 'Bir işe odaklanmışken bildirim gelince dikkatimiz dağılıyor.' }),
+      C('listen_select', 'Where is the guest\'s phone while she works? // Wo ist das Handy der Psychologin beim Arbeiten? // Gdje je telefon psihologinje dok radi?', ['in her bag // in der Tasche // u torbi', 'on the desk // auf dem Tisch // na stolu', 'at home // zu Hause // kod kuće'], 0, { a: 'Çalışırken telefonum hep çantamda.' }),
+      Z('listen_complete', 'Yemek ___ telefonu başka odaya bırakın. Yatmadan bir saat önce ___ bakmayın.', ['yerken', 'ekrana'], 'While eating, leave the phone in another room. Don\'t look at a screen one hour before bed. // Beim Essen das Handy in einem anderen Raum lassen. Eine Stunde vor dem Schlafen nicht auf den Bildschirm schauen. // Dok jedete, ostavite telefon u drugoj sobi. Sat prije spavanja ne gledajte u ekran.', { a: 'Yemek yerken telefonu başka odaya bırakın. Yatmadan bir saat önce ekrana bakmayın.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Önemli olmayan bildirimleri kapatın.', { a: 'Önemli olmayan bildirimleri kapatın.' }),
+    ],
+  },
+  8: {
+    i: 'Speaking: my online habits – what you do online, when, and how much. // Sprechen: meine Online-Gewohnheiten. // Govor: moje navike na internetu.',
+    r: 'ekran-suresi kaydirmak takip-etmek paylasim',
+    v: [
+      ph('vakit geçirmek', 'to spend time // Zeit verbringen // provoditi vrijeme', { id: 'vakit-gecirmek-b1' }),
+      ph('haber akışı', 'news feed // der Newsfeed // tok vijesti|feed'),
+    ],
+    s: [
+      s('İnternette çok vakit geçiriyorum.', 'I spend a lot of time online. // Ich verbringe viel Zeit im Internet. // Provodim puno vremena na internetu.', 'vakit geçiriyorum'),
+      s('Sabah kahve içerken haber akışına bakarım.', 'In the morning I check my feed while drinking coffee. // Morgens beim Kaffee schaue ich den Feed durch. // Ujutro dok pijem kafu, pogledam feed.', 'haber akışına'),
+    ],
+    x: [
+      P('answer_spoken_question', { q: 'Günde kaç saat internette vakit geçiriyorsunuz? En çok ne yapıyorsunuz?', m: 'Günde yaklaşık üç saat internetteyim. Çoğunlukla işle ilgili e-postalara bakıyorum. Akşam yemek yaparken podcast dinlerim, yatmadan önce de biraz haber akışına bakarım.', e: ['-ken', 'vakit'] }),
+      P('answer_spoken_question', { q: 'Çocukken internet kullanıyor muydunuz? Ne değişti?', m: 'Çocukken evde internet yoktu, sadece okulda bilgisayar vardı. Şimdi telefonum hep yanımda; otobüsteyken bile internetteyim.', e: ['çocukken', '-yken'] }),
+      P('repeat_sentence', { t: 'Ders çalışırken bildirimleri kapatıyorum, yoksa hiç odaklanamıyorum.' }),
+      P('presentation', { q: 'Describe a typical day of your online habits in 5–7 sentences (morning, at work/school, evening). Use -ken three times. // Beschreibe einen typischen Tag (5–7 Sätze), -ken dreimal. // Opiši tipičan dan (5–7 rečenica), -ken tri puta.', m: 'Sabah uyanınca önce saate ve hava durumuna bakıyorum. Kahvaltı yaparken haberleri okuyorum. İşe giderken metroda müzik dinliyorum. Çalışırken telefonum masamda ama sosyal medyaya bakmamaya çalışıyorum. Öğle arasında arkadaşlarımla mesajlaşıyorum. Akşam yemek yerken telefona bakmıyoruz, bu bizim ailemizin kuralı. Yatmadan önce biraz dizi izliyorum.', e: ['yaparken', 'giderken', 'çalışırken'] }),
+    ],
+  },
+  9: {
+    i: 'Writing: a forum comment – giving your opinion politely. // Schreiben: ein Forumskommentar – höflich die Meinung sagen. // Pisanje: komentar na forumu – uljudno iznijeti mišljenje.',
+    r: 'yorum-yapmak bakis-acisi davranis bence-de',
+    v: [
+      ph('katılıyorum', 'I agree // ich stimme zu // slažem se', { id: 'katiliyorum-b1' }),
+      ph('kısmen', 'partly // teilweise // djelimično'),
+      ph('saygıyla', 'respectfully|with respect // respektvoll // s poštovanjem', { id: 'saygiyla' }),
+    ],
+    s: [
+      s('Yazdıklarınıza kısmen katılıyorum.', 'I partly agree with what you wrote. // Ich stimme Ihrem Beitrag teilweise zu. // Djelimično se slažem s onim što ste napisali.', 'katılıyorum'),
+      s('Bence de çocuklar çok erken telefon kullanıyor.', 'I also think children use phones too early. // Finde ich auch: Kinder nutzen zu früh Handys. // I ja mislim da djeca prerano koriste telefone.', 'Bence de'),
+      s('Farklı fikirlere saygıyla yaklaşmalıyız.', 'We should approach different opinions with respect. // Wir sollten anderen Meinungen mit Respekt begegnen. // Različitim mišljenjima trebamo pristupiti s poštovanjem.', 'saygıyla'),
+    ],
+    x: [
+      C('appropriate_response', 'Which reply is polite in a forum discussion? // Welche Antwort ist höflich? // Koji odgovor je uljudan?', ['Bakış açınızı anlıyorum ama ben farklı düşünüyorum.', 'Saçmalama, hiçbir şey bilmiyorsun.', 'Sen kimsin ya?'], 0),
+      O('sentence_ordering', 'Put the comment in order. // Ordne den Kommentar. // Poredaj komentar.', 'Merhaba, yazınızı ilgiyle okudum. || Yemek yerken telefon kullanmamak konusunda size katılıyorum. || Ama bence sosyal medyanın faydaları da var. || Mesela yurt dışındayken ailemle onun sayesinde iletişim kuruyorum. || Herkese iyi günler!'),
+      W('open_question', 'Write a forum comment (60–100 words) on the question "Should parents limit children\'s screen time?". Agree or disagree politely, give a reason and an example, use -ken at least once. // Schreib einen Forumskommentar (60–100 Wörter). // Napiši komentar na forumu (60–100 riječi).', 60, 100, 'Merhaba herkese,\n\nKonuyu ilgiyle okudum. Bence de anne babalar ekran süresine bir sınır koymalı, ama yasaklamak çözüm değil. Benim iki çocuğum var. Yemek yerken ve ödev yaparken tablet kullanmıyorlar; hafta sonu ise bir saat oyun oynayabiliyorlar. Çocukken ben de saatlerce televizyon izliyordum ve annem bir kural koyunca önce kızmıştım, ama şimdi ona hak veriyorum. Önemli olan, kuralları çocuklarla birlikte konuşmak.\n\nSaygılar,\nAida', ['polite opening // höflicher Anfang // uljudan početak', 'opinion: bence (de), katılıyorum', '-ken', 'example // Beispiel // primjer']),
+    ],
+  },
+  10: {
+    i: 'Chapter review: social media vocabulary, -(y)ken and -(y)Iş. // Kapitelwiederholung: soziale Medien, -(y)ken und -(y)Iş. // Ponavljanje: društvene mreže, -(y)ken i -(y)Iş.',
+    r: 'gonderi begeni takipci takip-etmek yorum-yapmak engellemek kullanici-adi canli-yayin yemek-yerken ogrenciyken cocukken ekran-suresi bagimlilik kaydirmak dijital-detoks paylasim hikaye-atmak gizli-hesap caps gundeme-oturmak kisaltma bakis-acisi davranis gulus ilk-gelis dikkat-daginikligi mavi-isik haber-akisi katiliyorum-b1 kismen',
+    v: [],
+    s: [
+      s('Öğrenciyken sosyal medyada çok vakit geçirirdim.', 'When I was a student I used to spend a lot of time on social media. // Als Student verbrachte ich viel Zeit in sozialen Medien. // Kao student sam provodio puno vremena na društvenim mrežama.', 'Öğrenciyken'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Çocuk___ hiç sosyal medya yoktu. Şimdi otobüs bekle___ bile telefona bakıyorum. Arkadaşımın konuş___ çok komik, videolarını hep izliyorum.', ['ken :: ken,yken,kan', 'rken :: rken,yince,rkan', 'uşu :: uşu,ması,mak'], 'As a child there was no social media. Now I look at my phone even while waiting for the bus. My friend\'s way of talking is very funny; I always watch her videos. // Als Kind gab es keine sozialen Medien. Jetzt schaue ich sogar beim Warten auf den Bus aufs Handy. Die Art, wie meine Freundin spricht, ist sehr lustig. // Kao dijete nije bilo društvenih mreža. Sada gledam u telefon čak i dok čekam autobus. Način na koji moja prijateljica govori je jako smiješan.'),
+      C('vocabulary_in_context', 'Bu fenomenin bir milyon ___ var. // Diese Influencerin hat eine Million … // Ova influenserica ima milion …', ['takipçisi', 'beğenisi', 'kısaltması'], 0),
+      C('correct_sentence_selection', 'Which is correct? // Was ist richtig? // Šta je tačno?', ['Hastayken hiç paylaşım yapmadım.', 'Hastaken hiç paylaşım yapmadım.', 'Hastayım ken hiç paylaşım yapmadım.'], 0),
+      I('translate_sentence', 'Translate: Don\'t write messages while driving. // Übersetze. // Prevedi.', 'Araba kullanırken mesaj yazma.|Araba sürerken mesaj yazma.|Araba kullanırken mesaj yazmayın.'),
+      I('grammar_correction', 'Correct: Yemek yerkan telefona bakıyor. // Korrigiere. // Ispravi.', 'Yemek yerken telefona bakıyor.'),
+      C('listen_select', 'When does the speaker not use her phone? // Wann benutzt die Sprecherin ihr Handy nicht? // Kada govornica ne koristi telefon?', ['while she is with friends // wenn sie mit Freunden ist // dok je s prijateljima', 'while she is on the bus // im Bus // u autobusu', 'while she is at work // bei der Arbeit // na poslu'], 0, { a: 'Otobüsteyken ve işteyken telefonu çok kullanıyorum, ama arkadaşlarımlayken telefonu hiç çıkarmıyorum.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Tam çıkacakken bir mesaj geldi.', { a: 'Tam çıkacakken bir mesaj geldi.' }),
+      R('free_conversation', 'A friend asks about your social media. Talk about it. // Ein Freund fragt nach deinen sozialen Medien. // Prijatelj pita o tvojim društvenim mrežama.', [
+        ['Arkadaş', 'Sen hangi uygulamaları kullanıyorsun? Ne paylaşıyorsun?', 'Which apps do you use? What do you post? // Welche Apps nutzt du? Was postest du? // Koje aplikacije koristiš? Šta objavljuješ?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Çocukken de böyle miydin?', 'Were you like that as a child too? // Warst du als Kind auch so? // Jesi li i kao dijete bio takav?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+};

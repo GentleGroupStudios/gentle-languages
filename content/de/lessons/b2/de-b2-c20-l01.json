@@ -1,0 +1,187 @@
+{
+  "id": "de-b2-c20-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Statutory or private health insurance: the vocabulary of health insurance.",
+    "tr": "Yasal mı özel mi sigortalı: sağlık sigortası sözcükleri.",
+    "bs": "Zakonsko ili privatno osiguranje: vokabular zdravstvenog osiguranja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-leistung-versicherung",
+      "t": "Leistung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Leistungen",
+      "translations": {
+        "en": [
+          "benefit, service (covered)"
+        ],
+        "tr": [
+          "sigortanın karşıladığı hizmet"
+        ],
+        "bs": [
+          "usluga",
+          "davanje (osiguranja)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-solidarprinzip",
+      "t": "Solidarprinzip",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "principle of solidarity"
+        ],
+        "tr": [
+          "dayanışma ilkesi"
+        ],
+        "bs": [
+          "princip solidarnosti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-mitversichert",
+      "t": "mitversichert",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "covered as a dependant"
+        ],
+        "tr": [
+          "aile sigortasından yararlanan"
+        ],
+        "bs": [
+          "suosiguran"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bescheinigung",
+      "t": "Bescheinigung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Bescheinigungen",
+      "translations": {
+        "en": [
+          "certificate, confirmation"
+        ],
+        "tr": [
+          "belge"
+        ],
+        "bs": [
+          "potvrda"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gesetzlich-versichert",
+    "de-v-krankenkasse",
+    "de-v-versichertenkarte",
+    "de-v-selbstbeteiligung",
+    "de-v-erstatten",
+    "de-v-wartezeit",
+    "de-v-krankenversicherung",
+    "de-v-privat",
+    "de-v-versichert",
+    "de-v-beitrag",
+    "de-v-zuzahlung",
+    "de-v-hausarzt",
+    "de-v-facharzt",
+    "de-v-ueberweisung"
+  ],
+  "sentences": [
+    {
+      "t": "In der gesetzlichen Krankenversicherung sind Kinder und Ehepartner ohne eigenes Einkommen oft beitragsfrei mitversichert.",
+      "translations": {
+        "en": [
+          "In statutory health insurance, children and spouses without their own income are often covered free of charge."
+        ],
+        "tr": [
+          "Yasal sağlık sigortasında çocuklar ve kendi geliri olmayan eşler çoğu zaman prim ödemeden aile sigortasından yararlanır."
+        ],
+        "bs": [
+          "U zakonskom zdravstvenom osiguranju djeca i supružnici bez vlastitog prihoda često su besplatno suosigurani."
+        ]
+      },
+      "focus": "mitversichert"
+    },
+    {
+      "t": "Nach dem Solidarprinzip zahlt jeder nach seinem Einkommen und erhält Leistungen nach seinem Bedarf.",
+      "translations": {
+        "en": [
+          "According to the solidarity principle, everyone pays according to their income and receives benefits according to their needs."
+        ],
+        "tr": [
+          "Dayanışma ilkesine göre herkes gelirine göre öder ve ihtiyacına göre hizmet alır."
+        ],
+        "bs": [
+          "Po principu solidarnosti svako plaća prema svom prihodu, a dobija usluge prema svojim potrebama."
+        ]
+      },
+      "focus": "Solidarprinzip"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "eher gesetzliche Versicherung",
+          "items": [
+            "Beitrag abhängig vom Einkommen",
+            "Familie oft beitragsfrei mitversichert",
+            "Versichertenkarte beim Arzt vorlegen"
+          ]
+        },
+        {
+          "label": "eher private Versicherung",
+          "items": [
+            "Beitrag abhängig von Alter und Gesundheit",
+            "Rechnung zuerst selbst bezahlen, dann erstatten lassen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "erstatten",
+          "right": "Geld zurückzahlen"
+        },
+        {
+          "left": "die Selbstbeteiligung",
+          "right": "einen Teil der Kosten selbst tragen"
+        },
+        {
+          "left": "die Bescheinigung",
+          "right": "ein offizielles Papier, das etwas bestätigt"
+        },
+        {
+          "left": "die Wartezeit",
+          "right": "die Zeit bis zum Termin"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Bei der privaten Versicherung reicht man die Rechnung ein und bekommt das Geld später ___.",
+      "options": [
+        "erstattet",
+        "mitversichert",
+        "beschieden"
+      ],
+      "correct": 0
+    }
+  ]
+}

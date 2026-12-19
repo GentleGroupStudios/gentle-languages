@@ -1,0 +1,107 @@
+{
+  "id": "de-b2-c24-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Resolving participial attributes into relative clauses.",
+    "tr": "Ortaç sıfatlarını ilgi cümlelerine çözmek.",
+    "bs": "Razlaganje participskih atributa u odnosne rečenice."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-vorliegend",
+      "t": "vorliegend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "present, available (this)"
+        ],
+        "tr": [
+          "mevcut, elimizdeki"
+        ],
+        "bs": [
+          "ovaj",
+          "predmetni"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-anhaltend"
+  ],
+  "sentences": [
+    {
+      "t": "Die in vielen Städten seit Jahren steigenden Mieten belasten vor allem junge Familien.",
+      "translations": {
+        "en": [
+          "The rents that have been rising for years in many cities are a burden especially on young families."
+        ],
+        "tr": [
+          "Birçok şehirde yıllardır artan kiralar özellikle genç ailelere yük oluyor."
+        ],
+        "bs": [
+          "Stanarine koje u mnogim gradovima već godinama rastu opterećuju prije svega mlade porodice."
+        ]
+      },
+      "focus": "steigenden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-extended-participial-attributes",
+    "summary": {
+      "en": "To understand 'die seit Jahren steigenden Mieten': find article and noun, then build a relative clause: die Mieten, die seit Jahren steigen.",
+      "tr": "Önce artikel ve ismi bulun, sonra ilgi cümlesi kurun.",
+      "bs": "Nađite član i imenicu, pa napravite odnosnu rečenicu."
+    },
+    "examples": [
+      {
+        "t": "die seit Jahren steigenden Mieten = die Mieten, die seit Jahren steigen",
+        "translations": {
+          "en": "rents that have been rising for years",
+          "tr": "yıllardır artan kiralar",
+          "bs": "stanarine koje već godinama rastu"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Lösen Sie auf: die seit Monaten anhaltende Hitze",
+      "answers": [
+        "die Hitze, die seit Monaten anhält"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Lösen Sie auf: die im Ausland lebenden Studierenden",
+      "answers": [
+        "die Studierenden, die im Ausland leben"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Welches ist das Nomen in „die von der Stadt im letzten Jahr renovierte Bibliothek“?",
+      "options": [
+        "Bibliothek",
+        "Stadt",
+        "Jahr"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie die Nominalgruppe.",
+      "items": [
+        "die",
+        "seit Langem",
+        "geforderte",
+        "Reform"
+      ]
+    }
+  ]
+}

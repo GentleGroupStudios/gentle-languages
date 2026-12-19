@@ -1,0 +1,270 @@
+{
+  "id": "bs-a2-c05-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a short online review of a restaurant.",
+    "de": "Schreib eine kurze Online-Bewertung eines Restaurants.",
+    "tr": "Bir restoran için kısa bir çevrimiçi değerlendirme yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-recenzija",
+      "t": "recenzija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "recenzije",
+      "translations": {
+        "en": [
+          "review"
+        ],
+        "de": [
+          "die Rezension",
+          "Rezension",
+          "die Bewertung",
+          "Bewertung"
+        ],
+        "tr": [
+          "değerlendirme",
+          "eleştiri"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ukusan",
+      "t": "ukusan",
+      "pos": "adjective",
+      "forms": {
+        "f": "ukusna",
+        "n": "ukusno"
+      },
+      "translations": {
+        "en": [
+          "tasty",
+          "delicious"
+        ],
+        "de": [
+          "lecker"
+        ],
+        "tr": [
+          "lezzetli"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-usluga",
+      "t": "usluga",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "usluge",
+      "translations": {
+        "en": [
+          "service"
+        ],
+        "de": [
+          "der Service",
+          "Service",
+          "die Bedienung",
+          "Bedienung"
+        ],
+        "tr": [
+          "hizmet",
+          "servis"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ambijent",
+      "t": "ambijent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "ambijenti",
+      "translations": {
+        "en": [
+          "atmosphere",
+          "ambience"
+        ],
+        "de": [
+          "das Ambiente",
+          "Ambiente"
+        ],
+        "tr": [
+          "ortam",
+          "atmosfer"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ljubazno",
+      "t": "ljubazno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "kindly",
+          "friendly"
+        ],
+        "de": [
+          "freundlich"
+        ],
+        "tr": [
+          "nazik bir şekilde"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-preskup",
+      "t": "preskup",
+      "pos": "adjective",
+      "forms": {
+        "f": "preskupa",
+        "n": "preskupo"
+      },
+      "translations": {
+        "en": [
+          "too expensive"
+        ],
+        "de": [
+          "zu teuer"
+        ],
+        "tr": [
+          "çok pahalı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-konobar",
+    "bs-v-jelo",
+    "bs-v-cijena",
+    "bs-v-preporuciti"
+  ],
+  "sentences": [
+    {
+      "t": "Hrana je bila jako ukusna.",
+      "translations": {
+        "en": [
+          "The food was very tasty."
+        ],
+        "de": [
+          "Das Essen war sehr lecker."
+        ],
+        "tr": [
+          "Yemekler çok lezzetliydi."
+        ]
+      },
+      "focus": "ukusna"
+    },
+    {
+      "t": "Usluga je bila spora, ali konobar je bio ljubazan.",
+      "translations": {
+        "en": [
+          "The service was slow, but the waiter was friendly."
+        ],
+        "de": [
+          "Der Service war langsam, aber der Kellner war freundlich."
+        ],
+        "tr": [
+          "Servis yavaştı ama garson nazikti."
+        ]
+      },
+      "focus": "Usluga"
+    },
+    {
+      "t": "Ambijent je divan, s pogledom na Stari most.",
+      "translations": {
+        "en": [
+          "The atmosphere is wonderful, with a view of the Old Bridge."
+        ],
+        "de": [
+          "Das Ambiente ist wunderbar, mit Blick auf die Alte Brücke."
+        ],
+        "tr": [
+          "Ortam harika, Eski Köprü manzaralı."
+        ]
+      },
+      "focus": "Ambijent"
+    },
+    {
+      "t": "Sve preporuke!",
+      "translations": {
+        "en": [
+          "Highly recommended!"
+        ],
+        "de": [
+          "Absolut empfehlenswert!"
+        ],
+        "tr": [
+          "Kesinlikle tavsiye ederim!"
+        ]
+      },
+      "focus": "preporuke"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "positive",
+            "de": "positiv",
+            "tr": "olumlu"
+          },
+          "items": [
+            "ukusno",
+            "ljubazno",
+            "sve preporuke"
+          ]
+        },
+        {
+          "label": {
+            "en": "negative",
+            "de": "negativ",
+            "tr": "olumsuz"
+          },
+          "items": [
+            "hladno",
+            "preskupo",
+            "sporo"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write a restaurant review (60–90 words): food, service, atmosphere, price, recommendation.",
+        "de": "Schreib eine Restaurantbewertung (60–90 Wörter): Essen, Service, Ambiente, Preis, Empfehlung.",
+        "tr": "Bir restoran değerlendirmesi yazın (60–90 kelime): yemek, servis, ortam, fiyat, tavsiye."
+      },
+      "minWords": 60,
+      "maxWords": 90,
+      "rubric": [
+        "task",
+        "vocabulary",
+        "grammar",
+        "structure"
+      ],
+      "modelAnswer": "Prošle subote sam bila u restoranu „Kod Kemala“ u Mostaru. Ambijent je divan, s pogledom na Neretvu. Za predjelo smo uzeli sir i kajmak, a za glavno jelo pečenu pastrmku s krompirom. Riba je bila jako ukusna, ali krompir je bio malo preslan. Konobar je bio ljubazan, iako je usluga bila malo spora. Platili smo šezdeset maraka za dvoje, što nije skupo. Preporučujem ovaj restoran, posebno za večeru!",
+      "checklist": [
+        {
+          "en": "I used the perfekat for my visit.",
+          "de": "Perfekt für meinen Besuch.",
+          "tr": "Ziyaretim için perfekat kullandım."
+        },
+        {
+          "en": "I described food, service and atmosphere.",
+          "de": "Essen, Service und Ambiente beschrieben.",
+          "tr": "Yemek, servis ve ortamı anlattım."
+        },
+        {
+          "en": "I gave a recommendation.",
+          "de": "Empfehlung gegeben.",
+          "tr": "Bir tavsiye verdim."
+        }
+      ]
+    }
+  ]
+}

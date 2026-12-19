@@ -1,0 +1,128 @@
+{
+  "id": "en-b1-c12-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Übung macht den Meister – auch beim Vorstellungsgespräch.",
+    "tr": "Mülakatta da pratik mükemmelleştirir.",
+    "bs": "Vježba čini majstora – i na razgovoru za posao."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-self-starter",
+      "t": "self-starter",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Selbststarter(in)",
+          "selbstständig arbeitende Person"
+        ],
+        "tr": [
+          "kendi kendine iş başlatan kişi"
+        ],
+        "bs": [
+          "osoba s inicijativom"
+        ]
+      },
+      "example": {
+        "t": "I'm a self-starter – I don't need someone to tell me what to do.",
+        "translations": {
+          "de": "Ich arbeite selbstständig – ich brauche niemanden, der mir sagt, was ich tun soll.",
+          "tr": "Kendi kendime iş başlatırım – bana ne yapacağımı söyleyecek birine ihtiyacım yok.",
+          "bs": "Imam inicijativu – ne treba mi neko da mi govori šta da radim."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-strength",
+    "en-v-weakness",
+    "en-v-ambitious",
+    "en-v-flexible"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Tell me about yourself. (Answer in about one minute.)",
+      "modelAnswer": "I'm a nurse with six years of experience, most of them in an emergency department in Sarajevo. Two years ago I moved to the US, and since then I've been working at a care home while my license was recognized. I'm good at staying calm under pressure, and my patients say I explain things clearly. I'm applying for this position because I'd like to work in a hospital again, and your emergency team has an excellent reputation."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "How would you describe yourself in three words?",
+      "modelAnswer": "I'd describe myself as reliable, curious and calm. My colleagues always know they can count on me."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Tell me about a time when you made a mistake at work. What did you learn?",
+      "modelAnswer": "In my first job, I sent an important email to the wrong customer. I told my supervisor immediately, and we called the customer together to apologize. Since then, I always check the address twice before I send anything important."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Ask the interviewer two good questions at the end of the interview.",
+      "modelAnswer": "Who would I work with most closely? And what would you expect me to accomplish in the first three months?"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein Telefoninterview: Antworte auf die Fragen.",
+        "tr": "Telefonla mülakat: Soruları cevaplayın.",
+        "bs": "Telefonski razgovor: odgovorite na pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "t": "Thanks for taking the call. Who told you about this position?"
+        },
+        {
+          "speaker": "You",
+          "t": "A former colleague told me about it. She works in your sales team.",
+          "learner": true,
+          "options": [
+            "A former colleague told me about it. She works in your sales team.",
+            "A former colleague did tell me.",
+            "Who told me? I told."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Interviewer",
+          "t": "Great. What interested you most about the job?"
+        },
+        {
+          "speaker": "You",
+          "t": "I was interested in the international part – I speak three languages and I enjoy working with people from different countries.",
+          "learner": true,
+          "options": [
+            "I was interested in the international part – I speak three languages and I enjoy working with people from different countries.",
+            "Me interested international.",
+            "What interested me most is did the international part."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Interviewer",
+          "t": "And how do you deal with criticism?"
+        },
+        {
+          "speaker": "You",
+          "t": "I see it as useful feedback. I listen, ask questions and try to improve.",
+          "learner": true,
+          "options": [
+            "I see it as useful feedback. I listen, ask questions and try to improve.",
+            "I hate criticism.",
+            "I deal it."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

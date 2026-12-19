@@ -1,0 +1,331 @@
+{
+  "id": "bs-a2-c04-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Clitic order in the past: Rekao sam mu. Dala sam joj ga. Vratio se.",
+    "de": "Klitikreihenfolge im Perfekt: Rekao sam mu. Dala sam joj ga. Vratio se.",
+    "tr": "Geçmişte klitik sırası: Rekao sam mu. Dala sam joj ga. Vratio se."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-dati",
+      "t": "dati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "dam",
+        "3pl": "daju",
+        "perfekat-m": "dao"
+      },
+      "translations": {
+        "en": [
+          "to give"
+        ],
+        "de": [
+          "geben"
+        ],
+        "tr": [
+          "vermek"
+        ]
+      },
+      "notes": {
+        "en": "Perfective of davati.",
+        "de": "Perfektiv zu davati.",
+        "tr": "davati’nin bitmişlik biçimi."
+      }
+    },
+    {
+      "id": "bs-v-objasniti",
+      "t": "objasniti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "objasnim",
+        "3pl": "objasne",
+        "perfekat-m": "objasnio"
+      },
+      "translations": {
+        "en": [
+          "to explain"
+        ],
+        "de": [
+          "erklären"
+        ],
+        "tr": [
+          "açıklamak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-poslati",
+      "t": "poslati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pošaljem",
+        "3pl": "pošalju",
+        "perfekat-m": "poslao"
+      },
+      "translations": {
+        "en": [
+          "to send"
+        ],
+        "de": [
+          "schicken",
+          "senden"
+        ],
+        "tr": [
+          "göndermek"
+        ]
+      },
+      "notes": {
+        "en": "Perfective of slati.",
+        "de": "Perfektiv zu slati.",
+        "tr": "slati’nin bitmişlik biçimi."
+      }
+    },
+    {
+      "id": "bs-v-vratiti-se",
+      "t": "vratiti se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "vratim se",
+        "3pl": "vrate se",
+        "perfekat-m": "vratio se"
+      },
+      "translations": {
+        "en": [
+          "to come back",
+          "to return"
+        ],
+        "de": [
+          "zurückkommen"
+        ],
+        "tr": [
+          "geri dönmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pitati",
+      "t": "pitati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pitam",
+        "3pl": "pitaju",
+        "perfekat-m": "pitao"
+      },
+      "translations": {
+        "en": [
+          "to ask"
+        ],
+        "de": [
+          "fragen"
+        ],
+        "tr": [
+          "sormak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-reci",
+    "bs-v-mu",
+    "bs-v-joj",
+    "bs-v-ga",
+    "bs-v-je-acc",
+    "bs-v-pokazati"
+  ],
+  "sentences": [
+    {
+      "t": "Rekao sam mu istinu.",
+      "translations": {
+        "en": [
+          "I told him the truth."
+        ],
+        "de": [
+          "Ich habe ihm die Wahrheit gesagt."
+        ],
+        "tr": [
+          "Ona gerçeği söyledim."
+        ]
+      },
+      "focus": "sam mu"
+    },
+    {
+      "t": "Dala sam joj ga jučer.",
+      "translations": {
+        "en": [
+          "I gave it to her yesterday."
+        ],
+        "de": [
+          "Ich habe es ihr gestern gegeben."
+        ],
+        "tr": [
+          "Onu ona dün verdim."
+        ]
+      },
+      "focus": "sam joj ga"
+    },
+    {
+      "t": "Emir se vratio kasno.",
+      "translations": {
+        "en": [
+          "Emir came back late."
+        ],
+        "de": [
+          "Emir ist spät zurückgekommen."
+        ],
+        "tr": [
+          "Emir geç döndü."
+        ]
+      },
+      "focus": "se vratio"
+    },
+    {
+      "t": "Jesi li ga pitao?",
+      "translations": {
+        "en": [
+          "Did you ask him?"
+        ],
+        "de": [
+          "Hast du ihn gefragt?"
+        ],
+        "tr": [
+          "Ona sordun mu?"
+        ]
+      },
+      "focus": "li ga"
+    },
+    {
+      "t": "Objasnila mi je sve.",
+      "translations": {
+        "en": [
+          "She explained everything to me."
+        ],
+        "de": [
+          "Sie hat mir alles erklärt."
+        ],
+        "tr": [
+          "Bana her şeyi açıkladı."
+        ]
+      },
+      "focus": "mi je"
+    },
+    {
+      "t": "Poslali smo im poruku.",
+      "translations": {
+        "en": [
+          "We sent them a message."
+        ],
+        "de": [
+          "Wir haben ihnen eine Nachricht geschickt."
+        ],
+        "tr": [
+          "Onlara mesaj gönderdik."
+        ]
+      },
+      "focus": "smo im"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-perfekat-word-order",
+    "summary": {
+      "en": "Clitic cluster in second position, fixed order: li → auxiliary (sam, si, smo, ste, su) → dative (mi, ti, mu, joj, nam, vam, im) → accusative (me, te, ga, je, nas, vas, ih) → se → je (3rd sg. auxiliary). So: Dao sam mu ga. But: Dao mu ga je. With se the auxiliary je disappears: Vratio se.",
+      "de": "Klitika an zweiter Stelle, feste Reihenfolge: li → Hilfsverb (außer je) → Dativ → Akkusativ → se → je. Dao sam mu ga. / Dao mu ga je. Neben se entfällt je: Vratio se.",
+      "tr": "Klitikler ikinci sırada, sabit sıra: li → yardımcı fiil (je hariç) → yönelme → belirtme → se → je. Dao sam mu ga. / Dao mu ga je. se yanında je düşer: Vratio se."
+    },
+    "examples": [
+      {
+        "t": "Je li ti ga dala? — Dala mi ga je.",
+        "translations": {
+          "en": "Did she give it to you? — She gave it to me.",
+          "de": "Hat sie es dir gegeben? — Sie hat es mir gegeben.",
+          "tr": "Onu sana verdi mi? — Bana verdi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Put in order: “I told her. (man)”",
+        "de": "Ordne: „Ich habe es ihr gesagt. (Mann)“",
+        "tr": "Sıralayın: “Ona söyledim. (erkek)”"
+      },
+      "items": [
+        "Rekao",
+        "sam",
+        "joj."
+      ],
+      "distractors": [
+        "je"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Put in order: “He gave it to me.”",
+        "de": "Ordne: „Er hat es mir gegeben.“",
+        "tr": "Sıralayın: “Onu bana verdi.”"
+      },
+      "items": [
+        "Dao",
+        "mi",
+        "ga",
+        "je."
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Poslala sam mu ga.",
+        "Poslala mu sam ga.",
+        "Poslala ga mu sam."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "“She came back.”",
+        "de": "„Sie ist zurückgekommen.“",
+        "tr": "“Geri döndü.”"
+      },
+      "options": [
+        "Vratila se.",
+        "Vratila se je.",
+        "Vratila je se."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Replace the nouns with pronouns: “Dao sam Amri knjigu.”",
+        "de": "Ersetze die Nomen durch Pronomen.",
+        "tr": "İsimleri zamirlerle değiştirin."
+      },
+      "answers": [
+        "Dao sam joj je.",
+        "Dao sam joj ju."
+      ],
+      "explanation": {
+        "en": "Amri → joj (dat.), knjigu → je/ju (acc.); order: sam – joj – je.",
+        "de": "Amri → joj (Dat.), knjigu → je/ju (Akk.); Reihenfolge: sam – joj – je.",
+        "tr": "Amri → joj (yönelme), knjigu → je/ju (belirtme); sıra: sam – joj – je."
+      }
+    }
+  ]
+}

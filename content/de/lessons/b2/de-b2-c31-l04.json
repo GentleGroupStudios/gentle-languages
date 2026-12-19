@@ -1,0 +1,178 @@
+{
+  "id": "de-b2-c31-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "ehe, kaum dass, seitdem: before, no sooner than, since.",
+    "tr": "ehe, kaum dass, seitdem.",
+    "bs": "ehe, kaum dass, seitdem: prije nego, tek što, otkad."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ehe-konjunktion",
+      "t": "ehe",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "before (formal)"
+        ],
+        "tr": [
+          "-meden önce"
+        ],
+        "bs": [
+          "prije nego"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kaum-dass",
+      "t": "kaum dass",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "no sooner … than, hardly … when"
+        ],
+        "tr": [
+          "-ır -maz"
+        ],
+        "bs": [
+          "tek što",
+          "jedva da"
+        ]
+      }
+    },
+    {
+      "id": "de-v-in-kraft-treten",
+      "t": "in Kraft treten",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to come into force"
+        ],
+        "tr": [
+          "yürürlüğe girmek"
+        ],
+        "bs": [
+          "stupiti na snagu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-verlagern",
+    "de-v-konzern"
+  ],
+  "sentences": [
+    {
+      "t": "Ehe ein Handelsabkommen in Kraft tritt, müssen die Parlamente zustimmen.",
+      "translations": {
+        "en": [
+          "Before a trade agreement comes into force, the parliaments must approve it."
+        ],
+        "tr": [
+          "Bir ticaret anlaşması yürürlüğe girmeden önce parlamentoların onaylaması gerekir."
+        ],
+        "bs": [
+          "Prije nego što trgovinski sporazum stupi na snagu, parlamenti moraju dati saglasnost."
+        ]
+      },
+      "focus": "Ehe"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-temporal-connectors-advanced",
+    "summary": {
+      "en": "ehe = bevor (formal); kaum dass = no sooner … than (verb at the end) or Kaum + inversion; seitdem = since (often present tense for ongoing states).",
+      "tr": "ehe = bevor; kaum dass = -ır -maz; seitdem = -den beri.",
+      "bs": "ehe = bevor; kaum dass = tek što; seitdem = otkad."
+    },
+    "examples": [
+      {
+        "t": "Kaum dass das Gesetz in Kraft war, kündigten die ersten Verbände Klagen an.",
+        "translations": {
+          "en": "No sooner had the law come into force than the first associations announced lawsuits.",
+          "tr": "Yasa yürürlüğe girer girmez ilk dernekler dava açacaklarını duyurdu.",
+          "bs": "Tek što je zakon stupio na snagu, prva udruženja su najavila tužbe."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formulieren Sie mit „Kaum“ + Inversion: Kaum dass die Fabrik eröffnet war, gab es Streiks.",
+      "answers": [
+        "Kaum war die Fabrik eröffnet, gab es Streiks.",
+        "Kaum war die Fabrik eröffnet, da gab es Streiks."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ die Firma ihre Produktion verlagert hat, sind hier 200 Arbeitsplätze verloren gegangen.",
+      "blanks": [
+        {
+          "answers": [
+            "Seitdem"
+          ],
+          "options": [
+            "Seitdem",
+            "Ehe",
+            "Sooft"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Bitte prüfen Sie die Ware, ___ Sie unterschreiben.",
+      "blanks": [
+        {
+          "answers": [
+            "ehe"
+          ],
+          "options": [
+            "ehe",
+            "seitdem",
+            "kaum dass"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "ehe",
+          "right": "bevor"
+        },
+        {
+          "left": "kaum dass",
+          "right": "sehr kurz nachdem"
+        },
+        {
+          "left": "seitdem",
+          "right": "von diesem Zeitpunkt an"
+        },
+        {
+          "left": "bis",
+          "right": "bis zu dem Zeitpunkt, an dem"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Seitdem ich in Hamburg wohne, arbeite ich im Hafen.",
+        "Seitdem ich in Hamburg wohne, habe ich im Hafen gearbeitet worden.",
+        "Seitdem wohne ich in Hamburg, arbeite ich im Hafen."
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "tr-b1-c11-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "-(y)IncA with negation and -(y)IncAyA kadar: Şarj bitince telefon kapanıyor, açılmayınca…",
+    "de": "-(y)IncA verneint und -(y)IncAyA kadar.",
+    "bs": "-(y)IncA odrično i -(y)IncAyA kadar."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-donmak-cihaz",
+      "t": "donmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "donuyor"
+      },
+      "translations": {
+        "en": [
+          "to freeze (device)"
+        ],
+        "de": [
+          "einfrieren",
+          "hängen"
+        ],
+        "bs": [
+          "zalediti se",
+          "zablokirati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-baglanti-kopmak",
+      "t": "bağlantı kopmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to lose the connection"
+        ],
+        "de": [
+          "die Verbindung bricht ab"
+        ],
+        "bs": [
+          "izgubiti vezu"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-cevap-vermemek",
+      "t": "cevap vermemek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not to respond"
+        ],
+        "de": [
+          "nicht reagieren"
+        ],
+        "bs": [
+          "ne reagovati",
+          "ne odgovarati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-yeniden-baslatmak",
+    "tr-v-guncelleme"
+  ],
+  "sentences": [
+    {
+      "t": "Bilgisayar donunca hiçbir tuş çalışmıyor.",
+      "translations": {
+        "en": [
+          "When the computer freezes, no key works."
+        ],
+        "de": [
+          "Wenn der Computer hängt, funktioniert keine Taste."
+        ],
+        "bs": [
+          "Kad se kompjuter zaledi, nijedna tipka ne radi."
+        ]
+      },
+      "focus": "donunca"
+    },
+    {
+      "t": "Bağlantı kopunca toplantıdan düştüm.",
+      "translations": {
+        "en": [
+          "When the connection dropped, I fell out of the meeting."
+        ],
+        "de": [
+          "Als die Verbindung abbrach, flog ich aus dem Meeting."
+        ],
+        "bs": [
+          "Kad je veza pukla, ispao sam sa sastanka."
+        ]
+      },
+      "focus": "kopunca"
+    },
+    {
+      "t": "Ekran cevap vermeyince telefonu kapatıp açtım.",
+      "translations": {
+        "en": [
+          "When the screen didn't respond, I turned the phone off and on."
+        ],
+        "de": [
+          "Als der Bildschirm nicht reagierte, schaltete ich das Handy aus und an."
+        ],
+        "bs": [
+          "Kad ekran nije reagovao, ugasio sam i upalio telefon."
+        ]
+      },
+      "focus": "vermeyince"
+    },
+    {
+      "t": "Şarj yüzde yüz oluncaya kadar bekle.",
+      "translations": {
+        "en": [
+          "Wait until the charge reaches one hundred percent."
+        ],
+        "de": [
+          "Warte, bis der Akku hundert Prozent hat."
+        ],
+        "bs": [
+          "Čekaj dok baterija ne bude sto posto."
+        ]
+      },
+      "focus": "oluncaya kadar"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-converb-ince",
+    "summary": {
+      "en": "Negative: -mAyIncA = when … not (Açılmayınca servise götürdüm). Until: -(y)IncAyA kadar (formal) or -(y)An kadar (everyday): bitinceye kadar = bitene kadar.",
+      "de": "Verneint: -mAyIncA. Bis: -(y)IncAyA kadar oder -(y)An kadar.",
+      "bs": "Odrično: -mAyIncA. Dok ne: -(y)IncAyA kadar ili -(y)An kadar."
+    },
+    "examples": [
+      {
+        "t": "Şifre kabul edilmeyince hesabım kilitlendi.",
+        "translations": {
+          "en": "When the password wasn't accepted, my account was locked.",
+          "de": "Als das Passwort nicht akzeptiert wurde, wurde mein Konto gesperrt.",
+          "bs": "Kad šifra nije prihvaćena, račun mi je zaključan."
+        }
+      },
+      {
+        "t": "Ben gelinceye kadar bekleyin.",
+        "translations": {
+          "en": "Wait until I come.",
+          "de": "Warten Sie, bis ich komme.",
+          "bs": "Čekajte dok ne dođem."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "İnternet çalış___ modemi yeniden başlattım (neg.). · Kurulum bit___ kadar bekleyin.",
+      "blanks": [
+        {
+          "answers": [
+            "mayınca"
+          ],
+          "options": [
+            "mayınca",
+            "ınca",
+            "madan"
+          ]
+        },
+        {
+          "answers": [
+            "inceye"
+          ],
+          "options": [
+            "inceye",
+            "ince",
+            "ene"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Wait until the download finishes.",
+        "de": "Warte, bis der Download fertig ist.",
+        "bs": "Čekaj dok se preuzimanje ne završi."
+      },
+      "options": [
+        "İndirme bitene kadar bekle.",
+        "İndirme bitmeyince kadar bekle.",
+        "İndirme bitince bekle kadar."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Combine (negative): Uygulama açılmadı. Sildim. → …",
+        "de": "Verbinde (verneint).",
+        "bs": "Spoji (odrično)."
+      },
+      "answers": [
+        "Uygulama açılmayınca sildim."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with -(y)IncAyA kadar: Işık yeşil olana kadar bekleyin. → …",
+        "de": "Umschreiben.",
+        "bs": "Prepiši."
+      },
+      "answers": [
+        "Işık yeşil oluncaya kadar bekleyin."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "when",
+            "de": "wenn",
+            "bs": "kad"
+          },
+          "items": [
+            "açılınca",
+            "bitince",
+            "donunca"
+          ]
+        },
+        {
+          "label": {
+            "en": "when … not",
+            "de": "wenn … nicht",
+            "bs": "kad … ne"
+          },
+          "items": [
+            "açılmayınca",
+            "bitmeyince",
+            "çalışmayınca"
+          ]
+        },
+        {
+          "label": {
+            "en": "until",
+            "de": "bis",
+            "bs": "dok ne"
+          },
+          "items": [
+            "bitinceye kadar",
+            "bitene kadar"
+          ]
+        }
+      ]
+    }
+  ]
+}

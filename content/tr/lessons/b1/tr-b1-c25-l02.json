@@ -1,0 +1,288 @@
+{
+  "id": "tr-b1-c25-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Connectors: ayrıca, üstelik, öte yandan, buna rağmen.",
+    "de": "Konnektoren.",
+    "bs": "Veznici."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-ote-yandan",
+      "t": "öte yandan",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on the other hand"
+        ],
+        "de": [
+          "andererseits"
+        ],
+        "bs": [
+          "s druge strane"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-bunun-yaninda",
+      "t": "bunun yanında",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "besides this",
+          "in addition"
+        ],
+        "de": [
+          "daneben",
+          "außerdem"
+        ],
+        "bs": [
+          "pored toga"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-dahasi",
+      "t": "dahası",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "moreover",
+          "furthermore"
+        ],
+        "de": [
+          "darüber hinaus"
+        ],
+        "bs": [
+          "štaviše",
+          "osim toga"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ancak-baglac",
+      "t": "ancak",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "however",
+          "but (formal)"
+        ],
+        "de": [
+          "jedoch"
+        ],
+        "bs": [
+          "međutim",
+          "ali (formalno)"
+        ]
+      },
+      "notes": {
+        "en": "Also: only (Ancak yarın gelebilirim).",
+        "de": "Auch: erst/nur.",
+        "bs": "I: tek/samo."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-ayrica",
+    "tr-v-ustelik",
+    "tr-v-buna-ragmen",
+    "tr-v-yine-de"
+  ],
+  "sentences": [
+    {
+      "t": "Şehirde iş çok. Öte yandan kiralar çok yüksek.",
+      "translations": {
+        "en": [
+          "There's a lot of work in the city. On the other hand, rents are very high."
+        ],
+        "de": [
+          "In der Stadt gibt es viel Arbeit. Andererseits sind die Mieten hoch."
+        ],
+        "bs": [
+          "U gradu ima mnogo posla. S druge strane, kirije su vrlo visoke."
+        ]
+      },
+      "focus": "Öte yandan"
+    },
+    {
+      "t": "Ev büyük ve aydınlık. Bunun yanında bahçesi de var.",
+      "translations": {
+        "en": [
+          "The house is big and bright. Besides that, it has a garden."
+        ],
+        "de": [
+          "Das Haus ist groß und hell. Daneben hat es einen Garten."
+        ],
+        "bs": [
+          "Kuća je velika i svijetla. Pored toga, ima i baštu."
+        ]
+      },
+      "focus": "Bunun yanında"
+    },
+    {
+      "t": "Bu plan pahalı. Dahası çok zaman alacak.",
+      "translations": {
+        "en": [
+          "This plan is expensive. Moreover, it will take a lot of time."
+        ],
+        "de": [
+          "Der Plan ist teuer. Darüber hinaus dauert er lange."
+        ],
+        "bs": [
+          "Ovaj plan je skup. Štaviše, trajat će dugo."
+        ]
+      },
+      "focus": "Dahası"
+    },
+    {
+      "t": "Proje başarılı oldu, ancak bütçe aşıldı.",
+      "translations": {
+        "en": [
+          "The project was successful; however, the budget was exceeded."
+        ],
+        "de": [
+          "Das Projekt war erfolgreich, jedoch wurde das Budget überschritten."
+        ],
+        "bs": [
+          "Projekat je bio uspješan, međutim, budžet je prekoračen."
+        ]
+      },
+      "focus": "ancak"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-discourse-connectors",
+    "summary": {
+      "en": "Adding: ayrıca (also), üstelik / dahası (moreover), bunun yanında (besides), hatta (even). Contrast: öte yandan / diğer taraftan (on the other hand), buna rağmen / yine de (nevertheless), ancak (however, formal). They usually start the sentence.",
+      "de": "Hinzufügen: ayrıca, üstelik, dahası, bunun yanında, hatta. Gegensatz: öte yandan, buna rağmen, ancak.",
+      "bs": "Dodavanje: ayrıca, üstelik, dahası, bunun yanında, hatta. Suprotnost: öte yandan, buna rağmen, ancak."
+    },
+    "examples": [
+      {
+        "t": "Otel denize çok yakın. Üstelik kahvaltı da dahil.",
+        "translations": {
+          "en": "The hotel is very close to the sea. What's more, breakfast is included.",
+          "de": "Das Hotel liegt nah am Meer. Zudem ist Frühstück inklusive.",
+          "bs": "Hotel je vrlo blizu mora. Štaviše, i doručak je uključen."
+        }
+      },
+      {
+        "t": "Çok çalıştı. Buna rağmen sınavı geçemedi.",
+        "translations": {
+          "en": "He studied hard. Nevertheless, he failed the exam.",
+          "de": "Er lernte viel. Trotzdem fiel er durch.",
+          "bs": "Mnogo je učio. Ipak nije položio ispit."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Bu iş iyi para veriyor. ___ ofis evime çok yakın. · Köyde hayat huzurlu. ___ iş bulmak zor.",
+      "blanks": [
+        {
+          "answers": [
+            "Üstelik"
+          ],
+          "options": [
+            "Üstelik",
+            "Öte yandan",
+            "Buna rağmen"
+          ]
+        },
+        {
+          "answers": [
+            "Öte yandan"
+          ],
+          "options": [
+            "Öte yandan",
+            "Üstelik",
+            "Ayrıca"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "same direction (+)",
+            "de": "gleiche Richtung",
+            "bs": "isti smjer"
+          },
+          "items": [
+            "ayrıca",
+            "üstelik",
+            "dahası",
+            "bunun yanında"
+          ]
+        },
+        {
+          "label": {
+            "en": "contrast (↔)",
+            "de": "Gegensatz",
+            "bs": "suprotnost"
+          },
+          "items": [
+            "öte yandan",
+            "buna rağmen",
+            "ancak",
+            "yine de"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which connector fits? \"Araba eski. ___ hâlâ iyi çalışıyor.\"",
+        "de": "Welcher passt?",
+        "bs": "Koji pristaje?"
+      },
+      "options": [
+        "Buna rağmen",
+        "Üstelik",
+        "Ayrıca"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Link with \"moreover\": Bu daire ucuz. Metroya yakın. → Bu daire ucuz. …",
+        "de": "Verbinde mit „zudem“.",
+        "bs": "Poveži sa „štaviše“."
+      },
+      "answers": [
+        "Bu daire ucuz. Üstelik metroya yakın.",
+        "Bu daire ucuz. Dahası metroya yakın.",
+        "Bu daire ucuz. Ayrıca metroya yakın."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: On the other hand, life is very expensive.",
+        "de": "Ordne.",
+        "bs": "Poredaj."
+      },
+      "items": [
+        "Öte",
+        "yandan",
+        "hayat",
+        "çok",
+        "pahalı"
+      ],
+      "unit": "word"
+    }
+  ]
+}

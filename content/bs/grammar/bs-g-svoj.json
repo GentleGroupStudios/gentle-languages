@@ -1,0 +1,117 @@
+{
+  "id": "bs-g-svoj",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "pronouns",
+  "title": {
+    "en": "svoj – one’s own",
+    "de": "svoj – eigen",
+    "tr": "svoj – kendi"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**svoj, svoja, svoje** is a reflexive possessive: it refers to the **subject of the same clause** and can be used for **all persons**.\n\n| | with svoj | with moj/njegov… |\n|---|---|---|\n| 1st/2nd person | *Volim **svoj** grad.* | *Volim **moj** grad.* (both OK) |\n| 3rd person | *Emir voli **svoju** ženu.* (his own) | *Emir voli **njegovu** ženu.* (another man’s!) |\n\nIn the **3rd person** the difference matters: *svoj* = the subject’s own; *njegov / njen / njihov* = someone else’s.\n\n**svoj can’t be (part of) the subject**: ~~*Svoja sestra radi u banci.*~~ → *Njegova sestra radi u banci.*\n\nIt declines like *moj*: *svog(a), svom(e), svojim; svoju, svojoj; svoje, svojih…*\n\nIn **dependent clauses** svoj refers to that clause’s subject: *Amra je rekla da Emir traži **svoj** ključ* (Emir’s own key).",
+    "de": "**svoj** bezieht sich auf das **Subjekt des Satzes**, für alle Personen. In der 3. Person wichtig: *Emir voli svoju ženu* (seine eigene) vs. *njegovu ženu* (die eines anderen!). **Nicht im Subjekt:** *Njegova sestra …*, nicht *Svoja sestra …*. Dekliniert wie *moj*.",
+    "tr": "**svoj** cümlenin **öznesine** döner, tüm şahıslarda kullanılır. 3. şahısta önemli: *Emir voli svoju ženu* (kendi karısını) / *njegovu ženu* (başkasının!). **Öznede kullanılmaz:** *Njegova sestra …*, *Svoja sestra …* değil. *moj* gibi çekimlenir."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "3rd person: svoj ≠ njegov",
+        "de": "3. Person: svoj ≠ njegov",
+        "tr": "3. şahıs: svoj ≠ njegov"
+      },
+      "body": {
+        "en": "Tarik je prodao svoj auto. (his own)",
+        "de": "Tarik je prodao svoj auto. (sein eigenes)",
+        "tr": "Tarik je prodao svoj auto. (kendi)"
+      },
+      "examples": [
+        {
+          "t": "Lejla je pozvala svoje prijateljice.",
+          "translations": {
+            "en": "Lejla invited her (own) friends.",
+            "de": "Lejla hat ihre Freundinnen eingeladen.",
+            "tr": "Lejla kendi arkadaşlarını davet etti."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Svoj brat živi u Beču.",
+      "right": "Moj/Njegov brat živi u Beču.",
+      "explanation": {
+        "en": "svoj cannot be in the subject.",
+        "de": "svoj nicht im Subjekt.",
+        "tr": "svoj öznede olmaz."
+      }
+    },
+    {
+      "wrong": "Haris je zaboravio njegov telefon. (meaning his own)",
+      "right": "Haris je zaboravio svoj telefon.",
+      "explanation": {
+        "en": "For the subject’s own thing, use svoj.",
+        "de": "Für das Eigene des Subjekts svoj.",
+        "tr": "Öznenin kendi şeyi için svoj."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Amra lent her own book.",
+        "de": "Amra hat ihr eigenes Buch verliehen.",
+        "tr": "Amra kendi kitabını ödünç verdi."
+      },
+      "options": [
+        "Amra je posudila svoju knjigu.",
+        "Amra je posudila njenu knjigu.",
+        "Svoja knjiga je Amrina."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Razgovarao sam sa ___ šefom.",
+        "de": "Razgovarao sam sa ___ šefom.",
+        "tr": "Razgovarao sam sa ___ šefom."
+      },
+      "options": [
+        "svojim",
+        "svoj",
+        "svojem"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Svoj otac je doktor.”",
+        "de": "Korrigiere.",
+        "tr": "Düzeltin."
+      },
+      "answers": [
+        "Moj otac je doktor.",
+        "Njegov otac je doktor.",
+        "Njen otac je doktor."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-possessives",
+    "bs-g-possessive-adjectives",
+    "bs-g-reflexive-verbs"
+  ]
+}

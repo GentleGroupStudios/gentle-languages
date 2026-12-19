@@ -1,0 +1,135 @@
+{
+  "id": "bs-g-pronoun-clitics-full",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "pronouns",
+  "title": {
+    "en": "Clitic order: Daj mi ga!",
+    "de": "Reihenfolge der Klitika: Daj mi ga!",
+    "tr": "Klitik sırası: Daj mi ga!"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Short (clitic) forms always stand in **second position** in the clause, in a fixed order:\n\n| 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|\n| **li** | auxiliary (sam, si, smo, ste, su, ću, ćeš… / bih…) | **dative** (mi, ti, mu, joj, nam, vam, im) | **accusative / genitive** (me, te, ga, je/ju, nas, vas, ih) | **se** | **je** (3rd sg. auxiliary) |\n\nExamples:\n- *Poslao **sam ti ga**.* (I sent it to you.)\n- *Da **li si mu ga** dao?* (Did you give it to him?)\n- *Dala **mu ga je**.* (She gave it to him.) – **je** comes last.\n- *Javio **mi se**.* (He got in touch with me.) – with **se**, the auxiliary **je** is normally dropped.\n- *Dat **ću joj ih** sutra.* (I’ll give them to her tomorrow.)\n\nThe feminine accusative *je* becomes **ju** before the auxiliary *je*: *Dao **ju je** sestri.* (Both *Dao sam joj je* and *Dao sam joj ju* are heard.)\n\nClitics never start a sentence: ~~*Mi ga pošalji*~~ → *Pošalji mi ga*.",
+    "de": "Klitika stehen an **zweiter Stelle** in fester Reihenfolge: **li – Hilfsverb – Dativ – Akkusativ/Genitiv – se – je**.\n\n*Poslao sam ti ga. Da li si mu ga dao? Dala mu ga je. Javio mi se.* (je fällt nach se meist weg). *je* (sie, Akk.) → **ju** vor dem Hilfsverb *je*: *Dao ju je sestri.* Klitika nie am Satzanfang.",
+    "tr": "Klitikler cümlede **ikinci sırada** ve sabit sıradadır: **li – yardımcı fiil – yönelme – belirtme/tamlayan – se – je**.\n\n*Poslao sam ti ga. Da li si mu ga dao? Dala mu ga je. Javio mi se.* (se’den sonra je genelde düşer). Dişil *je* (onu) yardımcı fiil *je*’den önce **ju** olur: *Dao ju je sestri.* Klitikler cümleye başlamaz."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Dative before accusative",
+        "de": "Dativ vor Akkusativ",
+        "tr": "Yönelme belirtmeden önce"
+      },
+      "body": {
+        "en": "mi ga, ti ih, joj ga, nam ih",
+        "de": "mi ga, ti ih, joj ga, nam ih",
+        "tr": "mi ga, ti ih, joj ga, nam ih"
+      },
+      "examples": [
+        {
+          "t": "Kad ćeš mi ih vratiti?",
+          "translations": {
+            "en": "When will you give them back to me?",
+            "de": "Wann gibst du sie mir zurück?",
+            "tr": "Onları bana ne zaman geri vereceksin?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "je goes last",
+        "de": "je steht am Ende",
+        "tr": "je en sona gelir"
+      },
+      "body": {
+        "en": "Dao mu ga je. Pokazala nam ih je.",
+        "de": "Dao mu ga je. Pokazala nam ih je.",
+        "tr": "Dao mu ga je. Pokazala nam ih je."
+      },
+      "examples": [
+        {
+          "t": "Rekla mi je to jučer.",
+          "translations": {
+            "en": "She told me that yesterday.",
+            "de": "Sie hat es mir gestern gesagt.",
+            "tr": "Bunu bana dün söyledi."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Poslao sam ga ti.",
+      "right": "Poslao sam ti ga.",
+      "explanation": {
+        "en": "Dative (ti) comes before accusative (ga).",
+        "de": "Dativ vor Akkusativ.",
+        "tr": "Yönelme belirtmeden önce."
+      }
+    },
+    {
+      "wrong": "Dao je mu ga.",
+      "right": "Dao mu ga je.",
+      "explanation": {
+        "en": "je comes after the other clitics.",
+        "de": "je kommt nach den anderen Klitika.",
+        "tr": "je diğer klitiklerden sonra gelir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order the words: “Did you send it to her?”",
+        "de": "Ordne: „Hast du es ihr geschickt?“",
+        "tr": "Sıralayın: “Onu ona gönderdin mi?”"
+      },
+      "items": [
+        "Da",
+        "li",
+        "si",
+        "joj",
+        "ga",
+        "poslao?"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Vratio mi ih je.",
+        "Vratio je mi ih.",
+        "Vratio ih mi je."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the sentence: “Pokazala sam ga mu.”",
+        "de": "Korrigiere den Satz.",
+        "tr": "Cümleyi düzeltin."
+      },
+      "answers": [
+        "Pokazala sam mu ga."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-pronoun-clitics",
+    "bs-g-perfekat-word-order",
+    "bs-g-dative-accusative-order"
+  ]
+}

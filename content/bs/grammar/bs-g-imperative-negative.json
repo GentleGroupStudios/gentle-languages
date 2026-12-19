@@ -1,0 +1,136 @@
+{
+  "id": "bs-g-imperative-negative",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "verbs",
+  "title": {
+    "en": "Don’t …! Negative imperative",
+    "de": "Nicht …! Verneinter Imperativ",
+    "tr": "Yapma! Olumsuz emir"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "There are two ways to say **“don’t”**:\n\n**1. nemoj / nemojmo / nemojte + infinitive** – works with any verb and is very common:\n- *Nemoj zaboraviti!* (Don’t forget!)\n- *Nemojte pušiti ovdje.* (Please don’t smoke here.)\n- *Nemojmo kasniti.* (Let’s not be late.)\n- Colloquially also *nemoj da* + present: *Nemoj da se ljutiš.*\n\n**2. ne + imperative of an imperfective verb:**\n- *Ne brini!* (Don’t worry!) *Ne zaboravljaj!* *Ne pušite!*\n\nWith a **perfective** imperative, *ne* sounds like a warning about an accident: *Ne padni!* (Careful, don’t fall!) *Ne zaboravi ključeve!* is an exception – it is very common.\n\nPolite signs often use the infinitive: *Ne pušiti. Ne dirati.* (Do not smoke. Do not touch.)",
+    "de": "**„Nicht …!“**: 1) **nemoj / nemojmo / nemojte + Infinitiv**: *Nemoj zaboraviti! Nemojte pušiti.* 2) **ne + Imperativ eines imperfektiven Verbs**: *Ne brini! Ne zaboravljaj!* Perfektiv + ne = Warnung: *Ne padni!* (Ausnahme: *Ne zaboravi …* ist üblich). Schilder: *Ne pušiti.*",
+    "tr": "**“Yapma!”**: 1) **nemoj / nemojmo / nemojte + mastar**: *Nemoj zaboraviti! Nemojte pušiti.* 2) **ne + bitmemiş fiilin emri**: *Ne brini! Ne zaboravljaj!* Bitmiş fiil + ne = uyarı: *Ne padni!* (*Ne zaboravi …* yaygın bir istisnadır). Tabelalar: *Ne pušiti.*"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "nemoj + infinitive",
+        "de": "nemoj + Infinitiv",
+        "tr": "nemoj + mastar"
+      },
+      "body": {
+        "en": "Nemoj ići! Nemojte se ljutiti!",
+        "de": "Nemoj ići! Nemojte se ljutiti!",
+        "tr": "Nemoj ići! Nemojte se ljutiti!"
+      },
+      "examples": [
+        {
+          "t": "Nemoj piti kafu na prazan stomak.",
+          "translations": {
+            "en": "Don’t drink coffee on an empty stomach.",
+            "de": "Trink keinen Kaffee auf nüchternen Magen.",
+            "tr": "Aç karnına kahve içme."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "ne + imperfective",
+        "de": "ne + imperfektiv",
+        "tr": "ne + bitmemiş"
+      },
+      "body": {
+        "en": "Ne plači! Ne vičite!",
+        "de": "Ne plači! Ne vičite!",
+        "tr": "Ne plači! Ne vičite!"
+      },
+      "examples": [
+        {
+          "t": "Ne brinite, sve će biti u redu.",
+          "translations": {
+            "en": "Don’t worry, everything will be fine.",
+            "de": "Machen Sie sich keine Sorgen, alles wird gut.",
+            "tr": "Merak etmeyin, her şey yoluna girecek."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Nemoj pij!",
+      "right": "Nemoj piti! / Ne pij!",
+      "explanation": {
+        "en": "nemoj + infinitive.",
+        "de": "nemoj + Infinitiv.",
+        "tr": "nemoj + mastar."
+      }
+    },
+    {
+      "wrong": "Ne kupi to!",
+      "right": "Nemoj to kupiti! / Ne kupuj to!",
+      "explanation": {
+        "en": "Use nemoj or the imperfective verb.",
+        "de": "nemoj oder imperfektives Verb.",
+        "tr": "nemoj ya da bitmemiş fiil."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it negative: “Otvori prozor!”",
+        "de": "Verneine.",
+        "tr": "Olumsuz yapın."
+      },
+      "answers": [
+        "Nemoj otvoriti prozor!",
+        "Ne otvaraj prozor!",
+        "Nemoj otvarati prozor!"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Nemoj___ pušiti u sobi! (Vi)",
+      "translation": {
+        "en": "Don’t smoke in the room!",
+        "de": "Rauchen Sie nicht im Zimmer!",
+        "tr": "Odada sigara içmeyin!"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "te"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Ne brini za mene.",
+        "Ne pobrini za mene.",
+        "Nemoj brini za mene."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-imperative",
+    "bs-g-aspect-pairs",
+    "bs-g-conditional-clauses-ako"
+  ]
+}

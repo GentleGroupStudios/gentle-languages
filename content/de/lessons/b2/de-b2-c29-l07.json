@@ -1,0 +1,213 @@
+{
+  "id": "de-b2-c29-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Consumer protection: right of withdrawal and statutory warranty.",
+    "tr": "Tüketicinin korunması: cayma hakkı ve yasal garanti.",
+    "bs": "Zaštita potrošača: pravo na odustanak i zakonska garancija."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-widerruf",
+      "t": "Widerruf",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Widerrufe",
+      "translations": {
+        "en": [
+          "withdrawal, revocation"
+        ],
+        "tr": [
+          "cayma"
+        ],
+        "bs": [
+          "odustanak",
+          "opoziv"
+        ]
+      }
+    },
+    {
+      "id": "de-v-widerrufen",
+      "t": "widerrufen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "widerruft",
+        "praeteritum": "widerrief",
+        "perfect": "hat widerrufen"
+      },
+      "translations": {
+        "en": [
+          "to withdraw (from a contract), to revoke"
+        ],
+        "tr": [
+          "caymak"
+        ],
+        "bs": [
+          "odustati (od ugovora)",
+          "opozvati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-haendler",
+      "t": "Händler",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Händler",
+      "translations": {
+        "en": [
+          "retailer, dealer"
+        ],
+        "tr": [
+          "satıcı"
+        ],
+        "bs": [
+          "trgovac"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nachbesserung",
+      "t": "Nachbesserung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Nachbesserungen",
+      "translations": {
+        "en": [
+          "repair (as remedy), rectification"
+        ],
+        "tr": [
+          "onarım"
+        ],
+        "bs": [
+          "popravka (kao pravni lijek)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ohne-angabe-von-gruenden",
+      "t": "ohne Angabe von Gründen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "without giving reasons"
+        ],
+        "tr": [
+          "gerekçe göstermeden"
+        ],
+        "bs": [
+          "bez navođenja razloga"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-mangelhaft",
+    "de-v-ersatzlieferung",
+    "de-v-widerrufsrecht",
+    "de-v-gewaehrleistung",
+    "de-v-garantie",
+    "de-v-verbraucher",
+    "de-v-verbraucherschutz",
+    "de-v-reklamation"
+  ],
+  "sentences": [
+    {
+      "t": "Bei Online-Käufen können Verbraucher in der EU in der Regel innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen.",
+      "translations": {
+        "en": [
+          "For online purchases, consumers in the EU can usually withdraw within 14 days without giving reasons."
+        ],
+        "tr": [
+          "AB'de tüketiciler çevrim içi alışverişlerde genellikle 14 gün içinde gerekçe göstermeden cayabilir."
+        ],
+        "bs": [
+          "Kod online kupovine potrošači u EU po pravilu mogu odustati u roku od 14 dana bez navođenja razloga."
+        ]
+      },
+      "focus": "widerrufen"
+    },
+    {
+      "t": "Die Garantie ist freiwillig, die Gewährleistung ist gesetzlich vorgeschrieben.",
+      "translations": {
+        "en": [
+          "The guarantee is voluntary; the statutory warranty is required by law."
+        ],
+        "tr": [
+          "Garanti gönüllüdür, yasal garanti ise kanunen zorunludur."
+        ],
+        "bs": [
+          "Garancija proizvođača je dobrovoljna, a zakonska garancija je propisana zakonom."
+        ]
+      },
+      "focus": "gesetzlich vorgeschrieben"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "das Widerrufsrecht",
+          "right": "innerhalb einer Frist vom Vertrag zurücktreten"
+        },
+        {
+          "left": "die Gewährleistung",
+          "right": "gesetzliche Haftung des Händlers für Mängel"
+        },
+        {
+          "left": "die Garantie",
+          "right": "freiwilliges Versprechen, oft vom Hersteller"
+        },
+        {
+          "left": "die Nachbesserung",
+          "right": "der Händler repariert die mangelhafte Ware"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Sie haben vor fünf Tagen online eine Jacke gekauft. Sie gefällt Ihnen nicht. Was können Sie in der Regel tun?",
+      "options": [
+        "Vom Kauf zurücktreten – ohne Angabe von Gründen innerhalb der Widerrufsfrist.",
+        "Nichts – gekauft ist gekauft.",
+        "Den Händler sofort verklagen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Die Waschmaschine ist nach drei Monaten kaputt – sie ist offenbar ___.",
+      "options": [
+        "mangelhaft",
+        "gestattet",
+        "rechtskräftig"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Widerruf (online, ohne Grund)",
+          "items": [
+            "Die Farbe gefällt mir nicht.",
+            "Ich habe es mir anders überlegt."
+          ]
+        },
+        {
+          "label": "Gewährleistung (Mangel)",
+          "items": [
+            "Das Display ist defekt.",
+            "Die Naht ist nach einer Woche gerissen."
+          ]
+        }
+      ]
+    }
+  ]
+}

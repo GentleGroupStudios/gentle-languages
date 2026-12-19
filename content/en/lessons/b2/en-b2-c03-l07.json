@@ -1,0 +1,176 @@
+{
+  "id": "en-b2-c03-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Besprechung leiten: Wortbeiträge steuern und zusammenfassen.",
+    "tr": "Toplantı yönetmek: söz sırasını düzenlemek ve özetlemek.",
+    "bs": "Voditi sastanak: upravljati riječju i sažimati."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-table-a-topic",
+      "t": "table",
+      "pos": "verb",
+      "translations": {
+        "de": [
+          "vorlegen (BrE)",
+          "vertagen (AmE)"
+        ],
+        "tr": [
+          "gündeme getirmek (BrE)",
+          "ertelemek (AmE)"
+        ],
+        "bs": [
+          "iznijeti na raspravu (BrE)",
+          "odgoditi (AmE)"
+        ]
+      },
+      "example": {
+        "t": "Let's table this discussion until next week.",
+        "translations": {
+          "de": "Vertagen wir diese Diskussion auf nächste Woche. (AmE)",
+          "tr": "Bu tartışmayı gelecek haftaya erteleyelim. (AmE)",
+          "bs": "Odgodimo ovu diskusiju za sljedeću sedmicu. (AmE)"
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Achtung: AmE table = verschieben, BrE table = zur Diskussion stellen – genau das Gegenteil!",
+        "tr": "Dikkat: AmE table = ertelemek, BrE table = tartışmaya açmak – tam tersi!",
+        "bs": "Pažnja: AmE table = odgoditi, BrE table = staviti na raspravu – potpuno suprotno!"
+      },
+      "topic": "meetings"
+    },
+    {
+      "id": "en-v-keep-it-brief",
+      "t": "keep it brief",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "sich kurzfassen"
+        ],
+        "tr": [
+          "kısa tutmak"
+        ],
+        "bs": [
+          "biti kratak"
+        ]
+      },
+      "example": {
+        "t": "We're short of time, so please keep it brief.",
+        "translations": {
+          "de": "Wir haben wenig Zeit, also fasst euch bitte kurz.",
+          "tr": "Vaktimiz az, lütfen kısa tutun.",
+          "bs": "Imamo malo vremena, pa budite kratki."
+        }
+      },
+      "register": "neutral",
+      "topic": "meetings"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-chair-meeting",
+    "en-v-agenda",
+    "en-v-move-on",
+    "en-v-sum-up",
+    "en-v-wrap-up",
+    "en-v-any-other-business"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Good morning, everyone, and thanks for coming. We have three items on the agenda today, and we need to finish by eleven, so please keep it brief. Carlos has kindly agreed to take the minutes. Let's start with the first item: the new schedule."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "That's a good point. Let's move on to the next item, shall we?"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "You are chairing a meeting. Two colleagues disagree, and the discussion is going nowhere. What do you say?",
+      "modelAnswer": "OK, I think we've heard both sides now. Anna, you're worried about the cost, and Tom, you think the new system will save time in the long run. Both are valid points. Since we can't decide today, I suggest we table this until next week. In the meantime, could you both send me some figures? Then let's move on to the next item."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "de": "Fasse am Ende einer Besprechung die Ergebnisse zusammen (ca. 1 Minute): zwei Entscheidungen, zwei Aufgaben mit Namen und Fristen, nächster Termin.",
+        "tr": "Bir toplantının sonunda sonuçları özetleyin (yaklaşık 1 dakika): iki karar, isim ve tarihleriyle iki görev, bir sonraki toplantı.",
+        "bs": "Na kraju sastanka sažmite rezultate (oko 1 minute): dvije odluke, dva zadatka s imenima i rokovima, sljedeći termin."
+      },
+      "modelAnswer": "Right, let's wrap up. To sum up what we've decided: first, the office party will be on December twelfth, and second, we'll keep the budget at last year's level. As for action items, Lisa will book the venue by Friday, and Mark will send out the invitations by the end of next week. Is everyone clear on that? Great. Any other business? No? Then our next meeting will be on Tuesday at ten. Thanks, everyone – that was a very fruitful meeting."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Du leitest eine Besprechung. Halte dich an die Tagesordnung und sorge dafür, dass jeder zu Wort kommt.",
+        "tr": "Bir toplantıyı yönetiyorsunuz. Gündeme sadık kalın ve herkesin konuşabilmesini sağlayın.",
+        "bs": "Vodite sastanak. Držite se dnevnog reda i pobrinite se da svi dođu do riječi."
+      },
+      "turns": [
+        {
+          "speaker": "You",
+          "t": "Good morning, everyone. We've got three items to cover in thirty minutes, so let's get started.",
+          "learner": true,
+          "options": [
+            "Good morning, everyone. We've got three items to cover in thirty minutes, so let's get started.",
+            "Hello. Talk, please.",
+            "So, what do you want to discuss?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Ben",
+          "t": "Before we start – did anyone watch the game last night? Unbelievable!"
+        },
+        {
+          "speaker": "You",
+          "t": "It was a great game, Ben, but let's stick to the agenda – maybe we can talk about it at lunch.",
+          "learner": true,
+          "options": [
+            "It was a great game, Ben, but let's stick to the agenda – maybe we can talk about it at lunch.",
+            "Yes! Tell me everything about the game.",
+            "Ben, you are always talking."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Ben",
+          "t": "Ha, fair enough."
+        },
+        {
+          "speaker": "You",
+          "t": "Emma, we haven't heard from you yet. What's your view on the first item?",
+          "learner": true,
+          "options": [
+            "Emma, we haven't heard from you yet. What's your view on the first item?",
+            "Emma, why are you so quiet? Say something.",
+            "Nobody wants to speak, so we finish."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Emma",
+          "t": "I think the plan is good, but the deadline might be a bit tight."
+        },
+        {
+          "speaker": "You",
+          "t": "Thanks, Emma. Let's note that and come back to the deadline at the end.",
+          "learner": true,
+          "options": [
+            "Thanks, Emma. Let's note that and come back to the deadline at the end.",
+            "No, the deadline is fine.",
+            "Tight is good."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

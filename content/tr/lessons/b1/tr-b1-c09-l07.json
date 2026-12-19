@@ -1,0 +1,313 @@
+{
+  "id": "tr-b1-c09-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: calling a repair service – describing a problem and making an appointment.",
+    "de": "Hören: beim Reparaturdienst anrufen.",
+    "bs": "Slušanje: poziv servisu za popravke."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-kombi-servisi",
+      "t": "kombi servisi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "boiler service (company)"
+        ],
+        "de": [
+          "der Thermen-Kundendienst"
+        ],
+        "bs": [
+          "servis kombija"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ariza-b1",
+      "t": "arıza",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "fault",
+          "breakdown"
+        ],
+        "de": [
+          "die Störung",
+          "der Defekt"
+        ],
+        "bs": [
+          "kvar"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sicak-su-gelmiyor",
+      "t": "sıcak su gelmiyor",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "there's no hot water"
+        ],
+        "de": [
+          "es kommt kein warmes Wasser"
+        ],
+        "bs": [
+          "nema tople vode"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kesif-ucreti",
+      "t": "keşif ücreti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "call-out fee"
+        ],
+        "de": [
+          "die Anfahrtspauschale"
+        ],
+        "bs": [
+          "naknada za izlazak na teren"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-sizinti",
+    "tr-v-su-kacagi",
+    "tr-v-tesisatci",
+    "tr-v-kombi"
+  ],
+  "sentences": [
+    {
+      "t": "Kombi servisini aradım, yarın gelecekler.",
+      "translations": {
+        "en": [
+          "I called the boiler service; they'll come tomorrow."
+        ],
+        "de": [
+          "Ich habe den Kundendienst angerufen, sie kommen morgen."
+        ],
+        "bs": [
+          "Zvao sam servis kombija, dolaze sutra."
+        ]
+      },
+      "focus": "Kombi servisini"
+    },
+    {
+      "t": "Kombide bir arıza var, sıcak su gelmiyor.",
+      "translations": {
+        "en": [
+          "The boiler has a fault – there's no hot water."
+        ],
+        "de": [
+          "Die Therme hat einen Defekt, kein warmes Wasser."
+        ],
+        "bs": [
+          "Kombi ima kvar, nema tople vode."
+        ]
+      },
+      "focus": "arıza"
+    },
+    {
+      "t": "Keşif ücreti ne kadar?",
+      "translations": {
+        "en": [
+          "How much is the call-out fee?"
+        ],
+        "de": [
+          "Wie hoch ist die Anfahrtspauschale?"
+        ],
+        "bs": [
+          "Kolika je naknada za izlazak?"
+        ]
+      },
+      "focus": "Keşif ücreti"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the problem?",
+        "de": "Was ist das Problem?",
+        "bs": "Koji je problem?"
+      },
+      "options": [
+        {
+          "en": "the boiler gives no hot water",
+          "de": "kein warmes Wasser aus der Therme",
+          "bs": "kombi ne daje toplu vodu"
+        },
+        {
+          "en": "the sink is blocked",
+          "de": "das Waschbecken ist verstopft",
+          "bs": "lavabo je začepljen"
+        },
+        {
+          "en": "the lights don't work",
+          "de": "das Licht geht nicht",
+          "bs": "svjetlo ne radi"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Görevli: Kombi servisi, buyurun. Müşteri: Merhaba, kombimde bir arıza var. Dün akşamdan beri sıcak su gelmiyor, ekranda bir hata kodu yazıyor. Görevli: Kodu okuyabilir misiniz? Müşteri: E bir, yazıyor. Görevli: Muhtemelen basınç düşük. Bir teknisyen göndereyim. Yarın sabah dokuz ile on iki arası evde olur musunuz? Müşteri: Olurum. Keşif ücreti ne kadar? Görevli: Garanti süresi bittiyse keşif ücreti alınıyor, parçalar ayrıca ödeniyor."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "When will the technician come?",
+        "de": "Wann kommt der Techniker?",
+        "bs": "Kada dolazi tehničar?"
+      },
+      "options": [
+        {
+          "en": "tomorrow 9–12",
+          "de": "morgen 9–12 Uhr",
+          "bs": "sutra 9–12"
+        },
+        {
+          "en": "today in the evening",
+          "de": "heute Abend",
+          "bs": "danas uveče"
+        },
+        {
+          "en": "next week",
+          "de": "nächste Woche",
+          "bs": "sljedeće sedmice"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Yarın sabah dokuz ile on iki arası evde olur musunuz?"
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "When is there a call-out fee?",
+        "de": "Wann gibt es eine Anfahrtspauschale?",
+        "bs": "Kada se plaća izlazak?"
+      },
+      "options": [
+        {
+          "en": "when the warranty has expired",
+          "de": "wenn die Garantie abgelaufen ist",
+          "bs": "kad je garancija istekla"
+        },
+        {
+          "en": "always",
+          "de": "immer",
+          "bs": "uvijek"
+        },
+        {
+          "en": "never",
+          "de": "nie",
+          "bs": "nikad"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Garanti süresi bittiyse keşif ücreti alınıyor, parçalar ayrıca ödeniyor."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Dün akşamdan beri sıcak su ___. Ekranda bir hata ___ yazıyor.",
+      "translation": {
+        "en": "Since yesterday evening there's been no hot water. An error code is shown on the display.",
+        "de": "Seit gestern Abend kommt kein warmes Wasser. Auf dem Display steht ein Fehlercode.",
+        "bs": "Od jučer uveče nema tople vode. Na ekranu piše kod greške."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "gelmiyor"
+          ]
+        },
+        {
+          "answers": [
+            "kodu"
+          ]
+        }
+      ],
+      "audioText": "Dün akşamdan beri sıcak su gelmiyor. Ekranda bir hata kodu yazıyor."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write the error code you hear.",
+        "de": "Schreib den Fehlercode.",
+        "bs": "Napiši kod greške."
+      },
+      "answers": [
+        "E1",
+        "E 1"
+      ],
+      "audioText": "Ekranda E bir yazıyor."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Call a plumber about a leak.",
+        "de": "Ruf einen Installateur wegen eines Lecks an.",
+        "bs": "Nazovi vodoinstalatera zbog curenja."
+      },
+      "turns": [
+        {
+          "speaker": "Tesisatçı",
+          "t": "Alo, buyurun.",
+          "translations": {
+            "en": "Hello?",
+            "de": "Hallo?",
+            "bs": "Halo?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Merhaba, mutfakta lavabonun altında bir sızıntı var.",
+          "learner": true,
+          "options": [
+            "Merhaba, mutfakta lavabonun altında bir sızıntı var.",
+            "Merhaba, mutfak lavabo altında sızıntıyı var.",
+            "Merhaba, sızıntı lavabodan mutfağı."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Tesisatçı",
+          "t": "Ne zamandan beri? Çok mu su akıyor?",
+          "translations": {
+            "en": "Since when? Is a lot of water leaking?",
+            "de": "Seit wann? Läuft viel Wasser?",
+            "bs": "Od kada? Curi li puno vode?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Tesisatçı",
+          "t": "Bugün öğleden sonra gelebilirim.",
+          "translations": {
+            "en": "I can come this afternoon.",
+            "de": "Ich kann heute Nachmittag kommen.",
+            "bs": "Mogu doći danas poslijepodne."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

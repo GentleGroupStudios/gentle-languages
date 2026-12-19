@@ -1,0 +1,225 @@
+{
+  "id": "de-b2-c02-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Chairing a meeting: opening, steering, interrupting politely, closing.",
+    "tr": "Toplantı yönetmek: açılış, yönlendirme, kibarca söz kesme, kapanış.",
+    "bs": "Vođenje sastanka: otvaranje, usmjeravanje, ljubazno prekidanje, zatvaranje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-zum-punkt-kommen",
+      "t": "zum Punkt kommen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to get to the point"
+        ],
+        "tr": [
+          "sadede gelmek"
+        ],
+        "bs": [
+          "preći na stvar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zusammenfassen",
+      "t": "zusammenfassen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fasst zusammen",
+        "praeteritum": "fasste zusammen",
+        "perfect": "hat zusammengefasst"
+      },
+      "translations": {
+        "en": [
+          "to summarize"
+        ],
+        "tr": [
+          "özetlemek"
+        ],
+        "bs": [
+          "sažeti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wie-verbleiben-wir",
+      "t": "Wie verbleiben wir?",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "What have we agreed?",
+          "Where do we go from here?"
+        ],
+        "tr": [
+          "Ne üzerinde anlaştık?",
+          "Nasıl devam ediyoruz?"
+        ],
+        "bs": [
+          "Na čemu smo ostali?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zeitrahmen",
+      "t": "Zeitrahmen",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Zeitrahmen",
+      "translations": {
+        "en": [
+          "time frame"
+        ],
+        "tr": [
+          "zaman çerçevesi"
+        ],
+        "bs": [
+          "vremenski okvir"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sitzung",
+    "de-v-moderieren",
+    "de-v-tagesordnungspunkt",
+    "de-v-wortmeldung",
+    "de-v-vertagen"
+  ],
+  "sentences": [
+    {
+      "t": "Ich schlage vor, dass wir zum Punkt kommen, wir haben nur eine Stunde.",
+      "translations": {
+        "en": [
+          "I suggest we get to the point; we only have an hour."
+        ],
+        "tr": [
+          "Sadede gelmeyi öneriyorum, sadece bir saatimiz var."
+        ],
+        "bs": [
+          "Predlažem da pređemo na stvar, imamo samo sat vremena."
+        ]
+      },
+      "focus": "zum Punkt kommen"
+    },
+    {
+      "t": "Darf ich Sie kurz unterbrechen? Wir sind etwas vom Thema abgekommen.",
+      "translations": {
+        "en": [
+          "May I interrupt you for a moment? We've drifted off the topic a bit."
+        ],
+        "tr": [
+          "Sizi kısaca bölebilir miyim? Konudan biraz uzaklaştık."
+        ],
+        "bs": [
+          "Smijem li vas nakratko prekinuti? Malo smo se udaljili od teme."
+        ]
+      },
+      "focus": "unterbrechen"
+    },
+    {
+      "t": "Lassen Sie mich die Ergebnisse kurz zusammenfassen.",
+      "translations": {
+        "en": [
+          "Let me briefly summarize the results."
+        ],
+        "tr": [
+          "Sonuçları kısaca özetleyeyim."
+        ],
+        "bs": [
+          "Dozvolite da ukratko sažmem rezultate."
+        ]
+      },
+      "focus": "zusammenfassen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "eröffnen",
+          "items": [
+            "Ich begrüße Sie herzlich zu unserer Sitzung.",
+            "Heute haben wir drei Punkte auf der Tagesordnung."
+          ]
+        },
+        {
+          "label": "steuern",
+          "items": [
+            "Darf ich Sie kurz unterbrechen?",
+            "Kommen wir zum nächsten Punkt."
+          ]
+        },
+        {
+          "label": "abschließen",
+          "items": [
+            "Lassen Sie mich kurz zusammenfassen.",
+            "Vielen Dank für Ihre Beiträge."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You chair a meeting. A colleague talks too long about a side topic. Steer the meeting.",
+        "tr": "Bir toplantıyı yönetiyorsunuz. Bir meslektaş yan bir konuda çok uzun konuşuyor. Toplantıyı yönlendirin.",
+        "bs": "Vodite sastanak. Kolega predugo priča o sporednoj temi. Usmjerite sastanak."
+      },
+      "turns": [
+        {
+          "speaker": "Herr Lorenz",
+          "t": "… und deshalb finde ich, dass auch die Kantine dringend renoviert werden müsste, das Essen ist ja …",
+          "translations": {
+            "en": "… and that's why I think the canteen urgently needs renovating too, the food is …",
+            "tr": "… ve bu yüzden kantinin de acilen yenilenmesi gerektiğini düşünüyorum, yemekler de …",
+            "bs": "… i zato mislim da bi i kantinu hitno trebalo renovirati, hrana je …"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Entschuldigung, darf ich Sie kurz unterbrechen? Die Kantine ist heute nicht auf der Tagesordnung. Können wir das beim nächsten Mal besprechen?",
+          "learner": true,
+          "options": [
+            "Entschuldigung, darf ich Sie kurz unterbrechen? Die Kantine ist heute nicht auf der Tagesordnung. Können wir das beim nächsten Mal besprechen?",
+            "Hören Sie auf, das interessiert niemanden.",
+            "Ja, die Kantine ist schrecklich."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Herr Lorenz",
+          "t": "Natürlich, Entschuldigung.",
+          "translations": {
+            "en": "Of course, sorry.",
+            "tr": "Tabii, kusura bakmayın.",
+            "bs": "Naravno, izvinite."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Kein Problem. Dann kommen wir zurück zu Punkt zwei: dem Budget.",
+          "learner": true,
+          "options": [
+            "Kein Problem. Dann kommen wir zurück zu Punkt zwei: dem Budget.",
+            "Gut, dann ist die Sitzung zu Ende.",
+            "Das macht nichts, erzählen Sie weiter."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Eröffnen Sie eine Sitzung (ca. 1 Minute): Begrüßung, Ziel, drei Tagesordnungspunkte, Zeitrahmen, Protokoll.",
+      "modelAnswer": "Guten Morgen, ich begrüße Sie herzlich zu unserer Abteilungssitzung. Ziel ist heute, über das neue Bestellsystem zu entscheiden. Wir haben drei Tagesordnungspunkte: erstens den Stand der Testphase, zweitens die Kosten und drittens die Schulungen. Wir haben eine Stunde Zeit, also bis elf Uhr. Frau Yilmaz schreibt freundlicherweise das Protokoll. Gibt es noch Ergänzungen zur Tagesordnung? Gut, dann fangen wir an."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Content coverage
 
-Generated 2026-12-17 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
+Generated 2026-12-19 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
 
 **Review status:** all content is AI-assisted and has the status `draft` unless shown otherwise. Nothing has been professionally reviewed yet. Planning targets are the project targets per target language, not CEFR requirements.
 
@@ -8,12 +8,12 @@ Generated 2026-12-17 by `scripts/content/coverage-report.ts` from `content/dist`
 
 | Target language | Chapters planned | Lessons authored / planned / target | Vocabulary (target) | Exercises | Grammar topics | Readings | Dialogues | L10n maps complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| English | 27 / 150 | 160 / 230 / 1,410 | 793 (7,800) | 2986 | 31 | 0 | 0 | 100% |
-| German (Deutsch) | 150 / 150 | 660 / 1410 / 1,410 | 2065 (7,800) | 10089 | 97 | 20 | 15 | 100% |
-| Turkish (Türkçe) | 130 / 150 | 160 / 1210 / 1,410 | 802 (7,800) | 3070 | 40 | 9 | 0 | 100% |
-| Bosnian (Bosanski) | 150 / 150 | 160 / 1410 / 1,410 | 818 (7,800) | 3054 | 38 | 0 | 0 | 100% |
+| English | 82 / 150 | 660 / 730 / 1,410 | 3090 (7,800) | 12677 | 83 | 0 | 0 | 100% |
+| German (Deutsch) | 150 / 150 | 1010 / 1410 / 1,410 | 3287 (7,800) | 15423 | 131 | 20 | 15 | 100% |
+| Turkish (Türkçe) | 150 / 150 | 660 / 1410 / 1,410 | 3013 (7,800) | 12724 | 104 | 9 | 0 | 100% |
+| Bosnian (Bosanski) | 150 / 150 | 660 / 1410 / 1,410 | 3006 (7,800) | 12355 | 121 | 0 | 0 | 100% |
 
-**Totals:** 1140 of 4260 planned lesson slots authored (project target 5,640); 4478 vocabulary entries (target 31,200); 19199 exercises; 206 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 2990 of 4960 planned lesson slots authored (project target 5,640); 12396 vocabulary entries (target 31,200); 53179 exercises; 439 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
 
@@ -21,13 +21,13 @@ Course pairs: all 12 directed combinations are served from these 4 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 11770 |
-| grammar | 2926 |
-| listening | 1804 |
-| speaking | 809 |
-| writing | 762 |
-| reading | 677 |
-| communication | 451 |
+| vocabulary | 32427 |
+| grammar | 7420 |
+| listening | 5276 |
+| reading | 2393 |
+| speaking | 2277 |
+| writing | 2069 |
+| communication | 1317 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -40,12 +40,12 @@ No pre-recorded or pre-generated audio files are shipped. Exercises carry `audio
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | A1 | 20 (20) | 160 / 160 (160) | 793 (800) | 2986 | 1945 | 442 | 83 | 77 | 281 | 100 | 58 | 31 | 0 | 0 | draft: 160 |
-| A2 | 0 (25) | 0 / 0 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| B1 | 0 (30) | 0 / 0 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| A2 | 25 (25) | 200 / 200 (200) | 1083 (1000) | 4127 | 2567 | 528 | 223 | 154 | 416 | 126 | 113 | 27 | 0 | 0 | draft: 200 |
+| B1 | 30 (30) | 300 / 300 (300) | 1214 (1500) | 5564 | 3274 | 761 | 311 | 240 | 561 | 291 | 126 | 25 | 0 | 0 | draft: 300 |
 | B2 | 7 (35) | 0 / 70 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 9226 of 9226 multilingual text fields have all instruction languages (100%).
+Translation completeness: 36579 of 36579 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -71,6 +71,61 @@ Translation completeness: 9226 of 9226 multilingual text fields have all instruc
 | en-a1-c18 | weather | 8 / 8 | 151 |
 | en-a1-c19 | health | 8 / 8 | 148 |
 | en-a1-c20 | past | 8 / 8 | 150 |
+| en-a2-c01 | people | 8 / 8 | 162 |
+| en-a2-c02 | free-time | 8 / 8 | 171 |
+| en-a2-c03 | travel | 8 / 8 | 163 |
+| en-a2-c04 | people | 8 / 8 | 162 |
+| en-a2-c05 | people | 8 / 8 | 168 |
+| en-a2-c06 | incidents | 8 / 8 | 166 |
+| en-a2-c07 | experiences | 8 / 8 | 169 |
+| en-a2-c08 | home | 8 / 8 | 165 |
+| en-a2-c09 | work | 8 / 8 | 165 |
+| en-a2-c10 | plans | 8 / 8 | 166 |
+| en-a2-c11 | social | 8 / 8 | 166 |
+| en-a2-c12 | future | 8 / 8 | 166 |
+| en-a2-c13 | shopping | 8 / 8 | 161 |
+| en-a2-c14 | opinions | 8 / 8 | 165 |
+| en-a2-c15 | health | 8 / 8 | 166 |
+| en-a2-c16 | rules | 8 / 8 | 162 |
+| en-a2-c17 | shopping | 8 / 8 | 160 |
+| en-a2-c18 | food | 8 / 8 | 167 |
+| en-a2-c19 | transport | 8 / 8 | 167 |
+| en-a2-c20 | technology | 8 / 8 | 164 |
+| en-a2-c21 | celebrations | 8 / 8 | 163 |
+| en-a2-c22 | relationships | 8 / 8 | 165 |
+| en-a2-c23 | sports | 8 / 8 | 165 |
+| en-a2-c24 | belongings | 8 / 8 | 162 |
+| en-a2-c25 | learning | 8 / 8 | 171 |
+| en-b1-c01 | life | 10 / 10 | 196 |
+| en-b1-c02 | daily-life | 10 / 10 | 185 |
+| en-b1-c03 | memories | 10 / 10 | 185 |
+| en-b1-c04 | stories | 10 / 10 | 184 |
+| en-b1-c05 | relationships | 10 / 10 | 183 |
+| en-b1-c06 | housing | 10 / 10 | 182 |
+| en-b1-c07 | community | 10 / 10 | 185 |
+| en-b1-c08 | services | 10 / 10 | 182 |
+| en-b1-c09 | money | 10 / 10 | 178 |
+| en-b1-c10 | life | 10 / 10 | 173 |
+| en-b1-c11 | work | 10 / 10 | 181 |
+| en-b1-c12 | work | 10 / 10 | 180 |
+| en-b1-c13 | work | 10 / 10 | 180 |
+| en-b1-c14 | work | 10 / 10 | 191 |
+| en-b1-c15 | health | 10 / 10 | 190 |
+| en-b1-c16 | health | 10 / 10 | 190 |
+| en-b1-c17 | technology | 10 / 10 | 190 |
+| en-b1-c18 | technology | 10 / 10 | 189 |
+| en-b1-c19 | media | 10 / 10 | 189 |
+| en-b1-c20 | media | 10 / 10 | 181 |
+| en-b1-c21 | environment | 10 / 10 | 189 |
+| en-b1-c22 | imagination | 10 / 10 | 196 |
+| en-b1-c23 | shopping | 10 / 10 | 189 |
+| en-b1-c24 | mystery | 10 / 10 | 185 |
+| en-b1-c25 | culture | 10 / 10 | 188 |
+| en-b1-c26 | travel | 10 / 10 | 184 |
+| en-b1-c27 | education | 10 / 10 | 185 |
+| en-b1-c28 | society | 10 / 10 | 182 |
+| en-b1-c29 | entertainment | 10 / 10 | 188 |
+| en-b1-c30 | education | 10 / 10 | 184 |
 
 </details>
 
@@ -81,10 +136,10 @@ Translation completeness: 9226 of 9226 multilingual text fields have all instruc
 | A1 | 20 (20) | 160 / 160 (160) | 760 (800) | 2808 | 1912 | 407 | 58 | 79 | 231 | 58 | 63 | 35 | 4 | 3 | draft: 160 |
 | A2 | 25 (25) | 200 / 200 (200) | 655 (1000) | 3430 | 1983 | 585 | 138 | 161 | 313 | 214 | 36 | 30 | 4 | 3 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 650 (1500) | 3851 | 2014 | 674 | 256 | 154 | 380 | 210 | 163 | 32 | 4 | 3 | draft: 300 |
-| B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | — |
+| B2 | 35 (35) | 350 / 350 (350) | 1222 (2000) | 5334 | 3397 | 595 | 355 | 138 | 491 | 156 | 202 | 34 | 4 | 3 | draft: 350 |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | — |
 
-Translation completeness: 25173 of 25173 multilingual text fields have all instruction languages (100%).
+Translation completeness: 34414 of 34414 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -165,6 +220,41 @@ Translation completeness: 25173 of 25173 multilingual text fields have all instr
 | de-b1-c28 | volunteering | 10 / 10 | 121 |
 | de-b1-c29 | media-entertainment | 10 / 10 | 112 |
 | de-b1-c30 | life-in-germany | 10 / 10 | 125 |
+| de-b2-c01 | changing-work | 10 / 10 | 171 |
+| de-b2-c02 | meetings | 10 / 10 | 156 |
+| de-b2-c03 | negotiations | 10 / 10 | 161 |
+| de-b2-c04 | presentations | 10 / 10 | 146 |
+| de-b2-c05 | business-correspondence | 10 / 10 | 149 |
+| de-b2-c06 | academic-discussion | 10 / 10 | 152 |
+| de-b2-c07 | current-affairs | 10 / 10 | 149 |
+| de-b2-c08 | economy | 10 / 10 | 152 |
+| de-b2-c09 | consumption-advertising | 10 / 10 | 154 |
+| de-b2-c10 | society | 10 / 10 | 156 |
+| de-b2-c11 | migration | 10 / 10 | 142 |
+| de-b2-c12 | generations | 10 / 10 | 139 |
+| de-b2-c13 | science | 10 / 10 | 157 |
+| de-b2-c14 | research-ethics | 10 / 10 | 147 |
+| de-b2-c15 | technology | 10 / 10 | 134 |
+| de-b2-c16 | artificial-intelligence | 10 / 10 | 128 |
+| de-b2-c17 | climate | 10 / 10 | 152 |
+| de-b2-c18 | energy-sustainability | 10 / 10 | 149 |
+| de-b2-c19 | education-system | 10 / 10 | 156 |
+| de-b2-c20 | healthcare-system | 10 / 10 | 153 |
+| de-b2-c21 | media-literacy | 10 / 10 | 145 |
+| de-b2-c22 | sources-facts | 10 / 10 | 133 |
+| de-b2-c23 | debating | 10 / 10 | 135 |
+| de-b2-c24 | complex-texts | 10 / 10 | 139 |
+| de-b2-c25 | abstract-concepts | 10 / 10 | 172 |
+| de-b2-c26 | nuanced-opinions | 10 / 10 | 152 |
+| de-b2-c27 | idioms | 10 / 10 | 163 |
+| de-b2-c28 | art-culture | 10 / 10 | 169 |
+| de-b2-c29 | everyday-law | 10 / 10 | 165 |
+| de-b2-c30 | future-city | 10 / 10 | 163 |
+| de-b2-c31 | globalization | 10 / 10 | 169 |
+| de-b2-c32 | leisure-society | 10 / 10 | 165 |
+| de-b2-c33 | language-identity | 10 / 10 | 162 |
+| de-b2-c34 | resolving-conflicts | 10 / 10 | 160 |
+| de-b2-c35 | b2-consolidation | 10 / 10 | 139 |
 
 </details>
 
@@ -173,12 +263,12 @@ Translation completeness: 25173 of 25173 multilingual text fields have all instr
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | A1 | 20 (20) | 160 / 160 (160) | 802 (800) | 3070 | 1936 | 393 | 63 | 181 | 305 | 130 | 62 | 35 | 4 | 0 | draft: 160 |
-| A2 | 25 (25) | 0 / 200 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 2 | 0 | — |
-| B1 | 10 (30) | 0 / 100 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| A2 | 25 (25) | 200 / 200 (200) | 1048 (1000) | 4011 | 2555 | 462 | 190 | 102 | 466 | 136 | 100 | 32 | 2 | 0 | draft: 200 |
+| B1 | 30 (30) | 300 / 300 (300) | 1163 (1500) | 5643 | 3320 | 846 | 241 | 242 | 590 | 306 | 98 | 37 | 0 | 0 | draft: 300 |
 | B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | — |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 11124 of 11124 multilingual text fields have all instruction languages (100%).
+Translation completeness: 35068 of 35068 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -204,6 +294,61 @@ Translation completeness: 11124 of 11124 multilingual text fields have all instr
 | tr-a1-c18 | weather | 8 / 8 | 156 |
 | tr-a1-c19 | work | 8 / 8 | 144 |
 | tr-a1-c20 | health | 8 / 8 | 155 |
+| tr-a2-c01 | past-weekend | 8 / 8 | 161 |
+| tr-a2-c02 | past-being | 8 / 8 | 160 |
+| tr-a2-c03 | small-talk | 8 / 8 | 160 |
+| tr-a2-c04 | restaurant | 8 / 8 | 162 |
+| tr-a2-c05 | groceries | 8 / 8 | 157 |
+| tr-a2-c06 | preferences | 8 / 8 | 159 |
+| tr-a2-c07 | hobbies | 8 / 8 | 154 |
+| tr-a2-c08 | sports | 8 / 8 | 162 |
+| tr-a2-c09 | clothes-shopping | 8 / 8 | 157 |
+| tr-a2-c10 | directions | 8 / 8 | 169 |
+| tr-a2-c11 | public-transport | 8 / 8 | 162 |
+| tr-a2-c12 | travel | 8 / 8 | 161 |
+| tr-a2-c13 | hotel | 8 / 8 | 160 |
+| tr-a2-c14 | telephone | 8 / 8 | 164 |
+| tr-a2-c15 | doctor | 8 / 8 | 165 |
+| tr-a2-c16 | pharmacy | 8 / 8 | 163 |
+| tr-a2-c17 | housing | 8 / 8 | 158 |
+| tr-a2-c18 | education | 8 / 8 | 163 |
+| tr-a2-c19 | workplace | 8 / 8 | 159 |
+| tr-a2-c20 | experiences | 8 / 8 | 160 |
+| tr-a2-c21 | plans | 8 / 8 | 157 |
+| tr-a2-c22 | invitations | 8 / 8 | 157 |
+| tr-a2-c23 | celebrations | 8 / 8 | 159 |
+| tr-a2-c24 | opinions | 8 / 8 | 161 |
+| tr-a2-c25 | then-now | 8 / 8 | 161 |
+| tr-b1-c01 | job-interviews | 10 / 10 | 200 |
+| tr-b1-c02 | career-cv | 10 / 10 | 191 |
+| tr-b1-c03 | professional-communication | 10 / 10 | 194 |
+| tr-b1-c04 | workplace-problems | 10 / 10 | 188 |
+| tr-b1-c05 | banking | 10 / 10 | 189 |
+| tr-b1-c06 | insurance-contracts | 10 / 10 | 188 |
+| tr-b1-c07 | government-offices | 10 / 10 | 190 |
+| tr-b1-c08 | apartment-search | 10 / 10 | 192 |
+| tr-b1-c09 | moving-repairs-neighbours | 10 / 10 | 187 |
+| tr-b1-c10 | healthcare-system | 10 / 10 | 190 |
+| tr-b1-c11 | technology-devices | 10 / 10 | 185 |
+| tr-b1-c12 | social-media | 10 / 10 | 183 |
+| tr-b1-c13 | news | 10 / 10 | 180 |
+| tr-b1-c14 | environment | 10 / 10 | 183 |
+| tr-b1-c15 | relationships-feelings | 10 / 10 | 182 |
+| tr-b1-c16 | storytelling | 10 / 10 | 181 |
+| tr-b1-c17 | childhood-memories | 10 / 10 | 188 |
+| tr-b1-c18 | opinions-arguments | 10 / 10 | 188 |
+| tr-b1-c19 | giving-advice | 10 / 10 | 188 |
+| tr-b1-c20 | complaints | 10 / 10 | 189 |
+| tr-b1-c21 | formal-writing | 10 / 10 | 188 |
+| tr-b1-c22 | informal-writing | 10 / 10 | 188 |
+| tr-b1-c23 | explaining-problems | 10 / 10 | 189 |
+| tr-b1-c24 | cultural-differences | 10 / 10 | 189 |
+| tr-b1-c25 | pros-cons | 10 / 10 | 187 |
+| tr-b1-c26 | travel-problems | 10 / 10 | 189 |
+| tr-b1-c27 | food-recipes | 10 / 10 | 189 |
+| tr-b1-c28 | wishes-regrets | 10 / 10 | 189 |
+| tr-b1-c29 | plans-intentions | 10 / 10 | 189 |
+| tr-b1-c30 | assumptions-probability | 10 / 10 | 190 |
 
 </details>
 
@@ -212,12 +357,12 @@ Translation completeness: 11124 of 11124 multilingual text fields have all instr
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | A1 | 20 (20) | 160 / 160 (160) | 818 (800) | 3054 | 1980 | 425 | 79 | 110 | 294 | 97 | 69 | 38 | 0 | 0 | draft: 160 |
-| A2 | 25 (25) | 0 / 200 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| B1 | 30 (30) | 0 / 300 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| A2 | 25 (25) | 200 / 200 (200) | 966 (1000) | 3730 | 2384 | 445 | 168 | 114 | 382 | 136 | 101 | 46 | 0 | 0 | draft: 200 |
+| B1 | 30 (30) | 300 / 300 (300) | 1222 (1500) | 5571 | 3160 | 857 | 228 | 317 | 566 | 317 | 126 | 37 | 0 | 0 | draft: 300 |
 | B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 11539 of 11539 multilingual text fields have all instruction languages (100%).
+Translation completeness: 34256 of 34256 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -243,5 +388,60 @@ Translation completeness: 11539 of 11539 multilingual text fields have all instr
 | bs-a1-c18 | health | 8 / 8 | 148 |
 | bs-a1-c19 | past | 8 / 8 | 150 |
 | bs-a1-c20 | future | 8 / 8 | 154 |
+| bs-a2-c01 | small-talk | 8 / 8 | 158 |
+| bs-a2-c02 | hobbies | 8 / 8 | 155 |
+| bs-a2-c03 | sport | 8 / 8 | 155 |
+| bs-a2-c04 | experiences | 8 / 8 | 152 |
+| bs-a2-c05 | restaurant | 8 / 8 | 152 |
+| bs-a2-c06 | groceries | 8 / 8 | 149 |
+| bs-a2-c07 | clothes | 8 / 8 | 146 |
+| bs-a2-c08 | comparison | 8 / 8 | 152 |
+| bs-a2-c09 | housing | 8 / 8 | 148 |
+| bs-a2-c10 | directions | 8 / 8 | 145 |
+| bs-a2-c11 | public-transport | 8 / 8 | 148 |
+| bs-a2-c12 | travel | 8 / 8 | 145 |
+| bs-a2-c13 | hotel | 8 / 8 | 144 |
+| bs-a2-c14 | telephone | 8 / 8 | 140 |
+| bs-a2-c15 | doctor | 8 / 8 | 152 |
+| bs-a2-c16 | pharmacy | 8 / 8 | 155 |
+| bs-a2-c17 | education | 8 / 8 | 151 |
+| bs-a2-c18 | workplace | 8 / 8 | 146 |
+| bs-a2-c19 | future-plans | 8 / 8 | 143 |
+| bs-a2-c20 | invitations | 8 / 8 | 138 |
+| bs-a2-c21 | celebrations | 8 / 8 | 151 |
+| bs-a2-c22 | media | 8 / 8 | 158 |
+| bs-a2-c23 | nature | 8 / 8 | 151 |
+| bs-a2-c24 | feelings | 8 / 8 | 148 |
+| bs-a2-c25 | a2-review | 8 / 8 | 148 |
+| bs-b1-c01 | people | 10 / 10 | 202 |
+| bs-b1-c02 | wishes | 10 / 10 | 190 |
+| bs-b1-c03 | living-bih | 10 / 10 | 183 |
+| bs-b1-c04 | career | 10 / 10 | 191 |
+| bs-b1-c05 | narration | 10 / 10 | 171 |
+| bs-b1-c06 | opinions | 10 / 10 | 180 |
+| bs-b1-c07 | lifestyle | 10 / 10 | 182 |
+| bs-b1-c08 | travel-stories | 10 / 10 | 182 |
+| bs-b1-c09 | consumer | 10 / 10 | 183 |
+| bs-b1-c10 | food-culture | 10 / 10 | 179 |
+| bs-b1-c11 | learning | 10 / 10 | 181 |
+| bs-b1-c12 | city-country | 10 / 10 | 173 |
+| bs-b1-c13 | news | 10 / 10 | 189 |
+| bs-b1-c14 | environment | 10 / 10 | 185 |
+| bs-b1-c15 | culture-leisure | 10 / 10 | 185 |
+| bs-b1-c16 | generations | 10 / 10 | 180 |
+| bs-b1-c17 | technology | 10 / 10 | 174 |
+| bs-b1-c18 | money | 10 / 10 | 184 |
+| bs-b1-c19 | relationships | 10 / 10 | 177 |
+| bs-b1-c20 | sport-competition | 10 / 10 | 184 |
+| bs-b1-c21 | history | 10 / 10 | 185 |
+| bs-b1-c22 | language-identity | 10 / 10 | 172 |
+| bs-b1-c23 | work-relations | 10 / 10 | 203 |
+| bs-b1-c24 | neighbourhood | 10 / 10 | 195 |
+| bs-b1-c25 | traditions | 10 / 10 | 186 |
+| bs-b1-c26 | science | 10 / 10 | 198 |
+| bs-b1-c27 | society | 10 / 10 | 201 |
+| bs-b1-c28 | literature-intro | 10 / 10 | 191 |
+| bs-b1-c29 | rights | 10 / 10 | 202 |
+| bs-b1-c30 | b1-review | 10 / 10 | 183 |
 
 </details>

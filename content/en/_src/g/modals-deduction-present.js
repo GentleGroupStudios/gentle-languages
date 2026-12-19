@@ -1,0 +1,35 @@
+// Grammar topic: en-g-modals-deduction-present (B1).
+'use strict';
+const { C, Z, I, K, M } = require('../h');
+
+module.exports = {
+  id: 'en-g-modals-deduction-present',
+  title: 'Modals of deduction: must, might, can\'t // Modalverben für Vermutungen: must, might, can\'t // Çıkarım bildiren kipler: must, might, can\'t // Modalni glagoli za zaključivanje: must, might, can\'t',
+  exp: {
+    de: "### Wie sicher bin ich?\n| Sicherheit | Modalverb | Beispiel |\n|---|---|---|\n| ca. 95 % ja | **must** | *The lights are on. They **must be** home.* |\n| ca. 50 % | **might / may / could** | *She isn't answering. She **might be** in a meeting.* |\n| ca. 95 % nein | **can't** | *He **can't be** hungry – he just ate.* |\n\n### Form\n- Modalverb + **Infinitiv**: *must **be**, might **know**, can't **live***\n- Für Handlungen gerade jetzt: Modalverb + **be + -ing**: *They **must be sleeping**.* · *She **might be working** late.*\n\n### Wichtig\n- Das Gegenteil von *must* (Vermutung) ist **can't**, nicht *mustn't*: *It **can't be** true!* (~~It mustn't be true~~)\n- *mustn't* bedeutet „darf nicht“ (Verbot).\n- Negative Möglichkeit: **might not / may not** (nicht *couldn't*): *He **might not know** the answer.*\n\n💡 Deutsch: *Er muss zu Hause sein* (Vermutung) = *He **must be** home.* · *Das kann nicht sein!* = *That **can't be** right!* · *Sie ist vielleicht krank* = *She **might be** sick.*",
+    tr: "### Ne kadar eminim?\n| Kesinlik | Kip | Örnek |\n|---|---|---|\n| yaklaşık %95 evet | **must** | *The lights are on. They **must be** home.* (Evde olmalılar.) |\n| yaklaşık %50 | **might / may / could** | *She isn't answering. She **might be** in a meeting.* (Toplantıda olabilir.) |\n| yaklaşık %95 hayır | **can't** | *He **can't be** hungry – he just ate.* (Aç olamaz.) |\n\n### Yapı\n- Kip + **yalın fiil**: *must **be**, might **know**, can't **live***\n- Şu anda olan eylemler için: kip + **be + -ing**: *They **must be sleeping**.* · *She **might be working** late.*\n\n### Önemli\n- *must* (tahmin) cümlesinin olumsuzu **can't**'tir, *mustn't* değil: *It **can't be** true!* (~~It mustn't be true~~)\n- *mustn't* \"yasak\" anlamındadır.\n- Olumsuz olasılık: **might not / may not** (*couldn't* değil): *He **might not know** the answer.*\n\n💡 Türkçede *-mAlI* (evde olmalı), *-AbIlIr* (toplantıda olabilir), *-AmAz* (aç olamaz) ekleri bu anlamları taşır.",
+    bs: "### Koliko sam siguran?\n| Sigurnost | Modalni glagol | Primjer |\n|---|---|---|\n| oko 95 % da | **must** | *The lights are on. They **must be** home.* (Sigurno su kod kuće.) |\n| oko 50 % | **might / may / could** | *She isn't answering. She **might be** in a meeting.* (Možda je na sastanku.) |\n| oko 95 % ne | **can't** | *He **can't be** hungry – he just ate.* (Ne može biti gladan.) |\n\n### Oblik\n- Modalni glagol + **infinitiv**: *must **be**, might **know**, can't **live***\n- Za radnje upravo sada: modalni glagol + **be + -ing**: *They **must be sleeping**.* · *She **might be working** late.*\n\n### Važno\n- Suprotno od *must* (zaključak) je **can't**, ne *mustn't*: *It **can't be** true!* (~~It mustn't be true~~)\n- *mustn't* znači „ne smije“ (zabrana).\n- Negativna mogućnost: **might not / may not** (ne *couldn't*): *He **might not know** the answer.*\n\n💡 Bosanski: *Mora da je kod kuće* = *He **must be** home.* · *To ne može biti!* = *That **can't be** right!* · *Možda je bolesna* = *She **might be** sick.*",
+  },
+  rules: [
+    ['must = fast sicher ja // must = neredeyse kesin evet // must = skoro sigurno da', 'Logische Schlussfolgerung aus Fakten. // Olgulardan mantıksal sonuç. // Logičan zaključak iz činjenica.',
+      [["You've been traveling all day. You must be tired.", 'Du warst den ganzen Tag unterwegs. Du musst müde sein. // Bütün gün yoldaydın. Yorgun olmalısın. // Cijeli dan si putovao. Mora da si umoran.']]],
+    ['might / may / could = vielleicht // might / may / could = belki // might / may / could = možda', 'Verneinung: might not / may not. // Olumsuz: might not / may not. // Negacija: might not / may not.',
+      [["Take an umbrella. It might rain later.", 'Nimm einen Schirm mit. Es könnte später regnen. // Şemsiye al. Sonra yağmur yağabilir. // Ponesi kišobran. Možda kasnije bude kiše.']]],
+    ["can't = fast sicher nein // can't = neredeyse kesin hayır // can't = skoro sigurno ne", 'Nicht mustn\'t! // mustn\'t değil! // Ne mustn\'t!',
+      [["That can't be Emir's car. He sold it last year.", 'Das kann nicht Emirs Auto sein. Er hat es letztes Jahr verkauft. // O Emir\'in arabası olamaz. Geçen yıl sattı. // To ne može biti Emirov auto. Prodao ga je prošle godine.']]],
+  ],
+  mist: [
+    ["He mustn't be at home – his car isn't there.", "He can't be at home – his car isn't there.", 'Negative Vermutung: can\'t. // Olumsuz tahmin: can\'t. // Negativni zaključak: can\'t.'],
+    ['She must to be very rich.', 'She must be very rich.', 'Nach Modalverben kein to. // Kiplerden sonra to yok. // Poslije modalnih glagola nema to.'],
+    ['They might are on vacation.', 'They might be on vacation.', 'Modalverb + Infinitiv (be). // Kip + yalın fiil (be). // Modalni glagol + infinitiv (be).'],
+    ["She couldn't be at work – I'm not sure.", "She might not be at work – I'm not sure.", 'Unsicher + negativ: might not / may not. // Emin değil + olumsuz: might not / may not. // Nesigurno + negativno: might not / may not.'],
+  ],
+  x: [
+    Z('fill_blank', "Selin's phone is off and her desk is empty. She ___ be on vacation – I'm not sure.", [['might', ['might', 'must', "can't", 'mustn\'t']]], 'Selins Handy ist aus und ihr Schreibtisch ist leer. Sie ist vielleicht im Urlaub – ich bin nicht sicher. // Selin\'in telefonu kapalı ve masası boş. Tatilde olabilir – emin değilim. // Selinin telefon je ugašen, a sto prazan. Možda je na odmoru – nisam siguran.'),
+    Z('fill_blank', "He's only 20. He ___ be the CEO!", [["can't", ["can't", 'must', 'might', 'mustn\'t']]], 'Er ist erst 20. Er kann nicht der Geschäftsführer sein! // Daha 20 yaşında. Genel müdür olamaz! // Ima samo 20 godina. Ne može biti direktor!'),
+    K('word_categorization', [['fast sicher ja // neredeyse kesin evet // skoro sigurno da', ['must be', 'must know']], ['vielleicht // belki // možda', ['might be', 'could be', 'may know']], ['fast sicher nein // neredeyse kesin hayır // skoro sigurno ne', ["can't be", "can't know"]]]),
+    C('correct_sentence_selection', 'Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ["You've worked twelve hours. You must be exhausted.", "You've worked twelve hours. You must to be exhausted.", "You've worked twelve hours. You mustn't be exhausted.", "You've worked twelve hours. You must exhausted."], 0),
+    I('sentence_transformation', 'Schreib mit must um: I\'m sure she is Grace\'s sister – they look the same. → She … // must ile yeniden yazın: I\'m sure she is Grace\'s sister – they look the same. → She … // Preoblikujte s must: I\'m sure she is Grace\'s sister – they look the same. → She …', ["She must be Grace's sister.", "She must be Grace's sister – they look the same."]),
+  ],
+  rel: ['en-g-must-have-to', 'en-g-modals-advice-obligation'],
+};

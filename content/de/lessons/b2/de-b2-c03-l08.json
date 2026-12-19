@@ -1,0 +1,146 @@
+{
+  "id": "de-b2-c03-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Role play: negotiate a compromise.",
+    "tr": "Rol oyunu: bir uzlaşmayı müzakere edin.",
+    "bs": "Igra uloga: dogovorite kompromis."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gegenangebot",
+      "t": "Gegenangebot",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gegenangebote",
+      "translations": {
+        "en": [
+          "counter-offer"
+        ],
+        "tr": [
+          "karşı teklif"
+        ],
+        "bs": [
+          "protuponuda"
+        ]
+      }
+    },
+    {
+      "id": "de-v-schmerzgrenze",
+      "t": "Schmerzgrenze",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Schmerzgrenzen",
+      "translations": {
+        "en": [
+          "limit, bottom line"
+        ],
+        "tr": [
+          "son sınır"
+        ],
+        "bs": [
+          "krajnja granica"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-verhandeln",
+    "de-v-spielraum",
+    "de-v-einigung",
+    "de-v-es-sei-denn",
+    "de-v-sofern"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You rent a hall for a company event (fictional). The landlord asks €2,000. Your budget is €1,600. Negotiate with conditions.",
+        "tr": "Bir şirket etkinliği için salon kiralıyorsunuz (kurgusal). Ev sahibi 2.000 € istiyor. Bütçeniz 1.600 €. Koşullarla pazarlık edin.",
+        "bs": "Iznajmljujete salu za događaj firme (izmišljeno). Vlasnik traži 2.000 €. Vaš budžet je 1.600 €. Pregovarajte s uslovima."
+      },
+      "turns": [
+        {
+          "speaker": "Vermieter",
+          "t": "Der Saal kostet für einen Abend 2.000 Euro, inklusive Technik.",
+          "translations": {
+            "en": "The hall costs €2,000 for one evening, including equipment.",
+            "tr": "Salon bir akşam için teknik dahil 2.000 Euro.",
+            "bs": "Sala košta 2.000 eura za jednu večer, uključujući tehniku."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Das ist leider über unserem Budget. Wäre ein Preis von 1.600 Euro denkbar, falls wir die Technik nicht brauchen?",
+          "learner": true,
+          "options": [
+            "Das ist leider über unserem Budget. Wäre ein Preis von 1.600 Euro denkbar, falls wir die Technik nicht brauchen?",
+            "Viel zu teuer! Tschüss.",
+            "Gut, wir nehmen ihn."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Vermieter",
+          "t": "Ohne Technik könnte ich auf 1.800 gehen. Weniger geht nicht.",
+          "translations": {
+            "en": "Without equipment I could go down to 1,800. Not lower.",
+            "tr": "Teknik olmadan 1.800'e inebilirim. Daha azı olmaz.",
+            "bs": "Bez tehnike mogao bih spustiti na 1.800. Manje ne može."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Wir könnten uns 1.700 vorstellen, vorausgesetzt, dass wir den Saal schon ab 16 Uhr nutzen dürfen.",
+          "learner": true,
+          "options": [
+            "Wir könnten uns 1.700 vorstellen, vorausgesetzt, dass wir den Saal schon ab 16 Uhr nutzen dürfen.",
+            "Dann eben nicht.",
+            "Okay, 1.800."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Vermieter",
+          "t": "Ab 16 Uhr ist schwierig, es sei denn, Sie räumen selbst auf.",
+          "translations": {
+            "en": "From 4 pm is difficult, unless you clean up yourselves.",
+            "tr": "Saat 16'dan itibaren zor, temizliği kendiniz yapmadıkça.",
+            "bs": "Od 16 sati je teško, osim ako sami ne pospremite."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Einverstanden. Dann halten wir fest: 1.700 Euro ohne Technik, Nutzung ab 16 Uhr, wir räumen selbst auf.",
+          "learner": true,
+          "options": [
+            "Einverstanden. Dann halten wir fest: 1.700 Euro ohne Technik, Nutzung ab 16 Uhr, wir räumen selbst auf.",
+            "Aufräumen? Nein danke.",
+            "Was ist Aufräumen?"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Die andere Seite macht ein Angebot, das unter Ihrer Schmerzgrenze liegt. Was ist eine gute Reaktion?",
+      "options": [
+        "Ein Gegenangebot machen und die eigenen Interessen erklären.",
+        "Sofort zustimmen, um das Gespräch zu beenden.",
+        "Den Raum ohne Kommentar verlassen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Unser letztes Angebot ist 1.800 Euro. Was sagen Sie?",
+      "modelAnswer": "Danke, dass Sie uns entgegenkommen. 1.800 Euro sind für uns allerdings nur machbar, sofern die Reinigung inklusive ist. Wäre das möglich?"
+    }
+  ]
+}

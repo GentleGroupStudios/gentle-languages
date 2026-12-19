@@ -1,0 +1,342 @@
+{
+  "id": "bs-a2-c20-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Connectors: zato (that’s why), ipak (still), nego (but rather), zbog toga, osim toga, međutim.",
+    "de": "Konnektoren: zato, ipak, nego, zbog toga, osim toga, međutim.",
+    "tr": "Bağlaçlar: zato, ipak, nego, zbog toga, osim toga, međutim."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-stoga",
+      "t": "stoga",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "therefore",
+          "thus"
+        ],
+        "de": [
+          "daher",
+          "deshalb"
+        ],
+        "tr": [
+          "bu nedenle"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-ipak",
+      "t": "ipak",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "still",
+          "nevertheless"
+        ],
+        "de": [
+          "trotzdem",
+          "doch"
+        ],
+        "tr": [
+          "yine de"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-osim-toga",
+      "t": "osim toga",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "besides",
+          "moreover"
+        ],
+        "de": [
+          "außerdem"
+        ],
+        "tr": [
+          "ayrıca"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zbog-toga",
+      "t": "zbog toga",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "because of that"
+        ],
+        "de": [
+          "deswegen"
+        ],
+        "tr": [
+          "bu nedenle"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ni-ni",
+      "t": "ni … ni",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "neither … nor"
+        ],
+        "de": [
+          "weder … noch"
+        ],
+        "tr": [
+          "ne … ne"
+        ]
+      },
+      "example": {
+        "t": "Nemam ni vremena ni novca.",
+        "translations": {
+          "en": "I have neither time nor money.",
+          "de": "Ich habe weder Zeit noch Geld.",
+          "tr": "Ne vaktim ne param var."
+        }
+      }
+    },
+    {
+      "id": "bs-v-ili-ili",
+      "t": "ili … ili",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "either … or"
+        ],
+        "de": [
+          "entweder … oder"
+        ],
+        "tr": [
+          "ya … ya"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-jer",
+    "bs-v-ali",
+    "bs-v-zbog"
+  ],
+  "sentences": [
+    {
+      "t": "Umorna sam, ipak ću doći na rođendan.",
+      "alt": [
+        "Umoran sam, ipak ću doći na rođendan."
+      ],
+      "translations": {
+        "en": [
+          "I’m tired, but I’ll still come to the birthday.",
+          "I'm tired, but I'll still come to the birthday."
+        ],
+        "de": [
+          "Ich bin müde, trotzdem komme ich zum Geburtstag."
+        ],
+        "tr": [
+          "Yorgunum, yine de doğum gününe geleceğim."
+        ]
+      },
+      "focus": "ipak"
+    },
+    {
+      "t": "Ne pozivam samo porodicu, nego i kolege.",
+      "translations": {
+        "en": [
+          "I’m not only inviting family but colleagues too.",
+          "I'm not only inviting family but colleagues too."
+        ],
+        "de": [
+          "Ich lade nicht nur die Familie ein, sondern auch Kollegen."
+        ],
+        "tr": [
+          "Sadece aileyi değil, iş arkadaşlarını da davet ediyorum."
+        ]
+      },
+      "focus": "nego"
+    },
+    {
+      "t": "Pada kiša, zato ćemo slaviti u stanu.",
+      "translations": {
+        "en": [
+          "It’s raining, so we’ll celebrate in the flat.",
+          "It's raining, so we'll celebrate in the flat."
+        ],
+        "de": [
+          "Es regnet, deshalb feiern wir in der Wohnung."
+        ],
+        "tr": [
+          "Yağmur yağıyor, bu yüzden evde kutlayacağız."
+        ]
+      },
+      "focus": "zato"
+    },
+    {
+      "t": "Restoran je lijep. Međutim, preskup je za nas.",
+      "translations": {
+        "en": [
+          "The restaurant is nice. However, it’s too expensive for us.",
+          "The restaurant is nice. However, it's too expensive for us."
+        ],
+        "de": [
+          "Das Restaurant ist schön. Jedoch ist es zu teuer für uns."
+        ],
+        "tr": [
+          "Restoran güzel. Ancak bizim için çok pahalı."
+        ]
+      },
+      "focus": "Međutim"
+    },
+    {
+      "t": "Ili ćemo ići u Mostar, ili ćemo ostati kod kuće.",
+      "translations": {
+        "en": [
+          "Either we’ll go to Mostar, or we’ll stay at home.",
+          "Either we'll go to Mostar, or we'll stay at home."
+        ],
+        "de": [
+          "Entweder fahren wir nach Mostar, oder wir bleiben zu Hause."
+        ],
+        "tr": [
+          "Ya Mostar’a gideceğiz ya da evde kalacağız.",
+          "Ya Mostar'a gideceğiz ya da evde kalacağız."
+        ]
+      },
+      "focus": "Ili"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-connectors",
+    "summary": {
+      "en": "Connectors link ideas: cause → jer (because); result → zato, zbog toga (that’s why); contrast → ali, međutim (however), ipak (still); correction after a negative → nego (ne … nego = not … but); addition → i, osim toga (besides); alternative → ili … ili. Note: ali after a positive, nego after a negative: Nije skupo, nego jeftino.",
+      "de": "Konnektoren: Grund jer; Folge zato, zbog toga; Gegensatz ali, međutim, ipak; Korrektur nach Verneinung nego (ne … nego = nicht … sondern); Zusatz osim toga; Alternative ili … ili.",
+      "tr": "Bağlaçlar: neden jer; sonuç zato, zbog toga; karşıtlık ali, međutim, ipak; olumsuzdan sonra düzeltme nego (ne … nego = … değil, …); ekleme osim toga; seçenek ili … ili."
+    },
+    "examples": [
+      {
+        "t": "Nije došao, jer je bio bolestan. Zato ga nismo čekali.",
+        "translations": {
+          "en": "He didn’t come because he was ill. That’s why we didn’t wait for him.",
+          "de": "Er kam nicht, weil er krank war. Deshalb haben wir nicht gewartet.",
+          "tr": "Hasta olduğu için gelmedi. Bu yüzden onu beklemedik."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Ne zovem se Amra, ___ Emina.",
+        "de": "Ne zovem se Amra, ___ Emina.",
+        "tr": "Ne zovem se Amra, ___ Emina."
+      },
+      "options": [
+        "nego",
+        "ali",
+        "zato"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the connector.",
+        "de": "Wähle den Konnektor.",
+        "tr": "Bağlacı seçin."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Nemam vremena, ___ ne mogu doći. Ali ___ ću ti poslati poklon.",
+      "translation": {
+        "en": "I don’t have time, so I can’t come. But I’ll still send you a present.",
+        "de": "Ich habe keine Zeit, deshalb kann ich nicht kommen. Aber ich schicke dir trotzdem ein Geschenk.",
+        "tr": "Vaktim yok, bu yüzden gelemem. Ama yine de sana bir hediye göndereceğim."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "zato",
+            "zbog toga"
+          ]
+        },
+        {
+          "answers": [
+            "ipak"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "jer",
+          "right": {
+            "en": "because",
+            "de": "weil",
+            "tr": "çünkü"
+          }
+        },
+        {
+          "left": "zato",
+          "right": {
+            "en": "that’s why",
+            "de": "deshalb",
+            "tr": "bu yüzden"
+          }
+        },
+        {
+          "left": "ipak",
+          "right": {
+            "en": "still",
+            "de": "trotzdem",
+            "tr": "yine de"
+          }
+        },
+        {
+          "left": "osim toga",
+          "right": {
+            "en": "besides",
+            "de": "außerdem",
+            "tr": "ayrıca"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Nije hladno, nego toplo.",
+        "Nije hladno, ali toplo.",
+        "Nije hladno, zato toplo."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with “zato”: “Imam ispit. Ne idem na zabavu.”",
+        "de": "Mit „zato“ verbinden.",
+        "tr": "“zato” ile birleştirin."
+      },
+      "answers": [
+        "Imam ispit, zato ne idem na zabavu.",
+        "Imam ispit i zato ne idem na zabavu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "bs-g-numbers-large",
+  "targetLanguage": "bs",
+  "level": "B1",
+  "category": "numbers",
+  "title": {
+    "en": "Large numbers, percent and decimals",
+    "de": "Große Zahlen, Prozent und Dezimalzahlen",
+    "tr": "Büyük sayılar, yüzde ve ondalıklar"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Thousands and millions** behave like nouns:\n\n| | |\n|---|---|\n| 1.000 | (jedna) **hiljada** / hiljadu (acc.) |\n| 2.000 | dvije **hiljade** |\n| 5.000 | pet **hiljada** |\n| 1.000.000 | (jedan) **milion** |\n| 3.000.000 | tri **miliona** |\n| 10.000.000 | deset **miliona** |\n| 1.000.000.000 | **milijarda** |\n\nThe thing counted is in the **genitive**: *hiljadu **maraka**, dva miliona **stanovnika**.*\n\n**Writing:** thousands are separated with a dot (*1.500*), decimals with a comma (*2,5 – dva zarez pet*).\n\n**Percent:** *posto* does not change: *pet **posto**, dvadeset **posto** građana*. The noun **procenat** (pl. *procenti*) is also used: *Kamata je tri procenta.*\n\n**Money in BiH:** *konvertibilna marka (KM)*; 1 KM = 100 *feninga*: *jedna marka, dvije marke, pet maraka; deset feninga.*\n\nAfter numbers ending in 1 → nominative singular (*dvadeset i jedna marka*); 2–4 → *-e/-a* (*dvije marke, tri miliona*); 5+ → genitive plural (*pet maraka*).",
+    "de": "**Tausend und Millionen** verhalten sich wie Nomen: *hiljada, dvije hiljade, pet hiljada; milion, tri miliona, deset miliona; milijarda*. Das Gezählte steht im Genitiv: *hiljadu maraka*.\n\n**Schreibweise:** Tausender mit Punkt (*1.500*), Dezimalen mit Komma (*2,5 – dva zarez pet*).\n\n**Prozent:** *posto* ist unveränderlich: *pet posto*. Auch: *procenat* (*tri procenta*).\n\n**Geld:** *konvertibilna marka (KM)*, 1 KM = 100 *feninga*: *jedna marka, dvije marke, pet maraka*.",
+    "tr": "**Bin ve milyonlar** isim gibi davranır: *hiljada, dvije hiljade, pet hiljada; milion, tri miliona, deset miliona; milijarda*. Sayılan şey tamlayan hâlindedir: *hiljadu maraka*.\n\n**Yazım:** binler noktayla (*1.500*), ondalıklar virgülle (*2,5 – dva zarez pet*).\n\n**Yüzde:** *posto* değişmez: *pet posto*. Ayrıca: *procenat* (*tri procenta*).\n\n**Para:** *konvertibilna marka (KM)*, 1 KM = 100 *fening*: *jedna marka, dvije marke, pet maraka*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "hiljada / milion + genitive",
+        "de": "hiljada / milion + genitive",
+        "tr": "hiljada / milion + genitive"
+      },
+      "body": {
+        "en": "Thousands and millions + gen. pl.",
+        "de": "…",
+        "tr": "…"
+      },
+      "examples": [
+        {
+          "t": "Stan košta sto pedeset hiljada maraka.",
+          "translations": {
+            "en": "The flat costs one hundred and fifty thousand marks.",
+            "de": "Die Wohnung kostet hundertfünfzigtausend Mark.",
+            "tr": "Daire yüz elli bin mark."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "posto",
+        "de": "posto",
+        "tr": "posto"
+      },
+      "body": {
+        "en": "Indeclinable.",
+        "de": "Unveränderlich.",
+        "tr": "Çekimsiz."
+      },
+      "examples": [
+        {
+          "t": "Cijene su porasle deset posto.",
+          "translations": {
+            "en": "Prices have risen by ten percent.",
+            "de": "Die Preise sind um zehn Prozent gestiegen.",
+            "tr": "Fiyatlar yüzde on arttı."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Decimal comma",
+        "de": "Dezimalkomma",
+        "tr": "Ondalık virgül"
+      },
+      "body": {
+        "en": "2,5 = dva zarez pet",
+        "de": "…",
+        "tr": "…"
+      },
+      "examples": [
+        {
+          "t": "Kamata je dva zarez pet posto.",
+          "translations": {
+            "en": "The interest rate is two point five percent.",
+            "de": "Der Zins beträgt zweikommafünf Prozent.",
+            "tr": "Faiz yüzde iki virgül beş."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "pet hiljade",
+      "right": "pet hiljada",
+      "explanation": {
+        "en": "5+ → genitive plural.",
+        "de": "Ab 5: Gen. Pl.",
+        "tr": "5 ve üstü: çoğul tamlayan."
+      }
+    },
+    {
+      "wrong": "deset postoa",
+      "right": "deset posto",
+      "explanation": {
+        "en": "posto never changes.",
+        "de": "posto ist unveränderlich.",
+        "tr": "posto değişmez."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Auto košta dvanaest ___ maraka.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "hiljada",
+        "hiljade",
+        "hiljadu"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Grad ima oko tri ___ stanovnika.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "stotine hiljada",
+        "stotina hiljada",
+        "stotinu hiljade"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Write in words: 20 %",
+        "de": "In Worten: 20 %",
+        "tr": "Yazıyla: %20"
+      },
+      "answers": [
+        "dvadeset posto",
+        "dvadeset procenata"
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-numbers-genitive",
+    "bs-g-collective-numbers"
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "bs-b1-c03-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Explain your situation at an office and ask for help.",
+    "de": "Erkläre deine Situation auf dem Amt und bitte um Hilfe.",
+    "tr": "Bir dairede durumunuzu açıklayın ve yardım isteyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-radi-se-o-tome-da",
+      "t": "radi se o tome da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "the thing is that"
+        ],
+        "de": [
+          "es geht darum, dass"
+        ],
+        "tr": [
+          "mesele şu ki"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-nisam-siguransigurna",
+      "t": "nisam siguran/sigurna",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I’m not sure",
+          "I'm not sure"
+        ],
+        "de": [
+          "ich bin nicht sicher"
+        ],
+        "tr": [
+          "emin değilim"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-sta-mi-je-ciniti",
+      "t": "šta mi je činiti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "what should I do"
+        ],
+        "de": [
+          "was soll ich tun"
+        ],
+        "tr": [
+          "ne yapmalıyım"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Radi se o tome da mi je istekla boravišna dozvola.",
+      "translations": {
+        "en": [
+          "The thing is that my residence permit has expired."
+        ],
+        "de": [
+          "Es geht darum, dass meine Aufenthaltserlaubnis abgelaufen ist."
+        ],
+        "tr": [
+          "Mesele şu ki oturma iznimin süresi doldu."
+        ]
+      },
+      "focus": "Radi se o tome da"
+    },
+    {
+      "t": "Nisam siguran kojem šalteru trebam ići.",
+      "alt": [
+        "Nisam sigurna kojem šalteru trebam ići."
+      ],
+      "translations": {
+        "en": [
+          "I’m not sure which counter I need to go to.",
+          "I'm not sure which counter I need to go to."
+        ],
+        "de": [
+          "Ich bin nicht sicher, zu welchem Schalter ich gehen muss."
+        ],
+        "tr": [
+          "Hangi gişeye gitmem gerektiğinden emin değilim."
+        ]
+      },
+      "focus": "Nisam siguran"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Izvolite, kako vam mogu pomoći?",
+      "modelAnswer": "Dobar dan. Radi se o tome da sam izgubio ličnu kartu. Nisam siguran šta trebam uraditi i koji su dokumenti potrebni.",
+      "instruction": {
+        "en": "Explain a problem with a document (lost ID, expired permit …).",
+        "de": "Erkläre ein Problem mit einem Dokument.",
+        "tr": "Bir belgeyle ilgili sorunu açıklayın."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "You lost your wallet with your ID card. Explain at the police counter and ask what to do.",
+        "de": "Du hast deine Geldbörse mit Ausweis verloren. Erkläre es am Polizeischalter und frag, was zu tun ist.",
+        "tr": "Kimlik kartınızın olduğu cüzdanı kaybettiniz. Polis gişesinde açıklayın ve ne yapmanız gerektiğini sorun."
+      },
+      "turns": [
+        {
+          "speaker": "Policajac",
+          "t": "Dobar dan, izvolite.",
+          "translations": {
+            "en": "Good afternoon, go ahead.",
+            "de": "Guten Tag, bitte.",
+            "tr": "İyi günler, buyurun."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Policajac",
+          "t": "Gdje ste i kada izgubili novčanik?",
+          "translations": {
+            "en": "Where and when did you lose the wallet?",
+            "de": "Wo und wann haben Sie die Geldbörse verloren?",
+            "tr": "Cüzdanı nerede ve ne zaman kaybettiniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Policajac",
+          "t": "Dobro. Popunite ovaj obrazac, a onda ćete dobiti potvrdu o prijavi gubitka.",
+          "translations": {
+            "en": "Fine. Fill in this form and then you’ll get a confirmation of the loss report.",
+            "de": "Gut. Füllen Sie dieses Formular aus, dann bekommen Sie eine Verlustbestätigung.",
+            "tr": "Peki. Bu formu doldurun, sonra kayıp bildirimi belgesi alacaksınız."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Radi se o tome da mi je istekla boravišna dozvola."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Nisam siguran kojem šalteru trebam ići."
+    }
+  ]
+}

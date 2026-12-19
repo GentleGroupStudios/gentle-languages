@@ -1,0 +1,165 @@
+{
+  "id": "en-b1-c30-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Bereite eine kleine Abschiedsrede vor: Was war schwer? Was hat geholfen? Was kommt als Nächstes?",
+    "tr": "Küçük bir veda konuşması hazırla: Ne zordu? Ne yardımcı oldu? Sırada ne var?",
+    "bs": "Pripremi mali oproštajni govor: šta je bilo teško? Šta je pomoglo? Šta slijedi?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-wrap-up",
+      "t": "wrap up",
+      "pos": "verb",
+      "forms": {
+        "3sg": "wraps up",
+        "past": "wrapped up",
+        "pp": "wrapped up",
+        "ing": "wrapping up"
+      },
+      "translations": {
+        "de": [
+          "abschließen",
+          "zum Schluss kommen"
+        ],
+        "tr": [
+          "toparlamak",
+          "bitirmek"
+        ],
+        "bs": [
+          "zaključiti",
+          "privesti kraju"
+        ]
+      },
+      "example": {
+        "t": "To wrap up, I want to say thank you.",
+        "translations": {
+          "de": "Zum Schluss möchte ich Danke sagen.",
+          "tr": "Son olarak teşekkür etmek istiyorum.",
+          "bs": "Na kraju, želim reći hvala."
+        }
+      },
+      "register": "neutral",
+      "topic": "education"
+    },
+    {
+      "id": "en-v-daily-life",
+      "t": "daily life",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Alltag"
+        ],
+        "tr": [
+          "günlük hayat"
+        ],
+        "bs": [
+          "svakodnevni život"
+        ]
+      },
+      "example": {
+        "t": "I use English in my daily life now – at work, at the doctor's, in shops.",
+        "translations": {
+          "de": "Ich benutze Englisch jetzt in meinem Alltag – bei der Arbeit, beim Arzt, in Geschäften.",
+          "tr": "Artık İngilizceyi günlük hayatımda kullanıyorum – işte, doktorda, mağazalarda.",
+          "bs": "Sada koristim engleski u svakodnevnom životu – na poslu, kod doktora, u prodavnicama."
+        }
+      },
+      "register": "neutral",
+      "topic": "education"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-proud",
+    "en-v-grateful",
+    "en-v-confidence",
+    "en-v-presentation"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "A year ago, I was so nervous that I couldn't order a coffee. Now I use English in my daily life. I've made a lot of mistakes, but I've also made a lot of progress. To wrap up, I want to say thank you to everyone who encouraged me."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "If I could give one piece of advice, it would be: don't be afraid of mistakes."
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "She sells seashells by the seashore."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Give a two-minute talk: \"My English journey\". Talk about how you started, a difficult moment, a breakthrough, and your plans for the future.",
+      "modelAnswer": "I started learning English seriously about two years ago, when I moved to a new job. At first, it was so hard that I almost gave up. My biggest problem was listening – people spoke so fast! Then I had a breakthrough: I started watching series with English subtitles, and after a few months, I noticed that I understood much more. I've also had setbacks. Last winter I was ill for a month and felt that I had forgotten everything. But I stuck with it. Now I can make phone calls, write emails and even argue a little. Next year, I'm going to take a B2 course, and if I had the chance, I would love to spend a month in an English-speaking country. To wrap up: be patient, be consistent, and don't be afraid of mistakes."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "If you could change one thing about the way you learned English this year, what would it be?",
+      "modelAnswer": "If I could change one thing, I would speak more from the beginning. I spent too much time on grammar exercises, whereas I didn't practice speaking enough. I was so afraid of making mistakes. Now I know that mistakes are normal, so I would join a language exchange much earlier."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Ein Kollege fragt dich nach deinem Englischkurs.",
+        "tr": "Bir iş arkadaşın İngilizce kursunu soruyor.",
+        "bs": "Kolega te pita o tvom kursu engleskog."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "Hey, I heard you finished your English course. Congratulations! Was it worth it?"
+        },
+        {
+          "speaker": "You",
+          "t": "Thanks! Yes, definitely. I've made so much progress that I can use English at work now.",
+          "learner": true,
+          "options": [
+            "Thanks! Yes, definitely. I've made so much progress that I can use English at work now.",
+            "Yes, I have finished it last month.",
+            "It was such worth it."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "That's great. I'm thinking about starting one. Any tips?"
+        },
+        {
+          "speaker": "You",
+          "t": "Be consistent – even ten minutes a day helps. And don't be afraid of making mistakes.",
+          "learner": true,
+          "options": [
+            "Be consistent – even ten minutes a day helps. And don't be afraid of making mistakes.",
+            "You must to be consistent.",
+            "If you would start, you make mistakes."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Thanks! Are you going to continue?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, I'm starting a B2 course in September.",
+          "learner": true,
+          "options": [
+            "Yes, I'm starting a B2 course in September.",
+            "Yes, I start B2 since September.",
+            "Yes, I will starting B2."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

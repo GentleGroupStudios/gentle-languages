@@ -1,0 +1,286 @@
+{
+  "id": "bs-b1-c18-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Tom opens a bank account in Sarajevo.",
+    "de": "Tom eröffnet ein Bankkonto in Sarajevo.",
+    "tr": "Tom Saraybosna’da banka hesabı açıyor."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-otvoriti-racun",
+      "t": "otvoriti račun",
+      "pos": "verb",
+      "forms": {
+        "1sg": "otvorim račun",
+        "3pl": "otvore račun",
+        "perfekat-m": "otvorio račun"
+      },
+      "translations": {
+        "en": [
+          "to open an account"
+        ],
+        "de": [
+          "ein Konto eröffnen"
+        ],
+        "tr": [
+          "hesap açmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-mjesecna-naknada",
+      "t": "mjesečna naknada",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "mjesečne naknade",
+      "translations": {
+        "en": [
+          "monthly fee"
+        ],
+        "de": [
+          "die Monatsgebühr",
+          "Monatsgebühr"
+        ],
+        "tr": [
+          "aylık ücret"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-mobilno-bankarstvo",
+      "t": "mobilno bankarstvo",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "mobile banking"
+        ],
+        "de": [
+          "das Mobile Banking",
+          "Mobile Banking"
+        ],
+        "tr": [
+          "mobil bankacılık"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-potvrda-o-prebivalistu",
+      "t": "potvrda o prebivalištu",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "proof of residence"
+        ],
+        "de": [
+          "die Wohnsitzbescheinigung",
+          "Wohnsitzbescheinigung"
+        ],
+        "tr": [
+          "ikamet belgesi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Opening an account",
+      "de": "Kontoeröffnung",
+      "tr": "Hesap açma"
+    },
+    "context": {
+      "en": "Tom is at a bank counter (fictional bank).",
+      "de": "Tom ist am Bankschalter (fiktive Bank).",
+      "tr": "Tom banka gişesinde (kurgusal banka)."
+    },
+    "lines": [
+      {
+        "speaker": "Službenica",
+        "t": "Dobar dan, izvolite.",
+        "translations": {
+          "en": "Good afternoon, how can I help?",
+          "de": "Guten Tag, bitte schön.",
+          "tr": "İyi günler, buyurun."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Dobar dan. Htio bih otvoriti tekući račun. Ovdje radim od prošlog mjeseca.",
+        "translations": {
+          "en": "Good afternoon. I’d like to open a current account. I’ve been working here since last month.",
+          "de": "Guten Tag. Ich würde gern ein Girokonto eröffnen. Ich arbeite seit letztem Monat hier.",
+          "tr": "İyi günler. Vadesiz hesap açmak istiyorum. Geçen aydan beri burada çalışıyorum."
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Može. Trebat će mi vaš pasoš, potvrda o prebivalištu i ugovor o radu.",
+        "translations": {
+          "en": "Sure. I’ll need your passport, proof of residence and employment contract.",
+          "de": "Gern. Ich brauche Ihren Pass, die Wohnsitzbescheinigung und den Arbeitsvertrag.",
+          "tr": "Olur. Pasaportunuz, ikamet belgeniz ve iş sözleşmeniz gerekecek."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Evo, sve je tu. Koliko košta vođenje računa?",
+        "translations": {
+          "en": "Here, it’s all here. How much does the account cost?",
+          "de": "Hier, alles da. Was kostet die Kontoführung?",
+          "tr": "İşte, hepsi burada. Hesap işletim ücreti ne kadar?"
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Mjesečna naknada je pet maraka, a uz račun dobijate debitnu karticu i mobilno bankarstvo bez dodatnih troškova.",
+        "translations": {
+          "en": "The monthly fee is five marks, and with the account you get a debit card and mobile banking at no extra cost.",
+          "de": "Die Monatsgebühr beträgt fünf Mark, und zum Konto bekommen Sie eine Debitkarte und Mobile Banking ohne Zusatzkosten.",
+          "tr": "Aylık ücret beş mark; hesapla birlikte ek masraf olmadan banka kartı ve mobil bankacılık alıyorsunuz."
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "A da li se plaća provizija kad podižem novac?",
+        "translations": {
+          "en": "And is there a fee when I withdraw money?",
+          "de": "Und zahlt man Gebühren beim Geldabheben?",
+          "tr": "Para çektiğimde komisyon ödeniyor mu?"
+        }
+      },
+      {
+        "speaker": "Službenica",
+        "t": "Na našim bankomatima ne, na bankomatima drugih banaka da – oko dvije marke po podizanju. (Iznosi su primjer.)",
+        "translations": {
+          "en": "At our cash machines no, at other banks’ machines yes – about two marks per withdrawal. (The amounts are examples.)",
+          "de": "An unseren Automaten nicht, an Automaten anderer Banken ja – etwa zwei Mark pro Abhebung. (Die Beträge sind Beispiele.)",
+          "tr": "Bizim bankamatiklerimizde hayır, başka bankalarınkinde evet – çekim başına yaklaşık iki mark. (Tutarlar örnektir.)"
+        }
+      },
+      {
+        "speaker": "Tom",
+        "t": "Razumijem. Hvala na objašnjenju, može.",
+        "translations": {
+          "en": "I see. Thanks for the explanation, let’s do it.",
+          "de": "Verstehe. Danke für die Erklärung, machen wir’s.",
+          "tr": "Anlıyorum. Açıklama için teşekkürler, olur."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which documents does Tom need?",
+        "de": "Welche Dokumente braucht Tom?",
+        "tr": "Tom’un hangi belgelere ihtiyacı var?"
+      },
+      "options": [
+        {
+          "en": "passport, proof of residence, employment contract",
+          "de": "Pass, Wohnsitzbescheinigung, Arbeitsvertrag",
+          "tr": "pasaport, ikamet belgesi, iş sözleşmesi"
+        },
+        {
+          "en": "only his passport",
+          "de": "nur den Pass",
+          "tr": "sadece pasaport"
+        },
+        {
+          "en": "a birth certificate",
+          "de": "eine Geburtsurkunde",
+          "tr": "doğum belgesi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When does Tom pay a fee for withdrawals?",
+        "de": "Wann zahlt Tom Gebühren fürs Abheben?",
+        "tr": "Tom para çekerken ne zaman komisyon öder?"
+      },
+      "options": [
+        {
+          "en": "at other banks’ cash machines",
+          "de": "an Automaten anderer Banken",
+          "tr": "başka bankaların bankamatiklerinde"
+        },
+        {
+          "en": "always",
+          "de": "immer",
+          "tr": "her zaman"
+        },
+        {
+          "en": "never",
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Službenica: „Trebat će mi vaš pasoš.“ – Best answer:",
+        "de": "Beste Antwort:",
+        "tr": "En iyi cevap:"
+      },
+      "options": [
+        "Izvolite, evo ga.",
+        "Nemam vremena.",
+        "Hvala, i vama."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You want to open a savings account. Ask about interest, fees and how to pay in money.",
+        "de": "Du willst ein Sparkonto eröffnen. Frag nach Zinsen, Gebühren und Einzahlungen.",
+        "tr": "Tasarruf hesabı açmak istiyorsunuz. Faizi, ücretleri ve para yatırmayı sorun."
+      },
+      "turns": [
+        {
+          "speaker": "Službenik",
+          "t": "Izvolite, šta vam treba?",
+          "translations": {
+            "en": "Yes, what do you need?",
+            "de": "Bitte, was brauchen Sie?",
+            "tr": "Buyurun, neye ihtiyacınız var?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Službenik",
+          "t": "Kamata zavisi od roka. Na koliko biste oročili novac?",
+          "translations": {
+            "en": "The interest depends on the term. For how long would you deposit the money?",
+            "de": "Der Zins hängt von der Laufzeit ab. Wie lange würden Sie das Geld anlegen?",
+            "tr": "Faiz vadeye bağlı. Parayı ne kadar süreliğine yatırırsınız?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "bs-a2-c06-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to supermarket announcements about special offers.",
+    "de": "Hör Supermarkt-Durchsagen zu Sonderangeboten.",
+    "tr": "Süpermarketteki indirim anonslarını dinleyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-akcija",
+      "t": "akcija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "akcije",
+      "translations": {
+        "en": [
+          "special offer",
+          "campaign"
+        ],
+        "de": [
+          "das Sonderangebot",
+          "Sonderangebot",
+          "die Aktion",
+          "Aktion"
+        ],
+        "tr": [
+          "kampanya",
+          "indirim"
+        ]
+      },
+      "example": {
+        "t": "Kahva je na akciji.",
+        "translations": {
+          "en": "Coffee is on special offer.",
+          "de": "Kaffee ist im Angebot.",
+          "tr": "Kahve indirimde."
+        }
+      }
+    },
+    {
+      "id": "bs-v-popust",
+      "t": "popust",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "popusti",
+      "translations": {
+        "en": [
+          "discount"
+        ],
+        "de": [
+          "der Rabatt",
+          "Rabatt"
+        ],
+        "tr": [
+          "indirim"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-snizenje",
+      "t": "sniženje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "sniženja",
+      "translations": {
+        "en": [
+          "reduction",
+          "sale"
+        ],
+        "de": [
+          "die Preissenkung",
+          "Preissenkung",
+          "der Ausverkauf",
+          "Ausverkauf"
+        ],
+        "tr": [
+          "fiyat indirimi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-artikal",
+      "t": "artikal",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "artikli",
+      "translations": {
+        "en": [
+          "item",
+          "product"
+        ],
+        "de": [
+          "der Artikel",
+          "Artikel"
+        ],
+        "tr": [
+          "ürün"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kupac",
+      "t": "kupac",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kupci",
+      "translations": {
+        "en": [
+          "customer",
+          "buyer"
+        ],
+        "de": [
+          "der Kunde",
+          "Kunde",
+          "der Käufer",
+          "Käufer"
+        ],
+        "tr": [
+          "müşteri",
+          "alıcı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-posto",
+      "t": "posto",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "percent"
+        ],
+        "de": [
+          "Prozent"
+        ],
+        "tr": [
+          "yüzde"
+        ]
+      },
+      "example": {
+        "t": "dvadeset posto",
+        "translations": {
+          "en": "twenty percent",
+          "de": "zwanzig Prozent",
+          "tr": "yüzde yirmi"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-cijena",
+    "bs-v-jeftin",
+    "bs-v-skup",
+    "bs-v-koliko",
+    "bs-v-kostati"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Which product has a 30 % discount?",
+        "de": "Welches Produkt ist 30 % reduziert?",
+        "tr": "Hangi ürün %30 indirimli?"
+      },
+      "options": [
+        {
+          "en": "coffee",
+          "de": "Kaffee",
+          "tr": "kahve"
+        },
+        {
+          "en": "oil",
+          "de": "Öl",
+          "tr": "yağ"
+        },
+        {
+          "en": "chocolate",
+          "de": "Schokolade",
+          "tr": "çikolata"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Poštovani kupci, dobro došli u naš market! Ove sedmice imamo super akcije. Sva pakovanja kahve su trideset posto jeftinija. Litar ulja košta samo tri marke i pedeset feninga. Kupite dvije čokolade, a treću dobijate gratis! Akcija traje do nedjelje. Hvala i ugodna kupovina!"
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "How much does a litre of oil cost?",
+        "de": "Wie viel kostet ein Liter Öl?",
+        "tr": "Bir litre yağ ne kadar?"
+      },
+      "options": [
+        "3,50 KM",
+        "3 KM",
+        "5,30 KM"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Litar ulja košta samo tri marke i pedeset feninga."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "When does the offer end?",
+        "de": "Wann endet das Angebot?",
+        "tr": "Kampanya ne zaman bitiyor?"
+      },
+      "options": [
+        {
+          "en": "on Sunday",
+          "de": "am Sonntag",
+          "tr": "pazar günü"
+        },
+        {
+          "en": "on Friday",
+          "de": "am Freitag",
+          "tr": "cuma günü"
+        },
+        {
+          "en": "today",
+          "de": "heute",
+          "tr": "bugün"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Akcija traje do nedjelje."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What do you get if you buy two chocolates?",
+        "de": "Was bekommt man, wenn man zwei Schokoladen kauft?",
+        "tr": "İki çikolata alırsanız ne olur?"
+      },
+      "options": [
+        {
+          "en": "a third one free",
+          "de": "eine dritte gratis",
+          "tr": "üçüncüsü bedava"
+        },
+        {
+          "en": "10 % off",
+          "de": "10 % Rabatt",
+          "tr": "%10 indirim"
+        },
+        {
+          "en": "a free coffee",
+          "de": "einen Gratis-Kaffee",
+          "tr": "bedava kahve"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Kupite dvije čokolade, a treću dobijate gratis!"
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Sva pakovanja kahve su trideset ___ jeftinija.",
+      "translation": {
+        "en": "All packs of coffee are thirty percent cheaper.",
+        "de": "Alle Kaffeepackungen sind dreißig Prozent billiger.",
+        "tr": "Bütün kahve paketleri yüzde otuz daha ucuz."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "posto",
+            "%"
+          ]
+        }
+      ],
+      "audioText": "Sva pakovanja kahve su trideset posto jeftinija."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "answers": [
+        "Kahva je na akciji."
+      ],
+      "audioText": "Kahva je na akciji."
+    }
+  ]
+}

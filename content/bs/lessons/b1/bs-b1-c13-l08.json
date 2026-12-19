@@ -1,0 +1,136 @@
+{
+  "id": "bs-b1-c13-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Summarise a news item in your own words.",
+    "de": "Fasse eine Nachricht mit eigenen Worten zusammen.",
+    "tr": "Bir haberi kendi sözlerinizle özetleyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-sazeti",
+      "t": "sažeti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "sažmem",
+        "3pl": "sažmu",
+        "perfekat-m": "sažeo"
+      },
+      "translations": {
+        "en": [
+          "to summarise"
+        ],
+        "de": [
+          "zusammenfassen"
+        ],
+        "tr": [
+          "özetlemek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ukratko-receno",
+      "t": "ukratko rečeno",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in short"
+        ],
+        "de": [
+          "kurz gesagt"
+        ],
+        "tr": [
+          "kısacası"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-najvaznije-je-da",
+      "t": "najvažnije je da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "the most important thing is that"
+        ],
+        "de": [
+          "das Wichtigste ist, dass"
+        ],
+        "tr": [
+          "en önemlisi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Ukratko rečeno, gradska vlast planira zatvoriti centar za automobile.",
+      "translations": {
+        "en": [
+          "In short, the city authorities are planning to close the centre to cars."
+        ],
+        "de": [
+          "Kurz gesagt plant die Stadtverwaltung, das Zentrum für Autos zu sperren."
+        ],
+        "tr": [
+          "Kısacası şehir yönetimi merkezi araçlara kapatmayı planlıyor."
+        ]
+      },
+      "focus": "Ukratko rečeno"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Summarise this news item in 3–4 sentences (40–70 words). Use reported speech (rekao je da …) and at least one passive participle.",
+        "de": "Fasse diese Meldung in 3–4 Sätzen zusammen (40–70 Wörter). Benutze indirekte Rede und mindestens ein Partizip Passiv.",
+        "tr": "Bu haberi 3–4 cümlede özetleyin (40–70 kelime). Dolaylı anlatım ve en az bir edilgen ortaç kullanın."
+      },
+      "minWords": 40,
+      "maxWords": 70,
+      "rubric": [
+        "task",
+        "grammar",
+        "vocabulary",
+        "coherence"
+      ],
+      "modelAnswer": "U Tuzli je otvoren novi dječiji park. Park je izgrađen novcem općine i jedne lokalne firme. Gradonačelnik je izjavio da će do kraja godine biti obnovljena još dva parka. Roditelji su rekli da su zadovoljni, ali da bi parkovi trebali imati više klupa.",
+      "sourceText": "TUZLA – U subotu je u naselju Slatina svečano otvoren novi dječiji park. Park je izgrađen novcem općine i jedne lokalne građevinske firme, a ima igralište, stazu za bicikle i mali teren za košarku. „Ovo je tek početak. Do kraja godine bit će obnovljena još dva parka“, izjavio je gradonačelnik na otvorenju. Roditelji koji su došli s djecom kažu da su zadovoljni, ali da bi parkovi trebali imati više klupa i hlada. (Izmišljena vijest.)",
+      "checklist": [
+        {
+          "en": "Main facts: where, what, who paid.",
+          "de": "Hauptfakten: wo, was, wer bezahlt hat.",
+          "tr": "Ana bilgiler: nerede, ne, kim ödedi."
+        },
+        {
+          "en": "Reported speech with da.",
+          "de": "Indirekte Rede mit da.",
+          "tr": "da ile dolaylı anlatım."
+        },
+        {
+          "en": "At least one passive participle.",
+          "de": "Mindestens ein Partizip Passiv.",
+          "tr": "En az bir edilgen ortaç."
+        },
+        {
+          "en": "No personal opinion.",
+          "de": "Keine eigene Meinung.",
+          "tr": "Kişisel görüş yok."
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Ukratko rečeno, gradska vlast planira zatvoriti centar za automobile."
+    }
+  ]
+}

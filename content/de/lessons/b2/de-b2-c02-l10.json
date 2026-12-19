@@ -1,0 +1,185 @@
+{
+  "id": "de-b2-c02-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: meetings and modal particles.",
+    "tr": "Tekrar: toplantılar ve kiplik ilgeçler.",
+    "bs": "Ponavljanje: sastanci i modalne čestice."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-sitzung",
+    "de-v-tagesordnungspunkt",
+    "de-v-wortmeldung",
+    "de-v-beschluss",
+    "de-v-abstimmen",
+    "de-v-mehrheit",
+    "de-v-vertagen",
+    "de-v-einwand",
+    "de-v-ergebnisprotokoll",
+    "de-v-zusammenfassen",
+    "de-v-ja-particle",
+    "de-v-doch-particle",
+    "de-v-halt-particle",
+    "de-v-wohl-particle"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "A: Wo ist ___ Herr Lorenz? B: Der ist ___ noch beim Kunden. A: Na gut, dann fangen wir ___ ohne ihn an. Er kennt die Tagesordnung ___.",
+      "blanks": [
+        {
+          "answers": [
+            "denn"
+          ],
+          "options": [
+            "denn",
+            "halt",
+            "schon"
+          ]
+        },
+        {
+          "answers": [
+            "wohl"
+          ],
+          "options": [
+            "wohl",
+            "doch",
+            "mal"
+          ]
+        },
+        {
+          "answers": [
+            "eben"
+          ],
+          "options": [
+            "eben",
+            "denn",
+            "wohl"
+          ]
+        },
+        {
+          "answers": [
+            "ja"
+          ],
+          "options": [
+            "ja",
+            "denn",
+            "mal"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Die Sitzungsleiterin fragt: „Gibt es noch Wortmeldungen?“ Sie möchten etwas sagen.",
+      "options": [
+        "Ja, ich hätte noch eine kurze Anmerkung zu Punkt zwei.",
+        "Nein, ich will nach Hause.",
+        "Was ist eine Wortmeldung?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "einen Punkt",
+          "right": "vertagen"
+        },
+        {
+          "left": "über einen Antrag",
+          "right": "abstimmen"
+        },
+        {
+          "left": "einen Einwand",
+          "right": "erheben"
+        },
+        {
+          "left": "die Ergebnisse",
+          "right": "zusammenfassen"
+        },
+        {
+          "left": "das Protokoll",
+          "right": "führen"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": "Korrigieren Sie die Wortstellung: Doch kommen Sie mal herein!",
+      "answers": [
+        "Kommen Sie doch mal herein!"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "identify_spoken_word",
+      "audioText": "Das ist halt so, da kann man nichts machen.",
+      "question": "Welche Partikel hören Sie?",
+      "options": [
+        "halt",
+        "mal",
+        "wohl"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Role play: you are the team lead. Close the meeting: summarize, assign tasks, set the next date.",
+        "tr": "Rol oyunu: Ekip liderisiniz. Toplantıyı kapatın: özetleyin, görev verin, sonraki tarihi belirleyin.",
+        "bs": "Igra uloga: vi ste vođa tima. Zatvorite sastanak: sažmite, podijelite zadatke, odredite sljedeći termin."
+      },
+      "turns": [
+        {
+          "speaker": "Kollegin",
+          "t": "Ich glaube, wir haben alles besprochen.",
+          "translations": {
+            "en": "I think we've discussed everything.",
+            "tr": "Sanırım her şeyi konuştuk.",
+            "bs": "Mislim da smo sve raspravili."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Gut, dann fasse ich kurz zusammen: Frau Lang kümmert sich um das Angebot, Herr Kaya um den Zeitplan.",
+          "learner": true,
+          "options": [
+            "Gut, dann fasse ich kurz zusammen: Frau Lang kümmert sich um das Angebot, Herr Kaya um den Zeitplan.",
+            "Dann gehen wir jetzt.",
+            "Hat jemand Hunger?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollegin",
+          "t": "Und wann sehen wir uns wieder?",
+          "translations": {
+            "en": "And when do we meet again?",
+            "tr": "Peki tekrar ne zaman görüşüyoruz?",
+            "bs": "A kada se ponovo vidimo?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich schlage Donnerstag um zehn vor. Passt das allen? Dann vielen Dank für die konstruktive Sitzung!",
+          "learner": true,
+          "options": [
+            "Ich schlage Donnerstag um zehn vor. Passt das allen? Dann vielen Dank für die konstruktive Sitzung!",
+            "Irgendwann.",
+            "Das ist halt so."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

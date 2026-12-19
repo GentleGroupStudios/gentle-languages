@@ -1,0 +1,205 @@
+{
+  "id": "en-b1-c09-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein lokaler Radiosender warnt vor Betrugsmaschen am Telefon und per SMS.",
+    "tr": "Yerel bir radyo, telefon ve SMS dolandırıcılığına karşı uyarıyor.",
+    "bs": "Lokalni radio upozorava na prevare putem telefona i SMS-a."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-scam",
+      "t": "scam",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Betrug",
+          "Masche"
+        ],
+        "tr": [
+          "dolandırıcılık",
+          "tuzak"
+        ],
+        "bs": [
+          "prevara"
+        ]
+      },
+      "ipa": "/skæm/",
+      "example": {
+        "t": "That message is a scam. Don't click the link!",
+        "translations": {
+          "de": "Die Nachricht ist Betrug. Klick nicht auf den Link!",
+          "tr": "O mesaj bir dolandırıcılık. Linke tıklama!",
+          "bs": "Ta poruka je prevara. Ne klikaj na link!"
+        }
+      },
+      "register": "neutral",
+      "topic": "money"
+    },
+    {
+      "id": "en-v-fraud",
+      "t": "fraud",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Betrug (Straftat)"
+        ],
+        "tr": [
+          "dolandırıcılık (suç)"
+        ],
+        "bs": [
+          "prevara (krivično djelo)"
+        ]
+      },
+      "ipa": "/frɔd/",
+      "example": {
+        "t": "Report credit card fraud to your bank immediately.",
+        "translations": {
+          "de": "Melden Sie Kreditkartenbetrug sofort Ihrer Bank.",
+          "tr": "Kredi kartı dolandırıcılığını hemen bankanıza bildirin.",
+          "bs": "Prevaru s kreditnom karticom odmah prijavite banci."
+        }
+      },
+      "register": "neutral",
+      "topic": "money"
+    },
+    {
+      "id": "en-v-identity-theft",
+      "t": "identity theft",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Identitätsdiebstahl"
+        ],
+        "tr": [
+          "kimlik hırsızlığı"
+        ],
+        "bs": [
+          "krađa identiteta"
+        ]
+      },
+      "example": {
+        "t": "Identity theft can happen if someone steals your personal information.",
+        "translations": {
+          "de": "Identitätsdiebstahl kann passieren, wenn jemand Ihre persönlichen Daten stiehlt.",
+          "tr": "Biri kişisel bilgilerinizi çalarsa kimlik hırsızlığı olabilir.",
+          "bs": "Krađa identiteta može se desiti ako neko ukrade vaše lične podatke."
+        }
+      },
+      "register": "neutral",
+      "topic": "money"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-suspicious",
+    "en-v-hang-up",
+    "en-v-pin",
+    "en-v-password"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Good morning, this is your Money Minute on Radio 98.5. This week, many listeners have told us about phone scams in our area. Here's how they work: You get a call or a text. The person says they're from your bank, and there's a problem with your account. They sound friendly and professional. Then they ask you to 'confirm' your card number or your PIN. Remember this: a real bank never asks for your PIN or your password. Never. If someone asks for it, hang up. If you're not sure whether a call is real, call your bank yourself, using the number on the back of your card. And if you think you're a victim of fraud, contact your bank right away. The sooner you report it, the more they can do. Another warning sign: pressure. If someone says 'You must act now, or you'll lose your money,' it's probably a scam. Take your time. A real bank will wait.",
+      "question": "According to the speaker, what does a real bank never do?",
+      "options": [
+        "ask for your PIN or password",
+        "send you text messages",
+        "call you about your account",
+        "charge fees"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "If you're not sure whether a call is real, call your bank yourself, using the number on the back of your card.",
+      "question": "What should you do if you are not sure a call is real?",
+      "options": [
+        "call your bank using the number on your card",
+        "give them only your card number",
+        "call back the number that called you",
+        "wait for them to call again"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "If someone says 'You must act now, or you'll lose your money,' it's probably a scam.",
+      "question": "'If someone says \"You must act now, or you'll lose your money,\" it's probably a scam.' The speaker wants to …",
+      "options": [
+        "warn listeners about pressure",
+        "tell listeners to act quickly",
+        "sell a product",
+        "explain bank fees"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "audioText": "A real bank never asks for your PIN or your password. If someone says you must act now, or you will lose your money, it is probably a scam.",
+      "categories": [
+        {
+          "label": {
+            "de": "Warnsignal",
+            "tr": "tehlike işareti",
+            "bs": "znak upozorenja"
+          },
+          "items": [
+            "They ask for your PIN.",
+            "They say you must act now.",
+            "They send a strange link."
+          ]
+        },
+        {
+          "label": {
+            "de": "normal",
+            "tr": "normal",
+            "bs": "normalno"
+          },
+          "items": [
+            "Your bank sends a monthly statement.",
+            "You call the number on your card.",
+            "The app asks for your fingerprint."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "The sooner you report it, the more they can do.",
+      "text": "The ___ you report it, the ___ they can do.",
+      "blanks": [
+        {
+          "answers": [
+            "sooner"
+          ]
+        },
+        {
+          "answers": [
+            "more"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "If someone asks for your PIN, hang up.",
+      "question": {
+        "de": "Hör zu und schreib den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "If someone asks for your PIN, hang up."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

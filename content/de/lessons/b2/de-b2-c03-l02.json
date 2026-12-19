@@ -1,0 +1,173 @@
+{
+  "id": "de-b2-c03-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Setting precise conditions: falls, sofern, vorausgesetzt, dass.",
+    "tr": "Kesin koşullar koymak: falls, sofern, vorausgesetzt, dass.",
+    "bs": "Postavljanje preciznih uslova: falls, sofern, vorausgesetzt, dass."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-falls",
+      "t": "falls",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "in case, if"
+        ],
+        "tr": [
+          "olur da …-rsa"
+        ],
+        "bs": [
+          "u slučaju da",
+          "ako"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sofern",
+      "t": "sofern",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "provided that"
+        ],
+        "tr": [
+          "-mak şartıyla"
+        ],
+        "bs": [
+          "ukoliko",
+          "pod uslovom da"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vorausgesetzt",
+      "t": "vorausgesetzt",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "provided (that)"
+        ],
+        "tr": [
+          "-mesi koşuluyla"
+        ],
+        "bs": [
+          "pod pretpostavkom da"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Falls die Ware beschädigt ankommt, schicken wir sofort Ersatz.",
+      "translations": {
+        "en": [
+          "If the goods arrive damaged, we'll send a replacement immediately."
+        ],
+        "tr": [
+          "Mallar hasarlı gelirse hemen yenisini göndeririz."
+        ],
+        "bs": [
+          "Ako roba stigne oštećena, odmah šaljemo zamjenu."
+        ]
+      },
+      "focus": "Falls"
+    },
+    {
+      "t": "Wir unterschreiben heute, vorausgesetzt, dass die Garantie drei Jahre beträgt.",
+      "translations": {
+        "en": [
+          "We'll sign today, provided the warranty is three years."
+        ],
+        "tr": [
+          "Garantinin üç yıl olması koşuluyla bugün imzalıyoruz."
+        ],
+        "bs": [
+          "Potpisujemo danas, pod uslovom da garancija iznosi tri godine."
+        ]
+      },
+      "focus": "vorausgesetzt"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-conditional-clauses",
+    "summary": {
+      "en": "falls = in case; sofern = provided that; vorausgesetzt, (dass) = on condition that. All are subordinating: verb at the end. If the condition comes first, the main clause begins with the verb.",
+      "tr": "falls = olur da …-rsa; sofern = -mak şartıyla; vorausgesetzt, (dass) = -mesi koşuluyla. Hepsi yan cümle kurar: fiil sonda. Koşul önde gelirse ana cümle fiille başlar.",
+      "bs": "falls = u slučaju da; sofern = ukoliko; vorausgesetzt, (dass) = pod uslovom da. Sve su zavisne rečenice: glagol na kraju. Ako uslov stoji prvi, glavna rečenica počinje glagolom."
+    },
+    "examples": [
+      {
+        "t": "Sofern Sie bis Freitag bestellen, liefern wir noch vor Monatsende.",
+        "translations": {
+          "en": "Provided you order by Friday, we'll deliver before the end of the month.",
+          "tr": "Cumaya kadar sipariş vermeniz şartıyla ay sonundan önce teslim ederiz.",
+          "bs": "Ukoliko naručite do petka, isporučit ćemo još prije kraja mjeseca."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie den Satz.",
+      "items": [
+        "Sofern",
+        "nichts",
+        "dazwischenkommt,",
+        "unterschreiben",
+        "wir",
+        "den Vertrag",
+        "morgen."
+      ],
+      "alternatives": [
+        [
+          "Sofern",
+          "nichts",
+          "dazwischenkommt,",
+          "unterschreiben",
+          "wir",
+          "morgen",
+          "den Vertrag."
+        ]
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „falls“: Sie haben noch Fragen. Rufen Sie mich an.",
+      "answers": [
+        "Falls Sie noch Fragen haben, rufen Sie mich an."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Wir können 3 % Rabatt gewähren, ___ Sie innerhalb von zehn Tagen zahlen.",
+      "blanks": [
+        {
+          "answers": [
+            "sofern"
+          ],
+          "options": [
+            "sofern",
+            "es sei denn",
+            "obwohl"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": "Korrigieren Sie: Falls der Preis stimmt, wir bestellen sofort.",
+      "answers": [
+        "Falls der Preis stimmt, bestellen wir sofort."
+      ]
+    }
+  ]
+}

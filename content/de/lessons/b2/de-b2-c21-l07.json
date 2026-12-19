@@ -1,0 +1,255 @@
+{
+  "id": "de-b2-c21-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Report, news item, commentary: distinguishing journalistic text types.",
+    "tr": "Haber, rapor, yorum: gazetecilik metin türlerini ayırt etmek.",
+    "bs": "Vijest, izvještaj, komentar: razlikovanje novinarskih vrsta teksta."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nachricht-journalismus",
+      "t": "Nachricht",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Nachrichten",
+      "translations": {
+        "en": [
+          "news item"
+        ],
+        "tr": [
+          "haber"
+        ],
+        "bs": [
+          "vijest"
+        ]
+      }
+    },
+    {
+      "id": "de-v-reportage",
+      "t": "Reportage",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Reportagen",
+      "translations": {
+        "en": [
+          "feature, reportage"
+        ],
+        "tr": [
+          "röportaj, saha haberi"
+        ],
+        "bs": [
+          "reportaža"
+        ]
+      }
+    },
+    {
+      "id": "de-v-glosse",
+      "t": "Glosse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Glossen",
+      "translations": {
+        "en": [
+          "satirical column"
+        ],
+        "tr": [
+          "hiciv köşe yazısı"
+        ],
+        "bs": [
+          "glosa",
+          "satirični komentar"
+        ]
+      }
+    },
+    {
+      "id": "de-v-meinungsbildend",
+      "t": "meinungsbildend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "opinion-forming"
+        ],
+        "tr": [
+          "kamuoyu oluşturan"
+        ],
+        "bs": [
+          "koji oblikuje mišljenje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rubrik",
+      "t": "Rubrik",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Rubriken",
+      "translations": {
+        "en": [
+          "section, column (in a newspaper)"
+        ],
+        "tr": [
+          "bölüm, köşe"
+        ],
+        "bs": [
+          "rubrika"
+        ]
+      }
+    },
+    {
+      "id": "de-v-redaktion",
+      "t": "Redaktion",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Redaktionen",
+      "translations": {
+        "en": [
+          "editorial office, editorial team"
+        ],
+        "tr": [
+          "yazı işleri"
+        ],
+        "bs": [
+          "redakcija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-agenturmeldung",
+      "t": "Agenturmeldung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Agenturmeldungen",
+      "translations": {
+        "en": [
+          "news agency report"
+        ],
+        "tr": [
+          "ajans haberi"
+        ],
+        "bs": [
+          "agencijska vijest"
+        ]
+      }
+    },
+    {
+      "id": "de-v-recherchieren",
+      "t": "recherchieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "recherchiert",
+        "praeteritum": "recherchierte",
+        "perfect": "hat recherchiert"
+      },
+      "translations": {
+        "en": [
+          "to research, to investigate"
+        ],
+        "tr": [
+          "araştırmak"
+        ],
+        "bs": [
+          "istraživati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-interview",
+    "de-v-sachlich",
+    "de-v-meldung",
+    "de-v-bericht",
+    "de-v-kommentar",
+    "de-v-leitartikel"
+  ],
+  "sentences": [
+    {
+      "t": "Eine Nachricht beantwortet sachlich die W-Fragen, ein Kommentar gibt dagegen die Meinung des Autors wieder.",
+      "translations": {
+        "en": [
+          "A news item answers the W-questions factually, whereas a commentary expresses the author's opinion."
+        ],
+        "tr": [
+          "Bir haber 5N1K sorularını nesnel olarak yanıtlar, yorum ise yazarın görüşünü yansıtır."
+        ],
+        "bs": [
+          "Vijest činjenično odgovara na pitanja ko, šta, gdje, kada, a komentar nasuprot tome izražava mišljenje autora."
+        ]
+      },
+      "focus": "sachlich"
+    },
+    {
+      "t": "Für die Reportage hat die Journalistin drei Wochen vor Ort recherchiert.",
+      "translations": {
+        "en": [
+          "For the feature the journalist researched on location for three weeks."
+        ],
+        "tr": [
+          "Gazeteci bu röportaj için üç hafta yerinde araştırma yaptı."
+        ],
+        "bs": [
+          "Za reportažu je novinarka tri sedmice istraživala na licu mjesta."
+        ]
+      },
+      "focus": "recherchiert"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Nachricht",
+          "right": "kurz und sachlich: Wer? Was? Wann? Wo?"
+        },
+        {
+          "left": "der Kommentar",
+          "right": "die Meinung eines Journalisten"
+        },
+        {
+          "left": "die Reportage",
+          "right": "lebendiger Bericht vom Ort des Geschehens"
+        },
+        {
+          "left": "die Glosse",
+          "right": "kurzer, ironischer Meinungstext"
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "informierend",
+          "items": [
+            "die Nachricht",
+            "der Bericht",
+            "die Agenturmeldung"
+          ]
+        },
+        {
+          "label": "meinungsbildend",
+          "items": [
+            "der Kommentar",
+            "der Leitartikel",
+            "die Glosse"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Der Text beginnt mit „Meiner Ansicht nach hat die Regierung versagt.“ Es handelt sich um einen ___.",
+      "options": [
+        "Kommentar",
+        "Agenturmeldung",
+        "Nachricht"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "de-b2-c35-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Nominal style: decoding and producing dense phrases.",
+    "tr": "İsim ağırlıklı üslup: yoğun ifadeleri çözmek ve üretmek.",
+    "bs": "Nominalni stil: dešifrovanje i stvaranje gustih izraza."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nominalstil",
+      "t": "Nominalstil",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "nominal style"
+        ],
+        "tr": [
+          "isim ağırlıklı üslup"
+        ],
+        "bs": [
+          "nominalni stil"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verbalstil",
+      "t": "Verbalstil",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "verbal style"
+        ],
+        "tr": [
+          "fiil ağırlıklı üslup"
+        ],
+        "bs": [
+          "glagolski stil"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-fachbegriff"
+  ],
+  "sentences": [
+    {
+      "t": "Nach Abschluss der Bauarbeiten wird die Straße wieder freigegeben.",
+      "translations": {
+        "en": [
+          "After completion of the construction work, the road will be reopened."
+        ],
+        "tr": [
+          "İnşaat çalışmalarının tamamlanmasının ardından yol yeniden açılacak."
+        ],
+        "bs": [
+          "Nakon završetka građevinskih radova ulica će ponovo biti otvorena."
+        ]
+      },
+      "focus": "Nach Abschluss"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-nominalization",
+    "summary": {
+      "en": "Verbal → nominal: weil die Preise steigen → wegen steigender Preise; nachdem man lange diskutiert hatte → nach langer Diskussion; with participial attribute: die nach langer Diskussion getroffene Entscheidung.",
+      "tr": "Fiil → isim: weil die Preise steigen → wegen steigender Preise.",
+      "bs": "Glagolski → nominalni: weil die Preise steigen → wegen steigender Preise."
+    },
+    "examples": [
+      {
+        "t": "Die nach langer Diskussion getroffene Entscheidung wurde von allen akzeptiert.",
+        "translations": {
+          "en": "The decision taken after long discussion was accepted by everyone.",
+          "tr": "Uzun bir tartışmadan sonra alınan karar herkes tarafından kabul edildi.",
+          "bs": "Odluka donesena nakon duge rasprave prihvaćena je od svih."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Weil es stark regnete, fiel das Konzert aus. → Wegen …",
+      "answers": [
+        "Wegen starken Regens fiel das Konzert aus.",
+        "Wegen des starken Regens fiel das Konzert aus."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbalisieren Sie: Nach Eingang Ihrer Zahlung versenden wir die Ware. → Nachdem …",
+      "answers": [
+        "Nachdem Ihre Zahlung eingegangen ist, versenden wir die Ware."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Funktionsverbgefüge: Wir müssen eine Entscheidung treffen. → Wir müssen …",
+      "answers": [
+        "Wir müssen entscheiden.",
+        "Wir müssen uns entscheiden."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Was bedeutet „die von der Regierung geplante Reform“?",
+      "options": [
+        "die Reform, die die Regierung plant/geplant hat",
+        "die Regierung, die eine Reform plant",
+        "eine Reform gegen die Regierung"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "in Kraft treten",
+          "right": "gültig werden"
+        },
+        {
+          "left": "zur Verfügung stellen",
+          "right": "geben, bereitstellen"
+        },
+        {
+          "left": "Kritik üben",
+          "right": "kritisieren"
+        },
+        {
+          "left": "in Frage kommen",
+          "right": "möglich sein"
+        }
+      ]
+    }
+  ]
+}

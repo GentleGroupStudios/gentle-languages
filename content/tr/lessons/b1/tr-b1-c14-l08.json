@@ -1,0 +1,147 @@
+{
+  "id": "tr-b1-c14-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: what I do for the environment.",
+    "de": "Sprechen: was ich für die Umwelt tue.",
+    "bs": "Govor: šta radim za okoliš."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-cevre-dostu",
+      "t": "çevre dostu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "environmentally friendly"
+        ],
+        "de": [
+          "umweltfreundlich"
+        ],
+        "bs": [
+          "ekološki"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-enerji-tasarrufu",
+      "t": "enerji tasarrufu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "energy saving"
+        ],
+        "de": [
+          "das Energiesparen"
+        ],
+        "bs": [
+          "ušteda energije"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-bez-canta",
+    "tr-v-geri-donusum",
+    "tr-v-sin-diye",
+    "tr-v-ayim-diye"
+  ],
+  "sentences": [
+    {
+      "t": "Çevre dostu ürünler biraz daha pahalı.",
+      "translations": {
+        "en": [
+          "Eco-friendly products are a bit more expensive."
+        ],
+        "de": [
+          "Umweltfreundliche Produkte sind etwas teurer."
+        ],
+        "bs": [
+          "Ekološki proizvodi su malo skuplji."
+        ]
+      },
+      "focus": "Çevre dostu"
+    },
+    {
+      "t": "Enerji tasarrufu için LED lamba kullanıyoruz.",
+      "translations": {
+        "en": [
+          "We use LED bulbs to save energy."
+        ],
+        "de": [
+          "Zum Energiesparen nutzen wir LED-Lampen."
+        ],
+        "bs": [
+          "Za uštedu energije koristimo LED sijalice."
+        ]
+      },
+      "focus": "Enerji tasarrufu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Çevre için neler yapıyorsunuz?",
+      "modelAnswer": "Atıkları ayırıyorum ve markete bez çantayla gidiyorum. Fatura yüksek gelmesin diye kışın evi çok ısıtmıyorum. Kısa mesafelere ise yürüyerek gidiyorum.",
+      "expected": [
+        "diye",
+        "ise"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Sizin şehrinizde en büyük çevre sorunu ne?",
+      "modelAnswer": "Bence en büyük sorun hava kirliliği. Kışın çok kömür yakılıyor. Hava kötüyse çocukları dışarı çıkarmıyoruz.",
+      "expected": [
+        "-(y)sA"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Su boşa gitmesin diye dişlerimi fırçalarken musluğu kapatıyorum."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A neighbour asks you to join a clean-up. Ask questions and agree.",
+        "de": "Ein Nachbar lädt dich zu einer Aufräumaktion ein.",
+        "bs": "Komšija te poziva na akciju čišćenja."
+      },
+      "turns": [
+        {
+          "speaker": "Komşu",
+          "t": "Cumartesi parkta temizlik yapacağız. Gelir misin?",
+          "translations": {
+            "en": "We're cleaning the park on Saturday. Will you come?",
+            "de": "Am Samstag räumen wir den Park auf. Kommst du?",
+            "bs": "U subotu čistimo park. Hoćeš li doći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Komşu",
+          "t": "Saat onda başlıyoruz. Eldivenin varsa getir.",
+          "translations": {
+            "en": "We start at ten. Bring gloves if you have some.",
+            "de": "Wir fangen um zehn an. Bring Handschuhe mit, wenn du hast.",
+            "bs": "Počinjemo u deset. Ponesi rukavice ako imaš."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

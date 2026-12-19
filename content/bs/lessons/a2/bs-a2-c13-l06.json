@@ -1,0 +1,372 @@
+{
+  "id": "bs-a2-c13-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read guest reviews of a hotel in Mostar.",
+    "de": "Lies Gästebewertungen eines Hotels in Mostar.",
+    "tr": "Mostar’daki bir otel için misafir yorumlarını okuyun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-osoblje",
+      "t": "osoblje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "osoblja",
+      "translations": {
+        "en": [
+          "staff"
+        ],
+        "de": [
+          "das Personal",
+          "Personal"
+        ],
+        "tr": [
+          "personel"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-cistoca",
+      "t": "čistoća",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "čistoće",
+      "translations": {
+        "en": [
+          "cleanliness"
+        ],
+        "de": [
+          "die Sauberkeit",
+          "Sauberkeit"
+        ],
+        "tr": [
+          "temizlik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-lokacija",
+      "t": "lokacija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "lokacije",
+      "translations": {
+        "en": [
+          "location"
+        ],
+        "de": [
+          "die Lage",
+          "Lage",
+          "der Standort",
+          "Standort"
+        ],
+        "tr": [
+          "konum"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ocjena",
+      "t": "ocjena",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "ocjene",
+      "translations": {
+        "en": [
+          "rating",
+          "grade",
+          "mark"
+        ],
+        "de": [
+          "die Bewertung",
+          "Bewertung",
+          "die Note",
+          "Note"
+        ],
+        "tr": [
+          "puan",
+          "not"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-isplatiti-se",
+      "t": "isplatiti se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "isplati se",
+        "3pl": "isplate se",
+        "perfekat-m": "isplatio se"
+      },
+      "translations": {
+        "en": [
+          "to be worth it"
+        ],
+        "de": [
+          "sich lohnen"
+        ],
+        "tr": [
+          "değmek"
+        ]
+      },
+      "example": {
+        "t": "Isplati se!",
+        "translations": {
+          "en": "It’s worth it!",
+          "de": "Es lohnt sich!",
+          "tr": "Değer!"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-gost",
+    "bs-v-ljubazan",
+    "bs-v-cist",
+    "bs-v-prljav",
+    "bs-v-buka",
+    "bs-v-recenzija",
+    "bs-v-dorucak"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": {
+      "en": "Guest reviews",
+      "de": "Gästebewertungen",
+      "tr": "Misafir yorumları"
+    },
+    "genre": "message",
+    "text": "Hotel „Stari grad“, Mostar – utisci gostiju\n\n★★★★★ Mehmet, Istanbul\nOdlična lokacija, samo dvije minute pješke do Starog mosta. Osoblje je jako ljubazno, a doručak bogat: domaći sir, kajmak, pita i svježe voće. Isplati se svaka marka!\n\n★★★☆☆ Julia, Beč\nSoba je bila čista i lijepa, ali jako bučna. Ispod prozora je kafić koji radi do dva ujutro. Pitala sam da li mogu dobiti drugu sobu, ali hotel je bio pun. Za mirne goste: tražite sobu na drugoj strani.\n\n★★★★☆ Haris, Tuzla\nSve preporuke za čistoću i ljubazno osoblje. Jedini nedostatak je parking: hotel nema svoj, pa smo auto ostavili na javnom parkingu, deset maraka dnevno.\n\nProsječna ocjena: 4,0 / 5",
+    "glossary": [
+      {
+        "t": "utisci gostiju",
+        "translations": {
+          "en": "guests’ impressions",
+          "de": "Eindrücke der Gäste",
+          "tr": "misafir izlenimleri"
+        }
+      },
+      {
+        "t": "bogat",
+        "translations": {
+          "en": "rich|plentiful",
+          "de": "reichhaltig",
+          "tr": "zengin|bol"
+        }
+      },
+      {
+        "t": "javni parking",
+        "translations": {
+          "en": "public car park",
+          "de": "öffentlicher Parkplatz",
+          "tr": "halka açık otopark"
+        }
+      },
+      {
+        "t": "dnevno",
+        "translations": {
+          "en": "per day",
+          "de": "pro Tag",
+          "tr": "günlük"
+        }
+      },
+      {
+        "t": "prosječan",
+        "translations": {
+          "en": "average",
+          "de": "durchschnittlich",
+          "tr": "ortalama"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "How far is the hotel from the Old Bridge?",
+          "de": "Wie weit ist das Hotel von der Alten Brücke?",
+          "tr": "Otel Eski Köprü’ye ne kadar uzakta?"
+        },
+        "options": [
+          {
+            "en": "two minutes on foot",
+            "de": "zwei Minuten zu Fuß",
+            "tr": "yürüyerek iki dakika"
+          },
+          {
+            "en": "ten minutes by car",
+            "de": "zehn Minuten mit dem Auto",
+            "tr": "arabayla on dakika"
+          },
+          {
+            "en": "two kilometres",
+            "de": "zwei Kilometer",
+            "tr": "iki kilometre"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What was Julia’s problem?",
+          "de": "Was war Julias Problem?",
+          "tr": "Julia’nın sorunu neydi?"
+        },
+        "options": [
+          {
+            "en": "noise from a café",
+            "de": "Lärm von einem Café",
+            "tr": "kafeden gelen gürültü"
+          },
+          {
+            "en": "a dirty room",
+            "de": "ein schmutziges Zimmer",
+            "tr": "kirli oda"
+          },
+          {
+            "en": "bad breakfast",
+            "de": "schlechtes Frühstück",
+            "tr": "kötü kahvaltı"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "The hotel has its own parking.",
+          "de": "Das Hotel hat einen eigenen Parkplatz.",
+          "tr": "Otelin kendi otoparkı var."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "What does Haris praise?",
+          "de": "Was lobt Haris?",
+          "tr": "Haris neyi övüyor?"
+        },
+        "options": [
+          {
+            "en": "cleanliness and staff",
+            "de": "Sauberkeit und Personal",
+            "tr": "temizlik ve personel"
+          },
+          {
+            "en": "the parking",
+            "de": "den Parkplatz",
+            "tr": "otoparkı"
+          },
+          {
+            "en": "the view",
+            "de": "die Aussicht",
+            "tr": "manzarayı"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“Isplati se svaka marka” means …",
+          "de": "„Isplati se svaka marka“ bedeutet …",
+          "tr": "“Isplati se svaka marka” … demektir."
+        },
+        "options": [
+          {
+            "en": "it’s worth every mark",
+            "de": "es ist jede Mark wert",
+            "tr": "her kuruşuna değer"
+          },
+          {
+            "en": "you must pay in marks",
+            "de": "man muss in Mark zahlen",
+            "tr": "mark ile ödemek gerekir"
+          },
+          {
+            "en": "it is cheap",
+            "de": "es ist billig",
+            "tr": "ucuz"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "positive",
+            "de": "positiv",
+            "tr": "olumlu"
+          },
+          "items": [
+            "odlična lokacija",
+            "ljubazno osoblje",
+            "bogat doručak"
+          ]
+        },
+        {
+          "label": {
+            "en": "negative",
+            "de": "negativ",
+            "tr": "olumsuz"
+          },
+          "items": [
+            "bučna soba",
+            "nema parkinga"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a short hotel review (30–50 words): one positive and one negative point, and a star rating.",
+        "de": "Schreib eine kurze Hotelbewertung (30–50 Wörter): ein Plus, ein Minus, Sterne.",
+        "tr": "Kısa bir otel yorumu yazın (30–50 kelime): bir olumlu, bir olumsuz nokta ve yıldız puanı."
+      },
+      "minWords": 30,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "★★★★☆ Soba je bila velika i čista, a osoblje jako ljubazno. Doručak je bio odličan. Jedini problem: bežični internet nije radio u sobi, samo na recepciji. Ipak, preporučujem ovaj hotel!",
+      "checklist": [
+        {
+          "en": "I gave a positive and a negative point.",
+          "de": "Ein Plus und ein Minus genannt.",
+          "tr": "Bir olumlu ve bir olumsuz nokta verdim."
+        },
+        {
+          "en": "I used the perfekat.",
+          "de": "Perfekt benutzt.",
+          "tr": "Perfekat kullandım."
+        }
+      ]
+    }
+  ]
+}

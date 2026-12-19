@@ -1,0 +1,463 @@
+{
+  "id": "tr-a2-c13-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue at reception: checking in, filling in the form, Wi-Fi password, luggage.",
+    "de": "Dialog an der Rezeption: einchecken, Formular ausfüllen, WLAN-Passwort, Gepäck.",
+    "bs": "Dijalog na recepciji: prijava, popunjavanje obrasca, šifra za WiFi, prtljag."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-doldurmak",
+      "t": "doldurmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "dolduruyorum"
+      },
+      "translations": {
+        "en": [
+          "to fill (in)"
+        ],
+        "de": [
+          "ausfüllen",
+          "füllen"
+        ],
+        "bs": [
+          "popuniti",
+          "napuniti"
+        ]
+      },
+      "example": {
+        "t": "Bu formu doldurur musunuz?",
+        "translations": {
+          "en": "Would you fill in this form?",
+          "de": "Würden Sie dieses Formular ausfüllen?",
+          "bs": "Hoćete li popuniti ovaj obrazac?"
+        }
+      }
+    },
+    {
+      "id": "tr-v-imzalamak",
+      "t": "imzalamak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "imzalıyorum"
+      },
+      "translations": {
+        "en": [
+          "to sign"
+        ],
+        "de": [
+          "unterschreiben"
+        ],
+        "bs": [
+          "potpisati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kablosuz",
+      "t": "kablosuz",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "wireless"
+        ],
+        "de": [
+          "drahtlos",
+          "kabellos"
+        ],
+        "bs": [
+          "bežični"
+        ]
+      },
+      "example": {
+        "t": "kablosuz internet",
+        "translations": {
+          "en": "Wi-Fi",
+          "de": "WLAN",
+          "bs": "bežični internet"
+        }
+      },
+      "notes": {
+        "en": "Most people just say wifi (vayfay).",
+        "de": "Meist sagt man einfach wifi.",
+        "bs": "Većina kaže samo wifi."
+      }
+    },
+    {
+      "id": "tr-v-bagaj",
+      "t": "bagaj",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "luggage",
+          "car boot"
+        ],
+        "de": [
+          "das Gepäck",
+          "Gepäck",
+          "der Kofferraum",
+          "Kofferraum"
+        ],
+        "bs": [
+          "prtljag",
+          "gepek"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-oda-karti",
+      "t": "oda kartı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "key card"
+        ],
+        "de": [
+          "die Zimmerkarte"
+        ],
+        "bs": [
+          "kartica za sobu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-rezervasyon",
+    "tr-v-pasaport",
+    "tr-v-sifre",
+    "tr-v-asansor",
+    "tr-v-kat",
+    "tr-v-form"
+  ],
+  "sentences": [
+    {
+      "t": "Lütfen bu formu doldurun.",
+      "translations": {
+        "en": [
+          "Please fill in this form."
+        ],
+        "de": [
+          "Bitte füllen Sie dieses Formular aus."
+        ],
+        "bs": [
+          "Molim vas, popunite ovaj obrazac."
+        ]
+      },
+      "focus": "doldurun"
+    },
+    {
+      "t": "Şurayı imzalar mısınız?",
+      "translations": {
+        "en": [
+          "Would you sign here?"
+        ],
+        "de": [
+          "Würden Sie hier unterschreiben?"
+        ],
+        "bs": [
+          "Hoćete li potpisati ovdje?"
+        ]
+      },
+      "focus": "imzalar mısınız"
+    },
+    {
+      "t": "Kablosuz internetin şifresi ne?",
+      "translations": {
+        "en": [
+          "What's the Wi-Fi password?"
+        ],
+        "de": [
+          "Wie lautet das WLAN-Passwort?"
+        ],
+        "bs": [
+          "Koja je šifra za WiFi?"
+        ]
+      },
+      "focus": "Kablosuz"
+    },
+    {
+      "t": "Bagajlarınızı odaya çıkaralım mı?",
+      "translations": {
+        "en": [
+          "Shall we take your luggage up to the room?"
+        ],
+        "de": [
+          "Sollen wir Ihr Gepäck aufs Zimmer bringen?"
+        ],
+        "bs": [
+          "Da vam odnesemo prtljag u sobu?"
+        ]
+      },
+      "focus": "Bagajlarınızı"
+    },
+    {
+      "t": "Oda kartım çalışmıyor.",
+      "translations": {
+        "en": [
+          "My key card doesn't work."
+        ],
+        "de": [
+          "Meine Zimmerkarte funktioniert nicht."
+        ],
+        "bs": [
+          "Kartica za sobu mi ne radi."
+        ]
+      },
+      "focus": "Oda kartım"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Resepsiyonda",
+      "de": "An der Rezeption",
+      "bs": "Na recepciji"
+    },
+    "context": {
+      "en": "Adnan and his wife arrive at a hotel in Trabzon in the evening.",
+      "de": "Adnan und seine Frau kommen abends in einem Hotel in Trabzon an.",
+      "bs": "Adnan i supruga uveče stižu u hotel u Trabzonu."
+    },
+    "lines": [
+      {
+        "speaker": "Resepsiyonist",
+        "t": "İyi akşamlar, hoş geldiniz!",
+        "translations": {
+          "en": "Good evening, welcome!",
+          "de": "Guten Abend, willkommen!",
+          "bs": "Dobro veče, dobro došli!"
+        }
+      },
+      {
+        "speaker": "Adnan",
+        "t": "İyi akşamlar. Adnan Kovač adına bir rezervasyonumuz var. Çift kişilik oda, üç gece.",
+        "translations": {
+          "en": "Good evening. We have a reservation in the name of Adnan Kovač. A double room, three nights.",
+          "de": "Guten Abend. Wir haben eine Reservierung auf den Namen Adnan Kovač. Ein Doppelzimmer, drei Nächte.",
+          "bs": "Dobro veče. Imamo rezervaciju na ime Adnan Kovač. Dvokrevetna soba, tri noći."
+        }
+      },
+      {
+        "speaker": "Resepsiyonist",
+        "t": "Bir saniye… Evet, buldum. Pasaportlarınızı alabilir miyim? Bir de şu formu doldurup imzalar mısınız?",
+        "translations": {
+          "en": "One second… Yes, I've found it. May I have your passports? And would you fill in and sign this form?",
+          "de": "Einen Moment … Ja, gefunden. Darf ich Ihre Pässe haben? Und würden Sie dieses Formular ausfüllen und unterschreiben?",
+          "bs": "Samo trenutak… Da, našla sam. Mogu li dobiti vaše pasoše? I hoćete li popuniti i potpisati ovaj obrazac?"
+        }
+      },
+      {
+        "speaker": "Adnan",
+        "t": "Tabii. Kahvaltı dahil, değil mi?",
+        "translations": {
+          "en": "Of course. Breakfast is included, isn't it?",
+          "de": "Natürlich. Frühstück ist inklusive, oder?",
+          "bs": "Naravno. Doručak je uključen, zar ne?"
+        }
+      },
+      {
+        "speaker": "Resepsiyonist",
+        "t": "Evet, kahvaltı yedi ile on arası, giriş katındaki restoranda.",
+        "translations": {
+          "en": "Yes, breakfast is between seven and ten, in the restaurant on the ground floor.",
+          "de": "Ja, Frühstück gibt es von sieben bis zehn im Restaurant im Erdgeschoss.",
+          "bs": "Da, doručak je od sedam do deset, u restoranu u prizemlju."
+        }
+      },
+      {
+        "speaker": "Adnan",
+        "t": "Kablosuz internet var mı?",
+        "translations": {
+          "en": "Is there Wi-Fi?",
+          "de": "Gibt es WLAN?",
+          "bs": "Ima li WiFi?"
+        }
+      },
+      {
+        "speaker": "Resepsiyonist",
+        "t": "Var, şifre oda kartınızın arkasında yazıyor. Odanız dördüncü katta, 412 numara. Asansör sağda.",
+        "translations": {
+          "en": "Yes, the password is written on the back of your key card. Your room is on the fourth floor, number 412. The lift is on the right.",
+          "de": "Ja, das Passwort steht auf der Rückseite Ihrer Zimmerkarte. Ihr Zimmer ist im vierten Stock, Nummer 412. Der Aufzug ist rechts.",
+          "bs": "Ima, šifra piše na poleđini kartice za sobu. Vaša soba je na četvrtom spratu, broj 412. Lift je desno."
+        }
+      },
+      {
+        "speaker": "Adnan",
+        "t": "Teşekkürler. Bagajlarımız biraz ağır…",
+        "translations": {
+          "en": "Thanks. Our luggage is a bit heavy…",
+          "de": "Danke. Unser Gepäck ist etwas schwer …",
+          "bs": "Hvala. Prtljag nam je malo težak…"
+        }
+      },
+      {
+        "speaker": "Resepsiyonist",
+        "t": "Merak etmeyin, görevli arkadaşımız bagajlarınızı odaya çıkaracak. İyi istirahatler!",
+        "translations": {
+          "en": "Don't worry, our porter will take your luggage up to the room. Have a good rest!",
+          "de": "Keine Sorge, unser Mitarbeiter bringt Ihr Gepäck aufs Zimmer. Gute Erholung!",
+          "bs": "Ne brinite, naš radnik će vam odnijeti prtljag u sobu. Ugodan odmor!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How many nights will they stay?",
+        "de": "Wie viele Nächte bleiben sie?",
+        "bs": "Koliko noći ostaju?"
+      },
+      "options": [
+        {
+          "en": "three",
+          "de": "drei",
+          "bs": "tri"
+        },
+        {
+          "en": "two",
+          "de": "zwei",
+          "bs": "dvije"
+        },
+        {
+          "en": "four",
+          "de": "vier",
+          "bs": "četiri"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where is the Wi-Fi password?",
+        "de": "Wo steht das WLAN-Passwort?",
+        "bs": "Gdje piše šifra za WiFi?"
+      },
+      "options": [
+        {
+          "en": "on the back of the key card",
+          "de": "auf der Rückseite der Zimmerkarte",
+          "bs": "na poleđini kartice"
+        },
+        {
+          "en": "on the form",
+          "de": "auf dem Formular",
+          "bs": "na obrascu"
+        },
+        {
+          "en": "in the lift",
+          "de": "im Aufzug",
+          "bs": "u liftu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which floor is the room on?",
+        "de": "In welchem Stock ist das Zimmer?",
+        "bs": "Na kojem spratu je soba?"
+      },
+      "options": [
+        {
+          "en": "4th",
+          "de": "4.",
+          "bs": "4."
+        },
+        {
+          "en": "1st",
+          "de": "1.",
+          "bs": "1."
+        },
+        {
+          "en": "ground floor",
+          "de": "Erdgeschoss",
+          "bs": "prizemlje"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Adnan: \"Kahvaltı dahil, ___?\"",
+      "options": [
+        "değil mi",
+        "mi değil",
+        "yok mu"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Resepsiyonist: \"İyi istirahatler!\"",
+      "options": [
+        "Teşekkürler, size de iyi akşamlar.",
+        "Afiyet olsun.",
+        "Geçmiş olsun."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Check in at a hotel.",
+        "de": "Checke in einem Hotel ein.",
+        "bs": "Prijavi se u hotel."
+      },
+      "turns": [
+        {
+          "speaker": "Resepsiyonist",
+          "t": "Hoş geldiniz! Rezervasyonunuz var mı?",
+          "translations": {
+            "en": "Welcome! Do you have a reservation?",
+            "de": "Willkommen! Haben Sie eine Reservierung?",
+            "bs": "Dobro došli! Imate li rezervaciju?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Evet, Hasanović adına. Tek kişilik oda, iki gece.",
+          "learner": true,
+          "options": [
+            "Evet, Hasanović adına. Tek kişilik oda, iki gece.",
+            "Evet, Hasanović adı. Tek kişilikte oda, iki geceler.",
+            "Hayır, Hasanović adına var."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Resepsiyonist",
+          "t": "Kimliğinizi alabilir miyim?",
+          "translations": {
+            "en": "May I have your ID?",
+            "de": "Darf ich Ihren Ausweis haben?",
+            "bs": "Mogu li dobiti vašu ličnu kartu?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Buyurun. Kablosuz internetin şifresi ne?",
+          "learner": true,
+          "options": [
+            "Buyurun. Kablosuz internetin şifresi ne?",
+            "Buyurun. Kablosuz internet şifre nerede misiniz?",
+            "Afiyet olsun. Şifre ne?"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "bs-a2-c06-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write your own recipe. Use the imperative (plural/polite) or ti-forms.",
+    "de": "Schreib dein eigenes Rezept. Benutze den Imperativ.",
+    "tr": "Kendi tarifinizi yazın. Emir kipini kullanın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-sastojak",
+      "t": "sastojak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "sastojci",
+      "translations": {
+        "en": [
+          "ingredient"
+        ],
+        "de": [
+          "die Zutat",
+          "Zutat"
+        ],
+        "tr": [
+          "malzeme"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dodati",
+      "t": "dodati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "dodam",
+        "3pl": "dodaju",
+        "perfekat-m": "dodao"
+      },
+      "translations": {
+        "en": [
+          "to add"
+        ],
+        "de": [
+          "hinzufügen",
+          "dazugeben"
+        ],
+        "tr": [
+          "eklemek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-isjeci",
+      "t": "isjeći",
+      "pos": "verb",
+      "forms": {
+        "1sg": "isiječem",
+        "3pl": "isijeku",
+        "perfekat-m": "isjekao"
+      },
+      "translations": {
+        "en": [
+          "to cut (up)"
+        ],
+        "de": [
+          "(klein) schneiden"
+        ],
+        "tr": [
+          "doğramak",
+          "kesmek"
+        ]
+      },
+      "notes": {
+        "en": "Ijekavian form; ekavian iseći.",
+        "de": "Ijekavisch; ekavisch iseći.",
+        "tr": "Ijekavca; ekavca iseći."
+      }
+    },
+    {
+      "id": "bs-v-posluziti",
+      "t": "poslužiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "poslužim",
+        "3pl": "posluže",
+        "perfekat-m": "poslužio"
+      },
+      "translations": {
+        "en": [
+          "to serve"
+        ],
+        "de": [
+          "servieren"
+        ],
+        "tr": [
+          "servis etmek",
+          "ikram etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ostaviti",
+      "t": "ostaviti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "ostavim",
+        "3pl": "ostave",
+        "perfekat-m": "ostavio"
+      },
+      "translations": {
+        "en": [
+          "to leave",
+          "to put aside"
+        ],
+        "de": [
+          "lassen",
+          "stehen lassen"
+        ],
+        "tr": [
+          "bırakmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kasicica",
+      "t": "kašičica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "kašičice",
+      "translations": {
+        "en": [
+          "teaspoon"
+        ],
+        "de": [
+          "der Teelöffel",
+          "Teelöffel"
+        ],
+        "tr": [
+          "çay kaşığı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-tijesto",
+    "bs-v-mijesati",
+    "bs-v-peci",
+    "bs-v-rerna",
+    "bs-v-brasno"
+  ],
+  "sentences": [
+    {
+      "t": "Dodajte jednu kašičicu šećera.",
+      "translations": {
+        "en": [
+          "Add one teaspoon of sugar."
+        ],
+        "de": [
+          "Geben Sie einen Teelöffel Zucker dazu."
+        ],
+        "tr": [
+          "Bir çay kaşığı şeker ekleyin."
+        ]
+      },
+      "focus": "Dodajte"
+    },
+    {
+      "t": "Isjeci luk i paprike.",
+      "translations": {
+        "en": [
+          "Cut up the onion and the peppers."
+        ],
+        "de": [
+          "Schneide die Zwiebel und die Paprika klein."
+        ],
+        "tr": [
+          "Soğanı ve biberleri doğra."
+        ]
+      },
+      "focus": "Isjeci"
+    },
+    {
+      "t": "Ostavite tijesto da se odmori.",
+      "translations": {
+        "en": [
+          "Leave the dough to rest."
+        ],
+        "de": [
+          "Lassen Sie den Teig ruhen."
+        ],
+        "tr": [
+          "Hamuru dinlenmeye bırakın."
+        ]
+      },
+      "focus": "Ostavite"
+    },
+    {
+      "t": "Poslužite toplo uz salatu.",
+      "translations": {
+        "en": [
+          "Serve warm with salad."
+        ],
+        "de": [
+          "Warm mit Salat servieren."
+        ],
+        "tr": [
+          "Salatayla sıcak servis edin."
+        ]
+      },
+      "focus": "Poslužite"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ (dodati, vi) malo soli i ___ (miješati, vi) pet minuta.",
+      "translation": {
+        "en": "Add a little salt and stir for five minutes.",
+        "de": "Geben Sie etwas Salz dazu und rühren Sie fünf Minuten.",
+        "tr": "Biraz tuz ekleyin ve beş dakika karıştırın."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Dodajte"
+          ]
+        },
+        {
+          "answers": [
+            "miješajte"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write a simple recipe (60–90 words): ingredients with quantities and 4–5 steps.",
+        "de": "Schreib ein einfaches Rezept (60–90 Wörter): Zutaten mit Mengen und 4–5 Schritte.",
+        "tr": "Basit bir tarif yazın (60–90 kelime): miktarlarıyla malzemeler ve 4–5 adım."
+      },
+      "minWords": 60,
+      "maxWords": 90,
+      "rubric": [
+        "task",
+        "grammar",
+        "vocabulary",
+        "structure"
+      ],
+      "modelAnswer": "Menemen (za 2 osobe)\nSastojci: 4 jajeta, 2 paprike, 3 paradajza, 1 luk, malo ulja, so i biber.\nPriprema: Isjecite luk i paprike. Stavite ulje u tavu i pržite luk i paprike pet minuta. Dodajte isječen paradajz i kuhajte još deset minuta. Onda dodajte jaja i miješajte. Posolite i pobiberite. Poslužite toplo, uz svjež hljeb. Prijatno!",
+      "checklist": [
+        {
+          "en": "I used the genitive after quantities (4 jajeta, malo ulja).",
+          "de": "Genitiv nach Mengen.",
+          "tr": "Miktarlardan sonra tamlayan kullandım."
+        },
+        {
+          "en": "I used the imperative (dodajte, isjecite).",
+          "de": "Imperativ benutzt.",
+          "tr": "Emir kipi kullandım."
+        },
+        {
+          "en": "The steps are in a clear order.",
+          "de": "Schritte in klarer Reihenfolge.",
+          "tr": "Adımlar açık bir sırada."
+        }
+      ]
+    }
+  ]
+}

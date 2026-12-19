@@ -1,0 +1,381 @@
+{
+  "id": "bs-a2-c01-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Bosnian has seven cases. At A1 you met them one by one; now we put them side by side.",
+    "de": "Das Bosnische hat sieben Fälle. In A1 hast du sie einzeln kennengelernt; jetzt stellen wir sie nebeneinander.",
+    "tr": "Boşnakçada yedi hâl vardır. A1’de onları tek tek gördünüz; şimdi yan yana koyuyoruz."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-padez",
+      "t": "padež",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "padeži",
+      "translations": {
+        "en": [
+          "case (grammar)"
+        ],
+        "de": [
+          "der Fall",
+          "Fall",
+          "der Kasus",
+          "Kasus"
+        ],
+        "tr": [
+          "hâl (dilbilgisi)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-jednina",
+      "t": "jednina",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "jednine",
+      "translations": {
+        "en": [
+          "singular"
+        ],
+        "de": [
+          "der Singular",
+          "Singular",
+          "die Einzahl",
+          "Einzahl"
+        ],
+        "tr": [
+          "tekil"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-mnozina",
+      "t": "množina",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "množine",
+      "translations": {
+        "en": [
+          "plural"
+        ],
+        "de": [
+          "der Plural",
+          "Plural",
+          "die Mehrzahl",
+          "Mehrzahl"
+        ],
+        "tr": [
+          "çoğul"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-nastavak",
+      "t": "nastavak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "nastavci",
+      "translations": {
+        "en": [
+          "ending (grammar)"
+        ],
+        "de": [
+          "die Endung",
+          "Endung"
+        ],
+        "tr": [
+          "ek",
+          "sonek"
+        ]
+      },
+      "notes": {
+        "en": "Plural nastavci (k → c).",
+        "de": "Plural nastavci.",
+        "tr": "Çoğulu nastavci."
+      }
+    },
+    {
+      "id": "bs-v-oblik",
+      "t": "oblik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "oblici",
+      "translations": {
+        "en": [
+          "form"
+        ],
+        "de": [
+          "die Form",
+          "Form"
+        ],
+        "tr": [
+          "biçim"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-grad",
+    "bs-v-kuca",
+    "bs-v-prijatelj",
+    "bs-v-sestra",
+    "bs-v-kod",
+    "bs-v-iz",
+    "bs-v-u",
+    "bs-v-na",
+    "bs-v-sa"
+  ],
+  "sentences": [
+    {
+      "t": "Ovo je moj grad.",
+      "translations": {
+        "en": [
+          "This is my town."
+        ],
+        "de": [
+          "Das ist meine Stadt."
+        ],
+        "tr": [
+          "Bu benim şehrim."
+        ]
+      },
+      "focus": "grad"
+    },
+    {
+      "t": "Idem iz grada u selo.",
+      "translations": {
+        "en": [
+          "I’m going from the town to the village.",
+          "I'm going from the town to the village."
+        ],
+        "de": [
+          "Ich fahre aus der Stadt ins Dorf."
+        ],
+        "tr": [
+          "Şehirden köye gidiyorum."
+        ]
+      },
+      "focus": "grada"
+    },
+    {
+      "t": "Pišem pismo prijatelju.",
+      "translations": {
+        "en": [
+          "I’m writing a letter to a friend.",
+          "I'm writing a letter to a friend."
+        ],
+        "de": [
+          "Ich schreibe einem Freund einen Brief."
+        ],
+        "tr": [
+          "Bir arkadaşa mektup yazıyorum."
+        ]
+      },
+      "focus": "prijatelju"
+    },
+    {
+      "t": "Vidim sestru u parku.",
+      "translations": {
+        "en": [
+          "I see my sister in the park."
+        ],
+        "de": [
+          "Ich sehe meine Schwester im Park."
+        ],
+        "tr": [
+          "Kız kardeşimi parkta görüyorum."
+        ]
+      },
+      "focus": "sestru"
+    },
+    {
+      "t": "U subotu idem u kino sa sestrom i njenim mužem.",
+      "translations": {
+        "en": [
+          "On Saturday I’m going to the cinema with my sister and her husband.",
+          "On Saturday I'm going to the cinema with my sister and her husband."
+        ],
+        "de": [
+          "Am Samstag gehe ich mit meiner Schwester und ihrem Mann ins Kino."
+        ],
+        "tr": [
+          "Cumartesi kız kardeşim ve eşiyle sinemaya gidiyorum."
+        ]
+      },
+      "focus": "sestrom"
+    },
+    {
+      "t": "Živim u malom gradu.",
+      "translations": {
+        "en": [
+          "I live in a small town."
+        ],
+        "de": [
+          "Ich wohne in einer kleinen Stadt."
+        ],
+        "tr": [
+          "Küçük bir şehirde yaşıyorum."
+        ]
+      },
+      "focus": "malom gradu"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-cases-overview",
+    "summary": {
+      "en": "Nominative (ko? šta?) – subject: grad, sestra. Genitive (koga? čega?) – of, from, after iz/od/do/bez: grada, sestre. Dative (kome?) – to/for someone: gradu, sestri. Accusative (koga? šta?) – direct object, direction u/na: grad, sestru. Vocative – calling: Sestro! Instrumental (s kim? čim?) – with: gradom, sestrom. Locative (gdje? o kome?) – place after u/na/o: u gradu, o sestri.",
+      "de": "Nominativ (Subjekt): grad, sestra. Genitiv (von, aus; nach iz/od/do/bez): grada, sestre. Dativ (wem?): gradu, sestri. Akkusativ (Objekt, Richtung): grad, sestru. Vokativ (Anrede): Sestro! Instrumental (mit): gradom, sestrom. Lokativ (Ort, nach u/na/o): u gradu, o sestri.",
+      "tr": "Yalın (özne): grad, sestra. Tamlayan (-in, -den; iz/od/do/bez sonrası): grada, sestre. Yönelme (kime?): gradu, sestri. Belirtme (nesne, yön): grad, sestru. Seslenme: Sestro! Araç (ile): gradom, sestrom. Bulunma (yer; u/na/o sonrası): u gradu, o sestri."
+    },
+    "examples": [
+      {
+        "t": "Iz Tuzle idem autobusom u Sarajevo, kod sestre.",
+        "translations": {
+          "en": "From Tuzla I go by bus to Sarajevo, to my sister’s.",
+          "de": "Aus Tuzla fahre ich mit dem Bus nach Sarajevo, zu meiner Schwester.",
+          "tr": "Tuzla’dan otobüsle Saraybosna’ya, kız kardeşime gidiyorum."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Živim u ___ . (Sarajevo)",
+        "de": "Živim u ___ . (Sarajevo)",
+        "tr": "Živim u ___ . (Sarajevo)"
+      },
+      "options": [
+        "Sarajevu",
+        "Sarajevo",
+        "Sarajeva"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      },
+      "explanation": {
+        "en": "u + place (gdje?) → locative.",
+        "de": "u + Ort → Lokativ.",
+        "tr": "u + yer → bulunma hâli."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Idem u kino sa ___ . (prijatelj)",
+        "de": "Idem u kino sa ___ . (prijatelj)",
+        "tr": "Idem u kino sa ___ . (prijatelj)"
+      },
+      "options": [
+        "prijateljem",
+        "prijatelja",
+        "prijatelju"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "genitive",
+            "de": "Genitiv",
+            "tr": "tamlayan hâli"
+          },
+          "items": [
+            "iz grada",
+            "bez šećera",
+            "kod sestre"
+          ]
+        },
+        {
+          "label": {
+            "en": "locative",
+            "de": "Lokativ",
+            "tr": "bulunma hâli"
+          },
+          "items": [
+            "u gradu",
+            "na poslu",
+            "o sestri"
+          ]
+        },
+        {
+          "label": {
+            "en": "instrumental",
+            "de": "Instrumental",
+            "tr": "araç hâli"
+          },
+          "items": [
+            "sa sestrom",
+            "autobusom",
+            "s prijateljem"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Kupujem kahv___ i šećer. Pijem čaj bez šećer___.",
+      "translation": {
+        "en": "I buy coffee and sugar. I drink tea without sugar.",
+        "de": "Ich kaufe Kaffee und Zucker. Ich trinke Tee ohne Zucker.",
+        "tr": "Kahve ve şeker alıyorum. Çayı şekersiz içiyorum."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "u"
+          ]
+        },
+        {
+          "answers": [
+            "a"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Add the correct ending.",
+        "de": "Ergänze die richtige Endung.",
+        "tr": "Doğru eki ekleyin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The question “Kome?” asks for the dative.",
+        "de": "Die Frage „Kome?“ fragt nach dem Dativ.",
+        "tr": "“Kome?” sorusu yönelme hâlini sorar."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

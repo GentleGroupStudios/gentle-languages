@@ -1,0 +1,158 @@
+{
+  "id": "en-b1-c06-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Wie wohnst du jetzt – und wie möchtest du gern wohnen?",
+    "tr": "Şimdi nasıl bir evde yaşıyorsunuz – ve nasıl bir evde yaşamak istersiniz?",
+    "bs": "Kako sada živite – a kako biste voljeli živjeti?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-open-plan",
+      "t": "open-plan",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "offen (Grundriss)"
+        ],
+        "tr": [
+          "açık plan"
+        ],
+        "bs": [
+          "otvorenog tipa"
+        ]
+      },
+      "example": {
+        "t": "We have an open-plan kitchen and living room.",
+        "translations": {
+          "de": "Wir haben eine offene Küche mit Wohnzimmer.",
+          "tr": "Açık plan bir mutfak ve oturma odamız var.",
+          "bs": "Imamo kuhinju i dnevnu sobu otvorenog tipa."
+        }
+      },
+      "register": "neutral",
+      "topic": "housing"
+    },
+    {
+      "id": "en-v-ceiling",
+      "t": "ceiling",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zimmerdecke"
+        ],
+        "tr": [
+          "tavan"
+        ],
+        "bs": [
+          "plafon"
+        ]
+      },
+      "ipa": "/ˈsilɪŋ/",
+      "example": {
+        "t": "Old buildings often have high ceilings.",
+        "translations": {
+          "de": "Altbauten haben oft hohe Decken.",
+          "tr": "Eski binaların genellikle yüksek tavanları olur.",
+          "bs": "Stare zgrade često imaju visoke plafone."
+        }
+      },
+      "register": "neutral",
+      "topic": "housing"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-cozy",
+    "en-v-spacious",
+    "en-v-balcony",
+    "en-v-view"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "My dream home is a small house that is located near the sea. It has an open-plan kitchen where my friends can sit and talk while I cook. The living room has high ceilings and big windows which look out over the water. There's a garden where I can grow tomatoes, and a quiet room that I can use as an office."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Describe the place where you live now. What do you like and dislike about it?",
+      "modelAnswer": "I live in a two-bedroom apartment that is located near the subway. I like the big windows, but the kitchen is a bit cramped, and the neighbor who lives upstairs is quite noisy."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What is the most important thing for you when you look for a new home?",
+      "modelAnswer": "The most important thing for me is a neighborhood where I feel safe. I also want a place that is within walking distance of a park."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "instruction": {
+        "de": "Sprich etwa 45 Sekunden.",
+        "tr": "Yaklaşık 45 saniye konuşun.",
+        "bs": "Govorite oko 45 sekundi."
+      },
+      "question": "Talk about your favorite room at home: what is in it, what you do there and why you like it.",
+      "modelAnswer": "My favorite room is our living room. There's a big gray sofa that we bought last year, and a bookshelf which my husband built himself. In the evening we sit there, drink tea and talk. I like it because it's the room where the whole family spends time together."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du rufst wegen einer Wohnungsanzeige an. Wähle die passenden Sätze.",
+        "tr": "Bir daire ilanı için telefon ediyorsunuz. Uygun cümleleri seçin.",
+        "bs": "Zovete zbog oglasa za stan. Izaberite odgovarajuće rečenice."
+      },
+      "turns": [
+        {
+          "speaker": "Agent",
+          "t": "Northside Rentals, how can I help you?"
+        },
+        {
+          "speaker": "You",
+          "t": "Hi, I'm calling about the apartment you advertised on your website.",
+          "learner": true,
+          "options": [
+            "Hi, I'm calling about the apartment you advertised on your website.",
+            "Hi, I call for apartment what is on website.",
+            "Hello, I want apartment."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Agent",
+          "t": "Which one? We have several."
+        },
+        {
+          "speaker": "You",
+          "t": "The one that's on the 12th floor downtown.",
+          "learner": true,
+          "options": [
+            "The one that's on the 12th floor downtown.",
+            "The one who is on the 12th floor.",
+            "The one where it is downtown it."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Agent",
+          "t": "Ah yes. It's still available. Would you like to see it?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, please. Is there a time that works for you this week?",
+          "learner": true,
+          "options": [
+            "Yes, please. Is there a time that works for you this week?",
+            "Yes. When I can see?",
+            "No, thanks."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

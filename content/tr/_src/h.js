@@ -145,7 +145,7 @@ function W(type, task, min, max, model, checklist, o = {}) {
   b.rubric = o.rubric || ['grammar', 'vocabulary', 'task'];
   if (model) b.modelAnswer = model;
   if (o.src) b.sourceText = o.src;
-  if (checklist) b.checklist = checklist.map((x) => L(x));
+  if (checklist) b.checklist = checklist.map((x) => L(x.includes(' // ') ? x : [x, x, x].join(' // '))); // language-neutral items (pure Turkish forms) are copied to all three
   return ex(o, b);
 }
 // speak: P(type, {t, q, m, e:[...]})
@@ -184,4 +184,5 @@ function gn(topicId, summary, examples) {
   return { topicId, summary: L(summary), examples: (examples || []).map(([t, tr]) => ({ t, translations: L(tr) })) };
 }
 
-module.exports = { L, T, tl, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, slug, SEP };
+const TF = ['true // richtig // tačno', 'false // falsch // netačno'];
+module.exports = { TF, L, T, tl, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, slug, SEP };

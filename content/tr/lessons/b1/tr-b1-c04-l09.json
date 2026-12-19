@@ -1,0 +1,205 @@
+{
+  "id": "tr-b1-c04-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: explaining a problem and proposing a solution – -mAyI öneriyorum, -sAk nasıl olur?",
+    "de": "Sprechen: ein Problem erklären und eine Lösung vorschlagen.",
+    "bs": "Govor: objasniti problem i predložiti rješenje."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-onermek-b1",
+      "t": "önermek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to suggest",
+          "to propose"
+        ],
+        "de": [
+          "vorschlagen"
+        ],
+        "bs": [
+          "predložiti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sak-nasil-olur",
+      "t": "-sAk nasıl olur?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "how about if we …?"
+        ],
+        "de": [
+          "wie wäre es, wenn wir …?"
+        ],
+        "bs": [
+          "kako bi bilo da …?"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ortak-bir-cozum",
+      "t": "ortak bir çözüm",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "a common solution"
+        ],
+        "de": [
+          "eine gemeinsame Lösung"
+        ],
+        "bs": [
+          "zajedničko rješenje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-cozum-onerisi",
+    "tr-v-oneri",
+    "tr-v-destek-b1"
+  ],
+  "sentences": [
+    {
+      "t": "Toplantıları kısaltmayı öneriyorum.",
+      "translations": {
+        "en": [
+          "I suggest shortening the meetings."
+        ],
+        "de": [
+          "Ich schlage vor, die Besprechungen zu kürzen."
+        ],
+        "bs": [
+          "Predlažem da skratimo sastanke."
+        ]
+      },
+      "focus": "öneriyorum"
+    },
+    {
+      "t": "Görevleri haftalık paylaşsak nasıl olur?",
+      "translations": {
+        "en": [
+          "How about sharing the tasks weekly?"
+        ],
+        "de": [
+          "Wie wäre es, wenn wir die Aufgaben wöchentlich verteilen?"
+        ],
+        "bs": [
+          "Kako bi bilo da zadatke dijelimo sedmično?"
+        ]
+      },
+      "focus": "nasıl olur"
+    },
+    {
+      "t": "Ortak bir çözüm bulmamız lazım.",
+      "translations": {
+        "en": [
+          "We need to find a common solution."
+        ],
+        "de": [
+          "Wir müssen eine gemeinsame Lösung finden."
+        ],
+        "bs": [
+          "Moramo naći zajedničko rješenje."
+        ]
+      },
+      "focus": "Ortak bir çözüm"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Neden bu ay hedefimize ulaşamadık sizce?",
+      "modelAnswer": "Bence iki sebebi var. Birincisi, iki meslektaşımız hasta olduğu için ekip eksikti. İkincisi, sistemin sık sık çökmesi nedeniyle çok zaman kaybettik.",
+      "expected": [
+        "için",
+        "nedeniyle"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Peki ne öneriyorsunuz?",
+      "modelAnswer": "Yazılım firmasıyla hemen görüşmemizi öneriyorum. Ayrıca acil işleri haftalık plana koysak nasıl olur?",
+      "expected": [
+        "öneriyorum",
+        "nasıl olur"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "Sistemin çökmesi nedeniyle siparişler gecikti."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "In a team meeting: explain a problem with the shift schedule and agree on a solution.",
+        "de": "In der Teambesprechung: Problem mit dem Schichtplan erklären und Lösung vereinbaren.",
+        "bs": "Na timskom sastanku: objasni problem s rasporedom smjena i dogovorite rješenje."
+      },
+      "turns": [
+        {
+          "speaker": "Yönetici",
+          "t": "Vardiya planıyla ilgili bir sorun varmış, anlatır mısınız?",
+          "translations": {
+            "en": "I hear there's a problem with the shift plan – could you explain?",
+            "de": "Es gibt wohl ein Problem mit dem Schichtplan, erklären Sie?",
+            "bs": "Kažu da postoji problem s rasporedom smjena, možete li objasniti?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Evet. Hafta sonu vardiyaları hep aynı kişilere verildiği için bazı arkadaşlar çok yoruldu.",
+          "learner": true,
+          "options": [
+            "Evet. Hafta sonu vardiyaları hep aynı kişilere verildiği için bazı arkadaşlar çok yoruldu.",
+            "Evet. Hafta sonu vardiyaları sayesinde arkadaşlar çok yoruldu.",
+            "Evet. Çünkü hafta sonu verildiği için çünkü yoruldu."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Yönetici",
+          "t": "Anlıyorum. Ne öneriyorsunuz?",
+          "translations": {
+            "en": "I see. What do you suggest?",
+            "de": "Verstehe. Was schlagen Sie vor?",
+            "bs": "Razumijem. Šta predlažete?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hafta sonlarını sırayla paylaşsak nasıl olur?",
+          "learner": true,
+          "options": [
+            "Hafta sonlarını sırayla paylaşsak nasıl olur?",
+            "Hafta sonlarını sırayla paylaşmak nasıl olduk?",
+            "Hafta sonu sıra paylaştık mı olur?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Yönetici",
+          "t": "Mantıklı. Yeni planı siz hazırlar mısınız?",
+          "translations": {
+            "en": "Makes sense. Would you prepare the new plan?",
+            "de": "Klingt vernünftig. Würden Sie den neuen Plan machen?",
+            "bs": "Ima smisla. Biste li vi pripremili novi plan?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

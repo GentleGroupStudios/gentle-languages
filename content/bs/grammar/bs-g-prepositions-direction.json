@@ -1,0 +1,149 @@
+{
+  "id": "bs-g-prepositions-direction",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "prepositions",
+  "title": {
+    "en": "Prepositions of direction: kroz, preko, prema, uz, niz",
+    "de": "Richtungspräpositionen: kroz, preko, prema, uz, niz",
+    "tr": "Yön edatları: kroz, preko, prema, uz, niz"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "| preposition | case | meaning | example |\n|---|---|---|---|\n| **kroz** | acc. | through | kroz park, kroz šumu |\n| **niz** | acc. | down | niz ulicu, niz stepenice |\n| **uz** | acc. | up, along; with | uz brdo, uz rijeku; kahva uz kolač |\n| **preko** | gen. | across, over; via | preko mosta, preko ulice; preko interneta |\n| **duž** | gen. | along | duž obale |\n| **do** | gen. | to, as far as, next to | do trga; sjedi do mene |\n| **od** | gen. | from | od stanice |\n| **iz** | gen. | out of | iz kuće |\n| **prema** | dat. | towards | prema centru |\n| **k(a)** | dat. | to (a person), towards | idem ka izlazu, k doktoru |\n\n*preko puta* (+ gen.) means “opposite”: *preko puta pošte*.",
+    "de": "| Präposition | Fall | Bedeutung |\n|---|---|---|\n| **kroz** | Akk. | durch |\n| **niz** | Akk. | hinunter |\n| **uz** | Akk. | hinauf, entlang; zu |\n| **preko** | Gen. | über; via |\n| **duž** | Gen. | entlang |\n| **do / od / iz** | Gen. | bis / von / aus |\n| **prema** | Dat. | in Richtung |\n| **k(a)** | Dat. | zu |\n\n*preko puta* + Gen. = gegenüber.",
+    "tr": "| edat | hâl | anlam |\n|---|---|---|\n| **kroz** | belirtme | içinden |\n| **niz** | belirtme | aşağı |\n| **uz** | belirtme | yukarı, boyunca; yanında |\n| **preko** | tamlayan | üzerinden, karşıya; aracılığıyla |\n| **duž** | tamlayan | boyunca |\n| **do / od / iz** | tamlayan | -e kadar / -den / içinden |\n| **prema** | yönelme | -e doğru |\n| **k(a)** | yönelme | -e (kişiye) |\n\n*preko puta* + tamlayan = karşısında."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Accusative: kroz, niz, uz",
+        "de": "Akkusativ: kroz, niz, uz",
+        "tr": "Belirtme: kroz, niz, uz"
+      },
+      "body": {
+        "en": "kroz grad, niz brdo, uz stepenice.",
+        "de": "kroz grad, niz brdo, uz stepenice.",
+        "tr": "kroz grad, niz brdo, uz stepenice."
+      },
+      "examples": [
+        {
+          "t": "Vozili smo se biciklima kroz šumu.",
+          "translations": {
+            "en": "We cycled through the forest.",
+            "de": "Wir sind mit dem Fahrrad durch den Wald gefahren.",
+            "tr": "Ormanın içinden bisikletle geçtik."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Genitive: preko, duž",
+        "de": "Genitiv: preko, duž",
+        "tr": "Tamlayan: preko, duž"
+      },
+      "body": {
+        "en": "preko trga, duž rijeke.",
+        "de": "preko trga, duž rijeke.",
+        "tr": "preko trga, duž rijeke."
+      },
+      "examples": [
+        {
+          "t": "Kupila sam kartu preko interneta.",
+          "translations": {
+            "en": "I bought the ticket online.",
+            "de": "Ich habe die Karte online gekauft.",
+            "tr": "Bileti internetten aldım."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "kroz parka",
+      "right": "kroz park",
+      "explanation": {
+        "en": "kroz + accusative.",
+        "de": "kroz + Akk.",
+        "tr": "kroz + belirtme."
+      }
+    },
+    {
+      "wrong": "preko most",
+      "right": "preko mosta",
+      "explanation": {
+        "en": "preko + genitive.",
+        "de": "preko + Gen.",
+        "tr": "preko + tamlayan."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Idite prema ___ . (stanica)",
+        "de": "Idite prema ___ . (stanica)",
+        "tr": "Idite prema ___ . (stanica)"
+      },
+      "options": [
+        "stanici",
+        "stanicu",
+        "stanice"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "+ accusative",
+            "de": "+ Akk.",
+            "tr": "+ belirtme"
+          },
+          "items": [
+            "kroz",
+            "niz"
+          ]
+        },
+        {
+          "label": {
+            "en": "+ genitive",
+            "de": "+ Gen.",
+            "tr": "+ tamlayan"
+          },
+          "items": [
+            "preko",
+            "duž",
+            "iz"
+          ]
+        },
+        {
+          "label": {
+            "en": "+ dative",
+            "de": "+ Dat.",
+            "tr": "+ yönelme"
+          },
+          "items": [
+            "prema"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-prepositions-place",
+    "bs-g-motion-verbs-prefixes",
+    "bs-g-direction-location"
+  ]
+}

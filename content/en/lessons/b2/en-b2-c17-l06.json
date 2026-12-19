@@ -1,0 +1,293 @@
+{
+  "id": "en-b2-c17-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "KI bei der Arbeit: Wann ist ihre Nutzung in Ordnung?",
+    "tr": "İş yerinde YZ: Kullanmak ne zaman kabul edilebilir?",
+    "bs": "VI na poslu: kada je njeno korištenje prihvatljivo?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-disclose",
+      "t": "disclose",
+      "pos": "verb",
+      "forms": {
+        "3sg": "discloses",
+        "past": "disclosed",
+        "pp": "disclosed",
+        "ing": "disclosing"
+      },
+      "translations": {
+        "de": [
+          "offenlegen"
+        ],
+        "tr": [
+          "açıklamak",
+          "beyan etmek"
+        ],
+        "bs": [
+          "otkriti",
+          "navesti"
+        ]
+      },
+      "ipa": "/dɪsˈkloʊz/",
+      "example": {
+        "t": "Should you disclose that you used AI to write a report?",
+        "translations": {
+          "de": "Sollte man offenlegen, dass man einen Bericht mit KI geschrieben hat?",
+          "tr": "Bir raporu YZ ile yazdığını açıklamalı mısın?",
+          "bs": "Treba li navesti da si koristio VI za pisanje izvještaja?"
+        }
+      },
+      "register": "neutral",
+      "topic": "artificial-intelligence"
+    },
+    {
+      "id": "en-v-first-draft",
+      "t": "first draft",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "erster Entwurf"
+        ],
+        "tr": [
+          "ilk taslak"
+        ],
+        "bs": [
+          "prva verzija",
+          "nacrt"
+        ]
+      },
+      "example": {
+        "t": "I used the chatbot for the first draft, then rewrote most of it.",
+        "translations": {
+          "de": "Ich habe den Chatbot für den ersten Entwurf benutzt und dann das meiste umgeschrieben.",
+          "tr": "İlk taslak için sohbet botunu kullandım, sonra çoğunu yeniden yazdım.",
+          "bs": "Chatbot sam koristio za prvi nacrt, a onda sam većinu prepravio."
+        }
+      },
+      "register": "neutral",
+      "topic": "artificial-intelligence"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-confidential",
+    "en-v-chatbot",
+    "en-v-generate",
+    "en-v-hallucinate",
+    "en-v-fact-check",
+    "en-v-policy"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "de": "Hast du das selbst geschrieben?",
+      "tr": "Bunu kendin mi yazdın?",
+      "bs": "Jesi li ovo sam napisao?"
+    },
+    "context": {
+      "de": "Ms. Ortiz, die Teamleiterin, spricht mit Emir über einen Bericht (erfundene Situation).",
+      "tr": "Ekip lideri Ms. Ortiz, Emir ile bir rapor hakkında konuşuyor (kurgusal durum).",
+      "bs": "Ms. Ortiz, voditeljica tima, razgovara s Emirom o izvještaju (izmišljena situacija)."
+    },
+    "lines": [
+      {
+        "speaker": "Ms. Ortiz",
+        "t": "Emir, I read your report on the new shift system. It's really well written. Did you write this yourself?",
+        "translations": {
+          "de": "Emir, ich habe deinen Bericht über das neue Schichtsystem gelesen. Er ist wirklich gut geschrieben. Hast du das selbst geschrieben?",
+          "tr": "Emir, yeni vardiya sistemi hakkındaki raporunu okudum. Gerçekten iyi yazılmış. Bunu kendin mi yazdın?",
+          "bs": "Emire, pročitala sam tvoj izvještaj o novom sistemu smjena. Zaista je dobro napisan. Jesi li ga sam napisao?"
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "Mostly, yes. To be honest, I used an AI tool for the first draft, and then I rewrote quite a lot of it and checked all the numbers.",
+        "translations": {
+          "de": "Größtenteils, ja. Ehrlich gesagt habe ich ein KI-Tool für den ersten Entwurf benutzt und dann ziemlich viel umgeschrieben und alle Zahlen geprüft.",
+          "tr": "Çoğunlukla evet. Açıkçası ilk taslak için bir YZ aracı kullandım, sonra epey kısmını yeniden yazdım ve tüm rakamları kontrol ettim.",
+          "bs": "Uglavnom, da. Iskreno, koristio sam alat VI za prvi nacrt, a onda sam dosta toga prepravio i provjerio sve brojke."
+        }
+      },
+      {
+        "speaker": "Ms. Ortiz",
+        "t": "I appreciate your honesty. I don't have a problem with that in principle. Did you put any patient information into the tool?",
+        "translations": {
+          "de": "Ich schätze deine Ehrlichkeit. Grundsätzlich habe ich kein Problem damit. Hast du Patientendaten in das Tool eingegeben?",
+          "tr": "Dürüstlüğünü takdir ediyorum. Prensipte bununla bir sorunum yok. Araca herhangi bir hasta bilgisi girdin mi?",
+          "bs": "Cijenim tvoju iskrenost. U principu nemam problem s tim. Jesi li unio neke podatke o pacijentima u alat?"
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "No, definitely not. I only used general information about shift patterns. Nothing confidential.",
+        "translations": {
+          "de": "Nein, auf keinen Fall. Ich habe nur allgemeine Informationen über Schichtmodelle verwendet. Nichts Vertrauliches.",
+          "tr": "Hayır, kesinlikle hayır. Sadece vardiya düzenleri hakkında genel bilgi kullandım. Gizli hiçbir şey yok.",
+          "bs": "Ne, nikako. Koristio sam samo opće informacije o rasporedu smjena. Ništa povjerljivo."
+        }
+      },
+      {
+        "speaker": "Ms. Ortiz",
+        "t": "Good. That seems to be the main risk. In future, though, I think it would be better to disclose it – maybe a short note at the end.",
+        "translations": {
+          "de": "Gut. Das scheint das Hauptrisiko zu sein. In Zukunft wäre es aber wohl besser, es offenzulegen – vielleicht mit einem kurzen Hinweis am Ende.",
+          "tr": "Güzel. Asıl risk bu gibi görünüyor. Yine de ileride bunu belirtmen daha iyi olur bence, belki sonunda kısa bir notla.",
+          "bs": "Dobro. Čini se da je to glavni rizik. Ubuduće bi ipak bilo bolje da to navedeš – možda kratkom napomenom na kraju."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "That's fair. Is there an official policy on this?",
+        "translations": {
+          "de": "Das ist fair. Gibt es dazu eine offizielle Regelung?",
+          "tr": "Bu adil. Bununla ilgili resmî bir politika var mı?",
+          "bs": "To je fer. Postoji li zvanična politika o tome?"
+        }
+      },
+      {
+        "speaker": "Ms. Ortiz",
+        "t": "Not yet, which is arguably part of the problem. I'm likely to raise it at the next management meeting.",
+        "translations": {
+          "de": "Noch nicht, und das ist wohl Teil des Problems. Ich werde es wahrscheinlich beim nächsten Leitungstreffen ansprechen.",
+          "tr": "Henüz yok, bu da tartışmasız sorunun bir parçası. Muhtemelen bir sonraki yönetim toplantısında gündeme getireceğim.",
+          "bs": "Još ne, što je vjerovatno dio problema. Vjerovatno ću to pokrenuti na sljedećem sastanku uprave."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "If you like, I could help write some guidelines. I've clearly had some practice!",
+        "translations": {
+          "de": "Wenn du willst, könnte ich helfen, Richtlinien zu schreiben. Ich habe ja offensichtlich schon etwas Übung!",
+          "tr": "İstersen bazı yönergeler yazmaya yardım edebilirim. Belli ki biraz pratiğim var!",
+          "bs": "Ako želiš, mogao bih pomoći da napišemo smjernice. Očito imam malo prakse!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "What does Ms. Ortiz see as the main risk?",
+      "options": [
+        "Putting confidential patient information into an AI tool.",
+        "Using a computer at work.",
+        "Writing reports that are too long.",
+        "Working night shifts."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "What does Ms. Ortiz ask Emir to do in future?",
+      "options": [
+        "Disclose that he used AI, for example in a short note.",
+        "Never use AI again.",
+        "Write all reports by hand.",
+        "Ask her to write the reports."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "eher akzeptabel",
+            "tr": "genelde kabul edilebilir",
+            "bs": "uglavnom prihvatljivo"
+          },
+          "items": [
+            "using AI for a first draft and checking it",
+            "disclosing AI use",
+            "using only general, public information"
+          ]
+        },
+        {
+          "label": {
+            "de": "problematisch",
+            "tr": "sorunlu",
+            "bs": "problematično"
+          },
+          "items": [
+            "pasting confidential data into a public tool",
+            "presenting AI text as entirely your own",
+            "not checking facts and numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Your manager asks: \"Did you use AI for this presentation?\" You did, for the slide design. What do you say?",
+      "options": [
+        "Yes, I used it to help with the slide design, but the content and figures are my own.",
+        "No, never.",
+        "That's none of your business.",
+        "Maybe. Why?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "de": "Eine Kollegin will Kundendaten in einen öffentlichen Chatbot kopieren. Rate ihr höflich davon ab.",
+        "tr": "Bir iş arkadaşınız müşteri verilerini herkese açık bir sohbet botuna kopyalamak istiyor. Kibarca vazgeçirin.",
+        "bs": "Koleginica želi kopirati podatke klijenata u javni chatbot. Ljubazno je odgovorite."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "I'm just going to paste this client list into the chatbot so it can sort it for me."
+        },
+        {
+          "speaker": "You",
+          "t": "Hmm, I'd be careful with that. Those are confidential details, and we don't really know where the data ends up.",
+          "learner": true,
+          "options": [
+            "Hmm, I'd be careful with that. Those are confidential details, and we don't really know where the data ends up.",
+            "Do it, nobody will notice.",
+            "You are breaking the law and I will report you."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Oh. I hadn't thought about that. But it would save me hours."
+        },
+        {
+          "speaker": "You",
+          "t": "I understand. Maybe you could remove the names and contact details first, or ask IT whether we have an approved tool?",
+          "learner": true,
+          "options": [
+            "I understand. Maybe you could remove the names and contact details first, or ask IT whether we have an approved tool?",
+            "Then do it by hand.",
+            "Not my problem."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Good idea. I'll check with IT."
+        },
+        {
+          "speaker": "You",
+          "t": "Great. If you like, I can help you sort it afterwards.",
+          "learner": true,
+          "options": [
+            "Great. If you like, I can help you sort it afterwards.",
+            "Finally.",
+            "Whatever."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

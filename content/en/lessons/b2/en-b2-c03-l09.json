@@ -1,0 +1,210 @@
+{
+  "id": "en-b2-c03-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein klares Protokoll mit Entscheidungen und Aufgaben schreiben.",
+    "tr": "Kararları ve görevleri içeren net bir tutanak yazmak.",
+    "bs": "Napisati jasan zapisnik s odlukama i zadacima."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-attendance",
+      "t": "attendance",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Anwesenheit",
+          "Teilnehmende"
+        ],
+        "tr": [
+          "katılım",
+          "hazır bulunanlar"
+        ],
+        "bs": [
+          "prisustvo",
+          "prisutni"
+        ]
+      },
+      "ipa": "/əˈtɛndəns/",
+      "example": {
+        "t": "Attendance at the meeting was low because of the holidays.",
+        "translations": {
+          "de": "Wegen der Feiertage war die Besprechung schwach besucht.",
+          "tr": "Tatiller yüzünden toplantıya katılım düşüktü.",
+          "bs": "Zbog praznika je prisustvo na sastanku bilo slabo."
+        }
+      },
+      "register": "neutral",
+      "topic": "meetings"
+    },
+    {
+      "id": "en-v-apologies-for-absence",
+      "t": "apologies",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Entschuldigungen (für Abwesenheit)"
+        ],
+        "tr": [
+          "mazeretler (katılmayanlar)"
+        ],
+        "bs": [
+          "opravdano odsutni"
+        ]
+      },
+      "example": {
+        "t": "Apologies: Mark Green (on vacation).",
+        "translations": {
+          "de": "Entschuldigt: Mark Green (im Urlaub).",
+          "tr": "Mazeretli: Mark Green (izinde).",
+          "bs": "Opravdano odsutan: Mark Green (na godišnjem odmoru)."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "In Protokollen: Apologies = entschuldigt abwesend.",
+        "tr": "Tutanaklarda: Apologies = mazeretli olarak katılmayan.",
+        "bs": "U zapisnicima: Apologies = opravdano odsutni."
+      },
+      "topic": "meetings"
+    },
+    {
+      "id": "en-v-carry-over",
+      "t": "carried over",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "vertagt",
+          "übertragen (auf die nächste Sitzung)"
+        ],
+        "tr": [
+          "sonraki toplantıya aktarıldı"
+        ],
+        "bs": [
+          "preneseno (na sljedeći sastanak)"
+        ]
+      },
+      "example": {
+        "t": "Item 4 was carried over to the next meeting.",
+        "translations": {
+          "de": "Punkt 4 wurde auf die nächste Sitzung vertagt.",
+          "tr": "4. madde bir sonraki toplantıya aktarıldı.",
+          "bs": "Tačka 4 je prenesena na sljedeći sastanak."
+        }
+      },
+      "register": "neutral",
+      "topic": "meetings"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-minutes",
+    "en-v-action-item",
+    "en-v-deadline",
+    "en-v-agenda",
+    "en-v-decision"
+  ],
+  "sentences": [
+    {
+      "t": "It was agreed that the launch would be postponed by two weeks.",
+      "translations": {
+        "de": [
+          "Es wurde vereinbart, den Start um zwei Wochen zu verschieben."
+        ],
+        "tr": [
+          "Lansmanın iki hafta ertelenmesi kararlaştırıldı."
+        ],
+        "bs": [
+          "Dogovoreno je da se lansiranje odgodi za dvije sedmice."
+        ]
+      },
+      "focus": "It was agreed"
+    },
+    {
+      "t": "Action: Carlos to contact the agency by Friday.",
+      "translations": {
+        "de": [
+          "Aufgabe: Carlos kontaktiert bis Freitag die Agentur."
+        ],
+        "tr": [
+          "Görev: Carlos cuma gününe kadar ajansla iletişime geçecek."
+        ],
+        "bs": [
+          "Zadatak: Carlos kontaktira agenciju do petka."
+        ]
+      },
+      "focus": "Action"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which sentence is the most suitable style for meeting minutes?",
+      "options": [
+        "It was agreed that the budget would remain unchanged.",
+        "So we were like, OK, the budget stays the same, right?",
+        "I think maybe the budget is fine, but who knows.",
+        "The budget! Same as last year!!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Bring die Teile eines Protokolls in die übliche Reihenfolge.",
+        "tr": "Bir tutanağın bölümlerini olağan sıraya koyun.",
+        "bs": "Poredajte dijelove zapisnika uobičajenim redom."
+      },
+      "items": [
+        "Date, time and place of the meeting",
+        "Attendance and apologies",
+        "Discussion and decisions for each agenda item",
+        "Action items with names and deadlines",
+        "Date of the next meeting"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "de": "Schreib das Protokoll (ca. 150 Wörter) der Teambesprechung aus Lektion 2 (Website-Start, Designer). Nenne Teilnehmende, Entscheidungen, Aufgaben mit Fristen und den nächsten Termin. Verwende unpersönliche Formulierungen wie It was agreed that …",
+        "tr": "Ders 2'deki ekip toplantısının tutanağını yazın (yaklaşık 150 kelime; web sitesi lansmanı, tasarımcı). Katılımcıları, kararları, tarihleriyle görevleri ve bir sonraki toplantıyı belirtin. It was agreed that … gibi kişisiz ifadeler kullanın.",
+        "bs": "Napišite zapisnik (oko 150 riječi) sa sastanka tima iz lekcije 2 (lansiranje web-stranice, dizajner). Navedite prisutne, odluke, zadatke s rokovima i sljedeći termin. Koristite bezlične izraze kao It was agreed that …"
+      },
+      "minWords": 130,
+      "maxWords": 170,
+      "rubric": [
+        "task",
+        "structure",
+        "formality",
+        "clarity"
+      ],
+      "modelAnswer": "Minutes – Web Team Meeting\nDate: Monday, April 14, 10:00–10:45, Room 3B\nChair: Ms. Ortiz\nAttendance: Ms. Ortiz, Selin Kaya, Carlos Ruiz (minutes)\nApologies: none\n\n1. Website launch\nSelin reported that testing has taken longer than planned. It was agreed that the launch would be postponed from May 1 to May 15.\nAction: Selin to complete testing by May 10.\n\n2. Design\nCarlos explained that the team's designer is on leave until June and that nobody else can produce the graphics. It was agreed that a freelance designer would be hired for six weeks.\nAction: Carlos to contact the design agency by Friday, April 18.\n\n3. Any other business\nNone. The chair asked all participants to help keep future meetings within the planned time.\n\nNext meeting: Monday, April 21, 10:00, Room 3B.",
+      "checklist": [
+        {
+          "de": "Kopfzeile mit Datum und Teilnehmenden",
+          "tr": "Tarih ve katılımcılarla başlık",
+          "bs": "Zaglavlje s datumom i prisutnima"
+        },
+        {
+          "de": "Entscheidungen unpersönlich formuliert",
+          "tr": "Kararlar kişisiz ifade edilmiş",
+          "bs": "Odluke bezlično formulisane"
+        },
+        {
+          "de": "Aufgaben mit Namen und Fristen",
+          "tr": "İsim ve tarihleriyle görevler",
+          "bs": "Zadaci s imenima i rokovima"
+        },
+        {
+          "de": "Kurz und sachlich",
+          "tr": "Kısa ve nesnel",
+          "bs": "Kratko i objektivno"
+        }
+      ]
+    }
+  ]
+}

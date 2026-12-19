@@ -1,0 +1,195 @@
+{
+  "id": "tr-b1-c10-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: explaining a health problem clearly – when it started, how it feels, what you have tried.",
+    "de": "Sprechen: ein Gesundheitsproblem klar erklären.",
+    "bs": "Govor: jasno objasniti zdravstveni problem."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-ne-zamandan-beri",
+      "t": "ne zamandan beri",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "since when"
+        ],
+        "de": [
+          "seit wann"
+        ],
+        "bs": [
+          "od kada"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-gittikce-kotulesmek",
+      "t": "gittikçe kötüleşmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to get worse and worse"
+        ],
+        "de": [
+          "immer schlimmer werden"
+        ],
+        "bs": [
+          "sve se više pogoršavati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-belirti",
+      "t": "belirti",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "symptom"
+        ],
+        "de": [
+          "das Symptom",
+          "Symptom"
+        ],
+        "bs": [
+          "simptom"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-halsizlik",
+    "tr-v-sikayetiniz-ne",
+    "tr-v-bas-donmesi",
+    "tr-v-mide-bulantisi",
+    "tr-v-oksuruk",
+    "tr-v-ates"
+  ],
+  "sentences": [
+    {
+      "t": "Ne zamandan beri ağrınız var?",
+      "translations": {
+        "en": [
+          "Since when have you had the pain?"
+        ],
+        "de": [
+          "Seit wann haben Sie Schmerzen?"
+        ],
+        "bs": [
+          "Od kada vas boli?"
+        ]
+      },
+      "focus": "Ne zamandan beri"
+    },
+    {
+      "t": "Ağrı gittikçe kötüleşiyor.",
+      "translations": {
+        "en": [
+          "The pain is getting worse and worse."
+        ],
+        "de": [
+          "Der Schmerz wird immer schlimmer."
+        ],
+        "bs": [
+          "Bol se sve više pogoršava."
+        ]
+      },
+      "focus": "gittikçe kötüleşiyor"
+    },
+    {
+      "t": "Grip belirtileri ateş, öksürük ve halsizlik.",
+      "translations": {
+        "en": [
+          "Flu symptoms are fever, cough and weakness."
+        ],
+        "de": [
+          "Grippesymptome sind Fieber, Husten und Schwäche."
+        ],
+        "bs": [
+          "Simptomi gripe su temperatura, kašalj i malaksalost."
+        ]
+      },
+      "focus": "belirtileri"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Şikâyetiniz ne? Ne zamandan beri var?",
+      "modelAnswer": "Üç gündür sırtım çok ağrıyor. Ağır bir koli kaldırdığımı hatırlıyorum, ondan sonra başladı. Ağrı kesici aldım ama gittikçe kötüleşiyor.",
+      "expected": [
+        "gündür",
+        "ağrıyor"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Daha önce bu sorunu yaşadınız mı? Hangi ilaçları kullanıyorsunuz?",
+      "modelAnswer": "Hayır, ilk defa oluyor. Düzenli kullandığım bir ilaç yok, sadece alerjim için bazen bir hap alıyorum.",
+      "expected": [
+        "kullandığım"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Doktora ne zamandan beri ağrım olduğunu ve hangi ilaçları kullandığımı söyledim."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "At the doctor: explain your problem in detail.",
+        "de": "Beim Arzt: Erkläre dein Problem genau.",
+        "bs": "Kod doktora: detaljno objasni problem."
+      },
+      "turns": [
+        {
+          "speaker": "Doktor",
+          "t": "Buyurun, sizi dinliyorum.",
+          "translations": {
+            "en": "Please, I'm listening.",
+            "de": "Bitte, ich höre.",
+            "bs": "Izvolite, slušam vas."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Doktor",
+          "t": "Ne zamandan beri böyle?",
+          "translations": {
+            "en": "How long has it been like this?",
+            "de": "Seit wann ist das so?",
+            "bs": "Od kada je tako?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Doktor",
+          "t": "Bir şey denediniz mi? İlaç aldınız mı?",
+          "translations": {
+            "en": "Have you tried anything? Taken any medicine?",
+            "de": "Haben Sie etwas versucht? Medikamente?",
+            "bs": "Jeste li nešto probali? Pili lijek?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

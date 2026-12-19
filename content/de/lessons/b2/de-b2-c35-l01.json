@@ -1,0 +1,181 @@
+{
+  "id": "de-b2-c35-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reporting and distancing: indirect speech and sollen/wollen.",
+    "tr": "Aktarma ve mesafe koyma: dolaylı anlatım ve sollen/wollen.",
+    "bs": "Prenošenje i ograđivanje: indirektni govor i sollen/wollen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-zufolge",
+      "t": "zufolge",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "according to (+ Dat., often after the noun)"
+        ],
+        "tr": [
+          "-e göre"
+        ],
+        "bs": [
+          "prema (+ dativ, često iza imenice)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sich-distanzieren",
+      "t": "sich distanzieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "distanziert sich",
+        "praeteritum": "distanzierte sich",
+        "perfect": "hat sich distanziert"
+      },
+      "translations": {
+        "en": [
+          "to distance oneself"
+        ],
+        "tr": [
+          "mesafe koymak"
+        ],
+        "bs": [
+          "ograditi se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-eigenen-angaben-zufolge",
+      "t": "eigenen Angaben zufolge",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "according to his/her/their own statements"
+        ],
+        "tr": [
+          "kendi beyanına göre"
+        ],
+        "bs": [
+          "prema vlastitim navodima"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-angeblich",
+    "de-v-laut",
+    "de-v-wiedergeben"
+  ],
+  "sentences": [
+    {
+      "t": "Dem Unternehmen zufolge wurden keine Daten gestohlen.",
+      "translations": {
+        "en": [
+          "According to the company, no data was stolen."
+        ],
+        "tr": [
+          "Şirkete göre hiçbir veri çalınmadı."
+        ],
+        "bs": [
+          "Prema navodima preduzeća, nikakvi podaci nisu ukradeni."
+        ]
+      },
+      "focus": "zufolge"
+    },
+    {
+      "t": "Der Zeuge will den Täter genau gesehen haben.",
+      "translations": {
+        "en": [
+          "The witness claims to have seen the perpetrator clearly."
+        ],
+        "tr": [
+          "Tanık faili açıkça gördüğünü iddia ediyor."
+        ],
+        "bs": [
+          "Svjedok tvrdi da je jasno vidio počinioca."
+        ]
+      },
+      "focus": "will"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-konjunktiv-i-indirect-speech",
+    "summary": {
+      "en": "Report others' statements with Konjunktiv I (sie sei, er habe, es werde) or with laut/zufolge; distance yourself with sollen (Laut Bericht soll … = it is said) and wollen (Er will … = he claims).",
+      "tr": "Başkalarının sözlerini Konjunktiv I ile aktarın; sollen/wollen ile mesafe koyun.",
+      "bs": "Tuđe izjave prenosite konjunktivom I; ogradite se sa sollen/wollen."
+    },
+    "examples": [
+      {
+        "t": "Die Ministerin sagte, sie sei mit dem Ergebnis zufrieden. Laut Bericht soll das Projekt aber teurer werden.",
+        "translations": {
+          "en": "The minister said she was satisfied with the result. According to the report, however, the project is said to be getting more expensive.",
+          "tr": "Bakan sonuçtan memnun olduğunu söyledi. Ancak rapora göre projenin daha pahalı olacağı söyleniyor.",
+          "bs": "Ministrica je rekla da je zadovoljna rezultatom. Prema izvještaju, međutim, projekat bi trebao biti skuplji."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Indirekte Rede: Der Sprecher sagt: „Die Verhandlungen laufen gut.“ → Der Sprecher sagt, die Verhandlungen …",
+      "answers": [
+        "Der Sprecher sagt, die Verhandlungen liefen gut.",
+        "Der Sprecher sagt, die Verhandlungen würden gut laufen.",
+        "die Verhandlungen liefen gut",
+        "die Verhandlungen würden gut laufen"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Indirekte Rede: Sie sagte: „Ich habe keine Zeit.“ → Sie sagte, sie …",
+      "answers": [
+        "Sie sagte, sie habe keine Zeit.",
+        "sie habe keine Zeit"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Was bedeutet „Der Politiker soll Geld angenommen haben“?",
+      "options": [
+        "Man sagt/berichtet, dass er Geld angenommen hat – es ist nicht bewiesen.",
+        "Er muss Geld annehmen.",
+        "Er behauptet selbst, Geld angenommen zu haben."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Was bedeutet „Er will das nicht gewusst haben“?",
+      "options": [
+        "Er behauptet, es nicht gewusst zu haben (man zweifelt daran).",
+        "Er möchte es nicht wissen.",
+        "Man sagt, dass er es nicht wusste."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Dem Bericht ___ ist die Zahl der Unfälle gesunken.",
+      "blanks": [
+        {
+          "answers": [
+            "zufolge"
+          ],
+          "options": [
+            "zufolge",
+            "laut",
+            "gemäß"
+          ]
+        }
+      ]
+    }
+  ]
+}

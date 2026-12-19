@@ -1,0 +1,493 @@
+{
+  "id": "tr-a2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: making a doctor's appointment and the visit to the family doctor.",
+    "de": "Dialog: einen Arzttermin vereinbaren und der Besuch beim Hausarzt.",
+    "bs": "Dijalog: zakazivanje termina i posjeta porodičnom ljekaru."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-aile-hekimi",
+      "t": "aile hekimi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "family doctor",
+          "GP"
+        ],
+        "de": [
+          "der Hausarzt",
+          "die Hausärztin"
+        ],
+        "bs": [
+          "porodični ljekar",
+          "doktor opće prakse"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-poliklinik",
+      "t": "poliklinik",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "outpatient clinic",
+          "department"
+        ],
+        "de": [
+          "die Ambulanz",
+          "Ambulanz",
+          "die Poliklinik",
+          "Poliklinik"
+        ],
+        "bs": [
+          "poliklinika",
+          "ambulanta"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-acil-servis",
+      "t": "acil servis",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "emergency department",
+          "A&E"
+        ],
+        "de": [
+          "die Notaufnahme"
+        ],
+        "bs": [
+          "hitna pomoć",
+          "urgentni centar"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sigorta",
+      "t": "sigorta",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "insurance"
+        ],
+        "de": [
+          "die Versicherung",
+          "Versicherung"
+        ],
+        "bs": [
+          "osiguranje"
+        ]
+      },
+      "example": {
+        "t": "Sağlık sigortanız var mı?",
+        "translations": {
+          "en": "Do you have health insurance?",
+          "de": "Haben Sie eine Krankenversicherung?",
+          "bs": "Imate li zdravstveno osiguranje?"
+        }
+      }
+    },
+    {
+      "id": "tr-v-uzman",
+      "t": "uzman",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "specialist",
+          "expert"
+        ],
+        "de": [
+          "der Facharzt",
+          "Facharzt",
+          "der Experte",
+          "Experte"
+        ],
+        "bs": [
+          "specijalista",
+          "stručnjak"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-muayene-olmak",
+      "t": "muayene olmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be examined",
+          "to see a doctor"
+        ],
+        "de": [
+          "sich untersuchen lassen"
+        ],
+        "bs": [
+          "obaviti pregled"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-randevu",
+    "tr-v-muayene",
+    "tr-v-hastane",
+    "tr-v-doktor",
+    "tr-v-hemsire",
+    "tr-v-saglik"
+  ],
+  "sentences": [
+    {
+      "t": "Aile hekimimden randevu aldım.",
+      "translations": {
+        "en": [
+          "I made an appointment with my family doctor."
+        ],
+        "de": [
+          "Ich habe einen Termin bei meiner Hausärztin bekommen."
+        ],
+        "bs": [
+          "Zakazao sam termin kod porodičnog ljekara."
+        ]
+      },
+      "focus": "Aile hekimimden"
+    },
+    {
+      "t": "Göz polikliniği ikinci katta.",
+      "translations": {
+        "en": [
+          "The eye clinic is on the second floor."
+        ],
+        "de": [
+          "Die Augenambulanz ist im zweiten Stock."
+        ],
+        "bs": [
+          "Očna ambulanta je na drugom spratu."
+        ]
+      },
+      "focus": "polikliniği"
+    },
+    {
+      "t": "Gece acil servise gittik.",
+      "translations": {
+        "en": [
+          "We went to A&E in the night."
+        ],
+        "de": [
+          "In der Nacht sind wir in die Notaufnahme gefahren."
+        ],
+        "bs": [
+          "Noću smo otišli na hitnu."
+        ]
+      },
+      "focus": "acil servise"
+    },
+    {
+      "t": "Özel sigortam yok.",
+      "translations": {
+        "en": [
+          "I don't have private insurance."
+        ],
+        "de": [
+          "Ich habe keine Privatversicherung."
+        ],
+        "bs": [
+          "Nemam privatno osiguranje."
+        ]
+      },
+      "focus": "sigortam"
+    },
+    {
+      "t": "Doktor beni bir uzmana gönderdi.",
+      "translations": {
+        "en": [
+          "The doctor referred me to a specialist."
+        ],
+        "de": [
+          "Die Ärztin hat mich zu einem Facharzt überwiesen."
+        ],
+        "bs": [
+          "Doktor me poslao specijalisti."
+        ]
+      },
+      "focus": "uzmana"
+    },
+    {
+      "t": "Dün muayene oldum.",
+      "translations": {
+        "en": [
+          "I saw a doctor yesterday."
+        ],
+        "de": [
+          "Ich war gestern beim Arzt."
+        ],
+        "bs": [
+          "Jučer sam bio na pregledu."
+        ]
+      },
+      "focus": "muayene oldum"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Aile hekiminde",
+      "de": "Beim Hausarzt",
+      "bs": "Kod porodičnog ljekara"
+    },
+    "context": {
+      "en": "Damir lives in Ankara. He calls his family health centre, then sees Dr Yılmaz.",
+      "de": "Damir lebt in Ankara. Er ruft sein Gesundheitszentrum an und geht dann zu Dr. Yılmaz.",
+      "bs": "Damir živi u Ankari. Zove dom zdravlja, a zatim ide kod dr. Yılmaz."
+    },
+    "lines": [
+      {
+        "speaker": "Hemşire",
+        "t": "Aile Sağlığı Merkezi, buyurun.",
+        "translations": {
+          "en": "Family Health Centre, how can I help?",
+          "de": "Familiengesundheitszentrum, bitte?",
+          "bs": "Porodični zdravstveni centar, izvolite."
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Merhaba, Doktor Yılmaz'dan randevu almak istiyorum. Üç gündür hastayım.",
+        "translations": {
+          "en": "Hello, I'd like an appointment with Dr Yılmaz. I've been ill for three days.",
+          "de": "Hallo, ich möchte einen Termin bei Dr. Yılmaz. Ich bin seit drei Tagen krank.",
+          "bs": "Zdravo, želim termin kod dr. Yılmaz. Bolestan sam već tri dana."
+        }
+      },
+      {
+        "speaker": "Hemşire",
+        "t": "Bugün öğleden sonra saat üç uygun mu? Kimliğinizi getirmelisiniz.",
+        "translations": {
+          "en": "Is three o'clock this afternoon OK? You must bring your ID.",
+          "de": "Passt Ihnen heute um drei? Sie müssen Ihren Ausweis mitbringen.",
+          "bs": "Odgovara li danas u tri popodne? Morate donijeti ličnu kartu."
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Tamam, teşekkürler.",
+        "translations": {
+          "en": "OK, thanks.",
+          "de": "In Ordnung, danke.",
+          "bs": "Dobro, hvala."
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Geçmiş olsun Damir Bey. Şikâyetiniz nedir?",
+        "translations": {
+          "en": "Get well soon, Mr Damir. What seems to be the problem?",
+          "de": "Gute Besserung, Herr Damir. Was fehlt Ihnen?",
+          "bs": "Brzo ozdravljenje, gospodine Damire. Šta vas muči?"
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Üç gündür öksürüyorum ve dünden beri ateşim var. Kendimi çok halsiz hissediyorum.",
+        "translations": {
+          "en": "I've been coughing for three days and I've had a temperature since yesterday. I feel very weak.",
+          "de": "Ich huste seit drei Tagen und habe seit gestern Fieber. Ich fühle mich sehr schlapp.",
+          "bs": "Kašljem već tri dana, a od jučer imam temperaturu. Osjećam se jako malaksalo."
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Boğazınıza bakayım… Evet, boğazınız çok kırmızı. Grip olmuşsunuz.",
+        "translations": {
+          "en": "Let me look at your throat… Yes, it's very red. You've got the flu.",
+          "de": "Lassen Sie mich in Ihren Hals schauen … Ja, er ist sehr rot. Sie haben die Grippe.",
+          "bs": "Da pogledam grlo… Da, jako je crveno. Dobili ste gripu."
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Ne yapmalıyım? İşe gidebilir miyim?",
+        "translations": {
+          "en": "What should I do? Can I go to work?",
+          "de": "Was soll ich tun? Darf ich zur Arbeit gehen?",
+          "bs": "Šta trebam uraditi? Mogu li ići na posao?"
+        }
+      },
+      {
+        "speaker": "Doktor",
+        "t": "Hayır, üç gün evde dinlenmelisiniz. Bol su içmelisiniz. Size rapor ve reçete yazıyorum. Ateşiniz düşmezse tekrar gelmelisiniz.",
+        "translations": {
+          "en": "No, you should rest at home for three days. You should drink plenty of water. I'm writing you a sick note and a prescription. If your temperature doesn't go down, you must come again.",
+          "de": "Nein, Sie sollten drei Tage zu Hause bleiben. Trinken Sie viel. Ich schreibe Ihnen eine Krankmeldung und ein Rezept. Wenn das Fieber nicht sinkt, müssen Sie wiederkommen.",
+          "bs": "Ne, trebate se tri dana odmarati kod kuće. Trebate piti mnogo vode. Pišem vam bolovanje i recept. Ako temperatura ne padne, morate ponovo doći."
+        }
+      },
+      {
+        "speaker": "Damir",
+        "t": "Çok teşekkür ederim, doktor hanım.",
+        "translations": {
+          "en": "Thank you very much, doctor.",
+          "de": "Vielen Dank, Frau Doktor.",
+          "bs": "Puno hvala, doktorice."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How long has Damir been coughing?",
+        "de": "Seit wann hustet Damir?",
+        "bs": "Koliko dugo Damir kašlje?"
+      },
+      "options": [
+        {
+          "en": "three days",
+          "de": "drei Tage",
+          "bs": "tri dana"
+        },
+        {
+          "en": "since yesterday",
+          "de": "seit gestern",
+          "bs": "od jučer"
+        },
+        {
+          "en": "a week",
+          "de": "eine Woche",
+          "bs": "sedmicu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What must Damir bring to the appointment?",
+        "de": "Was muss Damir zum Termin mitbringen?",
+        "bs": "Šta Damir mora donijeti na termin?"
+      },
+      "options": [
+        {
+          "en": "his ID",
+          "de": "seinen Ausweis",
+          "bs": "ličnu kartu"
+        },
+        {
+          "en": "his prescription",
+          "de": "sein Rezept",
+          "bs": "recept"
+        },
+        {
+          "en": "money",
+          "de": "Geld",
+          "bs": "novac"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the doctor give him?",
+        "de": "Was gibt ihm die Ärztin?",
+        "bs": "Šta mu doktorica daje?"
+      },
+      "options": [
+        {
+          "en": "a sick note and a prescription",
+          "de": "eine Krankmeldung und ein Rezept",
+          "bs": "bolovanje i recept"
+        },
+        {
+          "en": "an injection",
+          "de": "eine Spritze",
+          "bs": "injekciju"
+        },
+        {
+          "en": "a referral to a specialist",
+          "de": "eine Überweisung zum Facharzt",
+          "bs": "uputnicu specijalisti"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Doktor: \"Geçmiş olsun. ___?\"",
+      "options": [
+        "Şikâyetiniz nedir",
+        "Afiyet olsun",
+        "Ne içersiniz"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Doktor: \"Geçmiş olsun!\"",
+      "options": [
+        "Teşekkür ederim.",
+        "Size de.",
+        "Afiyet olsun."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Phone for an appointment and explain your symptoms.",
+        "de": "Ruf an, um einen Termin zu machen, und erkläre deine Symptome.",
+        "bs": "Nazovi da zakažeš termin i objasni simptome."
+      },
+      "turns": [
+        {
+          "speaker": "Hemşire",
+          "t": "Buyurun, nasıl yardımcı olabilirim?",
+          "translations": {
+            "en": "Yes, how can I help?",
+            "de": "Bitte, wie kann ich helfen?",
+            "bs": "Izvolite, kako mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Randevu almak istiyorum. İki gündür midem bulanıyor.",
+          "learner": true,
+          "options": [
+            "Randevu almak istiyorum. İki gündür midem bulanıyor.",
+            "Randevu almak istiyorum. İki günden midem bulandı.",
+            "Randevu alıyorum. İki gün beri midem bulanıyor."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Hemşire",
+          "t": "Ateşiniz var mı?",
+          "translations": {
+            "en": "Do you have a temperature?",
+            "de": "Haben Sie Fieber?",
+            "bs": "Imate li temperaturu?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hayır, ama dünden beri halsizim.",
+          "learner": true,
+          "options": [
+            "Hayır, ama dünden beri halsizim.",
+            "Hayır, ama dündür halsizim.",
+            "Hayır, ama dün beri halsiz."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

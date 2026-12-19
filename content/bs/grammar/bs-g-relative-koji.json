@@ -1,0 +1,121 @@
+{
+  "id": "bs-g-relative-koji",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "syntax",
+  "title": {
+    "en": "koji in all cases",
+    "de": "koji in allen Fällen",
+    "tr": "Tüm hâllerde koji"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**koji** declines like an adjective (like *moj*). Its **gender and number** come from the noun before it; its **case** comes from its role in the relative clause. Prepositions go **in front of** koji.\n\n| case | masc./neut. sg. | fem. sg. | plural |\n|---|---|---|---|\n| N | koji / koje | koja | koji, koje, koja |\n| G | kojeg(a) | koje | kojih |\n| D/L | kojem(u) | kojoj | kojim(a) |\n| A | koji (inanim.) / kojeg (anim.) / koje | koju | koje, koja |\n| I | kojim | kojom | kojim(a) |\n\nExamples:\n- *Grad **u kojem** živim je mali.* (L)\n- *Djevojka **s kojom** radim je iz Mostara.* (I)\n- *Prijatelj **kojem** sam pisao nije odgovorio.* (D)\n- *Knjiga **bez koje** ne mogu …* (G)\n- *Ljudi **o kojima** pričaš …* (L pl.)\n\nIn colloquial speech, **što** (invariable) also introduces relative clauses about things: *Knjiga što sam je kupio…* At A2, use **koji**.",
+    "de": "**koji** wird wie ein Adjektiv dekliniert: **Genus/Numerus** vom Bezugswort, **Fall** aus der Funktion im Relativsatz, Präposition davor: *u kojem živim, s kojom radim, kojem sam pisao, o kojima pričaš*. Umgangssprachlich auch *što*.",
+    "tr": "**koji** sıfat gibi çekimlenir: **cins/sayı** önceki isimden, **hâl** ilgi cümlesindeki görevden gelir; edat önde: *u kojem živim, s kojom radim, kojem sam pisao, o kojima pričaš*. Günlük dilde *što* da kullanılır."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Preposition + koji",
+        "de": "Präposition + koji",
+        "tr": "Edat + koji"
+      },
+      "body": {
+        "en": "u kojem, s kojom, o kojima, bez koje",
+        "de": "u kojem, s kojom, o kojima, bez koje",
+        "tr": "u kojem, s kojom, o kojima, bez koje"
+      },
+      "examples": [
+        {
+          "t": "To je kafić u koji idemo svake subote.",
+          "translations": {
+            "en": "That’s the café we go to every Saturday.",
+            "de": "Das ist das Café, in das wir jeden Samstag gehen.",
+            "tr": "Her cumartesi gittiğimiz kafe bu."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Žena s koja radim …",
+      "right": "Žena s kojom radim …",
+      "explanation": {
+        "en": "s + instrumental → kojom.",
+        "de": "s + Instrumental → kojom.",
+        "tr": "s + araç → kojom."
+      }
+    },
+    {
+      "wrong": "Grad u koji živim …",
+      "right": "Grad u kojem živim …",
+      "explanation": {
+        "en": "Location → locative.",
+        "de": "Ort → Lokativ.",
+        "tr": "Yer → bulunma."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "To su ljudi ___ sam ti pričala.",
+        "de": "To su ljudi ___ sam ti pričala.",
+        "tr": "To su ljudi ___ sam ti pričala."
+      },
+      "options": [
+        "o kojima",
+        "o kojim",
+        "o koje"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Imam brata ___ se uvijek mogu osloniti.",
+        "de": "Imam brata ___ se uvijek mogu osloniti.",
+        "tr": "Imam brata ___ se uvijek mogu osloniti."
+      },
+      "options": [
+        "na kojeg",
+        "na kojem",
+        "na koji"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct case form.",
+        "de": "Wähle die richtige Fallform.",
+        "tr": "Doğru hâl biçimini seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with koji: “To je stan. U stanu sam živjela pet godina.”",
+        "de": "Mit koji verbinden.",
+        "tr": "koji ile birleştirin."
+      },
+      "answers": [
+        "To je stan u kojem sam živjela pet godina.",
+        "To je stan u kojem sam pet godina živjela."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-relative-koji-intro",
+    "bs-g-adjective-declension",
+    "bs-g-cases-overview"
+  ]
+}

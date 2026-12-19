@@ -1,0 +1,180 @@
+{
+  "id": "bs-b1-c06-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Take part in a short discussion: give your opinion, interrupt politely, react.",
+    "de": "An einer kurzen Diskussion teilnehmen.",
+    "tr": "Kısa bir tartışmaya katılın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-mogu-li-nesto-reci",
+      "t": "mogu li nešto reći",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "may I say something"
+        ],
+        "de": [
+          "darf ich etwas sagen"
+        ],
+        "tr": [
+          "bir şey söyleyebilir miyim"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-to-je-tacno-ali",
+      "t": "to je tačno, ali",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that’s true, but",
+          "that's true, but"
+        ],
+        "de": [
+          "das stimmt, aber"
+        ],
+        "tr": [
+          "doğru ama"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kako-to-mislis",
+      "t": "kako to misliš",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "what do you mean"
+        ],
+        "de": [
+          "wie meinst du das"
+        ],
+        "tr": [
+          "ne demek istiyorsun"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Izvini što te prekidam, ali mogu li nešto reći?",
+      "translations": {
+        "en": [
+          "Sorry to interrupt, but may I say something?"
+        ],
+        "de": [
+          "Entschuldige, dass ich dich unterbreche, aber darf ich etwas sagen?"
+        ],
+        "tr": [
+          "Sözünü kestiğim için kusura bakma ama bir şey söyleyebilir miyim?"
+        ]
+      },
+      "focus": "prekidam"
+    },
+    {
+      "t": "To je tačno, ali ne smijemo zaboraviti cijenu.",
+      "translations": {
+        "en": [
+          "That’s true, but we mustn’t forget the price.",
+          "That's true, but we mustn't forget the price."
+        ],
+        "de": [
+          "Das stimmt, aber wir dürfen den Preis nicht vergessen."
+        ],
+        "tr": [
+          "Doğru ama fiyatı unutmamalıyız."
+        ]
+      },
+      "focus": "To je tačno, ali"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "Discussion with Selma and Tarik: “Should tourists pay a city tax in Sarajevo?” Give your opinion, react to theirs, use at least one connector.",
+        "de": "Diskussion mit Selma und Tarik: „Sollen Touristen in Sarajevo eine Kurtaxe zahlen?“",
+        "tr": "Selma ve Tarik’le tartışma: “Turistler Saraybosna’da şehir vergisi ödemeli mi?”"
+      },
+      "turns": [
+        {
+          "speaker": "Selma",
+          "t": "Ja mislim da je to fer. Turisti koriste grad, a grad treba novac za čišćenje i održavanje.",
+          "translations": {
+            "en": "I think it’s fair. Tourists use the city, and the city needs money for cleaning and maintenance.",
+            "de": "Ich finde das fair. Touristen nutzen die Stadt, und die Stadt braucht Geld für Reinigung und Instandhaltung.",
+            "tr": "Bence bu adil. Turistler şehri kullanıyor, şehrin de temizlik ve bakım için paraya ihtiyacı var."
+          }
+        },
+        {
+          "speaker": "Tarik",
+          "t": "A ja sumnjam da će taj novac stvarno ići za to. Osim toga, turisti će otići negdje drugo.",
+          "translations": {
+            "en": "And I doubt the money will really go to that. Besides, tourists will go somewhere else.",
+            "de": "Und ich bezweifle, dass das Geld wirklich dafür verwendet wird. Außerdem gehen die Touristen woandershin.",
+            "tr": "Ben de bu paranın gerçekten oraya gideceğinden şüpheliyim. Ayrıca turistler başka yere gider."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Selma",
+          "t": "Kako to misliš? Objasni malo.",
+          "translations": {
+            "en": "What do you mean? Explain a bit.",
+            "de": "Wie meinst du das? Erklär mal.",
+            "tr": "Ne demek istiyorsun? Biraz açıkla."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Choose the best reply: “Mislim da su svi političari isti.”",
+        "de": "Wähle die beste Antwort: „Mislim da su svi političari isti.“",
+        "tr": "En iyi cevabı seçin: “Mislim da su svi političari isti.”"
+      },
+      "options": [
+        "Kako to misliš? Ne bih rekla da su svi isti.",
+        "Hvala, i tebi.",
+        "Mislim da je sutra ponedjeljak."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Izvini što te prekidam, ali mogu li nešto reći?"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "To je tačno, ali ne smijemo zaboraviti cijenu."
+    }
+  ]
+}

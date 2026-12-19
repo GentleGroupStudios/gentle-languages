@@ -1,0 +1,143 @@
+{
+  "id": "bs-g-reflexive-verbs-advanced",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "verbs",
+  "title": {
+    "en": "Reflexive verbs in the perfekat",
+    "de": "Reflexive Verben im Perfekt",
+    "tr": "Perfekatta dönüşlü fiiller"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Many everyday verbs need **se**: *osjećati se* (feel), *povrijediti se* (get hurt), *prehladiti se* (catch a cold), *oporaviti se* (recover), *posjeći se* (cut oneself), *razboljeti se* (fall ill), *bojati se* (be afraid), *smijati se* (laugh).\n\n**Position of se in the perfekat:** se follows the auxiliary (and the dative clitic):\n- *Povrijedio **sam se**.* / *Povrijedila **si se**?*\n- *Prehladili **smo se**.*\n- 3rd person singular: the auxiliary **je** is dropped after se: *Povrijedio **se**.* (“Povrijedio se je” is also heard colloquially.)\n- In questions: *Da li **si se** povrijedio? / Jesi li se povrijedio?*\n\n**Body parts** normally go without a possessive: *Slomio je **ruku*** (He broke his arm). With a reflexive verb, the dative shows the owner: *Posjekla sam **se** po prstu*, or *Boli **me** ruka*.\n\nSome verbs change meaning with se: *osjećati* (feel something) vs. *osjećati se* (feel + adverb): *Osjećam bol. / Osjećam se loše.*",
+    "de": "Viele Alltagsverben brauchen **se**: *osjećati se, povrijediti se, prehladiti se, oporaviti se, posjeći se, razboljeti se*.\n\n**Perfekt:** se nach dem Hilfsverb: *Povrijedio sam se.* 3. Sg.: **je** fällt weg: *Povrijedio se.* Fragen: *Jesi li se povrijedio?*\n\n**Körperteile** ohne Possessiv: *Slomio je ruku.* Bedeutungsunterschied: *Osjećam bol* (ich spüre Schmerz) / *Osjećam se loše* (ich fühle mich schlecht).",
+    "tr": "Birçok günlük fiil **se** ister: *osjećati se, povrijediti se, prehladiti se, oporaviti se, posjeći se, razboljeti se*.\n\n**Perfekat:** se yardımcı fiilden sonra gelir: *Povrijedio sam se.* 3. tekil: **je** düşer: *Povrijedio se.* Soru: *Jesi li se povrijedio?*\n\n**Vücut bölümleri** iyeliksiz: *Slomio je ruku.* Anlam farkı: *Osjećam bol* (ağrı hissediyorum) / *Osjećam se loše* (kendimi kötü hissediyorum)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "aux + se",
+        "de": "Hilfsverb + se",
+        "tr": "yardımcı fiil + se"
+      },
+      "body": {
+        "en": "Prehladila sam se. Oporavili smo se.",
+        "de": "Prehladila sam se. Oporavili smo se.",
+        "tr": "Prehladila sam se. Oporavili smo se."
+      },
+      "examples": [
+        {
+          "t": "Jesi li se već oporavio od gripe?",
+          "translations": {
+            "en": "Have you recovered from the flu yet?",
+            "de": "Hast du dich schon von der Grippe erholt?",
+            "tr": "Gripten iyileştin mi?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "3rd sg.: se without je",
+        "de": "3. Sg.: se ohne je",
+        "tr": "3. tekil: je’siz se"
+      },
+      "body": {
+        "en": "Razbolio se. Osjećala se loše.",
+        "de": "Razbolio se. Osjećala se loše.",
+        "tr": "Razbolio se. Osjećala se loše."
+      },
+      "examples": [
+        {
+          "t": "Tarik se povrijedio na treningu.",
+          "translations": {
+            "en": "Tarik got hurt at training.",
+            "de": "Tarik hat sich beim Training verletzt.",
+            "tr": "Tarik antrenmanda sakatlandı."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Ja sam se osjećam bolje.",
+      "right": "Osjećam se bolje.",
+      "explanation": {
+        "en": "Present tense: no auxiliary.",
+        "de": "Präsens ohne Hilfsverb.",
+        "tr": "Şimdiki zamanda yardımcı fiil yok."
+      }
+    },
+    {
+      "wrong": "Povrijedio sam svoju nogu.",
+      "right": "Povrijedio sam nogu.",
+      "explanation": {
+        "en": "No possessive with body parts.",
+        "de": "Kein Possessiv bei Körperteilen.",
+        "tr": "Vücut bölümlerinde iyelik yok."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Lejla se prehladila.",
+        "Lejla je se prehladila.",
+        "Lejla prehladila je se."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: “Have you hurt yourself?”",
+        "de": "Ordne: „Hast du dich verletzt?“",
+        "tr": "Sıralayın: “Yaralandın mı?”"
+      },
+      "items": [
+        "Jesi",
+        "li",
+        "se",
+        "povrijedio?"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Kako ___ osjeća tvoj otac? — Bolje, oporavio ___ .",
+      "translation": {
+        "en": "How is your father feeling? — Better, he has recovered.",
+        "de": "Wie fühlt sich dein Vater? — Besser, er hat sich erholt.",
+        "tr": "Baban nasıl? — Daha iyi, iyileşti."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "se"
+          ]
+        },
+        {
+          "answers": [
+            "se"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-reflexive-verbs",
+    "bs-g-perfekat-word-order",
+    "bs-g-reflexive-verbs-emotions"
+  ]
+}

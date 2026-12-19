@@ -1,0 +1,132 @@
+{
+  "id": "bs-g-indirect-speech-intro",
+  "targetLanguage": "bs",
+  "level": "B1",
+  "category": "syntax",
+  "title": {
+    "en": "Reporting what others said: rekao je da …, pitala je da li …",
+    "de": "Wiedergeben, was andere sagten",
+    "tr": "Başkalarının söylediklerini aktarmak"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Statements** → *da* + **same tense** as the original (no backshift as in English or German):\n- „Umorna sam.“ → *Rekla je **da je** umorna.*\n- „Doći ću.“ → *Rekao je **da će** doći.*\n\n**Yes/no questions** → *da li* + verb, or verb + *li*:\n- „Imate li račun?“ → *Pitala je **da li** imam račun.* / *… **imam li** račun.*\n\n**Wh-questions** → keep the question word:\n- „Gdje radiš?“ → *Pitao me **gdje** radim.*\n\n**Commands and requests** → *da* + present:\n- „Sjedite!“ → *Rekao nam je **da sjednemo**.*\n- „Nemoj kasniti!“ → *Rekla mi je **da ne kasnim**.*\n\nChange pronouns and verb persons logically (ja → on/ona, moj → njegov/njen or svoj).",
+    "de": "**Aussagen** → *da* + **gleiche Zeit** wie im Original (keine Zeitverschiebung, kein Konjunktiv): „Umorna sam.“ → *Rekla je da je umorna.*\n\n**Ja/Nein-Fragen** → *da li* + Verb oder Verb + *li*: *Pitala je da li imam račun / imam li račun.*\n\n**W-Fragen** → Fragewort bleibt: *Pitao me gdje radim.*\n\n**Aufforderungen** → *da* + Präsens: „Sjedite!“ → *Rekao nam je da sjednemo.*\n\nPronomen und Personen logisch anpassen.",
+    "tr": "**Bildirme cümleleri** → *da* + orijinaldekiyle **aynı zaman** (zaman kayması yok): „Umorna sam.“ → *Rekla je da je umorna.* (Yorgun olduğunu söyledi.)\n\n**Evet/hayır soruları** → *da li* + fiil ya da fiil + *li*: *Pitala je da li imam račun / imam li račun.*\n\n**Soru kelimeli sorular** → soru kelimesi kalır: *Pitao me gdje radim.*\n\n**Emir ve ricalar** → *da* + şimdiki zaman: „Sjedite!“ → *Rekao nam je da sjednemo.*\n\nZamirleri ve şahısları mantığa göre değiştirin."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "No backshift",
+        "de": "Keine Zeitverschiebung",
+        "tr": "Zaman kayması yok"
+      },
+      "body": {
+        "en": "„Živim u Tuzli.“ → Rekao je da živi u Tuzli.",
+        "de": "Er sagte, er lebe in Tuzla.",
+        "tr": "Tuzla’da yaşadığını söyledi."
+      },
+      "examples": [
+        {
+          "t": "Rekla je da radi u bolnici.",
+          "translations": {
+            "en": "She said she worked at a hospital.",
+            "de": "Sie sagte, sie arbeite im Krankenhaus.",
+            "tr": "Hastanede çalıştığını söyledi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Commands with da",
+        "de": "Aufforderungen mit da",
+        "tr": "da ile emirler"
+      },
+      "body": {
+        "en": "„Javi se!“ → Rekao mi je da se javim.",
+        "de": "Er sagte, ich solle mich melden.",
+        "tr": "Haber vermemi söyledi."
+      },
+      "examples": [
+        {
+          "t": "Mama mi je rekla da ponesem jaknu.",
+          "translations": {
+            "en": "Mum told me to take a jacket.",
+            "de": "Mama sagte, ich solle eine Jacke mitnehmen.",
+            "tr": "Annem mont almamı söyledi."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Rekao je da je bio umoran. (for „Umoran sam.“)",
+      "right": "Rekao je da je umoran.",
+      "explanation": {
+        "en": "Keep the original tense.",
+        "de": "Ursprüngliche Zeit beibehalten.",
+        "tr": "Orijinal zamanı koruyun."
+      }
+    },
+    {
+      "wrong": "Pitao me da li gdje radim.",
+      "right": "Pitao me gdje radim.",
+      "explanation": {
+        "en": "With a question word, no da li.",
+        "de": "Mit Fragewort kein da li.",
+        "tr": "Soru kelimesiyle da li kullanılmaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Report: Emir: „Sutra idem u Mostar.“ → Emir je rekao da …",
+        "de": "Indirekt:",
+        "tr": "Dolaylı:"
+      },
+      "answers": [
+        "Emir je rekao da sutra ide u Mostar.",
+        "da sutra ide u Mostar",
+        "Emir je rekao da ide sutra u Mostar."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Report the command: Doktorica: „Pijte puno vode!“ → Doktorica mi je rekla da …",
+        "de": "Aufforderung:",
+        "tr": "Emir:"
+      },
+      "answers": [
+        "Doktorica mi je rekla da pijem puno vode.",
+        "da pijem puno vode"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Pitala sam ga da li je gladan.",
+        "Pitala sam ga da li gladan je.",
+        "Pitala sam ga da je li gladan."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-reported-speech",
+    "bs-g-subordinate-da-clauses",
+    "bs-g-indirect-questions"
+  ]
+}

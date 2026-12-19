@@ -1,0 +1,135 @@
+{
+  "id": "bs-g-indirect-questions",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "syntax",
+  "title": {
+    "en": "Indirect questions",
+    "de": "Indirekte Fragen",
+    "tr": "Dolaylı sorular"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "An **indirect question** is a question inside another sentence: *Znate li gdje je stanica?* (Do you know where the station is?).\n\n**1. Questions with a question word** (ko, šta, gdje, kad, kako, koliko, zašto…): the question word stays and the word order is **normal**:\n\n| direct | indirect |\n|---|---|\n| Gdje je lift? | Znate li **gdje je** lift? |\n| Kad polazi voz? | Reci mi **kad polazi** voz. |\n| Koliko košta? | Pitao je **koliko košta**. |\n\n**2. Yes/no questions** become **da li …** or **verb + li**:\n\n| direct | indirect |\n|---|---|\n| Je li otvoreno? | Ne znam **da li je** otvoreno. / Ne znam **je li** otvoreno. |\n| Ima li soba? | Provjerit ću **ima li** soba. |\n\n**3. No tense shift.** Unlike English, the tense of the original question stays: *Pitao me je gdje **živim*** (He asked me where I lived – literally “where I live”).\n\nA comma is usually **not** written before the indirect question.",
+    "de": "Eine **indirekte Frage** steht in einem anderen Satz: *Znate li gdje je stanica?*\n\n**1. Mit Fragewort** (ko, šta, gdje, kad, koliko …): Fragewort bleibt, **normale** Wortstellung: *Gdje je lift? → Znate li gdje je lift?*\n\n**2. Ja/Nein-Fragen** → **da li …** oder **Verb + li**: *Ne znam da li je otvoreno / je li otvoreno.* (= „ob“)\n\n**3. Keine Zeitverschiebung:** *Pitao me je gdje živim* (wörtlich: wo ich wohne). Meist kein Komma.",
+    "tr": "**Dolaylı soru** başka bir cümlenin içindeki sorudur: *Znate li gdje je stanica?*\n\n**1. Soru sözcüklü** (ko, šta, gdje, kad, koliko …): soru sözcüğü kalır, **normal** sıra: *Gdje je lift? → Znate li gdje je lift?*\n\n**2. Evet/hayır soruları** → **da li …** ya da **fiil + li**: *Ne znam da li je otvoreno / je li otvoreno.* (“-ip -mediğini”)\n\n**3. Zaman kayması yoktur:** *Pitao me je gdje živim.* Genelde virgül konmaz."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Question word + normal order",
+        "de": "Fragewort + normale Stellung",
+        "tr": "Soru sözcüğü + normal sıra"
+      },
+      "body": {
+        "en": "Znate li gdje je …? Možete li mi reći kad …?",
+        "de": "Znate li gdje je …? Možete li mi reći kad …?",
+        "tr": "Znate li gdje je …? Možete li mi reći kad …?"
+      },
+      "examples": [
+        {
+          "t": "Možete li mi reći kako da dođem do muzeja?",
+          "translations": {
+            "en": "Can you tell me how to get to the museum?",
+            "de": "Können Sie mir sagen, wie ich zum Museum komme?",
+            "tr": "Müzeye nasıl gideceğimi söyleyebilir misiniz?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Yes/no → da li / verb + li",
+        "de": "Ja/Nein → da li / Verb + li",
+        "tr": "Evet/hayır → da li / fiil + li"
+      },
+      "body": {
+        "en": "Ne znam da li dolazi. = Ne znam dolazi li.",
+        "de": "Ne znam da li dolazi. = Ne znam dolazi li.",
+        "tr": "Ne znam da li dolazi. = Ne znam dolazi li."
+      },
+      "examples": [
+        {
+          "t": "Pitaj ga da li ima vremena.",
+          "translations": {
+            "en": "Ask him if he has time.",
+            "de": "Frag ihn, ob er Zeit hat.",
+            "tr": "Ona vakti olup olmadığını sor."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Znate li gdje lift je?",
+      "right": "Znate li gdje je lift?",
+      "explanation": {
+        "en": "The verb follows the question word, as in a direct question.",
+        "de": "Das Verb folgt dem Fragewort.",
+        "tr": "Fiil soru sözcüğünü izler."
+      }
+    },
+    {
+      "wrong": "Ne znam ako je otvoreno.",
+      "right": "Ne znam da li je otvoreno.",
+      "explanation": {
+        "en": "ako = if (condition), not “whether”.",
+        "de": "ako = wenn (Bedingung), nicht „ob“.",
+        "tr": "ako koşul bildirir, “-ip -mediği” değil."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Ne znam kad počinje film.",
+        "Ne znam kad film počinje li.",
+        "Ne znam ako počinje film."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it indirect: “Ima li slobodnih soba?” → “Pitat ću …”",
+        "de": "Indirekte Frage.",
+        "tr": "Dolaylı soru."
+      },
+      "answers": [
+        "Pitat ću da li ima slobodnih soba.",
+        "Pitat ću ima li slobodnih soba."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order the words.",
+        "de": "Ordne die Wörter.",
+        "tr": "Kelimeleri sıralayın."
+      },
+      "items": [
+        "Znate",
+        "li",
+        "koliko",
+        "košta",
+        "karta?"
+      ],
+      "unit": "word"
+    }
+  ],
+  "related": [
+    "bs-g-questions-da-li-li",
+    "bs-g-question-words",
+    "bs-g-conditional-polite"
+  ]
+}

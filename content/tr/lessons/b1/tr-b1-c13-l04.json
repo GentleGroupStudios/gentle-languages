@@ -1,0 +1,237 @@
+{
+  "id": "tr-b1-c13-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: the radio news – short news items.",
+    "de": "Hören: Radionachrichten.",
+    "bs": "Slušanje: radio vijesti."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-haber-bulteni",
+      "t": "haber bülteni",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "news bulletin"
+        ],
+        "de": [
+          "die Nachrichtensendung"
+        ],
+        "bs": [
+          "informativni program"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-trafige-kapatmak",
+      "t": "trafiğe kapatmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to close to traffic"
+        ],
+        "de": [
+          "für den Verkehr sperren"
+        ],
+        "bs": [
+          "zatvoriti za saobraćaj"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-hava-durumu-b1",
+      "t": "hava durumu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "weather forecast"
+        ],
+        "de": [
+          "der Wetterbericht"
+        ],
+        "bs": [
+          "vremenska prognoza"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-secim-b1",
+      "t": "seçim",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "election"
+        ],
+        "de": [
+          "die Wahl",
+          "Wahl"
+        ],
+        "bs": [
+          "izbori"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-son-dakika",
+    "tr-v-itfaiye",
+    "tr-v-yaralanmak"
+  ],
+  "sentences": [
+    {
+      "t": "Akşam haber bülteni saat yedide başlıyor.",
+      "translations": {
+        "en": [
+          "The evening news bulletin starts at seven."
+        ],
+        "de": [
+          "Die Abendnachrichten beginnen um sieben."
+        ],
+        "bs": [
+          "Večernje vijesti počinju u sedam."
+        ]
+      },
+      "focus": "haber bülteni"
+    },
+    {
+      "t": "Köprü bakım için trafiğe kapatılacak.",
+      "translations": {
+        "en": [
+          "The bridge will be closed to traffic for maintenance."
+        ],
+        "de": [
+          "Die Brücke wird wegen Wartung gesperrt."
+        ],
+        "bs": [
+          "Most će biti zatvoren za saobraćaj zbog održavanja."
+        ]
+      },
+      "focus": "trafiğe kapatılacak"
+    },
+    {
+      "t": "Hava durumuna göre yarın kar yağacak.",
+      "translations": {
+        "en": [
+          "According to the weather forecast it will snow tomorrow."
+        ],
+        "de": [
+          "Laut Wetterbericht schneit es morgen."
+        ],
+        "bs": [
+          "Prema prognozi, sutra će padati snijeg."
+        ]
+      },
+      "focus": "Hava durumuna"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "1. haber",
+          "right": {
+            "en": "a bridge closure",
+            "de": "Brückensperrung",
+            "bs": "zatvaranje mosta"
+          }
+        },
+        {
+          "left": "2. haber",
+          "right": {
+            "en": "a football result",
+            "de": "Fußballergebnis",
+            "bs": "fudbalski rezultat"
+          }
+        },
+        {
+          "left": "3. haber",
+          "right": {
+            "en": "the weather",
+            "de": "das Wetter",
+            "bs": "vrijeme"
+          }
+        }
+      ],
+      "audioText": "Birinci haber: Boğaziçi Köprüsü hafta sonu bakım nedeniyle iki gün trafiğe kapatılacak. İkinci haber: Dün akşamki maçta ev sahibi takım rakibini iki-bir yendi. Üçüncü haber: Meteoroloji, yarın İstanbul'da kuvvetli yağış beklendiğini açıkladı."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Why will the bridge be closed?",
+        "de": "Warum wird die Brücke gesperrt?",
+        "bs": "Zašto će most biti zatvoren?"
+      },
+      "options": [
+        {
+          "en": "for maintenance",
+          "de": "wegen Wartung",
+          "bs": "zbog održavanja"
+        },
+        {
+          "en": "because of an accident",
+          "de": "wegen eines Unfalls",
+          "bs": "zbog nesreće"
+        },
+        {
+          "en": "because of a marathon",
+          "de": "wegen eines Marathons",
+          "bs": "zbog maratona"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Boğaziçi Köprüsü hafta sonu bakım nedeniyle iki gün trafiğe kapatılacak."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What was the score?",
+        "de": "Wie ging das Spiel aus?",
+        "bs": "Kakav je bio rezultat?"
+      },
+      "options": [
+        "2–1",
+        "1–1",
+        "3–0"
+      ],
+      "correct": 0,
+      "audioText": "Dün akşamki maçta ev sahibi takım rakibini iki-bir yendi."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Meteoroloji, yarın İstanbul'da kuvvetli yağış ___ açıkladı.",
+      "translation": {
+        "en": "The meteorological service announced that heavy rain is expected in Istanbul tomorrow.",
+        "de": "Der Wetterdienst gab bekannt, dass morgen starker Regen erwartet wird.",
+        "bs": "Meteorološka služba je objavila da se sutra očekuju jake padavine."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "beklendiğini"
+          ]
+        }
+      ],
+      "audioText": "Meteoroloji, yarın İstanbul'da kuvvetli yağış beklendiğini açıkladı."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "bs": "Napiši šta čuješ."
+      },
+      "answers": [
+        "Köprü iki gün trafiğe kapatılacak."
+      ],
+      "audioText": "Köprü iki gün trafiğe kapatılacak."
+    }
+  ]
+}

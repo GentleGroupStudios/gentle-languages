@@ -1,0 +1,203 @@
+{
+  "id": "en-b2-c17-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Podiumsdiskussion: Nimmt mir ein Roboter den Job weg?",
+    "tr": "Bir panel tartışması: Bir robot işimi elimden alacak mı?",
+    "bs": "Panel diskusija: hoće li mi robot uzeti posao?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-upskill",
+      "t": "upskill",
+      "pos": "verb",
+      "forms": {
+        "3sg": "upskills",
+        "past": "upskilled",
+        "pp": "upskilled",
+        "ing": "upskilling"
+      },
+      "translations": {
+        "de": [
+          "weiterqualifizieren"
+        ],
+        "tr": [
+          "beceri geliştirmek"
+        ],
+        "bs": [
+          "usavršiti se",
+          "dodatno se osposobiti"
+        ]
+      },
+      "ipa": "/ˈʌpˌskɪl/",
+      "example": {
+        "t": "Companies should help their staff upskill.",
+        "translations": {
+          "de": "Unternehmen sollten ihren Beschäftigten helfen, sich weiterzuqualifizieren.",
+          "tr": "Şirketler çalışanlarının beceri geliştirmesine yardım etmeli.",
+          "bs": "Kompanije bi trebale pomoći zaposlenima da se dodatno osposobe."
+        }
+      },
+      "register": "neutral",
+      "topic": "artificial-intelligence"
+    },
+    {
+      "id": "en-v-repetitive-task",
+      "t": "repetitive task",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "sich wiederholende Aufgabe"
+        ],
+        "tr": [
+          "tekrarlayan iş"
+        ],
+        "bs": [
+          "repetitivni zadatak"
+        ]
+      },
+      "example": {
+        "t": "AI is especially good at repetitive tasks.",
+        "translations": {
+          "de": "KI ist besonders gut bei sich wiederholenden Aufgaben.",
+          "tr": "YZ özellikle tekrarlayan işlerde iyi.",
+          "bs": "VI je naročito dobra u repetitivnim zadacima."
+        }
+      },
+      "register": "neutral",
+      "topic": "artificial-intelligence"
+    },
+    {
+      "id": "en-v-human-touch",
+      "t": "human touch",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "menschliche Note"
+        ],
+        "tr": [
+          "insan dokunuşu"
+        ],
+        "bs": [
+          "ljudski dodir"
+        ]
+      },
+      "example": {
+        "t": "Some jobs will always need the human touch.",
+        "translations": {
+          "de": "Manche Jobs werden immer die menschliche Note brauchen.",
+          "tr": "Bazı işler her zaman insan dokunuşuna ihtiyaç duyacak.",
+          "bs": "Neki poslovi će uvijek trebati ljudski dodir."
+        }
+      },
+      "register": "neutral",
+      "topic": "artificial-intelligence"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-automate",
+    "en-v-replace",
+    "en-v-job",
+    "en-v-unemployment"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional panel discussion. Host: Welcome to our panel on AI and work. Professor Adams, will a robot take my job? Adams: Probably not your whole job. What the research seems to show so far is that AI tends to take over tasks, not entire jobs. A lawyer, for example, may spend less time searching documents, but still needs to advise clients. Host: Maria, you run a small call center. Do you agree? Maria: To some extent. We've automated the simple questions – opening hours, passwords – and honestly, two positions weren't refilled. So for some people, it does mean fewer jobs. But the difficult calls, the angry or worried customers, still need the human touch. Host: And Leo, you represent a workers' union. Leo: My concern is speed. Technology has always changed work, but this time it may be happening faster than people can adapt. If companies don't invest in helping staff upskill, many workers will be left behind. Host: So what's the solution? Leo: Training, and a fair share of the benefits. If AI makes a company more productive, workers should benefit too.",
+      "question": "What is Professor Adams's position?",
+      "options": [
+        "AI will change many tasks within jobs, but it is unlikely to replace most jobs completely.",
+        "AI will destroy most jobs within five years.",
+        "AI will not affect jobs at all.",
+        "Only programmers will lose their jobs."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "instruction": {
+        "de": "Wer sagt was?",
+        "tr": "Kim ne diyor?",
+        "bs": "Ko šta kaže?"
+      },
+      "pairs": [
+        {
+          "left": "Professor Adams",
+          "right": "AI takes over tasks rather than whole jobs."
+        },
+        {
+          "left": "Maria",
+          "right": "Automation has reduced some positions, but people are still needed for difficult calls."
+        },
+        {
+          "left": "Leo",
+          "right": "Change may be too fast; workers need training and a fair share."
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "We've automated the simple questions – opening hours, passwords – and honestly, two positions weren't refilled.",
+      "question": "What has Maria's call center automated?",
+      "options": [
+        "Simple questions such as opening hours and passwords.",
+        "All calls.",
+        "Only angry customers.",
+        "The managers' work."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "What the research seems to show so far is that AI tends to take over tasks, not entire jobs.",
+      "text": "What the research ___ to show so far is that AI ___ to take over tasks, not entire jobs.",
+      "blanks": [
+        {
+          "answers": [
+            "seems"
+          ]
+        },
+        {
+          "answers": [
+            "tends"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Technology has always changed work, but this time it may be happening faster than people can adapt.",
+      "question": "Why does Leo say \"this time it may be happening faster\"?",
+      "options": [
+        "To explain why he is more worried about AI than about earlier technologies.",
+        "To praise companies.",
+        "To say AI is slow.",
+        "To end the discussion."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "But the difficult calls, the angry or worried customers, still need the human touch.",
+      "question": {
+        "de": "Hör zu: Was brauchen schwierige Anrufe laut Maria?",
+        "tr": "Dinleyin: Maria'ya göre zor aramaların neye ihtiyacı var?",
+        "bs": "Slušajte: šta prema Mariji trebaju teški pozivi?"
+      },
+      "answers": [
+        "the human touch",
+        "The human touch.",
+        "human touch"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

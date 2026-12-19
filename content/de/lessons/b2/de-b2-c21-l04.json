@@ -1,0 +1,124 @@
+{
+  "id": "de-b2-c21-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Grading certainty with modal verbs: muss, dürfte, könnte, kann nicht.",
+    "tr": "Kiplik fiillerle kesinliği derecelendirmek.",
+    "bs": "Stepenovanje sigurnosti modalnim glagolima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ausgeschlossen",
+      "t": "ausgeschlossen",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "out of the question, impossible"
+        ],
+        "tr": [
+          "imkânsız, söz konusu değil"
+        ],
+        "bs": [
+          "isključeno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-plausibel",
+      "t": "plausibel",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "plausible"
+        ],
+        "tr": [
+          "makul, akla yatkın"
+        ],
+        "bs": [
+          "uvjerljiv",
+          "plauzibilan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-vermutlich"
+  ],
+  "sentences": [
+    {
+      "t": "Das Foto kann nicht aus diesem Jahr stammen – das Gebäude wurde schon vor zehn Jahren abgerissen.",
+      "translations": {
+        "en": [
+          "The photo can't be from this year – the building was demolished ten years ago."
+        ],
+        "tr": [
+          "Fotoğraf bu yıldan olamaz – bina on yıl önce yıkıldı."
+        ],
+        "bs": [
+          "Fotografija ne može biti iz ove godine – zgrada je srušena prije deset godina."
+        ]
+      },
+      "focus": "kann nicht"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-subjective-modal-verbs",
+    "summary": {
+      "en": "muss (almost certain) – dürfte (very likely) – wird wohl (probably) – kann/könnte (possible) – kann nicht (impossible).",
+      "tr": "muss (neredeyse kesin) – dürfte (büyük ihtimal) – kann/könnte (olası) – kann nicht (imkânsız).",
+      "bs": "muss (gotovo sigurno) – dürfte (vrlo vjerovatno) – kann/könnte (moguće) – kann nicht (nemoguće)."
+    },
+    "examples": [
+      {
+        "t": "Das dürfte stimmen. Das kann nicht sein.",
+        "translations": {
+          "en": "That's probably right. That can't be.",
+          "tr": "Bu büyük ihtimalle doğru. Bu olamaz.",
+          "bs": "To je vjerovatno tačno. To ne može biti."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Ordnen Sie von sehr sicher bis ausgeschlossen.",
+      "items": [
+        "Das muss stimmen.",
+        "Das dürfte stimmen.",
+        "Das könnte stimmen.",
+        "Das kann nicht stimmen."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit Modalverb (sehr wahrscheinlich): Wahrscheinlich ist das Video bearbeitet worden.",
+      "answers": [
+        "Das Video dürfte bearbeitet worden sein."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit Modalverb (ausgeschlossen): Es ist unmöglich, dass er das gesagt hat.",
+      "answers": [
+        "Er kann das nicht gesagt haben."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Jemand schickt Ihnen ein Zitat, das Sie für erfunden halten. Was sagen Sie vorsichtig?",
+      "options": [
+        "Das könnte aus dem Zusammenhang gerissen sein – woher stammt es?",
+        "Das ist auf jeden Fall wahr.",
+        "Das hat er hundertprozentig gesagt."
+      ],
+      "correct": 0
+    }
+  ]
+}

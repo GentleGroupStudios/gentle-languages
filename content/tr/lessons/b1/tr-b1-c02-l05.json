@@ -1,0 +1,263 @@
+{
+  "id": "tr-b1-c02-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing your own CV in Turkish: headings, dates, short past-tense bullet points.",
+    "de": "Den eigenen Lebenslauf auf Türkisch schreiben: Überschriften, Daten, kurze Stichpunkte im Präteritum.",
+    "bs": "Pisanje vlastite biografije na turskom: naslovi, datumi, kratke stavke u prošlom vremenu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-ileri-seviye",
+      "t": "ileri seviye",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "advanced level"
+        ],
+        "de": [
+          "fortgeschrittenes Niveau"
+        ],
+        "bs": [
+          "napredni nivo"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-orta-seviye",
+      "t": "orta seviye",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "intermediate level"
+        ],
+        "de": [
+          "Mittelstufe"
+        ],
+        "bs": [
+          "srednji nivo"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sorumlu-olmak",
+      "t": "sorumlu olmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be responsible (for)"
+        ],
+        "de": [
+          "verantwortlich sein (für)"
+        ],
+        "bs": [
+          "biti odgovoran (za)"
+        ]
+      },
+      "example": {
+        "t": "Satın almadan sorumluydum.",
+        "translations": {
+          "en": "I was responsible for purchasing.",
+          "de": "Ich war für den Einkauf verantwortlich.",
+          "bs": "Bio sam odgovoran za nabavku."
+        }
+      }
+    },
+    {
+      "id": "tr-v-gorev-b1",
+      "t": "görev",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "duty",
+          "task",
+          "post"
+        ],
+        "de": [
+          "die Aufgabe",
+          "der Posten"
+        ],
+        "bs": [
+          "zadatak",
+          "dužnost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kisisel-bilgiler",
+    "tr-v-is-deneyimi",
+    "tr-v-beceri",
+    "tr-v-referans",
+    "tr-v-yuksek-lisans",
+    "tr-v-anadil",
+    "tr-v-halen"
+  ],
+  "sentences": [
+    {
+      "t": "İngilizcem ileri seviyede.",
+      "translations": {
+        "en": [
+          "My English is advanced."
+        ],
+        "de": [
+          "Mein Englisch ist fortgeschritten."
+        ],
+        "bs": [
+          "Engleski mi je na naprednom nivou."
+        ]
+      },
+      "focus": "ileri seviyede"
+    },
+    {
+      "t": "Müşteri ilişkilerinden sorumluydum.",
+      "translations": {
+        "en": [
+          "I was responsible for customer relations."
+        ],
+        "de": [
+          "Ich war für die Kundenbeziehungen verantwortlich."
+        ],
+        "bs": [
+          "Bio sam odgovoran za odnose s klijentima."
+        ]
+      },
+      "focus": "sorumluydum"
+    },
+    {
+      "t": "Görevlerim arasında raporlama da vardı.",
+      "translations": {
+        "en": [
+          "My duties also included reporting."
+        ],
+        "de": [
+          "Zu meinen Aufgaben gehörte auch das Berichtswesen."
+        ],
+        "bs": [
+          "Među mojim zadacima bilo je i izvještavanje."
+        ]
+      },
+      "focus": "Görevlerim"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Eğitim",
+          "items": [
+            "2014–2018: Tuzla Üniversitesi",
+            "lise diploması"
+          ]
+        },
+        {
+          "label": "İş deneyimi",
+          "items": [
+            "2019–halen: muhasebe uzmanı",
+            "staj: Ziraat Bankası"
+          ]
+        },
+        {
+          "label": "Diller",
+          "items": [
+            "Almanca: ileri seviye",
+            "Türkçe: orta seviye"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the lines into CV sections.",
+        "de": "Ordne die Zeilen den Abschnitten zu.",
+        "bs": "Razvrstaj redove u dijelove biografije."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate (CV style): I was responsible for a team of four.",
+        "de": "Übersetze: Ich war für ein Team von vier Personen verantwortlich.",
+        "bs": "Prevedi: Bio sam odgovoran za tim od četiri osobe."
+      },
+      "answers": [
+        "Dört kişilik bir ekipten sorumluydum.",
+        "Dört kişilik ekipten sorumluydum."
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct three mistakes in this CV line.",
+        "de": "Korrigiere drei Fehler.",
+        "bs": "Ispravi tri greške."
+      },
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "2019–halen: Satış uzmanı, Ege Tekstil. Müşterilerle görüştüm ve haftalık raporlar hazırladım.",
+      "sourceText": "2019–hala: Satış uzmanı, Ege Tekstil. Müşterileri görüştüm ve haftalık raporlar hazırlıyorum.",
+      "checklist": [
+        {
+          "en": "halen (not hala)",
+          "de": "halen (nicht hala)",
+          "bs": "halen (ne hala)"
+        },
+        {
+          "en": "Müşterilerle (with ile)",
+          "de": "Müşterilerle (mit ile)",
+          "bs": "Müşterilerle (s ile)"
+        },
+        {
+          "en": "hazırladım (past)",
+          "de": "hazırladım (Präteritum)",
+          "bs": "hazırladım (prošlo vrijeme)"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write the main sections of your own CV in Turkish (80–120 words): personal details, education, work experience with 2–3 past-tense bullet points, languages, skills.",
+        "de": "Schreib die Hauptabschnitte deines Lebenslaufs auf Türkisch (80–120 Wörter).",
+        "bs": "Napiši glavne dijelove svoje biografije na turskom (80–120 riječi)."
+      },
+      "minWords": 80,
+      "maxWords": 120,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "ÖZGEÇMİŞ\n\nKişisel bilgiler: Lejla Hasić, Tuzla, 1997; lejla.h@ornekposta.com\n\nEğitim\n2015–2019: Tuzla Üniversitesi, İktisat Fakültesi, lisans\n\nİş deneyimi\n2021–halen: Muhasebe uzmanı, Grafo d.o.o. (Tuzla)\n– Aylık mali raporları hazırlıyorum.\n– Yeni muhasebe programına geçişten sorumluyum.\n2019–2021: Stajyer, Raiffeisen Bank (Saraybosna)\n– Müşteri dosyalarını kontrol ettim.\n– Ekip toplantılarında not tuttum.\n\nDiller: Boşnakça (anadil), İngilizce (ileri seviye), Türkçe (orta seviye)\n\nBeceriler: Excel, SAP; B sınıfı ehliyet\n\nReferanslar: İstenildiği takdirde verilecektir.",
+      "checklist": [
+        {
+          "en": "headings",
+          "de": "Überschriften",
+          "bs": "naslovi"
+        },
+        {
+          "en": "dates with halen",
+          "de": "Daten mit halen",
+          "bs": "datumi s halen"
+        },
+        {
+          "en": "past tense for earlier jobs",
+          "de": "Präteritum für frühere Stellen",
+          "bs": "prošlo vrijeme za ranije poslove"
+        },
+        {
+          "en": "language levels",
+          "de": "Sprachniveaus",
+          "bs": "nivoi jezika"
+        }
+      ]
+    }
+  ]
+}

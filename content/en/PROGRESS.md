@@ -53,7 +53,7 @@ Plan: `_plan/A2-PLAN.md`.
 | c06 | What happened? | 8/8 | past-continuous | 46 | draft, validates |
 | c07 | Have you ever…? | 8/8 | present-perfect-experience | 43 | draft, validates |
 | c08 | Home sweet home | 8/8 | present-perfect-just-already-yet | 45 | draft, validates |
-| c09 | Work and careers | 8/8 | for-since (grammar file PENDING) | 44 | draft, validates |
+| c09 | Work and careers | 8/8 | for-since | 44 | draft, validates |
 | c10 | Plans and dreams | 8/8 | future-going-to | 42 | draft, validates |
 | c11 | Making arrangements | 8/8 | present-continuous-future, verb-patterns-basic | 41 | draft, validates |
 | c12 | The future | 8/8 | future-will | 40 | draft, validates |
@@ -73,8 +73,91 @@ Plan: `_plan/A2-PLAN.md`.
 
 ## Summary (A2, draft)
 
-- 25 chapters, 200 lessons, 1,083 new vocabulary items (unique ids, none redefining A1), ~1,190 exercises using 59 exercise types.
-- Grammar: 26 of 27 A2 registry topics authored. **Open:** `en-g-for-since` (c09) is not written yet. Its worker was still running when this run stopped; c09 lessons already reference it.
-- `validate.ts --lang en`: 0 errors. Warnings are en-g-for-since (pending) plus B1/B2 topics that are not authored.
+- 25 chapters, 200 lessons, 1,083 new vocabulary items (unique ids, none redefining A1), 1,007 sentences, 25 dialogues, 25 readings, 1,175 exercises using 59 exercise types.
+- Grammar: all 27 A2 registry topics authored (`_src/g/*.js` → `grammar/en-g-*.json`).
+- `validate.ts --lang en`: 0 errors, 13 warnings (all B1/B2 topics referenced by the existing B2 curriculum and not authored yet).
 - Not used: flashcards (the schema has no flashcard exercise), image_to_word/word_to_image (no image assets), essay/argument (B1+).
 - Everything is `status: "draft"` and needs native/teacher review.
+
+---
+
+# English (en) B1 authoring progress
+
+All content status: `draft`. Sources: `content/en/_src/b1/cNN.js` (one module per chapter), `_src/b1/meta.js`, grammar topics in `_src/g/*.js`.
+Build: `cd content/en/_src && node build.js b1 cNN` (or `node build.js b1 all`; grammar: `node build.js grammar`). Plan: `_plan/B1-PLAN.md`.
+The build stops on Cyrillic characters, on any status other than `draft`, on a vocabulary id defined twice in one chapter,
+on duplicate reading ids, on cloze blank/answer mismatches and on exercise type/archetype mismatches (read from
+`packages/shared-types/src/exercise-types.ts`). Vocabulary ids already defined in A1/A2 are moved to `reviewVocabulary`.
+
+<!-- B1-STATUS-START -->
+**B1 complete (draft):** all 30 chapters (c01–c30) written, built and validating (0 errors; the remaining warnings only concern unauthored B2 grammar topics referenced from `curriculum/B2/`).
+
+- Curriculum: `curriculum/B1.json` + `curriculum/B1/c01–c30.json` (30 chapters × 10 lessons)
+- Lessons: 300 files in `lessons/b1/` (sources: `_src/b1/c01–c30.js`, build: `node build.js b1 cNN`)
+- Grammar: all 25 B1 topics from `_plan/grammar-registry.json` (sources: `_src/g/*.js`, build: `node build.js grammar <id>`)
+- Vocabulary: ≈1,210 new items with unique ids; ≈1,735 exercises in 60 exercise types
+- Every chapter has a long reading with glossary, questions and full de/tr/bs translation, a dialogue, audioText-based listening tasks, speaking tasks and an open writing task with modelAnswer + checklist
+- Review chapters: c10 (c01–c09), c20 (c11–c19), c30 (c21–c29 + B1 final check)
+- Status of everything: `draft` – needs native review (see REVIEW_NOTES.md, B1 section)
+
+| Chapters | Topics | Grammar |
+|---|---|---|
+| c01–c09 | see _plan/B1-PLAN.md | tenses, reflexives, relative clauses, question tags, indirect questions, conditionals 0/1, gerunds/infinitives, subject/object questions |
+| c10 | Settling in (review 1) | review c01–c09 |
+| c11–c19 | see _plan/B1-PLAN.md | reported speech, modals, articles, phrasal verbs, dependent prepositions, passive |
+| c20 | Making sense of the world (review 2) | review c11–c19 |
+| c21–c27 | environment, what if, complaints, mysteries, cultural differences, travel plans, learning | purpose/result connectors, 2nd conditional, so/such, deduction modals, contrast connectors, future forms, make/do |
+| c28 | Opinions and debates | connectors review |
+| c29 | Books and films | relative clauses, passive, so/such review |
+| c30 | Looking back (review 3) | review c21–c29, B1 final check |
+<!-- B1-STATUS-END -->
+
+<!-- B2-STATUS-START -->
+# English (en) B2 authoring progress
+
+All content status: `draft`. Plan: `_plan/B2-PLAN.md`. Outlines c08–c35: `_src/b2/outline-a…d.js` → `node build.js b2 outline` (c01–c07 outlines were kept as they were).
+Lesson sources: `_src/b2/cNN.js` → `cd content/en/_src && node build.js b2 cNN`. Grammar: `_src/g/b2-*.js` → `node build.js grammar <id> <id> …` (always pass ids so A1–B1 files are not rewritten).
+B2 readings have a glossary and English comprehension questions instead of a full translation.
+
+**Status:** 19 of 35 chapters built (190 lessons); 25 of 25 B2 grammar topics authored.
+Totals so far: 581 new vocabulary items, 272 example sentences, 949 exercises, 61 distinct exercise types.
+Grammar still open: none.
+
+| Chapter | Title | Grammar | Status |
+|---|---|---|---|
+| c01 | New Beginnings | be-get-used-to, present-perfect-continuous | done (10 lessons, 31 new words, 51 exercises, 37 types) |
+| c02 | Then and Now | past-habits-would, be-get-used-to | done (10 lessons, 28 new words, 49 exercises, 30 types) |
+| c03 | Running a Meeting | indirect-questions, hedging | done (10 lessons, 31 new words, 49 exercises, 31 types) |
+| c04 | Negotiating a Deal | advanced-connectors, zero-first-conditional | done (10 lessons, 29 new words, 48 exercises, 31 types) |
+| c05 | Giving a Presentation | noun-clauses, future-continuous-perfect | done (10 lessons, 35 new words, 52 exercises, 38 types) |
+| c06 | Writing Professional Emails | passive-advanced, relative-clauses-non-defining | done (10 lessons, 29 new words, 47 exercises, 30 types) |
+| c07 | Turning Points | third-conditional, wish-if-only | done (10 lessons, 27 new words, 51 exercises, 34 types) |
+| c08 | Breaking News | reporting-verbs, impersonal-passive | done (10 lessons, 34 new words, 51 exercises, 28 types) |
+| c09 | Fact or Fake? | modals-past, impersonal-passive | done (10 lessons, 30 new words, 48 exercises, 32 types) |
+| c10 | The Changing Workplace | gerund-infinitive-meaning-change, phrasal-verbs-advanced | done (10 lessons, 35 new words, 48 exercises, 27 types) |
+| c11 | Career Moves | future-in-the-past, word-formation | done (10 lessons, 29 new words, 49 exercises, 29 types) |
+| c12 | Money Talks | quantifiers-advanced, comparatives-advanced | done (10 lessons, 37 new words, 48 exercises, 27 types) |
+| c13 | Buy Now, Think Later | gradable-adjectives, causative-have-get | done (10 lessons, 30 new words, 50 exercises, 34 types) |
+| c14 | Science and Discovery | passive-advanced, participle-clauses | done (10 lessons, 33 new words, 51 exercises, 31 types) |
+| c15 | Health Matters | modals-past, quantifiers-advanced | done (10 lessons, 34 new words, 50 exercises, 28 types) |
+| c16 | Living Online | mixed-conditionals, future-continuous-perfect | done (10 lessons, 30 new words, 50 exercises, 30 types) |
+| c17 | Artificial Intelligence | hedging, mixed-conditionals | done (10 lessons, 27 new words, 49 exercises, 28 types) |
+| c18 | Halfway There | reporting-verbs, modals-past, mixed-conditionals, passive-advanced | done (10 lessons, 17 new words, 58 exercises, 29 types) |
+| c19 | A Planet Under Pressure | articles-advanced, advanced-connectors | done (10 lessons, 35 new words, 50 exercises, 27 types) |
+| c20 | Sustainable Living | causative-have-get, participle-clauses | open |
+| c21 | Cities of Tomorrow | future-continuous-perfect, comparatives-advanced | open |
+| c22 | Lifelong Learning | articles-advanced, gerund-infinitive-meaning-change | open |
+| c23 | Society Today | noun-clauses, quantifiers-advanced | open |
+| c24 | Language and Identity | relative-clauses-non-defining, be-get-used-to | open |
+| c25 | Generations | past-habits-would, wish-if-only | open |
+| c26 | Art and Culture | gradable-adjectives, participle-clauses | open |
+| c27 | The Power of Stories | future-in-the-past, narrative-tenses | open |
+| c28 | Say It Like a Native | idiomatic-expressions, phrasal-verbs-advanced | open |
+| c29 | Know Your Rights | passive-advanced, impersonal-passive | open |
+| c30 | Crime and Justice | modals-past, reporting-verbs | open |
+| c31 | Ethical Dilemmas | mixed-conditionals, third-conditional | open |
+| c32 | The Art of Argument | advanced-connectors, hedging | open |
+| c33 | Academic Writing | word-formation, noun-clauses | open |
+| c34 | A Global World | comparatives-advanced, relative-clauses-non-defining | open |
+| c35 | Final Review and Exam Practice | third-conditional, mixed-conditionals, wish-if-only, passive-advanced, impersonal-passive, causative-have-get, reporting-verbs, modals-past, participle-clauses, noun-clauses | open |
+<!-- B2-STATUS-END -->

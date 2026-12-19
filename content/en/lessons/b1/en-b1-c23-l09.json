@@ -1,0 +1,236 @@
+{
+  "id": "en-b1-c23-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Aufbau: Grund → Fakten → Problem → gewünschte Lösung → Abschluss.",
+    "tr": "Yapı: sebep → olgular → sorun → istenen çözüm → kapanış.",
+    "bs": "Struktura: razlog → činjenice → problem → željeno rješenje → završetak."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-prompt",
+      "t": "prompt",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "umgehend",
+          "prompt"
+        ],
+        "tr": [
+          "hızlı",
+          "derhâl"
+        ],
+        "bs": [
+          "brz",
+          "promptan"
+        ]
+      },
+      "ipa": "/prɑmpt/",
+      "example": {
+        "t": "I look forward to your prompt reply.",
+        "translations": {
+          "de": "Ich freue mich auf Ihre baldige Antwort.",
+          "tr": "Hızlı cevabınızı bekliyorum.",
+          "bs": "Očekujem vaš brz odgovor."
+        }
+      },
+      "register": "formal",
+      "topic": "shopping"
+    },
+    {
+      "id": "en-v-consumer",
+      "t": "consumer",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Verbraucher(in)"
+        ],
+        "tr": [
+          "tüketici"
+        ],
+        "bs": [
+          "potrošač"
+        ]
+      },
+      "ipa": "/kənˈsumɚ/",
+      "example": {
+        "t": "Consumers have the right to return faulty goods.",
+        "translations": {
+          "de": "Verbraucher haben das Recht, fehlerhafte Waren zurückzugeben.",
+          "tr": "Tüketicilerin kusurlu malları iade etme hakkı vardır.",
+          "bs": "Potrošači imaju pravo vratiti neispravnu robu."
+        }
+      },
+      "register": "neutral",
+      "topic": "shopping"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-regarding",
+    "en-v-reference-number",
+    "en-v-attach",
+    "en-v-sincerely",
+    "en-v-complaint"
+  ],
+  "sentences": [
+    {
+      "t": "I am writing to complain about a laptop I bought from your store.",
+      "translations": {
+        "de": [
+          "Ich schreibe Ihnen, um mich über einen Laptop zu beschweren, den ich in Ihrem Geschäft gekauft habe."
+        ],
+        "tr": [
+          "Mağazanızdan aldığım bir dizüstü bilgisayar hakkında şikâyette bulunmak için yazıyorum."
+        ],
+        "bs": [
+          "Pišem da se požalim na laptop koji sam kupio u vašoj prodavnici."
+        ]
+      },
+      "focus": "I am writing to complain"
+    },
+    {
+      "t": "I would be grateful if you could replace the item or give me a full refund.",
+      "translations": {
+        "de": [
+          "Ich wäre Ihnen dankbar, wenn Sie den Artikel ersetzen oder mir den vollen Betrag erstatten könnten."
+        ],
+        "tr": [
+          "Ürünü değiştirir ya da paramın tamamını iade ederseniz minnettar olurum."
+        ],
+        "bs": [
+          "Bio bih vam zahvalan ako biste zamijenili proizvod ili mi vratili cijeli iznos."
+        ]
+      },
+      "focus": "I would be grateful if"
+    },
+    {
+      "t": "I look forward to your prompt reply.",
+      "translations": {
+        "de": [
+          "Ich freue mich auf Ihre baldige Antwort."
+        ],
+        "tr": [
+          "Hızlı cevabınızı bekliyorum."
+        ],
+        "bs": [
+          "Očekujem vaš brz odgovor."
+        ]
+      },
+      "focus": "prompt reply"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "formell (E-Mail)",
+            "tr": "resmî (e-posta)",
+            "bs": "formalno (e-mail)"
+          },
+          "items": [
+            "I am writing to complain about …",
+            "I would be grateful if you could …",
+            "Yours sincerely,"
+          ]
+        },
+        {
+          "label": {
+            "de": "informell (zu locker)",
+            "tr": "gayriresmî (fazla rahat)",
+            "bs": "neformalno (previše opušteno)"
+          },
+          "items": [
+            "Hey guys, your lamp is junk!",
+            "Fix it ASAP!!!",
+            "Cheers,"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Bring die E-Mail in eine logische Reihenfolge.",
+        "tr": "E-postayı mantıklı bir sıraya koyun.",
+        "bs": "Poredajte e-mail logičnim redom."
+      },
+      "items": [
+        "Dear Sir or Madam,",
+        "I am writing to complain about a coffee machine I ordered from your website on May 3 (order number 55821).",
+        "When it arrived, the water tank was cracked, so the machine leaks every time I use it.",
+        "I would be grateful if you could send me a replacement as soon as possible.",
+        "I have attached two photos of the damage.",
+        "I look forward to your prompt reply.",
+        "Yours sincerely, Grace Lee"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "de": "Mach es formell und korrekt: Your service was so a disaster.",
+        "tr": "Resmî ve doğru yapın: Your service was so a disaster.",
+        "bs": "Učinite formalnim i ispravnim: Your service was so a disaster."
+      },
+      "answers": [
+        "Your service was such a disaster.",
+        "Your service was extremely poor.",
+        "Your service was very poor.",
+        "The service was extremely disappointing.",
+        "Your service was extremely disappointing."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "de": "Schreib eine formelle Beschwerde-E-Mail (130–160 Wörter). Wähle: a) Ein Restaurant hat dir zu viel berechnet und war unhöflich. b) Ein Online-Shop hat dir die falsche Größe geschickt und antwortet nicht. c) Ein Hotel war schmutzig und laut. Nenne Datum/Bestell- oder Buchungsnummer, beschreibe das Problem (mit so/such … that), sag, welche Lösung du möchtest, und schließe formell ab.",
+        "tr": "Resmî bir şikâyet e-postası yazın (130–160 kelime). Seçin: a) Bir restoran sizden fazla ücret aldı ve kabaydı. b) Bir çevrimiçi mağaza yanlış beden gönderdi ve cevap vermiyor. c) Bir otel kirli ve gürültülüydü. Tarih/sipariş veya rezervasyon numarası verin, sorunu anlatın (so/such … that ile), hangi çözümü istediğinizi söyleyin ve resmî bir şekilde bitirin.",
+        "bs": "Napišite formalni e-mail sa žalbom (130–160 riječi). Izaberite: a) Restoran vam je previše naplatio i bio je nepristojan. b) Online prodavnica vam je poslala pogrešnu veličinu i ne odgovara. c) Hotel je bio prljav i bučan. Navedite datum/broj narudžbe ili rezervacije, opišite problem (sa so/such … that), recite koje rješenje želite i završite formalno."
+      },
+      "minWords": 130,
+      "maxWords": 160,
+      "rubric": [
+        "task",
+        "formality",
+        "structure",
+        "grammar"
+      ],
+      "modelAnswer": "Subject: Complaint – booking number HX-20931\n\nDear Sir or Madam,\n\nI am writing to complain about my stay at your hotel from June 12 to June 15 (booking number HX-20931).\n\nWhen we arrived, our room had not been cleaned. There were stains on the sheets, and the bathroom was so dirty that we asked for a different room. Unfortunately, the second room was above the hotel bar. The music was so loud that we could not sleep until 2 a.m. on all three nights. When I spoke to the receptionist, she was not helpful and did not offer any solution.\n\nThis was such a disappointing experience that we have decided not to return. However, I believe that you would want to know about these problems.\n\nI would be grateful if you could refund the cost of at least one night. I have attached photos of the room.\n\nI look forward to your prompt reply.\n\nYours sincerely,\nRachel Miller",
+      "checklist": [
+        {
+          "de": "Betreff und formelle Anrede",
+          "tr": "Konu ve resmî hitap",
+          "bs": "Predmet i formalno obraćanje"
+        },
+        {
+          "de": "Fakten (Datum, Nummer)",
+          "tr": "Olgular (tarih, numara)",
+          "bs": "Činjenice (datum, broj)"
+        },
+        {
+          "de": "so/such … that",
+          "tr": "so/such … that",
+          "bs": "so/such … that"
+        },
+        {
+          "de": "Gewünschte Lösung",
+          "tr": "İstenen çözüm",
+          "bs": "Željeno rješenje"
+        },
+        {
+          "de": "Formeller Schluss",
+          "tr": "Resmî kapanış",
+          "bs": "Formalni završetak"
+        }
+      ]
+    }
+  ]
+}

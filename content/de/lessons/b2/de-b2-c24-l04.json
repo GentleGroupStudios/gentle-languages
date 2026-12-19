@@ -1,0 +1,132 @@
+{
+  "id": "de-b2-c24-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Condensing relative clauses into participial attributes.",
+    "tr": "İlgi cümlelerini ortaç sıfatlarına dönüştürmek.",
+    "bs": "Sažimanje odnosnih rečenica u participske atribute."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-veroeffentlichen",
+      "t": "veröffentlichen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "veröffentlicht",
+        "praeteritum": "veröffentlichte",
+        "perfect": "hat veröffentlicht"
+      },
+      "translations": {
+        "en": [
+          "to publish"
+        ],
+        "tr": [
+          "yayımlamak"
+        ],
+        "bs": [
+          "objaviti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zugrunde-liegend",
+      "t": "zugrunde liegend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "underlying"
+        ],
+        "tr": [
+          "temelinde yatan"
+        ],
+        "bs": [
+          "osnovni",
+          "koji leži u osnovi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Die dem Bericht zugrunde liegenden Daten wurden nie veröffentlicht.",
+      "translations": {
+        "en": [
+          "The data underlying the report were never published."
+        ],
+        "tr": [
+          "Raporun temelini oluşturan veriler hiç yayımlanmadı."
+        ],
+        "bs": [
+          "Podaci na kojima se zasniva izvještaj nikad nisu objavljeni."
+        ]
+      },
+      "focus": "zugrunde liegenden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-extended-participial-attributes",
+    "summary": {
+      "en": "Active relative clause → participle I (die steigenden Preise); passive/completed → participle II (die veröffentlichte Studie); 'must be done' → zu + participle I (die zu prüfenden Daten).",
+      "tr": "Etken → Partizip I; edilgen/tamamlanmış → Partizip II; yapılmalı → zu + Partizip I.",
+      "bs": "Aktivno → particip I; pasivno/završeno → particip II; mora se → zu + particip I."
+    },
+    "examples": [
+      {
+        "t": "die Studie, die vom Ministerium veröffentlicht wurde → die vom Ministerium veröffentlichte Studie",
+        "translations": {
+          "en": "the study published by the ministry",
+          "tr": "bakanlık tarafından yayımlanan çalışma",
+          "bs": "studija koju je objavilo ministarstvo"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Bilden Sie ein Attribut: der Antrag, der bis Freitag gestellt werden muss",
+      "answers": [
+        "der bis Freitag zu stellende Antrag"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Bilden Sie ein Attribut: die Zahlen, die im Herbst veröffentlicht wurden",
+      "answers": [
+        "die im Herbst veröffentlichten Zahlen"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "die von vielen Experten ___ Entwicklung (Partizip von „erwarten“)",
+      "blanks": [
+        {
+          "answers": [
+            "erwartete"
+          ],
+          "options": [
+            "erwartete",
+            "erwartende",
+            "erwartet"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welche Nominalgruppe bedeutet „die Kosten, die ständig steigen“?",
+      "options": [
+        "die ständig steigenden Kosten",
+        "die ständig gestiegenen Kosten",
+        "die ständig zu steigenden Kosten"
+      ],
+      "correct": 0
+    }
+  ]
+}

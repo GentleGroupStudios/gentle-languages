@@ -1,0 +1,133 @@
+{
+  "id": "bs-g-instructions-imperative-infinitive",
+  "targetLanguage": "bs",
+  "level": "B1",
+  "category": "verbs",
+  "title": {
+    "en": "Instructions: imperative, infinitive, se-passive",
+    "de": "Anleitungen: Imperativ, Infinitiv, se-Passiv",
+    "tr": "Talimatlar: emir kipi, mastar, se edilgeni"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Instructions (recipes, manuals, rules, signs) use one of three styles:\n\n| style | example | where |\n|---|---|---|\n| imperative ti | Dodaj so i miješaj. | friends, blogs |\n| imperative Vi | Dodajte so i miješajte. | cookbooks, manuals, polite |\n| infinitive | Dodati so i miješati. | recipes, packaging, notices |\n| se-passive | So se dodaje na kraju. | descriptions, explanations |\n\nKeep one style throughout a text. **Aspect:** single completed steps take the perfective (*dodati, staviti, uključiti*), ongoing or repeated actions the imperfective (*miješati, kuhati, pritiskati*). **Negative** instructions use the imperfective: *Ne otvarati vrata tokom pečenja. Ne dirajte!*",
+    "de": "Anleitungen verwenden einen von drei Stilen: Imperativ ti (*Dodaj so*), Imperativ Vi (*Dodajte so*), Infinitiv (*Dodati so* – Rezepte, Verpackungen, Aushänge) oder se-Passiv (*So se dodaje na kraju*). Einen Stil beibehalten. **Aspekt:** Einzelschritte vollendet (*dodati, staviti*), andauernde Tätigkeiten unvollendet (*miješati, kuhati*). **Verneint** unvollendet: *Ne otvarati vrata tokom pečenja.*",
+    "tr": "Talimatlar üç üsluptan birini kullanır: ti emir kipi (*Dodaj so*), Vi emir kipi (*Dodajte so*), mastar (*Dodati so* – tarifler, ambalajlar, duyurular) ya da se edilgeni (*So se dodaje na kraju*). Metin boyunca tek üslup kullanın. **Görünüş:** tek adımlar bitmiş (*dodati, staviti*), süren işler bitmemiş (*miješati, kuhati*). **Olumsuz** talimatlar bitmemiş: *Ne otvarati vrata tokom pečenja.*"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Infinitive style",
+        "de": "Infinitivstil",
+        "tr": "Mastar üslubu"
+      },
+      "body": {
+        "en": "Impersonal, short: Uključiti aparat. Sačekati dva minuta.",
+        "de": "Unpersönlich, kurz.",
+        "tr": "Kişisiz, kısa."
+      },
+      "examples": [
+        {
+          "t": "Čuvati na suhom i hladnom mjestu.",
+          "translations": {
+            "en": "Store in a dry, cool place.",
+            "de": "Trocken und kühl lagern.",
+            "tr": "Serin ve kuru yerde saklayın."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Negative = imperfective",
+        "de": "Verneint = unvollendet",
+        "tr": "Olumsuz = bitmemiş"
+      },
+      "body": {
+        "en": "Ne otvarati! Ne bacajte smeće!",
+        "de": "Nicht öffnen!",
+        "tr": "Açmayın!"
+      },
+      "examples": [
+        {
+          "t": "Ne ostavljajte djecu bez nadzora.",
+          "translations": {
+            "en": "Do not leave children unattended.",
+            "de": "Lassen Sie Kinder nicht unbeaufsichtigt.",
+            "tr": "Çocukları gözetimsiz bırakmayın."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Dodajte so i miješati.",
+      "right": "Dodajte so i miješajte. / Dodati so i miješati.",
+      "explanation": {
+        "en": "Don’t mix styles.",
+        "de": "Stile nicht mischen.",
+        "tr": "Üslupları karıştırmayın."
+      }
+    },
+    {
+      "wrong": "Ne otvoriti vrata!",
+      "right": "Ne otvarati vrata!",
+      "explanation": {
+        "en": "Negative instructions take the imperfective.",
+        "de": "Verneinte Anweisungen unvollendet.",
+        "tr": "Olumsuz talimat bitmemiş fiille."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Infinitive style: “Uključite aparat i sačekajte.” →",
+        "de": "Infinitivstil:",
+        "tr": "Mastar üslubu:"
+      },
+      "answers": [
+        "Uključiti aparat i sačekati."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Ne otvarati prije upotrebe.",
+        "Ne otvoriti prije upotrebe.",
+        "Ne otvorite se prije upotrebe."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the instructions in order.",
+        "de": "Ordne die Anweisungen.",
+        "tr": "Talimatları sıralayın."
+      },
+      "items": [
+        "Uključiti aparat za kahvu.",
+        "Sipati vodu u posudu.",
+        "Staviti kapsulu.",
+        "Pritisnuti dugme."
+      ],
+      "unit": "sentence"
+    }
+  ],
+  "related": [
+    "bs-g-imperative",
+    "bs-g-imperative-negative",
+    "bs-g-passive-se"
+  ]
+}

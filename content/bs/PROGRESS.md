@@ -41,8 +41,8 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 | Level | Blueprint | Lessons authored |
 |---|---|---|
 | A1 | 20 chapters × 8 lessons, authored objectives | 160/160 (818 words, 38 grammar topics) — complete, all draft |
-| A2 | 25 × 8 (titles authored, objectives templated by lesson kind) | 0 |
-| B1 | 30 × 10 | 0 |
+| A2 | 25 × 8 (titles authored, objectives templated by lesson kind) | 200/200 (966 words, 46 grammar topics) — complete, all draft |
+| B1 | 30 × 10 | done, draft (see B1 section) |
 | B2 | 35 × 10 | 0 |
 | C1 | 40 × 10 | 0 |
 
@@ -74,4 +74,113 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 **A1 complete**: 160/160 lessons, 818 vocabulary items, 640 sentences, 680 explicit exercises,
 19 dialogues, 20 readings, 38 grammar topics. Validator: 0 errors; the remaining warnings are all
 references from the A2–C1 blueprints to grammar topics that are not authored yet.
-Next step: A2 lessons (outline in `_src/outline-a2.js`), starting with A2 grammar topics.
+
+## A2 (complete, all draft)
+
+Sources: `_src/a2/cNN.js` (lessons, written to `lessons/a2/`), `_src/a2/g/g01.js`–`g06.js` (A2 grammar topics,
+several per file, written to `grammar/`), `_src/a2/x.js` (A2 authoring helper module required by every A2 source file:
+re-exports `h.js` and adds instruction templates such as `tr()`, `ord()`, `CASE`, `FORM`, `TF`, `LISTEN`). It is not a scratch file.
+Generator additions: `r: '*'` = all vocabulary of the chapter so far (review lessons), `r2` = extra review ids, `xm: n` = automatic
+word_matching from the chapter vocabulary, a status guard (anything other than `draft` aborts the build),
+a duplicate-grammar-id guard, and all unknown review ids are reported together. Cyrillic and duplicate-vocabulary guards unchanged.
+
+| Ch | Title | Lessons | Grammar topics authored | Validator |
+|---|---|---|---|---|
+| c01 | Small talk | 8/8 | cases-overview, conjunctions-jer-ali | 0 errors |
+| c02 | Hobbies | 8/8 | verb-baviti-se, instrumental-plural | 0 errors |
+| c03 | Sport and exercise | 8/8 | perfekat-review, aspect-pairs | 0 errors |
+| c04 | Experiences | 8/8 | perfekat-word-order, time-conjunctions | 0 errors |
+| c05 | At the restaurant | 8/8 | conditional-polite, genitive-partitive | 0 errors |
+| c06 | Groceries | 8/8 | genitive-plural, demonstratives-cases | 0 errors |
+| c07 | Clothes | 8/8 | adjective-declension, definite-indefinite-adjectives | 0 errors |
+| c08 | Comparing | 8/8 | comparative, superlative | 0 errors |
+| c09 | Housing | 8/8 | locative-plural, verbs-of-position | 0 errors |
+| c10 | Directions | 8/8 | motion-verbs-prefixes, prepositions-direction | 0 errors |
+| c11 | Public transport | 8/8 | time-prepositions (instrumental-plural extended) | 0 errors |
+| c12 | Travel and holidays | 8/8 | future-review, purpose-clauses-da | 0 errors |
+| c13 | At the hotel | 8/8 | indirect-questions (conditional-polite extended) | 0 errors |
+| c14 | On the phone | 8/8 | dative-plural, pronoun-clitics-full | 0 errors |
+| c15 | At the doctor’s | 8/8 | reflexive-verbs-advanced, trebati | 0 errors |
+| c16 | At the pharmacy | 8/8 | conditional-clauses-ako, imperative-negative | 0 errors |
+| c17 | School and education | 8/8 | modal-verbs-past, relative-koji-intro | 0 errors |
+| c18 | At work | 8/8 | possessive-adjectives, svoj | 0 errors |
+| c19 | Future plans | 8/8 | future-exact-intro, aspect-future | 0 errors |
+| c20 | Invitations | 8/8 | conditional-wishes, connectors | 0 errors |
+| c21 | Celebrations | 8/8 | dative-accusative-order, verbal-nouns-intro | 0 errors |
+| c22 | Media and technology | 8/8 | verbal-nouns, relative-koji | 0 errors |
+| c23 | Nature and environment | 8/8 | impersonal-se, should-treba | 0 errors |
+| c24 | Feelings and relationships | 8/8 | reflexive-verbs-emotions, dative-experiencer | 0 errors |
+| c25 | Review and outlook | 8/8 | (review of cases-overview, aspect-pairs, conditional-polite) | 0 errors |
+
+**A2 complete**: 200/200 lessons, 966 new vocabulary items (1,784 in total with A1), 497 sentences, 842 explicit exercises
+(57 exercise types), 31 dialogues, 26 readings, 46 new A2 grammar topics (84 in total). Validator: 0 errors; the remaining
+warnings are references from the B1–C1 blueprints to grammar topics that are not authored yet.
+
+Known limitations / open points:
+- Readings have a glossary and comprehension questions but no full parallel translation (token budget).
+- The `flashcards` type is not in the `ExplicitExercise` union of the schema, so it is not used.
+- Everything needs native review (see the reviewer checklist in the A2 hand-off report).
+
+## B1 (complete, all draft)
+
+Sources: `_src/b1/cNN.js` (lessons → `lessons/b1/`), `_src/b1/g/gNN.js` (B1 grammar topics → `grammar/`),
+`_src/b1/x.js` (B1 helper module: re-exports `a2/x.js`, adds `GIST`, checklist snippets `CK`/`ck()`).
+Generator additions for B1: `genLevel('b1')`, grammar dir `b1/g`, and `xa: 'o0 t1 d2 r3 a0'` = exercises built
+automatically from the lesson's sentences (o = word_ordering incl. permutation alternatives, t = translate_sentence
+with all `alt` forms accepted, d = dictation with audioText, r = repeat_sentence, a = read_aloud).
+All earlier guards (Cyrillic, duplicate vocab/grammar ids, draft-only status, unknown review ids) are unchanged.
+Readings in B1 carry a full en/de/tr translation. Invented people, firms, notices and numbers are marked as fictional in the text.
+
+| Ch | Title | Lessons | New grammar topics | Validator |
+|---|---|---|---|---|
+| c01 | Upoznavanje | 10/10 | conditional-present (g01) | 0 errors |
+| c02 | Želje i mogućnosti | 10/10 | conditional-clauses-kad-bi | 0 errors |
+| c03 | Život u BiH | 10/10 | passive-se (formal-register referenced) | 0 errors |
+| c04 | Posao i karijera | 10/10 | aspect-advanced | 0 errors |
+| c05 | Pričanje priča | 10/10 | verbal-prefixes | 0 errors |
+| c06 | Mišljenja | 10/10 | subordinate-da-clauses, conjunctions-advanced (g02) | 0 errors |
+| c07 | Zdrav život | 10/10 | trebati-advanced, conditional-advice, comparative-advanced (g02) | 0 errors |
+| c08 | Putopisi | 10/10 | pluperfect-intro (g03) | 0 errors |
+| c09 | Potrošač | 10/10 | passive-participle, indirect-speech-intro (g03) | 0 errors |
+| c10 | Kultura hrane | 10/10 | instructions-imperative-infinitive, verbal-adverb-present (g03) | 0 errors |
+| c11 | Obrazovanje | 10/10 | purpose-clauses, kako-bi (g04) | 0 errors |
+| c12 | Grad i selo | 10/10 | comparative-advanced, relative-ciji (g04) | 0 errors |
+| c13 | Mediji i vijesti | 10/10 | passive-participle, reported-speech (g04) | 0 errors |
+| c14 | Okoliš | 10/10 | passive-se, conditional-past-intro (g04) | 0 errors |
+| c15 | Kultura i zabava | 10/10 | relative-sto (g04), verbal-adjectives-intro (g05) | 0 errors |
+| c16 | Generacije | 10/10 | collective-numbers, habitual-past (g05) | 0 errors |
+| c17 | Tehnologija | 10/10 | verbal-nouns (A2), instrumental-advanced (g05) | 0 errors |
+| c18 | Novac i banka | 10/10 | numbers-large, genitive-advanced (g05) | 0 errors |
+| c19 | Odnosi | 10/10 | reciprocal-se (g05), conditional-present | 0 errors |
+| c20 | Sport i takmičenje | 10/10 | time-clauses (g06), verbal-adverb-present (g03) | 0 errors |
+| c21 | Historija BiH | 10/10 | aorist-recognition (g06), pluperfect-intro (g03) | 0 errors |
+| c22 | Jezik i identitet | 10/10 | standard-variants, word-formation-intro (g06) | 0 errors |
+| c23 | Radni odnosi | 10/10 | formal-register, conditional-polite | 0 errors |
+| c24 | Komšiluk i stanovanje | 10/10 | indirect-questions, relative-koji | 0 errors |
+| c25 | Običaji i praznici | 10/10 | impersonal-se, habitual-present | 0 errors |
+| c26 | Nauka i otkrića | 10/10 | passive-participle, verbal-nouns | 0 errors |
+| c27 | Društvo danas | 10/10 | conjunctions-advanced, subordinate-clauses | 0 errors |
+| c28 | Knjige i čitanje | 10/10 | aorist-recognition, verbal-adverb-past | 0 errors |
+| c29 | Prava i obaveze | 10/10 | modal-verbs-advanced, passive-participle | 0 errors |
+| c30 | Ponavljanje B1 | 10/10 | conditional-present, relative-koji, aspect-advanced (review) | 0 errors |
+<!-- B1-ROWS -->
+
+**B1 complete**: 300/300 lessons (c01–c30 × 10), 1,222 new vocabulary ids (no id clashes with A1/A2,
+3,006 in total), 513 sentences, 1,425 exercises (52 exercise types), 28 dialogues, 50 readings (each with glossary,
+comprehension questions and a full en/de/tr translation), 37 B1 grammar topics (121 grammar files in total).
+Every grammar id used by a B1 lesson resolves. Validator: 0 errors, 54 warnings — all of them are grammar topics
+referenced by the B2/C1 blueprints that are not authored yet.
+
+Notes on B1:
+- Vocabulary clean-up: 42 B1 entries that only repeated an A1/A2 lemma with the same meaning (e.g. iako, čim,
+  na vrijeme, s poštovanjem) were turned into review references (`r:`). About 20 B1 entries keep a lemma from
+  A1/A2 on purpose under their own id because they teach a different sense or use (san-sleep, izvor-spring,
+  punjenje-filling, ugao-b1 = corner kick, nedostaje-mi-b1 = to lack, mnogo-comp, radi-purpose, preporuciti-b1 pf.,
+  slati-b1 ipf. …) — a reviewer may merge some of them.
+- 122 words from reading glossaries were promoted to lesson vocabulary (translation taken from the glossary).
+- Schema workarounds: `affix_exercise` and `verb_conjugation` are cloze exercises; `specific_information` is used only
+  as a reading-question type (the exercise variant must be choice); rubric uses `formality` (no `register` value);
+  `flashcards` is not in the ExplicitExercise union and is not used; grammar rule titles may be target-language only
+  (generator copies them to en/de/tr).
+- Facts that need checking by a native reviewer are listed in the B1 hand-off report; readings with real facts
+  carry a line "(Podatke treba provjeriti …)" where appropriate. Invented people, firms and events are marked as fictional.

@@ -1,0 +1,143 @@
+{
+  "id": "bs-g-perfekat-word-order",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "word-order",
+  "title": {
+    "en": "Clitic order in past-tense sentences",
+    "de": "Klitikreihenfolge im Perfekt",
+    "tr": "Geçmiş zaman cümlelerinde klitik sırası"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Short unstressed words (**clitics**) form a cluster that stands in **second position** – after the first word or the first phrase. Inside the cluster the order is fixed:\n\n| 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|\n| **li** | auxiliary *sam, si, smo, ste, su, bih …* | **dative** *mi, ti, mu, joj, nam, vam, im* | **accusative/genitive** *me, te, ga, je (ju), nas, vas, ih* | **se** | **je** (3rd sg. auxiliary) |\n\n- *Dao **sam mu ga**.* – I gave it to him.\n- *Dala **mu ga je**.* – She gave it to him. (*je* goes last!)\n- *Jesi **li mu** rekao?* – Did you tell him?\n- *Vratio **se**.* – He came back. (*je* drops next to *se*.)\n\nThe first position can be a word (*Jučer*), a phrase (*Prošle subote*), a subject (*Amra*) or a conjunction (*kad, da, jer, ako*): *Kad **sam mu** rekao …*\n\nIf *je* (her) meets *je* (is), use *ju* for “her/it”: *Dao **ju je** sestri.*",
+    "de": "Klitika bilden eine Gruppe an **zweiter Stelle**. Feste Reihenfolge: **li** → Hilfsverb (*sam, si, smo, ste, su, bih*) → **Dativ** (*mi, ti, mu, joj …*) → **Akkusativ** (*me, te, ga, je …*) → **se** → **je**.\n\n- *Dao sam mu ga.* – Ich habe es ihm gegeben.\n- *Dala mu ga je.* – Sie hat es ihm gegeben (*je* zuletzt!).\n- *Vratio se.* – Er ist zurückgekommen (*je* fällt weg).\n\nDie erste Stelle kann auch eine Konjunktion sein: *Kad sam mu rekao …*. Bei *je + je* sagt man *ju je*.",
+    "tr": "Klitikler **ikinci sırada** bir grup oluşturur. Sabit sıra: **li** → yardımcı fiil (*sam, si, smo, ste, su, bih*) → **yönelme** (*mi, ti, mu, joj …*) → **belirtme** (*me, te, ga, je …*) → **se** → **je**.\n\n- *Dao sam mu ga.* – Onu ona verdim.\n- *Dala mu ga je.* – (O kadın) onu ona verdi (*je* en sonda!).\n- *Vratio se.* – Geri döndü (*je* düşer).\n\nİlk sırada bağlaç da olabilir: *Kad sam mu rekao …*. *je + je* yerine *ju je* denir."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "je goes last",
+        "de": "je steht am Ende",
+        "tr": "je en sona gelir"
+      },
+      "body": {
+        "en": "Dala mu ga je. / Rekla mi je.",
+        "de": "Dala mu ga je. / Rekla mi je.",
+        "tr": "Dala mu ga je. / Rekla mi je."
+      },
+      "examples": [
+        {
+          "t": "Poslao nam ih je jučer.",
+          "translations": {
+            "en": "He sent them to us yesterday.",
+            "de": "Er hat sie uns gestern geschickt.",
+            "tr": "Onları dün bize gönderdi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "After conjunctions",
+        "de": "Nach Konjunktionen",
+        "tr": "Bağlaçlardan sonra"
+      },
+      "body": {
+        "en": "Kad, da, jer, ako count as the first word.",
+        "de": "Kad, da, jer, ako zählen als erstes Wort.",
+        "tr": "Kad, da, jer, ako ilk sözcük sayılır."
+      },
+      "examples": [
+        {
+          "t": "Rekla je da mu se javila.",
+          "translations": {
+            "en": "She said she had called him.",
+            "de": "Sie sagte, dass sie sich bei ihm gemeldet hat.",
+            "tr": "Ona haber verdiğini söyledi."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Dao ga mu je.",
+      "right": "Dao mu ga je.",
+      "explanation": {
+        "en": "Dative before accusative.",
+        "de": "Dativ vor Akkusativ.",
+        "tr": "Yönelme belirtmeden önce."
+      }
+    },
+    {
+      "wrong": "Dala je mu ga.",
+      "right": "Dala mu ga je.",
+      "explanation": {
+        "en": "je goes to the end of the cluster.",
+        "de": "je ans Ende.",
+        "tr": "je sona."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Put in order: “She told it to me.”",
+        "de": "Ordne: „Sie hat es mir gesagt.“",
+        "tr": "Sıralayın: “Onu bana söyledi.”"
+      },
+      "items": [
+        "Rekla",
+        "mi",
+        "je",
+        "to."
+      ],
+      "unit": "word",
+      "alternatives": [
+        [
+          "To",
+          "mi",
+          "je",
+          "rekla."
+        ]
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Jesi li mu ga dao?",
+        "Jesi li ga mu dao?",
+        "Li si mu ga dao?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Replace “Emiru” and “ključ” with pronouns: “Amra je dala Emiru ključ.”",
+        "de": "Ersetze durch Pronomen.",
+        "tr": "Zamirlerle değiştirin."
+      },
+      "answers": [
+        "Amra mu ga je dala.",
+        "Dala mu ga je."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-clitic-word-order",
+    "bs-g-perfekat-review",
+    "bs-g-pronoun-clitics-full",
+    "bs-g-dative-accusative-order"
+  ]
+}

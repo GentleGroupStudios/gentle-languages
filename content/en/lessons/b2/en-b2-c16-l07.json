@@ -1,0 +1,139 @@
+{
+  "id": "en-b2-c16-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Vorhersagen über Alltagstechnik präsentieren und begründen.",
+    "tr": "Gündelik teknoloji hakkında tahminleri sunmak ve gerekçelendirmek.",
+    "bs": "Predstaviti i obrazložiti predviđanja o svakodnevnoj tehnologiji."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-in-all-likelihood",
+      "t": "in all likelihood",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "aller Wahrscheinlichkeit nach"
+        ],
+        "tr": [
+          "büyük ihtimalle"
+        ],
+        "bs": [
+          "po svoj prilici"
+        ]
+      },
+      "example": {
+        "t": "In all likelihood, phones will look very different in 2040.",
+        "translations": {
+          "de": "Aller Wahrscheinlichkeit nach werden Handys 2040 ganz anders aussehen.",
+          "tr": "Büyük ihtimalle 2040'ta telefonlar çok farklı görünecek.",
+          "bs": "Po svoj prilici, telefoni će 2040. izgledati sasvim drugačije."
+        }
+      },
+      "register": "neutral",
+      "topic": "digital-life"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-by-then",
+    "en-v-far-fetched",
+    "en-v-wearable",
+    "en-v-passkey",
+    "en-v-facial-recognition",
+    "en-v-self-driving",
+    "en-v-smart-home",
+    "en-v-voice-assistant"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "In ten years' time, I believe we will have stopped using passwords altogether. Instead, we'll be logging in with our faces or fingerprints – and in all likelihood, we'll wonder why we ever wrote our passwords on sticky notes."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "de": "Präsentiere (90 Sekunden) zwei Vorhersagen darüber, wie Technik unseren Alltag in zehn Jahren verändert haben wird. Begründe sie und nenne ein mögliches Problem. Verwende will be + -ing und will have + 3. Form.",
+        "tr": "On yıl içinde teknolojinin günlük hayatımızı nasıl değiştirmiş olacağına dair iki tahmin sunun (90 saniye). Gerekçelendirin ve olası bir sorun belirtin. will be + -ing ve will have + V3 kullanın.",
+        "bs": "Predstavite (90 sekundi) dva predviđanja o tome kako će tehnologija za deset godina promijeniti naš svakodnevni život. Obrazložite ih i navedite jedan mogući problem. Upotrijebite will be + -ing i will have + particip."
+      },
+      "modelAnswer": "I'd like to make two predictions. First, I think that in ten years we'll have stopped carrying wallets. We'll be paying for everything with our phones or watches – many people already do that today, so it's not far-fetched at all. Second, I believe most of us will be wearing some kind of health device. Wearables will be checking our heart rate, sleep and stress levels all the time, and they'll warn us before we get ill. However, there's one big problem: privacy. By then, companies will have collected an enormous amount of very personal data, so we'll need much stronger rules about who can use it."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "By the time my children are adults, self-driving cars will probably have become completely normal."
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which phrase is best for a prediction you are NOT very sure about?",
+      "options": [
+        "It might well happen, but I wouldn't bet on it.",
+        "It will definitely happen.",
+        "In all likelihood, it will happen.",
+        "There is no doubt it will happen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Ein skeptischer Zuhörer stellt Fragen zu deiner Vorhersage. Antworte.",
+        "tr": "Şüpheci bir dinleyici tahmininizle ilgili sorular soruyor. Yanıt verin.",
+        "bs": "Skeptični slušalac postavlja pitanja o vašem predviđanju. Odgovorite."
+      },
+      "turns": [
+        {
+          "speaker": "Listener",
+          "t": "You said we'll have stopped using cash in ten years. Isn't that a bit far-fetched?"
+        },
+        {
+          "speaker": "You",
+          "t": "Maybe not completely, but in many cities people already pay by card or phone for almost everything. By then, cash will probably be rare.",
+          "learner": true,
+          "options": [
+            "Maybe not completely, but in many cities people already pay by card or phone for almost everything. By then, cash will probably be rare.",
+            "No.",
+            "You are wrong."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Listener",
+          "t": "But what about older people who don't use smartphones?"
+        },
+        {
+          "speaker": "You",
+          "t": "That's a fair point. I think some cash options will still exist, but they'll be the exception rather than the rule.",
+          "learner": true,
+          "options": [
+            "That's a fair point. I think some cash options will still exist, but they'll be the exception rather than the rule.",
+            "They will have to learn.",
+            "That's not my problem."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Listener",
+          "t": "OK, I can see your point."
+        },
+        {
+          "speaker": "You",
+          "t": "Thanks. Of course, nobody can predict the future exactly – that's what makes it interesting.",
+          "learner": true,
+          "options": [
+            "Thanks. Of course, nobody can predict the future exactly – that's what makes it interesting.",
+            "Good.",
+            "Finally."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

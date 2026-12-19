@@ -1,0 +1,234 @@
+{
+  "id": "de-b2-c26-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Expressing reservations and doubts politely.",
+    "tr": "Çekinceleri ve şüpheleri kibarca ifade etmek.",
+    "bs": "Uljudno izražavanje rezervi i sumnji."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-bedenken",
+      "t": "Bedenken",
+      "pos": "noun",
+      "plural": "die Bedenken",
+      "translations": {
+        "en": [
+          "reservations, concerns"
+        ],
+        "tr": [
+          "çekinceler, kaygılar"
+        ],
+        "bs": [
+          "rezerve",
+          "sumnje"
+        ]
+      },
+      "notes": {
+        "en": "Usually plural: Bedenken haben/äußern.",
+        "tr": "Genellikle çoğul.",
+        "bs": "Obično u množini."
+      }
+    },
+    {
+      "id": "de-v-aeussern",
+      "t": "äußern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "äußert",
+        "praeteritum": "äußerte",
+        "perfect": "hat geäußert"
+      },
+      "translations": {
+        "en": [
+          "to express, to voice"
+        ],
+        "tr": [
+          "dile getirmek"
+        ],
+        "bs": [
+          "izraziti",
+          "iznijeti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vorbehalt",
+      "t": "Vorbehalt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Vorbehalte",
+      "translations": {
+        "en": [
+          "reservation"
+        ],
+        "tr": [
+          "çekince"
+        ],
+        "bs": [
+          "ograda",
+          "rezerva"
+        ]
+      }
+    },
+    {
+      "id": "de-v-skeptisch",
+      "t": "skeptisch",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "sceptical"
+        ],
+        "tr": [
+          "kuşkucu"
+        ],
+        "bs": [
+          "skeptičan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fraglich",
+      "t": "fraglich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "questionable, doubtful"
+        ],
+        "tr": [
+          "şüpheli, belirsiz"
+        ],
+        "bs": [
+          "upitan",
+          "neizvjestan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-heikel",
+      "t": "heikel",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "delicate, tricky"
+        ],
+        "tr": [
+          "hassas, nazik"
+        ],
+        "bs": [
+          "delikatan",
+          "škakljiv"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-bezweifeln",
+    "de-v-einwand",
+    "de-v-zwiespaeltig"
+  ],
+  "sentences": [
+    {
+      "t": "Ich hätte da gewisse Bedenken, was den Zeitplan betrifft.",
+      "translations": {
+        "en": [
+          "I would have certain reservations as far as the schedule is concerned."
+        ],
+        "tr": [
+          "Zaman planı konusunda bazı çekincelerim olurdu."
+        ],
+        "bs": [
+          "Imao bih određene rezerve što se tiče rasporeda."
+        ]
+      },
+      "focus": "Bedenken"
+    },
+    {
+      "t": "Ob das Budget reicht, ist fraglich.",
+      "translations": {
+        "en": [
+          "Whether the budget is enough is questionable."
+        ],
+        "tr": [
+          "Bütçenin yetip yetmeyeceği şüpheli."
+        ],
+        "bs": [
+          "Upitno je da li budžet dovoljan."
+        ]
+      },
+      "focus": "fraglich"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Zweifel äußern",
+          "items": [
+            "Ich bezweifle, dass …",
+            "Ob das klappt, ist fraglich.",
+            "Ich bin da eher skeptisch."
+          ]
+        },
+        {
+          "label": "zustimmen",
+          "items": [
+            "Da bin ich ganz Ihrer Meinung.",
+            "Das sehe ich genauso.",
+            "Völlig richtig."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Das ist ein ___ Thema – wir sollten vorsichtig darüber sprechen.",
+      "options": [
+        "heikles",
+        "eindeutiges",
+        "skeptisches"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Viele Anwohner haben ___ gegen das neue Projekt geäußert.",
+      "blanks": [
+        {
+          "answers": [
+            "Bedenken"
+          ],
+          "options": [
+            "Bedenken",
+            "Bedenkung",
+            "Bedacht"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": "Ein Verb: an etwas zweifeln = etwas ___",
+      "answers": [
+        "bezweifeln"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "Welches Wort bedeutet ungefähr dasselbe wie „Vorbehalt“?",
+      "options": [
+        "Bedenken",
+        "Andeutung",
+        "Grauzone"
+      ],
+      "correct": 0
+    }
+  ]
+}

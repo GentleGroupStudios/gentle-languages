@@ -1,0 +1,195 @@
+{
+  "id": "en-b2-c09-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Faktencheckerin erklärt ihre Methode.",
+    "tr": "Bir doğruluk kontrolcüsü yöntemini anlatıyor.",
+    "bs": "Provjeriteljica činjenica objašnjava svoju metodu."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-fact-checker",
+      "t": "fact-checker",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Faktenprüfer(in)"
+        ],
+        "tr": [
+          "doğruluk kontrolcüsü"
+        ],
+        "bs": [
+          "provjerivač činjenica"
+        ]
+      },
+      "ipa": "/ˈfæktˌtʃɛkɚ/",
+      "example": {
+        "t": "A fact-checker found that the quote was invented.",
+        "translations": {
+          "de": "Eine Faktenprüferin fand heraus, dass das Zitat erfunden war.",
+          "tr": "Bir doğruluk kontrolcüsü alıntının uydurma olduğunu buldu.",
+          "bs": "Provjeravač činjenica otkrio je da je citat izmišljen."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    },
+    {
+      "id": "en-v-reverse-image-search",
+      "t": "reverse image search",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "umgekehrte Bildersuche"
+        ],
+        "tr": [
+          "tersine görsel arama"
+        ],
+        "bs": [
+          "obrnuta pretraga slika"
+        ]
+      },
+      "example": {
+        "t": "A reverse image search showed that the photo was ten years old.",
+        "translations": {
+          "de": "Eine umgekehrte Bildersuche zeigte, dass das Foto zehn Jahre alt war.",
+          "tr": "Tersine görsel arama, fotoğrafın on yıllık olduğunu gösterdi.",
+          "bs": "Obrnuta pretraga slika pokazala je da je fotografija stara deset godina."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    },
+    {
+      "id": "en-v-cross-check",
+      "t": "cross-check",
+      "pos": "verb",
+      "forms": {
+        "3sg": "cross-checks",
+        "past": "cross-checked",
+        "pp": "cross-checked",
+        "ing": "cross-checking"
+      },
+      "translations": {
+        "de": [
+          "gegenprüfen"
+        ],
+        "tr": [
+          "çapraz kontrol etmek"
+        ],
+        "bs": [
+          "unakrsno provjeriti"
+        ]
+      },
+      "ipa": "/ˌkrɔsˈtʃɛk/",
+      "example": {
+        "t": "Always cross-check numbers with an official source.",
+        "translations": {
+          "de": "Prüfe Zahlen immer mit einer offiziellen Quelle gegen.",
+          "tr": "Rakamları her zaman resmî bir kaynakla çapraz kontrol et.",
+          "bs": "Brojke uvijek unakrsno provjeri sa zvaničnim izvorom."
+        }
+      },
+      "register": "neutral",
+      "topic": "misinformation"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-source",
+    "en-v-verify",
+    "en-v-photo",
+    "en-v-date",
+    "en-v-trace"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional interview. Interviewer: You check viral stories for a living. Can you give us an example? Fact-checker: Sure. Last month, a photo of a flooded airport went viral. The caption said it was taken yesterday at our city airport. Within an hour, it had been shared fifty thousand times. Interviewer: So what did you do? Fact-checker: My first step is always the same: where did it come from? I couldn't find an original source – just thousands of shares. So step two was a reverse image search. That showed me that the same photo had been online for six years. Interviewer: So it was fake? Fact-checker: Not exactly. The photo was real, but it showed a different airport, in another country, after a storm several years ago. Someone must have copied it and added a new caption. Step three was to cross-check with official sources. The airport confirmed that there was no flooding. Interviewer: Why do people do this? Fact-checker: Some want attention, some want to cause panic. And some people probably just made a mistake. But the effect is the same.",
+      "question": "What was the truth about the flooded airport photo?",
+      "options": [
+        "It was real, but it showed a different airport several years earlier.",
+        "It was completely invented by a computer.",
+        "It showed the airport yesterday.",
+        "It was a painting."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Ordne die Schritte der Faktencheckerin.",
+        "tr": "Doğruluk kontrolcüsünün adımlarını sıralayın.",
+        "bs": "Poredajte korake provjeriteljice činjenica."
+      },
+      "items": [
+        "Look for the original source.",
+        "Do a reverse image search.",
+        "Find out when and where the photo was really taken.",
+        "Cross-check with official sources."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "That showed me that the same photo had been online for six years.",
+      "question": "How long had the photo been online?",
+      "options": [
+        "Six years.",
+        "One hour.",
+        "One day.",
+        "One month."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "Someone must have copied it and added a new caption.",
+      "text": "Someone ___ have copied it and added a new ___.",
+      "blanks": [
+        {
+          "answers": [
+            "must"
+          ]
+        },
+        {
+          "answers": [
+            "caption"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Interviewer: So it was fake? Fact-checker: Not exactly. The photo was real, but it showed a different airport.",
+      "question": "Why does the fact-checker say \"Not exactly\"?",
+      "options": [
+        "To explain that the photo was real but used in the wrong context.",
+        "To agree completely.",
+        "To change the subject.",
+        "To criticize the interviewer."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "The airport confirmed that there was no flooding.",
+      "question": {
+        "de": "Hör zu und schreib den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "The airport confirmed that there was no flooding."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

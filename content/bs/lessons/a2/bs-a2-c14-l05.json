@@ -1,0 +1,253 @@
+{
+  "id": "bs-a2-c14-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to voicemail messages and note the important information.",
+    "de": "Hör Mailbox-Nachrichten und notiere das Wichtige.",
+    "tr": "Sesli mesajları dinleyin ve önemli bilgileri not edin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-govorna-posta",
+      "t": "govorna pošta",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "voicemail"
+        ],
+        "de": [
+          "die Mailbox",
+          "die Sprachbox"
+        ],
+        "tr": [
+          "sesli mesaj"
+        ]
+      },
+      "notes": {
+        "en": "Also: sekretarica (answering machine).",
+        "de": "Auch: sekretarica (Anrufbeantworter).",
+        "tr": "Ayrıca: sekretarica (telesekreter)."
+      }
+    },
+    {
+      "id": "bs-v-nakon-signala",
+      "t": "nakon signala",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "after the tone"
+        ],
+        "de": [
+          "nach dem Signalton"
+        ],
+        "tr": [
+          "sinyal sesinden sonra"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vratiti-poziv",
+      "t": "vratiti poziv",
+      "pos": "verb",
+      "forms": {
+        "1sg": "vratim poziv",
+        "3pl": "vrate poziv",
+        "perfekat-m": "vratio poziv"
+      },
+      "translations": {
+        "en": [
+          "to call back",
+          "to return a call"
+        ],
+        "de": [
+          "zurückrufen"
+        ],
+        "tr": [
+          "geri aramak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-hitno",
+      "t": "hitno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "urgently",
+          "urgent"
+        ],
+        "de": [
+          "dringend"
+        ],
+        "tr": [
+          "acil",
+          "acilen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-ostaviti-poruku",
+    "bs-v-nazvati",
+    "bs-v-javiti-se",
+    "bs-v-baterija"
+  ],
+  "sentences": [
+    {
+      "t": "Trenutno nisam dostupan, ostavite poruku nakon signala.",
+      "alt": [
+        "Trenutno nisam dostupna, ostavite poruku nakon signala."
+      ],
+      "translations": {
+        "en": [
+          "I’m not available right now, leave a message after the tone.",
+          "I'm not available right now, leave a message after the tone."
+        ],
+        "de": [
+          "Ich bin gerade nicht erreichbar, hinterlassen Sie eine Nachricht nach dem Signalton."
+        ],
+        "tr": [
+          "Şu anda ulaşılamıyorum, sinyal sesinden sonra mesaj bırakın."
+        ]
+      },
+      "focus": "nakon signala"
+    },
+    {
+      "t": "Molim te, vrati mi poziv, hitno je.",
+      "translations": {
+        "en": [
+          "Please call me back, it’s urgent.",
+          "Please call me back, it's urgent."
+        ],
+        "de": [
+          "Bitte ruf mich zurück, es ist dringend."
+        ],
+        "tr": [
+          "Lütfen beni geri ara, acil."
+        ]
+      },
+      "focus": "hitno"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Why is Haris calling?",
+        "de": "Warum ruft Haris an?",
+        "tr": "Haris neden arıyor?"
+      },
+      "options": [
+        {
+          "en": "to change the meeting time",
+          "de": "um den Termin zu verschieben",
+          "tr": "buluşma saatini değiştirmek için"
+        },
+        {
+          "en": "to cancel the trip",
+          "de": "um die Reise abzusagen",
+          "tr": "geziyi iptal etmek için"
+        },
+        {
+          "en": "to ask for money",
+          "de": "um Geld zu bitten",
+          "tr": "para istemek için"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Ćao Lejla, Haris ovdje. Slušaj, ne mogu doći u pet, imam sastanak na poslu. Možemo li se naći u sedam, ispred kina? Javi mi se. Ćao!"
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Listen and write the new meeting time (number).",
+        "de": "Hör zu und schreib die neue Uhrzeit (Zahl).",
+        "tr": "Dinleyin ve yeni buluşma saatini yazın (sayı)."
+      },
+      "answers": [
+        "7",
+        "sedam",
+        "u sedam",
+        "19"
+      ],
+      "audioText": "Ćao Lejla, Haris ovdje. Slušaj, ne mogu doći u pet, imam sastanak na poslu. Možemo li se naći u sedam, ispred kina? Javi mi se. Ćao!"
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Dobar dan, ovdje ___ Hodžić iz apoteke. Vaši lijekovi su stigli. Možete ih podići ___ od osam do osam.",
+      "translation": {
+        "en": "Good afternoon, this is Mrs Hodžić from the pharmacy. Your medicines have arrived. You can pick them up every day from eight to eight.",
+        "de": "Guten Tag, hier ist Frau Hodžić aus der Apotheke. Ihre Medikamente sind da. Sie können sie täglich von acht bis acht abholen.",
+        "tr": "İyi günler, ben eczaneden Hodžić hanım. İlaçlarınız geldi. Onları her gün sekizden sekize kadar alabilirsiniz."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "gospođa"
+          ]
+        },
+        {
+          "answers": [
+            "svaki dan"
+          ]
+        }
+      ],
+      "audioText": "Dobar dan, ovdje gospođa Hodžić iz apoteke. Vaši lijekovi su stigli. Možete ih podići svaki dan od osam do osam."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What must Tarik do?",
+        "de": "Was muss Tarik tun?",
+        "tr": "Tarik ne yapmalı?"
+      },
+      "options": [
+        {
+          "en": "call the bank back urgently",
+          "de": "dringend die Bank zurückrufen",
+          "tr": "bankayı acilen geri aramak"
+        },
+        {
+          "en": "go to the post office",
+          "de": "zur Post gehen",
+          "tr": "postaneye gitmek"
+        },
+        {
+          "en": "pay a bill online",
+          "de": "eine Rechnung online zahlen",
+          "tr": "faturayı internetten ödemek"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Poruka za gospodina Tarika Begića. Ovdje Amela iz banke. Vaša kartica je blokirana zbog sigurnosti. Molimo vas da nam hitno vratite poziv na broj 033 555 100. Hvala."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "answers": [
+        "Molim te, vrati mi poziv."
+      ],
+      "audioText": "Molim te, vrati mi poziv."
+    }
+  ]
+}

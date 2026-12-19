@@ -1,0 +1,167 @@
+{
+  "id": "de-b2-c04-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Handling questions and objections confidently.",
+    "tr": "Soru ve itirazları özgüvenle yanıtlamak.",
+    "bs": "Suvereno odgovaranje na pitanja i prigovore."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-berechtigt",
+      "t": "berechtigt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "justified, legitimate"
+        ],
+        "tr": [
+          "haklı, yerinde"
+        ],
+        "bs": [
+          "opravdan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nachreichen",
+      "t": "nachreichen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "reicht nach",
+        "praeteritum": "reichte nach",
+        "perfect": "hat nachgereicht"
+      },
+      "translations": {
+        "en": [
+          "to submit later"
+        ],
+        "tr": [
+          "sonradan iletmek"
+        ],
+        "bs": [
+          "naknadno dostaviti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-einwand",
+    "de-v-publikum",
+    "de-v-vortrag"
+  ],
+  "sentences": [
+    {
+      "t": "Das ist eine berechtigte Frage, vielen Dank.",
+      "translations": {
+        "en": [
+          "That's a legitimate question, thank you."
+        ],
+        "tr": [
+          "Bu yerinde bir soru, teşekkürler."
+        ],
+        "bs": [
+          "To je opravdano pitanje, hvala."
+        ]
+      },
+      "focus": "berechtigte"
+    },
+    {
+      "t": "Die genauen Zahlen habe ich gerade nicht im Kopf, ich reiche sie gern nach.",
+      "translations": {
+        "en": [
+          "I don't have the exact figures in my head right now; I'll be happy to send them later."
+        ],
+        "tr": [
+          "Tam rakamlar şu an aklımda değil, sonradan memnuniyetle iletirim."
+        ],
+        "bs": [
+          "Tačne brojke trenutno nemam u glavi, rado ću ih naknadno dostaviti."
+        ]
+      },
+      "focus": "reiche"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Jemand fragt nach Zahlen, die Sie nicht kennen. Was sagen Sie?",
+      "options": [
+        "Das kann ich Ihnen im Moment nicht genau sagen, aber ich schicke Ihnen die Zahlen gern nach der Präsentation.",
+        "Das weiß ich nicht. Nächste Frage.",
+        "Das ist eine dumme Frage."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Zuhörer: „Ihre Zahlen sind doch viel zu optimistisch!“ – Sie:",
+      "options": [
+        "Ich verstehe Ihren Einwand. Die Annahmen beruhen auf den letzten drei Jahren; ich zeige Ihnen gern die Quelle.",
+        "Nein, sind sie nicht.",
+        "Das haben Sie falsch verstanden."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "After your talk on cargo bikes, answer the audience's questions calmly.",
+        "tr": "Yük bisikletleri hakkındaki konuşmanızdan sonra dinleyicilerin sorularını sakin bir şekilde yanıtlayın.",
+        "bs": "Nakon izlaganja o teretnim biciklima mirno odgovorite na pitanja publike."
+      },
+      "turns": [
+        {
+          "speaker": "Zuhörer",
+          "t": "Wie viel hat das Projekt denn gekostet?",
+          "translations": {
+            "en": "So how much did the project cost?",
+            "tr": "Proje ne kadara mal oldu peki?",
+            "bs": "Pa koliko je projekat koštao?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Gute Frage. Die genauen Kosten habe ich nicht dabei, aber ich reiche sie gern per E-Mail nach.",
+          "learner": true,
+          "options": [
+            "Gute Frage. Die genauen Kosten habe ich nicht dabei, aber ich reiche sie gern per E-Mail nach.",
+            "Keine Ahnung.",
+            "Das ist geheim."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Zuhörerin",
+          "t": "Ist das nicht nur etwas für junge, sportliche Leute?",
+          "translations": {
+            "en": "Isn't that just for young, sporty people?",
+            "tr": "Bu sadece genç ve sportif insanlar için değil mi?",
+            "bs": "Nije li to samo za mlade, sportske ljude?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Das ist ein berechtigter Einwand. Allerdings hatten viele Räder einen Elektromotor, sodass auch ältere Beschäftigte sie nutzen konnten.",
+          "learner": true,
+          "options": [
+            "Das ist ein berechtigter Einwand. Allerdings hatten viele Räder einen Elektromotor, sodass auch ältere Beschäftigte sie nutzen konnten.",
+            "Ja, genau.",
+            "Nein, das stimmt nicht."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Sie haben gesagt, die Räder sind schneller. Gilt das auch bei Schnee?",
+      "modelAnswer": "Danke für die Frage. Nein, bei Schnee waren die Räder deutlich langsamer. Das habe ich bei den Herausforderungen auch erwähnt. Für den Winter bräuchte man also andere Lösungen."
+    }
+  ]
+}

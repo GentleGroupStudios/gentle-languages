@@ -1,0 +1,244 @@
+{
+  "id": "tr-b1-c30-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Supposition: -DIr, -mIştIr, herhalde (Yorulmuşsundur).",
+    "de": "Vermutung.",
+    "bs": "Pretpostavka."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-tahmin",
+      "t": "tahmin",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "guess",
+          "estimate",
+          "forecast"
+        ],
+        "de": [
+          "die Vermutung",
+          "Vermutung",
+          "Schätzung"
+        ],
+        "bs": [
+          "pretpostavka",
+          "procjena"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-olasilik",
+      "t": "olasılık",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "possibility",
+          "probability"
+        ],
+        "de": [
+          "die Möglichkeit",
+          "Möglichkeit"
+        ],
+        "bs": [
+          "mogućnost",
+          "vjerovatnoća"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sasirtici",
+      "t": "şaşırtıcı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "surprising"
+        ],
+        "de": [
+          "überraschend"
+        ],
+        "bs": [
+          "iznenađujući"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-herhalde",
+    "tr-v-muhtemelen",
+    "tr-v-tahmin-etmek"
+  ],
+  "sentences": [
+    {
+      "t": "Benim tahminim, onlar trafikte kaldı.",
+      "translations": {
+        "en": [
+          "My guess is that they got stuck in traffic."
+        ],
+        "de": [
+          "Ich vermute, sie stecken im Stau."
+        ],
+        "bs": [
+          "Moja pretpostavka je da su zapeli u gužvi."
+        ]
+      },
+      "focus": "tahminim"
+    },
+    {
+      "t": "Her olasılığı düşünmemiz lazım.",
+      "translations": {
+        "en": [
+          "We need to consider every possibility."
+        ],
+        "de": [
+          "Wir müssen jede Möglichkeit bedenken."
+        ],
+        "bs": [
+          "Moramo razmotriti svaku mogućnost."
+        ]
+      },
+      "focus": "olasılığı"
+    },
+    {
+      "t": "Sonuç hiç de şaşırtıcı değil.",
+      "translations": {
+        "en": [
+          "The result isn't surprising at all."
+        ],
+        "de": [
+          "Das Ergebnis ist überhaupt nicht überraschend."
+        ],
+        "bs": [
+          "Rezultat uopće nije iznenađujući."
+        ]
+      },
+      "focus": "şaşırtıcı"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-supposition-dir",
+    "summary": {
+      "en": "In speech -DIr after the predicate (and after the person ending) means \"must be / probably\": Yorgunsundur (you must be tired), Evdedir (she's probably at home), Biliyordur (he probably knows). About the past: -mIştIr (Uçak inmiştir – the plane has probably landed). Often with herhalde / muhtemelen. In formal writing -DIr states facts (Ankara başkenttir).",
+      "de": "Im Gespräch: -DIr = wohl / bestimmt (Yorgunsundur, Evdedir); Vergangenheit -mIştIr. Förmlich: Tatsachen.",
+      "bs": "U govoru: -DIr = mora biti / vjerovatno (Yorgunsundur, Evdedir); prošlost -mIştIr. Formalno: činjenice."
+    },
+    "examples": [
+      {
+        "t": "Bütün gün yürüdün, yorulmuşsundur.",
+        "translations": {
+          "en": "You walked all day, you must be tired.",
+          "de": "Du bist den ganzen Tag gelaufen, du bist bestimmt müde.",
+          "bs": "Cijeli dan si hodao, mora da si se umorio."
+        }
+      },
+      {
+        "t": "Herhalde mesajımı henüz görmemiştir.",
+        "translations": {
+          "en": "She probably hasn't seen my message yet.",
+          "de": "Sie hat meine Nachricht wohl noch nicht gesehen.",
+          "bs": "Vjerovatno još nije vidjela moju poruku."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Bu saatte market kapalı___ . · Çok çalıştınız, acıkmışsınız___ . · Merak etme, eve varmış___ .",
+      "blanks": [
+        {
+          "answers": [
+            "dır"
+          ],
+          "options": [
+            "dır",
+            "tır",
+            "dir"
+          ]
+        },
+        {
+          "answers": [
+            "dır"
+          ],
+          "options": [
+            "dır",
+            "dir",
+            "tır"
+          ]
+        },
+        {
+          "answers": [
+            "tır"
+          ],
+          "options": [
+            "tır",
+            "dır",
+            "tir"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is a guess about the past?",
+        "de": "Welcher Satz ist eine Vermutung über Vergangenes?",
+        "bs": "Koja rečenica je pretpostavka o prošlosti?"
+      },
+      "options": [
+        "Tren kalkmıştır.",
+        "Tren kalkıyor.",
+        "Tren kalkacak."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it a guess: Selim şimdi işte. →",
+        "de": "Mach eine Vermutung daraus.",
+        "bs": "Pretvori u pretpostavku."
+      },
+      "answers": [
+        "Selim şimdi iştedir.",
+        "Selim herhalde şimdi iştedir.",
+        "Herhalde Selim şimdi iştedir."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: They have probably forgotten our appointment.",
+        "de": "Ordne.",
+        "bs": "Poredaj."
+      },
+      "items": [
+        "Herhalde",
+        "randevumuzu",
+        "unutmuşlardır"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "A friend has just arrived after a 10-hour bus journey. You say:",
+        "de": "Ein Freund kommt nach 10 Stunden Busfahrt an. Du sagst:",
+        "bs": "Prijatelj je stigao nakon 10 sati vožnje. Kažeš:"
+      },
+      "options": [
+        "Hoş geldin! Çok yorulmuşsundur.",
+        "Hoş geldin! Yorulmalıydın.",
+        "Hoş geldin! Yorulsaydın."
+      ],
+      "correct": 0
+    }
+  ]
+}

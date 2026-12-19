@@ -1,0 +1,385 @@
+{
+  "id": "tr-b1-c09-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: getting a quote from a removal company.",
+    "de": "Dialog: ein Angebot von einer Umzugsfirma einholen.",
+    "bs": "Dijalog: traženje ponude od firme za selidbe."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-tasima-ucreti",
+      "t": "taşıma ücreti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "removal fee"
+        ],
+        "de": [
+          "die Umzugskosten"
+        ],
+        "bs": [
+          "cijena selidbe"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-asansorlu-tasima",
+      "t": "asansörlü taşıma",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "moving with an external furniture lift"
+        ],
+        "de": [
+          "Umzug mit Möbellift"
+        ],
+        "bs": [
+          "selidba s vanjskim liftom"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-fiyat-teklifi-almak",
+      "t": "fiyat teklifi almak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to get a quote"
+        ],
+        "de": [
+          "ein Angebot einholen"
+        ],
+        "bs": [
+          "dobiti ponudu"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-paketlemek",
+      "t": "paketlemek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "paketliyorum"
+      },
+      "translations": {
+        "en": [
+          "to pack"
+        ],
+        "de": [
+          "verpacken",
+          "einpacken"
+        ],
+        "bs": [
+          "pakovati",
+          "zapakovati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-nakliyat-firmasi",
+    "tr-v-koli",
+    "tr-v-kirilacak-esya",
+    "tr-v-teklif"
+  ],
+  "sentences": [
+    {
+      "t": "Üç firmadan fiyat teklifi aldık.",
+      "translations": {
+        "en": [
+          "We got quotes from three companies."
+        ],
+        "de": [
+          "Wir haben Angebote von drei Firmen eingeholt."
+        ],
+        "bs": [
+          "Dobili smo ponude od tri firme."
+        ]
+      },
+      "focus": "fiyat teklifi"
+    },
+    {
+      "t": "Taşıma ücretine paketleme dahil mi?",
+      "translations": {
+        "en": [
+          "Is packing included in the removal fee?"
+        ],
+        "de": [
+          "Ist das Verpacken im Preis enthalten?"
+        ],
+        "bs": [
+          "Je li pakovanje uključeno u cijenu selidbe?"
+        ]
+      },
+      "focus": "Taşıma ücretine"
+    },
+    {
+      "t": "Bina dar olduğu için asansörlü taşıma gerekiyor.",
+      "translations": {
+        "en": [
+          "Because the building is narrow, we need an external lift."
+        ],
+        "de": [
+          "Weil das Haus eng ist, braucht man einen Möbellift."
+        ],
+        "bs": [
+          "Pošto je zgrada uska, potrebna je selidba s liftom."
+        ]
+      },
+      "focus": "asansörlü taşıma"
+    },
+    {
+      "t": "Kırılacak eşyaları kendimiz paketleyeceğiz.",
+      "translations": {
+        "en": [
+          "We'll pack the fragile things ourselves."
+        ],
+        "de": [
+          "Die zerbrechlichen Sachen packen wir selbst ein."
+        ],
+        "bs": [
+          "Lomljive stvari ćemo sami zapakovati."
+        ]
+      },
+      "focus": "paketleyeceğiz"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Nakliyat firmasıyla telefonda",
+      "de": "Mit der Umzugsfirma am Telefon",
+      "bs": "Telefonom s firmom za selidbe"
+    },
+    "context": {
+      "en": "Dino is moving from Bakırköy to Ataşehir and calls a removal company.",
+      "de": "Dino zieht von Bakırköy nach Ataşehir und ruft eine Umzugsfirma an.",
+      "bs": "Dino se seli iz Bakırköya u Ataşehir i zove firmu za selidbe."
+    },
+    "lines": [
+      {
+        "speaker": "Görevli",
+        "t": "Yıldız Nakliyat, buyurun.",
+        "translations": {
+          "en": "Yıldız Removals, how can I help?",
+          "de": "Yıldız Umzüge, bitte.",
+          "bs": "Yıldız selidbe, izvolite."
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Merhaba, ayın yirmisinde taşınacağım. Fiyat teklifi almak istiyorum.",
+        "translations": {
+          "en": "Hello, I'm moving on the twentieth. I'd like a quote.",
+          "de": "Hallo, ich ziehe am Zwanzigsten um. Ich hätte gern ein Angebot.",
+          "bs": "Dobar dan, selim se dvadesetog. Htio bih dobiti ponudu."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Tabii. Ev kaç oda, hangi katta? Taşınacağınız ev kaçıncı katta?",
+        "translations": {
+          "en": "Of course. How many rooms, which floor? And which floor is the place you're moving to on?",
+          "de": "Natürlich. Wie viele Zimmer, welcher Stock? Und in welchem Stock ist die neue Wohnung?",
+          "bs": "Naravno. Koliko soba, koji sprat? Na kojem spratu je stan u koji se selite?"
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Şu an oturduğum ev 2+1, üçüncü katta. Yeni ev de beşinci katta, asansör var ama küçük.",
+        "translations": {
+          "en": "The flat I live in now is 2+1 on the third floor. The new one is on the fifth floor; there's a lift but it's small.",
+          "de": "Meine jetzige Wohnung ist 2+1 im dritten Stock. Die neue ist im fünften, mit kleinem Aufzug.",
+          "bs": "Stan u kojem sada živim je 2+1 na trećem spratu. Novi je na petom, ima lift ali je mali."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "O zaman asansörlü taşıma yapalım. Paketlemeyi de biz mi yapalım?",
+        "translations": {
+          "en": "Then let's use an external lift. Shall we do the packing too?",
+          "de": "Dann machen wir es mit Möbellift. Sollen wir auch einpacken?",
+          "bs": "Onda radimo selidbu s liftom. Da li da mi i pakujemo?"
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Kitapları ve kıyafetleri ben paketlerim, ama kırılacak eşyaları size paketletmek istiyorum.",
+        "translations": {
+          "en": "I'll pack the books and clothes, but I'd like you to pack the fragile items.",
+          "de": "Bücher und Kleidung packe ich selbst, aber das Zerbrechliche sollen Sie verpacken.",
+          "bs": "Knjige i odjeću ću ja spakovati, ali lomljive stvari bih da vi zapakujete."
+        }
+      },
+      {
+        "speaker": "Görevli",
+        "t": "Anladım. Yarın bir arkadaşımız gelip eşyalara bakar, sonra size kesin fiyat veririz.",
+        "translations": {
+          "en": "Understood. Tomorrow a colleague will come and look at the things, then we'll give you a firm price.",
+          "de": "Verstanden. Morgen kommt ein Kollege, schaut sich alles an, dann bekommen Sie einen festen Preis.",
+          "bs": "Razumijem. Sutra će doći naš kolega pogledati stvari, pa ćemo vam dati tačnu cijenu."
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Çok iyi. Saat beşten sonra evdeyim.",
+        "translations": {
+          "en": "Great. I'm at home after five.",
+          "de": "Sehr gut. Ab fünf bin ich zu Hause.",
+          "bs": "Odlično. Kod kuće sam poslije pet."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which floor is Dino moving to?",
+        "de": "In welchen Stock zieht Dino?",
+        "bs": "Na koji sprat se Dino seli?"
+      },
+      "options": [
+        {
+          "en": "5th",
+          "de": "5.",
+          "bs": "peti"
+        },
+        {
+          "en": "3rd",
+          "de": "3.",
+          "bs": "treći"
+        },
+        {
+          "en": "ground floor",
+          "de": "Erdgeschoss",
+          "bs": "prizemlje"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What will the company pack?",
+        "de": "Was packt die Firma ein?",
+        "bs": "Šta će firma zapakovati?"
+      },
+      "options": [
+        {
+          "en": "the fragile items",
+          "de": "das Zerbrechliche",
+          "bs": "lomljive stvari"
+        },
+        {
+          "en": "the books",
+          "de": "die Bücher",
+          "bs": "knjige"
+        },
+        {
+          "en": "everything",
+          "de": "alles",
+          "bs": "sve"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When will Dino get a firm price?",
+        "de": "Wann bekommt Dino einen festen Preis?",
+        "bs": "Kada će Dino dobiti tačnu cijenu?"
+      },
+      "options": [
+        {
+          "en": "after someone looks at his things",
+          "de": "nachdem jemand die Sachen angesehen hat",
+          "bs": "nakon što neko pogleda stvari"
+        },
+        {
+          "en": "immediately on the phone",
+          "de": "sofort am Telefon",
+          "bs": "odmah telefonom"
+        },
+        {
+          "en": "on moving day",
+          "de": "am Umzugstag",
+          "bs": "na dan selidbe"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Kırılacak eşyaları size paket___ istiyorum.",
+      "translation": {
+        "en": "I want you to pack the fragile items.",
+        "de": "Das Zerbrechliche sollen Sie einpacken.",
+        "bs": "Lomljive stvari želim da vi zapakujete."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "letmek"
+          ],
+          "options": [
+            "letmek",
+            "lemek",
+            "ledim"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call a removal company and ask for a quote.",
+        "de": "Ruf eine Umzugsfirma an und bitte um ein Angebot.",
+        "bs": "Nazovi firmu za selidbe i traži ponudu."
+      },
+      "turns": [
+        {
+          "speaker": "Görevli",
+          "t": "Merhaba, nasıl yardımcı olabilirim?",
+          "translations": {
+            "en": "Hello, how can I help?",
+            "de": "Hallo, wie kann ich helfen?",
+            "bs": "Dobar dan, kako mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Gelecek ay taşınacağım, fiyat teklifi almak istiyorum.",
+          "learner": true,
+          "options": [
+            "Gelecek ay taşınacağım, fiyat teklifi almak istiyorum.",
+            "Geçen ay taşınacağım, teklif verdim.",
+            "Gelecek ay taşındım, fiyat almak teklif."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Paketlemeyi de biz yapalım mı?",
+          "translations": {
+            "en": "Shall we do the packing as well?",
+            "de": "Sollen wir auch einpacken?",
+            "bs": "Da li da mi i pakujemo?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

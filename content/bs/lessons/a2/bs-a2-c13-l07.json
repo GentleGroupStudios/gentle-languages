@@ -1,0 +1,248 @@
+{
+  "id": "bs-a2-c13-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a formal email to a guesthouse asking about a room.",
+    "de": "Schreib eine formelle E-Mail an eine Pension mit einer Zimmeranfrage.",
+    "tr": "Bir pansiyona oda sormak için resmî bir e-posta yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-upit",
+      "t": "upit",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "upiti",
+      "translations": {
+        "en": [
+          "enquiry",
+          "inquiry"
+        ],
+        "de": [
+          "die Anfrage",
+          "Anfrage"
+        ],
+        "tr": [
+          "bilgi talebi",
+          "soru"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-odlazak",
+      "t": "odlazak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "odlasci",
+      "translations": {
+        "en": [
+          "departure"
+        ],
+        "de": [
+          "die Abreise",
+          "Abreise",
+          "die Abfahrt",
+          "Abfahrt"
+        ],
+        "tr": [
+          "ayrılış",
+          "gidiş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-potvrditi",
+      "t": "potvrditi",
+      "pos": "verb",
+      "forms": {
+        "1sg": "potvrdim",
+        "3pl": "potvrde",
+        "perfekat-m": "potvrdio"
+      },
+      "translations": {
+        "en": [
+          "to confirm"
+        ],
+        "de": [
+          "bestätigen"
+        ],
+        "tr": [
+          "onaylamak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-s-postovanjem",
+      "t": "s poštovanjem",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "yours sincerely",
+          "kind regards"
+        ],
+        "de": [
+          "mit freundlichen Grüßen"
+        ],
+        "tr": [
+          "saygılarımla"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-unaprijed",
+      "t": "unaprijed",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "in advance"
+        ],
+        "de": [
+          "im Voraus"
+        ],
+        "tr": [
+          "önceden"
+        ]
+      },
+      "example": {
+        "t": "Hvala unaprijed.",
+        "translations": {
+          "en": "Thanks in advance.",
+          "de": "Vielen Dank im Voraus.",
+          "tr": "Şimdiden teşekkürler."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-postovani",
+    "bs-v-rezervacija",
+    "bs-v-dolazak",
+    "bs-v-nocenje",
+    "bs-v-dvokrevetna-soba"
+  ],
+  "sentences": [
+    {
+      "t": "Pišem vam u vezi sa smještajem u augustu.",
+      "translations": {
+        "en": [
+          "I’m writing to you regarding accommodation in August.",
+          "I'm writing to you regarding accommodation in August."
+        ],
+        "de": [
+          "Ich schreibe Ihnen bezüglich einer Unterkunft im August."
+        ],
+        "tr": [
+          "Ağustos ayındaki konaklama ile ilgili size yazıyorum."
+        ]
+      },
+      "focus": "u vezi sa",
+      "register": "formal"
+    },
+    {
+      "t": "Molim vas da mi potvrdite rezervaciju.",
+      "translations": {
+        "en": [
+          "Please confirm my booking."
+        ],
+        "de": [
+          "Bitte bestätigen Sie meine Reservierung."
+        ],
+        "tr": [
+          "Lütfen rezervasyonumu onaylayın."
+        ]
+      },
+      "focus": "potvrdite",
+      "register": "formal"
+    },
+    {
+      "t": "Hvala unaprijed na odgovoru.",
+      "translations": {
+        "en": [
+          "Thank you in advance for your reply."
+        ],
+        "de": [
+          "Vielen Dank im Voraus für Ihre Antwort."
+        ],
+        "tr": [
+          "Cevabınız için şimdiden teşekkürler."
+        ]
+      },
+      "focus": "unaprijed",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "formal",
+            "de": "formell",
+            "tr": "resmî"
+          },
+          "items": [
+            "Poštovani,",
+            "S poštovanjem,",
+            "Molim vas da …"
+          ]
+        },
+        {
+          "label": {
+            "en": "informal",
+            "de": "informell",
+            "tr": "samimi"
+          },
+          "items": [
+            "Ćao!",
+            "Pozdrav,",
+            "Javi se!"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a formal email (70–100 words) to a guesthouse in Mostar: dates of arrival and departure, type of room, number of people, and two indirect questions (e.g. whether breakfast is included, whether there is parking).",
+        "de": "Schreib eine formelle E-Mail (70–100 Wörter) an eine Pension in Mostar: An- und Abreise, Zimmerart, Personen und zwei indirekte Fragen.",
+        "tr": "Mostar’daki bir pansiyona resmî e-posta yazın (70–100 kelime): geliş-gidiş tarihleri, oda türü, kişi sayısı ve iki dolaylı soru."
+      },
+      "minWords": 70,
+      "maxWords": 100,
+      "rubric": [
+        "task",
+        "formality",
+        "grammar",
+        "structure"
+      ],
+      "modelAnswer": "Poštovani,\npišem vam u vezi sa smještajem u Mostaru. Moj suprug i ja bismo htjeli rezervisati jednu dvokrevetnu sobu od 12. do 15. augusta, dakle za tri noćenja. Zanima me da li je doručak uključen u cijenu i koliko košta noćenje. Možete li mi reći i da li imate parking, jer dolazimo autom? Dolazak planiramo oko 16 sati. Molim vas da mi potvrdite rezervaciju.\nHvala unaprijed na odgovoru.\nS poštovanjem,\nAnna Müller",
+      "checklist": [
+        {
+          "en": "I used Poštovani and S poštovanjem.",
+          "de": "Poštovani und S poštovanjem benutzt.",
+          "tr": "Poštovani ve S poštovanjem kullandım."
+        },
+        {
+          "en": "I gave dates, room type and number of people.",
+          "de": "Daten, Zimmerart, Personenzahl.",
+          "tr": "Tarihler, oda türü, kişi sayısı."
+        },
+        {
+          "en": "I asked two indirect questions (da li …, koliko …).",
+          "de": "Zwei indirekte Fragen.",
+          "tr": "İki dolaylı soru sordum."
+        },
+        {
+          "en": "I used the polite Vi form and the conditional (htjeli bismo).",
+          "de": "Vi-Form und Konditional.",
+          "tr": "Vi biçimi ve şart kipi kullandım."
+        }
+      ]
+    }
+  ]
+}

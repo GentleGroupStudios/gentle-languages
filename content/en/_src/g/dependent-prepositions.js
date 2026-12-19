@@ -1,0 +1,38 @@
+// Grammar topic: en-g-dependent-prepositions (B1).
+'use strict';
+const { C, Z, I, K, M } = require('../h');
+
+module.exports = {
+  id: 'en-g-dependent-prepositions',
+  title: 'Dependent prepositions // Feste Präpositionen // Sabit edatlar // Vezani prijedlozi',
+  exp: {
+    de: "### Was sind feste Präpositionen?\nViele Adjektive, Verben und Nomen haben eine **feste Präposition**. Man muss sie **zusammen** lernen – die Präposition ist oft anders als im Deutschen!\n\n### Adjektiv + Präposition\n| Englisch | Deutsch |\n|---|---|\n| interested **in** | interessiert **an** |\n| good **at** | gut **in** |\n| afraid **of** | Angst **vor** |\n| proud **of** | stolz **auf** |\n| worried **about** | besorgt **über/um** |\n| tired **of** / fed up **with** | genug haben **von** |\n| famous **for** | berühmt **für** |\n| different **from** | anders **als** |\n| married **to** | verheiratet **mit** ⚠️ |\n| angry **with** (Person) / **about** (Sache) | wütend **auf/über** |\n\n### Verb + Präposition\n| Englisch | Deutsch |\n|---|---|\n| depend **on** | abhängen **von** ⚠️ |\n| listen **to** | zuhören (Dativ) |\n| wait **for** | warten **auf** |\n| apologize **for** | sich entschuldigen **für** |\n| complain **about** | sich beschweren **über** |\n| concentrate **on** | sich konzentrieren **auf** |\n| succeed **in** | Erfolg haben **bei** |\n| ⚠️ discuss sth | **über** etw. diskutieren – im Englischen **ohne** Präposition! |\n\n### Nach der Präposition: -ing\nFolgt ein Verb, steht es in der **-ing-Form**: *I'm interested **in learning** Spanish.* · *She apologized **for being** late.*",
+    tr: "### Sabit edatlar nedir?\nBirçok sıfat, fiil ve ismin **sabit bir edatı** vardır. Bunları **birlikte** öğrenmek gerekir – edat Türkçedeki hâl ekinden genellikle tahmin edilemez!\n\n### Sıfat + edat\n| İngilizce | Türkçe |\n|---|---|\n| interested **in** | -e ilgili |\n| good **at** | -de iyi |\n| afraid **of** | -den korkmak |\n| proud **of** | -le gurur duymak |\n| worried **about** | -den endişeli |\n| tired **of** / fed up **with** | -den bıkmış |\n| famous **for** | ile ünlü |\n| different **from** | -den farklı |\n| married **to** | ile evli ⚠️ (~~married with~~ değil) |\n| angry **with** (kişi) / **about** (konu) | -e kızgın |\n\n### Fiil + edat\n| İngilizce | Türkçe |\n|---|---|\n| depend **on** | -e bağlı olmak |\n| listen **to** | -i dinlemek ⚠️ |\n| wait **for** | -i beklemek ⚠️ |\n| apologize **for** | için özür dilemek |\n| complain **about** | -den şikâyet etmek |\n| concentrate **on** | -e konsantre olmak |\n| succeed **in** | -de başarılı olmak |\n| ⚠️ discuss sth | bir şeyi tartışmak – edatsız! (~~discuss about~~) |\n\n### Edattan sonra: -ing\nArdından fiil gelirse **-ing** hâlinde olur: *I'm interested **in learning** Spanish.* · *She apologized **for being** late.*",
+    bs: "### Šta su vezani prijedlozi?\nMnogi pridjevi, glagoli i imenice imaju **stalan prijedlog**. Treba ih učiti **zajedno** – prijedlog je često drugačiji nego u bosanskom!\n\n### Pridjev + prijedlog\n| Engleski | Bosanski |\n|---|---|\n| interested **in** | zainteresovan **za** |\n| good **at** | dobar **u** |\n| afraid **of** | bojati se (+ gen.) |\n| proud **of** | ponosan **na** |\n| worried **about** | zabrinut **zbog/za** |\n| tired **of** / fed up **with** | sit (+ gen.) |\n| famous **for** | poznat **po** |\n| different **from** | drugačiji **od** |\n| married **to** | oženjen/udata **za** |\n| angry **with** (osoba) / **about** (stvar) | ljut **na** ⚠️ (~~angry on~~) |\n\n### Glagol + prijedlog\n| Engleski | Bosanski |\n|---|---|\n| depend **on** | zavisiti **od** ⚠️ (~~depend of~~) |\n| listen **to** | slušati (+ ak.) |\n| wait **for** | čekati (+ ak.) |\n| apologize **for** | izviniti se **za/zbog** |\n| complain **about** | žaliti se **na** |\n| concentrate **on** | koncentrisati se **na** |\n| succeed **in** | uspjeti **u** |\n| ⚠️ discuss sth | razgovarati **o** nečemu – u engleskom **bez** prijedloga! |\n\n### Poslije prijedloga: -ing\nAko slijedi glagol, on je u **-ing obliku**: *I'm interested **in learning** Spanish.* · *She apologized **for being** late.*",
+  },
+  rules: [
+    ['Adjektiv + Präposition // Sıfat + edat // Pridjev + prijedlog', 'interested in, good at, afraid of, proud of, worried about, famous for … // interested in, good at, afraid of, proud of, worried about, famous for … // interested in, good at, afraid of, proud of, worried about, famous for …',
+      [["She's very good at taking photos.", 'Sie kann sehr gut fotografieren. // Fotoğraf çekmekte çok iyi. // Jako je dobra u fotografisanju.']]],
+    ['Verb + Präposition // Fiil + edat // Glagol + prijedlog', 'depend on, listen to, wait for, apologize for, complain about … // depend on, listen to, wait for, apologize for, complain about … // depend on, listen to, wait for, apologize for, complain about …',
+      [["It depends on the weather.", 'Es hängt vom Wetter ab. // Havaya bağlı. // Zavisi od vremena.']]],
+    ['Präposition + -ing // Edat + -ing // Prijedlog + -ing', 'Nach einer Präposition steht das Verb mit -ing. // Edattan sonra fiil -ing alır. // Poslije prijedloga glagol dolazi s -ing.',
+      [["I'm tired of seeing ads everywhere.", 'Ich habe es satt, überall Werbung zu sehen. // Her yerde reklam görmekten bıktım. // Dosta mi je gledanja reklama svuda.']]],
+  ],
+  mist: [
+    ['It depends of the price.', 'It depends on the price.', 'depend on – immer on. // depend on – her zaman on. // depend on – uvijek on.'],
+    ["She's married with a doctor.", "She's married to a doctor.", 'married to. // married to. // married to.'],
+    ["We discussed about the problem.", 'We discussed the problem.', 'discuss ohne Präposition. // discuss edatsız. // discuss bez prijedloga.'],
+    ["I'm interested for photography.", "I'm interested in photography.", 'interested in. // interested in. // interested in.'],
+    ["He's angry on me.", "He's angry with me.", 'angry with (Person). // angry with (kişi). // angry with (osoba).'],
+    ["Thanks for wait.", 'Thanks for waiting.', 'Nach Präposition: -ing. // Edattan sonra: -ing. // Poslije prijedloga: -ing.'],
+  ],
+  x: [
+    Z('multiple_blanks', "I'm not very good ___ math, but I'm interested ___ science.", [['at', ['at', 'in', 'on']], ['in', ['in', 'for', 'at']]], 'Ich bin nicht sehr gut in Mathe, aber ich interessiere mich für Naturwissenschaften. // Matematikte pek iyi değilim ama fene ilgim var. // Nisam baš dobar u matematici, ali zanima me nauka.'),
+    Z('fill_blank', 'Whether we go or not depends ___ the weather.', [['on', ['on', 'of', 'from', 'about']]], 'Ob wir gehen oder nicht, hängt vom Wetter ab. // Gidip gitmememiz havaya bağlı. // Hoćemo li ići ili ne zavisi od vremena.'),
+    C('correct_sentence_selection', 'Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ['She apologized for being late.', 'She apologized for be late.', 'She apologized about to be late.', 'She apologized to being late.'], 0),
+    I('grammar_correction', "Korrigiere: We need to discuss about your new job. // Düzeltin: We need to discuss about your new job. // Ispravite: We need to discuss about your new job.", ['We need to discuss your new job.', 'We need to talk about your new job.']),
+    M('word_matching', [['afraid', 'of'], ['proud', 'of'], ['famous', 'for'], ['worried', 'about'], ['different', 'from']], { ins: 'Welche Präposition passt? // Hangi edat uygun? // Koji prijedlog odgovara?' }),
+    K('word_categorization', [['on', ['depend', 'concentrate', 'rely']], ['for', ['wait', 'apologize', 'famous']], ['about', ['complain', 'worried', 'think']]]),
+  ],
+  rel: ['en-g-gerunds-infinitives', 'en-g-verb-patterns-basic'],
+};

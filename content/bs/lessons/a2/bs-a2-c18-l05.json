@@ -1,0 +1,272 @@
+{
+  "id": "bs-a2-c18-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a short team meeting.",
+    "de": "Hör eine kurze Teambesprechung.",
+    "tr": "Kısa bir ekip toplantısını dinleyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-tim",
+      "t": "tim",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "timovi",
+      "translations": {
+        "en": [
+          "team"
+        ],
+        "de": [
+          "das Team",
+          "Team"
+        ],
+        "tr": [
+          "ekip",
+          "takım"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izvjestaj",
+      "t": "izvještaj",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "izvještaji",
+      "translations": {
+        "en": [
+          "report"
+        ],
+        "de": [
+          "der Bericht",
+          "Bericht"
+        ],
+        "tr": [
+          "rapor"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-klijent",
+      "t": "klijent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "klijenti",
+      "translations": {
+        "en": [
+          "client"
+        ],
+        "de": [
+          "der Kunde",
+          "Kunde",
+          "der Klient",
+          "Klient"
+        ],
+        "tr": [
+          "müşteri"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-predloziti",
+      "t": "predložiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "predložim",
+        "3pl": "predlože",
+        "perfekat-m": "predložio"
+      },
+      "translations": {
+        "en": [
+          "to suggest",
+          "to propose"
+        ],
+        "de": [
+          "vorschlagen"
+        ],
+        "tr": [
+          "önermek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dnevni-red",
+      "t": "dnevni red",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "dnevni redovi",
+      "translations": {
+        "en": [
+          "agenda"
+        ],
+        "de": [
+          "die Tagesordnung",
+          "Tagesordnung"
+        ],
+        "tr": [
+          "gündem"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-sastanak",
+    "bs-v-zadatak",
+    "bs-v-rok",
+    "bs-v-odjel"
+  ],
+  "sentences": [
+    {
+      "t": "Prva tačka dnevnog reda je novi klijent.",
+      "translations": {
+        "en": [
+          "The first item on the agenda is the new client."
+        ],
+        "de": [
+          "Der erste Punkt der Tagesordnung ist der neue Kunde."
+        ],
+        "tr": [
+          "Gündemin ilk maddesi yeni müşteri."
+        ]
+      },
+      "focus": "dnevnog reda"
+    },
+    {
+      "t": "Predlažem da izvještaj završimo do srijede.",
+      "translations": {
+        "en": [
+          "I suggest we finish the report by Wednesday."
+        ],
+        "de": [
+          "Ich schlage vor, dass wir den Bericht bis Mittwoch fertigstellen."
+        ],
+        "tr": [
+          "Raporu çarşambaya kadar bitirmemizi öneriyorum."
+        ]
+      },
+      "focus": "Predlažem"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the main topic of the meeting?",
+        "de": "Was ist das Hauptthema der Besprechung?",
+        "tr": "Toplantının ana konusu ne?"
+      },
+      "options": [
+        {
+          "en": "a new client from Tuzla",
+          "de": "ein neuer Kunde aus Tuzla",
+          "tr": "Tuzla’dan yeni bir müşteri"
+        },
+        {
+          "en": "the summer holidays",
+          "de": "die Sommerferien",
+          "tr": "yaz tatili"
+        },
+        {
+          "en": "a new printer",
+          "de": "ein neuer Drucker",
+          "tr": "yeni bir yazıcı"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Dobro jutro svima. Danas imamo samo dvije tačke dnevnog reda. Prvo, novi klijent: firma „Solana“ iz Tuzle želi novu web stranicu. Amra, ti ćeš pripremiti prijedlog do četvrtka. Haris, ti pošalji klijentu svoj izvještaj o prošloj kampanji. Drugo: u petak je Tomov rođendan, pa predlažem da poslije posla idemo zajedno na večeru. Ima li pitanja?"
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "Amra",
+          "right": "pripremiti prijedlog do četvrtka"
+        },
+        {
+          "left": "Haris",
+          "right": "poslati izvještaj klijentu"
+        },
+        {
+          "left": "svi",
+          "right": "ići na večeru u petak"
+        }
+      ],
+      "instruction": {
+        "en": "Listen and match the person and the task.",
+        "de": "Hör zu und ordne Person und Aufgabe zu.",
+        "tr": "Dinleyin, kişiyi ve görevi eşleştirin."
+      },
+      "audioText": "Amra, ti ćeš pripremiti prijedlog do četvrtka. Haris, ti pošalji klijentu svoj izvještaj o prošloj kampanji. U petak je Tomov rođendan, pa predlažem da poslije posla idemo zajedno na večeru."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "What does the client want? (2 words in Bosnian)",
+        "de": "Was will der Kunde? (2 Wörter)",
+        "tr": "Müşteri ne istiyor? (2 kelime)"
+      },
+      "answers": [
+        "novu web stranicu",
+        "web stranicu",
+        "novu stranicu",
+        "web stranica"
+      ],
+      "audioText": "Firma „Solana“ iz Tuzle želi novu web stranicu."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Why is there dinner on Friday?",
+        "de": "Warum gibt es am Freitag ein Abendessen?",
+        "tr": "Cuma günü neden akşam yemeği var?"
+      },
+      "options": [
+        {
+          "en": "It’s Tom’s birthday.",
+          "de": "Es ist Toms Geburtstag.",
+          "tr": "Tom’un doğum günü."
+        },
+        {
+          "en": "The client is coming.",
+          "de": "Der Kunde kommt.",
+          "tr": "Müşteri geliyor."
+        },
+        {
+          "en": "Amra is leaving.",
+          "de": "Amra geht.",
+          "tr": "Amra ayrılıyor."
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "U petak je Tomov rođendan, pa predlažem da poslije posla idemo zajedno na večeru."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "answers": [
+        "Haris, pošalji klijentu svoj izvještaj."
+      ],
+      "audioText": "Haris, pošalji klijentu svoj izvještaj."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "bs-b1-c08-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Recommend a place to visit.",
+    "de": "Einen Ort empfehlen.",
+    "tr": "Gezilecek bir yer önerin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-preporuciti-b1",
+      "t": "preporučiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "preporučim",
+        "3pl": "preporuče",
+        "perfekat-m": "preporučio"
+      },
+      "translations": {
+        "en": [
+          "to recommend (pf.)"
+        ],
+        "de": [
+          "empfehlen"
+        ],
+        "tr": [
+          "tavsiye etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-obavezno",
+      "t": "obavezno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "definitely",
+          "be sure to"
+        ],
+        "de": [
+          "unbedingt"
+        ],
+        "tr": [
+          "mutlaka"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ne-propustite",
+      "t": "ne propustite",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "don’t miss",
+          "don't miss"
+        ],
+        "de": [
+          "verpassen Sie nicht"
+        ],
+        "tr": [
+          "kaçırmayın"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Preporučujem vam da obavezno probate tufahiju.",
+      "translations": {
+        "en": [
+          "I recommend that you be sure to try tufahija."
+        ],
+        "de": [
+          "Ich empfehle Ihnen, unbedingt Tufahija zu probieren."
+        ],
+        "tr": [
+          "Tufahija’yı mutlaka denemenizi tavsiye ederim.",
+          "Tufahija'yı mutlaka denemenizi tavsiye ederim."
+        ]
+      },
+      "focus": "obavezno"
+    },
+    {
+      "t": "Ne propustite zalazak sunca sa Žute tabije.",
+      "translations": {
+        "en": [
+          "Don’t miss the sunset from Žuta tabija.",
+          "Don't miss the sunset from Žuta tabija."
+        ],
+        "de": [
+          "Verpassen Sie nicht den Sonnenuntergang von der Žuta tabija."
+        ],
+        "tr": [
+          "Žuta tabija’dan gün batımını kaçırmayın.",
+          "Žuta tabija'dan gün batımını kaçırmayın."
+        ]
+      },
+      "focus": "Ne propustite"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Recommend a place in your country to a Bosnian friend (1 minute): what it is, how to get there, where to stay, what not to miss.",
+        "de": "Empfiehl einem bosnischen Freund einen Ort in deinem Land (1 Minute).",
+        "tr": "Boşnak bir arkadaşınıza ülkenizden bir yer önerin (1 dakika)."
+      },
+      "modelAnswer": "Preporučio bih vam Kapadokiju u Turskoj. Iz Istanbula se može letjeti do Kayserija ili ići autobusom. Najbolje je odsjesti u nekom malom hotelu u pećini – to je posebno iskustvo. Obavezno ustanite rano i gledajte balone u zoru. I ne propustite podzemne gradove. Vrijedi posjetiti u proljeće ili na jesen, ljeti je prevruće."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A tourist asks you for a recommendation in Sarajevo. Choose the best answers.",
+        "de": "Ein Tourist fragt nach einer Empfehlung in Sarajevo.",
+        "tr": "Bir turist Saraybosna’da öneri istiyor."
+      },
+      "turns": [
+        {
+          "speaker": "Turist",
+          "t": "Imam samo jedan dan u Sarajevu. Šta biste mi preporučili?",
+          "translations": {
+            "en": "I only have one day in Sarajevo. What would you recommend?",
+            "de": "Ich habe nur einen Tag in Sarajevo. Was würden Sie empfehlen?",
+            "tr": "Saraybosna’da sadece bir günüm var. Ne önerirsiniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Obavezno prošetajte Baščaršijom i popnite se na Žutu tabiju.",
+            "Preporučim vam spavanje.",
+            "Ne propustite aerodrom."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Turist",
+          "t": "A gdje da jedem?",
+          "translations": {
+            "en": "And where should I eat?",
+            "de": "Und wo soll ich essen?",
+            "tr": "Peki nerede yemek yiyeyim?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Probajte ćevape ili buregdžinicu na Baščaršiji.",
+            "Jedite u hotelu.",
+            "Ne preporučujem jesti."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Preporučujem vam da obavezno probate tufahiju."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Ne propustite zalazak sunca sa Žute tabije."
+    }
+  ]
+}

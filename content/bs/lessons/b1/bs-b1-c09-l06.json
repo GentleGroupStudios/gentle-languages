@@ -1,0 +1,209 @@
+{
+  "id": "bs-b1-c09-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a call to customer support.",
+    "de": "Hör einen Anruf beim Kundendienst.",
+    "tr": "Müşteri hizmetlerine yapılan bir aramayı dinleyin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-korisnicka-podrska",
+      "t": "korisnička podrška",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "customer support"
+        ],
+        "de": [
+          "der Kundendienst",
+          "Kundendienst"
+        ],
+        "tr": [
+          "müşteri hizmetleri"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ostanite-na-vezi",
+      "t": "ostanite na vezi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "stay on the line",
+          "hold on"
+        ],
+        "de": [
+          "bleiben Sie dran"
+        ],
+        "tr": [
+          "hatta kalın"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-operater",
+      "t": "operater",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "operateri",
+      "translations": {
+        "en": [
+          "operator",
+          "agent"
+        ],
+        "de": [
+          "der Mitarbeiter (Hotline)",
+          "Mitarbeiter (Hotline)"
+        ],
+        "tr": [
+          "operatör"
+        ]
+      },
+      "notes": {
+        "en": "Female: operaterka.",
+        "de": "Weiblich: operaterka.",
+        "tr": "Kadın: operaterka."
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Molimo vas da ostanete na vezi, vaš poziv nam je važan.",
+      "translations": {
+        "en": [
+          "Please stay on the line, your call is important to us."
+        ],
+        "de": [
+          "Bitte bleiben Sie dran, Ihr Anruf ist uns wichtig."
+        ],
+        "tr": [
+          "Lütfen hatta kalın, aramanız bizim için önemli."
+        ]
+      },
+      "focus": "ostanete na vezi"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the customer’s problem?",
+        "de": "Was ist das Problem der Kundin?",
+        "tr": "Müşterinin sorunu ne?"
+      },
+      "options": [
+        {
+          "en": "She received the wrong size.",
+          "de": "Sie hat die falsche Größe bekommen.",
+          "tr": "Yanlış beden gelmiş."
+        },
+        {
+          "en": "The parcel never arrived.",
+          "de": "Das Paket kam nie an.",
+          "tr": "Paket hiç gelmemiş."
+        },
+        {
+          "en": "She was charged twice.",
+          "de": "Ihr wurde zweimal abgebucht.",
+          "tr": "İki kez ücret alınmış."
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "– Korisnička podrška, Amela, izvolite. – Dobar dan, zovem se Lejla Begić. Naručila sam haljinu broj 38, a stigla mi je 42. – Žao mi je zbog toga. Možete li mi reći broj narudžbe? – 5-7-3-1-2. – Hvala. Vidim da je greška bila kod nas. Kurir će sutra donijeti ispravnu veličinu i odmah uzeti pogrešnu. Troškove snosimo mi. – Super, hvala vam. – Nema na čemu, ugodan dan!"
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Who pays for the exchange?",
+        "de": "Wer zahlt den Umtausch?",
+        "tr": "Değişimin masrafını kim ödüyor?"
+      },
+      "options": [
+        {
+          "en": "the shop",
+          "de": "der Shop",
+          "tr": "mağaza"
+        },
+        {
+          "en": "Lejla",
+          "de": "Lejla",
+          "tr": "Lejla"
+        },
+        {
+          "en": "the courier",
+          "de": "der Kurier",
+          "tr": "kurye"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Vidim da je greška bila kod nas. Kurir će sutra donijeti ispravnu veličinu i odmah uzeti pogrešnu. Troškove snosimo mi."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write the order number you hear (digits).",
+        "de": "Schreib die Bestellnummer.",
+        "tr": "Duyduğunuz sipariş numarasını yazın."
+      },
+      "answers": [
+        "57312",
+        "5-7-3-1-2",
+        "5 7 3 1 2"
+      ],
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Broj narudžbe je pet, sedam, tri, jedan, dva."
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Report what the agent said: „Kurir će sutra donijeti ispravnu veličinu.“ → Operaterka je rekla da …",
+        "de": "Indirekt berichten:",
+        "tr": "Dolaylı aktarın:"
+      },
+      "answers": [
+        "Operaterka je rekla da će kurir sutra donijeti ispravnu veličinu.",
+        "da će kurir sutra donijeti ispravnu veličinu"
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın."
+      },
+      "answers": [
+        "Molimo vas da ostanete na vezi, vaš poziv nam je važan."
+      ],
+      "audioText": "Molimo vas da ostanete na vezi, vaš poziv nam je važan."
+    }
+  ]
+}

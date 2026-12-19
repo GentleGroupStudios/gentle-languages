@@ -1,0 +1,192 @@
+{
+  "id": "en-b2-c06-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Sprachnachricht verstehen und eine Antwort-E-Mail planen.",
+    "tr": "Bir sesli mesajı anlamak ve yanıt e-postası planlamak.",
+    "bs": "Razumjeti govornu poruku i isplanirati odgovor e-mailom."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-out-of-office",
+      "t": "out-of-office",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Abwesenheitsnotiz"
+        ],
+        "tr": [
+          "otomatik yanıt",
+          "ofis dışı mesajı"
+        ],
+        "bs": [
+          "automatska poruka o odsustvu"
+        ]
+      },
+      "example": {
+        "t": "I got an out-of-office reply – she's away until Monday.",
+        "translations": {
+          "de": "Ich habe eine Abwesenheitsnotiz bekommen – sie ist bis Montag weg.",
+          "tr": "Ofis dışı otomatik yanıtı aldım – pazartesiye kadar yokmuş.",
+          "bs": "Dobio sam automatski odgovor – odsutna je do ponedjeljka."
+        }
+      },
+      "register": "neutral",
+      "topic": "professional-emails"
+    },
+    {
+      "id": "en-v-at-the-latest",
+      "t": "at the latest",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "spätestens"
+        ],
+        "tr": [
+          "en geç"
+        ],
+        "bs": [
+          "najkasnije"
+        ]
+      },
+      "example": {
+        "t": "Please reply by Friday at the latest.",
+        "translations": {
+          "de": "Bitte antworten Sie spätestens bis Freitag.",
+          "tr": "Lütfen en geç cumaya kadar yanıt verin.",
+          "bs": "Molim vas, odgovorite najkasnije do petka."
+        }
+      },
+      "register": "neutral",
+      "topic": "professional-emails"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-voicemail",
+    "en-v-message",
+    "en-v-urgent",
+    "en-v-get-back-to-you"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional voicemail. Hi Selin, this is Raj Patel from Northfield Consulting. I'm calling about the software training day we discussed last week. A couple of things. First, could you send me a quote for the full day, for about fifteen people? Second, we'd prefer the training to take place at our office rather than yours, if that's possible – our building has a large meeting room, which should be fine. And third, could you let me know which version of the software will be used? Some of our staff are still on the old version. I need all this by Friday at the latest, because our budget meeting is on Monday. You can reach me on my cell – that's 555-0147 – or just reply by email. Thanks very much, bye.",
+      "question": "Why is Mr. Patel calling?",
+      "options": [
+        "To ask for a quote and confirm details for a training day.",
+        "To complain about an invoice.",
+        "To cancel a meeting.",
+        "To invite Selin to dinner."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Mr. Patel bittet um …",
+            "tr": "Bay Patel … istiyor",
+            "bs": "Gospodin Patel traži …"
+          },
+          "items": [
+            "a quote for fifteen people",
+            "training at his office",
+            "information about the software version"
+          ]
+        },
+        {
+          "label": {
+            "de": "nicht erwähnt",
+            "tr": "bahsedilmiyor",
+            "bs": "nije spomenuto"
+          },
+          "items": [
+            "lunch for the participants",
+            "a discount",
+            "a training certificate"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "I need all this by Friday at the latest, because our budget meeting is on Monday.",
+      "question": "Why does Mr. Patel need the information by Friday?",
+      "options": [
+        "Because his budget meeting is on Monday.",
+        "Because he is going on vacation.",
+        "Because the training is on Friday.",
+        "Because his boss is angry."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "You can reach me on my cell – that's 555-0147.",
+      "question": {
+        "de": "Hör zu und schreib die Telefonnummer.",
+        "tr": "Dinleyin ve telefon numarasını yazın.",
+        "bs": "Slušajte i napišite broj telefona."
+      },
+      "answers": [
+        "555-0147",
+        "5550147",
+        "555 0147"
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Mr. Patel says \"my cell\". What would a British speaker usually say?",
+      "options": [
+        "my mobile",
+        "my landline",
+        "my cellar",
+        "my office"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "de": "Schreib eine kurze Antwort-E-Mail (80–100 Wörter) an Mr. Patel. Beantworte seine drei Punkte (du darfst Details erfinden).",
+        "tr": "Bay Patel'e kısa bir yanıt e-postası yazın (80–100 kelime). Üç noktasına yanıt verin (ayrıntı uydurabilirsiniz).",
+        "bs": "Napišite kratak odgovor gospodinu Patelu (80–100 riječi). Odgovorite na njegove tri tačke (možete izmisliti detalje)."
+      },
+      "minWords": 80,
+      "maxWords": 100,
+      "rubric": [
+        "task",
+        "formality",
+        "structure"
+      ],
+      "modelAnswer": "Dear Mr. Patel,\n\nThank you for your voicemail about the training day.\n\nPlease find attached our quote for a full-day session for up to fifteen participants. I'm happy to confirm that the training can be held at your office – our trainer will bring all the equipment that's needed.\n\nRegarding the software, we'll be using the latest version, but we can include a short section for staff who are still working with the old one.\n\nPlease let me know if you have any further questions before your budget meeting.\n\nBest regards,\nSelin Kaya",
+      "checklist": [
+        {
+          "de": "Alle drei Punkte",
+          "tr": "Üç noktanın hepsi",
+          "bs": "Sve tri tačke"
+        },
+        {
+          "de": "Passender Ton",
+          "tr": "Uygun ton",
+          "bs": "Prikladan ton"
+        },
+        {
+          "de": "Kurz und klar",
+          "tr": "Kısa ve net",
+          "bs": "Kratko i jasno"
+        }
+      ]
+    }
+  ]
+}

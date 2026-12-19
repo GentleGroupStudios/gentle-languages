@@ -1,0 +1,181 @@
+{
+  "id": "de-b2-c01-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Double infinitive in subordinate clauses: …, weil ich habe arbeiten müssen.",
+    "tr": "Yan cümlelerde çift mastar.",
+    "bs": "Dvostruki infinitiv u zavisnim rečenicama."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-rechtzeitig",
+      "t": "rechtzeitig",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "in time",
+          "on time"
+        ],
+        "tr": [
+          "zamanında"
+        ],
+        "bs": [
+          "na vrijeme"
+        ]
+      }
+    },
+    {
+      "id": "de-v-einhalten",
+      "t": "einhalten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "hält ein",
+        "praeteritum": "hielt ein",
+        "perfect": "hat eingehalten"
+      },
+      "translations": {
+        "en": [
+          "to meet, to keep (a deadline, a rule)"
+        ],
+        "tr": [
+          "(bir süreye, kurala) uymak"
+        ],
+        "bs": [
+          "ispoštovati",
+          "pridržavati se"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-frist"
+  ],
+  "sentences": [
+    {
+      "t": "Ich war enttäuscht, weil ich das Sabbatical nicht habe nehmen dürfen.",
+      "translations": {
+        "en": [
+          "I was disappointed because I wasn't allowed to take the sabbatical."
+        ],
+        "tr": [
+          "Uzun izni almama izin verilmediği için hayal kırıklığına uğradım."
+        ],
+        "bs": [
+          "Bio sam razočaran jer nisam smio uzeti sabatikal."
+        ]
+      },
+      "focus": "habe nehmen dürfen"
+    },
+    {
+      "t": "Sie erzählte, dass sie wegen des Umzugs zweimal hat kündigen müssen.",
+      "translations": {
+        "en": [
+          "She said that she'd had to quit twice because of the move."
+        ],
+        "tr": [
+          "Taşınma yüzünden iki kez istifa etmek zorunda kaldığını anlattı."
+        ],
+        "bs": [
+          "Ispričala je da je zbog selidbe dva puta morala dati otkaz."
+        ]
+      },
+      "focus": "hat kündigen müssen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-modal-verbs-perfect",
+    "summary": {
+      "en": "In a subordinate clause the finite auxiliary (habe, hat, hätte …) does not go to the very end: it stands before the double infinitive. …, weil wir den Termin haben verschieben müssen. …, obwohl ich hätte fragen sollen.",
+      "tr": "Yan cümlede çekimli yardımcı fiil (habe, hat, hätte …) en sona gitmez, çift mastarın önünde durur. …, weil wir den Termin haben verschieben müssen.",
+      "bs": "U zavisnoj rečenici lični oblik pomoćnog glagola (habe, hat, hätte …) ne ide na sam kraj, nego stoji ispred dvostrukog infinitiva. …, weil wir den Termin haben verschieben müssen."
+    },
+    "examples": [
+      {
+        "t": "Es tut mir leid, dass ich gestern nicht habe kommen können.",
+        "translations": {
+          "en": "I'm sorry I wasn't able to come yesterday.",
+          "tr": "Dün gelemediğim için üzgünüm.",
+          "bs": "Žao mi je što juče nisam mogao doći."
+        }
+      },
+      {
+        "t": "Er ärgert sich, weil er die Frist hätte einhalten können.",
+        "translations": {
+          "en": "He's annoyed because he could have met the deadline.",
+          "tr": "Teslim tarihine yetişebilecekken yetişmediği için kızgın.",
+          "bs": "Ljuti se jer je mogao ispoštovati rok."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Ordnen Sie den Nebensatz: Der Chef war sauer, weil …",
+      "items": [
+        "weil",
+        "wir",
+        "die Frist",
+        "nicht",
+        "haben",
+        "einhalten",
+        "können"
+      ],
+      "distractors": [
+        "gekonnt"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „obwohl“: Ich habe Überstunden machen müssen. Ich war krank.",
+      "answers": [
+        "Ich habe Überstunden machen müssen, obwohl ich krank war.",
+        "Obwohl ich krank war, habe ich Überstunden machen müssen."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Beginnen Sie mit „Es tut mir leid, dass …“: Ich habe Sie nicht zurückrufen können.",
+      "answers": [
+        "Es tut mir leid, dass ich Sie nicht habe zurückrufen können."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Nebensatz ist korrekt?",
+      "options": [
+        "…, weil sie hat länger bleiben müssen.",
+        "…, weil sie länger bleiben müssen hat.",
+        "…, weil sie länger hat geblieben müssen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ich bedaure, dass ich nicht früher ___ ___ ___. (Konjunktiv II: anfangen, sollen)",
+      "blanks": [
+        {
+          "answers": [
+            "hätte"
+          ]
+        },
+        {
+          "answers": [
+            "anfangen"
+          ]
+        },
+        {
+          "answers": [
+            "sollen"
+          ]
+        }
+      ]
+    }
+  ]
+}

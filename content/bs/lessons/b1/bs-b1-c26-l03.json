@@ -1,0 +1,283 @@
+{
+  "id": "bs-b1-c26-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Grammar: the passive participle – otkriveno je, izumljen je.",
+    "de": "Grammatik: das Passivpartizip – otkriveno je, izumljen je.",
+    "tr": "Dilbilgisi: edilgen ortaç – otkriveno je, izumljen je."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-dokazan",
+      "t": "dokazan",
+      "pos": "adjective",
+      "forms": {
+        "f": "dokazana",
+        "n": "dokazano"
+      },
+      "translations": {
+        "en": [
+          "proven"
+        ],
+        "de": [
+          "bewiesen"
+        ],
+        "tr": [
+          "kanıtlanmış"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-poznato-je-da",
+      "t": "poznato je da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it is known that"
+        ],
+        "de": [
+          "es ist bekannt, dass"
+        ],
+        "tr": [
+          "… bilinmektedir"
+        ]
+      },
+      "notes": {
+        "en": "Impersonal neuter participle.",
+        "de": "Unpersönliches Neutrum.",
+        "tr": "Öznesiz nötr ortaç."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-objavljen"
+  ],
+  "sentences": [
+    {
+      "t": "Rezultati istraživanja objavljeni su u naučnom časopisu.",
+      "translations": {
+        "en": [
+          "The results of the study were published in a scientific journal."
+        ],
+        "de": [
+          "Die Ergebnisse der Studie wurden in einer Fachzeitschrift veröffentlicht."
+        ],
+        "tr": [
+          "Araştırmanın sonuçları bilimsel bir dergide yayımlandı."
+        ]
+      },
+      "focus": "objavljeni su"
+    },
+    {
+      "t": "Poznato je da Zemlja kruži oko Sunca.",
+      "translations": {
+        "en": [
+          "It is known that the Earth orbits the Sun.",
+          "It's known that the Earth orbits the Sun."
+        ],
+        "de": [
+          "Es ist bekannt, dass die Erde um die Sonne kreist."
+        ],
+        "tr": [
+          "Dünya’nın Güneş’in etrafında döndüğü bilinmektedir.",
+          "Dünya'nın Güneş'in etrafında döndüğü bilinmektedir."
+        ]
+      },
+      "focus": "Poznato je"
+    },
+    {
+      "t": "Ta teorija nikad nije dokazana.",
+      "translations": {
+        "en": [
+          "That theory has never been proven."
+        ],
+        "de": [
+          "Diese Theorie wurde nie bewiesen."
+        ],
+        "tr": [
+          "O teori hiç kanıtlanmadı."
+        ]
+      },
+      "focus": "dokazana"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-passive-participle",
+    "summary": {
+      "en": "In science and news texts the passive is common: biti + passive participle, which agrees with the subject. Forms: -n (otkriven, napisan), -en (izumljen, objavljen – with sound changes: izumiti → izumljen, objaviti → objavljen, roditi → rođen), -t (otkrit/otkriven, uzet, zatvoren/zatvoreni). Perfect: Lijek je otkriven 1928. Penicilin je otkriven slučajno. Neuter for impersonal statements: Poznato je / Dokazano je / Objavljeno je da … The agent is mostly left out; if needed use od strane (formal) or a se-passive / active sentence.",
+      "de": "In Wissenschaft und Nachrichten häufig: biti + Passivpartizip, das mit dem Subjekt übereinstimmt: otkriven, napisan, izumljen, objavljen, rođen, uzet. Neutrum unpersönlich: Poznato je / Dokazano je da … Der Urheber bleibt meist weg.",
+      "tr": "Bilim ve haber metinlerinde edilgen yaygındır: biti + edilgen ortaç, özneye uyar: otkriven, napisan, izumljen, objavljen, rođen, uzet. Nötr öznesiz: Poznato je / Dokazano je da … Eylemi yapan çoğunlukla söylenmez."
+    },
+    "examples": [
+      {
+        "t": "Telefon je izumljen u 19. vijeku.",
+        "translations": {
+          "en": "The telephone was invented in the 19th century.",
+          "de": "Das Telefon wurde im 19. Jahrhundert erfunden.",
+          "tr": "Telefon 19. yüzyılda icat edildi."
+        }
+      },
+      {
+        "t": "Dokazano je da kretanje pomaže pamćenju.",
+        "translations": {
+          "en": "It has been proven that movement helps memory.",
+          "de": "Es ist bewiesen, dass Bewegung dem Gedächtnis hilft.",
+          "tr": "Hareketin hafızaya yardım ettiği kanıtlanmıştır."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Knjiga je napisana prije sto godina.",
+        "Knjiga je napisan prije sto godina.",
+        "Knjiga je napisano prije sto godina."
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "knjiga (f) → napisana.",
+        "de": "knjiga (f) → napisana.",
+        "tr": "knjiga (dişil) → napisana."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Novi lijek je ___ (otkriti) u laboratoriji u Ženevi.",
+      "translation": {
+        "en": "The new medicine was discovered in a laboratory in Geneva.",
+        "de": "Das neue Medikament wurde in einem Labor in Genf entdeckt.",
+        "tr": "Yeni ilaç Cenevre’deki bir laboratuvarda keşfedildi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "otkriven"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Rezultati su ___ (objaviti) prošle sedmice.",
+      "translation": {
+        "en": "The results were published last week.",
+        "de": "Die Ergebnisse wurden letzte Woche veröffentlicht.",
+        "tr": "Sonuçlar geçen hafta yayımlandı."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "objavljeni"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it passive: “Naučnici su ponovili eksperiment.” → Eksperiment …",
+        "de": "Ins Passiv:",
+        "tr": "Edilgen yapın:"
+      },
+      "answers": [
+        "Eksperiment je ponovljen.",
+        "Eksperiment su ponovili naučnici.",
+        "Eksperiment je ponovljen od strane naučnika."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "-jen / -ljen",
+          "items": [
+            "izumljen",
+            "objavljen",
+            "ponovljen"
+          ]
+        },
+        {
+          "label": "-n / -t",
+          "items": [
+            "napisan",
+            "otkriven",
+            "uzet"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The results of the study were published in a scientific journal.”",
+        "de": "Ordne: „Die Ergebnisse der Studie wurden in einer Fachzeitschrift veröffentlicht.“",
+        "tr": "Sıralayın: “Araştırmanın sonuçları bilimsel bir dergide yayımlandı.”"
+      },
+      "items": [
+        "Rezultati",
+        "istraživanja",
+        "objavljeni",
+        "su",
+        "u",
+        "naučnom",
+        "časopisu."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “It is known that the Earth orbits the Sun.”",
+        "de": "Ordne: „Es ist bekannt, dass die Erde um die Sonne kreist.“",
+        "tr": "Sıralayın: “Dünya’nın Güneş’in etrafında döndüğü bilinmektedir.”"
+      },
+      "items": [
+        "Poznato",
+        "je",
+        "da",
+        "Zemlja",
+        "kruži",
+        "oko",
+        "Sunca."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The results of the study were published in a scientific journal.”",
+        "de": "Übersetze: „Die Ergebnisse der Studie wurden in einer Fachzeitschrift veröffentlicht.“",
+        "tr": "Çevirin: “Araştırmanın sonuçları bilimsel bir dergide yayımlandı.”"
+      },
+      "answers": [
+        "Rezultati istraživanja objavljeni su u naučnom časopisu."
+      ]
+    }
+  ]
+}

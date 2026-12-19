@@ -1,0 +1,156 @@
+{
+  "id": "en-b1-c10-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Was hast du schon geschafft? Was willst du als Nächstes erreichen?",
+    "tr": "Neler başardın? Sırada ne var?",
+    "bs": "Šta si već postigao? Šta želiš sljedeće?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-set-a-goal",
+      "t": "set a goal",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "sich ein Ziel setzen"
+        ],
+        "tr": [
+          "hedef koymak"
+        ],
+        "bs": [
+          "postaviti cilj"
+        ]
+      },
+      "example": {
+        "t": "I set a goal to read one English book a month.",
+        "translations": {
+          "de": "Ich habe mir das Ziel gesetzt, jeden Monat ein englisches Buch zu lesen.",
+          "tr": "Her ay bir İngilizce kitap okumayı hedef koydum.",
+          "bs": "Postavio sam cilj da čitam jednu knjigu na engleskom mjesečno."
+        }
+      },
+      "register": "neutral",
+      "topic": "life"
+    },
+    {
+      "id": "en-v-keep-track-of",
+      "t": "keep track of",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "den Überblick behalten über",
+          "festhalten"
+        ],
+        "tr": [
+          "takip etmek",
+          "kaydını tutmak"
+        ],
+        "bs": [
+          "pratiti",
+          "voditi evidenciju"
+        ]
+      },
+      "example": {
+        "t": "I keep track of new words in a notebook.",
+        "translations": {
+          "de": "Ich halte neue Wörter in einem Heft fest.",
+          "tr": "Yeni kelimeleri bir defterde takip ediyorum.",
+          "bs": "Nove riječi bilježim u svesku."
+        }
+      },
+      "register": "neutral",
+      "topic": "life"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-goal",
+    "en-v-achieve",
+    "en-v-achievement",
+    "en-v-progress",
+    "en-v-milestone"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "A year ago, I couldn't understand my colleagues in meetings. Since then, I've been practicing every day, and I've made a lot of progress. My goal for next year is to speak more confidently. If I keep practicing, I'm sure I'll get there."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What have you achieved in English since you started? Give two examples.",
+      "modelAnswer": "I've started reading the news in English, and last month I called my bank and solved a problem without any help. A year ago, I couldn't do that."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What is your goal for the next six months? How will you keep track of your progress?",
+      "modelAnswer": "My goal is to watch one TV series in English without subtitles. I'll keep track of new words in an app, and if I understand an episode without subtitles, I'll celebrate!"
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Give a one-minute talk: \"My year in review\". Talk about one challenge, one success and one goal.",
+      "modelAnswer": "This year has been full of changes. The biggest challenge was my new job. At first I felt isolated, because I didn't understand the jokes my colleagues made. But I asked questions, and slowly I started to fit in. My biggest success was in October, when I gave a presentation in English to the whole team. I had been practicing for weeks, and it went really well. My goal for next year is to take a professional course in English. If I pass it, I'll be able to apply for a better position."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Deine Lehrerin fragt dich nach deinem Lernjahr.",
+        "tr": "Öğretmenin sana öğrenme yılını soruyor.",
+        "bs": "Tvoja nastavnica te pita o godini učenja."
+      },
+      "turns": [
+        {
+          "speaker": "Teacher",
+          "t": "So, you've been in this class for a year now. How do you feel?"
+        },
+        {
+          "speaker": "You",
+          "t": "Proud, actually! I've learned so much, and I feel much more self-confident.",
+          "learner": true,
+          "options": [
+            "Proud, actually! I've learned so much, and I feel much more self-confident.",
+            "I am in this class since a year.",
+            "Bad."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Teacher",
+          "t": "What was the hardest part?"
+        },
+        {
+          "speaker": "You",
+          "t": "Listening. People speak so fast! But it's gotten easier since I started watching shows in English.",
+          "learner": true,
+          "options": [
+            "Listening. People speak so fast! But it's gotten easier since I started watching shows in English.",
+            "Listening. People speak so fast. It gets easier since I start.",
+            "Nothing."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Teacher",
+          "t": "And your goal for next year?"
+        },
+        {
+          "speaker": "You",
+          "t": "I want to write better emails. If I practice every week, I think I'll improve.",
+          "learner": true,
+          "options": [
+            "I want to write better emails. If I practice every week, I think I'll improve.",
+            "If I will practice, I improve.",
+            "I want write emails."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

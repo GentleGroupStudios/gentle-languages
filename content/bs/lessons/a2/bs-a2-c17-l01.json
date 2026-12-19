@@ -1,0 +1,442 @@
+{
+  "id": "bs-a2-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "School subjects and school life.",
+    "de": "Schulfächer und Schulalltag.",
+    "tr": "Okul dersleri ve okul hayatı."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-predmet",
+      "t": "predmet",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "predmeti",
+      "translations": {
+        "en": [
+          "subject (school)",
+          "object"
+        ],
+        "de": [
+          "das Fach",
+          "Fach",
+          "der Gegenstand",
+          "Gegenstand"
+        ],
+        "tr": [
+          "ders",
+          "nesne"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-matematika",
+      "t": "matematika",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "matematike",
+      "translations": {
+        "en": [
+          "mathematics"
+        ],
+        "de": [
+          "die Mathematik",
+          "Mathematik"
+        ],
+        "tr": [
+          "matematik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-historija",
+      "t": "historija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "historije",
+      "translations": {
+        "en": [
+          "history"
+        ],
+        "de": [
+          "die Geschichte",
+          "Geschichte"
+        ],
+        "tr": [
+          "tarih"
+        ]
+      },
+      "notes": {
+        "en": "Also: povijest (Croatian), istorija (Serbian).",
+        "de": "Auch povijest, istorija.",
+        "tr": "povijest, istorija da denir."
+      }
+    },
+    {
+      "id": "bs-v-hemija",
+      "t": "hemija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "hemije",
+      "translations": {
+        "en": [
+          "chemistry"
+        ],
+        "de": [
+          "die Chemie",
+          "Chemie"
+        ],
+        "tr": [
+          "kimya"
+        ]
+      },
+      "notes": {
+        "en": "Also: kemija.",
+        "de": "Auch kemija.",
+        "tr": "kemija da denir."
+      }
+    },
+    {
+      "id": "bs-v-fizika",
+      "t": "fizika",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "fizike",
+      "translations": {
+        "en": [
+          "physics"
+        ],
+        "de": [
+          "die Physik",
+          "Physik"
+        ],
+        "tr": [
+          "fizik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-biologija",
+      "t": "biologija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "biologije",
+      "translations": {
+        "en": [
+          "biology"
+        ],
+        "de": [
+          "die Biologie",
+          "Biologie"
+        ],
+        "tr": [
+          "biyoloji"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-geografija",
+      "t": "geografija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "geografije",
+      "translations": {
+        "en": [
+          "geography"
+        ],
+        "de": [
+          "die Erdkunde",
+          "Erdkunde"
+        ],
+        "tr": [
+          "coğrafya"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-tjelesni",
+      "t": "tjelesni",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "tjelesni",
+      "translations": {
+        "en": [
+          "PE (physical education)"
+        ],
+        "de": [
+          "der Sportunterricht",
+          "Sportunterricht"
+        ],
+        "tr": [
+          "beden eğitimi"
+        ]
+      },
+      "notes": {
+        "en": "Short for tjelesni odgoj.",
+        "de": "Kurz für tjelesni odgoj.",
+        "tr": "tjelesni odgoj’un kısası."
+      }
+    },
+    {
+      "id": "bs-v-ocjena-school",
+      "t": "ocjena",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "ocjene",
+      "translations": {
+        "en": [
+          "grade",
+          "mark"
+        ],
+        "de": [
+          "die Note",
+          "Note"
+        ],
+        "tr": [
+          "not"
+        ]
+      },
+      "notes": {
+        "en": "In BiH: 1 (nedovoljan) to 5 (odličan).",
+        "de": "In BiH: 1 (ungenügend) bis 5 (ausgezeichnet).",
+        "tr": "BiH’de 1 (yetersiz) ile 5 (pekiyi) arası."
+      }
+    },
+    {
+      "id": "bs-v-razred",
+      "t": "razred",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "razredi",
+      "translations": {
+        "en": [
+          "class",
+          "grade (year)"
+        ],
+        "de": [
+          "die Klasse",
+          "Klasse"
+        ],
+        "tr": [
+          "sınıf"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-razrednik",
+      "t": "razrednik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "razrednici",
+      "translations": {
+        "en": [
+          "class teacher"
+        ],
+        "de": [
+          "der Klassenlehrer",
+          "Klassenlehrer"
+        ],
+        "tr": [
+          "sınıf öğretmeni"
+        ]
+      },
+      "notes": {
+        "en": "Female: razrednica.",
+        "de": "Weiblich: razrednica.",
+        "tr": "Kadın: razrednica."
+      }
+    },
+    {
+      "id": "bs-v-odmor-school",
+      "t": "odmor",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "odmori",
+      "translations": {
+        "en": [
+          "break (school)",
+          "rest"
+        ],
+        "de": [
+          "die Pause",
+          "Pause",
+          "die Erholung",
+          "Erholung"
+        ],
+        "tr": [
+          "teneffüs",
+          "dinlenme"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-skola",
+    "bs-v-ucenik",
+    "bs-v-ucitelj"
+  ],
+  "sentences": [
+    {
+      "t": "Najdraži predmet mi je bila historija.",
+      "translations": {
+        "en": [
+          "My favourite subject was history."
+        ],
+        "de": [
+          "Mein Lieblingsfach war Geschichte."
+        ],
+        "tr": [
+          "En sevdiğim ders tarihti."
+        ]
+      },
+      "focus": "predmet"
+    },
+    {
+      "t": "Iz matematike sam uvijek imao lošu ocjenu.",
+      "alt": [
+        "Iz matematike sam uvijek imala lošu ocjenu."
+      ],
+      "translations": {
+        "en": [
+          "I always had a bad mark in maths."
+        ],
+        "de": [
+          "In Mathe hatte ich immer eine schlechte Note."
+        ],
+        "tr": [
+          "Matematikten hep kötü not alırdım."
+        ]
+      },
+      "focus": "Iz matematike"
+    },
+    {
+      "t": "U kojem si razredu? – U sedmom.",
+      "translations": {
+        "en": [
+          "What year are you in? – The seventh."
+        ],
+        "de": [
+          "In welcher Klasse bist du? – In der siebten."
+        ],
+        "tr": [
+          "Kaçıncı sınıftasın? – Yedinci."
+        ]
+      },
+      "focus": "razredu"
+    },
+    {
+      "t": "Za vrijeme velikog odmora jedemo sendviče u dvorištu.",
+      "translations": {
+        "en": [
+          "During the long break we eat sandwiches in the yard."
+        ],
+        "de": [
+          "In der großen Pause essen wir Sandwiches auf dem Hof."
+        ],
+        "tr": [
+          "Uzun teneffüste bahçede sandviç yiyoruz."
+        ]
+      },
+      "focus": "odmora"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "hemija",
+          "right": {
+            "en": "chemistry",
+            "de": "Chemie",
+            "tr": "kimya"
+          }
+        },
+        {
+          "left": "historija",
+          "right": {
+            "en": "history",
+            "de": "Geschichte",
+            "tr": "tarih"
+          }
+        },
+        {
+          "left": "tjelesni",
+          "right": {
+            "en": "PE",
+            "de": "Sport",
+            "tr": "beden eğitimi"
+          }
+        },
+        {
+          "left": "geografija",
+          "right": {
+            "en": "geography",
+            "de": "Erdkunde",
+            "tr": "coğrafya"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "natural sciences",
+            "de": "Naturwissenschaften",
+            "tr": "fen bilimleri"
+          },
+          "items": [
+            "fizika",
+            "hemija",
+            "biologija"
+          ]
+        },
+        {
+          "label": {
+            "en": "social sciences",
+            "de": "Gesellschaftswissenschaften",
+            "tr": "sosyal bilimler"
+          },
+          "items": [
+            "historija",
+            "geografija"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Peterica je najbolja ___ u našim školama.",
+        "de": "Peterica je najbolja ___ u našim školama.",
+        "tr": "Peterica je najbolja ___ u našim školama."
+      },
+      "options": [
+        "ocjena",
+        "razred",
+        "predmet"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write the Bosnian word: chemistry",
+        "de": "Schreib das Wort: Chemie",
+        "tr": "Kelimeyi yazın: kimya"
+      },
+      "answers": [
+        "hemija",
+        "kemija"
+      ]
+    }
+  ]
+}

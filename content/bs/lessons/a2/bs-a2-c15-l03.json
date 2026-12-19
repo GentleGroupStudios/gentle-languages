@@ -1,0 +1,365 @@
+{
+  "id": "bs-a2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Calling the health centre to make an appointment.",
+    "de": "Anruf im Gesundheitszentrum, um einen Termin zu vereinbaren.",
+    "tr": "Randevu almak için sağlık ocağını aramak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-dom-zdravlja",
+      "t": "dom zdravlja",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "health centre (public clinic)"
+        ],
+        "de": [
+          "das Gesundheitszentrum (Poliklinik)"
+        ],
+        "tr": [
+          "sağlık ocağı",
+          "semt polikliniği"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-porodicni-doktor",
+      "t": "porodični doktor",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "family doctor",
+          "GP"
+        ],
+        "de": [
+          "der Hausarzt"
+        ],
+        "tr": [
+          "aile hekimi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zdravstvena-knjizica",
+      "t": "zdravstvena knjižica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "zdravstvene knjižice",
+      "translations": {
+        "en": [
+          "health insurance booklet"
+        ],
+        "de": [
+          "das Krankenversicherungsheft",
+          "Krankenversicherungsheft"
+        ],
+        "tr": [
+          "sağlık karnesi"
+        ]
+      },
+      "notes": {
+        "en": "Many patients still use the paper booklet; cards are being introduced.",
+        "de": "Viele nutzen noch das Heftchen.",
+        "tr": "Birçok hasta hâlâ kâğıt karneyi kullanıyor."
+      }
+    },
+    {
+      "id": "bs-v-hitna-pomoc",
+      "t": "hitna pomoć",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "ambulance",
+          "emergency service"
+        ],
+        "de": [
+          "der Rettungsdienst",
+          "die Notaufnahme"
+        ],
+        "tr": [
+          "ambulans",
+          "acil servis"
+        ]
+      },
+      "notes": {
+        "en": "Emergency number 124.",
+        "de": "Notruf 124.",
+        "tr": "Acil numara 124."
+      }
+    },
+    {
+      "id": "bs-v-uputnica",
+      "t": "uputnica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "uputnice",
+      "translations": {
+        "en": [
+          "referral (to a specialist)"
+        ],
+        "de": [
+          "die Überweisung",
+          "Überweisung"
+        ],
+        "tr": [
+          "sevk kâğıdı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-sto-ranije",
+      "t": "što ranije",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "as early as possible"
+        ],
+        "de": [
+          "so früh wie möglich"
+        ],
+        "tr": [
+          "mümkün olduğunca erken"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-termin",
+    "bs-v-ljekar",
+    "bs-v-prehlada",
+    "bs-v-temperatura"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "At the health centre",
+      "de": "Im Gesundheitszentrum",
+      "tr": "Sağlık ocağında"
+    },
+    "context": {
+      "en": "Haris calls his doctor’s office.",
+      "de": "Haris ruft in der Praxis seines Hausarztes an.",
+      "tr": "Haris aile hekiminin muayenehanesini arıyor."
+    },
+    "lines": [
+      {
+        "speaker": "sestra",
+        "t": "Dom zdravlja Novo Sarajevo, ambulanta porodične medicine, izvolite.",
+        "translations": {
+          "en": "Novo Sarajevo health centre, family medicine, can I help you?",
+          "de": "Gesundheitszentrum Novo Sarajevo, Allgemeinmedizin, bitte?",
+          "tr": "Novo Sarajevo sağlık ocağı, aile hekimliği, buyurun."
+        }
+      },
+      {
+        "speaker": "Haris",
+        "t": "Dobar dan. Treba mi termin kod doktorice Hadžić. Od jučer imam temperaturu i jako kašljem.",
+        "translations": {
+          "en": "Good afternoon. I need an appointment with Dr Hadžić. Since yesterday I’ve had a fever and a bad cough.",
+          "de": "Guten Tag. Ich brauche einen Termin bei Frau Dr. Hadžić. Seit gestern habe ich Fieber und huste stark.",
+          "tr": "İyi günler. Doktor Hadžić’ten randevu lazım. Dünden beri ateşim var ve çok öksürüyorum."
+        }
+      },
+      {
+        "speaker": "sestra",
+        "t": "Koliko imate temperaturu?",
+        "translations": {
+          "en": "How high is your temperature?",
+          "de": "Wie hoch ist das Fieber?",
+          "tr": "Ateşiniz kaç?"
+        }
+      },
+      {
+        "speaker": "Haris",
+        "t": "Jutros trideset osam i po.",
+        "translations": {
+          "en": "Thirty-eight and a half this morning.",
+          "de": "Heute Morgen achtunddreißigeinhalb.",
+          "tr": "Bu sabah otuz sekiz buçuk."
+        }
+      },
+      {
+        "speaker": "sestra",
+        "t": "Možete doći danas u 11:20. Ponesite zdravstvenu knjižicu i ličnu kartu.",
+        "translations": {
+          "en": "You can come today at 11:20. Bring your health insurance booklet and ID.",
+          "de": "Sie können heute um 11:20 kommen. Bringen Sie Ihr Versicherungsheft und Ihren Ausweis mit.",
+          "tr": "Bugün 11:20’de gelebilirsiniz. Sağlık karnenizi ve kimliğinizi getirin."
+        }
+      },
+      {
+        "speaker": "Haris",
+        "t": "Hvala. Treba li mi i uputnica?",
+        "translations": {
+          "en": "Thanks. Do I also need a referral?",
+          "de": "Danke. Brauche ich auch eine Überweisung?",
+          "tr": "Teşekkürler. Sevk kâğıdı da gerekiyor mu?"
+        }
+      },
+      {
+        "speaker": "sestra",
+        "t": "Ne, za porodičnog doktora ne treba. Ako vam bude gore, nazovite hitnu pomoć na 124.",
+        "translations": {
+          "en": "No, you don’t need one for the family doctor. If you get worse, call the ambulance on 124.",
+          "de": "Nein, für den Hausarzt nicht. Wenn es schlimmer wird, rufen Sie den Notruf 124 an.",
+          "tr": "Hayır, aile hekimi için gerekmez. Kötüleşirseniz 124’ten ambulansı arayın."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What are Haris’s symptoms?",
+        "de": "Welche Symptome hat Haris?",
+        "tr": "Haris’in belirtileri ne?"
+      },
+      "options": [
+        {
+          "en": "fever and cough",
+          "de": "Fieber und Husten",
+          "tr": "ateş ve öksürük"
+        },
+        {
+          "en": "stomach ache",
+          "de": "Bauchschmerzen",
+          "tr": "karın ağrısı"
+        },
+        {
+          "en": "allergy",
+          "de": "Allergie",
+          "tr": "alerji"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What must he bring?",
+        "de": "Was muss er mitbringen?",
+        "tr": "Ne getirmeli?"
+      },
+      "options": [
+        {
+          "en": "health booklet and ID",
+          "de": "Versicherungsheft und Ausweis",
+          "tr": "sağlık karnesi ve kimlik"
+        },
+        {
+          "en": "a referral",
+          "de": "eine Überweisung",
+          "tr": "sevk kâğıdı"
+        },
+        {
+          "en": "medicine",
+          "de": "Medikamente",
+          "tr": "ilaç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Haris needs a referral for his family doctor.",
+        "de": "Haris braucht eine Überweisung für den Hausarzt.",
+        "tr": "Haris’in aile hekimi için sevk kâğıdına ihtiyacı var."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "What time is the appointment?",
+        "de": "Um wie viel Uhr ist der Termin?",
+        "tr": "Randevu saat kaçta?"
+      },
+      "options": [
+        "11:20",
+        "12:10",
+        "10:20"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call your doctor’s office and ask for an appointment. Describe your symptoms.",
+        "de": "Ruf in der Arztpraxis an und bitte um einen Termin. Beschreibe deine Symptome.",
+        "tr": "Doktorunuzun muayenehanesini arayıp randevu isteyin. Belirtilerinizi anlatın."
+      },
+      "turns": [
+        {
+          "speaker": "sestra",
+          "t": "Ambulanta, izvolite.",
+          "translations": {
+            "en": "Doctor’s office, can I help you?",
+            "de": "Praxis, bitte?",
+            "tr": "Muayenehane, buyurun."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "sestra",
+          "t": "Koje simptome imate?",
+          "translations": {
+            "en": "What symptoms do you have?",
+            "de": "Welche Symptome haben Sie?",
+            "tr": "Hangi belirtileriniz var?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "sestra",
+          "t": "Može sutra u devet?",
+          "translations": {
+            "en": "Is tomorrow at nine OK?",
+            "de": "Geht morgen um neun?",
+            "tr": "Yarın dokuzda olur mu?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Može, hvala vam.",
+            "Može, hvala ti.",
+            "Ne može devet."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

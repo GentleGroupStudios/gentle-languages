@@ -1,0 +1,157 @@
+{
+  "id": "en-b1-c29-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Welches Buch, welcher Film hat dich geprägt?",
+    "tr": "Hangi kitap, hangi film seni etkiledi?",
+    "bs": "Koja knjiga ili film te obilježio?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-underrated",
+      "t": "underrated",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "unterschätzt"
+        ],
+        "tr": [
+          "hak ettiği değeri görmemiş"
+        ],
+        "bs": [
+          "potcijenjen"
+        ]
+      },
+      "ipa": "/ˌʌndɚˈreɪtɪd/",
+      "antonyms": [
+        "overrated"
+      ],
+      "example": {
+        "t": "It wasn't a blockbuster, but it's really underrated.",
+        "translations": {
+          "de": "Es war kein Kassenschlager, aber er ist wirklich unterschätzt.",
+          "tr": "Gişe rekorları kıran bir film değildi ama gerçekten hak ettiği değeri görmedi.",
+          "bs": "Nije bio blokbaster, ali je zaista potcijenjen."
+        }
+      },
+      "register": "neutral",
+      "topic": "entertainment"
+    },
+    {
+      "id": "en-v-blockbuster",
+      "t": "blockbuster",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Kassenschlager",
+          "Blockbuster"
+        ],
+        "tr": [
+          "gişe rekortmeni"
+        ],
+        "bs": [
+          "blokbaster"
+        ]
+      },
+      "ipa": "/ˈblɑkˌbʌstɚ/",
+      "example": {
+        "t": "Summer is the season of big Hollywood blockbusters.",
+        "translations": {
+          "de": "Der Sommer ist die Zeit der großen Hollywood-Blockbuster.",
+          "tr": "Yaz, büyük Hollywood gişe filmlerinin mevsimidir.",
+          "bs": "Ljeto je sezona velikih holivudskih blokbastera."
+        }
+      },
+      "register": "neutral",
+      "topic": "entertainment"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-overrated",
+    "en-v-documentary",
+    "en-v-series",
+    "en-v-favorite"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "My favorite film is a small Iranian drama that I saw at a festival years ago. It wasn't a blockbuster, but it's really underrated. It's about a family whose car breaks down in the desert. The acting is so natural that you forget you are watching a film."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "The book was written by a doctor who worked in Africa for twenty years."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Describe a book, film or series you love. What is it about, where is it set, and why do you recommend it?",
+      "modelAnswer": "I'd like to recommend a series called The Bridge. It's a crime series that is set in two countries – the main detectives are from Denmark and Sweden. The main character is a police officer who is brilliant but very bad at social situations. The plot is so gripping that I watched the first season in a week. I recommend it because the characters are unusual and the atmosphere is dark but beautiful."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Think of a film or book that everybody loved but you found overrated. Why didn't you like it?",
+      "modelAnswer": "Honestly, I found a very famous superhero film overrated. Everyone said it was amazing, but for me it was such a long film – almost three hours! The plot was predictable, and there were so many fight scenes that I got bored. The special effects were impressive, but I prefer stories with real characters."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "de": "Sprich mit einem Freund über Bücher und Filme, die ihr mögt. Empfehlt euch gegenseitig etwas.",
+        "tr": "Bir arkadaşınla sevdiğiniz kitaplar ve filmler hakkında konuş. Birbirinize bir şey önerin.",
+        "bs": "Razgovaraj s prijateljem o knjigama i filmovima koje volite. Preporučite jedno drugom nešto."
+      },
+      "turns": [
+        {
+          "speaker": "Friend",
+          "t": "Have you read anything good lately?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes! A novel that is set in Sarajevo during the 1984 Olympics. It's so moving.",
+          "learner": true,
+          "options": [
+            "Yes! A novel that is set in Sarajevo during the 1984 Olympics. It's so moving.",
+            "Yes, a novel who is good.",
+            "Such a novel I read."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Sounds interesting. Who wrote it?"
+        },
+        {
+          "speaker": "You",
+          "t": "It was written by a young author whose parents are from Bosnia.",
+          "learner": true,
+          "options": [
+            "It was written by a young author whose parents are from Bosnia.",
+            "It wrote by an author which parents.",
+            "Author is who wrote."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "I'll look for it. I can recommend a documentary about bees – it's surprisingly gripping!"
+        },
+        {
+          "speaker": "You",
+          "t": "Really? I'll watch it this weekend. Thanks for the tip!",
+          "learner": true,
+          "options": [
+            "Really? I'll watch it this weekend. Thanks for the tip!",
+            "Bees which.",
+            "So a documentary."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

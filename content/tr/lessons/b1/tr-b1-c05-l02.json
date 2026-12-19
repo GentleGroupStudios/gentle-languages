@@ -1,0 +1,391 @@
+{
+  "id": "tr-b1-c05-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: opening a bank account – documents you need, card, mobile banking.",
+    "de": "Dialog: ein Konto eröffnen – nötige Unterlagen, Karte, Mobile Banking.",
+    "bs": "Dijalog: otvaranje računa – potrebni dokumenti, kartica, mobilno bankarstvo."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-hesap-acmak",
+      "t": "hesap açmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to open an account"
+        ],
+        "de": [
+          "ein Konto eröffnen"
+        ],
+        "bs": [
+          "otvoriti račun"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-vergi-numarasi",
+      "t": "vergi numarası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "tax number"
+        ],
+        "de": [
+          "die Steuernummer"
+        ],
+        "bs": [
+          "porezni broj"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-mobil-bankacilik",
+      "t": "mobil bankacılık",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "mobile banking"
+        ],
+        "de": [
+          "das Mobile Banking"
+        ],
+        "bs": [
+          "mobilno bankarstvo"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yabanci-kimlik-numarasi",
+      "t": "yabancı kimlik numarası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "foreigner ID number"
+        ],
+        "de": [
+          "die Ausländer-Identifikationsnummer"
+        ],
+        "bs": [
+          "identifikacioni broj za strance"
+        ]
+      },
+      "notes": {
+        "en": "Foreign residents in Türkiye get a number starting with 99.",
+        "de": "Ausländer erhalten eine Nummer, die mit 99 beginnt.",
+        "bs": "Stranci dobijaju broj koji počinje s 99."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-vadesiz-hesap",
+    "tr-v-banka-karti",
+    "tr-v-sube",
+    "tr-v-kimlik",
+    "tr-v-imza"
+  ],
+  "sentences": [
+    {
+      "t": "Hesap açmak için hangi belgeler gerekiyor?",
+      "translations": {
+        "en": [
+          "Which documents are needed to open an account?"
+        ],
+        "de": [
+          "Welche Unterlagen braucht man für eine Kontoeröffnung?"
+        ],
+        "bs": [
+          "Koji dokumenti su potrebni za otvaranje računa?"
+        ]
+      },
+      "focus": "Hesap açmak"
+    },
+    {
+      "t": "Vergi numaranız var mı?",
+      "translations": {
+        "en": [
+          "Do you have a tax number?"
+        ],
+        "de": [
+          "Haben Sie eine Steuernummer?"
+        ],
+        "bs": [
+          "Imate li porezni broj?"
+        ]
+      },
+      "focus": "Vergi numaranız"
+    },
+    {
+      "t": "Mobil bankacılık şifreniz SMS ile gelecek.",
+      "translations": {
+        "en": [
+          "Your mobile banking password will come by SMS."
+        ],
+        "de": [
+          "Ihr Mobile-Banking-Passwort kommt per SMS."
+        ],
+        "bs": [
+          "Šifra za mobilno bankarstvo stići će SMS-om."
+        ]
+      },
+      "focus": "Mobil bankacılık"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Bankada hesap açmak",
+      "de": "Kontoeröffnung",
+      "bs": "Otvaranje računa u banci"
+    },
+    "context": {
+      "en": "Dino, who has just moved to Izmir for work, opens an account.",
+      "de": "Dino, der gerade für die Arbeit nach Izmir gezogen ist, eröffnet ein Konto.",
+      "bs": "Dino, koji se upravo preselio u Izmir zbog posla, otvara račun."
+    },
+    "lines": [
+      {
+        "speaker": "Banka görevlisi",
+        "t": "Hoş geldiniz, nasıl yardımcı olabilirim?",
+        "translations": {
+          "en": "Welcome, how can I help?",
+          "de": "Willkommen, wie kann ich helfen?",
+          "bs": "Dobro došli, kako vam mogu pomoći?"
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Merhaba, bir vadesiz hesap açmak istiyorum. Maaşım bu hesaba yatacak.",
+        "translations": {
+          "en": "Hello, I'd like to open a current account. My salary will be paid into it.",
+          "de": "Hallo, ich möchte ein Girokonto eröffnen. Mein Gehalt soll darauf eingehen.",
+          "bs": "Zdravo, želim otvoriti tekući račun. Plata će mi ići na njega."
+        }
+      },
+      {
+        "speaker": "Banka görevlisi",
+        "t": "Tabii. Pasaportunuz ve ikamet izniniz yanınızda mı? Bir de vergi numaranız lazım.",
+        "translations": {
+          "en": "Of course. Do you have your passport and residence permit with you? And we need your tax number.",
+          "de": "Natürlich. Haben Sie Pass und Aufenthaltserlaubnis dabei? Und wir brauchen Ihre Steuernummer.",
+          "bs": "Naravno. Imate li kod sebe pasoš i boravišnu dozvolu? I treba nam vaš porezni broj."
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Pasaportum ve ikamet kartım burada. Vergi numaramı nereden alabilirim?",
+        "translations": {
+          "en": "Here are my passport and residence card. Where can I get my tax number?",
+          "de": "Hier sind Pass und Aufenthaltskarte. Wo bekomme ich die Steuernummer?",
+          "bs": "Evo pasoša i boravišne kartice. Gdje mogu dobiti porezni broj?"
+        }
+      },
+      {
+        "speaker": "Banka görevlisi",
+        "t": "Yabancı kimlik numaranız aynı zamanda vergi numaranız. Kartınızda yazıyor, bakın.",
+        "translations": {
+          "en": "Your foreigner ID number is also your tax number. It's on your card, look.",
+          "de": "Ihre Ausländer-ID-Nummer ist gleichzeitig Ihre Steuernummer. Sie steht auf Ihrer Karte.",
+          "bs": "Vaš identifikacioni broj za strance je ujedno i porezni broj. Piše na kartici, pogledajte."
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Ah, bilmiyordum. Banka kartı da verilecek mi?",
+        "translations": {
+          "en": "Oh, I didn't know. Will I be given a debit card too?",
+          "de": "Ach, das wusste ich nicht. Bekomme ich auch eine Bankkarte?",
+          "bs": "Aha, nisam znao. Hoću li dobiti i debitnu karticu?"
+        }
+      },
+      {
+        "speaker": "Banka görevlisi",
+        "t": "Evet, kartınız bir hafta içinde adresinize gönderilecek. Mobil bankacılık şifreniz de bugün SMS ile gelecek.",
+        "translations": {
+          "en": "Yes, your card will be sent to your address within a week. Your mobile banking password will also come by SMS today.",
+          "de": "Ja, Ihre Karte wird innerhalb einer Woche an Ihre Adresse geschickt. Das Mobile-Banking-Passwort kommt heute per SMS.",
+          "bs": "Da, kartica će vam biti poslana na adresu u roku od sedmice. Šifra za mobilno bankarstvo stići će danas SMS-om."
+        }
+      },
+      {
+        "speaker": "Dino",
+        "t": "Harika. Hesap için bir ücret ödemem gerekiyor mu?",
+        "translations": {
+          "en": "Great. Do I need to pay a fee for the account?",
+          "de": "Super. Muss ich für das Konto eine Gebühr zahlen?",
+          "bs": "Odlično. Moram li plaćati naknadu za račun?"
+        }
+      },
+      {
+        "speaker": "Banka görevlisi",
+        "t": "Maaş hesabı olduğu için ücret alınmıyor. Şurayı imzalar mısınız?",
+        "translations": {
+          "en": "Because it's a salary account, no fee is charged. Could you sign here?",
+          "de": "Da es ein Gehaltskonto ist, wird keine Gebühr erhoben. Unterschreiben Sie bitte hier?",
+          "bs": "Pošto je to račun za platu, naknada se ne naplaćuje. Možete li potpisati ovdje?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Dino need the account?",
+        "de": "Wofür braucht Dino das Konto?",
+        "bs": "Zašto Dinu treba račun?"
+      },
+      "options": [
+        {
+          "en": "for his salary",
+          "de": "für sein Gehalt",
+          "bs": "za platu"
+        },
+        {
+          "en": "for a loan",
+          "de": "für einen Kredit",
+          "bs": "za kredit"
+        },
+        {
+          "en": "to save money",
+          "de": "zum Sparen",
+          "bs": "za štednju"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is Dino's tax number?",
+        "de": "Was ist Dinos Steuernummer?",
+        "bs": "Šta je Dinov porezni broj?"
+      },
+      "options": [
+        {
+          "en": "his foreigner ID number",
+          "de": "seine Ausländer-ID-Nummer",
+          "bs": "njegov identifikacioni broj za strance"
+        },
+        {
+          "en": "his passport number",
+          "de": "seine Passnummer",
+          "bs": "broj pasoša"
+        },
+        {
+          "en": "his IBAN",
+          "de": "seine IBAN",
+          "bs": "njegov IBAN"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How will the card arrive?",
+        "de": "Wie kommt die Karte?",
+        "bs": "Kako će stići kartica?"
+      },
+      "options": [
+        {
+          "en": "by post within a week",
+          "de": "per Post innerhalb einer Woche",
+          "bs": "poštom u roku od sedmice"
+        },
+        {
+          "en": "by SMS",
+          "de": "per SMS",
+          "bs": "SMS-om"
+        },
+        {
+          "en": "he takes it today",
+          "de": "er nimmt sie heute mit",
+          "bs": "danas je nosi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Does Dino pay an account fee?",
+        "de": "Zahlt Dino eine Kontogebühr?",
+        "bs": "Plaća li Dino naknadu za račun?"
+      },
+      "options": [
+        {
+          "en": "no",
+          "de": "nein",
+          "bs": "ne"
+        },
+        {
+          "en": "yes, monthly",
+          "de": "ja, monatlich",
+          "bs": "da, mjesečno"
+        },
+        {
+          "en": "yes, once",
+          "de": "ja, einmalig",
+          "bs": "da, jednom"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are at the bank. Ask what you need to open an account.",
+        "de": "Du bist in der Bank. Frag, was du für eine Kontoeröffnung brauchst.",
+        "bs": "U banci si. Pitaj šta ti treba za otvaranje računa."
+      },
+      "turns": [
+        {
+          "speaker": "Görevli",
+          "t": "Buyurun, nasıl yardımcı olabilirim?",
+          "translations": {
+            "en": "How can I help?",
+            "de": "Wie kann ich helfen?",
+            "bs": "Izvolite, kako mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Hesap açmak istiyorum. Hangi belgeler gerekiyor?",
+          "learner": true,
+          "options": [
+            "Hesap açmak istiyorum. Hangi belgeler gerekiyor?",
+            "Hesap açılmak istiyorum. Belgeler gerekiyor mu hangi?",
+            "Hesabı açtı mı? Belge."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Görevli",
+          "t": "Pasaport, ikamet izni ve adres belgesi yeterli.",
+          "translations": {
+            "en": "Passport, residence permit and proof of address are enough.",
+            "de": "Pass, Aufenthaltserlaubnis und Adressnachweis genügen.",
+            "bs": "Dovoljni su pasoš, boravišna dozvola i potvrda adrese."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Adres belgesini nereden alabilirim?",
+          "learner": true,
+          "options": [
+            "Adres belgesini nereden alabilirim?",
+            "Adres belgesi nereye alındım?",
+            "Adres belgesinden alabilir miyim nerede?"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "tr-b1-c11-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: calling the technical support line.",
+    "de": "Hören: Anruf bei der technischen Hotline.",
+    "bs": "Slušanje: poziv tehničkoj podršci."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-teknik-destek",
+      "t": "teknik destek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "technical support"
+        ],
+        "de": [
+          "der technische Support"
+        ],
+        "bs": [
+          "tehnička podrška"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-cagri-merkezi",
+      "t": "çağrı merkezi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "call centre"
+        ],
+        "de": [
+          "das Callcenter"
+        ],
+        "bs": [
+          "pozivni centar"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-modem",
+      "t": "modem",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "router",
+          "modem"
+        ],
+        "de": [
+          "der Router",
+          "Router",
+          "das Modem",
+          "Modem"
+        ],
+        "bs": [
+          "modem",
+          "ruter"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ariza-kaydi",
+      "t": "arıza kaydı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "fault report"
+        ],
+        "de": [
+          "die Störungsmeldung"
+        ],
+        "bs": [
+          "prijava kvara"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-bildirim",
+    "tr-v-yeniden-baslatmak",
+    "tr-v-donmak-cihaz",
+    "tr-v-baglanti-kopmak"
+  ],
+  "sentences": [
+    {
+      "t": "Teknik desteği aradım ama yarım saat bekledim.",
+      "translations": {
+        "en": [
+          "I called technical support but waited half an hour."
+        ],
+        "de": [
+          "Ich rief den Support an, wartete aber eine halbe Stunde."
+        ],
+        "bs": [
+          "Zvao sam tehničku podršku, ali sam čekao pola sata."
+        ]
+      },
+      "focus": "Teknik desteği"
+    },
+    {
+      "t": "Çağrı merkezi yirmi dört saat açık.",
+      "translations": {
+        "en": [
+          "The call centre is open twenty-four hours."
+        ],
+        "de": [
+          "Das Callcenter ist rund um die Uhr erreichbar."
+        ],
+        "bs": [
+          "Pozivni centar radi dvadeset četiri sata."
+        ]
+      },
+      "focus": "Çağrı merkezi"
+    },
+    {
+      "t": "Modemin ışıkları yanıp sönüyor.",
+      "translations": {
+        "en": [
+          "The router lights are blinking."
+        ],
+        "de": [
+          "Die Lichter am Router blinken."
+        ],
+        "bs": [
+          "Svjetla na modemu trepću."
+        ]
+      },
+      "focus": "Modemin"
+    },
+    {
+      "t": "Arıza kaydınız oluşturuldu.",
+      "translations": {
+        "en": [
+          "Your fault report has been created."
+        ],
+        "de": [
+          "Ihre Störungsmeldung wurde angelegt."
+        ],
+        "bs": [
+          "Vaša prijava kvara je kreirana."
+        ]
+      },
+      "focus": "Arıza kaydınız"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the customer's problem?",
+        "de": "Was ist das Problem des Kunden?",
+        "bs": "Koji je problem korisnika?"
+      },
+      "options": [
+        {
+          "en": "the internet keeps disconnecting",
+          "de": "das Internet bricht ständig ab",
+          "bs": "internet stalno puca"
+        },
+        {
+          "en": "the bill is too high",
+          "de": "die Rechnung ist zu hoch",
+          "bs": "račun je previsok"
+        },
+        {
+          "en": "the phone screen is broken",
+          "de": "das Display ist kaputt",
+          "bs": "ekran je razbijen"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Temsilci: Teknik destek, ben Burcu, nasıl yardımcı olabilirim? Müşteri: Merhaba, iki gündür internetim sürekli kopuyor. Film izlerken bağlantı kopunca her şey duruyor. Temsilci: Anlıyorum. Modemin ışıkları ne renk? Müşteri: Biri kırmızı yanıyor. Temsilci: Lütfen modemi kapatın, otuz saniye bekleyin ve tekrar açın. Işıklar yeşil oluncaya kadar bekleyin. Müşteri: Yaptım, ama kırmızı ışık hâlâ yanıyor. Temsilci: O zaman bir arıza kaydı oluşturuyorum. Teknisyenimiz yarın sizi arayacak."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "How long should he wait before switching the modem on again?",
+        "de": "Wie lange soll er warten?",
+        "bs": "Koliko treba čekati?"
+      },
+      "options": [
+        {
+          "en": "thirty seconds",
+          "de": "dreißig Sekunden",
+          "bs": "trideset sekundi"
+        },
+        {
+          "en": "ten minutes",
+          "de": "zehn Minuten",
+          "bs": "deset minuta"
+        },
+        {
+          "en": "two days",
+          "de": "zwei Tage",
+          "bs": "dva dana"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Lütfen modemi kapatın, otuz saniye bekleyin ve tekrar açın."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What happens next?",
+        "de": "Wie geht es weiter?",
+        "bs": "Šta slijedi?"
+      },
+      "options": [
+        {
+          "en": "a technician will call tomorrow",
+          "de": "morgen ruft ein Techniker an",
+          "bs": "tehničar će nazvati sutra"
+        },
+        {
+          "en": "he gets a new modem today",
+          "de": "er bekommt heute einen neuen Router",
+          "bs": "danas dobija novi modem"
+        },
+        {
+          "en": "nothing",
+          "de": "nichts",
+          "bs": "ništa"
+        }
+      ],
+      "correct": 0,
+      "audioText": "O zaman bir arıza kaydı oluşturuyorum. Teknisyenimiz yarın sizi arayacak."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Film izlerken bağlantı ___ her şey duruyor. Işıklar yeşil ___ kadar bekleyin.",
+      "translation": {
+        "en": "While I'm watching a film, when the connection drops everything stops. Wait until the lights turn green.",
+        "de": "Wenn beim Filmschauen die Verbindung abbricht, stoppt alles. Warten Sie, bis die Lichter grün sind.",
+        "bs": "Dok gledam film, kad veza pukne, sve stane. Čekajte dok svjetla ne postanu zelena."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "kopunca"
+          ]
+        },
+        {
+          "answers": [
+            "oluncaya"
+          ]
+        }
+      ],
+      "audioText": "Film izlerken bağlantı kopunca her şey duruyor. Işıklar yeşil oluncaya kadar bekleyin."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "bs": "Napiši šta čuješ."
+      },
+      "answers": [
+        "Modemi kapatın ve tekrar açın."
+      ],
+      "audioText": "Modemi kapatın ve tekrar açın."
+    }
+  ]
+}

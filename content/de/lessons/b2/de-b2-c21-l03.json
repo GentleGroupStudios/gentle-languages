@@ -1,0 +1,125 @@
+{
+  "id": "de-b2-c21-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Claims of others and self-claims: sollen and wollen.",
+    "tr": "Başkalarının iddiaları ve kişinin kendi iddiaları: sollen ve wollen.",
+    "bs": "Tvrdnje drugih i vlastite tvrdnje: sollen i wollen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-dementieren",
+      "t": "dementieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "dementiert",
+        "praeteritum": "dementierte",
+        "perfect": "hat dementiert"
+      },
+      "translations": {
+        "en": [
+          "to deny (officially)"
+        ],
+        "tr": [
+          "yalanlamak"
+        ],
+        "bs": [
+          "demantovati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-angeblich"
+  ],
+  "sentences": [
+    {
+      "t": "Das Ministerium hat die Meldung inzwischen dementiert.",
+      "translations": {
+        "en": [
+          "The ministry has since denied the report."
+        ],
+        "tr": [
+          "Bakanlık bu arada haberi yalanladı."
+        ],
+        "bs": [
+          "Ministarstvo je u međuvremenu demantovalo vijest."
+        ]
+      },
+      "focus": "dementiert"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-subjective-modal-verbs",
+    "summary": {
+      "en": "sollen = others say so (reported, unconfirmed); wollen = the subject claims it about themselves (speaker doubts). With past infinitive for the past.",
+      "tr": "sollen = başkaları söylüyor; wollen = özne kendisi iddia ediyor (konuşan şüpheli).",
+      "bs": "sollen = drugi kažu; wollen = subjekt tvrdi za sebe (govornik sumnja)."
+    },
+    "examples": [
+      {
+        "t": "Der Politiker will nichts gewusst haben.",
+        "translations": {
+          "en": "The politician claims to have known nothing.",
+          "tr": "Politikacı hiçbir şey bilmediğini iddia ediyor.",
+          "bs": "Političar tvrdi da ništa nije znao."
+        }
+      },
+      {
+        "t": "Das Video soll schon Millionen Mal geteilt worden sein.",
+        "translations": {
+          "en": "The video is said to have been shared millions of times already.",
+          "tr": "Videonun şimdiden milyonlarca kez paylaşıldığı söyleniyor.",
+          "bs": "Video je navodno već milionima puta podijeljen."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „sollen“: Es heißt, dass die Sängerin heimlich geheiratet hat.",
+      "answers": [
+        "Die Sängerin soll heimlich geheiratet haben."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „wollen“: Der Fahrer behauptet, die rote Ampel nicht gesehen zu haben.",
+      "answers": [
+        "Der Fahrer will die rote Ampel nicht gesehen haben."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "„Er will den Brief nie bekommen haben.“ – Wer behauptet das?",
+      "options": [
+        "er selbst",
+        "andere Leute",
+        "der Sprecher"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Der Account ___ von einer Agentur im Ausland betrieben worden sein – das berichten mehrere Medien.",
+      "blanks": [
+        {
+          "answers": [
+            "soll"
+          ],
+          "options": [
+            "soll",
+            "will",
+            "muss"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "de-b2-c16-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: AI and the future with Futur I and II.",
+    "tr": "Tekrar: Futur I ve II ile yapay zekâ ve gelecek.",
+    "bs": "Ponavljanje: UI i budućnost s Futur I i II."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-algorithmus",
+    "de-v-trainingsdaten",
+    "de-v-sprachmodell",
+    "de-v-kuenstliche-intelligenz",
+    "de-v-mustererkennung",
+    "de-v-voreingenommen",
+    "de-v-fehleranfaellig",
+    "de-v-haftung",
+    "de-v-regulierung",
+    "de-v-transparenz",
+    "de-v-urheberrecht",
+    "de-v-echtheit",
+    "de-v-glaubwuerdig",
+    "de-v-verordnung",
+    "de-v-voraussichtlich"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-futur-i-assumptions",
+    "summary": {
+      "en": "Futur I for assumptions about now/the future (Sie wird wohl noch arbeiten), Futur II for assumptions about the past (Sie wird schon gegangen sein) and for actions completed in the future (Bis Montag werde ich es erledigt haben).",
+      "tr": "Futur I: şimdi/gelecek tahmini; Futur II: geçmiş tahmini ve gelecekte tamamlanmış eylem.",
+      "bs": "Futur I: pretpostavka o sadašnjosti/budućnosti; Futur II: pretpostavka o prošlosti i radnja završena u budućnosti."
+    },
+    "examples": [
+      {
+        "t": "Sie wird wohl noch arbeiten. – Sie wird schon gegangen sein.",
+        "translations": {
+          "en": "She's probably still working. – She'll have left already.",
+          "tr": "Herhalde hâlâ çalışıyordur. – Çoktan çıkmıştır.",
+          "bs": "Vjerovatno još radi. – Mora da je već otišla."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Futur II (Vermutung): Wahrscheinlich hat das System die Daten falsch interpretiert.",
+      "answers": [
+        "Das System wird die Daten wohl falsch interpretiert haben.",
+        "Das System wird wohl die Daten falsch interpretiert haben.",
+        "Das System wird die Daten falsch interpretiert haben."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "„Bis 2030 ___ die Regeln vollständig in Kraft getreten ___.“",
+      "options": [
+        "werden … sein",
+        "werden … haben",
+        "sind … worden"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ein KI-System ist nur so gut wie seine ___. Sind diese ___, sind es die Ergebnisse oft auch.",
+      "blanks": [
+        {
+          "answers": [
+            "Trainingsdaten"
+          ],
+          "options": [
+            "Trainingsdaten",
+            "voreingenommen",
+            "Rechenzentren"
+          ]
+        },
+        {
+          "answers": [
+            "voreingenommen"
+          ],
+          "options": [
+            "Trainingsdaten",
+            "voreingenommen",
+            "Rechenzentren"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz drückt eine Vermutung über die Vergangenheit aus?",
+      "options": [
+        "Er wird den Fehler wohl übersehen haben.",
+        "Er wird den Fehler wohl übersehen.",
+        "Er hat den Fehler übersehen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "text": "Halten Sie eine kurze Präsentation (ca. 1–2 Minuten): „Eine KI-Anwendung, die ich nützlich finde – und ihre Risiken“.",
+      "modelAnswer": "Ich möchte Ihnen heute eine Anwendung vorstellen, die ich fast täglich nutze: automatische Übersetzung. Sie hilft mir, Briefe von Behörden schnell zu verstehen. Allerdings macht sie bei Fachbegriffen Fehler, und man weiß nicht, was mit den eingegebenen Texten passiert. Deshalb gebe ich keine persönlichen Daten ein. Mein Fazit: sehr nützlich, aber nur mit kritischem Blick."
+    }
+  ]
+}

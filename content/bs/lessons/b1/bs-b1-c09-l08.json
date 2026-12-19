@@ -1,0 +1,195 @@
+{
+  "id": "bs-b1-c09-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Negotiating: asking for a discount, making an offer, agreeing on a price.",
+    "de": "Verhandeln: um Rabatt bitten, ein Angebot machen.",
+    "tr": "Pazarlık: indirim istemek, teklif yapmak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-cjenkati-se",
+      "t": "cjenkati se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "cjenkam se",
+        "3pl": "cjenkaju se",
+        "perfekat-m": "cjenkao se"
+      },
+      "translations": {
+        "en": [
+          "to haggle",
+          "to bargain"
+        ],
+        "de": [
+          "feilschen"
+        ],
+        "tr": [
+          "pazarlık etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zadnja-cijena",
+      "t": "zadnja cijena",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "final price",
+          "best price"
+        ],
+        "de": [
+          "letzter Preis"
+        ],
+        "tr": [
+          "son fiyat"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-moze-li-malo-jeftinije",
+      "t": "može li malo jeftinije",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "can it be a bit cheaper"
+        ],
+        "de": [
+          "geht es etwas billiger"
+        ],
+        "tr": [
+          "biraz daha ucuz olur mu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-dogovoreno"
+  ],
+  "sentences": [
+    {
+      "t": "Može li malo jeftinije ako uzmem dva?",
+      "translations": {
+        "en": [
+          "Can it be a bit cheaper if I take two?"
+        ],
+        "de": [
+          "Geht es etwas billiger, wenn ich zwei nehme?"
+        ],
+        "tr": [
+          "İki tane alırsam biraz daha ucuz olur mu?"
+        ]
+      },
+      "focus": "Može li malo jeftinije"
+    },
+    {
+      "t": "Koja vam je zadnja cijena?",
+      "translations": {
+        "en": [
+          "What’s your final price?",
+          "What's your final price?"
+        ],
+        "de": [
+          "Was ist Ihr letzter Preis?"
+        ],
+        "tr": [
+          "Son fiyatınız ne?"
+        ]
+      },
+      "focus": "zadnja cijena"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "At a market stall you want to buy a copper džezva (coffee pot). Negotiate the price.",
+        "de": "Am Marktstand willst du eine kupferne Džezva kaufen. Verhandle.",
+        "tr": "Pazarda bakır bir cezve almak istiyorsunuz. Pazarlık edin."
+      },
+      "turns": [
+        {
+          "speaker": "Prodavač",
+          "t": "Ručni rad, čisti bakar. Trideset maraka.",
+          "translations": {
+            "en": "Handmade, pure copper. Thirty marks.",
+            "de": "Handarbeit, reines Kupfer. Dreißig Mark.",
+            "tr": "El yapımı, saf bakır. Otuz mark."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Lijepa je, ali malo mi je skupo. Može li za dvadeset?",
+            "Daj mi za pet.",
+            "Trideset? Super, evo pedeset."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Prodavač",
+          "t": "Za dvadeset ne mogu, ali za vas – dvadeset pet.",
+          "translations": {
+            "en": "I can’t for twenty, but for you – twenty-five.",
+            "de": "Für zwanzig geht nicht, aber für Sie – fünfundzwanzig.",
+            "tr": "Yirmiye olmaz ama size yirmi beş."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Ako uzmem i dva fildžana, može li ukupno trideset?",
+            "Neću.",
+            "Dvadeset pet je previše jeftino."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Prodavač",
+          "t": "Ajde, dogovoreno!",
+          "translations": {
+            "en": "Come on, deal!",
+            "de": "Na gut, abgemacht!",
+            "tr": "Hadi, anlaştık!"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Ask a seller for a discount on a used bicycle (price 200 KM) politely and give a reason.",
+        "de": "Bitte einen Verkäufer höflich um Rabatt für ein gebrauchtes Fahrrad (200 KM) und begründe.",
+        "tr": "Kullanılmış bir bisiklet (200 KM) için satıcıdan kibarca indirim isteyin ve gerekçe gösterin."
+      },
+      "modelAnswer": "Bicikl mi se jako sviđa, ali vidim da je kočnica malo istrošena i guma je stara. Da li biste mogli spustiti cijenu na sto šezdeset? Mogu platiti odmah, u gotovini."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Može li malo jeftinije ako uzmem dva?"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Koja vam je zadnja cijena?"
+    }
+  ]
+}

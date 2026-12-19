@@ -1,0 +1,154 @@
+{
+  "id": "en-b2-c15-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Ärztin beantwortet im Radio Fragen der Hörer.",
+    "tr": "Bir doktor radyoda dinleyici sorularını yanıtlıyor.",
+    "bs": "Doktorica na radiju odgovara na pitanja slušalaca."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-rule-out",
+      "t": "rule out",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "ausschließen"
+        ],
+        "tr": [
+          "olasılığı dışlamak"
+        ],
+        "bs": [
+          "isključiti"
+        ]
+      },
+      "example": {
+        "t": "The doctor ran some tests to rule out anything serious.",
+        "translations": {
+          "de": "Die Ärztin machte einige Tests, um etwas Ernstes auszuschließen.",
+          "tr": "Doktor ciddi bir şey olmadığından emin olmak için bazı testler yaptı.",
+          "bs": "Doktorica je uradila neke pretrage da isključi nešto ozbiljno."
+        }
+      },
+      "register": "neutral",
+      "topic": "health"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-persistent",
+    "en-v-symptom",
+    "en-v-headache",
+    "en-v-screen-time",
+    "en-v-posture",
+    "en-v-hydrated",
+    "en-v-dose"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional radio program. Host: Welcome back to Ask the Doctor. Our first caller is Tom. Tom, go ahead. Tom: Hi, Doctor. I work in an office, and for the past few weeks I've had headaches almost every afternoon. Doctor: I'm sorry to hear that. Let me ask you a few things. How much water do you drink during the day? Tom: Hardly any, to be honest. Mostly coffee. Doctor: OK, that's the first thing I'd change. Many people don't drink enough water, and that alone can cause headaches. Second, do you take breaks from your screen? Tom: Not really. I often have lunch at my desk. Doctor: Try to look away from the screen every twenty minutes or so, and get up and move every hour. Check your posture, too. But Tom, if the headaches are persistent – if they continue for more than a couple of weeks after these changes, or if they get worse – please see your doctor. They can rule out anything more serious. Tom: Thanks, that's really helpful.",
+      "question": "What is the doctor's advice to the caller with headaches?",
+      "options": [
+        "Drink more water, take regular screen breaks, and see a doctor if the headaches are persistent.",
+        "Take strong painkillers every day.",
+        "Stop working completely.",
+        "Ignore the headaches."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Toms Gewohnheiten",
+            "tr": "Tom'un alışkanlıkları",
+            "bs": "Tomove navike"
+          },
+          "items": [
+            "drinks hardly any water",
+            "drinks mostly coffee",
+            "eats lunch at his desk"
+          ]
+        },
+        {
+          "label": {
+            "de": "Rat der Ärztin",
+            "tr": "doktorun tavsiyesi",
+            "bs": "savjet doktorice"
+          },
+          "items": [
+            "drink more water",
+            "look away from the screen regularly",
+            "move every hour",
+            "see a doctor if it continues"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "Try to look away from the screen every twenty minutes or so, and get up and move every hour.",
+      "question": "How often should Tom look away from his screen?",
+      "options": [
+        "Every twenty minutes or so.",
+        "Every two hours.",
+        "Once a day.",
+        "Every five minutes."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "If the headaches are persistent, please see your doctor. They can rule out anything more serious.",
+      "text": "If the headaches are ___, please see your doctor. They can ___ out anything more serious.",
+      "blanks": [
+        {
+          "answers": [
+            "persistent"
+          ]
+        },
+        {
+          "answers": [
+            "rule"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "How much water do you drink during the day? Hardly any, to be honest. Mostly coffee.",
+      "question": {
+        "de": "Hör zu: Wie viel Wasser trinkt Tom?",
+        "tr": "Dinleyin: Tom ne kadar su içiyor?",
+        "bs": "Slušajte: koliko vode Tom pije?"
+      },
+      "answers": [
+        "hardly any",
+        "Hardly any.",
+        "hardly any water"
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Let me ask you a few things. How much water do you drink during the day?",
+      "question": "Why does the doctor ask Tom questions before giving advice?",
+      "options": [
+        "To understand his habits and find possible causes.",
+        "To fill time on the radio.",
+        "To criticize him.",
+        "To sell him a product."
+      ],
+      "correct": 0
+    }
+  ]
+}

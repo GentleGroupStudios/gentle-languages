@@ -1,0 +1,234 @@
+{
+  "id": "tr-b1-c03-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: giving a short status update in a team meeting.",
+    "de": "Sprechen: einen kurzen Statusbericht in der Teambesprechung geben.",
+    "bs": "Govor: kratko izvještavanje o stanju na timskom sastanku."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-durum-raporu",
+      "t": "durum raporu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "status report",
+          "update"
+        ],
+        "de": [
+          "der Statusbericht"
+        ],
+        "bs": [
+          "izvještaj o stanju"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yolunda-gitmek",
+      "t": "yolunda gitmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to go well",
+          "to be on track"
+        ],
+        "de": [
+          "gut laufen"
+        ],
+        "bs": [
+          "ići po planu"
+        ]
+      },
+      "example": {
+        "t": "Her şey yolunda gidiyor.",
+        "translations": {
+          "en": "Everything is on track.",
+          "de": "Alles läuft gut.",
+          "bs": "Sve ide po planu."
+        }
+      }
+    },
+    {
+      "id": "tr-v-asama",
+      "t": "aşama",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "stage",
+          "phase"
+        ],
+        "de": [
+          "die Phase",
+          "Phase"
+        ],
+        "bs": [
+          "faza",
+          "etapa"
+        ]
+      },
+      "example": {
+        "t": "test aşaması",
+        "translations": {
+          "en": "testing phase",
+          "de": "Testphase",
+          "bs": "faza testiranja"
+        }
+      }
+    },
+    {
+      "id": "tr-v-bir-sonraki-adim",
+      "t": "bir sonraki adım",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "the next step"
+        ],
+        "de": [
+          "der nächste Schritt"
+        ],
+        "bs": [
+          "sljedeći korak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-proje-b1",
+    "tr-v-teslim-etmek",
+    "tr-v-zamaninda",
+    "tr-v-mumkun-b1",
+    "tr-v-acil-b1"
+  ],
+  "sentences": [
+    {
+      "t": "Proje yolunda gidiyor.",
+      "translations": {
+        "en": [
+          "The project is on track."
+        ],
+        "de": [
+          "Das Projekt läuft gut."
+        ],
+        "bs": [
+          "Projekat ide po planu."
+        ]
+      },
+      "focus": "yolunda gidiyor"
+    },
+    {
+      "t": "Tedarikçi yüzünden iki günlük bir gecikme var.",
+      "translations": {
+        "en": [
+          "There is a two-day delay because of the supplier.",
+          "There's a two-day delay because of the supplier."
+        ],
+        "de": [
+          "Wegen des Lieferanten gibt es zwei Tage Verzögerung."
+        ],
+        "bs": [
+          "Zbog dobavljača postoji kašnjenje od dva dana."
+        ]
+      },
+      "focus": "gecikme"
+    },
+    {
+      "t": "Bir sonraki adım müşteriyle görüşmek.",
+      "translations": {
+        "en": [
+          "The next step is to meet the client."
+        ],
+        "de": [
+          "Der nächste Schritt ist das Gespräch mit dem Kunden."
+        ],
+        "bs": [
+          "Sljedeći korak je sastanak s klijentom."
+        ]
+      },
+      "focus": "Bir sonraki adım"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Geçen hafta tasarımı bitirdik. Şu anda test aşamasındayız. Müşterinin onay vermesi için cumaya kadar beklememiz gerekiyor."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Proje ne durumda? Bir gecikme var mı?",
+      "modelAnswer": "Proje genel olarak yolunda gidiyor. Sadece tedarikçi yüzünden küçük bir gecikme var. Cumaya kadar bitirmemiz mümkün.",
+      "expected": [
+        "yolunda",
+        "gecikme"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Give a 60-second status update on a project (real or invented): what is done, what you are doing now, problems, next steps, and one request with -mAnIzI rica ediyorum.",
+        "de": "Gib einen 60-Sekunden-Statusbericht.",
+        "bs": "Daj izvještaj o stanju projekta za 60 sekundi."
+      },
+      "modelAnswer": "Günaydın arkadaşlar. Kısaca durum raporu vereyim. Web sitesinin tasarımı geçen hafta bitti. Şu anda yazılım ekibi ödeme sayfasını hazırlıyor. Küçük bir sorunumuz var: Müşterinin metinleri hâlâ gelmedi. Bu yüzden iki günlük bir gecikme olabilir. Bir sonraki adım test aşaması. Deniz Hanım, müşteriyi bugün aramanızı rica ediyorum. Teşekkürler.",
+      "expected": [
+        "durum raporu",
+        "rica ediyorum"
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Your manager asks about the project in the meeting.",
+        "de": "Dein Chef fragt in der Besprechung nach dem Projekt.",
+        "bs": "Šef te na sastanku pita o projektu."
+      },
+      "turns": [
+        {
+          "speaker": "Yönetici",
+          "t": "Selma Hanım, sizin taraf ne durumda?",
+          "translations": {
+            "en": "Ms Selma, how are things on your side?",
+            "de": "Frau Selma, wie sieht es bei Ihnen aus?",
+            "bs": "Selma Hanım, kako stoje stvari kod vas?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Her şey yolunda gidiyor, raporu perşembe teslim edeceğiz.",
+          "learner": true,
+          "options": [
+            "Her şey yolunda gidiyor, raporu perşembe teslim edeceğiz.",
+            "Her şey yolunda gitmemiz, raporu perşembe teslim.",
+            "Yolunda gitti yarın rapor."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Yönetici",
+          "t": "Yardıma ihtiyacınız var mı?",
+          "translations": {
+            "en": "Do you need any help?",
+            "de": "Brauchen Sie Hilfe?",
+            "bs": "Trebate li pomoć?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Evet, muhasebenin rakamları bugün göndermesi önemli.",
+          "learner": true,
+          "options": [
+            "Evet, muhasebenin rakamları bugün göndermesi önemli.",
+            "Evet, muhasebe rakamları bugün göndermesini önemli.",
+            "Evet, muhasebe göndermek önemliyim."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

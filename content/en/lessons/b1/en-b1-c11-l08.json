@@ -1,0 +1,154 @@
+{
+  "id": "en-b1-c11-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Bescheiden sein ist schön – aber im Bewerbungsgespräch musst du zeigen, was du kannst.",
+    "tr": "Alçakgönüllü olmak güzel – ama mülakatta neler yapabildiğinizi göstermelisiniz.",
+    "bs": "Skromnost je lijepa – ali na razgovoru morate pokazati šta znate."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-team-player",
+      "t": "team player",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Teamplayer"
+        ],
+        "tr": [
+          "takım oyuncusu"
+        ],
+        "bs": [
+          "timski igrač"
+        ]
+      },
+      "example": {
+        "t": "I'm a team player – I enjoy working with others.",
+        "translations": {
+          "de": "Ich bin ein Teamplayer – ich arbeite gern mit anderen.",
+          "tr": "Takım oyuncusuyum – başkalarıyla çalışmaktan hoşlanırım.",
+          "bs": "Ja sam timski igrač – volim raditi s drugima."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    },
+    {
+      "id": "en-v-hardworking",
+      "t": "hardworking",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "fleißig"
+        ],
+        "tr": [
+          "çalışkan"
+        ],
+        "bs": [
+          "vrijedan"
+        ]
+      },
+      "ipa": "/ˈhɑrdˌwɝkɪŋ/",
+      "example": {
+        "t": "My colleagues say I am hardworking and reliable.",
+        "translations": {
+          "de": "Meine Kollegen sagen, ich sei fleißig und zuverlässig.",
+          "tr": "İş arkadaşlarım çalışkan ve güvenilir olduğumu söylüyor.",
+          "bs": "Kolege kažu da sam vrijedan i pouzdan."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-strength",
+    "en-v-weakness",
+    "en-v-reliable",
+    "en-v-motivated",
+    "en-v-skill"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "I'm a hardworking and reliable person. I'm good at organizing my time, and I enjoy solving problems. In my last job, I managed to reduce customer complaints by training new staff. I'm also a team player – I like helping my colleagues."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What are your three biggest strengths? Give an example for one of them.",
+      "modelAnswer": "I'm patient, organized and good at explaining things. For example, in my last job I trained five new colleagues, and they all said my explanations were very clear."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What kind of work do you enjoy doing, and what do you want to avoid?",
+      "modelAnswer": "I enjoy working with people and solving practical problems. I want to avoid sitting at a desk all day without talking to anyone."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "What is one weakness you're working on?",
+      "modelAnswer": "I sometimes find it hard to say no, so I take on too much work. I'm learning to set priorities and ask for help when I need it."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein Bekannter fragt dich auf einer Party nach deiner Jobsuche.",
+        "tr": "Bir tanıdık partide iş arayışınızı soruyor.",
+        "bs": "Poznanik vas na zabavi pita o traženju posla."
+      },
+      "turns": [
+        {
+          "speaker": "Acquaintance",
+          "t": "So I hear you're looking for a new job?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, I've been job hunting for a few weeks. I'm hoping to find something in marketing.",
+          "learner": true,
+          "options": [
+            "Yes, I've been job hunting for a few weeks. I'm hoping to find something in marketing.",
+            "Yes, I look for job since few weeks. I hope finding marketing.",
+            "Yes. Bye."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Acquaintance",
+          "t": "Oh, my cousin works in marketing. What are you good at?"
+        },
+        {
+          "speaker": "You",
+          "t": "I'm good at writing and planning campaigns, and I really enjoy working with social media.",
+          "learner": true,
+          "options": [
+            "I'm good at writing and planning campaigns, and I really enjoy working with social media.",
+            "I'm good in write and I enjoy to work with social media.",
+            "Many things."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Acquaintance",
+          "t": "I'll give you her email. She might know about some vacancies."
+        },
+        {
+          "speaker": "You",
+          "t": "That would be great! Thank you for helping me.",
+          "learner": true,
+          "options": [
+            "That would be great! Thank you for helping me.",
+            "Thank you for help me.",
+            "OK."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

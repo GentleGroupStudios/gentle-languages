@@ -1,0 +1,186 @@
+{
+  "id": "bs-a2-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write an excuse note to a teacher or employer.",
+    "de": "Schreib eine Entschuldigung an Lehrer oder Arbeitgeber.",
+    "tr": "Öğretmene veya işverene mazeret yazısı yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-opravdanje",
+      "t": "opravdanje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "opravdanja",
+      "translations": {
+        "en": [
+          "excuse note"
+        ],
+        "de": [
+          "die Entschuldigung (schriftlich)",
+          "Entschuldigung (schriftlich)"
+        ],
+        "tr": [
+          "mazeret yazısı"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izostanak",
+      "t": "izostanak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "izostanci",
+      "translations": {
+        "en": [
+          "absence"
+        ],
+        "de": [
+          "die Abwesenheit",
+          "Abwesenheit",
+          "das Fehlen",
+          "Fehlen"
+        ],
+        "tr": [
+          "devamsızlık"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izostati",
+      "t": "izostati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "izostanem",
+        "3pl": "izostanu",
+        "perfekat-m": "izostao"
+      },
+      "translations": {
+        "en": [
+          "to be absent",
+          "to miss (school, work)"
+        ],
+        "de": [
+          "fehlen"
+        ],
+        "tr": [
+          "gelmemek",
+          "devamsızlık yapmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zbog-bolesti",
+      "t": "zbog bolesti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "due to illness"
+        ],
+        "de": [
+          "wegen Krankheit"
+        ],
+        "tr": [
+          "hastalık nedeniyle"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-bolovanje",
+    "bs-v-prehladiti-se",
+    "bs-v-postovani",
+    "bs-v-s-postovanjem"
+  ],
+  "sentences": [
+    {
+      "t": "Moj sin Tarik nije bio u školi od 3. do 5. marta zbog bolesti.",
+      "translations": {
+        "en": [
+          "My son Tarik was not at school from 3 to 5 March due to illness.",
+          "My son Tarik wasn't at school from 3 to 5 March due to illness."
+        ],
+        "de": [
+          "Mein Sohn Tarik war vom 3. bis 5. März wegen Krankheit nicht in der Schule."
+        ],
+        "tr": [
+          "Oğlum Tarik 3–5 Mart tarihleri arasında hastalık nedeniyle okula gelmedi."
+        ]
+      },
+      "focus": "zbog bolesti",
+      "register": "formal"
+    },
+    {
+      "t": "Molim vas da opravdate izostanak.",
+      "translations": {
+        "en": [
+          "Please excuse the absence."
+        ],
+        "de": [
+          "Bitte entschuldigen Sie das Fehlen."
+        ],
+        "tr": [
+          "Lütfen devamsızlığı mazeretli sayın."
+        ]
+      },
+      "focus": "izostanak",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write an email (50–80 words) to your boss or teacher: you were ill, say what you had, how long you were absent and what you will do now. Use trebati and reflexive verbs.",
+        "de": "Schreib eine E-Mail (50–80 Wörter) an Chef oder Lehrerin: Du warst krank, was du hattest, wie lange du gefehlt hast und was du jetzt tust.",
+        "tr": "Patronunuza veya öğretmeninize e-posta yazın (50–80 kelime): hastaydınız, neyiniz vardı, ne kadar gelmediniz ve şimdi ne yapacaksınız."
+      },
+      "minWords": 50,
+      "maxWords": 80,
+      "rubric": [
+        "task",
+        "formality",
+        "grammar"
+      ],
+      "modelAnswer": "Poštovana gospođo Kovačević,\nnažalost, od ponedjeljka do srijede nisam mogla doći na posao. Prehladila sam se i imala sam visoku temperaturu. Doktorica mi je dala bolovanje do srijede, a potvrdu ću vam donijeti sutra. Sada se osjećam bolje. Trebam li nadoknaditi neke zadatke?\nS poštovanjem,\nElif Yılmaz",
+      "checklist": [
+        {
+          "en": "I used a formal greeting and ending.",
+          "de": "Formelle Anrede und Grußformel.",
+          "tr": "Resmî hitap ve kapanış."
+        },
+        {
+          "en": "I named the illness and the dates.",
+          "de": "Krankheit und Daten genannt.",
+          "tr": "Hastalığı ve tarihleri belirttim."
+        },
+        {
+          "en": "I used a reflexive verb (prehladiti se, osjećati se).",
+          "de": "Reflexives Verb benutzt.",
+          "tr": "Dönüşlü fiil kullandım."
+        },
+        {
+          "en": "I used trebati.",
+          "de": "trebati benutzt.",
+          "tr": "trebati kullandım."
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the two mistakes: “Prehladio sam me i trebam mi bolovanje.”",
+        "de": "Korrigiere die zwei Fehler.",
+        "tr": "İki hatayı düzeltin."
+      },
+      "answers": [
+        "Prehladio sam se i treba mi bolovanje.",
+        "Prehladila sam se i treba mi bolovanje."
+      ]
+    }
+  ]
+}

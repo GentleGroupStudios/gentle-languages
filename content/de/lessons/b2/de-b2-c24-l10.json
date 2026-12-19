@@ -1,0 +1,128 @@
+{
+  "id": "de-b2-c24-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: reading and producing complex noun phrases.",
+    "tr": "Tekrar: karmaşık isim öbeklerini okumak ve üretmek.",
+    "bs": "Ponavljanje: čitanje i stvaranje složenih imeničkih fraza."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-absatz-text",
+    "de-v-gliederung",
+    "de-v-einleitung",
+    "de-v-hauptteil",
+    "de-v-fachbegriff",
+    "de-v-ueberfliegen",
+    "de-v-gezielt",
+    "de-v-anhaltend",
+    "de-v-vorliegend",
+    "de-v-befragte",
+    "de-v-stillschweigend",
+    "de-v-fristgerecht",
+    "de-v-unwirksam",
+    "de-v-klausel",
+    "de-v-entschluesseln",
+    "de-v-laie"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-participles-as-adjectives",
+    "summary": {
+      "en": "Participles as adjectives take normal adjective endings: der steigende Preis, die gestiegenen Preise, mit dem gestiegenen Preis.",
+      "tr": "Sıfat olarak ortaçlar normal sıfat eklerini alır.",
+      "bs": "Participi kao pridjevi dobijaju uobičajene pridjevske nastavke."
+    },
+    "examples": [
+      {
+        "t": "Wegen der gestiegenen Preise sparen viele Familien.",
+        "translations": {
+          "en": "Because of the increased prices, many families are saving.",
+          "tr": "Artan fiyatlar nedeniyle birçok aile tasarruf ediyor.",
+          "bs": "Zbog povećanih cijena mnoge porodice štede."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Lösen Sie auf: die seit Jahren in Berlin lebende Autorin",
+      "answers": [
+        "die Autorin, die seit Jahren in Berlin lebt"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Bilden Sie ein Attribut: die Fragen, die noch geklärt werden müssen",
+      "answers": [
+        "die noch zu klärenden Fragen"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "die im letzten Jahr ___ Studie (veröffentlichen), die ständig ___ Kosten (steigen)",
+      "blanks": [
+        {
+          "answers": [
+            "veröffentlichte"
+          ],
+          "options": [
+            "veröffentlichte",
+            "veröffentlichende",
+            "veröffentlicht"
+          ]
+        },
+        {
+          "answers": [
+            "steigenden"
+          ],
+          "options": [
+            "steigenden",
+            "gestiegene",
+            "steigende"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "überfliegen",
+          "right": "orientierendes Lesen"
+        },
+        {
+          "left": "gezielt suchen",
+          "right": "selektives Lesen"
+        },
+        {
+          "left": "Wort für Wort durcharbeiten",
+          "right": "intensives Lesen"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this officialese sentence in clear, simple German (1–2 sentences): 'Die von den Antragstellern bis spätestens 30 Tage nach Erhalt des Bescheides schriftlich einzulegenden Widersprüche sind an die zuständige Stelle zu richten.'",
+        "tr": "Bu resmî cümleyi açık ve basit Almancayla yeniden yazın.",
+        "bs": "Prepišite ovu birokratsku rečenicu jasnim, jednostavnim njemačkim."
+      },
+      "minWords": 15,
+      "maxWords": 40,
+      "rubric": [
+        "clarity",
+        "grammar",
+        "task"
+      ],
+      "modelAnswer": "Wenn Sie mit dem Bescheid nicht einverstanden sind, können Sie schriftlich Widerspruch einlegen. Schicken Sie ihn innerhalb von 30 Tagen nach Erhalt an die zuständige Stelle."
+    }
+  ]
+}

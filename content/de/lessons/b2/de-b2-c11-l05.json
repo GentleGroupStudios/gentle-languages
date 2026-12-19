@@ -1,0 +1,176 @@
+{
+  "id": "de-b2-c11-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Adverbial connectors of contrast: allerdings, jedoch, dennoch, dagegen.",
+    "tr": "Karşıtlık zarf bağlaçları: allerdings, jedoch, dennoch, dagegen.",
+    "bs": "Priloški veznici suprotnosti: allerdings, jedoch, dennoch, dagegen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-dennoch",
+      "t": "dennoch",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "nevertheless"
+        ],
+        "tr": [
+          "yine de"
+        ],
+        "bs": [
+          "ipak",
+          "uprkos tome"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hingegen",
+      "t": "hingegen",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "on the other hand, whereas"
+        ],
+        "tr": [
+          "buna karşılık"
+        ],
+        "bs": [
+          "nasuprot tome",
+          "međutim"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Die Wartezeit für einen Termin ist lang, dennoch lohnt sich der Antrag.",
+      "translations": {
+        "en": [
+          "The waiting time for an appointment is long; nevertheless the application is worth it."
+        ],
+        "tr": [
+          "Randevu için bekleme süresi uzun, yine de başvuruya değer."
+        ],
+        "bs": [
+          "Čekanje na termin je dugo, ipak se zahtjev isplati."
+        ]
+      },
+      "focus": "dennoch"
+    },
+    {
+      "t": "Mein Bruder spricht perfekt Deutsch, meine Mutter hingegen fast gar nicht.",
+      "translations": {
+        "en": [
+          "My brother speaks perfect German, my mother on the other hand hardly at all."
+        ],
+        "tr": [
+          "Erkek kardeşim mükemmel Almanca konuşuyor, annem ise neredeyse hiç konuşamıyor."
+        ],
+        "bs": [
+          "Moj brat govori savršeno njemački, a moja majka nasuprot tome skoro nikako."
+        ]
+      },
+      "focus": "hingegen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-zwar-aber",
+    "summary": {
+      "en": "allerdings (however, restriction), jedoch (however, formal), dennoch/trotzdem (nevertheless), dagegen/hingegen (on the other hand). In position 1 the verb follows directly: Allerdings fehlt die Umsetzung. They can also stand in the middle field: Die Umsetzung fehlt allerdings.",
+      "tr": "allerdings (ancak), jedoch (ne var ki, resmî), dennoch/trotzdem (yine de), dagegen/hingegen (buna karşılık). 1. konumda hemen fiil gelir: Allerdings fehlt die Umsetzung. Orta alanda da durabilirler.",
+      "bs": "allerdings (međutim), jedoch (ipak, formalno), dennoch/trotzdem (ipak, uprkos tome), dagegen/hingegen (nasuprot tome). Na prvom mjestu odmah slijedi glagol: Allerdings fehlt die Umsetzung. Mogu stajati i u srednjem polju."
+    },
+    "examples": [
+      {
+        "t": "Das Gesetz ist neu, allerdings fehlt die Umsetzung.",
+        "translations": {
+          "en": "The law is new; however, implementation is lacking.",
+          "tr": "Yasa yeni, ancak uygulaması eksik.",
+          "bs": "Zakon je nov, međutim nedostaje provedba."
+        }
+      },
+      {
+        "t": "In Großstädten gibt es viele Integrationskurse, auf dem Land dagegen nur wenige.",
+        "translations": {
+          "en": "There are many integration courses in big cities, but only a few in the countryside.",
+          "tr": "Büyük şehirlerde çok sayıda uyum kursu var, kırsalda ise sadece birkaç tane.",
+          "bs": "U velikim gradovima ima mnogo integracijskih kurseva, a na selu nasuprot tome tek nekoliko."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Die Anerkennung hat ein Jahr gedauert. ___ habe ich in der Zeit Deutsch gelernt. In Bayern ging es schnell, in Berlin ___ dauerte es länger.",
+      "blanks": [
+        {
+          "answers": [
+            "Dennoch"
+          ],
+          "options": [
+            "Dennoch",
+            "Obwohl",
+            "Zwar"
+          ]
+        },
+        {
+          "answers": [
+            "dagegen"
+          ],
+          "options": [
+            "dagegen",
+            "trotzdem",
+            "aber"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Beginnen Sie mit „Allerdings“: Die Kurse sind kostenlos. Die Plätze sind knapp.",
+      "answers": [
+        "Die Kurse sind kostenlos. Allerdings sind die Plätze knapp."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Gegensatz / Einschränkung",
+          "items": [
+            "allerdings",
+            "jedoch",
+            "dagegen",
+            "hingegen"
+          ]
+        },
+        {
+          "label": "Gegengrund (trotz)",
+          "items": [
+            "dennoch",
+            "trotzdem",
+            "obwohl"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Es regnete stark. Trotzdem fand das Fest statt.",
+        "Es regnete stark. Trotzdem das Fest fand statt.",
+        "Es regnete stark, trotzdem dass das Fest stattfand."
+      ],
+      "correct": 0
+    }
+  ]
+}

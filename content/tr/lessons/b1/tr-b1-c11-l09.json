@@ -1,0 +1,198 @@
+{
+  "id": "tr-b1-c11-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: a product review for an online shop.",
+    "de": "Schreiben: eine Produktbewertung.",
+    "bs": "Pisanje: recenzija proizvoda."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-urun-yorumu",
+      "t": "ürün yorumu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "product review"
+        ],
+        "de": [
+          "die Produktbewertung"
+        ],
+        "bs": [
+          "recenzija proizvoda"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-fiyat-performans",
+      "t": "fiyat/performans",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "value for money"
+        ],
+        "de": [
+          "Preis-Leistung"
+        ],
+        "bs": [
+          "omjer cijene i kvaliteta"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tavsiye-ederim",
+      "t": "tavsiye ederim",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I recommend (it)"
+        ],
+        "de": [
+          "ich empfehle"
+        ],
+        "bs": [
+          "preporučujem"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-pil-omru",
+    "tr-v-hafiza-cihaz",
+    "tr-v-garanti-belgesi"
+  ],
+  "sentences": [
+    {
+      "t": "Almadan önce ürün yorumlarını okuyorum.",
+      "translations": {
+        "en": [
+          "Before buying I read product reviews."
+        ],
+        "de": [
+          "Vor dem Kauf lese ich Bewertungen."
+        ],
+        "bs": [
+          "Prije kupovine čitam recenzije."
+        ]
+      },
+      "focus": "ürün yorumlarını"
+    },
+    {
+      "t": "Fiyat/performans açısından çok iyi.",
+      "translations": {
+        "en": [
+          "Very good value for money."
+        ],
+        "de": [
+          "Preis-Leistung ist sehr gut."
+        ],
+        "bs": [
+          "Odličan omjer cijene i kvaliteta."
+        ]
+      },
+      "focus": "Fiyat/performans"
+    },
+    {
+      "t": "Bu süpürgeyi herkese tavsiye ederim.",
+      "translations": {
+        "en": [
+          "I recommend this vacuum cleaner to everyone."
+        ],
+        "de": [
+          "Ich empfehle diesen Staubsauger allen."
+        ],
+        "bs": [
+          "Ovaj usisivač preporučujem svima."
+        ]
+      },
+      "focus": "tavsiye ederim"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "positive",
+            "de": "positiv",
+            "bs": "pozitivno"
+          },
+          "items": [
+            "Pil ömrü harika.",
+            "Tavsiye ederim.",
+            "Kargo çok hızlı geldi."
+          ]
+        },
+        {
+          "label": {
+            "en": "negative",
+            "de": "negativ",
+            "bs": "negativno"
+          },
+          "items": [
+            "Ekran çabuk çizildi.",
+            "Kullanım kılavuzu Türkçe değil.",
+            "İki hafta sonra bozuldu."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Which sentence is the best conclusion for a review?",
+        "de": "Welcher Satz ist der beste Schluss?",
+        "bs": "Koja rečenica je najbolji zaključak?"
+      },
+      "options": [
+        "Kısacası, fiyatına göre çok iyi bir ürün; tavsiye ederim.",
+        "Telefon aldım.",
+        "Satıcı kimdi bilmiyorum."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write a product review (70–110 words) of a device you use: what it is, what you like, a problem (use -(y)IncA: …-ınca …), and whether you recommend it. Include one -DIk participle (aldığım…).",
+        "de": "Schreib eine Produktbewertung (70–110 Wörter).",
+        "bs": "Napiši recenziju proizvoda (70–110 riječi)."
+      },
+      "minWords": 70,
+      "maxWords": 110,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Geçen ay aldığım kablosuz kulaklıktan çok memnunum. Ses kalitesi çok iyi, pil ömrü de yaklaşık bir gün. En sevdiğim özellik, telefon çalınca tek dokunuşla cevap verebilmem. Tek sorun şu: Kulaklığı kutusuna koyunca bazen şarj olmuyor, tekrar çıkarıp takmam gerekiyor. Kullanım kılavuzu da çok kısa. Yine de fiyat/performans açısından çok iyi. Spor yaparken müzik dinleyen herkese tavsiye ederim. 5 üzerinden 4 yıldız!",
+      "checklist": [
+        {
+          "en": "-(y)IncA",
+          "de": "-(y)IncA",
+          "bs": "-(y)IncA"
+        },
+        {
+          "en": "-DIk participle",
+          "de": "-DIk participle",
+          "bs": "-DIk participle"
+        },
+        {
+          "en": "positive and negative points",
+          "de": "Vor- und Nachteile",
+          "bs": "prednosti i nedostaci"
+        },
+        {
+          "en": "recommendation",
+          "de": "Empfehlung",
+          "bs": "preporuka"
+        }
+      ]
+    }
+  ]
+}

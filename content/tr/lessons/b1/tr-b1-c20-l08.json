@@ -1,0 +1,147 @@
+{
+  "id": "tr-b1-c20-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: complaining in a restaurant.",
+    "de": "Sprechen: sich im Restaurant beschweren.",
+    "bs": "Govor: žaliti se u restoranu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bayat",
+      "t": "bayat",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "stale",
+          "not fresh"
+        ],
+        "de": [
+          "altbacken",
+          "nicht frisch"
+        ],
+        "bs": [
+          "bajat"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yanik",
+      "t": "yanık",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "burnt"
+        ],
+        "de": [
+          "angebrannt"
+        ],
+        "bs": [
+          "zagoren"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sogumus",
+      "t": "soğumuş",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "gone cold"
+        ],
+        "de": [
+          "kalt geworden"
+        ],
+        "bs": [
+          "ohladio se"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-cig",
+    "tr-v-kabul-edilemez",
+    "tr-v-telafi-etmek",
+    "tr-v-masina-ragmen"
+  ],
+  "sentences": [
+    {
+      "t": "Ekmek bayat, tazesi var mı?",
+      "translations": {
+        "en": [
+          "The bread is stale – do you have fresh?"
+        ],
+        "de": [
+          "Das Brot ist alt, haben Sie frisches?"
+        ],
+        "bs": [
+          "Hljeb je bajat, imate li svježeg?"
+        ]
+      },
+      "focus": "bayat"
+    },
+    {
+      "t": "Pidenin altı yanık.",
+      "translations": {
+        "en": [
+          "The bottom of the pide is burnt."
+        ],
+        "de": [
+          "Der Boden der Pide ist angebrannt."
+        ],
+        "bs": [
+          "Dno pide je zagorjelo."
+        ]
+      },
+      "focus": "yanık"
+    },
+    {
+      "t": "Çorba masaya soğumuş geldi.",
+      "translations": {
+        "en": [
+          "The soup came to the table cold."
+        ],
+        "de": [
+          "Die Suppe kam kalt an den Tisch."
+        ],
+        "bs": [
+          "Supa je stigla na sto hladna."
+        ]
+      },
+      "focus": "soğumuş"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Yemeğiniz çok geç ve soğumuş geldi. Garsona ne dersiniz?",
+      "modelAnswer": "Pardon, bakar mısınız? Kırk dakika önce sipariş vermeme rağmen yemek şimdi geldi, üstelik soğumuş. Isıtabilir misiniz ya da yenisini getirebilir misiniz? Açıkçası bu kabul edilemez.",
+      "expected": [
+        "-mAsInA rağmen",
+        "polite request // höfliche Bitte // uljudna molba"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Complain politely in a restaurant: the bread is stale, the kebab is burnt and the bill has an extra item you didn't order. Ask for a solution.",
+        "de": "Beschwere dich höflich im Restaurant.",
+        "bs": "Uljudno se požali u restoranu."
+      },
+      "modelAnswer": "Kusura bakmayın ama birkaç sorun var. Ekmek bayat, kebabın da bir tarafı yanık. Ayrıca hesapta sipariş etmediğim bir tatlı var. Tatlı yemediğim halde faturaya yazılmış. Lütfen hesabı kontrol eder misiniz?",
+      "expected": [
+        "-DIğI halde",
+        "kusura bakmayın",
+        "bayat / yanık"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Kusura bakmayın ama yemeğim soğumuş geldi."
+    }
+  ]
+}

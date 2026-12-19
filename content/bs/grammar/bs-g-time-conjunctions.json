@@ -1,0 +1,146 @@
+{
+  "id": "bs-g-time-conjunctions",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "conjunctions",
+  "title": {
+    "en": "Time clauses: kad, dok, prije nego što, nakon što, čim",
+    "de": "Temporalsätze: kad, dok, prije nego što, nakon što, čim",
+    "tr": "Zaman cümleleri: kad, dok, prije nego što, nakon što, čim"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "| conjunction | meaning | typical aspect |\n|---|---|---|\n| **kad(a)** | when, whenever | both |\n| **dok** | while | imperfective |\n| **dok ne** | until | perfective |\n| **prije nego što** | before | both |\n| **nakon što / pošto / poslije nego što** | after | perfective |\n| **čim** | as soon as | perfective |\n| **otkako / otkad** | since | both |\n\n- *Kad sam bio mali, živio sam u Tuzli.*\n- *Dok je kuhala, slušala je radio.*\n- *Čekaj dok ne dođem!* (until I come – note the **ne**, no negative meaning)\n- *Čim stignem, javit ću ti se.* – for the future, Bosnian uses the **perfective present** after *kad, čim, dok ne, nakon što*: *Kad završim, zovem te.*\n\nAfter the conjunction, clitics come immediately: *Kad **sam** stigao …*. Word order otherwise stays the same.",
+    "de": "| Konjunktion | Bedeutung | Aspekt |\n|---|---|---|\n| **kad** | als, wenn | beide |\n| **dok** | während | imperfektiv |\n| **dok ne** | bis | perfektiv |\n| **prije nego što** | bevor | beide |\n| **nakon što** | nachdem | perfektiv |\n| **čim** | sobald | perfektiv |\n\n*Čekaj dok ne dođem!* – das *ne* ist nicht verneinend. Für die Zukunft nach *kad, čim*: perfektives Präsens: *Kad završim, zovem te.* Klitika direkt nach der Konjunktion. Anders als im Deutschen bleibt das Verb nicht am Ende.",
+    "tr": "| bağlaç | anlam | görünüş |\n|---|---|---|\n| **kad** | -dığında | ikisi de |\n| **dok** | -ken | bitmemiş |\n| **dok ne** | -e kadar | bitmiş |\n| **prije nego što** | -meden önce | ikisi de |\n| **nakon što** | -dikten sonra | bitmiş |\n| **čim** | -ir -mez | bitmiş |\n\n*Čekaj dok ne dođem!* – buradaki *ne* olumsuz değildir. Gelecek için *kad, čim*’den sonra bitmiş fiilin şimdiki zamanı: *Kad završim, zovem te.* Türkçede yan cümle fiili sonda ek alır; Boşnakçada bağlaç başta, fiil normal yerindedir."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "dok + imperfective",
+        "de": "dok + Imperfektiv",
+        "tr": "dok + bitmemiş"
+      },
+      "body": {
+        "en": "Two parallel processes.",
+        "de": "Zwei parallele Vorgänge.",
+        "tr": "İki paralel süreç."
+      },
+      "examples": [
+        {
+          "t": "Dok sam spavao, padala je kiša.",
+          "translations": {
+            "en": "While I was sleeping, it rained.",
+            "de": "Während ich schlief, regnete es.",
+            "tr": "Ben uyurken yağmur yağdı."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "čim / nakon što + perfective",
+        "de": "čim / nakon što + Perfektiv",
+        "tr": "čim / nakon što + bitmiş"
+      },
+      "body": {
+        "en": "A completed first action.",
+        "de": "Abgeschlossene erste Handlung.",
+        "tr": "Tamamlanmış ilk eylem."
+      },
+      "examples": [
+        {
+          "t": "Nakon što je pojeo, otišao je.",
+          "translations": {
+            "en": "After he had eaten, he left.",
+            "de": "Nachdem er gegessen hatte, ging er.",
+            "tr": "Yemeğini yedikten sonra gitti."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Kad stigao sam, …",
+      "right": "Kad sam stigao, …",
+      "explanation": {
+        "en": "Clitic right after kad.",
+        "de": "Klitikon direkt nach kad.",
+        "tr": "Klitik kad’dan hemen sonra."
+      }
+    },
+    {
+      "wrong": "Dok sam pročitao, …",
+      "right": "Dok sam čitao, …",
+      "explanation": {
+        "en": "dok (while) needs an imperfective verb.",
+        "de": "dok (während) braucht Imperfektiv.",
+        "tr": "dok (-ken) bitmemiş fiil ister."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ sam stigla kući, nazvala sam mamu.",
+      "translation": {
+        "en": "As soon as I got home, I called mum.",
+        "de": "Sobald ich zu Hause war, rief ich Mama an.",
+        "tr": "Eve varır varmaz annemi aradım."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Čim",
+            "Kad",
+            "Nakon što"
+          ],
+          "options": [
+            "Čim",
+            "Dok",
+            "Prije nego što"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Dok je Emir ___ , djeca su se igrala.",
+        "de": "Dok je Emir ___ , djeca su se igrala.",
+        "tr": "Dok je Emir ___ , djeca su se igrala."
+      },
+      "options": [
+        "radio",
+        "uradio"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Imperfective or perfective?",
+        "de": "Imperfektiv oder Perfektiv?",
+        "tr": "Bitmemiş mi bitmiş mi?"
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “Wait until I come!”",
+        "de": "Übersetze: „Warte, bis ich komme!“",
+        "tr": "Çevirin: “Ben gelene kadar bekle!”"
+      },
+      "answers": [
+        "Čekaj dok ne dođem!",
+        "Sačekaj dok ne dođem!"
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-aspect-pairs",
+    "bs-g-conjunctions-jer-ali",
+    "bs-g-aspect-future"
+  ]
+}

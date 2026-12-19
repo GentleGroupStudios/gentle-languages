@@ -1,0 +1,155 @@
+{
+  "id": "bs-b1-c24-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: describe your neighbourhood (mahala).",
+    "de": "Sprechen: Beschreibe dein Viertel (mahala).",
+    "tr": "Konuşma: mahallenizi anlatın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-svako-svakog-poznaje",
+      "t": "svako svakog poznaje",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "everybody knows everybody"
+        ],
+        "de": [
+          "jeder kennt jeden"
+        ],
+        "tr": [
+          "herkes herkesi tanır"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-od-malih-nogu"
+  ],
+  "sentences": [
+    {
+      "t": "U mojoj mahali svako svakog poznaje.",
+      "translations": {
+        "en": [
+          "In my neighbourhood everybody knows everybody."
+        ],
+        "de": [
+          "In meinem Viertel kennt jeder jeden."
+        ],
+        "tr": [
+          "Mahallemde herkes herkesi tanır."
+        ]
+      },
+      "focus": "svako svakog poznaje"
+    },
+    {
+      "t": "Haris i ja se znamo od malih nogu.",
+      "translations": {
+        "en": [
+          "Haris and I have known each other since we were little."
+        ],
+        "de": [
+          "Haris und ich kennen uns von klein auf."
+        ],
+        "tr": [
+          "Haris’le küçüklüğümüzden beri tanışıyoruz.",
+          "Haris'le küçüklüğümüzden beri tanışıyoruz."
+        ]
+      },
+      "focus": "od malih nogu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Describe your neighbourhood (1–2 minutes): where it is, what kind of people live there, places you like (a shop, a café, a park), how neighbours treat each other, and how it has changed. Use relative clauses (koji, gdje, kad).",
+        "de": "Beschreibe dein Viertel (1–2 Minuten).",
+        "tr": "Mahallenizi anlatın (1–2 dakika)."
+      },
+      "modelAnswer": "Živim u jednom mirnom dijelu Berlina, gdje ima mnogo starih zgrada i drveća. U mojoj ulici je mala pekara u kojoj svako jutro kupujem hljeb, i kafić gdje se nedjeljom sastajem s prijateljima. Komšije su uglavnom ljubazne, ali se ne poznajemo dobro. Jedina komšinica koju stvarno poznajem je gospođa Schulz, koja živi ispod mene već trideset godina. Ona mi priča kako je kvart izgledao u vrijeme kad je bila mlada. Kvart se mnogo promijenio: stanovi su postali skupi, pa su mnoge porodice otišle."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A new neighbour (Amra) asks you about the area. Answer her questions.",
+        "de": "Eine neue Nachbarin (Amra) fragt dich über die Gegend.",
+        "tr": "Yeni komşunuz Amra size çevreyi soruyor."
+      },
+      "turns": [
+        {
+          "speaker": "Amra",
+          "t": "Dobar dan! Ja sam Amra, uselila sam se juče u stan 4. Znate li gdje je ovdje najbliža prodavnica?",
+          "translations": {
+            "en": "Hello! I’m Amra, I moved into flat 4 yesterday. Do you know where the nearest shop is?",
+            "de": "Hallo! Ich bin Amra, ich bin gestern in Wohnung 4 eingezogen. Wissen Sie, wo hier der nächste Laden ist?",
+            "tr": "Merhaba! Ben Amra, dün 4 numaralı daireye taşındım. En yakın dükkân nerede biliyor musunuz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Dobro došli! Prodavnica je odmah iza ugla, pored apoteke.",
+            "Ne, ja sam Amra.",
+            "Prodavnica koju je bila zatvorena."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Amra",
+          "t": "Hvala. A da li znate kad se odvozi smeće?",
+          "translations": {
+            "en": "Thanks. And do you know when the rubbish is collected?",
+            "de": "Danke. Und wissen Sie, wann der Müll abgeholt wird?",
+            "tr": "Teşekkürler. Çöpün ne zaman toplandığını biliyor musunuz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Amra",
+          "t": "Super. I još nešto – ko je ovdje upravnik zgrade?",
+          "translations": {
+            "en": "Great. And one more thing – who is the building manager here?",
+            "de": "Super. Und noch etwas – wer ist hier der Hausverwalter?",
+            "tr": "Süper. Bir şey daha – buranın yöneticisi kim?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "U mojoj mahali svako svakog poznaje."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Haris i ja se znamo od malih nogu."
+    }
+  ]
+}

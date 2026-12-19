@@ -1,0 +1,299 @@
+{
+  "id": "tr-b1-c18-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Pairs: hem … hem, ne … ne, ya … ya.",
+    "de": "Paare: hem … hem, ne … ne, ya … ya.",
+    "bs": "Parovi: hem … hem, ne … ne, ya … ya."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-hem-hem",
+      "t": "hem … hem (de)",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "both … and"
+        ],
+        "de": [
+          "sowohl … als auch"
+        ],
+        "bs": [
+          "i … i"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ne-ne",
+      "t": "ne … ne (de)",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "neither … nor"
+        ],
+        "de": [
+          "weder … noch"
+        ],
+        "bs": [
+          "ni … ni"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ya-ya",
+      "t": "ya … ya (da)",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "either … or"
+        ],
+        "de": [
+          "entweder … oder"
+        ],
+        "bs": [
+          "ili … ili"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tam-tersine",
+      "t": "tam tersine",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on the contrary"
+        ],
+        "de": [
+          "im Gegenteil"
+        ],
+        "bs": [
+          "naprotiv"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tartisma"
+  ],
+  "sentences": [
+    {
+      "t": "Bu restoran hem ucuz hem de çok lezzetli.",
+      "translations": {
+        "en": [
+          "This restaurant is both cheap and very tasty."
+        ],
+        "de": [
+          "Dieses Restaurant ist billig und sehr lecker."
+        ],
+        "bs": [
+          "Ovaj restoran je i jeftin i jako ukusan."
+        ]
+      },
+      "focus": "hem"
+    },
+    {
+      "t": "Ne aradı ne de mesaj attı.",
+      "translations": {
+        "en": [
+          "He neither called nor texted."
+        ],
+        "de": [
+          "Er hat weder angerufen noch geschrieben."
+        ],
+        "bs": [
+          "Niti je zvao niti poslao poruku."
+        ]
+      },
+      "focus": "Ne"
+    },
+    {
+      "t": "Ya bu akşam ya da yarın sabah gelirim.",
+      "translations": {
+        "en": [
+          "I'll come either tonight or tomorrow morning."
+        ],
+        "de": [
+          "Ich komme entweder heute Abend oder morgen früh."
+        ],
+        "bs": [
+          "Doći ću ili večeras ili sutra ujutro."
+        ]
+      },
+      "focus": "Ya"
+    },
+    {
+      "t": "Sıkıcı değil, tam tersine çok ilginç.",
+      "translations": {
+        "en": [
+          "It's not boring – on the contrary, it's very interesting."
+        ],
+        "de": [
+          "Es ist nicht langweilig, im Gegenteil, sehr interessant."
+        ],
+        "bs": [
+          "Nije dosadno, naprotiv, jako je zanimljivo."
+        ]
+      },
+      "focus": "tam tersine"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-correlative-conjunctions",
+    "summary": {
+      "en": "hem … hem (de) = both … and; ne … ne (de) = neither … nor (verb stays positive: Ne çay ne kahve içerim); ya … ya (da) = either … or. They can link words or whole clauses.",
+      "de": "hem … hem (de) = sowohl … als auch; ne … ne = weder … noch (Verb positiv!); ya … ya (da) = entweder … oder.",
+      "bs": "hem … hem (de) = i … i; ne … ne = ni … ni (glagol potvrdan!); ya … ya (da) = ili … ili."
+    },
+    "examples": [
+      {
+        "t": "Hem çalışıyor hem de okuyor.",
+        "translations": {
+          "en": "She both works and studies.",
+          "de": "Sie arbeitet und studiert.",
+          "bs": "I radi i studira."
+        }
+      },
+      {
+        "t": "Ne televizyon izlerim ne de radyo dinlerim.",
+        "translations": {
+          "en": "I neither watch TV nor listen to the radio.",
+          "de": "Ich sehe weder fern noch höre ich Radio.",
+          "bs": "Niti gledam televiziju niti slušam radio."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ çay ___ kahve içerim, sadece su. · Ev ___ büyük ___ de ucuz, hemen kiralayalım!",
+      "blanks": [
+        {
+          "answers": [
+            "Ne"
+          ],
+          "options": [
+            "Ne",
+            "Hem",
+            "Ya"
+          ]
+        },
+        {
+          "answers": [
+            "ne"
+          ],
+          "options": [
+            "ne",
+            "hem",
+            "ya"
+          ]
+        },
+        {
+          "answers": [
+            "hem"
+          ],
+          "options": [
+            "hem",
+            "ne",
+            "ya"
+          ]
+        },
+        {
+          "answers": [
+            "hem"
+          ],
+          "options": [
+            "hem",
+            "ne",
+            "ya"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "I eat neither meat nor fish.",
+        "de": "Ich esse weder Fleisch noch Fisch.",
+        "bs": "Ne jedem ni meso ni ribu."
+      },
+      "options": [
+        "Ne et ne de balık yerim.",
+        "Ne et ne de balık yemem değilim.",
+        "Hem et hem balık yemem."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Use ya … ya da: Otobüsle gelebilirsin veya taksiyle gelebilirsin. → …",
+        "de": "Mit ya … ya da.",
+        "bs": "S ya … ya da."
+      },
+      "answers": [
+        "Ya otobüsle ya da taksiyle gelebilirsin."
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "hem … hem de",
+          "right": {
+            "en": "both … and",
+            "de": "sowohl … als auch",
+            "bs": "i … i"
+          }
+        },
+        {
+          "left": "ne … ne de",
+          "right": {
+            "en": "neither … nor",
+            "de": "weder … noch",
+            "bs": "ni … ni"
+          }
+        },
+        {
+          "left": "ya … ya da",
+          "right": {
+            "en": "either … or",
+            "de": "entweder … oder",
+            "bs": "ili … ili"
+          }
+        },
+        {
+          "left": "tam tersine",
+          "right": {
+            "en": "on the contrary",
+            "de": "im Gegenteil",
+            "bs": "naprotiv"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: She is both clever and hard-working.",
+        "de": "Ordne.",
+        "bs": "Poredaj."
+      },
+      "items": [
+        "O",
+        "hem",
+        "akıllı",
+        "hem",
+        "de",
+        "çalışkan"
+      ],
+      "unit": "word"
+    }
+  ]
+}

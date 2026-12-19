@@ -1,0 +1,170 @@
+{
+  "id": "tr-b1-c11-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: explaining a technical problem – what happens, when, what you tried.",
+    "de": "Sprechen: ein technisches Problem erklären.",
+    "bs": "Govor: objasniti tehnički problem."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-hata-mesaji",
+      "t": "hata mesajı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "error message"
+        ],
+        "de": [
+          "die Fehlermeldung"
+        ],
+        "bs": [
+          "poruka o grešci"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-silmek-b1",
+      "t": "silmek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "siliyorum"
+      },
+      "translations": {
+        "en": [
+          "to delete"
+        ],
+        "de": [
+          "löschen"
+        ],
+        "bs": [
+          "obrisati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-teknik-destek",
+    "tr-v-donmak-cihaz",
+    "tr-v-cevap-vermemek",
+    "tr-v-acilmak-b1"
+  ],
+  "sentences": [
+    {
+      "t": "Uygulamayı açınca bir hata mesajı çıkıyor.",
+      "translations": {
+        "en": [
+          "When I open the app an error message appears."
+        ],
+        "de": [
+          "Wenn ich die App öffne, erscheint eine Fehlermeldung."
+        ],
+        "bs": [
+          "Kad otvorim aplikaciju, pojavi se poruka o grešci."
+        ]
+      },
+      "focus": "hata mesajı"
+    },
+    {
+      "t": "Uygulamayı silip tekrar yükledim ama düzelmedi.",
+      "translations": {
+        "en": [
+          "I deleted the app and installed it again, but it didn't get fixed."
+        ],
+        "de": [
+          "Ich habe die App gelöscht und neu installiert, aber es ging nicht."
+        ],
+        "bs": [
+          "Obrisao sam aplikaciju i ponovo je instalirao, ali nije se popravilo."
+        ]
+      },
+      "focus": "silip"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Bilgisayarınızda ne sorun var? Ne zaman oluyor?",
+      "modelAnswer": "Bilgisayarım çok yavaş. Özellikle birkaç program açınca donuyor. Yeniden başlatınca bir süre düzeliyor ama sonra yine yavaşlıyor. Hafıza dolduğu için olabilir.",
+      "expected": [
+        "-ınca",
+        "donuyor"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Sorunu çözmek için ne denediniz?",
+      "modelAnswer": "Önce bilgisayarı yeniden başlattım. Düzelmeyince gereksiz dosyaları sildim ve güncellemeleri yükledim.",
+      "expected": [
+        "düzelmeyince"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Telefonum şarj olmuyor. Kabloyu takınca ekranda bir hata mesajı çıkıyor ve hiçbir şey olmuyor."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Call support and explain that your laptop doesn't turn on.",
+        "de": "Ruf den Support an: Dein Laptop geht nicht an.",
+        "bs": "Nazovi podršku: laptop se ne pali."
+      },
+      "turns": [
+        {
+          "speaker": "Destek",
+          "t": "Teknik destek, buyurun.",
+          "translations": {
+            "en": "Technical support, go ahead.",
+            "de": "Technischer Support, bitte.",
+            "bs": "Tehnička podrška, izvolite."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "Merhaba, dizüstü bilgisayarım açılmıyor.",
+          "learner": true,
+          "options": [
+            "Merhaba, dizüstü bilgisayarım açılmıyor.",
+            "Merhaba, dizüstü bilgisayarımı açılmıyorum.",
+            "Merhaba, bilgisayar açınca değil."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Destek",
+          "t": "Şarj aletini takınca bir ışık yanıyor mu?",
+          "translations": {
+            "en": "When you plug in the charger, does a light come on?",
+            "de": "Leuchtet ein Licht, wenn Sie das Ladegerät anschließen?",
+            "bs": "Kad priključite punjač, upali li se svjetlo?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Destek",
+          "t": "Güç tuşuna on saniye basılı tutun.",
+          "translations": {
+            "en": "Hold the power button for ten seconds.",
+            "de": "Halten Sie die Einschalttaste zehn Sekunden gedrückt.",
+            "bs": "Držite dugme za paljenje deset sekundi."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

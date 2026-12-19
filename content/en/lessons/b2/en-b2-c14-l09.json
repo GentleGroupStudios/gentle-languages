@@ -1,0 +1,172 @@
+{
+  "id": "en-b2-c14-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Studie zusammenfassen (150–180 Wörter).",
+    "tr": "Bir çalışmayı özetlemek (150–180 kelime).",
+    "bs": "Sažeti studiju (150–180 riječi)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-abstract",
+      "t": "abstract",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zusammenfassung (Fachartikel)"
+        ],
+        "tr": [
+          "özet (makale)"
+        ],
+        "bs": [
+          "sažetak (naučnog rada)"
+        ]
+      },
+      "ipa": "/ˈæbˌstrækt/",
+      "example": {
+        "t": "Read the abstract first to see if the paper is relevant.",
+        "translations": {
+          "de": "Lies zuerst die Zusammenfassung, um zu sehen, ob der Artikel relevant ist.",
+          "tr": "Makalenin ilgili olup olmadığını görmek için önce özeti okuyun.",
+          "bs": "Prvo pročitaj sažetak da vidiš je li rad relevantan."
+        }
+      },
+      "register": "neutral",
+      "topic": "science"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-according-to",
+    "en-v-overall",
+    "en-v-findings",
+    "en-v-sample",
+    "en-v-participant",
+    "en-v-summarize",
+    "en-v-conduct",
+    "en-v-limitation"
+  ],
+  "sentences": [
+    {
+      "t": "The study, which was conducted in 2025, involved 1,200 participants.",
+      "translations": {
+        "de": [
+          "Die Studie, die 2025 durchgeführt wurde, umfasste 1.200 Teilnehmende."
+        ],
+        "tr": [
+          "2025'te yürütülen çalışmaya 1.200 katılımcı katıldı."
+        ],
+        "bs": [
+          "Studija, provedena 2025, obuhvatila je 1.200 učesnika."
+        ]
+      },
+      "focus": "was conducted"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Ordne die Zusammenfassung.",
+        "tr": "Özeti sıralayın.",
+        "bs": "Poredajte sažetak."
+      },
+      "items": [
+        "Who conducted the study, and what was its aim?",
+        "How was the study carried out (participants, method)?",
+        "What were the main findings?",
+        "What are the limitations?",
+        "What do the researchers recommend?"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which sentence is best for a neutral summary?",
+      "options": [
+        "According to the researchers, the results suggest a link between exercise and mood.",
+        "This amazing study proves that sport makes everyone happy!",
+        "I think the researchers are wrong.",
+        "Everyone should read this study now!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "de": "Verbessere die Zusammenfassung: Mach sie neutraler und verwende das Passiv und einen Partizipialsatz.",
+        "tr": "Özeti düzeltin: Daha tarafsız yapın, edilgen ve bir ortaç yan cümlesi kullanın.",
+        "bs": "Popravite sažetak: učinite ga neutralnijim i upotrijebite pasiv i participsku rečenicu."
+      },
+      "minWords": 50,
+      "maxWords": 90,
+      "rubric": [
+        "grammar",
+        "formality"
+      ],
+      "modelAnswer": "A study was conducted by a university team in 2025. Having surveyed 500 students, the researchers found that those who slept at least seven hours achieved slightly better grades. However, the study only shows a correlation, and further research is needed.",
+      "sourceText": "Some university people did an amazing study in 2025. They asked 500 students questions and after they asked them they found out that sleeping 7 hours makes you get totally better grades. This proves sleep is the most important thing!",
+      "checklist": [
+        {
+          "de": "Passiv",
+          "tr": "edilgen",
+          "bs": "pasiv"
+        },
+        {
+          "de": "Partizipialsatz",
+          "tr": "ortaç cümlesi",
+          "bs": "participska rečenica"
+        },
+        {
+          "de": "neutraler Ton",
+          "tr": "tarafsız ton",
+          "bs": "neutralan ton"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "de": "Lies die (erfundene) Kurzbeschreibung und schreib eine Zusammenfassung (150–180 Wörter) für einen Newsletter. Verwende das Passiv und mindestens einen Partizipialsatz.",
+        "tr": "(Kurgusal) kısa açıklamayı okuyun ve bir bülten için özet yazın (150–180 kelime). Edilgen ve en az bir ortaç yan cümlesi kullanın.",
+        "bs": "Pročitajte (izmišljeni) kratki opis i napišite sažetak (150–180 riječi) za bilten. Upotrijebite pasiv i barem jednu participsku rečenicu."
+      },
+      "minWords": 150,
+      "maxWords": 180,
+      "rubric": [
+        "task",
+        "structure",
+        "grammar",
+        "formality"
+      ],
+      "modelAnswer": "In Brief: Green Spaces and Stress\n\nA study conducted by researchers at Northbridge University (a fictional institution) has looked at whether living near parks reduces stress. The research was carried out over twelve months, and 850 adults living in three cities took part.\n\nThe participants were divided into two groups: those living within ten minutes' walk of a park, and those living further away. Their stress levels were measured every three months using questionnaires and a simple saliva test.\n\nHaving analyzed the data, the researchers found that people living near green spaces reported slightly lower stress levels. The effect was stronger among people who visited the park at least twice a week.\n\nHowever, the authors point out several limitations. The study shows a correlation, not causation, and other factors, such as income, could not be fully controlled. In addition, all three cities were in the same region.\n\nOverall, the findings suggest that access to green spaces may be good for mental health, but further research is needed before firm conclusions can be drawn.",
+      "sourceText": "Fictional study: Northbridge University, 12 months, 850 adults in 3 cities. Two groups: within 10 minutes' walk of a park vs. further away. Stress measured every 3 months (questionnaire + saliva test). Result: near-park group slightly lower stress; stronger effect if park visited 2+ times a week. Limitations: correlation only; income not fully controlled; all cities in the same region.",
+      "checklist": [
+        {
+          "de": "Ziel und Methode",
+          "tr": "amaç ve yöntem",
+          "bs": "cilj i metoda"
+        },
+        {
+          "de": "Ergebnisse",
+          "tr": "bulgular",
+          "bs": "rezultati"
+        },
+        {
+          "de": "Grenzen",
+          "tr": "sınırlılıklar",
+          "bs": "ograničenja"
+        },
+        {
+          "de": "Passiv + Partizipialsatz",
+          "tr": "edilgen + ortaç cümlesi",
+          "bs": "pasiv + participska rečenica"
+        }
+      ]
+    }
+  ]
+}

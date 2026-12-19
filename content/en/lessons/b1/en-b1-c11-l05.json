@@ -1,0 +1,204 @@
+{
+  "id": "en-b1-c11-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Im Jobcenter spricht eine Beraterin vor einer Gruppe.",
+    "tr": "İş merkezinde bir danışman bir gruba konuşuyor.",
+    "bs": "U zavodu za zapošljavanje savjetnica govori pred grupom."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-unemployment",
+      "t": "unemployment",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Arbeitslosigkeit"
+        ],
+        "tr": [
+          "işsizlik"
+        ],
+        "bs": [
+          "nezaposlenost"
+        ]
+      },
+      "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+      "example": {
+        "t": "Unemployment can be very stressful.",
+        "translations": {
+          "de": "Arbeitslosigkeit kann sehr belastend sein.",
+          "tr": "İşsizlik çok stresli olabilir.",
+          "bs": "Nezaposlenost može biti vrlo stresna."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    },
+    {
+      "id": "en-v-lay-off",
+      "t": "lay off",
+      "pos": "verb",
+      "forms": {
+        "3sg": "lays off",
+        "past": "laid off",
+        "pp": "laid off",
+        "ing": "laying off"
+      },
+      "translations": {
+        "de": [
+          "entlassen (aus wirtschaftlichen Gründen)"
+        ],
+        "tr": [
+          "işten çıkarmak (ekonomik nedenle)"
+        ],
+        "bs": [
+          "otpustiti (zbog smanjenja posla)"
+        ]
+      },
+      "example": {
+        "t": "The factory laid off 200 workers.",
+        "translations": {
+          "de": "Die Fabrik hat 200 Arbeiter entlassen.",
+          "tr": "Fabrika 200 işçiyi işten çıkardı.",
+          "bs": "Fabrika je otpustila 200 radnika."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "be laid off ≠ be fired (wegen Fehlverhalten).",
+        "tr": "be laid off ≠ be fired (kusur nedeniyle).",
+        "bs": "be laid off ≠ be fired (zbog lošeg rada)."
+      },
+      "topic": "work"
+    },
+    {
+      "id": "en-v-career-counselor",
+      "t": "career counselor",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Berufsberater(in)"
+        ],
+        "tr": [
+          "kariyer danışmanı"
+        ],
+        "bs": [
+          "karijerni savjetnik"
+        ]
+      },
+      "example": {
+        "t": "A career counselor helped me write my resume.",
+        "translations": {
+          "de": "Eine Berufsberaterin hat mir geholfen, meinen Lebenslauf zu schreiben.",
+          "tr": "Bir kariyer danışmanı özgeçmişimi yazmama yardım etti.",
+          "bs": "Karijerna savjetnica mi je pomogla da napišem biografiju."
+        }
+      },
+      "register": "neutral",
+      "topic": "work"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-unemployed",
+    "en-v-quit",
+    "en-v-give-up"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Good morning, everyone, and welcome. My name is Patricia, and I'm a career counselor here at the Workforce Center. Most of you were laid off recently, so first of all: I'm sorry. Losing your job is hard, but it is not the end of the world. Here are my four tips. Number one: take a few days to rest before you start looking. If you start job hunting when you're angry or exhausted, it shows. Number two: make a routine. Treat job hunting like a job – start at nine, stop at five, and take breaks. Number three: don't apply for everything. Choose positions you really want, and tailor your resume for each one. Ten good applications are better than a hundred bad ones. And number four: keep talking to people. Many of you have friends, former colleagues, neighbors. Tell them you're looking. Don't stay home alone. Unemployment can feel isolating, so try to keep busy – volunteer, take a course, join our weekly job club. Any questions so far?",
+      "question": "What is the counselor's first piece of advice?",
+      "options": [
+        "Take a few days to rest before you start looking.",
+        "Apply for as many jobs as possible on the first day.",
+        "Go back to university.",
+        "Call your old boss."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "Number three: don't apply for everything. Choose positions you really want, and tailor your resume for each one. Ten good applications are better than a hundred bad ones.",
+      "question": "What does Patricia say about the number of applications?",
+      "options": [
+        "Ten good applications are better than a hundred bad ones.",
+        "You should send at least a hundred applications.",
+        "You should apply for every job you see.",
+        "One application a week is enough."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Number one: take a few days to rest. Number two: make a routine. Number three: choose positions you really want. Number four: keep talking to people.",
+      "pairs": [
+        {
+          "left": "tip 1",
+          "right": "rest for a few days"
+        },
+        {
+          "left": "tip 2",
+          "right": "make a routine"
+        },
+        {
+          "left": "tip 3",
+          "right": "choose jobs carefully"
+        },
+        {
+          "left": "tip 4",
+          "right": "keep talking to people"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "Treat job hunting like a job – start at nine, stop at five, and take breaks.",
+      "text": "Treat job ___ like a job – start at nine, stop at ___.",
+      "blanks": [
+        {
+          "answers": [
+            "hunting"
+          ]
+        },
+        {
+          "answers": [
+            "five"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Losing your job is hard, but it is not the end of the world.",
+      "question": "'Losing your job is hard, but it is not the end of the world.' Patricia wants to …",
+      "options": [
+        "encourage the group",
+        "warn the group",
+        "criticize the group",
+        "end the workshop"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "Try to keep busy and keep talking to people.",
+      "question": {
+        "de": "Hör zu und schreib den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i napišite rečenicu."
+      },
+      "answers": [
+        "Try to keep busy and keep talking to people."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

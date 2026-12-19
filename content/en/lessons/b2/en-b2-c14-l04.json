@@ -1,0 +1,211 @@
+{
+  "id": "en-b2-c14-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein Wissenschafts-Podcast erklärt eine (erfundene) Studie und ihre Grenzen.",
+    "tr": "Bir bilim podcasti (kurgusal) bir çalışmayı ve sınırlılıklarını açıklıyor.",
+    "bs": "Naučni podcast objašnjava (izmišljenu) studiju i njena ograničenja."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-correlation",
+      "t": "correlation",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Korrelation",
+          "Zusammenhang"
+        ],
+        "tr": [
+          "korelasyon",
+          "ilişki"
+        ],
+        "bs": [
+          "korelacija",
+          "povezanost"
+        ]
+      },
+      "ipa": "/ˌkɔrəˈleɪʃən/",
+      "example": {
+        "t": "There is a correlation between sleep and mood.",
+        "translations": {
+          "de": "Es gibt einen Zusammenhang zwischen Schlaf und Stimmung.",
+          "tr": "Uyku ile ruh hali arasında bir ilişki var.",
+          "bs": "Postoji povezanost između sna i raspoloženja."
+        }
+      },
+      "register": "neutral",
+      "topic": "science"
+    },
+    {
+      "id": "en-v-causation",
+      "t": "causation",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Kausalität",
+          "Ursache-Wirkung"
+        ],
+        "tr": [
+          "nedensellik"
+        ],
+        "bs": [
+          "uzročnost"
+        ]
+      },
+      "ipa": "/kɔˈzeɪʃən/",
+      "example": {
+        "t": "Correlation does not mean causation.",
+        "translations": {
+          "de": "Korrelation bedeutet nicht Kausalität.",
+          "tr": "Korelasyon nedensellik anlamına gelmez.",
+          "bs": "Korelacija ne znači uzročnost."
+        }
+      },
+      "register": "neutral",
+      "topic": "science"
+    },
+    {
+      "id": "en-v-limitation",
+      "t": "limitation",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Einschränkung",
+          "Grenze"
+        ],
+        "tr": [
+          "sınırlılık"
+        ],
+        "bs": [
+          "ograničenje"
+        ]
+      },
+      "ipa": "/ˌlɪməˈteɪʃən/",
+      "example": {
+        "t": "Every study has its limitations.",
+        "translations": {
+          "de": "Jede Studie hat ihre Grenzen.",
+          "tr": "Her çalışmanın sınırlılıkları vardır.",
+          "bs": "Svaka studija ima svoja ograničenja."
+        }
+      },
+      "register": "neutral",
+      "topic": "science"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-headline",
+    "en-v-exaggerate",
+    "en-v-misleading",
+    "en-v-study",
+    "en-v-sample",
+    "en-v-participant"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This is a fictional podcast and a fictional study. Welcome back to Lab Notes. This week, you may have seen headlines like 'Coffee makes you smarter!' So, what does the study really say? Well, it was conducted by a university team, and about four hundred adults took part. They were asked how much coffee they drink and were then given a memory test. People who drank two or three cups a day scored slightly higher. So far, so good. But here's the thing: this is a correlation, not causation. The study didn't show that coffee causes better memory. Maybe people who drink coffee also sleep differently, or have different jobs. Those variables weren't controlled. Also, the sample was fairly small, and all the participants came from one city. The researchers themselves said that more studies would be needed. So, enjoy your coffee – but don't expect it to turn you into a genius.",
+      "question": "What is the host's main point about the study?",
+      "options": [
+        "The study shows a link between coffee and memory, but it does not prove that coffee causes better memory.",
+        "Coffee definitely makes you smarter.",
+        "The study was a complete fake.",
+        "People should stop drinking coffee."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "audioText": "It was conducted by a university team, and about four hundred adults took part.",
+      "question": "How many people took part in the study?",
+      "options": [
+        "About four hundred.",
+        "About forty.",
+        "About four thousand.",
+        "Two or three."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Was die Studie fand",
+            "tr": "çalışmanın bulduğu",
+            "bs": "šta je studija pokazala"
+          },
+          "items": [
+            "coffee drinkers scored slightly higher",
+            "a correlation"
+          ]
+        },
+        {
+          "label": {
+            "de": "Grenzen der Studie",
+            "tr": "çalışmanın sınırlılıkları",
+            "bs": "ograničenja studije"
+          },
+          "items": [
+            "the sample was small",
+            "all participants came from one city",
+            "other variables were not controlled"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "But here's the thing: this is a correlation, not causation.",
+      "text": "But here's the thing: this is a ___, not ___.",
+      "blanks": [
+        {
+          "answers": [
+            "correlation"
+          ]
+        },
+        {
+          "answers": [
+            "causation"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "So, enjoy your coffee – but don't expect it to turn you into a genius.",
+      "question": "Why does the host end with \"don't expect it to turn you into a genius\"?",
+      "options": [
+        "To make a light-hearted joke while warning against exaggerated headlines.",
+        "To insult the listeners.",
+        "To advertise coffee.",
+        "To say the study was wrong."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "The researchers themselves said that more studies would be needed.",
+      "question": {
+        "de": "Hör zu und schreib, was die Forscher selbst sagten.",
+        "tr": "Dinleyin ve araştırmacıların kendilerinin ne dediğini yazın.",
+        "bs": "Slušajte i napišite šta su sami istraživači rekli."
+      },
+      "answers": [
+        "more studies would be needed",
+        "More studies would be needed.",
+        "that more studies would be needed"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

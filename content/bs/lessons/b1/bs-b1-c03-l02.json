@@ -1,0 +1,259 @@
+{
+  "id": "bs-b1-c03-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The se-passive: Plaća se na šalteru. Obrasci se preuzimaju online.",
+    "de": "Das se-Passiv: Plaća se na šalteru.",
+    "tr": "se edilgeni: Plaća se na šalteru."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-izdati",
+      "t": "izdati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "izdam",
+        "3pl": "izdaju",
+        "perfekat-m": "izdao"
+      },
+      "translations": {
+        "en": [
+          "to issue"
+        ],
+        "de": [
+          "ausstellen"
+        ],
+        "tr": [
+          "düzenlemek",
+          "vermek (belge)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-stranka",
+      "t": "stranka",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "stranke",
+      "translations": {
+        "en": [
+          "client (at an office)",
+          "party"
+        ],
+        "de": [
+          "die Partei (beim Amt)",
+          "Partei (beim Amt)"
+        ],
+        "tr": [
+          "(resmî dairede) vatandaş",
+          "taraf"
+        ]
+      },
+      "notes": {
+        "en": "Also “political party”.",
+        "de": "Auch „politische Partei“.",
+        "tr": "“Siyasi parti” anlamı da var."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-preuzeti"
+  ],
+  "sentences": [
+    {
+      "t": "Taksa se plaća na šalteru broj tri.",
+      "translations": {
+        "en": [
+          "The fee is paid at counter number three."
+        ],
+        "de": [
+          "Die Gebühr wird am Schalter Nummer drei bezahlt."
+        ],
+        "tr": [
+          "Harç üç numaralı gişede ödenir."
+        ]
+      },
+      "focus": "se plaća"
+    },
+    {
+      "t": "Obrasci se mogu preuzeti na internetu.",
+      "translations": {
+        "en": [
+          "The forms can be downloaded online."
+        ],
+        "de": [
+          "Die Formulare können im Internet heruntergeladen werden."
+        ],
+        "tr": [
+          "Formlar internetten indirilebilir."
+        ]
+      },
+      "focus": "se mogu preuzeti"
+    },
+    {
+      "t": "Lične karte se izdaju u roku od petnaest dana.",
+      "translations": {
+        "en": [
+          "ID cards are issued within fifteen days."
+        ],
+        "de": [
+          "Personalausweise werden innerhalb von fünfzehn Tagen ausgestellt."
+        ],
+        "tr": [
+          "Kimlik kartları on beş gün içinde verilir."
+        ]
+      },
+      "focus": "se izdaju"
+    },
+    {
+      "t": "Stranke se primaju od osam do dvanaest.",
+      "translations": {
+        "en": [
+          "Clients are received from eight to twelve."
+        ],
+        "de": [
+          "Parteienverkehr ist von acht bis zwölf."
+        ],
+        "tr": [
+          "Vatandaşlar sekizden on ikiye kadar kabul edilir."
+        ]
+      },
+      "focus": "se primaju"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-passive-se",
+    "summary": {
+      "en": "se + verb = passive; the verb agrees with the new subject: Taksa se plaća (sg.) – Obrasci se plaćaju (pl.). With modals: Obrazac se mora potpisati. se is a clitic: never first in the sentence.",
+      "de": "se + Verb = Passiv; das Verb richtet sich nach dem Subjekt: Taksa se plaća – Obrasci se plaćaju. Mit Modalverben: Obrazac se mora potpisati.",
+      "tr": "se + fiil = edilgen; fiil yeni özneye uyar: Taksa se plaća – Obrasci se plaćaju. Kiplik fiillerle: Obrazac se mora potpisati."
+    },
+    "examples": [
+      {
+        "t": "Ovdje se ne smije parkirati.",
+        "translations": {
+          "en": "Parking is not allowed here.",
+          "de": "Hier darf nicht geparkt werden.",
+          "tr": "Buraya park edilmez."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Obrasci se ___ na prvom spratu.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "dobijaju",
+        "dobija",
+        "dobijam"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Zahtjev ___ predaje lično.",
+      "translation": {
+        "en": "The application is submitted in person.",
+        "de": "Der Antrag wird persönlich eingereicht.",
+        "tr": "Başvuru şahsen yapılır."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "se"
+          ],
+          "options": [
+            "se",
+            "je",
+            "su"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it se-passive: “Službenici izdaju pasoše na šalteru 5.” →",
+        "de": "se-Passiv:",
+        "tr": "se edilgeni:"
+      },
+      "answers": [
+        "Pasoši se izdaju na šalteru 5.",
+        "Na šalteru 5 se izdaju pasoši."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the mistake: “Se plaća taksa na šalteru.”",
+        "de": "Korrigiere den Fehler: „Se plaća taksa na šalteru.“",
+        "tr": "Hatayı düzeltin: “Se plaća taksa na šalteru.”"
+      },
+      "answers": [
+        "Taksa se plaća na šalteru.",
+        "Na šalteru se plaća taksa.",
+        "Plaća se taksa na šalteru."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Ovdje se prodaju markice.",
+        "Ovdje se prodaje markice.",
+        "Ovdje se prodajem markice."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The forms can be downloaded online.”",
+        "de": "Ordne: „Die Formulare können im Internet heruntergeladen werden.“",
+        "tr": "Sıralayın: “Formlar internetten indirilebilir.”"
+      },
+      "items": [
+        "Obrasci",
+        "se",
+        "mogu",
+        "preuzeti",
+        "na",
+        "internetu."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The fee is paid at counter number three.”",
+        "de": "Übersetze: „Die Gebühr wird am Schalter Nummer drei bezahlt.“",
+        "tr": "Çevirin: “Harç üç numaralı gişede ödenir.”"
+      },
+      "answers": [
+        "Taksa se plaća na šalteru broj tri."
+      ]
+    }
+  ]
+}

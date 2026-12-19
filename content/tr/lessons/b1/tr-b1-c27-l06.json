@@ -1,0 +1,270 @@
+{
+  "id": "tr-b1-c27-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Linking cooking steps: -(y)Ip, -(y)ArAk, -DIktAn sonra.",
+    "de": "Kochschritte verbinden.",
+    "bs": "Povezivanje koraka kuhanja."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-ustune-serpmek",
+      "t": "üstüne serpmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to sprinkle on top"
+        ],
+        "de": [
+          "darüberstreuen"
+        ],
+        "bs": [
+          "posuti odozgo"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-servis-etmek",
+      "t": "servis etmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to serve (food)"
+        ],
+        "de": [
+          "servieren"
+        ],
+        "bs": [
+          "servirati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yanmak",
+      "t": "yanmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "yanıyor"
+      },
+      "translations": {
+        "en": [
+          "to burn (food)"
+        ],
+        "de": [
+          "anbrennen"
+        ],
+        "bs": [
+          "zagorjeti",
+          "izgorjeti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-karistirmak",
+    "tr-v-kizartmak",
+    "tr-v-kaynatmak",
+    "tr-v-yumusamak",
+    "tr-v-kisik-ates"
+  ],
+  "sentences": [
+    {
+      "t": "Salatanın üstüne nar serpiyoruz.",
+      "translations": {
+        "en": [
+          "We sprinkle pomegranate on top of the salad."
+        ],
+        "de": [
+          "Wir streuen Granatapfel über den Salat."
+        ],
+        "bs": [
+          "Po salati posipamo nar."
+        ]
+      },
+      "focus": "üstüne"
+    },
+    {
+      "t": "Tatlıyı soğuk servis edin.",
+      "translations": {
+        "en": [
+          "Serve the dessert cold."
+        ],
+        "de": [
+          "Servieren Sie den Nachtisch kalt."
+        ],
+        "bs": [
+          "Desert servirajte hladan."
+        ]
+      },
+      "focus": "servis edin"
+    },
+    {
+      "t": "Telefonla konuşurken pilav yandı!",
+      "translations": {
+        "en": [
+          "While I was on the phone the rice burned!"
+        ],
+        "de": [
+          "Während ich telefonierte, ist der Reis angebrannt!"
+        ],
+        "bs": [
+          "Dok sam pričao telefonom, riža je zagorjela!"
+        ]
+      },
+      "focus": "yandı"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-converb-ip",
+    "summary": {
+      "en": "Linking cooking steps: -(y)Ip = and then (soyup doğrayın – peel and chop), -(y)ArAk = while / by (karıştırarak pişirin – cook while stirring), -DIktAn sonra = after (kaynadıktan sonra – after it boils), -(y)IncA = when / as soon as (yumuşayınca – when it gets soft), -mAdAn önce = before (servis etmeden önce).",
+      "de": "-(y)Ip = und dann, -(y)ArAk = unter / indem, -DIktAn sonra = nachdem, -(y)IncA = sobald, -mAdAn önce = bevor.",
+      "bs": "-(y)Ip = pa zatim, -(y)ArAk = uz / tako što, -DIktAn sonra = nakon što, -(y)IncA = čim, -mAdAn önce = prije nego."
+    },
+    "examples": [
+      {
+        "t": "Sütü kaynatıp soğumaya bırakın.",
+        "translations": {
+          "en": "Boil the milk and leave it to cool.",
+          "de": "Milch aufkochen und abkühlen lassen.",
+          "bs": "Prokuhajte mlijeko i ostavite da se ohladi."
+        }
+      },
+      {
+        "t": "Sosu sürekli karıştırarak pişirin, yoksa yanar.",
+        "translations": {
+          "en": "Cook the sauce stirring constantly, otherwise it burns.",
+          "de": "Die Soße unter ständigem Rühren kochen, sonst brennt sie an.",
+          "bs": "Sos kuhajte stalno miješajući, inače će zagorjeti."
+        }
+      },
+      {
+        "t": "Et piştikten sonra sebzeleri ekleyin.",
+        "translations": {
+          "en": "After the meat is cooked, add the vegetables.",
+          "de": "Nachdem das Fleisch gar ist, das Gemüse zugeben.",
+          "bs": "Nakon što se meso skuha, dodajte povrće."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Patatesleri soy___ doğrayın. · Sosu karıştır___ pişirin. · Su kayna___ sonra makarnayı atın.",
+      "blanks": [
+        {
+          "answers": [
+            "up"
+          ],
+          "options": [
+            "up",
+            "arak",
+            "dıktan"
+          ]
+        },
+        {
+          "answers": [
+            "arak"
+          ],
+          "options": [
+            "arak",
+            "up",
+            "ınca"
+          ]
+        },
+        {
+          "answers": [
+            "dıktan"
+          ],
+          "options": [
+            "dıktan",
+            "yıp",
+            "yarak"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Et ___ sonra sebzeleri ekleyin.",
+      "options": [
+        "piştikten",
+        "pişip",
+        "pişerek"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with -(y)Ip: Soğanı soyun. Soğanı doğrayın. →",
+        "de": "Verbinde mit -(y)Ip.",
+        "bs": "Spoji s -(y)Ip."
+      },
+      "answers": [
+        "Soğanı soyup doğrayın."
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "kaynadıktan sonra",
+          "right": {
+            "en": "after it boils",
+            "de": "nachdem es kocht",
+            "bs": "nakon što provri"
+          }
+        },
+        {
+          "left": "karıştırarak",
+          "right": {
+            "en": "while stirring",
+            "de": "unter Rühren",
+            "bs": "miješajući"
+          }
+        },
+        {
+          "left": "yumuşayınca",
+          "right": {
+            "en": "when it gets soft",
+            "de": "sobald es weich ist",
+            "bs": "kad omekša"
+          }
+        },
+        {
+          "left": "servis etmeden önce",
+          "right": {
+            "en": "before serving",
+            "de": "vor dem Servieren",
+            "bs": "prije serviranja"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order: Before serving, sprinkle parsley on top.",
+        "de": "Ordne.",
+        "bs": "Poredaj."
+      },
+      "items": [
+        "Servis",
+        "etmeden",
+        "önce",
+        "üstüne",
+        "maydanoz",
+        "serpin"
+      ],
+      "unit": "word"
+    }
+  ]
+}

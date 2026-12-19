@@ -1,0 +1,167 @@
+{
+  "id": "en-b1-c20-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Was sagt die Quelle? Was ist Fakt, was Meinung? Was denkst du?",
+    "tr": "Kaynak ne diyor? Ne gerçek, ne görüş? Sen ne düşünüyorsun?",
+    "bs": "Šta kaže izvor? Šta je činjenica, a šta mišljenje? Šta ti misliš?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-conclusion",
+      "t": "conclusion",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Schlussfolgerung",
+          "Fazit"
+        ],
+        "tr": [
+          "sonuç",
+          "vargı"
+        ],
+        "bs": [
+          "zaključak"
+        ]
+      },
+      "ipa": "/kənˈkluʒən/",
+      "example": {
+        "t": "My conclusion is that the headline was misleading.",
+        "translations": {
+          "de": "Mein Fazit ist, dass die Schlagzeile irreführend war.",
+          "tr": "Vardığım sonuç, manşetin yanıltıcı olduğudur.",
+          "bs": "Moj zaključak je da je naslov bio obmanjujući."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "In conclusion, … = Zusammenfassend …",
+        "tr": "In conclusion, … = Sonuç olarak …",
+        "bs": "In conclusion, … = Zaključno …"
+      },
+      "topic": "media"
+    },
+    {
+      "id": "en-v-mislead",
+      "t": "mislead",
+      "pos": "verb",
+      "forms": {
+        "3sg": "misleads",
+        "past": "misled",
+        "pp": "misled",
+        "ing": "misleading"
+      },
+      "translations": {
+        "de": [
+          "irreführen"
+        ],
+        "tr": [
+          "yanıltmak"
+        ],
+        "bs": [
+          "dovesti u zabludu"
+        ]
+      },
+      "ipa": "/mɪsˈlid/",
+      "example": {
+        "t": "The advertisement misled customers about the price.",
+        "translations": {
+          "de": "Die Werbung hat die Kunden über den Preis getäuscht.",
+          "tr": "Reklam müşterileri fiyat konusunda yanılttı.",
+          "bs": "Reklama je dovela kupce u zabludu o cijeni."
+        }
+      },
+      "register": "neutral",
+      "topic": "media"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-fact",
+    "en-v-opinion",
+    "en-v-evidence",
+    "en-v-data",
+    "en-v-according-to"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "According to the article, a new study showed that people who drink coffee live longer. However, the study was done with only two hundred people, and it was paid for by a coffee company. In my opinion, the headline was misleading. My conclusion is that we need more research before we believe it."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "That's an interesting point, but is there any evidence for it?"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "A friend says: \"I read that people only use ten percent of their brains.\" How do you respond? Explain how you would check it.",
+      "modelAnswer": "Hmm, I'm skeptical about that. I've heard it many times, but I don't think it's a fact. I would check what scientists say about it, for example on a university website or in a reliable science magazine. I'd also ask: who said it first, and what evidence did they have?"
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Give a one-minute presentation about a news story or a claim you heard recently. Say where it came from, what the facts are, what is opinion, and what your conclusion is.",
+      "modelAnswer": "I'd like to talk about a story I saw online last week. It said that a new app could help you learn a language in two weeks. The story was posted by the company that makes the app, so it isn't a neutral source. The facts are that the app exists and that it is popular. The claim about two weeks is just an opinion – there was no evidence. My conclusion is that it might be a useful app, but the headline was misleading."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein Kollege zeigt dir eine Grafik. Stell kritische Fragen.",
+        "tr": "Bir iş arkadaşınız size bir grafik gösteriyor. Eleştirel sorular sorun.",
+        "bs": "Kolega vam pokazuje grafikon. Postavite kritička pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "Look! Our sales increased by fifty percent this month!"
+        },
+        {
+          "speaker": "You",
+          "t": "That's great. But fifty percent of what? What were the actual numbers?",
+          "learner": true,
+          "options": [
+            "That's great. But fifty percent of what? What were the actual numbers?",
+            "Fifty percent is always amazing.",
+            "Sales was increased."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Well, we sold four last month and six this month."
+        },
+        {
+          "speaker": "You",
+          "t": "OK, so it's a good start, but the numbers are still quite small. Let's not exaggerate.",
+          "learner": true,
+          "options": [
+            "OK, so it's a good start, but the numbers are still quite small. Let's not exaggerate.",
+            "Then we are rich!",
+            "Then the chart is a fact."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Fair point. How should I present it to the boss?"
+        },
+        {
+          "speaker": "You",
+          "t": "Show the real numbers and the percentage. That way, nobody is misled.",
+          "learner": true,
+          "options": [
+            "Show the real numbers and the percentage. That way, nobody is misled.",
+            "Hide the numbers.",
+            "Present it without the data."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

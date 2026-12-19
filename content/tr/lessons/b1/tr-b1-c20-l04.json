@@ -1,0 +1,518 @@
+{
+  "id": "tr-b1-c20-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reading: reviews on a complaint website (fictional).",
+    "de": "Lesen: Bewertungen auf einem Beschwerdeportal (fiktiv).",
+    "bs": "Čitanje: recenzije na stranici za žalbe (izmišljeno)."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-kargo",
+      "t": "kargo",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "parcel delivery",
+          "shipping"
+        ],
+        "de": [
+          "die Paketzustellung",
+          "Paketzustellung",
+          "der Versand",
+          "Versand"
+        ],
+        "bs": [
+          "dostava",
+          "kurirska služba"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-teslimat",
+      "t": "teslimat",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "delivery"
+        ],
+        "de": [
+          "die Lieferung",
+          "Lieferung"
+        ],
+        "bs": [
+          "isporuka"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-magdur",
+      "t": "mağdur",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "wronged",
+          "victimised"
+        ],
+        "de": [
+          "geschädigt"
+        ],
+        "bs": [
+          "oštećen",
+          "žrtva"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-umursamamak",
+      "t": "umursamamak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not to care"
+        ],
+        "de": [
+          "sich nicht kümmern"
+        ],
+        "bs": [
+          "ne mariti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-rezalet",
+      "t": "rezalet",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "disgrace",
+          "scandal"
+        ],
+        "de": [
+          "die Schande",
+          "Schande",
+          "Katastrophe"
+        ],
+        "bs": [
+          "sramota",
+          "skandal"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yildiz-puan",
+      "t": "yıldız",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "star (rating)"
+        ],
+        "de": [
+          "der Stern",
+          "Stern"
+        ],
+        "bs": [
+          "zvjezdica",
+          "zvijezda"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-yorum",
+    "tr-v-puan",
+    "tr-v-siparis",
+    "tr-v-gecikme",
+    "tr-v-hasarli"
+  ],
+  "sentences": [
+    {
+      "t": "Siparişim hâlâ kargoda.",
+      "translations": {
+        "en": [
+          "My order is still with the delivery company."
+        ],
+        "de": [
+          "Meine Bestellung ist noch beim Versand."
+        ],
+        "bs": [
+          "Moja narudžba je još kod dostave."
+        ]
+      },
+      "focus": "kargoda"
+    },
+    {
+      "t": "Teslimat iki gün gecikti.",
+      "translations": {
+        "en": [
+          "The delivery was two days late."
+        ],
+        "de": [
+          "Die Lieferung kam zwei Tage zu spät."
+        ],
+        "bs": [
+          "Isporuka je kasnila dva dana."
+        ]
+      },
+      "focus": "Teslimat"
+    },
+    {
+      "t": "Bu firmadan mağdur olan çok müşteri var.",
+      "translations": {
+        "en": [
+          "Many customers have been wronged by this company."
+        ],
+        "de": [
+          "Viele Kunden wurden von dieser Firma geschädigt."
+        ],
+        "bs": [
+          "Mnogo je kupaca oštećeno od ove firme."
+        ]
+      },
+      "focus": "mağdur"
+    },
+    {
+      "t": "Şikâyetimi hiç umursamadılar.",
+      "translations": {
+        "en": [
+          "They didn't care about my complaint at all."
+        ],
+        "de": [
+          "Meine Beschwerde war ihnen völlig egal."
+        ],
+        "bs": [
+          "Uopšte ih nije bilo briga za moju žalbu."
+        ]
+      },
+      "focus": "umursamadılar"
+    },
+    {
+      "t": "Bu hizmet tam bir rezalet!",
+      "translations": {
+        "en": [
+          "This service is a total disgrace!"
+        ],
+        "de": [
+          "Dieser Service ist eine Katastrophe!"
+        ],
+        "bs": [
+          "Ova usluga je prava sramota!"
+        ]
+      },
+      "focus": "rezalet"
+    },
+    {
+      "t": "Otele sadece iki yıldız verdim.",
+      "translations": {
+        "en": [
+          "I gave the hotel only two stars."
+        ],
+        "de": [
+          "Ich gab dem Hotel nur zwei Sterne."
+        ],
+        "bs": [
+          "Hotelu sam dao samo dvije zvjezdice."
+        ]
+      },
+      "focus": "yıldız"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "Müşteri yorumları",
+      "de": "Kundenbewertungen",
+      "bs": "Komentari kupaca"
+    },
+    "genre": "message",
+    "text": "MÜŞTERİ YORUMLARI – \"EvdeMobilya\" (kurgusal bir online mağaza)\n\n★☆☆☆☆ Ayşe K., İzmir\nKitaplık sipariş ettim, \"3 iş gününde teslimat\" yazmasına rağmen iki hafta bekledim. Sonunda kargo geldi ama kutu hasarlıydı. Kargo görevlisi beklemeden gitti, kontrol etmeye bile fırsat vermedi. Kitaplığın bir rafı kırık çıktı. Müşteri hizmetlerini beş kez aramama rağmen kimse geri dönmedi. Rezalet!\n\n★★★☆☆ Murat D., Bursa\nÜrün güzel ama montaj kılavuzu çok kötü. Resimler anlaşılmıyor. Neyse ki internette bir video buldum. Fiyatı uygun olduğu halde vida eksik geldi, bunu kabul edemem. Mağazaya yazdım, iki gün sonra vidaları gönderdiler. Yine de bir sonraki siparişimde daha dikkatli olacağım.\n\n★★★★★ Selin T., Ankara\nBen çok memnun kaldım. Dolap geç geldi ama mağaza gecikmeyi önceden haber verdi ve özür diledi. Bir kapağında çizik vardı; fotoğraf gönderdim, sormadan yenisini yolladılar. Sorun her yerde olabilir, önemli olan çözmek.\n\n– Mağazanın cevabı:\nDeğerli müşterilerimiz, yorumlarınız için teşekkür ederiz. Ayşe Hanım, mağdur olduğunuz için çok üzgünüz. Sizi umursamadığımızı düşünmenizi istemeyiz. Lütfen sipariş numaranızı bize özel mesajla gönderin; kırık parçayı hemen değiştireceğiz ve kargo ücretini iade edeceğiz.",
+    "translation": {
+      "en": "CUSTOMER REVIEWS – \"HomeFurniture\" (a fictional online shop)\n\n★☆☆☆☆ Ayşe K., İzmir\nI ordered a bookcase. Although it said \"delivery in 3 working days\", I waited two weeks. In the end the parcel came but the box was damaged. The delivery man left without waiting – he didn't even give me a chance to check it. One shelf of the bookcase turned out to be broken. Although I called customer service five times, nobody got back to me. A disgrace!\n\n★★★☆☆ Murat D., Bursa\nThe product is nice but the assembly instructions are very bad. You can't understand the pictures. Luckily I found a video online. Even though the price was reasonable, screws were missing – I can't accept that. I wrote to the shop and two days later they sent the screws. Still, I'll be more careful with my next order.\n\n★★★★★ Selin T., Ankara\nI was very satisfied. The wardrobe came late, but the shop told me about the delay in advance and apologised. One of the doors had a scratch; I sent a photo and they sent a new one without asking questions. Problems can happen anywhere – what matters is solving them.\n\n– The shop's reply:\nDear customers, thank you for your reviews. Ms Ayşe, we are very sorry that you were let down. We wouldn't want you to think that we don't care about you. Please send us your order number by private message; we will replace the broken part immediately and refund the delivery fee.",
+      "de": "KUNDENBEWERTUNGEN – „EvdeMobilya“ (ein fiktiver Onlineshop)\n\n★☆☆☆☆ Ayşe K., İzmir\nIch habe ein Bücherregal bestellt. Obwohl „Lieferung in 3 Werktagen“ dastand, wartete ich zwei Wochen. Schließlich kam das Paket, aber der Karton war beschädigt. Der Zusteller ging, ohne zu warten – ich konnte nicht einmal nachsehen. Ein Regalbrett war kaputt. Obwohl ich fünfmal beim Kundenservice anrief, meldete sich niemand. Eine Schande!\n\n★★★☆☆ Murat D., Bursa\nDas Produkt ist schön, aber die Montageanleitung ist sehr schlecht. Man versteht die Bilder nicht. Zum Glück fand ich ein Video im Internet. Obwohl der Preis günstig war, fehlten Schrauben – das kann ich nicht akzeptieren. Ich schrieb dem Shop, zwei Tage später schickten sie die Schrauben. Trotzdem werde ich bei der nächsten Bestellung vorsichtiger sein.\n\n★★★★★ Selin T., Ankara\nIch war sehr zufrieden. Der Schrank kam spät, aber der Shop kündigte die Verspätung vorher an und entschuldigte sich. Eine Tür hatte einen Kratzer; ich schickte ein Foto, und sie schickten ohne Nachfragen eine neue. Probleme gibt es überall, wichtig ist die Lösung.\n\n– Antwort des Shops:\nLiebe Kunden, danke für Ihre Bewertungen. Frau Ayşe, es tut uns sehr leid, dass Sie geschädigt wurden. Wir möchten nicht, dass Sie denken, Sie seien uns egal. Bitte senden Sie uns Ihre Bestellnummer per Privatnachricht; wir ersetzen das kaputte Teil sofort und erstatten die Versandkosten.",
+      "bs": "KOMENTARI KUPACA – „EvdeMobilya“ (izmišljena online prodavnica)\n\n★☆☆☆☆ Ayşe K., Izmir\nNaručila sam policu za knjige. Iako je pisalo „isporuka za 3 radna dana“, čekala sam dvije sedmice. Na kraju je paket stigao, ali kutija je bila oštećena. Dostavljač je otišao ne čekajući – nije mi dao ni priliku da provjerim. Jedna polica je bila slomljena. Iako sam pet puta zvala korisničku službu, niko mi se nije javio. Sramota!\n\n★★★☆☆ Murat D., Bursa\nProizvod je lijep, ali uputstvo za montažu je jako loše. Slike se ne razumiju. Srećom, našao sam video na internetu. Iako je cijena bila povoljna, falili su šarafi – to ne mogu prihvatiti. Pisao sam prodavnici, poslali su šarafe nakon dva dana. Ipak ću biti oprezniji pri sljedećoj narudžbi.\n\n★★★★★ Selin T., Ankara\nBila sam jako zadovoljna. Ormar je kasnio, ali prodavnica je unaprijed javila kašnjenje i izvinila se. Na jednim vratima je bila ogrebotina; poslala sam fotografiju i bez pitanja su poslali nova. Problemi mogu biti svugdje, važno je riješiti ih.\n\n– Odgovor prodavnice:\nDragi kupci, hvala na komentarima. Gospođo Ayşe, jako nam je žao što ste oštećeni. Ne bismo željeli da mislite da nas niste briga. Molimo pošaljite nam broj narudžbe privatnom porukom; odmah ćemo zamijeniti slomljeni dio i vratiti vam troškove dostave."
+    },
+    "glossary": [
+      {
+        "t": "kitaplık",
+        "translations": {
+          "en": "bookcase",
+          "de": "Bücherregal",
+          "bs": "polica za knjige"
+        }
+      },
+      {
+        "t": "iş günü",
+        "translations": {
+          "en": "working day",
+          "de": "Werktag",
+          "bs": "radni dan"
+        }
+      },
+      {
+        "t": "raf",
+        "translations": {
+          "en": "shelf",
+          "de": "Regalbrett",
+          "bs": "polica"
+        }
+      },
+      {
+        "t": "montaj",
+        "translations": {
+          "en": "assembly",
+          "de": "Montage",
+          "bs": "montaža"
+        }
+      },
+      {
+        "t": "vida",
+        "translations": {
+          "en": "screw",
+          "de": "Schraube",
+          "bs": "šaraf|vijak"
+        }
+      },
+      {
+        "t": "müşteri hizmetleri",
+        "translations": {
+          "en": "customer service",
+          "de": "Kundenservice",
+          "bs": "korisnička služba"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "Why is Ayşe angry?",
+          "de": "Warum ist Ayşe wütend?",
+          "bs": "Zašto je Ayşe ljuta?"
+        },
+        "options": [
+          {
+            "en": "late delivery, a broken shelf and no answer",
+            "de": "späte Lieferung, kaputtes Brett, keine Antwort",
+            "bs": "kasna isporuka, slomljena polica i nema odgovora"
+          },
+          {
+            "en": "the price was too high",
+            "de": "der Preis war zu hoch",
+            "bs": "cijena je bila previsoka"
+          },
+          {
+            "en": "the colour was wrong",
+            "de": "die Farbe war falsch",
+            "bs": "boja je bila pogrešna"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Murat had to buy the missing screws himself.",
+          "de": "Murat musste die Schrauben selbst kaufen.",
+          "bs": "Murat je morao sam kupiti šarafe."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "İki gün sonra vidaları gönderdiler.",
+          "de": "Sie schickten die Schrauben.",
+          "bs": "Poslali su šarafe."
+        }
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Why is Selin satisfied although there were problems?",
+          "de": "Warum ist Selin zufrieden?",
+          "bs": "Zašto je Selin zadovoljna?"
+        },
+        "options": [
+          {
+            "en": "the shop informed her and solved the problem quickly",
+            "de": "der Shop informierte sie und löste das Problem",
+            "bs": "prodavnica ju je obavijestila i brzo riješila problem"
+          },
+          {
+            "en": "the wardrobe was free",
+            "de": "der Schrank war gratis",
+            "bs": "ormar je bio besplatan"
+          },
+          {
+            "en": "it came early",
+            "de": "er kam früh",
+            "bs": "stigao je rano"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What does the shop offer Ayşe?",
+          "de": "Was bietet der Shop Ayşe an?",
+          "bs": "Šta prodavnica nudi Ayşe?"
+        },
+        "options": [
+          {
+            "en": "to replace the part and refund the delivery fee",
+            "de": "Teil ersetzen und Versandkosten erstatten",
+            "bs": "zamjenu dijela i povrat troškova dostave"
+          },
+          {
+            "en": "a new bookcase in another colour",
+            "de": "ein neues Regal in anderer Farbe",
+            "bs": "novu policu druge boje"
+          },
+          {
+            "en": "nothing",
+            "de": "nichts",
+            "bs": "ništa"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "\"geri dönmek\" (in the first review) means…",
+          "de": "„geri dönmek“ bedeutet hier …",
+          "bs": "„geri dönmek“ ovdje znači…"
+        },
+        "options": [
+          {
+            "en": "to get back to someone (reply)",
+            "de": "sich zurückmelden",
+            "bs": "javiti se (odgovoriti)"
+          },
+          {
+            "en": "to go home",
+            "de": "nach Hause gehen",
+            "bs": "vratiti se kući"
+          },
+          {
+            "en": "to return a product",
+            "de": "zurückgeben",
+            "bs": "vratiti proizvod"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "-mAsInA rağmen / -DIğI halde",
+          "items": [
+            "yazmasına rağmen",
+            "aramama rağmen",
+            "uygun olduğu halde"
+          ]
+        },
+        {
+          "label": "-mAdAn",
+          "items": [
+            "beklemeden",
+            "sormadan"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the forms from the text.",
+        "de": "Ordne die Formen.",
+        "bs": "Razvrstaj oblike."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "How many stars did Murat give?",
+        "de": "Wie viele Sterne gab Murat?",
+        "bs": "Koliko zvjezdica je dao Murat?"
+      },
+      "options": [
+        {
+          "en": "three",
+          "de": "drei",
+          "bs": "tri"
+        },
+        {
+          "en": "one",
+          "de": "einen",
+          "bs": "jednu"
+        },
+        {
+          "en": "five",
+          "de": "fünf",
+          "bs": "pet"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "From the text: Müşteri hizmetlerini beş kez ara___ rağmen kimse geri dönmedi.",
+        "de": "Aus dem Text.",
+        "bs": "Iz teksta."
+      },
+      "answers": [
+        "mama"
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a short review (3–4 sentences) of something you bought online. Use one -mAsInA rağmen and one -mAdAn.",
+        "de": "Schreib eine kurze Bewertung.",
+        "bs": "Napiši kratku recenziju."
+      },
+      "minWords": 30,
+      "maxWords": 70,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "★★☆☆☆ Geçen ay bir mont sipariş ettim. Fotoğrafta güzel görünmesine rağmen kumaşı çok kalitesiz. Kargo da haber vermeden paketi komşuya bırakmış. İade etmek istiyorum ama hâlâ cevap yok.",
+      "checklist": [
+        {
+          "en": "-mAsInA rağmen",
+          "de": "-mAsInA rağmen",
+          "bs": "-mAsInA rağmen"
+        },
+        {
+          "en": "-mAdAn",
+          "de": "-mAdAn",
+          "bs": "-mAdAn"
+        },
+        {
+          "en": "stars",
+          "de": "Sterne",
+          "bs": "zvjezdice"
+        }
+      ]
+    }
+  ]
+}

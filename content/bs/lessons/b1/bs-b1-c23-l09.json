@@ -1,0 +1,191 @@
+{
+  "id": "bs-b1-c23-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: negotiate a deadline.",
+    "de": "Sprechen: eine Frist aushandeln.",
+    "tr": "Konuşma: teslim tarihi için pazarlık."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pregovarati",
+      "t": "pregovarati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pregovaram",
+        "3pl": "pregovaraju",
+        "perfekat-m": "pregovarao"
+      },
+      "translations": {
+        "en": [
+          "to negotiate"
+        ],
+        "de": [
+          "verhandeln"
+        ],
+        "tr": [
+          "pazarlık etmek",
+          "müzakere etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ustupak",
+      "t": "ustupak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "ustupci",
+      "translations": {
+        "en": [
+          "concession"
+        ],
+        "de": [
+          "das Zugeständnis",
+          "Zugeständnis"
+        ],
+        "tr": [
+          "taviz"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-to-bi-mi-odgovaralo",
+      "t": "to bi mi odgovaralo",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that would suit me"
+        ],
+        "de": [
+          "das würde mir passen"
+        ],
+        "tr": [
+          "bu bana uyar"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Petak mi ne odgovara, ali ponedjeljak bi mi odgovarao.",
+      "translations": {
+        "en": [
+          "Friday doesn’t suit me, but Monday would.",
+          "Friday doesn't suit me, but Monday would."
+        ],
+        "de": [
+          "Freitag passt mir nicht, aber Montag würde mir passen."
+        ],
+        "tr": [
+          "Cuma bana uymuyor ama pazartesi uyar."
+        ]
+      },
+      "focus": "odgovarao"
+    },
+    {
+      "t": "Spremni smo na mali ustupak.",
+      "translations": {
+        "en": [
+          "We are ready to make a small concession.",
+          "We're ready to make a small concession."
+        ],
+        "de": [
+          "Wir sind zu einem kleinen Zugeständnis bereit."
+        ],
+        "tr": [
+          "Küçük bir tavize hazırız."
+        ]
+      },
+      "focus": "ustupak"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are Tom. Your client, Mrs Hodžić, wants the translation by Monday, but you need until Thursday. Negotiate politely and find a compromise.",
+        "de": "Du bist Tom. Frau Hodžić will die Übersetzung bis Montag, du brauchst bis Donnerstag. Verhandle höflich.",
+        "tr": "Tom’sunuz. Hodžić Hanım çeviriyi pazartesiye istiyor ama size perşembeye kadar süre lazım. Kibarca pazarlık edin."
+      },
+      "turns": [
+        {
+          "speaker": "Hodžić",
+          "t": "Gospodine Smith, trebamo cijeli prevod do ponedjeljka. Je li to moguće?",
+          "translations": {
+            "en": "Mr Smith, we need the whole translation by Monday. Is that possible?",
+            "de": "Herr Smith, wir brauchen die ganze Übersetzung bis Montag. Ist das möglich?",
+            "tr": "Bay Smith, çevirinin tamamına pazartesiye kadar ihtiyacımız var. Mümkün mü?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Nažalost, do ponedjeljka ne bih mogao završiti sve. Da li bi Vam odgovarao četvrtak?",
+            "Ne. Nemoguće.",
+            "Naravno, nema problema, sve je gotovo."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Hodžić",
+          "t": "Četvrtak je kasno. Naša prezentacija je u srijedu.",
+          "translations": {
+            "en": "Thursday is late. Our presentation is on Wednesday.",
+            "de": "Donnerstag ist zu spät. Unsere Präsentation ist am Mittwoch.",
+            "tr": "Perşembe geç. Sunumumuz çarşamba."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Hodžić",
+          "t": "Dobro, to bi moglo biti rješenje. Pošaljite mi to u pisanoj formi, molim Vas.",
+          "translations": {
+            "en": "Good, that could be a solution. Please send it to me in writing.",
+            "de": "Gut, das könnte eine Lösung sein. Bitte schicken Sie es mir schriftlich.",
+            "tr": "Peki, bu bir çözüm olabilir. Lütfen bunu bana yazılı olarak gönderin."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Kako biste ljubazno odbili dodatni posao koji Vam nadređeni nudi u petak popodne?",
+      "modelAnswer": "Rekao bih: „Hvala Vam što ste mislili na mene, ali ovaj petak nažalost ne mogu. Da li bi bilo moguće da to uradim u ponedjeljak ujutro?“"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Petak mi ne odgovara, ali ponedjeljak bi mi odgovarao."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Spremni smo na mali ustupak."
+    }
+  ]
+}

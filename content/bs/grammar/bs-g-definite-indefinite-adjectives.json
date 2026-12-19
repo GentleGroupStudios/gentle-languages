@@ -1,0 +1,135 @@
+{
+  "id": "bs-g-definite-indefinite-adjectives",
+  "targetLanguage": "bs",
+  "level": "A2",
+  "category": "adjectives",
+  "title": {
+    "en": "nov or novi? Indefinite and definite adjectives",
+    "de": "nov oder novi? Unbestimmte und bestimmte Adjektive",
+    "tr": "nov mu novi mi? Belirsiz ve belirli sıfatlar"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "In the **masculine nominative (and inanimate accusative) singular** many adjectives have two forms:\n\n- **indefinite (short)**: *nov, velik, star, dobar* – “a …”, something new in the conversation, and after *biti*: *Imam nov auto. Auto je nov.*\n- **definite (long)**: *novi, veliki, stari, dobri* – “the …”, something known or specific: *Novi auto je u garaži.* *Koji auto? – Novi.*\n\nThe long form is **always** used:\n- after *koji?* and in answers to it,\n- after *ovaj/taj/onaj* and possessives: *ovaj novi auto, moj stari prijatelj*,\n- in names and fixed terms: *Stari most, Novi Sad, bosanski jezik*.\n\nSome adjectives have **only the long form**: *mali, bosanski, njemački, zimski, ljetni, jučerašnji*, and all possessive adjectives in *-ski, -čki, -nji*.\n\nIn the other cases the difference is mostly lost; everyday speech prefers the long forms (*novog, novom*). Feminine and neuter look the same in both forms.",
+    "de": "Im **Mask. Nom. Sg.** haben viele Adjektive zwei Formen: **unbestimmt** *nov* („ein neuer“, nach *biti*: *Auto je nov*) und **bestimmt** *novi* („der neue“: *Novi auto je u garaži*). Lange Form immer nach *koji?*, *ovaj*, Possessiva und in Namen (*Stari most, bosanski jezik*). Nur lang: *mali, bosanski, zimski*. Vergleichbar mit „ein neuer / der neue“.",
+    "tr": "**Eril yalın tekilde** pek çok sıfatın iki biçimi vardır: **belirsiz** *nov* (“yeni bir”, *biti*’den sonra: *Auto je nov*) ve **belirli** *novi* (“o yeni”: *Novi auto je u garaži*). Uzun biçim her zaman *koji?*, *ovaj*, iyelik sözcüklerinden sonra ve adlarda (*Stari most*). Sadece uzun: *mali, bosanski, zimski*. Türkçede bu ayrım “bir” ve bağlamla yapılır."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "After biti → short",
+        "de": "Nach biti → kurz",
+        "tr": "biti’den sonra → kısa"
+      },
+      "body": {
+        "en": "Grad je velik. Film je dobar.",
+        "de": "Grad je velik. Film je dobar.",
+        "tr": "Grad je velik. Film je dobar."
+      },
+      "examples": [
+        {
+          "t": "Ovaj stan je nov, ali je malen.",
+          "translations": {
+            "en": "This flat is new, but it’s small.",
+            "de": "Diese Wohnung ist neu, aber klein.",
+            "tr": "Bu daire yeni ama küçük."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Known or named → long",
+        "de": "Bekannt oder Name → lang",
+        "tr": "Bilinen veya ad → uzun"
+      },
+      "body": {
+        "en": "Stari most, moj novi telefon.",
+        "de": "Stari most, moj novi telefon.",
+        "tr": "Stari most, moj novi telefon."
+      },
+      "examples": [
+        {
+          "t": "Koji džemper želiš? — Plavi.",
+          "translations": {
+            "en": "Which jumper do you want? — The blue one.",
+            "de": "Welchen Pullover willst du? — Den blauen.",
+            "tr": "Hangi kazağı istiyorsun? — Maviyi."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Koji kaput? — Crn.",
+      "right": "Koji kaput? — Crni.",
+      "explanation": {
+        "en": "Answer to koji → long form.",
+        "de": "Antwort auf koji → lang.",
+        "tr": "koji’ye cevap → uzun."
+      }
+    },
+    {
+      "wrong": "bosansk jezik",
+      "right": "bosanski jezik",
+      "explanation": {
+        "en": "-ski has only the long form.",
+        "de": "-ski nur lang.",
+        "tr": "-ski sadece uzun."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Moj stari prijatelj živi u Mostaru.",
+        "Moj star prijatelj živi u Mostaru.",
+        "Moj staro prijatelj živi u Mostaru."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Imam ___ telefon. ___ telefon je jako brz.",
+      "translation": {
+        "en": "I have a new phone. The new phone is very fast.",
+        "de": "Ich habe ein neues Handy. Das neue Handy ist sehr schnell.",
+        "tr": "Yeni bir telefonum var. Yeni telefon çok hızlı."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "nov",
+            "novi"
+          ],
+          "options": [
+            "nov",
+            "novi"
+          ]
+        },
+        {
+          "answers": [
+            "Novi"
+          ],
+          "options": [
+            "Nov",
+            "Novi"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-adjective-declension",
+    "bs-g-adjective-agreement"
+  ]
+}

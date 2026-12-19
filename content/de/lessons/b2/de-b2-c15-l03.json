@@ -1,0 +1,128 @@
+{
+  "id": "de-b2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Expressing the means of an action: indem, dadurch dass.",
+    "tr": "Bir eylemin aracını ifade etmek: indem, dadurch dass.",
+    "bs": "Izražavanje sredstva radnje: indem, dadurch dass."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-absichern",
+      "t": "absichern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "sichert ab",
+        "praeteritum": "sicherte ab",
+        "perfect": "hat abgesichert"
+      },
+      "translations": {
+        "en": [
+          "to secure, to protect"
+        ],
+        "tr": [
+          "güvence altına almak"
+        ],
+        "bs": [
+          "osigurati",
+          "zaštititi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-verschluesseln",
+    "de-v-passwort"
+  ],
+  "sentences": [
+    {
+      "t": "Sie sichert ihr Konto ab, indem sie überall unterschiedliche Passwörter verwendet.",
+      "translations": {
+        "en": [
+          "She secures her account by using different passwords everywhere."
+        ],
+        "tr": [
+          "Her yerde farklı şifreler kullanarak hesabını güvenceye alıyor."
+        ],
+        "bs": [
+          "Osigurava svoj račun tako što svuda koristi različite lozinke."
+        ]
+      },
+      "focus": "indem"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-modal-clauses",
+    "summary": {
+      "en": "indem / dadurch, dass + verb at the end answer Wie? Wodurch? – dadurch stands in the main clause. Nominal: durch + Akk.",
+      "tr": "indem / dadurch, dass: Wie? Wodurch? sorusuna cevap; dadurch ana cümlede. Nominal: durch + Akk.",
+      "bs": "indem / dadurch, dass odgovaraju na Wie? Wodurch?; dadurch stoji u glavnoj rečenici. Nominalno: durch + Akk."
+    },
+    "examples": [
+      {
+        "t": "Man spart Energie, indem man die Heizung digital steuert.",
+        "translations": {
+          "en": "You save energy by controlling the heating digitally.",
+          "tr": "Isıtmayı dijital olarak kontrol ederek enerji tasarrufu yapılır.",
+          "bs": "Energija se štedi tako što se grijanje upravlja digitalno."
+        }
+      },
+      {
+        "t": "Der Fehler entstand dadurch, dass niemand das Update getestet hatte.",
+        "translations": {
+          "en": "The error arose because nobody had tested the update.",
+          "tr": "Hata, kimsenin güncellemeyi test etmemiş olmasından kaynaklandı.",
+          "bs": "Greška je nastala time što niko nije testirao ažuriranje."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „indem“: Man schützt seine Daten. Man verschlüsselt die Festplatte.",
+      "answers": [
+        "Man schützt seine Daten, indem man die Festplatte verschlüsselt."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formen Sie mit „dadurch, dass“ um: Durch regelmäßige Updates werden Lücken geschlossen.",
+      "answers": [
+        "Dadurch, dass man regelmäßig Updates installiert, werden Lücken geschlossen.",
+        "Lücken werden dadurch geschlossen, dass man regelmäßig Updates installiert.",
+        "Dadurch, dass regelmäßig Updates installiert werden, werden Lücken geschlossen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Auf welche Frage antwortet ein Satz mit „indem“?",
+      "options": [
+        "Wie? / Wodurch?",
+        "Wann?",
+        "Warum?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie den Satz.",
+      "items": [
+        "Wir",
+        "haben",
+        "Kosten",
+        "gespart,",
+        "indem",
+        "wir",
+        "alte Server",
+        "abgeschaltet",
+        "haben."
+      ]
+    }
+  ]
+}

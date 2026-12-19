@@ -1,0 +1,191 @@
+{
+  "id": "de-b2-c29-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The contract is signed: Zustandspassiv vs. Vorgangspassiv.",
+    "tr": "Sözleşme imzalı: durum edilgeni ve süreç edilgeni.",
+    "bs": "Ugovor je potpisan: pasiv stanja i pasiv radnje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-untersagt",
+      "t": "untersagt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "prohibited"
+        ],
+        "tr": [
+          "yasak"
+        ],
+        "bs": [
+          "zabranjeno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gestattet",
+      "t": "gestattet",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "permitted"
+        ],
+        "tr": [
+          "izin verilen"
+        ],
+        "bs": [
+          "dozvoljeno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-genehmigen",
+      "t": "genehmigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "genehmigt",
+        "praeteritum": "genehmigte",
+        "perfect": "hat genehmigt"
+      },
+      "translations": {
+        "en": [
+          "to approve, to authorize"
+        ],
+        "tr": [
+          "onaylamak"
+        ],
+        "bs": [
+          "odobriti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-unterschreiben",
+    "de-v-bescheid"
+  ],
+  "sentences": [
+    {
+      "t": "Das Parken ist hier nur für Anwohner gestattet.",
+      "translations": {
+        "en": [
+          "Parking here is permitted for residents only."
+        ],
+        "tr": [
+          "Burada park etmek yalnızca bölge sakinlerine serbesttir."
+        ],
+        "bs": [
+          "Parkiranje je ovdje dozvoljeno samo stanarima."
+        ]
+      },
+      "focus": "gestattet"
+    },
+    {
+      "t": "Ihr Antrag ist genehmigt; der Bescheid wird Ihnen zugeschickt.",
+      "translations": {
+        "en": [
+          "Your application is approved; the notice will be sent to you."
+        ],
+        "tr": [
+          "Başvurunuz onaylandı; karar yazısı size gönderilecek."
+        ],
+        "bs": [
+          "Vaš zahtjev je odobren; rješenje će Vam biti poslano."
+        ]
+      },
+      "focus": "ist genehmigt"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-zustandspassiv",
+    "summary": {
+      "en": "werden + participle = the action (Der Vertrag wird unterschrieben.); sein + participle = the result (Der Vertrag ist unterschrieben.).",
+      "tr": "werden + ortaç = eylem; sein + ortaç = sonuç.",
+      "bs": "werden + particip = radnja; sein + particip = rezultat."
+    },
+    "examples": [
+      {
+        "t": "Das Büro wird um 18 Uhr geschlossen. – Jetzt ist es geschlossen.",
+        "translations": {
+          "en": "The office is closed (= is being closed) at 6 p.m. – Now it is closed.",
+          "tr": "Ofis saat 18'de kapatılır. – Şimdi kapalı.",
+          "bs": "Kancelarija se zatvara u 18 sati. – Sad je zatvorena."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Keine Sorge, die Rechnung ___ schon bezahlt.",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Der Antrag ___ zurzeit noch geprüft.",
+      "options": [
+        "wird",
+        "ist",
+        "war"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Vorgang (werden)",
+          "items": [
+            "Die Straße wird gerade gesperrt.",
+            "Der Vertrag wird morgen unterschrieben."
+          ]
+        },
+        {
+          "label": "Zustand (sein)",
+          "items": [
+            "Die Straße ist gesperrt.",
+            "Der Vertrag ist unterschrieben.",
+            "Das Rauchen ist untersagt."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Zustandspassiv: Man hat den Antrag genehmigt. → Der Antrag …",
+      "answers": [
+        "Der Antrag ist genehmigt."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Zustandspassiv: Man hat die Tür abgeschlossen. → Die Tür …",
+      "answers": [
+        "Die Tür ist abgeschlossen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Sie stehen vor dem Laden und können nicht hinein. Was sagen Sie?",
+      "options": [
+        "Schade, der Laden ist schon geschlossen.",
+        "Schade, der Laden wird schon geschlossen.",
+        "Schade, der Laden hat geschlossen worden."
+      ],
+      "correct": 0
+    }
+  ]
+}

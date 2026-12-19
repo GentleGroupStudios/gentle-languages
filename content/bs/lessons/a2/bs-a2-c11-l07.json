@@ -1,0 +1,267 @@
+{
+  "id": "bs-a2-c11-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Ask for help on the road: lost luggage, the wrong bus, a missed stop.",
+    "de": "Unterwegs um Hilfe bitten: verlorenes Gepäck, falscher Bus, verpasste Haltestelle.",
+    "tr": "Yolda yardım istemek: kayıp bagaj, yanlış otobüs, kaçırılan durak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pomoci",
+      "t": "pomoći",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pomognem",
+        "3pl": "pomognu",
+        "perfekat-m": "pomogao"
+      },
+      "translations": {
+        "en": [
+          "to help"
+        ],
+        "de": [
+          "helfen"
+        ],
+        "tr": [
+          "yardım etmek"
+        ]
+      },
+      "notes": {
+        "en": "Perfective of pomagati; + dative: pomoći nekome.",
+        "de": "Perfektiv; + Dativ.",
+        "tr": "Bitmiş; + yönelme."
+      }
+    },
+    {
+      "id": "bs-v-prtljag",
+      "t": "prtljag",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "prtljazi",
+      "translations": {
+        "en": [
+          "luggage",
+          "baggage"
+        ],
+        "de": [
+          "das Gepäck",
+          "Gepäck"
+        ],
+        "tr": [
+          "bagaj"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izgubljeno-nadjeno",
+      "t": "izgubljeno-nađeno",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "lost and found"
+        ],
+        "de": [
+          "das Fundbüro"
+        ],
+        "tr": [
+          "kayıp eşya bürosu"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pogresan",
+      "t": "pogrešan",
+      "pos": "adjective",
+      "forms": {
+        "f": "pogrešna",
+        "n": "pogrešno"
+      },
+      "translations": {
+        "en": [
+          "wrong"
+        ],
+        "de": [
+          "falsch"
+        ],
+        "tr": [
+          "yanlış"
+        ]
+      },
+      "example": {
+        "t": "Ušao sam u pogrešan autobus.",
+        "translations": {
+          "en": "I got on the wrong bus.",
+          "de": "Ich bin in den falschen Bus gestiegen.",
+          "tr": "Yanlış otobüse bindim."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-izgubiti",
+    "bs-v-autobus",
+    "bs-v-stanica",
+    "bs-v-kofer",
+    "bs-v-izvinite"
+  ],
+  "sentences": [
+    {
+      "t": "Možete li mi pomoći, molim vas?",
+      "translations": {
+        "en": [
+          "Could you help me, please?"
+        ],
+        "de": [
+          "Können Sie mir bitte helfen?"
+        ],
+        "tr": [
+          "Bana yardım edebilir misiniz lütfen?"
+        ]
+      },
+      "focus": "pomoći"
+    },
+    {
+      "t": "Mislim da sam u pogrešnom autobusu.",
+      "translations": {
+        "en": [
+          "I think I’m on the wrong bus.",
+          "I think I'm on the wrong bus."
+        ],
+        "de": [
+          "Ich glaube, ich bin im falschen Bus."
+        ],
+        "tr": [
+          "Sanırım yanlış otobüsteyim."
+        ]
+      },
+      "focus": "pogrešnom"
+    },
+    {
+      "t": "Gdje je izgubljeno-nađeno?",
+      "translations": {
+        "en": [
+          "Where is lost and found?",
+          "Where's lost and found?"
+        ],
+        "de": [
+          "Wo ist das Fundbüro?"
+        ],
+        "tr": [
+          "Kayıp eşya bürosu nerede?"
+        ]
+      },
+      "focus": "izgubljeno-nađeno"
+    },
+    {
+      "t": "Moj prtljag nije stigao.",
+      "translations": {
+        "en": [
+          "My luggage hasn’t arrived.",
+          "My luggage hasn't arrived."
+        ],
+        "de": [
+          "Mein Gepäck ist nicht angekommen."
+        ],
+        "tr": [
+          "Bagajım gelmedi."
+        ]
+      },
+      "focus": "prtljag"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You are on the wrong tram. What do you ask the driver?",
+        "de": "Du bist in der falschen Straßenbahn. Was fragst du den Fahrer?",
+        "tr": "Yanlış tramvaydasınız. Şoföre ne sorarsınız?"
+      },
+      "options": [
+        "Izvinite, gdje trebam izaći za željezničku stanicu?",
+        "Izvinite, koliko je sati u Berlinu?",
+        "Izvinite, gdje je vaš kofer?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "You left your bag on the bus. Explain the problem at the information desk.",
+        "de": "Du hast deine Tasche im Bus vergessen. Erkläre das Problem an der Information.",
+        "tr": "Çantanızı otobüste unuttunuz. Danışmada sorunu anlatın."
+      },
+      "turns": [
+        {
+          "speaker": "službenik",
+          "t": "Dobar dan, kako vam mogu pomoći?",
+          "translations": {
+            "en": "Good afternoon, how can I help you?",
+            "de": "Guten Tag, wie kann ich Ihnen helfen?",
+            "tr": "İyi günler, size nasıl yardımcı olabilirim?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "službenik",
+          "t": "Kojom linijom ste putovali i kada?",
+          "translations": {
+            "en": "Which line did you travel on and when?",
+            "de": "Mit welcher Linie sind Sie gefahren und wann?",
+            "tr": "Hangi hatla ve ne zaman seyahat ettiniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "službenik",
+          "t": "Kakva je torba?",
+          "translations": {
+            "en": "What does the bag look like?",
+            "de": "Wie sieht die Tasche aus?",
+            "tr": "Çanta nasıl bir şey?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "službenik",
+          "t": "Ostavite mi broj telefona, javit ćemo vam se.",
+          "translations": {
+            "en": "Leave me your phone number, we’ll contact you.",
+            "de": "Hinterlassen Sie mir Ihre Telefonnummer, wir melden uns.",
+            "tr": "Telefon numaranızı bırakın, size haber vereceğiz."
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "Možete li mi pomoći? Izgubio sam prtljag.",
+      "expected": [
+        "Možete li mi pomoći? Izgubio sam prtljag.",
+        "Možete li mi pomoći? Izgubila sam prtljag."
+      ],
+      "instruction": {
+        "en": "Pay attention to lj and ć.",
+        "de": "Achte auf lj und ć.",
+        "tr": "lj ve ć seslerine dikkat edin."
+      }
+    }
+  ]
+}

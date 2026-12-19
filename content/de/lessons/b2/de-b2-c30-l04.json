@@ -1,0 +1,162 @@
+{
+  "id": "de-b2-c30-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Correlate es and placeholder es: Es freut mich, dass … / Es wurde viel gebaut.",
+    "tr": "Korelat es ve yer tutucu es.",
+    "bs": "Korelat es i es kao čuvar mjesta."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-erfreulich",
+      "t": "erfreulich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "pleasing, gratifying"
+        ],
+        "tr": [
+          "sevindirici"
+        ],
+        "bs": [
+          "radostan",
+          "ohrabrujući"
+        ]
+      }
+    },
+    {
+      "id": "de-v-pflanzen",
+      "t": "pflanzen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "pflanzt",
+        "praeteritum": "pflanzte",
+        "perfect": "hat gepflanzt"
+      },
+      "translations": {
+        "en": [
+          "to plant"
+        ],
+        "tr": [
+          "dikmek"
+        ],
+        "bs": [
+          "saditi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-radweg",
+    "de-v-gruenflaeche"
+  ],
+  "sentences": [
+    {
+      "t": "Es wurden in diesem Jahr mehr Radwege gebaut als je zuvor.",
+      "translations": {
+        "en": [
+          "More cycle paths were built this year than ever before."
+        ],
+        "tr": [
+          "Bu yıl her zamankinden daha fazla bisiklet yolu yapıldı."
+        ],
+        "bs": [
+          "Ove godine je izgrađeno više biciklističkih staza nego ikad prije."
+        ]
+      },
+      "focus": "Es wurden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-es-functions",
+    "summary": {
+      "en": "Correlate es points to a dass/infinitive clause and disappears when the clause comes first. Placeholder es only fills position 1; the verb agrees with the real subject: Es wurden viele Bäume gepflanzt. → Im Park wurden viele Bäume gepflanzt.",
+      "tr": "Korelat es yan cümle başa gelince kaybolur; yer tutucu es yalnızca 1. konumdadır.",
+      "bs": "Korelat es nestaje kad rečenica dođe prva; es kao čuvar mjesta samo na prvom mjestu."
+    },
+    "examples": [
+      {
+        "t": "Es ist geplant, die Straße bis 2030 umzubauen. → Die Straße umzubauen, ist bis 2030 geplant.",
+        "translations": {
+          "en": "It is planned to rebuild the street by 2030.",
+          "tr": "Caddenin 2030'a kadar yeniden düzenlenmesi planlanıyor.",
+          "bs": "Planirano je da se ulica preuredi do 2030."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Beginnen Sie mit dem dass-Satz: Es freut mich, dass die Stadt mehr Bäume pflanzt.",
+      "answers": [
+        "Dass die Stadt mehr Bäume pflanzt, freut mich."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Beginnen Sie mit „Im Frühjahr“: Es wurden 200 Bäume gepflanzt.",
+      "answers": [
+        "Im Frühjahr wurden 200 Bäume gepflanzt."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Es ___ viele neue Wohnungen gebaut. (werden, Präteritum)",
+      "blanks": [
+        {
+          "answers": [
+            "wurden"
+          ],
+          "options": [
+            "wurden",
+            "wurde",
+            "wird"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Gestern wurde im Rathaus lange diskutiert.",
+        "Gestern wurde es im Rathaus lange diskutiert.",
+        "Gestern es wurde im Rathaus lange diskutiert."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Korrelat-es",
+          "items": [
+            "Es ist wichtig, dass alle mitreden.",
+            "Es freut mich, dich zu sehen."
+          ]
+        },
+        {
+          "label": "Platzhalter-es",
+          "items": [
+            "Es kamen 300 Gäste.",
+            "Es wurde viel gelacht."
+          ]
+        },
+        {
+          "label": "unpersönliches es",
+          "items": [
+            "Es regnet.",
+            "Es gibt Probleme."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "tr-b1-c05-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: a message to the bank disputing a charge – what happened, why it is wrong, what you want.",
+    "de": "Schreiben: eine Nachricht an die Bank, um einer Abbuchung zu widersprechen.",
+    "bs": "Pisanje: poruka banci kojom osporavaš naplatu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-itiraz-b1",
+      "t": "itiraz",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "objection",
+          "dispute"
+        ],
+        "de": [
+          "der Widerspruch"
+        ],
+        "bs": [
+          "prigovor",
+          "osporavanje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-iade-edilmek",
+      "t": "iade edilmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be refunded",
+          "to be returned"
+        ],
+        "de": [
+          "erstattet werden"
+        ],
+        "bs": [
+          "biti vraćen (novac)"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-mukerrer",
+      "t": "mükerrer",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "duplicate (charge)"
+        ],
+        "de": [
+          "doppelt (abgebucht)"
+        ],
+        "bs": [
+          "dupli",
+          "ponovljen"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-supheli-islem",
+    "tr-v-tahsil-etmek",
+    "tr-v-tarafindan",
+    "tr-v-nedeniyle"
+  ],
+  "sentences": [
+    {
+      "t": "Bu harcamaya itiraz etmek istiyorum.",
+      "translations": {
+        "en": [
+          "I would like to dispute this charge.",
+          "I'd like to dispute this charge."
+        ],
+        "de": [
+          "Ich möchte dieser Abbuchung widersprechen."
+        ],
+        "bs": [
+          "Želim osporiti ovaj trošak."
+        ]
+      },
+      "focus": "itiraz"
+    },
+    {
+      "t": "Paramın iade edilmesini rica ediyorum.",
+      "translations": {
+        "en": [
+          "I request that my money be refunded."
+        ],
+        "de": [
+          "Ich bitte um Erstattung meines Geldes."
+        ],
+        "bs": [
+          "Molim da mi se novac vrati."
+        ]
+      },
+      "focus": "iade edilmesini"
+    },
+    {
+      "t": "Aynı tutar iki kez tahsil edilmiş; bu mükerrer bir işlemdir.",
+      "translations": {
+        "en": [
+          "The same amount was charged twice; this is a duplicate transaction."
+        ],
+        "de": [
+          "Derselbe Betrag wurde zweimal abgebucht; das ist eine doppelte Buchung."
+        ],
+        "bs": [
+          "Isti iznos je naplaćen dvaput; ovo je dupla transakcija."
+        ]
+      },
+      "focus": "mükerrer"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence fits a formal complaint best?",
+        "de": "Welcher Satz passt am besten zu einer formellen Beschwerde?",
+        "bs": "Koja rečenica najbolje odgovara formalnoj žalbi?"
+      },
+      "options": [
+        "Hesabımdan benim onayım olmadan 450 TL tahsil edilmiştir.",
+        "Ya bu ne biçim banka, paramı geri verin!",
+        "Para gitti galiba, bilmiyorum."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct three passive mistakes.",
+        "de": "Korrigiere drei Passivfehler.",
+        "bs": "Ispravi tri greške u pasivu."
+      },
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "12 Mart'ta kartımdan iki kez ödeme alındı. Bu işlem benim tarafımdan yapılmadı. Paramın iade edilmesini rica ediyorum.",
+      "sourceText": "12 Mart'ta kartımdan iki kez ödeme alıldı. Bu işlem benim tarafımdan yapmadı. Paramın iade etilmesini rica ediyorum.",
+      "checklist": [
+        {
+          "en": "alındı (al + ın)",
+          "de": "alındı (al + ın)",
+          "bs": "alındı (al + ın)"
+        },
+        {
+          "en": "yapılmadı",
+          "de": "yapılmadı",
+          "bs": "yapılmadı"
+        },
+        {
+          "en": "iade edilmesini",
+          "de": "iade edilmesini",
+          "bs": "iade edilmesini"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a message to your bank (80–110 words): a payment you didn't make or a double charge appears on your statement. Say when you noticed it, what exactly is wrong (use at least three passive forms), and what you request.",
+        "de": "Schreib der Bank (80–110 Wörter): eine fremde oder doppelte Abbuchung. Wann bemerkt, was falsch ist (mind. drei Passivformen), was du verlangst.",
+        "bs": "Napiši banci (80–110 riječi): plaćanje koje nisi napravio ili dupla naplata. Kada si primijetio, šta nije u redu (barem tri pasiva), šta tražiš."
+      },
+      "minWords": 80,
+      "maxWords": 110,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Konu: Harcama itirazı\n\nSayın Yetkili,\n\nDün akşam mobil uygulamadan hesap hareketlerime baktım ve 14 Kasım tarihinde kredi kartımdan bir online mağaza adına 1.250 TL tahsil edildiğini gördüm. Bu alışveriş benim tarafımdan yapılmadı ve o gün kartım yanımdaydı. Ayrıca aynı gün aynı tutar ikinci kez çekilmiş.\n\nKartımın bloke edilmesini, bu iki işleme itiraz kaydı açılmasını ve paramın iade edilmesini rica ediyorum. Gerekli belgeler istenirse hemen gönderebilirim.\n\nBilgilerinize sunarım.\n\nSaygılarımla,\nAmela Zukić\nMüşteri numarası: 0000000",
+      "checklist": [
+        {
+          "en": "Sayın Yetkili",
+          "de": "Sayın Yetkili",
+          "bs": "Sayın Yetkili"
+        },
+        {
+          "en": "date and amount",
+          "de": "Datum und Betrag",
+          "bs": "datum i iznos"
+        },
+        {
+          "en": "three passive forms",
+          "de": "drei Passivformen",
+          "bs": "tri pasivna oblika"
+        },
+        {
+          "en": "clear request (-mAsInI rica ediyorum)",
+          "de": "klare Bitte",
+          "bs": "jasna molba"
+        },
+        {
+          "en": "formal closing",
+          "de": "formeller Schluss",
+          "bs": "formalni završetak"
+        }
+      ]
+    }
+  ]
+}

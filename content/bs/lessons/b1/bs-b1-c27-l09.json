@@ -1,0 +1,211 @@
+{
+  "id": "bs-b1-c27-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: a debate.",
+    "de": "Sprechen: eine Debatte.",
+    "tr": "Konuşma: bir tartışma."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-zastupati",
+      "t": "zastupati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "zastupam",
+        "3pl": "zastupaju",
+        "perfekat-m": "zastupao"
+      },
+      "translations": {
+        "en": [
+          "to represent",
+          "to argue for (a position)"
+        ],
+        "de": [
+          "vertreten"
+        ],
+        "tr": [
+          "savunmak",
+          "temsil etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-tvrdnja",
+      "t": "tvrdnja",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "tvrdnje",
+      "translations": {
+        "en": [
+          "claim",
+          "statement"
+        ],
+        "de": [
+          "die Behauptung",
+          "Behauptung"
+        ],
+        "tr": [
+          "iddia"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-slazem-se-samo-djelimicno",
+      "t": "slažem se samo djelimično",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I only partly agree"
+        ],
+        "de": [
+          "ich stimme nur teilweise zu"
+        ],
+        "tr": [
+          "kısmen katılıyorum"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dozvolite-da-se-ne-slozim",
+      "t": "dozvolite da se ne složim",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "allow me to disagree"
+        ],
+        "de": [
+          "erlauben Sie mir zu widersprechen"
+        ],
+        "tr": [
+          "katılmadığımı söylememe izin verin"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Dozvolite da se ne složim s tom tvrdnjom.",
+      "translations": {
+        "en": [
+          "Allow me to disagree with that claim."
+        ],
+        "de": [
+          "Erlauben Sie mir, dieser Behauptung zu widersprechen."
+        ],
+        "tr": [
+          "Bu iddiaya katılmadığımı söylememe izin verin."
+        ]
+      },
+      "focus": "Dozvolite da se ne složim"
+    },
+    {
+      "t": "S tim se slažem samo djelimično.",
+      "translations": {
+        "en": [
+          "I only partly agree with that."
+        ],
+        "de": [
+          "Dem stimme ich nur teilweise zu."
+        ],
+        "tr": [
+          "Buna sadece kısmen katılıyorum."
+        ]
+      },
+      "focus": "samo djelimično"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Debate with Tarik: “Mladi koji odu u inostranstvo trebali bi plaćati porez i u domovini.” Tarik argues for; you argue against.",
+        "de": "Debattiere mit Tarik. Er ist dafür, du dagegen.",
+        "tr": "Tarik ile tartışın. O lehte, siz aleyhte."
+      },
+      "turns": [
+        {
+          "speaker": "Tarik",
+          "t": "Država je platila njihovo školovanje. Zato mislim da bi trebali vratiti dio novca kroz porez.",
+          "translations": {
+            "en": "The state paid for their education. That’s why I think they should pay back part of the money through taxes.",
+            "de": "Der Staat hat ihre Ausbildung bezahlt. Deshalb sollten sie einen Teil über Steuern zurückzahlen.",
+            "tr": "Devlet onların eğitimini ödedi. Bu yüzden paranın bir kısmını vergiyle geri ödemeleri gerektiğini düşünüyorum."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Dozvoli da se ne složim. Mnogi već šalju novac porodicama, a to pomaže i državi.",
+            "Da, imaš pravo u svemu.",
+            "Ne znam šta je porez."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Tarik",
+          "t": "Ali doznake idu porodicama, ne državi. Bolnice i škole ostaju bez ljudi.",
+          "translations": {
+            "en": "But remittances go to families, not the state. Hospitals and schools are left without people.",
+            "de": "Aber Rücküberweisungen gehen an Familien, nicht an den Staat. Krankenhäuser und Schulen bleiben ohne Personal.",
+            "tr": "Ama havaleler devlete değil ailelere gidiyor. Hastaneler ve okullar insansız kalıyor."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Tarik",
+          "t": "Dobro, a šta bi ti predložio umjesto poreza?",
+          "translations": {
+            "en": "OK, and what would you propose instead of a tax?",
+            "de": "Gut, und was würdest du statt einer Steuer vorschlagen?",
+            "tr": "Peki, vergi yerine sen ne önerirdin?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "React to this claim with your opinion, one argument and one example: “Volontiranje je samo za ljude koji imaju previše slobodnog vremena.”",
+        "de": "Reagiere auf diese Behauptung mit Meinung, Argument und Beispiel.",
+        "tr": "Bu iddiaya görüşünüz, bir argüman ve bir örnekle cevap verin."
+      },
+      "modelAnswer": "S tom tvrdnjom se ne slažem. Iako mnogi misle da nemaju vremena, i jedan sat sedmično može puno značiti. Na primjer, moja prijateljica radi puno radno vrijeme, a ipak svake druge subote volontira u skloništu za životinje. Kaže da joj to ne oduzima energiju, nego joj je daje."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Dozvolite da se ne složim s tom tvrdnjom."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "S tim se slažem samo djelimično."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "bs-a2-c08-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Talk about pros and cons: s jedne strane … s druge strane …; prednost, nedostatak.",
+    "de": "Vor- und Nachteile: s jedne strane … s druge strane …; prednost, nedostatak.",
+    "tr": "Artılar ve eksiler: s jedne strane … s druge strane …; prednost, nedostatak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-prednost",
+      "t": "prednost",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "prednosti",
+      "translations": {
+        "en": [
+          "advantage"
+        ],
+        "de": [
+          "der Vorteil",
+          "Vorteil"
+        ],
+        "tr": [
+          "avantaj"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-nedostatak",
+      "t": "nedostatak",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "nedostaci",
+      "translations": {
+        "en": [
+          "disadvantage",
+          "lack"
+        ],
+        "de": [
+          "der Nachteil",
+          "Nachteil",
+          "der Mangel",
+          "Mangel"
+        ],
+        "tr": [
+          "dezavantaj",
+          "eksiklik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-s-jedne-strane",
+      "t": "s jedne strane",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on the one hand"
+        ],
+        "de": [
+          "einerseits"
+        ],
+        "tr": [
+          "bir yandan"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-s-druge-strane",
+      "t": "s druge strane",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on the other hand"
+        ],
+        "de": [
+          "andererseits"
+        ],
+        "tr": [
+          "öte yandan"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-bolje-je",
+      "t": "bolje je",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it is better (to)"
+        ],
+        "de": [
+          "es ist besser"
+        ],
+        "tr": [
+          "daha iyidir"
+        ]
+      },
+      "example": {
+        "t": "Bolje je ići pješke.",
+        "translations": {
+          "en": "It’s better to walk.",
+          "de": "Es ist besser, zu Fuß zu gehen.",
+          "tr": "Yürümek daha iyidir."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-bolje",
+    "bs-v-gori",
+    "bs-v-veci",
+    "bs-v-manji"
+  ],
+  "sentences": [
+    {
+      "t": "Prednost sela je čist zrak.",
+      "translations": {
+        "en": [
+          "An advantage of the countryside is clean air."
+        ],
+        "de": [
+          "Ein Vorteil des Dorfes ist die saubere Luft."
+        ],
+        "tr": [
+          "Köyün avantajı temiz hava."
+        ]
+      },
+      "focus": "Prednost"
+    },
+    {
+      "t": "Nedostatak je što nema prevoza.",
+      "translations": {
+        "en": [
+          "The disadvantage is that there’s no transport.",
+          "The disadvantage is that there's no transport."
+        ],
+        "de": [
+          "Der Nachteil ist, dass es keine Verkehrsmittel gibt."
+        ],
+        "tr": [
+          "Dezavantajı ulaşım olmaması."
+        ]
+      },
+      "focus": "Nedostatak"
+    },
+    {
+      "t": "S jedne strane je grad zanimljiviji, s druge strane je bučniji.",
+      "translations": {
+        "en": [
+          "On the one hand the city is more interesting, on the other hand it’s noisier.",
+          "On the one hand the city is more interesting, on the other hand it's noisier."
+        ],
+        "de": [
+          "Einerseits ist die Stadt interessanter, andererseits lauter."
+        ],
+        "tr": [
+          "Bir yandan şehir daha ilginç, öte yandan daha gürültülü."
+        ]
+      },
+      "focus": "S jedne strane"
+    },
+    {
+      "t": "Mislim da je bolje živjeti blizu posla.",
+      "translations": {
+        "en": [
+          "I think it’s better to live close to work.",
+          "I think it's better to live close to work."
+        ],
+        "de": [
+          "Ich denke, es ist besser, nah an der Arbeit zu wohnen."
+        ],
+        "tr": [
+          "Bence işe yakın oturmak daha iyi."
+        ]
+      },
+      "focus": "bolje"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "A friend asks whether to buy a car or a bike for the city. What is a balanced answer?",
+        "de": "Ein Freund fragt: Auto oder Fahrrad für die Stadt? Was ist eine ausgewogene Antwort?",
+        "tr": "Bir arkadaş şehir için araba mı bisiklet mi alsın diye soruyor. Dengeli cevap hangisi?"
+      },
+      "options": [
+        "S jedne strane je auto udobniji, s druge strane je bicikl jeftiniji i zdraviji.",
+        "Auto je najgori na svijetu.",
+        "Ne znam šta je bicikl."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Grad ili selo? Govori 1 minutu: dvije prednosti i dva nedostatka, pa reci šta je za tebe bolje.",
+      "modelAnswer": "S jedne strane, život u gradu je zanimljiviji: ima više posla, kafića i kina. S druge strane, grad je bučniji i skuplji. Prednost sela je čist zrak i mir, a nedostatak je što je sve daleko. Za mene je bolje živjeti u manjem gradu, blizu prirode.",
+      "instruction": {
+        "en": "Speak for about one minute.",
+        "de": "Sprich etwa eine Minute.",
+        "tr": "Yaklaşık bir dakika konuşun."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "Discuss with a friend: holiday at the sea or in the mountains? Give pros and cons.",
+        "de": "Diskutiere mit einer Freundin: Urlaub am Meer oder in den Bergen?",
+        "tr": "Bir arkadaşınızla tartışın: deniz mi dağ mı tatili?"
+      },
+      "turns": [
+        {
+          "speaker": "Selma",
+          "t": "Ja mislim da je more bolje od planina. Šta ti misliš?",
+          "translations": {
+            "en": "I think the sea is better than the mountains. What do you think?",
+            "de": "Ich finde das Meer besser als die Berge. Was meinst du?",
+            "tr": "Bence deniz dağlardan daha iyi. Sen ne düşünüyorsun?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Selma",
+          "t": "Ali na planini je hladnije i nema kupanja!",
+          "translations": {
+            "en": "But in the mountains it’s colder and there’s no swimming!",
+            "de": "Aber in den Bergen ist es kälter und man kann nicht baden!",
+            "tr": "Ama dağda daha soğuk ve yüzme yok!"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

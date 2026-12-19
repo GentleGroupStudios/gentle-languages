@@ -1,0 +1,237 @@
+// B1 c14 Okoliš – Environment
+const { v, n, vb, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF, WHICH, FORM, LISTEN, ck } = require('./x');
+
+module.exports = {
+  1: {
+    i: 'Pollution: air quality, smoke, exhaust fumes, rubbish dumps … // Verschmutzung: Luftqualität, Rauch, Abgase, Müllkippen … // Kirlilik: hava kalitesi, duman, egzoz gazları, çöplükler …',
+    v: [
+      n('kvalitet zraka', 'm', null, 'air quality // die Luftqualität // hava kalitesi'),
+      v('zagađen', 'adjective', 'polluted // verschmutzt // kirli|kirlenmiş', { f: { f: 'zagađena', n: 'zagađeno' } }),
+      n('dim', 'm', null, 'smoke // der Rauch // duman'),
+      n('ispušni gasovi', 'm', null, 'exhaust fumes // die Abgase // egzoz gazları', { n: 'Usually plural. // Meist Plural. // Genellikle çoğul.' }),
+      n('ugalj', 'm', null, 'coal // die Kohle // kömür'),
+      vb('ložiti', 'ložim,lože,ložio', 'to heat (with a stove)|to burn (fuel) // heizen|feuern // (soba) yakmak'),
+      n('divlja deponija', 'f', 'divlje deponije', 'illegal rubbish dump // die wilde Müllkippe // kaçak çöplük'),
+      n('otpad', 'm', null, 'waste // der Abfall // atık'),
+      vb('zagaditi', 'zagadim,zagade,zagadio', 'to pollute // verschmutzen // kirletmek'),
+      n('posljedica', 'f', 'posljedice', 'consequence // die Folge // sonuç|etki'),
+    ],
+    s: [
+      s('Zimi je kvalitet zraka u Sarajevu često jako loš.', 'In winter the air quality in Sarajevo is often very bad. // Im Winter ist die Luftqualität in Sarajevo oft sehr schlecht. // Kışın Saraybosna’da hava kalitesi çoğu zaman çok kötü.', 'kvalitet zraka'),
+      s('Mnoge kuće se još lože na ugalj i drva.', 'Many houses are still heated with coal and wood. // Viele Häuser werden noch mit Kohle und Holz beheizt. // Birçok ev hâlâ kömür ve odunla ısıtılıyor.', 'lože'),
+      s('Pored rijeke je nastala divlja deponija.', 'An illegal dump has appeared next to the river. // Neben dem Fluss ist eine wilde Müllkippe entstanden. // Nehrin yanında kaçak bir çöplük oluştu.', 'divlja deponija'),
+      s('Posljedice zagađenja osjećamo svi.', 'We all feel the consequences of pollution. // Die Folgen der Verschmutzung spüren wir alle. // Kirliliğin sonuçlarını hepimiz hissediyoruz.', 'Posljedice'),
+    ],
+    xa: 'o0 t2 d3',
+    x: [
+      M('word_matching', [['dim', 'smoke // Rauch // duman'], ['ugalj', 'coal // Kohle // kömür'], ['otpad', 'waste // Abfall // atık'], ['posljedica', 'consequence // Folge // sonuç']]),
+      K('word_categorization', [['air // Luft // hava', ['dim', 'ispušni gasovi', 'smog']], ['water and soil // Wasser und Boden // su ve toprak', ['divlja deponija', 'otpad u rijeci', 'plastične flaše na obali']]]),
+      C('vocabulary_in_context', 'Fabrika je godinama ___ rijeku. // … // …', ['zagađivala', 'ložila', 'sadila'], 0),
+    ],
+  },
+  2: {
+    i: 'Read an article about winter smog in Sarajevo. // Lies einen Artikel über den Wintersmog in Sarajevo. // Saraybosna’daki kış sisi hakkında bir makale okuyun.',
+    r: 'magla',
+    v: [
+      n('kotlina', 'f', 'kotline', 'basin|valley (surrounded by hills) // der Talkessel // çanak|havza'),
+      v('štetan', 'adjective', 'harmful // schädlich // zararlı', { f: { f: 'štetna', n: 'štetno' } }),
+      n('daljinsko grijanje', 'n', null, 'district heating // die Fernwärme // merkezi bölgesel ısıtma'),
+      vb('uticati', 'utičem,utiču,uticao', 'to affect|to influence // beeinflussen // etkilemek', { n: 'uticati na + accusative. // uticati na + Akk. // uticati na + belirtme.' }),
+      v('gust', 'adjective', 'thick|dense // dicht // yoğun'),
+      n('domaćinstvo', 'n', 'domaćinstva', 'household // der Haushalt // hane'),
+      v('izolovati', 'verb', 'to insulate // dämmen // yalıtmak'),
+      v('zarobljen', 'adjective', 'trapped // gefangen // hapsolmuş'),
+    ],
+    rd: rd('Smog in the valley // Smog im Talkessel // Çanaktaki sis', 'article',
+      'Svake zime ista priča: Sarajevo se probudi u gustoj, sivoj magli, a aplikacije za kvalitet zraka pokazuju crvenu ili ljubičastu boju. Ljudi kašlju, roditelji ne puštaju djecu da se igraju vani, a ljekari savjetuju starijima i hroničnim bolesnicima da ostanu kod kuće.\n\nZašto je baš u Sarajevu tako loše? Jedan razlog je geografski: grad leži u kotlini okruženoj planinama. Kad zimi nema vjetra, hladan zrak ostane zarobljen pri dnu kotline, a sa njim i dim i ispušni gasovi.\n\nDrugi razlog su ljudi. Mnogo domaćinstava se i dalje loži na ugalj i drva, jer je to jeftinije od drugih vrsta grijanja. Na ulicama je sve više automobila, a mnogi su stari i troše mnogo goriva.\n\nŠta bi se moglo uraditi? Stručnjaci kažu da bi se više kuća trebalo priključiti na daljinsko grijanje ili plin, da bi se zgrade trebale bolje izolovati i da bi javni prevoz trebao biti brži i privlačniji. „Problem se ne može riješiti za jednu zimu“, kaže jedna aktivistkinja, „ali ako se ne počne odmah, svaka sljedeća zima bit će ista.“\n\n(Aktivistkinja je izmišljena; opis uzroka je opći.)',
+      'Every winter the same story: Sarajevo wakes up in thick grey fog, and the air-quality apps show red or purple. People cough, parents don’t let their children play outside, and doctors advise older people and the chronically ill to stay at home.\n\nWhy is it so bad in Sarajevo of all places? One reason is geographical: the city lies in a basin surrounded by mountains. When there is no wind in winter, the cold air stays trapped at the bottom of the basin, and with it the smoke and exhaust fumes.\n\nThe second reason is people. Many households still heat with coal and wood because it is cheaper than other kinds of heating. There are more and more cars on the streets, and many are old and use a lot of fuel.\n\nWhat could be done? Experts say that more houses should be connected to district heating or gas, that buildings should be better insulated and that public transport should be faster and more attractive. “The problem can’t be solved in one winter,” says one activist, “but if we don’t start immediately, every next winter will be the same.”\n\n(The activist is invented; the description of causes is general.) // Jeden Winter dieselbe Geschichte: Sarajevo wacht in dichtem, grauem Nebel auf, und die Luftqualitäts-Apps zeigen Rot oder Lila. Die Menschen husten, Eltern lassen ihre Kinder nicht draußen spielen, und Ärzte raten Älteren und chronisch Kranken, zu Hause zu bleiben.\n\nWarum ist es gerade in Sarajevo so schlimm? Ein Grund ist geografisch: Die Stadt liegt in einem von Bergen umgebenen Talkessel. Wenn im Winter kein Wind weht, bleibt die kalte Luft am Boden des Kessels gefangen – und mit ihr Rauch und Abgase.\n\nDer zweite Grund sind die Menschen. Viele Haushalte heizen weiterhin mit Kohle und Holz, weil das billiger ist als andere Heizarten. Auf den Straßen gibt es immer mehr Autos, und viele sind alt und verbrauchen viel Kraftstoff.\n\nWas könnte man tun? Experten sagen, mehr Häuser sollten an Fernwärme oder Gas angeschlossen, Gebäude besser gedämmt und der öffentliche Verkehr schneller und attraktiver werden. „Das Problem lässt sich nicht in einem Winter lösen“, sagt eine Aktivistin, „aber wenn man nicht sofort anfängt, wird jeder nächste Winter gleich sein.“\n\n(Die Aktivistin ist erfunden; die Beschreibung der Ursachen ist allgemein.) // Her kış aynı hikâye: Saraybosna yoğun, gri bir sisle uyanıyor, hava kalitesi uygulamaları kırmızı ya da mor gösteriyor. İnsanlar öksürüyor, anne babalar çocuklarını dışarıda oynatmıyor, doktorlar yaşlılara ve kronik hastalara evde kalmalarını öneriyor.\n\nNeden özellikle Saraybosna’da durum bu kadar kötü? Bir neden coğrafi: şehir dağlarla çevrili bir çanakta yer alıyor. Kışın rüzgâr olmadığında soğuk hava çanağın dibinde hapsoluyor, onunla birlikte duman ve egzoz gazları da.\n\nİkinci neden insanlar. Birçok hane, diğer ısınma türlerinden daha ucuz olduğu için hâlâ kömür ve odunla ısınıyor. Sokaklarda gittikçe daha fazla araba var ve birçoğu eski, çok yakıt tüketiyor.\n\nNe yapılabilir? Uzmanlar daha fazla evin merkezi ısıtmaya ya da doğalgaza bağlanması, binaların daha iyi yalıtılması ve toplu taşımanın daha hızlı ve çekici olması gerektiğini söylüyor. “Sorun bir kışta çözülemez,” diyor bir aktivist, “ama hemen başlanmazsa her sonraki kış aynı olacak.”\n\n(Aktivist uydurmadır; nedenlerin anlatımı geneldir.)',
+      [
+        q('main_idea', 'What is the article mainly about? // Worum geht es hauptsächlich? // Makale esas olarak ne hakkında?', ['the causes of winter smog and possible solutions // Ursachen des Wintersmogs und mögliche Lösungen // kış sisinin nedenleri ve olası çözümler', 'tourism in Sarajevo // Tourismus in Sarajevo // Saraybosna’da turizm', 'a new heating plant // ein neues Heizkraftwerk // yeni bir ısıtma santrali'], 0),
+        q('specific_information', 'What is the geographical reason? // Was ist der geografische Grund? // Coğrafi neden ne?', ['The city lies in a basin surrounded by mountains. // Die Stadt liegt in einem Talkessel. // Şehir dağlarla çevrili bir çanakta.', 'The city is by the sea. // Die Stadt liegt am Meer. // Şehir deniz kenarında.', 'It rains a lot. // Es regnet viel. // Çok yağmur yağıyor.'], 0),
+        q('true_false', 'According to the text, heating with coal is more expensive than other heating. // Laut Text ist Heizen mit Kohle teurer. // Metne göre kömürle ısınmak daha pahalı.', TF, 1),
+        q('mc_comprehension', 'Which is NOT one of the experts’ proposals? // Was ist KEIN Vorschlag der Experten? // Hangisi uzmanların önerilerinden DEĞİL?', ['banning all cars // alle Autos verbieten // tüm arabaları yasaklamak', 'better insulation // bessere Dämmung // daha iyi yalıtım', 'more district heating // mehr Fernwärme // daha fazla merkezi ısıtma'], 0),
+      ],
+      [['gust', 'thick|dense // dicht // yoğun'], ['hronični bolesnik', 'chronically ill person // chronisch Kranker // kronik hasta'], ['zarobljen', 'trapped // gefangen // hapsolmuş'], ['domaćinstvo', 'household // der Haushalt // hane'], ['priključiti', 'to connect // anschließen // bağlamak'], ['izolovati', 'to insulate // dämmen // yalıtmak']]),
+    x: [
+      K('word_categorization', [['causes // Ursachen // nedenler', ['grad u kotlini', 'ugalj i drva', 'stari automobili']], ['solutions // Lösungen // çözümler', ['daljinsko grijanje', 'bolja izolacija', 'brži javni prevoz']]]),
+      I('complete_sentence', 'Complete from the text: “Problem se ne može riješiti za jednu ___.” // Ergänze aus dem Text: // Metinden tamamlayın:', 'zimu'),
+    ],
+  },
+  3: {
+    i: 'It should be done: the passive with se and treba. // Es sollte getan werden: Passiv mit se und treba. // Yapılmalı: se edilgeni ve treba.',
+    v: [
+      n('mjera', 'f', 'mjere', 'measure (action) // die Maßnahme // önlem', { id: 'mjera-b1' }),
+      vb('uvesti', 'uvedem,uvedu,uveo', 'to introduce // einführen // getirmek|uygulamaya koymak'),
+      vb('zabraniti', 'zabranim,zabrane,zabranio', 'to ban|to forbid // verbieten // yasaklamak'),
+      vb('smanjiti', 'smanjim,smanje,smanjio', 'to reduce // verringern // azaltmak'),
+      vb('razvrstavati', 'razvrstavam,razvrstavaju,razvrstavao', 'to sort (waste) // trennen (Müll) // ayırmak (çöp)'),
+    ],
+    s: [
+      s('Otpad se mora razvrstavati.', 'Waste must be sorted. // Müll muss getrennt werden. // Atıklar ayrıştırılmalı.', 'se mora razvrstavati'),
+      s('Trebale bi se uvesti strože mjere.', 'Stricter measures should be introduced. // Strengere Maßnahmen sollten eingeführt werden. // Daha sıkı önlemler getirilmeli.', 'bi se uvesti', { alt: ['Trebalo bi uvesti strože mjere.'] }),
+      s('U centru se ne smije voziti autom.', 'You’re not allowed to drive in the centre. // Im Zentrum darf man nicht Auto fahren. // Merkezde araba kullanmak yasak.', 'se ne smije'),
+      s('Plastične kese su zabranjene u mnogim zemljama.', 'Plastic bags are banned in many countries. // Plastiktüten sind in vielen Ländern verboten. // Plastik poşetler birçok ülkede yasak.', 'zabranjene'),
+    ],
+    g: gn('bs-g-passive-se', 'To say what should/must be done without saying who: modal + se + infinitive: Otpad se mora razvrstavati. Treba se uraditi više. Or trebalo bi + infinitive (no se): Trebalo bi smanjiti promet. The verb agrees with the thing: Mjere se moraju uvesti. // Was getan werden soll, ohne den Handelnden: Modalverb + se + Infinitiv: Otpad se mora razvrstavati. Oder trebalo bi + Infinitiv: Trebalo bi smanjiti promet. Das Verb kongruiert mit dem Objekt: Mjere se moraju uvesti. // Kimin yaptığını söylemeden ne yapılması gerektiğini söylemek için: modal + se + mastar: Otpad se mora razvrstavati. Ya da trebalo bi + mastar: Trebalo bi smanjiti promet. Fiil nesneye uyar: Mjere se moraju uvesti.',
+      [['Stara stabla se ne smiju sjeći.', 'Old trees must not be cut down. // Alte Bäume dürfen nicht gefällt werden. // Yaşlı ağaçlar kesilmemeli.']]),
+    xa: 'o0 t1',
+    x: [
+      C('case_selection', 'Flaše se ___ baciti u žuti kontejner. // … // …', ['moraju', 'mora', 'moram'], 0, { i: FORM, x: 'flaše (pl.) → moraju. // Plural. // çoğul.' }),
+      I('sentence_transformation', 'Make impersonal: “Ljudi moraju smanjiti potrošnju vode.” → Potrošnja vode … // Unpersönlich: // Kişisiz yapın:', 'Potrošnja vode se mora smanjiti.|Potrošnja vode mora se smanjiti.'),
+      Z('fill_blank', 'Na ovom mjestu se ___ (ne smjeti) bacati smeće.', ['ne smije'], 'Rubbish must not be thrown here. // Hier darf kein Müll weggeworfen werden. // Buraya çöp atılmamalı.', { i: FORM }),
+      C('correct_sentence_selection', WHICH, ['Trebalo bi zabraniti stare automobile u centru.', 'Trebalo bi se zabranili stare automobile u centru.', 'Treba bi zabraniti stare automobile u centru.'], 0),
+    ],
+  },
+  4: {
+    i: 'Haris organises a clean-up of the river bank. // Haris organisiert eine Aufräumaktion am Flussufer. // Haris nehir kıyısı temizliği düzenliyor.',
+    v: [
+      n('akcija čišćenja', 'f', 'akcije čišćenja', 'clean-up campaign // die Aufräumaktion // temizlik kampanyası'),
+      n('vreća', 'f', 'vreće', 'sack|bag (big) // der Sack // çuval|büyük torba'),
+      v('jednokratan', 'adjective', 'single-use|disposable // Einweg- // tek kullanımlık', { f: { f: 'jednokratna', n: 'jednokratno' } }),
+      v('dobrovoljno', 'adverb', 'voluntarily|as a volunteer // freiwillig // gönüllü olarak'),
+    ],
+    d: dl('A clean-up campaign // Eine Aufräumaktion // Temizlik kampanyası', 'Haris calls Amra about Saturday. // Haris ruft Amra wegen Samstag an. // Haris cumartesi için Amra’yı arıyor.', [
+      ['Haris', 'Amra, imaš li planove za subotu ujutro?', 'Amra, do you have plans for Saturday morning? // Amra, hast du Pläne für Samstagmorgen? // Amra, cumartesi sabahı için planın var mı?'],
+      ['Amra', 'Ne baš. Zašto pitaš?', 'Not really. Why do you ask? // Nicht wirklich. Warum fragst du? // Pek yok. Neden soruyorsun?'],
+      ['Haris', 'Organizujemo akciju čišćenja obale Miljacke. Prošle sedmice sam bio tamo – ne bi vjerovala koliko je flaša i kesa.', 'We’re organising a clean-up of the Miljacka bank. I was there last week – you wouldn’t believe how many bottles and bags there are. // Wir organisieren eine Aufräumaktion am Miljacka-Ufer. Ich war letzte Woche dort – du würdest nicht glauben, wie viele Flaschen und Tüten da sind. // Miljacka kıyısını temizleme etkinliği düzenliyoruz. Geçen hafta oradaydım – ne kadar şişe ve poşet olduğuna inanmazdın.'],
+      ['Amra', 'Vjerujem, nažalost. Šta treba ponijeti?', 'I believe it, unfortunately. What should I bring? // Ich glaube es leider. Was soll ich mitbringen? // Ne yazık ki inanırım. Ne getirmek gerekiyor?'],
+      ['Haris', 'Samo rukavice i vodu. Vreće dobijamo od općine, a smeće će se odvesti kamionom poslije akcije.', 'Just gloves and water. We get sacks from the municipality, and the rubbish will be taken away by truck after the campaign. // Nur Handschuhe und Wasser. Säcke bekommen wir von der Gemeinde, und der Müll wird nach der Aktion mit einem Lkw abgeholt. // Sadece eldiven ve su. Çuvalları belediyeden alıyoruz, çöpler de etkinlikten sonra kamyonla götürülecek.'],
+      ['Amra', 'Super. A je li dovoljno nas?', 'Great. Are there enough of us? // Super. Sind wir genug? // Süper. Yeterince kişi var mı?'],
+      ['Haris', 'Prijavilo se dvadesetak ljudi. Da smo ranije počeli s reklamom, bilo bi nas više.', 'About twenty people have signed up. If we had started advertising earlier, there would be more of us. // Etwa zwanzig Leute haben sich angemeldet. Hätten wir früher Werbung gemacht, wären wir mehr. // Yirmi kadar kişi kaydoldu. Duyuruya daha erken başlasaydık daha kalabalık olurduk.'],
+      ['Amra', 'Dovest ću i Selmu i Tarika. I molim te – bez jednokratnih čaša za kahvu poslije!', 'I’ll bring Selma and Tarik too. And please – no disposable cups for coffee afterwards! // Ich bringe auch Selma und Tarik mit. Und bitte – keine Einwegbecher für den Kaffee danach! // Selma ile Tarik’i de getiririm. Ve lütfen – sonrasında kahve için tek kullanımlık bardak olmasın!'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'What should Amra bring? // Was soll Amra mitbringen? // Amra ne getirmeli?', ['gloves and water // Handschuhe und Wasser // eldiven ve su', 'sacks // Säcke // çuval', 'coffee cups // Kaffeebecher // kahve bardağı'], 0),
+      C('dialogue_comprehension', 'Why aren’t there more volunteers? // Warum gibt es nicht mehr Freiwillige? // Neden daha fazla gönüllü yok?', ['They started advertising too late. // Sie haben zu spät Werbung gemacht. // Duyuruya geç başladılar.', 'The weather will be bad. // Das Wetter wird schlecht. // Hava kötü olacak.', 'The municipality forbade it. // Die Gemeinde hat es verboten. // Belediye yasakladı.'], 0),
+      C('speaker_intention', '“I molim te – bez jednokratnih čaša!” – Amra … // Amra … // Amra …', ['makes an eco-friendly request // bittet um etwas Umweltfreundliches // çevre dostu bir ricada bulunuyor', 'refuses to come // lehnt ab // gelmeyi reddediyor', 'orders coffee // bestellt Kaffee // kahve sipariş ediyor'], 0),
+      R('roleplay', 'Invite a friend to a clean-up campaign. Explain where, when and what to bring. // Lade einen Freund zu einer Aufräumaktion ein. // Bir arkadaşınızı temizlik etkinliğine davet edin.', [
+        ['Prijatelj', 'Akcija čišćenja? Gdje i kada?', 'A clean-up? Where and when? // Eine Aufräumaktion? Wo und wann? // Temizlik etkinliği mi? Nerede ve ne zaman?'],
+        ['Ti', '…', true],
+        ['Prijatelj', 'A šta treba ponijeti?', 'And what do I need to bring? // Und was muss ich mitbringen? // Peki ne getirmek gerekiyor?'],
+        ['Ti', '…', true],
+      ]),
+    ],
+  },
+  5: {
+    i: 'Listen to a radio report on the state of rivers (fictional). // Hör einen Radiobericht über den Zustand der Flüsse (fiktiv). // Nehirlerin durumu hakkında bir radyo haberini dinleyin (kurgusal).',
+    v: [
+      n('korito', 'n', 'korita', 'riverbed // das Flussbett // nehir yatağı'),
+      n('kanalizacija', 'f', null, 'sewage system // die Kanalisation // kanalizasyon'),
+      n('istraživanje', 'n', 'istraživanja', 'research|study // die Untersuchung|Forschung // araştırma', { id: 'istrazivanje-b1' }),
+      v('pitka voda', 'phrase', 'drinking water // das Trinkwasser // içme suyu'),
+    ],
+    s: [
+      s('U mnogim mjestima kanalizacija se još uvijek ulijeva direktno u rijeku.', 'In many places sewage still flows directly into the river. // An vielen Orten fließt das Abwasser noch direkt in den Fluss. // Birçok yerde kanalizasyon hâlâ doğrudan nehre akıyor.', 'kanalizacija'),
+    ],
+    xa: 'd0',
+    x: [
+      C('extended_listening', 'What did the (fictional) study find? // Was hat die (fiktive) Untersuchung ergeben? // (Kurgusal) araştırma neyi ortaya koydu?', ['The river is clean at the source but polluted near towns. // Der Fluss ist an der Quelle sauber, bei Städten verschmutzt. // Nehir kaynağında temiz, şehirlerin yakınında kirli.', 'The river is clean everywhere. // Der Fluss ist überall sauber. // Nehir her yerde temiz.', 'There are no fish in the river. // Es gibt keine Fische. // Nehirde balık yok.'], 0, { i: LISTEN, a: 'Studenti biologije su ove godine ispitali kvalitet vode na deset mjesta duž jedne rijeke. Rezultati pokazuju da je voda kod izvora vrlo čista, ali da se kvalitet naglo pogoršava u blizini gradova, gdje se otpadne vode ulijevaju direktno u korito. „Da su postrojenja za prečišćavanje izgrađena prije dvadeset godina, danas bi slika bila potpuno drugačija“, kaže profesorica koja je vodila istraživanje. (Izvještaj je izmišljen.)' }),
+      C('listen_select', 'What does the professor say? // Was sagt die Professorin? // Profesör ne diyor?', ['If treatment plants had been built earlier, the situation would be different. // Wären Kläranlagen früher gebaut worden, wäre die Lage anders. // Arıtma tesisleri daha önce yapılsaydı durum farklı olurdu.', 'Nothing can be done. // Man kann nichts tun. // Hiçbir şey yapılamaz.', 'Students polluted the river. // Studenten haben den Fluss verschmutzt. // Öğrenciler nehri kirletti.'], 0, { i: LISTEN, a: '„Da su postrojenja za prečišćavanje izgrađena prije dvadeset godina, danas bi slika bila potpuno drugačija“, kaže profesorica.' }),
+      Z('listen_complete', 'Voda kod ___ je vrlo čista, ali se kvalitet naglo ___ u blizini gradova.', ['izvora', 'pogoršava'], 'The water at the source is very clean, but its quality worsens sharply near towns. // Das Wasser an der Quelle ist sehr sauber, aber nahe den Städten verschlechtert sich die Qualität stark. // Kaynakta su çok temiz ama şehirlerin yakınında kalitesi hızla kötüleşiyor.', { i: LISTEN, a: 'Voda kod izvora je vrlo čista, ali se kvalitet naglo pogoršava u blizini gradova.' }),
+      I('listen_type', 'Write what you hear. // Schreib, was du hörst. // Duyduğunuzu yazın.', 'Rijeke su naše bogatstvo.', { a: 'Rijeke su naše bogatstvo.' }),
+    ],
+  },
+  6: {
+    i: 'Climate and energy: climate change, drought, solar panels, renewable energy … // Klima und Energie: Klimawandel, Dürre, Solaranlagen, erneuerbare Energie … // İklim ve enerji: iklim değişikliği, kuraklık, güneş panelleri, yenilenebilir enerji …',
+    v: [
+      n('klimatske promjene', 'f', null, 'climate change // der Klimawandel // iklim değişikliği', { n: 'Plural in Bosnian. // Im Bosnischen Plural. // Boşnakçada çoğul.' }),
+      n('suša', 'f', 'suše', 'drought // die Dürre // kuraklık'),
+      n('obnovljiva energija', 'f', null, 'renewable energy // die erneuerbare Energie // yenilenebilir enerji'),
+      n('solarni panel', 'm', 'solarni paneli', 'solar panel // die Solaranlage|das Solarmodul // güneş paneli'),
+      n('hidroelektrana', 'f', 'hidroelektrane', 'hydroelectric power plant // das Wasserkraftwerk // hidroelektrik santrali'),
+      n('potrošnja', 'f', null, 'consumption // der Verbrauch // tüketim'),
+      v('održiv', 'adjective', 'sustainable // nachhaltig // sürdürülebilir', { f: { f: 'održiva', n: 'održivo' } }),
+      v('svjestan', 'adjective', 'aware // bewusst // farkında|bilinçli', { f: { f: 'svjesna', n: 'svjesno' }, n: 'svjestan + genitive: svjestan problema. // + Genitiv. // + tamlayan.' }),
+    ],
+    s: [
+      s('Ljeta su sve toplija, a suše sve češće.', 'Summers are getting hotter and droughts more frequent. // Die Sommer werden immer heißer und Dürren immer häufiger. // Yazlar gittikçe ısınıyor, kuraklıklar sıklaşıyor.', 'suše'),
+      s('Postavili smo solarne panele na krov i smanjili račun za struju.', 'We put solar panels on the roof and reduced our electricity bill. // Wir haben Solarmodule aufs Dach gesetzt und die Stromrechnung gesenkt. // Çatıya güneş panelleri koyduk ve elektrik faturamızı düşürdük.', 'solarne panele'),
+      s('Ljudi su danas svjesniji problema nego prije deset godina.', 'People today are more aware of the problem than ten years ago. // Die Menschen sind sich des Problems heute bewusster als vor zehn Jahren. // İnsanlar bugün sorunun on yıl öncesine göre daha çok farkında.', 'svjesniji'),
+    ],
+    xa: 'o0 t1 r2',
+    x: [
+      M('word_matching', [['suša', 'drought // Dürre // kuraklık'], ['potrošnja', 'consumption // Verbrauch // tüketim'], ['održiv', 'sustainable // nachhaltig // sürdürülebilir'], ['svjestan', 'aware // bewusst // farkında']]),
+      C('antonym_selection', 'smanjiti ↔ ? // smanjiti ↔ ? // smanjiti ↔ ?', ['povećati', 'zabraniti', 'uvesti'], 0),
+      C('vocabulary_in_context', 'Sunce i vjetar su izvori ___ energije. // … // …', ['obnovljive', 'zagađene', 'jednokratne'], 0),
+    ],
+  },
+  7: {
+    i: 'If we had acted …: talking about the unreal past. // Wenn wir gehandelt hätten …: die irreale Vergangenheit. // Harekete geçseydik …: gerçekleşmemiş geçmiş.',
+    r: 'sprijeciti',
+    v: [
+      vb('reagovati', 'reagujem,reaguju,reagovao', 'to react // reagieren // tepki vermek'),
+      v('prekasno', 'adverb', 'too late // zu spät // çok geç'),
+    ],
+    s: [
+      s('Da smo reagovali na vrijeme, rijeka ne bi bila ovako zagađena.', 'If we had reacted in time, the river wouldn’t be this polluted. // Hätten wir rechtzeitig reagiert, wäre der Fluss nicht so verschmutzt. // Zamanında tepki verseydik nehir bu kadar kirli olmazdı.', 'Da smo reagovali'),
+      s('Da je općina postavila kontejnere, ne bi bilo divljih deponija.', 'If the municipality had put up containers, there wouldn’t have been illegal dumps. // Hätte die Gemeinde Container aufgestellt, gäbe es keine wilden Müllkippen. // Belediye konteyner koysaydı kaçak çöplükler olmazdı.', 'Da je općina postavila'),
+      s('Da sam znala koliko je plastike u moru, ranije bih prestala kupovati flaše.', 'If I had known how much plastic is in the sea, I would have stopped buying bottles earlier. // Hätte ich gewusst, wie viel Plastik im Meer ist, hätte ich früher aufgehört, Flaschen zu kaufen. // Denizde ne kadar plastik olduğunu bilseydim şişe almayı daha önce bırakırdım.', 'Da sam znala', { alt: ['Da sam znao koliko je plastike u moru, ranije bih prestao kupovati flaše.'] }),
+      s('Poplava se mogla spriječiti.', 'The flood could have been prevented. // Die Überschwemmung hätte verhindert werden können. // Sel önlenebilirdi.', 'mogla spriječiti'),
+    ],
+    g: gn('bs-g-conditional-past-intro', 'Unreal past: da + perfekat in the if-clause, conditional in the main clause: Da smo reagovali na vrijeme, ne bi bilo problema. In careful style: bio bi + l-participle (recognition). Compare kad bih (unreal now) – da sam (unreal past). // Irreale Vergangenheit: da + Perfekt, Hauptsatz im Konditional: Da smo reagovali …, ne bi bilo problema. Gehoben: bio bi + l-Partizip. // Gerçekleşmemiş geçmiş: koşul cümlesinde da + perfekat, ana cümlede şart kipi: Da smo reagovali …, ne bi bilo problema. Resmî üslupta: bio bi + l-ortacı.',
+      [['Da su ranije posadili drveće, grad bi danas bio hladniji ljeti.', 'If they had planted trees earlier, the city would be cooler in summer today. // Hätten sie früher Bäume gepflanzt, wäre die Stadt heute im Sommer kühler. // Daha önce ağaç dikselerdi şehir bugün yazın daha serin olurdu.']]),
+    xa: 'o0 t2',
+    x: [
+      Z('multiple_blanks', 'Da ___ (ja) ponio kesu, ne ___ morao kupiti plastičnu.', ['sam', 'bih'], 'If I had brought a bag, I wouldn’t have had to buy a plastic one. // Hätte ich eine Tasche mitgenommen, hätte ich keine Plastiktüte kaufen müssen. // Yanıma çanta alsaydım plastik poşet almak zorunda kalmazdım.', { i: FORM }),
+      C('tense_selection', 'Da je padala kiša, požar se ne ___ proširio. // … // …', ['bi', 'je', 'će'], 0, { i: FORM }),
+      I('sentence_transformation', 'Unreal past: “Nismo znali, pa nismo došli.” → Da smo … // Irreal: // Gerçek dışı:', 'Da smo znali, došli bismo.|Da smo znali, bili bismo došli.'),
+      C('correct_sentence_selection', WHICH, ['Da si me nazvala, pomogao bih ti.', 'Ako si me nazvala, pomogao bih ti.', 'Da si me nazvala, pomogao sam ti.'], 0),
+    ],
+  },
+  8: {
+    i: 'Write a proposal to your town for a greener environment. // Schreib einen Vorschlag für eine grünere Stadt. // Daha yeşil bir çevre için belediyenize öneri yazın.',
+    v: [
+      n('prijedlog', 'm', 'prijedlozi', 'proposal|suggestion // der Vorschlag // öneri', { id: 'prijedlog-b1' }),
+      n('biciklistička staza', 'f', 'biciklističke staze', 'cycle path // der Radweg // bisiklet yolu'),
+      vb('posaditi', 'posadim,posade,posadio', 'to plant // pflanzen // dikmek'),
+    ],
+    s: [
+      s('Predlažem da se uz rijeku napravi biciklistička staza.', 'I propose that a cycle path be built along the river. // Ich schlage vor, entlang des Flusses einen Radweg zu bauen. // Nehir boyunca bir bisiklet yolu yapılmasını öneriyorum.', 'Predlažem da'),
+    ],
+    xa: 't0',
+    x: [
+      W('formal_email', 'Write a formal proposal (110–150 words) to your municipality: describe one environmental problem in your area and suggest 2–3 measures. Use se-passive (treba se …, moglo bi se …) and one unreal-past sentence (da smo …). // Schreib einen formellen Vorschlag (110–150 Wörter) an deine Gemeinde. // Belediyenize resmî bir öneri yazın (110–150 kelime).', 110, 150,
+        'Poštovani,\nobraćam vam se kao stanovnica naselja Koševsko Brdo u vezi s problemom smeća u parku pored škole.\nSvakog vikenda na travi ostaje mnogo plastičnih flaša i kesa, a kontejneri su premali i prepuni. Da su kontejneri postavljeni na pravo mjesto, problem ne bi bio ovako velik.\nPredlažem sljedeće mjere: prvo, trebalo bi postaviti više kontejnera za razvrstavanje otpada. Drugo, moglo bi se organizovati redovno čišćenje parka s učenicima i volonterima. Treće, uz stazu bi se moglo posaditi još drveća.\nSigurna sam da bi ove mjere poboljšale život svih stanovnika. Rado ću pomoći u organizaciji.\nS poštovanjem,\nAnna Schmidt',
+        ck('greet', 'Problem + 2–3 concrete measures. // Problem + 2–3 konkrete Maßnahmen. // Sorun + 2–3 somut önlem.', 'se-passive / trebalo bi + infinitive. // se-Passiv / trebalo bi. // se edilgeni / trebalo bi.', 'One sentence with da + perfekat. // Ein Satz mit da + Perfekt. // da + perfekat ile bir cümle.', 'vi'), { rubric: ['task', 'formality', 'grammar', 'vocabulary'] }),
+    ],
+  },
+  9: {
+    i: 'Discuss solutions: what can we do? // Lösungen diskutieren: Was können wir tun? // Çözümleri tartışın: ne yapabiliriz?',
+    v: [
+      v('svako od nas', 'phrase', 'each of us // jeder von uns // her birimiz'),
+      v('počne se od sebe', 'phrase', 'it starts with yourself // man fängt bei sich selbst an // insan önce kendinden başlar'),
+    ],
+    s: [
+      s('Svako od nas može nešto uraditi, a počne se od sebe.', 'Each of us can do something, and it starts with yourself. // Jeder von uns kann etwas tun, und man fängt bei sich selbst an. // Her birimiz bir şey yapabilir, insan önce kendinden başlar.', 'Svako od nas'),
+    ],
+    xa: 'r0',
+    x: [
+      R('free_conversation', 'Discuss with Selma what ordinary people and the city should do against pollution. Agree on three ideas. // Diskutiere mit Selma, was Bürger und Stadt gegen Verschmutzung tun sollten. // Selma ile kirliliğe karşı vatandaşların ve şehrin ne yapması gerektiğini tartışın.', [
+        ['Selma', 'Iskreno, mislim da pojedinac ne može ništa promijeniti. Sve zavisi od vlasti.', 'Honestly, I think an individual can’t change anything. Everything depends on the authorities. // Ehrlich gesagt glaube ich, der Einzelne kann nichts ändern. // Açıkçası bireyin hiçbir şeyi değiştiremeyeceğini düşünüyorum.'],
+        ['Ti', '…', true],
+        ['Selma', 'Dobro, a šta bi grad trebao uraditi?', 'OK, and what should the city do? // Gut, und was sollte die Stadt tun? // Peki şehir ne yapmalı?'],
+        ['Ti', '…', true],
+        ['Selma', 'Hajde da se dogovorimo za tri ideje.', 'Let’s agree on three ideas. // Lass uns auf drei Ideen einigen. // Üç fikirde anlaşalım.'],
+        ['Ti', '…', true],
+      ]),
+      P('answer_spoken_question', { q: 'Šta ti lično radiš za okoliš?', m: 'Razvrstavam otpad, nosim svoju kesu u prodavnicu i što češće idem biciklom ili pješke.' }),
+    ],
+  },
+  10: {
+    i: 'Review: environment vocabulary, se-passive, unreal past. // Wiederholung: Umwelt, se-Passiv, irreale Vergangenheit. // Tekrar: çevre kelimeleri, se edilgeni, gerçekleşmemiş geçmiş.',
+    r: '*', xm: 6,
+    s: [
+      s('Da se otpad razvrstavao od početka, deponije ne bi bile prepune.', 'If waste had been sorted from the beginning, the dumps wouldn’t be overflowing. // Wäre der Müll von Anfang an getrennt worden, wären die Deponien nicht überfüllt. // Atıklar en başından ayrıştırılsaydı çöplükler taşmazdı.', 'Da se otpad razvrstavao'),
+    ],
+    xa: 't0',
+    x: [
+      C('case_selection', 'Stari automobili se ___ zabraniti u centru. // … // …', ['trebaju', 'treba', 'trebam'], 0, { i: FORM, x: 'Bosnian standard also accepts: Trebalo bi zabraniti stare automobile. // Auch: Trebalo bi zabraniti … // Ayrıca: Trebalo bi zabraniti …' }),
+      I('translate_sentence', 'Translate: “If we had planted trees, the street would be cooler.” // Übersetze: „Hätten wir Bäume gepflanzt, wäre die Straße kühler.“ // Çevirin: “Ağaç dikseydik sokak daha serin olurdu.”', 'Da smo posadili drveće, ulica bi bila hladnija.|Da smo posadili drveće, ulica bi bila svježija.|Da smo posadili stabla, ulica bi bila hladnija.'),
+      C('listen_select', 'What does the speaker do to save energy? // Was tut die Sprecherin, um Energie zu sparen? // Konuşmacı enerji tasarrufu için ne yapıyor?', ['turns off lights and heats less at night // macht Licht aus und heizt nachts weniger // ışıkları kapatıyor ve geceleri daha az ısıtıyor', 'bought an electric car // hat ein E-Auto gekauft // elektrikli araba aldı', 'nothing // nichts // hiçbir şey'], 0, { i: LISTEN, a: 'Ja nisam neki stručnjak, ali gasim svjetla kad izađem iz sobe, a noću smanjim grijanje. Račun za struju je sada manji, a i savjest mi je mirnija.' }),
+      C('appropriate_response', '„Opet je smog. Ne mogu disati.“ – Best answer: // Beste Antwort: // En iyi cevap:', ['Bolje ostani unutra danas, a ako izlaziš, stavi masku.', 'Super, idemo trčati!', 'Da, ugalj je jeftin.'], 0),
+      W('argument', 'Short opinion (70–100 words): “Treba li zabraniti automobile u centru grada?” Give two arguments and your conclusion. // Kurze Meinung (70–100 Wörter): Sollte man Autos im Stadtzentrum verbieten? // Kısa görüş (70–100 kelime): Şehir merkezinde arabalar yasaklanmalı mı?', 70, 100,
+        'Mislim da bi automobile trebalo zabraniti u užem centru grada. S jedne strane, zrak bi bio čišći, a ulice mirnije i sigurnije za pješake i djecu. S druge strane, neki ljudi bi imali problem, posebno stariji i oni koji dostavljaju robu. Zato bi se trebali napraviti izuzeci za njih, a javni prevoz bi morao biti brži i jeftiniji. Mnogi evropski gradovi su to već uradili, i mnogi stanovnici su zadovoljni.',
+        ck('opin', 'Two arguments + conclusion. // Zwei Argumente + Schluss. // İki argüman + sonuç.', 'conn', 'len')),
+    ],
+  },
+};

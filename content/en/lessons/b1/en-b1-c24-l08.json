@@ -1,0 +1,157 @@
+{
+  "id": "en-b1-c24-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein seltsamer Gegenstand auf dem Flohmarkt – was ist das?",
+    "tr": "Bit pazarında garip bir nesne – bu ne?",
+    "bs": "Čudan predmet na buvljaku – šta je to?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-strange",
+      "t": "strange",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "seltsam",
+          "fremd"
+        ],
+        "tr": [
+          "garip",
+          "tuhaf"
+        ],
+        "bs": [
+          "čudan",
+          "neobičan"
+        ]
+      },
+      "ipa": "/streɪndʒ/",
+      "example": {
+        "t": "It's strange – it might be some kind of tool.",
+        "translations": {
+          "de": "Es ist seltsam – es könnte eine Art Werkzeug sein.",
+          "tr": "Garip – bir çeşit alet olabilir.",
+          "bs": "Čudno je – možda je neka vrsta alata."
+        }
+      },
+      "register": "neutral",
+      "topic": "mystery"
+    },
+    {
+      "id": "en-v-doubtful",
+      "t": "doubtful",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "zweifelhaft",
+          "unsicher"
+        ],
+        "tr": [
+          "şüpheli",
+          "kuşkulu"
+        ],
+        "bs": [
+          "sumnjiv",
+          "neizvjestan"
+        ]
+      },
+      "ipa": "/ˈdaʊtfəl/",
+      "example": {
+        "t": "It's doubtful that we'll find the answer today.",
+        "translations": {
+          "de": "Es ist zweifelhaft, dass wir die Antwort heute finden.",
+          "tr": "Cevabı bugün bulacağımız şüpheli.",
+          "bs": "Sumnjivo je da ćemo danas naći odgovor."
+        }
+      },
+      "register": "neutral",
+      "topic": "mystery"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-guess",
+    "en-v-theory"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "I found this strange object in my grandmother's attic. It's made of metal and has a wooden handle. It might be some kind of kitchen tool. It can't be very modern – it looks at least a hundred years old. My brother thinks it could be for making butter, but I'm doubtful."
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "It can't be a toy. It must be some kind of tool."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "You come home and find a big box outside your door. There's no name on it, and it's moving slightly. What might be inside? Make at least three guesses.",
+      "modelAnswer": "Hmm, that's weird. It might be a present from my sister – she loves surprises. But it's moving, so there must be something alive inside. It could be a puppy! Or it might be one of those robot vacuum cleaners that someone ordered by mistake. It can't be dangerous, I think… but I'd still open it very carefully!"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Look out of the window (or imagine a street). Choose a person you can see and make deductions about them: their job, their mood, where they are going.",
+      "modelAnswer": "I can see a man in a suit walking very fast. He must be late for something – maybe a job interview, because he looks nervous and he's checking his watch. He can't be going to the gym in those shoes! He might be a lawyer or a bank employee. He's holding a coffee, so he probably didn't have time for breakfast."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du und ein Freund findet auf dem Flohmarkt einen seltsamen Gegenstand. Rätselt gemeinsam, was es ist.",
+        "tr": "Sen ve bir arkadaşın bit pazarında garip bir nesne buluyorsunuz. Birlikte ne olduğunu tahmin edin.",
+        "bs": "Ti i prijatelj nalazite čudan predmet na buvljaku. Zajedno pogađajte šta je."
+      },
+      "turns": [
+        {
+          "speaker": "Friend",
+          "t": "What on earth is this? It looks like a big metal spoon with holes."
+        },
+        {
+          "speaker": "You",
+          "t": "It might be for cooking. Maybe you use it to take things out of hot oil.",
+          "learner": true,
+          "options": [
+            "It might be for cooking. Maybe you use it to take things out of hot oil.",
+            "It must to be a spoon.",
+            "It mustn't be a spoon."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "But it's so heavy. And there's a hook at the end."
+        },
+        {
+          "speaker": "You",
+          "t": "Then it can't be for normal cooking. It could be for a fireplace.",
+          "learner": true,
+          "options": [
+            "Then it can't be for normal cooking. It could be for a fireplace.",
+            "Then it might is for fire.",
+            "It must heavy."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Friend",
+          "t": "Let's ask the seller."
+        },
+        {
+          "speaker": "You",
+          "t": "Good idea. She must know what it is – it's her stall!",
+          "learner": true,
+          "options": [
+            "Good idea. She must know what it is – it's her stall!",
+            "She can't knows.",
+            "She might to know."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

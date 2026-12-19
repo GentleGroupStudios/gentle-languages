@@ -1,0 +1,147 @@
+{
+  "id": "de-b2-c34-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Role play: mediating between two colleagues.",
+    "tr": "Canlandırma: iki iş arkadaşı arasında arabuluculuk.",
+    "bs": "Igra uloga: posredovanje između dvoje kolega."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-schlichten",
+      "t": "schlichten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "schlichtet",
+        "praeteritum": "schlichtete",
+        "perfect": "hat geschlichtet"
+      },
+      "translations": {
+        "en": [
+          "to settle (a dispute), to mediate"
+        ],
+        "tr": [
+          "arabuluculuk etmek, yatıştırmak"
+        ],
+        "bs": [
+          "izmiriti",
+          "riješiti (spor)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-unparteiisch",
+      "t": "unparteiisch",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "impartial"
+        ],
+        "tr": [
+          "tarafsız"
+        ],
+        "bs": [
+          "nepristrasan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-mediation",
+    "de-v-allparteilich",
+    "de-v-ich-botschaft",
+    "de-v-einverstanden",
+    "de-v-verantwortlich",
+    "de-v-enttaeuscht"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-adjectives-with-prepositions",
+    "summary": {
+      "en": "When mediating, name feelings and needs with adjective + preposition: Sie sind enttäuscht von …, Sie sind verantwortlich für …, Sind Sie damit einverstanden, dass …?",
+      "tr": "Arabuluculukta duyguları ve ihtiyaçları sıfat + edatla adlandırın.",
+      "bs": "Pri posredovanju imenujte osjećaje i potrebe pridjevom + prijedlogom."
+    },
+    "examples": [
+      {
+        "t": "Wären Sie beide damit einverstanden, dass wir die Aufgaben neu verteilen?",
+        "translations": {
+          "en": "Would you both agree to us redistributing the tasks?",
+          "tr": "Görevleri yeniden dağıtmamıza ikiniz de razı olur musunuz?",
+          "bs": "Biste li se oboje složili da ponovo raspodijelimo zadatke?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are team leader. Two colleagues argue: Mira says Tom never answers her emails; Tom says Mira sends too many emails with unclear requests. Mediate: stay impartial, summarise both sides, ask about needs, propose a rule.",
+        "tr": "Ekip liderisiniz. İki iş arkadaşı tartışıyor. Tarafsız kalın, iki tarafı özetleyin, ihtiyaçları sorun, bir kural önerin.",
+        "bs": "Vi ste vođa tima. Dvoje kolega se svađaju. Ostanite nepristrasni, sažmite obje strane, pitajte za potrebe, predložite pravilo."
+      },
+      "turns": [
+        {
+          "speaker": "Mira",
+          "t": "Tom antwortet einfach nie auf meine Mails! Ich bin total abhängig von seinen Zahlen.",
+          "translations": {
+            "en": "Tom simply never answers my emails! I'm totally dependent on his figures.",
+            "tr": "Tom e-postalarıma asla cevap vermiyor! Onun rakamlarına tamamen bağımlıyım.",
+            "bs": "Tom jednostavno nikad ne odgovara na moje mailove! Potpuno sam zavisna od njegovih brojki."
+          }
+        },
+        {
+          "speaker": "Tom",
+          "t": "Weil ich jeden Tag zwanzig Mails von ihr bekomme, und meistens verstehe ich nicht, was sie eigentlich will.",
+          "translations": {
+            "en": "Because I get twenty emails from her every day, and mostly I don't understand what she actually wants.",
+            "tr": "Çünkü her gün ondan yirmi e-posta alıyorum ve çoğunlukla aslında ne istediğini anlamıyorum.",
+            "bs": "Zato što svaki dan dobijem dvadeset mailova od nje, a uglavnom ne razumijem šta zapravo hoće."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich höre, dass Sie, Mira, auf Toms Zahlen angewiesen sind und sich schnelle Antworten wünschen. Und Sie, Tom, sind von der Menge der Mails überfordert.",
+          "learner": true
+        },
+        {
+          "speaker": "Mira",
+          "t": "Ja, genau.",
+          "translations": {
+            "en": "Yes, exactly.",
+            "tr": "Evet, aynen.",
+            "bs": "Da, tačno."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Wären Sie beide damit einverstanden, dass Mira Anfragen einmal täglich bündelt und Tom innerhalb von 24 Stunden antwortet?",
+          "learner": true
+        },
+        {
+          "speaker": "Tom",
+          "t": "Damit kann ich leben.",
+          "translations": {
+            "en": "I can live with that.",
+            "tr": "Buna razıyım.",
+            "bs": "S tim mogu živjeti."
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "hint": {
+        "en": "X ist abhängig von … / Y ist unzufrieden mit … / Beide sind damit einverstanden, dass …",
+        "tr": "X … bağımlı / Y … memnun değil / İkisi de … razı",
+        "bs": "X zavisi od … / Y nije zadovoljan … / Oboje se slažu da …"
+      },
+      "question": "Fassen Sie als Schlichter oder Schlichterin in drei bis vier Sätzen zusammen, was Mira und Tom brauchen und worauf sie sich geeinigt haben.",
+      "modelAnswer": "Mira ist für ihre Berichte von Toms Zahlen abhängig und braucht schnelle Antworten. Tom ist mit der Menge an Mails unzufrieden und braucht klare Anfragen. Beide sind damit einverstanden, dass Mira ihre Fragen einmal am Tag sammelt und Tom innerhalb von 24 Stunden antwortet. In zwei Wochen sprechen wir noch einmal darüber, ob das funktioniert."
+    }
+  ]
+}

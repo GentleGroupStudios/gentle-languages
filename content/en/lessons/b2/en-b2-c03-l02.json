@@ -1,0 +1,207 @@
+{
+  "id": "en-b2-c03-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine (erfundene) Teambesprechung: Wer macht was bis wann?",
+    "tr": "(Kurgusal) bir ekip toplantısı: kim neyi ne zamana kadar yapacak?",
+    "bs": "(Izmišljeni) sastanak tima: ko radi šta i do kada?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-going-forward",
+      "t": "going forward",
+      "pos": "phrase",
+      "translations": {
+        "de": [
+          "künftig",
+          "in Zukunft"
+        ],
+        "tr": [
+          "bundan sonra",
+          "ileriye dönük"
+        ],
+        "bs": [
+          "ubuduće",
+          "od sada"
+        ]
+      },
+      "example": {
+        "t": "Going forward, all reports will be shared online.",
+        "translations": {
+          "de": "Künftig werden alle Berichte online geteilt.",
+          "tr": "Bundan sonra tüm raporlar çevrimiçi paylaşılacak.",
+          "bs": "Ubuduće će se svi izvještaji dijeliti online."
+        }
+      },
+      "register": "formal",
+      "topic": "meetings"
+    },
+    {
+      "id": "en-v-timekeeper",
+      "t": "timekeeper",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zeitwächter(in)"
+        ],
+        "tr": [
+          "zaman tutucu"
+        ],
+        "bs": [
+          "osoba koja pazi na vrijeme"
+        ]
+      },
+      "ipa": "/ˈtaɪmˌkipɚ/",
+      "example": {
+        "t": "Can you be our timekeeper today?",
+        "translations": {
+          "de": "Kannst du heute auf die Zeit achten?",
+          "tr": "Bugün zamanı sen takip edebilir misin?",
+          "bs": "Možeš li danas paziti na vrijeme?"
+        }
+      },
+      "register": "neutral",
+      "topic": "meetings"
+    },
+    {
+      "id": "en-v-overrun",
+      "t": "overrun",
+      "pos": "verb",
+      "forms": {
+        "3sg": "overruns",
+        "past": "overran",
+        "pp": "overrun",
+        "ing": "overrunning"
+      },
+      "translations": {
+        "de": [
+          "überziehen (zeitlich)"
+        ],
+        "tr": [
+          "(süreyi) aşmak"
+        ],
+        "bs": [
+          "prekoračiti (vrijeme)"
+        ]
+      },
+      "ipa": "/ˌoʊvɚˈrʌn/",
+      "example": {
+        "t": "Our meetings always overrun by at least fifteen minutes.",
+        "translations": {
+          "de": "Unsere Besprechungen überziehen immer um mindestens fünfzehn Minuten.",
+          "tr": "Toplantılarımız hep en az on beş dakika uzuyor.",
+          "bs": "Naši sastanci uvijek traju bar petnaest minuta duže."
+        }
+      },
+      "register": "neutral",
+      "topic": "meetings"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-agenda",
+    "en-v-action-item",
+    "en-v-deadline",
+    "en-v-in-charge-of"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Ms. Ortiz: OK, let's get started, shall we? We've got a lot to cover and only forty-five minutes, so Selin, could you be our timekeeper today? Selin: Sure. Ms. Ortiz: Thanks. Carlos is taking the minutes. First item: the website launch. Selin, where are we? Selin: We're behind schedule, I'm afraid. Testing has taken longer than planned. Realistically, we can't launch on May first. Ms. Ortiz: How much more time do you need? Selin: Two weeks would be enough. Ms. Ortiz: OK. So the new launch date is May fifteenth. Is everyone OK with that? Carlos: Fine with me. Ms. Ortiz: Good. Second item: design. Carlos, you mentioned we're short of people. Carlos: Yes. Our designer is on leave until June, and nobody else can do the graphics. Ms. Ortiz: Then I suggest we hire a freelance designer for six weeks. Carlos, could you contact the agency by Friday? Carlos: Will do. Selin: Sorry, we have five minutes left. Ms. Ortiz: Thanks, Selin. Going forward, let's try not to overrun. Any other business? No? Then let's wrap up. Thanks, everyone.",
+      "question": "What are the two main decisions of the meeting?",
+      "options": [
+        "The launch moves to May 15, and the team will hire a freelance designer.",
+        "The launch is canceled, and Carlos will leave the team.",
+        "The budget is doubled, and the meeting will be repeated.",
+        "The website stays the same, and nobody is hired."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "We're behind schedule, I'm afraid. Testing has taken longer than planned. Realistically, we can't launch on May first.",
+      "question": "Why is the website launch delayed?",
+      "options": [
+        "Testing has taken longer than planned.",
+        "The designer is sick.",
+        "The client changed their mind.",
+        "The budget was cut."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "instruction": {
+        "de": "Wer macht was?",
+        "tr": "Kim ne yapıyor?",
+        "bs": "Ko radi šta?"
+      },
+      "audioText": "Ms. Ortiz: Selin, could you be our timekeeper today? Carlos is taking the minutes. Carlos, could you contact the agency by Friday? Carlos: Will do.",
+      "pairs": [
+        {
+          "left": "Selin",
+          "right": "keeps track of the time"
+        },
+        {
+          "left": "Carlos",
+          "right": "takes the minutes and contacts the agency"
+        },
+        {
+          "left": "Ms. Ortiz",
+          "right": "chairs the meeting"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "Carlos, could you contact the agency by Friday? – Will do.",
+      "text": "Carlos, could you contact the agency by ___? – Will ___.",
+      "blanks": [
+        {
+          "answers": [
+            "Friday"
+          ]
+        },
+        {
+          "answers": [
+            "do"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Thanks, Selin. Going forward, let's try not to overrun.",
+      "question": "Why does Ms. Ortiz say \"Going forward, let's try not to overrun\"?",
+      "options": [
+        "She wants future meetings to finish on time.",
+        "She wants to start the next item.",
+        "She is asking Selin to run faster.",
+        "She wants to cancel the next meeting."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "audioText": "We're behind schedule, I'm afraid.",
+      "question": {
+        "de": "Schreibe den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "We're behind schedule, I'm afraid.",
+        "We are behind schedule, I am afraid.",
+        "We are behind schedule, I'm afraid."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

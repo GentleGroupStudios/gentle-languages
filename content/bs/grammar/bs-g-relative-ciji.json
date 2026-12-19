@@ -1,0 +1,146 @@
+{
+  "id": "bs-g-relative-ciji",
+  "targetLanguage": "bs",
+  "level": "B1",
+  "category": "pronouns",
+  "title": {
+    "en": "The relative čiji (whose)",
+    "de": "Das Relativpronomen čiji (dessen/deren)",
+    "tr": "İlgi zamiri čiji (kimin)"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**čiji** = *whose*. In questions you already know it: *Čija je ovo torba?* As a relative pronoun it links a clause to a noun:\n\n*To je čovjek **čija** kuća stoji pored rijeke.*\n\n**Important:** čiji agrees with the noun that is **owned** (here *kuća*, feminine), not with the owner (*čovjek*). This is different from English *whose* and from German *dessen/deren*, which agree with the owner.\n\n| owned noun | form |\n|---|---|\n| m. sg. | čiji (sin), čijeg (sina), čijem (sinu) |\n| f. sg. | čija (kuća), čiju (kuću), čijoj (kući) |\n| n. sg. | čije (ime), čijem (selu) |\n| plural | čiji / čije / čija |\n\nIt declines like an adjective such as *moj*.",
+    "de": "**čiji** = *dessen/deren*. Als Relativpronomen: *To je čovjek **čija** kuća stoji pored rijeke.*\n\n**Wichtig:** čiji richtet sich nach dem **besessenen** Nomen (hier *kuća*, feminin), nicht nach dem Besitzer – anders als im Deutschen (dessen/deren nach dem Besitzer!).\n\n- m.: čiji, čijeg, čijem\n- f.: čija, čiju, čijoj\n- n.: čije, čijem\n- Plural: čiji / čije / čija\n\nDekliniert wie *moj*.",
+    "tr": "**čiji** = *kimin*. İlgi zamiri olarak: *To je čovjek **čija** kuća stoji pored rijeke.* (Bu, evi nehrin kenarında olan adam.)\n\n**Önemli:** čiji, sahibine değil **sahip olunan** isme (burada dişil *kuća*) uyar.\n\n- eril: čiji, čijeg, čijem\n- dişil: čija, čiju, čijoj\n- nötr: čije, čijem\n- çoğul: čiji / čije / čija\n\n*moj* gibi çekimlenir. Türkçede bunu genellikle iyelik ekiyle karşılarız: *evi nehrin kenarında olan adam*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Agreement with the owned noun",
+        "de": "Kongruenz mit dem Besessenen",
+        "tr": "Sahip olunana uyum"
+      },
+      "body": {
+        "en": "žena čiji muž, čovjek čija žena",
+        "de": "…",
+        "tr": "…"
+      },
+      "examples": [
+        {
+          "t": "Znaš li komšinicu čiji muž vozi taksi?",
+          "translations": {
+            "en": "Do you know the neighbour whose husband drives a taxi?",
+            "de": "Kennst du die Nachbarin, deren Mann Taxi fährt?",
+            "tr": "Kocası taksi şoförü olan komşuyu tanıyor musun?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Case by function",
+        "de": "Kasus nach Funktion",
+        "tr": "Göreve göre hâl"
+      },
+      "body": {
+        "en": "Case depends on the role in the relative clause.",
+        "de": "…",
+        "tr": "…"
+      },
+      "examples": [
+        {
+          "t": "To je student čiji sam rad čitao.",
+          "translations": {
+            "en": "That’s the student whose paper I read.",
+            "de": "Das ist der Student, dessen Arbeit ich gelesen habe.",
+            "tr": "Bu, ödevini okuduğum öğrenci."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "To je žena čija sin radi u Njemačkoj.",
+      "right": "To je žena čiji sin radi u Njemačkoj.",
+      "explanation": {
+        "en": "sin is masculine → čiji.",
+        "de": "sin ist maskulin.",
+        "tr": "sin eril."
+      }
+    },
+    {
+      "wrong": "To je čovjek koji kuća je velika.",
+      "right": "To je čovjek čija je kuća velika.",
+      "explanation": {
+        "en": "Use čiji for possession.",
+        "de": "Für Besitz čiji.",
+        "tr": "Sahiplik için čiji."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "Profesor ___ predavanja volim ide u penziju.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "čija",
+        "čiji",
+        "čije"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      },
+      "explanation": {
+        "en": "predavanja = n. plural → čija.",
+        "de": "n. Plural.",
+        "tr": "nötr çoğul."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": {
+        "en": "To je djevojka s ___ sestrom studiram.",
+        "de": "…",
+        "tr": "…"
+      },
+      "options": [
+        "čijom",
+        "čija",
+        "čijoj"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join: “Ovo je pjevač. Njegove pjesme svi znaju.” →",
+        "de": "Verbinde:",
+        "tr": "Birleştirin:"
+      },
+      "answers": [
+        "Ovo je pjevač čije pjesme svi znaju."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-relative-koji",
+    "bs-g-relative-sto"
+  ]
+}

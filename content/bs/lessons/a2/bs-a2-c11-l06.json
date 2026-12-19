@@ -1,0 +1,315 @@
+{
+  "id": "bs-a2-c11-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a bus timetable notice for the summer.",
+    "de": "Lies einen Fahrplanhinweis für den Sommer.",
+    "tr": "Yaz dönemi için bir otobüs tarifesi duyurusunu okuyun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-radnim-danom",
+      "t": "radnim danom",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on working days",
+          "on weekdays"
+        ],
+        "de": [
+          "werktags"
+        ],
+        "tr": [
+          "hafta içi",
+          "iş günlerinde"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-praznikom",
+      "t": "praznikom",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on public holidays"
+        ],
+        "de": [
+          "an Feiertagen"
+        ],
+        "tr": [
+          "resmî tatillerde"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-voznja",
+      "t": "vožnja",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "vožnje",
+      "translations": {
+        "en": [
+          "ride",
+          "journey",
+          "driving"
+        ],
+        "de": [
+          "die Fahrt",
+          "Fahrt"
+        ],
+        "tr": [
+          "yolculuk",
+          "sürüş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vazeci",
+      "t": "važeći",
+      "pos": "adjective",
+      "forms": {
+        "f": "važeća",
+        "n": "važeće"
+      },
+      "translations": {
+        "en": [
+          "valid",
+          "current"
+        ],
+        "de": [
+          "gültig"
+        ],
+        "tr": [
+          "geçerli"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izmjena",
+      "t": "izmjena",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "izmjene",
+      "translations": {
+        "en": [
+          "change",
+          "alteration"
+        ],
+        "de": [
+          "die Änderung",
+          "Änderung"
+        ],
+        "tr": [
+          "değişiklik"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-red-voznje",
+    "bs-v-polazak",
+    "bs-v-autobus",
+    "bs-v-svakih",
+    "bs-v-tokom"
+  ],
+  "sentences": [],
+  "reading": {
+    "title": {
+      "en": "Timetable change",
+      "de": "Fahrplanänderung",
+      "tr": "Tarife değişikliği"
+    },
+    "genre": "news",
+    "text": "OBAVJEŠTENJE O IZMJENI REDA VOŽNJE\nLinija 31E: Sarajevo (Baščaršija) – Vrelo Bosne\n\nOd 1. jula do 31. augusta važi ljetni red vožnje.\n\nRadnim danom autobusi voze svakih 20 minuta, od 6:00 do 22:00.\nSubotom, nedjeljom i praznikom autobusi voze svakih 30 minuta, od 7:00 do 23:00.\n\nZbog radova na putu, autobusi tokom jula neće stajati na stanici Ilidža – centar. Putnici mogu koristiti stanicu Ilidža – Terme, oko 300 metara dalje.\n\nVožnja od Baščaršije do Vrela Bosne traje oko 45 minuta. Karte kupujte na kioscima ili kod vozača (uz doplatu od 0,50 KM).\n\nHvala na razumijevanju!",
+    "glossary": [
+      {
+        "t": "obavještenje",
+        "translations": {
+          "en": "notice|announcement",
+          "de": "die Mitteilung",
+          "tr": "duyuru"
+        }
+      },
+      {
+        "t": "radovi na putu",
+        "translations": {
+          "en": "road works",
+          "de": "Straßenbauarbeiten",
+          "tr": "yol çalışmaları"
+        }
+      },
+      {
+        "t": "dalje",
+        "translations": {
+          "en": "further",
+          "de": "weiter",
+          "tr": "daha ileride"
+        }
+      },
+      {
+        "t": "doplata",
+        "translations": {
+          "en": "surcharge",
+          "de": "der Aufpreis",
+          "tr": "ek ücret"
+        }
+      },
+      {
+        "t": "razumijevanje",
+        "translations": {
+          "en": "understanding",
+          "de": "das Verständnis",
+          "tr": "anlayış"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "How often do buses run on weekdays?",
+          "de": "Wie oft fahren die Busse werktags?",
+          "tr": "Hafta içi otobüsler ne sıklıkla geçiyor?"
+        },
+        "options": [
+          {
+            "en": "every 20 minutes",
+            "de": "alle 20 Minuten",
+            "tr": "20 dakikada bir"
+          },
+          {
+            "en": "every 30 minutes",
+            "de": "alle 30 Minuten",
+            "tr": "30 dakikada bir"
+          },
+          {
+            "en": "every hour",
+            "de": "jede Stunde",
+            "tr": "saatte bir"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "Why won’t buses stop at Ilidža – centar in July?",
+          "de": "Warum halten die Busse im Juli nicht an Ilidža – centar?",
+          "tr": "Otobüsler temmuzda neden Ilidža – centar’da durmayacak?"
+        },
+        "options": [
+          {
+            "en": "road works",
+            "de": "Bauarbeiten",
+            "tr": "yol çalışmaları"
+          },
+          {
+            "en": "a strike",
+            "de": "ein Streik",
+            "tr": "grev"
+          },
+          {
+            "en": "a festival",
+            "de": "ein Festival",
+            "tr": "bir festival"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "A ticket from the driver is more expensive.",
+          "de": "Ein Fahrschein beim Fahrer ist teurer.",
+          "tr": "Şoförden alınan bilet daha pahalı."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "How long is the ride?",
+          "de": "Wie lange dauert die Fahrt?",
+          "tr": "Yolculuk ne kadar sürüyor?"
+        },
+        "options": [
+          {
+            "en": "about 45 minutes",
+            "de": "ca. 45 Minuten",
+            "tr": "yaklaşık 45 dakika"
+          },
+          {
+            "en": "20 minutes",
+            "de": "20 Minuten",
+            "tr": "20 dakika"
+          },
+          {
+            "en": "2 hours",
+            "de": "2 Stunden",
+            "tr": "2 saat"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "specific_information",
+      "question": {
+        "en": "Until when do buses run on Sundays?",
+        "de": "Bis wann fahren die Busse sonntags?",
+        "tr": "Pazar günleri otobüsler saat kaça kadar çalışıyor?"
+      },
+      "options": [
+        "23:00",
+        "22:00",
+        "20:00"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a message to a friend (25–40 words): you want to go to Vrelo Bosne on Saturday by bus 31E; suggest a time.",
+        "de": "Schreib einer Freundin (25–40 Wörter): Du möchtest am Samstag mit dem Bus 31E zum Vrelo Bosne; schlag eine Zeit vor.",
+        "tr": "Bir arkadaşınıza yazın (25–40 kelime): cumartesi 31E otobüsüyle Vrelo Bosne’ye gitmek istiyorsunuz; bir saat önerin."
+      },
+      "minWords": 25,
+      "maxWords": 40,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Ćao Lejla! Hoćeš li u subotu na Vrelo Bosne? Autobus 31E ide svakih pola sata s Baščaršije. Možemo krenuti u deset. Vožnja traje oko 45 minuta. Javi mi!",
+      "checklist": [
+        {
+          "en": "I suggested a day and a time.",
+          "de": "Tag und Uhrzeit vorgeschlagen.",
+          "tr": "Gün ve saat önerdim."
+        },
+        {
+          "en": "I used information from the timetable.",
+          "de": "Infos aus dem Fahrplan benutzt.",
+          "tr": "Tarifedeki bilgileri kullandım."
+        }
+      ]
+    }
+  ]
+}
