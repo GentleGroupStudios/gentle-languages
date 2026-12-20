@@ -1,0 +1,205 @@
+{
+  "id": "de-c1-c04-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: a project status meeting – who reports what, and what is decided.",
+    "tr": "Dinleme: bir proje durum toplantısı – kim neyi raporluyor, ne karar veriliyor.",
+    "bs": "Slušanje: sastanak o statusu projekta – ko šta izvještava i šta se odlučuje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-statusmeeting",
+      "t": "Statusmeeting",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Statusmeetings",
+      "translations": {
+        "en": [
+          "status meeting"
+        ],
+        "tr": [
+          "durum toplantısı"
+        ],
+        "bs": [
+          "statusni sastanak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-im-verzug-sein",
+      "t": "im Verzug sein",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be behind schedule"
+        ],
+        "tr": [
+          "gecikmede olmak"
+        ],
+        "bs": [
+          "kasniti (s rokom)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-eskalieren-management",
+      "t": "eskalieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "eskaliert",
+        "praeteritum": "eskalierte",
+        "perfect": "hat eskaliert"
+      },
+      "translations": {
+        "en": [
+          "to escalate (to management)"
+        ],
+        "tr": [
+          "üst yönetime taşımak"
+        ],
+        "bs": [
+          "eskalirati (prema upravi)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sachstand",
+    "de-v-meilenstein",
+    "de-v-abweichung"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Projektstatus-Meeting",
+      "tr": "Proje durum toplantısı",
+      "bs": "Sastanak o statusu projekta"
+    },
+    "context": {
+      "en": "Weekly status meeting of a (fictional) team introducing a new ticket system in a municipal administration.",
+      "tr": "Bir belediyede yeni bir başvuru sistemi kuran (kurgusal) bir ekibin haftalık durum toplantısı.",
+      "bs": "Sedmični sastanak (izmišljenog) tima koji uvodi novi sistem zahtjeva u gradskoj upravi."
+    },
+    "lines": [
+      {
+        "speaker": "Frau Petrović",
+        "t": "Guten Morgen zusammen. Kurzer Sachstand bitte, Herr Lang – wie sieht es mit der Datenmigration aus?",
+        "translations": {
+          "en": "Good morning, everyone. A brief status update please, Mr Lang – how's the data migration going?",
+          "tr": "Herkese günaydın. Kısa bir durum bilgisi lütfen, Bay Lang – veri taşıma ne durumda?",
+          "bs": "Dobro jutro svima. Kratko stanje, molim, gospodine Lang – kako stoji migracija podataka?"
+        }
+      },
+      {
+        "speaker": "Herr Lang",
+        "t": "Rund achtzig Prozent der Altdaten sind übertragen worden. Bei den restlichen gibt es Formatprobleme; die müssen teilweise von Hand korrigiert werden. Wir sind damit etwa eine Woche im Verzug.",
+        "translations": {
+          "en": "Around eighty percent of the old data has been transferred. The rest has format problems; some of it has to be corrected by hand. That puts us about a week behind schedule.",
+          "tr": "Eski verilerin yaklaşık yüzde sekseni aktarıldı. Geri kalanında format sorunları var; bir kısmının elle düzeltilmesi gerekiyor. Bu yüzden yaklaşık bir hafta gerideyiz.",
+          "bs": "Otprilike osamdeset posto starih podataka je preneseno. Kod ostatka postoje problemi s formatom; dio se mora ručno ispraviti. Time kasnimo otprilike sedmicu."
+        }
+      },
+      {
+        "speaker": "Frau Petrović",
+        "t": "Gefährdet das den Meilenstein Ende März?",
+        "translations": {
+          "en": "Does that put the end-of-March milestone at risk?",
+          "tr": "Bu mart sonu aşamasını tehlikeye atıyor mu?",
+          "bs": "Ugrožava li to ključnu fazu krajem marta?"
+        }
+      },
+      {
+        "speaker": "Herr Lang",
+        "t": "Nicht, wenn wir für zwei Wochen eine zusätzliche Person bekommen. Sonst wird es knapp.",
+        "translations": {
+          "en": "Not if we get an additional person for two weeks. Otherwise it'll be tight.",
+          "tr": "İki haftalığına ek bir kişi alırsak hayır. Yoksa sıkışık olur.",
+          "bs": "Ne, ako dobijemo jednu osobu više na dvije sedmice. Inače će biti tijesno."
+        }
+      },
+      {
+        "speaker": "Frau Ahmed",
+        "t": "Die Schulungen für die Sachbearbeiter sind übrigens alle durchgeführt worden. Die Rückmeldungen waren überwiegend positiv.",
+        "translations": {
+          "en": "By the way, all the training sessions for the case workers have been held. The feedback was mostly positive.",
+          "tr": "Bu arada memurlar için tüm eğitimler yapıldı. Geri bildirimler çoğunlukla olumluydu.",
+          "bs": "Usput, sve obuke za referente su održane. Povratne informacije su uglavnom pozitivne."
+        }
+      },
+      {
+        "speaker": "Frau Petrović",
+        "t": "Sehr gut. Dann halte ich fest: Schulungen abgeschlossen, Migration eine Woche im Verzug. Die Personalfrage eskaliere ich heute noch an die Amtsleitung.",
+        "translations": {
+          "en": "Very good. Then I'll note: training completed, migration one week behind. I'll escalate the staffing question to the head of department today.",
+          "tr": "Çok iyi. O hâlde kaydediyorum: Eğitimler tamamlandı, taşıma bir hafta geride. Personel meselesini bugün daire başkanlığına iletiyorum.",
+          "bs": "Vrlo dobro. Onda konstatujem: obuke završene, migracija kasni sedmicu. Kadrovsko pitanje danas ću eskalirati prema rukovodstvu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum ist die Datenmigration im Verzug?",
+      "options": [
+        "Ein Teil der Daten hat Formatprobleme und muss von Hand korrigiert werden.",
+        "Der Server ist ausgefallen.",
+        "Herr Lang war im Urlaub."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Unter welcher Bedingung ist der Meilenstein nicht gefährdet?",
+      "options": [
+        "wenn das Team für zwei Wochen eine zusätzliche Person bekommt",
+        "wenn die Schulungen verschoben werden",
+        "wenn man auf die Altdaten verzichtet"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Was bedeutet „Die Personalfrage eskaliere ich an die Amtsleitung“?",
+      "options": [
+        "Sie gibt das Problem an die höhere Leitungsebene weiter, damit dort entschieden wird.",
+        "Sie macht einen Streit daraus.",
+        "Sie löst das Problem selbst."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write the short results note (Ergebnisprotokoll, 50–70 words) of this meeting in the passive.",
+        "tr": "Bu toplantının kısa sonuç tutanağını edilgen yapıyla yazın (50–70 sözcük).",
+        "bs": "Napišite kratki zapisnik s rezultatima ovog sastanka u pasivu (50–70 riječi)."
+      },
+      "minWords": 50,
+      "maxWords": 70,
+      "rubric": [
+        "grammar",
+        "task",
+        "formality"
+      ],
+      "modelAnswer": "Ergebnisprotokoll Statusmeeting (fiktiv)\n1. Datenmigration: Rund 80 % der Altdaten sind übertragen worden; der Rest muss teilweise von Hand korrigiert werden. Verzug: ca. eine Woche.\n2. Schulungen: Alle Schulungen wurden durchgeführt; Rückmeldungen überwiegend positiv.\n3. Personal: Eine zusätzliche Person für zwei Wochen wird bei der Amtsleitung beantragt (Frau Petrović).",
+      "checklist": [
+        {
+          "en": "only results, no discussion",
+          "tr": "yalnızca sonuçlar",
+          "bs": "samo rezultati"
+        },
+        {
+          "en": "passive forms",
+          "tr": "edilgen yapılar",
+          "bs": "pasivni oblici"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "de-c1-c28-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: translating administrative German into plain language.",
+    "tr": "Yazma: resmî dili sade dile çevirmek.",
+    "bs": "Pisanje: prevođenje birokratskog jezika na jednostavan jezik."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-einfache-sprache",
+      "t": "Einfache Sprache",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "plain language"
+        ],
+        "tr": [
+          "sade dil"
+        ],
+        "bs": [
+          "jednostavan jezik"
+        ]
+      }
+    },
+    {
+      "id": "de-v-leichte-sprache",
+      "t": "Leichte Sprache",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "easy-to-read language"
+        ],
+        "tr": [
+          "kolay okunur dil"
+        ],
+        "bs": [
+          "lako razumljiv jezik"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-nominalstil",
+    "de-v-behoerdendeutsch"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-funktionsverbgefuege-advanced",
+    "summary": {
+      "en": "In plain language, replace FVGs with simple verbs and passive with active: kommt nicht in Betracht → ist nicht möglich.",
+      "tr": "Sade dilde FVG yerine basit fiil.",
+      "bs": "U jednostavnom jeziku FVG zamijenite običnim glagolom."
+    },
+    "examples": [
+      {
+        "t": "Statt „Eine Erstattung kommt nicht in Betracht“: Wir können Ihnen das Geld nicht zurückzahlen.",
+        "translations": {
+          "en": "Instead of 'A refund is not an option': We can't pay you the money back.",
+          "tr": "Bunun yerine: Parayı size geri ödeyemiyoruz.",
+          "bs": "Umjesto toga: Ne možemo vam vratiti novac."
+        }
+      }
+    ]
+  },
+  "culturalNote": {
+    "en": "'Leichte Sprache' (with strict rules, for people with learning difficulties) and 'Einfache Sprache' (less strict, for a broad public) are increasingly used by German authorities.",
+    "tr": "'Leichte Sprache' ve 'Einfache Sprache' Alman kurumlarınca giderek daha çok kullanılıyor.",
+    "bs": "'Leichte Sprache' i 'Einfache Sprache' sve više koriste njemački organi vlasti."
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite the official letter from lesson 3 in plain German (100–130 words): active voice, short sentences, simple verbs, direct address.",
+        "tr": "Ders 3'teki resmî yazıyı sade Almancayla yeniden yazın (100–130 sözcük).",
+        "bs": "Prepišite službeno pismo iz lekcije 3 jednostavnim njemačkim (100–130 riječi)."
+      },
+      "minWords": 100,
+      "maxWords": 130,
+      "rubric": [
+        "clarity",
+        "task",
+        "formality"
+      ],
+      "modelAnswer": "Liebe Frau Petrović,\n\nSie möchten vor Ihrem Café zwei Tische und vier Stühle aufstellen. Das haben Sie am 3. März beantragt. Wir haben Ihren Antrag geprüft. Wir möchten ihn leider ablehnen.\n\nDer Grund: Mit den Tischen und Stühlen wäre der Gehweg schmaler als 1,50 Meter. Dann kommen zum Beispiel Menschen mit Kinderwagen oder Rollstuhl nicht gut vorbei. Das erlauben unsere Regeln nicht.\n\nBevor wir endgültig entscheiden, können Sie uns Ihre Meinung schreiben. Bitte tun Sie das bis zum 15. April. Sie können uns auch einen neuen Plan schicken, zum Beispiel mit weniger Stühlen. Dann prüfen wir noch einmal.\n\nWenn wir bis zum 15. April nichts von Ihnen hören, entscheiden wir ohne Ihre Antwort.\n\nViele Grüße\nK. Schuster, Bürgeramt",
+      "checklist": [
+        {
+          "en": "active voice",
+          "tr": "etken çatı",
+          "bs": "aktiv"
+        },
+        {
+          "en": "short sentences",
+          "tr": "kısa cümleler",
+          "bs": "kratke rečenice"
+        },
+        {
+          "en": "all information kept",
+          "tr": "tüm bilgiler korunmuş",
+          "bs": "sve informacije zadržane"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Einfacher: Eine Verlängerung der Frist kommt nicht in Betracht.",
+      "answers": [
+        "Wir können die Frist nicht verlängern.",
+        "Die Frist kann nicht verlängert werden."
+      ]
+    }
+  ]
+}

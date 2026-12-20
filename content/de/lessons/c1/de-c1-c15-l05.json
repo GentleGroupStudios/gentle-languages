@@ -1,0 +1,178 @@
+{
+  "id": "de-c1-c15-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Derivation and conversion: das Sein, das Nichts, das Dasein.",
+    "tr": "Türetme ve tür değiştirme.",
+    "bs": "Izvođenje i konverzija."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-dasein",
+      "t": "Dasein",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "existence"
+        ],
+        "tr": [
+          "varoluş"
+        ],
+        "bs": [
+          "postojanje",
+          "bivstvovanje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nichts-nomen",
+      "t": "Nichts",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "nothingness"
+        ],
+        "tr": [
+          "hiçlik"
+        ],
+        "bs": [
+          "ništavilo"
+        ]
+      }
+    },
+    {
+      "id": "de-v-begreifbar",
+      "t": "begreifbar",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "comprehensible"
+        ],
+        "tr": [
+          "kavranabilir"
+        ],
+        "bs": [
+          "shvatljiv"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-irrtum"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-word-formation",
+    "summary": {
+      "en": "Suffixes form nouns (-heit, -keit, -ung, -nis, -tum, -ismus) and adjectives (-bar, -lich, -los, -sam); conversion turns infinitives, adjectives and pronouns into neuter nouns.",
+      "tr": "Ekler ad ve sıfat türetir; tür değiştirme nötr adlar üretir.",
+      "bs": "Sufiksi tvore imenice i pridjeve; konverzija tvori imenice srednjeg roda."
+    },
+    "examples": [
+      {
+        "t": "Das Streben nach dem Guten gehört zum menschlichen Dasein.",
+        "translations": {
+          "en": "Striving for the good is part of human existence.",
+          "tr": "İyiye yönelme insan varoluşunun parçasıdır.",
+          "bs": "Težnja ka dobru dio je ljudskog postojanja."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "die Ehrlich___, die Erfahr___, das Ereig___, der Irr___",
+      "blanks": [
+        {
+          "answers": [
+            "keit"
+          ],
+          "options": [
+            "keit",
+            "heit",
+            "ung"
+          ]
+        },
+        {
+          "answers": [
+            "ung"
+          ],
+          "options": [
+            "ung",
+            "heit",
+            "nis"
+          ]
+        },
+        {
+          "answers": [
+            "nis"
+          ],
+          "options": [
+            "nis",
+            "ung",
+            "tum"
+          ]
+        },
+        {
+          "answers": [
+            "tum"
+          ],
+          "options": [
+            "tum",
+            "nis",
+            "schaft"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Substantivieren Sie: Wer schnell denkt, macht Fehler. → Schnelles …",
+      "answers": [
+        "Schnelles Denken führt zu Fehlern.",
+        "Schnelles Denken verursacht Fehler."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "-bar (kann gemacht werden)",
+          "items": [
+            "denkbar",
+            "begreifbar",
+            "beweisbar"
+          ]
+        },
+        {
+          "label": "-los (ohne)",
+          "items": [
+            "grundlos",
+            "sinnlos",
+            "zwecklos"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt geschrieben?",
+      "options": [
+        "Die Frage nach dem Sein ist alt.",
+        "Die Frage nach dem sein ist alt.",
+        "Die Frage nach den Sein ist alt."
+      ],
+      "correct": 0
+    }
+  ]
+}

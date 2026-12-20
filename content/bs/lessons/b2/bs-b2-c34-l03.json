@@ -1,0 +1,245 @@
+{
+  "id": "bs-b2-c34-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Food words and suffixes: sirnica, krompiruša, zeljanica, tikvenica, ćevabdžinica.",
+    "de": "Essenswörter und Suffixe.",
+    "tr": "Yemek kelimeleri ve sonekler."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ascinica",
+      "t": "aščinica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "aščinice",
+      "translations": {
+        "en": [
+          "traditional cook-shop (ready meals)"
+        ],
+        "de": [
+          "die traditionelle Garküche",
+          "traditionelle Garküche"
+        ],
+        "tr": [
+          "aşçı dükkânı",
+          "esnaf lokantası"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-tikvenica",
+      "t": "tikvenica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "tikvenice",
+      "translations": {
+        "en": [
+          "pumpkin/squash pie"
+        ],
+        "de": [
+          "die Kürbispita",
+          "Kürbispita"
+        ],
+        "tr": [
+          "kabaklı börek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pitarnica",
+      "t": "pitarnica",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "pitarnice",
+      "translations": {
+        "en": [
+          "pie shop"
+        ],
+        "de": [
+          "der Pita-Laden",
+          "Pita-Laden"
+        ],
+        "tr": [
+          "börekçi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-sirnica",
+    "bs-v-zeljanica",
+    "bs-v-krompirusa",
+    "bs-v-buregdzinica",
+    "bs-v-burek",
+    "bs-v-pita"
+  ],
+  "sentences": [
+    {
+      "t": "U aščinici se jede ono što je skuhano tog jutra, kao kod kuće.",
+      "translations": {
+        "en": [
+          "In an aščinica you eat what was cooked that morning, like at home."
+        ],
+        "de": [
+          "In der Aščinica isst man, was morgens gekocht wurde, wie zu Hause."
+        ],
+        "tr": [
+          "Aşçı dükkânında o sabah pişen yemek yenir, evdeki gibi."
+        ]
+      },
+      "focus": "aščinici"
+    },
+    {
+      "t": "Tikvenica je slatka ili slana, zavisno od kraja i porodice.",
+      "translations": {
+        "en": [
+          "Tikvenica is sweet or savoury, depending on the region and the family."
+        ],
+        "de": [
+          "Tikvenica ist süß oder herzhaft, je nach Gegend und Familie."
+        ],
+        "tr": [
+          "Tikvenica yöreye ve aileye göre tatlı ya da tuzlu olur."
+        ]
+      },
+      "focus": "Tikvenica"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-word-formation",
+    "summary": {
+      "en": "Food words often show their filling or place with suffixes. Pita with a filling: -nica/-ica (sir → sirnica, zelje → zeljanica, tikva → tikvenica), -uša (krompir → krompiruša). Places: -džinica/-ačnica (ćevabdžinica, buregdžinica), -arnica (pitarnica), -inica (aščinica, from aščija “cook”). Persons: -džija/-džija (ćevabdžija, buregdžija), from Turkish -ci. Note: in BiH “burek” traditionally means only the meat pie; others are “pita” with a name for the filling.",
+      "de": "Füllungs-Suffixe -nica, -uša; Orte -džinica, -arnica, -inica; Personen -džija (türk. -ci). In BiH ist „burek“ traditionell nur mit Fleisch.",
+      "tr": "Dolgu sonekleri -nica, -uša; yerler -džinica, -arnica, -inica; kişiler -džija (Türkçe -ci). BiH’de “burek” geleneksel olarak sadece etli olandır."
+    },
+    "examples": [
+      {
+        "t": "Burek je s mesom, a sve ostalo je pita – barem u Bosni.",
+        "translations": {
+          "en": "Burek is with meat, everything else is pita – at least in Bosnia.",
+          "de": "Burek ist mit Fleisch, alles andere ist Pita – zumindest in Bosnien.",
+          "tr": "Burek etlidir, gerisi pitadır – en azından Bosna’da."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "pita sa sirom = sir ___ :: nica,uša,džija",
+      "translation": {
+        "en": "cheese pie",
+        "de": "Käsepita",
+        "tr": "peynirli börek"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "nica"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "pita s krompirom = krompir ___ :: uša,nica,ište",
+      "translation": {
+        "en": "potato pie",
+        "de": "Kartoffelpita",
+        "tr": "patatesli börek"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "uša"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "ćevabdžija",
+          "right": "onaj ko pravi ćevape"
+        },
+        {
+          "left": "ćevabdžinica",
+          "right": "mjesto gdje se jedu ćevapi"
+        },
+        {
+          "left": "aščinica",
+          "right": "radnja s kuhanim jelima"
+        },
+        {
+          "left": "pitarnica",
+          "right": "radnja s pitama"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "In BiH, “burek” traditionally means any kind of pie.",
+        "de": "In BiH bedeutet „burek“ jede Pita.",
+        "tr": "BiH’de “burek” her tür börek demek."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In an aščinica you eat what was cooked that morning, like at home.”",
+        "de": "Ordne: „In der Aščinica isst man, was morgens gekocht wurde, wie zu Hause.“",
+        "tr": "Sıralayın: “Aşçı dükkânında o sabah pişen yemek yenir, evdeki gibi.”"
+      },
+      "items": [
+        "U",
+        "aščinici",
+        "se",
+        "jede",
+        "ono",
+        "što",
+        "je",
+        "skuhano",
+        "tog",
+        "jutra,",
+        "kao",
+        "kod",
+        "kuće."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Tikvenica is sweet or savoury, depending on the region and the family.”",
+        "de": "Übersetze: „Tikvenica ist süß oder herzhaft, je nach Gegend und Familie.“",
+        "tr": "Çevirin: “Tikvenica yöreye ve aileye göre tatlı ya da tuzlu olur.”"
+      },
+      "answers": [
+        "Tikvenica je slatka ili slana, zavisno od kraja i porodice."
+      ]
+    }
+  ]
+}

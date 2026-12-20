@@ -1,0 +1,107 @@
+{
+  "id": "de-c1-c30-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Structural ambiguity: Ich sah den Mann mit dem Fernglas.",
+    "tr": "Yapısal belirsizlik.",
+    "bs": "Strukturna dvosmislenost."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-eindeutig-sprache",
+      "t": "eindeutig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "unambiguous, clear"
+        ],
+        "tr": [
+          "açık, tek anlamlı"
+        ],
+        "bs": [
+          "jednoznačan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-missverstaendlich",
+      "t": "missverständlich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "misleading, open to misunderstanding"
+        ],
+        "tr": [
+          "yanlış anlaşılabilir"
+        ],
+        "bs": [
+          "nejasan",
+          "podložan nesporazumu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-wordplay-ambiguity",
+    "summary": {
+      "en": "Structural ambiguity arises from attachment, genitives and scope; resolve it with word order, relative clauses or other prepositions.",
+      "tr": "Söz dizimi ya da ilgi cümlesiyle çözülür.",
+      "bs": "Razrješava se redom riječi ili relativnom rečenicom."
+    },
+    "examples": [
+      {
+        "t": "Die Befragung der Zeugen dauerte Stunden.",
+        "translations": {
+          "en": "The questioning of the witnesses (or: by the witnesses) took hours.",
+          "tr": "Tanıkların sorgulanması saatler sürdü.",
+          "bs": "Saslušanje svjedoka trajalo je satima."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "„Ich sah den Mann mit dem Fernglas.“ Welche Lesarten gibt es?",
+      "options": [
+        "Ich benutzte das Fernglas – oder der Mann hatte ein Fernglas.",
+        "Nur: Der Mann hatte ein Fernglas.",
+        "Nur: Ich hatte ein Fernglas."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Eindeutig machen (der Mann trägt den Hut): Sie fotografierte den Mann mit dem Hut.",
+      "answers": [
+        "Sie fotografierte den Mann, der einen Hut trug.",
+        "Sie fotografierte den Mann, der den Hut trug."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Eindeutig machen (die Frauen sind nicht unbedingt alt): Es kamen alte Männer und Frauen.",
+      "answers": [
+        "Es kamen Frauen und alte Männer.",
+        "Es kamen alte Männer und Frauen jeden Alters."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welche Schlagzeile ist eindeutig?",
+      "options": [
+        "Polizei nimmt Dieb mit Hund fest – das Tier half bei der Suche.",
+        "Polizei nimmt Dieb mit Hund fest.",
+        "Dieb mit Hund festgenommen."
+      ],
+      "correct": 0
+    }
+  ]
+}

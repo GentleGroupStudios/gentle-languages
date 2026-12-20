@@ -1,0 +1,212 @@
+{
+  "id": "bs-b2-c29-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Diplomatic language: “Bilo bi nam drago kad biste …”.",
+    "de": "Diplomatische Sprache.",
+    "tr": "Diplomatik dil."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-bilo-bi-nam-drago-kad-biste",
+      "t": "bilo bi nam drago kad biste",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "we would be glad if you would"
+        ],
+        "de": [
+          "wir würden uns freuen, wenn Sie"
+        ],
+        "tr": [
+          "… memnun oluruz"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-nazalost-nismo-u-mogucnosti",
+      "t": "nažalost, nismo u mogućnosti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "unfortunately we are not able to"
+        ],
+        "de": [
+          "leider sind wir nicht in der Lage"
+        ],
+        "tr": [
+          "maalesef … olanağımız yok"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-da-li-biste-bili-ljubazni",
+      "t": "da li biste bili ljubazni",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "would you be so kind"
+        ],
+        "de": [
+          "wären Sie so freundlich"
+        ],
+        "tr": [
+          "… nazik olur musunuz"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Bilo bi nam drago kad biste nam ponudu dostavili do petka.",
+      "translations": {
+        "en": [
+          "We would be glad if you could send us the offer by Friday."
+        ],
+        "de": [
+          "Wir würden uns freuen, wenn Sie uns das Angebot bis Freitag schicken könnten."
+        ],
+        "tr": [
+          "Teklifi cumaya kadar gönderirseniz memnun oluruz."
+        ]
+      },
+      "focus": "Bilo bi nam drago",
+      "register": "formal"
+    },
+    {
+      "t": "Nažalost, nismo u mogućnosti prihvatiti tako kratak rok isporuke.",
+      "translations": {
+        "en": [
+          "Unfortunately we are not able to accept such a short delivery time.",
+          "Unfortunately we're not able to accept such a short delivery time."
+        ],
+        "de": [
+          "Leider können wir eine so kurze Lieferfrist nicht akzeptieren."
+        ],
+        "tr": [
+          "Maalesef bu kadar kısa bir teslim süresini kabul etme olanağımız yok."
+        ]
+      },
+      "focus": "nismo u mogućnosti",
+      "register": "formal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-conditional-polite",
+    "summary": {
+      "en": "Diplomatic requests and refusals soften with the conditional and impersonal forms: Bilo bi nam drago kad biste … (instead of Pošaljite!), Da li biste bili ljubazni da … , Molili bismo Vas da … Refusals: Nažalost, nismo u mogućnosti …, Bojim se da to trenutno ne možemo …, followed by an alternative: Ono što bismo mogli ponuditi je … Criticism: Čini se da je došlo do nesporazuma (not: Pogriješili ste).",
+      "de": "Diplomatisch: Konditional und unpersönliche Formen; Absage + Alternative; Kritik indirekt.",
+      "tr": "Diplomatik: şart kipi ve kişisiz yapılar; ret + alternatif; eleştiri dolaylı."
+    },
+    "examples": [
+      {
+        "t": "Čini se da je došlo do nesporazuma oko roka isporuke.",
+        "translations": {
+          "en": "There seems to have been a misunderstanding about the delivery time.",
+          "de": "Es scheint ein Missverständnis bei der Lieferfrist gegeben zu haben.",
+          "tr": "Teslim süresi konusunda bir yanlış anlaşılma olmuş gibi görünüyor."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Diplomatic: “Pošaljite fakturu odmah!” → Bilo bi nam drago kad biste …",
+        "de": "Diplomatisch:",
+        "tr": "Diplomatik:"
+      },
+      "answers": [
+        "Bilo bi nam drago kad biste nam poslali fakturu što prije.",
+        "Bilo bi nam drago kad biste poslali fakturu što prije.",
+        "Bilo bi nam drago kad biste nam poslali fakturu."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Diplomatic criticism: “Pogriješili ste u fakturi.” → Čini se da je u fakturi došlo do …",
+        "de": "Diplomatische Kritik:",
+        "tr": "Diplomatik eleştiri:"
+      },
+      "answers": [
+        "Čini se da je u fakturi došlo do greške."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which refusal is the most diplomatic?",
+        "de": "Welche Absage ist am diplomatischsten?",
+        "tr": "En diplomatik ret hangisi?"
+      },
+      "options": [
+        "Nažalost, nismo u mogućnosti dati veći popust, ali možemo ponuditi besplatnu dostavu.",
+        "Ne, nema popusta.",
+        "Vaš zahtjev je smiješan."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Da li ___ (biti) ljubazni da nam pošaljete uzorak? :: biste,bi,bismo",
+      "translation": {
+        "en": "Would you be so kind as to send us a sample?",
+        "de": "Wären Sie so freundlich, uns ein Muster zu schicken?",
+        "tr": "Bize bir numune gönderme nezaketini gösterir misiniz?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "biste"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “We would be glad if you could send us the offer by Friday.”",
+        "de": "Ordne: „Wir würden uns freuen, wenn Sie uns das Angebot bis Freitag schicken könnten.“",
+        "tr": "Sıralayın: “Teklifi cumaya kadar gönderirseniz memnun oluruz.”"
+      },
+      "items": [
+        "Bilo",
+        "bi",
+        "nam",
+        "drago",
+        "kad",
+        "biste",
+        "nam",
+        "ponudu",
+        "dostavili",
+        "do",
+        "petka."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Unfortunately we are not able to accept such a short delivery time.”",
+        "de": "Übersetze: „Leider können wir eine so kurze Lieferfrist nicht akzeptieren.“",
+        "tr": "Çevirin: “Maalesef bu kadar kısa bir teslim süresini kabul etme olanağımız yok.”"
+      },
+      "answers": [
+        "Nažalost, nismo u mogućnosti prihvatiti tako kratak rok isporuke."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "de-c1-c04-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Complex passive: …, da die Anlage hätte gewartet werden müssen.",
+    "tr": "Karmaşık edilgen: …, da die Anlage hätte gewartet werden müssen.",
+    "bs": "Složeni pasiv: …, da die Anlage hätte gewartet werden müssen."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-warten-technik",
+      "t": "warten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "wartet",
+        "praeteritum": "wartete",
+        "perfect": "hat gewartet"
+      },
+      "translations": {
+        "en": [
+          "to service, maintain"
+        ],
+        "tr": [
+          "bakımını yapmak"
+        ],
+        "bs": [
+          "servisirati",
+          "održavati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wartungsintervall",
+      "t": "Wartungsintervall",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Wartungsintervalle",
+      "translations": {
+        "en": [
+          "maintenance interval"
+        ],
+        "tr": [
+          "bakım aralığı"
+        ],
+        "bs": [
+          "interval održavanja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Laut Gutachten hätte die Pumpe spätestens im Frühjahr gewartet werden müssen.",
+      "translations": {
+        "en": [
+          "According to the expert report, the pump should have been serviced by spring at the latest."
+        ],
+        "tr": [
+          "Bilirkişi raporuna göre pompanın en geç ilkbaharda bakımının yapılması gerekirdi."
+        ],
+        "bs": [
+          "Prema vještačenju, pumpu je trebalo servisirati najkasnije na proljeće."
+        ]
+      },
+      "focus": "gewartet"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-passive-advanced",
+    "summary": {
+      "en": "Passive Perfekt: ist … worden. With a modal: hat/hätte … werden müssen – in subordinate clauses the auxiliary stands before the verb cluster.",
+      "tr": "Edilgen Perfekt: ist … worden; kiplikle: hat/hätte … werden müssen.",
+      "bs": "Pasivni Perfekt: ist … worden; s modalnim: hat/hätte … werden müssen."
+    },
+    "examples": [
+      {
+        "t": "Es ist bedauerlich, dass die Kunden nicht früher haben informiert werden können.",
+        "translations": {
+          "en": "It is regrettable that the customers could not be informed earlier.",
+          "tr": "Müşterilerin daha erken bilgilendirilememesi üzücü.",
+          "bs": "Žalosno je što kupci nisu mogli biti ranije obaviješteni."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv Perfekt: Man hat die Software gestern aktualisiert.",
+      "answers": [
+        "Die Software ist gestern aktualisiert worden."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv + „müssen“ im Konjunktiv II Vergangenheit: Man hätte das Wartungsintervall einhalten müssen.",
+      "answers": [
+        "Das Wartungsintervall hätte eingehalten werden müssen."
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie den Nebensatz: Der Ausfall war vermeidbar, weil …",
+      "items": [
+        "weil",
+        "der",
+        "Fehler",
+        "hätte",
+        "früher",
+        "erkannt",
+        "werden",
+        "können"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Wir bedauern, dass die Lieferung nicht hat ausgeführt werden können.",
+        "Wir bedauern, dass die Lieferung nicht ausgeführt werden können hat.",
+        "Wir bedauern, dass die Lieferung nicht ausgeführt geworden ist."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "Die Anlage hätte gewartet werden müssen.",
+      "question": "Was haben Sie gehört?",
+      "options": [
+        "Die Anlage hätte gewartet werden müssen.",
+        "Die Anlage hat gewartet werden müssen.",
+        "Die Anlage wird gewartet werden müssen."
+      ],
+      "correct": 0
+    }
+  ]
+}

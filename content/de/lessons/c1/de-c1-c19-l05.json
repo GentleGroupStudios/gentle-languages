@@ -1,0 +1,155 @@
+{
+  "id": "de-c1-c19-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dative prepositions and postpositions: Dem Bericht zufolge …; gemäß § 5.",
+    "tr": "Datif edatlar ve son edatlar.",
+    "bs": "Prijedlozi i postpozicije s dativom."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gemaess",
+      "t": "gemäß",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "in accordance with (+ Dat.)"
+        ],
+        "tr": [
+          "... uyarınca"
+        ],
+        "bs": [
+          "u skladu s",
+          "prema"
+        ]
+      }
+    },
+    {
+      "id": "de-v-entsprechend-praep",
+      "t": "entsprechend",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "in line with (+ Dat.)"
+        ],
+        "tr": [
+          "... uygun olarak"
+        ],
+        "bs": [
+          "shodno",
+          "u skladu s"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vorgabe",
+      "t": "Vorgabe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Vorgaben",
+      "translations": {
+        "en": [
+          "requirement, guideline"
+        ],
+        "tr": [
+          "talimat, kural"
+        ],
+        "bs": [
+          "smjernica",
+          "zadatak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-prepositions-formal",
+    "summary": {
+      "en": "gemäß and entsprechend (dative) before or after the noun; zufolge after the noun (dative); laut usually before (dative or no visible case).",
+      "tr": "gemäß, entsprechend, zufolge, laut.",
+      "bs": "gemäß, entsprechend, zufolge, laut."
+    },
+    "examples": [
+      {
+        "t": "Den Vorgaben entsprechend wurden alle Zahlen anonymisiert.",
+        "translations": {
+          "en": "In line with the requirements, all figures were anonymised.",
+          "tr": "Kurallara uygun olarak tüm rakamlar anonimleştirildi.",
+          "bs": "U skladu s propisima, sve brojke su anonimizirane."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „zufolge“: Nach Angaben des Ministeriums sinkt die Arbeitslosigkeit.",
+      "answers": [
+        "Den Angaben des Ministeriums zufolge sinkt die Arbeitslosigkeit."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Gemäß ___ Satzung muss die Versammlung zustimmen. ___ Plan entsprechend beginnen die Arbeiten im Mai.",
+      "blanks": [
+        {
+          "answers": [
+            "der"
+          ],
+          "options": [
+            "der",
+            "die",
+            "des"
+          ]
+        },
+        {
+          "answers": [
+            "Dem"
+          ],
+          "options": [
+            "Dem",
+            "Des",
+            "Den"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welche Stellung ist korrekt?",
+      "options": [
+        "Der Prognose zufolge steigen die Preise.",
+        "Zufolge der Prognose steigen die Preise.",
+        "Zufolge die Prognose steigen die Preise."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Quelle (Wer sagt das?)",
+          "items": [
+            "laut",
+            "zufolge",
+            "nach Angaben"
+          ]
+        },
+        {
+          "label": "Regel (Was ist vorgeschrieben?)",
+          "items": [
+            "gemäß",
+            "entsprechend",
+            "nach Maßgabe"
+          ]
+        }
+      ]
+    }
+  ]
+}

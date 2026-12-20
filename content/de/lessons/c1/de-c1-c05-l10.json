@@ -1,0 +1,128 @@
+{
+  "id": "de-c1-c05-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: professional communication and conditionals without wenn.",
+    "tr": "Tekrar: profesyonel iletişim ve wenn'siz koşul cümleleri.",
+    "bs": "Ponavljanje: profesionalna komunikacija i uslovne rečenice bez wenn."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-umgehend",
+    "de-v-zeitnah",
+    "de-v-kulanz",
+    "de-v-vorbehaltlich",
+    "de-v-bedauerlicherweise",
+    "de-v-entgegenkommen",
+    "de-v-gepflogenheit",
+    "de-v-krisenkommunikation",
+    "de-v-glaubwuerdigkeit",
+    "de-v-reklamation",
+    "de-v-deeskalieren",
+    "de-v-im-nachhinein"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-conditional-clauses",
+    "summary": {
+      "en": "Real conditions: wenn, falls, sofern, sollte …; unreal: Konjunktiv II with or without wenn.",
+      "tr": "Gerçek koşullar: wenn, falls, sofern, sollte …; gerçek dışı: Konjunktiv II.",
+      "bs": "Stvarni uslovi: wenn, falls, sofern, sollte …; nestvarni: Konjunktiv II."
+    },
+    "examples": [
+      {
+        "t": "Sofern Sie einverstanden sind, schicken wir den Vertrag noch heute. – Wären Sie nicht einverstanden gewesen, hätten wir neu verhandelt.",
+        "translations": {
+          "en": "Provided you agree, we'll send the contract today. – Had you not agreed, we would have renegotiated.",
+          "tr": "Kabul ederseniz sözleşmeyi bugün gönderiyoruz. – Kabul etmeseydiniz yeniden müzakere ederdik.",
+          "bs": "Ako se slažete, šaljemo ugovor još danas. – Da se niste složili, ponovo bismo pregovarali."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Ohne „wenn“: Wenn Sie mit dem Angebot einverstanden sind, unterschreiben Sie bitte bis Freitag.",
+      "answers": [
+        "Sind Sie mit dem Angebot einverstanden, unterschreiben Sie bitte bis Freitag.",
+        "Sind Sie mit dem Angebot einverstanden, so unterschreiben Sie bitte bis Freitag.",
+        "Sollten Sie mit dem Angebot einverstanden sein, unterschreiben Sie bitte bis Freitag."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist stilistisch für eine Geschäfts-E-Mail am besten geeignet?",
+      "options": [
+        "Sollten Sie weitere Informationen benötigen, stehe ich Ihnen gern zur Verfügung.",
+        "Wenn Sie noch was wissen wollen, ruf halt an.",
+        "Fragen? Melden!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Kulanz",
+          "right": "freiwilliges Entgegenkommen"
+        },
+        {
+          "left": "Reklamation",
+          "right": "Beschwerde über eine Ware"
+        },
+        {
+          "left": "vorbehaltlich",
+          "right": "unter der Bedingung"
+        },
+        {
+          "left": "zeitnah",
+          "right": "in kurzer Zeit"
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "You are a team lead. Tell a long-standing client by phone that the price will rise by 8 % next year. Stay diplomatic, explain the reason and offer something.",
+        "tr": "Ekip liderisiniz. Uzun süredir çalıştığınız bir müşteriye telefonda fiyatın gelecek yıl %8 artacağını söyleyin. Diplomatik kalın, nedenini açıklayın ve bir şey önerin.",
+        "bs": "Vi ste vođa tima. Telefonom recite dugogodišnjem klijentu da će cijena sljedeće godine porasti za 8 %. Ostanite diplomatični, objasnite razlog i ponudite nešto."
+      },
+      "turns": [
+        {
+          "speaker": "Kunde",
+          "t": "Guten Tag! Sie wollten mich sprechen?",
+          "translations": {
+            "en": "Hello! You wanted to speak to me?",
+            "tr": "İyi günler! Benimle konuşmak mı istediniz?",
+            "bs": "Dobar dan! Htjeli ste razgovarati sa mnom?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Guten Tag, ja, danke, dass Sie sich Zeit nehmen. Ich möchte Sie frühzeitig über eine Preisanpassung zum kommenden Jahr informieren.",
+          "learner": true
+        },
+        {
+          "speaker": "Kunde",
+          "t": "Eine Preiserhöhung? Um wie viel denn?",
+          "translations": {
+            "en": "A price increase? By how much?",
+            "tr": "Zam mı? Ne kadar?",
+            "bs": "Povećanje cijena? Za koliko?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Um acht Prozent. Grund sind deutlich gestiegene Material- und Personalkosten. Sollten Sie bis Ende des Monats verlängern, können wir Ihnen den alten Preis noch für drei Monate garantieren.",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

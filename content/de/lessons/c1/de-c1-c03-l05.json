@@ -1,0 +1,117 @@
+{
+  "id": "de-c1-c03-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Theme and rheme: what comes first in a German sentence and why.",
+    "tr": "Tema ve rema: Almanca bir cümlede neyin önce geldiği ve nedeni.",
+    "bs": "Tema i rema: šta dolazi prvo u njemačkoj rečenici i zašto."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-informationsstruktur",
+      "t": "Informationsstruktur",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Informationsstrukturen",
+      "translations": {
+        "en": [
+          "information structure"
+        ],
+        "tr": [
+          "bilgi yapısı"
+        ],
+        "bs": [
+          "informaciona struktura"
+        ]
+      },
+      "register": "technical"
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-anknuepfen-an"
+  ],
+  "sentences": [
+    {
+      "t": "Ein guter Satz knüpft an das an, was der Leser bereits weiß.",
+      "translations": {
+        "en": [
+          "A good sentence links to what the reader already knows."
+        ],
+        "tr": [
+          "İyi bir cümle okurun zaten bildiğine bağlanır."
+        ],
+        "bs": [
+          "Dobra rečenica nadovezuje se na ono što čitalac već zna."
+        ]
+      },
+      "focus": "knüpft"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-textual-cohesion",
+    "summary": {
+      "en": "Known information first (Vorfeld), new and important information last. The rheme of one sentence often becomes the theme of the next.",
+      "tr": "Bilinen bilgi başta, yeni bilgi sonda.",
+      "bs": "Poznata informacija naprijed, nova na kraju."
+    },
+    "examples": [
+      {
+        "t": "Die Firma entwickelte einen neuen Akku. Diesen Akku testete sie zwei Jahre lang.",
+        "translations": {
+          "en": "The company developed a new battery. It tested this battery for two years.",
+          "tr": "Şirket yeni bir pil geliştirdi. Bu pili iki yıl boyunca test etti.",
+          "bs": "Firma je razvila novu bateriju. Tu bateriju testirala je dvije godine."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Kontext: „Im Jahr 2022 gründete Mira ein Start-up.“ Welcher Folgesatz knüpft am besten an?",
+      "options": [
+        "Dieses Start-up entwickelt Software für Arztpraxen.",
+        "Software für Arztpraxen entwickelt ein Start-up dieses.",
+        "Arztpraxen bekommen Software, die ein Start-up entwickelt, nämlich dieses."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie einen Satz, der an „…ein neues Medikament“ anknüpft (Thema zuerst).",
+      "items": [
+        "Dieses",
+        "Medikament",
+        "wird",
+        "zurzeit",
+        "an",
+        "300",
+        "Patienten",
+        "getestet"
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Bringen Sie die Sätze in die kohärente Reihenfolge.",
+      "items": [
+        "In vielen Städten fehlen bezahlbare Wohnungen.",
+        "Dieser Mangel trifft vor allem junge Familien.",
+        "Für sie wird es immer schwieriger, in der Nähe ihres Arbeitsplatzes zu wohnen.",
+        "Hierdurch verlängern sich Pendelwege."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Stellen Sie die bekannte Information (das Ergebnis) an den Anfang: Eine Befragung von 500 Eltern ergab dieses Ergebnis.",
+      "answers": [
+        "Dieses Ergebnis ergab eine Befragung von 500 Eltern."
+      ]
+    }
+  ]
+}

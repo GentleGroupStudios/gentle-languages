@@ -1,0 +1,200 @@
+{
+  "id": "de-c1-c13-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Neutral reporting: avoiding evaluative words in news.",
+    "tr": "Tarafsız haber: haberlerde değerlendirici sözcüklerden kaçınmak.",
+    "bs": "Neutralno izvještavanje: izbjegavanje vrednujućih riječi u vijestima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wertend",
+      "t": "wertend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "evaluative, judgemental"
+        ],
+        "tr": [
+          "değer yargılı"
+        ],
+        "bs": [
+          "vrednujući"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wertneutral",
+      "t": "wertneutral",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "value-neutral"
+        ],
+        "tr": [
+          "değer yargısız"
+        ],
+        "bs": [
+          "vrijednosno neutralan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-behaupten-presse",
+      "t": "behaupten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "behauptet",
+        "praeteritum": "behauptete",
+        "perfect": "hat behauptet"
+      },
+      "translations": {
+        "en": [
+          "to claim"
+        ],
+        "tr": [
+          "iddia etmek"
+        ],
+        "bs": [
+          "tvrditi"
+        ]
+      },
+      "notes": {
+        "en": "signals doubt in news",
+        "tr": "haberde şüphe bildirir",
+        "bs": "u vijestima signalizira sumnju"
+      }
+    },
+    {
+      "id": "de-v-laut-quelle",
+      "t": "laut",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "according to (+ Dat./Gen.)"
+        ],
+        "tr": [
+          "-e göre"
+        ],
+        "bs": [
+          "prema"
+        ]
+      }
+    },
+    {
+      "id": "de-v-mutmasslich",
+      "t": "mutmaßlich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "alleged, suspected"
+        ],
+        "tr": [
+          "iddia edilen, muhtemel"
+        ],
+        "bs": [
+          "navodni",
+          "osumnjičeni"
+        ]
+      }
+    },
+    {
+      "id": "de-v-unschuldsvermutung",
+      "t": "Unschuldsvermutung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "presumption of innocence"
+        ],
+        "tr": [
+          "masumiyet karinesi"
+        ],
+        "bs": [
+          "pretpostavka nevinosti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ausgewogen",
+    "de-v-tendenzioes",
+    "de-v-sachlich",
+    "de-v-zuspitzen"
+  ],
+  "sentences": [
+    {
+      "t": "Bis zu einem Urteil gilt die Unschuldsvermutung; wir schreiben deshalb „der mutmaßliche Täter“.",
+      "translations": {
+        "en": [
+          "Until a verdict, the presumption of innocence applies; so we write 'the alleged perpetrator'."
+        ],
+        "tr": [
+          "Karara kadar masumiyet karinesi geçerlidir; bu yüzden 'iddia edilen fail' yazıyoruz."
+        ],
+        "bs": [
+          "Do presude vrijedi pretpostavka nevinosti; zato pišemo 'navodni počinilac'."
+        ]
+      },
+      "focus": "Unschuldsvermutung"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "wertend",
+          "items": [
+            "skandalös",
+            "die Chaos-Regierung",
+            "ein peinlicher Auftritt"
+          ]
+        },
+        {
+          "label": "eher neutral",
+          "items": [
+            "umstritten",
+            "die Regierung",
+            "ein kritisierter Auftritt"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Welche Formulierung passt in eine neutrale Nachricht?",
+      "options": [
+        "Der Konzern teilte mit, man werde 300 Stellen abbauen.",
+        "Der gierige Konzern vernichtet eiskalt 300 Jobs.",
+        "Endlich greift der Konzern durch und baut 300 Stellen ab."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formulieren Sie neutral: Die Ministerin behauptete frech, alles sei in Ordnung.",
+      "answers": [
+        "Die Ministerin erklärte, alles sei in Ordnung.",
+        "Die Ministerin sagte, alles sei in Ordnung.",
+        "Laut der Ministerin ist alles in Ordnung."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Was ist das Gegenteil von „wertend“?",
+      "options": [
+        "wertneutral",
+        "wertvoll",
+        "bewertet"
+      ],
+      "correct": 0
+    }
+  ]
+}

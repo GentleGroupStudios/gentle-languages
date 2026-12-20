@@ -1,0 +1,148 @@
+{
+  "id": "de-c1-c01-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Avoiding noun chains: when nominal style becomes unreadable.",
+    "tr": "Ad zincirlerinden kaçınmak: ad üslubu okunamaz hâle geldiğinde.",
+    "bs": "Izbjegavanje imeničkih lanaca: kad nominalni stil postane nečitljiv."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-verstaendlichkeit",
+      "t": "Verständlichkeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "comprehensibility"
+        ],
+        "tr": [
+          "anlaşılırlık"
+        ],
+        "bs": [
+          "razumljivost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-substantivierung",
+      "t": "Substantivierung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Substantivierungen",
+      "translations": {
+        "en": [
+          "nominalisation"
+        ],
+        "tr": [
+          "isimleştirme"
+        ],
+        "bs": [
+          "poimeničenje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Zu viele Substantivierungen gehen auf Kosten der Verständlichkeit.",
+      "translations": {
+        "en": [
+          "Too many nominalisations come at the expense of comprehensibility."
+        ],
+        "tr": [
+          "Çok fazla isimleştirme anlaşılırlığın aleyhine olur."
+        ],
+        "bs": [
+          "Previše poimeničenja ide na štetu razumljivosti."
+        ]
+      },
+      "focus": "Substantivierungen"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-nominal-style",
+    "summary": {
+      "en": "More than two genitives in a row or several -ung nouns in one clause overload a sentence. Turn one noun back into a verb or split the sentence.",
+      "tr": "Art arda ikiden fazla genitif cümleyi aşırı yükler; bir ismi yeniden fiile çevirin.",
+      "bs": "Više od dva genitiva zaredom pretrpava rečenicu; jednu imenicu vratite u glagol."
+    },
+    "examples": [
+      {
+        "t": "Untersucht wird, wie sich die Umstellung auf die Zufriedenheit der Beschäftigten auswirkt.",
+        "translations": {
+          "en": "The study examines how the changeover affects employee satisfaction.",
+          "tr": "Geçişin çalışan memnuniyetini nasıl etkilediği incelenmektedir.",
+          "bs": "Ispituje se kako prelazak utiče na zadovoljstvo zaposlenih."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Vereinfachen Sie (ein Nomen wieder als Verb): Die Untersuchung der Auswirkungen der Einführung der Maßnahme ist Ziel der Arbeit.",
+      "answers": [
+        "Ziel der Arbeit ist es zu untersuchen, wie sich die Einführung der Maßnahme auswirkt.",
+        "Die Arbeit untersucht, wie sich die Einführung der Maßnahme auswirkt.",
+        "Die Arbeit untersucht, wie sich die eingeführte Maßnahme auswirkt."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welche Version ist am besten lesbar?",
+      "options": [
+        "Nachdem die Daten bereinigt waren, wurden sie statistisch ausgewertet.",
+        "Nach Durchführung der Bereinigung der Daten erfolgte die Vornahme der Auswertung.",
+        "Die Daten wurden nach der Durchführung einer Bereinigung einer Auswertung unterzogen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this overloaded sentence in a clearer academic style (one or two sentences).",
+        "tr": "Bu aşırı yüklü cümleyi daha açık bir akademik üslupla yeniden yazın (bir ya da iki cümle).",
+        "bs": "Prepišite ovu pretrpanu rečenicu jasnijim akademskim stilom (jedna ili dvije rečenice)."
+      },
+      "minWords": 15,
+      "maxWords": 45,
+      "rubric": [
+        "clarity",
+        "grammar",
+        "structure"
+      ],
+      "modelAnswer": "Die Arbeit untersucht, ob sich die Zufriedenheit der Mitarbeitenden verändert, nachdem die Gleitzeit eingeführt worden ist. Dazu werden die Ergebnisse zweier Befragungen verglichen.",
+      "sourceText": "Gegenstand der Arbeit ist die Untersuchung der Veränderung der Zufriedenheit der Mitarbeitenden nach Einführung der Gleitzeit durch den Vergleich der Ergebnisse zweier Befragungen.",
+      "checklist": [
+        {
+          "en": "max. two genitives in a row",
+          "tr": "art arda en fazla iki genitif",
+          "bs": "najviše dva genitiva zaredom"
+        },
+        {
+          "en": "at least one verbal clause",
+          "tr": "en az bir fiil cümlesi",
+          "bs": "barem jedna glagolska rečenica"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "short_reading",
+      "question": "Welcher Satz enthält eine Nominalkette mit drei Genitiven?",
+      "options": [
+        "Die Analyse der Ursachen des Scheiterns der Reform steht im Mittelpunkt.",
+        "Die Analyse der Ursachen steht im Mittelpunkt.",
+        "Warum die Reform scheiterte, steht im Mittelpunkt."
+      ],
+      "correct": 0
+    }
+  ]
+}

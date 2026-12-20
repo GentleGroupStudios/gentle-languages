@@ -1,0 +1,204 @@
+{
+  "id": "de-c1-c22-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: Is the boss allowed to do that? Data protection at work.",
+    "tr": "Diyalog: Patron bunu yapabilir mi? İş yerinde veri koruma.",
+    "bs": "Dijalog: Smije li šef to? Zaštita podataka na poslu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-einwilligung",
+      "t": "Einwilligung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Einwilligungen",
+      "translations": {
+        "en": [
+          "consent"
+        ],
+        "tr": [
+          "rıza, onay"
+        ],
+        "bs": [
+          "pristanak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-beschaeftigtendaten",
+      "t": "Beschäftigtendaten",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "employee data (plural)"
+        ],
+        "tr": [
+          "çalışan verileri"
+        ],
+        "bs": [
+          "podaci zaposlenih"
+        ]
+      }
+    },
+    {
+      "id": "de-v-datenschutzbeauftragte",
+      "t": "Datenschutzbeauftragte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Datenschutzbeauftragten",
+      "translations": {
+        "en": [
+          "data protection officer (female)"
+        ],
+        "tr": [
+          "veri koruma görevlisi"
+        ],
+        "bs": [
+          "službenica za zaštitu podataka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zweckgebunden",
+      "t": "zweckgebunden",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "purpose-bound"
+        ],
+        "tr": [
+          "amaca bağlı"
+        ],
+        "bs": [
+          "namjenski"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-datenschutz",
+    "de-v-ueberwachung",
+    "de-v-betriebsrat"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Darf der Chef das?",
+      "tr": "Patron bunu yapabilir mi?",
+      "bs": "Smije li šef to?"
+    },
+    "context": {
+      "en": "Two colleagues discuss a new tracking software at their (fictional) company. This is not legal advice.",
+      "tr": "İki iş arkadaşı (kurgusal) şirketlerindeki yeni takip yazılımını konuşuyor. Bu hukuki tavsiye değildir.",
+      "bs": "Dvoje kolega razgovaraju o novom softveru za praćenje u (izmišljenoj) firmi. Ovo nije pravni savjet."
+    },
+    "lines": [
+      {
+        "speaker": "Lea",
+        "t": "Hast du die Mail gesehen? Ab nächstem Monat soll eine Software erfassen, wie lange wir an welchen Programmen arbeiten. Darf der Chef das überhaupt?",
+        "translations": {
+          "en": "Have you seen the email? From next month software is supposed to record how long we work in which programs. Is the boss even allowed to do that?",
+          "tr": "E-postayı gördün mü? Gelecek aydan itibaren bir yazılım hangi programda ne kadar çalıştığımızı kaydedecekmiş. Patron bunu yapabilir mi ki?",
+          "bs": "Jesi li vidio mejl? Od sljedećeg mjeseca softver će bilježiti koliko dugo radimo u kojim programima. Smije li šef to uopšte?"
+        }
+      },
+      {
+        "speaker": "Kai",
+        "t": "Ganz so einfach ist das nicht. Beschäftigtendaten dürfen nur zweckgebunden verarbeitet werden, und eine dauerhafte Leistungskontrolle ist in der Regel problematisch. Wenn es einen Betriebsrat gibt, muss er bei so etwas mitbestimmen.",
+        "translations": {
+          "en": "It's not that simple. Employee data may only be processed for specific purposes, and permanent performance monitoring is usually problematic. If there is a works council, it has to co-determine something like this.",
+          "tr": "O kadar basit değil. Çalışan verileri yalnızca belirli bir amaca bağlı olarak işlenebilir ve sürekli performans denetimi genellikle sorunludur. İşçi temsilciliği varsa böyle bir konuda söz hakkı vardır.",
+          "bs": "Nije baš tako jednostavno. Podaci zaposlenih smiju se obrađivati samo namjenski, a stalna kontrola učinka je u pravilu problematična. Ako postoji radničko vijeće, ono mora suodlučivati o tome."
+        }
+      },
+      {
+        "speaker": "Lea",
+        "t": "Und wenn wir einfach eine Einwilligung unterschreiben sollen?",
+        "translations": {
+          "en": "And what if we're simply asked to sign a consent form?",
+          "tr": "Peki ya bizden sadece bir rıza beyanı imzalamamız istenirse?",
+          "bs": "A ako samo trebamo potpisati pristanak?"
+        }
+      },
+      {
+        "speaker": "Kai",
+        "t": "Im Arbeitsverhältnis ist eine Einwilligung insofern heikel, als man ja abhängig ist. Freiwillig ist sie nur, wenn man ohne Nachteile Nein sagen kann. Ich würde erst mal die Datenschutzbeauftragte fragen.",
+        "translations": {
+          "en": "In an employment relationship consent is tricky in that you are dependent. It's only voluntary if you can say no without disadvantages. I'd ask the data protection officer first.",
+          "tr": "İş ilişkisinde rıza, bağımlı olunduğu için hassastır. Ancak dezavantaj yaşamadan hayır diyebiliyorsan gönüllüdür. Ben önce veri koruma görevlisine sorardım.",
+          "bs": "U radnom odnosu pristanak je škakljiv utoliko što si zavisan. Dobrovoljan je samo ako možeš reći ne bez posljedica. Ja bih prvo pitao službenicu za zaštitu podataka."
+        }
+      },
+      {
+        "speaker": "Lea",
+        "t": "Gute Idee. Ich halte es nämlich für wichtig, dass wir das klären, bevor die Software läuft.",
+        "translations": {
+          "en": "Good idea. I think it's important that we clarify this before the software is running.",
+          "tr": "İyi fikir. Yazılım çalışmaya başlamadan bunu netleştirmemizi önemli buluyorum.",
+          "bs": "Dobra ideja. Smatram važnim da to razjasnimo prije nego što softver počne raditi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum ist eine Einwilligung im Arbeitsverhältnis laut Kai heikel?",
+      "options": [
+        "Beschäftigte sind abhängig und können oft nicht ohne Nachteile Nein sagen.",
+        "Weil man nichts unterschreiben darf.",
+        "Weil der Chef nicht lesen kann."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Wen will Kai zuerst fragen?",
+      "options": [
+        "die Datenschutzbeauftragte",
+        "die Polizei",
+        "die Presse"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a formal email (100–140 words) to the (fictional) data protection officer asking about the planned tracking software: what is recorded, for what purpose, how long data are stored, whether the works council was involved. Use at least two correlate constructions.",
+        "tr": "(Kurgusal) veri koruma görevlisine planlanan takip yazılımı hakkında resmî bir e-posta yazın (100–140 sözcük).",
+        "bs": "Napišite formalni mejl (100–140 riječi) službenici za zaštitu podataka."
+      },
+      "minWords": 100,
+      "maxWords": 140,
+      "rubric": [
+        "formality",
+        "structure",
+        "grammar",
+        "task"
+      ],
+      "modelAnswer": "Sehr geehrte Frau Dr. Wagner,\n\nwir haben erfahren, dass ab dem nächsten Monat eine Software eingeführt werden soll, die die Nutzung einzelner Programme erfasst. Ich halte es für wichtig, dass wir vorab einige Fragen klären.\n\nKönnten Sie mir bitte mitteilen, welche Daten genau erfasst werden und zu welchem Zweck dies geschieht? Mich interessiert außerdem, wie lange die Daten gespeichert werden und wer Zugriff darauf hat. Wurde der Betriebsrat in die Entscheidung einbezogen?\n\nDie Frage ist insofern dringend, als die Einführung bereits in wenigen Wochen geplant ist. Für eine kurze Rückmeldung wäre ich Ihnen sehr dankbar.\n\nMit freundlichen Grüßen\nLea Hoffmann",
+      "checklist": [
+        {
+          "en": "four questions",
+          "tr": "dört soru",
+          "bs": "četiri pitanja"
+        },
+        {
+          "en": "formal register",
+          "tr": "resmî üslup",
+          "bs": "formalni registar"
+        },
+        {
+          "en": "two correlates",
+          "tr": "iki bağlantı öğesi",
+          "bs": "dva korelata"
+        }
+      ]
+    }
+  ]
+}

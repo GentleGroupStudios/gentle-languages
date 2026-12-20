@@ -1,0 +1,208 @@
+{
+  "id": "de-c1-c26-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The language of peer review: polite but clear criticism.",
+    "tr": "Hakem dili: kibar ama açık eleştiri.",
+    "bs": "Jezik recenzije: pristojna, ali jasna kritika."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nicht-hinreichend",
+      "t": "nicht hinreichend",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not sufficiently"
+        ],
+        "tr": [
+          "yeterince değil"
+        ],
+        "bs": [
+          "nedovoljno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anregen-vorschlagen",
+      "t": "anregen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "regt an",
+        "praeteritum": "regte an",
+        "perfect": "hat angeregt"
+      },
+      "translations": {
+        "en": [
+          "to suggest, propose"
+        ],
+        "tr": [
+          "önermek"
+        ],
+        "bs": [
+          "predložiti",
+          "potaknuti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nachvollziehbar-begruendet",
+      "t": "nachvollziehbar begründet",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "comprehensibly justified"
+        ],
+        "tr": [
+          "anlaşılır biçimde gerekçelendirilmiş"
+        ],
+        "bs": [
+          "razumljivo obrazložen"
+        ]
+      }
+    },
+    {
+      "id": "de-v-desiderat",
+      "t": "Desiderat",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Desiderate",
+      "translations": {
+        "en": [
+          "desideratum, gap to be filled"
+        ],
+        "tr": [
+          "eksiklik, istenen şey"
+        ],
+        "bs": [
+          "deziderat",
+          "nedostatak koji treba popuniti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wuenschenswert",
+      "t": "wünschenswert",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "desirable"
+        ],
+        "tr": [
+          "arzu edilir"
+        ],
+        "bs": [
+          "poželjan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ueberarbeitung",
+      "t": "Überarbeitung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Überarbeitungen",
+      "translations": {
+        "en": [
+          "revision"
+        ],
+        "tr": [
+          "düzeltme, revizyon"
+        ],
+        "bs": [
+          "prerada",
+          "revizija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-stichhaltig",
+    "de-v-schluessig",
+    "de-v-einwand",
+    "de-v-ueberarbeiten"
+  ],
+  "sentences": [
+    {
+      "t": "Die Wahl der Methode ist nicht hinreichend begründet; hier wäre eine kurze Erläuterung wünschenswert.",
+      "translations": {
+        "en": [
+          "The choice of method is not sufficiently justified; a short explanation would be desirable here."
+        ],
+        "tr": [
+          "Yöntem seçimi yeterince gerekçelendirilmemiş; burada kısa bir açıklama arzu edilir."
+        ],
+        "bs": [
+          "Izbor metode nije dovoljno obrazložen; ovdje bi bilo poželjno kratko objašnjenje."
+        ]
+      },
+      "focus": "nicht hinreichend"
+    },
+    {
+      "t": "Ich rege an, die Einschränkungen der Studie im Fazit deutlicher zu benennen.",
+      "translations": {
+        "en": [
+          "I suggest naming the study's limitations more clearly in the conclusion."
+        ],
+        "tr": [
+          "Çalışmanın sınırlılıklarının sonuç bölümünde daha açık belirtilmesini öneriyorum."
+        ],
+        "bs": [
+          "Predlažem da se ograničenja studije jasnije navedu u zaključku."
+        ]
+      },
+      "focus": "rege an"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Welche Formulierung ist für ein Gutachten angemessen?",
+      "options": [
+        "Die Argumentation in Abschnitt 3 ist an einigen Stellen nicht ganz schlüssig; insbesondere wäre zu klären, …",
+        "Abschnitt 3 ist Unsinn.",
+        "Keine Ahnung, was die Autoren da wollen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Lob",
+          "items": [
+            "Die Fragestellung ist originell.",
+            "Der Beitrag schließt ein Desiderat der Forschung."
+          ]
+        },
+        {
+          "label": "Kritik",
+          "items": [
+            "Die Stichprobe ist nicht hinreichend beschrieben.",
+            "Die Schlussfolgerungen gehen über die Daten hinaus."
+          ]
+        },
+        {
+          "label": "Vorschlag",
+          "items": [
+            "Ich rege an, …",
+            "Wünschenswert wäre …"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Höflicher formulieren: Das Fazit ist falsch.",
+      "answers": [
+        "Das Fazit geht meines Erachtens über die Daten hinaus.",
+        "Das Fazit ist aus meiner Sicht nicht hinreichend durch die Daten gedeckt.",
+        "Das Fazit scheint mir nicht ganz schlüssig."
+      ]
+    }
+  ]
+}

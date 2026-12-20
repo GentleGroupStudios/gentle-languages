@@ -1,0 +1,214 @@
+{
+  "id": "bs-b2-c23-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A lab meeting: something went wrong with the data. The team is invented.",
+    "de": "Laborbesprechung: Probleme mit den Daten. Erfunden.",
+    "tr": "Laboratuvar toplantısı: verilerde sorun var. Uydurma."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-greska-u-mjerenju",
+      "t": "greška u mjerenju",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "greške u mjerenju",
+      "translations": {
+        "en": [
+          "measurement error"
+        ],
+        "de": [
+          "der Messfehler",
+          "Messfehler"
+        ],
+        "tr": [
+          "ölçüm hatası"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-rok-za-predaju",
+      "t": "rok za predaju",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "submission deadline"
+        ],
+        "de": [
+          "die Abgabefrist",
+          "Abgabefrist"
+        ],
+        "tr": [
+          "teslim tarihi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ne-valja",
+      "t": "ne valja",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it’s no good",
+          "something’s wrong",
+          "it's no good",
+          "something's wrong"
+        ],
+        "de": [
+          "es taugt nicht"
+        ],
+        "tr": [
+          "olmuyor",
+          "bir sorun var"
+        ]
+      },
+      "register": "colloquial"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-eksperiment",
+    "bs-v-ponoviti"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Sastanak u laboratoriji",
+      "de": "Laborbesprechung",
+      "tr": "Laboratuvar toplantısı"
+    },
+    "context": {
+      "en": "The head of the lab, Prof. Kurtović, and two doctoral students, Jasmin and Elma (all invented).",
+      "de": "Laborleiterin Prof. Kurtović und zwei Doktoranden (erfunden).",
+      "tr": "Laboratuvar başkanı Prof. Kurtović ve iki doktora öğrencisi (uydurma)."
+    },
+    "lines": [
+      {
+        "speaker": "Prof. Kurtović",
+        "t": "Dakle, gdje smo? Rok za predaju rada je za tri sedmice.",
+        "translations": {
+          "en": "So, where are we? The submission deadline for the paper is in three weeks.",
+          "de": "Also, wo stehen wir? Abgabefrist ist in drei Wochen.",
+          "tr": "Evet, ne durumdayız? Makalenin teslim tarihi üç hafta sonra."
+        }
+      },
+      {
+        "speaker": "Jasmin",
+        "t": "Imamo problem. Nešto ne valja s mjerenjima iz prošlog mjeseca – vrijednosti su nelogično visoke.",
+        "translations": {
+          "en": "We have a problem. Something’s wrong with last month’s measurements – the values are illogically high.",
+          "de": "Wir haben ein Problem. Mit den Messungen vom letzten Monat stimmt etwas nicht – die Werte sind unlogisch hoch.",
+          "tr": "Bir sorunumuz var. Geçen ayki ölçümlerde bir sorun var – değerler mantıksız derecede yüksek."
+        }
+      },
+      {
+        "speaker": "Elma",
+        "t": "Mislim da je greška u mjerenju. Instrument nije bio kalibriran nakon servisa.",
+        "translations": {
+          "en": "I think it’s a measurement error. The instrument wasn’t calibrated after servicing.",
+          "de": "Ich glaube, es ist ein Messfehler. Das Gerät wurde nach der Wartung nicht kalibriert.",
+          "tr": "Bence ölçüm hatası. Cihaz servisten sonra kalibre edilmedi."
+        }
+      },
+      {
+        "speaker": "Prof. Kurtović",
+        "t": "Onda nemamo izbora: te podatke ne smijemo koristiti. Morate ponoviti eksperiment.",
+        "translations": {
+          "en": "Then we have no choice: we mustn’t use that data. You have to repeat the experiment.",
+          "de": "Dann haben wir keine Wahl: Diese Daten dürfen wir nicht verwenden. Ihr müsst das Experiment wiederholen.",
+          "tr": "O zaman seçeneğimiz yok: bu verileri kullanamayız. Deneyi tekrarlamanız gerekiyor."
+        }
+      },
+      {
+        "speaker": "Jasmin",
+        "t": "A rok? Ne bismo li mogli samo izbaciti najviše vrijednosti?",
+        "translations": {
+          "en": "And the deadline? Couldn’t we just remove the highest values?",
+          "de": "Und die Frist? Könnten wir nicht einfach die höchsten Werte weglassen?",
+          "tr": "Peki teslim tarihi? En yüksek değerleri çıkarıp atamaz mıyız?"
+        }
+      },
+      {
+        "speaker": "Prof. Kurtović",
+        "t": "Ne. To bi bilo „uljepšavanje“ podataka. Radije ću tražiti produženje roka nego objaviti nešto u šta nismo sigurni.",
+        "translations": {
+          "en": "No. That would be “beautifying” the data. I’d rather ask for an extension than publish something we’re not sure of.",
+          "de": "Nein. Das wäre „Schönen“ der Daten. Ich bitte lieber um Fristverlängerung, als etwas Unsicheres zu veröffentlichen.",
+          "tr": "Hayır. Bu, verileri “güzelleştirmek” olur. Emin olmadığımız bir şeyi yayımlamaktansa süre uzatımı istemeyi tercih ederim."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What caused the problem?",
+        "de": "Was verursachte das Problem?",
+        "tr": "Soruna ne yol açtı?"
+      },
+      "options": [
+        {
+          "en": "an uncalibrated instrument",
+          "de": "ein unkalibriertes Gerät",
+          "tr": "kalibre edilmemiş bir cihaz"
+        },
+        {
+          "en": "a lost file",
+          "de": "eine verlorene Datei",
+          "tr": "kayıp bir dosya"
+        },
+        {
+          "en": "a power cut",
+          "de": "ein Stromausfall",
+          "tr": "elektrik kesintisi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does the professor reject Jasmin’s idea?",
+        "de": "Warum lehnt die Professorin Jasmins Idee ab?",
+        "tr": "Profesör Jasmin’in fikrini neden reddediyor?"
+      },
+      "options": [
+        {
+          "en": "it would be manipulating the data",
+          "de": "es wäre Datenmanipulation",
+          "tr": "veri manipülasyonu olurdu"
+        },
+        {
+          "en": "it takes too long",
+          "de": "es dauert zu lange",
+          "tr": "çok uzun sürer"
+        },
+        {
+          "en": "it is too expensive",
+          "de": "es ist zu teuer",
+          "tr": "çok pahalı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "Your results don’t support your hypothesis a week before the deadline. What is the most honest step?",
+        "de": "Deine Ergebnisse stützen die Hypothese nicht.",
+        "tr": "Sonuçlarınız hipotezi desteklemiyor."
+      },
+      "options": [
+        "Prikazati rezultate onakve kakvi jesu i objasniti moguće razloge.",
+        "Promijeniti brojeve.",
+        "Izbaciti neugodne podatke bez objašnjenja."
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "de-c1-c23-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Relative clauses referring to whole sentences: Er kam zu spät, was niemanden überraschte.",
+    "tr": "Bütün cümleye gönderme yapan ilgi cümleleri.",
+    "bs": "Odnosne rečenice koje se odnose na cijelu rečenicu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-maibaum",
+      "t": "Maibaum",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Maibäume",
+      "translations": {
+        "en": [
+          "maypole"
+        ],
+        "tr": [
+          "1 Mayıs direği"
+        ],
+        "bs": [
+          "majsko drvo"
+        ]
+      }
+    },
+    {
+      "id": "de-v-wodurch",
+      "t": "wodurch",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "whereby, as a result of which"
+        ],
+        "tr": [
+          "bu sayede"
+        ],
+        "bs": [
+          "čime",
+          "zbog čega"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-relative-clauses-complex",
+    "summary": {
+      "en": "was refers to the whole preceding clause; with prepositions use wo(r)- + preposition: worüber, womit, wodurch, wofür.",
+      "tr": "was ve wo(r)- + edat.",
+      "bs": "was i wo(r)- + prijedlog."
+    },
+    "examples": [
+      {
+        "t": "Die Gemeinde hat den Maibaum abgesagt, worüber sich viele ärgerten.",
+        "translations": {
+          "en": "The municipality cancelled the maypole, which annoyed many people.",
+          "tr": "Belediye 1 Mayıs direğini iptal etti, buna birçok kişi kızdı.",
+          "bs": "Općina je otkazala majsko drvo, zbog čega su se mnogi naljutili."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbinden Sie mit „wodurch“: Das Fest zieht viele Touristen an. Dadurch verdienen die Wirte gut.",
+      "answers": [
+        "Das Fest zieht viele Touristen an, wodurch die Wirte gut verdienen."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Sie hat den Preis gewonnen, ___ sie selbst nicht gerechnet hatte. Er sagte nichts, ___ alle irritierte.",
+      "blanks": [
+        {
+          "answers": [
+            "womit"
+          ],
+          "options": [
+            "womit",
+            "was",
+            "wofür"
+          ]
+        },
+        {
+          "answers": [
+            "was"
+          ],
+          "options": [
+            "was",
+            "das",
+            "wo"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Alles, was du brauchst, ist Geduld.",
+        "Alles, das du brauchst, ist Geduld.",
+        "Alles, wo du brauchst, ist Geduld."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "bezieht sich auf ein Nomen",
+          "items": [
+            "das Dorf, in dem ich aufwuchs",
+            "der Brauch, den wir pflegen"
+          ]
+        },
+        {
+          "label": "bezieht sich auf den ganzen Satz",
+          "items": [
+            "…, was mich überraschte",
+            "…, worüber alle lachten"
+          ]
+        }
+      ]
+    }
+  ]
+}

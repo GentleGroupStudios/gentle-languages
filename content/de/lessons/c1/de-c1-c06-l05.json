@@ -1,0 +1,133 @@
+{
+  "id": "de-c1-c06-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reported claims: Der Chef will davon nichts gewusst haben. Die Firma soll …",
+    "tr": "Aktarılan iddialar: Der Chef will davon nichts gewusst haben. Die Firma soll …",
+    "bs": "Prenesene tvrdnje: Der Chef will davon nichts gewusst haben. Die Firma soll …"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-geruecht-c1",
+      "t": "Gerücht",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gerüchte",
+      "translations": {
+        "en": [
+          "rumour"
+        ],
+        "tr": [
+          "söylenti"
+        ],
+        "bs": [
+          "glasina"
+        ]
+      }
+    },
+    {
+      "id": "de-v-schuldzuweisung",
+      "t": "Schuldzuweisung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Schuldzuweisungen",
+      "translations": {
+        "en": [
+          "assignment of blame"
+        ],
+        "tr": [
+          "suçu birine yükleme"
+        ],
+        "bs": [
+          "prebacivanje krivice"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Die Geschäftsführung soll den Umzug schon im Frühjahr beschlossen haben.",
+      "translations": {
+        "en": [
+          "Management is said to have decided on the move back in the spring."
+        ],
+        "tr": [
+          "Yönetimin taşınmaya daha ilkbaharda karar verdiği söyleniyor."
+        ],
+        "bs": [
+          "Navodno je uprava još na proljeće odlučila o preseljenju."
+        ]
+      },
+      "focus": "soll"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-modal-verbs-subjective",
+    "summary": {
+      "en": "wollen + (perfect) infinitive = the subject claims it about themselves; sollen + (perfect) infinitive = others say it. Both express doubt or distance.",
+      "tr": "wollen = öznenin kendi iddiası; sollen = başkalarının söylediği.",
+      "bs": "wollen = tvrdnja subjekta o sebi; sollen = drugi tako kažu."
+    },
+    "examples": [
+      {
+        "t": "Der Abteilungsleiter will von den Überstunden nichts gewusst haben.",
+        "translations": {
+          "en": "The head of department claims not to have known about the overtime.",
+          "tr": "Bölüm müdürü fazla mesailerden haberi olmadığını iddia ediyor.",
+          "bs": "Šef odjela tvrdi da nije znao za prekovremene sate."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „wollen“: Er behauptet, er habe die Unterlagen pünktlich abgegeben.",
+      "answers": [
+        "Er will die Unterlagen pünktlich abgegeben haben."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „sollen“: Es heißt, dass der Vorstand zurückgetreten ist.",
+      "answers": [
+        "Der Vorstand soll zurückgetreten sein."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "wollen (eigene Behauptung)",
+          "items": [
+            "Sie will nichts gesehen haben.",
+            "Er will es allein geschafft haben."
+          ]
+        },
+        {
+          "label": "sollen (Gerücht / Bericht)",
+          "items": [
+            "Die Firma soll verkauft worden sein.",
+            "Er soll gekündigt haben."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "„Sie will den Fehler sofort gemeldet haben.“ Was meint der Sprecher?",
+      "options": [
+        "Sie behauptet das – ob es stimmt, ist unsicher.",
+        "Sie möchte den Fehler in Zukunft melden.",
+        "Sie musste den Fehler melden."
+      ],
+      "correct": 0
+    }
+  ]
+}

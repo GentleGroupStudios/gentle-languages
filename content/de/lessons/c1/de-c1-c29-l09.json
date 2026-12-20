@@ -1,0 +1,128 @@
+{
+  "id": "de-c1-c29-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: sounding natural with particles.",
+    "tr": "Konuşma: edatlarla doğal konuşmak.",
+    "bs": "Govor: zvučati prirodno uz čestice."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-mal-eben",
+      "t": "mal eben",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "just quickly (colloquial)"
+        ],
+        "tr": [
+          "hemen bir (gündelik)"
+        ],
+        "bs": [
+          "samo na brzinu (kolokv.)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-etwa-partikel",
+    "de-v-bloss-partikel",
+    "de-v-das-ist-ja-wohl-die-hoehe"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-modal-particles-advanced",
+    "summary": {
+      "en": "Without particles, spoken German can sound abrupt: Komm her! vs. Komm doch mal her!",
+      "tr": "Edatsız konuşma sert duyulabilir.",
+      "bs": "Bez čestica govor može zvučati grubo."
+    },
+    "examples": [
+      {
+        "t": "Setz dich doch! Willst du was trinken? Nimm dir ruhig, was du magst.",
+        "translations": {
+          "en": "Do sit down! Want something to drink? Help yourself to whatever you like.",
+          "tr": "Otursana! Bir şey içer misin? Ne istersen al, çekinme.",
+          "bs": "Sjedi! Hoćeš nešto popiti? Slobodno uzmi šta voliš."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Freundlicher mit „doch mal“: Hilf mir!",
+      "answers": [
+        "Hilf mir doch mal!"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Erlaubnis mit „ruhig“: Du kannst das Fenster aufmachen.",
+      "answers": [
+        "Du kannst ruhig das Fenster aufmachen.",
+        "Mach ruhig das Fenster auf."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A friend visits you for the first time. Welcome them naturally using particles (doch, mal, ruhig, denn, eigentlich).",
+        "tr": "Bir arkadaşınız sizi ilk kez ziyaret ediyor. Edatlarla doğal karşılayın.",
+        "bs": "Prijatelj vas prvi put posjećuje. Dočekajte ga prirodno uz čestice."
+      },
+      "turns": [
+        {
+          "speaker": "Freundin",
+          "t": "Hallo! Wow, schöne Wohnung! Soll ich die Schuhe ausziehen?",
+          "translations": {
+            "en": "Hi! Wow, nice flat! Should I take my shoes off?",
+            "tr": "Merhaba! Vay, güzel ev! Ayakkabılarımı çıkarayım mı?",
+            "bs": "Zdravo! Vau, lijep stan! Da izujem cipele?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Musst du nicht, behalt sie ruhig an. Komm doch rein!",
+          "learner": true,
+          "options": [
+            "Musst du nicht, behalt sie ruhig an. Komm doch rein!",
+            "Ja. Rein.",
+            "Schuhe aus, sofort."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Freundin",
+          "t": "Danke! Seit wann wohnst du denn hier?",
+          "translations": {
+            "en": "Thanks! How long have you lived here?",
+            "tr": "Teşekkürler! Ne zamandır burada oturuyorsun?",
+            "bs": "Hvala! Od kad ti živiš ovdje?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Seit März eigentlich. Setz dich doch – willst du was trinken?",
+          "learner": true,
+          "options": [
+            "Seit März eigentlich. Setz dich doch – willst du was trinken?",
+            "Seit März.",
+            "Warum fragst du?"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "audioText": "Komm doch mal her und setz dich ruhig zu uns!",
+      "text": "Komm doch mal her und setz dich ruhig zu uns!"
+    }
+  ]
+}

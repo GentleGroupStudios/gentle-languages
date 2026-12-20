@@ -1,0 +1,200 @@
+{
+  "id": "de-c1-c06-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: what went wrong in the team? Colleagues speculate about a failed launch.",
+    "tr": "Dinleme: ekipte ne ters gitti? Meslektaşlar başarısız bir lansman hakkında tahmin yürütüyor.",
+    "bs": "Slušanje: šta je pošlo po zlu u timu? Kolege nagađaju o neuspjelom lansiranju."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-schieflaufen",
+      "t": "schieflaufen",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to go wrong"
+        ],
+        "tr": [
+          "ters gitmek"
+        ],
+        "bs": [
+          "poći po zlu"
+        ]
+      },
+      "register": "colloquial",
+      "forms": {
+        "3sg": "läuft schief",
+        "perfect": "ist schiefgelaufen"
+      }
+    },
+    {
+      "id": "de-v-versaeumnis",
+      "t": "Versäumnis",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Versäumnisse",
+      "translations": {
+        "en": [
+          "omission, failure (to do sth.)"
+        ],
+        "tr": [
+          "ihmal"
+        ],
+        "bs": [
+          "propust"
+        ]
+      }
+    },
+    {
+      "id": "de-v-suendenbock",
+      "t": "Sündenbock",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Sündenböcke",
+      "translations": {
+        "en": [
+          "scapegoat"
+        ],
+        "tr": [
+          "günah keçisi"
+        ],
+        "bs": [
+          "žrtveno janje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-schuldzuweisung",
+    "de-v-vermutung-c1"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Was ist schiefgelaufen?",
+      "tr": "Ne ters gitti?",
+      "bs": "Šta je pošlo po zlu?"
+    },
+    "context": {
+      "en": "After a (fictional) app launch failed, three colleagues talk in the kitchen.",
+      "tr": "(Kurgusal) bir uygulama lansmanı başarısız olduktan sonra üç meslektaş mutfakta konuşuyor.",
+      "bs": "Nakon neuspjelog lansiranja (izmišljene) aplikacije, troje kolega razgovara u kuhinji."
+    },
+    "lines": [
+      {
+        "speaker": "Jana",
+        "t": "Hast du gehört? Die App hatte am ersten Tag über tausend Beschwerden. Der Login soll stundenlang nicht funktioniert haben.",
+        "translations": {
+          "en": "Did you hear? The app had over a thousand complaints on the first day. The login is said not to have worked for hours.",
+          "tr": "Duydun mu? Uygulama ilk gün binden fazla şikâyet aldı. Girişin saatlerce çalışmadığı söyleniyor.",
+          "bs": "Jesi li čuo? Aplikacija je prvog dana imala preko hiljadu pritužbi. Prijava navodno satima nije radila."
+        }
+      },
+      {
+        "speaker": "Tobias",
+        "t": "Das dürfte an den Lasttests gelegen haben. Die müssen viel zu spät gemacht worden sein – wenn überhaupt.",
+        "translations": {
+          "en": "That probably came down to the load tests. They must have been done far too late – if at all.",
+          "tr": "Bu muhtemelen yük testlerinden kaynaklanıyordu. Çok geç yapılmış olmalılar – yapıldılarsa tabii.",
+          "bs": "To je vjerovatno bilo zbog testova opterećenja. Mora da su urađeni prekasno – ako su uopšte urađeni."
+        }
+      },
+      {
+        "speaker": "Jana",
+        "t": "Und der Projektleiter will von den Problemen nichts gewusst haben. Das glaube ich ihm nicht – das Team hat doch zweimal gewarnt.",
+        "translations": {
+          "en": "And the project lead claims not to have known about the problems. I don't believe him – the team warned twice.",
+          "tr": "Proje yöneticisi de sorunlardan haberi olmadığını iddia ediyor. Ona inanmıyorum – ekip iki kez uyarmıştı.",
+          "bs": "A voditelj projekta tvrdi da nije znao za probleme. Ne vjerujem mu – tim je dva puta upozorio."
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Moment. Vielleicht hat er die Warnungen ja nie bekommen. Die Mails könnten im Verteiler hängen geblieben sein. Lasst uns nicht vorschnell einen Sündenbock suchen.",
+        "translations": {
+          "en": "Hang on. Maybe he never got the warnings. The e-mails could have got stuck in the mailing list. Let's not rush to find a scapegoat.",
+          "tr": "Bir dakika. Belki uyarıları hiç almadı. E-postalar dağıtım listesinde takılıp kalmış olabilir. Hemen bir günah keçisi aramayalım.",
+          "bs": "Čekajte. Možda upozorenja nikad nije ni dobio. Mailovi su mogli zapeti u listi primalaca. Nemojmo brzopleto tražiti žrtveno janje."
+        }
+      },
+      {
+        "speaker": "Tobias",
+        "t": "Stimmt schon. Am Ende war es wahrscheinlich eine Kette von Versäumnissen – Zeitdruck, keine Tests, unklare Zuständigkeiten.",
+        "translations": {
+          "en": "True enough. In the end it was probably a chain of omissions – time pressure, no tests, unclear responsibilities.",
+          "tr": "Doğru. Sonuçta muhtemelen bir ihmaller zinciriydi – zaman baskısı, test yok, belirsiz sorumluluklar.",
+          "bs": "Tačno. Na kraju je to vjerovatno bio lanac propusta – vremenski pritisak, bez testova, nejasne nadležnosti."
+        }
+      },
+      {
+        "speaker": "Selin",
+        "t": "Genau deshalb sollten wir eine Fehleranalyse ohne Schuldzuweisungen machen. Sonst passiert beim nächsten Mal dasselbe.",
+        "translations": {
+          "en": "That's exactly why we should do an error analysis without blaming anyone. Otherwise the same thing will happen next time.",
+          "tr": "Tam da bu yüzden suçlama yapmadan bir hata analizi yapmalıyız. Yoksa bir dahaki sefere aynısı olur.",
+          "bs": "Upravo zato trebamo napraviti analizu grešaka bez prebacivanja krivice. Inače će se sljedeći put desiti isto."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Was vermutet Tobias als Ursache?",
+      "options": [
+        "Die Lasttests wurden zu spät oder gar nicht gemacht.",
+        "Die Nutzer waren zu ungeduldig.",
+        "Der Server wurde gestohlen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Welche alternative Erklärung bietet Selin an?",
+      "options": [
+        "Die Warnmails könnten den Projektleiter nie erreicht haben.",
+        "Der Projektleiter war im Urlaub.",
+        "Die Beschwerden waren gefälscht."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Der Login soll nicht funktioniert haben. Das dürfte an den Lasttests gelegen haben. Er will nichts gewusst haben. Die Mails könnten hängen geblieben sein.",
+      "pairs": [
+        {
+          "left": "Der Login soll nicht funktioniert haben.",
+          "right": "Gerücht / Bericht"
+        },
+        {
+          "left": "Das dürfte an den Lasttests gelegen haben.",
+          "right": "wahrscheinliche Vermutung"
+        },
+        {
+          "left": "Er will nichts gewusst haben.",
+          "right": "Behauptung des Subjekts"
+        },
+        {
+          "left": "Die Mails könnten hängen geblieben sein.",
+          "right": "vorsichtige Möglichkeit"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Was ist Selins Haltung?",
+      "options": [
+        "Sie warnt vor vorschnellen Schuldzuweisungen und will die Ursachen sachlich klären.",
+        "Sie verteidigt die App als fehlerfrei.",
+        "Sie will den Projektleiter entlassen."
+      ],
+      "correct": 0
+    }
+  ]
+}

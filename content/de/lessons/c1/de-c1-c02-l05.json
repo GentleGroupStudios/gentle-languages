@@ -1,0 +1,138 @@
+{
+  "id": "de-c1-c02-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reported questions and requests: Er fragte, ob …; sie forderte, man solle …",
+    "tr": "Aktarılan sorular ve ricalar: Er fragte, ob …; sie forderte, man solle …",
+    "bs": "Prenesena pitanja i zahtjevi: Er fragte, ob …; sie forderte, man solle …"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-auffordern",
+      "t": "auffordern",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fordert auf",
+        "praeteritum": "forderte auf",
+        "perfect": "hat aufgefordert"
+      },
+      "translations": {
+        "en": [
+          "to call upon, request"
+        ],
+        "tr": [
+          "çağrıda bulunmak, istemek"
+        ],
+        "bs": [
+          "pozvati",
+          "zatražiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gutachterin",
+      "t": "Gutachterin",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Gutachterinnen",
+      "translations": {
+        "en": [
+          "reviewer, expert assessor"
+        ],
+        "tr": [
+          "hakem, bilirkişi"
+        ],
+        "bs": [
+          "recenzentica",
+          "vještakinja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Der Vorsitzende bat, man möge sich kurz fassen.",
+      "translations": {
+        "en": [
+          "The chair asked people to be brief."
+        ],
+        "tr": [
+          "Başkan kısa konuşulmasını rica etti."
+        ],
+        "bs": [
+          "Predsjedavajući je zamolio da se govori kratko."
+        ]
+      },
+      "focus": "möge"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-indirect-speech-advanced",
+    "summary": {
+      "en": "Yes/no question → ob + Konjunktiv I; W-question keeps the question word; command → solle; polite request → möge.",
+      "tr": "Evet/hayır sorusu → ob; soru sözcüğü korunur; emir → solle; kibar rica → möge.",
+      "bs": "Da/ne pitanje → ob; upitna riječ ostaje; naredba → solle; učtiva molba → möge."
+    },
+    "examples": [
+      {
+        "t": "Die Gutachterin wollte wissen, weshalb keine Kontrollgruppe gebildet worden sei.",
+        "translations": {
+          "en": "The reviewer wanted to know why no control group had been formed.",
+          "tr": "Hakem neden bir kontrol grubu oluşturulmadığını bilmek istedi.",
+          "bs": "Recenzentica je htjela znati zašto nije formirana kontrolna grupa."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Indirekt: Die Studentin fragte: „Darf ich Wikipedia zitieren?“",
+      "answers": [
+        "Die Studentin fragte, ob sie Wikipedia zitieren dürfe."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Indirekt: Der Gutachter forderte: „Begründen Sie die Auswahl der Stichprobe!“",
+      "answers": [
+        "Der Gutachter forderte, man solle die Auswahl der Stichprobe begründen.",
+        "Der Gutachter forderte, sie solle die Auswahl der Stichprobe begründen.",
+        "Der Gutachter forderte, er solle die Auswahl der Stichprobe begründen.",
+        "Der Gutachter forderte, die Autoren sollten die Auswahl der Stichprobe begründen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Sie wollte wissen, wann die Frist ende.",
+        "Sie wollte wissen, wann endet die Frist.",
+        "Sie wollte wissen, ob wann die Frist ende."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Die Professorin bat die Studierenden, sie ___ ihre Arbeiten bis Freitag hochladen.",
+      "blanks": [
+        {
+          "answers": [
+            "mögen"
+          ],
+          "options": [
+            "mögen",
+            "möge",
+            "mochten"
+          ]
+        }
+      ]
+    }
+  ]
+}

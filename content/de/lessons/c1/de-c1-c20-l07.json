@@ -1,0 +1,222 @@
+{
+  "id": "de-c1-c20-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: what does this curve tell us? Interpreting a chart with a colleague.",
+    "tr": "Diyalog: Bu eğri bize ne söylüyor?",
+    "bs": "Dijalog: Šta nam govori ova kriva?"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-kurve-grafik",
+      "t": "Kurve",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kurven",
+      "translations": {
+        "en": [
+          "curve"
+        ],
+        "tr": [
+          "eğri"
+        ],
+        "bs": [
+          "kriva",
+          "krivulja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ausreisser",
+      "t": "Ausreißer",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Ausreißer",
+      "translations": {
+        "en": [
+          "outlier"
+        ],
+        "tr": [
+          "aykırı değer"
+        ],
+        "bs": [
+          "ekstremna vrijednost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-abflachen",
+      "t": "abflachen",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to flatten out"
+        ],
+        "tr": [
+          "düzleşmek"
+        ],
+        "bs": [
+          "izravnati se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-korrelation",
+      "t": "Korrelation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Korrelationen",
+      "translations": {
+        "en": [
+          "correlation"
+        ],
+        "tr": [
+          "korelasyon"
+        ],
+        "bs": [
+          "korelacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-in-dem-masse-wie",
+    "de-v-ueberproportional"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Was sagt uns diese Kurve?",
+      "tr": "Bu eğri bize ne söylüyor?",
+      "bs": "Šta nam govori ova kriva?"
+    },
+    "context": {
+      "en": "Two colleagues in a (fictional) consultancy look at a chart of income and life satisfaction.",
+      "tr": "(Kurgusal) bir danışmanlık şirketinde iki iş arkadaşı gelir ve yaşam memnuniyeti grafiğine bakıyor.",
+      "bs": "Dvoje kolega u (izmišljenoj) konsultantskoj firmi gledaju grafikon dohotka i zadovoljstva životom."
+    },
+    "lines": [
+      {
+        "speaker": "Paula",
+        "t": "Schau mal: Auf der x-Achse das Haushaltseinkommen, auf der y-Achse die Lebenszufriedenheit. Am Anfang steigt die Kurve steil an.",
+        "translations": {
+          "en": "Look: household income on the x-axis, life satisfaction on the y-axis. At the beginning the curve rises steeply.",
+          "tr": "Bak: x ekseninde hane geliri, y ekseninde yaşam memnuniyeti. Başta eğri dik bir şekilde yükseliyor.",
+          "bs": "Pogledaj: na x-osi dohodak domaćinstva, na y-osi zadovoljstvo životom. Na početku kriva strmo raste."
+        }
+      },
+      {
+        "speaker": "Malik",
+        "t": "Und dann flacht sie ab. Je höher das Einkommen, desto weniger bringt jeder zusätzliche Euro an Zufriedenheit.",
+        "translations": {
+          "en": "And then it flattens out. The higher the income, the less each additional euro adds in satisfaction.",
+          "tr": "Sonra düzleşiyor. Gelir ne kadar yüksekse, her ek avro memnuniyete o kadar az katkı sağlıyor.",
+          "bs": "A onda se izravnava. Što je dohodak veći, to svaki dodatni euro manje doprinosi zadovoljstvu."
+        }
+      },
+      {
+        "speaker": "Paula",
+        "t": "Genau. Aber Vorsicht: Das ist eine Korrelation. Daraus folgt nicht, dass Geld glücklich macht – vielleicht sind zufriedene Menschen auch einfach erfolgreicher im Beruf.",
+        "translations": {
+          "en": "Exactly. But careful: that's a correlation. It doesn't follow that money makes you happy – maybe satisfied people are simply more successful at work.",
+          "tr": "Aynen. Ama dikkat: Bu bir korelasyon. Paranın mutlu ettiği sonucu çıkmaz – belki memnun insanlar işte daha başarılıdır.",
+          "bs": "Tačno. Ali oprez: to je korelacija. Iz toga ne slijedi da novac čini sretnim – možda su zadovoljni ljudi jednostavno uspješniji na poslu."
+        }
+      },
+      {
+        "speaker": "Malik",
+        "t": "Stimmt. Und was ist mit dem Punkt hier ganz oben links?",
+        "translations": {
+          "en": "True. And what about this point at the top left?",
+          "tr": "Doğru. Peki sol üstteki bu nokta?",
+          "bs": "Tačno. A šta je s ovom tačkom gore lijevo?"
+        }
+      },
+      {
+        "speaker": "Paula",
+        "t": "Ein Ausreißer – wahrscheinlich eine sehr kleine Gruppe. Den sollten wir im Bericht erwähnen, aber nicht überbewerten.",
+        "translations": {
+          "en": "An outlier – probably a very small group. We should mention it in the report but not overrate it.",
+          "tr": "Bir aykırı değer – muhtemelen çok küçük bir grup. Raporda belirtmeliyiz ama abartmamalıyız.",
+          "bs": "Ekstremna vrijednost – vjerovatno vrlo mala grupa. Trebamo je spomenuti u izvještaju, ali ne precjenjivati."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Wie verläuft die Kurve?",
+      "options": [
+        "Zuerst steigt sie steil an, dann flacht sie ab.",
+        "Sie fällt konstant.",
+        "Sie bleibt immer gleich."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Warum betont Paula, dass es „eine Korrelation“ ist?",
+      "options": [
+        "Ein Zusammenhang beweist noch keine Ursache.",
+        "Sie mag keine Statistik.",
+        "Die Daten sind gefälscht."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Interpret a chart with a colleague: describe the trend, use je … desto / in dem Maße, wie, and warn against overinterpretation.",
+        "tr": "Bir iş arkadaşınızla grafik yorumlayın.",
+        "bs": "Tumačite grafikon s kolegom."
+      },
+      "turns": [
+        {
+          "speaker": "Kollege",
+          "t": "Die Grafik zeigt Bildungsjahre und Einkommen. Was siehst du?",
+          "translations": {
+            "en": "The chart shows years of education and income. What do you see?",
+            "tr": "Grafik eğitim yılları ve geliri gösteriyor. Ne görüyorsun?",
+            "bs": "Grafikon pokazuje godine obrazovanja i dohodak. Šta vidiš?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Je mehr Bildungsjahre, desto höher im Schnitt das Einkommen – der Zusammenhang ist deutlich.",
+          "learner": true,
+          "options": [
+            "Je mehr Bildungsjahre, desto höher im Schnitt das Einkommen – der Zusammenhang ist deutlich.",
+            "Eine Grafik.",
+            "Bildung ist langweilig."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollege",
+          "t": "Also macht Bildung reich?",
+          "translations": {
+            "en": "So education makes you rich?",
+            "tr": "Yani eğitim zengin mi ediyor?",
+            "bs": "Dakle obrazovanje čini bogatim?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Nicht unbedingt: Das ist eine Korrelation. Auch die Herkunft könnte beides beeinflussen.",
+          "learner": true,
+          "options": [
+            "Nicht unbedingt: Das ist eine Korrelation. Auch die Herkunft könnte beides beeinflussen.",
+            "Ja, auf jeden Fall.",
+            "Keine Ahnung."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

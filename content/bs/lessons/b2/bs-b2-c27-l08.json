@@ -1,0 +1,150 @@
+{
+  "id": "bs-b2-c27-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Standard vs. colloquial: rewrite a chatty message in standard language.",
+    "de": "Standard vs. Umgangssprache: eine lockere Nachricht umschreiben.",
+    "tr": "Standart ve gündelik dil: samimi bir mesajı standart dile çevirin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-neutralan-b2",
+      "t": "neutralan",
+      "pos": "adjective",
+      "forms": {
+        "f": "neutralna",
+        "n": "neutralno"
+      },
+      "translations": {
+        "en": [
+          "neutral"
+        ],
+        "de": [
+          "neutral"
+        ],
+        "tr": [
+          "tarafsız",
+          "nötr"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-prebaciti-u-standard",
+      "t": "prebaciti u standard",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to put into standard language"
+        ],
+        "de": [
+          "in die Standardsprache übertragen"
+        ],
+        "tr": [
+          "standart dile aktarmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-razgovorni-jezik"
+  ],
+  "sentences": [
+    {
+      "t": "Za službeni dopis poruku treba prebaciti u standard i ukloniti sleng.",
+      "translations": {
+        "en": [
+          "For an official letter, the message has to be put into standard language and the slang removed."
+        ],
+        "de": [
+          "Für ein offizielles Schreiben muss die Nachricht in den Standard übertragen und der Slang entfernt werden."
+        ],
+        "tr": [
+          "Resmî bir yazı için mesaj standart dile aktarılmalı ve argo çıkarılmalı."
+        ]
+      },
+      "focus": "prebaciti u standard"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this message to a club member in neutral standard Bosnian (60–90 words): “Đe si, buraz! Raja se skuplja u subotu, ono kod Dine, oko osam. Ponesi neku klopu, a ako ne moreš doć, javi, nemoj bit fol. Ćao!” Keep all information, remove slang, use complete sentences.",
+        "de": "Schreib die Nachricht neutral (60–90 Wörter) um.",
+        "tr": "Mesajı tarafsız standart dilde yeniden yazın (60–90 kelime)."
+      },
+      "minWords": 60,
+      "maxWords": 90,
+      "rubric": [
+        "task",
+        "formality",
+        "spelling",
+        "grammar"
+      ],
+      "modelAnswer": "Zdravo,\n\npozivamo te na druženje koje organizujemo u subotu oko osam sati kod Dine. Bit će prisutni svi članovi našeg društva. Ako možeš, molimo te da poneseš nešto za jelo. Ukoliko ne možeš doći, molimo te da nam se javiš na vrijeme, kako bismo znali koliko nas dolazi.\n\nVeselimo se tvom dolasku!\n\nPozdrav,\nTarik",
+      "checklist": [
+        {
+          "en": "No slang; standard spelling (možeš, doći).",
+          "de": "Kein Slang; Standardschreibung.",
+          "tr": "Argo yok; standart yazım."
+        },
+        {
+          "en": "All information kept.",
+          "de": "Alle Informationen erhalten.",
+          "tr": "Tüm bilgiler korunmuş."
+        },
+        {
+          "en": "My text has the required length.",
+          "de": "Mein Text hat die verlangte Länge.",
+          "tr": "Metnim istenen uzunlukta."
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "colloquial/slang",
+            "de": "Umgangssprache",
+            "tr": "gündelik/argo"
+          },
+          "items": [
+            "đe",
+            "buraz",
+            "klopa",
+            "moreš"
+          ]
+        },
+        {
+          "label": {
+            "en": "standard",
+            "de": "Standard",
+            "tr": "standart"
+          },
+          "items": [
+            "gdje",
+            "brat",
+            "hrana",
+            "možeš"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “For an official letter, the message has to be put into standard language and the slang removed.”",
+        "de": "Übersetze: „Für ein offizielles Schreiben muss die Nachricht in den Standard übertragen und der Slang entfernt werden.“",
+        "tr": "Çevirin: “Resmî bir yazı için mesaj standart dile aktarılmalı ve argo çıkarılmalı.”"
+      },
+      "answers": [
+        "Za službeni dopis poruku treba prebaciti u standard i ukloniti sleng."
+      ]
+    }
+  ]
+}

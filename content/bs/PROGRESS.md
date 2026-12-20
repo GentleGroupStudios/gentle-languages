@@ -43,7 +43,7 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 | A1 | 20 chapters × 8 lessons, authored objectives | 160/160 (818 words, 38 grammar topics) — complete, all draft |
 | A2 | 25 × 8 (titles authored, objectives templated by lesson kind) | 200/200 (966 words, 46 grammar topics) — complete, all draft |
 | B1 | 30 × 10 | done, draft (see B1 section) |
-| B2 | 35 × 10 | in progress (see B2 section) |
+| B2 | 35 × 10 | complete, draft (see B2 section) |
 | C1 | 40 × 10 | 0 |
 
 ### A1 chapters
@@ -185,7 +185,7 @@ Notes on B1:
 - Facts that need checking by a native reviewer are listed in the B1 hand-off report; readings with real facts
   carry a line "(Podatke treba provjeriti …)" where appropriate. Invented people, firms and events are marked as fictional.
 
-## B2 (in progress, all draft)
+## B2 (complete, all draft)
 
 Sources: `_src/b2/cNN.js` (lessons → `lessons/b2/`), `_src/b2/g/gNN.js` (B2 grammar topics → `grammar/`),
 `_src/b2/x.js` (B2 helper module: re-exports `b1/x.js`; adds Bosnian-language reading-question helpers
@@ -223,4 +223,33 @@ into review references (`r:`).
 | c20 | Urbanizam | 10/10 | nominal-style (g01), conditional-past (g03) | 0 errors |
 | c21 | Ravnopravnost | 10/10 | gender-sensitive-language (g05, new), concessive-clauses (g02) | 0 errors |
 | c22 | Potrošačko društvo | 10/10 | comparative-advanced (B1), persuasive-language (g05) | 0 errors |
+| c23 | Istraživanje | 10/10 | academic-style-intro, passive-biti | 0 errors |
+| c24 | Film | 10/10 | narrative-tenses, reported-speech-advanced | 0 errors |
+| c25 | Posao i život | 10/10 | verbal-nouns-advanced, conditional-past | 0 errors |
+| c26 | Civilno društvo | 10/10 | purpose-clauses-advanced, formal-register | 0 errors |
+| c27 | Govori BiH | 10/10 | word-formation, standard-variants | 0 errors |
+| c28 | Etika | 10/10 | argument-structure, conditional-past | 0 errors |
+| c29 | Poslovna komunikacija | 10/10 | formal-register, conditional-polite | 0 errors |
+| c30 | Humor | 10/10 | idioms-intro, wordplay | 0 errors |
+| c31 | Globalizacija | 10/10 | nominal-style, concessive-clauses | 0 errors |
+| c32 | Književnost II | 10/10 | aorist, imperfect-recognition | 0 errors |
+| c33 | Budućnost | 10/10 | future-exact, conditional-past | 0 errors |
+| c34 | Hrana i identitet | 10/10 | word-formation, descriptive-style | 0 errors |
+| c35 | Ponavljanje B2 | 10/10 | passive-biti, verbal-adverb-past, aorist-recognition | 0 errors |
 <!-- B2-ROWS -->
+
+**B2 complete**: 350/350 lessons (c01–c35 × 10), 1,102 new vocabulary ids (no id clashes with A1–B1; 4,108 in total),
+486 sentences (no duplicates across levels), 1,696 exercises (64 distinct exercise types), 28 new B2 grammar topics
+(149 grammar files in total). Every grammar id used by a B2 lesson resolves. Validator (`validate.ts --lang bs`):
+0 errors, 30 warnings — all of them are C1-level grammar topics referenced by the blueprints that are not authored yet.
+`build.ts` succeeds (bs: 1,010 lessons).
+
+Notes on B2:
+- Schema workarounds: `case_selection`, `reverse_translation` must be choice; `listen_match` must be match;
+  `grammar_correction`, `complete_sentence`, `dictation`, `sentence_transformation` must be input; types that are
+  not in the schema (error_identification, speaker_attitude, opinion_monologue, review_writing, register_choice)
+  were replaced by existing ones; reading genre must be one of the schema values (no `review`); rubric values are
+  task/structure/coherence/vocabulary/grammar/formality/spelling/clarity; `speaker_intention` needs audio or a dialogue.
+- Copyright: no texts by Mak Dizdar or Ivo Andrić are quoted (c32); all poems and literary excerpts are original course texts.
+- Lemma overlaps kept on purpose under their own id (different sense): e.g. izvor (source), poruka-ad-b2, kora-pastry-b2,
+  mjera-cooking-b2, kuharica-cook-b2, kadar-film-b2, snimiti-film-b2, literatura-sources-b2.

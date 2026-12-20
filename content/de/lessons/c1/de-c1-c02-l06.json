@@ -1,0 +1,269 @@
+{
+  "id": "de-c1-c02-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Verbs for reporting positions: einräumen, bemängeln, postulieren …",
+    "tr": "Görüş aktaran fiiller: einräumen, bemängeln, postulieren …",
+    "bs": "Glagoli za prenošenje stavova: einräumen, bemängeln, postulieren …"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-einraeumen-zugeben",
+      "t": "einräumen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "räumt ein",
+        "praeteritum": "räumte ein",
+        "perfect": "hat eingeräumt"
+      },
+      "translations": {
+        "en": [
+          "to concede, admit"
+        ],
+        "tr": [
+          "kabul etmek"
+        ],
+        "bs": [
+          "priznati",
+          "dopustiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bemaengeln",
+      "t": "bemängeln",
+      "pos": "verb",
+      "forms": {
+        "3sg": "bemängelt",
+        "praeteritum": "bemängelte",
+        "perfect": "hat bemängelt"
+      },
+      "translations": {
+        "en": [
+          "to criticise, find fault with"
+        ],
+        "tr": [
+          "kusur bulmak, eleştirmek"
+        ],
+        "bs": [
+          "zamjeriti",
+          "kritikovati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-postulieren",
+      "t": "postulieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "postuliert",
+        "praeteritum": "postulierte",
+        "perfect": "hat postuliert"
+      },
+      "translations": {
+        "en": [
+          "to postulate"
+        ],
+        "tr": [
+          "ileri sürmek"
+        ],
+        "bs": [
+          "postulirati"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "de-v-konstatieren",
+      "t": "konstatieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "konstatiert",
+        "praeteritum": "konstatierte",
+        "perfect": "hat konstatiert"
+      },
+      "translations": {
+        "en": [
+          "to state, note"
+        ],
+        "tr": [
+          "tespit etmek"
+        ],
+        "bs": [
+          "konstatovati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-monieren",
+      "t": "monieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "moniert",
+        "praeteritum": "monierte",
+        "perfect": "hat moniert"
+      },
+      "translations": {
+        "en": [
+          "to object to, complain"
+        ],
+        "tr": [
+          "itiraz etmek, şikâyet etmek"
+        ],
+        "bs": [
+          "prigovoriti"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "de-v-anzweifeln",
+      "t": "anzweifeln",
+      "pos": "verb",
+      "forms": {
+        "3sg": "zweifelt an",
+        "praeteritum": "zweifelte an",
+        "perfect": "hat angezweifelt"
+      },
+      "translations": {
+        "en": [
+          "to question, doubt"
+        ],
+        "tr": [
+          "kuşkuyla karşılamak"
+        ],
+        "bs": [
+          "dovesti u pitanje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-untermauern",
+    "de-v-relativieren"
+  ],
+  "sentences": [
+    {
+      "t": "Die Rezensentin bemängelt, dass zentrale Begriffe nicht definiert werden.",
+      "translations": {
+        "en": [
+          "The reviewer criticises that key terms are not defined."
+        ],
+        "tr": [
+          "Eleştirmen temel kavramların tanımlanmamasını eleştiriyor."
+        ],
+        "bs": [
+          "Recenzentica zamjera što ključni pojmovi nisu definisani."
+        ]
+      },
+      "focus": "bemängelt"
+    },
+    {
+      "t": "Spätere Untersuchungen relativierten den zunächst gemessenen Effekt.",
+      "translations": {
+        "en": [
+          "Later studies qualified the effect initially measured."
+        ],
+        "tr": [
+          "Sonraki incelemeler başta ölçülen etkiyi göreceleştirdi."
+        ],
+        "bs": [
+          "Kasnija istraživanja relativizovala su prvobitno izmjereni učinak."
+        ]
+      },
+      "focus": "relativierten"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Zustimmung / Zugeständnis",
+          "items": [
+            "einräumen",
+            "bestätigen",
+            "untermauern"
+          ]
+        },
+        {
+          "label": "Kritik / Zweifel",
+          "items": [
+            "bemängeln",
+            "monieren",
+            "anzweifeln"
+          ]
+        },
+        {
+          "label": "neutral feststellen",
+          "items": [
+            "konstatieren",
+            "festhalten",
+            "darlegen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "Welches Verb passt am besten zu „zugeben, dass der Gegner in einem Punkt recht hat“?",
+      "options": [
+        "einräumen",
+        "postulieren",
+        "monieren"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Müller ___, die Stichprobe sei zu klein. Er ___ jedoch ein, dass die Methode innovativ sei. Seine Kritik ___ er mit drei Beispielen.",
+      "blanks": [
+        {
+          "answers": [
+            "bemängelt"
+          ],
+          "options": [
+            "bemängelt",
+            "räumt",
+            "postuliert"
+          ]
+        },
+        {
+          "answers": [
+            "räumt"
+          ],
+          "options": [
+            "räumt",
+            "gibt",
+            "stellt"
+          ]
+        },
+        {
+          "answers": [
+            "untermauert"
+          ],
+          "options": [
+            "untermauert",
+            "unterhält",
+            "untergräbt"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Gegenteil von „eine These untermauern“:",
+      "options": [
+        "eine These entkräften",
+        "eine These aufstellen",
+        "eine These belegen"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "de-c1-c05-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: small talk at a trade fair – opening, keeping and closing a conversation.",
+    "tr": "Konuşma: fuarda küçük sohbet – başlatmak, sürdürmek, bitirmek.",
+    "bs": "Govor: ćaskanje na sajmu – započeti, održati i završiti razgovor."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-messestand",
+      "t": "Messestand",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Messestände",
+      "translations": {
+        "en": [
+          "trade-fair stand"
+        ],
+        "tr": [
+          "fuar standı"
+        ],
+        "bs": [
+          "sajamski štand"
+        ]
+      }
+    },
+    {
+      "id": "de-v-visitenkarte",
+      "t": "Visitenkarte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Visitenkarten",
+      "translations": {
+        "en": [
+          "business card"
+        ],
+        "tr": [
+          "kartvizit"
+        ],
+        "bs": [
+          "vizitkarta"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ins-gespraech-kommen",
+      "t": "ins Gespräch kommen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to get talking"
+        ],
+        "tr": [
+          "sohbete başlamak"
+        ],
+        "bs": [
+          "započeti razgovor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "At a trade fair you meet a visitor at your company's stand. Open the conversation, show interest, mention your product briefly and close politely with an exchange of business cards.",
+        "tr": "Bir fuarda şirketinizin standında bir ziyaretçiyle karşılaşıyorsunuz. Sohbeti başlatın, ilgi gösterin, ürününüzden kısaca söz edin ve kartvizit alışverişiyle kibarca bitirin.",
+        "bs": "Na sajmu na štandu svoje firme srećete posjetioca. Započnite razgovor, pokažite interes, ukratko spomenite proizvod i učtivo završite razmjenom vizitkarti."
+      },
+      "turns": [
+        {
+          "speaker": "Besucher",
+          "t": "Guten Tag. Ich schaue mich nur ein bisschen um.",
+          "translations": {
+            "en": "Hello. I'm just having a look around.",
+            "tr": "İyi günler. Sadece biraz etrafa bakıyorum.",
+            "bs": "Dobar dan. Samo malo razgledam."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Gern, schauen Sie sich in Ruhe um. Sind Sie zum ersten Mal auf der Messe?",
+          "learner": true,
+          "options": [
+            "Gern, schauen Sie sich in Ruhe um. Sind Sie zum ersten Mal auf der Messe?",
+            "Was wollen Sie hier?",
+            "Wir schließen gleich."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Besucher",
+          "t": "Nein, schon zum dritten Mal. Aber dieses Jahr ist es besonders voll.",
+          "translations": {
+            "en": "No, it's my third time. But it's particularly busy this year.",
+            "tr": "Hayır, üçüncü kez. Ama bu yıl özellikle kalabalık.",
+            "bs": "Ne, već treći put. Ali ove godine je posebno gužva."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Das stimmt. Darf ich fragen, in welcher Branche Sie tätig sind?",
+          "learner": true,
+          "options": [
+            "Das stimmt. Darf ich fragen, in welcher Branche Sie tätig sind?",
+            "Mir ist das zu voll, ich gehe nach Hause.",
+            "Sie müssen unser Produkt kaufen."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Besucher",
+          "t": "Ich arbeite für eine Hotelkette, im Einkauf.",
+          "translations": {
+            "en": "I work for a hotel chain, in purchasing.",
+            "tr": "Bir otel zincirinde satın alma bölümünde çalışıyorum.",
+            "bs": "Radim za jedan hotelski lanac, u nabavci."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Interessant! Dann könnte unser neues Buchungssystem für Sie relevant sein. Darf ich Ihnen meine Visitenkarte geben? Sollten Sie Fragen haben, melden Sie sich gern.",
+          "learner": true,
+          "options": [
+            "Interessant! Dann könnte unser neues Buchungssystem für Sie relevant sein. Darf ich Ihnen meine Visitenkarte geben? Sollten Sie Fragen haben, melden Sie sich gern.",
+            "Ach so. Na dann, tschüss.",
+            "Hotels sind langweilig."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Sie möchten ein Messegespräch höflich beenden. Was sagen Sie?",
+      "options": [
+        "Es war schön, mit Ihnen ins Gespräch zu kommen. Ich will Sie nicht länger aufhalten – vielleicht hören wir voneinander.",
+        "Ich muss jetzt weg. Tschüss.",
+        "Sie reden zu viel."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Ein Messebesucher fragt: „Und, wie läuft die Messe für Sie bisher?“ Antworten Sie und stellen Sie eine Gegenfrage.",
+      "modelAnswer": "Danke, sehr gut! Wir hatten schon einige interessante Gespräche, gerade gestern war der Stand richtig voll. Und Sie – haben Sie schon etwas Spannendes entdeckt?"
+    }
+  ]
+}

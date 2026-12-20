@@ -1,0 +1,152 @@
+{
+  "id": "de-c1-c10-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Shifting register: Ich hab keinen Bock → Ich verspüre wenig Neigung.",
+    "tr": "Düzey değiştirmek: Ich hab keinen Bock → Ich verspüre wenig Neigung.",
+    "bs": "Promjena registra: Ich hab keinen Bock → Ich verspüre wenig Neigung."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-neigung-lust",
+      "t": "Neigung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Neigungen",
+      "translations": {
+        "en": [
+          "inclination"
+        ],
+        "tr": [
+          "eğilim, istek"
+        ],
+        "bs": [
+          "sklonost",
+          "naklonost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verspueren",
+      "t": "verspüren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verspürt",
+        "praeteritum": "verspürte",
+        "perfect": "hat verspürt"
+      },
+      "translations": {
+        "en": [
+          "to feel (a desire)"
+        ],
+        "tr": [
+          "hissetmek"
+        ],
+        "bs": [
+          "osjećati"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "de-v-behilflich-sein",
+      "t": "behilflich sein",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be of assistance"
+        ],
+        "tr": [
+          "yardımcı olmak"
+        ],
+        "bs": [
+          "biti od pomoći"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-stylistic-registers",
+    "summary": {
+      "en": "Moving up: full forms, genitive, Präteritum, formal vocabulary; moving down: contractions, Perfekt, colloquial words.",
+      "tr": "Yukarı: tam biçimler, genitif; aşağı: kısaltmalar, Perfekt.",
+      "bs": "Gore: puni oblici, genitiv; dolje: skraćenice, Perfekt."
+    },
+    "examples": [
+      {
+        "t": "Kannste mir mal helfen? → Könnten Sie mir bitte behilflich sein?",
+        "translations": {
+          "en": "Can you give me a hand? → Could you please assist me?",
+          "tr": "Bana bir yardım eder misin? → Bana yardımcı olabilir misiniz lütfen?",
+          "bs": "Možeš mi pomoći? → Biste li mi, molim, mogli pomoći?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Formell: Kannst du mir mal sagen, wo das Büro ist?",
+      "answers": [
+        "Können Sie mir bitte sagen, wo das Büro ist?",
+        "Könnten Sie mir bitte sagen, wo sich das Büro befindet?",
+        "Könnten Sie mir bitte sagen, wo das Büro ist?"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Umgangssprachlich: Ich habe heute keine Zeit, weil ich arbeiten muss.",
+      "answers": [
+        "Ich hab heut keine Zeit, ich muss arbeiten.",
+        "Ich hab heute keine Zeit, weil ich arbeiten muss.",
+        "Hab heut keine Zeit, muss arbeiten."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welche Version passt in einen Bewerbungsbrief?",
+      "options": [
+        "Ich würde mich freuen, Sie in einem persönlichen Gespräch kennenzulernen.",
+        "Wär cool, wenn wir uns mal treffen.",
+        "Ich verspüre große Neigung, Ihnen meine Aufwartung zu machen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite the message to a lecturer in a neutral, polite register.",
+        "tr": "Bir öğretim görevlisine yazılan mesajı nötr ve kibar bir düzeyde yeniden yazın.",
+        "bs": "Prepišite poruku predavaču neutralnim, učtivim registrom."
+      },
+      "minWords": 25,
+      "maxWords": 50,
+      "rubric": [
+        "formality",
+        "grammar"
+      ],
+      "modelAnswer": "Sehr geehrte Frau Dr. Wolf,\nleider kann ich morgen nicht am Seminar teilnehmen, da ich krank bin. Könnten Sie mir bitte die Folien schicken? Vielen Dank im Voraus.\nMit freundlichen Grüßen\nLina Becker",
+      "sourceText": "Hi Frau Wolf, kann morgen nicht kommen, bin krank. Schicken Sie mir die Folien? Danke, Lina",
+      "checklist": [
+        {
+          "en": "formal greeting and closing",
+          "tr": "resmî hitap ve kapanış",
+          "bs": "formalni pozdrav i završetak"
+        },
+        {
+          "en": "no slang",
+          "tr": "argo yok",
+          "bs": "bez žargona"
+        }
+      ]
+    }
+  ]
+}

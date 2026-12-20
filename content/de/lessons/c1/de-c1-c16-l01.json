@@ -1,0 +1,218 @@
+{
+  "id": "de-c1-c16-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Scenario, assumption, dilemma: the language of hypotheses.",
+    "tr": "Senaryo, varsayım, ikilem: hipotez dili.",
+    "bs": "Scenarij, pretpostavka, dilema: jezik hipoteza."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-szenario",
+      "t": "Szenario",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Szenarien",
+      "translations": {
+        "en": [
+          "scenario"
+        ],
+        "tr": [
+          "senaryo"
+        ],
+        "bs": [
+          "scenarij"
+        ]
+      }
+    },
+    {
+      "id": "de-v-annahme-hypothese",
+      "t": "Annahme",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Annahmen",
+      "translations": {
+        "en": [
+          "assumption"
+        ],
+        "tr": [
+          "varsayım"
+        ],
+        "bs": [
+          "pretpostavka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gedankenexperiment",
+      "t": "Gedankenexperiment",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gedankenexperimente",
+      "translations": {
+        "en": [
+          "thought experiment"
+        ],
+        "tr": [
+          "düşünce deneyi"
+        ],
+        "bs": [
+          "misaoni eksperiment"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hypothetisch",
+      "t": "hypothetisch",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "hypothetical"
+        ],
+        "tr": [
+          "varsayımsal"
+        ],
+        "bs": [
+          "hipotetički"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kontrafaktisch",
+      "t": "kontrafaktisch",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "counterfactual"
+        ],
+        "tr": [
+          "olgu karşıtı"
+        ],
+        "bs": [
+          "kontrafaktički"
+        ]
+      }
+    },
+    {
+      "id": "de-v-intuition",
+      "t": "Intuition",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Intuitionen",
+      "translations": {
+        "en": [
+          "intuition"
+        ],
+        "tr": [
+          "sezgi"
+        ],
+        "bs": [
+          "intuicija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-in-kauf-nehmen",
+      "t": "in Kauf nehmen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to accept (a downside)"
+        ],
+        "tr": [
+          "göze almak, katlanmak"
+        ],
+        "bs": [
+          "prihvatiti (kao cijenu)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-dilemma",
+    "de-v-hypothese",
+    "de-v-abwaegen",
+    "de-v-vorausgesetzt"
+  ],
+  "sentences": [
+    {
+      "t": "Ein Gedankenexperiment isoliert eine Frage, indem es alle störenden Details weglässt.",
+      "translations": {
+        "en": [
+          "A thought experiment isolates a question by leaving out all distracting details."
+        ],
+        "tr": [
+          "Bir düşünce deneyi rahatsız edici tüm ayrıntıları dışarıda bırakarak bir soruyu yalıtır."
+        ],
+        "bs": [
+          "Misaoni eksperiment izoluje pitanje tako što izostavlja sve ometajuće detalje."
+        ]
+      },
+      "focus": "Gedankenexperiment"
+    },
+    {
+      "t": "Wer so entscheidet, nimmt den Tod eines Menschen in Kauf.",
+      "translations": {
+        "en": [
+          "Whoever decides like that accepts the death of a person."
+        ],
+        "tr": [
+          "Böyle karar veren bir insanın ölümünü göze alır."
+        ],
+        "bs": [
+          "Ko tako odluči, prihvata smrt jednog čovjeka."
+        ]
+      },
+      "focus": "in Kauf"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "das Dilemma",
+          "right": "Lage, in der jede Wahl einen Nachteil hat"
+        },
+        {
+          "left": "die Annahme",
+          "right": "etwas, das man als gegeben voraussetzt"
+        },
+        {
+          "left": "kontrafaktisch",
+          "right": "was wäre, wenn es anders gewesen wäre"
+        },
+        {
+          "left": "die Intuition",
+          "right": "spontanes Gefühl, was richtig ist"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Rein ___ gefragt: Würden Sie für eine Million Euro Ihr Gedächtnis verkaufen?",
+      "options": [
+        "hypothetisch",
+        "kontrafaktisch gewesen",
+        "intuitiv"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "thought experiment",
+        "tr": "düşünce deneyi",
+        "bs": "misaoni eksperiment"
+      },
+      "answers": [
+        "Gedankenexperiment",
+        "das Gedankenexperiment"
+      ]
+    }
+  ]
+}

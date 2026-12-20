@@ -11,9 +11,9 @@ Generated 2026-12-20 by `scripts/content/coverage-report.ts` from `content/dist`
 | English | 110 / 150 | 1010 / 1010 / 1,410 | 4144 (7,800) | 18616 | 108 | 0 | 0 | 100% |
 | German (Deutsch) | 150 / 150 | 1010 / 1410 / 1,410 | 3287 (7,800) | 15423 | 131 | 20 | 15 | 100% |
 | Turkish (Türkçe) | 150 / 150 | 1010 / 1410 / 1,410 | 4379 (7,800) | 19359 | 131 | 9 | 0 | 100% |
-| Bosnian (Bosanski) | 150 / 150 | 660 / 1410 / 1,410 | 3006 (7,800) | 12355 | 121 | 0 | 0 | 100% |
+| Bosnian (Bosanski) | 150 / 150 | 1010 / 1410 / 1,410 | 4108 (7,800) | 18380 | 149 | 0 | 0 | 100% |
 
-**Totals:** 3690 of 5240 planned lesson slots authored (project target 5,640); 14816 vocabulary entries (target 31,200); 65753 exercises; 491 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 4040 of 5240 planned lesson slots authored (project target 5,640); 15918 vocabulary entries (target 31,200); 71778 exercises; 519 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
 
@@ -21,13 +21,13 @@ Course pairs: all 12 directed combinations are served from these 4 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 39542 |
-| grammar | 9268 |
-| listening | 6475 |
-| reading | 3239 |
-| speaking | 3022 |
-| writing | 2589 |
-| communication | 1618 |
+| vocabulary | 42812 |
+| grammar | 10189 |
+| listening | 7089 |
+| reading | 3556 |
+| speaking | 3407 |
+| writing | 2944 |
+| communication | 1781 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -429,10 +429,10 @@ Translation completeness: 48127 of 48127 multilingual text fields have all instr
 | A1 | 20 (20) | 160 / 160 (160) | 818 (800) | 3054 | 1980 | 425 | 79 | 110 | 294 | 97 | 69 | 38 | 0 | 0 | draft: 160 |
 | A2 | 25 (25) | 200 / 200 (200) | 966 (1000) | 3730 | 2384 | 445 | 168 | 114 | 382 | 136 | 101 | 46 | 0 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1222 (1500) | 5571 | 3160 | 857 | 228 | 317 | 566 | 317 | 126 | 37 | 0 | 0 | draft: 300 |
-| B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B2 | 35 (35) | 350 / 350 (350) | 1102 (2000) | 6025 | 3270 | 921 | 317 | 355 | 614 | 385 | 163 | 28 | 0 | 0 | draft: 350 |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 34256 of 34256 multilingual text fields have all instruction languages (100%).
+Translation completeness: 45800 of 45800 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -513,5 +513,40 @@ Translation completeness: 34256 of 34256 multilingual text fields have all instr
 | bs-b1-c28 | literature-intro | 10 / 10 | 191 |
 | bs-b1-c29 | rights | 10 / 10 | 202 |
 | bs-b1-c30 | b1-review | 10 / 10 | 183 |
+| bs-b2-c01 | communication | 10 / 10 | 175 |
+| bs-b2-c02 | economy | 10 / 10 | 166 |
+| bs-b2-c03 | education-debate | 10 / 10 | 170 |
+| bs-b2-c04 | healthcare | 10 / 10 | 163 |
+| bs-b2-c05 | migration | 10 / 10 | 161 |
+| bs-b2-c06 | media-landscape | 10 / 10 | 145 |
+| bs-b2-c07 | climate | 10 / 10 | 171 |
+| bs-b2-c08 | tech-society | 10 / 10 | 153 |
+| bs-b2-c09 | art | 10 / 10 | 156 |
+| bs-b2-c10 | music | 10 / 10 | 171 |
+| bs-b2-c11 | literature | 10 / 10 | 186 |
+| bs-b2-c12 | law | 10 / 10 | 188 |
+| bs-b2-c13 | politics | 10 / 10 | 191 |
+| bs-b2-c14 | memory | 10 / 10 | 183 |
+| bs-b2-c15 | coexistence | 10 / 10 | 180 |
+| bs-b2-c16 | tourism | 10 / 10 | 171 |
+| bs-b2-c17 | agriculture | 10 / 10 | 185 |
+| bs-b2-c18 | psychology | 10 / 10 | 181 |
+| bs-b2-c19 | sport-society | 10 / 10 | 185 |
+| bs-b2-c20 | urban | 10 / 10 | 177 |
+| bs-b2-c21 | equality | 10 / 10 | 172 |
+| bs-b2-c22 | consumerism | 10 / 10 | 177 |
+| bs-b2-c23 | research | 10 / 10 | 181 |
+| bs-b2-c24 | film | 10 / 10 | 179 |
+| bs-b2-c25 | work-life | 10 / 10 | 171 |
+| bs-b2-c26 | civil-society | 10 / 10 | 179 |
+| bs-b2-c27 | dialects | 10 / 10 | 171 |
+| bs-b2-c28 | ethics | 10 / 10 | 178 |
+| bs-b2-c29 | business | 10 / 10 | 168 |
+| bs-b2-c30 | humour | 10 / 10 | 182 |
+| bs-b2-c31 | globalisation | 10 / 10 | 181 |
+| bs-b2-c32 | literature-2 | 10 / 10 | 157 |
+| bs-b2-c33 | future-society | 10 / 10 | 167 |
+| bs-b2-c34 | food-identity | 10 / 10 | 166 |
+| bs-b2-c35 | b2-review | 10 / 10 | 138 |
 
 </details>

@@ -1,0 +1,112 @@
+{
+  "id": "de-c1-c02-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: paraphrasing correctly – rewording, reporting, referencing.",
+    "tr": "Yazma: doğru biçimde başka sözcüklerle anlatmak.",
+    "bs": "Pisanje: ispravno parafraziranje."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-umformulieren",
+      "t": "umformulieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "formuliert um",
+        "praeteritum": "formulierte um",
+        "perfect": "hat umformuliert"
+      },
+      "translations": {
+        "en": [
+          "to rephrase"
+        ],
+        "tr": [
+          "yeniden ifade etmek"
+        ],
+        "bs": [
+          "preformulisati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-in-eigenen-worten",
+      "t": "in eigenen Worten",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in one's own words"
+        ],
+        "tr": [
+          "kendi sözcükleriyle"
+        ],
+        "bs": [
+          "svojim riječima"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-paraphrase",
+    "de-v-sinngemaess",
+    "de-v-seitenangabe"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Original (fiktiv): „Die Digitalisierung verändert nicht nur die Arbeitsmittel, sondern auch das Selbstverständnis vieler Berufe.“ Welche Paraphrase ist gelungen?",
+      "options": [
+        "Nach Krämer (2021, S. 14) wandle die Digitalisierung neben den Werkzeugen auch das berufliche Selbstbild.",
+        "Die Digitalisierung verändert nicht nur die Arbeitsmittel, sondern auch das Selbstverständnis vieler Berufe.",
+        "Die Digitalisierung ist schlecht für viele Berufe."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Paraphrase the (fictional) source in 2–3 German sentences: change the structure and vocabulary, use Konjunktiv I or 'zufolge', and add an author–year–page reference.",
+        "tr": "(Kurgusal) kaynağı 2–3 Almanca cümleyle başka sözcüklerle anlatın: yapıyı ve sözcükleri değiştirin, Konjunktiv I ya da 'zufolge' kullanın, yazar–yıl–sayfa belirtin.",
+        "bs": "Parafrazirajte (izmišljeni) izvor u 2–3 njemačke rečenice: promijenite strukturu i riječi, koristite Konjunktiv I ili 'zufolge' i navedite autora, godinu i stranicu."
+      },
+      "minWords": 30,
+      "maxWords": 70,
+      "rubric": [
+        "task",
+        "vocabulary",
+        "grammar"
+      ],
+      "modelAnswer": "Hoffmann (2022, S. 37) zufolge sei es für den Lernerfolg weniger entscheidend, wie lange Kinder lernten, als vielmehr, wie häufig sie das Gelernte wiederholten. Kurze, regelmäßige Lerneinheiten seien daher langen, seltenen Sitzungen vorzuziehen.",
+      "sourceText": "Fiktive Quelle – Hoffmann (2022), S. 37: „Nicht die Dauer des Lernens entscheidet über den Erfolg, sondern die Häufigkeit der Wiederholung. Wer täglich zwanzig Minuten übt, lernt nachhaltiger als jemand, der einmal pro Woche drei Stunden investiert.“",
+      "checklist": [
+        {
+          "en": "new sentence structure",
+          "tr": "yeni cümle yapısı",
+          "bs": "nova struktura rečenice"
+        },
+        {
+          "en": "reporting form (Konjunktiv I / zufolge)",
+          "tr": "aktarım biçimi",
+          "bs": "oblik prenošenja"
+        },
+        {
+          "en": "reference with page",
+          "tr": "sayfalı kaynak",
+          "bs": "referenca sa stranicom"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „zufolge“: Laut Hoffmann ist Wiederholung entscheidend.",
+      "answers": [
+        "Hoffmann zufolge ist Wiederholung entscheidend.",
+        "Hoffmann zufolge sei Wiederholung entscheidend."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "de-c1-c04-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "von, durch or mittels: naming agents, causes and instruments in the passive.",
+    "tr": "von, durch ya da mittels: edilgende eden, neden ve aracı belirtmek.",
+    "bs": "von, durch ili mittels: vršilac, uzrok i sredstvo u pasivu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-mittels",
+      "t": "mittels",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "by means of"
+        ],
+        "tr": [
+          "aracılığıyla"
+        ],
+        "bs": [
+          "pomoću",
+          "putem"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "de-v-erfassen-daten",
+      "t": "erfassen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "erfasst",
+        "praeteritum": "erfasste",
+        "perfect": "hat erfasst"
+      },
+      "translations": {
+        "en": [
+          "to record, capture (data)"
+        ],
+        "tr": [
+          "kaydetmek, kapsamak"
+        ],
+        "bs": [
+          "evidentirati",
+          "obuhvatiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Die Anlage wurde durch einen Kurzschluss beschädigt.",
+      "translations": {
+        "en": [
+          "The installation was damaged by a short circuit."
+        ],
+        "tr": [
+          "Tesis bir kısa devre nedeniyle hasar gördü."
+        ],
+        "bs": [
+          "Postrojenje je oštećeno uslijed kratkog spoja."
+        ]
+      },
+      "focus": "durch"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-passive-advanced",
+    "summary": {
+      "en": "von + dat. = person/institution acting; durch + acc. = cause or means; mittels + gen. = instrument (formal).",
+      "tr": "von = yapan; durch = neden/araç; mittels = alet.",
+      "bs": "von = vršilac; durch = uzrok/sredstvo; mittels = instrument."
+    },
+    "examples": [
+      {
+        "t": "Die Messwerte wurden mittels eines Sensors erfasst und von zwei Technikern ausgewertet.",
+        "translations": {
+          "en": "The readings were recorded by means of a sensor and evaluated by two technicians.",
+          "tr": "Ölçüm değerleri bir sensör aracılığıyla kaydedildi ve iki teknisyen tarafından değerlendirildi.",
+          "bs": "Izmjerene vrijednosti zabilježene su pomoću senzora, a analizirala su ih dva tehničara."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Der Brand wurde ___ einen defekten Akku ausgelöst und ___ der Werksfeuerwehr gelöscht. Die Temperatur wurde ___ einer Wärmebildkamera überwacht.",
+      "blanks": [
+        {
+          "answers": [
+            "durch"
+          ],
+          "options": [
+            "durch",
+            "von",
+            "mittels"
+          ]
+        },
+        {
+          "answers": [
+            "von"
+          ],
+          "options": [
+            "von",
+            "durch",
+            "mittels"
+          ]
+        },
+        {
+          "answers": [
+            "mittels"
+          ],
+          "options": [
+            "mittels",
+            "von",
+            "durch"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Die Daten wurden mittels ___ erhoben.",
+      "options": [
+        "eines Online-Fragebogens",
+        "einen Online-Fragebogen",
+        "einem Online-Fragebogen"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Passiv mit Agens: Die Geschäftsführung hat den Bericht freigegeben.",
+      "answers": [
+        "Der Bericht ist von der Geschäftsführung freigegeben worden.",
+        "Der Bericht wurde von der Geschäftsführung freigegeben."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Die Verbindung wurde durch ein Unwetter unterbrochen.",
+        "Die Verbindung wurde von ein Unwetter unterbrochen.",
+        "Die Verbindung wurde mittels ein Unwetter unterbrochen."
+      ],
+      "correct": 0
+    }
+  ]
+}

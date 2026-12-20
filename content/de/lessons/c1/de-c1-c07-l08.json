@@ -1,0 +1,134 @@
+{
+  "id": "de-c1-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: a three-party negotiation game.",
+    "tr": "Konuşma: üç taraflı bir müzakere oyunu.",
+    "bs": "Govor: igra pregovora s tri strane."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-planspiel",
+      "t": "Planspiel",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Planspiele",
+      "translations": {
+        "en": [
+          "simulation game, role-play exercise"
+        ],
+        "tr": [
+          "canlandırma oyunu"
+        ],
+        "bs": [
+          "simulacijska igra"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-paketloesung",
+    "de-v-gegenleistung",
+    "de-v-druckmittel",
+    "de-v-verhandlungsspielraum"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-concessive-advanced",
+    "summary": {
+      "en": "Use concessive structures to acknowledge before you counter: Auch wenn ich Ihre Sorge teile, … / So nachvollziehbar das ist, …",
+      "tr": "Karşı çıkmadan önce kabul etmek için taviz yapıları kullanın.",
+      "bs": "Koristite dopusne strukture da priznate prije nego što se suprotstavite."
+    },
+    "examples": [
+      {
+        "t": "Auch wenn ich Ihre Sorge teile, halte ich eine Verschiebung für falsch.",
+        "translations": {
+          "en": "Even though I share your concern, I think postponing is wrong.",
+          "tr": "Endişenizi paylaşsam da ertelemeyi yanlış buluyorum.",
+          "bs": "Iako dijelim vašu zabrinutost, smatram da je odgađanje pogrešno."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Simulation (fictional): a town, a sports club and a residents' association negotiate the use of a park. The club wants a floodlit pitch, residents want quiet after 8 p.m., the town has a small budget. You represent the club. Acknowledge concerns with concessive clauses and propose a package.",
+        "tr": "Canlandırma (kurgusal): Bir belediye, bir spor kulübü ve bir mahalle derneği bir parkın kullanımını müzakere ediyor. Kulübü temsil ediyorsunuz. Taviz cümleleriyle kaygıları kabul edin ve bir paket önerin.",
+        "bs": "Simulacija (izmišljeno): općina, sportski klub i udruženje stanara pregovaraju o korištenju parka. Vi predstavljate klub. Priznajte zabrinutosti dopusnim rečenicama i predložite paket."
+      },
+      "turns": [
+        {
+          "speaker": "Anwohnerin",
+          "t": "Flutlicht bis 22 Uhr? Das kommt für uns nicht infrage. Wir wollen abends unsere Ruhe.",
+          "translations": {
+            "en": "Floodlights until 10 p.m.? That's out of the question for us. We want peace and quiet in the evening.",
+            "tr": "Saat 22'ye kadar projektör mü? Bu bizim için söz konusu değil. Akşamları huzur istiyoruz.",
+            "bs": "Reflektori do 22 sata? To za nas ne dolazi u obzir. Navečer želimo mir."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "So gut ich Ihr Ruhebedürfnis verstehe, unsere Jugendteams können erst nach der Schule trainieren. Wie wäre es mit Flutlicht bis 20:30 Uhr an drei Tagen?",
+          "learner": true,
+          "options": [
+            "So gut ich Ihr Ruhebedürfnis verstehe, unsere Jugendteams können erst nach der Schule trainieren. Wie wäre es mit Flutlicht bis 20:30 Uhr an drei Tagen?",
+            "Das ist uns egal, wir trainieren, wann wir wollen.",
+            "Dann eben kein Training."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Stadt",
+          "t": "Die Stadt kann das Flutlicht nur bezahlen, wenn der Verein sich an den Kosten beteiligt.",
+          "translations": {
+            "en": "The town can only pay for the floodlights if the club contributes to the costs.",
+            "tr": "Belediye projektörleri ancak kulüp masraflara katılırsa ödeyebilir.",
+            "bs": "Općina može platiti reflektore samo ako klub učestvuje u troškovima."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Selbst wenn unser Budget knapp ist, könnten wir ein Viertel übernehmen – im Gegenzug bräuchten wir einen Nutzungsvertrag über fünf Jahre.",
+          "learner": true,
+          "options": [
+            "Selbst wenn unser Budget knapp ist, könnten wir ein Viertel übernehmen – im Gegenzug bräuchten wir einen Nutzungsvertrag über fünf Jahre.",
+            "Wir zahlen gar nichts.",
+            "Die Stadt soll alles zahlen, basta."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Anwohnerin",
+          "t": "Und wer kontrolliert, dass um halb neun wirklich Schluss ist?",
+          "translations": {
+            "en": "And who checks that it really ends at half past eight?",
+            "tr": "Peki saat sekiz buçukta gerçekten bitip bitmediğini kim denetleyecek?",
+            "bs": "A ko će kontrolisati da je u pola devet zaista kraj?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Wir schlagen eine automatische Zeitschaltung vor und eine Ansprechperson im Verein, die Sie jederzeit anrufen können.",
+          "learner": true,
+          "options": [
+            "Wir schlagen eine automatische Zeitschaltung vor und eine Ansprechperson im Verein, die Sie jederzeit anrufen können.",
+            "Niemand, Sie müssen uns einfach vertrauen.",
+            "Das ist nicht unser Problem."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Fassen Sie das Ergebnis des Planspiels in etwa einer Minute für die Lokalpresse zusammen: Ausgangslage, Interessen der drei Parteien, Kompromiss.",
+      "modelAnswer": "Ausgangspunkt war der Wunsch des Sportvereins, im Stadtpark einen Platz mit Flutlicht zu nutzen. Die Anwohner befürchteten Lärm am Abend, die Stadt hat nur ein kleines Budget. Wenngleich die Positionen anfangs weit auseinanderlagen, haben wir uns auf ein Paket geeinigt: Flutlicht an drei Tagen bis 20:30 Uhr mit automatischer Zeitschaltung, eine feste Ansprechperson im Verein, und der Verein trägt ein Viertel der Kosten. Im Gegenzug erhält er einen Nutzungsvertrag über fünf Jahre. Alle Seiten mussten Zugeständnisse machen – aber alle haben auch etwas gewonnen."
+    }
+  ]
+}

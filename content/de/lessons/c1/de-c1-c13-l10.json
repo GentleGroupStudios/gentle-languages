@@ -1,0 +1,107 @@
+{
+  "id": "de-c1-c13-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: news journalism and attribute transformation.",
+    "tr": "Tekrar: haber gazeteciliği ve niteleyici dönüşümü.",
+    "bs": "Ponavljanje: novinarstvo vijesti i transformacija atributa."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "de-v-nachrichtenwert",
+    "de-v-nachrichtenagentur",
+    "de-v-aufmacher",
+    "de-v-verifizieren",
+    "de-v-umgekehrte-pyramide",
+    "de-v-vorspann",
+    "de-v-ruecktritt",
+    "de-v-forderung-nach",
+    "de-v-wertend",
+    "de-v-wertneutral",
+    "de-v-mutmasslich",
+    "de-v-unschuldsvermutung",
+    "de-v-redaktionskonferenz",
+    "de-v-staatsfern"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-extended-participial-attributes",
+    "summary": {
+      "en": "Extended attributes stand between article and noun: die [seit Jahren steigenden] Mieten. Read them from the noun backwards.",
+      "tr": "Genişletilmiş niteleyiciler tanımlık ile ad arasında durur.",
+      "bs": "Prošireni atributi stoje između člana i imenice."
+    },
+    "examples": [
+      {
+        "t": "Die von der Redaktion nicht überprüfte Meldung wurde zurückgezogen.",
+        "translations": {
+          "en": "The report, which the editors had not checked, was withdrawn.",
+          "tr": "Yazı işlerinin kontrol etmediği haber geri çekildi.",
+          "bs": "Vijest koju redakcija nije provjerila povučena je."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Attribut: Die Meldung, die von der Agentur verbreitet wurde, war falsch.",
+      "answers": [
+        "Die von der Agentur verbreitete Meldung war falsch."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Attribut: die Probleme, die noch zu lösen sind",
+      "answers": [
+        "die noch zu lösenden Probleme"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "die Abhängigkeit ___ russischem Gas",
+      "blanks": [
+        {
+          "answers": [
+            "von"
+          ],
+          "options": [
+            "von",
+            "an",
+            "aus"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Eine einzige anonyme Quelle behauptet etwas Spektakuläres. Was tun Sie?",
+      "options": [
+        "Gegenrecherche machen, bevor die Meldung erscheint",
+        "sofort als Aufmacher bringen",
+        "die Quelle öffentlich nennen"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": {
+        "en": "presumption of innocence",
+        "tr": "masumiyet karinesi",
+        "bs": "pretpostavka nevinosti"
+      },
+      "options": [
+        "die Unschuldsvermutung",
+        "die Schuldfrage",
+        "die Unschuldserklärung"
+      ],
+      "correct": 0
+    }
+  ]
+}

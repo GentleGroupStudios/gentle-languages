@@ -1,0 +1,202 @@
+{
+  "id": "de-c1-c20-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Gini coefficient, wealth distribution: discussing inequality.",
+    "tr": "Gini katsayısı, servet dağılımı: eşitsizliği tartışmak.",
+    "bs": "Gini koeficijent, raspodjela bogatstva: rasprava o nejednakosti."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-gini-koeffizient",
+      "t": "Gini-Koeffizient",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Gini-Koeffizienten",
+      "translations": {
+        "en": [
+          "Gini coefficient"
+        ],
+        "tr": [
+          "Gini katsayısı"
+        ],
+        "bs": [
+          "Gini koeficijent"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vermoegensverteilung",
+      "t": "Vermögensverteilung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "wealth distribution"
+        ],
+        "tr": [
+          "servet dağılımı"
+        ],
+        "bs": [
+          "raspodjela bogatstva"
+        ]
+      }
+    },
+    {
+      "id": "de-v-einkommensverteilung",
+      "t": "Einkommensverteilung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "income distribution"
+        ],
+        "tr": [
+          "gelir dağılımı"
+        ],
+        "bs": [
+          "raspodjela dohotka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-umverteilung",
+      "t": "Umverteilung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "redistribution"
+        ],
+        "tr": [
+          "yeniden dağıtım"
+        ],
+        "bs": [
+          "preraspodjela"
+        ]
+      }
+    },
+    {
+      "id": "de-v-medianeinkommen",
+      "t": "Medianeinkommen",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Medianeinkommen",
+      "translations": {
+        "en": [
+          "median income"
+        ],
+        "tr": [
+          "medyan gelir"
+        ],
+        "bs": [
+          "medijalni dohodak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ungleich-verteilt",
+      "t": "ungleich verteilt",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "unequally distributed"
+        ],
+        "tr": [
+          "eşitsiz dağılmış"
+        ],
+        "bs": [
+          "nejednako raspoređen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ungleichheit",
+    "de-v-vermoegen"
+  ],
+  "sentences": [
+    {
+      "t": "Ein Gini-Koeffizient von null bedeutet völlige Gleichheit, ein Wert von eins, dass eine Person alles besitzt.",
+      "translations": {
+        "en": [
+          "A Gini coefficient of zero means complete equality, a value of one that one person owns everything."
+        ],
+        "tr": [
+          "Sıfır Gini katsayısı tam eşitlik, bir değeri ise her şeyin tek kişiye ait olduğu anlamına gelir."
+        ],
+        "bs": [
+          "Gini koeficijent nula znači potpunu jednakost, vrijednost jedan da jedna osoba posjeduje sve."
+        ]
+      },
+      "focus": "Gini-Koeffizient"
+    },
+    {
+      "t": "In vielen Ländern sind Vermögen deutlich ungleicher verteilt als Einkommen.",
+      "translations": {
+        "en": [
+          "In many countries wealth is distributed much more unequally than income."
+        ],
+        "tr": [
+          "Birçok ülkede servet gelirden çok daha eşitsiz dağılmıştır."
+        ],
+        "bs": [
+          "U mnogim zemljama bogatstvo je mnogo nejednakije raspoređeno od dohotka."
+        ]
+      },
+      "focus": "Vermögen"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "der Gini-Koeffizient",
+          "right": "Maß für Ungleichheit zwischen 0 und 1"
+        },
+        {
+          "left": "das Medianeinkommen",
+          "right": "Einkommen, das genau in der Mitte liegt"
+        },
+        {
+          "left": "die Umverteilung",
+          "right": "Steuern und Sozialleistungen verändern die Verteilung"
+        },
+        {
+          "left": "die Vermögensverteilung",
+          "right": "wer wie viel besitzt"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Warum nennt man in Berichten oft das Medianeinkommen statt des Durchschnittseinkommens?",
+      "options": [
+        "Weil sehr hohe Einkommen den Durchschnitt nach oben verzerren können.",
+        "Weil der Median immer höher ist.",
+        "Weil der Durchschnitt verboten ist."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "redistribution",
+        "tr": "yeniden dağıtım",
+        "bs": "preraspodjela"
+      },
+      "answers": [
+        "Umverteilung",
+        "die Umverteilung"
+      ]
+    }
+  ]
+}

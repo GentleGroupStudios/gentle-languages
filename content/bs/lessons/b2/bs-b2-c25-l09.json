@@ -1,0 +1,160 @@
+{
+  "id": "bs-b2-c25-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Negotiate working conditions in a job interview.",
+    "de": "Arbeitsbedingungen im Vorstellungsgespräch verhandeln.",
+    "tr": "İş görüşmesinde çalışma koşullarını müzakere etmek."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-da-li-postoji-mogucnost",
+      "t": "da li postoji mogućnost",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "is there a possibility"
+        ],
+        "de": [
+          "besteht die Möglichkeit"
+        ],
+        "tr": [
+          "… mümkün mü",
+          "olanağı var mı"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-to-mi-je-kljucno",
+      "t": "to mi je ključno",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that is key for me"
+        ],
+        "de": [
+          "das ist für mich entscheidend"
+        ],
+        "tr": [
+          "bu benim için çok önemli"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-pregovarati",
+    "bs-v-ugovor"
+  ],
+  "sentences": [
+    {
+      "t": "Da li postoji mogućnost da dva dana sedmično radim od kuće?",
+      "translations": {
+        "en": [
+          "Is there a possibility for me to work from home two days a week?"
+        ],
+        "de": [
+          "Besteht die Möglichkeit, zwei Tage pro Woche im Homeoffice zu arbeiten?"
+        ],
+        "tr": [
+          "Haftada iki gün evden çalışma olanağı var mı?"
+        ]
+      },
+      "focus": "Da li postoji mogućnost",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Final round of a job interview. Negotiate at least two conditions (salary, remote work, hours, holidays). Be polite, firm and ready to compromise.",
+        "de": "Verhandle zwei Bedingungen.",
+        "tr": "En az iki koşulu müzakere edin."
+      },
+      "turns": [
+        {
+          "speaker": "Direktorica",
+          "t": "Drago nam je što ste u užem izboru. Imate li pitanja o uslovima?",
+          "translations": {
+            "en": "We’re glad you’re on the shortlist. Do you have any questions about the conditions?",
+            "de": "Schön, dass Sie in der engeren Wahl sind. Haben Sie Fragen zu den Bedingungen?",
+            "tr": "Kısa listede olmanıza sevindik. Koşullarla ilgili sorunuz var mı?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Direktorica",
+          "t": "Rad od kuće kod nas obično počinje tek nakon probnog rada.",
+          "translations": {
+            "en": "Working from home here usually only starts after the probation period.",
+            "de": "Homeoffice gibt es bei uns meist erst nach der Probezeit.",
+            "tr": "Bizde evden çalışma genelde deneme süresinden sonra başlar."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Direktorica",
+          "t": "Dobro, o tome možemo razgovarati. Još nešto?",
+          "translations": {
+            "en": "All right, we can talk about that. Anything else?",
+            "de": "Gut, darüber können wir reden. Noch etwas?",
+            "tr": "Peki, bunu konuşabiliriz. Başka bir şey?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The offered salary is lower than expected. A firm but polite response:",
+        "de": "Das Gehalt ist niedriger als erwartet.",
+        "tr": "Önerilen maaş beklenenden düşük."
+      },
+      "options": [
+        "Hvala na ponudi. Očekivala sam nešto više, s obzirom na iskustvo – da li ima prostora za razgovor?",
+        "To je smiješno malo.",
+        "U redu, prihvatam sve."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Da li postoji mogućnost da dva dana sedmično radim od kuće?"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Is there a possibility for me to work from home two days a week?”",
+        "de": "Übersetze: „Besteht die Möglichkeit, zwei Tage pro Woche im Homeoffice zu arbeiten?“",
+        "tr": "Çevirin: “Haftada iki gün evden çalışma olanağı var mı?”"
+      },
+      "answers": [
+        "Da li postoji mogućnost da dva dana sedmično radim od kuće?"
+      ]
+    }
+  ]
+}

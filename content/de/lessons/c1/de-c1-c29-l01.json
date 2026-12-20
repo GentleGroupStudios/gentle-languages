@@ -1,0 +1,215 @@
+{
+  "id": "de-c1-c29-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Implicit language: hint, undertone, allusion.",
+    "tr": "Örtük dil: ima, alt ton, gönderme.",
+    "bs": "Implicitan jezik: nagovještaj, podton, aluzija."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-unterton",
+      "t": "Unterton",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Untertöne",
+      "translations": {
+        "en": [
+          "undertone"
+        ],
+        "tr": [
+          "alt ton, ima"
+        ],
+        "bs": [
+          "podton"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anspielung",
+      "t": "Anspielung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Anspielungen",
+      "translations": {
+        "en": [
+          "allusion"
+        ],
+        "tr": [
+          "gönderme, ima"
+        ],
+        "bs": [
+          "aluzija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zwischen-den-zeilen-lesen",
+      "t": "zwischen den Zeilen lesen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to read between the lines"
+        ],
+        "tr": [
+          "satır aralarını okumak"
+        ],
+        "bs": [
+          "čitati između redova"
+        ]
+      }
+    },
+    {
+      "id": "de-v-durch-die-blume-sagen",
+      "t": "durch die Blume sagen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to say something indirectly"
+        ],
+        "tr": [
+          "dolaylı söylemek"
+        ],
+        "bs": [
+          "reći okolišajući",
+          "reći uvijeno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-unverbluemt",
+      "t": "unverblümt",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "blunt, frank"
+        ],
+        "tr": [
+          "açık sözlü, dobra dobra"
+        ],
+        "bs": [
+          "otvoreno",
+          "bez uvijanja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-andeuten",
+      "t": "andeuten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "deutet an",
+        "praeteritum": "deutete an",
+        "perfect": "hat angedeutet"
+      },
+      "translations": {
+        "en": [
+          "to hint, imply"
+        ],
+        "tr": [
+          "ima etmek"
+        ],
+        "bs": [
+          "nagovijestiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-zwischenton",
+    "de-v-andeutung",
+    "de-v-indirekt",
+    "de-v-direktheit",
+    "de-v-taktvoll"
+  ],
+  "sentences": [
+    {
+      "t": "Sie hat nur angedeutet, dass sie mit der Entscheidung nicht einverstanden ist.",
+      "translations": {
+        "en": [
+          "She only hinted that she doesn't agree with the decision."
+        ],
+        "tr": [
+          "Karara katılmadığını sadece ima etti."
+        ],
+        "bs": [
+          "Samo je nagovijestila da se ne slaže s odlukom."
+        ]
+      },
+      "focus": "angedeutet"
+    },
+    {
+      "t": "In seiner Antwort lag ein leicht gereizter Unterton.",
+      "translations": {
+        "en": [
+          "There was a slightly irritated undertone in his answer."
+        ],
+        "tr": [
+          "Cevabında hafif sinirli bir ton vardı."
+        ],
+        "bs": [
+          "U njegovom odgovoru bio je blago razdražen podton."
+        ]
+      },
+      "focus": "Unterton"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "direkt",
+          "items": [
+            "unverblümt",
+            "klipp und klar",
+            "ohne Umschweife"
+          ]
+        },
+        {
+          "label": "indirekt",
+          "items": [
+            "durch die Blume",
+            "andeuten",
+            "eine Anspielung machen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Ihre Kollegin sagt: „Interessante Krawatte.“ Ihr Ton ist zögernd. Was meint sie vermutlich?",
+      "options": [
+        "Die Krawatte gefällt ihr eher nicht.",
+        "Sie findet die Krawatte großartig.",
+        "Sie will die Krawatte kaufen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Anspielung",
+          "right": "indirekter Hinweis auf etwas"
+        },
+        {
+          "left": "der Unterton",
+          "right": "Gefühl, das in der Stimme mitschwingt"
+        },
+        {
+          "left": "unverblümt",
+          "right": "sehr direkt, ohne Rücksicht"
+        },
+        {
+          "left": "zwischen den Zeilen lesen",
+          "right": "das Nichtgesagte verstehen"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "de-c1-c26-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: presenting a poster at a conference.",
+    "tr": "Konuşma: konferansta poster sunmak.",
+    "bs": "Govor: predstavljanje postera na konferenciji."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-poster-wissenschaft",
+      "t": "Poster",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Poster",
+      "translations": {
+        "en": [
+          "poster"
+        ],
+        "tr": [
+          "poster"
+        ],
+        "bs": [
+          "poster"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-tagung",
+    "de-v-kurzfassung",
+    "de-v-im-folgenden"
+  ],
+  "sentences": [],
+  "culturalNote": {
+    "en": "At many German-speaking conferences, poster sessions are where early-career researchers present first results and get feedback in conversation.",
+    "tr": "Birçok konferansta poster oturumları genç araştırmacıların ilk sonuçlarını sunduğu yerdir.",
+    "bs": "Na mnogim konferencijama posterske sesije su mjesto gdje mladi istraživači predstavljaju prve rezultate."
+  },
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Stellen Sie ein (reales oder fiktives) Forschungsposter in 90 Sekunden vor: Frage – Methode – zentrales Ergebnis – offene Frage. Laden Sie am Ende zu Fragen ein.",
+      "modelAnswer": "Guten Tag! Auf meinem Poster geht es um die Frage, ob zweisprachige Schilder in Museen die Verweildauer von Besucherinnen und Besuchern verändern. Dazu wurden in einem kleinen Stadtmuseum – das Beispiel ist fiktiv – an zwei Wochenenden die Besuchenden an zehn Exponaten beobachtet, einmal mit einsprachigen, einmal mit zweisprachigen Texten. Hier in der Grafik sehen Sie das zentrale Ergebnis: Mit zweisprachigen Schildern blieben die Besuchenden im Schnitt etwas länger stehen. Ob das an der Sprache oder schlicht an der neuen Gestaltung liegt, lässt sich noch nicht sagen – das wäre der nächste Schritt. Ich freue mich über Fragen und Anregungen!"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "A visitor asks critical questions at your poster. Answer politely and honestly.",
+        "tr": "Posterinizde bir ziyaretçi eleştirel sorular soruyor.",
+        "bs": "Posjetilac postavlja kritična pitanja na vašem posteru."
+      },
+      "turns": [
+        {
+          "speaker": "Besucher",
+          "t": "Interessant. Aber zwei Wochenenden – ist das nicht sehr wenig?",
+          "translations": {
+            "en": "Interesting. But two weekends – isn't that very little?",
+            "tr": "İlginç. Ama iki hafta sonu – çok az değil mi?",
+            "bs": "Zanimljivo. Ali dva vikenda – nije li to vrlo malo?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Da haben Sie recht, das ist eine klare Einschränkung. Es handelt sich um eine Pilotstudie; eine längere Erhebung ist geplant.",
+          "learner": true,
+          "options": [
+            "Da haben Sie recht, das ist eine klare Einschränkung. Es handelt sich um eine Pilotstudie; eine längere Erhebung ist geplant.",
+            "Nein, das reicht völlig.",
+            "Das ist nicht mein Problem."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Besucher",
+          "t": "Und wie haben Sie die Verweildauer gemessen?",
+          "translations": {
+            "en": "And how did you measure the dwell time?",
+            "tr": "Peki kalma süresini nasıl ölçtünüz?",
+            "bs": "A kako ste mjerili vrijeme zadržavanja?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Sie wurde von zwei geschulten Beobachterinnen mit der Stoppuhr erfasst; die Übereinstimmung zwischen beiden war hoch.",
+          "learner": true,
+          "options": [
+            "Sie wurde von zwei geschulten Beobachterinnen mit der Stoppuhr erfasst; die Übereinstimmung zwischen beiden war hoch.",
+            "Irgendwie halt.",
+            "Das ist geheim."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

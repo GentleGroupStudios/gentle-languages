@@ -1,0 +1,210 @@
+{
+  "id": "bs-b2-c33-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Probability and prediction: vjerovatno će, malo je vjerovatno da, sva je prilika da.",
+    "de": "Wahrscheinlichkeit und Vorhersage.",
+    "tr": "Olasılık ve tahmin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-malo-je-vjerovatno-da",
+      "t": "malo je vjerovatno da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it is unlikely that"
+        ],
+        "de": [
+          "es ist unwahrscheinlich, dass"
+        ],
+        "tr": [
+          "… olması pek olası değil"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-sva-je-prilika-da",
+      "t": "sva je prilika da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in all likelihood"
+        ],
+        "de": [
+          "aller Wahrscheinlichkeit nach"
+        ],
+        "tr": [
+          "büyük ihtimalle"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-postoje-izgledi-da",
+      "t": "postoje izgledi da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "there is a prospect that"
+        ],
+        "de": [
+          "es gibt Aussichten, dass"
+        ],
+        "tr": [
+          "… olasılığı var"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Malo je vjerovatno da će se stanje promijeniti preko noći.",
+      "translations": {
+        "en": [
+          "It is unlikely that the situation will change overnight.",
+          "It's unlikely that the situation will change overnight."
+        ],
+        "de": [
+          "Es ist unwahrscheinlich, dass sich die Lage über Nacht ändert."
+        ],
+        "tr": [
+          "Durumun bir gecede değişmesi pek olası değil."
+        ]
+      },
+      "focus": "Malo je vjerovatno"
+    },
+    {
+      "t": "Sva je prilika da će rad na daljinu ostati dio svakodnevice.",
+      "translations": {
+        "en": [
+          "In all likelihood remote work will remain part of everyday life."
+        ],
+        "de": [
+          "Aller Wahrscheinlichkeit nach bleibt Homeoffice Teil des Alltags."
+        ],
+        "tr": [
+          "Büyük ihtimalle uzaktan çalışma gündelik hayatın parçası olarak kalacak."
+        ]
+      },
+      "focus": "Sva je prilika"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-future-exact",
+    "summary": {
+      "en": "Predictions on a scale: sigurno će / izvjesno je da će (very likely, only with good reasons); sva je prilika da će / vjerovatno će (likely); postoje izgledi da / moguće je da će (possible); malo je vjerovatno da će / teško da će (unlikely); sigurno neće (very unlikely). Conditions: ako se nastavi ovaj trend, … ; ukoliko bude došlo do …, … (future perfect in the condition). Responsible predictions name the condition and avoid invented numbers.",
+      "de": "Vorhersagen abstufen; Bedingungen nennen (ako se nastavi …, ukoliko bude …); keine erfundenen Zahlen.",
+      "tr": "Tahminleri derecelendirin; koşulu belirtin (ako se nastavi …, ukoliko bude …); uydurma rakam yok."
+    },
+    "examples": [
+      {
+        "t": "Ako se nastavi ovaj trend, sva je prilika da će gradovi rasti, a sela se prazniti.",
+        "translations": {
+          "en": "If this trend continues, in all likelihood cities will grow and villages will empty.",
+          "de": "Wenn dieser Trend anhält, werden Städte wachsen und Dörfer sich leeren.",
+          "tr": "Bu eğilim sürerse büyük ihtimalle şehirler büyüyecek, köyler boşalacak."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order from most to least likely.",
+        "de": "Ordne von wahrscheinlich zu unwahrscheinlich.",
+        "tr": "En olasıdan en az olasıya sıralayın."
+      },
+      "items": [
+        "sigurno će",
+        "vjerovatno će",
+        "moguće je da će",
+        "malo je vjerovatno da će"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Hedge the prediction: “Svi će voziti električne automobile.” → Sva je prilika da …",
+        "de": "Abschwächen:",
+        "tr": "Yumuşatın:"
+      },
+      "answers": [
+        "Sva je prilika da će mnogi voziti električne automobile.",
+        "Sva je prilika da će svi voziti električne automobile.",
+        "Sva je prilika da će većina voziti električne automobile."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which prediction is the most responsible?",
+        "de": "Welche Vorhersage ist am verantwortungsvollsten?",
+        "tr": "En sorumlu tahmin hangisi?"
+      },
+      "options": [
+        "Ako se nastavi ovaj trend, vjerovatno će biti manje učenika u selima.",
+        "Za deset godina u selima neće biti nijednog učenika.",
+        "Sela će sigurno nestati do 2030."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ je vjerovatno da će cijene pasti – sve upućuje na rast. :: Malo,Mnogo,Sigurno",
+      "translation": {
+        "en": "It is unlikely that prices will fall – everything points to growth.",
+        "de": "Unwahrscheinlich, dass die Preise fallen.",
+        "tr": "Fiyatların düşmesi pek olası değil."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Malo"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “It is unlikely that the situation will change overnight.”",
+        "de": "Ordne: „Es ist unwahrscheinlich, dass sich die Lage über Nacht ändert.“",
+        "tr": "Sıralayın: “Durumun bir gecede değişmesi pek olası değil.”"
+      },
+      "items": [
+        "Malo",
+        "je",
+        "vjerovatno",
+        "da",
+        "će",
+        "se",
+        "stanje",
+        "promijeniti",
+        "preko",
+        "noći."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “In all likelihood remote work will remain part of everyday life.”",
+        "de": "Übersetze: „Aller Wahrscheinlichkeit nach bleibt Homeoffice Teil des Alltags.“",
+        "tr": "Çevirin: “Büyük ihtimalle uzaktan çalışma gündelik hayatın parçası olarak kalacak.”"
+      },
+      "answers": [
+        "Sva je prilika da će rad na daljinu ostati dio svakodnevice."
+      ]
+    }
+  ]
+}

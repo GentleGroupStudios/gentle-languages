@@ -1,0 +1,124 @@
+{
+  "id": "de-c1-c13-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "From clause to attribute: der Minister, der gestern zurückgetreten ist → der gestern zurückgetretene Minister.",
+    "tr": "Cümleden niteleyiciye.",
+    "bs": "Od rečenice do atributa."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ruecktritt",
+      "t": "Rücktritt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Rücktritte",
+      "translations": {
+        "en": [
+          "resignation (from office)"
+        ],
+        "tr": [
+          "istifa"
+        ],
+        "bs": [
+          "ostavka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-stellungnahme-presse",
+      "t": "Stellungnahme",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Stellungnahmen",
+      "translations": {
+        "en": [
+          "statement, comment"
+        ],
+        "tr": [
+          "açıklama, görüş"
+        ],
+        "bs": [
+          "izjava",
+          "stav"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-attribute-transformation",
+    "summary": {
+      "en": "Relative clauses become participial attributes: P I (active, simultaneous), P II (completed/passive), zu + P I (necessity).",
+      "tr": "İlgi cümleleri ortaçlı niteleyiciye dönüşür.",
+      "bs": "Odnosne rečenice postaju participski atributi."
+    },
+    "examples": [
+      {
+        "t": "Die am Montag vorgestellte Studie sorgt für Diskussionen.",
+        "translations": {
+          "en": "The study presented on Monday is causing debate.",
+          "tr": "Pazartesi sunulan çalışma tartışmalara yol açıyor.",
+          "bs": "Studija predstavljena u ponedjeljak izaziva rasprave."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Attribut: die Ministerin, die gestern zurückgetreten ist",
+      "answers": [
+        "die gestern zurückgetretene Ministerin"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Attribut: die Zahl der Menschen, die vom Hochwasser betroffen sind",
+      "answers": [
+        "die Zahl der vom Hochwasser betroffenen Menschen"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Relativsatz: die bis heute nicht veröffentlichte Stellungnahme",
+      "answers": [
+        "die Stellungnahme, die bis heute nicht veröffentlicht wurde",
+        "die Stellungnahme, die bis heute nicht veröffentlicht worden ist",
+        "die Stellungnahme, die bis heute nicht veröffentlicht ist"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Die seit Wochen ___ (andauern) Streiks und die noch nicht ___ (lösen) Tariffrage belasten die Wirtschaft.",
+      "blanks": [
+        {
+          "answers": [
+            "andauernden"
+          ],
+          "options": [
+            "andauernden",
+            "angedauerten",
+            "andauernde"
+          ]
+        },
+        {
+          "answers": [
+            "gelöste"
+          ],
+          "options": [
+            "gelöste",
+            "lösende",
+            "gelösten"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "de-c1-c30-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: Was that ironic? Clarifying sarcasm.",
+    "tr": "Diyalog: Bu ironik miydi?",
+    "bs": "Dijalog: Je li to bilo ironično?"
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wie-war-das-gemeint",
+      "t": "Wie war das gemeint?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "How was that meant?"
+        ],
+        "tr": [
+          "Bu ne anlamda söylendi?"
+        ],
+        "bs": [
+          "Kako je to mišljeno?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nicht-boese-gemeint",
+      "t": "nicht böse gemeint",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "no offence meant"
+        ],
+        "tr": [
+          "kötü niyetle söylenmedi"
+        ],
+        "bs": [
+          "nije zlonamjerno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-humorlos",
+      "t": "humorlos",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "humourless"
+        ],
+        "tr": [
+          "espri anlayışı olmayan"
+        ],
+        "bs": [
+          "bez smisla za humor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ironie",
+    "de-v-sarkasmus",
+    "de-v-jemanden-auf-den-arm-nehmen"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "War das ironisch gemeint?",
+      "tr": "Bu ironik miydi?",
+      "bs": "Je li to bilo ironično?"
+    },
+    "context": {
+      "en": "New team member Darius isn't sure how to take a comment from colleague Birgit.",
+      "tr": "Yeni ekip üyesi Darius, meslektaşı Birgit'in yorumunu nasıl anlaması gerektiğinden emin değil.",
+      "bs": "Novi član tima Darius nije siguran kako da shvati Birgitin komentar."
+    },
+    "lines": [
+      {
+        "speaker": "Birgit",
+        "t": "Na, Darius, schon wieder der Erste im Büro? Du machst uns ja alle schlecht.",
+        "translations": {
+          "en": "Well, Darius, first in the office again? You're making us all look bad.",
+          "tr": "Eee Darius, yine ofise ilk sen mi geldin? Hepimizi kötü gösteriyorsun.",
+          "bs": "E, Dariuse, opet prvi u uredu? Sve nas ćeš ocrniti."
+        }
+      },
+      {
+        "speaker": "Darius",
+        "t": "Äh … Entschuldigung. Wie war das gemeint? Soll ich später kommen?",
+        "translations": {
+          "en": "Er … sorry. How was that meant? Should I come later?",
+          "tr": "Ee … pardon. Bu ne anlamda? Daha geç mi geleyim?",
+          "bs": "Ovaj … izvini. Kako je to mišljeno? Da dolazim kasnije?"
+        }
+      },
+      {
+        "speaker": "Birgit",
+        "t": "(lacht) Nein, nein! Das war nur ein Spaß. Nicht böse gemeint. Ich finde es super, dass du so motiviert bist.",
+        "translations": {
+          "en": "(laughs) No, no! It was just a joke. No offence meant. I think it's great that you're so motivated.",
+          "tr": "(güler) Hayır, hayır! Şakaydı. Kötü niyetle söylemedim. Bu kadar motive olman harika.",
+          "bs": "(smije se) Ne, ne! Šalila sam se. Nije zlonamjerno. Super mi je što si tako motivisan."
+        }
+      },
+      {
+        "speaker": "Darius",
+        "t": "Ah, okay. In meiner Sprache würde man so etwas eher nicht sagen, deshalb war ich unsicher.",
+        "translations": {
+          "en": "Ah, OK. In my language you wouldn't really say something like that, so I wasn't sure.",
+          "tr": "Ha, tamam. Benim dilimde böyle bir şey pek söylenmez, o yüzden emin olamadım.",
+          "bs": "Aha, dobro. Na mom jeziku se tako nešto baš ne bi reklo, zato nisam bio siguran."
+        }
+      },
+      {
+        "speaker": "Birgit",
+        "t": "Versteh ich total. Ironie ist schwierig in einer Fremdsprache. Frag ruhig immer nach – lieber einmal zu viel als einmal zu wenig.",
+        "translations": {
+          "en": "I totally get it. Irony is hard in a foreign language. Always feel free to ask – better once too often than once too few.",
+          "tr": "Çok iyi anlıyorum. Yabancı dilde ironi zor. Her zaman sormaktan çekinme – bir kez fazla sormak az sormaktan iyidir.",
+          "bs": "Potpuno razumijem. Ironija je teška na stranom jeziku. Slobodno uvijek pitaj – bolje jednom previše nego jednom premalo."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum fragt Darius nach?",
+      "options": [
+        "Er ist unsicher, ob Birgits Bemerkung ironisch oder ernst gemeint war.",
+        "Er hat Birgit akustisch nicht verstanden.",
+        "Er will früher nach Hause."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ein Kollege sagt mit unbewegter Miene: „Tolle Idee, das Meeting auf Freitag 17 Uhr zu legen.“ Sie sind unsicher. Was sagen Sie?",
+      "options": [
+        "Meinst du das ernst oder ironisch?",
+        "Danke, ich weiß.",
+        "Freitag passt mir auch nicht."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Someone makes an ironic remark about your work. React: clarify, then answer with light self-irony.",
+        "tr": "Biri işinizle ilgili ironik bir yorum yapıyor. Netleştirin ve hafif öz ironiyle cevap verin.",
+        "bs": "Neko daje ironičan komentar o vašem radu. Razjasnite i odgovorite uz blagu samoironiju."
+      },
+      "turns": [
+        {
+          "speaker": "Kollege",
+          "t": "Wow, deine Präsentation hatte ja nur 48 Folien. Sehr knapp.",
+          "translations": {
+            "en": "Wow, your presentation only had 48 slides. Very concise.",
+            "tr": "Vay, sunumun sadece 48 slayttı. Çok kısa.",
+            "bs": "Vau, tvoja prezentacija imala je samo 48 slajdova. Baš sažeto."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Ich nehme an, das war ironisch gemeint? … Stimmt, nächstes Mal kürze ich auf 47.",
+          "learner": true,
+          "options": [
+            "Ich nehme an, das war ironisch gemeint? … Stimmt, nächstes Mal kürze ich auf 47.",
+            "Danke für das Lob!",
+            "Das ist eine Frechheit!"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

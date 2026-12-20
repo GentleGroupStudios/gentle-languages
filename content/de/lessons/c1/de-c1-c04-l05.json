@@ -1,0 +1,109 @@
+{
+  "id": "de-c1-c04-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: an incident report – facts, causes, consequences, measures.",
+    "tr": "Yazma: bir arıza raporu – olgular, nedenler, sonuçlar, önlemler.",
+    "bs": "Pisanje: izvještaj o incidentu – činjenice, uzroci, posljedice, mjere."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ausfallzeit",
+      "t": "Ausfallzeit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Ausfallzeiten",
+      "translations": {
+        "en": [
+          "downtime"
+        ],
+        "tr": [
+          "kesinti süresi"
+        ],
+        "bs": [
+          "vrijeme zastoja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-beheben",
+    "de-v-stoerfall",
+    "de-v-ursachenanalyse",
+    "de-v-handlungsbedarf"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-passive-advanced",
+    "summary": {
+      "en": "Incident reports are factual and impersonal: passive, past tense, exact times. Causes with durch/aufgrund, missed duties with hätte … werden müssen.",
+      "tr": "Arıza raporları nesnel ve kişisizdir.",
+      "bs": "Izvještaji o incidentima su činjenični i bezlični."
+    },
+    "examples": [
+      {
+        "t": "Um 14:20 Uhr wurde der Server durch einen Stromausfall heruntergefahren.",
+        "translations": {
+          "en": "At 2:20 p.m. the server was shut down by a power failure.",
+          "tr": "Saat 14:20'de sunucu bir elektrik kesintisi nedeniyle kapandı.",
+          "bs": "U 14:20 server je isključen uslijed nestanka struje."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write an incident report (130–170 words) for this (fictional) event: Tuesday, 9:15 – the online shop of your company was unavailable for 3 hours; cause: an update was installed without a test; customers could not order; IT restored the old version at 12:10; measures: tests on a test server, updates only at night, information to customers. Use headings (Vorfall – Ursache – Auswirkungen – Maßnahmen), passive forms (at least five) and one 'hätte … werden müssen'.",
+        "tr": "Bu (kurgusal) olay için bir arıza raporu yazın (130–170 sözcük). Başlıklar, en az beş edilgen yapı ve bir 'hätte … werden müssen' kullanın.",
+        "bs": "Napišite izvještaj o incidentu (130–170 riječi) za ovaj (izmišljeni) događaj. Koristite naslove, najmanje pet pasivnih oblika i jedno 'hätte … werden müssen'."
+      },
+      "minWords": 130,
+      "maxWords": 170,
+      "rubric": [
+        "structure",
+        "grammar",
+        "formality",
+        "task"
+      ],
+      "modelAnswer": "Störfallbericht – Ausfall des Onlineshops (fiktives Beispiel)\n\nVorfall: Am Dienstag um 9:15 Uhr war der Onlineshop für rund drei Stunden nicht erreichbar. Der Fehler wurde von einer Kundin über die Hotline gemeldet.\n\nUrsache: Am Vormittag war ein Software-Update installiert worden, ohne dass es zuvor getestet worden war. Durch einen Konflikt mit dem Zahlungsmodul wurde der Shop vollständig blockiert. Das Update hätte vor der Installation auf einem Testserver geprüft werden müssen.\n\nAuswirkungen: Während der Ausfallzeit konnten keine Bestellungen aufgegeben werden. Der Umsatzverlust wird derzeit ermittelt.\n\nMaßnahmen: Um 12:10 Uhr wurde die vorherige Version von der IT-Abteilung wiederhergestellt; der Fehler war damit behoben. Künftig werden alle Updates zunächst auf einem Testserver geprüft und nur nachts eingespielt. Betroffene Kundinnen und Kunden werden per E-Mail informiert.",
+      "checklist": [
+        {
+          "en": "four headings",
+          "tr": "dört başlık",
+          "bs": "četiri naslova"
+        },
+        {
+          "en": "5+ passive forms",
+          "tr": "5+ edilgen yapı",
+          "bs": "5+ pasivnih oblika"
+        },
+        {
+          "en": "one 'hätte … werden müssen'",
+          "tr": "bir 'hätte … werden müssen'",
+          "bs": "jedno 'hätte … werden müssen'"
+        },
+        {
+          "en": "exact times, no speculation",
+          "tr": "kesin saatler, tahmin yok",
+          "bs": "tačna vremena, bez nagađanja"
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Ordnen Sie die Teile eines Störfallberichts.",
+      "items": [
+        "Vorfall: Was ist wann passiert?",
+        "Ursache: Wodurch wurde der Fehler ausgelöst?",
+        "Auswirkungen: Wer war betroffen?",
+        "Maßnahmen: Was wurde getan, was wird geändert?"
+      ],
+      "unit": "sentence"
+    }
+  ]
+}

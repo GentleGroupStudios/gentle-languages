@@ -1,0 +1,147 @@
+{
+  "id": "de-c1-c13-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: dense radio news on the hour (fictional bulletin).",
+    "tr": "Dinleme: saat başı yoğun radyo haberleri (kurgusal bülten).",
+    "bs": "Slušanje: guste radijske vijesti (izmišljeni bilten)."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nachrichtensprecherin",
+      "t": "Nachrichtensprecherin",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Nachrichtensprecherinnen",
+      "translations": {
+        "en": [
+          "newsreader (female)"
+        ],
+        "tr": [
+          "haber spikeri (kadın)"
+        ],
+        "bs": [
+          "voditeljica vijesti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nach-angaben",
+      "t": "nach Angaben",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "according to (information from)"
+        ],
+        "tr": [
+          "... açıklamasına göre"
+        ],
+        "bs": [
+          "prema navodima"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ruecktritt",
+    "de-v-nachrichtenagentur"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Die Nachrichten um acht",
+      "tr": "Saat sekiz haberleri",
+      "bs": "Vijesti u osam"
+    },
+    "context": {
+      "en": "A fictional radio news bulletin. All events, places and names are invented.",
+      "tr": "Kurgusal bir radyo haber bülteni; tüm olaylar, yerler ve adlar uydurmadır.",
+      "bs": "Izmišljeni radijski bilten; svi događaji, mjesta i imena su izmišljeni."
+    },
+    "lines": [
+      {
+        "speaker": "Sprecherin",
+        "t": "Acht Uhr. Die Nachrichten. Hafenstadt: Der wegen der Kostenexplosion beim Hafenausbau unter Druck geratene Bürgermeister Peter Lindqvist ist zurückgetreten. Er übernehme die politische Verantwortung, erklärte er am Morgen.",
+        "translations": {
+          "en": "Eight o'clock. The news. Hafenstadt: Mayor Peter Lindqvist, who had come under pressure over the cost explosion in the port expansion, has resigned. He was taking political responsibility, he said this morning.",
+          "tr": "Saat sekiz. Haberler. Hafenstadt: Liman genişletmesindeki maliyet patlaması nedeniyle baskı altına giren Belediye Başkanı Peter Lindqvist istifa etti. Sabah yaptığı açıklamada siyasi sorumluluğu üstlendiğini söyledi.",
+          "bs": "Osam sati. Vijesti. Hafenstadt: Gradonačelnik Peter Lindqvist, koji je došao pod pritisak zbog eksplozije troškova pri proširenju luke, podnio je ostavku. Kako je izjavio jutros, preuzima političku odgovornost."
+        }
+      },
+      {
+        "speaker": "Sprecherin",
+        "t": "Nach Angaben des Landesamts für Statistik ist die Zahl der Auszubildenden im Land im vergangenen Jahr erstmals seit zehn Jahren wieder gestiegen – um knapp drei Prozent.",
+        "translations": {
+          "en": "According to the state statistics office, the number of apprentices in the state rose last year for the first time in ten years – by almost three per cent.",
+          "tr": "Eyalet İstatistik Dairesi'ne göre eyaletteki çırak sayısı geçen yıl on yıldır ilk kez arttı – yaklaşık yüzde üç.",
+          "bs": "Prema navodima zemaljskog zavoda za statistiku, broj šegrta u pokrajini prošle godine prvi put nakon deset godina ponovo je porastao – za gotovo tri posto."
+        }
+      },
+      {
+        "speaker": "Sprecherin",
+        "t": "Sport: Der FC Nordufer hat das am Abend ausgetragene Pokalspiel gegen Grünwald mit zwei zu eins gewonnen.",
+        "translations": {
+          "en": "Sport: FC Nordufer won the cup match played in the evening against Grünwald two to one.",
+          "tr": "Spor: FC Nordufer akşam oynanan kupa maçında Grünwald'ı 2-1 yendi.",
+          "bs": "Sport: FC Nordufer je pobijedio Grünwald 2:1 u kup-utakmici odigranoj navečer."
+        }
+      },
+      {
+        "speaker": "Sprecherin",
+        "t": "Das Wetter: Zunächst stark bewölkt, im Tagesverlauf von Westen her Regen. Höchstwerte zwischen acht und zwölf Grad.",
+        "translations": {
+          "en": "The weather: initially very cloudy, rain from the west in the course of the day. Highs between eight and twelve degrees.",
+          "tr": "Hava durumu: Önce çok bulutlu, gün içinde batıdan yağmur. En yüksek sıcaklıklar sekiz ile on iki derece arası.",
+          "bs": "Vrijeme: u početku pretežno oblačno, tokom dana sa zapada kiša. Najviše temperature između osam i dvanaest stepeni."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "Der wegen der Kostenexplosion beim Hafenausbau unter Druck geratene Bürgermeister Peter Lindqvist ist zurückgetreten.",
+      "question": "Warum ist der Bürgermeister zurückgetreten?",
+      "options": [
+        "wegen der Kostenexplosion beim Hafenausbau",
+        "aus gesundheitlichen Gründen",
+        "wegen eines Fußballspiels"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "Nach Angaben des Landesamts für Statistik ist die Zahl der Auszubildenden im Land im vergangenen Jahr erstmals seit zehn Jahren wieder gestiegen – um knapp drei Prozent.",
+      "question": "Die Zahl der Auszubildenden ist ___ gestiegen.",
+      "options": [
+        "um knapp drei Prozent",
+        "um dreißig Prozent",
+        "gar nicht"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Lösen Sie das Attribut auf: der wegen der Kostenexplosion unter Druck geratene Bürgermeister",
+      "answers": [
+        "der Bürgermeister, der wegen der Kostenexplosion unter Druck geraten ist",
+        "der Bürgermeister, der wegen der Kostenexplosion unter Druck geraten war"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum steht in der Meldung „erklärte er“ und „nach Angaben des Landesamts“?",
+      "options": [
+        "Nachrichten nennen die Quelle der Information.",
+        "Die Sprecherin glaubt die Informationen nicht.",
+        "Das ist nur ein Füllwort."
+      ],
+      "correct": 0
+    }
+  ]
+}

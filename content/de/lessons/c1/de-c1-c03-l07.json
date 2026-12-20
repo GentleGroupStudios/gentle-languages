@@ -1,0 +1,250 @@
+{
+  "id": "de-c1-c03-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Condensing and cutting: vocabulary for making texts shorter.",
+    "tr": "Yoğunlaştırma ve kısaltma: metinleri kısaltmak için sözcükler.",
+    "bs": "Sažimanje i skraćivanje: vokabular za kraće tekstove."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-verdichten",
+      "t": "verdichten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verdichtet",
+        "praeteritum": "verdichtete",
+        "perfect": "hat verdichtet"
+      },
+      "translations": {
+        "en": [
+          "to condense"
+        ],
+        "tr": [
+          "yoğunlaştırmak"
+        ],
+        "bs": [
+          "zgusnuti",
+          "sažeti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-straffen",
+      "t": "straffen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "strafft",
+        "praeteritum": "straffte",
+        "perfect": "hat gestrafft"
+      },
+      "translations": {
+        "en": [
+          "to tighten, streamline (a text)"
+        ],
+        "tr": [
+          "sıkılaştırmak, toparlamak"
+        ],
+        "bs": [
+          "skratiti",
+          "zategnuti (tekst)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-weglassen",
+      "t": "weglassen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "lässt weg",
+        "praeteritum": "ließ weg",
+        "perfect": "hat weggelassen"
+      },
+      "translations": {
+        "en": [
+          "to leave out"
+        ],
+        "tr": [
+          "çıkarmak, atlamak"
+        ],
+        "bs": [
+          "izostaviti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-redundanz",
+      "t": "Redundanz",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Redundanzen",
+      "translations": {
+        "en": [
+          "redundancy"
+        ],
+        "tr": [
+          "gereksiz tekrar"
+        ],
+        "bs": [
+          "redundancija",
+          "suvišnost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nebensaechlich",
+      "t": "nebensächlich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "secondary, incidental"
+        ],
+        "tr": [
+          "önemsiz, ikincil"
+        ],
+        "bs": [
+          "sporedan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ausschweifend",
+      "t": "ausschweifend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "rambling, long-winded"
+        ],
+        "tr": [
+          "ayrıntıya boğan"
+        ],
+        "bs": [
+          "razvučen",
+          "opširan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-praegnant",
+      "t": "prägnant",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "concise, succinct"
+        ],
+        "tr": [
+          "öz, kısa ve net"
+        ],
+        "bs": [
+          "sažet",
+          "jezgrovit"
+        ]
+      }
+    },
+    {
+      "id": "de-v-raffen",
+      "t": "raffen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "rafft",
+        "praeteritum": "raffte",
+        "perfect": "hat gerafft"
+      },
+      "translations": {
+        "en": [
+          "to compress (a text or story)"
+        ],
+        "tr": [
+          "toparlamak, kısaltmak"
+        ],
+        "bs": [
+          "zgusnuti (tekst)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Streichen Sie alles Nebensächliche und formulieren Sie prägnant.",
+      "translations": {
+        "en": [
+          "Delete everything secondary and phrase things concisely."
+        ],
+        "tr": [
+          "Önemsiz olan her şeyi silin ve öz bir biçimde yazın."
+        ],
+        "bs": [
+          "Izbrišite sve sporedno i formulišite jezgrovito."
+        ]
+      },
+      "focus": "prägnant"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Gegenteil von „prägnant“:",
+      "options": [
+        "ausschweifend",
+        "knapp",
+        "treffend"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Text kürzen",
+          "items": [
+            "straffen",
+            "verdichten",
+            "weglassen",
+            "raffen"
+          ]
+        },
+        {
+          "label": "Text verlängern",
+          "items": [
+            "ausführen",
+            "ergänzen",
+            "ausschmücken"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Shorten the paragraph to about half its length. Remove redundancies, keep the key statement.",
+        "tr": "Paragrafı yaklaşık yarıya indirin. Tekrarları çıkarın, ana fikri koruyun.",
+        "bs": "Skratite pasus na otprilike pola. Uklonite suvišnosti, zadržite ključnu tvrdnju."
+      },
+      "minWords": 25,
+      "maxWords": 45,
+      "rubric": [
+        "clarity",
+        "task"
+      ],
+      "modelAnswer": "Lernende vergessen neuen Stoff anfangs sehr schnell. Wer jedoch in wachsenden Abständen wiederholt, behält deutlich mehr. Kurze, regelmäßige Lerneinheiten sind daher wirksamer als lange, seltene.",
+      "sourceText": "Es ist eine Tatsache, dass Menschen, die etwas Neues lernen, dieses Neue am Anfang ganz besonders schnell und rasch wieder vergessen, was man ja auch selbst kennt. Wenn man aber den Lernstoff immer wieder wiederholt, und zwar in Abständen, die immer größer werden, dann behält man im Großen und Ganzen deutlich mehr. Deshalb und aus diesem Grund kann man sagen, dass kurze Lerneinheiten, die man regelmäßig macht, insgesamt wirksamer sind als lange Lerneinheiten, die man nur selten macht.",
+      "checklist": [
+        {
+          "en": "key statement kept",
+          "tr": "ana fikir korundu",
+          "bs": "ključna tvrdnja zadržana"
+        },
+        {
+          "en": "no repetition",
+          "tr": "tekrar yok",
+          "bs": "bez ponavljanja"
+        }
+      ]
+    }
+  ]
+}

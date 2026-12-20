@@ -299,3 +299,58 @@ B2 conventions: readings carry a glossary + German comprehension questions (no p
 | 33 | Sprache und Identität | de-g-vorfeld-emphasis | done |
 | 34 | Konflikte lösen | de-g-adjectives-with-prepositions | done |
 | 35 | Rückblick B2 | (review: indirect speech, passive, nominal style, connectors) | done |
+
+## 7. C1 (lessons in progress, draft)
+
+Status: IN PROGRESS – 28 of 40 chapters built (280 lessons). Resume with the first chapter marked "open".
+
+Generator: `content/de/_src/c1/` — `build.js` (own C1 build, reuses `../h.js`), `cNN.js` (one file per chapter), `g/gNN.js` (grammar topic introduced in chapter NN, level C1).
+- `node content/de/_src/c1/build.js grammar` → `grammar/de-g-*.json` (only the C1 topics from `c1/g/`; refuses to overwrite a non-C1 grammar file)
+- `node content/de/_src/c1/build.js c07` → `lessons/c1/de-c1-c07-l01…l10.json`
+- `node content/de/_src/c1/build.js stats` → counts (lessons, vocab, exercises, exercise types)
+The C1 build treats every vocab id from A1–B2 and from earlier C1 chapters as known: duplicates move to reviewVocabulary, unknown review ids are dropped, repeated sentences are reported as `DUP SENTENCE`, Cyrillic is refused. A1–B2 output is never touched.
+
+C1 conventions: readings (genres academic/article/essay/professional/culture) carry a glossary + German comprehension questions, no parallel translation; dialogues carry full en/tr/bs translations; open tasks are localized, have a model answer and a checklist. Fictional people, companies, studies, towns and figures are labelled ("fiktiv", "fiktives Beispiel") in the German text and/or the en/tr/bs intro/context. Real facts are listed in REVIEW_NOTES.md (section C1).
+
+| # | Chapter | Grammar topic file | Status |
+|---|---|---|---|
+| 01 | Wissenschaftlich schreiben I | de-g-nominal-style | done |
+| 02 | Wissenschaftlich schreiben II | de-g-indirect-speech-advanced | done |
+| 03 | Zusammenfassen | de-g-textual-cohesion | done |
+| 04 | Berichte verfassen | de-g-passive-advanced | done |
+| 05 | Professionell kommunizieren | de-g-conditional-without-wenn | done |
+| 06 | Führung und Zusammenarbeit | de-g-modal-verbs-subjective | done |
+| 07 | Komplexe Verhandlungen | de-g-concessive-advanced | done |
+| 08 | Konfliktmanagement | de-g-gerundive | done |
+| 09 | Öffentlich sprechen | de-g-rhetorical-structures | done |
+| 10 | Rhetorik | de-g-stylistic-registers | done |
+| 11 | Literatur: Prosa | de-g-participial-clauses | done |
+| 12 | Literatur: Lyrik und Drama | de-g-genitive-objects-archaic | done |
+| 13 | Journalismus: Nachricht | de-g-attribute-transformation | done |
+| 14 | Journalismus: Reportage und Kommentar | de-g-ellipsis-headlines | done |
+| 15 | Philosophie: Grundfragen | de-g-word-formation | done |
+| 16 | Philosophie: Gedankenexperimente | de-g-hypothetical-constructions | done |
+| 17 | Psychologie: Wahrnehmung | de-g-sich-lassen-reflexive | done |
+| 18 | Psychologie: Verhalten | de-g-case-government-advanced | done |
+| 19 | Wirtschaft: Märkte | de-g-prepositions-formal | done |
+| 20 | Wirtschaft: Analyse | de-g-proportional-comparison | done |
+| 21 | Recht und Gesellschaft I | de-g-modal-passive-sein-zu | done |
+| 22 | Recht und Gesellschaft II | de-g-correlates-advanced | done |
+| 23 | Kulturanalyse I | de-g-relative-clauses-complex | done |
+| 24 | Kulturanalyse II | de-g-appositions-attributes | done |
+| 25 | Wissenschaftskommunikation I | de-g-hedging-academic | done |
+| 26 | Wissenschaftskommunikation II | de-g-impersonal-constructions | done |
+| 27 | Redewendungen und Bilder | de-g-phraseology | done |
+| 28 | Feste Verbindungen | de-g-funktionsverbgefuege-advanced | done |
+| 29 | Zwischentöne | de-g-modal-particles-advanced | open |
+| 30 | Humor und Ironie | de-g-wordplay-ambiguity | open |
+| 31 | Argumentieren I | de-g-argumentation-advanced | open |
+| 32 | Argumentieren II | de-g-restrictive-clauses | open |
+| 33 | Stil: gesprochen und geschrieben | de-g-spoken-vs-written | open |
+| 34 | Stil: Präzision | de-g-verb-prefixes-advanced | open |
+| 35 | Kritisches Denken I | de-g-epistemic-expressions | open |
+| 36 | Kritisches Denken II | de-g-negation-advanced | open |
+| 37 | Medien und Öffentlichkeit | de-g-demonstratives-advanced | open |
+| 38 | Globale Herausforderungen | de-g-konjunktiv-ii-mixed | open |
+| 39 | Daten und Berichte | de-g-describing-data | open |
+| 40 | Rückblick C1 | (review of earlier C1 topics) | open |

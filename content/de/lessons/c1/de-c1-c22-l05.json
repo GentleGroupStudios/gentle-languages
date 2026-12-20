@@ -1,0 +1,115 @@
+{
+  "id": "de-c1-c22-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Obligatory and optional es: Ich halte es für richtig, dass … / Dass …, halte ich für richtig.",
+    "tr": "Zorunlu ve isteğe bağlı es.",
+    "bs": "Obavezni i fakultativni es."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-fuer-richtig-halten",
+      "t": "für richtig halten",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to consider right"
+        ],
+        "tr": [
+          "doğru bulmak"
+        ],
+        "bs": [
+          "smatrati ispravnim"
+        ]
+      }
+    },
+    {
+      "id": "de-v-dem-umstand-geschuldet",
+      "t": "dem Umstand geschuldet sein",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be due to the fact"
+        ],
+        "tr": [
+          "... durumundan kaynaklanmak"
+        ],
+        "bs": [
+          "biti posljedica činjenice"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-correlates-advanced",
+    "summary": {
+      "en": "es is required after many verbs when the clause follows (für richtig halten, schwerfallen, ablehnen) and disappears when the clause comes first.",
+      "tr": "es zorunluluğu ve düşmesi.",
+      "bs": "obaveznost i nestajanje es."
+    },
+    "examples": [
+      {
+        "t": "Es wird oft vergessen, dass auch Opfer Rechte im Verfahren haben.",
+        "translations": {
+          "en": "It is often forgotten that victims also have rights in the proceedings.",
+          "tr": "Mağdurların da yargılamada hakları olduğu sık sık unutulur.",
+          "bs": "Često se zaboravlja da i žrtve imaju prava u postupku."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Beginnen Sie mit dem dass-Satz: Es ist bedauerlich, dass das Verfahren eingestellt wurde.",
+      "answers": [
+        "Dass das Verfahren eingestellt wurde, ist bedauerlich."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Ich finde es unfair, dass sie keinen Anwalt bekommen hat.",
+        "Ich finde unfair es, dass sie keinen Anwalt bekommen hat.",
+        "Dass sie keinen Anwalt bekommen hat, finde ich es unfair."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "mit „es“ (Nebensatz folgt)",
+          "items": [
+            "Ich halte es für falsch, dass …",
+            "Es fällt mir schwer, …",
+            "Er lehnt es ab, …"
+          ]
+        },
+        {
+          "label": "ohne „es“",
+          "items": [
+            "Ich glaube, dass …",
+            "Sie sagt, dass …",
+            "Dass …, halte ich für falsch."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": "Korrigieren Sie: Ich glaube es, dass das Urteil gerecht ist.",
+      "answers": [
+        "Ich glaube, dass das Urteil gerecht ist."
+      ]
+    }
+  ]
+}

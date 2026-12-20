@@ -1,0 +1,166 @@
+{
+  "id": "de-c1-c14-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: conducting an interview – open and critical follow-up questions.",
+    "tr": "Konuşma: röportaj yapmak – açık ve eleştirel takip soruları.",
+    "bs": "Govor: vođenje intervjua – otvorena i kritička dodatna pitanja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-suggestivfrage",
+      "t": "Suggestivfrage",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Suggestivfragen",
+      "translations": {
+        "en": [
+          "leading question"
+        ],
+        "tr": [
+          "yönlendirici soru"
+        ],
+        "bs": [
+          "sugestivno pitanje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-interviewpartnerin",
+      "t": "Interviewpartnerin",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Interviewpartnerinnen",
+      "translations": {
+        "en": [
+          "interviewee (female)"
+        ],
+        "tr": [
+          "röportaj yapılan kişi (kadın)"
+        ],
+        "bs": [
+          "sagovornica"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-auf-den-punkt-bringen",
+    "de-v-nachhaken",
+    "de-v-ausweichen",
+    "de-v-nachfrage",
+    "de-v-interview"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "offene Frage",
+          "items": [
+            "Wie erklären Sie sich die Kostensteigerung?",
+            "Was bedeutet das konkret für die Anwohner?"
+          ]
+        },
+        {
+          "label": "Suggestivfrage",
+          "items": [
+            "Sie geben doch zu, dass das ein Fehler war?",
+            "Ist es nicht so, dass Sie längst Bescheid wussten?"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Die Interviewpartnerin weicht aus: „Dazu kann ich im Moment nichts sagen.“ Wie haken Sie professionell nach?",
+      "options": [
+        "Verstehe. Können Sie dann wenigstens sagen, bis wann eine Entscheidung fällt?",
+        "Sie lügen doch!",
+        "Okay, dann nächste Frage."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Interview a (fictional) transport official about cutting the night bus N7. Ask open questions and follow up when she evades.",
+        "tr": "Gece otobüsünün kaldırılması hakkında (kurgusal) bir yetkiliyle röportaj yapın.",
+        "bs": "Intervjuišite (izmišljenu) službenicu o ukidanju noćnog autobusa N7."
+      },
+      "turns": [
+        {
+          "speaker": "Sprecherin Verkehrsverbund",
+          "t": "Guten Tag. Ich habe zehn Minuten.",
+          "translations": {
+            "en": "Good afternoon. I have ten minutes.",
+            "tr": "İyi günler. On dakikam var.",
+            "bs": "Dobar dan. Imam deset minuta."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Danke. Warum soll ausgerechnet die N7 gestrichen werden?",
+          "learner": true,
+          "options": [
+            "Danke. Warum soll ausgerechnet die N7 gestrichen werden?",
+            "Warum hassen Sie Nachtarbeiter?",
+            "Wie ist das Wetter?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Sprecherin Verkehrsverbund",
+          "t": "Die Auslastung liegt bei unter zehn Prozent. Wir müssen sparen.",
+          "translations": {
+            "en": "Occupancy is below ten per cent. We have to save money.",
+            "tr": "Doluluk yüzde onun altında. Tasarruf etmemiz gerekiyor.",
+            "bs": "Popunjenost je ispod deset posto. Moramo štedjeti."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Was sagen Sie den Menschen, die nachts keine Alternative haben?",
+          "learner": true,
+          "options": [
+            "Was sagen Sie den Menschen, die nachts keine Alternative haben?",
+            "Aha, gut.",
+            "Zehn Prozent ist doch nichts, oder?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Sprecherin Verkehrsverbund",
+          "t": "Wir prüfen verschiedene Optionen.",
+          "translations": {
+            "en": "We are examining various options.",
+            "tr": "Çeşitli seçenekleri inceliyoruz.",
+            "bs": "Razmatramo različite opcije."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Welche Optionen sind das konkret – etwa ein Rufbus?",
+          "learner": true,
+          "options": [
+            "Welche Optionen sind das konkret – etwa ein Rufbus?",
+            "Danke für das Gespräch.",
+            "Das glaube ich Ihnen nicht."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Was macht ein gutes Interview aus? Nennen Sie drei Regeln und begründen Sie sie kurz.",
+      "modelAnswer": "Erstens: offene Fragen stellen, damit die Person wirklich erklären muss. Zweitens: zuhören und nachhaken, wenn jemand ausweicht – die wichtigste Frage ist oft die zweite. Drittens: fair bleiben und keine Suggestivfragen stellen, sonst wirkt das Interview wie ein Verhör."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "de-c1-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Premise, conclusion, contradiction: the language of logical argument.",
+    "tr": "Öncül, sonuç, çelişki: mantıksal argümanın dili.",
+    "bs": "Premisa, zaključak, protivrječnost: jezik logičke argumentacije."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-folgerichtig",
+      "t": "folgerichtig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "logical, consistent"
+        ],
+        "tr": [
+          "tutarlı, mantıklı"
+        ],
+        "bs": [
+          "dosljedan",
+          "logičan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-gegenbeispiel",
+      "t": "Gegenbeispiel",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Gegenbeispiele",
+      "translations": {
+        "en": [
+          "counterexample"
+        ],
+        "tr": [
+          "karşı örnek"
+        ],
+        "bs": [
+          "kontraprimjer"
+        ]
+      }
+    },
+    {
+      "id": "de-v-daraus-folgt",
+      "t": "daraus folgt",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it follows that"
+        ],
+        "tr": [
+          "buradan çıkar ki"
+        ],
+        "bs": [
+          "iz toga slijedi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-widerlegen",
+    "de-v-trugschluss",
+    "de-v-stringent",
+    "de-v-praemisse",
+    "de-v-schluss",
+    "de-v-schlussfolgerung",
+    "de-v-widerspruch",
+    "de-v-zirkelschluss"
+  ],
+  "sentences": [
+    {
+      "t": "Ein einziges Gegenbeispiel genügt, um eine allgemeine Behauptung zu widerlegen.",
+      "translations": {
+        "en": [
+          "A single counterexample is enough to refute a general claim."
+        ],
+        "tr": [
+          "Genel bir iddiayı çürütmek için tek bir karşı örnek yeter."
+        ],
+        "bs": [
+          "Jedan jedini kontraprimjer dovoljan je da se opovrgne opća tvrdnja."
+        ]
+      },
+      "focus": "Gegenbeispiel"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Prämisse",
+          "right": "Voraussetzung eines Arguments"
+        },
+        {
+          "left": "der Zirkelschluss",
+          "right": "das zu Beweisende wird schon vorausgesetzt"
+        },
+        {
+          "left": "der Trugschluss",
+          "right": "Schluss, der richtig aussieht, aber falsch ist"
+        },
+        {
+          "left": "das Gegenbeispiel",
+          "right": "Fall, der eine allgemeine These widerlegt"
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Ordnen Sie das Argument.",
+      "items": [
+        "Prämisse 1: Alle Menschen sind sterblich.",
+        "Prämisse 2: Sokrates ist ein Mensch.",
+        "Schluss: Daraus folgt, dass Sokrates sterblich ist."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "„Die Zeitung lügt nicht, denn in der Zeitung steht, dass sie die Wahrheit sagt.“ Was ist das?",
+      "options": [
+        "ein Zirkelschluss",
+        "ein Gegenbeispiel",
+        "eine stringente Beweisführung"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "to refute (an argument)",
+        "tr": "(bir argümanı) çürütmek",
+        "bs": "opovrgnuti (argument)"
+      },
+      "answers": [
+        "widerlegen"
+      ]
+    }
+  ]
+}

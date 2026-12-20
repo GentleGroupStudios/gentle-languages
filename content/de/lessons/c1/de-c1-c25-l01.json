@@ -1,0 +1,218 @@
+{
+  "id": "de-c1-c25-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Study, evidence, uncertainty: the vocabulary of science communication.",
+    "tr": "Çalışma, kanıt, belirsizlik: bilim iletişiminin sözcükleri.",
+    "bs": "Studija, dokazi, nesigurnost: vokabular naučne komunikacije."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-evidenz",
+      "t": "Evidenz",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "evidence (scientific)"
+        ],
+        "tr": [
+          "kanıt (bilimsel)"
+        ],
+        "bs": [
+          "dokazi (naučni)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-unsicherheit-wissenschaft",
+      "t": "Unsicherheit",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Unsicherheiten",
+      "translations": {
+        "en": [
+          "uncertainty"
+        ],
+        "tr": [
+          "belirsizlik"
+        ],
+        "bs": [
+          "nesigurnost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kausalitaet",
+      "t": "Kausalität",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kausalitäten",
+      "translations": {
+        "en": [
+          "causality"
+        ],
+        "tr": [
+          "nedensellik"
+        ],
+        "bs": [
+          "kauzalnost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kontrollgruppe",
+      "t": "Kontrollgruppe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kontrollgruppen",
+      "translations": {
+        "en": [
+          "control group"
+        ],
+        "tr": [
+          "kontrol grubu"
+        ],
+        "bs": [
+          "kontrolna grupa"
+        ]
+      }
+    },
+    {
+      "id": "de-v-begutachtung",
+      "t": "Begutachtung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Begutachtungen",
+      "translations": {
+        "en": [
+          "peer review, assessment"
+        ],
+        "tr": [
+          "hakem değerlendirmesi"
+        ],
+        "bs": [
+          "recenzija",
+          "stručna ocjena"
+        ]
+      }
+    },
+    {
+      "id": "de-v-placebo",
+      "t": "Placebo",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Placebos",
+      "translations": {
+        "en": [
+          "placebo"
+        ],
+        "tr": [
+          "plasebo"
+        ],
+        "bs": [
+          "placebo"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-forschungsstand",
+    "de-v-repraesentativ",
+    "de-v-studie",
+    "de-v-stichprobe",
+    "de-v-korrelation",
+    "de-v-fachzeitschrift"
+  ],
+  "sentences": [
+    {
+      "t": "Eine Korrelation ist noch keine Kausalität.",
+      "translations": {
+        "en": [
+          "A correlation is not yet causality."
+        ],
+        "tr": [
+          "Korelasyon henüz nedensellik değildir."
+        ],
+        "bs": [
+          "Korelacija još nije kauzalnost."
+        ]
+      },
+      "focus": "Kausalität"
+    },
+    {
+      "t": "Erst nach der Begutachtung durch unabhängige Fachleute wird die Studie in einer Fachzeitschrift veröffentlicht.",
+      "translations": {
+        "en": [
+          "Only after review by independent experts is the study published in a journal."
+        ],
+        "tr": [
+          "Çalışma ancak bağımsız uzmanların değerlendirmesinden sonra bir dergide yayımlanır."
+        ],
+        "bs": [
+          "Tek nakon recenzije nezavisnih stručnjaka studija se objavljuje u stručnom časopisu."
+        ]
+      },
+      "focus": "Begutachtung"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Kontrollgruppe",
+          "right": "Gruppe, die keine Behandlung bekommt, zum Vergleich"
+        },
+        {
+          "left": "das Placebo",
+          "right": "Scheinmedikament ohne Wirkstoff"
+        },
+        {
+          "left": "repräsentativ",
+          "right": "die Stichprobe spiegelt die Gesamtbevölkerung wider"
+        },
+        {
+          "left": "der Forschungsstand",
+          "right": "was man aktuell zu einem Thema weiß"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Eine Studie zeigt: Menschen, die viel Kaffee trinken, leben länger. Was folgt daraus?",
+      "options": [
+        "Es gibt einen Zusammenhang, aber noch keinen Beweis für Kausalität.",
+        "Kaffee verlängert sicher das Leben.",
+        "Die Studie ist falsch."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "erhöht die Aussagekraft",
+          "items": [
+            "große Stichprobe",
+            "Kontrollgruppe",
+            "unabhängige Begutachtung"
+          ]
+        },
+        {
+          "label": "schwächt die Aussagekraft",
+          "items": [
+            "nur zehn Teilnehmende",
+            "keine Vergleichsgruppe",
+            "vom Hersteller bezahlt und nicht offengelegt"
+          ]
+        }
+      ]
+    }
+  ]
+}

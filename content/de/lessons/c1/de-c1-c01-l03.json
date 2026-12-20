@@ -1,0 +1,171 @@
+{
+  "id": "de-c1-c01-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "From clause to noun phrase: Weil die Daten fehlten → Aufgrund fehlender Daten.",
+    "tr": "Yan cümleden ad öbeğine: Weil die Daten fehlten → Aufgrund fehlender Daten.",
+    "bs": "Od rečenice do imeničke sintagme: Weil die Daten fehlten → Aufgrund fehlender Daten."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-erhebung-daten",
+      "t": "Erhebung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Erhebungen",
+      "translations": {
+        "en": [
+          "survey, data collection"
+        ],
+        "tr": [
+          "veri toplama, anket"
+        ],
+        "bs": [
+          "istraživanje",
+          "prikupljanje podataka"
+        ]
+      }
+    },
+    {
+      "id": "de-v-aufschlussreich",
+      "t": "aufschlussreich",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "revealing, informative"
+        ],
+        "tr": [
+          "aydınlatıcı"
+        ],
+        "bs": [
+          "poučan",
+          "informativan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-auswertung",
+    "de-v-aufgrund"
+  ],
+  "sentences": [
+    {
+      "t": "Aufgrund fehlender Vergleichsdaten lassen sich die Ergebnisse nur eingeschränkt verallgemeinern.",
+      "translations": {
+        "en": [
+          "Owing to a lack of comparative data, the results can only be generalised to a limited extent."
+        ],
+        "tr": [
+          "Karşılaştırma verisi bulunmadığından sonuçlar ancak sınırlı ölçüde genellenebilir."
+        ],
+        "bs": [
+          "Zbog nedostatka podataka za poređenje rezultati se mogu samo ograničeno generalizovati."
+        ]
+      },
+      "focus": "Aufgrund"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-nominal-style",
+    "summary": {
+      "en": "Turn the verb into a noun, the conjunction into a preposition (weil → aufgrund, wenn → bei, um … zu → zur) and the object into a genitive.",
+      "tr": "Fiili isme, bağlacı edata, nesneyi genitife çevirin.",
+      "bs": "Glagol u imenicu, veznik u prijedlog, objekat u genitiv."
+    },
+    "examples": [
+      {
+        "t": "Bei der Auswertung der Fragebögen fielen Widersprüche auf.",
+        "translations": {
+          "en": "When the questionnaires were evaluated, contradictions became apparent.",
+          "tr": "Anketler değerlendirilirken çelişkiler göze çarptı.",
+          "bs": "Pri analizi upitnika uočene su kontradikcije."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Weil die Teilnehmenden kaum Zeit hatten, wurde der Fragebogen gekürzt.",
+      "answers": [
+        "Aufgrund des Zeitmangels der Teilnehmenden wurde der Fragebogen gekürzt.",
+        "Wegen des Zeitmangels der Teilnehmenden wurde der Fragebogen gekürzt.",
+        "Aufgrund des geringen Zeitbudgets der Teilnehmenden wurde der Fragebogen gekürzt."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominalisieren Sie: Um die Daten zu schützen, wurden alle Namen anonymisiert.",
+      "answers": [
+        "Zum Schutz der Daten wurden alle Namen anonymisiert."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ Erhebung der Daten wurde ein Online-Fragebogen eingesetzt. ___ Auswertung zeigte sich ein klares Muster.",
+      "blanks": [
+        {
+          "answers": [
+            "Zur"
+          ],
+          "options": [
+            "Zur",
+            "Zum",
+            "Um"
+          ]
+        },
+        {
+          "answers": [
+            "Bei der"
+          ],
+          "options": [
+            "Bei der",
+            "Bei dem",
+            "Wenn die"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Trotz ___ Rücklaufquote sind die Ergebnisse aufschlussreich.",
+      "options": [
+        "der niedrigen",
+        "die niedrige",
+        "den niedrigen"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "vergleichen",
+          "right": "der Vergleich"
+        },
+        {
+          "left": "erheben",
+          "right": "die Erhebung"
+        },
+        {
+          "left": "fehlen",
+          "right": "das Fehlen"
+        },
+        {
+          "left": "befragen",
+          "right": "die Befragung"
+        },
+        {
+          "left": "beitragen",
+          "right": "der Beitrag"
+        }
+      ]
+    }
+  ]
+}
