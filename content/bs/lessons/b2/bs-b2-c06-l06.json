@@ -1,0 +1,160 @@
+{
+  "id": "bs-b2-c06-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Headline style: short, nominal, present tense.",
+    "de": "Schlagzeilenstil: kurz, nominal, Präsens.",
+    "tr": "Manşet üslubu: kısa, isim ağırlıklı, şimdiki zaman."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-podnaslov",
+      "t": "podnaslov",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "podnaslovi",
+      "translations": {
+        "en": [
+          "subheading",
+          "standfirst"
+        ],
+        "de": [
+          "die Unterzeile",
+          "Unterzeile",
+          "der Untertitel",
+          "Untertitel"
+        ],
+        "tr": [
+          "alt başlık"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-senzacionalizam",
+      "t": "senzacionalizam",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "sensationalism"
+        ],
+        "de": [
+          "der Sensationalismus",
+          "Sensationalismus",
+          "die Effekthascherei",
+          "Effekthascherei"
+        ],
+        "tr": [
+          "sansasyonculuk"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Naslov je bio senzacionalan, a podnaslov je sve opovrgnuo.",
+      "translations": {
+        "en": [
+          "The headline was sensational, and the subheading contradicted everything."
+        ],
+        "de": [
+          "Die Schlagzeile war reißerisch, und die Unterzeile widerlegte alles."
+        ],
+        "tr": [
+          "Manşet sansasyoneldi, alt başlık ise her şeyi yalanladı."
+        ]
+      },
+      "focus": "podnaslov"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-nominal-style",
+    "summary": {
+      "en": "Headlines are short and often verbless or nominal: Pad cijena goriva; Novi zakon o medijima usvojen; Vlada protiv, opozicija za. When there is a verb, the present tense describes past events (Ministar podnosi ostavku = the minister has resigned) and the perfect participle alone may stand for the passive (Uhapšen osumnjičeni). Quotations with a colon are common: Direktorica: „Bolnica se ne zatvara“.",
+      "de": "Schlagzeilen: kurz, oft ohne Verb (Pad cijena goriva); Präsens für Vergangenes (Ministar podnosi ostavku); Partizip allein als Passiv (Uhapšen osumnjičeni); Zitate mit Doppelpunkt.",
+      "tr": "Manşetler: kısa, çoğu zaman fiilsiz (Pad cijena goriva); geçmiş olaylar için şimdiki zaman (Ministar podnosi ostavku); tek başına ortaç edilgen olarak (Uhapšen osumnjičeni); iki nokta üst üsteyle alıntılar."
+    },
+    "examples": [
+      {
+        "t": "Direktorica: „Bolnica se ne zatvara“",
+        "translations": {
+          "en": "Director: “The hospital is not closing”",
+          "de": "Direktorin: „Das Krankenhaus schließt nicht“",
+          "tr": "Müdür: “Hastane kapanmıyor”"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Pad cijena goriva",
+          "right": "Cijene goriva su pale."
+        },
+        {
+          "left": "Usvojen novi zakon",
+          "right": "Novi zakon je usvojen."
+        },
+        {
+          "left": "Ministrica podnosi ostavku",
+          "right": "Ministrica je podnijela ostavku."
+        },
+        {
+          "left": "Most ponovo otvoren",
+          "right": "Most je ponovo otvoren."
+        }
+      ],
+      "instruction": {
+        "en": "Match the headline with its meaning.",
+        "de": "Ordne Schlagzeile und Bedeutung zu.",
+        "tr": "Manşeti anlamıyla eşleştirin."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make a headline: “Cijene stanova u Sarajevu su porasle.” →",
+        "de": "Mach eine Schlagzeile:",
+        "tr": "Manşet yapın:"
+      },
+      "answers": [
+        "Rast cijena stanova u Sarajevu",
+        "Porast cijena stanova u Sarajevu",
+        "Stanovi u Sarajevu sve skuplji"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "main_idea",
+      "question": {
+        "en": "Which headline is the most neutral?",
+        "de": "Welche Schlagzeile ist am neutralsten?",
+        "tr": "Hangi manşet en tarafsız?"
+      },
+      "options": [
+        "Gradsko vijeće odgodilo odluku o novom parkingu",
+        "ŠOK! Vijećnici opet izdali građane!",
+        "Nevjerovatno šta su vijećnici uradili sinoć"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The headline was sensational, and the subheading contradicted everything.”",
+        "de": "Übersetze: „Die Schlagzeile war reißerisch, und die Unterzeile widerlegte alles.“",
+        "tr": "Çevirin: “Manşet sansasyoneldi, alt başlık ise her şeyi yalanladı.”"
+      },
+      "answers": [
+        "Naslov je bio senzacionalan, a podnaslov je sve opovrgnuo."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "tr-b2-c20-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: commenting on a match – describing play, praising, criticising, predicting.",
+    "de": "Sprechen: ein Spiel kommentieren.",
+    "bs": "Govor: komentarisati utakmicu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-hucum",
+      "t": "hücum",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "attack (in sport)"
+        ],
+        "de": [
+          "der Angriff",
+          "Angriff"
+        ],
+        "bs": [
+          "napad"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-fair-play",
+      "t": "fair play",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "fair play"
+        ],
+        "de": [
+          "das Fairplay"
+        ],
+        "bs": [
+          "fer-plej"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-taktik",
+    "tr-v-savunma",
+    "tr-v-moral",
+    "tr-v-skor",
+    "tr-v-rakip"
+  ],
+  "sentences": [
+    {
+      "t": "Takım hücumda etkiliydi ama savunmada çok boşluk bıraktı.",
+      "translations": {
+        "en": [
+          "The team was effective in attack but left a lot of gaps in defence."
+        ],
+        "de": [
+          "Im Angriff stark, in der Abwehr löchrig."
+        ],
+        "bs": [
+          "Tim je bio efikasan u napadu, ali je ostavljao mnogo praznina u odbrani."
+        ]
+      },
+      "focus": "hücumda"
+    },
+    {
+      "t": "Rakibine yardım eden oyuncuya fair play ödülü verildi.",
+      "translations": {
+        "en": [
+          "The player who helped his opponent was given a fair play award."
+        ],
+        "de": [
+          "Er bekam einen Fairplay-Preis."
+        ],
+        "bs": [
+          "Igraču koji je pomogao protivniku dodijeljena je nagrada za fer-plej."
+        ]
+      },
+      "focus": "fair play"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "praise",
+            "de": "Lob",
+            "bs": "pohvala"
+          },
+          "items": [
+            "Muhteşem bir pas!",
+            "Savunma bugün kusursuzdu.",
+            "Takım ruhu harikaydı."
+          ]
+        },
+        {
+          "label": {
+            "en": "criticism",
+            "de": "Kritik",
+            "bs": "kritika"
+          },
+          "items": [
+            "Orta sahada çok top kaybettik.",
+            "Teknik direktör değişiklikleri geç yaptı.",
+            "Konsantrasyon eksikti."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Son izlediğiniz maçı (gerçek ya da hayalî) yorumlayın: Kim iyi oynadı, ne eksikti, sonuç adil miydi?",
+      "modelAnswer": "Geçen hafta millî takımın maçını izledim. İlk yarıda takım çok iyi başladı, hücumda hızlıydı ve iki gol buldu. Ama ikinci yarıda savunma dağıldı, rakip arka arkaya iki gol attı. Bence teknik direktör değişiklikleri çok geç yaptı. Beraberlik adil bir sonuçtu, çünkü iki takım da birer yarı iyi oynadı. Bir sonraki maçta savunmanın daha disiplinli olması lazım.",
+      "expected": [
+        "ilk yarıda",
+        "bence",
+        "adil bir sonuç",
+        "lazım"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Your friend's team lost 4–0. Comment honestly but kindly and give one prediction for the next match.",
+        "de": "Das Team deines Freundes verlor 0:4.",
+        "bs": "Tim tvog prijatelja izgubio je 0:4."
+      },
+      "modelAnswer": "Biliyorum, dört gol yemek kolay değil. Ama dürüst olmak gerekirse rakip bugün her açıdan daha iyiydi. Sizin takım sakatlıklar yüzünden eksikti, bunu da unutmayalım. Bir sonraki maç evinizde; savunmayı toparlarlarsa bence en azından bir puan alırlar.",
+      "expected": [
+        "dürüst olmak gerekirse",
+        "unutmayalım",
+        "bence"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Takım hücumda etkiliydi, ama ikinci yarıda savunmada konsantrasyonunu kaybetti ve maç berabere bitti."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "tr-b2-c18-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: standing up for yourself politely – insisting without being rude.",
+    "de": "Sprechen: höflich, aber bestimmt auftreten.",
+    "bs": "Govor: pristojno se zauzeti za sebe."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-israrci",
+      "t": "ısrarcı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "insistent",
+          "persistent"
+        ],
+        "de": [
+          "beharrlich",
+          "hartnäckig"
+        ],
+        "bs": [
+          "uporan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-hak-etmek",
+      "t": "hak etmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to deserve"
+        ],
+        "de": [
+          "verdienen"
+        ],
+        "bs": [
+          "zaslužiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-israr-etmek",
+    "tr-v-sabir",
+    "tr-v-kizgin",
+    "tr-v-cozum"
+  ],
+  "sentences": [
+    {
+      "t": "Kibar ama ısrarcı olursanız genelde sonuç alırsınız.",
+      "translations": {
+        "en": [
+          "If you're polite but persistent, you usually get results."
+        ],
+        "de": [
+          "Höflich, aber hartnäckig – so kommt man meist ans Ziel."
+        ],
+        "bs": [
+          "Ako ste pristojni ali uporni, obično postignete rezultat."
+        ]
+      },
+      "focus": "ısrarcı"
+    },
+    {
+      "t": "Bu kadar beklemeyi hak etmiyorum.",
+      "translations": {
+        "en": [
+          "I don't deserve to wait this long."
+        ],
+        "de": [
+          "So lange zu warten habe ich nicht verdient."
+        ],
+        "bs": [
+          "Ne zaslužujem ovoliko čekati."
+        ]
+      },
+      "focus": "hak etmiyorum"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "polite & firm",
+            "de": "höflich & bestimmt",
+            "bs": "pristojno i odlučno"
+          },
+          "items": [
+            "Anlıyorum, ancak bu benim hakkım.",
+            "Bir yetkiliyle görüşmek istiyorum.",
+            "Bu konuda yazılı bir cevap rica ediyorum."
+          ]
+        },
+        {
+          "label": {
+            "en": "rude or too weak",
+            "de": "unhöflich oder zu schwach",
+            "bs": "nepristojno ili preslabo"
+          },
+          "items": [
+            "Siz ne biçim insanlarsınız!",
+            "Peki, önemli değil, boş verin.",
+            "Bağırırsam belki dinlersiniz."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "A call-centre agent keeps saying \"Sistemde görünmüyor.\" Respond politely but firmly: summarise the facts, state your request and ask for a reference number.",
+        "de": "Höflich, aber bestimmt reagieren.",
+        "bs": "Reaguj pristojno ali odlučno."
+      },
+      "modelAnswer": "Anlıyorum, ama ürünü on gün önce sipariş ettim ve ödeme kartımdan çekildi. Elimde sipariş onayının ekran görüntüsü var. Sizden ricam, konuyu bir üst birime aktarmanız ve bana bir başvuru numarası vermeniz. Böylece takip edebilirim.",
+      "expected": [
+        "anlıyorum",
+        "elimde",
+        "ricam",
+        "başvuru numarası"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Give a 1–2 minute talk with tips: \"How to complain successfully\". Give at least three tips and use aksi takdirde or -mAk şartıyla once.",
+        "de": "Kurzer Vortrag: erfolgreich reklamieren.",
+        "bs": "Kratko izlaganje: kako se uspješno žaliti."
+      },
+      "modelAnswer": "Başarılı bir şikâyet için üç önerim var. Birincisi, sakin kalın; bağırmak sizi haklıyken haksız duruma düşürebilir. İkincisi, her şeyi belgeleyin: fatura, fotoğraf, ekran görüntüsü ve görüştüğünüz kişinin adı. Üçüncüsü, ne istediğinizi açıkça söyleyin ve bir süre belirtin; örneğin \"Ürünün bir hafta içinde değiştirilmesini rica ediyorum, aksi takdirde hakem heyetine başvuracağım.\" Kısacası: kibar olun ama vazgeçmeyin.",
+      "expected": [
+        "birincisi",
+        "ikincisi",
+        "üçüncüsü",
+        "aksi takdirde"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The manager finally offers a full refund. You…",
+        "de": "Der Manager bietet Geld zurück.",
+        "bs": "Menadžer nudi povrat novca."
+      },
+      "options": [
+        "Teşekkür ederim, bu çözüm benim için uygun.",
+        "Neden daha önce yapmadınız? Rezalet!",
+        "Hmm, belki."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Anlıyorum, ancak ürünün ayıplı çıkması benim hatam değil; bu yüzden paramın iadesini rica ediyorum."
+    }
+  ]
+}

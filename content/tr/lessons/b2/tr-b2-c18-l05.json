@@ -1,0 +1,206 @@
+{
+  "id": "tr-b2-c18-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: a firm, polite complaint e-mail with a clear demand and deadline.",
+    "de": "Schreiben: eine bestimmte, höfliche Beschwerde-E-Mail.",
+    "bs": "Pisanje: odlučan, pristojan e-mail sa žalbom."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-aksi-takdirde",
+      "t": "aksi takdirde",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "otherwise",
+          "failing that (formal)"
+        ],
+        "de": [
+          "andernfalls"
+        ],
+        "bs": [
+          "u suprotnom"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yasal-sure",
+      "t": "yasal süre",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "statutory period",
+          "legal deadline"
+        ],
+        "de": [
+          "die gesetzliche Frist"
+        ],
+        "bs": [
+          "zakonski rok"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kanitlamak",
+      "t": "kanıtlamak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "kanıtlıyorum"
+      },
+      "translations": {
+        "en": [
+          "to prove"
+        ],
+        "de": [
+          "beweisen"
+        ],
+        "bs": [
+          "dokazati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-sikayet",
+    "tr-v-talep-etmek",
+    "tr-v-magdur-olmak",
+    "tr-v-ayipli-mal"
+  ],
+  "sentences": [
+    {
+      "t": "Sorun on gün içinde çözülmelidir; aksi takdirde hakem heyetine başvuracağım.",
+      "translations": {
+        "en": [
+          "The problem must be solved within ten days; otherwise I will apply to the arbitration board."
+        ],
+        "de": [
+          "Andernfalls wende ich mich an die Schlichtungsstelle."
+        ],
+        "bs": [
+          "Problem mora biti riješen u roku od deset dana; u suprotnom ću se obratiti arbitražnoj komisiji."
+        ]
+      },
+      "focus": "aksi takdirde"
+    },
+    {
+      "t": "Cayma hakkımı yasal süre içinde kullandım.",
+      "translations": {
+        "en": [
+          "I exercised my right of withdrawal within the statutory period."
+        ],
+        "de": [
+          "Ich habe mein Widerrufsrecht fristgerecht ausgeübt."
+        ],
+        "bs": [
+          "Pravo na odustanak iskoristio sam u zakonskom roku."
+        ]
+      },
+      "focus": "yasal süre"
+    },
+    {
+      "t": "Ödemeyi yaptığımı dekontla kanıtlayabilirim.",
+      "translations": {
+        "en": [
+          "I can prove with the receipt that I made the payment."
+        ],
+        "de": [
+          "Ich kann die Zahlung mit dem Beleg beweisen."
+        ],
+        "bs": [
+          "Uplatnicom mogu dokazati da sam platio."
+        ]
+      },
+      "focus": "kanıtlayabilirim"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is a firm but polite demand?",
+        "de": "Bestimmt, aber höflich?",
+        "bs": "Odlučno ali pristojno?"
+      },
+      "options": [
+        "Ürün bedelinin 7 gün içinde iade edilmesini talep ediyorum.",
+        "Paramı hemen geri verin yoksa görürsünüz!",
+        "Belki bir ara paramı iade edersiniz."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the complaint e-mail.",
+        "de": "Ordne die E-Mail.",
+        "bs": "Poredaj e-mail."
+      },
+      "items": [
+        "Sayın Yetkili,",
+        "12 Mayıs'ta 48271 numaralı siparişle bir kahve makinesi satın aldım.",
+        "Ürün ilk kullanımda çalışmadı.",
+        "Ürünün yenisiyle değiştirilmesini ya da bedelinin iade edilmesini talep ediyorum.",
+        "Saygılarımla, Lejla Hodžić"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Formal: Yoksa şikâyet ederim. → … şikâyette bulunacağım.",
+        "de": "Formell.",
+        "bs": "Formalno."
+      },
+      "answers": [
+        "Aksi takdirde şikâyette bulunacağım.",
+        "Aksi hâlde şikâyette bulunacağım.",
+        "Aksi halde şikâyette bulunacağım."
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a complaint e-mail (120–160 words) to a (fictional) online shop: the product you bought is faulty or not as described. Give order details, describe the problem, say what you have already done, make a clear demand with a deadline, and mention the next step (aksi takdirde…). Use at least one -mAk üzere.",
+        "de": "Beschwerde-E-Mail (120–160 Wörter).",
+        "bs": "E-mail sa žalbom (120–160 riječi)."
+      },
+      "minWords": 120,
+      "maxWords": 160,
+      "rubric": [
+        "task",
+        "formality",
+        "structure",
+        "grammar"
+      ],
+      "modelAnswer": "Konu: 48271 numaralı sipariş – arızalı ürün\n\nSayın Yetkili,\n\n12 Mayıs tarihinde sitenizden 48271 numaralı siparişle bir kahve makinesi satın aldım. Ürün 15 Mayıs'ta elime ulaştı, ancak ilk kullanımda su sızdırmaya başladı ve cihaz kendiliğinden kapandı.\n\nAynı gün müşteri hizmetlerinizi aradım ve 11503 numaralı kayıt açıldı. Bana iki gün içinde dönüş yapılacağı söylendi, fakat aradan bir hafta geçmesine rağmen kimse benimle iletişime geçmedi.\n\nÜrünü incelenmek üzere size geri göndermeye hazırım. Ürünün yenisiyle değiştirilmesini ya da bedelinin 10 gün içinde iade edilmesini talep ediyorum. Aksi takdirde tüketici hakem heyetine başvuracağımı bildiririm.\n\nFotoğrafları ve faturayı ekte gönderiyorum.\n\nSaygılarımla,\nLejla Hodžić",
+      "checklist": [
+        {
+          "en": "order details",
+          "de": "Bestelldaten",
+          "bs": "podaci o narudžbi"
+        },
+        {
+          "en": "problem + steps taken",
+          "de": "Problem + Schritte",
+          "bs": "problem + koraci"
+        },
+        {
+          "en": "demand + deadline",
+          "de": "Forderung + Frist",
+          "bs": "zahtjev + rok"
+        },
+        {
+          "en": "-mAk üzere",
+          "de": "-mAk üzere",
+          "bs": "-mAk üzere"
+        }
+      ]
+    }
+  ]
+}

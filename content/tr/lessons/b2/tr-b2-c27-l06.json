@@ -1,0 +1,337 @@
+{
+  "id": "tr-b2-c27-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: the Q&A after a talk – clarifying, admitting you don't know, handling a hostile question.",
+    "de": "Dialog: Fragerunde nach dem Vortrag.",
+    "bs": "Dijalog: pitanja nakon izlaganja."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-soru-cevap",
+      "t": "soru-cevap",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "Q&A (question-and-answer session)"
+        ],
+        "de": [
+          "die Fragerunde",
+          "Fragerunde"
+        ],
+        "bs": [
+          "pitanja i odgovori"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-toparlamak",
+      "t": "toparlamak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "topluyorum"
+      },
+      "translations": {
+        "en": [
+          "to sum up",
+          "to tidy up",
+          "to pull together"
+        ],
+        "de": [
+          "zusammenfassen",
+          "aufräumen"
+        ],
+        "bs": [
+          "sažeti",
+          "pospremiti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-dogaclama",
+      "t": "doğaçlama",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "improvisation"
+        ],
+        "de": [
+          "die Improvisation",
+          "Improvisation"
+        ],
+        "bs": [
+          "improvizacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kitle",
+    "tr-v-icerik",
+    "tr-v-ornek-olay",
+    "tr-v-konusmaci"
+  ],
+  "sentences": [
+    {
+      "t": "Sunumdan sonra on beş dakikalık bir soru-cevap bölümü olacak.",
+      "translations": {
+        "en": [
+          "After the presentation there will be a fifteen-minute Q&A."
+        ],
+        "de": [
+          "Danach gibt es eine Fragerunde."
+        ],
+        "bs": [
+          "Nakon prezentacije bit će petnaest minuta pitanja i odgovora."
+        ]
+      },
+      "focus": "soru-cevap"
+    },
+    {
+      "t": "Toparlamak gerekirse, üç önemli sonuca vardık.",
+      "translations": {
+        "en": [
+          "To sum up, we reached three important conclusions."
+        ],
+        "de": [
+          "Zusammengefasst: drei Ergebnisse."
+        ],
+        "bs": [
+          "Ukratko, došli smo do tri važna zaključka."
+        ]
+      },
+      "focus": "Toparlamak"
+    },
+    {
+      "t": "Slaytlar açılmayınca sunumun yarısı doğaçlamaya döndü.",
+      "translations": {
+        "en": [
+          "When the slides wouldn't open, half the talk turned into improvisation."
+        ],
+        "de": [
+          "Ohne Folien wurde die Hälfte improvisiert."
+        ],
+        "bs": [
+          "Kad se slajdovi nisu otvorili, pola prezentacije je postalo improvizacija."
+        ]
+      },
+      "focus": "doğaçlamaya"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Güzel bir soru",
+      "de": "Eine gute Frage",
+      "bs": "Dobro pitanje"
+    },
+    "context": {
+      "en": "Fictional: after a talk on remote work, the speaker Dr. Aida Kovač takes questions.",
+      "de": "Fiktiv: Fragerunde nach einem Vortrag über Homeoffice.",
+      "bs": "Izmišljeno: pitanja nakon predavanja o radu od kuće."
+    },
+    "lines": [
+      {
+        "speaker": "Moderatör",
+        "t": "Teşekkürler Aida Hanım. Şimdi soru-cevap bölümüne geçelim. Buyurun, ön sıradaki beyefendi.",
+        "translations": {
+          "en": "Thank you, Ms Aida. Let's move on to the Q&A. Go ahead, the gentleman in the front row.",
+          "de": "Kommen wir zur Fragerunde. Bitte, der Herr vorne.",
+          "bs": "Hvala, gospođo Aida. Pređimo na pitanja. Izvolite, gospodin u prvom redu."
+        }
+      },
+      {
+        "speaker": "Dinleyici 1",
+        "t": "Verilerinizi hangi yıldan itibaren topladınız? Pandemi dönemi sonuçları etkilemiş olabilir mi?",
+        "translations": {
+          "en": "From which year did you collect your data? Could the pandemic have affected the results?",
+          "de": "Ab wann haben Sie Daten gesammelt? Hat die Pandemie die Ergebnisse beeinflusst?",
+          "bs": "Od koje godine ste prikupljali podatke? Je li pandemija mogla uticati na rezultate?"
+        }
+      },
+      {
+        "speaker": "Aida",
+        "t": "Güzel bir soru, teşekkür ederim. Veriler 2018'den itibaren toplandı; dolayısıyla pandemi öncesini de görebiliyoruz. Haklısınız, pandemi dönemini ayrıca değerlendirdik ve bunu slayt yedide gösterdim.",
+        "translations": {
+          "en": "Good question, thank you. The data was collected from 2018 on, so we can see the pre-pandemic period too. You're right, we evaluated the pandemic period separately – I showed it on slide seven.",
+          "de": "Daten ab 2018; die Pandemiezeit haben wir separat ausgewertet (Folie 7).",
+          "bs": "Dobro pitanje, hvala. Podaci su prikupljani od 2018, pa vidimo i period prije pandemije. U pravu ste, period pandemije smo posebno analizirali – to je na slajdu sedam."
+        }
+      },
+      {
+        "speaker": "Dinleyici 2",
+        "t": "Açıkçası bence bütün bu araştırma işverenlerin işine geliyor. Siz kimin adına konuşuyorsunuz?",
+        "translations": {
+          "en": "Frankly, I think this whole study suits employers. On whose behalf are you speaking?",
+          "de": "Ehrlich gesagt nützt das den Arbeitgebern. In wessen Namen sprechen Sie?",
+          "bs": "Iskreno, mislim da cijelo ovo istraživanje odgovara poslodavcima. U čije ime govorite?"
+        }
+      },
+      {
+        "speaker": "Aida",
+        "t": "Eleştiriniz için teşekkürler. Araştırma bağımsız bir fondan desteklendi ve hem çalışanlar hem işverenler açısından olumsuz sonuçları da raporladık; örneğin yalnızlık hissinin arttığını gösterdik. Farklı düşünmeniz çok doğal; isterseniz sunumdan sonra ayrıntıları konuşabiliriz.",
+        "translations": {
+          "en": "Thank you for your criticism. The study was funded by an independent fund, and we also reported negative results for both employees and employers – for example, we showed increased feelings of loneliness. It's natural that you see it differently; if you like, we can discuss the details after the talk.",
+          "de": "Danke für die Kritik. Unabhängig finanziert; wir berichteten auch Negatives, z. B. mehr Einsamkeit. Gern danach im Detail.",
+          "bs": "Hvala na kritici. Istraživanje je finansirao nezavisni fond i izvijestili smo i o negativnim rezultatima za zaposlene i poslodavce – npr. pojačan osjećaj usamljenosti. Prirodno je da mislite drugačije; ako želite, možemo detaljnije razgovarati nakon predavanja."
+        }
+      },
+      {
+        "speaker": "Dinleyici 3",
+        "t": "Küçük şirketler için ne önerirsiniz?",
+        "translations": {
+          "en": "What would you recommend for small companies?",
+          "de": "Was empfehlen Sie kleinen Firmen?",
+          "bs": "Šta biste preporučili malim firmama?"
+        }
+      },
+      {
+        "speaker": "Aida",
+        "t": "Açık konuşayım: Küçük şirketlere yönelik verimiz sınırlı, dolayısıyla kesin bir şey söylemek istemem. Ama toparlamak gerekirse, haftada en az bir ortak ofis günü çoğu ekip için iyi sonuç verdi.",
+        "translations": {
+          "en": "Let me be frank: our data on small companies is limited, so I don't want to say anything definite. But to sum up, at least one shared office day a week gave good results for most teams.",
+          "de": "Unsere Daten zu kleinen Firmen sind begrenzt. Zusammengefasst: ein gemeinsamer Bürotag pro Woche half den meisten Teams.",
+          "bs": "Da budem iskrena: podaci o malim firmama su ograničeni, pa ne bih htjela tvrditi ništa sigurno. Ali ukratko, barem jedan zajednički dan u kancelariji sedmično većini timova je dao dobre rezultate."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How does Aida react to the hostile question?",
+        "de": "Wie reagiert Aida auf die feindselige Frage?",
+        "bs": "Kako Aida reaguje na neprijateljsko pitanje?"
+      },
+      "options": [
+        {
+          "en": "calmly, with facts and an offer to talk later",
+          "de": "ruhig, mit Fakten und Gesprächsangebot",
+          "bs": "mirno, činjenicama i ponudom za razgovor"
+        },
+        {
+          "en": "she gets angry",
+          "de": "wütend",
+          "bs": "naljuti se"
+        },
+        {
+          "en": "she ignores it",
+          "de": "ignoriert",
+          "bs": "ignoriše ga"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why doesn't she give a definite answer to the third question?",
+        "de": "Warum keine klare Antwort?",
+        "bs": "Zašto ne daje siguran odgovor?"
+      },
+      "options": [
+        {
+          "en": "her data on small companies is limited",
+          "de": "begrenzte Daten",
+          "bs": "ograničeni podaci"
+        },
+        {
+          "en": "she has no time",
+          "de": "keine Zeit",
+          "bs": "nema vremena"
+        },
+        {
+          "en": "the question is rude",
+          "de": "unhöflich",
+          "bs": "pitanje je nepristojno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "buying time / thanking",
+            "de": "Zeit gewinnen",
+            "bs": "dobiti na vremenu"
+          },
+          "items": [
+            "Güzel bir soru, teşekkür ederim.",
+            "Eleştiriniz için teşekkürler."
+          ]
+        },
+        {
+          "label": {
+            "en": "admitting limits",
+            "de": "Grenzen zugeben",
+            "bs": "priznati granice"
+          },
+          "items": [
+            "Verimiz sınırlı.",
+            "Bunu araştırıp size dönebilirim."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Someone asks a question you can't answer. Best reply?",
+        "de": "Du weißt die Antwort nicht.",
+        "bs": "Ne znaš odgovor."
+      },
+      "options": [
+        "Bu konuda elimde güvenilir veri yok; e-postanızı bırakırsanız araştırıp size dönebilirim.",
+        "Bu soru konuyla ilgili değil.",
+        "Tabii ki, yüzde yetmiş."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You have just given a (fictional) talk on reducing food waste in schools. Answer two questions from the audience: one factual, one critical.",
+        "de": "Beantworte zwei Fragen nach deinem Vortrag.",
+        "bs": "Odgovori na dva pitanja nakon izlaganja."
+      },
+      "turns": [
+        {
+          "speaker": "Dinleyici",
+          "t": "Projenize hangi okullar katıldı ve ne zamandan itibaren?",
+          "translations": {
+            "en": "Which schools took part in your project and since when?",
+            "de": "Welche Schulen, seit wann?",
+            "bs": "Koje škole su učestvovale i od kada?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Dinleyici",
+          "t": "Ama bu kadar küçük bir projeden genel bir sonuç çıkarmak doğru mu?",
+          "translations": {
+            "en": "But is it right to draw a general conclusion from such a small project?",
+            "de": "Darf man aus so einem kleinen Projekt allgemeine Schlüsse ziehen?",
+            "bs": "Ali je li ispravno iz tako malog projekta izvući opći zaključak?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

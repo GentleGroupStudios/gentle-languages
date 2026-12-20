@@ -1,0 +1,205 @@
+{
+  "id": "bs-b2-c13-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A civic debate: argue, interrupt politely, respond.",
+    "de": "Eine Bürgerdebatte.",
+    "tr": "Bir vatandaş tartışması."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ako-smijem-b2",
+      "t": "ako smijem",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "if I may"
+        ],
+        "de": [
+          "wenn ich darf"
+        ],
+        "tr": [
+          "izin verirseniz"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dozvolite-da-dovrsim",
+      "t": "dozvolite da dovršim",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "let me finish"
+        ],
+        "de": [
+          "lassen Sie mich ausreden"
+        ],
+        "tr": [
+          "bitirmeme izin verin"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-to-ne-stoji",
+      "t": "to ne stoji",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that doesn’t hold",
+          "that’s not true",
+          "that doesn't hold",
+          "that's not true"
+        ],
+        "de": [
+          "das stimmt so nicht"
+        ],
+        "tr": [
+          "bu doğru değil",
+          "bu tutmuyor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-debata"
+  ],
+  "sentences": [
+    {
+      "t": "Ako smijem samo nešto dodati – to ne stoji u potpunosti.",
+      "translations": {
+        "en": [
+          "If I may just add something – that isn’t entirely true.",
+          "If I may just add something – that isn't entirely true."
+        ],
+        "de": [
+          "Wenn ich kurz etwas ergänzen darf – das stimmt so nicht ganz."
+        ],
+        "tr": [
+          "İzin verirseniz bir şey ekleyeyim – bu tam olarak doğru değil."
+        ]
+      },
+      "focus": "Ako smijem"
+    },
+    {
+      "t": "Dozvolite da dovršim, pa ću rado čuti Vaš argument.",
+      "translations": {
+        "en": [
+          "Let me finish, then I’ll gladly hear your argument.",
+          "Let me finish, then I'll gladly hear your argument."
+        ],
+        "de": [
+          "Lassen Sie mich ausreden, dann höre ich gern Ihr Argument."
+        ],
+        "tr": [
+          "Bitirmeme izin verin, sonra argümanınızı memnuniyetle dinlerim."
+        ]
+      },
+      "focus": "Dozvolite da dovršim",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Local debate: should the city centre become car-free on weekends? Take a side, interrupt politely, respond.",
+        "de": "Lokale Debatte: Soll die Innenstadt am Wochenende autofrei werden?",
+        "tr": "Yerel tartışma: şehir merkezi hafta sonları araçsız mı olmalı?"
+      },
+      "turns": [
+        {
+          "speaker": "Voditeljica",
+          "t": "Dobro veče. Tema večeras: treba li centar grada vikendom zatvoriti za automobile? Izvolite, Vaš stav.",
+          "translations": {
+            "en": "Good evening. Tonight’s topic: should the city centre be closed to cars at weekends? Please, your position.",
+            "de": "Guten Abend. Thema heute: Soll die Innenstadt am Wochenende für Autos gesperrt werden? Bitte, Ihre Position.",
+            "tr": "İyi akşamlar. Bu akşamın konusu: şehir merkezi hafta sonları araçlara kapatılmalı mı? Buyurun, görüşünüz."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Trgovac",
+          "t": "Ako smijem – moje radnje žive od kupaca koji dolaze autom. To bi nas uništilo.",
+          "translations": {
+            "en": "If I may – my shops live from customers who come by car. That would ruin us.",
+            "de": "Wenn ich darf – meine Läden leben von Kunden mit Auto. Das würde uns ruinieren.",
+            "tr": "İzin verirseniz – dükkânlarım arabayla gelen müşterilerle ayakta duruyor. Bu bizi mahveder."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Voditeljica",
+          "t": "Imate li prijedlog koji bi pomirio obje strane?",
+          "translations": {
+            "en": "Do you have a proposal that could reconcile both sides?",
+            "de": "Haben Sie einen Vorschlag, der beide Seiten versöhnt?",
+            "tr": "Her iki tarafı uzlaştıracak bir öneriniz var mı?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Someone keeps interrupting you. What do you say?",
+        "de": "Jemand unterbricht dich ständig.",
+        "tr": "Biri sürekli sözünüzü kesiyor. Ne dersiniz?"
+      },
+      "options": [
+        "Dozvolite da dovršim, pa ću rado čuti Vaš argument.",
+        "Šuti!",
+        "Ne zanima me šta mislite."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Answer the moderator in 4–6 sentences: present both sides and your position on car-free weekends.",
+        "de": "Antworte der Moderatorin in 4–6 Sätzen.",
+        "tr": "Sunucuya 4–6 cümleyle cevap verin."
+      },
+      "modelAnswer": "S jedne strane, razumijem trgovce: njihovi kupci dolaze autom i boje se pada prometa. S druge strane, iskustva gradova koji su to probali pokazuju da pješaci često više troše jer duže ostaju. Moj prijedlog je da se krene probno, samo nedjeljom, uz besplatne autobuse s parkinga na ulazu u grad. Nakon tri mjeseca možemo zajedno pogledati rezultate."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Ako smijem samo nešto dodati – to ne stoji u potpunosti."
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Let me finish, then I’ll gladly hear your argument.”",
+        "de": "Übersetze: „Lassen Sie mich ausreden, dann höre ich gern Ihr Argument.“",
+        "tr": "Çevirin: “Bitirmeme izin verin, sonra argümanınızı memnuniyetle dinlerim.”"
+      },
+      "answers": [
+        "Dozvolite da dovršim, pa ću rado čuti Vaš argument."
+      ]
+    }
+  ]
+}

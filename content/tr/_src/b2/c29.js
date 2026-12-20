@@ -1,0 +1,271 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { rev } = require('./_x');
+
+// B2 c29 — Şehirler ve Mimari (postpositions-advanced: spatial + passive descriptions). Tour, town, council debate are fictional; Sinan/bridges facts listed in REVIEW_NOTES.
+const ch = {
+  1: {
+    i: 'Architecture vocabulary: architecture, arch, column, façade, mosque complex, madrasa, ornament, tile, symmetry, skyline. // Architekturwortschatz. // Arhitektonski vokabular.',
+    r: 'mimar kubbe minare avlu tarihi-doku',
+    v: [
+      n('mimari', 'architecture (style); architectural // die Architektur; architektonisch // arhitektura; arhitektonski'),
+      n('kemer', 'arch; belt // der Bogen; Gürtel // luk; pojas'),
+      n('sütun', 'column|pillar // die Säule // stub'),
+      n('cephe', 'façade|front // die Fassade // fasada|pročelje'),
+      n('külliye', 'mosque complex (külliye) // der Moscheekomplex // kompleks oko džamije (kulija)'),
+      n('medrese', 'madrasa (historic college) // die Medrese // medresa'),
+      n('süsleme', 'ornament|decoration // die Verzierung // ukras|ornament'),
+      n('çini', 'glazed tile (Iznik-style) // die Fliese (Kachel) // keramička pločica (čini)'),
+      n('simetri', 'symmetry // die Symmetrie // simetrija'),
+      n('siluet', 'skyline|silhouette // die Silhouette // silueta|obris grada'),
+    ],
+    s: [
+      s('Bu binanın mimarisi hem modern hem geleneksel öğeler taşıyor.', 'The architecture of this building has both modern and traditional elements. // Die Architektur verbindet Modernes und Traditionelles. // Arhitektura ove zgrade ima i moderne i tradicionalne elemente.', 'mimarisi'),
+      s('Kapının üzerindeki taş kemer beş yüz yıllık.', 'The stone arch above the door is five hundred years old. // Der Steinbogen über der Tür ist 500 Jahre alt. // Kameni luk iznad vrata star je petsto godina.', 'kemer'),
+      s('Salonun tavanı on iki mermer sütuna dayanıyor.', 'The ceiling of the hall rests on twelve marble columns. // Die Decke ruht auf zwölf Marmorsäulen. // Strop dvorane oslanja se na dvanaest mermernih stubova.', 'sütuna'),
+      s('Binanın cephesi restorasyondan sonra eski rengine kavuştu.', 'After restoration the building\'s façade got its old colour back. // Die Fassade erhielt ihre alte Farbe zurück. // Nakon restauracije fasada zgrade vratila je staru boju.', 'cephesi'),
+      s('Külliyede cami, medrese, aşevi ve hamam bir arada bulunuyordu.', 'The complex included a mosque, madrasa, soup kitchen and bath together. // Der Komplex umfasste Moschee, Medrese, Armenküche und Bad. // Kompleks je obuhvatao džamiju, medresu, javnu kuhinju i hamam.', 'Külliyede'),
+      s('Eski medresenin odaları bugün el sanatları atölyesi olarak kullanılıyor.', 'The old madrasa\'s rooms are used today as craft workshops. // Die Räume der Medrese sind heute Werkstätten. // Sobe stare medrese danas se koriste kao zanatske radionice.', 'medresenin'),
+      s('Tavandaki süslemeler tek tek elle boyanmış.', 'The ornaments on the ceiling were painted one by one by hand. // Die Deckenverzierungen sind handbemalt. // Ukrasi na stropu oslikani su ručno, jedan po jedan.', 'süslemeler'),
+      s('Duvarlardaki mavi çiniler güneş ışığında parlıyordu.', 'The blue tiles on the walls shone in the sunlight. // Die blauen Fliesen glänzten in der Sonne. // Plave pločice na zidovima sijale su na suncu.', 'çiniler'),
+      s('Klasik Osmanlı yapılarında simetri çok önemlidir.', 'Symmetry is very important in classical Ottoman buildings. // Symmetrie ist in klassischen osmanischen Bauten wichtig. // Simetrija je vrlo važna u klasičnim osmanskim građevinama.', 'simetri'),
+      s('Akşam ışığında şehrin silueti bambaşka görünüyor.', 'In the evening light the city\'s skyline looks completely different. // Im Abendlicht wirkt die Silhouette ganz anders. // Na večernjem svjetlu obris grada izgleda potpuno drugačije.', 'silueti'),
+    ],
+    x: [
+      M('word_matching', [['kemer', 'arch // Bogen // luk'], ['sütun', 'column // Säule // stub'], ['cephe', 'façade // Fassade // fasada'], ['çini', 'glazed tile // Fliese // keramička pločica'], ['siluet', 'skyline // Silhouette // obris grada']]),
+      K('word_categorization', [['building types // Gebäudetypen // vrste građevina', ['külliye', 'medrese', 'kervansaray']], ['building parts // Bauteile // dijelovi građevine', ['kemer', 'sütun', 'kubbe']]]),
+      C('vocabulary_in_context', 'Binanın sağ ve sol tarafı tıpatıp aynı; ___ mükemmel.', ['simetri', 'siluet', 'cephe'], 0),
+      M('definition_matching', [['külliye', 'Bir caminin çevresindeki okul, aşevi, hamam gibi yapılardan oluşan bütün.'], ['medrese', 'Osmanlı döneminde yükseköğretim veren okul.'], ['cephe', 'Bir binanın dışarıdan görünen ön yüzü.']]),
+      C('vocabulary_in_context', 'Gökdelenler şehrin ___ tamamen değiştirdi.', ['siluetini', 'sütununu', 'çinisini'], 0),
+      I('vocabulary_recall', 'Turkish for "ornament, decoration"? // Türkisch für „Verzierung“? // Turski za „ukras“?', 'süsleme'),
+    ],
+  },
+  2: {
+    i: 'Reading: Mimar Sinan – the life and work of the great Ottoman architect (factual text; see notes). // Lesen: Mimar Sinan (Sachtext). // Čitanje: Mimar Sinan (činjenični tekst).',
+    r: 'mimar kulliye medrese kubbe yaptirmak',
+    v: [
+      n('mimarlık', 'architecture (profession) // die Architektur (Beruf) // arhitektura (struka)'),
+      n('kalfa', 'journeyman|foreman // der Geselle|Polier // kalfa|predradnik'),
+      n('çırak', 'apprentice // der Lehrling // šegrt'),
+      ph('dünya mirası', 'world heritage // das Welterbe // svjetska baština'),
+      ph('kesme taş', 'cut stone|ashlar // der behauene Stein // tesani kamen'),
+    ],
+    s: [
+      s('Kardeşim mimarlık okumak için İstanbul\'a gitti.', 'My brother went to Istanbul to study architecture. // Mein Bruder studiert Architektur in Istanbul. // Brat mi je otišao u Istanbul studirati arhitekturu.', 'mimarlık'),
+      s('Usta olmadan önce yıllarca kalfa olarak çalıştı.', 'Before becoming a master he worked for years as a journeyman. // Vor dem Meister war er jahrelang Geselle. // Prije nego što je postao majstor, godinama je radio kao kalfa.', 'kalfa'),
+      s('On iki yaşında bir marangozun yanına çırak verildi.', 'At twelve he was apprenticed to a carpenter. // Mit zwölf kam er zu einem Tischler in die Lehre. // S dvanaest godina dat je kao šegrt jednom stolaru.', 'çırak'),
+      s('Şehrin tarihî merkezi dünya mirası listesine alındı.', 'The historic city centre was added to the world heritage list. // Die Altstadt wurde Welterbe. // Historijski centar grada uvršten je na listu svjetske baštine.', 'dünya mirası'),
+      s('Köprü, birbirine harçla bağlanmış kesme taşlardan yapılmış.', 'The bridge is made of cut stones joined with mortar. // Die Brücke besteht aus behauenen, vermörtelten Steinen. // Most je napravljen od tesanog kamena povezanog malterom.', 'kesme taş'),
+    ],
+    rd: rd('Mimar Sinan', 'culture',
+      'MİMAR SİNAN\n\nOsmanlı mimarisinin en büyük ismi kabul edilen Mimar Sinan, on beşinci yüzyılın sonlarında Kayseri yakınlarındaki Ağırnas köyünde doğdu. Kesin doğum yılı bilinmiyor; kaynaklar genellikle 1490 civarını gösteriyor. Gençliğinde devşirme olarak İstanbul\'a getirildi ve yeniçeri ocağına alındı.\n\nSinan, uzun yıllar orduyla birlikte seferlere katıldı. Bu seferlerde köprüler, gemiler ve askerî yapılar inşa etti; farklı bölgelerdeki yapıları gözlemleme fırsatı buldu. 1539 yılında, yaklaşık elli yaşındayken, saray mimarlarının başı olan "mimarbaşı" görevine getirildi. Bu görevi yaklaşık elli yıl sürdürdü ve Kanuni Sultan Süleyman, II. Selim ve III. Murat dönemlerinde çalıştı.\n\nSinan\'a atfedilen eserlerin sayısı üç yüzü aşıyor: camiler, medreseler, külliyeler, köprüler, hamamlar, kervansaraylar, çeşmeler ve türbeler. Kendisi üç büyük eserini bir zanaatkârın gelişimine benzetmiştir: İstanbul\'daki Şehzade Camii için "çıraklık eserim", Süleymaniye Camii için "kalfalık eserim", Edirne\'deki Selimiye Camii için ise "ustalık eserim" demiştir.\n\nSinan\'ın yapılarında en dikkat çeken özellik, büyük ve tek bir kubbe altında geniş, ferah bir iç mekân yaratma çabasıdır. Selimiye\'nin kubbesi, dört ince minarenin ortasında yükselir ve iç mekânı neredeyse hiçbir engel olmadan örter. Selimiye Camii ve Külliyesi bugün UNESCO Dünya Mirası Listesi\'nde yer alıyor.\n\nSinan\'ın etkisi Anadolu ile sınırlı kalmadı. Bosna-Hersek\'teki Višegrad\'da bulunan Mehmed Paşa Sokoloviç Köprüsü de ona atfedilir ve bu köprü de dünya mirası listesindedir. Sinan\'ın yetiştirdiği mimarlar da Balkanlar\'dan Orta Doğu\'ya kadar pek çok yapıda onun izini sürdürdü.\n\nSinan 1588\'de İstanbul\'da öldü. Mezarı, en önemli eserlerinden biri olan Süleymaniye Külliyesi\'nin hemen yanı başında, kendi tasarladığı sade bir türbededir.',
+      null,
+      [
+        q('main_idea', 'Metin daha çok neyi anlatıyor?', ['Mimar Sinan\'ın hayatını ve eserlerinin özelliklerini', 'Osmanlı ordusunun seferlerini', 'Edirne\'nin tarihini'], 0),
+        q('specific_information', 'Sinan hangi eserini "ustalık eserim" olarak tanımladı?', ['Selimiye Camii', 'Şehzade Camii', 'Süleymaniye Camii'], 0),
+        q('mc_comprehension', 'Ordudaki yıllar Sinan\'a ne kazandırdı?', ['Farklı bölgelerdeki yapıları görme ve inşa deneyimi', 'Zenginlik', 'Siyasi güç'], 0),
+        q('true_false', 'Sinan\'ın kesin doğum yılı bilinmektedir.', ['Doğru', 'Yanlış'], 1, 'Sources usually give around 1490. // Quellen nennen etwa 1490. // Izvori obično navode oko 1490.'),
+        q('contextual_vocabulary', '"Sinan\'a atfedilen eserler" ifadesinde "atfedilmek" ne anlama geliyor?', ['birine ait olduğu kabul edilmek', 'yıkılmak', 'satılmak'], 0),
+      ],
+      [['devşirme', 'devshirme (Ottoman levy of boys) // Knabenlese // devširma, danak u krvi'], ['yeniçeri ocağı', 'Janissary corps // Janitscharenkorps // janjičarski korpus'], ['sefer', 'military campaign // Feldzug // vojni pohod'], ['atfetmek', 'to attribute // zuschreiben // pripisati'], ['ferah', 'spacious, airy // geräumig // prostran'], ['türbe', 'mausoleum // Mausoleum // turbe']]),
+    x: [
+      O('sentence_ordering', 'Order Sinan\'s life. // Ordne Sinans Leben. // Poredaj Sinanov život.', 'Ağırnas köyünde doğdu. || Devşirme olarak İstanbul\'a getirildi. || Orduyla seferlere katıldı. || 1539\'da mimarbaşı oldu. || 1588\'de İstanbul\'da öldü.'),
+      M('word_matching', [['Şehzade Camii', 'çıraklık eseri'], ['Süleymaniye Camii', 'kalfalık eseri'], ['Selimiye Camii', 'ustalık eseri'], ['Višegrad Köprüsü', 'Bosna-Hersek\'te']]),
+      C('long_reading', 'What is the main feature of Sinan\'s buildings according to the text? // Hauptmerkmal? // Glavna osobina?', ['a large open interior under one big dome // großer offener Innenraum unter einer Kuppel // velik otvoren prostor pod jednom kupolom', 'very tall towers only // nur hohe Türme // samo visoki tornjevi', 'wooden walls // Holzwände // drveni zidovi'], 0),
+      W('summarization', 'Summarise Sinan\'s life and importance in 60–80 words, using at least two passive forms (… tarafından yapıldı, … atfedilir, … getirildi). // Fasse zusammen (mit Passiv). // Sažmi (s pasivom).', 60, 80, 'Mimar Sinan, 1490 civarında Kayseri yakınlarında doğdu ve devşirme olarak İstanbul\'a getirildi. Orduda köprü ve gemi yaparak deneyim kazandı. 1539\'da mimarbaşı olarak atandı ve yaklaşık elli yıl bu görevde kaldı. Ona üç yüzden fazla eser atfedilir. En ünlü eserleri Şehzade, Süleymaniye ve Selimiye camileridir. Selimiye ve Višegrad\'daki köprü bugün dünya mirası listesindedir.', ['life // Leben // život', 'works // Werke // djela', 'passive // Passiv // pasiv']),
+    ],
+  },
+  3: {
+    i: 'Precise spatial expressions: -In karşısında / arkasında / yanı başında / ortasında / tepesinde / eteğinde / kıyısında / yamacında, iç içe, karşı karşıya. // Präzise Ortsangaben. // Precizni prostorni izrazi.',
+    r: 'cephe kulliye meydan kiyi etek',
+    v: [
+      n('yamaç', 'slope|hillside // der Hang // padina'),
+      v('iç içe', 'adverb', 'nested|intertwined|one inside the other // ineinander|verschachtelt // jedno u drugom|isprepleteno'),
+      v('karşı karşıya', 'adverb', 'face to face|opposite each other // einander gegenüber // jedno naspram drugog|licem u lice'),
+    ],
+    s: [
+      s('Evler, nehre bakan yamaçta basamak basamak dizilmiş.', 'The houses are lined up in steps on the slope overlooking the river. // Die Häuser stehen stufenweise am Hang über dem Fluss. // Kuće su poredane stepenasto na padini iznad rijeke.', 'yamaçta'),
+      s('Eski şehirde çarşı, cami ve hamam iç içe geçmiş.', 'In the old town the bazaar, mosque and bath are intertwined. // In der Altstadt sind Basar, Moschee und Bad verschachtelt. // U starom gradu čaršija, džamija i hamam isprepleteni su jedno s drugim.', 'iç içe'),
+      s('İki cami meydanın iki yanında karşı karşıya duruyor.', 'The two mosques stand opposite each other on the two sides of the square. // Die beiden Moscheen stehen sich gegenüber. // Dvije džamije stoje jedna naspram druge s dvije strane trga.', 'karşı karşıya'),
+    ],
+    g: gn('tr-g-postpositions-advanced', 'Spatial nouns + possessive + locative give precise locations (genitive on the reference noun is often dropped with buildings and places): 1) Basic: X-in önünde / arkasında / yanında / üstünde / altında / içinde / arasında. 2) More precise B2 forms: X-in karşısında (opposite), yanı başında (right next to), ortasında (in the middle of), köşesinde (at the corner of), tepesinde (on top of a hill), eteğinde (at the foot of a mountain), kıyısında (on the bank/shore of), yamacında (on the slope of), çevresinde (around), dibinde (at the foot of, right next to a wall/tree). Examples: Cami tepenin eteğinde, köprü nehrin kıyısında. Han, çarşının tam ortasında. 3) Direction and movement change the case: köprünün üzerinden geçmek (across, ablative = path), kulenin tepesine çıkmak (dative = goal). 4) Fixed adverbials: iç içe (intertwined), karşı karşıya (facing each other), yan yana (side by side), sırt sırta (back to back). 5) In descriptions -DIr or -(y)Ar ölçüde/biçimde often follow: Kale, şehre hâkim bir tepenin üzerindedir. // Raumnomen + Possessiv + Lokativ für genaue Ortsangaben: 1) Grundformen: önünde, arkasında, yanında, üstünde, içinde, arasında. 2) B2: karşısında (gegenüber), yanı başında (direkt neben), ortasında (mitten in), köşesinde (an der Ecke), tepesinde (oben auf), eteğinde (am Fuß), kıyısında (am Ufer), yamacında (am Hang), çevresinde (rund um), dibinde (direkt an). 3) Bewegung ändert den Kasus: köprünün üzerinden geçmek (Weg, Ablativ), kulenin tepesine çıkmak (Ziel, Dativ). 4) Feste Ausdrücke: iç içe, karşı karşıya, yan yana, sırt sırta. 5) Beschreibungen oft mit -DIr: Kale, şehre hâkim bir tepenin üzerindedir. // Prostorne imenice + posvojni + lokativ za precizno mjesto: 1) Osnovno: önünde, arkasında, yanında, üstünde, içinde, arasında. 2) B2: karşısında (preko puta), yanı başında (tik uz), ortasında (usred), köşesinde (na uglu), tepesinde (na vrhu brda), eteğinde (u podnožju), kıyısında (na obali), yamacında (na padini), çevresinde (oko), dibinde (tik uz). 3) Kretanje mijenja padež: köprünün üzerinden geçmek (put, ablativ), kulenin tepesine çıkmak (cilj, dativ). 4) Ustaljeni izrazi: iç içe, karşı karşıya, yan yana, sırt sırta. 5) U opisima često -DIr: Kale, şehre hâkim bir tepenin üzerindedir.', [
+      ['Eski han, çarşının tam ortasında, saat kulesinin karşısındadır.', 'The old inn is right in the middle of the bazaar, opposite the clock tower. // Der alte Han liegt mitten im Basar, gegenüber dem Uhrturm. // Stari han je usred čaršije, preko puta sahat-kule.'],
+      ['Turistler köprünün üzerinden geçip kalenin tepesine çıktı.', 'The tourists crossed the bridge and climbed to the top of the fortress. // Die Touristen überquerten die Brücke und stiegen zur Burg hinauf. // Turisti su prešli preko mosta i popeli se na vrh tvrđave.'],
+    ]),
+    x: [
+      Z('affix_exercise', 'Kale, dağın etek___ kurulmuş. · Köprünün üzerin___ geçtik. · Kulenin tepe___ çıktık.', ['inde :: inde,ine,inden', 'den :: den,de,e', 'sine :: sine,sinde,sinden']),
+      C('case_selection', 'Çocuklar nehrin kıyı___ oturmuş, balık tutuyordu.', ['sında', 'sına', 'sından'], 0),
+      M('word_matching', [['karşısında', 'opposite // gegenüber // preko puta'], ['yanı başında', 'right next to // direkt neben // tik uz'], ['eteğinde', 'at the foot of // am Fuß // u podnožju'], ['yamacında', 'on the slope of // am Hang // na padini']]),
+      I('sentence_transformation', 'More precise: Ev, deniz kenarında. → Ev, denizin … (on the shore) // Präziser. // Preciznije.', 'Ev, denizin kıyısında.|Ev, denizin kıyısındadır.'),
+      C('correct_sentence_selection', 'Which sentence describes movement across the bridge? // Bewegung über die Brücke? // Kretanje preko mosta?', ['Köprünün üzerinden yürüdük.', 'Köprünün üzerinde yürüdük.', 'Köprünün üzerine yürüdük.'], 0),
+    ],
+  },
+  4: {
+    i: 'Listening: a guided tour of an old (fictional) Anatolian town centre. // Hören: eine Führung durch eine (fiktive) Altstadt. // Slušanje: vođena tura kroz (izmišljeni) stari grad.',
+    r: 'yamac kale cephe carsi bedesten',
+    v: [
+      n('han', 'inn|caravan inn (han) // der Han|die Karawanserei (städtisch) // han'),
+      n('sur', 'city wall|rampart // die Stadtmauer // gradski bedem|zid'),
+      n('kale', 'fortress|castle // die Burg|Festung // tvrđava|kula'),
+      n('revak', 'portico|arcade // der Säulengang|die Arkade // trijem|arkada'),
+    ],
+    s: [
+      s('Eskiden tüccarlar şehre gelince hanlarda kalırdı.', 'Merchants used to stay at inns when they came to town. // Händler übernachteten früher in Hans. // Trgovci su nekad, kad bi došli u grad, odsjedali u hanovima.', 'hanlarda'),
+      s('Şehrin surları kısmen hâlâ ayakta.', 'Parts of the city walls are still standing. // Die Stadtmauern stehen teilweise noch. // Gradski bedemi djelimično još stoje.', 'surları'),
+      s('Kaleden bütün ova görünüyor.', 'From the fortress you can see the whole plain. // Von der Burg sieht man die ganze Ebene. // S tvrđave se vidi cijela ravnica.', 'Kaleden'),
+      s('Yağmur başlayınca medresenin revakları altına sığındık.', 'When it started raining we took shelter under the madrasa\'s arcades. // Bei Regen suchten wir Schutz unter den Arkaden. // Kad je počela kiša, sklonili smo se pod trijemove medrese.', 'revakları'),
+    ],
+    x: [
+      C('extended_listening', 'What is the main theme of the tour? // Hauptthema der Führung? // Glavna tema ture?', ['how trade shaped the old town centre // wie der Handel die Altstadt prägte // kako je trgovina oblikovala stari centar', 'modern shopping malls // moderne Einkaufszentren // moderni tržni centri', 'the town\'s football club // Fußballverein // gradski fudbalski klub'], 0, { a: '(Kurgusal bir şehir turu.) Rehber: Hoş geldiniz! Şu anda eski şehrin tam ortasında, saat kulesinin önündeyiz. Arkamda gördüğünüz büyük taş yapı, on altıncı yüzyıldan kalma Taşhan. Kervanlarla gelen tüccarlar develerini avluda bırakır, üst kattaki odalarda kalırdı. Alt kattaki dükkânlarda ise ipek, baharat ve deri satılırdı. Hanın hemen yanı başındaki kubbeli bina bedesten; değerli mallar orada, kilitli kapılar arkasında korunurdu. Şimdi sağa dönelim. Karşımızda gördüğünüz revaklı yapı eski medrese. Revakların altındaki odalarda öğrenciler kalırdı; bugün bu odalarda el sanatları ustaları çalışıyor. Medresenin arkasındaki yokuştan yukarı çıkarsak kaleye ulaşırız. Kale, şehre hâkim bir tepenin üzerinde. Surların bir kısmı depremlerde yıkılmış, ama kuzey tarafı hâlâ ayakta. Gördüğünüz gibi, bu şehirde ticaret, eğitim ve savunma iç içe geçmiş. Şimdi on dakika serbest zaman; saat kulesinin önünde buluşalım.' }),
+      M('listen_match', [['Taşhan', 'tüccarların kaldığı yer'], ['bedesten', 'değerli malların korunduğu yer'], ['medrese', 'bugün el sanatları atölyeleri'], ['kale', 'şehre hâkim tepe']], { a: 'Tüccarlar üst kattaki odalarda kalırdı. Değerli mallar bedestende korunurdu. Bugün bu odalarda el sanatları ustaları çalışıyor. Kale, şehre hâkim bir tepenin üzerinde.' }),
+      C('listen_select', 'Where do the group meet after the free time? // Wo trifft sich die Gruppe? // Gdje se grupa sastaje?', ['in front of the clock tower // vor dem Uhrturm // ispred sahat-kule', 'at the fortress // an der Burg // kod tvrđave', 'in the han\'s courtyard // im Hof des Hans // u avliji hana'], 0, { a: 'Şimdi on dakika serbest zaman; saat kulesinin önünde buluşalım.' }),
+      C('true_false', 'All of the city walls are still standing. // Die ganze Mauer steht noch. // Svi bedemi još stoje.', TF, 1, { a: 'Surların bir kısmı depremlerde yıkılmış, ama kuzey tarafı hâlâ ayakta.' }),
+      Z('listen_complete', 'Hanın hemen yanı ___ kubbeli bina bedesten.', ['başındaki :: başındaki,başına,başından'], null, { a: 'Hanın hemen yanı başındaki kubbeli bina bedesten.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: describing a building – location, history, materials, features, present use. // Schreiben: ein Gebäude beschreiben. // Pisanje: opis građevine.',
+    r: 'han revak kesme-tas mimari',
+    v: [
+      n('ahşap', 'wood (building material); wooden // das Holz; hölzern // drvo (građa); drveni'),
+      n('tuğla', 'brick // der Ziegel // cigla'),
+      n('cumba', 'bay window|oriel (Ottoman house) // der Erker // erker|doksat'),
+      n('konak', 'mansion|large old house // das Herrenhaus // konak|velika stara kuća'),
+    ],
+    s: [
+      s('Eski Ankara evlerinin üst katları ahşaptan yapılırdı.', 'The upper floors of old Ankara houses used to be made of wood. // Die Obergeschosse waren aus Holz. // Gornji spratovi starih ankarskih kuća pravili su se od drveta.', 'ahşaptan'),
+      s('Fabrikanın kırmızı tuğla duvarları restore edildi.', 'The factory\'s red brick walls were restored. // Die roten Ziegelmauern wurden restauriert. // Crveni zidovi od cigle fabrike su obnovljeni.', 'tuğla'),
+      s('Cumbadan bütün sokağı görebiliyorduk.', 'From the bay window we could see the whole street. // Aus dem Erker sahen wir die ganze Straße. // Iz erkera smo mogli vidjeti cijelu ulicu.', 'Cumbadan'),
+      s('Belediye, eski konağı bir kent müzesine dönüştürdü.', 'The municipality converted the old mansion into a city museum. // Die Stadt machte aus dem Herrenhaus ein Museum. // Općina je stari konak pretvorila u gradski muzej.', 'konağı'),
+    ],
+    x: [
+      M('match_headings', [['Konum', 'Konak, eski çarşının arkasındaki dar bir sokağın köşesindedir.'], ['Tarihçe', '19. yüzyılda bir tüccar ailesi tarafından yaptırılmıştır.'], ['Malzeme ve özellikler', 'Alt kat taş, üst kat ahşaptır; sokağa bakan iki cumbası vardır.'], ['Bugünkü kullanım', '2010\'lardan itibaren kent müzesi olarak hizmet vermektedir.']]),
+      K('word_categorization', [['materials // Materialien // materijali', ['ahşap', 'tuğla', 'kesme taş']], ['features // Bauelemente // elementi', ['cumba', 'revak', 'kemer']]]),
+      I('sentence_transformation', 'Description style (passive + -mIştIr): Bir tüccar bu konağı 1880\'de yaptırdı. → Bu konak 1880\'de … // Beschreibungsstil. // Opisni stil.', 'Bu konak 1880\'de bir tüccar tarafından yaptırılmıştır.|Bu konak 1880\'de bir tüccar tarafından yaptırıldı.'),
+      W('description', 'Describe a building you know (real or fictional – say which) for a city guide (130–170 words): location (with precise spatial expressions), history (passive), materials and features, and present use. // Beschreibe ein Gebäude für einen Stadtführer. // Opiši građevinu za gradski vodič.', 130, 170, 'SVRZINA KUĆA, SARAYBOSNA\n\nSvrzina Kuća, Saraybosna\'nın eski şehir merkezinde, Başçarşı\'nın kuzeyindeki dar ve dik sokakların arasında, yüksek bir duvarın arkasında saklı durur. Dışarıdan bakıldığında sade bir avlu kapısından başka bir şey görünmez; ama kapıdan girince bambaşka bir dünya açılır.\n\nEv, on sekizinci yüzyılda yaptırılmış ve uzun süre aynı ailenin elinde kalmıştır. Bugün bir müze olarak ziyaretçilere açıktır.\n\nYapı, Osmanlı döneminin tipik şehir evlerinden biridir: Alt kat taştan, üst kat ise ahşaptan yapılmıştır. Ev, iç içe geçmiş iki avlunun çevresinde kurulmuştur; biri misafirler, diğeri aile için kullanılırdı. Odaların duvarları boyunca uzanan sedirler, ahşap tavan süslemeleri ve avluya bakan geniş pencereler, evin en dikkat çeken özellikleridir.\n\nŞehrin gürültüsünden birkaç adım uzakta, çiçeklerle dolu avluda oturmak, ziyaretçilere eski Saraybosna hayatını hissettirir.\n\n(Tarihler ve ayrıntılar yayından önce kontrol edilmelidir.)', ['location // Lage // lokacija', 'history (passive) // Geschichte (Passiv) // historija (pasiv)', 'materials + features // Material + Merkmale // materijali + osobine', 'present use // heutige Nutzung // današnja namjena'], { rubric: ['task', 'structure', 'vocabulary', 'grammar'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: old town or new skyline? – a (fictional) city council debate about a high-rise project. // Dialog: Altstadt oder Hochhäuser? (fiktiv). // Dijalog: stari grad ili neboderi? (izmišljeno).',
+    r: 'siluet kentsel-donusum tarihi-doku depreme-dayanikli',
+    v: [
+      n('gökdelen', 'skyscraper // der Wolkenkratzer // neboder'),
+      ph('eski doku', 'old urban fabric // die alte Bausubstanz // stara gradska jezgra|stari urbani tkivo'),
+      n('betonarme', 'reinforced concrete // der Stahlbeton // armirani beton'),
+      adj('tescilli', 'listed (protected building)|registered // denkmalgeschützt|eingetragen // zaštićen (spomenik)|registrovan'),
+    ],
+    s: [
+      s('Şehrin girişine iki yeni gökdelen yapılıyor.', 'Two new skyscrapers are being built at the entrance to the city. // Am Stadteingang entstehen zwei Hochhäuser. // Na ulazu u grad grade se dva nova nebodera.', 'gökdelen'),
+      s('Yeni yollar açılırken eski dokunun bir kısmı kayboldu.', 'When the new roads were opened, part of the old urban fabric was lost. // Mit den Straßen verschwand alte Bausubstanz. // Pri otvaranju novih puteva dio stare gradske jezgre je nestao.', 'eski dokunun'),
+      s('Betonarme binaların çoğu altmışlı yıllarda yapıldı.', 'Most of the reinforced-concrete buildings were built in the sixties. // Die meisten Stahlbetonbauten stammen aus den 60ern. // Većina zgrada od armiranog betona izgrađena je šezdesetih.', 'Betonarme'),
+      s('Tescilli bir binanın cephesini değiştirmek için izin gerekir.', 'You need permission to change the façade of a listed building. // Für ein Denkmal braucht man eine Genehmigung. // Za promjenu fasade zaštićene zgrade potrebna je dozvola.', 'Tescilli'),
+    ],
+    d: dl('Eski doku mu, gökdelen mi? // Altstadt oder Hochhaus? // Stari grad ili neboder? ', 'Fictional council meeting: a developer plans a 30-storey tower next to the historic bazaar. Council members Orhan (for), Nilüfer (against) and Mehmet (undecided) discuss. // Fiktive Ratssitzung über ein 30-stöckiges Hochhaus neben dem Basar. // Izmišljena sjednica vijeća o neboderu od 30 spratova pored čaršije.', [
+      ['Orhan', 'Bu proje şehrimize yatırım ve iş getirecek. Kaldı ki çarşının arkasındaki binalar zaten eski ve depreme dayanıklı değil. Onların yerine modern, betonarme bir yapı her bakımdan daha güvenli.', 'This project will bring investment and jobs to our city. Besides, the buildings behind the bazaar are old and not earthquake-resistant anyway. A modern reinforced-concrete building in their place is safer in every respect. // Das bringt Investitionen und Jobs. Die alten Gebäude sind ohnehin nicht erdbebensicher. // Ovaj projekat donijet će gradu investicije i posao. Uz to, zgrade iza čaršije su ionako stare i nisu otporne na zemljotres. Moderna zgrada od armiranog betona na njihovom mjestu sigurnija je u svakom pogledu.'],
+      ['Nilüfer', 'Güvenlik konusunda haklısınız; ne var ki çözüm yıkmak değil, güçlendirmek olabilir. Otuz katlı bir kule çarşının yanı başında yükselirse şehrin silueti tamamen değişir. Turistler buraya gökdelen görmeye gelmiyor.', 'You\'re right about safety; the thing is, the solution could be reinforcement, not demolition. If a thirty-storey tower rises right next to the bazaar, the city\'s skyline will change completely. Tourists don\'t come here to see skyscrapers. // Lösung: verstärken statt abreißen. Ein 30-stöckiger Turm verändert die Silhouette. // U pravu ste za sigurnost; međutim, rješenje može biti ojačavanje, a ne rušenje. Ako se toranj od trideset spratova digne tik uz čaršiju, obris grada će se potpuno promijeniti. Turisti ne dolaze ovamo da gledaju nebodere.'],
+      ['Mehmet', 'Ben ikisini de anlıyorum. Bir sorum var: Proje alanında tescilli yapı var mı?', 'I understand you both. I have a question: are there any listed buildings in the project area? // Gibt es Denkmäler im Projektgebiet? // Razumijem oboje. Imam pitanje: ima li u području projekta zaštićenih objekata?'],
+      ['Nilüfer', 'Evet, iki tane: on dokuzuncu yüzyıldan kalma bir konak ve küçük bir han. Kurul kararı olmadan bunlara dokunulamaz.', 'Yes, two: a nineteenth-century mansion and a small inn. They can\'t be touched without a decision by the board. // Ja: ein Herrenhaus und ein kleiner Han. Ohne Beschluss tabu. // Da, dva: konak iz devetnaestog stoljeća i mali han. Bez odluke komisije ne smiju se dirati.'],
+      ['Orhan', 'O zaman bir orta yol bulalım: Kule daha geride, ana yolun karşısında yapılsın; tescilli binalar restore edilip projeye dahil edilsin.', 'Then let\'s find a middle way: the tower should be built further back, across the main road, and the listed buildings should be restored and included in the project. // Kompromiss: Turm weiter hinten, Denkmäler restaurieren und einbinden. // Onda nađimo srednje rješenje: neka se toranj izgradi dalje, preko puta glavnog puta, a zaštićeni objekti neka se obnove i uključe u projekat.'],
+      ['Mehmet', 'Bence de daha makul. Ama kulenin yüksekliğinin de tartışılması gerekiyor. Bir sonraki oturumda uzman görüşü dinleyelim.', 'I also think that\'s more reasonable. But the height of the tower needs to be discussed too. Let\'s hear an expert opinion at the next session. // Auch die Höhe muss diskutiert werden. Nächstes Mal Experten hören. // I ja mislim da je to razumnije. Ali treba raspraviti i visinu tornja. Na sljedećoj sjednici saslušajmo mišljenje stručnjaka.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'What does Nilüfer propose instead of demolition? // Was schlägt Nilüfer vor? // Šta Nilüfer predlaže umjesto rušenja?', ['strengthening the old buildings // Verstärkung // ojačavanje starih zgrada', 'building two towers // zwei Türme // dva tornja', 'closing the bazaar // Basar schließen // zatvaranje čaršije'], 0),
+      C('dialogue_comprehension', 'What compromise does Orhan suggest? // Welcher Kompromiss? // Kakav kompromis?', ['tower further back, listed buildings restored // Turm weiter hinten, Denkmäler restauriert // toranj dalje, zaštićeni objekti obnovljeni', 'no tower at all // gar kein Turm // nikakav toranj', 'a taller tower // höherer Turm // viši toranj'], 0),
+      K('word_categorization', [['for the tower // für den Turm // za toranj', ['yatırım ve iş', 'depreme dayanıklı yeni yapılar']], ['against the tower // gegen den Turm // protiv tornja', ['siluetin bozulması', 'tarihî dokunun kaybı']]]),
+      C('dialogue_completion', 'Orhan: Eski binalar zaten güvenli değil. — Nilüfer: ___', ['Haklısınız, yalnız güçlendirme de bir seçenek olabilir.', 'Hiç umurumda değil.', 'Evet, hepsini yıkalım.'], 0),
+      R('roleplay', 'You are a resident at a public hearing on a (fictional) plan to replace a historic market hall with a shopping mall. State your view, give two reasons and propose an alternative. // Bürgeranhörung: Markthalle vs. Einkaufszentrum. // Javna rasprava: tržnica ili tržni centar.', [
+        ['Belediye temsilcisi', 'Sayın vatandaşlar, eski hal binası yerine modern bir alışveriş merkezi planlıyoruz. Görüşlerinizi almak isteriz.', 'Dear citizens, we are planning a modern shopping centre to replace the old market hall. We would like to hear your views. // Wir planen ein Einkaufszentrum anstelle der alten Markthalle. // Poštovani građani, umjesto stare tržnice planiramo moderan tržni centar. Želimo čuti vaše mišljenje.'],
+        ['Sen', '…', true],
+        ['Belediye temsilcisi', 'Ama bina çok eski ve bakımı pahalı. Ne öneriyorsunuz?', 'But the building is very old and expensive to maintain. What do you propose? // Aber der Unterhalt ist teuer. Was schlagen Sie vor? // Ali zgrada je jako stara i održavanje je skupo. Šta predlažete?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: 'Passive descriptions of construction: yapıldı / inşa edildi / yaptırıldı / … tarafından, -mIştIr in formal descriptions, double passives avoided. // Passivbeschreibungen von Bauten. // Pasivni opisi gradnje.',
+    r: 'gokdelen eski-doku tescilli insa-etmek yaptirmak',
+    v: [
+      vb('restore etmek', 'restore ediyorum', 'to restore // restaurieren // restaurirati|obnoviti'),
+      vb('yıkmak', 'yıkıyorum', 'to demolish|to tear down // abreißen // srušiti'),
+    ],
+    s: [
+      s('Uzmanlar tarihî hamamı aslına uygun olarak restore etti.', 'Experts restored the historic bath faithfully to its original. // Experten restaurierten das Bad originalgetreu. // Stručnjaci su historijski hamam restaurirali vjerno originalu.', 'restore etti'),
+      s('Eski sinemayı yıkıp yerine otopark yaptılar.', 'They tore down the old cinema and built a car park in its place. // Sie rissen das Kino ab und bauten einen Parkplatz. // Srušili su staro kino i na njegovom mjestu napravili parking.', 'yıkıp'),
+    ],
+    g: gn('tr-g-postpositions-advanced', 'Describing buildings and their history relies on the passive and on a few fixed patterns: 1) Passive with -(I)l / -(I)n: yapmak → yapıldı, inşa etmek → inşa edildi, yıkmak → yıkıldı, onarmak → onarıldı, restore etmek → restore edildi. 2) Agent with tarafından: Cami, Mimar Sinan tarafından inşa edildi. 3) Causative + passive for patrons who commissioned (not built) a building: yaptırmak (to have built) → yaptırıldı: Köprü, Sokollu Mehmed Paşa tarafından yaptırıldı (he commissioned it; the architect built it). 4) Formal descriptive -mIştIr (in guidebooks, plaques, encyclopaedias): Han 1560 yılında inşa edilmiştir. Bina 1990\'larda restore edilmiştir. 5) Time and place expressions typical of descriptions: X yılında / X yüzyılda / X döneminde / X yılları arasında / X\'ten itibaren; X\'in emriyle (by order of). 6) Participles for compact descriptions: 1566\'da tamamlanan köprü, savaşta yıkılan minare, yeniden inşa edilen çarşı. // Gebäudebeschreibungen: 1) Passiv mit -(I)l/-(I)n: yapıldı, inşa edildi, yıkıldı, restore edildi. 2) Urheber mit tarafından. 3) Kausativ + Passiv für Auftraggeber: yaptırmak → yaptırıldı (in Auftrag gegeben). 4) Formelles -mIştIr (Reiseführer, Tafeln): Han 1560 yılında inşa edilmiştir. 5) Zeitangaben: X yılında, X yüzyılda, X döneminde, X\'in emriyle. 6) Partizipien: 1566\'da tamamlanan köprü, savaşta yıkılan minare. // Opisi građevina: 1) Pasiv s -(I)l/-(I)n: yapıldı, inşa edildi, yıkıldı, restore edildi. 2) Vršilac s tarafından. 3) Kauzativ + pasiv za naručioca: yaptırmak → yaptırıldı (dao izgraditi). 4) Formalno -mIştIr (vodiči, natpisi): Han 1560 yılında inşa edilmiştir. 5) Vremenski izrazi: X yılında, X yüzyılda, X döneminde, X\'in emriyle. 6) Participi: 1566\'da tamamlanan köprü, savaşta yıkılan minare.', [
+      ['Savaşta yıkılan köprü, aslına uygun olarak yeniden inşa edilmiştir.', 'The bridge, destroyed in the war, has been rebuilt faithfully to the original. // Die im Krieg zerstörte Brücke wurde originalgetreu wiederaufgebaut. // Most srušen u ratu ponovo je izgrađen vjerno originalu.'],
+      ['Han, bir vezirin emriyle on altıncı yüzyılda yaptırılmıştır.', 'The inn was commissioned in the sixteenth century by order of a vizier. // Der Han wurde im 16. Jh. im Auftrag eines Wesirs gebaut. // Han je dao izgraditi jedan vezir u šesnaestom stoljeću.'],
+    ]),
+    x: [
+      I('sentence_transformation', 'Passive + agent: Bir İtalyan mimar bu binayı tasarladı. → Bu bina … // Passiv. // Pasiv.', 'Bu bina bir İtalyan mimar tarafından tasarlandı.|Bu bina bir İtalyan mimar tarafından tasarlanmıştır.'),
+      C('correct_sentence_selection', 'The pasha commissioned the mosque (didn\'t build it himself). Which sentence? // Der Pascha gab die Moschee in Auftrag. // Paša je dao izgraditi džamiju.', ['Cami, paşa tarafından yaptırıldı.', 'Cami, paşa tarafından yapıldı.', 'Cami, paşayı yaptı.'], 0),
+      Z('verb_conjugation', 'Minare 1890\'daki depremde (yıkılmak) ___ ve 1905\'te yeniden (inşa etmek) ___.', ['yıkılmış :: yıkılmış,yıkmış,yıkılacak', 'inşa edilmiştir :: inşa edilmiştir,inşa etmiştir,inşa ediliyor']),
+      K('word_categorization', [['formal description // formelle Beschreibung // formalni opis', ['Han 1560 yılında inşa edilmiştir.', 'Bina 1990\'larda restore edilmiştir.']], ['everyday speech // Alltagssprache // svakodnevni govor', ['Bu hanı 1560\'ta yapmışlar.', 'Binayı doksanlarda yenilediler.']]]),
+      C('tense_selection', 'Guidebook style: Köprü 1577 yılında ___.', ['tamamlanmıştır', 'tamamlanıyor', 'tamamlanacak'], 0),
+    ],
+  },
+  8: {
+    i: 'Culture: Stari Most and Ottoman bridges – stone, symbolism and rebuilding. // Kultur: Stari Most und osmanische Brücken. // Kultura: Stari most i osmanski mostovi.',
+    r: 'kesme-tas dunya-mirasi restore-etmek yikmak',
+    v: [
+      ph('taş köprü', 'stone bridge // die Steinbrücke // kameni most'),
+      adj('kemerli', 'arched // gewölbt|mit Bögen // lučni|s lukovima'),
+      n('miras', 'heritage|legacy|inheritance // das Erbe // naslijeđe|baština'),
+    ],
+    s: [
+      s('Köyün girişindeki taş köprü hâlâ kullanılıyor.', 'The stone bridge at the entrance to the village is still in use. // Die Steinbrücke wird noch benutzt. // Kameni most na ulazu u selo još se koristi.', 'taş köprü'),
+      s('Nehrin üzerindeki kemerli köprünün on bir gözü var.', 'The arched bridge over the river has eleven spans. // Die Bogenbrücke hat elf Bögen. // Lučni most preko rijeke ima jedanaest okana.', 'kemerli'),
+      s('Bu yapılar, iki halkın ortak mirasıdır.', 'These buildings are the shared heritage of two peoples. // Diese Bauten sind gemeinsames Erbe zweier Völker. // Ove građevine su zajedničko naslijeđe dva naroda.', 'mirasıdır'),
+    ],
+    c: 'The Ottomans built hundreds of stone bridges across Anatolia and the Balkans, and some of the most famous stand in Bosnia and Herzegovina. Stari Most (Old Bridge) in Mostar was completed in 1566 by the architect Mimar Hayreddin, a student of Sinan, according to most sources. A single, slender stone arch spans the Neretva; the city\'s name comes from the "mostari", the bridge keepers. The bridge was destroyed on 9 November 1993 during the war. It was rebuilt with international support, using local stone and traditional techniques as far as possible, and reopened in 2004. In 2005 the Old Bridge area of the Old City of Mostar was inscribed on the UNESCO World Heritage List. Today divers jump from it into the cold river, a tradition with an annual competition. In Višegrad the Mehmed Paša Sokolović Bridge over the Drina, completed in 1577 and attributed to Mimar Sinan, was commissioned by the Grand Vizier Sokollu Mehmed Paşa, who was born in the region. It is the bridge of Ivo Andrić\'s novel Na Drini ćuprija (The Bridge on the Drina); Andrić received the Nobel Prize in Literature in 1961. The bridge has been on the World Heritage List since 2007. In Türkiye, too, Ottoman bridges such as those over the Tunca and Meriç rivers in Edirne still carry traffic. Bridges carry strong symbolism in both cultures: in Turkish "köprüleri atmak" means to burn one\'s bridges, and "köprü olmak" means to act as a bridge between people or cultures. // Die Osmanen bauten Hunderte Steinbrücken in Anatolien und auf dem Balkan. Stari Most in Mostar wurde laut den meisten Quellen 1566 von Mimar Hayreddin, einem Schüler Sinans, vollendet. Ein einziger schlanker Bogen überspannt die Neretva; der Stadtname kommt von den „mostari“, den Brückenwächtern. Am 9. November 1993 wurde die Brücke im Krieg zerstört, mit internationaler Hilfe möglichst mit lokalem Stein und traditionellen Techniken wiederaufgebaut und 2004 eröffnet. 2005 kam das Gebiet der Alten Brücke auf die UNESCO-Welterbeliste. Heute springen Taucher von der Brücke, mit jährlichem Wettbewerb. In Višegrad steht die 1577 vollendete Mehmed-Paša-Sokolović-Brücke über die Drina, Sinan zugeschrieben, gestiftet vom Großwesir Sokollu Mehmed Paşa aus der Region. Sie ist die Brücke aus Ivo Andrićs Roman Na Drini ćuprija; Andrić erhielt 1961 den Literaturnobelpreis. Welterbe seit 2007. Auch in Edirne tragen osmanische Brücken über Tunca und Meriç noch Verkehr. Brücken sind starke Symbole: „köprüleri atmak“ = alle Brücken abbrechen, „köprü olmak“ = Brücke zwischen Menschen sein. // Osmanlije su izgradile stotine kamenih mostova u Anadoliji i na Balkanu. Stari most u Mostaru, prema većini izvora, završio je 1566. graditelj Mimar Hajrudin, Sinanov učenik. Jedan vitki kameni luk premošćuje Neretvu; ime grada dolazi od „mostara“, čuvara mosta. Most je srušen 9. novembra 1993. u ratu, obnovljen uz međunarodnu podršku, koliko je moguće domaćim kamenom i tradicionalnim tehnikama, i ponovo otvoren 2004. Godine 2005. područje Starog mosta upisano je na UNESCO-vu listu svjetske baštine. Danas skakači skaču s mosta u hladnu rijeku, uz godišnje takmičenje. U Višegradu most Mehmed-paše Sokolovića preko Drine, završen 1577. i pripisan Mimaru Sinanu, dao je izgraditi veliki vezir Sokollu Mehmed-paša, rodom iz tog kraja. To je most iz romana Ive Andrića Na Drini ćuprija; Andrić je 1961. dobio Nobelovu nagradu za književnost. Na listi svjetske baštine je od 2007. I u Turskoj osmanski mostovi, npr. preko Tundže i Marice u Edirni, još služe saobraćaju. Mostovi su snažni simboli: „köprüleri atmak“ = srušiti sve mostove, „köprü olmak“ = biti most među ljudima.',
+    x: [
+      C('mc_comprehension', 'Where does the name "Mostar" come from? // Woher kommt der Name „Mostar“? // Odakle ime „Mostar“?', ['from the bridge keepers ("mostari") // von den Brückenwächtern // od čuvara mosta', 'from a sultan // von einem Sultan // od sultana', 'from the river\'s name // vom Fluss // od imena rijeke'], 0),
+      M('word_matching', [['Stari Most', '1566 – Neretva'], ['Mehmed Paşa Sokoloviç Köprüsü', '1577 – Drina'], ['yeniden açılış', '2004'], ['Andrić\'in Nobel ödülü', '1961']]),
+      C('true_false', 'According to the text, Sokollu Mehmed Paşa designed the Višegrad bridge himself. // Der Wesir entwarf die Brücke selbst. // Vezir je sam projektovao most.', TF, 1),
+      C('vocabulary_in_context', 'İki kültür arasında ___ olmak istiyorum; ikisini de iyi tanıyorum.', ['köprü', 'kemer', 'sur'], 0),
+      W('open_question', 'Choose a bridge or building that is a symbol of a city you know. Describe it using passive forms and explain what it symbolises (80–110 words). // Beschreibe ein Symbolbauwerk. // Opiši građevinu-simbol.', 80, 110, 'Benim için Saraybosna\'nın sembolü Latinska Ćuprija, yani Latin Köprüsü. Miljacka Nehri\'nin üzerindeki bu küçük taş köprü, Osmanlı döneminde yapılmıştır ve birkaç kemerden oluşur. Köprü, 1914\'te Avusturya-Macaristan veliahdı Franz Ferdinand\'ın yakınında öldürüldüğü yer olarak bütün dünyada tanınır. Bu yüzden köprü bana hem şehrin uzun tarihini hem de küçük bir yerde yaşanan bir olayın bütün dünyayı nasıl etkileyebileceğini hatırlatıyor. (Tarih ve ayrıntılar kontrol edilmelidir.)', ['description // Beschreibung // opis', 'passive // Passiv // pasiv', 'symbolism // Symbolik // simbolika']),
+    ],
+  },
+  9: {
+    i: 'Speaking: guiding a short tour – orienting the group, describing buildings, handling questions. // Sprechen: eine Führung leiten. // Govor: vođenje ture.',
+    r: 'tas-kopru kemerli miras han kale',
+    v: [
+      ph('rehberli tur', 'guided tour // die Führung // vođena tura'),
+      ph('koruma altında', 'protected|under protection // unter Schutz // pod zaštitom'),
+    ],
+    s: [
+      s('Müzede her saat başı ücretsiz rehberli tur var.', 'There\'s a free guided tour at the museum every hour on the hour. // Stündlich gibt es eine kostenlose Führung. // U muzeju je svaki puni sat besplatna vođena tura.', 'rehberli tur'),
+      s('Bu bölgedeki bütün eski evler koruma altında.', 'All the old houses in this area are protected. // Alle alten Häuser hier stehen unter Schutz. // Sve stare kuće u ovom području su pod zaštitom.', 'koruma altında'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order a guide\'s opening. // Ordne die Einleitung der Führung. // Poredaj uvod ture.', 'Herkes beni duyabiliyor mu? || Şu anda eski çarşının girişindeyiz. || Sağınızda gördüğünüz yapı on altıncı yüzyılda inşa edilmiştir. || Birazdan medresenin avlusuna geçeceğiz. || Sorularınız olursa lütfen çekinmeden sorun.'),
+      M('word_matching', [['Sağınızda gördüğünüz…', 'pointing out // hinweisen // ukazivanje'], ['Lütfen grupla kalın.', 'organisation // Organisation // organizacija'], ['Rivayete göre…', 'legend // Legende // legenda'], ['Bu konuda kesin bilgi yok.', 'honesty // Ehrlichkeit // iskrenost']]),
+      P('presentation', { q: 'Guide a group around a place you know (2–3 minutes): orient them, describe two buildings with precise spatial expressions and passive history, mention one legend carefully ("rivayete göre"), and invite questions. // Führe eine Gruppe. // Vodi grupu.', m: 'Herkes beni duyabiliyor mu? Güzel. Şu anda Baščaršija\'nın tam ortasında, Sebilj\'in önündeyiz. Bu ahşap çeşme, şehrin en çok fotoğraflanan yapılarından biri. Rivayete göre Sebilj\'in suyundan içen herkes Saraybosna\'ya geri dönermiş. Şimdi sağınıza bakın: Arkada gördüğünüz büyük kubbeli yapı Gazi Hüsrev Bey Camii. Cami on altıncı yüzyılda yaptırılmış ve savaşta hasar görmüş, daha sonra restore edilmiştir. Caminin karşısında, avlunun diğer tarafında ise medrese var. Bu bölgedeki eski yapıların çoğu koruma altında. Birazdan çarşının içinden geçerek eski hana gideceğiz. Lütfen grupla kalın. Bir sorunuz var mı?', e: ['tam ortasında', 'karşısında', 'rivayete göre', 'yaptırılmış / restore edilmiştir', 'sorunuz var mı'] }),
+      C('appropriate_response', 'A tourist asks an exact date you don\'t know. Best answer? // Ein Tourist fragt ein Datum, das du nicht weißt. // Turista pita datum koji ne znaš.', ['Kesin tarihi şu an hatırlamıyorum; turdan sonra kontrol edip size söyleyeyim.', '1500 herhalde, fark etmez.', 'Bu soru önemli değil.'], 0),
+      P('read_aloud', { t: 'Köprü, on altıncı yüzyılda inşa edilmiş, savaşta yıkılmış ve aslına uygun olarak yeniden yapılmıştır.' }),
+    ],
+  },
+  10: {
+    i: 'Chapter review: cities, architecture, spatial expressions and passive descriptions. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('Kalenin eteğindeki tescilli konak, uzun bir restorasyonun ardından ziyarete açıldı.', 'The listed mansion at the foot of the fortress opened to visitors after a long restoration. // Das denkmalgeschützte Herrenhaus am Fuß der Burg ist nach Restaurierung offen. // Zaštićeni konak u podnožju tvrđave otvoren je za posjetioce nakon duge restauracije.', 'eteğindeki'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Han, çarşının tam orta___ yer alır. Köprü 1566 yılında inşa ___. Cami, paşa tarafından yap___. Kulenin tepe___ çıktık.', ['sında :: sında,sına,sından', 'edilmiştir :: edilmiştir,etmiştir,edecek', 'tırıldı :: tırıldı,tı,ıyor', 'sine :: sine,sinde,si']),
+      M('word_matching', [['külliye', 'mosque complex // Moscheekomplex // kulija'], ['cumba', 'bay window // Erker // erker'], ['sur', 'city wall // Stadtmauer // bedem'], ['gökdelen', 'skyscraper // Wolkenkratzer // neboder'], ['tescilli', 'listed // denkmalgeschützt // zaštićen']]),
+      I('grammar_correction', 'Correct (movement across): Köprünün üzerinde karşıya geçtik. → // Korrigiere. // Ispravi.', 'Köprünün üzerinden karşıya geçtik.'),
+      C('reverse_translation', 'The mosque was commissioned by the vizier. // Die Moschee wurde vom Wesir in Auftrag gegeben. // Džamiju je dao izgraditi vezir.', ['Cami, vezir tarafından yaptırıldı.', 'Cami, vezir tarafından yıkıldı.', 'Vezir, cami tarafından yapıldı.'], 0),
+      C('listen_select', 'Where is the meeting point? // Wo ist der Treffpunkt? // Gdje je mjesto okupljanja?', ['at the corner of the old inn, opposite the fountain // an der Ecke des Hans, gegenüber dem Brunnen // na uglu hana, preko puta česme', 'inside the fortress // in der Burg // u tvrđavi', 'at the bus station // am Busbahnhof // na autobuskoj stanici'], 0, { a: 'Grup, öğleden sonra saat üçte eski hanın köşesinde, çeşmenin karşısında buluşacak.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Bu bölgedeki bütün eski evler koruma altında.', { a: 'Bu bölgedeki bütün eski evler koruma altında.' }),
+      C('scenario_decision', 'Your town wants to demolish an old but unsafe school building. Best approach? // Alte, unsichere Schule abreißen? // Rušiti staru, nesigurnu školu?', ['Get an expert report: strengthen and reuse if possible, otherwise rebuild in harmony with the area. // Gutachten: verstärken oder passend neu bauen. // Stručno mišljenje: ojačati ako je moguće, inače graditi u skladu s okolinom.', 'Demolish immediately without discussion. // Sofort abreißen. // Odmah srušiti.', 'Leave it as it is. // So lassen. // Ostaviti kako jeste.'], 0),
+      R('interactive_conversation', 'A friend visiting your city asks which three places they must see. Recommend them with precise directions and a bit of history. // Empfiehl drei Orte. // Preporuči tri mjesta.', [
+        ['Arkadaş', 'Sadece bir günüm var. Şehrinde mutlaka görmem gereken üç yer hangisi?', 'I only have one day. Which three places in your city must I see? // Welche drei Orte muss ich sehen? // Imam samo jedan dan. Koja tri mjesta u tvom gradu obavezno moram vidjeti?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Harika! Peki bunlar birbirine yürüme mesafesinde mi?', 'Great! And are they within walking distance of each other? // Sind sie zu Fuß erreichbar? // Super! A jesu li na pješačkoj udaljenosti jedno od drugog?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+};
+ch[10].r = rev(ch);
+module.exports = ch;

@@ -1,0 +1,219 @@
+{
+  "id": "bs-b2-c21-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Concessive clauses: iako, premda, mada, uprkos tome što, makar.",
+    "de": "Konzessivsätze.",
+    "tr": "Ödünleme cümleleri."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-uprkos-tome-sto",
+      "t": "uprkos tome što",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "despite the fact that"
+        ],
+        "de": [
+          "obwohl",
+          "trotz der Tatsache, dass"
+        ],
+        "tr": [
+          "-mesine rağmen"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-bez-obzira-na-to-sto",
+      "t": "bez obzira na to što",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "regardless of the fact that"
+        ],
+        "de": [
+          "ungeachtet dessen, dass"
+        ],
+        "tr": [
+          "-mesine bakmaksızın"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ma-koliko",
+      "t": "ma koliko",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "however much",
+          "no matter how"
+        ],
+        "de": [
+          "wie sehr auch"
+        ],
+        "tr": [
+          "ne kadar … -se de"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-iako",
+    "bs-v-premda",
+    "bs-v-mada",
+    "bs-v-uprkos",
+    "bs-v-makar"
+  ],
+  "sentences": [
+    {
+      "t": "Uprkos tome što je zakon jasan, žene i dalje rjeđe zauzimaju rukovodeće pozicije.",
+      "translations": {
+        "en": [
+          "Despite the law being clear, women still less often hold leading positions."
+        ],
+        "de": [
+          "Obwohl das Gesetz klar ist, besetzen Frauen seltener Führungspositionen."
+        ],
+        "tr": [
+          "Yasa açık olmasına rağmen kadınlar hâlâ daha az yönetici pozisyonunda."
+        ]
+      },
+      "focus": "Uprkos tome što"
+    },
+    {
+      "t": "Ma koliko se trudila, uvijek je čula isti komentar.",
+      "translations": {
+        "en": [
+          "No matter how hard she tried, she always heard the same comment."
+        ],
+        "de": [
+          "Wie sehr sie sich auch bemühte, sie hörte immer denselben Kommentar."
+        ],
+        "tr": [
+          "Ne kadar uğraşırsa uğraşsın hep aynı yorumu duydu."
+        ]
+      },
+      "focus": "Ma koliko"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-concessive-clauses",
+    "summary": {
+      "en": "Concession = something is true, but it doesn’t change the main fact. Neutral: iako, mada, premda + clause (Iako je umorna, radi). Emphatic/formal: uprkos tome što, bez obzira na to što + clause; uprkos + dative, bez obzira na + accusative + noun (uprkos kiši, bez obzira na troškove). Intensive: ma koliko, ma šta, ma ko + present (Ma koliko radio, nije dovoljno). The main clause often has ipak/ipak je: Iako je teško, ipak ćemo uspjeti.",
+      "de": "Einräumung: iako/mada/premda; uprkos tome što, bez obzira na to što; uprkos + Dativ; ma koliko. Hauptsatz oft mit ipak.",
+      "tr": "Ödünleme: iako/mada/premda; uprkos tome što, bez obzira na to što; uprkos + yönelme; ma koliko. Ana cümlede çoğu zaman ipak."
+    },
+    "examples": [
+      {
+        "t": "Iako to nije lako priznati, u pravu si.",
+        "translations": {
+          "en": "Although it isn’t easy to admit, you’re right.",
+          "de": "Auch wenn es nicht leicht zuzugeben ist, du hast recht.",
+          "tr": "Kabul etmek kolay olmasa da haklısın."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Use “uprkos tome što”: “Zakon postoji, ali razlike ostaju.” →",
+        "de": "Mit „uprkos tome što“:",
+        "tr": "“uprkos tome što” ile:"
+      },
+      "answers": [
+        "Uprkos tome što zakon postoji, razlike ostaju.",
+        "Uprkos tome što zakon postoji, razlike i dalje ostaju."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Uprkos ___ (kritika), nastavila je raditi.",
+      "options": [
+        "kritikama",
+        "kritike",
+        "kritiku"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ je imala najbolje rezultate, ___ je nisu unaprijedili. :: Iako,ipak,Zato,jer",
+      "translation": {
+        "en": "Although she had the best results, she still wasn’t promoted.",
+        "de": "Obwohl sie die besten Ergebnisse hatte, wurde sie dennoch nicht befördert.",
+        "tr": "En iyi sonuçlara sahip olmasına rağmen yine de terfi ettirilmedi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Iako"
+          ]
+        },
+        {
+          "answers": [
+            "ipak"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is concessive?",
+        "de": "Welcher Satz ist konzessiv?",
+        "tr": "Hangi cümle ödünleme bildiriyor?"
+      },
+      "options": [
+        "Bez obzira na to što je mlada, vodi cijeli tim.",
+        "Zato što je mlada, vodi cijeli tim.",
+        "Kad je bila mlada, vodila je tim."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Despite the law being clear, women still less often hold leading positions.”",
+        "de": "Ordne: „Obwohl das Gesetz klar ist, besetzen Frauen seltener Führungspositionen.“",
+        "tr": "Sıralayın: “Yasa açık olmasına rağmen kadınlar hâlâ daha az yönetici pozisyonunda.”"
+      },
+      "items": [
+        "Uprkos",
+        "tome",
+        "što",
+        "je",
+        "zakon",
+        "jasan,",
+        "žene",
+        "i",
+        "dalje",
+        "rjeđe",
+        "zauzimaju",
+        "rukovodeće",
+        "pozicije."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “No matter how hard she tried, she always heard the same comment.”",
+        "de": "Übersetze: „Wie sehr sie sich auch bemühte, sie hörte immer denselben Kommentar.“",
+        "tr": "Çevirin: “Ne kadar uğraşırsa uğraşsın hep aynı yorumu duydu.”"
+      },
+      "answers": [
+        "Ma koliko se trudila, uvijek je čula isti komentar."
+      ]
+    }
+  ]
+}

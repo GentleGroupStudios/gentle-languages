@@ -1,0 +1,270 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { rev } = require('./_x');
+
+// B2 c20 — Spor ve Toplum (converb-eli). Match, interview, debate and club are fictional; Filenin Sultanları and Kırkpınar facts are real.
+const ch = {
+  1: {
+    i: 'Sport and society: national team, championship, opponent, win/defeat, role model, success, violence. // Sport und Gesellschaft. // Sport i društvo.',
+    r: 'sporcu taraftar sampiyon antrenor madalya',
+    v: [
+      ph('millî takım', 'national team // die Nationalmannschaft // reprezentacija'),
+      n('şampiyona', 'championship (tournament) // die Meisterschaft // prvenstvo'),
+      n('rakip', 'opponent|rival // der Gegner|Rivale // protivnik|rival'),
+      n('galibiyet', 'win|victory // der Sieg // pobjeda'),
+      n('mağlubiyet', 'defeat|loss // die Niederlage // poraz'),
+      ph('rol model', 'role model // das Vorbild // uzor'),
+      n('başarı', 'success // der Erfolg // uspjeh'),
+      n('gurur', 'pride // der Stolz // ponos'),
+      n('şiddet', 'violence // die Gewalt // nasilje'),
+      adj('profesyonel', 'professional // professionell|Profi- // profesionalan'),
+    ],
+    s: [
+      s('Millî takım bu akşam kritik bir maça çıkıyor.', 'The national team plays a crucial match tonight. // Die Nationalmannschaft spielt heute ein entscheidendes Spiel. // Reprezentacija večeras igra ključnu utakmicu.', 'Millî takım'),
+      s('Avrupa Şampiyonası her iki yılda bir düzenleniyor.', 'The European Championship is held every two years. // Die EM findet alle zwei Jahre statt. // Evropsko prvenstvo održava se svake dvije godine.', 'Şampiyonası'),
+      s('Rakibimizi asla küçümsememeliyiz.', 'We must never underestimate our opponent. // Wir dürfen den Gegner nie unterschätzen. // Nikada ne smijemo potcijeniti protivnika.', 'Rakibimizi'),
+      s('Bu galibiyet takıma büyük bir moral verdi.', 'This win gave the team a big morale boost. // Dieser Sieg gab dem Team Auftrieb. // Ova pobjeda je timu dala veliki moral.', 'galibiyet'),
+      s('Üst üste üçüncü mağlubiyetten sonra antrenör istifa etti.', 'After the third defeat in a row, the coach resigned. // Nach der dritten Niederlage in Folge trat der Trainer zurück. // Nakon trećeg uzastopnog poraza trener je dao ostavku.', 'mağlubiyetten'),
+      s('Başarılı kadın sporcular kız çocukları için birer rol model.', 'Successful female athletes are role models for girls. // Erfolgreiche Sportlerinnen sind Vorbilder für Mädchen. // Uspješne sportistkinje su uzori djevojčicama.', 'rol model'),
+      s('Başarının sırrı disiplin ve sabırdır.', 'The secret of success is discipline and patience. // Das Geheimnis des Erfolgs ist Disziplin und Geduld. // Tajna uspjeha je disciplina i strpljenje.', 'Başarının'),
+      s('Kazandıkları madalya bütün ülkeye gurur verdi.', 'The medal they won made the whole country proud. // Ihre Medaille machte das ganze Land stolz. // Medalja koju su osvojile ispunila je ponosom cijelu zemlju.', 'gurur'),
+      s('Tribünlerdeki şiddet hiçbir şekilde kabul edilemez.', 'Violence in the stands is unacceptable in any form. // Gewalt auf den Rängen ist inakzeptabel. // Nasilje na tribinama ni na koji način nije prihvatljivo.', 'şiddet'),
+      s('Profesyonel sporcuların hayatı sanıldığı kadar kolay değil.', 'Professional athletes\' lives are not as easy as people think. // Profisportler haben es nicht so leicht, wie man denkt. // Život profesionalnih sportista nije tako lak kako se misli.', 'Profesyonel'),
+    ],
+    x: [
+      M('word_matching', [['galibiyet', 'win // Sieg // pobjeda'], ['mağlubiyet', 'defeat // Niederlage // poraz'], ['rakip', 'opponent // Gegner // protivnik'], ['rol model', 'role model // Vorbild // uzor'], ['millî takım', 'national team // Nationalmannschaft // reprezentacija']]),
+      C('antonym_selection', 'Opposite of "galibiyet"? // Gegenteil? // Suprotno?', ['mağlubiyet', 'şampiyona', 'başarı'], 0),
+      C('antonym_selection', 'Opposite of "profesyonel"? // Gegenteil? // Suprotno?', ['amatör', 'ünlü', 'kaptan'], 0),
+      K('word_categorization', [['positive side of sport // positive Seite // pozitivna strana', ['gurur', 'rol model', 'başarı']], ['negative side // negative Seite // negativna strana', ['şiddet', 'doping', 'holiganlık']]]),
+      C('vocabulary_in_context', 'Takımın ___ hepimizi gururlandırdı; ilk kez finale kaldılar.', ['başarısı', 'şiddeti', 'mağlubiyeti'], 0),
+      I('vocabulary_recall', 'Turkish for "violence"? // Türkisch für „Gewalt“? // Turski za „nasilje“?', 'şiddet'),
+    ],
+  },
+  2: {
+    i: 'Reading: "Filenin Sultanları" – the Turkish women\'s national volleyball team and women in sport. // Lesen: die türkische Frauen-Volleyballnationalmannschaft. // Čitanje: turska ženska odbojkaška reprezentacija.',
+    r: 'voleybol milli-takim basari rol-model kulup',
+    v: [
+      n('turnuva', 'tournament // das Turnier // turnir'),
+      n('kaptan', 'captain // der Kapitän // kapiten'),
+      ph('ilham vermek', 'to inspire // inspirieren // inspirisati|nadahnuti'),
+      ph('tarih yazmak', 'to make history // Geschichte schreiben // ispisati historiju'),
+      n('lakap', 'nickname // der Spitzname // nadimak'),
+    ],
+    s: [
+      s('Turnuvanın en iyi oyuncusu seçildi.', 'She was voted best player of the tournament. // Sie wurde zur besten Spielerin des Turniers gewählt. // Izabrana je za najbolju igračicu turnira.', 'Turnuvanın'),
+      s('Takım kaptanı, maçtan sonra taraftarlara teşekkür etti.', 'The team captain thanked the fans after the match. // Die Kapitänin dankte den Fans. // Kapitenka tima zahvalila se navijačima nakon utakmice.', 'kaptanı'),
+      s('Bu sporcular milyonlarca kız çocuğuna ilham veriyor.', 'These athletes inspire millions of girls. // Diese Sportlerinnen inspirieren Millionen Mädchen. // Ove sportistkinje inspirišu milione djevojčica.', 'ilham veriyor'),
+      s('Takım o gece tarih yazdı.', 'The team made history that night. // Das Team schrieb an diesem Abend Geschichte. // Tim je te noći ispisao historiju.', 'tarih yazdı'),
+      s('Kaptanın lakabı takım arkadaşları arasında "Duvar" idi.', 'Among her teammates, the captain\'s nickname was "the Wall". // Der Spitzname der Kapitänin war „die Mauer“. // Kapitenkin nadimak među saigračicama bio je „Zid“.', 'lakabı'),
+    ],
+    rd: rd('Filenin Sultanları', 'article',
+      'FİLENİN SULTANLARI\n\nTürkiye\'de voleybol konuşulduğunda akla ilk gelen isim, A Millî Kadın Voleybol Takımı\'nın lakabıdır: "Filenin Sultanları". Bu takım son yıllarda yalnızca sporseverlerin değil, voleybolla hiç ilgilenmeyen insanların da dikkatini çekmeyi başardı.\n\nTakımın en büyük başarıları 2023 yılında geldi. Filenin Sultanları o yaz önce FIVB Milletler Ligi\'ni, ardından Avrupa Şampiyonası\'nı kazandı. Bu şampiyonlukların coşkusu henüz geçmemişti ki 2024 Paris Olimpiyat Oyunları\'nda takım yarı finale yükseldi ve turnuvayı dördüncü olarak tamamladı. Madalya gelmese de bu sonuç, olimpiyatlardaki en iyi derece olarak kayda geçti.\n\nBu başarının arkasında yalnızca yetenekli oyuncular yok. Türkiye\'de kadın voleybolu uzun yıllardır güçlü bir kulüp yapısına sahip. Bazı Türk kulüpleri Avrupa ve dünya kulüp şampiyonalarında defalarca kupa kaldırdı. Kulüplerin altyapıya yaptığı yatırım, okullardaki voleybol takımları ve dünyanın dört bir yanından gelen yıldız oyuncularla birlikte oynama fırsatı, genç sporcuların gelişimini hızlandırıyor.\n\nFilenin Sultanları\'nın toplumsal etkisi de tartışılıyor. Sosyolog ve spor yazarlarının çoğu, takımın özellikle kız çocukları için güçlü bir rol model olduğunu vurguluyor. Takım maçlara çıktığından beri birçok spor kulübünde voleybol kurslarına başvuran kız çocuklarının sayısının arttığı söyleniyor; ancak bu konuda kesin ve güncel rakamlara ulaşmak kolay değil.\n\nElbette eleştiriler de var. Bazıları, medyanın kadın sporcuları hâlâ performanslarından çok dış görünüşleriyle konuştuğunu, kadın liglerinin yayın ve sponsorluk gelirlerinin erkek liglerininkinin çok gerisinde kaldığını hatırlatıyor. Yine de bir şey kesin: Filenin Sultanları, sporun bir ülkenin kendine bakışını değiştirebileceğini gösterdi.',
+      null,
+      [
+        q('main_idea', 'Metin daha çok neyi anlatıyor?', ['Kadın voleybol millî takımının başarılarını ve toplumsal etkisini', 'Voleybolun kurallarını', 'Bir oyuncunun özel hayatını'], 0),
+        q('specific_information', 'Takım 2023\'te hangi iki turnuvayı kazandı?', ['Milletler Ligi ve Avrupa Şampiyonası', 'Olimpiyatlar ve Dünya Şampiyonası', 'Sadece Avrupa Şampiyonası'], 0),
+        q('mc_comprehension', 'Metne göre başarının arkasında hangi etkenler var?', ['Güçlü kulüpler, altyapı yatırımı ve okul takımları', 'Sadece yabancı antrenörler', 'Yüksek bilet fiyatları'], 0),
+        q('true_false', 'Takım 2024 Paris Olimpiyatları\'nda bronz madalya kazandı.', ['Doğru', 'Yanlış'], 1, 'They finished fourth – no medal. // Vierter Platz, keine Medaille. // Završile su četvrte, bez medalje.'),
+        q('contextual_vocabulary', '"Kayda geçmek" metinde ne anlama geliyor?', ['resmî olarak kaydedilmek, tarihe geçmek', 'bir kursa yazılmak', 'kaybolmak'], 0),
+      ],
+      [['sporsever', 'sports fan // Sportfan // ljubitelj sporta'], ['derece', 'placing, ranking // Platzierung // plasman'], ['kupa kaldırmak', 'to lift a trophy // einen Pokal holen // podići pehar'], ['vurgulamak', 'to emphasise // betonen // naglasiti'], ['dış görünüş', 'appearance // Aussehen // vanjski izgled']]),
+    x: [
+      C('long_reading', 'What criticism does the text mention? // Welche Kritik? // Koju kritiku?', ['media focus on looks and lower income for women\'s leagues // Fokus auf Aussehen, weniger Einnahmen // fokus medija na izgled i manji prihodi ženskih liga', 'the team plays too defensively // zu defensiv // tim igra previše defanzivno', 'there are too many matches // zu viele Spiele // previše utakmica'], 0),
+      C('specific_information', 'What does the author say about figures on girls joining volleyball courses? // Was sagt der Autor über Zahlen? // Šta autor kaže o brojkama?', ['exact up-to-date figures are hard to find // genaue Zahlen sind schwer zu finden // teško je naći tačne brojke', 'they have doubled // verdoppelt // udvostručile su se', 'they have fallen // gesunken // pale su'], 0),
+      M('match_headings', [['2. paragraf', 'Büyük zaferler'], ['3. paragraf', 'Başarının kaynakları'], ['4. paragraf', 'Topluma etkisi'], ['5. paragraf', 'Eleştiriler']]),
+      W('summarization', 'Summarise the text in 60–80 Turkish words: achievements, reasons, impact and criticism. // Fasse den Text zusammen. // Sažmi tekst.', 60, 80, 'Metin, "Filenin Sultanları" lakaplı kadın voleybol millî takımını anlatıyor. Takım 2023\'te Milletler Ligi\'ni ve Avrupa Şampiyonası\'nı kazandı, 2024 Paris Olimpiyatları\'nda ise dördüncü oldu. Bu başarının arkasında güçlü kulüpler ve altyapı yatırımları var. Takım özellikle kız çocukları için bir rol model. Ancak medyanın kadın sporcuları dış görünüşleriyle konuşması ve kadın liglerinin düşük gelirleri eleştiriliyor.', ['achievements // Erfolge // uspjesi', 'reasons // Gründe // razlozi', 'impact + criticism // Wirkung + Kritik // utjecaj + kritika']),
+    ],
+  },
+  3: {
+    i: 'Since: V-(y)AlI (geleli = since [someone] came) + time + oldu. // Seit: -(y)AlI. // Otkako: -(y)AlI.',
+    r: 'sampiyon kulup lig',
+    v: [
+      n('kupa', 'cup|trophy // der Pokal // pehar|kup'),
+      n('final', 'final (match) // das Finale // finale'),
+    ],
+    s: [
+      s('Kulüp bu kupayı kırk yıldır kazanamıyordu.', 'The club hadn\'t won this cup for forty years. // Der Verein hatte den Pokal 40 Jahre nicht gewonnen. // Klub četrdeset godina nije mogao osvojiti ovaj pehar.', 'kupayı'),
+      s('Finale kalalı beri şehirde başka bir şey konuşulmuyor.', 'Since they reached the final, nothing else is talked about in the city. // Seit dem Finaleinzug redet man über nichts anderes. // Otkako su ušli u finale, u gradu se ne priča ni o čemu drugom.', 'Finale'),
+    ],
+    g: gn('tr-g-converb-eli', 'V-(y)AlI = "since [the time when]". It attaches to the verb stem with no personal ending: gel-eli (since … came), başla-yalı, gör-eli. It is typically followed by a time expression + oldu / var / geçti, or by a statement about the period since then: Buraya taşınalı üç yıl oldu (It\'s been three years since we moved here). Seni göreli çok zaman geçti. Takım kurulalı beri hiç küme düşmedi (often with beri). The subject can be expressed: Ben spor yapmaya başlayalı on kilo verdim. Compare: -DIğIndAn beri (since, more common and neutral): Spora başladığımdan beri … and -DIr (for): Üç yıldır buradayım. -(y)AlI is shorter and slightly more literary/colloquial-expressive. // V-(y)AlI = seit (dem Zeitpunkt). Ohne Personalendung: geleli, başlayalı, göreli. Meist + Zeitangabe + oldu/geçti: Buraya taşınalı üç yıl oldu (seit drei Jahren wohnen wir hier). Seni göreli çok zaman geçti. Oft mit beri: Takım kurulalı beri hiç küme düşmedi. Vergleich: -DIğIndAn beri (häufiger, neutral), -DIr (seit/für): Üç yıldır buradayım. // V-(y)AlI = otkako. Bez ličnog nastavka: geleli, başlayalı, göreli. Obično + vremenski izraz + oldu/geçti: Buraya taşınalı üç yıl oldu (prošle su tri godine otkako smo se doselili). Seni göreli çok zaman geçti. Često s beri: Takım kurulalı beri hiç küme düşmedi. Poređenje: -DIğIndAn beri (češće, neutralno), -DIr: Üç yıldır buradayım.', [
+      ['Voleybola başlayalı beş yıl oldu.', 'It\'s been five years since I started volleyball. // Ich spiele seit fünf Jahren Volleyball. // Prošlo je pet godina otkako sam počela igrati odbojku.'],
+      ['Takım kurulalı beri ilk kez finale çıkıyor.', 'For the first time since the team was founded, it is playing in a final. // Zum ersten Mal seit der Gründung im Finale. // Tim prvi put otkako je osnovan igra u finalu.'],
+    ]),
+    x: [
+      Z('affix_exercise', 'Buraya taşın___ üç yıl oldu. · Seni gör___ ne kadar zaman geçti!', ['alı :: alı,ınca,ıp', 'eli :: eli,ünce,erek']),
+      I('sentence_transformation', 'Use -(y)AlI: Antrenmana başladığımdan beri iki ay geçti. → Antrenmana … iki ay oldu. // Mit -(y)AlI. // S -(y)AlI.', 'Antrenmana başlayalı iki ay oldu.'),
+      C('mc_comprehension', '"Onu göreli yıllar oldu." means… // bedeutet … // znači…', ['It\'s been years since I saw him/her. // Ich habe ihn/sie seit Jahren nicht gesehen. // Godine su prošle otkako sam ga/je vidio.', 'I will see him/her in a few years. // In ein paar Jahren. // Vidjet ću ga za nekoliko godina.', 'I see him/her every year. // Jedes Jahr. // Viđam ga svake godine.'], 0),
+      C('correct_sentence_selection', 'Which is correct? // Welcher Satz ist korrekt? // Koja je tačna?', ['Okul bitireli on yıl oldu.', 'Okulu bitireliyim on yıl oldu.', 'Okulu bitireli on yıl oldu.'], 2),
+      O('word_ordering', 'Build: It\'s been a long time since we last met. // Bilde den Satz. // Složi rečenicu.', 'Görüşmeyeli çok uzun zaman oldu'),
+    ],
+  },
+  4: {
+    i: 'Listening: a post-match interview with a coach (fictional teams). // Hören: Interview nach dem Spiel (fiktiv). // Slušanje: intervju nakon utakmice (izmišljeno).',
+    r: 'roportaj aciklama-yapmak hakem motivasyon',
+    v: [
+      n('savunma', 'defence // die Verteidigung|Abwehr // odbrana'),
+      n('taktik', 'tactic(s) // die Taktik // taktika'),
+      n('beraberlik', 'draw (in sport) // das Unentschieden // neriješen rezultat'),
+      n('moral', 'morale // die Moral // moral'),
+    ],
+    s: [
+      s('İkinci yarıda savunmada çok hata yaptık.', 'We made a lot of mistakes in defence in the second half. // In der zweiten Halbzeit machten wir viele Abwehrfehler. // U drugom poluvremenu napravili smo mnogo grešaka u odbrani.', 'savunmada'),
+      s('Antrenör devre arasında taktiği değiştirdi.', 'The coach changed tactics at half time. // Der Trainer änderte in der Pause die Taktik. // Trener je na poluvremenu promijenio taktiku.', 'taktiği'),
+      s('Deplasmanda alınan beraberlik bizim için önemli.', 'The away draw is important for us. // Das Unentschieden auswärts ist wichtig für uns. // Neriješen rezultat u gostima važan je za nas.', 'beraberlik'),
+      s('Oyuncuların morali bozuk ama pes etmiyorlar.', 'The players\' morale is low but they\'re not giving up. // Die Moral ist schlecht, aber sie geben nicht auf. // Igrači su bez morala, ali ne odustaju.', 'morali'),
+    ],
+    x: [
+      C('extended_listening', 'What was the result? // Wie ging das Spiel aus? // Kakav je rezultat?', ['a draw, 1–1 // 1:1 unentschieden // neriješeno, 1:1', 'a 2–0 win // 2:0-Sieg // pobjeda 2:0', 'a 3–1 defeat // 1:3-Niederlage // poraz 1:3'], 0, { a: '(Kurgusal bir maç sonrası röportaj.) Muhabir: Hocam, Kuzeyspor deplasmanından bir puanla dönüyorsunuz. 1-1\'lik beraberliği nasıl değerlendiriyorsunuz? Teknik direktör: İlk yarıda iyi oynadık, golü de bulduk. Ama ikinci yarıda savunmada konsantrasyonumuzu kaybettik ve rakip bunu cezalandırdı. Muhabir: Takım son üç maçtır kazanamıyor. Taraftarlar tedirgin. Teknik direktör: Anlıyorum. Ben bu takımın başına geleli sadece altı hafta oldu. Sakatlıklarımız var, genç oyunculara şans veriyoruz. Sabır istiyorum. Muhabir: Hakem kararları hakkında ne düşünüyorsunuz? Teknik direktör: Hakem hakkında konuşmayacağım; kendi hatalarımıza bakmamız lazım. Oyuncularımın morali bozuk ama karakterli bir takımız. Cumartesi evimizde kazanacağımıza inanıyorum.' }),
+      C('listen_select', 'How long has the coach been at the club? // Wie lange ist der Trainer da? // Koliko je trener u klubu?', ['six weeks // sechs Wochen // šest sedmica', 'six months // sechs Monate // šest mjeseci', 'three years // drei Jahre // tri godine'], 0, { a: 'Ben bu takımın başına geleli sadece altı hafta oldu.' }),
+      C('speaker_intention', '"Hakem hakkında konuşmayacağım; kendi hatalarımıza bakmamız lazım." – the coach… // Der Trainer … // Trener…', ['avoids blaming the referee and takes responsibility // gibt dem Schiri keine Schuld // ne krivi sudiju i preuzima odgovornost', 'accuses the referee // beschuldigt den Schiri // optužuje sudiju', 'refuses to answer anything // verweigert alles // odbija sve odgovore'], 0, { a: 'Hakem hakkında konuşmayacağım; kendi hatalarımıza bakmamız lazım.' }),
+      Z('listen_complete', 'Ben bu takımın başına ___ sadece altı hafta oldu.', ['geleli :: geleli,gelince,gelir'], null, { a: 'Ben bu takımın başına geleli sadece altı hafta oldu.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'İkinci yarıda savunmada konsantrasyonumuzu kaybettik.', { a: 'İkinci yarıda savunmada konsantrasyonumuzu kaybettik.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: a short sports report – headline, key moments, quotes, context. // Schreiben: ein Sportbericht. // Pisanje: sportski izvještaj.',
+    r: 'galibiyet maglubiyet beraberlik rakip skor',
+    v: [
+      ph('yarı final', 'semi-final // das Halbfinale // polufinale'),
+      n('skor', 'score // der Spielstand|das Ergebnis // rezultat'),
+      n('tribün', 'stand(s) (in a stadium) // die Tribüne // tribina'),
+    ],
+    s: [
+      s('Yarı finalde güçlü bir rakiple karşılaşacağız.', 'We\'ll face a strong opponent in the semi-final. // Im Halbfinale treffen wir auf einen starken Gegner. // U polufinalu ćemo igrati protiv jakog protivnika.', 'Yarı finalde'),
+      s('Skor son dakikaya kadar eşitti.', 'The score was level until the last minute. // Bis zur letzten Minute stand es unentschieden. // Rezultat je bio izjednačen do posljednje minute.', 'Skor'),
+      s('Tribünler maçtan iki saat önce dolmuştu.', 'The stands were full two hours before the match. // Zwei Stunden vor Spielbeginn waren die Tribünen voll. // Tribine su bile pune dva sata prije utakmice.', 'Tribünler'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order the sports report. // Ordne den Bericht. // Poredaj izvještaj.', 'Yıldızspor finalde! || Dün akşam oynanan yarı final maçında Yıldızspor, rakibini 3-1 yendi. || İlk yarı golsüz biterken ikinci yarıda üç gol geldi. || Maçtan sonra konuşan kaptan, galibiyeti taraftarlara armağan etti. || Final maçı önümüzdeki pazar oynanacak.'),
+      C('correct_sentence_selection', 'Best headline style? // Bester Titelstil? // Najbolji naslov?', ['Son dakika golüyle gelen tarihî zafer!', 'Dün bir maç oynandı.', 'Maç hakkında bir yazı.'], 0),
+      I('sentence_transformation', 'Report style (passive): Takım maçı 2-0 kazandı. → Maç … // Berichtsstil. // Stil izvještaja.', 'Maç 2-0 kazanıldı.|Maç takımın 2-0 galibiyetiyle sonuçlandı.|Maç 2-0 sona erdi.'),
+      W('description', 'Write a sports report (120–160 words) on a real or fictional match/event (say if fictional). Include a headline, result, two key moments, a quote, and context (league position, record…). Use one -(y)AlI. // Sportbericht (120–160 Wörter). // Sportski izvještaj (120–160 riječi).', 120, 160, 'KARTALSPOR 12 YIL SONRA FİNALDE (kurgusal)\n\nKartalspor, dün akşam oynanan Kupa yarı finalinde Deniz Gençlik\'i 2-1 yenerek finale yükseldi. Kulüp finale çıkalı tam on iki yıl olmuştu.\n\nTribünlerin tamamen dolduğu maçta ilk yarı golsüz sona erdi. 55. dakikada konuk ekip, bir kontra atakla öne geçti. Ancak ev sahibi takım pes etmedi: 71. dakikada genç oyuncu Emre Kılıç\'ın kafa golüyle skor eşitlendi. Maçın son dakikasında ise kaptan Mehmet Aslan\'ın ceza sahası dışından attığı şut, tribünleri ayağa kaldırdı.\n\nMaçtan sonra konuşan Aslan, "Bu galibiyet, on iki yıldır bizi bırakmayan taraftarlarımızın," dedi.\n\nKartalspor, 18 Mayıs\'taki finalde Başkent Gücü ile karşılaşacak.', ['headline + result // Titel + Ergebnis // naslov + rezultat', 'key moments // Schlüsselmomente // ključni momenti', 'quote // Zitat // citat', '-(y)AlI'], { rubric: ['task', 'structure', 'vocabulary', 'grammar'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: "Has football become too commercial?" – a debate between friends (fictional). // Dialog: Ist Fußball zu kommerziell? // Dijalog: Je li fudbal postao previše komercijalan?',
+    r: 'taraftar yayin-hakki kulup lig stadyum',
+    v: [
+      adj('ticari', 'commercial // kommerziell // komercijalan'),
+      n('sponsor', 'sponsor // der Sponsor // sponzor'),
+      n('transfer', 'transfer (of a player) // der Transfer|Wechsel // transfer'),
+      ph('bilet fiyatı', 'ticket price // der Ticketpreis // cijena ulaznice'),
+    ],
+    s: [
+      s('Futbol artık bir spordan çok ticari bir sektör.', 'Football is now more a commercial industry than a sport. // Fußball ist mehr Geschäft als Sport. // Fudbal je sada više komercijalna industrija nego sport.', 'ticari'),
+      s('Takımın formasındaki sponsor her yıl değişiyor.', 'The sponsor on the team\'s shirt changes every year. // Der Trikotsponsor wechselt jedes Jahr. // Sponzor na dresu tima mijenja se svake godine.', 'sponsor'),
+      s('Yaz transfer döneminde kulüp beş yeni oyuncu aldı.', 'In the summer transfer window the club signed five new players. // Im Sommer verpflichtete der Verein fünf Spieler. // U ljetnom prijelaznom roku klub je doveo pet novih igrača.', 'transfer'),
+      s('Bilet fiyatları öğrenciler için çok yüksek.', 'Ticket prices are too high for students. // Die Ticketpreise sind für Studierende zu hoch. // Cijene ulaznica su previsoke za studente.', 'Bilet fiyatları'),
+    ],
+    d: dl('Futbol ticarileşti mi? // Ist Fußball zu kommerziell? // Je li fudbal komercijalizovan?', 'Fictional: Cem, a lifelong fan, and Nermin, an economics student, after watching a match. // Fiktiv: Cem (Fan) und Nermin (BWL-Studentin). // Izmišljeno: Cem, vjerni navijač, i Nermin, studentica ekonomije.', [
+      ['Cem', 'Biliyor musun, stadyuma gitmeyeli iki yıl oldu. Bilet fiyatları o kadar arttı ki artık maçları kahvede izliyorum.', 'You know, it\'s been two years since I went to the stadium. Ticket prices have gone up so much that I watch matches in the café now. // Ich war seit zwei Jahren nicht im Stadion. Die Preise sind so gestiegen. // Znaš, prošle su dvije godine otkako nisam išao na stadion. Cijene ulaznica su toliko porasle da sada gledam utakmice u kafani.'],
+      ['Nermin', 'Ama kulüplerin de başka şansı yok. Oyuncu maaşları, transfer ücretleri… Para nereden gelecek? Bilet, sponsor ve yayın hakkı.', 'But clubs don\'t have much choice. Player salaries, transfer fees… Where will the money come from? Tickets, sponsors and broadcasting rights. // Aber die Vereine haben kaum eine Wahl. Gehälter, Ablösen … Das Geld kommt aus Tickets, Sponsoren, TV-Rechten. // Ali ni klubovi nemaju izbora. Plate igrača, transferi… Odakle novac? Ulaznice, sponzori i prava prenosa.'],
+      ['Cem', 'İşte sorun da bu. Futbol halkın oyunuydu; şimdi ticari bir şova döndü. Maç saatleri bile televizyona göre belirleniyor. Gece onda maç olur mu?', 'That\'s exactly the problem. Football was the people\'s game; now it\'s turned into a commercial show. Even kick-off times are set for TV. A match at ten at night? // Genau das ist das Problem. Fußball war das Spiel des Volkes; jetzt ist es eine Show. Selbst Anstoßzeiten bestimmt das Fernsehen. // Upravo to je problem. Fudbal je bio igra naroda, a sad je komercijalni šou. Čak se i termini utakmica određuju prema televiziji. Utakmica u deset navečer?'],
+      ['Nermin', 'Haklısın, taraftarın göz ardı edildiği doğru. Öte yandan, para olmasa ligimize iyi oyuncular gelmezdi ve seviye düşerdi. Bence mesele ticaret değil, dengenin kurulması.', 'You\'re right, it\'s true that fans are ignored. On the other hand, without money good players wouldn\'t come to our league and the level would drop. I think the issue isn\'t commerce but striking a balance. // Stimmt, die Fans werden übergangen. Andererseits kämen ohne Geld keine guten Spieler. Es geht um Balance. // Imaš pravo, istina je da se navijači zanemaruju. S druge strane, bez novca dobri igrači ne bi dolazili u našu ligu i nivo bi pao. Mislim da problem nije trgovina, nego uspostavljanje ravnoteže.'],
+      ['Cem', 'Peki nasıl bir denge? Somut bir önerin var mı?', 'What kind of balance? Do you have a concrete proposal? // Welche Balance? Ein konkreter Vorschlag? // Kakva ravnoteža? Imaš li konkretan prijedlog?'],
+      ['Nermin', 'Mesela öğrenciler ve emekliler için ucuz bilet kontenjanı, maç saatlerinde taraftar görüşünün alınması… Bazı ülkelerde taraftarlar kulüplerin yönetiminde bile söz sahibi.', 'For example, a quota of cheap tickets for students and pensioners, consulting fans on kick-off times… In some countries fans even have a say in running the clubs. // Z. B. günstige Kontingente für Studierende und Rentner, Fans bei Anstoßzeiten fragen … In manchen Ländern reden Fans sogar im Vorstand mit. // Naprimjer, kvota jeftinih ulaznica za studente i penzionere, pitati navijače za termine… U nekim zemljama navijači čak imaju pravo glasa u upravi klubova.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Why doesn\'t Cem go to the stadium any more? // Warum geht Cem nicht mehr ins Stadion? // Zašto Cem više ne ide na stadion?', ['tickets are too expensive // zu teure Tickets // ulaznice su preskupe', 'his team was relegated // Abstieg // tim je ispao', 'he moved abroad // ausgewandert // preselio se'], 0),
+      C('dialogue_comprehension', 'What is Nermin\'s position? // Nermins Position? // Nerminin stav?', ['money is needed, but a balance must be found // Geld ist nötig, aber Balance // novac je potreban, ali treba ravnoteža', 'commerce should be banned // Kommerz verbieten // zabraniti komercijalizaciju', 'fans don\'t matter // Fans sind egal // navijači nisu važni'], 0),
+      C('speaker_intention', 'Nermin: "Haklısın, … Öte yandan, …" – function? // Funktion? // Funkcija?', ['conceding a point, then giving a counter-argument // zugestehen, dann widersprechen // priznaje, pa iznosi protuargument', 'changing the subject // Themenwechsel // mijenja temu', 'agreeing fully // völlig zustimmen // potpuno se slaže'], 0),
+      K('word_categorization', [['Cem\'s arguments // Cems Argumente // Cemovi argumenti', ['Bilet fiyatları çok yüksek.', 'Maç saatleri televizyona göre.', 'Futbol halkın oyunuydu.']], ['Nermin\'s arguments // Nermins Argumente // Nerminini argumenti', ['Para olmasa iyi oyuncu gelmez.', 'Ucuz bilet kontenjanı olabilir.', 'Mesele dengenin kurulması.']]]),
+      R('roleplay', 'Debate: "Devlet, profesyonel futbol kulüplerine para vermemeli." Take a side, concede one point and give a counter-argument. // Debatte: Staatsgeld für Profivereine? // Debata: državni novac za profesionalne klubove?', [
+        ['Arkadaş', 'Bence devletin parası hastanelere, okullara gitmeli; milyonerlere değil!', 'I think state money should go to hospitals and schools, not to millionaires! // Staatsgeld gehört in Kliniken und Schulen! // Mislim da državni novac treba ići bolnicama i školama, a ne milionerima!'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Ama futbol bir eğlence sektörü; neden vergimizle desteklensin?', 'But football is an entertainment industry; why should our taxes support it? // Warum mit Steuern unterstützen? // Ali fudbal je industrija zabave; zašto da ga podržavaju naši porezi?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: 'Expressing duration: -(y)AlI vs -DIğIndAn beri vs -DIr; "for how long?" questions. // Dauer ausdrücken. // Izražavanje trajanja.',
+    r: 'kupa final turnuva',
+    v: [
+      n('olimpiyat', 'Olympics|Olympic Games // die Olympischen Spiele // olimpijske igre'),
+    ],
+    s: [
+      s('Olimpiyatlara katılmak her sporcunun hayalidir.', 'Taking part in the Olympics is every athlete\'s dream. // An Olympia teilzunehmen ist der Traum jedes Sportlers. // Učešće na olimpijskim igrama san je svakog sportiste.', 'Olimpiyatlara'),
+    ],
+    g: gn('tr-g-converb-eli', 'Three ways to express "since / for": 1) Noun of time + -DIr: Üç yıldır voleybol oynuyorum (I\'ve been playing for three years). Ne zamandır buradasın? (How long have you been here?) 2) -DIğIndAn beri / -DIğI günden beri (since, neutral and most common): Spora başladığımdan beri daha mutluyum. Takım kurulduğundan beri. Point in time + -DAn beri: 2015\'ten beri. 3) -(y)AlI (+ beri) (since, shorter, expressive; often + time + oldu): Spora başlayalı (beri) daha mutluyum. Spora başlayalı üç yıl oldu. Note: with -DIr / -DAn beri the main verb is usually present continuous in Turkish where English uses present perfect: İki saattir bekliyorum (I have been waiting for two hours). // Drei Wege für „seit“: 1) Zeit + -DIr: Üç yıldır voleybol oynuyorum. Ne zamandır buradasın? 2) -DIğIndAn beri (neutral, am häufigsten): Spora başladığımdan beri daha mutluyum. Zeitpunkt + -DAn beri: 2015\'ten beri. 3) -(y)AlI (+ beri), kürzer, expressiv: Spora başlayalı üç yıl oldu. Türkisch nutzt hier das Präsens: İki saattir bekliyorum (ich warte seit zwei Stunden). // Tri načina za „otkako/već“: 1) Vrijeme + -DIr: Üç yıldır voleybol oynuyorum. Ne zamandır buradasın? 2) -DIğIndAn beri (neutralno, najčešće): Spora başladığımdan beri daha mutluyum. Tačka u vremenu + -DAn beri: 2015\'ten beri. 3) -(y)AlI (+ beri), kraće, ekspresivno: Spora başlayalı üç yıl oldu. Turski ovdje koristi prezent: İki saattir bekliyorum (čekam već dva sata).', [
+      ['Kulüp 1950\'den beri aynı stadyumda oynuyor.', 'The club has played in the same stadium since 1950. // Der Verein spielt seit 1950 im selben Stadion. // Klub od 1950. igra na istom stadionu.'],
+      ['Sakatlandığından beri sahalardan uzak.', 'He has been away from the pitch since he got injured. // Seit seiner Verletzung fehlt er. // Otkako se povrijedio, nije na terenu.'],
+    ]),
+    x: [
+      K('word_categorization', [['duration (for) // Dauer // trajanje', ['üç yıldır', 'iki saattir', 'ne zamandır']], ['starting point (since) // Startpunkt // početna tačka', ['2015\'ten beri', 'başladığımdan beri', 'başlayalı beri']]]),
+      I('sentence_transformation', 'Rewrite with -DIğIndAn beri: Takım kurulalı hiç kupa kazanmadı. → Takım … hiç kupa kazanmadı. // Mit -DIğIndAn beri. // S -DIğIndAn beri.', 'Takım kurulduğundan beri hiç kupa kazanmadı.|Takım kurulduğu günden beri hiç kupa kazanmadı.'),
+      C('tense_selection', 'İki saattir seni ___! // Ich warte seit zwei Stunden! // Čekam te već dva sata!', ['bekliyorum', 'bekledim', 'beklerim'], 0),
+      I('translate_sentence', 'Translate: How long have you been playing tennis? // Übersetze. // Prevedi.', 'Ne zamandır tenis oynuyorsun?|Kaç yıldır tenis oynuyorsun?|Ne zamandan beri tenis oynuyorsun?|Ne zamandır tenis oynuyorsunuz?'),
+      Z('multiple_blanks', 'Ben on yaşımdan ___ yüzüyorum. Havuza gitme___ iki hafta oldu. Kolumu kırdığım___ beri antrenman yapamıyorum. Beş ___ aynı kulüpteyim.', ['beri :: beri,dır,eli', 'yeli :: yeli,yince,dikten', 'dan :: dan,da,a', 'yıldır :: yıldır,yıldan,yılda']),
+    ],
+  },
+  8: {
+    i: 'Culture: Kırkpınar – oil wrestling in Edirne, one of the world\'s oldest sports traditions. // Kultur: Kırkpınar – Ölringen in Edirne. // Kultura: Kırkpınar – rvanje u ulju u Edirni.',
+    r: 'gures gelenek yenmek sampiyon',
+    v: [
+      ph('yağlı güreş', 'oil wrestling // das Ölringen // rvanje u ulju'),
+      n('pehlivan', 'wrestler (traditional) // der Ringer (traditionell) // pehlivan|rvač'),
+      n('başpehlivan', 'champion wrestler (top category) // der Champion im Ölringen // glavni pehlivan|prvak'),
+      n('kispet', 'leather wrestling trousers // die lederne Ringerhose // kožne hlače za rvanje'),
+      n('cazgır', 'announcer at wrestling (who introduces wrestlers in verse) // der Ansager beim Ölringen // najavljivač na rvanju'),
+      ph('altın kemer', 'golden belt (champion\'s prize) // der goldene Gürtel // zlatni pojas'),
+    ],
+    s: [
+      s('Yağlı güreş Türkiye\'nin en eski geleneklerinden biridir.', 'Oil wrestling is one of Türkiye\'s oldest traditions. // Ölringen ist eine der ältesten Traditionen der Türkei. // Rvanje u ulju jedna je od najstarijih turskih tradicija.', 'Yağlı güreş'),
+      s('Pehlivanlar güreşten önce birbirlerine saygıyla selam verir.', 'Before the bout, the wrestlers greet each other respectfully. // Vor dem Kampf grüßen sich die Ringer respektvoll. // Prije borbe pehlivani se s poštovanjem pozdrave.', 'Pehlivanlar'),
+      s('Bu yılın başpehlivanı, finalde son şampiyonu yendi.', 'This year\'s champion wrestler beat the previous champion in the final. // Der diesjährige Champion besiegte im Finale den Titelverteidiger. // Ovogodišnji prvak je u finalu pobijedio prošlogodišnjeg šampiona.', 'başpehlivanı'),
+      s('Kispet, mandadan ya da danadan yapılan deri bir pantolondur.', 'The kispet is leather trousers made from water buffalo or calf hide. // Der Kispet ist eine Lederhose aus Büffel- oder Kalbsleder. // Kispet su kožne hlače od bivolje ili teleće kože.', 'Kispet'),
+      s('Cazgır, pehlivanları manzum sözlerle seyirciye tanıtır.', 'The cazgır introduces the wrestlers to the audience in verse. // Der Cazgır stellt die Ringer in Versen vor. // Cazgır u stihovima predstavlja pehlivane publici.', 'Cazgır'),
+      s('Altın kemeri üç yıl üst üste kazanan pehlivan, kemerin sahibi olur.', 'A wrestler who wins the golden belt three years in a row keeps it. // Wer dreimal in Folge gewinnt, behält den Gürtel. // Pehlivan koji tri godine zaredom osvoji zlatni pojas, zadržava ga.', 'Altın kemeri'),
+    ],
+    c: 'Kırkpınar is the most famous oil wrestling (yağlı güreş) festival in Türkiye. It is held every year in early summer at Sarayiçi in Edirne, near the borders with Greece and Bulgaria. According to tradition its history goes back to the 14th century – the legend speaks of forty (kırk) Ottoman soldiers who wrestled during a campaign, giving the place its name – and it is often described as one of the oldest continuously held sporting competitions in the world. In 2010 the Kırkpınar oil wrestling festival was inscribed on UNESCO\'s Representative List of the Intangible Cultural Heritage of Humanity. The wrestlers (pehlivan) wear only leather trousers called kispet and are covered in olive oil, which makes holds very difficult. Before the bout they perform a ritual walk and greeting (peşrev), while the cazgır introduces them in rhymed verse, and davul and zurna music accompanies the matches. Wrestlers compete in categories by age and size; the winner of the top category becomes the başpehlivan and receives the golden belt (altın kemer). A wrestler who wins three years in a row keeps the belt for good. Respect is central: younger wrestlers kiss the hand of older ones, and opponents greet each other before and after the bout. In Bosnia and Herzegovina there is no oil-wrestling tradition, but the word "pehlivan" was also borrowed into Bosnian, with the meanings "wrestler, strongman" and also "acrobat, show-off". // Kırkpınar ist das berühmteste Ölringfest der Türkei. Es findet jedes Jahr im Frühsommer in Sarayiçi bei Edirne statt, nahe der Grenze zu Griechenland und Bulgarien. Der Überlieferung nach reicht es ins 14. Jahrhundert zurück – die Legende erzählt von vierzig (kırk) osmanischen Soldaten – und es gilt oft als eines der ältesten ununterbrochen ausgetragenen Sportturniere der Welt. 2010 wurde es in die UNESCO-Liste des immateriellen Kulturerbes aufgenommen. Die Ringer (pehlivan) tragen nur Lederhosen (kispet) und sind mit Olivenöl eingerieben. Vor dem Kampf gibt es ein Ritual (peşrev); der Cazgır stellt sie in Versen vor; Davul und Zurna spielen. Der Sieger der höchsten Klasse wird Başpehlivan und erhält den goldenen Gürtel; wer dreimal in Folge gewinnt, behält ihn. Respekt ist zentral: Jüngere küssen Älteren die Hand. In Bosnien gibt es kein Ölringen, aber das Wort „pehlivan“ wurde ins Bosnische entlehnt, u. a. mit der Bedeutung „Kraftprotz, Akrobat, Angeber“. // Kırkpınar je najpoznatiji festival rvanja u ulju u Turskoj. Održava se svake godine početkom ljeta u Sarayiçiju u Edirni, blizu granice s Grčkom i Bugarskom. Prema predanju, historija mu seže u 14. stoljeće – legenda govori o četrdeset (kırk) osmanskih vojnika – i često se opisuje kao jedno od najstarijih sportskih takmičenja koja se održavaju bez prekida. Godine 2010. upisan je na UNESCO-ovu listu nematerijalnog kulturnog naslijeđa. Pehlivani nose samo kožne hlače (kispet) i namazani su maslinovim uljem. Prije borbe izvode ritual (peşrev), cazgır ih predstavlja u stihovima, a svira se davul i zurna. Pobjednik najviše kategorije postaje başpehlivan i dobija zlatni pojas; ko pobijedi tri godine zaredom, zadržava ga zauvijek. Poštovanje je ključno: mlađi ljube ruku starijima. U Bosni nema tradicije rvanja u ulju, ali je riječ „pehlivan“ ušla i u bosanski, sa značenjem „rvač, snagator“, ali i „akrobata, hvalisavac“.',
+    x: [
+      M('word_matching', [['kispet', 'leather trousers // Lederhose // kožne hlače'], ['cazgır', 'announcer in verse // Ansager // najavljivač'], ['başpehlivan', 'top champion // Champion // prvak'], ['altın kemer', 'golden belt // goldener Gürtel // zlatni pojas']]),
+      C('true_false', 'Kırkpınar is held in Istanbul. // Kırkpınar findet in Istanbul statt. // Kırkpınar se održava u Istanbulu.', TF, 1),
+      C('specific_information', 'When was Kırkpınar added to UNESCO\'s intangible heritage list? // Wann UNESCO? // Kada UNESCO?', ['2010', '1985', '2005'], 0),
+      C('mc_comprehension', 'What happens if a wrestler wins three years in a row? // Was passiert nach drei Siegen? // Šta se desi nakon tri pobjede?', ['he keeps the golden belt // er behält den Gürtel // zadržava zlatni pojas', 'he must retire // er muss aufhören // mora se povući', 'he becomes cazgır // er wird Cazgır // postaje cazgır'], 0),
+      W('open_question', 'Is there a traditional sport or competition in your country (e.g. "Kupres kosidba", "skokovi s mosta", "Ljeljen")? Describe it and compare it with Kırkpınar (80–110 words). // Traditioneller Sport bei dir? // Tradicionalni sport kod tebe?', 80, 110, 'Bosna Hersek\'te de geleneksel yarışmalar var. Bence en ünlüsü Mostar\'daki köprüden atlama geleneği. Her yaz genç erkekler Eski Köprü\'den yaklaşık yirmi metre yükseklikten Neretva\'nın soğuk sularına atlıyor. Kırkpınar gibi bu gelenek de yüzyıllar öncesine dayanıyor ve bir tür cesaret gösterisi. İki gelenekte de seyirci çok önemli; ikisi de turistlerin ilgisini çekiyor. Ama Kırkpınar\'da rakibi yenmek gerekirken köprüden atlamada asıl rakip korku ve su.', ['describe // beschreiben // opisati', 'compare // vergleichen // uporediti']),
+    ],
+  },
+  9: {
+    i: 'Speaking: commenting on a match – describing play, praising, criticising, predicting. // Sprechen: ein Spiel kommentieren. // Govor: komentarisati utakmicu.',
+    r: 'taktik savunma moral skor rakip',
+    v: [
+      n('hücum', 'attack (in sport) // der Angriff // napad'),
+      ph('fair play', 'fair play // das Fairplay // fer-plej'),
+    ],
+    s: [
+      s('Takım hücumda etkiliydi ama savunmada çok boşluk bıraktı.', 'The team was effective in attack but left a lot of gaps in defence. // Im Angriff stark, in der Abwehr löchrig. // Tim je bio efikasan u napadu, ali je ostavljao mnogo praznina u odbrani.', 'hücumda'),
+      s('Rakibine yardım eden oyuncuya fair play ödülü verildi.', 'The player who helped his opponent was given a fair play award. // Er bekam einen Fairplay-Preis. // Igraču koji je pomogao protivniku dodijeljena je nagrada za fer-plej.', 'fair play'),
+    ],
+    x: [
+      K('word_categorization', [['praise // Lob // pohvala', ['Muhteşem bir pas!', 'Savunma bugün kusursuzdu.', 'Takım ruhu harikaydı.']], ['criticism // Kritik // kritika', ['Orta sahada çok top kaybettik.', 'Teknik direktör değişiklikleri geç yaptı.', 'Konsantrasyon eksikti.']]]),
+      P('answer_spoken_question', { q: 'Son izlediğiniz maçı (gerçek ya da hayalî) yorumlayın: Kim iyi oynadı, ne eksikti, sonuç adil miydi?', m: 'Geçen hafta millî takımın maçını izledim. İlk yarıda takım çok iyi başladı, hücumda hızlıydı ve iki gol buldu. Ama ikinci yarıda savunma dağıldı, rakip arka arkaya iki gol attı. Bence teknik direktör değişiklikleri çok geç yaptı. Beraberlik adil bir sonuçtu, çünkü iki takım da birer yarı iyi oynadı. Bir sonraki maçta savunmanın daha disiplinli olması lazım.', e: ['ilk yarıda', 'bence', 'adil bir sonuç', 'lazım'] }),
+      P('spoken_dialogue', { q: 'Your friend\'s team lost 4–0. Comment honestly but kindly and give one prediction for the next match. // Das Team deines Freundes verlor 0:4. // Tim tvog prijatelja izgubio je 0:4.', m: 'Biliyorum, dört gol yemek kolay değil. Ama dürüst olmak gerekirse rakip bugün her açıdan daha iyiydi. Sizin takım sakatlıklar yüzünden eksikti, bunu da unutmayalım. Bir sonraki maç evinizde; savunmayı toparlarlarsa bence en azından bir puan alırlar.', e: ['dürüst olmak gerekirse', 'unutmayalım', 'bence'] }),
+      P('read_aloud', { t: 'Takım hücumda etkiliydi, ama ikinci yarıda savunmada konsantrasyonunu kaybetti ve maç berabere bitti.' }),
+    ],
+  },
+  10: {
+    i: 'Chapter review: sport, society and -(y)AlI. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('Takım şampiyon olalı yirmi yıl geçti ama taraftarlar o geceyi hâlâ konuşuyor.', 'Twenty years have passed since the team became champions, but fans still talk about that night. // 20 Jahre seit der Meisterschaft – die Fans reden noch davon. // Prošlo je dvadeset godina otkako je tim postao prvak, ali navijači još pričaju o toj noći.', 'olalı'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Filenin Sultanları 2023\'te Avrupa ___ kazandı. Bu takım kız çocuklarına ___ veriyor. Kulübe gel___ beri hiç maç kaçırmadı. Kırkpınar\'da kazanan pehlivan altın ___ alır.', ['Şampiyonası\'nı :: Şampiyonası\'nı,turnuvasını,kupasını', 'ilham :: ilham,şiddet,mağlubiyet', 'eli :: eli,ince,ip', 'kemeri :: kemeri,kupası,kispeti']),
+      M('word_matching', [['galibiyet', 'win // Sieg // pobjeda'], ['beraberlik', 'draw // Unentschieden // neriješeno'], ['yarı final', 'semi-final // Halbfinale // polufinale'], ['hücum', 'attack // Angriff // napad'], ['pehlivan', 'wrestler // Ringer // pehlivan']]),
+      I('grammar_correction', 'Correct: Seni göreliyim çok zaman oldu. // Korrigiere. // Ispravi.', 'Seni göreli çok zaman oldu.'),
+      C('reverse_translation', 'I\'ve been waiting for an hour. // Ich warte seit einer Stunde. // Čekam već sat vremena.', ['Bir saattir bekliyorum.', 'Bir saat bekledim beri.', 'Bir saatten bekleyeli.'], 0),
+      C('listen_select', 'What is the commentator saying? // Was sagt der Kommentator? // Šta kaže komentator?', ['it\'s the first final since the club was founded // erstes Finale seit Gründung // prvo finale otkako je klub osnovan', 'the match was cancelled // Spiel abgesagt // utakmica otkazana', 'the coach resigned // Trainer zurückgetreten // trener dao ostavku'], 0, { a: 'Ve hakem son düdüğü çalıyor! Kulüp kurulalı beri ilk kez bir finalde! Tribünler adeta yıkılıyor!' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Kulüp kurulalı beri ilk kez bir finalde.', { a: 'Kulüp kurulalı beri ilk kez bir finalde.' }),
+      C('scenario_decision', 'During a youth match, parents in the stands insult the referee. You are the coach. Best action? // Eltern beleidigen den Schiri. // Roditelji vrijeđaju sudiju.', ['Calmly ask them to stop and remind them of fair play. // Ruhig um Fairplay bitten. // Mirno ih zamoliti da prestanu i podsjetiti na fer-plej.', 'Join in. // Mitmachen. // Pridružiti se.', 'Ignore it completely. // Ignorieren. // Potpuno ignorisati.'], 0),
+      R('free_conversation', 'Discuss with a friend: Should sport be compulsory every day at school? // Sollte Sport täglich Pflicht sein? // Treba li sport biti obavezan svaki dan u školi?', [
+        ['Arkadaş', 'Bence okullarda her gün bir saat spor zorunlu olmalı. Sen ne dersin?', 'I think an hour of sport every day should be compulsory at school. What do you say? // Jeden Tag eine Stunde Sport – was meinst du? // Mislim da bi sat sporta svaki dan trebao biti obavezan u školi. Šta ti kažeš?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Peki sporu sevmeyen çocuklar ne olacak?', 'And what about children who don\'t like sport? // Und Kinder, die Sport nicht mögen? // A šta s djecom koja ne vole sport?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+};
+ch[10].r = rev(ch);
+module.exports = ch;

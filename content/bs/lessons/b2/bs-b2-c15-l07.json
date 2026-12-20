@@ -1,0 +1,244 @@
+{
+  "id": "bs-b2-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describing customs with se: posti se, slavi se, ide se u goste.",
+    "de": "Bräuche mit se beschreiben.",
+    "tr": "Gelenekleri se ile anlatmak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ide-se-u-goste",
+      "t": "ide se u goste",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "people go visiting"
+        ],
+        "de": [
+          "man geht zu Besuch"
+        ],
+        "tr": [
+          "misafirliğe gidilir"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-farbati",
+      "t": "farbati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "farbam",
+        "3pl": "farbaju",
+        "perfekat-m": "farbao"
+      },
+      "translations": {
+        "en": [
+          "to dye",
+          "to paint"
+        ],
+        "de": [
+          "färben"
+        ],
+        "tr": [
+          "boyamak"
+        ]
+      },
+      "notes": {
+        "en": "Easter eggs: farbati jaja.",
+        "de": "Ostereier färben.",
+        "tr": "Paskalya yumurtası boyamak."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-post",
+    "bs-v-postiti",
+    "bs-v-iftar",
+    "bs-v-sehur",
+    "bs-v-cesnica"
+  ],
+  "sentences": [
+    {
+      "t": "Za vrijeme ramazana posti se od zore do zalaska sunca, a prije zore jede se sehur.",
+      "translations": {
+        "en": [
+          "During Ramadan people fast from dawn to sunset, and before dawn sehur is eaten."
+        ],
+        "de": [
+          "Im Ramadan wird von der Morgendämmerung bis Sonnenuntergang gefastet; vor der Dämmerung isst man Sehur."
+        ],
+        "tr": [
+          "Ramazanda şafaktan gün batımına kadar oruç tutulur, şafaktan önce sahur yenir."
+        ]
+      },
+      "focus": "posti se"
+    },
+    {
+      "t": "Na Božić se lomi česnica, a onaj ko nađe novčić, ima sreće cijele godine.",
+      "translations": {
+        "en": [
+          "At Christmas the česnica is broken, and whoever finds the coin is lucky all year."
+        ],
+        "de": [
+          "An Weihnachten wird die Česnica gebrochen; wer die Münze findet, hat das ganze Jahr Glück."
+        ],
+        "tr": [
+          "Noel’de česnica bölünür, bozuk parayı bulan bütün yıl şanslı olur.",
+          "Noel'de česnica bölünür, bozuk parayı bulan bütün yıl şanslı olur."
+        ]
+      },
+      "focus": "lomi"
+    },
+    {
+      "t": "Za Uskrs se farbaju jaja i ide se u goste rodbini.",
+      "translations": {
+        "en": [
+          "At Easter eggs are dyed and people go to visit relatives."
+        ],
+        "de": [
+          "Zu Ostern werden Eier gefärbt und man besucht Verwandte."
+        ],
+        "tr": [
+          "Paskalya’da yumurtalar boyanır ve akrabalara misafirliğe gidilir.",
+          "Paskalya'da yumurtalar boyanır ve akrabalara misafirliğe gidilir."
+        ]
+      },
+      "focus": "farbaju"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-impersonal-se",
+    "summary": {
+      "en": "Customs are usually described impersonally, without saying who exactly does something: verb + se in the 3rd person (posti se, slavi se, ide se u goste), or se-passive with a subject (jaja se farbaju, česnica se lomi). This sounds general and neutral: it describes what is done in a community without judging. Compare: Mi postimo (personal) – Posti se (general).",
+      "de": "Bräuche unpersönlich: Verb + se (posti se, ide se u goste) oder se-Passiv (jaja se farbaju). Allgemein und neutral.",
+      "tr": "Gelenekler kişisiz anlatılır: fiil + se (posti se, ide se u goste) ya da se-edilgeni (jaja se farbaju). Genel ve tarafsız."
+    },
+    "examples": [
+      {
+        "t": "Na Bajram se rano ustaje, oblači se nešto novo i obilaze se rodbina i komšije.",
+        "translations": {
+          "en": "On Bajram people get up early, put on something new and visit relatives and neighbours.",
+          "de": "An Bajram steht man früh auf, zieht etwas Neues an und besucht Verwandte und Nachbarn.",
+          "tr": "Bayramda erken kalkılır, yeni bir şey giyilir, akrabalar ve komşular ziyaret edilir."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Impersonal: “Ljudi na Bajram obilaze komšije.” → Na Bajram se …",
+        "de": "Unpersönlich:",
+        "tr": "Kişisiz:"
+      },
+      "answers": [
+        "Na Bajram se obilaze komšije."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Za Uskrs se farba___ jaja. :: ju,mo,te",
+      "translation": {
+        "en": "At Easter eggs are dyed.",
+        "de": "Zu Ostern werden Eier gefärbt.",
+        "tr": "Paskalya’da yumurtalar boyanır."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "ju"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence describes a custom neutrally and impersonally?",
+        "de": "Welcher Satz beschreibt einen Brauch neutral und unpersönlich?",
+        "tr": "Hangi cümle bir geleneği tarafsız ve kişisiz anlatıyor?"
+      },
+      "options": [
+        "Na Božić se lomi česnica.",
+        "Oni na Božić moraju lomiti česnicu.",
+        "Svi glupo lome česnicu."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Describe a holiday from your culture or religion (or a secular holiday) in 70–90 words, using impersonal se-forms.",
+        "de": "Beschreib ein Fest aus deiner Kultur (70–90 Wörter) mit se-Formen.",
+        "tr": "Kültürünüzden bir bayramı se biçimleriyle anlatın (70–90 kelime)."
+      },
+      "minWords": 70,
+      "maxWords": 90,
+      "rubric": [
+        "task",
+        "grammar",
+        "vocabulary"
+      ],
+      "modelAnswer": "U Turskoj se Nova godina ne slavi vjerski, ali je vrlo popularna. Uveče se okuplja porodica, sprema se bogata večera, a često se igraju društvene igre. U ponoć se gleda vatromet na televiziji ili uživo, a djeci se ponekad daju mali pokloni. U velikim gradovima ide se u restorane ili na koncerte. Prvi januara se dugo spava, a poslije podne ide se u goste baki i djedu.",
+      "checklist": [
+        {
+          "en": "Uses at least four impersonal se-forms.",
+          "de": "Mindestens vier se-Formen.",
+          "tr": "En az dört kişisiz se biçimi."
+        },
+        {
+          "en": "My text has the required length.",
+          "de": "Mein Text hat die verlangte Länge.",
+          "tr": "Metnim istenen uzunlukta."
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “During Ramadan people fast from dawn to sunset, and before dawn sehur is eaten.”",
+        "de": "Ordne: „Im Ramadan wird von der Morgendämmerung bis Sonnenuntergang gefastet; vor der Dämmerung isst man Sehur.“",
+        "tr": "Sıralayın: “Ramazanda şafaktan gün batımına kadar oruç tutulur, şafaktan önce sahur yenir.”"
+      },
+      "items": [
+        "Za",
+        "vrijeme",
+        "ramazana",
+        "posti",
+        "se",
+        "od",
+        "zore",
+        "do",
+        "zalaska",
+        "sunca,",
+        "a",
+        "prije",
+        "zore",
+        "jede",
+        "se",
+        "sehur."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “At Christmas the česnica is broken, and whoever finds the coin is lucky all year.”",
+        "de": "Übersetze: „An Weihnachten wird die Česnica gebrochen; wer die Münze findet, hat das ganze Jahr Glück.“",
+        "tr": "Çevirin: “Noel’de česnica bölünür, bozuk parayı bulan bütün yıl şanslı olur.”"
+      },
+      "answers": [
+        "Na Božić se lomi česnica, a onaj ko nađe novčić, ima sreće cijele godine."
+      ]
+    }
+  ]
+}

@@ -43,7 +43,7 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 | A1 | 20 chapters × 8 lessons, authored objectives | 160/160 (818 words, 38 grammar topics) — complete, all draft |
 | A2 | 25 × 8 (titles authored, objectives templated by lesson kind) | 200/200 (966 words, 46 grammar topics) — complete, all draft |
 | B1 | 30 × 10 | done, draft (see B1 section) |
-| B2 | 35 × 10 | 0 |
+| B2 | 35 × 10 | in progress (see B2 section) |
 | C1 | 40 × 10 | 0 |
 
 ### A1 chapters
@@ -184,3 +184,43 @@ Notes on B1:
   (generator copies them to en/de/tr).
 - Facts that need checking by a native reviewer are listed in the B1 hand-off report; readings with real facts
   carry a line "(Podatke treba provjeriti …)" where appropriate. Invented people, firms and events are marked as fictional.
+
+## B2 (in progress, all draft)
+
+Sources: `_src/b2/cNN.js` (lessons → `lessons/b2/`), `_src/b2/g/gNN.js` (B2 grammar topics → `grammar/`),
+`_src/b2/x.js` (B2 helper module: re-exports `b1/x.js`; adds Bosnian-language reading-question helpers
+`qt/qm/qi/qs/qv`, `rd2()` = reading with glossary + questions and no parallel translation, `FIC` = the
+fictional-text marker "(Ovo je izmišljen primjer.)", instruction templates `I2`, extra checklist items `ck2()`).
+Generator change: `genLevel('b2', …)` and grammar dir `b2/g` added to `gen.js`; A1–B1 output is byte-identical.
+All guards unchanged (Cyrillic, draft-only status, duplicate vocabulary/grammar ids, unknown review ids).
+
+B2 conventions: readings carry a glossary and comprehension questions in Bosnian (no full translation);
+invented people, firms, studies and figures are marked as invented in the Bosnian text and in the intro;
+real facts are listed in REVIEW_NOTES.md (## B2). New vocabulary that already existed in A1–B1 was turned
+into review references (`r:`).
+
+| Ch | Title | Lessons | New grammar topics | Validator |
+|---|---|---|---|---|
+| c01 | Stilovi komunikacije | 10/10 | register-styles, discourse-markers (g01) | 0 errors |
+| c02 | Ekonomija | 10/10 | nominal-style, passive-biti (g01) | 0 errors |
+| c03 | Obrazovanje u fokusu | 10/10 | argument-structure, concessive-clauses (g02) | 0 errors |
+| c04 | Zdravstvo | 10/10 | verbal-adjectives (g02); passive-biti | 0 errors |
+| c05 | Migracije | 10/10 | reported-speech-advanced (g02); verbal-adverb-past (B1) | 0 errors |
+| c06 | Medijski prostor | 10/10 | word-order-emphasis (g03); nominal-style | 0 errors |
+| c07 | Klima | 10/10 | conditional-past, cause-effect (g03) | 0 errors |
+| c08 | Tehnologija i društvo | 10/10 | verbal-nouns-advanced (g03); conditional-past | 0 errors |
+| c09 | Umjetnost i arhitektura | 10/10 | adjective-derivation, descriptive-style (g04) | 0 errors |
+| c10 | Muzika | 10/10 | poetic-word-order, aorist (g04); aorist-recognition (B1) | 0 errors |
+| c11 | Književnost I | 10/10 | aorist, imperfect-recognition (g04) | 0 errors |
+| c12 | Pravo | 10/10 | passive-biti (g01); formal-register (B1) | 0 errors |
+| c13 | Politika i građani | 10/10 | nominal-style (g01), argument-structure (g02) | 0 errors |
+| c14 | Sjećanje | 10/10 | pluperfect (g05, new), reported-speech-advanced (g02) | 0 errors |
+| c15 | Suživot | 10/10 | conjunctions-advanced, impersonal-se (B1) | 0 errors |
+| c16 | Turizam | 10/10 | persuasive-language (g05, new), verbal-adjectives (g02) | 0 errors |
+| c17 | Poljoprivreda | 10/10 | numbers-statistics (g05, new), passive-participle (B1) | 0 errors |
+| c18 | Psihologija | 10/10 | reflexive-verbs-advanced (B1), conditional-past (g03) | 0 errors |
+| c19 | Sport i društvo | 10/10 | verbal-adverb-present (B1), argument-structure (g02) | 0 errors |
+| c20 | Urbanizam | 10/10 | nominal-style (g01), conditional-past (g03) | 0 errors |
+| c21 | Ravnopravnost | 10/10 | gender-sensitive-language (g05, new), concessive-clauses (g02) | 0 errors |
+| c22 | Potrošačko društvo | 10/10 | comparative-advanced (B1), persuasive-language (g05) | 0 errors |
+<!-- B2-ROWS -->

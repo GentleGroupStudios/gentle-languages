@@ -1,0 +1,196 @@
+{
+  "id": "bs-b2-c01-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Rewrite an informal message in formal style.",
+    "de": "Schreib eine informelle Nachricht in formellem Stil um.",
+    "tr": "Gündelik bir mesajı resmî üslupla yeniden yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-preformulacija",
+      "t": "preformulacija",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "preformulacije",
+      "translations": {
+        "en": [
+          "rewording",
+          "reformulation"
+        ],
+        "de": [
+          "die Umformulierung",
+          "Umformulierung"
+        ],
+        "tr": [
+          "yeniden ifade etme"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-preformulisati",
+      "t": "preformulisati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "preformulišem",
+        "3pl": "preformulišu",
+        "perfekat-m": "preformulisao"
+      },
+      "translations": {
+        "en": [
+          "to rephrase",
+          "to reword"
+        ],
+        "de": [
+          "umformulieren"
+        ],
+        "tr": [
+          "yeniden ifade etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dopis",
+      "t": "dopis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "dopisi",
+      "translations": {
+        "en": [
+          "official letter",
+          "memo"
+        ],
+        "de": [
+          "das Schreiben (amtlich)",
+          "Schreiben (amtlich)"
+        ],
+        "tr": [
+          "resmî yazı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Molim Vas da mi dostavite potvrdu najkasnije do petka.",
+      "translations": {
+        "en": [
+          "Please send me the certificate by Friday at the latest."
+        ],
+        "de": [
+          "Bitte schicken Sie mir die Bescheinigung spätestens bis Freitag."
+        ],
+        "tr": [
+          "Lütfen belgeyi bana en geç cuma gününe kadar iletin."
+        ]
+      },
+      "focus": "dostavite"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this message to the head of department in a formal register (80–110 words). Keep all the information.",
+        "de": "Schreib diese Nachricht an die Abteilungsleiterin formell um (80–110 Wörter). Alle Informationen behalten.",
+        "tr": "Bu mesajı bölüm başkanına resmî üslupla yeniden yazın (80–110 kelime). Tüm bilgileri koruyun."
+      },
+      "minWords": 80,
+      "maxWords": 110,
+      "rubric": [
+        "formality",
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Poštovana gospođo Hodžić,\n\nobraćam Vam se u vezi s rokom za predaju projekta. Naime, zbog bolesti nisam bio u mogućnosti završiti analizu do dogovorenog datuma. Molio bih Vas da mi, ukoliko je moguće, odobrite produženje roka za tri dana, odnosno do petka. Ljekarsko uvjerenje mogu dostaviti odmah.\n\nIspričavam se zbog neugodnosti i unaprijed zahvaljujem na razumijevanju.\n\nS poštovanjem,\nEmir Begić",
+      "sourceText": "Ćao šefice, frka je – haman sam završio projekat ali bio sam bolestan pa ne stižem do roka. Može li tri dana više, znači do petka? Doktorsko imam, poslat ću odmah. Sorry za ovo, fala puno!\nEmir",
+      "checklist": [
+        {
+          "en": "I kept a formal register throughout.",
+          "de": "Ich bin durchgehend formell geblieben.",
+          "tr": "Baştan sona resmî üslubu korudum."
+        },
+        {
+          "en": "I used a suitable greeting and closing.",
+          "de": "Ich habe passende Anrede und Gruß verwendet.",
+          "tr": "Uygun bir hitap ve kapanış kullandım."
+        },
+        {
+          "en": "I used the polite Vi form consistently (Vi, Vam, Vaš).",
+          "de": "Ich habe durchgehend die Höflichkeitsform Vi verwendet.",
+          "tr": "Baştan sona kibar Vi biçimini kullandım."
+        },
+        {
+          "en": "I replaced slang (frka, haman, kontati) with standard words.",
+          "de": "Ich habe Slang durch Standardwörter ersetzt.",
+          "tr": "Argoyu standart kelimelerle değiştirdim."
+        },
+        {
+          "en": "I covered all points of the task.",
+          "de": "Ich habe alle Punkte der Aufgabe behandelt.",
+          "tr": "Görevin tüm noktalarını ele aldım."
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "formal",
+            "de": "formell",
+            "tr": "resmî"
+          },
+          "items": [
+            "obraćam Vam se",
+            "ukoliko je moguće",
+            "u vezi s",
+            "zahvaljujem na razumijevanju"
+          ]
+        },
+        {
+          "label": {
+            "en": "informal",
+            "de": "informell",
+            "tr": "gündelik"
+          },
+          "items": [
+            "frka je",
+            "fala puno",
+            "sorry za ovo",
+            "ne stižem"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Formal equivalent of “doktorsko” (doctor’s note), two words: ljekarsko …",
+        "de": "Formelle Entsprechung von „doktorsko“ (Attest): ljekarsko …",
+        "tr": "“doktorsko”nun resmî karşılığı: ljekarsko …"
+      },
+      "answers": [
+        "ljekarsko uvjerenje"
+      ]
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Please send me the certificate by Friday at the latest.”",
+        "de": "Übersetze: „Bitte schicken Sie mir die Bescheinigung spätestens bis Freitag.“",
+        "tr": "Çevirin: “Lütfen belgeyi bana en geç cuma gününe kadar iletin.”"
+      },
+      "answers": [
+        "Molim Vas da mi dostavite potvrdu najkasnije do petka."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "tr-b2-c26-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: taking and writing up meeting minutes – formal impersonal style.",
+    "de": "Schreiben: ein Sitzungsprotokoll.",
+    "bs": "Pisanje: zapisnik sa sastanka."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-toplantiyi-acmak",
+      "t": "toplantıyı açmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to open the meeting"
+        ],
+        "de": [
+          "die Sitzung eröffnen"
+        ],
+        "bs": [
+          "otvoriti sastanak"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-toplantiyi-kapatmak",
+      "t": "toplantıyı kapatmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to close the meeting"
+        ],
+        "de": [
+          "die Sitzung schließen"
+        ],
+        "bs": [
+          "zatvoriti sastanak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tutanaga-gecirmek",
+    "tr-v-mutabik-kalmak",
+    "tr-v-eylem-plani",
+    "tr-v-karar-almak"
+  ],
+  "sentences": [
+    {
+      "t": "Başkan toplantıyı açmak için herkesin gelmesini bekledi.",
+      "translations": {
+        "en": [
+          "The chair waited for everyone to arrive before opening the meeting."
+        ],
+        "de": [
+          "Die Vorsitzende wartete auf alle, um die Sitzung zu eröffnen."
+        ],
+        "bs": [
+          "Predsjedavajuća je čekala da svi stignu kako bi otvorila sastanak."
+        ]
+      },
+      "focus": "toplantıyı açmak"
+    },
+    {
+      "t": "Başka söz alan olmadığı için toplantıyı kapatmak istiyorum.",
+      "translations": {
+        "en": [
+          "As nobody else wishes to speak, I'd like to close the meeting."
+        ],
+        "de": [
+          "Da sich niemand meldet, schließe ich die Sitzung."
+        ],
+        "bs": [
+          "Budući da se niko više ne javlja, želim zatvoriti sastanak."
+        ]
+      },
+      "focus": "toplantıyı kapatmak"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "match_headings",
+      "pairs": [
+        {
+          "left": "Katılımcılar",
+          "right": "Ayşe Demir, Emir Hodžić, Can Öztürk; Selin Kaya (mazeretli)."
+        },
+        {
+          "left": "Gündem",
+          "right": "1. Bütçe 2. Yeni web sitesi 3. Gündem dışı"
+        },
+        {
+          "left": "Kararlar",
+          "right": "Web sitesi tasarımı için iki firmadan teklif alınacak."
+        },
+        {
+          "left": "Eylem planı",
+          "right": "Emir Hodžić: Teklifleri 10 Nisan'a kadar toplamak."
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Minutes style (impersonal passive): Bütçeyi konuştuk ve kabul ettik. → Bütçe …",
+        "de": "Protokollstil.",
+        "bs": "Stil zapisnika."
+      },
+      "answers": [
+        "Bütçe görüşüldü ve kabul edildi.",
+        "Bütçe görüşülerek kabul edildi.",
+        "Bütçe konuşuldu ve kabul edildi."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "suits minutes",
+            "de": "passt ins Protokoll",
+            "bs": "prikladno za zapisnik"
+          },
+          "items": [
+            "Öneri oy birliğiyle kabul edildi.",
+            "Konunun ertelenmesine karar verildi."
+          ]
+        },
+        {
+          "label": {
+            "en": "too informal",
+            "de": "zu informell",
+            "bs": "previše neformalno"
+          },
+          "items": [
+            "Herkes bayıldı bu fikre!",
+            "Ahmet yine her şeye itiraz etti."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "You took the minutes at a (fictional) team meeting. Write the minutes (120–160 words): date, participants, agenda, decisions per item, action plan with names and deadlines. Use impersonal passive forms and at least two markers from this chapter (dolayısıyla, ne var ki, nitekim, zira, kaldı ki).",
+        "de": "Schreibe ein Protokoll (120–160 Wörter).",
+        "bs": "Napiši zapisnik (120–160 riječi)."
+      },
+      "minWords": 120,
+      "maxWords": 160,
+      "rubric": [
+        "task",
+        "structure",
+        "formality",
+        "grammar"
+      ],
+      "modelAnswer": "PROJE EKİBİ TOPLANTI TUTANAĞI (kurgusal)\nTarih: 3 Nisan, 10.00–11.15\nKatılımcılar: Ayşe Demir (başkan), Emir Hodžić, Can Öztürk, Lejla Mujić (tutanak)\n\n1. Bütçe: İkinci çeyrek bütçesi görüşüldü. Reklam giderlerinin planlanandan yüksek olduğu belirtildi; dolayısıyla Mayıs ayındaki fuar katılımının ertelenmesine oy çokluğuyla karar verildi.\n\n2. Yeni web sitesi: Mevcut sitenin mobil cihazlarda yavaş açıldığı tespit edildi. Nitekim müşteri şikâyetlerinin yarısı bu konuyla ilgilidir. İki firmadan teklif alınması konusunda mutabık kalındı.\n\n3. Gündem dışı: Can Öztürk, uzaktan çalışma günlerinin artırılmasını önerdi. Konu bir sonraki toplantıda gündeme alınacaktır, zira insan kaynakları biriminin görüşüne ihtiyaç vardır.\n\nEylem planı:\n- Emir Hodžić: Web sitesi tekliflerinin toplanması (10 Nisan)\n- Ayşe Demir: Fuar organizatörüne bilgi verilmesi (5 Nisan)\n\nToplantı 11.15'te kapatıldı.",
+      "checklist": [
+        {
+          "en": "header data",
+          "de": "Kopfdaten",
+          "bs": "podaci zaglavlja"
+        },
+        {
+          "en": "decisions per item",
+          "de": "Beschlüsse je Punkt",
+          "bs": "odluke po tačkama"
+        },
+        {
+          "en": "action plan",
+          "de": "Aktionsplan",
+          "bs": "akcioni plan"
+        },
+        {
+          "en": "passive + markers",
+          "de": "Passiv + Marker",
+          "bs": "pasiv + markeri"
+        }
+      ]
+    }
+  ]
+}

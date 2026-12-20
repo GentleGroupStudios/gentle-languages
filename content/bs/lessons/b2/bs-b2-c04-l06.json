@@ -1,0 +1,225 @@
+{
+  "id": "bs-b2-c04-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Passive in hospital reports: Pacijent je primljen, operisan i otpušten.",
+    "de": "Passiv in Krankenhausberichten.",
+    "tr": "Hastane raporlarında edilgen."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-otpustiti",
+      "t": "otpustiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "otpustim",
+        "3pl": "otpuste",
+        "perfekat-m": "otpustio"
+      },
+      "translations": {
+        "en": [
+          "to discharge (from hospital); to dismiss"
+        ],
+        "de": [
+          "entlassen"
+        ],
+        "tr": [
+          "taburcu etmek; işten çıkarmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-hospitalizovati",
+      "t": "hospitalizovati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "hospitalizujem",
+        "3pl": "hospitalizuju",
+        "perfekat-m": "hospitalizovao"
+      },
+      "translations": {
+        "en": [
+          "to hospitalise"
+        ],
+        "de": [
+          "ins Krankenhaus einweisen"
+        ],
+        "tr": [
+          "hastaneye yatırmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-otpusno-pismo",
+      "t": "otpusno pismo",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "otpusna pisma",
+      "translations": {
+        "en": [
+          "discharge letter"
+        ],
+        "de": [
+          "der Entlassungsbrief",
+          "Entlassungsbrief",
+          "der Arztbrief",
+          "Arztbrief"
+        ],
+        "tr": [
+          "taburcu belgesi",
+          "epikriz"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Pacijent je primljen u ponedjeljak, operisan u utorak i otpušten u petak.",
+      "translations": {
+        "en": [
+          "The patient was admitted on Monday, operated on on Tuesday and discharged on Friday."
+        ],
+        "de": [
+          "Der Patient wurde am Montag aufgenommen, am Dienstag operiert und am Freitag entlassen."
+        ],
+        "tr": [
+          "Hasta pazartesi yatırıldı, salı ameliyat edildi ve cuma taburcu edildi."
+        ]
+      },
+      "focus": "otpušten"
+    },
+    {
+      "t": "Zbog visoke temperature dijete je hospitalizovano na dva dana.",
+      "translations": {
+        "en": [
+          "Because of a high temperature the child was hospitalised for two days."
+        ],
+        "de": [
+          "Wegen hohen Fiebers wurde das Kind für zwei Tage stationär aufgenommen."
+        ],
+        "tr": [
+          "Yüksek ateş nedeniyle çocuk iki günlüğüne hastaneye yatırıldı."
+        ]
+      },
+      "focus": "hospitalizovano"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-passive-biti",
+    "summary": {
+      "en": "Medical reports and discharge letters use the biti-passive with perfective verbs: Pacijent je primljen / pregledan / operisan / otpušten. The participle agrees with the patient: pacijentica je primljena, djeca su primljena. The agent is usually left out – what matters is what was done. For future instructions: Kontrola će biti zakazana.",
+      "de": "Arztbriefe: biti-Passiv mit perfektiven Verben: Pacijent je primljen / operisan / otpušten; Kongruenz mit dem Patienten (pacijentica je primljena). Agens meist weggelassen.",
+      "tr": "Taburcu belgeleri: bitmiş fiillerle biti edilgeni: Pacijent je primljen / operisan / otpušten; hastayla uyum (pacijentica je primljena). Eylemi yapan genellikle belirtilmez."
+    },
+    "examples": [
+      {
+        "t": "Pacijentica je pregledana i upućena na dodatne pretrage.",
+        "translations": {
+          "en": "The patient was examined and referred for further tests.",
+          "de": "Die Patientin wurde untersucht und zu weiteren Untersuchungen überwiesen.",
+          "tr": "Hasta muayene edildi ve ek tetkiklere sevk edildi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Pacijentica je ___ u 8 sati, ___ u 10 i ___ nakon tri dana.",
+      "translation": {
+        "en": "The patient was admitted at 8, operated on at 10 and discharged three days later.",
+        "de": "Die Patientin wurde um 8 Uhr aufgenommen, um 10 operiert und nach drei Tagen entlassen.",
+        "tr": "Hasta saat 8’de yatırıldı, 10’da ameliyat edildi ve üç gün sonra taburcu edildi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "primljena"
+          ]
+        },
+        {
+          "answers": [
+            "operisana"
+          ]
+        },
+        {
+          "answers": [
+            "otpuštena"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Fill in the gaps.",
+        "de": "Ergänze die Lücken.",
+        "tr": "Boşlukları doldurun."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Djeca su primljena na dječiji odjel.",
+        "Djeca su primljen na dječiji odjel.",
+        "Djeca je primljena na dječiji odjel."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Passive: “Ljekari su otpustili pacijenta.” → Pacijent …",
+        "de": "Passiv:",
+        "tr": "Edilgen:"
+      },
+      "answers": [
+        "Pacijent je otpušten.",
+        "Pacijent je otpušten iz bolnice."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The patient was admitted on Monday, operated on on Tuesday and discharged on Friday.”",
+        "de": "Ordne: „Der Patient wurde am Montag aufgenommen, am Dienstag operiert und am Freitag entlassen.“",
+        "tr": "Sıralayın: “Hasta pazartesi yatırıldı, salı ameliyat edildi ve cuma taburcu edildi.”"
+      },
+      "items": [
+        "Pacijent",
+        "je",
+        "primljen",
+        "u",
+        "ponedjeljak,",
+        "operisan",
+        "u",
+        "utorak",
+        "i",
+        "otpušten",
+        "u",
+        "petak."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Because of a high temperature the child was hospitalised for two days.”",
+        "de": "Übersetze: „Wegen hohen Fiebers wurde das Kind für zwei Tage stationär aufgenommen.“",
+        "tr": "Çevirin: “Yüksek ateş nedeniyle çocuk iki günlüğüne hastaneye yatırıldı.”"
+      },
+      "answers": [
+        "Zbog visoke temperature dijete je hospitalizovano na dva dana."
+      ]
+    }
+  ]
+}

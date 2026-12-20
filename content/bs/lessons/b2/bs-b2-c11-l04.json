@@ -1,0 +1,230 @@
+{
+  "id": "bs-b2-c11-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Recognising the imperfect: bijaše, govoraše, stajaše.",
+    "de": "Das Imperfekt erkennen.",
+    "tr": "İmperfekti tanımak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-bijase",
+      "t": "bijaše",
+      "pos": "verb",
+      "forms": {
+        "3pl": "bijahu"
+      },
+      "translations": {
+        "en": [
+          "was (imperfect of biti, literary)"
+        ],
+        "de": [
+          "war (Imperfekt, literarisch)"
+        ],
+        "tr": [
+          "idi (imperfekt, edebi)"
+        ]
+      },
+      "register": "literary"
+    },
+    {
+      "id": "bs-v-govorase",
+      "t": "govoraše",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "he/she was saying",
+          "used to say (imperfect)"
+        ],
+        "de": [
+          "er/sie sagte (Imperfekt)"
+        ],
+        "tr": [
+          "diyordu",
+          "derdi (imperfekt)"
+        ]
+      },
+      "register": "literary"
+    },
+    {
+      "id": "bs-v-stajase",
+      "t": "stajaše",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "he/she/it was standing (imperfect)"
+        ],
+        "de": [
+          "stand (Imperfekt)"
+        ],
+        "tr": [
+          "duruyordu (imperfekt)"
+        ]
+      },
+      "register": "literary"
+    },
+    {
+      "id": "bs-v-arhaizam",
+      "t": "arhaizam",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "arhaizmi",
+      "translations": {
+        "en": [
+          "archaism"
+        ],
+        "de": [
+          "der Archaismus",
+          "Archaismus"
+        ],
+        "tr": [
+          "arkaizm",
+          "eski söz"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Bijaše jednom jedan car koji nije volio pjesme.",
+      "translations": {
+        "en": [
+          "There was once a king who did not like songs.",
+          "There was once a king who didn't like songs."
+        ],
+        "de": [
+          "Es war einmal ein König, der keine Lieder mochte."
+        ],
+        "tr": [
+          "Bir zamanlar şarkı sevmeyen bir padişah varmış."
+        ]
+      },
+      "focus": "Bijaše",
+      "register": "literary"
+    },
+    {
+      "t": "Na brdu stajaše stara kula, a niko ne znaše ko ju je sagradio.",
+      "translations": {
+        "en": [
+          "On the hill stood an old tower, and nobody knew who had built it."
+        ],
+        "de": [
+          "Auf dem Hügel stand ein alter Turm, und niemand wusste, wer ihn gebaut hatte."
+        ],
+        "tr": [
+          "Tepede eski bir kule duruyordu ve onu kimin yaptığını kimse bilmiyordu."
+        ]
+      },
+      "focus": "stajaše",
+      "register": "literary"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-imperfect-recognition",
+    "summary": {
+      "en": "The imperfect (imperfective verbs) describes past states and ongoing or repeated actions; today it appears almost only in literature, folk tales and old songs. You only need to recognise it: 3sg ends in -aše/-ijaše/-jaše (bijaše, govoraše, stajaše, nošaše), 3pl in -ahu/-ijahu (bijahu, govorahu). Translate it with the imperfect perfect: bijaše = bio je, govoraše = govorio je.",
+      "de": "Das Imperfekt beschreibt vergangene Zustände und andauernde/wiederholte Handlungen; heute fast nur in Literatur, Märchen, alten Liedern. Nur erkennen: 3sg -aše, 3pl -ahu. Übersetzen mit dem Perfekt.",
+      "tr": "İmperfekt geçmişteki durumları ve süren/tekrarlanan eylemleri anlatır; bugün neredeyse yalnızca edebiyatta, masallarda, eski şarkılarda. Sadece tanıyın: 3. tekil -aše, 3. çoğul -ahu. Perfekat ile çevirin."
+    },
+    "examples": [
+      {
+        "t": "Starac govoraše polako, a djeca slušahu bez daha.",
+        "translations": {
+          "en": "The old man spoke slowly, and the children listened breathlessly.",
+          "de": "Der Alte sprach langsam, und die Kinder hörten atemlos zu.",
+          "tr": "Yaşlı adam yavaşça konuşuyordu, çocuklar da nefeslerini tutarak dinliyordu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "bijaše",
+          "right": "bio je"
+        },
+        {
+          "left": "govoraše",
+          "right": "govorio je"
+        },
+        {
+          "left": "stajaše",
+          "right": "stajao je"
+        },
+        {
+          "left": "bijahu",
+          "right": "bili su"
+        }
+      ],
+      "instruction": {
+        "en": "Match imperfect and perfect.",
+        "de": "Imperfekt und Perfekt zuordnen.",
+        "tr": "İmperfekt ve perfekatı eşleştirin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence contains an imperfect?",
+        "de": "Welcher Satz enthält ein Imperfekt?",
+        "tr": "Hangi cümlede imperfekt var?"
+      },
+      "options": [
+        "Pred kućom stajaše stara lipa.",
+        "Pred kućom stade stara žena.",
+        "Pred kućom stoji stara lipa."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the imperfect form: “Starac govorahu polako.”",
+        "de": "Korrigiere die Imperfektform:",
+        "tr": "İmperfekt biçimini düzeltin:"
+      },
+      "answers": [
+        "Starac govoraše polako."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Modern Bosnian: “Bijaše hladna zima.” →",
+        "de": "Modernes Bosnisch:",
+        "tr": "Günümüz Boşnakçası:"
+      },
+      "answers": [
+        "Bila je hladna zima."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “There was once a king who did not like songs.”",
+        "de": "Ordne: „Es war einmal ein König, der keine Lieder mochte.“",
+        "tr": "Sıralayın: “Bir zamanlar şarkı sevmeyen bir padişah varmış.”"
+      },
+      "items": [
+        "Bijaše",
+        "jednom",
+        "jedan",
+        "car",
+        "koji",
+        "nije",
+        "volio",
+        "pjesme."
+      ],
+      "unit": "word"
+    }
+  ]
+}

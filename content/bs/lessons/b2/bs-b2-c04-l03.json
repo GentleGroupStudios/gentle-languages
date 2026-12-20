@@ -1,0 +1,263 @@
+{
+  "id": "bs-b2-c04-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Verbal adjectives in medical language: propisana terapija, zakazani pregled.",
+    "de": "Verbaladjektive in der Medizinsprache.",
+    "tr": "Tıp dilinde fiilden sıfatlar."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-propisati",
+      "t": "propisati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "propišem",
+        "3pl": "propišu",
+        "perfekat-m": "propisao"
+      },
+      "translations": {
+        "en": [
+          "to prescribe"
+        ],
+        "de": [
+          "verschreiben"
+        ],
+        "tr": [
+          "reçete etmek",
+          "yazmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-propisan",
+      "t": "propisan",
+      "pos": "adjective",
+      "forms": {
+        "f": "propisana",
+        "n": "propisano"
+      },
+      "translations": {
+        "en": [
+          "prescribed"
+        ],
+        "de": [
+          "verschrieben"
+        ],
+        "tr": [
+          "reçete edilmiş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ovjeren",
+      "t": "ovjeren",
+      "pos": "adjective",
+      "forms": {
+        "f": "ovjerena",
+        "n": "ovjereno"
+      },
+      "translations": {
+        "en": [
+          "certified",
+          "stamped (validated)"
+        ],
+        "de": [
+          "beglaubigt",
+          "abgestempelt"
+        ],
+        "tr": [
+          "onaylı",
+          "mühürlü"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zakazan",
+      "t": "zakazan",
+      "pos": "adjective",
+      "forms": {
+        "f": "zakazana",
+        "n": "zakazano"
+      },
+      "translations": {
+        "en": [
+          "scheduled",
+          "booked"
+        ],
+        "de": [
+          "angesetzt",
+          "vereinbart"
+        ],
+        "tr": [
+          "planlanmış",
+          "randevulu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Propisanu terapiju nemojte prekidati bez dogovora s ljekarom.",
+      "translations": {
+        "en": [
+          "Do not stop the prescribed therapy without consulting your doctor.",
+          "Don't stop the prescribed therapy without consulting your doctor."
+        ],
+        "de": [
+          "Brechen Sie die verschriebene Therapie nicht ohne Rücksprache mit dem Arzt ab."
+        ],
+        "tr": [
+          "Reçete edilen tedaviyi doktorunuza danışmadan kesmeyin."
+        ]
+      },
+      "focus": "Propisanu"
+    },
+    {
+      "t": "Uputnica mora biti ovjerena prije zakazanog pregleda.",
+      "translations": {
+        "en": [
+          "The referral must be stamped before the scheduled examination."
+        ],
+        "de": [
+          "Die Überweisung muss vor der angesetzten Untersuchung abgestempelt werden."
+        ],
+        "tr": [
+          "Sevk kâğıdı planlanan muayeneden önce onaylanmalıdır."
+        ]
+      },
+      "focus": "ovjerena"
+    },
+    {
+      "t": "Na odjelu leže pacijenti operisani prošle sedmice.",
+      "translations": {
+        "en": [
+          "Patients operated on last week are lying on the ward."
+        ],
+        "de": [
+          "Auf der Station liegen Patienten, die letzte Woche operiert wurden."
+        ],
+        "tr": [
+          "Serviste geçen hafta ameliyat edilen hastalar yatıyor."
+        ]
+      },
+      "focus": "operisani"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-verbal-adjectives",
+    "summary": {
+      "en": "Passive verbal adjectives (-n, -en, -jen, -t) describe a result and decline like adjectives: propisana terapija, zakazani pregled, ovjerena uputnica, zabranjeno pušenje. Sound changes in -iti verbs: platiti → plaćen, nositi → nošen, ovjeriti → ovjeren. Long form for known things: Nastavite propisanu terapiju. Some active forms are used as adjectives: umoran, nestali, preminuli.",
+      "de": "Passive Verbaladjektive (-n/-en/-jen/-t) beschreiben ein Ergebnis und werden wie Adjektive dekliniert: propisana terapija, zakazani pregled. Lautwechsel: platiti → plaćen. Einige aktive Formen als Adjektive: umoran, preminuli.",
+      "tr": "Edilgen fiil sıfatları (-n/-en/-jen/-t) bir sonucu anlatır ve sıfat gibi çekilir: propisana terapija, zakazani pregled. Ses değişimi: platiti → plaćen. Bazı etken biçimler sıfat olarak: umoran, preminuli."
+    },
+    "examples": [
+      {
+        "t": "Zabranjeno je unositi hranu na odjel intenzivne njege.",
+        "translations": {
+          "en": "Bringing food into the intensive care unit is prohibited.",
+          "de": "Es ist verboten, Essen auf die Intensivstation mitzubringen.",
+          "tr": "Yoğun bakım servisine yiyecek getirmek yasaktır."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Pregled je zakaza___ za srijedu, a nalazi su posla___ porodičnom doktoru.",
+      "translation": {
+        "en": "The examination is scheduled for Wednesday and the results have been sent to the family doctor.",
+        "de": "Die Untersuchung ist für Mittwoch angesetzt, und die Befunde wurden an den Hausarzt geschickt.",
+        "tr": "Muayene çarşambaya ayarlandı, sonuçlar aile hekimine gönderildi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "n"
+          ]
+        },
+        {
+          "answers": [
+            "ni"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Apoteka ne izdaje lijek bez ___ recepta.",
+      "options": [
+        "ovjerenog",
+        "ovjeren",
+        "ovjerenom"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Use a verbal adjective: “Ljekar je propisao lijek. Lijek treba piti tri puta dnevno.” → … lijek …",
+        "de": "Mit Verbaladjektiv:",
+        "tr": "Fiil sıfatıyla:"
+      },
+      "answers": [
+        "Propisani lijek treba piti tri puta dnevno.",
+        "Propisan lijek treba piti tri puta dnevno."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Račun za pregled je već ___ . (platiti)",
+      "translation": {
+        "en": "The bill for the examination has already been paid.",
+        "de": "Die Rechnung für die Untersuchung ist schon bezahlt.",
+        "tr": "Muayene faturası çoktan ödendi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "plaćen"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The referral must be stamped before the scheduled examination.”",
+        "de": "Ordne: „Die Überweisung muss vor der angesetzten Untersuchung abgestempelt werden.“",
+        "tr": "Sıralayın: “Sevk kâğıdı planlanan muayeneden önce onaylanmalıdır.”"
+      },
+      "items": [
+        "Uputnica",
+        "mora",
+        "biti",
+        "ovjerena",
+        "prije",
+        "zakazanog",
+        "pregleda."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Do not stop the prescribed therapy without consulting your doctor.”",
+        "de": "Übersetze: „Brechen Sie die verschriebene Therapie nicht ohne Rücksprache mit dem Arzt ab.“",
+        "tr": "Çevirin: “Reçete edilen tedaviyi doktorunuza danışmadan kesmeyin.”"
+      },
+      "answers": [
+        "Propisanu terapiju nemojte prekidati bez dogovora s ljekarom."
+      ]
+    }
+  ]
+}

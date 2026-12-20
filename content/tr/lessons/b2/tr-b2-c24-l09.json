@@ -1,0 +1,150 @@
+{
+  "id": "tr-b2-c24-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: describing how you feel – nuance, intensity, causes.",
+    "de": "Sprechen: Gefühle beschreiben.",
+    "bs": "Govor: opisati osjećanja."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-duyarli",
+      "t": "duyarlı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "sensitive",
+          "responsive (to others, issues)"
+        ],
+        "de": [
+          "feinfühlig",
+          "sensibel"
+        ],
+        "bs": [
+          "osjetljiv",
+          "senzibilan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-moral-bozuklugu",
+      "t": "moral bozukluğu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "low spirits",
+          "feeling down"
+        ],
+        "de": [
+          "die Niedergeschlagenheit"
+        ],
+        "bs": [
+          "potištenost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-ruh-hali",
+    "tr-v-duygusal",
+    "tr-v-kaygi"
+  ],
+  "sentences": [
+    {
+      "t": "Çevre sorunlarına karşı çok duyarlı bir insan.",
+      "translations": {
+        "en": [
+          "She's very sensitive to environmental issues."
+        ],
+        "de": [
+          "Sie ist für Umweltthemen sehr sensibel."
+        ],
+        "bs": [
+          "Jako je osjetljiva na ekološke probleme."
+        ]
+      },
+      "focus": "duyarlı"
+    },
+    {
+      "t": "Bu küçük bir moral bozukluğu, yarın geçer.",
+      "translations": {
+        "en": [
+          "It's just feeling a bit down; it'll pass tomorrow."
+        ],
+        "de": [
+          "Nur ein kleines Tief, morgen ist es vorbei."
+        ],
+        "bs": [
+          "Ovo je samo mala potištenost, sutra će proći."
+        ]
+      },
+      "focus": "moral bozukluğu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "mild",
+            "de": "leicht",
+            "bs": "blago"
+          },
+          "items": [
+            "biraz keyifsiz",
+            "hafif bir iç sıkıntısı",
+            "canım biraz sıkkın"
+          ]
+        },
+        {
+          "label": {
+            "en": "strong",
+            "de": "stark",
+            "bs": "jako"
+          },
+          "items": [
+            "büyük bir umutsuzluk",
+            "derin bir kaygı",
+            "çok mutsuz"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Bu hafta kendinizi nasıl hissediyorsunuz? Nedenlerini de anlatın.",
+      "modelAnswer": "Bu hafta karışık duygular içindeyim. Bir yandan biraz kaygılıyım, çünkü cuma günü önemli bir sınavım var. Öte yandan çok minnettarım, çünkü kardeşim uzun bir aradan sonra bizi ziyarete geldi. Akşamları onunla sohbet etmek bana iyi geliyor. Yani genel olarak ruh hâlim iyi diyebilirim, ama sınav bitince işte o zaman gerçekten rahatlayacağım.",
+      "expected": [
+        "bir yandan",
+        "öte yandan",
+        "ruh hâlim",
+        "işte"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "en": "Imagine a photo: a person sitting alone by the sea at sunset, looking at the horizon. Describe the scene and guess what they feel (use bile, sanki, belki).",
+        "de": "Stell dir ein Foto vor.",
+        "bs": "Zamisli fotografiju."
+      },
+      "modelAnswer": "Fotoğrafta denizin kenarında tek başına oturan bir kadın görüyorum. Güneş batıyor, gökyüzü turuncu. Kadın ufka bakıyor; sanki çok uzaklardaki birini düşünüyor gibi. Belki gurbette yaşıyor ve ailesini özlüyor. Yüzünde hafif bir hüzün var ama mutsuz görünmüyor; hatta biraz huzurlu bile diyebilirim. Bence bu fotoğraf \"hüzün\" kelimesini çok iyi anlatıyor.",
+      "expected": [
+        "sanki",
+        "belki",
+        "bile",
+        "bence"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Bir yandan biraz kaygılıyım, öte yandan çok minnettarım; yani ruh hâlim karışık."
+    }
+  ]
+}

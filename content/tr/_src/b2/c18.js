@@ -1,0 +1,270 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { rev } = require('./_x');
+
+// B2 c18 — Tüketici Hakları ve Şikâyet (mek-uzere). Shops, companies and people are fictional; legal info is general.
+const ch = {
+  1: {
+    i: 'Consumer vocabulary: product, service, guarantee, advertising, misleading, reliable, fake, refund. // Verbraucherwortschatz. // Potrošački vokabular.',
+    r: 'tuketici iade-etmek garanti-belgesi arizali fatura',
+    v: [
+      n('ürün', 'product // das Produkt // proizvod'),
+      n('hizmet', 'service // die Dienstleistung // usluga'),
+      n('garanti', 'guarantee|warranty // die Garantie // garancija'),
+      n('mağaza', 'store|shop (large) // das Geschäft|Kaufhaus // prodavnica|trgovina'),
+      n('reklam', 'advertisement|advertising // die Werbung // reklama'),
+      adj('yanıltıcı', 'misleading // irreführend // obmanjujući|varljiv'),
+      adj('güvenilir', 'reliable|trustworthy // zuverlässig|vertrauenswürdig // pouzdan'),
+      adj('sahte', 'fake|counterfeit // gefälscht|falsch // lažan|krivotvoren'),
+      n('onarım', 'repair // die Reparatur // popravka'),
+      ph('geri ödeme', 'refund|repayment // die Rückzahlung|Erstattung // povrat novca'),
+    ],
+    s: [
+      s('Bu ürün bir haftada iki kez bozuldu.', 'This product broke twice in one week. // Dieses Produkt ging zweimal in einer Woche kaputt. // Ovaj proizvod se pokvario dvaput za sedmicu dana.', 'ürün'),
+      s('Şirketin satış sonrası hizmeti gerçekten çok iyi.', 'The company\'s after-sales service is really very good. // Der Kundendienst der Firma ist sehr gut. // Postprodajna usluga firme je zaista odlična.', 'hizmeti'),
+      s('Telefonun iki yıl garantisi var.', 'The phone has a two-year warranty. // Das Handy hat zwei Jahre Garantie. // Telefon ima dvije godine garancije.', 'garantisi'),
+      s('Ceketi mağazadan değil, internetten aldım.', 'I bought the jacket online, not in a shop. // Ich habe die Jacke online gekauft, nicht im Geschäft. // Jaknu sam kupio na internetu, a ne u prodavnici.', 'mağazadan'),
+      s('Reklamda gösterilen fiyat kasada farklı çıktı.', 'The price in the advert turned out different at the till. // Der Preis aus der Werbung war an der Kasse anders. // Cijena iz reklame na kasi je bila drugačija.', 'Reklamda'),
+      s('"Yüzde yetmiş indirim" yazısı biraz yanıltıcıydı.', 'The "70% off" sign was a bit misleading. // Das Schild „70 % Rabatt“ war etwas irreführend. // Natpis „70% popusta“ bio je pomalo obmanjujući.', 'yanıltıcıydı'),
+      s('İnternetten alışveriş yaparken güvenilir siteleri tercih edin.', 'When shopping online, choose reliable websites. // Kaufen Sie online bei zuverlässigen Seiten. // Kada kupujete na internetu, birajte pouzdane stranice.', 'güvenilir'),
+      s('Pazarda satılan çantaların çoğu sahteydi.', 'Most of the bags sold at the market were fake. // Die meisten Taschen auf dem Markt waren gefälscht. // Većina torbi na pijaci bila je lažna.', 'sahteydi'),
+      s('Onarım için cihazı servise göndermemiz gerekiyor.', 'We need to send the device to the service centre for repair. // Wir müssen das Gerät zur Reparatur schicken. // Moramo poslati uređaj u servis na popravku.', 'Onarım'),
+      s('Geri ödeme yedi iş günü içinde hesabınıza yapılacak.', 'The refund will be paid into your account within seven working days. // Die Erstattung erfolgt in sieben Werktagen. // Povrat novca bit će uplaćen na vaš račun u roku od sedam radnih dana.', 'Geri ödeme'),
+    ],
+    x: [
+      M('word_matching', [['ürün', 'product // Produkt // proizvod'], ['hizmet', 'service // Dienstleistung // usluga'], ['onarım', 'repair // Reparatur // popravka'], ['sahte', 'fake // gefälscht // lažan'], ['geri ödeme', 'refund // Erstattung // povrat novca']]),
+      C('antonym_selection', 'Opposite of "güvenilir"? // Gegenteil? // Suprotno?', ['şüpheli', 'garantili', 'ucuz'], 0),
+      C('synonym_selection', 'Closest to "yanıltıcı"? // Am nächsten? // Najbliže?', ['aldatıcı', 'doğru', 'pahalı'], 0),
+      K('word_categorization', [['positive for the buyer // gut für Käufer // dobro za kupca', ['garanti', 'geri ödeme', 'güvenilir satıcı']], ['warning signs // Warnsignale // znakovi upozorenja', ['sahte ürün', 'yanıltıcı reklam', 'gizli şartlar']]]),
+      C('vocabulary_in_context', 'Cihaz garanti süresi içinde bozulduğu için ___ ücretsiz yapıldı.', ['onarım', 'reklam', 'mağaza'], 0),
+      I('vocabulary_recall', 'Turkish for "advertisement"? // Türkisch für „Werbung“? // Turski za „reklama“?', 'reklam'),
+    ],
+  },
+  2: {
+    i: 'Reading: common online shopping traps – a (fictional) consumer magazine article. // Lesen: Fallen beim Online-Shopping. // Čitanje: zamke internet kupovine.',
+    r: 'siparis kargo dolandirici cayma-hakki sepet',
+    v: [
+      n('dolandırıcılık', 'fraud|scam // der Betrug // prevara'),
+      n('tuzak', 'trap // die Falle // zamka'),
+      ph('gizli ücret', 'hidden fee // die versteckte Gebühr // skrivena naknada'),
+      n('stok', 'stock (of goods) // der Lagerbestand // zaliha'),
+      ph('ekran görüntüsü', 'screenshot // der Screenshot // snimak ekrana'),
+    ],
+    s: [
+      s('Sahte kargo mesajlarıyla yapılan dolandırıcılık giderek artıyor.', 'Fraud using fake delivery messages is increasing. // Betrug mit falschen Paket-SMS nimmt zu. // Prevare lažnim porukama o pošiljkama su sve češće.', 'dolandırıcılık'),
+      s('Bu kadar ucuz bir fiyat bence bir tuzak.', 'A price this cheap is a trap, I think. // So ein Preis ist eine Falle. // Ovako niska cijena je po meni zamka.', 'tuzak'),
+      s('Ödeme sayfasında birden gizli ücretler çıktı.', 'Suddenly hidden fees appeared on the payment page. // Plötzlich tauchten versteckte Gebühren auf. // Na stranici za plaćanje odjednom su se pojavile skrivene naknade.', 'gizli ücretler'),
+      s('"Stokta son iki ürün!" uyarısı insanları acele ettiriyor.', 'The "Only two left in stock!" warning makes people hurry. // „Nur noch zwei auf Lager!“ setzt unter Druck. // Upozorenje „Još samo dva na zalihi!“ tjera ljude da požure.', 'Stokta'),
+      s('Siparişin ekran görüntüsünü almayı unutma.', 'Don\'t forget to take a screenshot of the order. // Mach einen Screenshot der Bestellung. // Ne zaboravi napraviti snimak ekrana narudžbe.', 'ekran görüntüsünü'),
+    ],
+    rd: rd('İnternet alışverişinin beş tuzağı', 'article',
+      'İNTERNET ALIŞVERİŞİNİN BEŞ TUZAĞI\n(Kurgusal bir tüketici dergisi olan "Akıllı Alıcı"nın köşe yazısı)\n\nİnternetten alışveriş artık hayatımızın bir parçası. Ancak rahatlığın bir de bedeli olabiliyor. İşte okurlarımızdan en çok şikâyet aldığımız beş tuzak:\n\n1. "Son iki ürün!" baskısı. Birçok site, stokta az ürün kaldığını ya da "şu anda 25 kişi bu ürüne bakıyor" gibi mesajlar göstererek bizi acele ettirmeye çalışır. Bu bilgilerin bir kısmı doğru olabilir, ama amaç çoğu zaman düşünmeden satın almamızdır. Acele etmeyin; gerçekten ihtiyacınız varsa ürün yarın da orada olacaktır.\n\n2. Gizli ücretler. Ürün sayfasında uygun görünen fiyat, ödeme adımında kargo, "hizmet bedeli" ya da "paketleme ücreti" eklenince bir anda artabilir. Sepeti onaylamadan önce toplam tutarı mutlaka kontrol edin.\n\n3. Önceden işaretlenmiş kutular. Bazı siteler, ek sigorta ya da aylık abonelik gibi seçenekleri sizin yerinize önceden işaretler. Ödeme sayfasındaki her kutuya göz atmadan "onayla" düğmesine basmayın.\n\n4. Sahte siteler ve mesajlar. Gerçek bir markanın logosunu kullanan ama adresi biraz farklı olan siteler, en yaygın dolandırıcılık yöntemlerinden biridir. "Kargonuz bekliyor, ücreti ödeyin" türünden mesajlardaki bağlantılara tıklamayın; kargo takibini her zaman firmanın kendi uygulamasından yapın.\n\n5. Sahte yorumlar. Beş yıldızlı yüzlerce yorumun hepsi aynı hafta yazılmışsa, şüphelenmek için iyi bir nedeniniz var demektir. Olumsuz yorumları da okuyun; asıl bilgi çoğu zaman oradadır.\n\nSon bir tavsiye: Siparişinizi verirken ürün sayfasının ve ödeme özetinin ekran görüntüsünü alın. Bir sorun çıkarsa elinizde kanıt olur.',
+      null,
+      [
+        q('main_idea', 'Yazının amacı nedir?', ['Okurları internet alışverişindeki tuzaklara karşı uyarmak', 'Okurları daha çok alışveriş yapmaya teşvik etmek', 'Bir markanın reklamını yapmak'], 0),
+        q('specific_information', 'Yazara göre kargo takibi nasıl yapılmalı?', ['Firmanın kendi uygulamasından', 'Mesajdaki bağlantıdan', 'Hiç yapılmamalı'], 0),
+        q('mc_comprehension', 'Yazar sahte yorumları nasıl tanıyabileceğimizi söylüyor?', ['Çok sayıda olumlu yorum aynı hafta yazılmışsa', 'Yorum çok kısaysa', 'Yorumda fotoğraf varsa'], 0),
+        q('true_false', 'Yazara göre "son iki ürün" mesajları her zaman yalandır.', ['Doğru', 'Yanlış'], 1, 'He says some may be true, but the aim is to rush us. // Einige sind wahr, aber sie sollen Druck machen. // Neke mogu biti tačne, ali cilj je da nas požure.'),
+        q('contextual_vocabulary', '"Göz atmak" metinde ne anlama geliyor?', ['kısaca bakmak, kontrol etmek', 'gözünü kapatmak', 'bir şeyi atmak'], 0),
+      ],
+      [['bedel', 'price, cost (formal) // Preis, Kosten // cijena'], ['acele ettirmek', 'to rush someone // drängen // požurivati'], ['tutar', 'total amount // Betrag // iznos'], ['önceden işaretlenmiş', 'pre-ticked // vorangekreuzt // unaprijed označen'], ['bağlantı', 'link // Link // link'], ['şüphelenmek', 'to become suspicious // misstrauisch werden // posumnjati']]),
+    x: [
+      M('match_headings', [['1. paragraf', 'Zaman baskısı'], ['2. paragraf', 'Sonradan eklenen ücretler'], ['4. paragraf', 'Taklit siteler'], ['5. paragraf', 'Güvenilmez değerlendirmeler']]),
+      C('long_reading', 'What should you do before clicking "onayla"? // Was vor „bestätigen“? // Šta prije „potvrdi“?', ['check every box and the total // alle Kästchen und den Betrag prüfen // provjeriti svaku kućicu i ukupan iznos', 'read only the reviews // nur Bewertungen lesen // čitati samo recenzije', 'call the company // Firma anrufen // nazvati firmu'], 0),
+      W('summarization', 'Summarise the five traps in one or two sentences each (60–90 words). // Fasse die fünf Fallen zusammen. // Sažmi pet zamki.', 60, 90, 'Birinci tuzak, "son iki ürün" gibi mesajlarla bizi acele ettirmeleridir. İkincisi, ödeme adımında eklenen gizli ücretlerdir. Üçüncüsü, sigorta ya da abonelik gibi önceden işaretlenmiş kutulardır. Dördüncüsü, gerçek markaları taklit eden sahte siteler ve kargo mesajlarıdır. Beşincisi ise sahte yorumlardır. Yazar, her siparişte ekran görüntüsü almayı tavsiye ediyor.', ['all five // alle fünf // svih pet', 'own words // eigene Worte // vlastitim riječima']),
+      C('main_idea', 'Which sentence best states the author\'s overall advice? // Kernaussage? // Glavni savjet?', ['Yavaş ve dikkatli alışveriş yapın, kanıt saklayın.', 'İnternetten hiç alışveriş yapmayın.', 'Sadece pahalı ürünler alın.'], 0),
+    ],
+  },
+  3: {
+    i: '-mAk üzere: (1) about to, (2) in order to / with the aim of, (3) on the understanding that. // -mAk üzere. // -mAk üzere.',
+    r: 'uzere-b1 gorusmek-uzere',
+    v: [
+      n('telafi', 'compensation|making up for // die Wiedergutmachung|der Ausgleich // nadoknada|kompenzacija'),
+      n('temsilci', 'representative|agent // der Vertreter|Mitarbeiter // predstavnik|zastupnik'),
+    ],
+    s: [
+      s('Şirket, gecikmenin telafisi olarak bir indirim kuponu gönderdi.', 'The company sent a discount voucher to make up for the delay. // Als Ausgleich für die Verspätung schickte die Firma einen Gutschein. // Firma je kao nadoknadu za kašnjenje poslala kupon za popust.', 'telafisi'),
+      s('Bir müşteri temsilcisi sizi en kısa sürede arayacak.', 'A customer representative will call you as soon as possible. // Ein Kundenberater ruft Sie bald an. // Predstavnik službe za korisnike nazvat će vas što prije.', 'temsilcisi'),
+    ],
+    g: gn('tr-g-mek-uzere', '-mAk üzere has three uses. 1) About to (imminent): Film başlamak üzere (the film is about to start). Pil bitmek üzere. With past: Tam çıkmak üzereydim ki telefon çaldı (I was just about to leave when…). 2) Purpose, formal "in order to / to": Ürün onarılmak üzere servise gönderildi (sent to service to be repaired). Toplantıya katılmak üzere Ankara\'ya gitti. Often with passive infinitives in official texts. 3) On the understanding / condition that: Ertesi gün geri vermek üzere arabayı ödünç aldı. Ayın sonunda ödemek üzere borç aldım. Fixed farewell: Görüşmek üzere! (See you soon!) Compare -mAk için (neutral purpose) – -mAk üzere is more formal and suggests a planned purpose. // -mAk üzere hat drei Funktionen. 1) Gleich (bevorstehend): Film başlamak üzere. Tam çıkmak üzereydim ki telefon çaldı. 2) Zweck, formell: Ürün onarılmak üzere servise gönderildi. Toplantıya katılmak üzere Ankara\'ya gitti. 3) Unter der Bedingung/Abmachung: Ertesi gün geri vermek üzere arabayı ödünç aldı. Görüşmek üzere! = Bis bald! -mAk için ist neutral, -mAk üzere formeller. // -mAk üzere ima tri upotrebe. 1) Upravo će (neposredno): Film başlamak üzere. Tam çıkmak üzereydim ki telefon çaldı. 2) Svrha, formalno: Ürün onarılmak üzere servise gönderildi. Toplantıya katılmak üzere Ankara\'ya gitti. 3) Pod uslovom/dogovorom: Ertesi gün geri vermek üzere arabayı ödünç aldı. Görüşmek üzere! = Vidimo se! -mAk için je neutralno, -mAk üzere formalnije.', [
+      ['Cihazınız incelenmek üzere teknik servise gönderilmiştir.', 'Your device has been sent to technical service to be examined. // Ihr Gerät wurde zur Prüfung an den Service geschickt. // Vaš uređaj je poslan u servis na pregled.'],
+      ['Tam kasaya gitmek üzereydim ki fiyatın yanlış olduğunu fark ettim.', 'I was just about to go to the till when I noticed the price was wrong. // Ich wollte gerade zur Kasse, als ich den falschen Preis bemerkte. // Upravo sam htio ići na kasu kad sam primijetio da je cijena pogrešna.'],
+    ]),
+    x: [
+      K('word_categorization', [['about to // gleich // upravo će', ['Toplantı başlamak üzere.', 'Telefonumun şarjı bitmek üzere.', 'Tam çıkmak üzereydim.']], ['purpose / condition // Zweck/Bedingung // svrha/uslov', ['Onarılmak üzere servise gönderildi.', 'Geri vermek üzere ödünç aldı.', 'Ders vermek üzere davet edildi.']]]),
+      I('sentence_transformation', 'Formal purpose: Ürünü onarmak için servise gönderdiler. → Ürün onarılmak … // Formeller Zweck. // Formalna svrha.', 'Ürün onarılmak üzere servise gönderildi.'),
+      C('mc_comprehension', '"Pazartesi geri ödemek üzere ondan para aldım." means… // bedeutet … // znači…', ['I borrowed money on the understanding I\'d repay it on Monday. // Ich lieh mir Geld mit der Abmachung, am Montag zurückzuzahlen. // Posudio sam novac uz dogovor da ga vratim u ponedjeljak.', 'I was about to pay him on Monday. // Ich wollte am Montag zahlen. // Htio sam mu platiti u ponedjeljak.', 'He paid me on Monday. // Er zahlte mir am Montag. // Platio mi je u ponedjeljak.'], 0),
+      Z('fill_blank', 'Tam sipariş vermek ___ ki yorumları okudum ve vazgeçtim.', ['üzereydim :: üzereydim,üzere,için'], null),
+      I('translate_sentence', 'Translate: The concert is about to start. // Übersetze. // Prevedi.', 'Konser başlamak üzere.'),
+    ],
+  },
+  4: {
+    i: 'Listening: a call to customer service about a late delivery (fictional company). // Hören: Anruf beim Kundenservice. // Slušanje: poziv službi za korisnike.',
+    r: 'musteri-hizmetleri teslimat siparis gecikme',
+    v: [
+      ph('başvuru numarası', 'reference number (of a request) // die Vorgangsnummer // broj prijave'),
+      ph('bekleme süresi', 'waiting time // die Wartezeit // vrijeme čekanja'),
+      ph('kargo takip numarası', 'tracking number // die Sendungsnummer // broj za praćenje pošiljke'),
+    ],
+    s: [
+      s('Lütfen başvuru numaranızı not alın.', 'Please note down your reference number. // Bitte notieren Sie Ihre Vorgangsnummer. // Molimo zabilježite broj prijave.', 'başvuru numaranızı'),
+      s('Tahmini bekleme süresi on beş dakikadır.', 'The estimated waiting time is fifteen minutes. // Die Wartezeit beträgt etwa fünfzehn Minuten. // Procijenjeno vrijeme čekanja je petnaest minuta.', 'bekleme süresi'),
+      s('Kargo takip numarası e-postanıza gönderildi.', 'The tracking number has been sent to your e-mail. // Die Sendungsnummer wurde Ihnen gemailt. // Broj za praćenje pošiljke poslan je na vaš e-mail.', 'Kargo takip numarası'),
+    ],
+    x: [
+      C('extended_listening', 'What is the customer\'s problem? // Was ist das Problem? // Šta je problem?', ['the order shows "delivered" but never arrived // als zugestellt markiert, aber nicht angekommen // narudžba piše „isporučeno“, ali nije stigla', 'the product is broken // das Produkt ist kaputt // proizvod je pokvaren', 'she was charged twice // doppelt belastet // naplaćeno joj je dvaput'], 0, { a: '(Kurgusal bir şirketle kurgusal bir görüşme.) Temsilci: Yıldız Market müşteri hizmetleri, ben Onur, nasıl yardımcı olabilirim? Müşteri: Merhaba. Geçen salı bir kahve makinesi sipariş ettim. Uygulamada "teslim edildi" yazıyor ama bana hiçbir paket gelmedi. Temsilci: Çok üzgünüm. Kargo takip numaranızı alabilir miyim? Müşteri: Tabii, 4 8 2 7 1 9. Temsilci: Teşekkürler. Görünüşe göre paket yanlışlıkla komşu bir adrese bırakılmış. Kargo firmasıyla iletişime geçmek üzere bir kayıt açıyorum. Başvuru numaranız 1 1 5 0 3. Kırk sekiz saat içinde sizi arayacağız. Paket bulunamazsa ürün bedeli iade edilecektir. Müşteri: Peki, kırk sekiz saat içinde dönüş olmazsa? Temsilci: O zaman bu numarayla tekrar arayın, konu bir üst birime aktarılır.' }),
+      C('listen_select', 'What will happen if the parcel can\'t be found? // Was, wenn das Paket fehlt? // Šta ako se paket ne nađe?', ['the price will be refunded // der Preis wird erstattet // cijena će biti vraćena', 'she gets a voucher // ein Gutschein // dobit će vaučer', 'nothing // nichts // ništa'], 0, { a: 'Paket bulunamazsa ürün bedeli iade edilecektir.' }),
+      M('listen_match', [['sipariş günü', 'geçen salı'], ['ürün', 'kahve makinesi'], ['dönüş süresi', 'kırk sekiz saat'], ['başvuru numarası', '11503']], { a: 'Geçen salı bir kahve makinesi sipariş ettim. Başvuru numaranız 1 1 5 0 3. Kırk sekiz saat içinde sizi arayacağız.' }),
+      Z('listen_complete', 'Kargo firmasıyla iletişime geçmek ___ bir kayıt açıyorum.', ['üzere :: üzere,için de,gibi'], null, { a: 'Kargo firmasıyla iletişime geçmek üzere bir kayıt açıyorum.' }),
+      C('speaker_intention', '"O zaman bu numarayla tekrar arayın, konu bir üst birime aktarılır." – the representative… // Der Mitarbeiter … // Predstavnik…', ['explains the escalation path // erklärt die Eskalation // objašnjava sljedeći korak', 'refuses to help // verweigert Hilfe // odbija pomoći', 'ends the call rudely // legt unhöflich auf // grubo završava razgovor'], 0, { a: 'O zaman bu numarayla tekrar arayın, konu bir üst birime aktarılır.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: a firm, polite complaint e-mail with a clear demand and deadline. // Schreiben: eine bestimmte, höfliche Beschwerde-E-Mail. // Pisanje: odlučan, pristojan e-mail sa žalbom.',
+    r: 'sikayet talep-etmek magdur-olmak ayipli-mal',
+    v: [
+      ph('aksi takdirde', 'otherwise|failing that (formal) // andernfalls // u suprotnom'),
+      ph('yasal süre', 'statutory period|legal deadline // die gesetzliche Frist // zakonski rok'),
+      vb('kanıtlamak', 'kanıtlıyorum', 'to prove // beweisen // dokazati'),
+    ],
+    s: [
+      s('Sorun on gün içinde çözülmelidir; aksi takdirde hakem heyetine başvuracağım.', 'The problem must be solved within ten days; otherwise I will apply to the arbitration board. // Andernfalls wende ich mich an die Schlichtungsstelle. // Problem mora biti riješen u roku od deset dana; u suprotnom ću se obratiti arbitražnoj komisiji.', 'aksi takdirde'),
+      s('Cayma hakkımı yasal süre içinde kullandım.', 'I exercised my right of withdrawal within the statutory period. // Ich habe mein Widerrufsrecht fristgerecht ausgeübt. // Pravo na odustanak iskoristio sam u zakonskom roku.', 'yasal süre'),
+      s('Ödemeyi yaptığımı dekontla kanıtlayabilirim.', 'I can prove with the receipt that I made the payment. // Ich kann die Zahlung mit dem Beleg beweisen. // Uplatnicom mogu dokazati da sam platio.', 'kanıtlayabilirim'),
+    ],
+    x: [
+      C('correct_sentence_selection', 'Which sentence is a firm but polite demand? // Bestimmt, aber höflich? // Odlučno ali pristojno?', ['Ürün bedelinin 7 gün içinde iade edilmesini talep ediyorum.', 'Paramı hemen geri verin yoksa görürsünüz!', 'Belki bir ara paramı iade edersiniz.'], 0),
+      O('sentence_ordering', 'Order the complaint e-mail. // Ordne die E-Mail. // Poredaj e-mail.', 'Sayın Yetkili, || 12 Mayıs\'ta 48271 numaralı siparişle bir kahve makinesi satın aldım. || Ürün ilk kullanımda çalışmadı. || Ürünün yenisiyle değiştirilmesini ya da bedelinin iade edilmesini talep ediyorum. || Saygılarımla, Lejla Hodžić'),
+      I('sentence_transformation', 'Formal: Yoksa şikâyet ederim. → … şikâyette bulunacağım. // Formell. // Formalno.', 'Aksi takdirde şikâyette bulunacağım.|Aksi hâlde şikâyette bulunacağım.|Aksi halde şikâyette bulunacağım.'),
+      W('formal_email', 'Write a complaint e-mail (120–160 words) to a (fictional) online shop: the product you bought is faulty or not as described. Give order details, describe the problem, say what you have already done, make a clear demand with a deadline, and mention the next step (aksi takdirde…). Use at least one -mAk üzere. // Beschwerde-E-Mail (120–160 Wörter). // E-mail sa žalbom (120–160 riječi).', 120, 160, 'Konu: 48271 numaralı sipariş – arızalı ürün\n\nSayın Yetkili,\n\n12 Mayıs tarihinde sitenizden 48271 numaralı siparişle bir kahve makinesi satın aldım. Ürün 15 Mayıs\'ta elime ulaştı, ancak ilk kullanımda su sızdırmaya başladı ve cihaz kendiliğinden kapandı.\n\nAynı gün müşteri hizmetlerinizi aradım ve 11503 numaralı kayıt açıldı. Bana iki gün içinde dönüş yapılacağı söylendi, fakat aradan bir hafta geçmesine rağmen kimse benimle iletişime geçmedi.\n\nÜrünü incelenmek üzere size geri göndermeye hazırım. Ürünün yenisiyle değiştirilmesini ya da bedelinin 10 gün içinde iade edilmesini talep ediyorum. Aksi takdirde tüketici hakem heyetine başvuracağımı bildiririm.\n\nFotoğrafları ve faturayı ekte gönderiyorum.\n\nSaygılarımla,\nLejla Hodžić', ['order details // Bestelldaten // podaci o narudžbi', 'problem + steps taken // Problem + Schritte // problem + koraci', 'demand + deadline // Forderung + Frist // zahtjev + rok', '-mAk üzere'], { rubric: ['task', 'formality', 'structure', 'grammar'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: returning a faulty product in a shop – negotiating options (fictional). // Dialog: Rückgabe eines defekten Produkts. // Dijalog: vraćanje neispravnog proizvoda.',
+    r: 'kusurlu degisim fis iade garanti-belgesi',
+    v: [
+      ph('fiyat farkı', 'price difference // die Preisdifferenz // razlika u cijeni'),
+      v('kibarca', 'adverb', 'politely // höflich // pristojno|ljubazno'),
+      adj('ayıplı', 'defective (legal term for goods) // mangelhaft // s nedostatkom|neispravan'),
+      n('güvence', 'assurance|guarantee|security // die Zusicherung|Sicherheit // jamstvo|sigurnost'),
+    ],
+    s: [
+      s('Daha pahalı modeli alırsanız fiyat farkını ödemeniz gerekir.', 'If you take the more expensive model you\'ll need to pay the difference. // Beim teureren Modell zahlen Sie die Differenz. // Ako uzmete skuplji model, morate platiti razliku u cijeni.', 'fiyat farkını'),
+      s('Sesini yükseltmeden, kibarca ama kararlı bir şekilde konuştu.', 'She spoke politely but firmly, without raising her voice. // Sie sprach höflich, aber bestimmt. // Govorila je pristojno ali odlučno, bez povišenja tona.', 'kibarca'),
+      s('Ayıplı bir ürün için satıcı sorumludur.', 'The seller is responsible for a defective product. // Für mangelhafte Ware haftet der Verkäufer. // Za proizvod s nedostatkom odgovoran je prodavac.', 'Ayıplı'),
+      s('Bize bunun bir daha olmayacağına dair bir güvence verdiler.', 'They gave us an assurance that it won\'t happen again. // Sie versicherten uns, dass es nicht wieder passiert. // Dali su nam jamstvo da se to neće ponoviti.', 'güvence'),
+    ],
+    d: dl('Arızalı süpürge // Der defekte Staubsauger // Neispravan usisivač', 'Fictional: Amra returns a three-week-old vacuum cleaner to an electronics shop. // Fiktiv: Amra bringt einen Staubsauger zurück. // Izmišljeno: Amra vraća usisivač star tri sedmice.', [
+      ['Amra', 'Merhaba, bu süpürgeyi üç hafta önce buradan aldım. Dün aniden çalışmayı bıraktı. Fişi ve garanti belgesi yanımda.', 'Hello, I bought this vacuum cleaner here three weeks ago. Yesterday it suddenly stopped working. I have the receipt and the warranty card with me. // Hallo, ich habe diesen Staubsauger vor drei Wochen hier gekauft. Gestern ging er plötzlich aus. Beleg und Garantieschein habe ich dabei. // Dobar dan, ovaj usisivač sam ovdje kupila prije tri sedmice. Jučer je odjednom prestao raditi. Račun i garantni list su kod mene.'],
+      ['Satış görevlisi', 'Geçmiş olsun. Garanti kapsamında hemen servise gönderebiliriz. Onarılmak üzere gönderilen ürünler genelde iki üç hafta içinde döner.', 'Sorry to hear that. We can send it to the service centre under warranty straight away. Products sent for repair usually come back within two or three weeks. // Das tut mir leid. Wir schicken ihn auf Garantie zur Reparatur; das dauert meist zwei, drei Wochen. // Žao mi je. Možemo ga odmah poslati u servis pod garancijom. Proizvodi poslani na popravku obično se vrate za dvije-tri sedmice.'],
+      ['Amra', 'Üç hafta çok uzun, evde küçük çocuklar var. Ürün yepyeni ve ilk ayında bozuldu. Onarım yerine yenisiyle değiştirmenizi rica ediyorum.', 'Three weeks is too long; I have small children at home. The product is brand new and broke in its first month. I\'d like you to replace it rather than repair it. // Drei Wochen sind zu lang, ich habe kleine Kinder. Das Gerät ist neu und ging im ersten Monat kaputt. Ich möchte statt Reparatur einen Umtausch. // Tri sedmice je predugo, kod kuće imam malu djecu. Proizvod je potpuno nov i pokvario se u prvom mjesecu. Molim vas da ga zamijenite novim umjesto popravke.'],
+      ['Satış görevlisi', 'Anlıyorum. Aynı modelden stokta kalmadı maalesef. Bir üst modeli verebilirim, ama o zaman fiyat farkını ödemeniz gerekir.', 'I understand. Unfortunately we\'re out of stock of the same model. I can give you the next model up, but then you\'d need to pay the difference. // Leider ist das Modell nicht vorrätig. Das bessere Modell geht, aber mit Aufpreis. // Razumijem. Nažalost, istog modela nema na zalihi. Mogu vam dati jači model, ali onda morate platiti razliku u cijeni.'],
+      ['Amra', 'Kusura bakmayın ama ürünün ayıplı çıkması benim hatam değil. Benim için ya aynı değerde başka bir model ya da paramın iadesi uygun olur.', 'Forgive me, but it isn\'t my fault the product turned out defective. Either another model of the same value or a refund would suit me. // Entschuldigung, aber dass das Gerät mangelhaft ist, ist nicht meine Schuld. Ein gleichwertiges Modell oder Geld zurück wäre mir recht. // Izvinite, ali nije moja krivica što je proizvod neispravan. Odgovarao bi mi ili drugi model iste vrijednosti ili povrat novca.'],
+      ['Satış görevlisi', 'Haklısınız. Müdürümüzle konuştum: Bir üst modeli fiyat farkı almadan veriyoruz. Yeni garanti belgenizi de hazırlıyorum.', 'You\'re right. I\'ve spoken to our manager: we\'ll give you the next model up without charging the difference. I\'ll prepare your new warranty card too. // Sie haben recht. Der Chef sagt: Sie bekommen das bessere Modell ohne Aufpreis. // Imate pravo. Razgovarao sam sa šefom: dajemo vam jači model bez doplate. Pripremam i novi garantni list.'],
+      ['Amra', 'Çok teşekkür ederim, anlayışınız için sağ olun.', 'Thank you very much, thanks for your understanding. // Vielen Dank für Ihr Verständnis. // Hvala vam puno na razumijevanju.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'What did the shop first offer? // Was bot der Laden zuerst an? // Šta je prodavnica prvo ponudila?', ['repair under warranty // Reparatur auf Garantie // popravku pod garancijom', 'a refund // Geld zurück // povrat novca', 'a discount // Rabatt // popust'], 0),
+      C('dialogue_comprehension', 'How does it end? // Wie endet es? // Kako se završava?', ['she gets a better model at no extra cost // besseres Modell ohne Aufpreis // dobija bolji model bez doplate', 'she pays the difference // sie zahlt drauf // plaća razliku', 'she leaves angry // sie geht wütend // odlazi ljuta'], 0),
+      C('speaker_intention', 'Amra: "Kusura bakmayın ama ürünün ayıplı çıkması benim hatam değil." – function? // Funktion? // Funkcija?', ['politely refusing to pay extra // höflich Aufpreis ablehnen // pristojno odbija doplatu', 'apologising for a mistake // sich entschuldigen // izvinjava se zbog greške', 'accepting the offer // Angebot annehmen // prihvata ponudu'], 0),
+      C('appropriate_response', 'The clerk says: "Bu ürün garanti kapsamı dışında." You believe it is within warranty. // Du glaubst, es ist Garantie. // Vjeruješ da je pod garancijom.', ['Garanti belgesine göre süre henüz dolmadı; birlikte bakabilir miyiz?', 'O zaman çöpe atarım.', 'Siz bilirsiniz, hoşça kalın.'], 0),
+      R('roleplay', 'You bought shoes online; they arrived in the wrong size and the shop wants you to pay return shipping. Negotiate politely. // Falsche Schuhgröße, Rückversand soll bezahlt werden. // Pogrešna veličina cipela, trebaš platiti povratnu dostavu.', [
+        ['Mağaza', 'İade kargosunun ücreti müşteriye aittir, maalesef.', 'Unfortunately the return shipping is paid by the customer. // Rückversand zahlt der Kunde. // Nažalost, povratnu dostavu plaća kupac.'],
+        ['Sen', '…', true],
+        ['Mağaza', 'Hmm, siparişinize bakıyorum… Evet, 38 yerine 40 gönderilmiş.', 'Hmm, I\'m looking at your order… Yes, a 40 was sent instead of 38. // Ja, statt 38 wurde 40 geschickt. // Hmm, gledam narudžbu… Da, poslan je 40 umjesto 38.'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: 'On condition that: -mAk şartıyla / koşuluyla, -mAk kaydıyla; contrast with -mAk üzere and -sA. // Unter der Bedingung, dass … // Pod uslovom da…',
+    r: 'cayma-hakki iade-etmek fatura',
+    v: [
+      ph('şartıyla', 'on condition that (after -mAk) // unter der Bedingung, dass // pod uslovom da'),
+      ph('koşuluyla', 'provided that (after -mAk) // vorausgesetzt, dass // pod uslovom da|ukoliko'),
+      ph('haksız şart', 'unfair contract term // die missbräuchliche Klausel // nepošten ugovorni uslov'),
+    ],
+    s: [
+      s('Etiketi çıkarılmamış olması şartıyla ürünü değiştirebilirsiniz.', 'You can exchange the product on condition that the label hasn\'t been removed. // Umtausch nur mit Etikett. // Proizvod možete zamijeniti pod uslovom da etiketa nije skinuta.', 'şartıyla'),
+      s('Ayın sonunda ödemek koşuluyla krediyi onayladılar.', 'They approved the loan provided it\'s paid at the end of the month. // Kredit genehmigt, vorausgesetzt Zahlung zum Monatsende. // Odobrili su kredit pod uslovom da se plati krajem mjeseca.', 'koşuluyla'),
+      s('Sözleşmedeki bu madde açıkça haksız şarttır.', 'This clause in the contract is clearly an unfair term. // Diese Klausel ist eindeutig missbräuchlich. // Ova odredba ugovora je očito nepošten uslov.', 'haksız şart'),
+    ],
+    g: gn('tr-g-mek-uzere', 'Expressing conditions formally: -mAk şartıyla / -mAk koşuluyla / -mAk kaydıyla = on condition that, provided that. Ürünü kullanmamış olmak şartıyla 14 gün içinde iade edebilirsiniz. Faturayı getirmeniz koşuluyla değişim yapılır (with a possessive: -mAnIz koşuluyla). -mAk kaydıyla is very formal (contracts). Compare: -sA (if, neutral): Fatura getirirseniz değiştiririz. -mAk üzere (on the understanding that, agreed purpose): Geri vermek üzere ödünç aldım. -DIğI sürece (as long as): Etiketi durduğu sürece değiştirebilirsiniz. // Formelle Bedingungen: -mAk şartıyla / koşuluyla / kaydıyla = unter der Bedingung, vorausgesetzt. Ürünü kullanmamış olmak şartıyla 14 gün içinde iade edebilirsiniz. Faturayı getirmeniz koşuluyla değişim yapılır. kaydıyla sehr formell (Verträge). Vergleich: -sA (wenn), -mAk üzere (mit der Abmachung), -DIğI sürece (solange). // Formalni uslovi: -mAk şartıyla / koşuluyla / kaydıyla = pod uslovom da. Ürünü kullanmamış olmak şartıyla 14 gün içinde iade edebilirsiniz. Faturayı getirmeniz koşuluyla değişim yapılır. kaydıyla vrlo formalno (ugovori). Poređenje: -sA (ako), -mAk üzere (uz dogovor), -DIğI sürece (sve dok).', [
+      ['Kutusu açılmamış olmak şartıyla iade kabul edilir.', 'Returns are accepted provided the box hasn\'t been opened. // Rückgabe nur ungeöffnet. // Povrat se prihvata pod uslovom da kutija nije otvorena.'],
+      ['Faturanızı getirmeniz koşuluyla ürünü değiştirebiliriz.', 'We can exchange the product provided you bring your invoice. // Mit Rechnung können wir umtauschen. // Proizvod možemo zamijeniti pod uslovom da donesete račun.'],
+    ]),
+    x: [
+      I('sentence_transformation', 'Formal condition: Fişi getirirsen değiştiririz. → Fişi getirmen … değiştiririz. // Formelle Bedingung. // Formalni uslov.', 'Fişi getirmen şartıyla değiştiririz.|Fişi getirmen koşuluyla değiştiririz.'),
+      C('tense_selection', 'Ürünü kullanmamış ___ şartıyla iade edebilirsiniz.', ['olmak', 'olursa', 'olduğu'], 0),
+      M('word_matching', [['-mAk şartıyla', 'on condition that // unter der Bedingung // pod uslovom'], ['-DIğI sürece', 'as long as // solange // sve dok'], ['-mAk üzere', 'on the understanding that // mit der Abmachung // uz dogovor da'], ['-sA', 'if // wenn // ako']]),
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist korrekt? // Koja rečenica je tačna?', ['Faturanızı getirmeniz koşuluyla değişim yapılır.', 'Faturanızı getirirseniz koşuluyla değişim yapılır.', 'Faturanızı getirmek koşuluyla değişim yaparsanız.'], 0),
+      W('short_message', 'Write the return policy of a (fictional) small shop (40–60 words) using şartıyla / koşuluyla and -DIğI sürece. // Rückgaberegeln eines Ladens. // Pravila povrata male prodavnice.', 40, 60, 'İADE VE DEĞİŞİM KOŞULLARIMIZ (kurgusal)\n\nÜrünler, etiketi çıkarılmamış olmak şartıyla 14 gün içinde değiştirilebilir. İade, faturanın ibraz edilmesi koşuluyla yapılır. İç çamaşırı ve küpe gibi hijyen ürünleri iade alınmaz. Ürün garanti süresi içinde olduğu sürece ücretsiz onarım yapılır.', ['şartıyla / koşuluyla', '-DIğI sürece', 'clear rules // klare Regeln // jasna pravila']),
+    ],
+  },
+  8: {
+    i: 'Culture: consumer arbitration boards (tüketici hakem heyeti) and basic consumer rights in Türkiye. // Kultur: Verbraucherschlichtung in der Türkei. // Kultura: potrošačke arbitražne komisije.',
+    r: 'tuketici-hakem-heyeti e-devlet ayipli-mal cayma-hakki',
+    v: [
+      ph('tüketici mahkemesi', 'consumer court // das Verbrauchergericht // potrošački sud'),
+      n('bilirkişi', 'expert witness|court expert // der Sachverständige // vještak'),
+      ph('mesafeli satış', 'distance selling (online/phone) // der Fernabsatz // prodaja na daljinu'),
+      ph('seçimlik hak', 'elective right (buyer\'s choice of remedy) // das Wahlrecht (des Käufers) // pravo izbora (kupca)'),
+    ],
+    s: [
+      s('Tutar yüksek olduğu için dava tüketici mahkemesinde görüldü.', 'Because the amount was high, the case was heard in the consumer court. // Wegen des hohen Betrags ging es vors Verbrauchergericht. // Pošto je iznos bio visok, slučaj je razmatran na potrošačkom sudu.', 'tüketici mahkemesinde'),
+      s('Heyet, cihazı incelemek üzere bir bilirkişi görevlendirdi.', 'The board appointed an expert to examine the device. // Die Stelle beauftragte einen Sachverständigen. // Komisija je imenovala vještaka da pregleda uređaj.', 'bilirkişi'),
+      s('Mesafeli satışlarda tüketicinin cayma hakkı vardır.', 'In distance selling the consumer has a right of withdrawal. // Beim Fernabsatz gibt es ein Widerrufsrecht. // Kod prodaje na daljinu potrošač ima pravo na odustanak.', 'Mesafeli satışlarda'),
+      s('Ayıplı mal durumunda seçimlik hakkı kullanmak tüketiciye aittir.', 'With defective goods, it\'s up to the consumer to choose the remedy. // Bei Mängeln wählt der Verbraucher das Recht. // Kod robe s nedostatkom, izbor prava pripada potrošaču.', 'seçimlik hakkı'),
+    ],
+    c: 'In Türkiye consumer rights are set out mainly in the Consumer Protection Law (Law No. 6502). If a product is defective (ayıplı mal), the consumer can generally choose one of four remedies (seçimlik haklar): withdraw from the contract and get the money back, keep the product with a price reduction, have it repaired free of charge, or have it replaced with a non-defective one. For new products such as electronics, the statutory guarantee period is at least two years. For purchases made at a distance – online or by phone (mesafeli satış) – the consumer usually has a 14-day right of withdrawal (cayma hakkı) without giving a reason, with some exceptions (e.g. personalised or perishable goods). If a shop or company does not solve the problem, the consumer can apply to a consumer arbitration board (tüketici hakem heyeti), which exists in every province and district. Applications are free of charge and can be made in person or online via e-Devlet. Each year a monetary limit is set: disputes below it go to the arbitration board, larger ones to the consumer court (tüketici mahkemesi). The board can ask an expert (bilirkişi) to examine the product. Many people in Türkiye also post complaints publicly on complaint websites, which can push companies to respond quickly. In Bosnia and Herzegovina, consumer protection is handled by consumer protection laws, the Ombudsman for Consumer Protection in BiH and consumer associations; the details differ, so it is worth checking the current rules in each country. // In der Türkei regelt vor allem das Verbraucherschutzgesetz (Nr. 6502) die Rechte. Bei mangelhafter Ware (ayıplı mal) kann der Verbraucher grundsätzlich zwischen vier Rechten wählen: Rücktritt mit Geld zurück, Preisminderung, kostenlose Reparatur oder Ersatz. Für neue Produkte wie Elektronik gilt eine gesetzliche Garantie von mindestens zwei Jahren. Bei Fernabsatz (online/telefonisch) gilt meist ein 14-tägiges Widerrufsrecht ohne Begründung, mit Ausnahmen (z. B. personalisierte oder verderbliche Waren). Löst der Händler das Problem nicht, wendet man sich an die Verbraucherschlichtungsstelle (tüketici hakem heyeti), die es in jeder Provinz und jedem Bezirk gibt; Anträge sind kostenlos, auch online über e-Devlet. Eine jährlich festgelegte Wertgrenze entscheidet zwischen Schlichtungsstelle und Verbrauchergericht. Die Stelle kann einen Sachverständigen (bilirkişi) beauftragen. Viele posten Beschwerden auch öffentlich auf Beschwerdeportalen. In Bosnien und Herzegowina gibt es Verbraucherschutzgesetze, den Ombudsmann für Verbraucherschutz und Verbraucherverbände; die Details unterscheiden sich. // U Turskoj prava potrošača uglavnom uređuje Zakon o zaštiti potrošača (br. 6502). Ako je proizvod neispravan (ayıplı mal), potrošač u pravilu bira jedno od četiri prava: raskid ugovora i povrat novca, sniženje cijene, besplatnu popravku ili zamjenu ispravnim proizvodom. Za nove proizvode poput elektronike zakonska garancija je najmanje dvije godine. Kod kupovine na daljinu (internet, telefon) potrošač obično ima pravo na odustanak od 14 dana bez obrazloženja, uz izuzetke (npr. personalizirana ili kvarljiva roba). Ako trgovac ne riješi problem, potrošač se može obratiti potrošačkoj arbitražnoj komisiji (tüketici hakem heyeti), koja postoji u svakoj provinciji i okrugu; prijave su besplatne, i putem e-Devleta. Svake godine određuje se novčani prag: manji sporovi idu komisiji, veći potrošačkom sudu. Komisija može angažovati vještaka (bilirkişi). Mnogi u Turskoj žalbe objavljuju i javno na web-stranicama za pritužbe. U Bosni i Hercegovini postoje zakoni o zaštiti potrošača, Ombudsmen za zaštitu potrošača u BiH i udruženja potrošača; detalji se razlikuju.',
+    x: [
+      K('word_categorization', [['the four elective rights // die vier Wahlrechte // četiri prava izbora', ['sözleşmeden dönme', 'bedelden indirim', 'ücretsiz onarım', 'ayıpsız misliyle değişim']], ['not one of them // keins davon // nije među njima', ['hediye çeki', 'ücretsiz kargo', 'özür mektubu']]]),
+      C('true_false', 'Applications to a consumer arbitration board are free of charge. // Anträge sind kostenlos. // Prijave su besplatne.', TF, 0),
+      C('mc_comprehension', 'What decides whether a dispute goes to the board or to court? // Was entscheidet? // Šta odlučuje?', ['a monetary limit set each year // eine jährliche Wertgrenze // godišnji novčani prag', 'the customer\'s age // das Alter // starost kupca', 'the shop\'s size // die Größe des Ladens // veličina prodavnice'], 0),
+      C('specific_information', 'How long is the usual right of withdrawal for online purchases? // Wie lange? // Koliko traje?', ['14 days // 14 Tage // 14 dana', '2 years // 2 Jahre // 2 godine', '3 days // 3 Tage // 3 dana'], 0),
+      W('open_question', 'Have you or someone you know ever had a consumer problem? How was it solved, and would the Turkish system have helped? (80–110 words) // Ein Verbraucherproblem? // Potrošački problem?', 80, 110, 'Geçen yıl annem internetten bir çamaşır makinesi aldı. Makine ilk haftada arıza verdi ama satıcı firma iki ay boyunca sadece "servis gelecek" dedi. Sonunda annem Sarajevo\'daki bir tüketici derneğine başvurdu ve onların yardımıyla makine yenisiyle değiştirildi. Bence Türkiye\'deki hakem heyeti sistemi çok pratik, çünkü başvuru ücretsiz ve internetten yapılabiliyor. Ayrıca tüketicinin dört seçimlik hakkı olması da önemli: Satıcı değil, tüketici neyi istediğine karar veriyor.', ['the problem // das Problem // problem', 'solution // Lösung // rješenje', 'comparison // Vergleich // poređenje']),
+    ],
+  },
+  9: {
+    i: 'Speaking: standing up for yourself politely – insisting without being rude. // Sprechen: höflich, aber bestimmt auftreten. // Govor: pristojno se zauzeti za sebe.',
+    r: 'israr-etmek sabir kizgin cozum',
+    v: [
+      adj('ısrarcı', 'insistent|persistent // beharrlich|hartnäckig // uporan'),
+      ph('hak etmek', 'to deserve // verdienen // zaslužiti'),
+    ],
+    s: [
+      s('Kibar ama ısrarcı olursanız genelde sonuç alırsınız.', 'If you\'re polite but persistent, you usually get results. // Höflich, aber hartnäckig – so kommt man meist ans Ziel. // Ako ste pristojni ali uporni, obično postignete rezultat.', 'ısrarcı'),
+      s('Bu kadar beklemeyi hak etmiyorum.', 'I don\'t deserve to wait this long. // So lange zu warten habe ich nicht verdient. // Ne zaslužujem ovoliko čekati.', 'hak etmiyorum'),
+    ],
+    x: [
+      K('word_categorization', [['polite & firm // höflich & bestimmt // pristojno i odlučno', ['Anlıyorum, ancak bu benim hakkım.', 'Bir yetkiliyle görüşmek istiyorum.', 'Bu konuda yazılı bir cevap rica ediyorum.']], ['rude or too weak // unhöflich oder zu schwach // nepristojno ili preslabo', ['Siz ne biçim insanlarsınız!', 'Peki, önemli değil, boş verin.', 'Bağırırsam belki dinlersiniz.']]]),
+      P('spoken_dialogue', { q: 'A call-centre agent keeps saying "Sistemde görünmüyor." Respond politely but firmly: summarise the facts, state your request and ask for a reference number. // Höflich, aber bestimmt reagieren. // Reaguj pristojno ali odlučno.', m: 'Anlıyorum, ama ürünü on gün önce sipariş ettim ve ödeme kartımdan çekildi. Elimde sipariş onayının ekran görüntüsü var. Sizden ricam, konuyu bir üst birime aktarmanız ve bana bir başvuru numarası vermeniz. Böylece takip edebilirim.', e: ['anlıyorum', 'elimde', 'ricam', 'başvuru numarası'] }),
+      P('presentation', { q: 'Give a 1–2 minute talk with tips: "How to complain successfully". Give at least three tips and use aksi takdirde or -mAk şartıyla once. // Kurzer Vortrag: erfolgreich reklamieren. // Kratko izlaganje: kako se uspješno žaliti.', m: 'Başarılı bir şikâyet için üç önerim var. Birincisi, sakin kalın; bağırmak sizi haklıyken haksız duruma düşürebilir. İkincisi, her şeyi belgeleyin: fatura, fotoğraf, ekran görüntüsü ve görüştüğünüz kişinin adı. Üçüncüsü, ne istediğinizi açıkça söyleyin ve bir süre belirtin; örneğin "Ürünün bir hafta içinde değiştirilmesini rica ediyorum, aksi takdirde hakem heyetine başvuracağım." Kısacası: kibar olun ama vazgeçmeyin.', e: ['birincisi', 'ikincisi', 'üçüncüsü', 'aksi takdirde'] }),
+      C('appropriate_response', 'The manager finally offers a full refund. You… // Der Manager bietet Geld zurück. // Menadžer nudi povrat novca.', ['Teşekkür ederim, bu çözüm benim için uygun.', 'Neden daha önce yapmadınız? Rezalet!', 'Hmm, belki.'], 0),
+      P('read_aloud', { t: 'Anlıyorum, ancak ürünün ayıplı çıkması benim hatam değil; bu yüzden paramın iadesini rica ediyorum.' }),
+    ],
+  },
+  10: {
+    i: 'Chapter review: consumer rights, complaints, -mAk üzere and -mAk şartıyla. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('Cihaz incelenmek üzere servise gönderildi; garanti süresi dolmadığı için ücret alınmayacak.', 'The device was sent to the service centre for inspection; since the warranty hasn\'t expired, there will be no charge. // Das Gerät wurde zur Prüfung geschickt; Garantie läuft noch, also kostenlos. // Uređaj je poslan u servis na pregled; pošto garancija nije istekla, neće se naplatiti.', 'incelenmek üzere'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Sipariş vermek ___ ki "son iki ürün" yazısını gördüm. Ödeme sayfasında ___ ücretler vardı. Etiketi çıkarılmamış olmak ___ ürünü iade ettim. Sorun çözülmezse, aksi ___ hakem heyetine başvuracağım.', ['üzereydim :: üzereydim,için,gibi', 'gizli :: gizli,güvenilir,sahte', 'şartıyla :: şartıyla,üzere,sürece', 'takdirde :: takdirde,hâlinde,şartıyla']),
+      M('word_matching', [['ayıplı', 'defective // mangelhaft // neispravan'], ['bilirkişi', 'expert witness // Sachverständiger // vještak'], ['ekran görüntüsü', 'screenshot // Screenshot // snimak ekrana'], ['dolandırıcılık', 'fraud // Betrug // prevara'], ['güvence', 'assurance // Zusicherung // jamstvo']]),
+      I('grammar_correction', 'Correct: Faturayı getirirseniz koşuluyla değiştiririz. // Korrigiere. // Ispravi.', 'Faturayı getirmeniz koşuluyla değiştiririz.|Faturayı getirirseniz değiştiririz.'),
+      C('reverse_translation', 'The film is about to start. // Der Film fängt gleich an. // Film samo što nije počeo.', ['Film başlamak üzere.', 'Film başlamak için.', 'Film başladı üzere.'], 0),
+      C('listen_select', 'What does the announcement say? // Was sagt die Durchsage? // Šta kaže obavještenje?', ['the store is about to close // der Laden schließt gleich // prodavnica se upravo zatvara', 'there\'s a new discount // neuer Rabatt // novi popust', 'a child is lost // ein Kind ist verloren // izgubljeno je dijete'], 0, { a: 'Değerli müşterilerimiz, mağazamız kapanmak üzeredir. Lütfen alışverişinizi tamamlayarak kasalara ilerleyiniz.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Ürün onarılmak üzere servise gönderildi.', { a: 'Ürün onarılmak üzere servise gönderildi.' }),
+      C('scenario_decision', 'You get an SMS: "Kargonuz depoda bekliyor, 9,90 TL ödeyin" with a link. You didn\'t order anything. Best action? // Du bekommst eine Paket-SMS mit Link. // Dobiješ SMS o pošiljci s linkom.', ['Don\'t click; check in the official app if needed. // Nicht klicken; ggf. offizielle App prüfen. // Ne klikati; po potrebi provjeriti u službenoj aplikaciji.', 'Pay quickly before it\'s returned. // Schnell zahlen. // Brzo platiti.', 'Reply with your card number. // Mit Kartennummer antworten. // Odgovoriti brojem kartice.'], 0),
+      R('free_conversation', 'A friend wants to buy a very cheap phone from an unknown website. Discuss the risks and give advice. // Ein Freund will ein billiges Handy von einer unbekannten Seite kaufen. // Prijatelj želi kupiti jeftin telefon s nepoznate stranice.', [
+        ['Arkadaş', 'Bak, şu sitede son model telefon yarı fiyatına! Hemen alayım mı?', 'Look, the latest phone at half price on this site! Shall I buy it right away? // Schau, das neueste Handy zum halben Preis! // Vidi, najnoviji telefon upola cijene! Da ga odmah kupim?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Ama yorumlar çok iyi, hepsi beş yıldız.', 'But the reviews are great, all five stars. // Aber die Bewertungen sind super. // Ali recenzije su odlične, sve pet zvjezdica.'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+};
+ch[10].r = rev(ch);
+module.exports = ch;

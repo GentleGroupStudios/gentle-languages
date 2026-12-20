@@ -1,0 +1,178 @@
+{
+  "id": "tr-b2-c27-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: a five-minute presentation – opening, structure signposts, intonation, pauses, closing.",
+    "de": "Sprechen: eine Fünf-Minuten-Präsentation.",
+    "bs": "Govor: prezentacija od pet minuta."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-tonlama",
+      "t": "tonlama",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "intonation"
+        ],
+        "de": [
+          "die Intonation",
+          "Intonation"
+        ],
+        "bs": [
+          "intonacija"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-es-vermek",
+      "t": "es vermek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to pause (briefly)"
+        ],
+        "de": [
+          "eine Pause machen"
+        ],
+        "bs": [
+          "napraviti stanku"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-hitabet",
+    "tr-v-diksiyon",
+    "tr-v-duraklama",
+    "tr-v-beden-dili"
+  ],
+  "sentences": [
+    {
+      "t": "Soru cümlelerinde tonlama sonda yükselir.",
+      "translations": {
+        "en": [
+          "In questions the intonation rises at the end."
+        ],
+        "de": [
+          "Bei Fragen steigt die Intonation am Ende."
+        ],
+        "bs": [
+          "U upitnim rečenicama intonacija na kraju raste."
+        ]
+      },
+      "focus": "tonlama"
+    },
+    {
+      "t": "Önemli rakamı söylemeden önce bir an es verdi.",
+      "translations": {
+        "en": [
+          "She paused for a moment before saying the key figure."
+        ],
+        "de": [
+          "Vor der wichtigen Zahl machte sie eine kurze Pause."
+        ],
+        "bs": [
+          "Prije važne brojke napravila je kratku stanku."
+        ]
+      },
+      "focus": "es verdi"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Sözlerime … ile başlamak istiyorum.",
+          "right": {
+            "en": "opening",
+            "de": "Eröffnung",
+            "bs": "uvod"
+          }
+        },
+        {
+          "left": "İkinci olarak şuna değinmek istiyorum…",
+          "right": {
+            "en": "signpost",
+            "de": "Überleitung",
+            "bs": "prijelaz"
+          }
+        },
+        {
+          "left": "Kısacası…",
+          "right": {
+            "en": "summary",
+            "de": "Zusammenfassung",
+            "bs": "sažetak"
+          }
+        },
+        {
+          "left": "Dinlediğiniz için teşekkür ederim.",
+          "right": {
+            "en": "closing",
+            "de": "Schluss",
+            "bs": "završetak"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the parts of a five-minute talk.",
+        "de": "Ordne den Vortrag.",
+        "bs": "Poredaj dijelove govora."
+      },
+      "items": [
+        "Değerli konuklar, size bir soruyla başlamak istiyorum.",
+        "Bugün üç noktaya değineceğim.",
+        "İlk olarak sorunun boyutlarına bakalım.",
+        "Son olarak somut bir öneride bulunmak istiyorum.",
+        "Kısacası, değişim küçük adımlarla başlar; dinlediğiniz için teşekkürler."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Give a five-minute (here: 2–3 minute) presentation on a topic you know well: an engaging opening, three signposted points, at least two advanced postpositions, a pause before your key message, a short summary and a closing.",
+        "de": "Halte eine Präsentation.",
+        "bs": "Održi prezentaciju."
+      },
+      "modelAnswer": "Değerli arkadaşlar, size bir soruyla başlamak istiyorum: Dün kaç saat ekrana baktınız? … Bugün sizinle dijital dinlenme üzerine konuşacağım ve üç noktaya değineceğim. İlk olarak, sorunun boyutu: Birçok araştırmaya göre gençler günde saatlerce ekran başında. İkinci olarak, etkileri: Uyku bakımından da dikkat bakımından da bunun bedeli var. Üçüncü olarak, çözüm. … Ana mesajım şu: Ekranı tamamen bırakmak gerekmez; ama her gün ekransız bir saat ayırmak mümkün. Kısacası, bugünden itibaren küçük bir adım atabiliriz. Dinlediğiniz için teşekkür ederim.",
+      "expected": [
+        "bir soruyla başlamak",
+        "üç noktaya değineceğim",
+        "ilk olarak / ikinci olarak",
+        "bakımından",
+        "itibaren",
+        "kısacası"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "You lose your thread in the middle of your talk. What do you say?",
+        "de": "Du verlierst den Faden.",
+        "bs": "Izgubiš nit."
+      },
+      "options": [
+        "Bir saniye, notlarıma bakayım… Evet, ikinci noktaya geçiyordum.",
+        "Özür dilerim, sunumu bitiriyorum.",
+        "Şey… eee… şey…"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Yoğun ilgiye rağmen salonumuz sınırlı; bu nedenle gelecek yıldan itibaren konferansı iki gün boyunca düzenleyeceğiz."
+    }
+  ]
+}

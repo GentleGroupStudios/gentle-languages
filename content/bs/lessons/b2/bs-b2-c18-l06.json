@@ -1,0 +1,241 @@
+{
+  "id": "bs-b2-c18-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Regret: da sam bar …, da nisam …, žao mi je što …",
+    "de": "Bedauern: hätte ich doch …",
+    "tr": "Pişmanlık: keşke …"
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-da-sam-bar",
+      "t": "da sam bar",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "if only I had …"
+        ],
+        "de": [
+          "hätte ich doch …"
+        ],
+        "tr": [
+          "keşke … (geçmiş)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kajati-se",
+      "t": "kajati se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "kajem",
+        "3pl": "kaju",
+        "perfekat-m": "kajao"
+      },
+      "translations": {
+        "en": [
+          "to regret",
+          "to repent"
+        ],
+        "de": [
+          "bereuen"
+        ],
+        "tr": [
+          "pişman olmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-propustena-prilika",
+      "t": "propuštena prilika",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "propuštene prilike",
+      "translations": {
+        "en": [
+          "missed opportunity"
+        ],
+        "de": [
+          "die verpasste Chance",
+          "verpasste Chance"
+        ],
+        "tr": [
+          "kaçırılmış fırsat"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-propustiti"
+  ],
+  "sentences": [
+    {
+      "t": "Da sam bar ranije potražila pomoć, ne bih toliko patila.",
+      "alt": [
+        "Da sam bar ranije potražio pomoć, ne bih toliko patio."
+      ],
+      "translations": {
+        "en": [
+          "If only I had sought help earlier, I wouldn’t have suffered so much.",
+          "If only I had sought help earlier, I wouldn't have suffered so much."
+        ],
+        "de": [
+          "Hätte ich doch früher Hilfe gesucht, hätte ich nicht so gelitten."
+        ],
+        "tr": [
+          "Keşke daha önce yardım isteseydim, bu kadar acı çekmezdim."
+        ]
+      },
+      "focus": "Da sam bar"
+    },
+    {
+      "t": "Ne kajem se zbog onoga što sam uradio, nego zbog onoga što nisam.",
+      "alt": [
+        "Ne kajem se zbog onoga što sam uradila, nego zbog onoga što nisam."
+      ],
+      "translations": {
+        "en": [
+          "I don’t regret what I did, but what I didn’t do.",
+          "I don't regret what I did, but what I didn't do."
+        ],
+        "de": [
+          "Ich bereue nicht, was ich getan habe, sondern was ich nicht getan habe."
+        ],
+        "tr": [
+          "Yaptıklarıma değil, yapmadıklarıma pişmanım."
+        ]
+      },
+      "focus": "kajem"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-conditional-past",
+    "summary": {
+      "en": "Regret about the past: da sam bar + perfect (Da sam bar učio! – If only I had studied!), da nisam + perfect (Da nisam rekla …), and the full past conditional: Da sam znao, bio bih došao / došao bih (If I had known, I would have come). Also: žao mi je što + perfect (I’m sorry that …), kajem se što/zbog … In speech the simple conditional (došao bih) is far more common than bio bih došao.",
+      "de": "Bedauern: da sam bar + Perfekt; da nisam + Perfekt; Da sam znao, došao bih / bio bih došao. Mündlich meist došao bih.",
+      "tr": "Pişmanlık: da sam bar + perfekat; da nisam + perfekat; Da sam znao, došao bih / bio bih došao. Konuşmada genellikle došao bih."
+    },
+    "examples": [
+      {
+        "t": "Da nisam propustio tu priliku, danas bih radio u inostranstvu.",
+        "translations": {
+          "en": "If I hadn’t missed that opportunity, I would be working abroad today.",
+          "de": "Hätte ich die Chance nicht verpasst, würde ich heute im Ausland arbeiten.",
+          "tr": "O fırsatı kaçırmasaydım, bugün yurt dışında çalışıyor olurdum."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Express regret: “Nisam rekla istinu.” → Da sam bar …",
+        "de": "Bedauern ausdrücken:",
+        "tr": "Pişmanlık bildirin:"
+      },
+      "answers": [
+        "Da sam bar rekla istinu!",
+        "Da sam bar rekla istinu."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Da sam znao da si bolesna, ___ bih ti. :: došao,dođem,dolazim",
+      "translation": {
+        "en": "If I had known you were ill, I would have come to you.",
+        "de": "Hätte ich gewusst, dass du krank bist, wäre ich gekommen.",
+        "tr": "Hasta olduğunu bilseydim, yanına gelirdim."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "došao"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence expresses regret about the past?",
+        "de": "Welcher Satz drückt Bedauern über die Vergangenheit aus?",
+        "tr": "Hangi cümle geçmişle ilgili pişmanlık bildiriyor?"
+      },
+      "options": [
+        "Da sam bar ranije krenuo!",
+        "Ako krenem ranije, stići ću.",
+        "Krenut ću ranije."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "open_question",
+      "task": {
+        "en": "Write 4–5 sentences about a missed opportunity (real or invented): da sam bar …, da nisam …, ali danas …",
+        "de": "Schreib 4–5 Sätze über eine verpasste Chance.",
+        "tr": "Kaçırılmış bir fırsat hakkında 4–5 cümle yazın."
+      },
+      "minWords": 40,
+      "maxWords": 70,
+      "rubric": [
+        "task",
+        "grammar",
+        "coherence"
+      ],
+      "modelAnswer": "Prije pet godina ponudili su mi stipendiju u Japanu, ali sam je odbio jer sam se bojao promjena. Da sam bar tada bio hrabriji! Da nisam slušao samo svoj strah, možda bih danas govorio japanski. Ipak, ne kajem se previše: ostao sam, upoznao suprugu i pokrenuo vlastiti posao. Naučio sam da propuštena prilika nije kraj svijeta.",
+      "checklist": [
+        {
+          "en": "I covered all points of the task.",
+          "de": "Ich habe alle Punkte der Aufgabe behandelt.",
+          "tr": "Görevin tüm noktalarını ele aldım."
+        },
+        {
+          "en": "My text has the required length.",
+          "de": "Mein Text hat die verlangte Länge.",
+          "tr": "Metnim istenen uzunlukta."
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “If only I had sought help earlier, I wouldn’t have suffered so much.”",
+        "de": "Ordne: „Hätte ich doch früher Hilfe gesucht, hätte ich nicht so gelitten.“",
+        "tr": "Sıralayın: “Keşke daha önce yardım isteseydim, bu kadar acı çekmezdim.”"
+      },
+      "items": [
+        "Da",
+        "sam",
+        "bar",
+        "ranije",
+        "potražila",
+        "pomoć,",
+        "ne",
+        "bih",
+        "toliko",
+        "patila."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “I don’t regret what I did, but what I didn’t do.”",
+        "de": "Übersetze: „Ich bereue nicht, was ich getan habe, sondern was ich nicht getan habe.“",
+        "tr": "Çevirin: “Yaptıklarıma değil, yapmadıklarıma pişmanım.”"
+      },
+      "answers": [
+        "Ne kajem se zbog onoga što sam uradio, nego zbog onoga što nisam.",
+        "Ne kajem se zbog onoga što sam uradila, nego zbog onoga što nisam."
+      ]
+    }
+  ]
+}

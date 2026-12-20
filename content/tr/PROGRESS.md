@@ -15,6 +15,7 @@ Everything is `"status": "draft"`. Validate with `cd scripts && npx tsx content/
 - A2 lessons authored: all 200 (c01–c25, sources in `_src/a2/cNN.js`), 1,048 new vocab ids. All 32 A2 grammar ids
   resolve (27 generated from `_src/g/` + 5 pre-existing hand-maintained). Status: draft, awaiting native review.
 - B1 lessons authored: all 300 (c01–c30 × 10, sources in `_src/b1/cNN.js`), 1,163 new vocab ids (no clashes with A1/A2). 37 B1 grammar topics generated from `_src/g/`; every B1 grammar id resolves. Status: draft, awaiting native review. See "B1 log" below.
+- B2 lessons authored: all 350 (c01–c35 × 10, sources in `_src/b2/cNN.js`), 1,366 new vocab ids, 27 B2 grammar topics (`_src/g/`), 1,755 exercises / 63 exercise types. Status: draft, awaiting native review. See "B2 log" below. Next: C1.
 
 ## Design principles of the Turkish syllabus
 
@@ -225,3 +226,26 @@ See curriculum/B2/*.json and curriculum/C1/*.json (chapter topics follow the CEF
 | 13 | Günlük Hayatta Deyimler | idioms-deyimler | done |
 | 14 | Atasözleri | proverbs-atasozleri | done |
 | 15 | Aile ve Toplumsal Cinsiyet | ki-clauses | done |
+| 16 | Siyaset ve Vatandaşlık | sentence-final-dir | done |
+| 17 | Hukuk ve Haklar | double-causative | done |
+| 18 | Tüketici Hakları | mek-uzere | done |
+| 19 | Turizm ve Seyahat Kültürü | converb-ir-maz | done |
+| 20 | Spor ve Toplum | converb-eli | done |
+| 21 | Yöresel Mutfak | converb-ene-kadar | done |
+| 22 | İlişkiler ve Çatışma | conditional-colloquial-di-mi | done |
+| 23 | Dil ve Kimlik | word-formation | done |
+| 24 | Psikoloji ve Duygular | emphasis-particles | done |
+| 25 | İş Dünyası ve Girişimcilik | indirect-questions | done |
+| 26 | Toplantılar ve Müzakere | discourse-markers-advanced | done |
+| 27 | Sunumlar | postpositions-advanced | done |
+| 28 | Gönüllülük ve Sivil Toplum | complex-relative-clauses | done |
+| 29 | Şehirler ve Mimari | postpositions-advanced | done |
+| 30 | Cumhuriyet Tarihi | compound-tenses | done |
+| 31 | Balkanlarda Osmanlı Mirası | word-formation | done |
+| 32 | Dijital Hayat ve Mahremiyet | impersonal-passive | done |
+| 33 | Münazara | concessive-clauses | done |
+| 34 | Deneme Yazmak | discourse-markers-advanced | done |
+| 35 | Toplumun Geleceği | irrealis-conditional, concessive-clauses, compound-tenses | done |
+
+- **B2 complete: 350 lessons (c01–c35 × 10), 1,366 new B2 vocab ids (checked against A1–B1), 27 B2 grammar topics, 1,755 exercises across 63 distinct exercise types.** All files have status "draft". Validation: 0 errors, 25 warnings (2 pre-existing A1/A2 repeated sentences and 23 references to C1 grammar topics that are not written yet; no B2 file references a missing topic). `scripts/content/build.ts` succeeds (tr: 1,010 lessons).
+- Open: native review of all B2 content (see REVIEW_NOTES.md "## B2"). C1 lessons and the C1 grammar topics have not been written.

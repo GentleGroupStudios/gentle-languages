@@ -1,0 +1,178 @@
+{
+  "id": "tr-b2-c29-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: guiding a short tour – orienting the group, describing buildings, handling questions.",
+    "de": "Sprechen: eine Führung leiten.",
+    "bs": "Govor: vođenje ture."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-rehberli-tur",
+      "t": "rehberli tur",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "guided tour"
+        ],
+        "de": [
+          "die Führung"
+        ],
+        "bs": [
+          "vođena tura"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-koruma-altinda",
+      "t": "koruma altında",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "protected",
+          "under protection"
+        ],
+        "de": [
+          "unter Schutz"
+        ],
+        "bs": [
+          "pod zaštitom"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tas-kopru",
+    "tr-v-kemerli",
+    "tr-v-miras",
+    "tr-v-han",
+    "tr-v-kale"
+  ],
+  "sentences": [
+    {
+      "t": "Müzede her saat başı ücretsiz rehberli tur var.",
+      "translations": {
+        "en": [
+          "There's a free guided tour at the museum every hour on the hour."
+        ],
+        "de": [
+          "Stündlich gibt es eine kostenlose Führung."
+        ],
+        "bs": [
+          "U muzeju je svaki puni sat besplatna vođena tura."
+        ]
+      },
+      "focus": "rehberli tur"
+    },
+    {
+      "t": "Bu bölgedeki bütün eski evler koruma altında.",
+      "translations": {
+        "en": [
+          "All the old houses in this area are protected."
+        ],
+        "de": [
+          "Alle alten Häuser hier stehen unter Schutz."
+        ],
+        "bs": [
+          "Sve stare kuće u ovom području su pod zaštitom."
+        ]
+      },
+      "focus": "koruma altında"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order a guide's opening.",
+        "de": "Ordne die Einleitung der Führung.",
+        "bs": "Poredaj uvod ture."
+      },
+      "items": [
+        "Herkes beni duyabiliyor mu?",
+        "Şu anda eski çarşının girişindeyiz.",
+        "Sağınızda gördüğünüz yapı on altıncı yüzyılda inşa edilmiştir.",
+        "Birazdan medresenin avlusuna geçeceğiz.",
+        "Sorularınız olursa lütfen çekinmeden sorun."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Sağınızda gördüğünüz…",
+          "right": {
+            "en": "pointing out",
+            "de": "hinweisen",
+            "bs": "ukazivanje"
+          }
+        },
+        {
+          "left": "Lütfen grupla kalın.",
+          "right": {
+            "en": "organisation",
+            "de": "Organisation",
+            "bs": "organizacija"
+          }
+        },
+        {
+          "left": "Rivayete göre…",
+          "right": {
+            "en": "legend",
+            "de": "Legende",
+            "bs": "legenda"
+          }
+        },
+        {
+          "left": "Bu konuda kesin bilgi yok.",
+          "right": {
+            "en": "honesty",
+            "de": "Ehrlichkeit",
+            "bs": "iskrenost"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Guide a group around a place you know (2–3 minutes): orient them, describe two buildings with precise spatial expressions and passive history, mention one legend carefully (\"rivayete göre\"), and invite questions.",
+        "de": "Führe eine Gruppe.",
+        "bs": "Vodi grupu."
+      },
+      "modelAnswer": "Herkes beni duyabiliyor mu? Güzel. Şu anda Baščaršija'nın tam ortasında, Sebilj'in önündeyiz. Bu ahşap çeşme, şehrin en çok fotoğraflanan yapılarından biri. Rivayete göre Sebilj'in suyundan içen herkes Saraybosna'ya geri dönermiş. Şimdi sağınıza bakın: Arkada gördüğünüz büyük kubbeli yapı Gazi Hüsrev Bey Camii. Cami on altıncı yüzyılda yaptırılmış ve savaşta hasar görmüş, daha sonra restore edilmiştir. Caminin karşısında, avlunun diğer tarafında ise medrese var. Bu bölgedeki eski yapıların çoğu koruma altında. Birazdan çarşının içinden geçerek eski hana gideceğiz. Lütfen grupla kalın. Bir sorunuz var mı?",
+      "expected": [
+        "tam ortasında",
+        "karşısında",
+        "rivayete göre",
+        "yaptırılmış / restore edilmiştir",
+        "sorunuz var mı"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "A tourist asks an exact date you don't know. Best answer?",
+        "de": "Ein Tourist fragt ein Datum, das du nicht weißt.",
+        "bs": "Turista pita datum koji ne znaš."
+      },
+      "options": [
+        "Kesin tarihi şu an hatırlamıyorum; turdan sonra kontrol edip size söyleyeyim.",
+        "1500 herhalde, fark etmez.",
+        "Bu soru önemli değil."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Köprü, on altıncı yüzyılda inşa edilmiş, savaşta yıkılmış ve aslına uygun olarak yeniden yapılmıştır."
+    }
+  ]
+}

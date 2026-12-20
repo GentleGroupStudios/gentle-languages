@@ -1,0 +1,148 @@
+{
+  "id": "bs-b2-c12-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a formal complaint (prigovor).",
+    "de": "Schreib einen formellen Einspruch.",
+    "tr": "Resmî bir itiraz yazın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-prigovor",
+      "t": "prigovor",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "prigovori",
+      "translations": {
+        "en": [
+          "objection",
+          "formal complaint"
+        ],
+        "de": [
+          "der Einspruch",
+          "Einspruch",
+          "die Beschwerde",
+          "Beschwerde"
+        ],
+        "tr": [
+          "itiraz"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-podnosilac",
+      "t": "podnosilac",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "podnosioci",
+      "translations": {
+        "en": [
+          "applicant",
+          "complainant"
+        ],
+        "de": [
+          "der Antragsteller",
+          "Antragsteller"
+        ],
+        "tr": [
+          "başvuran",
+          "dilekçe sahibi"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-prilog",
+    "bs-v-u-prilogu"
+  ],
+  "sentences": [
+    {
+      "t": "U prilogu dostavljam kopiju ugovora i fotografije stana.",
+      "translations": {
+        "en": [
+          "Attached I am sending a copy of the contract and photos of the flat.",
+          "Attached I'm sending a copy of the contract and photos of the flat."
+        ],
+        "de": [
+          "Anbei sende ich eine Kopie des Vertrags und Fotos der Wohnung."
+        ],
+        "tr": [
+          "Ekte sözleşmenin bir kopyasını ve dairenin fotoğraflarını gönderiyorum."
+        ]
+      },
+      "focus": "U prilogu",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a formal complaint (160–200 words) to a company or landlord (invented): reference (predmet), facts in order, legal or contractual basis (u skladu s, shodno), your request with a deadline, attachments, formal closing. Do not invent laws: refer to “the contract” or “the applicable law” in general.",
+        "de": "Schreib einen formellen Einspruch (160–200 Wörter) an eine (erfundene) Firma oder einen Vermieter. Erfinde keine Gesetze.",
+        "tr": "(Uydurma) bir şirkete ya da ev sahibine resmî bir itiraz yazın (160–200 kelime). Kanun uydurmayın."
+      },
+      "minWords": 160,
+      "maxWords": 200,
+      "rubric": [
+        "task",
+        "formality",
+        "structure",
+        "grammar"
+      ],
+      "modelAnswer": "Predmet: Prigovor zbog nevraćene kaucije\n\nPoštovani gospodine Mariću,\n\nu skladu sa članom 9. Ugovora o zakupu stana, zaključenog 1. septembra prošle godine, stan u Vašem vlasništvu predala sam Vam 30. juna ove godine. Ključeve ste tada preuzeli lično.\n\nShodno istom članu, kaucija se vraća u roku od 15 dana od predaje stana, umanjena samo za štetu utvrđenu zapisnikom. Zapisnik prilikom predaje nije sačinjen, a na fotografijama snimljenim na dan useljenja i iseljenja vidljivo je da je parket u istom stanju.\n\nDo danas mi kaucija nije vraćena, niti sam dobila pisano obrazloženje.\n\nS obzirom na navedeno, molim Vas da mi kauciju vratite na moj račun u roku od osam dana od prijema ovog prigovora. U suprotnom ću biti primorana zaštitu svojih prava potražiti sudskim putem.\n\nU prilogu dostavljam kopiju ugovora i fotografije stana.\n\nS poštovanjem,\nLana Kovačević\n(izmišljen primjer)",
+      "checklist": [
+        {
+          "en": "I kept a formal register throughout.",
+          "de": "Ich bin durchgehend formell geblieben.",
+          "tr": "Baştan sona resmî üslubu korudum."
+        },
+        {
+          "en": "Facts are in chronological order and a deadline is stated.",
+          "de": "Fakten chronologisch, Frist genannt.",
+          "tr": "Olaylar kronolojik, son tarih belirtildi."
+        },
+        {
+          "en": "I did not present invented numbers as facts.",
+          "de": "Ich habe keine erfundenen Zahlen als Fakten dargestellt.",
+          "tr": "Uydurma rakamları gerçekmiş gibi sunmadım."
+        },
+        {
+          "en": "My text has the required length.",
+          "de": "Mein Text hat die verlangte Länge.",
+          "tr": "Metnim istenen uzunlukta."
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Which closing line fits a formal complaint?",
+        "de": "Welcher Schlusssatz passt?",
+        "tr": "Hangi kapanış cümlesi uyar?"
+      },
+      "options": [
+        "U suprotnom ću zaštitu svojih prava potražiti sudskim putem.",
+        "Ako ne vratite, vidjet ćete vi svoje!",
+        "Hajde, vrati to, molim te."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Attached I am sending a copy of the contract and photos of the flat.”",
+        "de": "Übersetze: „Anbei sende ich eine Kopie des Vertrags und Fotos der Wohnung.“",
+        "tr": "Çevirin: “Ekte sözleşmenin bir kopyasını ve dairenin fotoğraflarını gönderiyorum.”"
+      },
+      "answers": [
+        "U prilogu dostavljam kopiju ugovora i fotografije stana."
+      ]
+    }
+  ]
+}

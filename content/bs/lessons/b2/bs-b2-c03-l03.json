@@ -1,0 +1,237 @@
+{
+  "id": "bs-b2-c03-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Concessive clauses: iako, mada, premda, makar, i pored toga što.",
+    "de": "Konzessivsätze: iako, mada, premda, makar.",
+    "tr": "Karşıtlık cümleleri: iako, mada, premda, makar."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-premda",
+      "t": "premda",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "although (more formal)"
+        ],
+        "de": [
+          "obgleich",
+          "obwohl (gehoben)"
+        ],
+        "tr": [
+          "her ne kadar",
+          "-diği hâlde (resmî)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-i-pored-toga-sto",
+      "t": "i pored toga što",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "despite the fact that"
+        ],
+        "de": [
+          "obwohl",
+          "trotz der Tatsache, dass"
+        ],
+        "tr": [
+          "-mesine rağmen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-iako",
+    "bs-v-mada",
+    "bs-v-makar",
+    "bs-v-svejedno"
+  ],
+  "sentences": [
+    {
+      "t": "Premda je teško, mnogi studenti rade i studiraju u isto vrijeme.",
+      "translations": {
+        "en": [
+          "Although it’s hard, many students work and study at the same time.",
+          "Although it's hard, many students work and study at the same time."
+        ],
+        "de": [
+          "Obwohl es schwer ist, arbeiten und studieren viele Studierende gleichzeitig."
+        ],
+        "tr": [
+          "Zor olsa da birçok öğrenci aynı anda çalışıp okuyor."
+        ]
+      },
+      "focus": "Premda"
+    },
+    {
+      "t": "I pored toga što je imala visoku temperaturu, izašla je na ispit.",
+      "translations": {
+        "en": [
+          "Despite having a high temperature, she sat the exam."
+        ],
+        "de": [
+          "Obwohl sie hohes Fieber hatte, trat sie zur Prüfung an."
+        ],
+        "tr": [
+          "Yüksek ateşi olmasına rağmen sınava girdi."
+        ]
+      },
+      "focus": "I pored toga što"
+    },
+    {
+      "t": "Znam da je kasno, ali svejedno ću pokušati upisati se.",
+      "translations": {
+        "en": [
+          "I know it’s late, but I’ll try to enrol all the same.",
+          "I know it's late, but I'll try to enrol all the same."
+        ],
+        "de": [
+          "Ich weiß, dass es spät ist, aber ich versuche trotzdem, mich einzuschreiben."
+        ],
+        "tr": [
+          "Geç olduğunu biliyorum ama yine de kaydolmayı deneyeceğim."
+        ]
+      },
+      "focus": "svejedno"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-concessive-clauses",
+    "summary": {
+      "en": "Concessive clauses state a fact that does not prevent the main action: iako (neutral), mada (neutral, a bit more literary), premda (formal), i pored toga što / uprkos tome što (despite the fact that), makar (even if, at least – often with a hypothetical meaning: makar i kasno). The main clause can be reinforced with ipak or svejedno: Iako je pao snijeg, ipak smo krenuli. Do not combine iako with ali in the same sentence in formal style.",
+      "de": "Konzessivsätze: iako (neutral), mada, premda (formell), i pored toga što / uprkos tome što (trotz der Tatsache, dass), makar (selbst wenn). Hauptsatz oft mit ipak/svejedno. Nicht iako + ali im formellen Stil.",
+      "tr": "Karşıtlık cümleleri: iako (nötr), mada, premda (resmî), i pored toga što / uprkos tome što (-mesine rağmen), makar (-se bile). Ana cümlede sık sık ipak/svejedno. Resmî üslupta iako ile ali birlikte kullanılmaz."
+    },
+    "examples": [
+      {
+        "t": "Mada nije imao iskustva, dobio je posao.",
+        "translations": {
+          "en": "Although he had no experience, he got the job.",
+          "de": "Obwohl er keine Erfahrung hatte, bekam er die Stelle.",
+          "tr": "Deneyimi olmamasına rağmen işi aldı."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with premda: “Učio je cijelu noć. Pao je na ispitu.” →",
+        "de": "Verbinde mit premda:",
+        "tr": "premda ile birleştirin:"
+      },
+      "answers": [
+        "Premda je učio cijelu noć, pao je na ispitu.",
+        "Pao je na ispitu premda je učio cijelu noć.",
+        "Premda je učio cijelu noć, ipak je pao na ispitu."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct in formal style?",
+        "de": "Welcher Satz ist im formellen Stil korrekt?",
+        "tr": "Resmî üslupta hangi cümle doğru?"
+      },
+      "options": [
+        "Iako je kurikulum nov, nastavnici ga dobro poznaju.",
+        "Iako je kurikulum nov, ali nastavnici ga dobro poznaju.",
+        "Iako kurikulum nov, nastavnici ga poznaju dobro ali."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ je škola daleko, djeca svaki dan pješače. Teško im je, ali ___ ne odustaju.",
+      "translation": {
+        "en": "Although the school is far away, the children walk every day. It is hard for them, but they still don’t give up.",
+        "de": "Obwohl die Schule weit weg ist, gehen die Kinder jeden Tag zu Fuß. Es ist schwer, aber sie geben trotzdem nicht auf.",
+        "tr": "Okul uzak olsa da çocuklar her gün yürüyor. Onlar için zor ama yine de pes etmiyorlar."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Iako",
+            "Premda",
+            "Mada"
+          ],
+          "options": [
+            "Iako",
+            "Jer",
+            "Kad"
+          ]
+        },
+        {
+          "answers": [
+            "ipak",
+            "svejedno"
+          ],
+          "options": [
+            "ipak",
+            "zato",
+            "dakle"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "premda",
+      "options": [
+        "iako",
+        "jer",
+        "čim"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the word with the closest meaning.",
+        "de": "Wähle das Wort mit der ähnlichsten Bedeutung.",
+        "tr": "Anlamca en yakın kelimeyi seçin."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Although it’s hard, many students work and study at the same time.”",
+        "de": "Ordne: „Obwohl es schwer ist, arbeiten und studieren viele Studierende gleichzeitig.“",
+        "tr": "Sıralayın: “Zor olsa da birçok öğrenci aynı anda çalışıp okuyor.”"
+      },
+      "items": [
+        "Premda",
+        "je",
+        "teško,",
+        "mnogi",
+        "studenti",
+        "rade",
+        "i",
+        "studiraju",
+        "u",
+        "isto",
+        "vrijeme."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Despite having a high temperature, she sat the exam.”",
+        "de": "Übersetze: „Obwohl sie hohes Fieber hatte, trat sie zur Prüfung an.“",
+        "tr": "Çevirin: “Yüksek ateşi olmasına rağmen sınava girdi.”"
+      },
+      "answers": [
+        "I pored toga što je imala visoku temperaturu, izašla je na ispit."
+      ]
+    }
+  ]
+}

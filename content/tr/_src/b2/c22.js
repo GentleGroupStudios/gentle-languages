@@ -1,0 +1,271 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { rev } = require('./_x');
+
+// B2 c22 — İlişkiler ve Çatışma (conditional-colloquial-di-mi). Advice column, flatmates and friends are fictional.
+const ch = {
+  1: {
+    i: 'Feelings and relationships: hurt, not speaking to someone, trust, jealousy, understanding, quarrel, conflict, selfish, anger. // Gefühle und Beziehungen. // Osjećanja i odnosi.',
+    r: 'kirilmak-duygu barismak kiskanmak kavga-etmek iliski',
+    v: [
+      adj('kırgın', 'hurt|offended (emotionally) // gekränkt // povrijeđen|uvrijeđen'),
+      vb('küsmek', 'küsüyorum', 'to stop speaking to someone (after a quarrel)|to sulk // nicht mehr reden mit|schmollen // posvađati se i ne razgovarati|duriti se'),
+      n('güven', 'trust // das Vertrauen // povjerenje'),
+      n('kıskançlık', 'jealousy // die Eifersucht // ljubomora'),
+      n('anlayış', 'understanding|empathy // das Verständnis // razumijevanje'),
+      n('kavga', 'quarrel|fight // der Streit // svađa|tuča'),
+      n('çatışma', 'conflict|clash // der Konflikt // sukob'),
+      adj('bencil', 'selfish // egoistisch // sebičan'),
+      n('öfke', 'anger|rage // die Wut // bijes|ljutnja'),
+      adj('kırıcı', 'hurtful // verletzend // uvredljiv|bolan'),
+    ],
+    s: [
+      s('Doğum günümü unuttuğu için ona biraz kırgınım.', 'I\'m a bit hurt because he forgot my birthday. // Ich bin etwas gekränkt, weil er meinen Geburtstag vergaß. // Malo sam povrijeđena jer je zaboravio moj rođendan.', 'kırgınım'),
+      s('İki kardeş yıllardır birbirine küs.', 'The two siblings haven\'t spoken to each other for years. // Die Geschwister reden seit Jahren nicht miteinander. // Brat i sestra godinama ne razgovaraju.', 'küs'),
+      s('Güven bir kez sarsılınca yeniden kurmak zor.', 'Once trust is shaken, it\'s hard to rebuild. // Erschüttertes Vertrauen ist schwer wiederaufzubauen. // Kad se povjerenje jednom poljulja, teško ga je ponovo izgraditi.', 'Güven'),
+      s('Biraz kıskançlık normal, ama fazlası ilişkiyi zehirler.', 'A little jealousy is normal, but too much poisons a relationship. // Etwas Eifersucht ist normal, zu viel vergiftet die Beziehung. // Malo ljubomore je normalno, ali previše truje vezu.', 'kıskançlık'),
+      s('Gösterdiğin anlayış için çok teşekkür ederim.', 'Thank you so much for your understanding. // Danke für dein Verständnis. // Hvala ti puno na razumijevanju.', 'anlayış'),
+      s('Küçük bir tartışma büyük bir kavgaya dönüştü.', 'A small argument turned into a big quarrel. // Ein kleiner Streit wurde zu einem großen. // Mala rasprava pretvorila se u veliku svađu.', 'kavgaya'),
+      s('Her ilişkide zaman zaman çatışma yaşanır.', 'Every relationship has conflict from time to time. // In jeder Beziehung gibt es mal Konflikte. // U svakoj vezi povremeno ima sukoba.', 'çatışma'),
+      s('Sadece kendini düşünmek bencil bir davranış.', 'Thinking only of yourself is selfish behaviour. // Nur an sich zu denken ist egoistisch. // Misliti samo na sebe je sebično ponašanje.', 'bencil'),
+      s('Öfkeyle verilen kararlar genelde pişmanlık getirir.', 'Decisions made in anger usually bring regret. // Entscheidungen im Zorn bringt man oft zu bereuen. // Odluke donesene u bijesu obično donesu kajanje.', 'Öfkeyle'),
+      s('Söylediğin sözler çok kırıcıydı.', 'The words you said were very hurtful. // Deine Worte waren sehr verletzend. // Riječi koje si rekao bile su jako uvredljive.', 'kırıcıydı'),
+    ],
+    x: [
+      M('word_matching', [['kırgın', 'hurt // gekränkt // povrijeđen'], ['güven', 'trust // Vertrauen // povjerenje'], ['kıskançlık', 'jealousy // Eifersucht // ljubomora'], ['öfke', 'anger // Wut // bijes'], ['bencil', 'selfish // egoistisch // sebičan']]),
+      C('antonym_selection', 'Opposite of "küsmek"? // Gegenteil? // Suprotno?', ['barışmak', 'kızmak', 'kavga etmek'], 0),
+      K('word_categorization', [['damages a relationship // schadet // šteti odnosu', ['kıskançlık', 'kırıcı sözler', 'bencillik']], ['strengthens it // stärkt // jača ga', ['güven', 'anlayış', 'özür dilemek']]]),
+      C('vocabulary_in_context', 'Arkadaşım yalan söylediğini öğrenince ona olan ___ kalmadı.', ['güvenim', 'öfkem', 'kavgam'], 0),
+      M('definition_matching', [['küsmek', 'Kırıldığı biriyle konuşmayı kesmek.'], ['bencil', 'Sadece kendini düşünen.'], ['kırıcı', 'Başkasının duygularını inciten.']]),
+      I('vocabulary_recall', 'Turkish for "trust" (noun)? // Türkisch für „Vertrauen“? // Turski za „povjerenje“?', 'güven'),
+    ],
+  },
+  2: {
+    i: 'Reading: an advice column – a reader asks, an expert answers (fictional). // Lesen: eine Ratgeberkolumne (fiktiv). // Čitanje: savjetodavna rubrika (izmišljeno).',
+    r: 'uzman danismak icini-dokmek dert yanlis-anlamak',
+    v: [
+      adj('alıngan', 'touchy|easily offended // empfindlich|leicht beleidigt // osjetljiv|brzo se uvrijedi'),
+      ph('sitem etmek', 'to reproach (gently, with hurt feelings) // vorwurfsvoll klagen // prigovoriti (s tugom)|zamjeriti'),
+      n('sınır', 'boundary|limit // die Grenze // granica'),
+      n('iletişim', 'communication // die Kommunikation // komunikacija'),
+      n('empati', 'empathy // die Empathie // empatija'),
+    ],
+    s: [
+      s('O kadar alıngan ki şaka bile yapamıyorum.', 'She\'s so touchy I can\'t even make a joke. // Sie ist so empfindlich, ich kann nicht mal scherzen. // Toliko je osjetljiva da se ne mogu ni našaliti.', 'alıngan'),
+      s('Annem aramadığım için bana sitem etti.', 'My mother reproached me for not calling. // Meine Mutter machte mir Vorwürfe, weil ich nicht anrief. // Majka mi je zamjerila što je nisam zvao.', 'sitem etti'),
+      s('Sağlıklı bir ilişkide herkesin sınırlarına saygı gösterilir.', 'In a healthy relationship everyone\'s boundaries are respected. // In einer gesunden Beziehung respektiert man Grenzen. // U zdravoj vezi poštuju se granice svakoga.', 'sınırlarına'),
+      s('Sorunlarımızın çoğu iletişim eksikliğinden kaynaklanıyor.', 'Most of our problems stem from a lack of communication. // Die meisten Probleme kommen von mangelnder Kommunikation. // Većina naših problema potiče od nedostatka komunikacije.', 'iletişim'),
+      s('Biraz empati kursan, onu daha iyi anlarsın.', 'If you showed a little empathy, you\'d understand her better. // Mit etwas Empathie verstündest du sie besser. // Kad bi pokazao malo empatije, bolje bi je razumio.', 'empati'),
+    ],
+    rd: rd('Okur soruyor, uzman cevaplıyor', 'article',
+      'OKUR SORUYOR, UZMAN CEVAPLIYOR\n(Kurgusal bir dergi köşesi. Okur mektubu ve uzman kurgusaldır.)\n\nSevgili Ayşe Hanım,\nEn yakın arkadaşımla on beş yıldır arkadaşız. Ama son bir yıldır aramızda bir soğukluk var. Ben ne zaman bir sorunumu anlatsam, o hemen kendi sorunlarına geçiyor. Bir keresinde bunu kibarca söyledim; çok alındı ve bir hafta bana küstü. Şimdi bir şey söylemeye korkuyorum. Bir de şu var: Bir şeye kızdı mı, kimseyi dinlemiyor. Bu arkadaşlığı kaybetmek istemiyorum ama yoruldum. Ne yapmalıyım?\n— Kırgın bir okur, Bursa\n\nSevgili okurum,\nÖnce şunu söyleyeyim: Uzun bir arkadaşlıkta böyle dönemler çok olağandır. İnsanlar değişir, hayatın yükü artar ve bazen fark etmeden birbirimizi ihmal ederiz.\n\nMektubunuzda iki farklı konu görüyorum. Birincisi, arkadaşınızın sizi dinlememesi. İkincisi, eleştiriye karşı alıngan olması. Bu ikisi birbirine bağlı olabilir: Belki arkadaşınızın da paylaşmadığı, yalnız taşıdığı bir derdi vardır.\n\nÖnerim şu: Konuyu bir kavga anında değil, ikiniz de sakinken açın. Suçlayan "sen" cümleleri yerine kendi duygunuzu anlatan "ben" cümleleri kurun. Örneğin "Sen beni hiç dinlemiyorsun" demek yerine "Son zamanlarda kendimi biraz yalnız hissediyorum, seninle eskisi gibi dertleşmeyi özledim" diyebilirsiniz. Bu, sitem etmekten çok daha etkilidir.\n\nBir de sınırlarınızı düşünün. Bir arkadaşlığı sürdürmek, her şeye katlanmak anlamına gelmez. Eğer açık ve sakin bir konuşmadan sonra da hiçbir şey değişmezse, bu ilişkiye ne kadar enerji vermek istediğinizi kendinize sormaya hakkınız var.\n\nSon olarak: On beş yıllık bir dostluk kolay bulunmaz. Sizin bu mektubu yazmanız bile, bu ilişkiye ne kadar değer verdiğinizi gösteriyor.\n— Ayşe Hanım',
+      null,
+      [
+        q('main_idea', 'Okurun asıl sorunu nedir?', ['Yakın arkadaşının onu dinlememesi ve eleştiriye alınması', 'Arkadaşının ona borç vermemesi', 'Başka bir şehre taşınması'], 0),
+        q('specific_information', 'Uzman hangi tür cümleler kurmayı öneriyor?', ['Kendi duygularını anlatan "ben" cümleleri', 'Suçlayan "sen" cümleleri', 'Hiç konuşmamayı'], 0),
+        q('mc_comprehension', 'Uzmana göre konu ne zaman açılmalı?', ['İki taraf da sakinken', 'Kavga sırasında', 'Mesajla, gece yarısı'], 0),
+        q('true_false', 'Uzman, arkadaşlığı hemen bitirmesini tavsiye ediyor.', ['Doğru', 'Yanlış'], 1, 'She suggests a calm talk first; ending it is only a later question. // Erst ein ruhiges Gespräch. // Prvo miran razgovor.'),
+        q('contextual_vocabulary', '"Katlanmak" metinde ne anlama geliyor?', ['istemediği bir şeye sabretmek, dayanmak', 'bir şeyi katlamak (kâğıt gibi)', 'unutmak'], 0),
+      ],
+      [['soğukluk', 'coolness, distance // Kühle, Distanz // hladnoća'], ['ihmal etmek', 'to neglect // vernachlässigen // zanemariti'], ['alınmak', 'to take offence // beleidigt sein // uvrijediti se'], ['dertleşmek', 'to share one\'s troubles // sich aussprechen // jadati se jedno drugom'], ['katlanmak', 'to put up with // ertragen // trpjeti'], ['değer vermek', 'to value // schätzen // cijeniti']]),
+    x: [
+      C('long_reading', 'Uzman, arkadaşın alınganlığının olası nedeni olarak ne söylüyor?', ['Onun da paylaşmadığı bir derdi olabilir.', 'Okuru hiç sevmiyor.', 'Çok meşgul.'], 0),
+      I('sentence_transformation', 'Turn into a "ben" sentence: Sen beni hiç aramıyorsun! → … // Ich-Botschaft. // „Ja“-rečenica.', 'Beni aramadığında kendimi önemsiz hissediyorum.|Son zamanlarda aramadığın için kendimi yalnız hissediyorum.|Beni aramayınca üzülüyorum.'),
+      M('match_headings', [['Okur mektubu', 'Bir dostluktaki soğukluk'], ['2. ve 3. paragraf', 'Sorunun iki yüzü'], ['4. paragraf', 'Nasıl konuşmalı?'], ['5. paragraf', 'Kendi sınırlarını korumak']]),
+      W('informal_email', 'Write the reader\'s reply to the expert two weeks later (90–120 words): what happened when she talked to her friend? Use at least one "ben" sentence and one -DI mI. // Antwort der Leserin zwei Wochen später. // Odgovor čitateljice dvije sedmice kasnije.', 90, 120, 'Sevgili Ayşe Hanım,\n\nTavsiyeniz için çok teşekkür ederim. Geçen hafta arkadaşımı bir kahveye davet ettim. İkimiz de sakindik. Ona "Son zamanlarda kendimi biraz yalnız hissediyorum" dedim. Önce şaşırdı, sonra gözleri doldu. Meğer annesi aylardır hastaymış ve kimseye anlatmamış. Bir derdi oldu mu içine kapanıyormuş, bunu ben de bilmiyordum. Uzun uzun konuştuk, ikimiz de özür diledik. Her şey düzeldi diyemem ama artık daha sık görüşüyoruz. Yine de teşekkürler!\n\nKırgın değil, umutlu bir okur', ['what happened // was geschah // šta se desilo', '"ben" sentence // Ich-Botschaft // „ja“-rečenica', '-DI mI']),
+    ],
+  },
+  3: {
+    i: 'Colloquial conditionals: V-DI mI = once/whenever … (Bir kızdı mı kimseyi dinlemez). // Umgangssprachliches Konditional: -DI mI. // Kolokvijalni kondicional: -DI mI.',
+    r: 'ofke kavga kirgin',
+    v: [
+      vb('suçlamak', 'suçluyorum', 'to blame|to accuse // beschuldigen|vorwerfen // kriviti|optužiti'),
+      adj('pişman', 'regretful|sorry // reuig // pokajan|koji se kaje'),
+    ],
+    s: [
+      s('Her şey için beni suçlaman haksızlık.', 'It\'s unfair of you to blame me for everything. // Es ist unfair, mir an allem die Schuld zu geben. // Nepravedno je da me kriviš za sve.', 'suçlaman'),
+      s('O sözleri söylediğime çok pişmanım.', 'I really regret saying those words. // Ich bereue diese Worte sehr. // Jako se kajem što sam izgovorio te riječi.', 'pişmanım'),
+    ],
+    g: gn('tr-g-conditional-colloquial-di-mi', 'In spoken Turkish, V-DI + mI (past tense + question particle, without question intonation) often works as a conditional: "once / whenever / as soon as …, then …". Bir kızdı mı, kimseyi dinlemez (Once he gets angry, he listens to no one). Yağmur yağdı mı yollar göl oluyor (Whenever it rains, the roads flood). Sen bir söz verdin mi, tutacaksın (Once you\'ve given your word, you keep it). It sounds lively and colloquial and often expresses a general rule or habit; the particle mI is written separately and follows vowel harmony: geldi mi, gördü mü, kızdı mı. It is close in meaning to -DI mI … -sA: Bir başladı mı durmaz ≈ Bir başlarsa durmaz. Bir (once) is very common before the verb. Do not confuse it with a real question: Geldi mi? (Did he come?) – rising intonation, stands alone. // Umgangssprachlich wirkt V-DI + mI (ohne Frageintonation) als Konditional: „sobald / wann immer …“. Bir kızdı mı, kimseyi dinlemez (wenn er erst mal wütend ist, hört er auf niemanden). Yağmur yağdı mı yollar göl oluyor. Sen bir söz verdin mi, tutacaksın. Lebendig und umgangssprachlich, oft für Regeln/Gewohnheiten; mI getrennt, mit Vokalharmonie. Nahe an -sA: Bir başladı mı durmaz ≈ Bir başlarsa durmaz. Nicht verwechseln mit der echten Frage Geldi mi? // U govoru V-DI + mI (bez upitne intonacije) djeluje kao kondicional: „čim / kad god …“. Bir kızdı mı, kimseyi dinlemez (čim se naljuti, nikoga ne sluša). Yağmur yağdı mı yollar göl oluyor. Sen bir söz verdin mi, tutacaksın. Živo i kolokvijalno, često za pravila/navike; mI se piše odvojeno, s vokalnom harmonijom. Blisko -sA: Bir başladı mı durmaz ≈ Bir başlarsa durmaz. Ne miješati s pravim pitanjem Geldi mi?', [
+      ['Bu çocuk bir ağlamaya başladı mı, susturmak imkânsız.', 'Once this child starts crying, it\'s impossible to calm him. // Wenn das Kind erst weint, ist es nicht zu beruhigen. // Kad ovo dijete jednom počne plakati, nemoguće ga je ušutkati.'],
+      ['Annem bir şeye karar verdi mi, kimse fikrini değiştiremez.', 'Once my mother has decided something, nobody can change her mind. // Hat Mutter einmal entschieden, ändert niemand ihre Meinung. // Kad majka nešto odluči, niko je ne može razuvjeriti.'],
+    ]),
+    x: [
+      C('mc_comprehension', '"Bir uyudu mu, top patlasa uyanmaz." means… // bedeutet … // znači…', ['Once he\'s asleep, nothing wakes him. // Wenn er schläft, weckt ihn nichts. // Kad jednom zaspi, ništa ga ne budi.', 'Did he sleep? // Hat er geschlafen? // Je li spavao?', 'He never sleeps. // Er schläft nie. // Nikad ne spava.'], 0),
+      I('sentence_transformation', 'Colloquial: Bir başlarsa durmuyor. → Bir … durmuyor. // Umgangssprachlich. // Kolokvijalno.', 'Bir başladı mı durmuyor.'),
+      Z('fill_blank', 'Sen bir söz ver___ ___, tutacaksın.', ['din :: din,dın,sen', 'mi :: mi,mı,ki']),
+      K('word_categorization', [['real question // echte Frage // pravo pitanje', ['Ali geldi mi?', 'Yemeği yedin mi?']], ['colloquial condition // Bedingung // uslov', ['Ali bir geldi mi ortalık şenlenir.', 'Bir yedin mi doymak bilmezsin.']]]),
+      O('word_ordering', 'Build: Once she gets angry, she listens to no one. // Bilde den Satz. // Složi rečenicu.', 'Bir kızdı mı kimseyi dinlemez'),
+    ],
+  },
+  4: {
+    i: 'Listening: a quarrel between flatmates about chores (fictional). // Hören: Streit unter Mitbewohnern (fiktiv). // Slušanje: svađa cimera (izmišljeno).',
+    r: 'ev-arkadasi bulasik kavga-etmek tartismak',
+    v: [
+      adj('dağınık', 'messy|untidy // unordentlich // neuredan|razbacan'),
+      ph('ortak alan', 'shared space|common area // der Gemeinschaftsbereich // zajednički prostor'),
+      ph('temizlik sırası', 'cleaning rota|turn to clean // der Putzplan // red čišćenja'),
+    ],
+    s: [
+      s('Odası hep dağınık ama kimseyi rahatsız etmiyor.', 'His room is always messy but it doesn\'t bother anyone. // Sein Zimmer ist immer unordentlich. // Soba mu je uvijek neuredna, ali to nikome ne smeta.', 'dağınık'),
+      s('Mutfak ve salon ortak alan; orası herkesin sorumluluğu.', 'The kitchen and living room are shared space; they\'re everyone\'s responsibility. // Küche und Wohnzimmer gehören allen. // Kuhinja i dnevni boravak su zajednički prostor; odgovornost su svih.', 'ortak alan'),
+      s('Bu hafta temizlik sırası sende.', 'It\'s your turn to clean this week. // Diese Woche bist du mit Putzen dran. // Ove sedmice si ti na redu za čišćenje.', 'temizlik sırası'),
+    ],
+    x: [
+      C('extended_listening', 'What is the main complaint? // Was ist die Hauptbeschwerde? // Šta je glavna pritužba?', ['dirty dishes left in the kitchen // schmutziges Geschirr // prljavo suđe u kuhinji', 'loud music at night // laute Musik // glasna muzika', 'unpaid rent // unbezahlte Miete // neplaćena kirija'], 0, { a: '(Kurgusal bir tartışma.) Defne: Arda, yine lavabo bulaşık dolu. Üç gündür aynı tencere orada duruyor! Arda: Tamam, bağırma, akşam yıkarım. Defne: Her seferinde "akşam yıkarım" diyorsun. Sen bir mutfağa girdin mi, arkandan savaş alanı kalıyor. Arda: Abartma lütfen. Sen de geçen hafta salonu dağınık bıraktın, ben bir şey dedim mi? Defne: Haklısın, o benim hatamdı. Ama mutfak ortak alan. Ben de yemek yapmak istiyorum. Arda: Peki, bir temizlik sırası yapalım o zaman. Buzdolabına asarız, kimin haftasıysa o yapar. Defne: Bence de en iyisi bu. Ama bir şartla: Bulaşık aynı gün yıkanacak. Arda: Anlaştık. Bu akşamki tencere de benden, özür dilerim.' }),
+      C('listen_select', 'What does Arda accuse Defne of? // Was wirft Arda Defne vor? // Šta Arda zamjera Defne?', ['leaving the living room messy // Wohnzimmer unordentlich // ostavila dnevni boravak neurednim', 'eating his food // sein Essen gegessen // jela njegovu hranu', 'having guests late // späte Gäste // goste kasno'], 0, { a: 'Sen de geçen hafta salonu dağınık bıraktın, ben bir şey dedim mi?' }),
+      C('listen_select', 'What do they agree on? // Worauf einigen sie sich? // Oko čega se dogovore?', ['a cleaning rota on the fridge; dishes washed the same day // Putzplan, Abwasch am selben Tag // raspored čišćenja; suđe isti dan', 'hiring a cleaner // Putzkraft // angažovati čistačicu', 'one of them moves out // einer zieht aus // jedno se iseli'], 0, { a: 'Bir temizlik sırası yapalım o zaman. Buzdolabına asarız. Bulaşık aynı gün yıkanacak.' }),
+      Z('listen_complete', 'Sen bir mutfağa ___ ___, arkandan savaş alanı kalıyor.', ['girdin :: girdin,girsen,giriyorsun', 'mi :: mi,mı,ki'], null, { a: 'Sen bir mutfağa girdin mi, arkandan savaş alanı kalıyor.' }),
+      C('speaker_intention', 'Defne: "Haklısın, o benim hatamdı. Ama…" – function? // Funktion? // Funkcija?', ['admitting a fault but keeping her point // Fehler zugeben, Punkt behalten // priznaje grešku, ali ostaje pri svom', 'ending the argument // Streit beenden // završava svađu', 'insulting Arda // Arda beleidigen // vrijeđa Ardu'], 0, { a: 'Haklısın, o benim hatamdı. Ama mutfak ortak alan.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: a message to make up after a quarrel – apology, explanation without excuses, proposal. // Schreiben: eine Versöhnungsnachricht. // Pisanje: poruka za pomirenje.',
+    r: 'ozur-dilemek pismanlik affetmek telafi-etmek',
+    v: [
+      ph('yanlış anlaşılma', 'misunderstanding // das Missverständnis // nesporazum'),
+      ph('gönlünü almak', 'to make it up to someone|to win someone over // jemanden versöhnen // udobrovoljiti nekoga'),
+      adj('mahcup', 'embarrassed|ashamed // beschämt|verlegen // posramljen'),
+    ],
+    s: [
+      s('Aramızdaki her şey küçük bir yanlış anlaşılmadan çıktı.', 'Everything between us came from a small misunderstanding. // Alles kam von einem kleinen Missverständnis. // Sve među nama je nastalo zbog malog nesporazuma.', 'yanlış anlaşılmadan'),
+      s('Kızının gönlünü almak için en sevdiği pastayı yaptı.', 'He baked his daughter\'s favourite cake to make it up to her. // Er backte ihren Lieblingskuchen, um sie zu versöhnen. // Napravio je kćerkinu omiljenu tortu da je udobrovolji.', 'gönlünü almak'),
+      s('Doğum gününü unuttuğum için çok mahcubum.', 'I\'m very embarrassed that I forgot your birthday. // Es ist mir peinlich, dass ich deinen Geburtstag vergaß. // Jako me je sramota što sam zaboravio tvoj rođendan.', 'mahcubum'),
+    ],
+    x: [
+      K('word_categorization', [['good apology // gute Entschuldigung // dobro izvinjenje', ['Haklısın, seni kırdım ve özür dilerim.', 'O gün çok yorgundum ama bu bir bahane değil.', 'Bunu nasıl telafi edebilirim?']], ['bad apology // schlechte Entschuldigung // loše izvinjenje', ['Özür dilerim ama sen de abarttın.', 'Kırıldıysan üzgünüm.', 'Neyse, unut gitsin.']]]),
+      C('correct_sentence_selection', 'Which sentence takes responsibility? // Welcher Satz übernimmt Verantwortung? // Koja rečenica preuzima odgovornost?', ['Sözlerim kırıcıydı, bunun sorumlusu benim.', 'Sen alıngan olduğun için böyle oldu.', 'Herkes bazen böyle konuşur.'], 0),
+      I('sentence_transformation', 'Soften the reproach: Neden beni hiç aramadın?! → Aramadığın için … // Abschwächen. // Ublaži.', 'Aramadığın için biraz kırıldım.|Aramadığın için biraz kırgınım.|Aramadığın için üzüldüm.'),
+      W('short_message', 'Write a make-up message (80–110 words) to a friend after a quarrel (real or invented). Apologise sincerely, explain briefly without blaming, acknowledge their feelings, and propose a way to meet. // Versöhnungsnachricht (80–110 Wörter). // Poruka za pomirenje (80–110 riječi).', 80, 110, 'Selin, merhaba.\n\nCumartesi akşamı olanlar için çok mahcubum. Senin yorgun olduğunu bildiğim hâlde planı son dakikada değiştirdim ve sonra da seni dinlemeden sesimi yükselttim. Sözlerim kırıcıydı, bunun için gerçekten özür dilerim. O gün işte kötü bir gün geçirmiştim ama bu bir bahane değil; öfkemi senden çıkarmamalıydım.\n\nKırgın olmakta haklısın. Hazır olduğunda seninle yüz yüze konuşmak isterim. Perşembe akşamı o sevdiğin kafede bir kahveye ne dersin? Gönlünü almak için tatlılar benden!\n\nSeni çok seviyorum, dostluğumuz benim için çok değerli.\nMerve', ['sincere apology // ehrliche Entschuldigung // iskreno izvinjenje', 'no blaming // keine Schuldzuweisung // bez optuživanja', 'proposal // Vorschlag // prijedlog'], { rubric: ['task', 'formality', 'vocabulary', 'coherence'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: resolving a misunderstanding between colleagues and friends (fictional). // Dialog: ein Missverständnis klären (fiktiv). // Dijalog: rješavanje nesporazuma (izmišljeno).',
+    r: 'yanlis-anlasilma kirgin guven anlayis',
+    v: [
+      vb('alınmak', 'alınıyorum', 'to take offence // beleidigt sein|etwas persönlich nehmen // uvrijediti se'),
+      vb('gücenmek', 'güceniyorum', 'to feel hurt|to resent // gekränkt sein // naljutiti se|zamjeriti'),
+      vb('sakinleşmek', 'sakinleşiyorum', 'to calm down // sich beruhigen // smiriti se'),
+      vb('uzlaşmak', 'uzlaşıyorum', 'to reach an agreement|to compromise // sich einigen // dogovoriti se|postići kompromis'),
+    ],
+    s: [
+      s('Şaka yapmıştım, bu kadar alınacağını düşünmedim.', 'I was joking; I didn\'t think you\'d take offence like this. // Es war ein Scherz, ich dachte nicht, dass du es so nimmst. // Šalio sam se, nisam mislio da ćeš se ovako uvrijediti.', 'alınacağını'),
+      s('Düğününe çağrılmadığı için ona gücendi.', 'She felt hurt because she wasn\'t invited to the wedding. // Sie war gekränkt, weil sie nicht eingeladen war. // Zamjerila mu je što nije pozvana na vjenčanje.', 'gücendi'),
+      s('Önce bir sakinleşelim, sonra konuşuruz.', 'Let\'s calm down first, then we\'ll talk. // Erst beruhigen wir uns, dann reden wir. // Prvo se smirimo, pa ćemo razgovarati.', 'sakinleşelim'),
+      s('Uzun bir tartışmadan sonra sonunda uzlaştık.', 'After a long discussion we finally reached an agreement. // Nach langer Diskussion einigten wir uns. // Nakon duge rasprave konačno smo se dogovorili.', 'uzlaştık'),
+    ],
+    d: dl('Yanlış anlaşılma // Missverständnis // Nesporazum', 'Fictional: Emre thinks his friend Lejla ignored him at a party; they talk the next day. // Fiktiv: Emre glaubt, Lejla habe ihn ignoriert. // Izmišljeno: Emre misli da ga je Lejla ignorisala na zabavi.', [
+      ['Lejla', 'Emre, dün akşamdan beri mesajlarıma cevap vermiyorsun. Bir şey mi oldu?', 'Emre, you haven\'t answered my messages since last night. Has something happened? // Du antwortest seit gestern nicht. Ist was passiert? // Emre, od sinoć mi ne odgovaraš na poruke. Je li se nešto desilo?'],
+      ['Emre', 'Açıkçası biraz kırgınım. Partide yanına geldim, sen dönüp başkalarıyla konuşmaya devam ettin. Çok kötü hissettim.', 'Honestly, I\'m a bit hurt. At the party I came over to you and you turned away and kept talking to others. I felt awful. // Ehrlich gesagt bin ich gekränkt. Du hast dich weggedreht. // Iskreno, malo sam povrijeđen. Na zabavi sam ti prišao, a ti si se okrenula i nastavila pričati s drugima. Osjećao sam se grozno.'],
+      ['Lejla', 'Ne? Ciddi misin? Seni görmedim bile! Müzik o kadar yüksekti ki… Bir de yeni iş arkadaşlarım vardı, onlara bir şey anlatıyordum.', 'What? Are you serious? I didn\'t even see you! The music was so loud… And my new colleagues were there; I was telling them something. // Was? Ich habe dich nicht mal gesehen! Die Musik war laut … // Šta? Ozbiljno? Nisam te ni vidjela! Muzika je bila tako glasna… A tu su bile i moje nove kolegice, nešto sam im pričala.'],
+      ['Emre', 'Hmm… Ben de seni rahatsız ettim sandım. Hem son zamanlarda hep meşgulsün, aramız soğudu diye düşünüyordum.', 'Hmm… I thought I\'d bothered you. And you\'re always busy lately; I thought we\'d grown apart. // Ich dachte, ich störe. Und du bist ständig beschäftigt … // Hmm… Mislio sam da sam ti smetao. A u zadnje vrijeme si stalno zauzeta, mislio sam da smo se udaljili.'],
+      ['Lejla', 'Haklısın, yeni işte çok yoğunum ve seni ihmal ettim. Bunun için özür dilerim. Ama dünkü şey tamamen yanlış anlaşılma, emin ol.', 'You\'re right, I\'m very busy at the new job and I\'ve neglected you. I\'m sorry for that. But yesterday was entirely a misunderstanding, believe me. // Du hast recht, ich habe dich vernachlässigt. Aber gestern war ein Missverständnis. // Imaš pravo, na novom poslu sam jako zauzeta i zanemarila sam te. Izvini zbog toga. Ali jučerašnje je potpuni nesporazum, vjeruj mi.'],
+      ['Emre', 'Ben de alıngan davrandım galiba. Bir şeye alındım mı hemen içime kapanıyorum, biliyorsun. Sormam lazımdı.', 'I guess I was touchy too. You know, once I take offence I withdraw straight away. I should have asked. // Ich war wohl empfindlich. Wenn ich gekränkt bin, ziehe ich mich zurück. // I ja sam bio osjetljiv. Znaš da se, čim se uvrijedim, odmah povučem u sebe. Trebao sam pitati.'],
+      ['Lejla', 'O zaman uzlaşalım: Ben haftada bir akşamı sana ayırıyorum, sen de bir şeye alındın mı bana hemen söylüyorsun. Anlaştık mı?', 'Then let\'s agree: I keep one evening a week for you, and whenever you take offence at something, you tell me right away. Deal? // Abgemacht: ein Abend pro Woche für dich, und du sagst es sofort, wenn du gekränkt bist. // Onda se dogovorimo: ja tebi odvajam jedno veče sedmično, a ti mi čim se zbog nečega uvrijediš, odmah kažeš. Dogovoreno?'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Why didn\'t Lejla react to Emre at the party? // Warum reagierte Lejla nicht? // Zašto Lejla nije reagovala?', ['she didn\'t see him // sie sah ihn nicht // nije ga vidjela', 'she was angry with him // sie war wütend // bila je ljuta', 'she wanted to hurt him // wollte ihn verletzen // htjela ga je povrijediti'], 0),
+      C('dialogue_comprehension', 'What deeper problem comes up? // Welches tiefere Problem? // Koji dublji problem izlazi na vidjelo?', ['Lejla has been neglecting him because of work // Vernachlässigung wegen Arbeit // Lejla ga zanemaruje zbog posla', 'Emre is moving away // Emre zieht weg // Emre se seli', 'they owe each other money // Schulden // duguju novac'], 0),
+      C('speaker_intention', 'Emre: "Ben de alıngan davrandım galiba." – function? // Funktion? // Funkcija?', ['taking part of the responsibility // Mitverantwortung übernehmen // preuzima dio odgovornosti', 'accusing Lejla // Lejla beschuldigen // optužuje Lejlu', 'ending the friendship // Freundschaft beenden // prekida prijateljstvo'], 0),
+      C('appropriate_response', 'A friend says: "Dün bana çok kırıcı davrandın." You didn\'t notice. Best answer? // Ein Freund sagt, du warst verletzend. // Prijatelj kaže da si bio uvredljiv.', ['Öyle mi? Hiç farkında değildim, anlatır mısın ne oldu?', 'Hayır, öyle bir şey olmadı.', 'Sen de hep alınıyorsun zaten.'], 0),
+      R('roleplay', 'Your colleague thinks you took credit for their idea in a meeting. It\'s a misunderstanding. Clarify calmly and find a solution. // Ein Kollege glaubt, du hast seine Idee als deine ausgegeben. // Kolega misli da si prisvojio njegovu ideju.', [
+        ['Meslektaş', 'Toplantıda benim fikrimi kendi fikrin gibi sundun. Buna çok gücendim.', 'In the meeting you presented my idea as your own. I\'m really hurt. // Du hast meine Idee als deine präsentiert. // Na sastanku si moju ideju predstavio kao svoju. Jako sam ti zamjerio.'],
+        ['Sen', '…', true],
+        ['Meslektaş', 'Peki, ama müdür benim adımı hiç duymadı.', 'OK, but the manager never heard my name. // Aber der Chef hat meinen Namen nie gehört. // Dobro, ali šef nije ni čuo moje ime.'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: '-sAnA / -sAnIzA: friendly (or impatient) urging – Gelsene! Otursanıza! // -sAnA: freundliche Aufforderung. // -sAnA: prijateljski poticaj.',
+    r: 'sakinlesmek uzlasmak alinmak',
+    v: [
+      vb('dertleşmek', 'dertleşiyorum', 'to share one\'s troubles with each other // sich gegenseitig das Herz ausschütten // jadati se jedno drugom'),
+      ph('yakın arkadaş', 'close friend // der enge Freund // blizak prijatelj'),
+    ],
+    s: [
+      s('Akşam balkonda oturup uzun uzun dertleştik.', 'In the evening we sat on the balcony and talked about our troubles for ages. // Abends saßen wir auf dem Balkon und schütteten uns das Herz aus. // Navečer smo sjedili na balkonu i dugo se jadali jedno drugom.', 'dertleştik'),
+      s('Yakın arkadaşım bana her şeyi anlatır.', 'My close friend tells me everything. // Meine enge Freundin erzählt mir alles. // Moja bliska prijateljica mi sve priča.', 'Yakın arkadaşım'),
+    ],
+    g: gn('tr-g-conditional-colloquial-di-mi', '-sAnA (to sen) and -sAnIzA (to siz) turn a verb into an urging imperative: "come on, do …!", "why don\'t you …?". Formed from the conditional -sA + -nA/-nIzA: gel-se-ne (gelsene), otur-sa-na-(n)ıza → otursanıza, söyle-se-ne, bak-sa-na. Tone depends on intonation and context: friendly invitation (Otursanıza, ayakta kalmayın! Do sit down!), encouragement (Sen de bir şey söylesene! Say something too!), or impatience/reproach (Dinlesene beni! Will you listen to me!; Baksana! Hey, look!). Baksana / Bakar mısın are also used to get attention. Negative: gelmesene (don\'t come, then), often reproachful. In polite situations with strangers, prefer -(y)Ir mIsInIz? (Oturur musunuz?). This chapter also uses the colloquial -DI mI condition – both belong to lively spoken Turkish. // -sAnA (zu sen) und -sAnIzA (zu siz) = drängender Imperativ: „komm schon …!“, „warum … nicht?“ Aus -sA + -nA/-nIzA: gelsene, otursanıza, söylesene, baksana. Ton je nach Intonation: freundlich (Otursanıza!), ermutigend (Sen de bir şey söylesene!) oder ungeduldig (Dinlesene beni!). Baksana auch, um Aufmerksamkeit zu bekommen. Verneint: gelmesene (oft vorwurfsvoll). Bei Fremden besser: Oturur musunuz? // -sAnA (za sen) i -sAnIzA (za siz) = poticajni imperativ: „hajde …!“, „što ne bi…?“ Od -sA + -nA/-nIzA: gelsene, otursanıza, söylesene, baksana. Ton zavisi od intonacije: prijateljski (Otursanıza!), ohrabrujući (Sen de bir şey söylesene!) ili nestrpljiv (Dinlesene beni!). Baksana i za privlačenje pažnje. Negacija: gelmesene (često prijekorno). Sa strancima je bolje: Oturur musunuz?', [
+      ['Kapıda durmayın, içeri girsenize!', 'Don\'t stand at the door, come on in! // Stehen Sie nicht an der Tür, kommen Sie rein! // Ne stojte na vratima, uđite!'],
+      ['Madem bu kadar kırgınsın, ona açıkça söylesene!', 'If you\'re so hurt, why don\'t you tell her openly! // Wenn du so gekränkt bist, sag es ihr doch! // Kad si već toliko povrijeđen, reci joj otvoreno!'],
+    ]),
+    x: [
+      Z('affix_exercise', 'Bir dakika otur___ (sen)! · Çayınızı iç___ (siz), soğuyacak!', ['sana :: sana,sanıza,sın', 'senize :: senize,sene,sin']),
+      K('word_categorization', [['friendly // freundlich // prijateljski', ['Otursanıza, ayakta kalmayın!', 'Bir parça daha alsana!']], ['impatient // ungeduldig // nestrpljivo', ['Dinlesene beni!', 'Çabuk olsana!']]]),
+      I('sentence_transformation', 'Urging form: Gel! (to a friend) → … // Drängende Form. // Poticajni oblik.', 'Gelsene!|Gelsene'),
+      C('appropriate_response', 'Elderly guests arrive at your home. You want them to sit. Most polite? // Ältere Gäste. // Stariji gosti.', ['Buyurun, oturun lütfen.', 'Otursanıza ya!', 'Otur!'], 0),
+      C('mc_comprehension', '"Baksana!" said to a friend across the room usually means… // bedeutet meist … // obično znači…', ['Hey, look! / Hey, listen! // He, schau mal! // Hej, vidi!', 'Don\'t look! // Schau nicht! // Ne gledaj!', 'You looked. // Du hast geschaut. // Pogledao si.'], 0),
+    ],
+  },
+  8: {
+    i: 'Culture: gönül, hatır and kırgınlık – the vocabulary of feelings in Turkish relationships. // Kultur: Gönül, hatır und kırgınlık. // Kultura: gönül, hatır i kırgınlık.',
+    r: 'kirgin kusmek barismak',
+    v: [
+      n('hatır', 'regard|sake|someone\'s feelings (social) // die Rücksicht|das Ansehen // hatar|obzir'),
+      n('gönül', 'heart|soul (feelings, desire) // das Herz|Gemüt // srce|duša'),
+      ph('hatır kırmak', 'to offend someone by refusing // jemanden durch Ablehnung kränken // odbijanjem uvrijediti'),
+      ph('gönül kırmak', 'to break someone\'s heart|to hurt someone\'s feelings // jemandes Herz verletzen // slomiti nekome srce|povrijediti'),
+      n('vefa', 'loyalty|faithfulness (to friends, the past) // die Treue // vjernost|odanost'),
+      n('kırgınlık', 'hurt feelings|resentment // die Kränkung // povrijeđenost|zamjeranje'),
+    ],
+    s: [
+      s('Senin hatırın için bu işi yapacağım.', 'I\'ll do this job for your sake. // Dir zuliebe mache ich das. // Uradit ću ovo tebi za hatar.', 'hatırın'),
+      s('Gönlü çok zengin bir insandı.', 'He was a person with a very generous heart. // Er hatte ein großes Herz. // Bio je čovjek velikog srca.', 'Gönlü'),
+      s('Davetini reddedip hatırını kırmak istemedim.', 'I didn\'t want to offend him by refusing his invitation. // Ich wollte ihn nicht durch eine Absage kränken. // Nisam htio da ga uvrijedim odbijanjem poziva.', 'hatırını kırmak'),
+      s('Hiç kimsenin gönlünü kırmamaya çalışır.', 'She tries never to hurt anyone\'s feelings. // Sie versucht, niemanden zu kränken. // Trudi se da nikome ne slomi srce.', 'gönlünü kırmamaya'),
+      s('Eski öğretmenini her bayram ziyaret etmesi, vefasını gösteriyor.', 'Visiting his old teacher every holiday shows his loyalty. // Dass er seinen Lehrer jedes Fest besucht, zeigt seine Treue. // To što posjećuje starog učitelja svakog bajrama pokazuje njegovu odanost.', 'vefasını'),
+      s('Aradaki kırgınlık yıllarca sürdü.', 'The hurt between them lasted for years. // Die Kränkung dauerte jahrelang. // Zamjeranje među njima trajalo je godinama.', 'kırgınlık'),
+    ],
+    c: 'Turkish has a rich vocabulary for the emotional side of relationships, and some of it is hard to translate. "Hatır" is the regard you owe someone and the weight of your relationship with them. "Hatır için" means "for someone\'s sake"; "hatırını kırmak" means to offend someone, often by refusing what they offer; "hatırı sayılır" means "considerable" (literally "whose regard is counted"). A famous proverb says "Bir fincan kahvenin kırk yıl hatırı vardır" – a single cup of coffee is remembered for forty years, meaning that even a small kindness creates a lasting bond. Because refusing can "break the hatır", people often accept a second cup of tea or a small gift even when they don\'t want it, or refuse very indirectly. "Gönül" is the heart as the seat of feelings and wishes: "gönül kırmak" (to hurt someone), "gönlünü almak" (to make it up to someone), "gönül vermek" (to fall in love), "gönülsüz" (unwillingly). A well-known saying goes: "Gönül ne kahve ister ne kahvehane, gönül sohbet ister, kahve bahane" – the heart wants neither coffee nor a coffeehouse; it wants conversation, coffee is just an excuse. "Kırgınlık" and "küslük" describe the quieter forms of conflict: people who are "küs" stop talking to each other, sometimes for years, and making up (barışmak) is often helped by a third person or a holiday visit – Bayram is traditionally a time to end küslük. "Vefa", loyalty to people and to the past, is highly valued; "vefasız" (disloyal, forgetting old friends) is a strong reproach. Bosnian speakers will recognise some of these: "hatar" (za tvoj hatar = for your sake) and "sevdah" (from Turkish sevda, love-longing) came into Bosnian via Ottoman Turkish. // Das Türkische hat einen reichen Wortschatz für die Gefühlsseite von Beziehungen. „Hatır“ ist die Rücksicht, die man jemandem schuldet: „hatır için“ (jemandem zuliebe), „hatırını kırmak“ (jemanden kränken, oft durch Ablehnung), „hatırı sayılır“ (beträchtlich). Sprichwort: „Bir fincan kahvenin kırk yıl hatırı vardır“ – eine Tasse Kaffee bleibt vierzig Jahre in Erinnerung. Weil Ablehnen kränken kann, nimmt man oft noch einen Tee an oder lehnt sehr indirekt ab. „Gönül“ ist das Herz als Sitz der Gefühle: gönül kırmak, gönlünü almak, gönül vermek (sich verlieben), gönülsüz (widerwillig). „Gönül ne kahve ister ne kahvehane, gönül sohbet ister, kahve bahane.“ „Kırgınlık“ und „küslük“ sind stille Konfliktformen: Wer „küs“ ist, spricht nicht mehr – manchmal jahrelang; zum Bayram versöhnt man sich traditionell. „Vefa“ (Treue) wird hoch geschätzt; „vefasız“ ist ein starker Vorwurf. Im Bosnischen gibt es „hatar“ (za tvoj hatar) und „sevdah“ (von sevda). // Turski ima bogat vokabular za emocionalnu stranu odnosa. „Hatır“ je obzir koji dugujemo nekome: „hatır için“ (nekome za hatar), „hatırını kırmak“ (uvrijediti, često odbijanjem), „hatırı sayılır“ (znatan). Poslovica: „Bir fincan kahvenin kırk yıl hatırı vardır“ – šoljica kafe pamti se četrdeset godina. Pošto odbijanje može uvrijediti, ljudi često prihvate još jedan čaj ili odbiju vrlo indirektno. „Gönül“ je srce kao sjedište osjećanja: gönül kırmak, gönlünü almak, gönül vermek (zaljubiti se), gönülsüz (nevoljko). „Gönül ne kahve ister ne kahvehane, gönül sohbet ister, kahve bahane.“ „Kırgınlık“ i „küslük“ su tiši oblici sukoba: oni koji su „küs“ ne razgovaraju, ponekad godinama; Bajram je tradicionalno vrijeme za pomirenje. „Vefa“ (odanost) se visoko cijeni; „vefasız“ je težak prijekor. Bosanski govornici prepoznat će „hatar“ (za tvoj hatar) i „sevdah“ (od turskog sevda).',
+    x: [
+      M('word_matching', [['hatırını kırmak', 'to offend by refusing // durch Ablehnung kränken // uvrijediti odbijanjem'], ['gönlünü almak', 'to make it up to someone // versöhnen // udobrovoljiti'], ['gönül vermek', 'to fall in love // sich verlieben // zaljubiti se'], ['vefasız', 'disloyal // treulos // nevjeran']]),
+      C('mc_comprehension', '"Bir fincan kahvenin kırk yıl hatırı vardır" means… // bedeutet … // znači…', ['a small kindness creates a lasting bond // kleine Gefälligkeit, lange Verbindung // mala pažnja stvara trajnu vezu', 'coffee is expensive // Kaffee ist teuer // kafa je skupa', 'drink coffee for forty years // vierzig Jahre Kaffee // pij kafu četrdeset godina'], 0),
+      C('true_false', 'Bayram is traditionally a time to end küslük. // Bayram ist Zeit zur Versöhnung. // Bajram je vrijeme za pomirenje.', TF, 0),
+      C('scenario_decision', 'Your Turkish host offers a third glass of tea; you don\'t want it. Most fitting? // Dritter Tee angeboten. // Nude ti treći čaj.', ['Thank warmly and refuse gently, e.g. "Elinize sağlık, çok içtim, sağ olun." // Herzlich danken, sanft ablehnen. // Toplo zahvaliti i blago odbiti.', 'Say "Hayır, istemiyorum." firmly // Fest „Nein“ // Odlučno „Ne“', 'Pour it away secretly // Heimlich wegschütten // Krišom proliti'], 0),
+      W('open_question', 'Is there a word like "hatır", "gönül" or "küs" in your language? Explain how it is used and compare (80–110 words). // Gibt es so ein Wort in deiner Sprache? // Postoji li takva riječ u tvom jeziku?', 80, 110, 'Bosnacada "hatar" kelimesi Türkçedeki "hatır"a çok benziyor. "Učini to meni za hatar" dediğimizde, "Bunu benim hatırım için yap" demek istiyoruz. Ama bizde "hatır kırmak" gibi bir ifade pek kullanılmıyor; onun yerine "uvrijediti" deriz. "Küs" kelimesinin tam karşılığı yok bence; "posvađati se" kavga etmek demek, ama küslükteki sessizliği anlatmıyor. "Sevdah" ise belki de en özel kelimemiz: Hem aşkı hem özlemi hem de hüznü birlikte anlatıyor ve bütün bir müzik türünün adı.', ['a word // ein Wort // riječ', 'how it is used // Gebrauch // upotreba', 'comparison // Vergleich // poređenje']),
+    ],
+  },
+  9: {
+    i: 'Speaking: apologising and explaining – sincere apology, responsibility, repair. // Sprechen: sich entschuldigen und erklären. // Govor: izviniti se i objasniti.',
+    r: 'ozur-dilemek mahcup gonlunu-almak pisman',
+    v: [
+      n('özür', 'apology // die Entschuldigung // izvinjenje'),
+      n('dostluk', 'friendship // die Freundschaft // prijateljstvo'),
+    ],
+    s: [
+      s('Özrünü kabul ediyorum, ama bir daha olmasın.', 'I accept your apology, but don\'t let it happen again. // Ich nehme die Entschuldigung an, aber nicht noch mal. // Prihvatam tvoje izvinjenje, ali neka se ne ponovi.', 'Özrünü'),
+      s('Yirmi yıllık dostluğumuz bir yanlış anlaşılmayla bitmesin.', 'Let\'s not let our twenty-year friendship end over a misunderstanding. // Unsere 20-jährige Freundschaft soll nicht an einem Missverständnis enden. // Neka naše dvadesetogodišnje prijateljstvo ne završi zbog nesporazuma.', 'dostluğumuz'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order a sincere apology. // Ordne eine ehrliche Entschuldigung. // Poredaj iskreno izvinjenje.', 'Seninle konuşmak istedim, çünkü dün yaptığım şey içimi rahatsız ediyor. || Toplantıda sözünü kestim ve bu çok saygısızcaydı. || Bunun için gerçekten özür dilerim. || Bir dahaki sefere önce seni dinleyeceğim. || Bunu nasıl telafi edebilirim?'),
+      P('spoken_dialogue', { q: 'You forgot to pick up your friend from the airport. Call and apologise: admit it, explain briefly without excuses, acknowledge their feelings, offer to make it up. // Flughafen vergessen – entschuldige dich. // Zaboravio si prijatelja na aerodromu – izvini se.', m: 'Aylin, merhaba… Biliyorum, çok kızgınsın ve haklısın. Seni havalimanından almayı tamamen unuttum. Telefonum sessizdeydi, mesajlarını da geç gördüm, ama bu bir bahane değil. Gece yarısı orada tek başına beklemek çok kötü olmuştur, gerçekten çok mahcubum. Taksi parasını ben ödeyeyim lütfen. Yarın akşam da sana yemek ısmarlamak istiyorum, gönlünü almak için. Beni affeder misin?', e: ['haklısın', 'bahane değil', 'mahcubum', 'affeder misin'] }),
+      P('answer_spoken_question', { q: 'Sizce iyi bir özür nasıl olmalı? Kötü bir özrü iyi bir özürden ne ayırır?', m: 'Bence iyi bir özür her şeyden önce samimi olmalı. "Ama" ile başlayan özürler, örneğin "Özür dilerim ama sen de…", aslında özür değil, suçlamadır. İyi bir özürde insan ne yaptığını açıkça söyler, karşısındakinin duygularını kabul eder ve bunu nasıl telafi edebileceğini sorar. Kötü bir özür ise "Kırıldıysan üzgünüm" gibi, sorumluluğu karşı tarafa yükler.', e: ['bence', 'samimi', 'telafi', 'sorumluluğu'] }),
+      P('read_aloud', { t: 'Sözlerim kırıcıydı, bunun sorumlusu benim; bunu nasıl telafi edebileceğimi söyler misin?' }),
+    ],
+  },
+  10: {
+    i: 'Chapter review: relationships, conflict, -DI mI and -sAnA. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('Bir küstü mü, haftalarca konuşmaz; ama barıştı mı her şeyi unutur.', 'Once he stops speaking to you, he won\'t talk for weeks; but once he makes up, he forgets everything. // Ist er beleidigt, schweigt er wochenlang; versöhnt, vergisst er alles. // Kad se jednom naljuti, sedmicama ne govori; ali kad se pomiri, sve zaboravi.', 'küstü mü'),
+    ],
+    x: [
+      Z('multiple_blanks', 'O bir kız___ ___, kimseyi dinlemez. Kırgınsan ona açıkça söyle___! Bu sadece bir yanlış ___. Eski dostlarını unutmayan biri, ___ bir insandır.', ['dı :: dı,sa,ıyor', 'mı :: mı,mi,ki', 'sene :: sene,sin,dim', 'anlaşılma :: anlaşılma,kıskançlık,öfke', 'vefalı :: vefalı,vefasız,bencil']),
+      M('word_matching', [['küsmek', 'to stop speaking to someone // nicht mehr reden // ne razgovarati'], ['alıngan', 'touchy // empfindlich // osjetljiv'], ['uzlaşmak', 'to compromise // sich einigen // dogovoriti se'], ['hatır', 'regard, sake // Rücksicht // hatar'], ['dertleşmek', 'to share troubles // sich aussprechen // jadati se']]),
+      I('grammar_correction', 'Correct: Bir başlarsa mı durmaz. // Korrigiere. // Ispravi.', 'Bir başladı mı durmaz.|Bir başlarsa durmaz.'),
+      C('reverse_translation', 'Come on, sit down! (to a friend) // Setz dich doch! // Sjedi već jednom!', ['Otursana!', 'Oturdun mu?', 'Oturursan.'], 0),
+      C('listen_select', 'What is the speaker doing? // Was tut die Sprecherin? // Šta govornica radi?', ['apologising and proposing to meet // sich entschuldigen, Treffen vorschlagen // izvinjava se i predlaže susret', 'refusing to apologise // Entschuldigung verweigern // odbija se izviniti', 'ending the friendship // Freundschaft beenden // prekida prijateljstvo'], 0, { a: 'Dünkü sözlerim için çok özür dilerim. Seni kırmak istemezdim. Bu akşam bir kahve içip konuşalım mı?' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Bir fincan kahvenin kırk yıl hatırı vardır.', { a: 'Bir fincan kahvenin kırk yıl hatırı vardır.' }),
+      C('scenario_decision', 'Two friends are küs and both will be at your birthday. Best approach? // Zwei zerstrittene Freunde kommen zu deinem Geburtstag. // Dva posvađana prijatelja dolaze na tvoj rođendan.', ['Tell each beforehand and maybe gently help them talk. // Beide vorher informieren, behutsam vermitteln. // Unaprijed reći obojici i možda blago pomoći da razgovaraju.', 'Invite only one. // Nur einen einladen. // Pozvati samo jednog.', 'Force them to make up in front of everyone. // Vor allen zur Versöhnung zwingen. // Prisiliti ih da se pomire pred svima.'], 0),
+      R('free_conversation', 'Discuss with a friend: Is it better to say openly when you\'re hurt, or to let small things go? // Offen sagen oder kleine Dinge übergehen? // Bolje otvoreno reći ili pustiti sitnice?', [
+        ['Arkadaş', 'Bence küçük şeyleri büyütmemek lazım. Her kırıldığında söylersen ilişki yorulur. Sen ne düşünüyorsun?', 'I think you shouldn\'t make a big deal of small things. If you say it every time you\'re hurt, the relationship gets tired. What do you think? // Kleinigkeiten nicht aufbauschen. Was meinst du? // Mislim da ne treba praviti problem od sitnica. Šta ti misliš?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Peki ama söylemeyince içinde birikmiyor mu?', 'But if you don\'t say it, doesn\'t it build up inside? // Staut sich das nicht auf? // Ali ako ne kažeš, zar se ne nakuplja?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+};
+ch[10].r = rev(ch);
+module.exports = ch;

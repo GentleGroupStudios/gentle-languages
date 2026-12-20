@@ -1,0 +1,227 @@
+{
+  "id": "bs-b2-c02-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The biti-passive: Firma je osnovana. Odluka će biti donesena.",
+    "de": "Das biti-Passiv: Firma je osnovana.",
+    "tr": "biti edilgeni: Firma je osnovana."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-osnovati",
+      "t": "osnovati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "osnujem",
+        "3pl": "osnuju",
+        "perfekat-m": "osnovao",
+        "pass-m": "osnovan"
+      },
+      "translations": {
+        "en": [
+          "to found",
+          "to establish"
+        ],
+        "de": [
+          "gründen"
+        ],
+        "tr": [
+          "kurmak",
+          "tesis etmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-od-strane",
+      "t": "od strane",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "by (agent in the passive, formal)"
+        ],
+        "de": [
+          "von (Agens im Passiv, formell)"
+        ],
+        "tr": [
+          "tarafından"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-preuzeti"
+  ],
+  "sentences": [
+    {
+      "t": "Firma je osnovana u garaži, a danas ima stotinu zaposlenih.",
+      "translations": {
+        "en": [
+          "The company was founded in a garage and today has a hundred employees."
+        ],
+        "de": [
+          "Die Firma wurde in einer Garage gegründet und hat heute hundert Mitarbeiter."
+        ],
+        "tr": [
+          "Şirket bir garajda kuruldu, bugün yüz çalışanı var."
+        ]
+      },
+      "focus": "osnovana"
+    },
+    {
+      "t": "Fabrika je preuzeta od strane stranog investitora.",
+      "translations": {
+        "en": [
+          "The factory was taken over by a foreign investor."
+        ],
+        "de": [
+          "Die Fabrik wurde von einem ausländischen Investor übernommen."
+        ],
+        "tr": [
+          "Fabrika yabancı bir yatırımcı tarafından devralındı."
+        ]
+      },
+      "focus": "od strane",
+      "register": "formal"
+    },
+    {
+      "t": "Konačna odluka bit će donesena do kraja mjeseca.",
+      "alt": [
+        "Konačna odluka će biti donesena do kraja mjeseca."
+      ],
+      "translations": {
+        "en": [
+          "The final decision will be made by the end of the month."
+        ],
+        "de": [
+          "Die endgültige Entscheidung wird bis Monatsende getroffen."
+        ],
+        "tr": [
+          "Nihai karar ay sonuna kadar verilecek."
+        ]
+      },
+      "focus": "bit će donesena"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-passive-biti",
+    "summary": {
+      "en": "biti + passive participle, agreeing with the subject: Firma je osnovana. Ugovori su potpisani. Odluka će biti donesena. It stresses a result (mostly perfective verbs). The agent is expressed with od strane + Gen in formal texts, but an active sentence is often better. Compare se-passive for processes and rules: Ugovori se potpisuju u sekretarijatu.",
+      "de": "biti + Passivpartizip, kongruent: Firma je osnovana. Odluka će biti donesena. Betont das Ergebnis. Agens: od strane + Gen. (formell). se-Passiv für Vorgänge.",
+      "tr": "biti + edilgen ortaç, özneyle uyumlu: Firma je osnovana. Odluka će biti donesena. Sonucu vurgular. Eylemi yapan: od strane + -in hâli (resmî). Süreçler için se edilgeni."
+    },
+    "examples": [
+      {
+        "t": "Radnici su obaviješteni o promjenama.",
+        "translations": {
+          "en": "The workers have been informed about the changes.",
+          "de": "Die Arbeiter wurden über die Änderungen informiert.",
+          "tr": "İşçiler değişiklikler hakkında bilgilendirildi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Ugovor je potpisa___, a radnici su obaviješte___.",
+      "translation": {
+        "en": "The contract has been signed and the workers have been informed.",
+        "de": "Der Vertrag ist unterschrieben, und die Arbeiter sind informiert.",
+        "tr": "Sözleşme imzalandı ve işçiler bilgilendirildi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "n"
+          ]
+        },
+        {
+          "answers": [
+            "ni"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Passive: “Investitor je preuzeo firmu.” →",
+        "de": "Passiv:",
+        "tr": "Edilgen:"
+      },
+      "answers": [
+        "Firma je preuzeta.",
+        "Firma je preuzeta od strane investitora."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Nova pravila bit će objavljena sutra.",
+        "Nova pravila bit će objavljen sutra.",
+        "Nova pravila će biti objavljeni sutra."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Result, not process: “Most ___.”",
+        "de": "Ergebnis, nicht Prozess:",
+        "tr": "Süreç değil sonuç:"
+      },
+      "options": [
+        "je obnovljen",
+        "se obnavlja",
+        "obnavlja"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The company was founded in a garage and today has a hundred employees.”",
+        "de": "Ordne: „Die Firma wurde in einer Garage gegründet und hat heute hundert Mitarbeiter.“",
+        "tr": "Sıralayın: “Şirket bir garajda kuruldu, bugün yüz çalışanı var.”"
+      },
+      "items": [
+        "Firma",
+        "je",
+        "osnovana",
+        "u",
+        "garaži,",
+        "a",
+        "danas",
+        "ima",
+        "stotinu",
+        "zaposlenih."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The final decision will be made by the end of the month.”",
+        "de": "Übersetze: „Die endgültige Entscheidung wird bis Monatsende getroffen.“",
+        "tr": "Çevirin: “Nihai karar ay sonuna kadar verilecek.”"
+      },
+      "answers": [
+        "Konačna odluka bit će donesena do kraja mjeseca.",
+        "Konačna odluka će biti donesena do kraja mjeseca."
+      ]
+    }
+  ]
+}

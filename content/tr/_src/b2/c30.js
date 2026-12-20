@@ -1,0 +1,271 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { rev } = require('./_x');
+
+// B2 c30 — Cumhuriyet Tarihi (compound-tenses). Factual history texts (claims listed in REVIEW_NOTES); documentary narrator and family memories are fictional.
+const ch = {
+  1: {
+    i: 'History vocabulary: republic, to proclaim, War of Independence, occupation, victory, treaty, reform, sultanate, caliphate, empire. // Geschichtswortschatz. // Historijski vokabular.',
+    r: 'egemenlik bagimsizlik meclis donem baskent',
+    v: [
+      n('cumhuriyet', 'republic // die Republik // republika'),
+      vb('ilan etmek', 'ilan ediyorum', 'to proclaim|to declare // ausrufen|erklären // proglasiti'),
+      ph('Kurtuluş Savaşı', 'War of Independence (Turkish, 1919–1922) // der Befreiungskrieg // Oslobodilački rat', { id: 'kurtulus-savasi' }),
+      n('işgal', 'occupation (military) // die Besetzung // okupacija'),
+      n('zafer', 'victory // der Sieg // pobjeda'),
+      n('antlaşma', 'treaty // der Vertrag (zwischen Staaten) // ugovor (međudržavni)'),
+      n('inkılap', 'reform|revolution (Atatürk\'s reforms) // die Reform|Umwälzung // reforma|prevrat'),
+      n('saltanat', 'sultanate // das Sultanat // sultanat'),
+      n('hilafet', 'caliphate // das Kalifat // hilafet|kalifat'),
+      n('imparatorluk', 'empire // das Reich|Imperium // carstvo|imperija'),
+    ],
+    s: [
+      s('Cumhuriyet 29 Ekim 1923\'te ilan edildi.', 'The Republic was proclaimed on 29 October 1923. // Die Republik wurde am 29.10.1923 ausgerufen. // Republika je proglašena 29. oktobra 1923.', 'Cumhuriyet'),
+      s('Meclis, yeni devletin adını oy birliğiyle ilan etti.', 'The assembly unanimously proclaimed the name of the new state. // Die Versammlung rief den Namen des Staates einstimmig aus. // Skupština je jednoglasno proglasila ime nove države.', 'ilan etti'),
+      s('Kurtuluş Savaşı 1919\'dan 1922\'ye kadar sürdü.', 'The War of Independence lasted from 1919 to 1922. // Der Befreiungskrieg dauerte von 1919 bis 1922. // Oslobodilački rat trajao je od 1919. do 1922.', 'Kurtuluş Savaşı'),
+      s('Birinci Dünya Savaşı\'ndan sonra İstanbul işgal altındaydı.', 'After the First World War Istanbul was under occupation. // Nach dem Ersten Weltkrieg war Istanbul besetzt. // Nakon Prvog svjetskog rata Istanbul je bio pod okupacijom.', 'işgal'),
+      s('Zafer haberi kısa sürede bütün ülkeye yayıldı.', 'News of the victory soon spread across the whole country. // Die Siegesnachricht verbreitete sich schnell. // Vijest o pobjedi brzo se proširila cijelom zemljom.', 'Zafer'),
+      s('Lozan Antlaşması 24 Temmuz 1923\'te imzalandı.', 'The Treaty of Lausanne was signed on 24 July 1923. // Der Vertrag von Lausanne wurde am 24.7.1923 unterzeichnet. // Lozanski ugovor potpisan je 24. jula 1923.', 'Antlaşması'),
+      s('Harf inkılabı günlük hayatı derinden etkiledi.', 'The alphabet reform deeply affected everyday life. // Die Schriftreform veränderte den Alltag tief. // Reforma pisma duboko je uticala na svakodnevni život.', 'inkılabı'),
+      s('Saltanat 1922\'de kaldırıldı.', 'The sultanate was abolished in 1922. // Das Sultanat wurde 1922 abgeschafft. // Sultanat je ukinut 1922.', 'Saltanat'),
+      s('Hilafetin kaldırılması 1924\'te gerçekleşti.', 'The abolition of the caliphate took place in 1924. // Das Kalifat wurde 1924 abgeschafft. // Ukidanje hilafeta dogodilo se 1924.', 'Hilafetin'),
+      s('Osmanlı İmparatorluğu altı yüz yıldan uzun süre ayakta kaldı.', 'The Ottoman Empire lasted for more than six hundred years. // Das Osmanische Reich bestand über 600 Jahre. // Osmansko carstvo opstalo je više od šest stotina godina.', 'İmparatorluğu'),
+    ],
+    x: [
+      M('word_matching', [['cumhuriyet', 'republic // Republik // republika'], ['işgal', 'occupation // Besetzung // okupacija'], ['antlaşma', 'treaty // Vertrag // ugovor'], ['saltanat', 'sultanate // Sultanat // sultanat'], ['imparatorluk', 'empire // Reich // carstvo']]),
+      K('word_categorization', [['war // Krieg // rat', ['işgal', 'zafer', 'cephe']], ['state & reform // Staat & Reform // država i reforma', ['cumhuriyet', 'inkılap', 'anayasa']]]),
+      C('vocabulary_in_context', 'İki ülke uzun müzakerelerden sonra bir barış ___ imzaladı.', ['antlaşması', 'işgali', 'saltanatı'], 0),
+      M('definition_matching', [['saltanat', 'Bir sultanın yönetimi ve bu yönetim biçimi.'], ['inkılap', 'Toplumda köklü değişiklik yaratan büyük reform.'], ['işgal', 'Bir ülkenin topraklarının yabancı bir güç tarafından ele geçirilmesi.']]),
+      C('antonym_selection', 'Opposite of "zafer"? // Gegenteil? // Suprotno?', ['yenilgi', 'bayram', 'antlaşma'], 0),
+      I('vocabulary_recall', 'Turkish for "to proclaim"? // Türkisch für „ausrufen“? // Turski za „proglasiti“?', 'ilan etmek'),
+    ],
+  },
+  2: {
+    i: 'Reading: 1923 – a new state (factual text; dates listed for review). // Lesen: 1923 – ein neuer Staat (Sachtext). // Čitanje: 1923 – nova država (činjenični tekst).',
+    r: 'cumhuriyet ilan-etmek antlasma saltanat baskent',
+    v: [
+      ph('Türkiye Büyük Millet Meclisi', 'Grand National Assembly of Türkiye (TBMM) // die Große Nationalversammlung // Velika narodna skupština Turske', { id: 'tbmm' }),
+      vb('kaldırmak', 'kaldırıyorum', 'to abolish|to lift|to remove // abschaffen|aufheben // ukinuti|podići|ukloniti'),
+      n('laiklik', 'secularism (laicism) // der Laizismus // laicizam|sekularizam'),
+      n('kanun', 'law|statute // das Gesetz // zakon'),
+      ph('seçme ve seçilme hakkı', 'the right to vote and stand for election // aktives und passives Wahlrecht // aktivno i pasivno biračko pravo'),
+    ],
+    s: [
+      s('Türkiye Büyük Millet Meclisi 23 Nisan 1920\'de Ankara\'da açıldı.', 'The Grand National Assembly opened in Ankara on 23 April 1920. // Die Nationalversammlung wurde am 23.4.1920 in Ankara eröffnet. // Velika narodna skupština otvorena je u Ankari 23. aprila 1920.', 'Türkiye Büyük Millet Meclisi'),
+      s('Belediye, şehir merkezindeki trafik yasağını kaldırdı.', 'The municipality lifted the traffic ban in the city centre. // Die Stadt hob das Fahrverbot auf. // Općina je ukinula zabranu saobraćaja u centru grada.', 'kaldırdı'),
+      s('Laiklik ilkesi 1937\'de anayasaya girdi.', 'The principle of secularism entered the constitution in 1937. // Der Laizismus kam 1937 in die Verfassung. // Načelo laicizma ušlo je u ustav 1937.', 'Laiklik'),
+      s('Yeni kanun yayımlandığı gün yürürlüğe girdi.', 'The new law came into force on the day it was published. // Das Gesetz trat mit Veröffentlichung in Kraft. // Novi zakon stupio je na snagu na dan objavljivanja.', 'kanun'),
+      s('Türkiye\'de kadınlar 1934\'te milletvekili seçimlerinde seçme ve seçilme hakkı kazandı.', 'In Türkiye women gained the right to vote and stand in parliamentary elections in 1934. // 1934 erhielten Frauen das Wahlrecht für das Parlament. // U Turskoj su žene 1934. dobile aktivno i pasivno biračko pravo na parlamentarnim izborima.', 'seçme ve seçilme hakkı'),
+    ],
+    rd: rd('Cumhuriyetin ilanı', 'academic',
+      '1923: YENİ BİR DEVLET\n\nBirinci Dünya Savaşı\'nı yenilgiyle bitiren Osmanlı İmparatorluğu\'nun toprakları 1918\'den sonra büyük ölçüde işgal edilmişti. İstanbul\'da padişah ve hükûmet hâlâ görevdeydi; ne var ki gerçek güç, şehri kontrol eden İtilaf devletlerinin elindeydi.\n\nBu koşullarda Anadolu\'da bir direniş hareketi örgütlendi. Mustafa Kemal Paşa 19 Mayıs 1919\'da Samsun\'a çıktı ve kongreler aracılığıyla hareketi birleştirmeye çalıştı. 23 Nisan 1920\'de Ankara\'da Türkiye Büyük Millet Meclisi açıldı. Meclis, savaşı yönetecek ve kısa süre sonra yeni bir devletin temeli olacaktı.\n\nÜç yıl süren Kurtuluş Savaşı, 1922 yılının Ağustos sonunda başlayan Büyük Taarruz ve 30 Ağustos\'taki zaferle fiilen sona erdi. Aynı yılın Kasım ayında Meclis saltanatı kaldırdı; böylece Osmanlı İmparatorluğu resmen tarihe karışmış oldu. 24 Temmuz 1923\'te imzalanan Lozan Antlaşması ile yeni Türk devletinin sınırları ve bağımsızlığı uluslararası alanda büyük ölçüde tanındı.\n\n13 Ekim 1923\'te Ankara başkent ilan edildi. Birkaç hafta sonra, 29 Ekim 1923\'te Meclis, devletin yönetim biçiminin cumhuriyet olduğunu ilan etti ve Mustafa Kemal\'i ilk cumhurbaşkanı olarak seçti.\n\nCumhuriyetin ilk yılları, hızlı ve köklü değişikliklerle geçti. 1924\'te hilafet kaldırıldı ve eğitim tek bir çatı altında birleştirildi. 1926\'da kabul edilen Türk Medeni Kanunu, aile hayatını ve kadınların hukuki durumunu değiştirdi. 1928\'de Latin harflerine dayanan yeni Türk alfabesi kabul edildi. 1934\'te Soyadı Kanunu çıkarıldı ve Meclis Mustafa Kemal\'e "Atatürk" soyadını verdi. Aynı yıl kadınlar milletvekili seçimlerinde seçme ve seçilme hakkı kazandı.\n\nTarihçiler bu dönemi farklı açılardan değerlendirir: Bazıları modernleşmenin hızını ve kapsamını öne çıkarır, bazıları ise reformların toplumun farklı kesimlerince nasıl karşılandığını ve tek parti döneminin özelliklerini tartışır. Kuşkusuz olan şu ki, 1920\'ler ve 1930\'lar bugünkü Türkiye\'nin kurumlarını ve gündelik hayatını derinden şekillendirmiştir.',
+      null,
+      [
+        q('main_idea', 'Metin daha çok neyi anlatıyor?', ['İmparatorluktan cumhuriyete geçişi ve ilk reformları', 'Birinci Dünya Savaşı\'nın bütün cephelerini', 'Ankara\'nın mimarisini'], 0),
+        q('specific_information', 'Ankara ne zaman başkent ilan edildi?', ['13 Ekim 1923', '29 Ekim 1923', '23 Nisan 1920'], 0),
+        q('mc_comprehension', 'Metne göre Lozan Antlaşması neyi sağladı?', ['Yeni devletin sınırlarının ve bağımsızlığının uluslararası tanınmasını', 'Saltanatın kaldırılmasını', 'Yeni alfabeyi'], 0),
+        q('true_false', 'Metne göre bütün tarihçiler bu dönemi aynı şekilde değerlendirir.', ['Doğru', 'Yanlış'], 1, 'Historians evaluate the period from different angles. // Historiker bewerten unterschiedlich. // Historičari ga ocjenjuju iz različitih uglova.'),
+        q('contextual_vocabulary', '"Tarihe karışmak" ne anlama geliyor?', ['sona ermek, ortadan kalkmak', 'tarih kitabı yazmak', 'savaşa katılmak'], 0),
+      ],
+      [['İtilaf devletleri', 'the Entente powers // die Entente-Mächte // sile Antante'], ['direniş', 'resistance // Widerstand // otpor'], ['kongre', 'congress // Kongress // kongres'], ['Büyük Taarruz', 'the Great Offensive (1922) // die Große Offensive // Velika ofanziva'], ['fiilen', 'de facto, in practice // faktisch // de facto'], ['tek parti dönemi', 'single-party period // Einparteienzeit // period jednopartijskog sistema']]),
+    x: [
+      O('sentence_ordering', 'Put the events in chronological order. // Chronologisch ordnen. // Poredaj hronološki.', 'Mustafa Kemal Samsun\'a çıktı. || TBMM Ankara\'da açıldı. || Saltanat kaldırıldı. || Lozan Antlaşması imzalandı. || Cumhuriyet ilan edildi.'),
+      M('word_matching', [['1924', 'hilafetin kaldırılması'], ['1926', 'Türk Medeni Kanunu'], ['1928', 'yeni Türk alfabesi'], ['1934', 'Soyadı Kanunu']]),
+      C('long_reading', 'What does the last paragraph emphasise? // Was betont der letzte Absatz? // Šta naglašava posljednji pasus?', ['that historians assess the period differently, but its impact is lasting // unterschiedliche Bewertungen, bleibende Wirkung // različite ocjene, ali trajan uticaj', 'that the reforms failed // die Reformen scheiterten // da su reforme propale', 'that nothing changed // nichts änderte sich // da se ništa nije promijenilo'], 0),
+      W('summarization', 'Summarise the text in 60–80 words. Use -mIştI for at least one earlier event and -AcAktI for one "future in the past". // Fasse zusammen (mit -mIştI und -AcAktI). // Sažmi (s -mIştI i -AcAktI).', 60, 80, 'Birinci Dünya Savaşı\'ndan sonra Osmanlı topraklarının büyük kısmı işgal edilmişti. Anadolu\'da bir direniş başladı ve 1920\'de Ankara\'da TBMM açıldı; bu meclis yeni devletin temeli olacaktı. Savaş 1922\'deki zaferle bitti, aynı yıl saltanat kaldırıldı. 1923\'te Lozan Antlaşması imzalandı, Ankara başkent oldu ve 29 Ekim\'de cumhuriyet ilan edildi. Sonraki yıllarda alfabe, hukuk ve eğitim alanında köklü reformlar yapıldı.', ['chronology // Chronologie // hronologija', '-mIştI + -AcAktI', 'neutral tone // neutraler Ton // neutralan ton']),
+    ],
+  },
+  3: {
+    i: 'Narrative tenses in history writing: -DI (main events), -(I)yordu (background), -mIştI (earlier), -AcAktI (future in the past), historical present. // Erzählzeiten in Geschichtstexten. // Narativna vremena u historijskim tekstovima.',
+    r: 'kaldirmak kanun tbmm imparatorluk',
+    v: [
+      ph('dönüm noktası', 'turning point // der Wendepunkt // prekretnica'),
+      n('çöküş', 'collapse|decline // der Zusammenbruch|Niedergang // kolaps|propast'),
+    ],
+    s: [
+      s('Matbaanın icadı Avrupa tarihinde bir dönüm noktasıydı.', 'The invention of the printing press was a turning point in European history. // Der Buchdruck war ein Wendepunkt. // Izum štamparije bio je prekretnica u evropskoj historiji.', 'dönüm noktası'),
+      s('İmparatorluğun çöküşü uzun bir süreçti.', 'The collapse of the empire was a long process. // Der Zerfall des Reiches war ein langer Prozess. // Propast carstva bila je dug proces.', 'çöküşü'),
+    ],
+    g: gn('tr-g-compound-tenses', 'History writing combines several past forms, each with its own job: 1) -DI for the main chain of events: Meclis 1920\'de açıldı. Savaş 1922\'de bitti. 2) -(I)yordu for background and ongoing situations: O yıllarda ülke ağır bir ekonomik kriz yaşıyordu. 3) -mIştI (pluperfect) for something that had happened before the reference point: Cumhuriyet ilan edildiğinde saltanat zaten kaldırılmıştı. 4) -AcAktI (future in the past) for what "was going to / would" happen later, seen from the past: Bu meclis, yeni devletin temeli olacaktı. Genç subay, yıllar sonra cumhurbaşkanı olacaktı. 5) -(A)rdI for past habits: Halk haberleri gazetelerden öğrenirdi. 6) Historical present (tarihî şimdiki zaman) in documentaries and popular history for vividness: 1919 yılı. Mustafa Kemal Samsun\'a çıkıyor… 7) Formal -mIştIr in textbooks and encyclopaedias states established facts: Lozan Antlaşması 1923\'te imzalanmıştır. // Geschichtstexte kombinieren Vergangenheitsformen: 1) -DI für die Hauptereignisse. 2) -(I)yordu für Hintergrund: Ülke ağır bir kriz yaşıyordu. 3) -mIştI (Plusquamperfekt) für Vorzeitiges: … saltanat zaten kaldırılmıştı. 4) -AcAktI (Zukunft in der Vergangenheit): Bu meclis yeni devletin temeli olacaktı. 5) -(A)rdI für Gewohnheiten. 6) Historisches Präsens in Dokus: Mustafa Kemal Samsun\'a çıkıyor… 7) Formelles -mIştIr in Lehrbüchern. // Historijski tekstovi kombinuju prošla vremena: 1) -DI za glavni niz događaja. 2) -(I)yordu za pozadinu: Ülke ağır bir kriz yaşıyordu. 3) -mIştI (pluskvamperfekat) za ranije: … saltanat zaten kaldırılmıştı. 4) -AcAktI (budućnost u prošlosti): Bu meclis yeni devletin temeli olacaktı. 5) -(A)rdI za navike. 6) Historijski prezent u dokumentarcima: Mustafa Kemal Samsun\'a çıkıyor… 7) Formalno -mIştIr u udžbenicima.', [
+      ['Lozan\'da görüşmeler sürerken Ankara\'da yeni bir anayasa hazırlanıyordu.', 'While negotiations continued in Lausanne, a new constitution was being prepared in Ankara. // Während in Lausanne verhandelt wurde, entstand in Ankara eine Verfassung. // Dok su u Lozani trajali pregovori, u Ankari se pripremao novi ustav.'],
+      ['O gün Meclis\'te konuşan genç milletvekili, yıllar sonra başbakan olacaktı.', 'The young deputy who spoke in the Assembly that day would become prime minister years later. // Der junge Abgeordnete sollte Jahre später Premier werden. // Mladi poslanik koji je tog dana govorio u Skupštini godinama kasnije postat će premijer.'],
+    ]),
+    x: [
+      Z('verb_conjugation', 'Cumhuriyet ilan edildiğinde saltanat zaten (kaldırılmak) ___. O yıllarda ülke zor günler (yaşamak) ___. Bu karar, ülkenin geleceğini (değiştirmek) ___.', ['kaldırılmıştı :: kaldırılmıştı,kaldırılıyordu,kaldırılacaktı', 'yaşıyordu :: yaşıyordu,yaşamıştı,yaşayacak', 'değiştirecekti :: değiştirecekti,değiştirmişti,değiştiriyordu']),
+      C('tense_selection', '1923\'te sahneye çıkan genç şair, ileride ülkenin en ünlü yazarlarından biri ___.', ['olacaktı', 'olmuştu', 'oluyordu'], 0),
+      K('word_categorization', [['background // Hintergrund // pozadina', ['Ülke ağır bir kriz yaşıyordu.', 'Halk büyük umutlar besliyordu.']], ['earlier event // Vorzeitiges // ranije', ['Saltanat zaten kaldırılmıştı.', 'Savaş bir yıl önce bitmişti.']]]),
+      I('sentence_transformation', 'Historical present → past: 1919 yılı. Mustafa Kemal Samsun\'a çıkıyor. → 1919 yılında Mustafa Kemal … // Ins Präteritum. // U prošlo vrijeme.', '1919 yılında Mustafa Kemal Samsun\'a çıktı.'),
+      C('correct_sentence_selection', 'Which sentence uses -mIştI correctly? // Welcher Satz nutzt -mIştI richtig? // Koja rečenica pravilno koristi -mIştI?', ['Ben istasyona vardığımda tren çoktan kalkmıştı.', 'Yarın tren kalkmıştı.', 'Tren şu anda kalkmıştı.'], 0),
+    ],
+  },
+  4: {
+    i: 'Listening: a documentary excerpt on the 1928 alphabet reform (fictional narrator; facts listed for review). // Hören: Doku-Auszug zur Schriftreform 1928. // Slušanje: dokumentarac o reformi pisma 1928.',
+    r: 'harf-devrimi alfabe okuma-yazma inkilap belgesel',
+    v: [
+      ph('Millet Mektepleri', 'Nation Schools (adult literacy schools, from 1929) // die Volksschulen für Erwachsene // narodne škole za opismenjavanje odraslih', { id: 'millet-mektepleri' }),
+      n('modernleşme', 'modernisation // die Modernisierung // modernizacija'),
+      n('arşiv', 'archive // das Archiv // arhiv'),
+      n('tarihçi', 'historian // der Historiker // historičar'),
+    ],
+    s: [
+      s('Millet Mektepleri\'nde binlerce yetişkin okuma yazma öğrendi.', 'Thousands of adults learned to read and write in the Nation Schools. // Tausende Erwachsene lernten dort lesen und schreiben. // Hiljade odraslih naučilo je čitati i pisati u narodnim školama.', 'Millet Mektepleri'),
+      s('Modernleşme her ülkede farklı bir hızla ilerledi.', 'Modernisation progressed at a different pace in each country. // Modernisierung verlief überall anders schnell. // Modernizacija je u svakoj zemlji napredovala različitom brzinom.', 'Modernleşme'),
+      s('Gazetenin eski sayılarını kütüphanenin arşivinde bulduk.', 'We found the newspaper\'s old issues in the library archive. // Alte Ausgaben fanden wir im Archiv. // Stare brojeve novina našli smo u arhivu biblioteke.', 'arşivinde'),
+      s('Tarihçiler bu belgenin ne zaman yazıldığını tartışıyor.', 'Historians are debating when this document was written. // Historiker streiten über das Datum. // Historičari raspravljaju kada je ovaj dokument napisan.', 'Tarihçiler'),
+    ],
+    x: [
+      C('extended_listening', 'What is the main topic of the excerpt? // Hauptthema? // Glavna tema?', ['how the new alphabet was introduced and taught to adults // Einführung des neuen Alphabets, Unterricht für Erwachsene // uvođenje novog pisma i opismenjavanje odraslih', 'the history of printing // Geschichte des Buchdrucks // historija štampe', 'the Ottoman army // osmanische Armee // osmanska vojska'], 0, { a: '(Belgesel anlatıcısı kurgusaldır; olaylar tarihîdir.) Anlatıcı: 1928 yazı. İstanbul\'da, Sarayburnu\'nda bir akşam. Mustafa Kemal halka yeni harfleri tanıtıyor. O güne kadar Türkçe yüzyıllardır Arap harfleriyle yazılıyordu. Bu harfler Arapça için uygundu, ama Türkçedeki ünlüleri göstermekte zorlanıyordu. Birkaç ay sonra, 1 Kasım 1928\'de, yeni alfabe kanunu Meclis\'te kabul edildi. Artık gazeteler, kitaplar, tabelalar yeni harflerle basılacaktı. Peki okuma yazma bilmeyen milyonlarca yetişkin ne olacaktı? 1929\'un başında Millet Mektepleri açıldı. Köylerde, kahvehanelerde, okullarda akşam dersleri başladı. Tarihçiler bu kursların başarısını farklı şekilde değerlendiriyor; ama arşivlerdeki fotoğraflar, kara tahtanın önünde harfleri heceleyen yaşlı çiftçileri hâlâ gösteriyor.' }),
+      C('listen_select', 'Why, according to the narrator, was the Arabic script less suitable for Turkish? // Warum war die arabische Schrift weniger geeignet? // Zašto arapsko pismo nije bilo pogodno za turski?', ['it did not show Turkish vowels well // es zeigte die Vokale schlecht // nije dobro prikazivalo samoglasnike', 'it was too new // zu neu // bilo je prenovo', 'nobody could read it // niemand konnte es lesen // niko ga nije mogao čitati'], 0, { a: 'Bu harfler Arapça için uygundu, ama Türkçedeki ünlüleri göstermekte zorlanıyordu.' }),
+      M('listen_match', [['1928 yazı', 'Sarayburnu\'nda yeni harflerin tanıtılması'], ['1 Kasım 1928', 'alfabe kanununun kabulü'], ['1929 başı', 'Millet Mektepleri\'nin açılması'], ['arşiv fotoğrafları', 'harfleri heceleyen çiftçiler']], { a: '1928 yazı. Sarayburnu\'nda… 1 Kasım 1928\'de yeni alfabe kanunu kabul edildi. 1929\'un başında Millet Mektepleri açıldı. Arşivlerdeki fotoğraflar…' }),
+      C('speaker_intention', 'Why does the narrator use the present tense at the start ("tanıtıyor")? // Warum Präsens am Anfang? // Zašto prezent na početku?', ['to make the scene vivid (historical present) // um die Szene lebendig zu machen // da scena bude živa', 'because it is happening today // weil es heute passiert // jer se danas događa', 'by mistake // aus Versehen // greškom'], 0, { a: '1928 yazı. İstanbul\'da, Sarayburnu\'nda bir akşam. Mustafa Kemal halka yeni harfleri tanıtıyor.' }),
+      Z('listen_complete', 'Artık gazeteler, kitaplar, tabelalar yeni harflerle ___.', ['basılacaktı :: basılacaktı,basılmıştı,basılıyor'], null, { a: 'Artık gazeteler, kitaplar, tabelalar yeni harflerle basılacaktı.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: a timeline text – turning dates into connected prose. // Schreiben: aus einer Zeitleiste einen Text machen. // Pisanje: od hronologije do teksta.',
+    r: 'donum-noktasi tarihci arsiv modernlesme',
+    v: [
+      n('kronoloji', 'chronology|timeline // die Chronologie // hronologija'),
+      ph('yıl dönümü', 'anniversary // der Jahrestag // godišnjica'),
+      n('kuruluş', 'foundation|founding; organisation // die Gründung; Organisation // osnivanje; organizacija'),
+    ],
+    s: [
+      s('Sergide şehrin tarihini gösteren uzun bir kronoloji vardı.', 'The exhibition had a long timeline showing the city\'s history. // Die Ausstellung zeigte eine lange Zeitleiste. // Na izložbi je bila duga hronologija historije grada.', 'kronoloji'),
+      s('Okulumuzun yüzüncü yıl dönümü için bir kitap hazırlıyoruz.', 'We are preparing a book for our school\'s hundredth anniversary. // Zum 100. Jahrestag der Schule machen wir ein Buch. // Za stotu godišnjicu naše škole pripremamo knjigu.', 'yıl dönümü'),
+      s('Kulübün kuruluşu 1903 yılına dayanıyor.', 'The club\'s founding goes back to 1903. // Der Verein wurde 1903 gegründet. // Osnivanje kluba datira iz 1903.', 'kuruluşu'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order a timeline text about a (fictional) school. // Ordne den Text über eine (fiktive) Schule. // Poredaj tekst o (izmišljenoj) školi.', 'Okulumuzun kuruluşu 1924 yılına dayanır. || İlk yıllarda okul tek bir sınıftan oluşuyordu. || 1950\'lere gelindiğinde öğrenci sayısı beş yüzü aşmıştı. || 1999 depreminde bina hasar gördü ve yeniden yapıldı. || Bugün okul yüzüncü yıl dönümüne hazırlanıyor.'),
+      K('word_categorization', [['time connectors // Zeitkonnektoren // vremenski veznici', ['ardından', 'o sıralarda', '…\'e gelindiğinde']], ['cause/effect // Ursache/Folge // uzrok/posljedica', ['bunun sonucunda', 'dolayısıyla', 'bu nedenle']]]),
+      I('sentence_transformation', 'Combine with -DIğIndA + -mIştI: Okul açıldı. O zamana kadar köyde okul yoktu. → Okul açıldığında köyde … // Verbinde. // Spoji.', 'Okul açıldığında köyde daha önce hiç okul olmamıştı.|Okul açıldığında köyde o zamana kadar okul olmamıştı.'),
+      W('description', 'Turn a timeline into a connected text (130–170 words) about the history of your town, school, club or family (real or fictional – say which). Use at least five dates, time connectors (ardından, o sıralarda, …\'e gelindiğinde) and the tenses -DI, -(I)yordu, -mIştI and -AcAktI. // Schreibe einen Text aus einer Zeitleiste. // Napiši tekst iz hronologije.', 130, 170, 'BİR AİLE KRONOLOJİSİ (kurgusal)\n\nAilemizin Türkiye\'deki hikâyesi 1955\'te başlar. O yıl büyük dedem Hasan, eşi ve üç çocuğuyla Sancak\'tan İzmir\'e göç etti. Ailenin o sıralarda neredeyse hiç parası yoktu; dedem iş bulana kadar akrabalarının yanında kaldılar. 1958\'de dedem küçük bir terzi dükkânı açtı. Ardından dükkân yavaş yavaş büyüdü. 1970\'lere gelindiğinde aile Karşıyaka\'da bir ev almıştı ve çocukların hepsi okulunu bitirmişti. 1976\'da babaannem ile dedem evlendi; dükkânı birlikte işletmeye başladılar. Babam 1980\'de doğdu. O zamanlar kimse onun ileride mimar olacağını tahmin etmiyordu, çünkü bütün çocukluğu dükkânda kumaşlar arasında geçiyordu. 2005\'te dükkân kapandı. Bugün aileden kimse terzilik yapmıyor, ama dedemin eski dikiş makinesi hâlâ salonumuzun köşesinde duruyor.', ['five dates // fünf Daten // pet datuma', 'connectors // Konnektoren // veznici', 'tense variety // Zeitenvielfalt // raznolikost vremena'], { rubric: ['task', 'coherence', 'grammar', 'structure'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: grandparents remember – a grandchild interviews her grandmother about her life (fictional family). // Dialog: Großeltern erinnern sich (fiktive Familie). // Dijalog: nana se sjeća (izmišljena porodica).',
+    r: 'kronoloji yil-donumu kusak nesil',
+    v: [
+      n('tanıklık', 'testimony|witnessing // die Zeugenschaft|das Zeugnis // svjedočanstvo'),
+      n('çağ', 'age|era // das Zeitalter // doba|era'),
+      adj('çok partili', 'multi-party // Mehrparteien- // višestranački'),
+    ],
+    s: [
+      s('Yaşlıların tanıklığı, tarih kitaplarında olmayan ayrıntıları anlatır.', 'Older people\'s testimony tells details that aren\'t in history books. // Zeitzeugen erzählen, was nicht in Büchern steht. // Svjedočanstva starijih govore o detaljima kojih nema u udžbenicima.', 'tanıklığı'),
+      s('Dijital çağda çocuklar mektup yazmayı bilmiyor.', 'In the digital age children don\'t know how to write letters. // Im digitalen Zeitalter schreibt kaum ein Kind Briefe. // U digitalnom dobu djeca ne znaju pisati pisma.', 'çağda'),
+      s('Türkiye 1946\'da çok partili hayata geçti.', 'Türkiye moved to multi-party politics in 1946. // 1946 begann in der Türkei das Mehrparteiensystem. // Turska je 1946. prešla na višestranački sistem.', 'çok partili'),
+    ],
+    d: dl('Babaanneme sordum // Ich fragte meine Oma // Pitala sam nanu', 'Fictional: Elif interviews her grandmother Fatma (born 1948 in a village near Bursa, family of Bosniak origin) for a school project. // Fiktiv: Elif interviewt ihre Großmutter Fatma (geb. 1948, bosniakischer Herkunft). // Izmišljeno: Elif intervjuiše nanu Fatmu (rođena 1948, bošnjačkog porijekla).', [
+      ['Elif', 'Babaanne, çocukluğunda köyde hayat nasıldı?', 'Grandma, what was life like in the village when you were a child? // Oma, wie war das Leben im Dorf? // Nana, kakav je bio život na selu kad si bila dijete?'],
+      ['Fatma', 'Elektrik yoktu, kızım. Akşamları gaz lambasının ışığında otururduk. Annem Boşnakça masallar anlatırdı; ben o masalları dinleyerek uyurdum.', 'There was no electricity, dear. In the evenings we sat by the light of an oil lamp. My mother told Bosnian fairy tales; I used to fall asleep listening to them. // Kein Strom. Abends saßen wir bei der Petroleumlampe; Mutter erzählte bosnische Märchen. // Nije bilo struje, kćeri. Uvečer smo sjedili uz petrolejku. Majka je pričala bosanske bajke; zaspala bih slušajući ih.'],
+      ['Elif', 'Annen nereden gelmişti?', 'Where had your mother come from? // Woher war deine Mutter gekommen? // Odakle je došla tvoja majka?'],
+      ['Fatma', 'Annemin ailesi ben doğmadan çok önce, Bosna\'dan göç etmişti. Ben Bosna\'yı ancak yetmiş yaşında, senin halanla gittiğimizde görecektim. O kadar yıl beklemek… düşünsene.', 'My mother\'s family had emigrated from Bosnia long before I was born. I was only going to see Bosnia at seventy, when I went with your aunt. Waiting all those years… imagine. // Die Familie war lange vor meiner Geburt ausgewandert. Bosnien sah ich erst mit siebzig. // Majčina porodica se iselila iz Bosne davno prije mog rođenja. Bosnu ću vidjeti tek sa sedamdeset, kad sam išla s tvojom tetkom. Toliko godina čekati… zamisli.'],
+      ['Elif', 'Okula gidebildin mi?', 'Were you able to go to school? // Konntest du zur Schule gehen? // Jesi li mogla ići u školu?'],
+      ['Fatma', 'İlkokulu köyde bitirdim. Öğretmenimiz şehirden gelmişti, çok iyi bir kadındı. Ortaokul için şehre gitmem gerekiyordu, ama babam izin vermedi. Bunu hâlâ düşünürüm. Senin üniversiteye gidecek olman bu yüzden benim için çok önemli.', 'I finished primary school in the village. Our teacher had come from the city, she was a very good woman. For middle school I had to go to the city, but my father didn\'t allow it. I still think about that. That\'s why it matters so much to me that you\'ll go to university. // Grundschule im Dorf; für die Mittelschule erlaubte der Vater die Stadt nicht. Darum ist dein Studium mir so wichtig. // Osnovnu školu završila sam na selu. Učiteljica je došla iz grada, bila je divna žena. Za srednju školu morala sam ići u grad, ali otac nije dozvolio. Još mislim na to. Zato mi je toliko važno što ćeš ti ići na fakultet.'],
+      ['Elif', 'Hayatındaki en büyük değişiklik neydi sence?', 'What do you think was the biggest change in your life? // Was war die größte Veränderung? // Šta je po tebi bila najveća promjena u tvom životu?'],
+      ['Fatma', 'Köye yol ve elektrik gelmesi. Bir gecede başka bir çağa geçmiş gibi olmuştuk. Radyo, sonra televizyon… Ama insanlar da değişti; eskiden bütün köy birbirini tanırdı.', 'The road and electricity coming to the village. It was as if we had moved into another age overnight. Radio, then television… But people changed too; in the old days the whole village knew each other. // Straße und Strom. Als wären wir über Nacht in ein anderes Zeitalter gekommen. // Dolazak puta i struje u selo. Kao da smo preko noći prešli u drugo doba. Radio, pa televizija… Ali i ljudi su se promijenili; nekad se cijelo selo poznavalo.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Why couldn\'t Fatma go to middle school? // Warum keine Mittelschule? // Zašto Fatma nije išla u srednju školu?', ['her father didn\'t allow her to go to the city // der Vater erlaubte es nicht // otac joj nije dozvolio', 'there was no teacher // kein Lehrer // nije bilo učitelja', 'she was ill // sie war krank // bila je bolesna'], 0),
+      C('dialogue_comprehension', 'What was the biggest change for Fatma? // Größte Veränderung? // Najveća promjena?', ['road and electricity reaching the village // Straße und Strom // put i struja u selu', 'moving to Bosnia // Umzug nach Bosnien // preseljenje u Bosnu', 'getting married // Heirat // udaja'], 0),
+      K('word_categorization', [['past habit (-ArdI) // Gewohnheit // navika', ['gaz lambasının ışığında otururduk', 'bütün köy birbirini tanırdı']], ['earlier event (-mIştI) // Vorzeitiges // ranije', ['Bosna\'dan göç etmişti', 'öğretmenimiz şehirden gelmişti']]]),
+      C('tense_selection', 'Fatma: "Bosna\'yı ancak yetmiş yaşında ___." (future seen from the past)', ['görecektim', 'görmüştüm', 'görüyordum'], 0),
+      R('guided_conversation', 'Interview an older relative or neighbour (or role-play one) about a historical change they lived through. Ask about the past, background and what came later. // Interviewe eine ältere Person. // Intervjuiši stariju osobu.', [
+        ['Dede', 'Ne sormak istiyorsun bakalım?', 'So, what would you like to ask? // Was möchtest du fragen? // Hajde, šta želiš pitati?'],
+        ['Sen', '…', true],
+        ['Dede', 'Ah, o yıllar… Her şey bambaşkaydı. Telefonumuz bile yoktu.', 'Ah, those years… Everything was completely different. We didn\'t even have a phone. // Damals war alles anders, nicht mal ein Telefon. // Ah, te godine… Sve je bilo potpuno drugačije. Nismo imali ni telefon.'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: '-mIş in historical narration: legends and hearsay (-mIş), assumptions (-mIş olmalı), and formal facts (-mIştIr). // -mIş in historischen Erzählungen. // -mIş u historijskom pripovijedanju.',
+    r: 'taniklik cag cok-partili',
+    v: [
+      vb('vefat etmek', 'vefat ediyorum', 'to pass away (formal) // versterben // preminuti'),
+      n('şehit', 'martyr|fallen soldier // der Märtyrer|Gefallene // šehid|poginuli'),
+    ],
+    s: [
+      s('Atatürk 10 Kasım 1938\'de İstanbul\'da vefat etti.', 'Atatürk passed away in Istanbul on 10 November 1938. // Atatürk starb am 10.11.1938 in Istanbul. // Atatürk je preminuo u Istanbulu 10. novembra 1938.', 'vefat etti'),
+      s('Çanakkale\'deki anıtlar savaşta ölen şehitler için yapıldı.', 'The memorials at Çanakkale were built for the soldiers who fell in the war. // Die Denkmäler gedenken der Gefallenen. // Spomenici u Čanakkaleu podignuti su za poginule u ratu.', 'şehitler'),
+    ],
+    g: gn('tr-g-compound-tenses', 'In history and storytelling the suffix -mIş has several uses: 1) Hearsay and legend (not witnessed): Rivayete göre köprüyü yapan usta, köprü bitince ortadan kaybolmuş. Eskiden bu tepede bir kale varmış. Traditional tales begin: Bir varmış, bir yokmuş… 2) Reported history in informal speech: Dedem anlatırdı: Savaşta açlıktan ot yemişler. 3) Assumption with -mIş olmalı / -mIş olabilir (must/may have): Bu mektup savaştan önce yazılmış olmalı. 4) Formal -mIştIr in textbooks, plaques and encyclopaedias, which presents information as established fact, not hearsay: Cami 1557 yılında tamamlanmıştır. 5) Compound -mIştI vs -mIşmIş: Ben doğduğumda savaş bitmişti (pluperfect, known). Ben doğmadan önce dedem orada yaşamışmış (pluperfect hearsay, informal). Academic history mostly uses -DI and -mIştIr; -mIş alone signals that the source is someone else\'s account or tradition. // -mIş in Geschichte und Erzählung: 1) Hörensagen und Legende: Rivayete göre usta ortadan kaybolmuş. Bir varmış, bir yokmuş… 2) Weitergegebene Familiengeschichte: Savaşta ot yemişler. 3) Vermutung: -mIş olmalı / olabilir. 4) Formelles -mIştIr in Lehrbüchern = gesicherte Tatsache: Cami 1557\'de tamamlanmıştır. 5) -mIştI vs. -mIşmIş (Plusquamperfekt vom Hörensagen). Wissenschaftliche Texte nutzen meist -DI und -mIştIr. // -mIş u historiji i pričanju: 1) Priča i legenda (nije viđeno): Rivayete göre usta ortadan kaybolmuş. Bir varmış, bir yokmuş… 2) Prenesena porodična historija: Savaşta ot yemişler. 3) Pretpostavka: -mIş olmalı / olabilir. 4) Formalno -mIştIr u udžbenicima = utvrđena činjenica: Cami 1557\'de tamamlanmıştır. 5) -mIştI vs. -mIşmIş (pluskvamperfekat po čuvenju). Akademski tekstovi uglavnom koriste -DI i -mIştIr.', [
+      ['Rivayete göre şehrin adı, nehrin kıyısındaki eski bir değirmenden gelirmiş.', 'Legend has it the city\'s name came from an old mill on the riverbank. // Der Legende nach stammt der Name von einer alten Mühle. // Prema predanju, ime grada dolazi od starog mlina na obali rijeke.'],
+      ['Bu fotoğraf, binanın renginden anlaşıldığı kadarıyla 1930\'larda çekilmiş olmalı.', 'Judging by the colour of the building, this photo must have been taken in the 1930s. // Das Foto muss in den 1930ern entstanden sein. // Sudeći po boji zgrade, ova fotografija mora da je snimljena tridesetih.'],
+    ]),
+    x: [
+      K('word_categorization', [['hearsay/legend // Hörensagen // predanje', ['Eskiden burada bir saray varmış.', 'Usta köprüyü bitirince kaybolmuş.']], ['established fact (-mIştIr) // gesicherte Tatsache // utvrđena činjenica', ['Saltanat 1922\'de kaldırılmıştır.', 'Antlaşma 1923\'te imzalanmıştır.']]]),
+      I('sentence_transformation', 'Make it an assumption with -mIş olmalı: Bu mektubu savaştan önce yazdılar (I suppose). → Bu mektup savaştan önce … // Vermutung. // Pretpostavka.', 'Bu mektup savaştan önce yazılmış olmalı.'),
+      C('correct_sentence_selection', 'Which sentence is a fairy-tale opening? // Welcher Satz ist ein Märchenanfang? // Koja rečenica je početak bajke?', ['Bir varmış, bir yokmuş, evvel zaman içinde…', 'Bir vardı, bir yoktu, şimdi…', 'Bir olmuştur, bir olmamıştır…'], 0),
+      Z('affix_exercise', 'Dedem anlatırdı: Savaşta çok aç kal___. · Cami 1557 yılında tamamlan___. · Bu belge daha önce yazıl___ olmalı.', ['mışlar :: mışlar,dılar,acaklar', 'mıştır :: mıştır,mışmış,ıyor', 'mış :: mış,dı,acak']),
+      C('tense_selection', 'Encyclopaedia style: Şehir 1463 yılında Osmanlı yönetimine ___.', ['geçmiştir', 'geçmişmiş', 'geçiyormuş'], 0),
+    ],
+  },
+  8: {
+    i: 'Culture: national holidays in Türkiye – 23 April, 19 May, 30 August, 29 October – and 10 November. // Kultur: Nationalfeiertage in der Türkei. // Kultura: državni praznici u Turskoj.',
+    r: 'vefat-etmek tbmm zafer cumhuriyet toren',
+    v: [
+      ph('millî bayram', 'national holiday // der Nationalfeiertag // državni praznik'),
+      n('anma', 'commemoration // das Gedenken // komemoracija|sjećanje'),
+      ph('saygı duruşu', 'moment of silence // die Schweigeminute // minuta šutnje'),
+      ph('İstiklal Marşı', 'Turkish national anthem ("Independence March") // die türkische Nationalhymne // turska himna', { id: 'istiklal-marsi' }),
+      n('gazi', 'war veteran; (title) Gazi // der Kriegsveteran // ratni veteran; gazija'),
+    ],
+    s: [
+      s('Millî bayramlarda okullarda törenler düzenlenir.', 'Ceremonies are held at schools on national holidays. // An Nationalfeiertagen gibt es Schulfeiern. // Za državne praznike u školama se održavaju svečanosti.', 'Millî bayramlarda'),
+      s('Anma töreni şehir meydanında yapıldı.', 'The commemoration ceremony was held in the city square. // Die Gedenkfeier fand auf dem Platz statt. // Komemoracija je održana na gradskom trgu.', 'Anma'),
+      s('Siren çalınca herkes olduğu yerde saygı duruşunda bulundu.', 'When the siren sounded, everyone stood in silence where they were. // Beim Sirenenton hielten alle eine Schweigeminute. // Kad se oglasila sirena, svi su na mjestu odali počast minutom šutnje.', 'saygı duruşunda'),
+      s('İstiklal Marşı\'nın sözlerini Mehmet Âkif Ersoy yazdı.', 'The lyrics of the Turkish national anthem were written by Mehmet Âkif Ersoy. // Den Text der Hymne schrieb Mehmet Âkif Ersoy. // Tekst turske himne napisao je Mehmet Âkif Ersoy.', 'İstiklal Marşı'),
+      s('Mahallemizdeki son gazi geçen yıl doksan sekiz yaşında öldü.', 'The last war veteran in our neighbourhood died last year aged ninety-eight. // Der letzte Veteran im Viertel starb mit 98. // Posljednji ratni veteran u našoj mahali umro je prošle godine u devedeset osmoj.', 'gazi'),
+    ],
+    c: 'Türkiye\'s national holidays (millî bayramlar) are closely linked to the founding years of the Republic, and each has its own character. 23 April – National Sovereignty and Children\'s Day – marks the opening of the Grand National Assembly in Ankara in 1920; Atatürk dedicated the day to children, and schools hold performances, often with children from other countries invited. 19 May – Commemoration of Atatürk, Youth and Sports Day – recalls Mustafa Kemal\'s landing at Samsun in 1919, seen as the start of the War of Independence; it is celebrated with sports events and youth ceremonies. 30 August – Victory Day – commemorates the decisive victory of 1922 and is also the day of the Turkish Armed Forces. 29 October – Republic Day – celebrates the proclamation of the Republic in 1923; it is the biggest holiday, with flags on buildings, parades, concerts and fireworks. On these days ceremonies (tören) at schools and in city squares typically include the national anthem (İstiklal Marşı, lyrics by Mehmet Âkif Ersoy, adopted in 1921), wreath-laying at Atatürk monuments and speeches. 10 November is not a holiday but a day of mourning: at 09:05, the time of Atatürk\'s death in 1938, sirens sound across the country and people stop – drivers even stop their cars – for a moment of silence (saygı duruşu). Many people also visit Anıtkabir, his mausoleum in Ankara. Since 2017, 15 July has also been an official day of commemoration (Democracy and National Unity Day), recalling the failed coup attempt of 2016. Religious holidays (Ramazan Bayramı, Kurban Bayramı) follow the lunar calendar and move each year. In Bosnia and Herzegovina, official holidays partly differ between the entities and cantons – a good topic for comparing how states remember their history. // Die Nationalfeiertage hängen eng mit den Gründungsjahren zusammen. 23. April – Tag der nationalen Souveränität und des Kindes – erinnert an die Eröffnung der Nationalversammlung 1920; Atatürk widmete ihn den Kindern, Schulen veranstalten Aufführungen, oft mit Kindern aus anderen Ländern. 19. Mai – Gedenken an Atatürk, Tag der Jugend und des Sports – erinnert an die Landung in Samsun 1919, Beginn des Befreiungskriegs; Sportveranstaltungen. 30. August – Siegestag – entscheidender Sieg 1922, auch Tag der Streitkräfte. 29. Oktober – Tag der Republik – größter Feiertag mit Fahnen, Paraden, Konzerten, Feuerwerk. Zeremonien (tören) umfassen Nationalhymne (İstiklal Marşı, Text von Mehmet Âkif Ersoy, 1921 angenommen), Kranzniederlegungen und Reden. Der 10. November ist ein Trauertag: Um 09:05 Uhr, Atatürks Todeszeit 1938, heulen landesweit Sirenen, alle bleiben stehen – auch Autos – für eine Schweigeminute (saygı duruşu); viele besuchen Anıtkabir in Ankara. Seit 2017 ist der 15. Juli offizieller Gedenktag (Tag der Demokratie und nationalen Einheit) an den gescheiterten Putschversuch 2016. Religiöse Feste folgen dem Mondkalender. In Bosnien und Herzegowina unterscheiden sich Feiertage teils nach Entitäten und Kantonen – ein guter Vergleichsstoff. // Državni praznici usko su vezani za godine osnivanja Republike. 23. april – Dan nacionalnog suvereniteta i djece – obilježava otvaranje Skupštine u Ankari 1920; Atatürk ga je posvetio djeci, škole priređuju predstave, često s djecom iz drugih zemalja. 19. maj – Dan sjećanja na Atatürka, mladih i sporta – podsjeća na iskrcavanje u Samsunu 1919, početak Oslobodilačkog rata; sportske manifestacije. 30. august – Dan pobjede – odlučujuća pobjeda 1922, ujedno Dan oružanih snaga. 29. oktobar – Dan Republike – najveći praznik: zastave, defilei, koncerti, vatromet. Svečanosti (tören) uključuju himnu (İstiklal Marşı, tekst Mehmet Âkif Ersoy, usvojena 1921), polaganje vijenaca i govore. 10. novembar nije praznik nego dan žalosti: u 09:05, vrijeme Atatürkove smrti 1938, širom zemlje oglašavaju se sirene i svi zastanu – i vozači zaustave auta – minutom šutnje (saygı duruşu); mnogi posjećuju Anıtkabir u Ankari. Od 2017. i 15. juli je službeni dan sjećanja (Dan demokratije i nacionalnog jedinstva) na neuspjeli pokušaj puča 2016. Vjerski praznici prate lunarni kalendar. U Bosni i Hercegovini praznici se djelimično razlikuju po entitetima i kantonima – dobra tema za poređenje.',
+    x: [
+      M('word_matching', [['23 Nisan', 'Ulusal Egemenlik ve Çocuk Bayramı'], ['19 Mayıs', 'Atatürk\'ü Anma, Gençlik ve Spor Bayramı'], ['30 Ağustos', 'Zafer Bayramı'], ['29 Ekim', 'Cumhuriyet Bayramı']]),
+      C('mc_comprehension', 'What happens at 09:05 on 10 November? // Was geschieht am 10.11. um 09:05? // Šta se dešava 10. novembra u 09:05?', ['sirens sound and people stop for a moment of silence // Sirenen, Schweigeminute // oglašavaju se sirene i minuta šutnje', 'fireworks // Feuerwerk // vatromet', 'a football match // ein Fußballspiel // fudbalska utakmica'], 0),
+      C('true_false', 'According to the text, religious holidays fall on the same date every year. // Religiöse Feste haben feste Daten. // Vjerski praznici su svake godine istog datuma.', TF, 1),
+      C('specific_information', 'Who wrote the lyrics of the İstiklal Marşı? // Wer schrieb den Text? // Ko je napisao tekst?', ['Mehmet Âkif Ersoy // Mehmet Âkif Ersoy // Mehmet Âkif Ersoy', 'Ziya Gökalp // Ziya Gökalp // Ziya Gökalp', 'Nâzım Hikmet // Nâzım Hikmet // Nâzım Hikmet'], 0),
+      W('open_question', 'Compare how a national holiday or day of remembrance is marked in your country with one Turkish holiday (80–110 words). Stay descriptive and neutral; use at least one -mIştIr or -DI + -mIştI combination. // Vergleiche einen Feiertag. // Uporedi jedan praznik.', 80, 110, 'Türkiye\'de 23 Nisan\'da okullarda çocuklar şiir okur, dans eder; bazı şehirlerde başka ülkelerden gelen çocuklar da törenlere katılır. Bu bayram, 1920\'de Meclis\'in açılışını anmak için kutlanır. Bosna-Hersek\'te ise 1 Mart Bağımsızlık Günü olarak bilinir; 1992\'deki referandumun yıl dönümüdür. Ancak bu gün her yerde aynı şekilde kutlanmaz, çünkü resmî günler bölgeden bölgeye değişebilir. Türkiye\'de bayramlar daha çok okullar ve meydanlardaki törenlerle kutlanırken, bizde aileler bu günleri genellikle tatil olarak geçirir.', ['two holidays // zwei Feiertage // dva praznika', 'neutral description // neutrale Beschreibung // neutralan opis', 'tense use // Zeitengebrauch // upotreba vremena']),
+    ],
+  },
+  9: {
+    i: 'Speaking: presenting a historical figure – life, context, achievements, different views. // Sprechen: eine historische Persönlichkeit vorstellen. // Govor: predstavljanje historijske ličnosti.',
+    r: 'milli-bayram anma gazi kurulus',
+    v: [
+      n('önder', 'leader|pioneer // der Anführer|Vorreiter // vođa|predvodnik'),
+      n('ulus', 'nation // die Nation // nacija'),
+    ],
+    s: [
+      s('Kadın hakları konusunda bir önder olarak hatırlanıyor.', 'She is remembered as a pioneer of women\'s rights. // Sie gilt als Vorreiterin der Frauenrechte. // Pamti se kao predvodnica u borbi za prava žena.', 'önder'),
+      s('Ortak dil, bir ulusun en önemli bağlarından biri sayılır.', 'A common language is considered one of a nation\'s most important bonds. // Eine gemeinsame Sprache gilt als wichtiges Band einer Nation. // Zajednički jezik smatra se jednom od najvažnijih veza jedne nacije.', 'ulusun'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order a short presentation of a historical figure. // Ordne die Präsentation. // Poredaj prezentaciju.', 'Bugün size Halide Edib Adıvar\'ı tanıtmak istiyorum. || 1884\'te İstanbul\'da doğdu ve iyi bir eğitim aldı. || Kurtuluş Savaşı yıllarında Anadolu\'ya geçti ve mücadeleye katıldı. || Romanları bugün hâlâ okunuyor ve birçok dile çevrildi. || Kısacası, hem yazar hem de toplumsal bir önder olarak hatırlanıyor.'),
+      K('word_categorization', [['life facts // Lebensdaten // životni podaci', ['1884\'te İstanbul\'da doğdu.', '1964\'te vefat etti.']], ['evaluation // Bewertung // ocjena', ['Bazı tarihçilere göre…', 'Bugün hâlâ tartışılan bir isim.']]]),
+      P('presentation', { q: 'Present a historical figure (Turkish, Bosnian or other) in 2–3 minutes: birth and background, the historical context (-(I)yordu), main achievements (-DI), what they would later become (-AcAktI), and how they are remembered or debated today. Check your facts and say where you are unsure. // Stelle eine Persönlichkeit vor. // Predstavi ličnost.', m: 'Bugün size Halide Edib Adıvar\'ı tanıtmak istiyorum. Halide Edib 1884\'te İstanbul\'da doğdu. O yıllarda kızların iyi bir eğitim alması pek yaygın değildi, ama o Amerikan Kız Koleji\'nde okudu. Genç yaşta yazmaya başladı; romanları ve makaleleriyle tanındı. Birinci Dünya Savaşı\'ndan sonra İstanbul işgal altındayken halka yaptığı konuşmalarla dikkat çekti. Kurtuluş Savaşı sırasında Anadolu\'ya geçti ve mücadeleye katıldı. Yıllar sonra yurt dışında yaşayacak, İngilizce kitaplar yazacak ve üniversitede ders verecekti. Bugün hem yazar hem de toplumsal bir önder olarak hatırlanıyor; siyasi görüşleri ise tarihçiler arasında farklı şekillerde değerlendiriliyor. Kesin tarihleri kaynaklardan kontrol etmenizi öneririm. Teşekkürler.', e: ['doğdu', '-(I)yordu', '-AcAktI', 'hatırlanıyor', 'farklı değerlendirmeler'] }),
+      C('appropriate_response', 'Someone in the audience says your historical figure was "a bad person". Best reply? // Jemand sagt, die Person sei „schlecht“ gewesen. // Neko kaže da je ličnost bila „loša“.', ['Bu kişi hakkında farklı görüşler var; ben burada daha çok hayatını ve eserlerini anlatmak istedim. Hangi konuda böyle düşünüyorsunuz?', 'Yanılıyorsunuz, susun.', 'Bilmiyorum, belki de haklısınız, sunumu bitiriyorum.'], 0),
+      P('read_aloud', { t: 'Cumhuriyet ilan edildiğinde saltanat zaten kaldırılmıştı; Meclis yeni devletin temeli olacaktı.' }),
+    ],
+  },
+  10: {
+    i: 'Chapter review: the history of the Republic and narrative tenses. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('Saltanatın kaldırılması, imparatorluktan cumhuriyete geçişte bir dönüm noktasıydı.', 'The abolition of the sultanate was a turning point in the transition from empire to republic. // Die Abschaffung des Sultanats war ein Wendepunkt. // Ukidanje sultanata bilo je prekretnica u prijelazu iz carstva u republiku.', 'dönüm noktasıydı'),
+    ],
+    x: [
+      Z('multiple_blanks', 'Meclis açıldığında savaş henüz (bitmemek) ___. O yıllarda halk büyük zorluklar (yaşamak) ___. Bu meclis, yeni devletin temeli (olmak) ___. Rivayete göre eskiden burada bir kale (var) ___.', ['bitmemişti :: bitmemişti,bitmeyecekti,bitmiyordu', 'yaşıyordu :: yaşıyordu,yaşamıştır,yaşayacak', 'olacaktı :: olacaktı,olmuştu,oluyordu', 'varmış :: varmış,vardı,olacak']),
+      M('word_matching', [['inkılap', 'reform // Reform // reforma'], ['hilafet', 'caliphate // Kalifat // hilafet'], ['saygı duruşu', 'moment of silence // Schweigeminute // minuta šutnje'], ['tanıklık', 'testimony // Zeugnis // svjedočanstvo'], ['dönüm noktası', 'turning point // Wendepunkt // prekretnica']]),
+      I('grammar_correction', 'Correct the tense (earlier event): Ben doğduğumda dedem bu evi yaptı. → Ben doğduğumda dedem bu evi … // Korrigiere. // Ispravi.', 'Ben doğduğumda dedem bu evi yapmıştı.'),
+      C('reverse_translation', 'Years later he would become president. // Jahre später sollte er Präsident werden. // Godinama kasnije postat će predsjednik.', ['Yıllar sonra cumhurbaşkanı olacaktı.', 'Yıllar sonra cumhurbaşkanı olmuştu.', 'Yıllar sonra cumhurbaşkanı oluyormuş.'], 0),
+      C('listen_select', 'What does the museum guide say about the photo? // Was sagt die Führerin zum Foto? // Šta vodičica kaže o fotografiji?', ['it must have been taken in the 1920s, judging by the clothes // laut Kleidung wohl 1920er // sudeći po odjeći, mora da je iz dvadesetih', 'it is from yesterday // von gestern // od jučer', 'it was painted // gemalt // naslikana je'], 0, { a: 'Bu fotoğrafın kesin tarihi bilinmiyor, ama kıyafetlerden anlaşıldığı kadarıyla 1920\'lerde çekilmiş olmalı.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Cumhuriyet 29 Ekim 1923\'te ilan edildi.', { a: 'Cumhuriyet yirmi dokuz Ekim bin dokuz yüz yirmi üçte ilan edildi.' }),
+      C('scenario_decision', 'In class a classmate presents a historical claim you think is wrong. Best? // Ein Mitschüler nennt eine falsche historische Angabe. // Kolega iznosi netačnu historijsku tvrdnju.', ['Politely ask for the source and suggest checking it together. // Höflich nach der Quelle fragen. // Pristojno pitati za izvor i predložiti provjeru.', 'Laugh at him. // Auslachen. // Ismijati ga.', 'Say nothing ever. // Schweigen. // Šutjeti.'], 0),
+      R('interactive_conversation', 'A Turkish friend asks what history lessons about the early 20th century were like at your school and how your country remembers that period. Answer, compare, and ask a question back. // Sprich über Geschichtsunterricht. // Razgovaraj o nastavi historije.', [
+        ['Arkadaş', 'Sizin okullarınızda yirminci yüzyılın başını nasıl anlatıyorlardı?', 'How did your schools teach the early twentieth century? // Wie wurde das frühe 20. Jh. bei euch unterrichtet? // Kako su u vašim školama učili o početku dvadesetog stoljeća?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'İlginç. Peki sence tarih dersleri tarafsız olabilir mi?', 'Interesting. And do you think history lessons can be neutral? // Kann Geschichtsunterricht neutral sein? // Zanimljivo. A misliš li da nastava historije može biti neutralna?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+};
+ch[10].r = rev(ch);
+module.exports = ch;

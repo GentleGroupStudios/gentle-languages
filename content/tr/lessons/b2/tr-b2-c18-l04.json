@@ -1,0 +1,240 @@
+{
+  "id": "tr-b2-c18-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listening: a call to customer service about a late delivery (fictional company).",
+    "de": "Hören: Anruf beim Kundenservice.",
+    "bs": "Slušanje: poziv službi za korisnike."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-basvuru-numarasi",
+      "t": "başvuru numarası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "reference number (of a request)"
+        ],
+        "de": [
+          "die Vorgangsnummer"
+        ],
+        "bs": [
+          "broj prijave"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-bekleme-suresi",
+      "t": "bekleme süresi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "waiting time"
+        ],
+        "de": [
+          "die Wartezeit"
+        ],
+        "bs": [
+          "vrijeme čekanja"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kargo-takip-numarasi",
+      "t": "kargo takip numarası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "tracking number"
+        ],
+        "de": [
+          "die Sendungsnummer"
+        ],
+        "bs": [
+          "broj za praćenje pošiljke"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-musteri-hizmetleri",
+    "tr-v-teslimat",
+    "tr-v-siparis",
+    "tr-v-gecikme"
+  ],
+  "sentences": [
+    {
+      "t": "Lütfen başvuru numaranızı not alın.",
+      "translations": {
+        "en": [
+          "Please note down your reference number."
+        ],
+        "de": [
+          "Bitte notieren Sie Ihre Vorgangsnummer."
+        ],
+        "bs": [
+          "Molimo zabilježite broj prijave."
+        ]
+      },
+      "focus": "başvuru numaranızı"
+    },
+    {
+      "t": "Tahmini bekleme süresi on beş dakikadır.",
+      "translations": {
+        "en": [
+          "The estimated waiting time is fifteen minutes."
+        ],
+        "de": [
+          "Die Wartezeit beträgt etwa fünfzehn Minuten."
+        ],
+        "bs": [
+          "Procijenjeno vrijeme čekanja je petnaest minuta."
+        ]
+      },
+      "focus": "bekleme süresi"
+    },
+    {
+      "t": "Kargo takip numarası e-postanıza gönderildi.",
+      "translations": {
+        "en": [
+          "The tracking number has been sent to your e-mail."
+        ],
+        "de": [
+          "Die Sendungsnummer wurde Ihnen gemailt."
+        ],
+        "bs": [
+          "Broj za praćenje pošiljke poslan je na vaš e-mail."
+        ]
+      },
+      "focus": "Kargo takip numarası"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the customer's problem?",
+        "de": "Was ist das Problem?",
+        "bs": "Šta je problem?"
+      },
+      "options": [
+        {
+          "en": "the order shows \"delivered\" but never arrived",
+          "de": "als zugestellt markiert, aber nicht angekommen",
+          "bs": "narudžba piše „isporučeno“, ali nije stigla"
+        },
+        {
+          "en": "the product is broken",
+          "de": "das Produkt ist kaputt",
+          "bs": "proizvod je pokvaren"
+        },
+        {
+          "en": "she was charged twice",
+          "de": "doppelt belastet",
+          "bs": "naplaćeno joj je dvaput"
+        }
+      ],
+      "correct": 0,
+      "audioText": "(Kurgusal bir şirketle kurgusal bir görüşme.) Temsilci: Yıldız Market müşteri hizmetleri, ben Onur, nasıl yardımcı olabilirim? Müşteri: Merhaba. Geçen salı bir kahve makinesi sipariş ettim. Uygulamada \"teslim edildi\" yazıyor ama bana hiçbir paket gelmedi. Temsilci: Çok üzgünüm. Kargo takip numaranızı alabilir miyim? Müşteri: Tabii, 4 8 2 7 1 9. Temsilci: Teşekkürler. Görünüşe göre paket yanlışlıkla komşu bir adrese bırakılmış. Kargo firmasıyla iletişime geçmek üzere bir kayıt açıyorum. Başvuru numaranız 1 1 5 0 3. Kırk sekiz saat içinde sizi arayacağız. Paket bulunamazsa ürün bedeli iade edilecektir. Müşteri: Peki, kırk sekiz saat içinde dönüş olmazsa? Temsilci: O zaman bu numarayla tekrar arayın, konu bir üst birime aktarılır."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What will happen if the parcel can't be found?",
+        "de": "Was, wenn das Paket fehlt?",
+        "bs": "Šta ako se paket ne nađe?"
+      },
+      "options": [
+        {
+          "en": "the price will be refunded",
+          "de": "der Preis wird erstattet",
+          "bs": "cijena će biti vraćena"
+        },
+        {
+          "en": "she gets a voucher",
+          "de": "ein Gutschein",
+          "bs": "dobit će vaučer"
+        },
+        {
+          "en": "nothing",
+          "de": "nichts",
+          "bs": "ništa"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Paket bulunamazsa ürün bedeli iade edilecektir."
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "pairs": [
+        {
+          "left": "sipariş günü",
+          "right": "geçen salı"
+        },
+        {
+          "left": "ürün",
+          "right": "kahve makinesi"
+        },
+        {
+          "left": "dönüş süresi",
+          "right": "kırk sekiz saat"
+        },
+        {
+          "left": "başvuru numarası",
+          "right": "11503"
+        }
+      ],
+      "audioText": "Geçen salı bir kahve makinesi sipariş ettim. Başvuru numaranız 1 1 5 0 3. Kırk sekiz saat içinde sizi arayacağız."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Kargo firmasıyla iletişime geçmek ___ bir kayıt açıyorum.",
+      "blanks": [
+        {
+          "answers": [
+            "üzere"
+          ],
+          "options": [
+            "üzere",
+            "için de",
+            "gibi"
+          ]
+        }
+      ],
+      "audioText": "Kargo firmasıyla iletişime geçmek üzere bir kayıt açıyorum."
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"O zaman bu numarayla tekrar arayın, konu bir üst birime aktarılır.\" – the representative…",
+        "de": "Der Mitarbeiter …",
+        "bs": "Predstavnik…"
+      },
+      "options": [
+        {
+          "en": "explains the escalation path",
+          "de": "erklärt die Eskalation",
+          "bs": "objašnjava sljedeći korak"
+        },
+        {
+          "en": "refuses to help",
+          "de": "verweigert Hilfe",
+          "bs": "odbija pomoći"
+        },
+        {
+          "en": "ends the call rudely",
+          "de": "legt unhöflich auf",
+          "bs": "grubo završava razgovor"
+        }
+      ],
+      "correct": 0,
+      "audioText": "O zaman bu numarayla tekrar arayın, konu bir üst birime aktarılır."
+    }
+  ]
+}

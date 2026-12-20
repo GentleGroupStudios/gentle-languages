@@ -1,0 +1,269 @@
+{
+  "id": "bs-b2-c08-l10",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: digital vocabulary, abstract nouns, hypotheses.",
+    "de": "Wiederholung: digitaler Wortschatz, Abstrakta, Hypothesen.",
+    "tr": "Tekrar: dijital kelimeler, soyut isimler, varsayımlar."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "bs-v-algoritam",
+    "bs-v-automatizacija",
+    "bs-v-nadzor",
+    "bs-v-prepoznavanje-lica",
+    "bs-v-zloupotreba",
+    "bs-v-curenje-podataka",
+    "bs-v-pristanak",
+    "bs-v-uredjaj",
+    "bs-v-platforma",
+    "bs-v-nadomjestiti",
+    "bs-v-rutinski-posao",
+    "bs-v-cjelozivotno-ucenje",
+    "bs-v-razvijanje",
+    "bs-v-covjecanstvo",
+    "bs-v-prikupljanje",
+    "bs-v-dostupnost",
+    "bs-v-jezicki-model",
+    "bs-v-halucinirati",
+    "bs-v-postavke",
+    "bs-v-sta-bi-bilo-kad-bi",
+    "bs-v-pretpostavimo-da",
+    "bs-v-hipoteza",
+    "bs-v-it-sektor",
+    "bs-v-startap",
+    "bs-v-primjena"
+  ],
+  "sentences": [
+    {
+      "t": "Kad bi platforme bile odgovornije, curenje podataka bilo bi rjeđe.",
+      "translations": {
+        "en": [
+          "If platforms were more responsible, data leaks would be rarer."
+        ],
+        "de": [
+          "Wären Plattformen verantwortungsvoller, gäbe es seltener Datenlecks."
+        ],
+        "tr": [
+          "Platformlar daha sorumlu olsa veri sızıntıları daha nadir olurdu."
+        ]
+      },
+      "focus": "curenje podataka"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "word_matching",
+      "archetype": "match",
+      "instruction": {
+        "en": "Match the words from this chapter.",
+        "de": "Ordne die Wörter aus diesem Kapitel zu.",
+        "tr": "Bu bölümdeki kelimeleri eşleştirin."
+      },
+      "pairs": [
+        {
+          "left": "algoritam",
+          "right": {
+            "en": "algorithm",
+            "de": "der Algorithmus",
+            "tr": "algoritma"
+          }
+        },
+        {
+          "left": "prepoznavanje lica",
+          "right": {
+            "en": "facial recognition",
+            "de": "die Gesichtserkennung",
+            "tr": "yüz tanıma"
+          }
+        },
+        {
+          "left": "uređaj",
+          "right": {
+            "en": "device",
+            "de": "das Gerät",
+            "tr": "cihaz"
+          }
+        },
+        {
+          "left": "cjeloživotno učenje",
+          "right": {
+            "en": "lifelong learning",
+            "de": "das lebenslange Lernen",
+            "tr": "yaşam boyu öğrenme"
+          }
+        },
+        {
+          "left": "dostupnost",
+          "right": {
+            "en": "availability",
+            "de": "die Verfügbarkeit",
+            "tr": "erişilebilirlik"
+          }
+        },
+        {
+          "left": "hipoteza",
+          "right": {
+            "en": "hypothesis",
+            "de": "die Hypothese",
+            "tr": "hipotez"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Aplikacija ne smije koristiti vaše podatke bez vašeg ___.",
+      "options": [
+        "pristanka",
+        "nadzora",
+        "algoritma"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Zaštita privat___ je zakonska obaveza.",
+      "translation": {
+        "en": "Protecting privacy is a legal obligation.",
+        "de": "Der Schutz der Privatsphäre ist gesetzliche Pflicht.",
+        "tr": "Mahremiyetin korunması yasal bir yükümlülüktür."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "nosti"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Hypothesis: “Nemamo internet. Ne možemo raditi.” → Kad ne bismo …",
+        "de": "Hypothese:",
+        "tr": "Varsayım:"
+      },
+      "answers": [
+        "Kad ne bismo imali internet, ne bismo mogli raditi.",
+        "Kad ne bismo imali interneta, ne bismo mogli raditi."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What problem does the caller report?",
+        "de": "Welches Problem meldet der Anrufer?",
+        "tr": "Arayan hangi sorunu bildiriyor?"
+      },
+      "options": [
+        {
+          "en": "someone logged into his account",
+          "de": "jemand hat sich in sein Konto eingeloggt",
+          "tr": "biri hesabına girdi"
+        },
+        {
+          "en": "his phone is broken",
+          "de": "sein Handy ist kaputt",
+          "tr": "telefonu bozuk"
+        },
+        {
+          "en": "he forgot his PIN",
+          "de": "er hat seine PIN vergessen",
+          "tr": "PIN’ini unuttu"
+        }
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Listen and answer.",
+        "de": "Hör zu und antworte.",
+        "tr": "Dinleyin ve cevaplayın."
+      },
+      "audioText": "Dobar dan, zovem jer sam dobio obavijest da se neko prijavio na moj račun iz druge zemlje. Ja to nisam bio. Možete li blokirati pristup dok ne promijenim lozinku?"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Your friend wants to install a facial-recognition doorbell that films the street. Discuss privacy.",
+        "de": "Ein Freund will eine Türklingel mit Gesichtserkennung installieren, die die Straße filmt.",
+        "tr": "Arkadaşınız sokağı çeken yüz tanımalı bir kapı zili takmak istiyor. Mahremiyeti tartışın."
+      },
+      "turns": [
+        {
+          "speaker": "Tarik",
+          "t": "Kupio sam pametno zvono s kamerom. Snima sve ko prođe ulicom – sigurnost na prvom mjestu!",
+          "translations": {
+            "en": "I bought a smart doorbell with a camera. It films everyone who walks down the street – safety first!",
+            "de": "Ich habe eine smarte Klingel mit Kamera gekauft. Sie filmt jeden, der die Straße entlanggeht – Sicherheit geht vor!",
+            "tr": "Kameralı akıllı bir zil aldım. Sokaktan geçen herkesi çekiyor – önce güvenlik!"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Tarik",
+          "t": "Ali ako neko provali, imat ću snimak. Šta je tu loše?",
+          "translations": {
+            "en": "But if someone breaks in, I’ll have footage. What’s wrong with that?",
+            "de": "Aber wenn jemand einbricht, habe ich eine Aufnahme. Was ist daran schlecht?",
+            "tr": "Ama biri girerse kaydım olur. Bunun nesi kötü?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “If platforms were more responsible, data leaks would be rarer.”",
+        "de": "Ordne: „Wären Plattformen verantwortungsvoller, gäbe es seltener Datenlecks.“",
+        "tr": "Sıralayın: “Platformlar daha sorumlu olsa veri sızıntıları daha nadir olurdu.”"
+      },
+      "items": [
+        "Kad",
+        "bi",
+        "platforme",
+        "bile",
+        "odgovornije,",
+        "curenje",
+        "podataka",
+        "bilo",
+        "bi",
+        "rjeđe."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın."
+      },
+      "answers": [
+        "Kad bi platforme bile odgovornije, curenje podataka bilo bi rjeđe."
+      ],
+      "audioText": "Kad bi platforme bile odgovornije, curenje podataka bilo bi rjeđe."
+    }
+  ]
+}

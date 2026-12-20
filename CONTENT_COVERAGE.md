@@ -1,6 +1,6 @@
 # Content coverage
 
-Generated 2026-12-19 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
+Generated 2026-12-20 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
 
 **Review status:** all content is AI-assisted and has the status `draft` unless shown otherwise. Nothing has been professionally reviewed yet. Planning targets are the project targets per target language, not CEFR requirements.
 
@@ -10,10 +10,10 @@ Generated 2026-12-19 by `scripts/content/coverage-report.ts` from `content/dist`
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | English | 110 / 150 | 1010 / 1010 / 1,410 | 4144 (7,800) | 18616 | 108 | 0 | 0 | 100% |
 | German (Deutsch) | 150 / 150 | 1010 / 1410 / 1,410 | 3287 (7,800) | 15423 | 131 | 20 | 15 | 100% |
-| Turkish (Türkçe) | 150 / 150 | 660 / 1410 / 1,410 | 3013 (7,800) | 12724 | 104 | 9 | 0 | 100% |
+| Turkish (Türkçe) | 150 / 150 | 1010 / 1410 / 1,410 | 4379 (7,800) | 19359 | 131 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 660 / 1410 / 1,410 | 3006 (7,800) | 12355 | 121 | 0 | 0 | 100% |
 
-**Totals:** 3340 of 5240 planned lesson slots authored (project target 5,640); 13450 vocabulary entries (target 31,200); 59118 exercises; 464 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 3690 of 5240 planned lesson slots authored (project target 5,640); 14816 vocabulary entries (target 31,200); 65753 exercises; 491 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
 
@@ -21,13 +21,13 @@ Course pairs: all 12 directed combinations are served from these 4 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 35651 |
-| grammar | 8300 |
-| listening | 5831 |
-| reading | 2875 |
-| speaking | 2646 |
-| writing | 2338 |
-| communication | 1477 |
+| vocabulary | 39542 |
+| grammar | 9268 |
+| listening | 6475 |
+| reading | 3239 |
+| speaking | 3022 |
+| writing | 2589 |
+| communication | 1618 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -300,10 +300,10 @@ Translation completeness: 34414 of 34414 multilingual text fields have all instr
 | A1 | 20 (20) | 160 / 160 (160) | 802 (800) | 3070 | 1936 | 393 | 63 | 181 | 305 | 130 | 62 | 35 | 4 | 0 | draft: 160 |
 | A2 | 25 (25) | 200 / 200 (200) | 1048 (1000) | 4011 | 2555 | 462 | 190 | 102 | 466 | 136 | 100 | 32 | 2 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1163 (1500) | 5643 | 3320 | 846 | 241 | 242 | 590 | 306 | 98 | 37 | 0 | 0 | draft: 300 |
-| B2 | 35 (35) | 0 / 350 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | — |
+| B2 | 35 (35) | 350 / 350 (350) | 1366 (2000) | 6635 | 3891 | 968 | 364 | 251 | 644 | 376 | 141 | 27 | 3 | 0 | draft: 350 |
 | C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 35068 of 35068 multilingual text fields have all instruction languages (100%).
+Translation completeness: 48127 of 48127 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -384,6 +384,41 @@ Translation completeness: 35068 of 35068 multilingual text fields have all instr
 | tr-b1-c28 | wishes-regrets | 10 / 10 | 189 |
 | tr-b1-c29 | plans-intentions | 10 / 10 | 189 |
 | tr-b1-c30 | assumptions-probability | 10 / 10 | 190 |
+| tr-b2-c01 | media | 10 / 10 | 190 |
+| tr-b2-c02 | urban | 10 / 10 | 191 |
+| tr-b2-c03 | remote-work | 10 / 10 | 191 |
+| tr-b2-c04 | education-systems | 10 / 10 | 191 |
+| tr-b2-c05 | technology | 10 / 10 | 190 |
+| tr-b2-c06 | environment | 10 / 10 | 190 |
+| tr-b2-c07 | lifestyle | 10 / 10 | 190 |
+| tr-b2-c08 | economy | 10 / 10 | 190 |
+| tr-b2-c09 | migration | 10 / 10 | 190 |
+| tr-b2-c10 | cinema | 10 / 10 | 190 |
+| tr-b2-c11 | literature | 10 / 10 | 187 |
+| tr-b2-c12 | music | 10 / 10 | 190 |
+| tr-b2-c13 | idioms | 10 / 10 | 188 |
+| tr-b2-c14 | proverbs | 10 / 10 | 189 |
+| tr-b2-c15 | gender | 10 / 10 | 186 |
+| tr-b2-c16 | politics | 10 / 10 | 187 |
+| tr-b2-c17 | law | 10 / 10 | 194 |
+| tr-b2-c18 | consumer | 10 / 10 | 191 |
+| tr-b2-c19 | tourism | 10 / 10 | 188 |
+| tr-b2-c20 | sport-society | 10 / 10 | 182 |
+| tr-b2-c21 | cuisine | 10 / 10 | 188 |
+| tr-b2-c22 | relationships | 10 / 10 | 188 |
+| tr-b2-c23 | language | 10 / 10 | 188 |
+| tr-b2-c24 | psychology | 10 / 10 | 188 |
+| tr-b2-c25 | business | 10 / 10 | 188 |
+| tr-b2-c26 | negotiation | 10 / 10 | 193 |
+| tr-b2-c27 | presentations | 10 / 10 | 195 |
+| tr-b2-c28 | volunteering | 10 / 10 | 188 |
+| tr-b2-c29 | architecture | 10 / 10 | 191 |
+| tr-b2-c30 | history | 10 / 10 | 189 |
+| tr-b2-c31 | balkans | 10 / 10 | 191 |
+| tr-b2-c32 | digital | 10 / 10 | 193 |
+| tr-b2-c33 | debate | 10 / 10 | 188 |
+| tr-b2-c34 | essay-writing | 10 / 10 | 190 |
+| tr-b2-c35 | future-society | 10 / 10 | 192 |
 
 </details>
 

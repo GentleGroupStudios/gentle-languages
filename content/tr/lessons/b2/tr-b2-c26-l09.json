@@ -1,0 +1,180 @@
+{
+  "id": "tr-b2-c26-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: chairing a meeting – opening, giving the floor, keeping time, summarising, closing.",
+    "de": "Sprechen: eine Sitzung leiten.",
+    "bs": "Govor: vođenje sastanka."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-moderator",
+      "t": "moderatör",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "moderator",
+          "facilitator"
+        ],
+        "de": [
+          "der Moderator",
+          "Moderator"
+        ],
+        "bs": [
+          "moderator"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-uzlasmaci",
+      "t": "uzlaşmacı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "conciliatory",
+          "willing to compromise"
+        ],
+        "de": [
+          "kompromissbereit"
+        ],
+        "bs": [
+          "pomirljiv",
+          "sklon kompromisu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-toplantiyi-acmak",
+    "tr-v-toplantiyi-kapatmak",
+    "tr-v-soz-almak",
+    "tr-v-baskan"
+  ],
+  "sentences": [
+    {
+      "t": "Panelin moderatörü konuşmacılara beşer dakika süre verdi.",
+      "translations": {
+        "en": [
+          "The panel moderator gave each speaker five minutes."
+        ],
+        "de": [
+          "Der Moderator gab jedem fünf Minuten."
+        ],
+        "bs": [
+          "Moderator panela dao je svakom govorniku po pet minuta."
+        ]
+      },
+      "focus": "moderatörü"
+    },
+    {
+      "t": "Uzlaşmacı bir tavırla iki tarafı da dinledi.",
+      "translations": {
+        "en": [
+          "He listened to both sides in a conciliatory manner."
+        ],
+        "de": [
+          "Er hörte beiden Seiten kompromissbereit zu."
+        ],
+        "bs": [
+          "Pomirljivo je saslušao obje strane."
+        ]
+      },
+      "focus": "Uzlaşmacı"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the chair's phrases.",
+        "de": "Ordne die Sätze der Vorsitzenden.",
+        "bs": "Poredaj rečenice predsjedavajuće."
+      },
+      "items": [
+        "Hoş geldiniz, toplantıyı açıyorum.",
+        "Gündemimizde üç madde var.",
+        "İlk maddeyle başlayalım; söz Emir Bey'de.",
+        "Kısaca özetlersek, iki konuda mutabık kaldık.",
+        "Başka söz alan yoksa toplantıyı kapatıyorum."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Söz sizde.",
+          "right": {
+            "en": "You have the floor.",
+            "de": "Sie haben das Wort.",
+            "bs": "Imate riječ."
+          }
+        },
+        {
+          "left": "Konuya dönersek…",
+          "right": {
+            "en": "Getting back to the point…",
+            "de": "Zurück zum Thema…",
+            "bs": "Da se vratimo na temu…"
+          }
+        },
+        {
+          "left": "Kısaca özetlersek…",
+          "right": {
+            "en": "To sum up briefly…",
+            "de": "Kurz zusammengefasst…",
+            "bs": "Ukratko…"
+          }
+        },
+        {
+          "left": "Vaktimiz daralıyor.",
+          "right": {
+            "en": "We're running out of time.",
+            "de": "Die Zeit wird knapp.",
+            "bs": "Ponestaje nam vremena."
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Chair a short (fictional) team meeting in 1–2 minutes: open the meeting, present the agenda, give the floor, politely stop someone who talks too long, summarise the decisions and close.",
+        "de": "Leite eine kurze Sitzung.",
+        "bs": "Vodi kratak sastanak."
+      },
+      "modelAnswer": "Günaydın, hoş geldiniz. Toplantıyı açıyorum. Bugün gündemimizde iki madde var: yaz kampanyası ve yeni çalışma saatleri. İlk maddeyle başlayalım; söz Selin Hanım'da. … Teşekkürler Selin Hanım. Can Bey, sözünüzü kesmek istemem ama vaktimiz daralıyor; mümkünse son düşüncenizi kısaca paylaşır mısınız? … Teşekkür ederim. Kısaca özetlersek: Yaz kampanyası Haziran'da başlayacak, dolayısıyla tasarımların Mayıs sonuna kadar hazır olması gerekiyor. Çalışma saatleri konusunda ise henüz mutabık kalmadık; konuyu bir sonraki toplantıda yeniden gündeme alacağız. Başka söz almak isteyen var mı? Yoksa toplantıyı kapatıyorum. Herkese teşekkürler.",
+      "expected": [
+        "toplantıyı açıyorum",
+        "söz … -de",
+        "sözünüzü kesmek istemem ama",
+        "kısaca özetlersek",
+        "toplantıyı kapatıyorum"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Two participants start arguing loudly. What does a good chair say?",
+        "de": "Zwei streiten laut. Was sagt die Leitung?",
+        "bs": "Dvoje se glasno svađaju. Šta kaže dobar predsjedavajući?"
+      },
+      "options": [
+        "İki görüş de önemli; tek tek dinleyelim. Önce siz, sonra siz, lütfen.",
+        "Susun ikiniz de!",
+        "Toplantı bitti, gidiyorum."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Bütçe konusunda mutabık kaldık; ne var ki teslim tarihi meselesini bir sonraki oturumda yeniden ele almamız gerekecek."
+    }
+  ]
+}

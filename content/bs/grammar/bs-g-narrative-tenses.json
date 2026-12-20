@@ -1,0 +1,145 @@
+{
+  "id": "bs-g-narrative-tenses",
+  "targetLanguage": "bs",
+  "level": "B2",
+  "category": "verbs",
+  "title": {
+    "en": "Narrative tenses: historic present, perfect, aorist, pluperfect",
+    "de": "Erzähltempora",
+    "tr": "Anlatı zamanları"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "When telling a story or summarising a plot, Bosnian combines several tenses:\n\n| tense | use in narration | example |\n|---|---|---|\n| **historic present** | plot summaries, lively oral stories | *Glavni junak dolazi u grad i upoznaje …* |\n| **perfect** | neutral past narration (the default) | *Junak je došao u grad i upoznao …* |\n| **aorist** | dramatic, sudden events; literary style | *Uđe, pogleda i ode.* |\n| **pluperfect** | events before the main story line | *Nekoliko godina ranije bio je izgubio posao.* |\n| **imperfect** | (literature only) background states | *Bijaše hladno …* |\n\n**Plot summaries** (film, book) are normally in the **present**: *Film prati porodicu koja …, Na kraju saznajemo da …* Earlier events are then in the perfect: *Otac je prije rata radio kao …*\n\n**Oral stories** often switch from perfect to present at the exciting moment: *Išli smo kući, kad odjednom – izlazi pred nas medvjed!*\n\n**Consistency:** choose a main tense and switch only for a reason (earlier event, dramatic effect).",
+    "de": "Erzähltempora: historisches Präsens (Inhaltsangaben, lebendiges Erzählen), Perfekt (neutral), Aorist (dramatisch, literarisch), Plusquamperfekt (Vorgeschichte), Imperfekt (nur Literatur). Inhaltsangaben im Präsens, Vorzeitiges im Perfekt. Mündlich oft Wechsel ins Präsens im spannenden Moment. Haupttempus wählen und nur begründet wechseln.",
+    "tr": "Anlatı zamanları: tarihî şimdiki zaman (özetler, canlı anlatım), perfekat (nötr), aorist (dramatik, edebî), pluskvamperfekt (önceki olaylar), imperfekt (yalnızca edebiyat). Film/kitap özetleri şimdiki zamanda, öncekiler perfekatta. Sözlü anlatımda heyecanlı anda şimdiki zamana geçilir. Bir ana zaman seçin, gerekçesiz değiştirmeyin."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Plot summary in the present",
+        "de": "Inhaltsangabe im Präsens",
+        "tr": "Özet şimdiki zamanda"
+      },
+      "body": {
+        "en": "Film prati …, Na kraju …",
+        "de": "Der Film folgt …",
+        "tr": "Film … izliyor"
+      },
+      "examples": [
+        {
+          "t": "Film prati dvojicu vojnika koji se nađu između dvije linije.",
+          "translations": {
+            "en": "The film follows two soldiers who find themselves between two lines.",
+            "de": "Der Film folgt zwei Soldaten, die zwischen zwei Linien geraten.",
+            "tr": "Film iki hat arasında kalan iki askeri izliyor."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Switch for drama",
+        "de": "Wechsel für Spannung",
+        "tr": "Gerilim için geçiş"
+      },
+      "body": {
+        "en": "perfect → present at the key moment",
+        "de": "Perfekt → Präsens",
+        "tr": "perfekat → şimdiki zaman"
+      },
+      "examples": [
+        {
+          "t": "Sjedili smo u kafani, kad odjednom ulazi moj bivši šef.",
+          "translations": {
+            "en": "We were sitting in the café when suddenly my ex-boss walks in.",
+            "de": "Wir saßen im Café, als plötzlich mein Ex-Chef hereinkommt.",
+            "tr": "Kafede oturuyorduk, birden eski patronum içeri giriyor."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Film prati porodicu koja je živjela … i na kraju je otac otišao, a sin ostaje.",
+      "right": "Film prati porodicu … Na kraju otac odlazi, a sin ostaje.",
+      "explanation": {
+        "en": "Keep the main tense of the summary.",
+        "de": "Haupttempus beibehalten.",
+        "tr": "Özetin ana zamanını koruyun."
+      }
+    },
+    {
+      "wrong": "Kad smo stigli, voz je otišao (= meaning before).",
+      "right": "Kad smo stigli, voz je već bio otišao.",
+      "explanation": {
+        "en": "Use pluperfect or “već” for earlier events.",
+        "de": "Plusquamperfekt oder „već“.",
+        "tr": "Önceki olay için pluskvamperfekt ya da “već”."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "Which tense is normal for a film summary?",
+        "de": "Welches Tempus für eine Filminhaltsangabe?",
+        "tr": "Film özeti için hangi zaman?"
+      },
+      "options": [
+        {
+          "en": "present",
+          "de": "Präsens",
+          "tr": "şimdiki zaman"
+        },
+        {
+          "en": "aorist",
+          "de": "Aorist",
+          "tr": "aorist"
+        },
+        {
+          "en": "future",
+          "de": "Futur",
+          "tr": "gelecek zaman"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Plot summary (present): “Junakinja je otputovala u Mostar i upoznala slikara.” →",
+        "de": "Inhaltsangabe (Präsens):",
+        "tr": "Özet (şimdiki zaman):"
+      },
+      "answers": [
+        "Junakinja putuje u Mostar i upoznaje slikara.",
+        "Junakinja otputuje u Mostar i upozna slikara."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Na kraju filma saznajemo da je otac godinama ranije bio napustio porodicu.",
+        "Na kraju filma saznajemo da otac će napustiti porodicu ranije.",
+        "Na kraju filma saznali bijaše otac."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-aorist",
+    "bs-g-pluperfect",
+    "bs-g-imperfect-recognition"
+  ]
+}

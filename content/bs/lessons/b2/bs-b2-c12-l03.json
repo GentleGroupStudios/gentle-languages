@@ -1,0 +1,262 @@
+{
+  "id": "bs-b2-c12-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The legal passive: ugovor se smatra raskinutim, zakupac je dužan …",
+    "de": "Das juristische Passiv.",
+    "tr": "Hukuki edilgen yapı."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-smatrati-se",
+      "t": "smatrati se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "smatram",
+        "3pl": "smatraju",
+        "perfekat-m": "smatrao"
+      },
+      "translations": {
+        "en": [
+          "to be considered",
+          "to be deemed"
+        ],
+        "de": [
+          "gelten als"
+        ],
+        "tr": [
+          "sayılmak",
+          "kabul edilmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zakljucen",
+      "t": "zaključen",
+      "pos": "adjective",
+      "forms": {
+        "f": "zaključena",
+        "n": "zaključeno"
+      },
+      "translations": {
+        "en": [
+          "concluded (of a contract)"
+        ],
+        "de": [
+          "abgeschlossen"
+        ],
+        "tr": [
+          "akdedilmiş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-regulisan",
+      "t": "regulisan",
+      "pos": "adjective",
+      "forms": {
+        "f": "regulisana",
+        "n": "regulisano"
+      },
+      "translations": {
+        "en": [
+          "regulated"
+        ],
+        "de": [
+          "geregelt"
+        ],
+        "tr": [
+          "düzenlenmiş"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-nistavan",
+      "t": "ništavan",
+      "pos": "adjective",
+      "forms": {
+        "f": "ništavna",
+        "n": "ništavno"
+      },
+      "translations": {
+        "en": [
+          "null and void"
+        ],
+        "de": [
+          "nichtig"
+        ],
+        "tr": [
+          "hükümsüz"
+        ]
+      },
+      "register": "technical"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Ugovor je zaključen na period od godinu dana.",
+      "translations": {
+        "en": [
+          "The contract has been concluded for a period of one year."
+        ],
+        "de": [
+          "Der Vertrag wurde für ein Jahr abgeschlossen."
+        ],
+        "tr": [
+          "Sözleşme bir yıllık süre için akdedilmiştir."
+        ]
+      },
+      "focus": "zaključen",
+      "register": "formal"
+    },
+    {
+      "t": "Odredba koja je suprotna zakonu smatra se ništavnom.",
+      "translations": {
+        "en": [
+          "A provision contrary to the law is deemed null and void."
+        ],
+        "de": [
+          "Eine gesetzeswidrige Bestimmung gilt als nichtig."
+        ],
+        "tr": [
+          "Kanuna aykırı bir hüküm hükümsüz sayılır."
+        ]
+      },
+      "focus": "ništavnom",
+      "register": "formal"
+    },
+    {
+      "t": "Pitanja koja nisu regulisana ugovorom rješavaju se dogovorom stranaka.",
+      "translations": {
+        "en": [
+          "Questions not regulated by the contract are resolved by agreement of the parties."
+        ],
+        "de": [
+          "Nicht im Vertrag geregelte Fragen werden einvernehmlich gelöst."
+        ],
+        "tr": [
+          "Sözleşmede düzenlenmeyen konular tarafların anlaşmasıyla çözülür."
+        ]
+      },
+      "focus": "regulisana",
+      "register": "formal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-passive-biti",
+    "summary": {
+      "en": "Legal texts avoid naming the actor. Typical patterns: biti + passive participle (Ugovor je zaključen, Stan je predat), se-passive (Kaucija se vraća, Obavijest se dostavlja), smatrati se + instrumental (smatra se raskinutim, smatra se ništavnim), and biti dužan + infinitive (Zakupac je dužan platiti). Agent, if needed: od strane (formal, use sparingly).",
+      "de": "Rechtstexte vermeiden den Handelnden: biti + Partizip, se-Passiv, smatrati se + Instrumental, biti dužan + Infinitiv.",
+      "tr": "Hukuk metinleri eylemciyi belirtmez: biti + edilgen ortaç, se-edilgeni, smatrati se + araç hali, biti dužan + mastar."
+    },
+    "examples": [
+      {
+        "t": "Zakupac je dužan čuvati stan pažnjom dobrog domaćina.",
+        "translations": {
+          "en": "The tenant is obliged to look after the flat with the care of a good householder.",
+          "de": "Der Mieter hat die Wohnung mit der Sorgfalt eines guten Hausherrn zu behandeln.",
+          "tr": "Kiracı daireye iyi bir ev sahibi özeniyle bakmakla yükümlüdür."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Legal style: “Stranke su raskinule ugovor.” → Ugovor …",
+        "de": "Juristischer Stil:",
+        "tr": "Hukuki üslup:"
+      },
+      "answers": [
+        "Ugovor je raskinut.",
+        "Ugovor se smatra raskinutim."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "Ugovor se smatra raskinut___ danom isteka roka. :: im,i,a",
+      "translation": {
+        "en": "The contract is deemed terminated on the day the notice period expires.",
+        "de": "Der Vertrag gilt mit Fristablauf als gekündigt.",
+        "tr": "Sözleşme sürenin bittiği gün feshedilmiş sayılır."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "im"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Zakupac je ___ platiti zakupninu do petog u mjesecu, a kaucija se ___ nakon predaje stana. :: dužan,vraća,smatra,zaključen",
+      "translation": {
+        "en": "The tenant must pay the rent by the 5th of the month, and the deposit is returned after the flat is handed over.",
+        "de": "Der Mieter muss die Miete bis zum 5. zahlen, die Kaution wird nach Übergabe zurückgezahlt.",
+        "tr": "Kiracı kirayı ayın beşine kadar ödemekle yükümlüdür, depozito daire teslim edildikten sonra iade edilir."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "dužan"
+          ]
+        },
+        {
+          "answers": [
+            "vraća"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Odredba se smatra ___.",
+      "options": [
+        "ništavnom",
+        "ništavna",
+        "ništavne"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The contract has been concluded for a period of one year.”",
+        "de": "Ordne: „Der Vertrag wurde für ein Jahr abgeschlossen.“",
+        "tr": "Sıralayın: “Sözleşme bir yıllık süre için akdedilmiştir.”"
+      },
+      "items": [
+        "Ugovor",
+        "je",
+        "zaključen",
+        "na",
+        "period",
+        "od",
+        "godinu",
+        "dana."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “A provision contrary to the law is deemed null and void.”",
+        "de": "Übersetze: „Eine gesetzeswidrige Bestimmung gilt als nichtig.“",
+        "tr": "Çevirin: “Kanuna aykırı bir hüküm hükümsüz sayılır.”"
+      },
+      "answers": [
+        "Odredba koja je suprotna zakonu smatra se ništavnom."
+      ]
+    }
+  ]
+}
