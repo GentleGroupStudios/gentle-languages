@@ -1,0 +1,177 @@
+{
+  "id": "de-c1-c40-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: register control across text types.",
+    "tr": "Tekrar: metin türlerinde üslup denetimi.",
+    "bs": "Ponavljanje: kontrola registra u različitim vrstama tekstova."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-stilbruch",
+      "t": "Stilbruch",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Stilbrüche",
+      "translations": {
+        "en": [
+          "break in style"
+        ],
+        "tr": [
+          "üslup kopukluğu"
+        ],
+        "bs": [
+          "stilski raskorak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anredeform",
+      "t": "Anredeform",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Anredeformen",
+      "translations": {
+        "en": [
+          "form of address"
+        ],
+        "tr": [
+          "hitap biçimi"
+        ],
+        "bs": [
+          "oblik obraćanja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-stilebene",
+      "t": "Stilebene",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Stilebenen",
+      "translations": {
+        "en": [
+          "stylistic level, register"
+        ],
+        "tr": [
+          "üslup düzeyi"
+        ],
+        "bs": [
+          "stilski nivo"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-textsorte"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-stylistic-registers",
+    "summary": {
+      "en": "Keep one register throughout: avoid mixing colloquial words (kriegen, total) into formal texts and stiff officialese into friendly messages.",
+      "tr": "Tek bir üslupta kalın.",
+      "bs": "Držite se jednog registra."
+    },
+    "examples": [
+      {
+        "t": "Wir haben Ihre Unterlagen erhalten (nicht: gekriegt) und melden uns zeitnah.",
+        "translations": {
+          "en": "We have received (not: got) your documents and will get back to you promptly.",
+          "tr": "Belgelerinizi aldık ve kısa süre içinde size dönüş yapacağız.",
+          "bs": "Primili smo vaše dokumente i uskoro ćemo vam se javiti."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "formell",
+          "items": [
+            "erhalten",
+            "zeitnah",
+            "beabsichtigen"
+          ]
+        },
+        {
+          "label": "neutral",
+          "items": [
+            "bekommen",
+            "bald",
+            "vorhaben"
+          ]
+        },
+        {
+          "label": "umgangssprachlich",
+          "items": [
+            "kriegen",
+            "gleich mal",
+            "abchecken"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "This email to a university admissions office contains several breaks in style. Rewrite it in a consistently formal register.",
+        "tr": "Bu e-postada üslup kopuklukları var. Tutarlı resmî üslupla yeniden yazın.",
+        "bs": "Ovaj mejl sadrži stilske raskorake. Prepišite ga dosljedno formalno."
+      },
+      "minWords": 50,
+      "maxWords": 90,
+      "rubric": [
+        "formality",
+        "coherence",
+        "grammar"
+      ],
+      "modelAnswer": "Sehr geehrte Damen und Herren,\n\nich habe mich fristgerecht für den Masterstudiengang beworben, jedoch bislang keine Eingangsbestätigung erhalten. Könnten Sie mir bitte mitteilen, ob meine Unterlagen vollständig vorliegen? Für eine kurze Rückmeldung wäre ich Ihnen sehr dankbar.\n\nMit freundlichen Grüßen\nLena Hoffmann",
+      "sourceText": "Hallo zusammen,\n\nich hab mich rechtzeitig für den Master beworben, hab aber bis jetzt nix gekriegt. Könnten Sie mir bitte mitteilen, ob meine Unterlagen vollständig vorliegen? Wär super, wenn ihr euch kurz meldet.\n\nLG Lena",
+      "checklist": [
+        {
+          "en": "formal greeting and closing",
+          "tr": "resmî hitap ve kapanış",
+          "bs": "formalni pozdrav i završetak"
+        },
+        {
+          "en": "no colloquial words",
+          "tr": "gündelik sözcük yok",
+          "bs": "bez kolokvijalnih riječi"
+        },
+        {
+          "en": "polite request with Konjunktiv II",
+          "tr": "Konjunktiv II ile kibar rica",
+          "bs": "učtiva molba s Konjunktivom II"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ein Professor schreibt: „Ihre Hausarbeit ist eingegangen. Ich melde mich nach der Korrektur.“ Welche Antwort passt?",
+      "options": [
+        "Vielen Dank für die Bestätigung. Ich freue mich auf Ihre Rückmeldung.",
+        "Super, bis dann!",
+        "Hiermit nehme ich Ihre Mitteilung zur Kenntnis und verbleibe hochachtungsvoll in Erwartung Ihrer geschätzten Antwort."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "Welches Wort ist das formelle Synonym zu „rausfinden“?",
+      "options": [
+        "ermitteln",
+        "kapieren",
+        "checken"
+      ],
+      "correct": 0
+    }
+  ]
+}

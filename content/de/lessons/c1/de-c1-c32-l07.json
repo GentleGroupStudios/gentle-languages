@@ -1,0 +1,196 @@
+{
+  "id": "de-c1-c32-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Precision instead of vagueness.",
+    "tr": "Belirsizlik yerine kesinlik.",
+    "bs": "Preciznost umjesto nejasnoće."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-schwammig",
+      "t": "schwammig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "woolly, vague"
+        ],
+        "tr": [
+          "muğlak"
+        ],
+        "bs": [
+          "mutan",
+          "nejasan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-praezisieren",
+      "t": "präzisieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "präzisiert",
+        "praeteritum": "präzisierte",
+        "perfect": "hat präzisiert"
+      },
+      "translations": {
+        "en": [
+          "to specify, make precise"
+        ],
+        "tr": [
+          "netleştirmek"
+        ],
+        "bs": [
+          "precizirati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-beziffern",
+      "t": "beziffern",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to put a figure on"
+        ],
+        "tr": [
+          "rakamla ifade etmek"
+        ],
+        "bs": [
+          "izraziti brojkom"
+        ]
+      }
+    },
+    {
+      "id": "de-v-konkretisieren",
+      "t": "konkretisieren",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to make concrete"
+        ],
+        "tr": [
+          "somutlaştırmak"
+        ],
+        "bs": [
+          "konkretizovati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-groessenordnung",
+      "t": "Größenordnung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Größenordnungen",
+      "translations": {
+        "en": [
+          "order of magnitude"
+        ],
+        "tr": [
+          "büyüklük derecesi"
+        ],
+        "bs": [
+          "red veličine"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nichtssagend",
+      "t": "nichtssagend",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "meaningless, empty"
+        ],
+        "tr": [
+          "boş, bir şey ifade etmeyen"
+        ],
+        "bs": [
+          "besadržajan"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-vage",
+    "de-v-pauschal"
+  ],
+  "sentences": [
+    {
+      "t": "Können Sie die Kosten zumindest grob beziffern?",
+      "translations": {
+        "en": [
+          "Can you at least roughly put a figure on the costs?"
+        ],
+        "tr": [
+          "Maliyetleri en azından kabaca rakamla ifade edebilir misiniz?"
+        ],
+        "bs": [
+          "Možete li troškove barem okvirno izraziti brojkom?"
+        ]
+      },
+      "focus": "beziffern"
+    },
+    {
+      "t": "„Viele Leute“ ist zu schwammig – bitte präzisieren Sie die Größenordnung.",
+      "translations": {
+        "en": [
+          "'Many people' is too vague – please specify the order of magnitude."
+        ],
+        "tr": [
+          "'Birçok insan' çok muğlak – lütfen büyüklüğü netleştirin."
+        ],
+        "bs": [
+          "'Mnogo ljudi' je preneodređeno – molim vas precizirajte red veličine."
+        ]
+      },
+      "focus": "schwammig"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "viele Leute",
+          "right": "rund 40 Prozent der Befragten"
+        },
+        {
+          "left": "bald",
+          "right": "bis Ende März"
+        },
+        {
+          "left": "ziemlich teuer",
+          "right": "etwa 12.000 Euro"
+        },
+        {
+          "left": "in letzter Zeit",
+          "right": "seit Januar"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Präziser formulieren: Das Projekt hat irgendwie Probleme.",
+      "answers": [
+        "Das Projekt liegt drei Wochen hinter dem Zeitplan.",
+        "Das Projekt hat Probleme mit dem Zeitplan und dem Budget."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "In einem Bericht steht: „Die Maßnahme war eher erfolgreich.“ Was sollte man nachfragen?",
+      "options": [
+        "Woran wurde der Erfolg gemessen, und in welcher Größenordnung?",
+        "Wer hat den Bericht geschrieben?",
+        "Gar nichts, das ist präzise genug."
+      ],
+      "correct": 0
+    }
+  ]
+}

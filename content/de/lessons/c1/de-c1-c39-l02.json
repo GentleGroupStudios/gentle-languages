@@ -1,0 +1,170 @@
+{
+  "id": "de-c1-c39-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Verbs of change: steigen um / auf, sich halbieren, stagnieren.",
+    "tr": "Değişim fiilleri.",
+    "bs": "Glagoli promjene."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-sich-halbieren",
+      "t": "sich halbieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "halbiert sich",
+        "praeteritum": "halbierte sich",
+        "perfect": "hat sich halbiert"
+      },
+      "translations": {
+        "en": [
+          "to halve"
+        ],
+        "tr": [
+          "yarıya inmek"
+        ],
+        "bs": [
+          "prepoloviti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-einbrechen-zahlen",
+      "t": "einbrechen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "bricht ein",
+        "praeteritum": "brach ein",
+        "perfect": "ist eingebrochen"
+      },
+      "translations": {
+        "en": [
+          "to collapse, slump"
+        ],
+        "tr": [
+          "çökmek, sert düşmek"
+        ],
+        "bs": [
+          "naglo pasti",
+          "urušiti se"
+        ]
+      }
+    },
+    {
+      "id": "de-v-zurueckgehen",
+      "t": "zurückgehen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "geht zurück",
+        "praeteritum": "ging zurück",
+        "perfect": "ist zurückgegangen"
+      },
+      "translations": {
+        "en": [
+          "to decline"
+        ],
+        "tr": [
+          "gerilemek"
+        ],
+        "bs": [
+          "opadati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-stagnieren",
+    "de-v-sinken",
+    "de-v-schwanken",
+    "de-v-sich-verdoppeln"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-describing-data",
+    "summary": {
+      "en": "um = by (difference), auf = to (new value), von … auf = from … to, bei = at (level).",
+      "tr": "um = fark, auf = yeni değer.",
+      "bs": "um = razlika, auf = nova vrijednost."
+    },
+    "examples": [
+      {
+        "t": "Die Zahl der Fahrgäste stieg um zwölf Prozent auf 1,4 Millionen.",
+        "translations": {
+          "en": "The number of passengers rose by twelve per cent to 1.4 million.",
+          "tr": "Yolcu sayısı yüzde on iki artarak 1,4 milyona ulaştı.",
+          "bs": "Broj putnika porastao je za dvanaest posto na 1,4 miliona."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Die Arbeitslosenquote sank ___ 0,3 Prozentpunkte ___ 5,7 Prozent. Im Vorjahr hatte sie noch ___ 6 Prozent gelegen.",
+      "blanks": [
+        {
+          "answers": [
+            "um"
+          ],
+          "options": [
+            "um",
+            "auf",
+            "bei"
+          ]
+        },
+        {
+          "answers": [
+            "auf"
+          ],
+          "options": [
+            "auf",
+            "um",
+            "bei"
+          ]
+        },
+        {
+          "answers": [
+            "bei"
+          ],
+          "options": [
+            "bei",
+            "um",
+            "auf"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „sich halbieren“: Früher gab es 400 Filialen, heute nur noch 200.",
+      "answers": [
+        "Die Zahl der Filialen hat sich halbiert."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Die Werte lagen 2020 bei 50, 2021 bei 51, 2022 bei 50. Was passt?",
+      "options": [
+        "Die Werte stagnierten.",
+        "Die Werte brachen ein.",
+        "Die Werte verdoppelten sich."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Welche Hilfsverbform passt? Die Verkaufszahlen ___ im Frühjahr drastisch eingebrochen.",
+      "options": [
+        "sind",
+        "haben",
+        "werden"
+      ],
+      "correct": 0
+    }
+  ]
+}

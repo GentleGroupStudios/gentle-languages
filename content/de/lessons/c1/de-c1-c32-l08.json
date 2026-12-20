@@ -1,0 +1,136 @@
+{
+  "id": "de-c1-c32-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: standing up to critical questions.",
+    "tr": "Konuşma: eleştirel sorulara dayanmak.",
+    "bs": "Govor: odolijevanje kritičkim pitanjima."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-in-die-enge-treiben",
+      "t": "in die Enge treiben",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to corner someone"
+        ],
+        "tr": [
+          "köşeye sıkıştırmak"
+        ],
+        "bs": [
+          "stjerati u ćošak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-das-ist-ein-berechtigter-punkt",
+      "t": "Das ist ein berechtigter Punkt.",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "That's a fair point."
+        ],
+        "tr": [
+          "Bu haklı bir nokta."
+        ],
+        "bs": [
+          "To je opravdana primjedba."
+        ]
+      }
+    },
+    {
+      "id": "de-v-standhalten",
+      "t": "standhalten",
+      "pos": "verb",
+      "forms": {
+        "3sg": "hält stand",
+        "praeteritum": "hielt stand",
+        "perfect": "hat standgehalten"
+      },
+      "translations": {
+        "en": [
+          "to withstand"
+        ],
+        "tr": [
+          "dayanmak"
+        ],
+        "bs": [
+          "odoljeti",
+          "izdržati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ausweichen",
+    "de-v-mit-vorbehalt",
+    "de-v-soweit"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "You presented a plan to introduce a car-free day in your town centre once a month. A sceptical journalist questions you. Answer precisely, admit limits, don't evade.",
+        "tr": "Şehir merkezinde ayda bir arabasız gün planını sundunuz. Şüpheci bir gazeteci sizi sorguluyor.",
+        "bs": "Predstavili ste plan za dan bez automobila u centru jednom mjesečno. Skeptični novinar vas ispituje."
+      },
+      "turns": [
+        {
+          "speaker": "Journalistin",
+          "t": "Die Geschäfte im Zentrum befürchten Umsatzeinbußen. Was sagen Sie den Händlern?",
+          "translations": {
+            "en": "Shops in the centre fear losses in sales. What do you say to the retailers?",
+            "tr": "Merkezdeki dükkanlar satış kaybından korkuyor. Esnafa ne söylersiniz?",
+            "bs": "Trgovine u centru strahuju od pada prometa. Šta kažete trgovcima?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Das ist ein berechtigter Punkt. Soweit wir Erfahrungen aus anderen Städten kennen, sinken die Umsätze nicht, sofern der Tag mit einem Programm verbunden ist. Garantieren kann ich das aber nicht – deshalb wollen wir es zunächst testen.",
+          "learner": true,
+          "options": [
+            "Das ist ein berechtigter Punkt. Soweit wir Erfahrungen aus anderen Städten kennen, sinken die Umsätze nicht, sofern der Tag mit einem Programm verbunden ist. Garantieren kann ich das aber nicht – deshalb wollen wir es zunächst testen.",
+            "Das ist nicht mein Problem.",
+            "Die Händler übertreiben immer."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Journalistin",
+          "t": "Und wie viel kostet das Ganze?",
+          "translations": {
+            "en": "And how much does the whole thing cost?",
+            "tr": "Peki hepsi ne kadar tutuyor?",
+            "bs": "A koliko sve to košta?"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Wir rechnen mit rund 15.000 Euro pro Aktionstag, vor allem für Absperrungen und Personal. Die genaue Summe legen wir dem Rat im Mai vor.",
+          "learner": true,
+          "options": [
+            "Wir rechnen mit rund 15.000 Euro pro Aktionstag, vor allem für Absperrungen und Personal. Die genaue Summe legen wir dem Rat im Mai vor.",
+            "Nicht viel.",
+            "Darüber möchte ich nicht sprechen."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ein Kritiker fragt etwas, das Sie nicht wissen. Was ist die beste Reaktion?",
+      "options": [
+        "Das kann ich Ihnen im Moment nicht seriös beantworten; ich reiche die Zahl gern nach.",
+        "Ich erfinde schnell eine Zahl.",
+        "Ich wechsle das Thema."
+      ],
+      "correct": 0
+    }
+  ]
+}

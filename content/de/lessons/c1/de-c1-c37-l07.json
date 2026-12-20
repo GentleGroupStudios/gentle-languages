@@ -1,0 +1,230 @@
+{
+  "id": "de-c1-c37-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Platform regulation: moderation, hate speech, duty to delete.",
+    "tr": "Platform düzenlemesi.",
+    "bs": "Regulacija platformi."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-hassrede",
+      "t": "Hassrede",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "hate speech"
+        ],
+        "tr": [
+          "nefret söylemi"
+        ],
+        "bs": [
+          "govor mržnje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-loeschpflicht",
+      "t": "Löschpflicht",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Löschpflichten",
+      "translations": {
+        "en": [
+          "obligation to delete"
+        ],
+        "tr": [
+          "silme yükümlülüğü"
+        ],
+        "bs": [
+          "obaveza brisanja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-inhaltsmoderation",
+      "t": "Inhaltsmoderation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "content moderation"
+        ],
+        "tr": [
+          "içerik moderasyonu"
+        ],
+        "bs": [
+          "moderacija sadržaja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-overblocking",
+      "t": "Overblocking",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "overblocking (deleting too much)"
+        ],
+        "tr": [
+          "aşırı engelleme"
+        ],
+        "bs": [
+          "pretjerano blokiranje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-melden-beitrag",
+      "t": "melden",
+      "pos": "verb",
+      "forms": {
+        "3sg": "meldet",
+        "praeteritum": "meldete",
+        "perfect": "hat gemeldet"
+      },
+      "translations": {
+        "en": [
+          "to report (a post)"
+        ],
+        "tr": [
+          "şikâyet etmek, bildirmek"
+        ],
+        "bs": [
+          "prijaviti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rechtswidrig",
+      "t": "rechtswidrig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "unlawful"
+        ],
+        "tr": [
+          "hukuka aykırı"
+        ],
+        "bs": [
+          "protivpravan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-transparenzbericht",
+      "t": "Transparenzbericht",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Transparenzberichte",
+      "translations": {
+        "en": [
+          "transparency report"
+        ],
+        "tr": [
+          "şeffaflık raporu"
+        ],
+        "bs": [
+          "izvještaj o transparentnosti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-algorithmus",
+    "de-v-desinformation"
+  ],
+  "sentences": [
+    {
+      "t": "Kritiker warnen, dass strenge Löschpflichten zu Overblocking führen können.",
+      "translations": {
+        "en": [
+          "Critics warn that strict obligations to delete can lead to overblocking."
+        ],
+        "tr": [
+          "Eleştirmenler katı silme yükümlülüklerinin aşırı engellemeye yol açabileceği konusunda uyarıyor."
+        ],
+        "bs": [
+          "Kritičari upozoravaju da stroge obaveze brisanja mogu dovesti do pretjeranog blokiranja."
+        ]
+      },
+      "focus": "Overblocking"
+    },
+    {
+      "t": "Nutzer können rechtswidrige Inhalte melden; die Plattform muss die Meldung prüfen.",
+      "translations": {
+        "en": [
+          "Users can report unlawful content; the platform must review the report."
+        ],
+        "tr": [
+          "Kullanıcılar hukuka aykırı içerikleri bildirebilir; platform bildirimi incelemek zorunda."
+        ],
+        "bs": [
+          "Korisnici mogu prijaviti protivpravan sadržaj; platforma mora razmotriti prijavu."
+        ]
+      },
+      "focus": "rechtswidrige"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Hassrede",
+          "right": "Äußerungen, die Menschen wegen Merkmalen herabwürdigen"
+        },
+        {
+          "left": "das Overblocking",
+          "right": "auch zulässige Inhalte werden gelöscht"
+        },
+        {
+          "left": "der Transparenzbericht",
+          "right": "Veröffentlichung von Zahlen zu Meldungen und Löschungen"
+        },
+        {
+          "left": "rechtswidrig",
+          "right": "gegen das Gesetz"
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Argument für strenge Regeln",
+          "items": [
+            "Schutz von Betroffenen vor Hass",
+            "Plattformen tragen Verantwortung"
+          ]
+        },
+        {
+          "label": "Argument gegen strenge Regeln",
+          "items": [
+            "Gefahr des Overblockings",
+            "Private Firmen entscheiden über Meinungsfreiheit"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Ich habe den beleidigenden Kommentar bei der Plattform ___.",
+      "options": [
+        "gemeldet",
+        "gelöscht",
+        "moderiert"
+      ],
+      "correct": 0
+    }
+  ]
+}

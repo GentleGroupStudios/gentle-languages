@@ -1,0 +1,205 @@
+{
+  "id": "de-c1-c36-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Emphatic negative expressions: keinesfalls, mitnichten, keineswegs.",
+    "tr": "Vurgulu olumsuz ifadeler.",
+    "bs": "Naglašeni negativni izrazi."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-keinesfalls",
+      "t": "keinesfalls",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "under no circumstances"
+        ],
+        "tr": [
+          "hiçbir şekilde"
+        ],
+        "bs": [
+          "ni u kom slučaju"
+        ]
+      }
+    },
+    {
+      "id": "de-v-mitnichten",
+      "t": "mitnichten",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "by no means (formal/old-fashioned)"
+        ],
+        "tr": [
+          "asla (resmî/eski)"
+        ],
+        "bs": [
+          "nipošto (formalno)"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ganz-und-gar-nicht",
+      "t": "ganz und gar nicht",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not at all"
+        ],
+        "tr": [
+          "hiç mi hiç"
+        ],
+        "bs": [
+          "nikako",
+          "nimalo"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nicht-im-geringsten",
+      "t": "nicht im Geringsten",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not in the least"
+        ],
+        "tr": [
+          "zerre kadar"
+        ],
+        "bs": [
+          "ni najmanje"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nicht-einmal",
+      "t": "nicht einmal",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not even"
+        ],
+        "tr": [
+          "bile değil"
+        ],
+        "bs": [
+          "čak ni"
+        ]
+      }
+    },
+    {
+      "id": "de-v-weder-noch",
+      "t": "weder … noch",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "neither … nor"
+        ],
+        "tr": [
+          "ne … ne de"
+        ],
+        "bs": [
+          "ni … ni"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-keineswegs",
+    "de-v-alles-andere-als"
+  ],
+  "sentences": [
+    {
+      "t": "Die Daten dürfen keinesfalls an Dritte weitergegeben werden.",
+      "translations": {
+        "en": [
+          "The data may under no circumstances be passed on to third parties."
+        ],
+        "tr": [
+          "Veriler hiçbir şekilde üçüncü kişilere aktarılamaz."
+        ],
+        "bs": [
+          "Podaci se ni u kom slučaju ne smiju proslijediti trećim licima."
+        ]
+      },
+      "focus": "keinesfalls"
+    },
+    {
+      "t": "Er hat sich nicht einmal entschuldigt.",
+      "translations": {
+        "en": [
+          "He didn't even apologise."
+        ],
+        "tr": [
+          "Özür bile dilemedi."
+        ],
+        "bs": [
+          "Nije se čak ni izvinio."
+        ]
+      },
+      "focus": "nicht einmal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "formell / schriftlich",
+          "items": [
+            "keinesfalls",
+            "mitnichten",
+            "keineswegs"
+          ]
+        },
+        {
+          "label": "eher mündlich",
+          "items": [
+            "auf keinen Fall",
+            "ganz und gar nicht",
+            "null"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Das Ergebnis hat mich nicht im ___ überrascht. Er hat ___ einmal angerufen.",
+      "blanks": [
+        {
+          "answers": [
+            "Geringsten"
+          ],
+          "options": [
+            "Geringsten",
+            "Kleinsten",
+            "Wenigsten"
+          ]
+        },
+        {
+          "answers": [
+            "nicht"
+          ],
+          "options": [
+            "nicht",
+            "kein",
+            "nie"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „weder … noch“: Der Chef war nicht informiert, und das Team war auch nicht informiert.",
+      "answers": [
+        "Weder der Chef noch das Team war informiert.",
+        "Weder der Chef noch das Team waren informiert."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "de-c1-c40-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: cohesion and argumentation across a text.",
+    "tr": "Tekrar: metinde bağdaşıklık ve tartışma.",
+    "bs": "Ponavljanje: kohezija i argumentacija u tekstu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-ueberleitung",
+      "t": "Überleitung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Überleitungen",
+      "translations": {
+        "en": [
+          "transition"
+        ],
+        "tr": [
+          "geçiş"
+        ],
+        "bs": [
+          "prelaz"
+        ]
+      }
+    },
+    {
+      "id": "de-v-roter-faden",
+      "t": "der rote Faden",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "the common thread"
+        ],
+        "tr": [
+          "ana fikir çizgisi, kırmızı çizgi"
+        ],
+        "bs": [
+          "nit vodilja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-einwand",
+    "de-v-gegenposition"
+  ],
+  "sentences": [
+    {
+      "t": "Ohne roten Faden verliert das Publikum schnell die Orientierung.",
+      "translations": {
+        "en": [
+          "Without a common thread, the audience quickly loses its bearings."
+        ],
+        "tr": [
+          "Ana çizgi olmadan dinleyiciler çabucak yönünü kaybeder."
+        ],
+        "bs": [
+          "Bez niti vodilje publika brzo gubi orijentaciju."
+        ]
+      },
+      "focus": "roten Faden"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-textual-cohesion",
+    "summary": {
+      "en": "Cohesion: connectors (folglich, demgegenüber), reference words (dieser Ansatz, Letzteres) and transitions (Damit komme ich zu …).",
+      "tr": "Bağdaşıklık: bağlaçlar, gönderme sözcükleri ve geçişler.",
+      "bs": "Kohezija: veznici, riječi upućivanja i prelazi."
+    },
+    "examples": [
+      {
+        "t": "Zwei Modelle stehen zur Wahl: Ersteres ist billiger, Letzteres flexibler.",
+        "translations": {
+          "en": "Two models are available: the former is cheaper, the latter more flexible.",
+          "tr": "Seçilebilecek iki model var: ilki daha ucuz, ikincisi daha esnek.",
+          "bs": "Na izboru su dva modela: prvi je jeftiniji, drugi fleksibilniji."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Ordnen Sie die Sätze zu einem zusammenhängenden Absatz.",
+      "items": [
+        "Viele Städte überlegen, die Innenstadt für Autos zu sperren.",
+        "Befürworter verweisen vor allem auf die bessere Luft und mehr Platz für Fußgänger.",
+        "Demgegenüber befürchtet der Einzelhandel, Kundschaft zu verlieren.",
+        "Dieser Einwand ist ernst zu nehmen, lässt sich aber durch gute Nahverkehrsangebote zumindest abschwächen.",
+        "Insgesamt spricht daher vieles für einen schrittweisen Umbau."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Das Projekt ist teuer. ___ verspricht es langfristig Einsparungen. Die Kosten fallen sofort an, die Einsparungen ___ erst nach Jahren. ___ sollte man die Finanzierung sorgfältig planen.",
+      "blanks": [
+        {
+          "answers": [
+            "Allerdings"
+          ],
+          "options": [
+            "Allerdings",
+            "Folglich",
+            "Zudem"
+          ]
+        },
+        {
+          "answers": [
+            "hingegen"
+          ],
+          "options": [
+            "hingegen",
+            "deshalb",
+            "außerdem"
+          ]
+        },
+        {
+          "answers": [
+            "Folglich"
+          ],
+          "options": [
+            "Folglich",
+            "Dennoch",
+            "Hingegen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Gegensatz",
+          "items": [
+            "demgegenüber",
+            "hingegen",
+            "im Gegensatz dazu"
+          ]
+        },
+        {
+          "label": "Folge",
+          "items": [
+            "folglich",
+            "infolgedessen",
+            "somit"
+          ]
+        },
+        {
+          "label": "Ergänzung",
+          "items": [
+            "darüber hinaus",
+            "zudem",
+            "hinzu kommt"
+          ]
+        }
+      ]
+    }
+  ]
+}

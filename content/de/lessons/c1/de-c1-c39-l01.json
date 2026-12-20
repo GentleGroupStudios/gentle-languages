@@ -1,0 +1,215 @@
+{
+  "id": "de-c1-c39-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Chart vocabulary: bar chart, curve, share.",
+    "tr": "Grafik sözcükleri.",
+    "bs": "Vokabular grafikona."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-balkendiagramm",
+      "t": "Balkendiagramm",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Balkendiagramme",
+      "translations": {
+        "en": [
+          "bar chart"
+        ],
+        "tr": [
+          "çubuk grafik"
+        ],
+        "bs": [
+          "stupčasti dijagram"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kreisdiagramm",
+      "t": "Kreisdiagramm",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Kreisdiagramme",
+      "translations": {
+        "en": [
+          "pie chart"
+        ],
+        "tr": [
+          "pasta grafik"
+        ],
+        "bs": [
+          "kružni dijagram"
+        ]
+      }
+    },
+    {
+      "id": "de-v-liniendiagramm",
+      "t": "Liniendiagramm",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Liniendiagramme",
+      "translations": {
+        "en": [
+          "line graph"
+        ],
+        "tr": [
+          "çizgi grafik"
+        ],
+        "bs": [
+          "linijski dijagram"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kurve-diagramm",
+      "t": "Kurve",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Kurven",
+      "translations": {
+        "en": [
+          "curve"
+        ],
+        "tr": [
+          "eğri"
+        ],
+        "bs": [
+          "kriva"
+        ]
+      }
+    },
+    {
+      "id": "de-v-achse-diagramm",
+      "t": "Achse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Achsen",
+      "translations": {
+        "en": [
+          "axis"
+        ],
+        "tr": [
+          "eksen"
+        ],
+        "bs": [
+          "osa"
+        ]
+      }
+    },
+    {
+      "id": "de-v-legende-diagramm",
+      "t": "Legende",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Legenden",
+      "translations": {
+        "en": [
+          "legend, key"
+        ],
+        "tr": [
+          "açıklama, lejant"
+        ],
+        "bs": [
+          "legenda"
+        ]
+      }
+    },
+    {
+      "id": "de-v-saeule-diagramm",
+      "t": "Säule",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Säulen",
+      "translations": {
+        "en": [
+          "column, bar"
+        ],
+        "tr": [
+          "sütun"
+        ],
+        "bs": [
+          "stupac"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-anteil",
+    "de-v-befragte"
+  ],
+  "sentences": [
+    {
+      "t": "Das Kreisdiagramm zeigt die Anteile der verschiedenen Verkehrsmittel.",
+      "translations": {
+        "en": [
+          "The pie chart shows the shares of the different means of transport."
+        ],
+        "tr": [
+          "Pasta grafik farklı ulaşım araçlarının paylarını gösteriyor."
+        ],
+        "bs": [
+          "Kružni dijagram prikazuje udjele različitih prijevoznih sredstava."
+        ]
+      },
+      "focus": "Kreisdiagramm"
+    },
+    {
+      "t": "Auf der x-Achse sind die Jahre abgetragen, auf der y-Achse die Umsätze in Millionen Euro.",
+      "translations": {
+        "en": [
+          "The years are plotted on the x-axis, sales in millions of euros on the y-axis."
+        ],
+        "tr": [
+          "x ekseninde yıllar, y ekseninde milyon avro cinsinden satışlar gösteriliyor."
+        ],
+        "bs": [
+          "Na x-osi su nanesene godine, na y-osi prihodi u milionima eura."
+        ]
+      },
+      "focus": "Achse"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "das Kreisdiagramm",
+          "right": "zeigt Anteile an einem Ganzen"
+        },
+        {
+          "left": "das Liniendiagramm",
+          "right": "zeigt Entwicklungen über die Zeit"
+        },
+        {
+          "left": "das Balkendiagramm",
+          "right": "vergleicht Werte verschiedener Kategorien"
+        },
+        {
+          "left": "die Legende",
+          "right": "erklärt Farben und Symbole"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Sie wollen die Entwicklung der Mieten von 2010 bis 2024 zeigen. Welche Grafik ist am besten?",
+      "options": [
+        "ein Liniendiagramm",
+        "ein Kreisdiagramm",
+        "eine Legende"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": "Stellen Sie sich ein Kreisdiagramm vor: „Wie kommen Beschäftigte zur Arbeit?“ (fiktive Zahlen) – Auto 45 %, ÖPNV 25 %, Fahrrad 15 %, zu Fuß 10 %, Sonstiges 5 %. Beschreiben Sie es in drei bis vier Sätzen.",
+      "modelAnswer": "Das Kreisdiagramm zeigt, mit welchen Verkehrsmitteln Beschäftigte zur Arbeit kommen; die Zahlen sind fiktiv. Knapp die Hälfte, nämlich 45 Prozent, fährt mit dem Auto. Ein Viertel nutzt öffentliche Verkehrsmittel, während 15 Prozent das Fahrrad nehmen. Nur jeder Zehnte geht zu Fuß."
+    }
+  ]
+}

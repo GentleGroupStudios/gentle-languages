@@ -1,0 +1,205 @@
+{
+  "id": "de-c1-c35-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Critical thinking vocabulary: claim, evidence, conclusion.",
+    "tr": "Eleştirel düşünme sözcükleri.",
+    "bs": "Vokabular kritičkog mišljenja."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-behauptung",
+      "t": "Behauptung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Behauptungen",
+      "translations": {
+        "en": [
+          "claim, assertion"
+        ],
+        "tr": [
+          "iddia"
+        ],
+        "bs": [
+          "tvrdnja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-fehlschluss",
+      "t": "Fehlschluss",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Fehlschlüsse",
+      "translations": {
+        "en": [
+          "fallacy, wrong conclusion"
+        ],
+        "tr": [
+          "yanlış çıkarım, safsata"
+        ],
+        "bs": [
+          "pogrešan zaključak"
+        ]
+      }
+    },
+    {
+      "id": "de-v-schluessig-argument",
+      "t": "schlüssig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "logical, coherent"
+        ],
+        "tr": [
+          "tutarlı, mantıklı"
+        ],
+        "bs": [
+          "logičan",
+          "dosljedan"
+        ]
+      }
+    },
+    {
+      "id": "de-v-stichhaltig-belegt",
+      "t": "stichhaltig belegt",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "soundly substantiated"
+        ],
+        "tr": [
+          "sağlam biçimde kanıtlanmış"
+        ],
+        "bs": [
+          "valjano potkrijepljen"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ueberpruefen",
+      "t": "überprüfen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "überprüft",
+        "praeteritum": "überprüfte",
+        "perfect": "hat überprüft"
+      },
+      "translations": {
+        "en": [
+          "to verify, check"
+        ],
+        "tr": [
+          "doğrulamak"
+        ],
+        "bs": [
+          "provjeriti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-leichtglaeubig",
+      "t": "leichtgläubig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "gullible"
+        ],
+        "tr": [
+          "saf, her şeye inanan"
+        ],
+        "bs": [
+          "lakovjeran"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-praemisse",
+    "de-v-schlussfolgerung",
+    "de-v-hinterfragen",
+    "de-v-skeptisch",
+    "de-v-quelle"
+  ],
+  "sentences": [
+    {
+      "t": "Aus richtigen Prämissen kann trotzdem ein Fehlschluss folgen, wenn die Logik nicht stimmt.",
+      "translations": {
+        "en": [
+          "A fallacy can still follow from correct premises if the logic is wrong."
+        ],
+        "tr": [
+          "Mantık yanlışsa doğru öncüllerden bile yanlış bir sonuç çıkabilir."
+        ],
+        "bs": [
+          "Iz tačnih premisa ipak može slijediti pogrešan zaključak ako logika ne valja."
+        ]
+      },
+      "focus": "Fehlschluss"
+    },
+    {
+      "t": "Wer jede Schlagzeile glaubt, ohne die Quelle zu überprüfen, ist leichtgläubig.",
+      "translations": {
+        "en": [
+          "Anyone who believes every headline without checking the source is gullible."
+        ],
+        "tr": [
+          "Kaynağı kontrol etmeden her manşete inanan saftır."
+        ],
+        "bs": [
+          "Ko vjeruje svakom naslovu bez provjere izvora, lakovjeran je."
+        ]
+      },
+      "focus": "leichtgläubig"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Ordnen Sie die Schritte einer kritischen Prüfung.",
+      "items": [
+        "Was genau wird behauptet?",
+        "Welche Belege werden angeführt?",
+        "Woher stammen die Belege?",
+        "Folgt die Schlussfolgerung wirklich aus den Belegen?",
+        "Gibt es alternative Erklärungen?"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "die Prämisse",
+          "right": "Voraussetzung eines Arguments"
+        },
+        {
+          "left": "der Fehlschluss",
+          "right": "logisch falsche Folgerung"
+        },
+        {
+          "left": "schlüssig",
+          "right": "logisch nachvollziehbar"
+        },
+        {
+          "left": "leichtgläubig",
+          "right": "glaubt zu schnell alles"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Ein Post behauptet: „Ärzte verschweigen dieses Hausmittel!“ Was ist die beste erste Frage?",
+      "options": [
+        "Welche Belege gibt es, und woher stammen sie?",
+        "Wie viele Likes hat der Post?",
+        "Ist das Hausmittel teuer?"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "de-c1-c36-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Double negation and litotes: nicht unwichtig, nicht ohne Grund.",
+    "tr": "Çift olumsuzluk ve litotes.",
+    "bs": "Dvostruka negacija i litota."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nicht-ohne-grund",
+      "t": "nicht ohne Grund",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not without reason"
+        ],
+        "tr": [
+          "boşuna değil"
+        ],
+        "bs": [
+          "ne bez razloga"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nicht-unbegruendet",
+      "t": "nicht unbegründet",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not unfounded"
+        ],
+        "tr": [
+          "temelsiz değil"
+        ],
+        "bs": [
+          "nije neutemeljeno"
+        ]
+      }
+    },
+    {
+      "id": "de-v-nicht-von-ungefaehr",
+      "t": "nicht von ungefähr",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "not by chance"
+        ],
+        "tr": [
+          "tesadüf değil"
+        ],
+        "bs": [
+          "nije slučajno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-nicht-ganz-unproblematisch"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-negation-advanced",
+    "summary": {
+      "en": "In standard German two negations make a cautious positive: nicht unbegründet (= rather justified), nicht ohne Risiko (= risky).",
+      "tr": "İki olumsuzluk temkinli bir olumlu yapar.",
+      "bs": "Dvije negacije daju oprezno pozitivno."
+    },
+    "examples": [
+      {
+        "t": "Nicht ohne Grund wurde die Entscheidung verschoben.",
+        "translations": {
+          "en": "It was not without reason that the decision was postponed.",
+          "tr": "Karar boşuna ertelenmedi.",
+          "bs": "Odluka nije bez razloga odgođena."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "nicht unwichtig",
+          "right": "ziemlich wichtig"
+        },
+        {
+          "left": "nicht ohne Grund",
+          "right": "aus gutem Grund"
+        },
+        {
+          "left": "nicht von ungefähr",
+          "right": "nicht zufällig"
+        },
+        {
+          "left": "nicht unbegründet",
+          "right": "durchaus berechtigt"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit doppelter Verneinung abschwächen: Die Sorge ist berechtigt.",
+      "answers": [
+        "Die Sorge ist nicht unberechtigt.",
+        "Die Sorge ist nicht unbegründet."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "„Niemand hat nichts gemerkt.“ Was bedeutet das im Standarddeutschen?",
+      "options": [
+        "Alle haben etwas gemerkt.",
+        "Niemand hat etwas gemerkt.",
+        "Einer hat nichts gemerkt."
+      ],
+      "correct": 0
+    }
+  ]
+}

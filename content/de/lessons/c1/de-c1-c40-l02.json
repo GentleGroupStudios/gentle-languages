@@ -1,0 +1,136 @@
+{
+  "id": "de-c1-c40-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: reporting, hedging and degrees of certainty.",
+    "tr": "Tekrar: aktarma, temkinli ifade ve kesinlik dereceleri.",
+    "bs": "Ponavljanje: prenošenje, ograđivanje i stepeni sigurnosti."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-paraphrasieren",
+      "t": "paraphrasieren",
+      "pos": "verb",
+      "forms": {
+        "3sg": "paraphrasiert",
+        "praeteritum": "paraphrasierte",
+        "perfect": "hat paraphrasiert"
+      },
+      "translations": {
+        "en": [
+          "to paraphrase"
+        ],
+        "tr": [
+          "başka sözcüklerle ifade etmek"
+        ],
+        "bs": [
+          "parafrazirati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-redemittel",
+      "t": "Redemittel",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "die Redemittel",
+      "translations": {
+        "en": [
+          "useful phrase, expression"
+        ],
+        "tr": [
+          "kalıp ifade"
+        ],
+        "bs": [
+          "jezičko sredstvo",
+          "fraza"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-sinngemaess"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-indirect-speech-advanced",
+    "summary": {
+      "en": "Konjunktiv I marks reported speech; if it equals the indicative, use Konjunktiv II (sie hätten, nicht: sie haben). Reporting verbs (betonen, einräumen, bestreiten) add evaluation.",
+      "tr": "Konjunktiv I aktarımı gösterir; göstergeyle aynıysa Konjunktiv II kullanılır.",
+      "bs": "Konjunktiv I označava prenesen govor; ako je isti kao indikativ, koristi se Konjunktiv II."
+    },
+    "examples": [
+      {
+        "t": "Die Sprecherin räumte ein, man habe die Kosten unterschätzt.",
+        "translations": {
+          "en": "The spokeswoman admitted that costs had been underestimated.",
+          "tr": "Sözcü, maliyetlerin hafife alındığını kabul etti.",
+          "bs": "Glasnogovornica je priznala da su troškovi bili potcijenjeni."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "In indirekte Rede (Konjunktiv): Der Minister sagte: „Wir haben keine andere Wahl.“",
+      "answers": [
+        "Der Minister sagte, sie hätten keine andere Wahl.",
+        "Der Minister sagte, man habe keine andere Wahl."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "hohe Sicherheit",
+          "items": [
+            "zweifellos",
+            "mit Sicherheit",
+            "es steht außer Frage"
+          ]
+        },
+        {
+          "label": "mittlere Sicherheit",
+          "items": [
+            "vermutlich",
+            "dürfte",
+            "aller Wahrscheinlichkeit nach"
+          ]
+        },
+        {
+          "label": "geringe Sicherheit",
+          "items": [
+            "möglicherweise",
+            "könnte unter Umständen",
+            "es ist nicht auszuschließen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": "Korrigieren Sie die Redewiedergabe: Die Forscher betonen, dass die Ergebnisse vorläufig sind seien.",
+      "answers": [
+        "Die Forscher betonen, dass die Ergebnisse vorläufig seien.",
+        "Die Forscher betonen, die Ergebnisse seien vorläufig.",
+        "Die Forscher betonen, dass die Ergebnisse vorläufig sind."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist für einen wissenschaftlichen Text angemessen vorsichtig formuliert?",
+      "options": [
+        "Die Daten legen nahe, dass ein Zusammenhang bestehen könnte.",
+        "Die Daten beweisen endgültig, dass alles zusammenhängt.",
+        "Keine Ahnung, ob das zusammenhängt."
+      ],
+      "correct": 0
+    }
+  ]
+}

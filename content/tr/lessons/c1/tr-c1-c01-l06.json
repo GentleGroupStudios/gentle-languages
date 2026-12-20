@@ -1,0 +1,341 @@
+{
+  "id": "tr-c1-c01-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: a (fictional) PhD student meets her supervisor to discuss a draft chapter.",
+    "de": "Dialog: eine Doktorandin bei ihrer Betreuerin (fiktiv).",
+    "bs": "Dijalog: doktorandica kod mentorice (izmišljeno)."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-tez-danismani",
+      "t": "tez danışmanı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "thesis supervisor"
+        ],
+        "de": [
+          "die Doktormutter",
+          "der Betreuer"
+        ],
+        "bs": [
+          "mentor teze"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-dipnot",
+      "t": "dipnot",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "footnote"
+        ],
+        "de": [
+          "die Fußnote",
+          "Fußnote"
+        ],
+        "bs": [
+          "fusnota"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tez-izleme-komitesi",
+      "t": "tez izleme komitesi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "thesis monitoring committee"
+        ],
+        "de": [
+          "das Promotionskomitee"
+        ],
+        "bs": [
+          "komisija za praćenje teze"
+        ]
+      },
+      "register": "technical"
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-gozden-gecirmek"
+  ],
+  "sentences": [
+    {
+      "t": "Tez danışmanım her taslağı iki hafta içinde okuyup geri dönüyor.",
+      "translations": {
+        "en": [
+          "My thesis supervisor reads every draft and gets back to me within two weeks."
+        ],
+        "de": [
+          "Meine Betreuerin liest jeden Entwurf innerhalb von zwei Wochen."
+        ],
+        "bs": [
+          "Moja mentorica pročita svaki nacrt i javi mi se u roku od dvije sedmice."
+        ]
+      },
+      "focus": "Tez danışmanım"
+    },
+    {
+      "t": "Bu açıklamayı ana metne değil, dipnota koymanız daha uygun olur.",
+      "translations": {
+        "en": [
+          "It would be better to put this explanation in a footnote rather than the main text."
+        ],
+        "de": [
+          "Diese Erklärung gehört besser in eine Fußnote."
+        ],
+        "bs": [
+          "Bolje bi bilo ovo objašnjenje staviti u fusnotu, a ne u glavni tekst."
+        ]
+      },
+      "focus": "dipnota"
+    },
+    {
+      "t": "Göndermeden önce kaynakçayı bir kez daha gözden geçir.",
+      "translations": {
+        "en": [
+          "Go over the bibliography once more before you send it."
+        ],
+        "de": [
+          "Sieh das Literaturverzeichnis noch einmal durch."
+        ],
+        "bs": [
+          "Pregledaj bibliografiju još jednom prije slanja."
+        ]
+      },
+      "focus": "gözden geçir"
+    },
+    {
+      "t": "Tez izleme komitesi altı ayda bir toplanıyor.",
+      "translations": {
+        "en": [
+          "The thesis monitoring committee meets every six months."
+        ],
+        "de": [
+          "Das Komitee tagt alle sechs Monate."
+        ],
+        "bs": [
+          "Komisija za praćenje teze sastaje se svakih šest mjeseci."
+        ]
+      },
+      "focus": "Tez izleme komitesi"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Danışman görüşmesi",
+      "de": "Treffen mit der Betreuerin",
+      "bs": "Sastanak s mentoricom"
+    },
+    "context": {
+      "en": "Fictional: Lejla, a PhD student, discusses the second chapter of her thesis with Prof. Dr. Nur Aydın.",
+      "de": "Fiktiv: Lejla bespricht das zweite Kapitel mit ihrer Betreuerin.",
+      "bs": "Izmišljeno: Lejla razgovara s mentoricom o drugom poglavlju."
+    },
+    "lines": [
+      {
+        "speaker": "Prof. Aydın",
+        "t": "Lejla Hanım, ikinci bölümü okudum. Emek verdiğiniz belli; ama açıkçası bazı yerlerde ne demek istediğinizi takip etmekte zorlandım.",
+        "translations": {
+          "en": "Ms Lejla, I've read the second chapter. It's clear you put work into it, but frankly I had trouble following what you meant in some places.",
+          "de": "Ich habe das zweite Kapitel gelesen. Man sieht Ihre Mühe, aber stellenweise konnte ich Ihnen nicht folgen.",
+          "bs": "Gospođo Lejla, pročitala sam drugo poglavlje. Vidi se da ste uložili trud, ali iskreno, na nekim mjestima teško sam pratila šta želite reći."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Haklısınız hocam, ben de yazarken cümlelerin çok uzadığını fark ettim. Akademik görünsün diye her şeyi isimleştirmeye çalıştım galiba.",
+        "translations": {
+          "en": "You're right, professor; while writing I also noticed the sentences got very long. I think I tried to nominalise everything so it would look academic.",
+          "de": "Ich habe wohl alles nominalisiert, damit es akademisch wirkt.",
+          "bs": "U pravu ste, profesorice, i ja sam primijetila da su rečenice predugačke. Čini mi se da sam sve pokušala nominalizovati da izgleda akademski."
+        }
+      },
+      {
+        "speaker": "Prof. Aydın",
+        "t": "Mesela şu cümle: \"Katılımcıların dil tutumlarının değişiminin belirlenmesinin önemi…\" Dört tane tamlama üst üste. Okur ikinci satırda kayboluyor.",
+        "translations": {
+          "en": "For example this sentence: \"the importance of the determination of the change of the participants' language attitudes…\" Four noun phrases stacked up. The reader gets lost in the second line.",
+          "de": "Vier Genitive hintereinander – der Leser verliert sich.",
+          "bs": "Na primjer ova rečenica: „Važnost utvrđivanja promjene jezičkih stavova učesnika…“ Četiri sintagme jedna na drugoj. Čitalac se izgubi već u drugom redu."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Peki nasıl düzeltmemi önerirsiniz? \"Katılımcıların dil tutumlarının nasıl değiştiğini belirlemek önemlidir\" desem?",
+        "translations": {
+          "en": "So how would you suggest I fix it? What if I said \"It is important to determine how the participants' language attitudes changed\"?",
+          "de": "Wie soll ich es korrigieren?",
+          "bs": "Kako biste predložili da ispravim? Da kažem „Važno je utvrditi kako su se promijenili jezički stavovi učesnika“?"
+        }
+      },
+      {
+        "speaker": "Prof. Aydın",
+        "t": "Çok daha iyi. Akademik dil, anlaşılmaz olmak demek değil. Bir de alanyazın kısmında kaynakları sıralamışsınız ama tartışmamışsınız. Kim kime katılıyor, nerede ayrışıyorlar, sizin çalışmanız nereye oturuyor?",
+        "translations": {
+          "en": "Much better. Academic language doesn't mean being incomprehensible. Also, in the literature section you've listed the sources but not discussed them. Who agrees with whom, where do they diverge, where does your study fit?",
+          "de": "Akademisch heißt nicht unverständlich. Und: Sie zählen Quellen auf, ohne sie zu diskutieren.",
+          "bs": "Mnogo bolje. Akademski jezik ne znači nerazumljiv. Također, u dijelu o literaturi ste nabrojali izvore, ali ih niste diskutovali. Ko se s kim slaže, gdje se razilaze, gdje se uklapa vaš rad?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Anladım. O kısmı tematik olarak yeniden düzenlerim. Tez izleme komitesine kadar yetiştirebilir miyim sizce?",
+        "translations": {
+          "en": "I see. I'll reorganise that part thematically. Do you think I can get it done before the thesis committee meeting?",
+          "de": "Ich ordne den Teil thematisch neu. Schaffe ich das bis zum Komitee?",
+          "bs": "Razumijem. Taj dio ću tematski preurediti. Mislite li da mogu stići do sastanka komisije?"
+        }
+      },
+      {
+        "speaker": "Prof. Aydın",
+        "t": "Bir ayınız var, yetişir. Önce bana iki sayfalık bir taslak gönderin, birlikte gözden geçirelim. Dipnotları da azaltın lütfen; her şeyi dipnota koymak da bir kaçış yolu.",
+        "translations": {
+          "en": "You have a month, that's enough. First send me a two-page draft and we'll go over it together. And please cut down the footnotes; putting everything in footnotes is also a way of avoiding things.",
+          "de": "Ein Monat reicht. Schicken Sie mir zuerst zwei Seiten. Und weniger Fußnoten bitte.",
+          "bs": "Imate mjesec dana, stići ćete. Prvo mi pošaljite nacrt od dvije stranice pa ćemo ga zajedno pregledati. I smanjite fusnote, molim vas; stavljati sve u fusnote je također način bježanja."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is the supervisor's main criticism of the chapter's style?",
+        "de": "Hauptkritik am Stil?",
+        "bs": "Glavna kritika stila?"
+      },
+      "options": [
+        {
+          "en": "too many stacked noun phrases make it hard to follow",
+          "de": "zu viele gestapelte Nominalgruppen",
+          "bs": "previše nagomilanih sintagmi"
+        },
+        {
+          "en": "too many personal anecdotes",
+          "de": "zu viele Anekdoten",
+          "bs": "previše anegdota"
+        },
+        {
+          "en": "it is too short",
+          "de": "zu kurz",
+          "bs": "prekratko je"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is wrong with the literature section?",
+        "de": "Was fehlt im Literaturteil?",
+        "bs": "Šta ne valja u dijelu o literaturi?"
+      },
+      "options": [
+        {
+          "en": "sources are listed but not discussed or related to each other",
+          "de": "Quellen aufgezählt, nicht diskutiert",
+          "bs": "izvori nabrojani, ali ne i diskutovani"
+        },
+        {
+          "en": "there are no sources at all",
+          "de": "keine Quellen",
+          "bs": "nema izvora"
+        },
+        {
+          "en": "the sources are too old",
+          "de": "zu alte Quellen",
+          "bs": "izvori su prestari"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Her şeyi dipnota koymak da bir kaçış yolu.\" – the professor implies that…",
+        "de": "Die Professorin deutet an …",
+        "bs": "Profesorica implicira…"
+      },
+      "options": [
+        {
+          "en": "footnotes can be used to avoid engaging with an issue in the main text",
+          "de": "Fußnoten weichen der Auseinandersetzung aus",
+          "bs": "fusnote mogu služiti izbjegavanju rasprave"
+        },
+        {
+          "en": "footnotes are forbidden",
+          "de": "Fußnoten sind verboten",
+          "bs": "fusnote su zabranjene"
+        },
+        {
+          "en": "Lejla wants to escape from the university",
+          "de": "Lejla will fliehen",
+          "bs": "Lejla želi pobjeći s fakulteta"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Simplify like Lejla: Öğrencilerin okuma alışkanlıklarının değişiminin incelenmesi gereklidir. → Öğrencilerin okuma alışkanlıklarının nasıl …",
+        "de": "Vereinfache.",
+        "bs": "Pojednostavi."
+      },
+      "answers": [
+        "Öğrencilerin okuma alışkanlıklarının nasıl değiştiğini incelemek gereklidir.",
+        "Öğrencilerin okuma alışkanlıklarının nasıl değiştiği incelenmelidir.",
+        "Öğrencilerin okuma alışkanlıklarının nasıl değiştiğini incelemek gerekir."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are a student. Your supervisor criticises your draft. Accept the criticism politely, ask one clarifying question and propose a deadline.",
+        "de": "Nimm Kritik an, frage nach, schlage eine Frist vor.",
+        "bs": "Prihvati kritiku, postavi pitanje, predloži rok."
+      },
+      "turns": [
+        {
+          "speaker": "Danışman",
+          "t": "Taslağınızı okudum. Yöntem bölümü biraz yüzeysel kalmış; örneklemi nasıl seçtiğinizi hiç açıklamamışsınız.",
+          "translations": {
+            "en": "I've read your draft. The methods section is a bit superficial; you haven't explained how you chose the sample.",
+            "de": "Der Methodenteil ist oberflächlich.",
+            "bs": "Pročitala sam vaš nacrt. Metodološki dio je površan; niste objasnili kako ste odabrali uzorak."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Danışman",
+          "t": "Evet, katılımcıların hangi ölçütlere göre seçildiğini yazmanız lazım. Ne zamana kadar düzeltebilirsiniz?",
+          "translations": {
+            "en": "Yes, you need to write by what criteria the participants were selected. By when can you correct it?",
+            "de": "Bis wann können Sie es korrigieren?",
+            "bs": "Da, trebate napisati po kojim kriterijima su učesnici odabrani. Do kada možete ispraviti?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

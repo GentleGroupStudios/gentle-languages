@@ -1,0 +1,182 @@
+{
+  "id": "de-c1-c39-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Interpreting results: Daraus lässt sich schließen …",
+    "tr": "Sonuçları yorumlamak.",
+    "bs": "Tumačenje rezultata."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-daraus-laesst-sich-schliessen",
+      "t": "daraus lässt sich schließen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "from this it can be concluded"
+        ],
+        "tr": [
+          "buradan şu sonuç çıkarılabilir"
+        ],
+        "bs": [
+          "iz toga se može zaključiti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-rueckschluesse-ziehen",
+      "t": "Rückschlüsse ziehen auf",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to draw conclusions about"
+        ],
+        "tr": [
+          "… hakkında sonuç çıkarmak"
+        ],
+        "bs": [
+          "izvući zaključke o"
+        ]
+      }
+    },
+    {
+      "id": "de-v-mit-vorsicht-zu-geniessen",
+      "t": "mit Vorsicht zu genießen",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to be taken with a pinch of salt"
+        ],
+        "tr": [
+          "ihtiyatla karşılanmalı"
+        ],
+        "bs": [
+          "treba uzeti s rezervom"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hindeuten-auf",
+      "t": "hindeuten auf",
+      "pos": "verb",
+      "forms": {
+        "3sg": "deutet hin",
+        "praeteritum": "deutete hin",
+        "perfect": "hat hingedeutet"
+      },
+      "translations": {
+        "en": [
+          "to point to, indicate"
+        ],
+        "tr": [
+          "işaret etmek"
+        ],
+        "bs": [
+          "ukazivati na"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ausreisserwert",
+      "t": "Ausreißerwert",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Ausreißerwerte",
+      "translations": {
+        "en": [
+          "outlier value"
+        ],
+        "tr": [
+          "aykırı değer"
+        ],
+        "bs": [
+          "ekstremna vrijednost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ueberproportional",
+    "de-v-aussagekraeftig",
+    "de-v-selektionsverzerrung"
+  ],
+  "sentences": [
+    {
+      "t": "Da nur 80 Personen befragt wurden, sind die Ergebnisse mit Vorsicht zu genießen.",
+      "translations": {
+        "en": [
+          "Since only 80 people were surveyed, the results should be taken with a pinch of salt."
+        ],
+        "tr": [
+          "Sadece 80 kişiyle anket yapıldığından sonuçlar ihtiyatla karşılanmalı."
+        ],
+        "bs": [
+          "Budući da je anketirano samo 80 osoba, rezultate treba uzeti s rezervom."
+        ]
+      },
+      "focus": "Vorsicht zu genießen"
+    },
+    {
+      "t": "Frauen sind in Führungspositionen weiterhin unterrepräsentiert, in Teilzeitstellen dagegen überproportional vertreten.",
+      "translations": {
+        "en": [
+          "Women remain underrepresented in leadership positions but disproportionately represented in part-time jobs."
+        ],
+        "tr": [
+          "Kadınlar yönetim pozisyonlarında hâlâ az temsil ediliyor, yarı zamanlı işlerde ise orantısız biçimde çok."
+        ],
+        "bs": [
+          "Žene su i dalje nedovoljno zastupljene na rukovodećim pozicijama, a nesrazmjerno zastupljene na poslovima s nepunim radnim vremenom."
+        ]
+      },
+      "focus": "überproportional"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "sichere Schlussfolgerung",
+          "items": [
+            "Daraus folgt eindeutig, dass …",
+            "Die Daten belegen, dass …"
+          ]
+        },
+        {
+          "label": "vorsichtige Interpretation",
+          "items": [
+            "Das deutet darauf hin, dass …",
+            "Daraus lässt sich vermuten, dass …",
+            "mit Vorsicht zu genießen"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Eine Online-Umfrage auf einer Gaming-Website ergibt: 90 % spielen täglich. Welche Interpretation ist angemessen?",
+      "options": [
+        "Rückschlüsse auf die Gesamtbevölkerung sind nicht möglich.",
+        "Daraus lässt sich schließen, dass 90 % aller Menschen täglich spielen.",
+        "Das Ergebnis ist eindeutig repräsentativ."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete: 'Die steigenden Zahlen deuten darauf …, dass das Angebot gut angenommen wird.'",
+        "tr": "Tamamlayın.",
+        "bs": "Dopunite."
+      },
+      "answers": [
+        "hin"
+      ]
+    }
+  ]
+}

@@ -302,7 +302,7 @@ B2 conventions: readings carry a glossary + German comprehension questions (no p
 
 ## 7. C1 (lessons in progress, draft)
 
-Status: IN PROGRESS – 28 of 40 chapters built (280 lessons). Resume with the first chapter marked "open".
+Status: ALL 40 chapters built (400 lessons, all status draft).
 
 Generator: `content/de/_src/c1/` — `build.js` (own C1 build, reuses `../h.js`), `cNN.js` (one file per chapter), `g/gNN.js` (grammar topic introduced in chapter NN, level C1).
 - `node content/de/_src/c1/build.js grammar` → `grammar/de-g-*.json` (only the C1 topics from `c1/g/`; refuses to overwrite a non-C1 grammar file)
@@ -342,15 +342,15 @@ C1 conventions: readings (genres academic/article/essay/professional/culture) ca
 | 26 | Wissenschaftskommunikation II | de-g-impersonal-constructions | done |
 | 27 | Redewendungen und Bilder | de-g-phraseology | done |
 | 28 | Feste Verbindungen | de-g-funktionsverbgefuege-advanced | done |
-| 29 | Zwischentöne | de-g-modal-particles-advanced | open |
-| 30 | Humor und Ironie | de-g-wordplay-ambiguity | open |
-| 31 | Argumentieren I | de-g-argumentation-advanced | open |
-| 32 | Argumentieren II | de-g-restrictive-clauses | open |
-| 33 | Stil: gesprochen und geschrieben | de-g-spoken-vs-written | open |
-| 34 | Stil: Präzision | de-g-verb-prefixes-advanced | open |
-| 35 | Kritisches Denken I | de-g-epistemic-expressions | open |
-| 36 | Kritisches Denken II | de-g-negation-advanced | open |
-| 37 | Medien und Öffentlichkeit | de-g-demonstratives-advanced | open |
-| 38 | Globale Herausforderungen | de-g-konjunktiv-ii-mixed | open |
-| 39 | Daten und Berichte | de-g-describing-data | open |
-| 40 | Rückblick C1 | (review of earlier C1 topics) | open |
+| 29 | Zwischentöne | de-g-modal-particles-advanced | done |
+| 30 | Humor und Ironie | de-g-wordplay-ambiguity | done |
+| 31 | Argumentieren I | de-g-argumentation-advanced | done |
+| 32 | Argumentieren II | de-g-restrictive-clauses | done |
+| 33 | Stil: gesprochen und geschrieben | de-g-spoken-vs-written | done |
+| 34 | Stil: Präzision | de-g-verb-prefixes-advanced | done |
+| 35 | Kritisches Denken I | de-g-epistemic-expressions | done |
+| 36 | Kritisches Denken II | de-g-negation-advanced | done |
+| 37 | Medien und Öffentlichkeit | de-g-demonstratives-advanced | done |
+| 38 | Globale Herausforderungen | de-g-konjunktiv-ii-mixed | done |
+| 39 | Daten und Berichte | de-g-describing-data | done |
+| 40 | Rückblick C1 | (review of earlier C1 topics) | done |

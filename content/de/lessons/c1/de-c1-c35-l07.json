@@ -1,0 +1,188 @@
+{
+  "id": "de-c1-c35-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describing data critically: sample, significance, bias.",
+    "tr": "Verileri eleştirel tanımlamak.",
+    "bs": "Kritičko opisivanje podataka."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-signifikanz",
+      "t": "Signifikanz",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "(kein Plural)",
+      "translations": {
+        "en": [
+          "(statistical) significance"
+        ],
+        "tr": [
+          "anlamlılık"
+        ],
+        "bs": [
+          "signifikantnost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-effektstaerke",
+      "t": "Effektstärke",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Effektstärken",
+      "translations": {
+        "en": [
+          "effect size"
+        ],
+        "tr": [
+          "etki büyüklüğü"
+        ],
+        "bs": [
+          "veličina efekta"
+        ]
+      }
+    },
+    {
+      "id": "de-v-selektionsverzerrung",
+      "t": "Selektionsverzerrung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Selektionsverzerrungen",
+      "translations": {
+        "en": [
+          "selection bias"
+        ],
+        "tr": [
+          "seçim yanlılığı"
+        ],
+        "bs": [
+          "pristranost uzorkovanja"
+        ]
+      }
+    },
+    {
+      "id": "de-v-durchschnittswert",
+      "t": "Durchschnittswert",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Durchschnittswerte",
+      "translations": {
+        "en": [
+          "average value"
+        ],
+        "tr": [
+          "ortalama değer"
+        ],
+        "bs": [
+          "prosječna vrijednost"
+        ]
+      }
+    },
+    {
+      "id": "de-v-aussagekraeftig",
+      "t": "aussagekräftig",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "meaningful, significant"
+        ],
+        "tr": [
+          "anlamlı, açıklayıcı"
+        ],
+        "bs": [
+          "značajan",
+          "smislen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-ausreisser",
+    "de-v-stichprobe",
+    "de-v-signifikant",
+    "de-v-verzerrung",
+    "de-v-repraesentativ"
+  ],
+  "sentences": [
+    {
+      "t": "Ein Ergebnis kann statistisch signifikant sein und trotzdem eine sehr kleine Effektstärke haben.",
+      "translations": {
+        "en": [
+          "A result can be statistically significant and still have a very small effect size."
+        ],
+        "tr": [
+          "Bir sonuç istatistiksel olarak anlamlı olup yine de çok küçük bir etki büyüklüğüne sahip olabilir."
+        ],
+        "bs": [
+          "Rezultat može biti statistički značajan, a ipak imati vrlo malu veličinu efekta."
+        ]
+      },
+      "focus": "Effektstärke"
+    },
+    {
+      "t": "Weil nur Fans befragt wurden, ist die Umfrage wegen der Selektionsverzerrung wenig aussagekräftig.",
+      "translations": {
+        "en": [
+          "Because only fans were surveyed, the poll says little due to selection bias."
+        ],
+        "tr": [
+          "Sadece hayranlarla anket yapıldığından, seçim yanlılığı nedeniyle anket pek anlamlı değil."
+        ],
+        "bs": [
+          "Budući da su anketirani samo navijači, anketa zbog pristranosti uzorka malo govori."
+        ]
+      },
+      "focus": "Selektionsverzerrung"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "der Ausreißer",
+          "right": "Wert, der stark vom Rest abweicht"
+        },
+        {
+          "left": "die Selektionsverzerrung",
+          "right": "die Stichprobe ist nicht zufällig ausgewählt"
+        },
+        {
+          "left": "die Effektstärke",
+          "right": "wie groß ein Unterschied tatsächlich ist"
+        },
+        {
+          "left": "aussagekräftig",
+          "right": "mit klarer Bedeutung"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "Ein Unternehmen wirbt: „97 % unserer Kunden sind zufrieden“ – befragt wurden Kunden, die freiwillig eine Bewertung abgegeben haben. Was ist das Problem?",
+      "options": [
+        "Selektionsverzerrung: Zufriedene bewerten eher.",
+        "Die Zahl ist zu klein.",
+        "Es gibt kein Problem."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete: 'Ein einzelner extremer Wert heißt …'",
+        "tr": "Tamamlayın.",
+        "bs": "Dopunite."
+      },
+      "answers": [
+        "Ausreißer",
+        "ein Ausreißer"
+      ]
+    }
+  ]
+}

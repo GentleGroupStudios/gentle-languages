@@ -1,0 +1,113 @@
+{
+  "id": "de-c1-c36-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Position and scope of nicht: Ich habe nicht alle gesehen.",
+    "tr": "nicht'in yeri ve kapsamı.",
+    "bs": "Položaj i opseg riječi nicht."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-teilnegation",
+      "t": "Teilnegation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Teilnegationen",
+      "translations": {
+        "en": [
+          "partial negation"
+        ],
+        "tr": [
+          "kısmi olumsuzluk"
+        ],
+        "bs": [
+          "djelimična negacija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-satznegation",
+      "t": "Satznegation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Satznegationen",
+      "translations": {
+        "en": [
+          "sentence negation"
+        ],
+        "tr": [
+          "cümle olumsuzluğu"
+        ],
+        "bs": [
+          "rečenična negacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-negation-advanced",
+    "summary": {
+      "en": "Sentence negation: nicht late (before the second verb part); part negation: nicht right before the element, often with sondern. Scope: nicht alle ≠ alle nicht.",
+      "tr": "Cümle ve öğe olumsuzluğu; kapsam.",
+      "bs": "Rečenična i djelimična negacija; opseg."
+    },
+    "examples": [
+      {
+        "t": "Er hat absichtlich nicht geantwortet – nicht aus Versehen.",
+        "translations": {
+          "en": "He deliberately didn't answer – not by accident.",
+          "tr": "Kasten cevap vermedi – yanlışlıkla değil.",
+          "bs": "Namjerno nije odgovorio – ne slučajno."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Welcher Satz bedeutet: Er hat geantwortet, aber ohne Absicht?",
+      "options": [
+        "Er hat nicht absichtlich geantwortet.",
+        "Er hat absichtlich nicht geantwortet.",
+        "Er hat nicht geantwortet."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": "Bilden Sie einen Satz mit Satznegation.",
+      "items": [
+        "Wir",
+        "sind",
+        "gestern",
+        "nicht",
+        "ins Kino",
+        "gegangen."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Teilnegation: Nicht morgen, sondern übermorgen – Wir fahren morgen.",
+      "answers": [
+        "Wir fahren nicht morgen, sondern übermorgen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist natürlich und eindeutig?",
+      "options": [
+        "Nicht jeder Teilnehmer hat das Formular ausgefüllt.",
+        "Jeder Teilnehmer hat das Formular nicht ausgefüllt.",
+        "Jeder nicht Teilnehmer hat das Formular ausgefüllt."
+      ],
+      "correct": 0
+    }
+  ]
+}

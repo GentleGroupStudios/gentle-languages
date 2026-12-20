@@ -1,0 +1,106 @@
+{
+  "id": "de-c1-c34-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: cutting and tightening a text.",
+    "tr": "Yazma: metni kısaltmak ve sıkılaştırmak.",
+    "bs": "Pisanje: skraćivanje i zatezanje teksta."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-pleonasmus",
+      "t": "Pleonasmus",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "die Pleonasmen",
+      "translations": {
+        "en": [
+          "pleonasm (e.g. weißer Schimmel)"
+        ],
+        "tr": [
+          "gereksiz söz tekrarı"
+        ],
+        "bs": [
+          "pleonazam"
+        ]
+      }
+    },
+    {
+      "id": "de-v-kuerzen-text",
+      "t": "kürzen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "kürzt",
+        "praeteritum": "kürzte",
+        "perfect": "hat gekürzt"
+      },
+      "translations": {
+        "en": [
+          "to shorten, cut"
+        ],
+        "tr": [
+          "kısaltmak"
+        ],
+        "bs": [
+          "skratiti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-rohfassung",
+    "de-v-fuellsel",
+    "de-v-weitschweifig",
+    "de-v-straffen"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Tighten this text to about half its length (target 40–60 words) without losing information: 'Ich möchte Ihnen hiermit gerne mitteilen, dass ich es leider aufgrund von zeitlichen Gründen nicht schaffen werde, an dem geplanten Treffen, das am Donnerstag stattfinden soll, teilzunehmen, und ich möchte mich dafür in aller Form entschuldigen. Ich wäre aber sehr froh und dankbar, wenn es eventuell vielleicht möglich wäre, mir das Protokoll im Anschluss an das Treffen zukommen zu lassen, damit ich informiert bin.'",
+        "tr": "Bu metni bilgi kaybetmeden yarıya indirin (40–60 sözcük).",
+        "bs": "Skratite ovaj tekst na oko pola (40–60 riječi) bez gubitka informacija."
+      },
+      "minWords": 40,
+      "maxWords": 60,
+      "rubric": [
+        "clarity",
+        "grammar",
+        "formality",
+        "task"
+      ],
+      "modelAnswer": "Leider kann ich aus Zeitgründen nicht am Treffen am Donnerstag teilnehmen und bitte dafür um Entschuldigung. Ich wäre Ihnen dankbar, wenn Sie mir anschließend das Protokoll schicken könnten. Vielen Dank und freundliche Grüße",
+      "checklist": [
+        {
+          "en": "no fillers",
+          "tr": "dolgu yok",
+          "bs": "bez punjenja"
+        },
+        {
+          "en": "no double hedges",
+          "tr": "çift temkin yok",
+          "bs": "bez dvostrukih ograda"
+        },
+        {
+          "en": "all information kept",
+          "tr": "tüm bilgiler korunmuş",
+          "bs": "sve informacije zadržane"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "contextual_vocabulary",
+      "question": "Welcher Ausdruck ist ein Pleonasmus?",
+      "options": [
+        "ein weißer Schimmel",
+        "ein grauer Himmel",
+        "ein schneller Zug"
+      ],
+      "correct": 0
+    }
+  ]
+}

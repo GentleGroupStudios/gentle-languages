@@ -9,11 +9,11 @@ Generated 2026-12-20 by `scripts/content/coverage-report.ts` from `content/dist`
 | Target language | Chapters planned | Lessons authored / planned / target | Vocabulary (target) | Exercises | Grammar topics | Readings | Dialogues | L10n maps complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | English | 110 / 150 | 1010 / 1010 / 1,410 | 4144 (7,800) | 18616 | 108 | 0 | 0 | 100% |
-| German (Deutsch) | 150 / 150 | 1010 / 1410 / 1,410 | 3287 (7,800) | 15423 | 131 | 20 | 15 | 100% |
+| German (Deutsch) | 150 / 150 | 1410 / 1410 / 1,410 | 4478 (7,800) | 20751 | 170 | 20 | 15 | 100% |
 | Turkish (Türkçe) | 150 / 150 | 1010 / 1410 / 1,410 | 4379 (7,800) | 19359 | 131 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 1010 / 1410 / 1,410 | 4108 (7,800) | 18380 | 149 | 0 | 0 | 100% |
 
-**Totals:** 4040 of 5240 planned lesson slots authored (project target 5,640); 15918 vocabulary entries (target 31,200); 71778 exercises; 519 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 4440 of 5240 planned lesson slots authored (project target 5,640); 17109 vocabulary entries (target 31,200); 77106 exercises; 558 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
 
@@ -21,13 +21,13 @@ Course pairs: all 12 directed combinations are served from these 4 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 42812 |
-| grammar | 10189 |
-| listening | 7089 |
-| reading | 3556 |
-| speaking | 3407 |
-| writing | 2944 |
-| communication | 1781 |
+| vocabulary | 46375 |
+| grammar | 10707 |
+| listening | 7585 |
+| reading | 3905 |
+| speaking | 3498 |
+| writing | 3049 |
+| communication | 1987 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -172,9 +172,9 @@ Translation completeness: 49590 of 49590 multilingual text fields have all instr
 | A2 | 25 (25) | 200 / 200 (200) | 655 (1000) | 3430 | 1983 | 585 | 138 | 161 | 313 | 214 | 36 | 30 | 4 | 3 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 650 (1500) | 3851 | 2014 | 674 | 256 | 154 | 380 | 210 | 163 | 32 | 4 | 3 | draft: 300 |
 | B2 | 35 (35) | 350 / 350 (350) | 1222 (2000) | 5334 | 3397 | 595 | 355 | 138 | 491 | 156 | 202 | 34 | 4 | 3 | draft: 350 |
-| C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | — |
+| C1 | 40 (40) | 400 / 400 (400) | 1191 (2500) | 5328 | 3563 | 518 | 349 | 105 | 496 | 91 | 206 | 39 | 4 | 3 | draft: 400 |
 
-Translation completeness: 34414 of 34414 multilingual text fields have all instruction languages (100%).
+Translation completeness: 44047 of 44047 multilingual text fields have all instruction languages (100%).
 
 <details><summary>Per chapter</summary>
 
@@ -290,6 +290,46 @@ Translation completeness: 34414 of 34414 multilingual text fields have all instr
 | de-b2-c33 | language-identity | 10 / 10 | 162 |
 | de-b2-c34 | resolving-conflicts | 10 / 10 | 160 |
 | de-b2-c35 | b2-consolidation | 10 / 10 | 139 |
+| de-c1-c01 | academic-writing-structure | 10 / 10 | 144 |
+| de-c1-c02 | academic-writing-sources | 10 / 10 | 140 |
+| de-c1-c03 | summarizing | 10 / 10 | 120 |
+| de-c1-c04 | formal-reports | 10 / 10 | 128 |
+| de-c1-c05 | professional-communication-advanced | 10 / 10 | 124 |
+| de-c1-c06 | leadership | 10 / 10 | 151 |
+| de-c1-c07 | complex-negotiation | 10 / 10 | 141 |
+| de-c1-c08 | conflict-management | 10 / 10 | 120 |
+| de-c1-c09 | public-speaking | 10 / 10 | 139 |
+| de-c1-c10 | rhetoric | 10 / 10 | 142 |
+| de-c1-c11 | literature-prose | 10 / 10 | 146 |
+| de-c1-c12 | literature-poetry-drama | 10 / 10 | 151 |
+| de-c1-c13 | journalism-news | 10 / 10 | 141 |
+| de-c1-c14 | journalism-features | 10 / 10 | 141 |
+| de-c1-c15 | philosophy-questions | 10 / 10 | 144 |
+| de-c1-c16 | philosophy-thought-experiments | 10 / 10 | 106 |
+| de-c1-c17 | psychology-perception | 10 / 10 | 136 |
+| de-c1-c18 | psychology-behaviour | 10 / 10 | 140 |
+| de-c1-c19 | economics-markets | 10 / 10 | 139 |
+| de-c1-c20 | economics-analysis | 10 / 10 | 152 |
+| de-c1-c21 | law-society-1 | 10 / 10 | 145 |
+| de-c1-c22 | law-society-2 | 10 / 10 | 148 |
+| de-c1-c23 | cultural-analysis-1 | 10 / 10 | 138 |
+| de-c1-c24 | cultural-analysis-2 | 10 / 10 | 137 |
+| de-c1-c25 | science-communication-1 | 10 / 10 | 132 |
+| de-c1-c26 | science-communication-2 | 10 / 10 | 104 |
+| de-c1-c27 | idioms-imagery | 10 / 10 | 118 |
+| de-c1-c28 | collocations | 10 / 10 | 132 |
+| de-c1-c29 | nuance | 10 / 10 | 127 |
+| de-c1-c30 | humour-irony | 10 / 10 | 130 |
+| de-c1-c31 | argumentation-1 | 10 / 10 | 117 |
+| de-c1-c32 | argumentation-2 | 10 / 10 | 123 |
+| de-c1-c33 | spoken-vs-written | 10 / 10 | 121 |
+| de-c1-c34 | precision | 10 / 10 | 134 |
+| de-c1-c35 | critical-thinking-1 | 10 / 10 | 137 |
+| de-c1-c36 | critical-thinking-2 | 10 / 10 | 129 |
+| de-c1-c37 | media-public | 10 / 10 | 124 |
+| de-c1-c38 | global-challenges | 10 / 10 | 115 |
+| de-c1-c39 | data-reports | 10 / 10 | 129 |
+| de-c1-c40 | c1-consolidation | 10 / 10 | 143 |
 
 </details>
 

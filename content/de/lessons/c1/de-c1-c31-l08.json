@@ -1,0 +1,92 @@
+{
+  "id": "de-c1-c31-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: a fully argued oral statement.",
+    "tr": "Konuşma: gerekçeli sözlü açıklama.",
+    "bs": "Govor: potpuno argumentovana usmena izjava."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-und-zwar",
+      "t": "und zwar",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "namely, and that is"
+        ],
+        "tr": [
+          "yani, şöyle ki"
+        ],
+        "bs": [
+          "i to"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-hinzu-kommt",
+    "de-v-nicht-zuletzt",
+    "de-v-dem-ist-entgegenzuhalten",
+    "de-v-von-daher"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-argumentation-advanced",
+    "summary": {
+      "en": "An oral statement: position – two arguments with evidence – objection – refutation – conclusion.",
+      "tr": "Görüş – iki argüman – itiraz – çürütme – sonuç.",
+      "bs": "Stav – dva argumenta – prigovor – pobijanje – zaključak."
+    },
+    "examples": [
+      {
+        "t": "Meine Position ist klar: Ich bin dafür – und zwar aus zwei Gründen.",
+        "translations": {
+          "en": "My position is clear: I'm in favour – for two reasons.",
+          "tr": "Görüşüm açık: Destekliyorum – iki nedenle.",
+          "bs": "Moj stav je jasan: za sam – i to iz dva razloga."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Nehmen Sie in ca. 2 Minuten Stellung: „Sollte das Wahlalter bei Bundestagswahlen auf 16 gesenkt werden?“ Struktur: Position – zwei Argumente – ein vorweggenommener Einwand mit Widerlegung – Fazit.",
+      "modelAnswer": "Ich spreche mich dafür aus, das Wahlalter auf 16 zu senken, und zwar aus zwei Gründen. Zum einen betreffen politische Entscheidungen – etwa zu Klima, Rente oder Bildung – junge Menschen besonders lange. Zum anderen gibt es bereits Erfahrungen: In einigen Bundesländern dürfen 16-Jährige bei Kommunal- oder Landtagswahlen wählen, und bei der Europawahl 2024 durften sie in Deutschland ebenfalls teilnehmen. Man könnte einwenden, dass Jugendliche noch nicht reif genug seien. Dem ist entgegenzuhalten, dass auch bei Erwachsenen niemand die Reife prüft – und dass politische Bildung in der Schule gerade dann wirkt, wenn man das Gelernte bald anwenden kann. Von daher halte ich eine Senkung für richtig, sofern sie mit mehr politischer Bildung verbunden wird."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "After your statement, a critic asks follow-up questions. Defend your position.",
+        "tr": "Açıklamanızdan sonra bir eleştirmen sorular soruyor.",
+        "bs": "Nakon izjave kritičar postavlja pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Kritiker",
+          "t": "Aber 16-Jährige lassen sich doch viel leichter von Social Media beeinflussen.",
+          "translations": {
+            "en": "But 16-year-olds are much more easily influenced by social media.",
+            "tr": "Ama 16 yaşındakiler sosyal medyadan çok daha kolay etkilenir.",
+            "bs": "Ali šesnaestogodišnjaci se mnogo lakše daju uticati društvenim mrežama."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Das mag teilweise stimmen, aber Desinformation betrifft alle Altersgruppen. Belege dafür, dass gerade Jugendliche anfälliger sind, sind meines Wissens nicht eindeutig.",
+          "learner": true,
+          "options": [
+            "Das mag teilweise stimmen, aber Desinformation betrifft alle Altersgruppen. Belege dafür, dass gerade Jugendliche anfälliger sind, sind meines Wissens nicht eindeutig.",
+            "Das ist Unsinn.",
+            "Stimmt, dann eben nicht."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "de-c1-c32-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Restricting statements: soweit, sofern, insoweit.",
+    "tr": "İfadeleri sınırlamak.",
+    "bs": "Ograničavanje izjava."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-soweit",
+      "t": "soweit",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "as far as"
+        ],
+        "tr": [
+          "… kadarıyla"
+        ],
+        "bs": [
+          "koliko"
+        ]
+      }
+    },
+    {
+      "id": "de-v-sofern-nicht-anders-angegeben",
+      "t": "sofern nicht anders angegeben",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "unless otherwise stated"
+        ],
+        "tr": [
+          "aksi belirtilmedikçe"
+        ],
+        "bs": [
+          "ako nije drugačije navedeno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-insofern-als",
+    "de-v-sofern"
+  ],
+  "sentences": [],
+  "grammarNote": {
+    "topicId": "de-g-restrictive-clauses",
+    "summary": {
+      "en": "soweit (as far as), sofern (provided that), insoweit/insofern … als (to the extent that) – verb at the end.",
+      "tr": "soweit, sofern, insofern … als – fiil sonda.",
+      "bs": "soweit, sofern, insofern … als – glagol na kraju."
+    },
+    "examples": [
+      {
+        "t": "Soweit bekannt, wurden keine Daten gestohlen.",
+        "translations": {
+          "en": "As far as is known, no data were stolen.",
+          "tr": "Bilindiği kadarıyla hiçbir veri çalınmadı.",
+          "bs": "Koliko je poznato, nikakvi podaci nisu ukradeni."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ ich das beurteilen kann, ist der Vertrag fair. Er ist nur ___ problematisch, als die Kündigungsfrist sehr lang ist.",
+      "blanks": [
+        {
+          "answers": [
+            "Soweit"
+          ],
+          "options": [
+            "Soweit",
+            "Sofern",
+            "Insofern"
+          ]
+        },
+        {
+          "answers": [
+            "insofern"
+          ],
+          "options": [
+            "insofern",
+            "soweit",
+            "sofern"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Mit „sofern“: Wenn Sie einverstanden sind, beginnen wir morgen.",
+      "answers": [
+        "Sofern Sie einverstanden sind, beginnen wir morgen."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "Welcher Satz ist korrekt?",
+      "options": [
+        "Soweit ich informiert bin, beginnt der Kurs im Mai.",
+        "Soweit bin ich informiert, beginnt der Kurs im Mai.",
+        "Soweit ich bin informiert, beginnt der Kurs im Mai."
+      ],
+      "correct": 0
+    }
+  ]
+}

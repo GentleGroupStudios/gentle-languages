@@ -1,0 +1,210 @@
+{
+  "id": "de-c1-c39-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: discussing figures in a team.",
+    "tr": "Diyalog: rakamları ekipte tartışmak.",
+    "bs": "Dijalog: razgovor o brojkama u timu."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-wie-kommt-dieser-wert-zustande",
+      "t": "Wie kommt dieser Wert zustande?",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "How does this figure come about?"
+        ],
+        "tr": [
+          "Bu değer nasıl oluşuyor?"
+        ],
+        "bs": [
+          "Kako je nastala ova vrijednost?"
+        ]
+      }
+    },
+    {
+      "id": "de-v-bezugsgroesse",
+      "t": "Bezugsgröße",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Bezugsgrößen",
+      "translations": {
+        "en": [
+          "reference value, base"
+        ],
+        "tr": [
+          "referans büyüklük"
+        ],
+        "bs": [
+          "referentna veličina"
+        ]
+      }
+    },
+    {
+      "id": "de-v-hochrechnen",
+      "t": "hochrechnen",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to extrapolate"
+        ],
+        "tr": [
+          "tahmin yürütmek, projeksiyon yapmak"
+        ],
+        "bs": [
+          "ekstrapolirati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-prozentpunkt",
+    "de-v-durchschnittswert"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Die Zahlen im Team besprechen",
+      "tr": "Rakamları ekipte tartışmak",
+      "bs": "Razgovor o brojkama u timu"
+    },
+    "context": {
+      "en": "In an NGO, Tobias presents donation figures; colleague Nadia asks precise questions.",
+      "tr": "Bir STK'da Tobias bağış rakamlarını sunuyor; meslektaşı Nadia kesin sorular soruyor.",
+      "bs": "U nevladinoj organizaciji Tobias predstavlja brojke donacija; kolegica Nadia postavlja precizna pitanja."
+    },
+    "lines": [
+      {
+        "speaker": "Tobias",
+        "t": "Super Nachrichten: Die Online-Spenden sind um 60 Prozent gestiegen!",
+        "translations": {
+          "en": "Great news: online donations are up 60 per cent!",
+          "tr": "Harika haber: Çevrimiçi bağışlar yüzde 60 arttı!",
+          "bs": "Odlične vijesti: online donacije porasle su za 60 posto!"
+        }
+      },
+      {
+        "speaker": "Nadia",
+        "t": "Klingt toll. Was ist denn die Bezugsgröße? Von wie viel auf wie viel?",
+        "translations": {
+          "en": "Sounds great. What's the base? From how much to how much?",
+          "tr": "Harika görünüyor. Referans nedir? Kaçtan kaça?",
+          "bs": "Zvuči super. Koja je referentna veličina? Sa koliko na koliko?"
+        }
+      },
+      {
+        "speaker": "Tobias",
+        "t": "Von 5.000 auf 8.000 Euro im Monat.",
+        "translations": {
+          "en": "From 5,000 to 8,000 euros a month.",
+          "tr": "Ayda 5.000'den 8.000 avroya.",
+          "bs": "Sa 5.000 na 8.000 eura mjesečno."
+        }
+      },
+      {
+        "speaker": "Nadia",
+        "t": "Okay, das ist ein schöner Anstieg. Aber wie sieht es mit den Spenden insgesamt aus? Wenn gleichzeitig die Überweisungen zurückgegangen sind, haben wir vielleicht nur eine Verschiebung.",
+        "translations": {
+          "en": "OK, that's a nice increase. But what about donations overall? If bank transfers fell at the same time, we may just have a shift.",
+          "tr": "Tamam, güzel bir artış. Ama toplam bağışlar ne durumda? Aynı anda havaleler düştüyse belki sadece bir kayma vardır.",
+          "bs": "Dobro, to je lijep porast. Ali kako stoje donacije ukupno? Ako su istovremeno uplate opale, možda imamo samo pomak."
+        }
+      },
+      {
+        "speaker": "Tobias",
+        "t": "Hm, gute Frage. Die Gesamtspenden sind … um etwa drei Prozent gestiegen.",
+        "translations": {
+          "en": "Hm, good question. Total donations rose by … about three per cent.",
+          "tr": "Hım, iyi soru. Toplam bağışlar … yaklaşık yüzde üç arttı.",
+          "bs": "Hm, dobro pitanje. Ukupne donacije porasle su za … otprilike tri posto."
+        }
+      },
+      {
+        "speaker": "Nadia",
+        "t": "Dann sollten wir im Bericht beides nennen: das starke Wachstum online und die leichte Steigerung insgesamt. Sonst wirkt es, als hätten wir viel mehr Geld – und das wäre irreführend.",
+        "translations": {
+          "en": "Then we should mention both in the report: the strong growth online and the slight overall increase. Otherwise it looks as if we have much more money – and that would be misleading.",
+          "tr": "O zaman raporda ikisini de belirtmeliyiz: çevrimiçi güçlü büyümeyi ve toplamdaki hafif artışı. Yoksa çok daha fazla paramız varmış gibi görünür – bu da yanıltıcı olur.",
+          "bs": "Onda u izvještaju trebamo navesti oboje: snažan rast online i blagi porast ukupno. Inače izgleda kao da imamo mnogo više novca – a to bi bilo obmanjujuće."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Warum fragt Nadia nach der Bezugsgröße?",
+      "options": [
+        "Weil ein Prozentwert ohne Ausgangswert wenig aussagt.",
+        "Weil sie Tobias nicht glaubt.",
+        "Weil sie rechnen üben will."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Was zeigt sich bei den Gesamtspenden?",
+      "options": [
+        "Sie sind nur leicht gestiegen – vermutlich hat sich ein Teil verschoben.",
+        "Sie haben sich verdoppelt.",
+        "Sie sind eingebrochen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "A colleague says: 'Complaints have tripled!' Ask precise questions about the data before reacting.",
+        "tr": "Bir meslektaş 'Şikâyetler üç katına çıktı!' diyor. Tepki vermeden önce veriler hakkında kesin sorular sorun.",
+        "bs": "Kolega kaže: 'Žalbe su se utrostručile!' Postavite precizna pitanja o podacima."
+      },
+      "turns": [
+        {
+          "speaker": "Kollege",
+          "t": "Katastrophe! Die Beschwerden haben sich verdreifacht!",
+          "translations": {
+            "en": "Disaster! Complaints have tripled!",
+            "tr": "Felaket! Şikâyetler üç katına çıktı!",
+            "bs": "Katastrofa! Žalbe su se utrostručile!"
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Okay, lass uns genau hinschauen: Von wie vielen auf wie viele? Und in welchem Zeitraum – und hat sich gleichzeitig die Zahl der Kunden verändert?",
+          "learner": true,
+          "options": [
+            "Okay, lass uns genau hinschauen: Von wie vielen auf wie viele? Und in welchem Zeitraum – und hat sich gleichzeitig die Zahl der Kunden verändert?",
+            "Oh nein, wir sind erledigt!",
+            "Das glaube ich nicht."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Kollege",
+          "t": "Von vier auf zwölf. Im letzten Monat. Wir hatten aber auch doppelt so viele Bestellungen wegen der Aktion.",
+          "translations": {
+            "en": "From four to twelve. Last month. But we also had twice as many orders because of the promotion.",
+            "tr": "Dörtten on ikiye. Geçen ay. Ama kampanya yüzünden iki kat fazla siparişimiz de vardı.",
+            "bs": "Sa četiri na dvanaest. Prošlog mjeseca. Ali imali smo i duplo više narudžbi zbog akcije."
+          }
+        },
+        {
+          "speaker": "Sie",
+          "t": "Dann ist die Beschwerdequote zwar gestiegen, aber bei so kleinen Zahlen sollten wir vorsichtig sein. Schauen wir uns die Gründe der zwölf Beschwerden an.",
+          "learner": true,
+          "options": [
+            "Dann ist die Beschwerdequote zwar gestiegen, aber bei so kleinen Zahlen sollten wir vorsichtig sein. Schauen wir uns die Gründe der zwölf Beschwerden an.",
+            "Also ist alles gut.",
+            "Dann ist alles noch schlimmer."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

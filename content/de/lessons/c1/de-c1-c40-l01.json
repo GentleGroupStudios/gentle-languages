@@ -1,0 +1,173 @@
+{
+  "id": "de-c1-c40-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Review: switching between nominal and verbal style.",
+    "tr": "Tekrar: adsal ve fiilsel üslup arasında geçiş.",
+    "bs": "Ponavljanje: prelazak između nominalnog i verbalnog stila."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-nominalisierung",
+      "t": "Nominalisierung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Nominalisierungen",
+      "translations": {
+        "en": [
+          "nominalization"
+        ],
+        "tr": [
+          "adlaştırma"
+        ],
+        "bs": [
+          "nominalizacija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verbalisierung",
+      "t": "Verbalisierung",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Verbalisierungen",
+      "translations": {
+        "en": [
+          "verbalization (turning nouns into verbs)"
+        ],
+        "tr": [
+          "fiilleştirme"
+        ],
+        "bs": [
+          "verbalizacija"
+        ]
+      }
+    },
+    {
+      "id": "de-v-streckform",
+      "t": "Streckform",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "die Streckformen",
+      "translations": {
+        "en": [
+          "stretched verb form (noun + support verb)"
+        ],
+        "tr": [
+          "uzatılmış fiil yapısı"
+        ],
+        "bs": [
+          "proširena glagolska forma"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-gliederung",
+    "de-v-umformulieren"
+  ],
+  "sentences": [
+    {
+      "t": "Die übermäßige Nominalisierung macht den Text schwer verständlich.",
+      "translations": {
+        "en": [
+          "Excessive nominalization makes the text hard to understand."
+        ],
+        "tr": [
+          "Aşırı adlaştırma metni anlaşılması güç hâle getiriyor."
+        ],
+        "bs": [
+          "Pretjerana nominalizacija čini tekst teško razumljivim."
+        ]
+      },
+      "focus": "Nominalisierung"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "de-g-nominal-style",
+    "summary": {
+      "en": "Nominal style condenses (nach Abschluss der Prüfung), verbal style explains (nachdem die Prüfung abgeschlossen ist). Choose according to text type.",
+      "tr": "Adsal üslup yoğunlaştırır, fiilsel üslup açıklar.",
+      "bs": "Nominalni stil sažima, verbalni objašnjava."
+    },
+    "examples": [
+      {
+        "t": "Nach eingehender Prüfung der Unterlagen wurde der Antrag genehmigt.",
+        "translations": {
+          "en": "After thorough examination of the documents, the application was approved.",
+          "tr": "Belgeler ayrıntılı incelendikten sonra başvuru onaylandı.",
+          "bs": "Nakon temeljnog pregleda dokumentacije zahtjev je odobren."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Verbal ausdrücken: Nach der Einführung des neuen Systems sank die Fehlerquote deutlich.",
+      "answers": [
+        "Nachdem das neue System eingeführt worden war, sank die Fehlerquote deutlich.",
+        "Nachdem das neue System eingeführt wurde, sank die Fehlerquote deutlich.",
+        "Nachdem man das neue System eingeführt hatte, sank die Fehlerquote deutlich."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Nominal ausdrücken: Weil die Nachfrage gestiegen ist, stellt die Firma neues Personal ein.",
+      "answers": [
+        "Wegen der gestiegenen Nachfrage stellt die Firma neues Personal ein.",
+        "Aufgrund der gestiegenen Nachfrage stellt die Firma neues Personal ein."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Relativsatz statt Partizipialattribut: Die von der Kommission vorgelegten Vorschläge stießen auf Kritik.",
+      "answers": [
+        "Die Vorschläge, die von der Kommission vorgelegt worden waren, stießen auf Kritik.",
+        "Die Vorschläge, die die Kommission vorgelegt hatte, stießen auf Kritik.",
+        "Die Vorschläge, die von der Kommission vorgelegt wurden, stießen auf Kritik."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Der Vorschlag ___ bei der Mehrheit auf Zustimmung. Nun muss die Leitung eine Entscheidung ___ und die Pläne zur Diskussion ___.",
+      "blanks": [
+        {
+          "answers": [
+            "stieß"
+          ],
+          "options": [
+            "stieß",
+            "kam",
+            "brachte"
+          ]
+        },
+        {
+          "answers": [
+            "treffen"
+          ],
+          "options": [
+            "treffen",
+            "machen",
+            "nehmen"
+          ]
+        },
+        {
+          "answers": [
+            "stellen"
+          ],
+          "options": [
+            "stellen",
+            "setzen",
+            "legen"
+          ]
+        }
+      ]
+    }
+  ]
+}

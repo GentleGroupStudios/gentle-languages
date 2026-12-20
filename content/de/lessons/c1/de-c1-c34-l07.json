@@ -1,0 +1,217 @@
+{
+  "id": "de-c1-c34-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Precise verbs: machen → erstellen, durchführen, verursachen.",
+    "tr": "Kesin fiiller.",
+    "bs": "Precizni glagoli."
+  },
+  "vocabulary": [
+    {
+      "id": "de-v-erstellen",
+      "t": "erstellen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "erstellt",
+        "praeteritum": "erstellte",
+        "perfect": "hat erstellt"
+      },
+      "translations": {
+        "en": [
+          "to create, draw up"
+        ],
+        "tr": [
+          "hazırlamak, oluşturmak"
+        ],
+        "bs": [
+          "izraditi",
+          "sastaviti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-durchfuehren",
+      "t": "durchführen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "führt durch",
+        "praeteritum": "führte durch",
+        "perfect": "hat durchgeführt"
+      },
+      "translations": {
+        "en": [
+          "to carry out, conduct"
+        ],
+        "tr": [
+          "yürütmek, gerçekleştirmek"
+        ],
+        "bs": [
+          "provesti"
+        ]
+      }
+    },
+    {
+      "id": "de-v-verursachen",
+      "t": "verursachen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "verursacht",
+        "praeteritum": "verursachte",
+        "perfect": "hat verursacht"
+      },
+      "translations": {
+        "en": [
+          "to cause"
+        ],
+        "tr": [
+          "neden olmak"
+        ],
+        "bs": [
+          "prouzrokovati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-anfertigen",
+      "t": "anfertigen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "fertigt an",
+        "praeteritum": "fertigte an",
+        "perfect": "hat angefertigt"
+      },
+      "translations": {
+        "en": [
+          "to make, produce (by hand)"
+        ],
+        "tr": [
+          "yapmak, üretmek"
+        ],
+        "bs": [
+          "izraditi"
+        ]
+      }
+    },
+    {
+      "id": "de-v-ablegen-pruefung",
+      "t": "ablegen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "legt ab",
+        "praeteritum": "legte ab",
+        "perfect": "hat abgelegt"
+      },
+      "translations": {
+        "en": [
+          "to take (an exam); to file"
+        ],
+        "tr": [
+          "(sınav) vermek; dosyalamak"
+        ],
+        "bs": [
+          "položiti (ispit); arhivirati"
+        ]
+      }
+    },
+    {
+      "id": "de-v-vornehmen-aenderung",
+      "t": "vornehmen",
+      "pos": "verb",
+      "forms": {
+        "3sg": "nimmt vor",
+        "praeteritum": "nahm vor",
+        "perfect": "hat vorgenommen"
+      },
+      "translations": {
+        "en": [
+          "to carry out (changes)"
+        ],
+        "tr": [
+          "(değişiklik) yapmak"
+        ],
+        "bs": [
+          "izvršiti (promjene)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "de-v-praegnant"
+  ],
+  "sentences": [
+    {
+      "t": "Bis Freitag erstellen wir einen Zeitplan und führen anschließend eine Umfrage durch.",
+      "translations": {
+        "en": [
+          "By Friday we'll draw up a schedule and then conduct a survey."
+        ],
+        "tr": [
+          "Cumaya kadar bir takvim hazırlayıp ardından bir anket yapacağız."
+        ],
+        "bs": [
+          "Do petka izradit ćemo raspored, a zatim provesti anketu."
+        ]
+      },
+      "focus": "erstellen"
+    },
+    {
+      "t": "Die neue Software hat mehr Probleme verursacht, als sie gelöst hat.",
+      "translations": {
+        "en": [
+          "The new software caused more problems than it solved."
+        ],
+        "tr": [
+          "Yeni yazılım çözdüğünden çok sorun yarattı."
+        ],
+        "bs": [
+          "Novi softver je prouzrokovao više problema nego što ih je riješio."
+        ]
+      },
+      "focus": "verursacht"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "einen Bericht machen",
+          "right": "einen Bericht erstellen"
+        },
+        {
+          "left": "eine Prüfung machen",
+          "right": "eine Prüfung ablegen"
+        },
+        {
+          "left": "Änderungen machen",
+          "right": "Änderungen vornehmen"
+        },
+        {
+          "left": "Schaden machen",
+          "right": "Schaden verursachen"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": "Präziser (ohne „machen“): Wir haben eine Befragung von 200 Kunden gemacht.",
+      "answers": [
+        "Wir haben eine Befragung von 200 Kunden durchgeführt."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Der Schneider hat den Anzug nach Maß ___.",
+      "options": [
+        "angefertigt",
+        "durchgeführt",
+        "vorgenommen"
+      ],
+      "correct": 0
+    }
+  ]
+}
