@@ -1,0 +1,230 @@
+{
+  "id": "en-c1-c39-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "In einer Teamdiskussion Daten hinterfragen und klären (fiktiver Dialog).",
+    "tr": "Bir ekip tartışmasında verileri sorgulamak ve netleştirmek (kurgusal diyalog).",
+    "bs": "Propitivati i pojašnjavati podatke u diskusiji tima (izmišljeni dijalog)."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "en-v-sample-size",
+    "en-v-margin-of-error",
+    "en-v-skew-data",
+    "en-v-outlier",
+    "en-v-extrapolate",
+    "en-v-account-for-c1",
+    "en-v-correlate-with"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "de": "Woher kommt diese Zahl?",
+      "tr": "Bu rakam nereden geldi?",
+      "bs": "Odakle ovaj broj?"
+    },
+    "context": {
+      "de": "In einem fiktiven Marketingteam präsentiert Leo eine neue Kennzahl. Seine Kollegin Hana hat Fragen.",
+      "tr": "Kurgusal bir pazarlama ekibinde Leo yeni bir göstergeyi sunuyor. Meslektaşı Hana'nın soruları var.",
+      "bs": "U izmišljenom marketinškom timu Leo predstavlja novi pokazatelj. Njegova kolegica Hana ima pitanja."
+    },
+    "lines": [
+      {
+        "speaker": "Leo",
+        "t": "So, the headline is that customer satisfaction jumped from 70% to 85% after we launched the new app. Having seen that, I think we should roll it out everywhere.",
+        "translations": {
+          "de": "Also, die Hauptaussage ist, dass die Kundenzufriedenheit nach dem Start der neuen App von 70 % auf 85 % gesprungen ist. Angesichts dessen finde ich, wir sollten sie überall einführen.",
+          "tr": "Ana mesaj şu: yeni uygulamayı başlattıktan sonra müşteri memnuniyeti %70'ten %85'e fırladı. Bunu gördükten sonra her yerde kullanıma sunmamız gerektiğini düşünüyorum.",
+          "bs": "Dakle, glavna poruka je da je zadovoljstvo kupaca skočilo sa 70 % na 85 % nakon što smo pokrenuli novu aplikaciju. Imajući to u vidu, mislim da je trebamo uvesti svuda."
+        }
+      },
+      {
+        "speaker": "Hana",
+        "t": "That's a big jump. Where did the number come from, exactly?",
+        "translations": {
+          "de": "Das ist ein großer Sprung. Woher genau kommt die Zahl?",
+          "tr": "Bu büyük bir sıçrama. Rakam tam olarak nereden geldi?",
+          "bs": "To je veliki skok. Odakle tačno dolazi taj broj?"
+        }
+      },
+      {
+        "speaker": "Leo",
+        "t": "From the in-app survey. Users rate us at the end of each session.",
+        "translations": {
+          "de": "Aus der Umfrage in der App. Die Nutzer bewerten uns am Ende jeder Sitzung.",
+          "tr": "Uygulama içi anketten. Kullanıcılar her oturumun sonunda bizi puanlıyor.",
+          "bs": "Iz ankete u aplikaciji. Korisnici nas ocjenjuju na kraju svake sesije."
+        }
+      },
+      {
+        "speaker": "Hana",
+        "t": "Okay. And what was the sample size?",
+        "translations": {
+          "de": "Okay. Und wie groß war die Stichprobe?",
+          "tr": "Tamam. Örneklem büyüklüğü neydi?",
+          "bs": "Dobro. A kolika je bila veličina uzorka?"
+        }
+      },
+      {
+        "speaker": "Leo",
+        "t": "About 300 responses so far.",
+        "translations": {
+          "de": "Bisher etwa 300 Antworten.",
+          "tr": "Şimdiye kadar yaklaşık 300 yanıt.",
+          "bs": "Zasad oko 300 odgovora."
+        }
+      },
+      {
+        "speaker": "Hana",
+        "t": "Hmm. And the 70% – was that measured the same way? Because if the old figure came from an email survey sent to all customers, we'd be comparing two quite different groups.",
+        "translations": {
+          "de": "Hmm. Und die 70 % – wurden die genauso gemessen? Denn wenn die alte Zahl aus einer E-Mail-Umfrage an alle Kunden stammt, würden wir zwei ziemlich unterschiedliche Gruppen vergleichen.",
+          "tr": "Hmm. Peki %70 aynı şekilde mi ölçülmüştü? Çünkü eski rakam tüm müşterilere gönderilen bir e-posta anketinden geldiyse oldukça farklı iki grubu karşılaştırıyor oluruz.",
+          "bs": "Hmm. A 70 % – je li to mjereno na isti način? Jer ako je stari broj iz ankete poslane e-mailom svim kupcima, poredili bismo dvije prilično različite grupe."
+        }
+      },
+      {
+        "speaker": "Leo",
+        "t": "Ah. Yes, it was the annual email survey.",
+        "translations": {
+          "de": "Ah. Ja, das war die jährliche E-Mail-Umfrage.",
+          "tr": "Ah. Evet, yıllık e-posta anketiydi.",
+          "bs": "Ah. Da, to je bila godišnja anketa putem e-maila."
+        }
+      },
+      {
+        "speaker": "Hana",
+        "t": "Then I'm not sure we can attribute the rise to the app. People who use the app regularly are probably our happiest customers anyway. That alone could skew the result.",
+        "translations": {
+          "de": "Dann bin ich nicht sicher, ob wir den Anstieg der App zuschreiben können. Leute, die die App regelmäßig nutzen, sind wahrscheinlich ohnehin unsere zufriedensten Kunden. Das allein könnte das Ergebnis verzerren.",
+          "tr": "O zaman artışı uygulamaya bağlayabileceğimizden emin değilim. Uygulamayı düzenli kullananlar muhtemelen zaten en memnun müşterilerimiz. Tek başına bu bile sonucu çarpıtabilir.",
+          "bs": "Onda nisam sigurna da porast možemo pripisati aplikaciji. Ljudi koji redovno koriste aplikaciju vjerovatno su ionako naši najzadovoljniji kupci. Samo to bi moglo iskriviti rezultat."
+        }
+      },
+      {
+        "speaker": "Leo",
+        "t": "Fair point. So what would you suggest?",
+        "translations": {
+          "de": "Berechtigter Einwand. Was würdest du also vorschlagen?",
+          "tr": "Haklısın. Peki ne önerirsin?",
+          "bs": "Dobra poenta. Šta bi onda predložila?"
+        }
+      },
+      {
+        "speaker": "Hana",
+        "t": "Run the same email survey again, ideally with a control group who don't use the app. Compared like for like, the numbers would tell us much more.",
+        "translations": {
+          "de": "Die gleiche E-Mail-Umfrage noch einmal durchführen, idealerweise mit einer Kontrollgruppe, die die App nicht nutzt. Wenn wir Gleiches mit Gleichem vergleichen, würden uns die Zahlen viel mehr sagen.",
+          "tr": "Aynı e-posta anketini tekrar yapalım, ideal olarak uygulamayı kullanmayan bir kontrol grubuyla. Aynı koşullarda karşılaştırılınca rakamlar bize çok daha fazlasını söyler.",
+          "bs": "Ponoviti istu anketu putem e-maila, idealno s kontrolnom grupom koja ne koristi aplikaciju. Ako poredimo isto s istim, brojke bi nam rekle mnogo više."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "What is Hana's main concern about the satisfaction figures?",
+      "options": [
+        "The old and new figures were measured differently and with different groups.",
+        "The app is too expensive.",
+        "Leo invented the numbers.",
+        "The survey was too long."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "What does Hana suggest?",
+      "options": [
+        "Repeating the same email survey, ideally with a control group.",
+        "Rolling out the app everywhere immediately.",
+        "Deleting the in-app survey.",
+        "Ignoring all customer feedback."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": "Why does Hana say \"People who use the app regularly are probably our happiest customers anyway\"?",
+      "options": [
+        "To point out that the sample may be biased.",
+        "To praise the app designers.",
+        "To criticize Leo personally.",
+        "To suggest the app is unpopular."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "kritische Datenfrage",
+            "tr": "eleştirel veri sorusu",
+            "bs": "kritičko pitanje o podacima"
+          },
+          "items": [
+            "Where did the number come from?",
+            "What was the sample size?",
+            "Was it measured the same way?"
+          ]
+        },
+        {
+          "label": {
+            "de": "vorschnelle Schlussfolgerung",
+            "tr": "aceleci sonuç",
+            "bs": "ishitren zaključak"
+          },
+          "items": [
+            "We should roll it out everywhere.",
+            "The app caused the rise.",
+            "Satisfaction has definitely improved."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Ein fiktiver Kollege behauptet: „Seit wir Pflanzen ins Büro gestellt haben, sind die Krankmeldungen um 30 % gesunken – Pflanzen machen gesund!“ Hinterfrage die Daten höflich.",
+        "tr": "Kurgusal bir meslektaşınız şöyle iddia ediyor: \"Ofise bitki koyduğumuzdan beri hastalık izinleri %30 azaldı – bitkiler sağlıklı yapıyor!\" Verileri kibarca sorgulayın.",
+        "bs": "Izmišljeni kolega tvrdi: „Otkako smo stavili biljke u ured, bolovanja su pala za 30 % – biljke liječe!“ Ljubazno propitajte podatke."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "Since we added plants to the office, sick days have dropped by 30%. Plants make people healthier!",
+          "learner": true
+        },
+        {
+          "speaker": "You",
+          "t": "Interesting! Over what period was that measured? If it was spring compared with winter, the season alone could account for much of the drop.",
+          "learner": true,
+          "options": [
+            "Interesting! Over what period was that measured? If it was spring compared with winter, the season alone could account for much of the drop.",
+            "That's nonsense.",
+            "Great, let's buy more plants."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Hmm, it was January versus May. But still – it's a big drop!",
+          "learner": true
+        },
+        {
+          "speaker": "You",
+          "t": "Free turn: Suggest a better way to test the claim.",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

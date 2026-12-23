@@ -1,0 +1,179 @@
+{
+  "id": "en-c1-c29-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Einer fiktiven Podiumsdiskussion folgen: Wer ist verantwortlich, wenn KI Fehler macht?",
+    "tr": "Kurgusal bir panel tartışmasını takip etmek: Yapay zekâ hata yaptığında kim sorumlu?",
+    "bs": "Pratiti izmišljenu panel diskusiju: ko je odgovoran kad AI pogriješi?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-legal-liability",
+      "t": "liability",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Haftung"
+        ],
+        "tr": [
+          "yükümlülük",
+          "sorumluluk"
+        ],
+        "bs": [
+          "odgovornost (pravna)"
+        ]
+      },
+      "ipa": "/ˌlaɪəˈbɪləti/",
+      "example": {
+        "t": "Who bears liability if a self-driving car causes an accident?",
+        "translations": {
+          "de": "Wer haftet, wenn ein selbstfahrendes Auto einen Unfall verursacht?",
+          "tr": "Sürücüsüz bir araç kazaya neden olursa sorumluluk kimde?",
+          "bs": "Ko snosi odgovornost ako samovozeći automobil izazove nesreću?"
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-software-developer",
+      "t": "developer",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Entwickler(in)"
+        ],
+        "tr": [
+          "geliştirici"
+        ],
+        "bs": [
+          "programer",
+          "razvojni inženjer"
+        ]
+      },
+      "example": {
+        "t": "The developer argued that the system had been misused.",
+        "translations": {
+          "de": "Der Entwickler argumentierte, das System sei missbräuchlich verwendet worden.",
+          "tr": "Geliştirici sistemin kötüye kullanıldığını savundu.",
+          "bs": "Programer je tvrdio da je sistem zloupotrijebljen."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-deploy",
+      "t": "deploy",
+      "pos": "verb",
+      "forms": {
+        "3sg": "deploys",
+        "past": "deployed",
+        "pp": "deployed",
+        "ing": "deploying"
+      },
+      "translations": {
+        "de": [
+          "einsetzen",
+          "in Betrieb nehmen"
+        ],
+        "tr": [
+          "devreye almak",
+          "kullanıma sokmak"
+        ],
+        "bs": [
+          "uvesti",
+          "staviti u upotrebu"
+        ]
+      },
+      "ipa": "/dɪˈplɔɪ/",
+      "example": {
+        "t": "The hospital deployed the tool without enough testing.",
+        "translations": {
+          "de": "Das Krankenhaus setzte das Tool ohne ausreichende Tests ein.",
+          "tr": "Hastane aracı yeterli test yapmadan devreye aldı.",
+          "bs": "Bolnica je uvela alat bez dovoljno testiranja."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-accountable",
+    "en-v-human-oversight",
+    "en-v-responsibility-gap"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This panel discussion is fictional. The speakers were invented for this course. Moderator: Let's take a concrete case. A hospital uses an AI tool to help read X-rays, and it misses a serious condition. Who is responsible? Developer: Our tool is designed to support doctors, not replace them. If it's deployed as the only check, without a doctor reviewing the results, then frankly it's being used in a way it was never intended for. Lawyer: That may be true, but patients can't be expected to know how a tool was supposed to be used. What matters legally is that there is a clear chain of responsibility. At the moment, it's by no means obvious who bears liability – the developer, the hospital or the individual doctor. Ethicist: I'd suggest that responsibility is almost certainly shared. The developer is responsible for testing and for being honest about the tool's limits. The hospital is responsible for how it's deployed. And doctors need to be trained not to over-trust it. What worries me is that each party may point to the others, so that, in effect, nobody is held accountable. Moderator: So what would help? Ethicist: Transparency, above all. If patients are told that an AI tool was involved, and how, it becomes much easier to ask the right questions when something goes wrong.",
+      "question": "How do the three panelists' positions differ?",
+      "options": [
+        "The developer stresses correct use, the lawyer stresses clear legal responsibility, and the ethicist stresses shared responsibility and transparency.",
+        "All three agree that nobody is responsible.",
+        "All three blame the users.",
+        "The lawyer wants to ban AI completely."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "If it's deployed as the only check, without a doctor reviewing the results, then frankly it's being used in a way it was never intended for.",
+      "question": "Why does the developer say \"frankly it's being used in a way it was never intended for\"?",
+      "options": [
+        "To shift some responsibility to the hospital that deployed the tool.",
+        "To admit the tool is useless.",
+        "To criticize patients.",
+        "To end the discussion."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Our tool is designed to support doctors. … What matters legally is that there is a clear chain of responsibility. … Responsibility is almost certainly shared.",
+      "pairs": [
+        {
+          "left": "developer",
+          "right": "the tool should support, not replace, doctors"
+        },
+        {
+          "left": "lawyer",
+          "right": "there must be a clear chain of responsibility"
+        },
+        {
+          "left": "ethicist",
+          "right": "responsibility is shared; transparency is key"
+        },
+        {
+          "left": "moderator",
+          "right": "introduces a concrete case"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "At the moment, it's by no means obvious who bears liability – the developer, the hospital or the individual doctor.",
+      "question": "Which hedged phrase does the lawyer use?",
+      "options": [
+        "it's by no means obvious who bears liability",
+        "it is absolutely certain",
+        "everyone knows the answer",
+        "there is no doubt"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Which panelist do you agree with most, and why? Answer in about 45 seconds, using at least one hedge (e.g., \"I'd suggest\", \"it seems to me\").",
+      "modelAnswer": "I think I agree most with the ethicist. It seems to me that responsibility really is shared in a case like this. The developer can't control how the tool is used, but they should be honest about its limits. The hospital decides how to deploy it, and the doctors make the final call. What I find convincing is her point that, if everyone blames someone else, nobody ends up accountable. Transparency for patients seems like a sensible first step."
+    }
+  ]
+}

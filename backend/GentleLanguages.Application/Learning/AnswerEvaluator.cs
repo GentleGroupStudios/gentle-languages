@@ -40,6 +40,7 @@ public static partial class AnswerEvaluator
         ["de"] = [("schon", "schön"), ("zahlen", "zählen"), ("drucken", "drücken"), ("wurde", "würde"), ("konnte", "könnte"), ("musste", "müsste"), ("mochte", "möchte"), ("fur", "für"), ("hatte", "hätte"), ("backer", "bäcker"), ("bruder", "brüder"), ("mutter", "mütter"), ("vater", "väter"), ("apfel", "äpfel")],
         ["tr"] = [("kiz", "kız"), ("acı", "açı"), ("sık", "şık"), ("kil", "kıl"), ("sis", "şiş"), ("ol", "öl"), ("kor", "kör"), ("us", "üs"), ("cam", "çam"), ("sut", "süt"), ("koy", "köy"), ("yuz", "yüz"), ("bas", "baş"), ("es", "eş")],
         ["bs"] = [("sto", "što"), ("kuca", "kuća"), ("zena", "žena"), ("sesir", "šešir"), ("cas", "čas"), ("sat", "šat"), ("kosa", "koša"), ("zito", "žito"), ("casa", "čaša"), ("lice", "liče")],
+        ["es"] = [("ano", "año"), ("anos", "años"), ("papa", "papá"), ("mama", "mamá"), ("si", "sí"), ("tu", "tú"), ("el", "él"), ("mi", "mí"), ("te", "té"), ("se", "sé"), ("mas", "más"), ("esta", "está"), ("hablo", "habló"), ("pena", "peña"), ("cana", "caña"), ("sueno", "sueño")],
         ["en"] = [],
     };
 

@@ -1,0 +1,295 @@
+{
+  "id": "en-c1-c23-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Redakteurin hinterfragt die Quellen eines Reporters (fiktiver Dialog).",
+    "tr": "Bir editör muhabirin kaynaklarını sorguluyor (kurgusal diyalog).",
+    "bs": "Urednica propituje izvore novinara (izmišljeni dijalog)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-anonymous-source",
+      "t": "anonymous source",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "anonyme Quelle"
+        ],
+        "tr": [
+          "isimsiz kaynak"
+        ],
+        "bs": [
+          "anonimni izvor"
+        ]
+      },
+      "example": {
+        "t": "The report relied heavily on anonymous sources.",
+        "translations": {
+          "de": "Der Bericht stützte sich stark auf anonyme Quellen.",
+          "tr": "Haber büyük ölçüde isimsiz kaynaklara dayanıyordu.",
+          "bs": "Izvještaj se uveliko oslanjao na anonimne izvore."
+        }
+      },
+      "register": "neutral",
+      "topic": "journalism"
+    },
+    {
+      "id": "en-v-on-the-record",
+      "t": "on the record",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "offiziell",
+          "zitierbar"
+        ],
+        "tr": [
+          "kayıtlı olarak",
+          "adıyla"
+        ],
+        "bs": [
+          "službeno",
+          "za javnost"
+        ]
+      },
+      "example": {
+        "t": "Will anyone say this on the record?",
+        "translations": {
+          "de": "Wird jemand das offiziell sagen?",
+          "tr": "Bunu adıyla söyleyecek biri var mı?",
+          "bs": "Hoće li to iko reći službeno?"
+        }
+      },
+      "register": "neutral",
+      "topic": "journalism"
+    },
+    {
+      "id": "en-v-stand-up-claim",
+      "t": "stand up",
+      "pos": "verb",
+      "forms": {
+        "3sg": "stands up",
+        "past": "stood up",
+        "pp": "stood up",
+        "ing": "standing up"
+      },
+      "translations": {
+        "de": [
+          "standhalten (Behauptung)"
+        ],
+        "tr": [
+          "sağlam olmak",
+          "ayakta durmak (iddia)"
+        ],
+        "bs": [
+          "održati se (tvrdnja)"
+        ]
+      },
+      "example": {
+        "t": "Will the story stand up if we are challenged?",
+        "translations": {
+          "de": "Hält die Geschichte stand, wenn sie angefochten wird?",
+          "tr": "Haber itiraz edilirse ayakta kalır mı?",
+          "bs": "Hoće li priča izdržati ako je neko ospori?"
+        }
+      },
+      "register": "neutral",
+      "topic": "journalism"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-off-the-record",
+    "en-v-source",
+    "en-v-corroborate",
+    "en-v-is-understood-to"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "de": "Wer ist deine Quelle?",
+      "tr": "Kaynağın kim?",
+      "bs": "Ko ti je izvor?"
+    },
+    "context": {
+      "de": "In einer fiktiven Redaktion bespricht die Ressortleiterin Grace mit dem jungen Reporter Ali eine Geschichte über einen Bauauftrag.",
+      "tr": "Kurgusal bir haber merkezinde servis şefi Grace genç muhabir Ali ile bir inşaat ihalesi haberini konuşuyor.",
+      "bs": "U izmišljenoj redakciji urednica rubrike Grace razgovara s mladim novinarom Alijem o priči o građevinskom ugovoru."
+    },
+    "lines": [
+      {
+        "speaker": "Grace",
+        "t": "So your story says the contract was awarded to the mayor's cousin's company. Who's your source?",
+        "translations": {
+          "de": "Deine Geschichte sagt also, der Auftrag sei an die Firma des Cousins des Bürgermeisters gegangen. Wer ist deine Quelle?",
+          "tr": "Haberine göre ihale belediye başkanının kuzeninin şirketine verilmiş. Kaynağın kim?",
+          "bs": "Dakle, tvoja priča kaže da je ugovor dodijeljen firmi gradonačelnikovog rođaka. Ko ti je izvor?"
+        }
+      },
+      {
+        "speaker": "Ali",
+        "t": "Someone in the planning department. They've seen the documents, but they won't go on the record.",
+        "translations": {
+          "de": "Jemand in der Planungsabteilung. Die Person hat die Dokumente gesehen, will aber nicht offiziell zitiert werden.",
+          "tr": "Planlama dairesinden biri. Belgeleri görmüş ama adıyla konuşmak istemiyor.",
+          "bs": "Neko iz odjela za planiranje. Vidio je dokumente, ali neće govoriti službeno."
+        }
+      },
+      {
+        "speaker": "Grace",
+        "t": "Okay. That's not unusual. But have you seen the documents yourself?",
+        "translations": {
+          "de": "Okay. Das ist nicht ungewöhnlich. Aber hast du die Dokumente selbst gesehen?",
+          "tr": "Tamam. Bu alışılmadık değil. Ama belgeleri kendin gördün mü?",
+          "bs": "Dobro. To nije neobično. Ali jesi li ti lično vidio dokumente?"
+        }
+      },
+      {
+        "speaker": "Ali",
+        "t": "Not yet. But the company's registration is public, and the director is listed as having the same surname as the mayor.",
+        "translations": {
+          "de": "Noch nicht. Aber die Registrierung der Firma ist öffentlich, und der Geschäftsführer hat laut Eintrag denselben Nachnamen wie der Bürgermeister.",
+          "tr": "Henüz değil. Ama şirketin sicil kaydı herkese açık ve müdürün soyadı belediye başkanınınkiyle aynı görünüyor.",
+          "bs": "Ne još. Ali registracija firme je javna, a direktor je naveden s istim prezimenom kao gradonačelnik."
+        }
+      },
+      {
+        "speaker": "Grace",
+        "t": "Same surname isn't the same as being related. That wouldn't stand up for a second. Have you asked the mayor's office?",
+        "translations": {
+          "de": "Gleicher Nachname heißt nicht verwandt. Das würde keine Sekunde standhalten. Hast du das Büro des Bürgermeisters gefragt?",
+          "tr": "Aynı soyadı akraba olmak anlamına gelmez. Bu bir saniye bile ayakta kalmaz. Belediye başkanlığına sordun mu?",
+          "bs": "Isto prezime ne znači srodstvo. To ne bi izdržalo ni sekundu. Jesi li pitao ured gradonačelnika?"
+        }
+      },
+      {
+        "speaker": "Ali",
+        "t": "I emailed them this morning. No reply yet.",
+        "translations": {
+          "de": "Ich habe heute Morgen eine E-Mail geschickt. Noch keine Antwort.",
+          "tr": "Bu sabah e-posta attım. Henüz cevap yok.",
+          "bs": "Poslao sam im e-mail jutros. Još nema odgovora."
+        }
+      },
+      {
+        "speaker": "Grace",
+        "t": "Then here's what we need: either the documents, or a second source who can confirm the relationship, and a proper chance for the mayor to respond. Until then, it's not a story – it's a suspicion.",
+        "translations": {
+          "de": "Dann brauchen wir Folgendes: entweder die Dokumente oder eine zweite Quelle, die die Verwandtschaft bestätigt, und eine echte Gelegenheit für den Bürgermeister, Stellung zu nehmen. Bis dahin ist es keine Geschichte, sondern ein Verdacht.",
+          "tr": "O zaman şunlara ihtiyacımız var: ya belgeler ya da akrabalığı doğrulayacak ikinci bir kaynak, bir de belediye başkanına yanıt vermesi için gerçek bir fırsat. O zamana kadar bu bir haber değil, bir şüphe.",
+          "bs": "Onda nam treba sljedeće: ili dokumenti ili drugi izvor koji može potvrditi srodstvo, i prava prilika da gradonačelnik odgovori. Do tada to nije priča – to je sumnja."
+        }
+      },
+      {
+        "speaker": "Ali",
+        "t": "Understood. I'll keep digging.",
+        "translations": {
+          "de": "Verstanden. Ich recherchiere weiter.",
+          "tr": "Anlaşıldı. Araştırmaya devam edeceğim.",
+          "bs": "Razumijem. Nastavit ću kopati."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Why does Grace say the surname evidence \"wouldn't stand up for a second\"?",
+      "options": [
+        "Having the same surname does not prove that two people are related.",
+        "The surname is spelled differently.",
+        "The company does not exist.",
+        "The mayor has already confirmed it."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "Which of these does Grace NOT ask for before publication?",
+      "options": [
+        "a quote from a rival newspaper",
+        "the documents",
+        "a second source",
+        "a chance for the mayor to respond"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "A source says, \"I can tell you, but you can't use my name.\" What is the most professional reply?",
+      "options": [
+        "\"Understood – I won't name you. I'll need to confirm it with someone else, though.\"",
+        "\"Great, I'll publish it straight away.\"",
+        "\"Then I'll guess who you are in the article.\"",
+        "\"Off the record means I can quote you, right?\""
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "The source refused to go on the ___. Same surname isn't proof – that wouldn't stand ___. We need a ___ source to confirm it.",
+      "translation": {
+        "de": "Die Quelle wollte nicht offiziell zitiert werden. Derselbe Nachname ist kein Beweis – das würde nicht standhalten. Wir brauchen eine zweite Quelle zur Bestätigung.",
+        "tr": "Kaynak adıyla konuşmayı reddetti. Aynı soyadı kanıt değil, bu ayakta kalmaz. Doğrulamak için ikinci bir kaynağa ihtiyacımız var.",
+        "bs": "Izvor je odbio govoriti službeno. Isto prezime nije dokaz – to ne bi izdržalo. Treba nam drugi izvor da to potvrdi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "record"
+          ]
+        },
+        {
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "answers": [
+            "second"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "de": "Du bist Redakteur(in). Ein Reporter will eine Geschichte veröffentlichen, die nur auf einer anonymen Quelle beruht. Stelle kritische Fragen.",
+        "tr": "Editörsünüz. Bir muhabir yalnızca bir isimsiz kaynağa dayanan bir haberi yayımlamak istiyor. Eleştirel sorular sorun.",
+        "bs": "Vi ste urednik. Novinar želi objaviti priču koja se oslanja samo na jedan anonimni izvor. Postavljajte kritična pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Reporter",
+          "t": "I've got a great story – a source says the hospital is about to close its children's ward.",
+          "learner": true
+        },
+        {
+          "speaker": "You",
+          "t": "How does your source know? And has anyone confirmed it?",
+          "learner": true,
+          "options": [
+            "How does your source know? And has anyone confirmed it?",
+            "Brilliant – put it on the front page.",
+            "Hospitals close all the time."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Reporter",
+          "t": "She works there, but she doesn't want to be named. Nobody else has confirmed it yet.",
+          "learner": true
+        },
+        {
+          "speaker": "You",
+          "t": "Free turn: Explain what the reporter needs to do before the story can be published.",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

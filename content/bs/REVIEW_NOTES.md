@@ -329,7 +329,7 @@ studies and figures are marked as invented in the Bosnian text. Please check eve
 ### Language points to check (c26–c30)
 - c26: gender-sensitive forms (podnositeljica, sutkinja, ministrica, advokatica, medijatorica); 'roditeljsko staranje' vs older 'roditeljsko pravo'; legal conditionals 'u slučaju nepostizanja sporazuma'.
 - c27: aorist 'ugledasmo', 'stade' and narrative present in travel prose; 'putopiskinja'; 'kad ono' as colloquial narrative marker; inversion examples.
-- c28: adapted anglicisms lajkati, šerovati, guglati and their conjugation; chat abbreviations nzm, msm, pozz; 'zajebancija' marked vulgar-colloquial – reviewers may prefer to drop it; 'mamac za klikove' vs 'klikbejt'.
+- c28: adapted anglicisms lajkati, šerovati, guglati and their conjugation; chat abbreviations nzm, msm, pozz; 'zajebancija' replaced by the non-vulgar colloquial 'zafrkancija' (owner request); 'mamac za klikove' vs 'klikbejt'.
 - c29: 'uslijed/usljed' both given; 'krivica/krivnja'; hedging chains in the research report; 'posmatrač' vs 'promatrač'.
 - c30: 'izveden od' in technical description; 'četverovodan krov', 'ćerpič', 'jednokatnica'; 'bit će' vs 'biće' spelling (we use 'bit će').
 
@@ -357,7 +357,7 @@ studies and figures are marked as invented in the Bosnian text. Please check eve
 ### Language points to check (c36–c40)
 - c36: film terms krupni plan, totala, dugi kadar, kadriranje; 'protagonistkinja'; 'gledateljica' vs 'gledalac'.
 - c37: osiguranje (insurance) vs. osiguravanje (ensuring); 'kadrovski deficit'; 'push i pull faktori' (anglicism kept as technical term).
-- c38: the five functional styles as taught in Bosnian stylistics; colloquial forms in listening clips ('rek’o', 'stigo', 'napisat', 'de', 'bona', 'bolan'); 'otegnuti papke' marked vulgar-colloquial.
+- c38: the five functional styles as taught in Bosnian stylistics; colloquial forms in listening clips ('rek’o', 'stigo', 'napisat', 'de', 'bona', 'bolan'); 'otegnuti papke' replaced by the colloquial euphemism 'otići na onaj svijet' (owner request).
 - c39: 'potonji/prvi' for latter/former; 'pri tome/pritom'; 'polustrukturisani intervju'.
 - c40: 'ma koliko + conditional/present'; infinitive vs. da + present described as both accepted, infinitive more common in standard Bosnian – please confirm; litotes 'nije loše'.
 
@@ -369,7 +369,7 @@ studies and figures are marked as invented in the Bosnian text. Please check eve
 5. Past conditional: 'bio bih postupio' presented as formal/rare alongside conditional I for past results (c35).
 6. Gender-sensitive forms (c26 and throughout): sutkinja, ministrica, advokatica, medijatorica, protagonistkinja, gledateljica, podnositeljica – check acceptability and agreement.
 7. Anglicisms and neologisms (c28): lajkati, šerovati, guglati, frilenser, klikbejt/mamac za klikove, zeleno pranje – spelling and conjugation.
-8. Register labels on vocabulary (informal, colloquial, literary, formal, technical) – in particular 'zajebancija' and 'otegnuti papke' (possibly too vulgar for the app).
+8. Register labels on vocabulary (informal, colloquial, literary, formal, technical). Vulgar words were removed from the whole course at the owner's request (Dec 2026); reviewers should flag any that remain.
 9. Colloquial spellings in listening transcripts (rek’o, stigo, napisat, nemoj me zezat) – keep or normalise?
 10. Turkisms (c33, c38): meanings of merak, ćejf, sevdah, inat, dert, sabur, and which Turkisms count as neutral vs. marked.
 11. Diplomatic, legal and administrative formulas (c26, c32, c37): naturalness of 'u slučaju nepostizanja sporazuma', 'ne bih prejudicirao', 's žaljenjem primiti k znanju', 'kadrovski deficit'.

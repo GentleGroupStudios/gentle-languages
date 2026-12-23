@@ -6,8 +6,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { EXERCISE_TYPES, exerciseTypeInfo } from '../../packages/shared-types/src/exercise-types';
-import { Issue, LoadedLanguage, availableLanguages, instructionLangs, loadLanguage, CONTENT } from './load';
-import { LANGS, Lang, ExplicitExercise } from './schema';
+import { Issue, LoadedLanguage, availableLanguages, requiredInstructionLangs, loadLanguage, CONTENT } from './load';
+import { LANGS, Lang, ExplicitExercise, OPTIONAL_TRANSLATION_LANGS } from './schema';
 
 const LANG_SET = new Set<string>(LANGS);
 
@@ -17,13 +17,27 @@ function isL10nLike(v: unknown): v is Record<string, unknown> {
   return keys.length > 0 && keys.every((k) => LANG_SET.has(k));
 }
 
-/** Walk any object and verify that every localized map contains all instruction languages. */
+/**
+ * Optional-translation tally per target language: how many localized maps carry each optional language
+ * (OPTIONAL_TRANSLATION_LANGS, currently "es"). Reported as one summary line per course, never per field.
+ */
+export type OptionalTally = Record<string, { maps: number; present: Record<string, number> }>;
+let optionalTally: OptionalTally = {};
+export function resetOptionalTally(): OptionalTally { const t = optionalTally; optionalTally = {}; return t; }
+
+/** Walk any object and verify that every localized map contains all required instruction languages. */
 function checkL10n(node: unknown, target: Lang, file: string, p: string, issues: Issue[]) {
   if (Array.isArray(node)) { node.forEach((n, i) => checkL10n(n, target, file, `${p}[${i}]`, issues)); return; }
   if (!node || typeof node !== 'object') return;
   if (isL10nLike(node)) {
-    const missing = instructionLangs(target).filter((l) => !(l in node));
+    const missing = requiredInstructionLangs(target).filter((l) => !(l in node));
     if (missing.length) issues.push({ level: 'error', file, message: `Missing translation [${missing.join(',')}] at ${p}` });
+    const optional = OPTIONAL_TRANSLATION_LANGS.filter((l) => l !== target);
+    if (optional.length) {
+      const t = (optionalTally[target] ??= { maps: 0, present: {} });
+      t.maps++;
+      for (const l of optional) if (l in node) t.present[l] = (t.present[l] ?? 0) + 1;
+    }
     return;
   }
   for (const [k, v] of Object.entries(node)) {
@@ -81,7 +95,10 @@ export function validateLanguage(L: LoadedLanguage, issues: Issue[]) {
   const outlineIds = new Map<string, { level: string; chapter: string }>();
   const grammarRefs = new Set<string>();
 
-  if (!L.curriculum) {
+  const emptyCourse = !L.curriculum && L.lessons.size === 0 && L.grammar.size === 0 && L.readings.size === 0 && L.dialogues.size === 0;
+  if (emptyCourse) {
+    // A course folder without any content yet (e.g. a newly added language): nothing to validate, coverage shows 0.
+  } else if (!L.curriculum) {
     issues.push({ level: 'warning', file: `content/${target}/curriculum.json`, message: 'No curriculum' });
   } else {
     const cfile = `content/${target}/curriculum.json`;
@@ -206,6 +223,12 @@ function main() {
   const show = (list: Issue[], max: number) => list.slice(0, max).forEach((i) => console.log(`${i.level.toUpperCase()} ${i.file}: ${i.message}`));
   show(errors, 200);
   if (!quiet) show(warnings, 100);
+  // One line per course for optional (not yet required) translation languages — informational, not a warning.
+  for (const [target, t] of Object.entries(resetOptionalTally())) {
+    for (const l of OPTIONAL_TRANSLATION_LANGS.filter((x) => x !== target)) {
+      console.log(`INFO ${target}: optional "${l}" translations: ${t.present[l] ?? 0} of ${t.maps} localized fields present (missing ones fall back to English)`);
+    }
+  }
   console.log(`\n${errors.length} error(s), ${warnings.length} warning(s)`);
   console.log(JSON.stringify(report, null, 2));
   if (!only) fs.writeFileSync(path.join(CONTENT, 'coverage.json'), JSON.stringify({ generatedAt: new Date().toISOString(), exerciseTypes: Object.keys(EXERCISE_TYPES).length, languages: report }, null, 2));

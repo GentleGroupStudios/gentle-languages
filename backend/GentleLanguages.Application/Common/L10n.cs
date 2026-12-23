@@ -13,13 +13,24 @@ public static class L10n
     public static bool IsLocalized(JsonNode? node) =>
         node is JsonObject o && o.Count > 0 && o.All(kv => Languages.IsValid(kv.Key));
 
-    /// <summary>Picks the value for <paramref name="lang"/>, falling back to English, then any value.</summary>
+    /// <summary>
+    /// Picks the value for <paramref name="lang"/>, falling back to English, then any value. A missing, null or
+    /// blank entry counts as absent (e.g. Spanish strings not yet added to older content fall back to English).
+    /// </summary>
     public static JsonNode? Pick(JsonObject o, string lang)
     {
-        if (o.TryGetPropertyValue(lang, out var v) && v is not null) return v;
-        if (o.TryGetPropertyValue("en", out var en) && en is not null) return en;
-        return o.Select(kv => kv.Value).FirstOrDefault(x => x is not null);
+        if (o.TryGetPropertyValue(lang, out var v) && Present(v)) return v;
+        if (o.TryGetPropertyValue("en", out var en) && Present(en)) return en;
+        return o.Select(kv => kv.Value).FirstOrDefault(Present) ?? o.Select(kv => kv.Value).FirstOrDefault(x => x is not null);
     }
+
+    private static bool Present(JsonNode? n) => n switch
+    {
+        null => false,
+        JsonValue jv when jv.TryGetValue<string>(out var s) => !string.IsNullOrWhiteSpace(s),
+        JsonArray a => a.Count > 0,
+        _ => true,
+    };
 
     /// <summary>Resolves a Text field (plain string or localized map) to a string.</summary>
     public static string? Text(JsonNode? node, string lang) => node switch
@@ -64,9 +75,9 @@ public static class L10n
     public static string Serialize(object? value) => JsonSerializer.Serialize(value, Json);
     public static JsonNode? Parse(string? json) => string.IsNullOrWhiteSpace(json) ? null : JsonNode.Parse(json);
 
-    /// <summary>Returns instruction languages missing from a localized map.</summary>
+    /// <summary>Returns required instruction languages missing from a localized map (optional languages such as "es" are not reported; see Languages.RequiredTranslations).</summary>
     public static IEnumerable<string> Missing(JsonObject o, string targetLanguage) =>
-        Languages.All.Where(l => l != targetLanguage && !o.ContainsKey(l));
+        Languages.RequiredTranslations.Where(l => l != targetLanguage && !o.ContainsKey(l));
 }
 
 public static class Csv

@@ -1,0 +1,132 @@
+{
+  "id": "en-c1-c33-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Einer Verhandlung über einen Liefervertrag folgen und Zugeständnisse identifizieren (fiktiv).",
+    "tr": "Bir tedarik sözleşmesi müzakeresini takip etmek ve ödünleri belirlemek (kurgusal).",
+    "bs": "Pratiti pregovore o ugovoru o isporuci i prepoznati ustupke (izmišljeno)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-package-deal",
+      "t": "package deal",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Paketlösung"
+        ],
+        "tr": [
+          "paket anlaşma"
+        ],
+        "bs": [
+          "paket-aranžman",
+          "paketni dogovor"
+        ]
+      },
+      "example": {
+        "t": "Let's look at this as a package deal rather than item by item.",
+        "translations": {
+          "de": "Betrachten wir das als Paketlösung statt Punkt für Punkt.",
+          "tr": "Buna madde madde değil, paket anlaşma olarak bakalım.",
+          "bs": "Posmatrajmo ovo kao paketni dogovor, a ne stavku po stavku."
+        }
+      },
+      "register": "neutral",
+      "topic": "negotiation"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-meet-halfway",
+    "en-v-sticking-point",
+    "en-v-concession-c1",
+    "en-v-bottom-line",
+    "en-v-in-return-c1",
+    "en-v-on-condition-that"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This negotiation is fictional. Buyer (Rosa): We've looked at your quote, and I'll be honest – at 4.80 per unit, it's above what we'd budgeted. Seller (Ken): I understand. What figure did you have in mind? Rosa: We were thinking closer to 4.20. Ken: That would be rather difficult for us. Our raw material costs have gone up quite a bit this year. Rosa: I see. Is there any wiggle room at all? Ken: There might be, depending on the volume and the contract length. Were you to commit to a two-year agreement, we could look at 4.50. Rosa: Two years is possible. But 4.50 is still a sticking point for us. Could you meet us halfway – say 4.50 for the first year, falling to 4.40 in the second? Ken: Hmm. Let me think … I could accept that, provided payment is made within thirty days instead of sixty. Rosa: Thirty days … We can live with that. So, as a package: two years, 4.50 falling to 4.40, payment within thirty days. Ken: Agreed in principle. I'll put it in writing.",
+      "question": "What deal do the two sides reach in the end?",
+      "options": [
+        "A slightly lower price in return for a longer contract and faster payment.",
+        "The original price with no changes.",
+        "No agreement at all.",
+        "A much higher price with a longer warranty."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "Were you to commit to a two-year agreement, we could look at 4.50.",
+      "question": "What price does Ken first offer for a two-year contract?",
+      "options": [
+        "4.50",
+        "4.20",
+        "4.80",
+        "4.40"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "That would be rather difficult for us. Our raw material costs have gone up quite a bit this year.",
+      "question": "What does Ken mean by \"That would be rather difficult for us\"?",
+      "options": [
+        "He is politely rejecting the proposed price.",
+        "He is accepting the price.",
+        "He does not understand the question.",
+        "He wants to end the meeting."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Zugeständnis der Käuferin",
+            "tr": "alıcının ödünü",
+            "bs": "ustupak kupca"
+          },
+          "items": [
+            "a two-year contract",
+            "payment within thirty days"
+          ]
+        },
+        {
+          "label": {
+            "de": "Zugeständnis des Verkäufers",
+            "tr": "satıcının ödünü",
+            "bs": "ustupak prodavca"
+          },
+          "items": [
+            "4.50 instead of 4.80",
+            "4.40 in the second year"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "I could accept that, provided payment is made within thirty days instead of sixty.",
+      "question": {
+        "de": "Hör zu und ergänze: I could accept that, ___ payment is made within thirty days.",
+        "tr": "Dinleyin ve tamamlayın: …",
+        "bs": "Slušajte i dopunite: …"
+      },
+      "answers": [
+        "provided",
+        "provided that"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

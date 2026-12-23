@@ -1,0 +1,183 @@
+{
+  "id": "en-c1-c23-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Einer fiktiven Redaktionskonferenz folgen: Welche Meldung kommt zuerst?",
+    "tr": "Kurgusal bir yayın toplantısını takip etmek: Hangi haber önce?",
+    "bs": "Pratiti izmišljeni uređivački sastanak: koja vijest ide prva?"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-running-order",
+      "t": "running order",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Ablaufplan",
+          "Sendeablauf"
+        ],
+        "tr": [
+          "yayın akışı"
+        ],
+        "bs": [
+          "redoslijed priloga"
+        ]
+      },
+      "example": {
+        "t": "The editor changed the running order at the last minute.",
+        "translations": {
+          "de": "Die Redakteurin änderte den Sendeablauf in letzter Minute.",
+          "tr": "Editör yayın akışını son dakikada değiştirdi.",
+          "bs": "Urednica je promijenila redoslijed priloga u zadnjem trenutku."
+        }
+      },
+      "register": "neutral",
+      "topic": "journalism"
+    },
+    {
+      "id": "en-v-news-value",
+      "t": "news value",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Nachrichtenwert"
+        ],
+        "tr": [
+          "haber değeri"
+        ],
+        "bs": [
+          "vrijednost vijesti"
+        ]
+      },
+      "example": {
+        "t": "Proximity and impact both increase a story's news value.",
+        "translations": {
+          "de": "Nähe und Tragweite erhöhen den Nachrichtenwert einer Meldung.",
+          "tr": "Yakınlık ve etki bir haberin değerini artırır.",
+          "bs": "Blizina i utjecaj povećavaju vrijednost vijesti."
+        }
+      },
+      "register": "neutral",
+      "topic": "journalism"
+    },
+    {
+      "id": "en-v-lead-with",
+      "t": "lead with",
+      "pos": "verb",
+      "forms": {
+        "3sg": "leads with",
+        "past": "led with",
+        "pp": "led with",
+        "ing": "leading with"
+      },
+      "translations": {
+        "de": [
+          "mit … aufmachen"
+        ],
+        "tr": [
+          "… ile açmak (haber)"
+        ],
+        "bs": [
+          "otvoriti s"
+        ]
+      },
+      "example": {
+        "t": "We'll lead with the flood warning tonight.",
+        "translations": {
+          "de": "Wir machen heute Abend mit der Hochwasserwarnung auf.",
+          "tr": "Bu akşam sel uyarısıyla açacağız.",
+          "bs": "Večeras otvaramo s upozorenjem na poplave."
+        }
+      },
+      "register": "neutral",
+      "topic": "journalism"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-newsworthy",
+    "en-v-breaking-news",
+    "en-v-headline"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This editorial meeting is fictional. Editor: Right, it's half past three. We've got three main candidates for tonight's lead: the council budget, the flood warning for the river valley, and the exclusive interview with the singer. Producer: The interview is ours alone – nobody else has it. That's a scoop. Reporter: Sure, but the flood warning is expected to affect several thousand homes, and people need to know what to do tonight. Editor: I agree. News value isn't just about being exclusive; it's about impact and urgency. We lead with the flood warning. The budget is important, but it can be explained in more depth tomorrow, once we've had time to go through the figures. Producer: And the interview? Editor: It goes third, and we push it heavily online. It's said to be quite revealing, so it'll find its audience. Reporter: What about the claim that the budget includes cuts to the fire service? Editor: Is it confirmed? Reporter: Not yet. It's understood to be in the draft, but the council hasn't commented. Editor: Then we say exactly that, and we keep calling them.",
+      "question": "Which story does the team decide to lead with, and why?",
+      "options": [
+        "The flood warning, because it directly affects many viewers tonight.",
+        "The celebrity interview, because it will attract clicks.",
+        "The football result, because it is the most popular.",
+        "The council budget, because it was announced first."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Is it confirmed? Not yet. It's understood to be in the draft, but the council hasn't commented. Then we say exactly that, and we keep calling them.",
+      "question": "Why does the editor say \"Then we say exactly that\"?",
+      "options": [
+        "To make sure an unconfirmed claim is reported as unconfirmed.",
+        "To refuse to cover the budget.",
+        "To accuse the council of lying.",
+        "To end the meeting."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Bring den Sendeablauf in die Reihenfolge der Redakteurin.",
+        "tr": "Editörün yayın akışını sıraya koyun.",
+        "bs": "Poredajte priloge redoslijedom koji je odredila urednica."
+      },
+      "items": [
+        "the flood warning",
+        "the council budget",
+        "the singer interview"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "That's a scoop. … News value isn't just about being exclusive. … We lead with the flood warning. … It's understood to be in the draft.",
+      "pairs": [
+        {
+          "left": "scoop",
+          "right": "an exclusive story nobody else has"
+        },
+        {
+          "left": "news value",
+          "right": "how important or interesting a story is to the audience"
+        },
+        {
+          "left": "lead with",
+          "right": "put a story first"
+        },
+        {
+          "left": "is understood to be",
+          "right": "reported as likely but unconfirmed"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "The flood warning is expected to affect several thousand homes.",
+      "question": {
+        "de": "Hör zu und ergänze: The flood warning is expected to affect several ___ homes.",
+        "tr": "Dinleyin ve tamamlayın: …",
+        "bs": "Slušajte i dopunite: …"
+      },
+      "answers": [
+        "thousand"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

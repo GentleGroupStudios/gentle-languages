@@ -1,0 +1,261 @@
+{
+  "id": "en-c1-c29-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Wortschatz zu Algorithmen und Verantwortung: undurchsichtig, rechenschaftspflichtig, Überwachung, Einwilligung.",
+    "tr": "Algoritmalar ve sorumluluk kelimeleri: şeffaf olmayan, hesap verebilir, gözetim, rıza.",
+    "bs": "Vokabular o algoritmima i odgovornosti: neproziran, odgovoran, nadzor, pristanak."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-opaque",
+      "t": "opaque",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "undurchsichtig"
+        ],
+        "tr": [
+          "şeffaf olmayan",
+          "anlaşılmaz"
+        ],
+        "bs": [
+          "neproziran",
+          "nejasan"
+        ]
+      },
+      "ipa": "/oʊˈpeɪk/",
+      "example": {
+        "t": "The way the algorithm reaches its decisions is largely opaque.",
+        "translations": {
+          "de": "Wie der Algorithmus zu seinen Entscheidungen kommt, ist weitgehend undurchsichtig.",
+          "tr": "Algoritmanın kararlarına nasıl vardığı büyük ölçüde anlaşılmaz.",
+          "bs": "Način na koji algoritam donosi odluke uglavnom je neproziran."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-accountable",
+      "t": "accountable",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "rechenschaftspflichtig",
+          "verantwortlich"
+        ],
+        "tr": [
+          "hesap verebilir"
+        ],
+        "bs": [
+          "odgovoran",
+          "polagati račune"
+        ]
+      },
+      "ipa": "/əˈkaʊntəbəl/",
+      "example": {
+        "t": "Someone must be held accountable when the system fails.",
+        "translations": {
+          "de": "Jemand muss zur Rechenschaft gezogen werden, wenn das System versagt.",
+          "tr": "Sistem başarısız olduğunda birinden hesap sorulmalıdır.",
+          "bs": "Neko mora odgovarati kad sistem zakaže."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-surveillance",
+      "t": "surveillance",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Überwachung"
+        ],
+        "tr": [
+          "gözetim"
+        ],
+        "bs": [
+          "nadzor"
+        ]
+      },
+      "ipa": "/sərˈveɪləns/",
+      "example": {
+        "t": "Critics warn that the technology could be used for mass surveillance.",
+        "translations": {
+          "de": "Kritiker warnen, die Technik könne zur Massenüberwachung genutzt werden.",
+          "tr": "Eleştirmenler teknolojinin kitlesel gözetim için kullanılabileceği konusunda uyarıyor.",
+          "bs": "Kritičari upozoravaju da bi se tehnologija mogla koristiti za masovni nadzor."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-automated-decision-making",
+      "t": "automated decision-making",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "automatisierte Entscheidungsfindung"
+        ],
+        "tr": [
+          "otomatik karar verme"
+        ],
+        "bs": [
+          "automatizovano donošenje odluka"
+        ]
+      },
+      "example": {
+        "t": "Automated decision-making is increasingly used in banking.",
+        "translations": {
+          "de": "Automatisierte Entscheidungsfindung wird im Bankwesen zunehmend eingesetzt.",
+          "tr": "Bankacılıkta otomatik karar verme giderek daha çok kullanılıyor.",
+          "bs": "Automatizovano donošenje odluka sve se više koristi u bankarstvu."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-training-data",
+    "en-v-human-oversight",
+    "en-v-algorithm",
+    "en-v-accountability",
+    "en-v-consent",
+    "en-v-transparency",
+    "en-v-privacy",
+    "en-v-facial-recognition"
+  ],
+  "sentences": [
+    {
+      "t": "Decisions that affect people's lives should not be left entirely to opaque systems.",
+      "translations": {
+        "de": [
+          "Entscheidungen, die das Leben von Menschen betreffen, sollten nicht ganz undurchsichtigen Systemen überlassen werden."
+        ],
+        "tr": [
+          "İnsanların hayatını etkileyen kararlar tamamen anlaşılmaz sistemlere bırakılmamalıdır."
+        ],
+        "bs": [
+          "Odluke koje utječu na živote ljudi ne bi trebalo u potpunosti prepustiti nejasnim sistemima."
+        ]
+      },
+      "focus": "opaque systems"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "opaque",
+          "right": "difficult or impossible to understand from outside"
+        },
+        {
+          "left": "accountable",
+          "right": "required to explain and take responsibility for actions"
+        },
+        {
+          "left": "surveillance",
+          "right": "close observation, especially of people"
+        },
+        {
+          "left": "training data",
+          "right": "examples used to teach a machine-learning system"
+        },
+        {
+          "left": "human oversight",
+          "right": "monitoring and control by people"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "The bank was criticized because its loan algorithm was completely ___. Companies must be held ___ for how they use personal data. Users had not given their ___ to being tracked.",
+      "translation": {
+        "de": "Die Bank wurde kritisiert, weil ihr Kreditalgorithmus völlig undurchsichtig war. Unternehmen müssen für die Nutzung personenbezogener Daten zur Rechenschaft gezogen werden. Die Nutzer hatten der Verfolgung nicht zugestimmt.",
+        "tr": "Banka, kredi algoritması tamamen anlaşılmaz olduğu için eleştirildi. Şirketler kişisel verileri nasıl kullandıklarından sorumlu tutulmalıdır. Kullanıcılar takip edilmeye rıza göstermemişti.",
+        "bs": "Banka je kritikovana jer je njen algoritam za kredite bio potpuno neproziran. Kompanije moraju odgovarati za to kako koriste lične podatke. Korisnici nisu dali pristanak da budu praćeni."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "opaque"
+          ]
+        },
+        {
+          "answers": [
+            "accountable",
+            "responsible"
+          ]
+        },
+        {
+          "answers": [
+            "consent"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Risiken",
+            "tr": "riskler",
+            "bs": "rizici"
+          },
+          "items": [
+            "opaque decisions",
+            "mass surveillance",
+            "biased training data"
+          ]
+        },
+        {
+          "label": {
+            "de": "Schutzmaßnahmen",
+            "tr": "güvenceler",
+            "bs": "zaštitne mjere"
+          },
+          "items": [
+            "human oversight",
+            "informed consent",
+            "transparency reports"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Which word is the opposite of \"opaque\" in \"an opaque decision process\"?",
+      "options": [
+        "transparent",
+        "automated",
+        "complex",
+        "digital"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "identify_spoken_word",
+      "audioText": "The plan raised concerns about surveillance.",
+      "question": "Which word do you hear?",
+      "options": [
+        "surveillance",
+        "surveyance",
+        "servitude",
+        "sufficiency"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -12,6 +12,7 @@ export function detectInterfaceLanguage(): LanguageCode {
     for (const l of getLocales()) {
       const code = l.languageCode?.toLowerCase();
       if (code === 'hr' || code === 'sr') return 'bs';
+      if (code === 'ca' || code === 'gl' || code === 'eu') return 'es'; // Catalan/Galician/Basque devices in Spain
       if (isLanguageCode(code)) return code;
     }
   } catch {

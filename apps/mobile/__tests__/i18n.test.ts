@@ -1,8 +1,12 @@
 import { EXERCISE_TYPE_KEYS } from '@gentle/shared';
+import i18nextModule from 'i18next';
+
+import { LANGUAGE_CODES } from '@/config/languages';
 
 import bs from '@/i18n/locales/bs.json';
 import de from '@/i18n/locales/de.json';
 import en from '@/i18n/locales/en.json';
+import es from '@/i18n/locales/es.json';
 import tr from '@/i18n/locales/tr.json';
 
 type Tree = { [k: string]: string | Tree };
@@ -15,13 +19,13 @@ const flatten = (o: Tree, prefix = '', out: Record<string, string> = {}) => {
   return out;
 };
 const PLURAL = /_(zero|one|two|few|many|other)$/;
-const locales = { en, de, tr, bs } as unknown as Record<string, Tree>;
+const locales = { en, de, tr, bs, es } as unknown as Record<string, Tree>;
 const flat = Object.fromEntries(Object.entries(locales).map(([l, t]) => [l, flatten(t)]));
-/** Key set with CLDR plural suffixes folded (bs needs _few; en/de/tr don't). */
+/** Key set with CLDR plural suffixes folded (bs needs _few, es needs _many; en/de/tr don't). */
 const baseKeys = (l: string) => [...new Set(Object.keys(flat[l]).map((k) => k.replace(PLURAL, '')))].sort();
 
 describe('i18n resources', () => {
-  it.each(['de', 'tr', 'bs'])('%s has exactly the same keys as en', (l) => {
+  it.each(['de', 'tr', 'bs', 'es'])('%s has exactly the same keys as en', (l) => {
     expect(baseKeys(l)).toEqual(baseKeys('en'));
   });
 
@@ -51,5 +55,22 @@ describe('i18n resources', () => {
     expect(flat.tr['common.close']).toContain('Kapat');
     expect(flat.bs['common.delete']).toBe('Izbriši');
     expect(flat.de['common.close']).toBe('Schließen');
+    expect(flat.es['common.delete']).toBe('Eliminar');
+    expect(flat.es['auth.signOutTitle']).toBe('¿Cerrar sesión?');
+    expect(flat.es['settings.previewSentence']).toContain('¡Hola!');
+  });
+
+  it('falls back to English for keys missing in Spanish', () => {
+    const { FALLBACK_LANGUAGE } = jest.requireActual<typeof import('@/i18n/index')>('@/i18n/index');
+    const i18next = i18nextModule.createInstance();
+    void i18next.init({ resources: { en: { translation: { ...en, only: { en: 'English only' } } }, es: { translation: es } }, lng: 'es', fallbackLng: FALLBACK_LANGUAGE, initAsync: false });
+    expect(i18next.t('only.en')).toBe('English only');
+    expect(i18next.t('common.delete')).toBe('Eliminar');
+  });
+
+  it('app i18n is configured with resources for every supported language and an English fallback', () => {
+    const { resources, FALLBACK_LANGUAGE } = jest.requireActual<typeof import('@/i18n/index')>('@/i18n/index');
+    expect(Object.keys(resources).sort()).toEqual([...LANGUAGE_CODES].sort());
+    expect(FALLBACK_LANGUAGE).toBe('en');
   });
 });

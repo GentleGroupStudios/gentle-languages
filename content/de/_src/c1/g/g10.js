@@ -3,7 +3,7 @@ const { C, Z, I, O, M, K } = require('../../h');
 module.exports = [
 {
   id: 'de-g-stylistic-registers', cat: 'style',
-  title: 'Stylistic registers: versterben – sterben – abkratzen // Üslup düzeyleri: versterben – sterben – abkratzen // Stilski registri: versterben – sterben – abkratzen',
+  title: 'Stylistic registers: versterben – sterben – den Löffel abgeben // Üslup düzeyleri: versterben – sterben – den Löffel abgeben // Stilski registri: versterben – sterben – den Löffel abgeben',
   exp: {
     en: `German dictionaries mark words by **register** (*Stilebene*). C1 speakers recognise the level of a word and can move a text up or down.
 
@@ -12,7 +12,7 @@ module.exports = [
 | **gehoben** (elevated) | *entschlafen, versterben* | *speisen* | ceremonies, literature, obituaries |
 | **neutral** | *sterben* | *essen* | standard spoken and written German |
 | **umgangssprachlich** (colloquial) | *draufgehen* | *futtern* | among friends |
-| **salopp / derb** (slangy, crude) | *abkratzen* | *fressen* (of people) | very informal, often offensive |
+| **salopp** (slangy) | *den Löffel abgeben* | *mampfen* | very informal |
 
 Register is not only vocabulary. **Grammar** shifts too:
 - **elevated / written**: genitive (*wegen des Wetters*), Konjunktiv I, Präteritum, nominal style, *dessen/deren*, full forms (*Ich habe keine Zeit*);
@@ -28,7 +28,7 @@ Register is not only vocabulary. **Grammar** shifts too:
 | **gehoben** (üst) | *entschlafen, versterben* | *speisen* | törenler, edebiyat, vefat ilanları |
 | **nötr** | *sterben* | *essen* | standart dil |
 | **umgangssprachlich** (gündelik) | *draufgehen* | *futtern* | arkadaşlar arasında |
-| **salopp / derb** (argo, kaba) | *abkratzen* | *fressen* (insanlar için) | çok gayriresmî, çoğu zaman kırıcı |
+| **salopp** (argo) | *den Löffel abgeben* | *mampfen* | çok gayriresmî |
 
 Türkçede de benzer bir ölçek vardır: *vefat etmek – ölmek – nalları dikmek*.
 
@@ -46,9 +46,9 @@ Düzey yalnızca sözcükle ilgili değildir; **dilbilgisi** de değişir:
 | **gehoben** (uzvišeno) | *entschlafen, versterben* | *speisen* | svečanosti, književnost, čitulje |
 | **neutralno** | *sterben* | *essen* | standardni jezik |
 | **umgangssprachlich** (razgovorno) | *draufgehen* | *futtern* | među prijateljima |
-| **salopp / derb** (žargonski, grubo) | *abkratzen* | *fressen* (za ljude) | vrlo neformalno, često uvredljivo |
+| **salopp** (žargonski) | *den Löffel abgeben* | *mampfen* | vrlo neformalno |
 
-I bosanski ima sličnu skalu: *preminuti – umrijeti – crći / otegnuti papke*.
+I bosanski ima sličnu skalu: *preminuti – umrijeti – otići na onaj svijet*.
 
 Registar nije samo leksika; mijenja se i **gramatika**:
 - **uzvišeno / pisano**: genitiv (*wegen des Wetters*), Konjunktiv I, Präteritum, nominalni stil, puni oblici;
@@ -60,7 +60,7 @@ Registar nije samo leksika; mijenja se i **gramatika**:
   },
   rules: [
     ['Four levels // Dört düzey // Četiri nivoa',
-     'gehoben – neutral – umgangssprachlich – salopp/derb. Choose the level that fits situation and text type. // Duruma ve metin türüne uygun düzeyi seçin. // Izaberite nivo koji odgovara situaciji i vrsti teksta.',
+     'gehoben – neutral – umgangssprachlich – salopp. Choose the level that fits situation and text type. // Duruma ve metin türüne uygun düzeyi seçin. // Izaberite nivo koji odgovara situaciji i vrsti teksta.',
      [['Unser langjähriger Kollege ist am Montag verstorben.', 'Our long-standing colleague passed away on Monday. // Uzun yıllardır birlikte çalıştığımız meslektaşımız pazartesi vefat etti. // Naš dugogodišnji kolega preminuo je u ponedjeljak.']]],
     ['Grammar marks register too // Dilbilgisi de düzeyi gösterir // I gramatika označava registar',
      'Written/elevated: genitive, Präteritum, full forms. Spoken: Perfekt, contractions, dative after wegen. // Yazılı: genitif, Präteritum; konuşma: Perfekt, kısaltmalar. // Pisano: genitiv, Präteritum; govorno: Perfekt, skraćenice.',
@@ -71,7 +71,7 @@ Registar nije samo leksika; mijenja se i **gramatika**:
     ['(unter Freunden) Ich begebe mich nun zur Nachtruhe.', 'Ich geh jetzt schlafen.', 'Elevated style among friends sounds ironic. // Arkadaşlar arasında üst düzey ironik durur. // Uzvišeni stil među prijateljima zvuči ironično.'],
   ],
   x: [
-    K('word_categorization', [['gehoben', ['versterben', 'speisen', 'sich begeben']], ['neutral', ['sterben', 'essen', 'gehen']], ['umgangssprachlich / salopp', ['abkratzen', 'futtern', 'abhauen']]]),
+    K('word_categorization', [['gehoben', ['versterben', 'speisen', 'sich begeben']], ['neutral', ['sterben', 'essen', 'gehen']], ['umgangssprachlich / salopp', ['den Löffel abgeben', 'futtern', 'abhauen']]]),
     I('sentence_transformation', 'Neutral/formell: Ich hab keinen Bock, schon wieder Überstunden zu machen.', ['Ich habe keine Lust, schon wieder Überstunden zu machen.', 'Ich möchte nicht schon wieder Überstunden machen.']),
     C('correct_sentence_selection', 'Welcher Satz passt in eine Traueranzeige?', ['In tiefer Trauer nehmen wir Abschied von unserer Mutter, die am 3. Mai sanft entschlafen ist.', 'Unsere Mutter ist am 3. Mai abgekratzt.', 'Mama hat am 3. Mai den Löffel abgegeben.'], 0),
     M('word_matching', [['speisen', 'essen (gehoben)'], ['futtern', 'essen (umgangssprachlich)'], ['sich entfernen', 'weggehen (gehoben)'], ['abhauen', 'weggehen (salopp)']]),

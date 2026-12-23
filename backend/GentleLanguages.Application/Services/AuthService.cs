@@ -316,6 +316,7 @@ public static class EmailTemplates
         "de" => ($"{app}: E-Mail bestätigen", Wrap($"Hallo {name}!", "Bitte bestätige deine E-Mail-Adresse.", link, "E-Mail bestätigen")),
         "tr" => ($"{app}: E-postanızı doğrulayın", Wrap($"Merhaba {name}!", "Lütfen e-posta adresinizi doğrulayın.", link, "E-postayı doğrula")),
         "bs" => ($"{app}: Potvrdite e-mail", Wrap($"Zdravo, {name}!", "Molimo potvrdite svoju e-mail adresu.", link, "Potvrdi e-mail")),
+        "es" => ($"{app}: Confirma tu correo electrónico", Wrap($"¡Hola, {name}!", "Confirma tu dirección de correo electrónico.", link, "Confirmar correo")),
         _ => ($"{app}: Confirm your email", Wrap($"Hi {name}!", "Please confirm your email address.", link, "Confirm email")),
     };
 
@@ -324,6 +325,7 @@ public static class EmailTemplates
         "de" => ($"{app}: Passwort zurücksetzen", Wrap($"Hallo {name}!", "Du hast angefordert, dein Passwort zurückzusetzen. Falls nicht, ignoriere diese E-Mail.", link, "Neues Passwort festlegen")),
         "tr" => ($"{app}: Şifre sıfırlama", Wrap($"Merhaba {name}!", "Şifrenizi sıfırlamak istediniz. Siz istemediyseniz bu e-postayı dikkate almayın.", link, "Yeni şifre belirle")),
         "bs" => ($"{app}: Resetovanje lozinke", Wrap($"Zdravo, {name}!", "Zatražili ste resetovanje lozinke. Ako niste, zanemarite ovaj e-mail.", link, "Postavi novu lozinku")),
+        "es" => ($"{app}: Restablecer la contraseña", Wrap($"¡Hola, {name}!", "Has solicitado restablecer tu contraseña. Si no has sido tú, ignora este correo.", link, "Crear una contraseña nueva")),
         _ => ($"{app}: Reset your password", Wrap($"Hi {name}!", "You asked to reset your password. If you didn't, ignore this email.", link, "Set a new password")),
     };
 }

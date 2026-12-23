@@ -61,18 +61,19 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
     - The AI tutor has no voice mode yet; chat replies are played with TTS.
     - Google sign-in uses `expo-auth-session`; move it to native Google Sign-In later.
 - **German content**: A1–C1 complete (1,410 lessons, 4,478 words, 170 grammar topics); all 150 chapter blueprints A1–C1 exist; 20 library readings and 15 dialogues. B1 sources are in content/de/_src, B2 and C1 sources in content/de/_src/b2 and content/de/_src/c1 (run `node build.js cNN`); reviewer questions are in content/de/REVIEW_NOTES.md. All levels drafted; next is native review.
-- **English content**: A1, A2, B1 and B2 complete (1,010 lessons, 4,144 words, 108 grammar topics, 63 B2 exercise types). Sources are in content/en/_src (run `node build.js all`). Reviewer questions are in content/en/REVIEW_NOTES.md.
+- **English content**: A1–C1 complete (1,410 lessons, 5,216 words, 128 grammar topics, 63 C1 exercise types). Sources are in content/en/_src (run `node build.js all`). Reviewer questions are in content/en/REVIEW_NOTES.md.
 - **Bosnian content**: A1–C1 complete (1,410 lessons, 5,132 words, 175 grammar topics, 66 C1 exercise types); blueprints A1–C1 exist. Sources are in content/bs/_src (run `node gen.js`); reviewer questions are in content/bs/REVIEW_NOTES.md.
 - **Turkish content**: A1–C1 complete (1,410 lessons, 5,795 words, 143 grammar topics, 60 C1 exercise types); blueprints A1–C1 exist. Sources are in content/tr/_src (run `./run.sh`); reviewer questions are in content/tr/REVIEW_NOTES.md.
+- **Spanish (es)**: added as fifth language in code (backend, mobile with full es UI texts, admin, content tooling, store texts, draft legal texts; 81 backend tests pass). Spanish translations of existing content are optional for now (`REQUIRED_TRANSLATION_LANGS` in scripts/content/schema.ts, `Languages.RequiredTranslations` in Domain/Enums.cs, `REQUIRED_LANGS` in admin ui.tsx; add es to all three once the retrofit is done; until then the app falls back to English). Course content: A1 in progress (target 1,410 lessons, total target now 7,050).
 
 ## Remaining
 
-- **Content (largest gap)**: 5,330 of 5,640 target lessons exist; English C1 is in progress (see CONTENT_COVERAGE.md).
+- **Content**: all 5,640 of 5,640 target lessons exist as drafts (97,409 exercises, 20,621 words); next is native-speaker review (see CONTENT_COVERAGE.md). Vulgar words were removed from all languages at the owner's request.
 
   | Target language | Status |
   |---|---|
   | German | A1–C1 done (draft) |
-  | English | A1–B2 done; C1 open |
+  | English | A1–C1 done (draft) |
   | Turkish | A1–C1 done (draft) |
   | Bosnian | A1–C1 done (draft; A2 readings have no parallel translation yet) |
 

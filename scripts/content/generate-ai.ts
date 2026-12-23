@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Anthropic from '@anthropic-ai/sdk';
-import { CONTENT, ROOT, loadLanguage, instructionLangs, type Issue } from './load';
+import { CONTENT, ROOT, loadLanguage, requiredInstructionLangs, type Issue } from './load';
 import { LessonSource, LANGS, LEVELS, type Lang, type Level } from './schema';
 
 const args = process.argv.slice(2);
@@ -62,11 +62,12 @@ function examples(): string {
   const chosen = own.length >= 2 ? [own[1]!, own[Math.min(own.length - 1, 9)]!] : pick('de');
   return chosen.map((e) => `File ${e.file}:\n${JSON.stringify(e.data, null, 1)}`).join('\n\n');
 }
-const instruction = instructionLangs(lang);
+const instruction = requiredInstructionLangs(lang);
 const system = [
   'You are an experienced language teacher and course author writing original lessons for a CEFR-aligned language-learning app.',
   `Target language: ${lang}. Instruction languages (every learner-facing L10n field needs all of them): ${instruction.join(', ')}.`,
   'Write natural, idiomatic, correct language appropriate to the level; never copy material from other courses or apps.',
+  ...(lang === 'es' ? ['Spanish standard: European Spanish (Castilian, es-ES), including vosotros; mention Latin American variants only in notes where useful.'] : []),
   'Accepted answers must include every common correct variant, and must never accept answers that change the meaning.',
   'Output exactly one JSON object (a LessonSource), no prose and no code fences. Set "status": "draft".',
   '', '# Content guidelines', read('CONTENT_GUIDELINES.md'),

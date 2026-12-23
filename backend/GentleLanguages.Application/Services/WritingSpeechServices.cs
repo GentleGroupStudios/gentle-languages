@@ -59,6 +59,7 @@ public class WritingService(IAppDbContext db, IAiProvider ai, AiUsageGuard guard
         "de" => "KI-gestütztes Übungsfeedback. Keine offizielle Bewertung oder CEFR-Zertifizierung.",
         "tr" => "Yapay zekâ destekli alıştırma geri bildirimi. Resmî bir değerlendirme veya CEFR sertifikası değildir.",
         "bs" => "Povratna informacija za vježbu uz pomoć umjetne inteligencije. Nije službena ocjena niti CEFR certifikat.",
+        "es" => "Comentarios de práctica con ayuda de IA. No es una evaluación oficial ni un certificado MCER.",
         _ => "AI-assisted practice feedback. Not an official assessment or CEFR certification.",
     };
 
@@ -158,7 +159,7 @@ public class WritingService(IAppDbContext db, IAiProvider ai, AiUsageGuard guard
 public class SpeechService(ISpeechProvider speech)
 {
     public const long MaxAudioBytes = 5 * 1024 * 1024;
-    private static readonly string[] Languages = ["en", "de", "tr", "bs"];
+    private static readonly string[] Languages = GentleLanguages.Domain.Languages.All;
 
     public SpeechCapabilitiesDto Capabilities(ITtsProvider tts) => new(
         Languages.Select(l => new SpeechLanguageCapability(

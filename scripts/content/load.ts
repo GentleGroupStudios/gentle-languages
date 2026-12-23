@@ -3,7 +3,7 @@ import path from 'node:path';
 import fg from 'fast-glob';
 import { z } from 'zod';
 import {
-  ChapterOutline, Curriculum, GrammarTopic, LANGS, LEVELS, Lang, LessonSource, LevelMeta, LevelOutline,
+  ChapterOutline, Curriculum, GrammarTopic, LANGS, LEVELS, Lang, REQUIRED_TRANSLATION_LANGS, LessonSource, LevelMeta, LevelOutline,
   LibraryDialogue, LibraryReading,
 } from './schema';
 
@@ -102,6 +102,12 @@ export function availableLanguages(): Lang[] {
   return LANGS.filter((l) => fs.existsSync(path.join(CONTENT, l)));
 }
 
+/** Every supported language except the target (all languages a course can be explained in). */
 export function instructionLangs(target: Lang): Lang[] {
   return LANGS.filter((l) => l !== target);
+}
+
+/** Instruction languages a localized map must contain for this target (see REQUIRED_TRANSLATION_LANGS). */
+export function requiredInstructionLangs(target: Lang): Lang[] {
+  return REQUIRED_TRANSLATION_LANGS.filter((l) => l !== target);
 }

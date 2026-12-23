@@ -236,6 +236,7 @@ internal record RecommendationText(string Continue, string Review, string Review
         "de" => new("Weiterlernen", "Wiederholen", "{0} Wörter sind fällig", "Fehler üben", "{0} offene Fehler", "Schwäche stärken", "Kapiteltest", "Lesen", "Hören", "Sprechen üben", "KI-Tutor", "Ein kurzes Gespräch führen"),
         "tr" => new("Öğrenmeye devam et", "Tekrar et", "{0} kelimenin tekrar zamanı", "Hataları çalış", "{0} açık hata", "Zayıf beceriyi güçlendir", "Bölüm testi", "Okuma", "Dinleme", "Konuşma pratiği", "Yapay zekâ öğretmeni", "Kısa bir sohbet yap"),
         "bs" => new("Nastavi učiti", "Ponavljanje", "{0} riječi čeka ponavljanje", "Vježbaj greške", "{0} otvorenih grešaka", "Ojačaj slabu vještinu", "Test poglavlja", "Čitanje", "Slušanje", "Vježba govora", "AI tutor", "Vodi kratak razgovor"),
+        "es" => new("Seguir aprendiendo", "Repasar", "{0} palabras para repasar", "Practicar errores", "{0} errores pendientes", "Refuerza un punto débil", "Prueba del capítulo", "Lectura", "Comprensión auditiva", "Práctica oral", "Tutor de IA", "Ten una conversación breve"),
         _ => new("Continue learning", "Review", "{0} words are due", "Practice mistakes", "{0} open mistakes", "Strengthen a weak skill", "Chapter test", "Reading", "Listening", "Speaking practice", "AI tutor", "Have a short conversation"),
     };
 }

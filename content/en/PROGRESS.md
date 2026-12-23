@@ -170,8 +170,8 @@ All content status: `draft`. Plan: `_plan/C1-PLAN.md`. Outlines c01–c40: `_src
 Grammar: `_src/g/c1-1…4.js` → `node build.js grammar <id> …` (always pass ids). This table: `node c1/progress.js`.
 C1 readings have a glossary and English comprehension questions, no full translation.
 
-**Status:** 22 of 40 chapters built (220 of 400 lessons); 20 of 20 C1 grammar topics authored (16 registry topics + 4 new: hedging-boosting, phrasal-verb-nuance, relative-clauses-advanced, advanced-passive-structures).
-Totals so far: 660 new vocabulary items, 207 example sentences, 1049 exercises, 61 distinct exercise types.
+**Status:** 40 of 40 chapters built (400 of 400 lessons); 20 of 20 C1 grammar topics authored (16 registry topics + 4 new: hedging-boosting, phrasal-verb-nuance, relative-clauses-advanced, advanced-passive-structures).
+Totals so far: 1072 new vocabulary items, 322 example sentences, 1907 exercises, 63 distinct exercise types.
 
 | Chapter | Title | Grammar | Status |
 |---|---|---|---|
@@ -197,22 +197,22 @@ Totals so far: 660 new vocabulary items, 207 example sentences, 1049 exercises, 
 | c20 | Economics: Growth and Inequality | discourse-markers-advanced, inversion | done (10 lessons, 25 new words, 51 exercises, 30 types) |
 | c21 | Politics: How Democracies Work | relative-clauses-advanced, register-style | done (10 lessons, 36 new words, 47 exercises, 28 types) |
 | c22 | Politics: The Language of Persuasion | inversion, fronting-emphasis | done (10 lessons, 23 new words, 47 exercises, 31 types) |
-| c23 | Media: News and Newsrooms | advanced-passive-structures, advanced-idioms | outline only |
-| c24 | Media: Opinion, Bias and Framing | hedging-boosting, irony-understatement | outline only |
-| c25 | Literature: Prose Fiction | advanced-participle-clauses, unreal-past | outline only |
-| c26 | Literature: Poetry and Drama | fronting-emphasis, advanced-idioms | outline only |
-| c27 | Philosophy: Thought Experiments | advanced-conditionals, unreal-past | outline only |
-| c28 | Mind and Behavior | modal-nuance, cleft-sentences | outline only |
-| c29 | Technology and Society | advanced-passive-structures, hedging-boosting | outline only |
-| c30 | Global Challenges | subjunctive, discourse-markers-advanced | outline only |
-| c31 | High-Stakes Emails | register-style, subjunctive | outline only |
-| c32 | Leading Meetings | ellipsis-substitution, modal-nuance | outline only |
-| c33 | Negotiation: Positions and Interests | advanced-conditionals, hedging-boosting | outline only |
-| c34 | Conflict and Mediation | unreal-past, discourse-markers-advanced | outline only |
-| c35 | Mediating Texts and Ideas | nominalization, ellipsis-substitution | outline only |
-| c36 | Presentations and Public Speaking | cleft-sentences, inversion | outline only |
-| c37 | The Debate Chamber | discourse-markers-advanced, irony-understatement | outline only |
-| c38 | Senior Careers | fronting-emphasis, collocations-advanced | outline only |
-| c39 | Data, Trends and Reports | nominalization, advanced-participle-clauses | outline only |
-| c40 | C1 Exam Practice | all C1 topics | outline only |
+| c23 | Media: News and Newsrooms | advanced-passive-structures, advanced-idioms | done (10 lessons, 28 new words, 47 exercises, 27 types) |
+| c24 | Media: Opinion, Bias and Framing | hedging-boosting, irony-understatement | done (10 lessons, 19 new words, 47 exercises, 28 types) |
+| c25 | Literature: Prose Fiction | advanced-participle-clauses, unreal-past | done (10 lessons, 26 new words, 47 exercises, 29 types) |
+| c26 | Literature: Poetry and Drama | fronting-emphasis, advanced-idioms | done (10 lessons, 25 new words, 49 exercises, 27 types) |
+| c27 | Philosophy: Thought Experiments | advanced-conditionals, unreal-past | done (10 lessons, 25 new words, 47 exercises, 31 types) |
+| c28 | Mind and Behavior | modal-nuance, cleft-sentences | done (10 lessons, 27 new words, 47 exercises, 27 types) |
+| c29 | Technology and Society | advanced-passive-structures, hedging-boosting | done (10 lessons, 25 new words, 47 exercises, 27 types) |
+| c30 | Global Challenges | subjunctive, discourse-markers-advanced | done (10 lessons, 28 new words, 47 exercises, 28 types) |
+| c31 | High-Stakes Emails | register-style, subjunctive | done (10 lessons, 20 new words, 47 exercises, 28 types) |
+| c32 | Leading Meetings | ellipsis-substitution, modal-nuance | done (10 lessons, 25 new words, 48 exercises, 29 types) |
+| c33 | Negotiation: Positions and Interests | advanced-conditionals, hedging-boosting | done (10 lessons, 23 new words, 47 exercises, 26 types) |
+| c34 | Conflict and Mediation | unreal-past, discourse-markers-advanced | done (10 lessons, 26 new words, 47 exercises, 26 types) |
+| c35 | Mediating Texts and Ideas | nominalization, ellipsis-substitution | done (10 lessons, 20 new words, 47 exercises, 25 types) |
+| c36 | Presentations and Public Speaking | cleft-sentences, inversion | done (10 lessons, 21 new words, 47 exercises, 24 types) |
+| c37 | The Debate Chamber | discourse-markers-advanced, irony-understatement | done (10 lessons, 20 new words, 47 exercises, 27 types) |
+| c38 | Senior Careers | fronting-emphasis, collocations-advanced | done (10 lessons, 22 new words, 47 exercises, 26 types) |
+| c39 | Data, Trends and Reports | nominalization, advanced-participle-clauses | done (10 lessons, 21 new words, 47 exercises, 27 types) |
+| c40 | C1 Exam Practice | all C1 topics | done (10 lessons, 11 new words, 56 exercises, 25 types) |
 <!-- C1-STATUS-END -->

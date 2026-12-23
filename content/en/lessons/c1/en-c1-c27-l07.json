@@ -1,0 +1,279 @@
+{
+  "id": "en-c1-c27-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Begriffe der Logik: gültig, schlüssig, Zirkelschluss, Gegenbeispiel, folgern.",
+    "tr": "Mantık terimleri: geçerli, sağlam, döngüsel akıl yürütme, karşı örnek, çıkarım yapmak.",
+    "bs": "Pojmovi logike: valjan, ispravan, kružno zaključivanje, protuprimjer, zaključiti."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-logically-valid",
+      "t": "valid",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "gültig (logisch)"
+        ],
+        "tr": [
+          "geçerli"
+        ],
+        "bs": [
+          "valjan"
+        ]
+      },
+      "example": {
+        "t": "An argument is valid if the conclusion follows from the premises.",
+        "translations": {
+          "de": "Ein Argument ist gültig, wenn die Schlussfolgerung aus den Prämissen folgt.",
+          "tr": "Sonuç öncüllerden çıkıyorsa argüman geçerlidir.",
+          "bs": "Argument je valjan ako zaključak slijedi iz premisa."
+        }
+      },
+      "register": "neutral",
+      "topic": "philosophy"
+    },
+    {
+      "id": "en-v-logically-sound",
+      "t": "sound",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "schlüssig",
+          "stichhaltig"
+        ],
+        "tr": [
+          "sağlam"
+        ],
+        "bs": [
+          "ispravan",
+          "utemeljen"
+        ]
+      },
+      "example": {
+        "t": "A sound argument is valid and has true premises.",
+        "translations": {
+          "de": "Ein schlüssiges Argument ist gültig und hat wahre Prämissen.",
+          "tr": "Sağlam bir argüman geçerlidir ve öncülleri doğrudur.",
+          "bs": "Ispravan argument je valjan i ima istinite premise."
+        }
+      },
+      "register": "neutral",
+      "topic": "philosophy"
+    },
+    {
+      "id": "en-v-circular-reasoning",
+      "t": "circular reasoning",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Zirkelschluss"
+        ],
+        "tr": [
+          "döngüsel akıl yürütme"
+        ],
+        "bs": [
+          "kružno zaključivanje"
+        ]
+      },
+      "example": {
+        "t": "\"It's true because it says so\" is circular reasoning.",
+        "translations": {
+          "de": "„Es ist wahr, weil es so dasteht“ ist ein Zirkelschluss.",
+          "tr": "\"Doğru, çünkü öyle yazıyor\" döngüsel bir akıl yürütmedir.",
+          "bs": "„Tačno je jer tako piše“ je kružno zaključivanje."
+        }
+      },
+      "register": "neutral",
+      "topic": "philosophy"
+    },
+    {
+      "id": "en-v-counterexample",
+      "t": "counterexample",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Gegenbeispiel"
+        ],
+        "tr": [
+          "karşı örnek"
+        ],
+        "bs": [
+          "protuprimjer"
+        ]
+      },
+      "ipa": "/ˈkaʊntərɪɡˌzæmpəl/",
+      "example": {
+        "t": "One counterexample is enough to refute a general claim.",
+        "translations": {
+          "de": "Ein Gegenbeispiel genügt, um eine allgemeine Behauptung zu widerlegen.",
+          "tr": "Genel bir iddiayı çürütmek için tek bir karşı örnek yeterlidir.",
+          "bs": "Jedan protuprimjer dovoljan je da opovrgne opću tvrdnju."
+        }
+      },
+      "register": "neutral",
+      "topic": "philosophy"
+    },
+    {
+      "id": "en-v-infer",
+      "t": "infer",
+      "pos": "verb",
+      "forms": {
+        "3sg": "infers",
+        "past": "inferred",
+        "pp": "inferred",
+        "ing": "inferring"
+      },
+      "translations": {
+        "de": [
+          "folgern",
+          "schließen"
+        ],
+        "tr": [
+          "çıkarmak",
+          "sonuç çıkarmak"
+        ],
+        "bs": [
+          "zaključiti"
+        ]
+      },
+      "ipa": "/ɪnˈfɜːr/",
+      "example": {
+        "t": "What can we infer from these premises?",
+        "translations": {
+          "de": "Was können wir aus diesen Prämissen folgern?",
+          "tr": "Bu öncüllerden ne çıkarabiliriz?",
+          "bs": "Šta možemo zaključiti iz ovih premisa?"
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Nicht verwechseln: imply (andeuten) vs. infer (folgern).",
+        "tr": "Karıştırmayın: imply (ima etmek) ile infer (çıkarmak).",
+        "bs": "Ne miješati: imply (nagovijestiti) i infer (zaključiti)."
+      },
+      "topic": "philosophy"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-logical-fallacy",
+    "en-v-premise",
+    "en-v-philosophical-objection",
+    "en-v-slippery-slope"
+  ],
+  "sentences": [
+    {
+      "t": "The argument is valid, but it isn't sound, because one of its premises is false.",
+      "translations": {
+        "de": [
+          "Das Argument ist gültig, aber nicht schlüssig, weil eine seiner Prämissen falsch ist."
+        ],
+        "tr": [
+          "Argüman geçerli ama sağlam değil, çünkü öncüllerinden biri yanlış."
+        ],
+        "bs": [
+          "Argument je valjan, ali nije ispravan, jer je jedna od njegovih premisa netačna."
+        ]
+      },
+      "focus": "valid, but it isn't sound"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "valid",
+          "right": "the conclusion follows logically from the premises"
+        },
+        {
+          "left": "sound",
+          "right": "valid and with all premises true"
+        },
+        {
+          "left": "circular reasoning",
+          "right": "assuming what you are trying to prove"
+        },
+        {
+          "left": "counterexample",
+          "right": "a case that shows a general claim is false"
+        },
+        {
+          "left": "fallacy",
+          "right": "a common error in reasoning"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "\"All birds can fly. Penguins are birds. So penguins can fly.\" What is wrong?",
+      "options": [
+        "The argument is valid but not sound: the first premise is false.",
+        "The argument is circular.",
+        "The argument is sound.",
+        "The argument has no premises."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Penguins are a ___ to the claim that all birds can fly. From her silence, I ___ that she disagreed. \"We know the book is true because the book says so\" is ___ reasoning.",
+      "translation": {
+        "de": "Pinguine sind ein Gegenbeispiel zur Behauptung, dass alle Vögel fliegen können. Aus ihrem Schweigen schloss ich, dass sie anderer Meinung war. „Wir wissen, dass das Buch wahr ist, weil das Buch es sagt“ ist ein Zirkelschluss.",
+        "tr": "Penguenler bütün kuşların uçabildiği iddiasına bir karşı örnektir. Sessizliğinden aynı fikirde olmadığını çıkardım. \"Kitabın doğru olduğunu biliyoruz çünkü kitap öyle diyor\" döngüsel bir akıl yürütmedir.",
+        "bs": "Pingvini su protuprimjer tvrdnji da sve ptice mogu letjeti. Iz njene šutnje zaključio sam da se ne slaže. „Znamo da je knjiga istinita jer knjiga tako kaže“ je kružno zaključivanje."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "counterexample"
+          ]
+        },
+        {
+          "answers": [
+            "inferred",
+            "concluded"
+          ]
+        },
+        {
+          "answers": [
+            "circular"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Welcher Satz verwendet „imply“ und „infer“ richtig?",
+        "tr": "Hangi cümlede \"imply\" ve \"infer\" doğru kullanılmış?",
+        "bs": "Koja rečenica pravilno koristi „imply“ i „infer“?"
+      },
+      "options": [
+        "Are you implying that I lied? – No, but I inferred it from what you said.",
+        "Are you inferring that I lied? – No, but I implied it from what you said.",
+        "Are you implying that I lied? – No, but I implied it from what you said.",
+        "Are you inferring that I lied? – No, but I inferred it from you."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "de": "Ergänze: An argument with true premises that is also valid is called ___.",
+        "tr": "Tamamlayın: …",
+        "bs": "Dopunite: …"
+      },
+      "answers": [
+        "sound"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "en-c1-c32-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine Sitzung souverän eröffnen und strukturieren.",
+    "tr": "Bir toplantıyı güvenle açmak ve yapılandırmak.",
+    "bs": "Sigurno otvoriti i strukturirati sastanak."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-lets-get-started",
+      "t": "let's get started",
+      "pos": "expression",
+      "translations": {
+        "de": [
+          "fangen wir an"
+        ],
+        "tr": [
+          "başlayalım"
+        ],
+        "bs": [
+          "počnimo"
+        ]
+      },
+      "example": {
+        "t": "Right, it's ten o'clock, so let's get started.",
+        "translations": {
+          "de": "Gut, es ist zehn Uhr, also fangen wir an.",
+          "tr": "Evet, saat on, başlayalım.",
+          "bs": "Dobro, deset je sati, pa počnimo."
+        }
+      },
+      "register": "neutral",
+      "topic": "meetings-leadership"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-timekeeper",
+    "en-v-agenda-item",
+    "en-v-action-item",
+    "en-v-aob",
+    "en-v-take-it-offline",
+    "en-v-park-an-issue"
+  ],
+  "sentences": [
+    {
+      "t": "The purpose of today's meeting is to agree on a timeline for the launch.",
+      "translations": {
+        "de": [
+          "Ziel der heutigen Sitzung ist es, uns auf einen Zeitplan für den Start zu einigen."
+        ],
+        "tr": [
+          "Bugünkü toplantının amacı lansman için bir zaman çizelgesi üzerinde anlaşmak."
+        ],
+        "bs": [
+          "Svrha današnjeg sastanka je da se dogovorimo o vremenskom planu za lansiranje."
+        ]
+      },
+      "focus": "The purpose of today's meeting"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Ordne die Eröffnung einer Sitzung.",
+        "tr": "Toplantı açılışını sıralayın.",
+        "bs": "Poredajte otvaranje sastanka."
+      },
+      "items": [
+        "Right, it's ten o'clock, so let's get started.",
+        "Thanks, everyone, for making the time.",
+        "The purpose of today's meeting is to agree on a timeline for the launch.",
+        "We've got three items on the agenda and forty-five minutes.",
+        "Marta has kindly agreed to take the minutes.",
+        "Let's start with item one: the supplier update."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Right, let's get started. Thanks for making the time, everyone. The purpose of today's meeting is to agree on the launch timeline. We've got three items and forty-five minutes, so I'll keep us moving. If anything comes up that needs more detail, we'll park it and take it offline."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "de": "Eröffne eine fiktive Teamsitzung (ca. 60 Sekunden): Begrüßung, Zweck, Tagesordnung, Zeitrahmen, Rollen (Protokoll, Zeit) und Regeln (z. B. Themen parken).",
+        "tr": "Kurgusal bir ekip toplantısını açın (yaklaşık 60 saniye): selamlama, amaç, gündem, süre, roller (tutanak, zaman) ve kurallar (ör. konuları bekletmek).",
+        "bs": "Otvorite izmišljeni sastanak tima (oko 60 sekundi): pozdrav, svrha, dnevni red, vremenski okvir, uloge (zapisnik, vrijeme) i pravila (npr. parkiranje tema)."
+      },
+      "modelAnswer": "Good morning, everyone, and thanks for joining. Let's get started. The purpose of today's meeting is to decide how we'll handle customer feedback after the website relaunch. We have three items on the agenda: first, a short summary of the feedback so far; second, which issues we should prioritize; and third, who will take care of what. We've got forty minutes. Ben has agreed to take the minutes, and Asha will keep an eye on the time. One request: if a topic needs a lot of technical detail, let's park it and take it offline, so we can finish on time. Okay – Ben, would you like to start with the summary?"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ten minutes into the meeting, two colleagues start a long technical discussion that doesn't concern anyone else. What do you say as chair?",
+      "options": [
+        "\"This sounds important – could you two take it offline and update us next week?\"",
+        "\"Stop talking, both of you.\"",
+        "\"Never mind, let's all listen.\"",
+        "\"Sounds good. Anyone else?\""
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": "You are chairing a meeting and the agenda has five items but only thirty minutes. What is the best approach at the start?",
+      "options": [
+        "Prioritize the items, give each a time limit and agree to park anything that runs over.",
+        "Discuss item one until everyone is satisfied.",
+        "Skip the agenda completely.",
+        "Extend the meeting without asking."
+      ],
+      "correct": 0
+    }
+  ]
+}

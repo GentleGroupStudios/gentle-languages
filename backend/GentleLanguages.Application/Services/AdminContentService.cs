@@ -102,7 +102,7 @@ public class AdminContentService(
         var text = doc["t"]?.GetValue<string>()?.Trim();
         if (string.IsNullOrEmpty(text) || text.Length > 300) throw AppException.Validation("t", "Text is required (max 300 characters).");
         if (doc["translations"] is not JsonObject tr) throw AppException.Validation("translations", "Translations are required.");
-        foreach (var l in Languages.All.Where(l => l != v.Language))
+        foreach (var l in Languages.RequiredTranslations.Where(l => l != v.Language))
             if (tr[l] is not JsonArray arr || arr.Count == 0) throw AppException.Validation("translations", $"Missing translation for '{l}'.");
 
         v.Text = text;

@@ -207,14 +207,17 @@ public class AiTutorService(
         ("chat", "de") => "Freies Gespräch",
         ("chat", "tr") => "Serbest sohbet",
         ("chat", "bs") => "Slobodan razgovor",
+        ("chat", "es") => "Conversación libre",
         ("chat", _) => "Free conversation",
         ("grammar", "de") => "Grammatikhilfe",
         ("grammar", "tr") => "Dilbilgisi yardımı",
         ("grammar", "bs") => "Pomoć s gramatikom",
+        ("grammar", "es") => "Ayuda con la gramática",
         ("grammar", _) => "Grammar help",
         ("correction", "de") => "Textkorrektur",
         ("correction", "tr") => "Metin düzeltme",
         ("correction", "bs") => "Ispravka teksta",
+        ("correction", "es") => "Corrección de textos",
         _ => "Writing correction",
     };
 
@@ -379,6 +382,13 @@ public class AiTutorService(
             .Join(db.VocabularyEntries, p => p.VocabularyEntryId, v => v.Id, (p, v) => v.Text)
             .Take(25).ToListAsync(ct);
 
+        // Per-language standard variety, so the tutor matches the course content.
+        var varietyGuide = enrollment.TargetLanguage switch
+        {
+            "es" => " Use European Spanish (Castilian, es-ES) as the standard, including vosotros; mention Latin American usage only when it helps.",
+            _ => "",
+        };
+
         var levelGuide = level switch
         {
             "A1" => "Use very short, simple sentences, present tense and the most common words. One idea per sentence.",
@@ -414,7 +424,7 @@ public class AiTutorService(
 
         return $"""
             You are a friendly, patient {target} tutor in a language-learning app. The learner's instruction language is {instruction}.
-            Learner level: CEFR {level}. {levelGuide}
+            Learner level: CEFR {level}. {levelGuide}{varietyGuide}
             Learning goal: {settings?.LearningGoal ?? "general"}.
             {(words.Count > 0 ? $"Words the learner studied recently (reuse some naturally): {string.Join(", ", words)}." : "")}
 
@@ -437,6 +447,7 @@ public class AiTutorService(
         "de" => "Dazu kann ich leider nicht antworten. Lass uns mit einem anderen Thema weiterüben.",
         "tr" => "Bu konuda yanıt veremiyorum. Başka bir konuyla pratik yapmaya devam edelim.",
         "bs" => "Na to ne mogu odgovoriti. Nastavimo vježbati s drugom temom.",
+        "es" => "No puedo ayudarte con eso. Sigamos practicando con otro tema.",
         _ => "I can't help with that. Let's keep practising with another topic.",
     };
 

@@ -163,6 +163,8 @@ public sealed class ReminderService(IServiceProvider services, TimeProvider cloc
         ("tr", false) => ("Kısa bir ders zamanı", "Bugün birkaç dakika bile seni ileri taşır."),
         ("bs", true) => ("Tvoj niz te čeka", $"{streak} dana zaredom – danas je dovoljno nekoliko minuta."),
         ("bs", false) => ("Vrijeme za kratku lekciju", "Već nekoliko minuta danas vodi te naprijed."),
+        ("es", true) => ("Tu racha te espera", $"{streak} días seguidos: hoy bastan unos minutos."),
+        ("es", false) => ("Hora de una lección corta", "Unos minutos hoy te harán avanzar."),
         (_, true) => ("Your streak is waiting", $"{streak} days in a row – a few minutes today is enough."),
         _ => ("Time for a short lesson", "A few minutes today will move you forward."),
     };

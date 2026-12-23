@@ -6,9 +6,13 @@ import { usePreferences } from '@/stores/preferences';
 import bs from './locales/bs.json';
 import de from './locales/de.json';
 import en from './locales/en.json';
+import es from './locales/es.json';
 import tr from './locales/tr.json';
 
-export const resources = { en: { translation: en }, de: { translation: de }, tr: { translation: tr }, bs: { translation: bs } } as const;
+export const resources = { en: { translation: en }, de: { translation: de }, tr: { translation: tr }, bs: { translation: bs }, es: { translation: es } } as const;
+
+/** Any UI string missing in the selected language (e.g. a key not yet translated to Spanish) falls back to English. */
+export const FALLBACK_LANGUAGE = 'en';
 
 let initialized = false;
 
@@ -19,7 +23,7 @@ export function initI18n(lang?: LanguageCode) {
   void i18n.use(initReactI18next).init({
     resources,
     lng: lang ?? usePreferences.getState().settings.interfaceLanguage,
-    fallbackLng: 'en',
+    fallbackLng: FALLBACK_LANGUAGE,
     interpolation: { escapeValue: false },
     returnNull: false,
     initAsync: false,

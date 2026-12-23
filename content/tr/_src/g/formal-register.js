@@ -79,7 +79,7 @@ Obraćanje: *Sayın* + titula + ime; *Sayın Yetkili* (Poštovani); stalno **siz
   mist: [
     ['Sayın Ahmet!', 'Sayın Ahmet Yılmaz, / Sayın Yılmaz,', 'Sayın + full name or surname, not first name alone. // Sayın + voller Name. // Sayın + puno ime.'],
     ['Belgeleri getirirseniz takdirde', 'Belgeleri getirdiğiniz takdirde', 'takdirde follows -DIğI + possessive. // takdirde nach -DIğI. // takdirde iza -DIğI.'],
-    ['Bilgilerinize sunuyorum lan.', 'Bilgilerinize sunarım.', 'Formal letters use the aorist formula, no slang. // Aorist-Formel, kein Slang. // Aorist formula, bez slenga.'],
+    ['Bilgilerinize sunuyorum kanka.', 'Bilgilerinize sunarım.', 'Formal letters use the aorist formula, no slang. // Aorist-Formel, kein Slang. // Aorist formula, bez slenga.'],
   ],
   x: [
     K('word_categorization', [['formal // förmlich // formalno', ['beklemekteyiz', 'arz ederim', 'söz konusu', '-DIğI takdirde']], ['everyday // alltäglich // svakodnevno', ['bekliyoruz', 'rica ediyorum ya', 'bu', 'eğer -sA']]]),

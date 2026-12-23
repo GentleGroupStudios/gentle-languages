@@ -41,6 +41,7 @@ public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
         "de" => $"{target} lernen – Erklärungen auf {instruction}",
         "tr" => $"{target} öğrenin – açıklamalar {instruction} dilinde",
         "bs" => $"Učite {target} – objašnjenja na jeziku: {instruction}",
+        "es" => $"Aprende {target.ToLowerInvariant()}: explicaciones en {instruction.ToLowerInvariant()}", // Spanish writes language names in lower case
         _ => $"Learn {target} — explained in {instruction}",
     };
 

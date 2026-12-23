@@ -30,6 +30,16 @@
     { "lang": "bs", "answers": ["Vidim kuću."], "input": "Vidim kuća", "verdict": "incorrect" },
     { "lang": "bs", "answers": ["Ja sam student.", "Student sam."], "input": "student sam", "verdict": "correct" },
     { "lang": "bs", "answers": ["Ja sam student."], "input": "", "verdict": "incorrect" },
-    { "lang": "bs", "answers": ["Što radiš?"], "input": "Sto radiš", "verdict": "incorrect" }
+    { "lang": "bs", "answers": ["Što radiš?"], "input": "Sto radiš", "verdict": "incorrect" },
+    { "lang": "es", "answers": ["¿Cómo te llamas?"], "input": "como te llamas", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "es", "answers": ["¿Dónde está la estación?"], "input": "¿Dónde está la estación?", "verdict": "correct" },
+    { "lang": "es", "answers": ["¡Qué bien!"], "input": "que bien", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "es", "answers": ["Mañana trabajo."], "input": "Manana trabajo", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "es", "answers": ["Tengo veinte años."], "input": "Tengo veinte anos", "verdict": "incorrect" },
+    { "lang": "es", "answers": ["Mi papá es médico."], "input": "Mi papa es médico", "verdict": "incorrect" },
+    { "lang": "es", "answers": ["El niño está en casa."], "input": "el niño está en casa", "verdict": "correct" },
+    { "lang": "es", "answers": ["Él habla español."], "input": "El habla español", "verdict": "incorrect" },
+    { "lang": "es", "answers": ["La biblioteca está cerrada."], "input": "La bibliotca está cerrada", "verdict": "almost", "feedback": "typo" },
+    { "lang": "es", "answers": ["Nosotros hablamos."], "input": "Nosotros hablan", "verdict": "incorrect" }
   ]
 }

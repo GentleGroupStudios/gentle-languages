@@ -56,7 +56,7 @@ module.exports = {
       C('mc_comprehension', '„Nije loše za prvi pokušaj.“ – What does the speaker mean? // Was meint der Sprecher? // Konuşan ne demek istiyor?', ['it is quite good (litotes) // ziemlich gut (Litotes) // oldukça iyi (litotes)', 'it is terrible // schrecklich // berbat', 'he hasn’t seen it // nicht gesehen // görmemiş'], 0, { i: I3.imp }),
       M('word_matching', [['prodavati maglu', 'davati prazna obećanja'], ['izraziti duboku zabrinutost', 'oštro kritikovati'], ['teško da će', 'malo je vjerovatno'], ['kako da ne', 'ironično: sigurno ne']], { i: 'Match expression and meaning. // Ausdruck ↔ Bedeutung. // İfade ↔ anlam.' }),
       K('word_categorization', [['hedging', ['čini se da', 'upućuje na', 'vjerovatno']], ['irony // Ironie // ironi', ['tobože', 'kao bajagi', 'kako da ne']], ['diplomacy // Diplomatie // diplomasi', ['konstruktivan razgovor', 'pozvati na suzdržanost']]]),
-      C('vocabulary_in_context', 'Umjesto „umro je“ u čitulji pišemo „___“ – to je eufemizam.', ['preminuo je', 'otegnuo je papke', 'nestao je'], 0),
+      C('vocabulary_in_context', 'Umjesto „umro je“ u čitulji pišemo „___“ – to je eufemizam.', ['preminuo je', 'skončao je', 'nestao je'], 0),
     ],
   },
   4: {

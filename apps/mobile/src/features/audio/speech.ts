@@ -50,7 +50,7 @@ async function voiceFor(lang: LanguageCode): Promise<{ language: string; voice?:
   return { language: meta.locale };
 }
 
-/** Whether the device has a voice for the language (Bosnian may fall back to Croatian/Serbian voices). */
+/** Whether the device has a voice for the language (Bosnian may fall back to Croatian/Serbian voices, Spanish (es-ES) to Latin American voices). */
 export async function hasDeviceVoice(lang: LanguageCode) {
   const v = await voiceFor(lang);
   return !!v.voice;

@@ -1,6 +1,6 @@
 # Content coverage
 
-Generated 2026-12-20 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
+Generated 2026-12-23 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
 
 **Review status:** all content is AI-assisted and has the status `draft` unless shown otherwise. Nothing has been professionally reviewed yet. Planning targets are the project targets per target language, not CEFR requirements.
 
@@ -8,26 +8,27 @@ Generated 2026-12-20 by `scripts/content/coverage-report.ts` from `content/dist`
 
 | Target language | Chapters planned | Lessons authored / planned / target | Vocabulary (target) | Exercises | Grammar topics | Readings | Dialogues | L10n maps complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| English | 110 / 150 | 1010 / 1010 / 1,410 | 4144 (7,800) | 18616 | 108 | 0 | 0 | 100% |
+| English | 150 / 150 | 1410 / 1410 / 1,410 | 5216 (7,800) | 25024 | 128 | 0 | 0 | 100% |
 | German (Deutsch) | 150 / 150 | 1410 / 1410 / 1,410 | 4478 (7,800) | 20751 | 170 | 20 | 15 | 100% |
-| Turkish (Türkçe) | 150 / 150 | 1010 / 1410 / 1,410 | 4379 (7,800) | 19359 | 131 | 9 | 0 | 100% |
-| Bosnian (Bosanski) | 150 / 150 | 1010 / 1410 / 1,410 | 4108 (7,800) | 18380 | 149 | 0 | 0 | 100% |
+| Turkish (Türkçe) | 150 / 150 | 1410 / 1410 / 1,410 | 5795 (7,800) | 26954 | 154 | 9 | 0 | 100% |
+| Bosnian (Bosanski) | 150 / 150 | 1410 / 1410 / 1,410 | 5132 (7,800) | 24680 | 175 | 0 | 0 | 100% |
+| Spanish (Español) | 0 / 150 | 0 / 0 / 1,410 | 0 (7,800) | 0 | 0 | 0 | 0 | — |
 
-**Totals:** 4440 of 5240 planned lesson slots authored (project target 5,640); 17109 vocabulary entries (target 31,200); 77106 exercises; 558 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 5640 of 5640 planned lesson slots authored (project target 7,050); 20621 vocabulary entries (target 39,000); 97409 exercises; 627 grammar topics; 29 readings; 15 library dialogues.
 
-Course pairs: all 12 directed combinations are served from these 4 target-language packages. Each package carries explanations and translations for the 3 other languages, so a lesson is written once per target language and localized per instruction language.
+Course pairs: all 20 directed combinations are served from these 5 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
 
 ## Exercises by skill (all languages)
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 46375 |
-| grammar | 10707 |
-| listening | 7585 |
-| reading | 3905 |
-| speaking | 3498 |
-| writing | 3049 |
-| communication | 1987 |
+| vocabulary | 57549 |
+| grammar | 13742 |
+| listening | 9400 |
+| reading | 5428 |
+| speaking | 4681 |
+| writing | 4195 |
+| communication | 2414 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -35,7 +36,7 @@ Exercise types used in content: 70 of 70 types in the engine catalog.
 
 No pre-recorded or pre-generated audio files are shipped. Exercises carry `audio.text`; the app plays it with server TTS when Azure Speech is configured, otherwise with the device text-to-speech. Synthetic voices are never presented as native-speaker recordings.
 
-## English (target `en`, instruction languages: de, tr, bs)
+## English (target `en`, instruction languages: de, tr, bs; optional: es)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -43,9 +44,10 @@ No pre-recorded or pre-generated audio files are shipped. Exercises carry `audio
 | A2 | 25 (25) | 200 / 200 (200) | 1083 (1000) | 4127 | 2567 | 528 | 223 | 154 | 416 | 126 | 113 | 27 | 0 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1214 (1500) | 5564 | 3274 | 761 | 311 | 240 | 561 | 291 | 126 | 25 | 0 | 0 | draft: 300 |
 | B2 | 35 (35) | 350 / 350 (350) | 1054 (2000) | 5939 | 3224 | 880 | 482 | 269 | 555 | 369 | 160 | 25 | 0 | 0 | draft: 350 |
-| C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| C1 | 40 (40) | 400 / 400 (400) | 1072 (2500) | 6408 | 3586 | 872 | 562 | 347 | 555 | 330 | 156 | 20 | 0 | 0 | draft: 400 |
 
-Translation completeness: 49590 of 49590 multilingual text fields have all instruction languages (100%).
+Translation completeness: 63859 of 63859 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 0 of 63859 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -161,10 +163,50 @@ Translation completeness: 49590 of 49590 multilingual text fields have all instr
 | en-b2-c33 | academic-english | 10 / 10 | 169 |
 | en-b2-c34 | globalization | 10 / 10 | 158 |
 | en-b2-c35 | exam-practice | 10 / 10 | 153 |
+| en-c1-c01 | academic-writing | 10 / 10 | 184 |
+| en-c1-c02 | academic-stance | 10 / 10 | 178 |
+| en-c1-c03 | sources-citation | 10 / 10 | 172 |
+| en-c1-c04 | summarizing | 10 / 10 | 170 |
+| en-c1-c05 | reports-proposals | 10 / 10 | 166 |
+| en-c1-c06 | lectures | 10 / 10 | 176 |
+| en-c1-c07 | emphasis | 10 / 10 | 168 |
+| en-c1-c08 | rhetoric-emphasis | 10 / 10 | 175 |
+| en-c1-c09 | cohesion | 10 / 10 | 174 |
+| en-c1-c10 | register | 10 / 10 | 164 |
+| en-c1-c11 | idioms-imagery | 10 / 10 | 170 |
+| en-c1-c12 | phrasal-verbs | 10 / 10 | 158 |
+| en-c1-c13 | collocations-precision | 10 / 10 | 180 |
+| en-c1-c14 | humour-irony | 10 / 10 | 166 |
+| en-c1-c15 | law-principles | 10 / 10 | 180 |
+| en-c1-c16 | law-courts | 10 / 10 | 161 |
+| en-c1-c17 | scientific-method | 10 / 10 | 162 |
+| en-c1-c18 | science-communication | 10 / 10 | 163 |
+| en-c1-c19 | economics-markets | 10 / 10 | 180 |
+| en-c1-c20 | economics-policy | 10 / 10 | 168 |
+| en-c1-c21 | political-institutions | 10 / 10 | 176 |
+| en-c1-c22 | political-rhetoric | 10 / 10 | 140 |
+| en-c1-c23 | journalism | 10 / 10 | 166 |
+| en-c1-c24 | media-bias | 10 / 10 | 137 |
+| en-c1-c25 | literature-prose | 10 / 10 | 157 |
+| en-c1-c26 | literature-poetry-drama | 10 / 10 | 156 |
+| en-c1-c27 | philosophy | 10 / 10 | 150 |
+| en-c1-c28 | psychology | 10 / 10 | 165 |
+| en-c1-c29 | technology-society | 10 / 10 | 154 |
+| en-c1-c30 | global-challenges | 10 / 10 | 161 |
+| en-c1-c31 | professional-writing | 10 / 10 | 143 |
+| en-c1-c32 | meetings-leadership | 10 / 10 | 156 |
+| en-c1-c33 | negotiation | 10 / 10 | 150 |
+| en-c1-c34 | conflict-mediation | 10 / 10 | 154 |
+| en-c1-c35 | mediation | 10 / 10 | 138 |
+| en-c1-c36 | public-speaking | 10 / 10 | 140 |
+| en-c1-c37 | debate | 10 / 10 | 138 |
+| en-c1-c38 | career-advanced | 10 / 10 | 140 |
+| en-c1-c39 | data-reports | 10 / 10 | 139 |
+| en-c1-c40 | c1-exam-practice | 10 / 10 | 133 |
 
 </details>
 
-## German (Deutsch) (target `de`, instruction languages: en, tr, bs)
+## German (Deutsch) (target `de`, instruction languages: en, tr, bs; optional: es)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -174,7 +216,8 @@ Translation completeness: 49590 of 49590 multilingual text fields have all instr
 | B2 | 35 (35) | 350 / 350 (350) | 1222 (2000) | 5334 | 3397 | 595 | 355 | 138 | 491 | 156 | 202 | 34 | 4 | 3 | draft: 350 |
 | C1 | 40 (40) | 400 / 400 (400) | 1191 (2500) | 5328 | 3563 | 518 | 349 | 105 | 496 | 91 | 206 | 39 | 4 | 3 | draft: 400 |
 
-Translation completeness: 44047 of 44047 multilingual text fields have all instruction languages (100%).
+Translation completeness: 44047 of 44047 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 0 of 44047 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -333,7 +376,7 @@ Translation completeness: 44047 of 44047 multilingual text fields have all instr
 
 </details>
 
-## Turkish (Türkçe) (target `tr`, instruction languages: en, de, bs)
+## Turkish (Türkçe) (target `tr`, instruction languages: en, de, bs; optional: es)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -341,9 +384,10 @@ Translation completeness: 44047 of 44047 multilingual text fields have all instr
 | A2 | 25 (25) | 200 / 200 (200) | 1048 (1000) | 4011 | 2555 | 462 | 190 | 102 | 466 | 136 | 100 | 32 | 2 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1163 (1500) | 5643 | 3320 | 846 | 241 | 242 | 590 | 306 | 98 | 37 | 0 | 0 | draft: 300 |
 | B2 | 35 (35) | 350 / 350 (350) | 1366 (2000) | 6635 | 3891 | 968 | 364 | 251 | 644 | 376 | 141 | 27 | 3 | 0 | draft: 350 |
-| C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| C1 | 40 (40) | 400 / 400 (400) | 1416 (2500) | 7595 | 4360 | 1112 | 549 | 338 | 741 | 392 | 103 | 23 | 0 | 0 | draft: 400 |
 
-Translation completeness: 48127 of 48127 multilingual text fields have all instruction languages (100%).
+Translation completeness: 63148 of 63148 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 0 of 63148 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -459,10 +503,50 @@ Translation completeness: 48127 of 48127 multilingual text fields have all instr
 | tr-b2-c33 | debate | 10 / 10 | 188 |
 | tr-b2-c34 | essay-writing | 10 / 10 | 190 |
 | tr-b2-c35 | future-society | 10 / 10 | 192 |
+| tr-c1-c01 | academic-writing | 10 / 10 | 196 |
+| tr-c1-c02 | science-communication | 10 / 10 | 193 |
+| tr-c1-c03 | hedging | 10 / 10 | 191 |
+| tr-c1-c04 | loan-adverbs | 10 / 10 | 191 |
+| tr-c1-c05 | word-order | 10 / 10 | 187 |
+| tr-c1-c06 | literary-language | 10 / 10 | 190 |
+| tr-c1-c07 | suffixes | 10 / 10 | 190 |
+| tr-c1-c08 | rhetoric | 10 / 10 | 189 |
+| tr-c1-c09 | reporting | 10 / 10 | 190 |
+| tr-c1-c10 | sentence-chaining | 10 / 10 | 189 |
+| tr-c1-c11 | ottoman | 10 / 10 | 189 |
+| tr-c1-c12 | narrative | 10 / 10 | 189 |
+| tr-c1-c13 | legal | 10 / 10 | 190 |
+| tr-c1-c14 | conditionals | 10 / 10 | 189 |
+| tr-c1-c15 | register | 10 / 10 | 189 |
+| tr-c1-c16 | summary | 10 / 10 | 189 |
+| tr-c1-c17 | negation | 10 / 10 | 189 |
+| tr-c1-c18 | concession | 10 / 10 | 189 |
+| tr-c1-c19 | causality | 10 / 10 | 189 |
+| tr-c1-c20 | idioms-advanced | 10 / 10 | 189 |
+| tr-c1-c21 | humour | 10 / 10 | 190 |
+| tr-c1-c22 | cohesion | 10 / 10 | 189 |
+| tr-c1-c23 | emphasis | 10 / 10 | 189 |
+| tr-c1-c24 | philosophy | 10 / 10 | 189 |
+| tr-c1-c25 | globalisation | 10 / 10 | 189 |
+| tr-c1-c26 | bioethics | 10 / 10 | 189 |
+| tr-c1-c27 | society | 10 / 10 | 191 |
+| tr-c1-c28 | art | 10 / 10 | 191 |
+| tr-c1-c29 | journalism | 10 / 10 | 190 |
+| tr-c1-c30 | diplomacy | 10 / 10 | 191 |
+| tr-c1-c31 | dialects | 10 / 10 | 190 |
+| tr-c1-c32 | poetry | 10 / 10 | 190 |
+| tr-c1-c33 | theatre | 10 / 10 | 190 |
+| tr-c1-c34 | leadership | 10 / 10 | 191 |
+| tr-c1-c35 | mediation | 10 / 10 | 190 |
+| tr-c1-c36 | translation | 10 / 10 | 191 |
+| tr-c1-c37 | administration | 10 / 10 | 193 |
+| tr-c1-c38 | energy | 10 / 10 | 193 |
+| tr-c1-c39 | media-literacy | 10 / 10 | 191 |
+| tr-c1-c40 | capstone | 10 / 10 | 181 |
 
 </details>
 
-## Bosnian (Bosanski) (target `bs`, instruction languages: en, de, tr)
+## Bosnian (Bosanski) (target `bs`, instruction languages: en, de, tr; optional: es)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -470,9 +554,10 @@ Translation completeness: 48127 of 48127 multilingual text fields have all instr
 | A2 | 25 (25) | 200 / 200 (200) | 966 (1000) | 3730 | 2384 | 445 | 168 | 114 | 382 | 136 | 101 | 46 | 0 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1222 (1500) | 5571 | 3160 | 857 | 228 | 317 | 566 | 317 | 126 | 37 | 0 | 0 | draft: 300 |
 | B2 | 35 (35) | 350 / 350 (350) | 1102 (2000) | 6025 | 3270 | 921 | 317 | 355 | 614 | 385 | 163 | 28 | 0 | 0 | draft: 350 |
-| C1 | 40 (40) | 0 / 400 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| C1 | 40 (40) | 400 / 400 (400) | 1024 (2500) | 6300 | 3228 | 1051 | 412 | 461 | 519 | 461 | 168 | 26 | 0 | 0 | draft: 400 |
 
-Translation completeness: 45800 of 45800 multilingual text fields have all instruction languages (100%).
+Translation completeness: 58074 of 58074 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 0 of 58074 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -588,5 +673,57 @@ Translation completeness: 45800 of 45800 multilingual text fields have all instr
 | bs-b2-c33 | future-society | 10 / 10 | 167 |
 | bs-b2-c34 | food-identity | 10 / 10 | 166 |
 | bs-b2-c35 | b2-review | 10 / 10 | 138 |
+| bs-c1-c01 | academic | 10 / 10 | 194 |
+| bs-c1-c02 | argumentation | 10 / 10 | 180 |
+| bs-c1-c03 | administration | 10 / 10 | 178 |
+| bs-c1-c04 | journalism | 10 / 10 | 164 |
+| bs-c1-c05 | classics | 10 / 10 | 157 |
+| bs-c1-c06 | contemporary-lit | 10 / 10 | 165 |
+| bs-c1-c07 | oral-tradition | 10 / 10 | 152 |
+| bs-c1-c08 | linguistics | 10 / 10 | 170 |
+| bs-c1-c09 | philosophy | 10 / 10 | 166 |
+| bs-c1-c10 | state-law | 10 / 10 | 155 |
+| bs-c1-c11 | finance | 10 / 10 | 171 |
+| bs-c1-c12 | leadership | 10 / 10 | 179 |
+| bs-c1-c13 | medicine | 10 / 10 | 165 |
+| bs-c1-c14 | env-policy | 10 / 10 | 151 |
+| bs-c1-c15 | identity | 10 / 10 | 156 |
+| bs-c1-c16 | reconciliation | 10 / 10 | 161 |
+| bs-c1-c17 | art-criticism | 10 / 10 | 146 |
+| bs-c1-c18 | theatre | 10 / 10 | 157 |
+| bs-c1-c19 | media-analysis | 10 / 10 | 161 |
+| bs-c1-c20 | translation | 10 / 10 | 151 |
+| bs-c1-c21 | rhetoric | 10 / 10 | 157 |
+| bs-c1-c22 | urban-culture | 10 / 10 | 158 |
+| bs-c1-c23 | religion-society | 10 / 10 | 157 |
+| bs-c1-c24 | sci-fi | 10 / 10 | 156 |
+| bs-c1-c25 | pedagogy | 10 / 10 | 156 |
+| bs-c1-c26 | family-law | 10 / 10 | 155 |
+| bs-c1-c27 | travel-writing | 10 / 10 | 157 |
+| bs-c1-c28 | digital-culture | 10 / 10 | 155 |
+| bs-c1-c29 | social-psychology | 10 / 10 | 145 |
+| bs-c1-c30 | heritage | 10 / 10 | 163 |
+| bs-c1-c31 | irony | 10 / 10 | 152 |
+| bs-c1-c32 | international | 10 / 10 | 150 |
+| bs-c1-c33 | language-thought | 10 / 10 | 162 |
+| bs-c1-c34 | future-work | 10 / 10 | 144 |
+| bs-c1-c35 | sustainability | 10 / 10 | 151 |
+| bs-c1-c36 | cinema-society | 10 / 10 | 149 |
+| bs-c1-c37 | health-policy | 10 / 10 | 144 |
+| bs-c1-c38 | stylistics | 10 / 10 | 152 |
+| bs-c1-c39 | c1-project | 10 / 10 | 136 |
+| bs-c1-c40 | c1-review | 10 / 10 | 122 |
 
 </details>
+
+## Spanish (Español) (target `es`, instruction languages: en, de, tr, bs)
+
+| Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| A1 | 0 (20) | 0 / 0 (160) | 0 (800) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| A2 | 0 (25) | 0 / 0 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B1 | 0 (30) | 0 / 0 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B2 | 0 (35) | 0 / 0 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+
+Translation completeness: 0 of 0 multilingual text fields have all required instruction languages (—).

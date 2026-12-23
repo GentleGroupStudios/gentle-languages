@@ -1,7 +1,7 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 
-/** The admin panel is an internal tool: English and German. Learner-facing UI is fully localized in en/de/tr/bs. */
+/** The admin panel is an internal tool: English and German. Learner-facing UI is fully localized in en/de/tr/bs/es. */
 const en = {
   appName: 'Gentle Languages Admin',
   nav: { dashboard: 'Dashboard', users: 'Users', lessons: 'Lessons', vocabulary: 'Vocabulary', content: 'Other content', reports: 'Reports', imports: 'Import & export', flags: 'Feature flags', settings: 'Settings', audit: 'Audit log', inbox: 'Feedback & support', ai: 'AI usage', system: 'System' },
@@ -23,7 +23,7 @@ const en = {
     draftNotice: 'Saving as a non-administrator resets the status to draft so it is reviewed again.', loadPrompt: 'Open a document by type and ID.',
   },
   reports: { coverage: 'Coverage', missing: 'Missing translations', duplicates: 'Duplicates', planned: 'Planned', authored: 'Authored', chapters: 'Chapters', field: 'Field', missingIn: 'Missing in', text: 'Text', ids: 'IDs' },
-  imports: { exportTitle: 'Export content', exportAll: 'Export all languages', importTitle: 'Import content', upload: 'Upload zip (en.json, de.json, tr.json, bs.json, shared.json)', fromServer: 'Import packages from the server', jobs: 'Import history', started: 'Started', source: 'Source', summary: 'Summary', errors: 'Errors', importing: 'Importing…' },
+  imports: { exportTitle: 'Export content', exportAll: 'Export all languages', importTitle: 'Import content', upload: 'Upload zip (en.json, de.json, tr.json, bs.json, es.json, shared.json)', fromServer: 'Import packages from the server', jobs: 'Import history', started: 'Started', source: 'Source', summary: 'Summary', errors: 'Errors', importing: 'Importing…' },
   flags: { enabled: 'Enabled', description: 'Description' },
   settings: { key: 'Key', value: 'Value', add: 'Add or update setting', secretWarning: 'Never store secrets here. API keys and passwords belong in the hosting configuration.' },
   audit: { at: 'Time', user: 'User', action: 'Action', entity: 'Entity', details: 'Details', ip: 'IP' },
@@ -57,7 +57,7 @@ const de: DeepPartial<Dict> = {
     draftNotice: 'Speichern ohne Administratorrolle setzt den Status auf Entwurf zurück, damit erneut geprüft wird.', loadPrompt: 'Dokument über Typ und ID öffnen.',
   },
   reports: { coverage: 'Abdeckung', missing: 'Fehlende Übersetzungen', duplicates: 'Duplikate', planned: 'Geplant', authored: 'Ausgearbeitet', chapters: 'Kapitel', field: 'Feld', missingIn: 'Fehlt in', text: 'Text', ids: 'IDs' },
-  imports: { exportTitle: 'Inhalte exportieren', exportAll: 'Alle Sprachen exportieren', importTitle: 'Inhalte importieren', upload: 'Zip hochladen (en.json, de.json, tr.json, bs.json, shared.json)', fromServer: 'Pakete vom Server importieren', jobs: 'Importverlauf', started: 'Gestartet', source: 'Quelle', summary: 'Zusammenfassung', errors: 'Fehler', importing: 'Import läuft…' },
+  imports: { exportTitle: 'Inhalte exportieren', exportAll: 'Alle Sprachen exportieren', importTitle: 'Inhalte importieren', upload: 'Zip hochladen (en.json, de.json, tr.json, bs.json, es.json, shared.json)', fromServer: 'Pakete vom Server importieren', jobs: 'Importverlauf', started: 'Gestartet', source: 'Quelle', summary: 'Zusammenfassung', errors: 'Fehler', importing: 'Import läuft…' },
   flags: { enabled: 'Aktiv', description: 'Beschreibung' },
   settings: { key: 'Schlüssel', value: 'Wert', add: 'Einstellung hinzufügen oder ändern', secretWarning: 'Hier niemals Geheimnisse speichern. API-Schlüssel und Passwörter gehören in die Hosting-Konfiguration.' },
   audit: { at: 'Zeit', user: 'Nutzer', action: 'Aktion', entity: 'Objekt', details: 'Details', ip: 'IP' },

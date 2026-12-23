@@ -1,0 +1,323 @@
+{
+  "id": "en-c1-c29-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Einen Artikel über Chancen und Risiken automatisierter Entscheidungen verstehen.",
+    "tr": "Otomatik karar vermenin riskleri ve faydaları üzerine bir makaleyi anlamak.",
+    "bs": "Razumjeti članak o rizicima i koristima automatizovanog odlučivanja."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-false-positive",
+      "t": "false positive",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "falsch positives Ergebnis",
+          "Fehlalarm"
+        ],
+        "tr": [
+          "yanlış pozitif"
+        ],
+        "bs": [
+          "lažno pozitivan rezultat"
+        ]
+      },
+      "example": {
+        "t": "The fraud system produced many false positives.",
+        "translations": {
+          "de": "Das Betrugserkennungssystem erzeugte viele Fehlalarme.",
+          "tr": "Dolandırıcılık sistemi çok sayıda yanlış pozitif üretti.",
+          "bs": "Sistem za otkrivanje prevara dao je mnogo lažno pozitivnih rezultata."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-right-to-explanation",
+      "t": "right to an explanation",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Recht auf Erklärung"
+        ],
+        "tr": [
+          "açıklama hakkı"
+        ],
+        "bs": [
+          "pravo na objašnjenje"
+        ]
+      },
+      "example": {
+        "t": "Some argue that people should have a right to an explanation of automated decisions.",
+        "translations": {
+          "de": "Manche argumentieren, Menschen sollten ein Recht auf Erklärung automatisierter Entscheidungen haben.",
+          "tr": "Bazıları insanların otomatik kararlar için açıklama hakkı olması gerektiğini savunuyor.",
+          "bs": "Neki tvrde da bi ljudi trebali imati pravo na objašnjenje automatizovanih odluka."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    },
+    {
+      "id": "en-v-flag-alert",
+      "t": "flag",
+      "pos": "verb",
+      "forms": {
+        "3sg": "flags",
+        "past": "flagged",
+        "pp": "flagged",
+        "ing": "flagging"
+      },
+      "translations": {
+        "de": [
+          "markieren",
+          "als verdächtig kennzeichnen"
+        ],
+        "tr": [
+          "işaretlemek"
+        ],
+        "bs": [
+          "označiti",
+          "prijaviti"
+        ]
+      },
+      "example": {
+        "t": "The system flagged her application for review.",
+        "translations": {
+          "de": "Das System markierte ihren Antrag zur Überprüfung.",
+          "tr": "Sistem başvurusunu inceleme için işaretledi.",
+          "bs": "Sistem je označio njenu prijavu za provjeru."
+        }
+      },
+      "register": "neutral",
+      "topic": "technology-society"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-opaque",
+    "en-v-automated-decision-making",
+    "en-v-training-data",
+    "en-v-human-oversight",
+    "en-v-bias"
+  ],
+  "sentences": [],
+  "reading": {
+    "id": "en-c1-r-computer-says-no",
+    "title": "Computer Says No",
+    "genre": "article",
+    "text": "This article was written for this course. The case at its center is fictional; the general issues it describes are widely discussed.\n\nWhen Anna Lewis applied for a small loan to buy a used car, the response came within seconds: \"Your application has been declined.\" No reason was given. When she called the bank, the employee she spoke to was apologetic but unable to help. \"The decision was made by the system,\" he explained. \"I'm afraid I can't see why.\"\n\nSituations like Anna's – which, it should be stressed, is an invented example – illustrate both the appeal and the risks of automated decision-making. Algorithms are now used to help decide who is offered a loan, which job applicants are shortlisted, which tax returns are checked and, in some places, how long people are kept in custody before trial. Their supporters point to real advantages. Automated systems can process vast numbers of cases quickly and consistently. They do not get tired or hungry, and, in principle, they can be designed to ignore factors such as gender or ethnicity that human decision-makers are known to be influenced by, sometimes without realizing it.\n\nThe difficulty is that \"in principle\" and \"in practice\" are not the same. A system is only as good as the data it has been trained on. If past decisions reflected bias – if certain neighborhoods were refused loans more often, for example – a system trained on those decisions may learn to reproduce the same pattern, even if it is never told anyone's background. Moreover, some of the most powerful systems are so complex that even their designers cannot fully explain why a particular result was produced. This makes errors harder to detect and harder to challenge.\n\nIt is by no means certain that the answer is to abandon automation. Human judges, loan officers and recruiters are themselves inconsistent and biased; the question is whether a system can be made fairer than the people it replaces, and how that would be checked. Several safeguards are commonly proposed: testing systems for bias before they are used, keeping a human involved in high-stakes decisions, and giving people affected the right to an explanation and an appeal. In the European Union, data protection law already gives individuals certain rights in relation to decisions based solely on automated processing, although how far these rights extend is still debated.\n\nWhat seems clear is that the phrase \"the computer says no\" should not be the end of the conversation. A decision that cannot be explained is very difficult to trust – and impossible to correct.",
+    "glossary": [
+      {
+        "t": "decline",
+        "translations": {
+          "de": "ablehnen",
+          "tr": "reddetmek",
+          "bs": "odbiti"
+        }
+      },
+      {
+        "t": "shortlist",
+        "translations": {
+          "de": "in die engere Wahl nehmen",
+          "tr": "kısa listeye almak",
+          "bs": "uvrstiti u uži izbor"
+        }
+      },
+      {
+        "t": "custody",
+        "translations": {
+          "de": "Haft|Gewahrsam",
+          "tr": "gözaltı|tutukluluk",
+          "bs": "pritvor"
+        }
+      },
+      {
+        "t": "consistently",
+        "translations": {
+          "de": "einheitlich|konsequent",
+          "tr": "tutarlı biçimde",
+          "bs": "dosljedno"
+        }
+      },
+      {
+        "t": "reproduce",
+        "translations": {
+          "de": "reproduzieren|wiederholen",
+          "tr": "yeniden üretmek",
+          "bs": "reprodukovati"
+        }
+      },
+      {
+        "t": "high-stakes",
+        "translations": {
+          "de": "folgenschwer",
+          "tr": "yüksek riskli|çok önemli",
+          "bs": "s visokim ulozima"
+        }
+      },
+      {
+        "t": "solely",
+        "translations": {
+          "de": "ausschließlich",
+          "tr": "yalnızca",
+          "bs": "isključivo"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": "What is the main argument of the article?",
+        "options": [
+          "Automated decisions have advantages, but they must be explainable and open to challenge.",
+          "All algorithms should be banned.",
+          "Humans are always fairer than machines.",
+          "Banks should never use computers."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "How can a system become biased even if it is never told someone's background?",
+        "options": [
+          "It can learn patterns from biased past decisions in its training data.",
+          "Its designers deliberately program it to discriminate.",
+          "It reads applicants' social media.",
+          "It cannot become biased."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": "Which safeguards does the article mention?",
+        "options": [
+          "testing for bias, human involvement in high-stakes decisions, and a right to explanation and appeal",
+          "banning computers from banks",
+          "paying applicants compensation automatically",
+          "publishing every applicant's data"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "The article states that Anna Lewis is a real person.",
+        "options": [
+          {
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "de": "Der Fall wird ausdrücklich als erfunden bezeichnet.",
+          "tr": "Olay açıkça uydurma olarak nitelendiriliyor.",
+          "bs": "Slučaj je izričito označen kao izmišljen."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "What does the writer mean by \"It is by no means certain that the answer is to abandon automation\"?",
+        "options": [
+          "Giving up automation is not obviously the right solution.",
+          "Automation must definitely be abandoned.",
+          "Nobody uses automation.",
+          "Automation is always perfect."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "\"…keeping a human involved in high-stakes decisions…\" What are \"high-stakes decisions\"?",
+        "options": [
+          "decisions with serious consequences",
+          "decisions about money only",
+          "decisions made very quickly",
+          "decisions that are easy"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Vorteile",
+            "tr": "avantajlar",
+            "bs": "prednosti"
+          },
+          "items": [
+            "speed",
+            "consistency",
+            "can be designed to ignore certain factors"
+          ]
+        },
+        {
+          "label": {
+            "de": "Risiken",
+            "tr": "riskler",
+            "bs": "rizici"
+          },
+          "items": [
+            "learning bias from past data",
+            "decisions that cannot be explained",
+            "errors that are hard to challenge"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which sentence from the article is a hedge rather than a boost?",
+      "options": [
+        "How far these rights extend is still debated.",
+        "What seems clear is that \"the computer says no\" should not be the end.",
+        "A system is only as good as its data.",
+        "A decision that cannot be explained is impossible to correct."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "de": "Fasse die Argumente für und gegen automatisierte Entscheidungen in 80–100 Wörtern neutral zusammen.",
+        "tr": "Otomatik kararlar lehindeki ve aleyhindeki argümanları 80–100 kelimeyle tarafsızca özetleyin.",
+        "bs": "Neutralno sažmite argumente za i protiv automatizovanog odlučivanja u 80–100 riječi."
+      },
+      "minWords": 80,
+      "maxWords": 100,
+      "rubric": [
+        "task",
+        "coherence",
+        "formality"
+      ],
+      "modelAnswer": "The article explains that algorithms are increasingly used in areas such as lending, recruitment and criminal justice. Supporters argue that they are fast and consistent and can, in principle, be designed to ignore factors that influence human decision-makers. Critics point out that systems trained on biased past decisions may reproduce that bias, and that complex systems can be difficult to explain or challenge. The article suggests that the solution is not necessarily to abandon automation but to introduce safeguards such as bias testing, human oversight and a right to explanation and appeal.",
+      "checklist": [
+        {
+          "de": "beide Seiten",
+          "tr": "iki taraf",
+          "bs": "obje strane"
+        },
+        {
+          "de": "neutral",
+          "tr": "tarafsız",
+          "bs": "neutralno"
+        }
+      ]
+    }
+  ]
+}

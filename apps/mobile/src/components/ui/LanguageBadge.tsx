@@ -12,7 +12,7 @@ export function LanguageBadge({ code, showName = true, size = 'md' }: { code: La
   const { t } = useTranslation();
   const meta = LANGUAGES[code];
   const tile = size === 'lg' ? 48 : size === 'sm' ? 26 : 34;
-  const tint = { en: colors.chart[2], de: colors.chart[0], tr: colors.chart[1], bs: colors.chart[4] }[code];
+  const tint = { en: colors.chart[2], de: colors.chart[0], tr: colors.chart[1], bs: colors.chart[4], es: colors.chart[6] }[code];
   return (
     <View
       accessible

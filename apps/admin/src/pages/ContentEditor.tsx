@@ -3,7 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
-import { DataState, ErrorText, fmtDate, StatusBadge } from '../components/ui';
+import { DataState, ErrorText, fmtDate, LANGS, REQUIRED_LANGS, StatusBadge } from '../components/ui';
 import { api, ApiError } from '../lib/api';
 import { canCreate, canEdit, canReview, isAdmin, useAuth } from '../lib/auth';
 
@@ -180,9 +180,11 @@ function summarize(text: string): [string, string][] {
     const rows: [string, string][] = [];
     for (const [k, v] of Object.entries(d)) {
       if (Array.isArray(v)) rows.push([k, `${v.length}`]);
-      else if (v && typeof v === 'object' && ['en', 'de', 'tr', 'bs'].some((l) => l in v)) {
-        const langs = ['en', 'de', 'tr', 'bs'].filter((l) => typeof (v as Record<string, unknown>)[l] === 'string' && (v as Record<string, string>)[l]);
-        rows.push([k, langs.length === 4 ? '✓ en de tr bs' : `⚠ ${langs.join(' ') || '—'}`]);
+      else if (v && typeof v === 'object' && LANGS.some((l) => l in v)) {
+        const langs = LANGS.filter((l) => typeof (v as Record<string, unknown>)[l] === 'string' && (v as Record<string, string>)[l]);
+        // The target language itself may be absent; es is optional until the Spanish retrofit is done.
+        const complete = REQUIRED_LANGS.filter((l) => !langs.includes(l)).length <= 1;
+        rows.push([k, `${complete ? '✓' : '⚠'} ${langs.join(' ') || '—'}`]);
       } else if (typeof v === 'string' || typeof v === 'number') rows.push([k, String(v).slice(0, 60)]);
     }
     return rows;

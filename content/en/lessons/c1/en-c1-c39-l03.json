@@ -1,0 +1,288 @@
+{
+  "id": "en-c1-c39-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Verstehen, wie Diagramme in die Irre führen können, und sie kritisch lesen (für diesen Kurs geschrieben).",
+    "tr": "Grafiklerin nasıl yanıltabileceğini anlamak ve onları eleştirel okumak (bu kurs için yazıldı).",
+    "bs": "Razumjeti kako grafikoni mogu zavesti i čitati ih kritički (napisano za ovaj kurs)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-graph-axis",
+      "t": "axis",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Achse"
+        ],
+        "tr": [
+          "eksen"
+        ],
+        "bs": [
+          "osa"
+        ]
+      },
+      "ipa": "/ˈæksɪs/",
+      "example": {
+        "t": "Always check where the vertical axis starts.",
+        "translations": {
+          "de": "Prüfe immer, wo die senkrechte Achse beginnt.",
+          "tr": "Dikey eksenin nereden başladığını her zaman kontrol et.",
+          "bs": "Uvijek provjeri gdje počinje vertikalna osa."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Plural: axes /ˈæksiːz/.",
+        "tr": "Çoğul: axes /ˈæksiːz/.",
+        "bs": "Množina: axes /ˈæksiːz/."
+      },
+      "topic": "data-reports"
+    },
+    {
+      "id": "en-v-misleading-c1",
+      "t": "misleading",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "irreführend"
+        ],
+        "tr": [
+          "yanıltıcı"
+        ],
+        "bs": [
+          "obmanjujući"
+        ]
+      },
+      "example": {
+        "t": "The chart is technically accurate but misleading.",
+        "translations": {
+          "de": "Das Diagramm ist technisch korrekt, aber irreführend.",
+          "tr": "Grafik teknik olarak doğru ama yanıltıcı.",
+          "bs": "Grafikon je tehnički tačan, ali obmanjujući."
+        }
+      },
+      "register": "neutral",
+      "topic": "data-reports"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-cherry-pick",
+    "en-v-chart",
+    "en-v-statistics"
+  ],
+  "sentences": [],
+  "reading": {
+    "id": "en-c1-r-lie-with-graph",
+    "title": "How to Lie with a Graph",
+    "genre": "article",
+    "text": "This article was written for this course. The examples use invented numbers to illustrate common problems; they are not real data. The title echoes Darrell Huff's well-known 1954 book \"How to Lie with Statistics\".\n\nCharts are among the most persuasive tools in any report or presentation. A single glance seems to tell us whether things are getting better or worse. Precisely for that reason, they can also mislead – sometimes deliberately, more often through carelessness. Being able to spot the most common tricks is an essential skill for anyone who reads the news, works with data or makes decisions based on it.\n\nThe most familiar problem is the truncated axis. Imagine a bar chart showing that a fictional company's customer satisfaction rose from 81% to 84%. If the vertical axis starts at zero, the two bars look almost identical. If it starts at 80%, the second bar appears four times as tall as the first, and a modest improvement suddenly looks like a dramatic transformation. Neither chart is technically false, but the second invites a conclusion that the numbers do not support. Truncated axes are not always wrong – for some measurements, such as body temperature, small changes matter – but the reader should always check where the axis begins.\n\nA second technique is cherry-picking the time frame. A line showing house prices over three carefully chosen years may suggest a steady boom, while the same data over fifteen years might reveal a long period of stagnation with a short recent rise. Whoever chooses the start and end points has considerable power over the story the chart tells.\n\nThird, beware of charts that show raw numbers when proportions would be more meaningful. A headline claiming that \"accidents involving electric scooters have tripled\" sounds alarming, but if the number of scooters has increased tenfold over the same period, the risk per scooter may actually have fallen.\n\nFinally, correlation is not causation. Two lines that rise together – ice cream sales and sunburn cases, for example – may both be driven by a third factor, in this case sunny weather. Placing them on the same chart can create the impression of a causal link where none exists.\n\nNone of this means that charts should be distrusted. It means they should be read actively. Before accepting what a graph seems to say, it is worth asking a few simple questions: Where does the axis start? Why this time period? Are these absolute numbers or proportions? And is there anything else that could explain the pattern?",
+    "glossary": [
+      {
+        "t": "persuasive",
+        "translations": {
+          "de": "überzeugend",
+          "tr": "ikna edici",
+          "bs": "uvjerljiv"
+        }
+      },
+      {
+        "t": "truncated",
+        "translations": {
+          "de": "abgeschnitten|verkürzt",
+          "tr": "kesilmiş",
+          "bs": "skraćen|odsječen"
+        }
+      },
+      {
+        "t": "modest",
+        "translations": {
+          "de": "bescheiden|gering",
+          "tr": "mütevazı|küçük",
+          "bs": "skroman"
+        }
+      },
+      {
+        "t": "stagnation",
+        "translations": {
+          "de": "Stagnation",
+          "tr": "durgunluk",
+          "bs": "stagnacija"
+        }
+      },
+      {
+        "t": "raw numbers",
+        "translations": {
+          "de": "absolute Zahlen",
+          "tr": "ham sayılar",
+          "bs": "apsolutni brojevi"
+        }
+      },
+      {
+        "t": "tenfold",
+        "translations": {
+          "de": "zehnfach",
+          "tr": "on kat",
+          "bs": "deseterostruko"
+        }
+      },
+      {
+        "t": "causation",
+        "translations": {
+          "de": "Kausalität|Ursächlichkeit",
+          "tr": "nedensellik",
+          "bs": "uzročnost"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": "What is the main purpose of the article?",
+        "options": [
+          "To explain common ways charts can mislead and encourage readers to read them actively.",
+          "To argue that all charts are lies.",
+          "To teach how to draw beautiful charts.",
+          "To report real data about scooters and ice cream."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "Why can a truncated axis be misleading?",
+        "options": [
+          "It can make small differences look much larger than they are.",
+          "It always shows false numbers.",
+          "It hides the title of the chart.",
+          "It makes charts impossible to read."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": "In the scooter example, why might the risk per scooter have fallen?",
+        "options": [
+          "The number of scooters increased much more than the number of accidents.",
+          "Scooters became more expensive.",
+          "Fewer people reported accidents.",
+          "The accidents were not real."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "The article says truncated axes are always wrong.",
+        "options": [
+          {
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "de": "Der Text sagt, sie seien nicht immer falsch, z. B. bei der Körpertemperatur.",
+          "tr": "Metin bunların her zaman yanlış olmadığını söylüyor, ör. vücut ısısında.",
+          "bs": "Tekst kaže da nisu uvijek pogrešni, npr. kod tjelesne temperature."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "What explains the link between ice cream sales and sunburn cases?",
+        "options": [
+          "a third factor: sunny weather",
+          "ice cream causes sunburn",
+          "sunburn causes people to buy ice cream",
+          "a printing error"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "\"…cherry-picking the time frame.\" What does \"cherry-picking\" mean here?",
+        "options": [
+          "selecting only the data that supports a particular view",
+          "collecting fruit",
+          "choosing at random",
+          "using all the available data"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "truncated axis",
+          "right": "an axis that does not start at zero"
+        },
+        {
+          "left": "cherry-picking",
+          "right": "choosing only convenient data"
+        },
+        {
+          "left": "raw numbers",
+          "right": "absolute figures, not proportions"
+        },
+        {
+          "left": "correlation",
+          "right": "two things changing together"
+        },
+        {
+          "left": "causation",
+          "right": "one thing directly causing another"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "A fictional city claims: \"Bike thefts have doubled since 2020!\" Which question is most important to ask first?",
+      "options": [
+        "How has the number of bikes in the city changed?",
+        "What color are the bikes?",
+        "Who designed the chart?",
+        "Is the font easy to read?"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "open_question",
+      "task": {
+        "de": "Beschreibe in 80–100 Wörtern ein (erfundenes oder reales, aber allgemein formuliertes) Beispiel, wie ein Diagramm einen falschen Eindruck erwecken könnte, und welche Frage ein kritischer Leser stellen sollte.",
+        "tr": "Bir grafiğin nasıl yanlış bir izlenim yaratabileceğine dair (uydurma ya da gerçek ama genel ifade edilmiş) bir örneği ve eleştirel bir okurun hangi soruyu sorması gerektiğini 80–100 kelimeyle anlatın.",
+        "bs": "Opišite u 80–100 riječi (izmišljen ili stvaran, ali općenito formulisan) primjer kako bi grafikon mogao stvoriti pogrešan utisak i koje pitanje bi kritički čitalac trebao postaviti."
+      },
+      "minWords": 80,
+      "maxWords": 100,
+      "rubric": [
+        "task",
+        "coherence",
+        "vocabulary"
+      ],
+      "modelAnswer": "Imagine a fictional gym that advertises with a chart showing that its members lost twice as much weight as members of other gyms. The bars look impressive, but the chart only compares the first month after joining, when many people are especially motivated. A critical reader should ask why this particular time frame was chosen and what happened after six months or a year. It would also be worth asking how many members were included, because a small, carefully selected group could easily produce a misleading result.",
+      "checklist": [
+        {
+          "de": "Beispiel",
+          "tr": "örnek",
+          "bs": "primjer"
+        },
+        {
+          "de": "kritische Frage",
+          "tr": "eleştirel soru",
+          "bs": "kritičko pitanje"
+        }
+      ]
+    }
+  ]
+}

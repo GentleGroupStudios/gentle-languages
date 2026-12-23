@@ -5,10 +5,10 @@ Everything the App Store and Google Play listings need. Text files here are **dr
 ```text
 store-assets/
   generate-listings.cjs        # writes the listing.md files below and checks store length limits
-  ios/{en,de,tr,bs}/listing.md      # name, subtitle, promotional text, keywords, description
-  ios/{en,de,tr,bs}/screenshots/    # (captured, see below)
-  android/{en,de,tr,bs}/listing.md  # title, short + full description
-  android/{en,de,tr,bs}/screenshots/
+  ios/{en,de,tr,bs,es}/listing.md      # name, subtitle, promotional text, keywords, description
+  ios/{en,de,tr,bs,es}/screenshots/    # (captured, see below)
+  android/{en,de,tr,bs,es}/listing.md  # title, short + full description
+  android/{en,de,tr,bs,es}/screenshots/
   marketing/brand/*.svg        # source artwork: icon, adaptive icon layers, splash, feature graphic
   marketing/brand/png/         # rendered PNGs (node scripts/render-brand.mjs)
 ```

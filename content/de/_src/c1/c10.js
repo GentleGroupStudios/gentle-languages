@@ -53,13 +53,13 @@ Was folgt daraus? Ein Verbot bestimmter Wörter wäre weder möglich noch wünsc
     ],
   },
   3: {
-    i: "Registers: versterben – sterben – abkratzen. // Dil düzeyleri: versterben – sterben – abkratzen. // Registri: versterben – sterben – abkratzen.",
-    g: ['de-g-stylistic-registers', "Four levels: gehoben (versterben, speisen), neutral (sterben, essen), umgangssprachlich (draufgehen, futtern), salopp/derb (abkratzen). // Dört düzey. // Četiri nivoa.",
+    i: "Registers: versterben – sterben – den Löffel abgeben. // Dil düzeyleri: versterben – sterben – den Löffel abgeben. // Registri: versterben – sterben – den Löffel abgeben.",
+    g: ['de-g-stylistic-registers', "Four levels: gehoben (versterben, speisen), neutral (sterben, essen), umgangssprachlich (draufgehen, futtern), salopp/derb (den Löffel abgeben). // Dört düzey. // Četiri nivoa.",
       [['Die Gäste werden gebeten, im Foyer zu speisen.', "Guests are kindly asked to dine in the foyer. // Konukların fuayede yemek yemeleri rica olunur. // Gosti se mole da objeduju u foajeu."]]],
     v: [w('gehoben', 'adjective', "elevated (register) // üst düzey (dil) // uzvišen (registar)"), w('salopp', 'adjective', "slangy, casual // laubali, argo // ležeran|žargonski"), vb('versterben', 'verstirbt|verstarb|ist verstorben', "to pass away // vefat etmek // preminuti", { reg: 'formal' })],
     s: [s('Er verstarb im Alter von 92 Jahren in seiner Heimatstadt.', "He passed away at the age of 92 in his hometown. // 92 yaşında memleketinde vefat etti. // Preminuo je u 92. godini u svom rodnom gradu.", 'verstarb')],
     x: [
-      O('sentence_ordering', 'Ordnen Sie von gehoben nach salopp.', 'entschlafen || versterben || sterben || draufgehen || abkratzen', { unit: 'word' }),
+      O('sentence_ordering', 'Ordnen Sie von gehoben nach salopp.', 'entschlafen || versterben || sterben || draufgehen || den Löffel abgeben', { unit: 'word' }),
       C('synonym_selection', 'Gehobenes Synonym für „wohnen“:', ['residieren', 'hausen', 'pennen'], 0),
       C('vocabulary_in_context', 'In einer Hotelbroschüre: „Im Restaurant können Sie in elegantem Ambiente ___.“', ['speisen', 'futtern', 'mampfen'], 0),
       K('word_categorization', [['gehoben', ['sich begeben', 'erwerben', 'erhalten']], ['umgangssprachlich', ['abhauen', 'kriegen', 'sich was holen']]]),
