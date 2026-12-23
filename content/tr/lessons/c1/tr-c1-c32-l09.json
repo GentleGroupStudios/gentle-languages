@@ -1,0 +1,222 @@
+{
+  "id": "tr-c1-c32-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: reciting and commenting – read an original example poem aloud with good phrasing (durak, stress, pauses), then give a short commentary.",
+    "de": "Sprechen: vortragen und kommentieren.",
+    "bs": "Govor: recitovanje i komentar."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-okuyus",
+      "t": "okuyuş",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "reading",
+          "recitation (manner)"
+        ],
+        "de": [
+          "der Vortrag",
+          "Vortrag",
+          "die Lesart",
+          "Lesart"
+        ],
+        "bs": [
+          "način čitanja",
+          "recitacija"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ezberden-okumak",
+      "t": "ezberden okumak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to recite from memory"
+        ],
+        "de": [
+          "auswendig vortragen"
+        ],
+        "bs": [
+          "recitovati napamet"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-vurgulama",
+      "t": "vurgulama",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "emphasising",
+          "stressing"
+        ],
+        "de": [
+          "die Betonung",
+          "Betonung"
+        ],
+        "bs": [
+          "naglašavanje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-toplumcu-siir",
+    "tr-v-garip-akimi",
+    "tr-v-ikinci-yeni"
+  ],
+  "sentences": [
+    {
+      "t": "Oyuncunun okuyuşu, şiire bambaşka bir derinlik kattı.",
+      "translations": {
+        "en": [
+          "The actor's reading gave the poem a completely different depth."
+        ],
+        "de": [
+          "Der Vortrag verlieh Tiefe."
+        ],
+        "bs": [
+          "Glumčevo čitanje dalo je pjesmi sasvim drugačiju dubinu."
+        ]
+      },
+      "focus": "okuyuşu"
+    },
+    {
+      "t": "Öğrenciler, sevdikleri bir şiiri ezberden okudu.",
+      "translations": {
+        "en": [
+          "The students recited a poem they liked from memory."
+        ],
+        "de": [
+          "Trugen auswendig vor."
+        ],
+        "bs": [
+          "Učenici su napamet recitovali pjesmu koja im se sviđa."
+        ]
+      },
+      "focus": "ezberden okudu"
+    },
+    {
+      "t": "Yanlış kelimeyi vurgulamak, dizenin anlamını değiştirebilir.",
+      "translations": {
+        "en": [
+          "Stressing the wrong word can change the meaning of the line."
+        ],
+        "de": [
+          "Falsche Betonung."
+        ],
+        "bs": [
+          "Naglašavanje pogrešne riječi može promijeniti značenje stiha."
+        ]
+      },
+      "focus": "vurgulamak"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Sessiz sokaklarda sabah serinliği, / Valizimde annemin sesi. / Gidiyorum, ardımda bir rüzgâr, / Söyle, kim kalır geride?"
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "After reading the poem aloud, comment on it for about 60 seconds: theme, one image, one sound effect and how you chose your pauses.",
+        "de": "Kommentiere das Gedicht.",
+        "bs": "Komentariši pjesmu."
+      },
+      "modelAnswer": "Okuduğum şiir, bir ayrılık anını anlatıyor. Şiirin en güçlü imgesi bence \"Valizimde annemin sesi\" dizesi; çünkü bir valize ses sığmaz, ama şair annesinin sözlerini yanında taşıdığını böyle anlatıyor. İlk dizedeki \"s\" sesleri, rüzgâr gibi bir etki yaratıyor; bu yüzden o dizeyi yavaş ve alçak sesle okudum. \"Gidiyorum\" kelimesinden sonra kısa bir duraklama yaptım, çünkü karar anının ağırlığını hissettirmek istedim. Son dizeyi ise soru tonlamasıyla, ama cevap beklemeden okudum; şiir orada açık kalıyor.",
+      "expected": [
+        "theme // Thema // tema",
+        "image and sound // Bild und Klang // slika i zvuk",
+        "reading choices // Vortragsentscheidungen // izbori pri čitanju"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "Where would a reader best pause in \"Gidiyorum, ardımda bir rüzgâr\"?",
+        "de": "Wo pausieren?",
+        "bs": "Gdje zastati?"
+      },
+      "options": [
+        {
+          "en": "after \"Gidiyorum\" (at the comma)",
+          "de": "nach „Gidiyorum“",
+          "bs": "nakon „Gidiyorum“"
+        },
+        {
+          "en": "after \"bir\"",
+          "de": "nach „bir“",
+          "bs": "nakon „bir“"
+        },
+        {
+          "en": "nowhere",
+          "de": "nirgends",
+          "bs": "nigdje"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Poetry club: after your reading, a member asks about your interpretation and your reading choices. Answer and ask for their view.",
+        "de": "Fragen im Lyrikclub.",
+        "bs": "Pitanja u pjesničkom klubu."
+      },
+      "turns": [
+        {
+          "speaker": "Kulüp üyesi",
+          "t": "Son dizeyi neden yükselen bir tonla değil de alçak sesle okudun?",
+          "translations": {
+            "en": "Why did you read the last line in a low voice rather than with a rising tone?",
+            "de": "Warum leise?",
+            "bs": "Zašto si posljednji stih pročitao tiho, a ne uzlaznom intonacijom?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Kulüp üyesi",
+          "t": "Sence bu şiir yalnızca bir yerden ayrılmayı mı anlatıyor?",
+          "translations": {
+            "en": "Do you think this poem is only about leaving a place?",
+            "de": "Nur über das Weggehen?",
+            "bs": "Misliš li da ova pjesma govori samo o odlasku iz nekog mjesta?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "reverse_translation",
+      "question": {
+        "en": "Stressing the wrong word can change the meaning of a line.",
+        "de": "Falsche Betonung ändert die Bedeutung.",
+        "bs": "Pogrešan naglasak mijenja značenje."
+      },
+      "options": [
+        "Yanlış kelimeyi vurgulamak, dizenin anlamını değiştirebilir.",
+        "Yanlış kelime, dizeyi vurgular.",
+        "Dize, kelimenin anlamını yanlış vurgular."
+      ],
+      "correct": 0
+    }
+  ]
+}

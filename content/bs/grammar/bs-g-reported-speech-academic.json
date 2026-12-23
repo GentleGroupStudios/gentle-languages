@@ -1,0 +1,150 @@
+{
+  "id": "bs-g-reported-speech-academic",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "syntax",
+  "title": {
+    "en": "Reporting sources: prema autoru, kako navodi, autorica ističe",
+    "de": "Quellen wiedergeben",
+    "tr": "Kaynak aktarma"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "When you report what others have written, the **reporting verb** shows your stance:\n\n| stance | verbs |\n|---|---|\n| neutral | *navodi, kaže, piše, opisuje, iznosi, objašnjava* |\n| the writer accepts it | *pokazuje, dokazuje, ističe, naglašava, utvrđuje* |\n| distance / doubt | *tvrdi, smatra, misli, pretpostavlja, navodno* |\n| disagreement | *osporava, odbacuje, kritikuje* |\n\n**Frames:** *Prema X-u* (dat.), *Prema mišljenju X-a* (gen.), *Kako navodi X*, *Po riječima X-a*, *X ističe da …*, *U X-ovom radu (2020) navodi se da …*.\n\n**Tense:** after *da* keep the original tense; Bosnian does not shift tenses as English does: *Autor je napisao da je problem ozbiljan.*\n\n**Quotation vs. paraphrase:** a direct quotation goes in „…“ with a page reference; a paraphrase is in your own words but still needs the source. Never present an invented quotation as real.",
+    "de": "Das **redeeinleitende Verb** zeigt die Haltung: neutral *navodi, kaže, opisuje*; zustimmend *pokazuje, ističe, naglašava*; distanziert *tvrdi, smatra, navodno*; ablehnend *osporava, odbacuje*. Rahmen: *Prema X-u, Prema mišljenju X-a, Kako navodi X, Po riječima X-a*. Nach *da* bleibt die Zeit wie im Original (keine Zeitverschiebung). Zitat in „…“ mit Seitenangabe; Paraphrase auch mit Quelle. Nie erfundene Zitate als echt ausgeben.",
+    "tr": "**Aktarma fiili** tutumu gösterir: tarafsız *navodi, kaže, opisuje*; onaylayan *pokazuje, ističe, naglašava*; mesafeli *tvrdi, smatra, navodno*; karşı çıkan *osporava, odbacuje*. Kalıplar: *Prema X-u, Prema mišljenju X-a, Kako navodi X, Po riječima X-a*. *da*’dan sonra zaman aynı kalır. Doğrudan alıntı „…“ içinde ve sayfa numarasıyla; başka sözcüklerle aktarımda da kaynak gerekir. Uydurma alıntıyı gerçekmiş gibi sunmayın."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Prema + dative",
+        "de": "Prema + Dativ",
+        "tr": "Prema + yönelme hâli"
+      },
+      "body": {
+        "en": "Prema autorici, Prema Andriću …",
+        "de": "laut …",
+        "tr": "… göre"
+      },
+      "examples": [
+        {
+          "t": "Prema autorici, reforma nije postigla ciljeve.",
+          "translations": {
+            "en": "According to the author, the reform did not reach its goals.",
+            "de": "Laut der Autorin hat die Reform ihre Ziele verfehlt.",
+            "tr": "Yazara göre reform hedeflerine ulaşmadı."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Stance verbs",
+        "de": "Haltungsverben",
+        "tr": "Tutum fiilleri"
+      },
+      "body": {
+        "en": "tvrdi (distance) vs. pokazuje (acceptance)",
+        "de": "tvrdi (Distanz) vs. pokazuje (Zustimmung)",
+        "tr": "tvrdi (mesafe) – pokazuje (kabul)"
+      },
+      "examples": [
+        {
+          "t": "Autor tvrdi da je čitanje u krizi, ali to ne potkrepljuje podacima.",
+          "translations": {
+            "en": "The author claims reading is in crisis but does not back it up with data.",
+            "de": "Der Autor behauptet …, belegt es aber nicht.",
+            "tr": "Yazar okumanın krizde olduğunu iddia ediyor ama verilerle desteklemiyor."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No tense shift",
+        "de": "Keine Zeitverschiebung",
+        "tr": "Zaman kayması yok"
+      },
+      "body": {
+        "en": "Rekla je da je umorna = She said she was tired.",
+        "de": "Sie sagte, sie sei müde.",
+        "tr": "Yorgun olduğunu söyledi."
+      },
+      "examples": [
+        {
+          "t": "Autor je naveo da podaci nisu potpuni.",
+          "translations": {
+            "en": "The author stated that the data were not complete.",
+            "de": "Der Autor gab an, die Daten seien unvollständig.",
+            "tr": "Yazar verilerin eksik olduğunu belirtti."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Prema autora, …",
+      "right": "Prema autoru, …",
+      "explanation": {
+        "en": "Prema takes the dative.",
+        "de": "Prema + Dativ.",
+        "tr": "Prema yönelme hâli alır."
+      }
+    },
+    {
+      "wrong": "Autor dokazuje da … (for an unproven opinion)",
+      "right": "Autor tvrdi / smatra da …",
+      "explanation": {
+        "en": "Dokazuje means the claim is proven.",
+        "de": "dokazuje = bewiesen.",
+        "tr": "dokazuje kanıtlanmış demektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Prema ___ (Selimović), šutnja nije nevinost.",
+      "options": [
+        "Selimoviću",
+        "Selimovića",
+        "Selimovićem"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which verb shows that the writer doubts the claim?",
+        "de": "Welches Verb zeigt Zweifel?",
+        "tr": "Hangi fiil şüpheyi gösterir?"
+      },
+      "options": [
+        "Autor tvrdi da je to jedini uzrok.",
+        "Autor pokazuje da je to jedini uzrok.",
+        "Autor utvrđuje da je to jedini uzrok."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Report: Hodžić: “Uzorak je premali.” → Kako navodi …",
+        "de": "Gib wieder:",
+        "tr": "Aktarın:"
+      },
+      "answers": [
+        "Kako navodi Hodžić, uzorak je premali."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-reported-speech-advanced",
+    "bs-g-hedging",
+    "bs-g-academic-style"
+  ]
+}

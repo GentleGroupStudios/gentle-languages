@@ -1,0 +1,179 @@
+{
+  "id": "tr-c1-c02-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: explaining a study simply to a non-expert – what, how, result, what it does not mean.",
+    "de": "Sprechen: eine Studie einfach erklären.",
+    "bs": "Govor: jednostavno objasniti studiju."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-yanlis-anlasilmasin",
+      "t": "yanlış anlaşılmasın",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "don't get me wrong",
+          "to avoid misunderstanding"
+        ],
+        "de": [
+          "damit kein Missverständnis entsteht"
+        ],
+        "bs": [
+          "da se ne shvati pogrešno"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-bir-baska-deyisle",
+      "t": "bir başka deyişle",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in other words"
+        ],
+        "de": [
+          "mit anderen Worten"
+        ],
+        "bs": [
+          "drugim riječima"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-kisacasi",
+    "tr-v-dna-onarimi",
+    "tr-v-biyokimyaci"
+  ],
+  "sentences": [
+    {
+      "t": "Kısacası, ilaç bazı hastalarda işe yarıyor ama herkeste değil.",
+      "translations": {
+        "en": [
+          "In short, the drug works for some patients but not for everyone."
+        ],
+        "de": [
+          "Kurz gesagt: Es wirkt nicht bei allen."
+        ],
+        "bs": [
+          "Ukratko, lijek djeluje kod nekih pacijenata, ali ne kod svih."
+        ]
+      },
+      "focus": "Kısacası"
+    },
+    {
+      "t": "Yanlış anlaşılmasın, kahve içmeyi bırakın demiyorum.",
+      "translations": {
+        "en": [
+          "Don't get me wrong, I'm not saying you should stop drinking coffee."
+        ],
+        "de": [
+          "Ich sage nicht: Hören Sie auf mit Kaffee."
+        ],
+        "bs": [
+          "Da se ne shvati pogrešno, ne kažem da prestanete piti kafu."
+        ]
+      },
+      "focus": "Yanlış anlaşılmasın"
+    },
+    {
+      "t": "Bir başka deyişle, bulgular yalnızca fareler için geçerli.",
+      "translations": {
+        "en": [
+          "In other words, the findings apply only to mice."
+        ],
+        "de": [
+          "Mit anderen Worten: nur für Mäuse."
+        ],
+        "bs": [
+          "Drugim riječima, nalazi vrijede samo za miševe."
+        ]
+      },
+      "focus": "Bir başka deyişle"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the explanation.",
+        "de": "Ordne die Erklärung.",
+        "bs": "Poredaj objašnjenje."
+      },
+      "items": [
+        "Araştırmacılar seksen öğrenciyi iki gruba ayırmış.",
+        "Bir grup kısa bir uyku çekmiş, diğeri belgesel izlemiş.",
+        "Akşam yapılan testte uyuyanlar daha çok kelime hatırlamış.",
+        "Kısacası kısa uyku hafızaya yardımcı olabilir.",
+        "Yanlış anlaşılmasın, bu küçük bir çalışma ve kesin bir kanıt değil."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Your grandmother asks: \"Yani her gün öğlen uyursam bunama olmaz mı?\" Best answer?",
+        "de": "Beste Antwort?",
+        "bs": "Najbolji odgovor?"
+      },
+      "options": [
+        "Bunu söyleyemeyiz nine; araştırma gençlerle ve hatırlamayla ilgiliydi. Ama dinlenmek her yaşta iyi gelir.",
+        "Evet, kesinlikle olmaz.",
+        "Bilim insanları bunu kanıtladı."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Explain to a friend, in plain Turkish (about 1 minute), a study you read about (real or from this chapter): who did what, what they found, and one thing it does NOT show. Use kısacası, bir başka deyişle and yanlış anlaşılmasın.",
+        "de": "Erkläre einem Freund eine Studie (ca. 1 Min.).",
+        "bs": "Objasni prijatelju studiju (oko 1 min)."
+      },
+      "modelAnswer": "Geçen gün ilginç bir şey okudum. Bir üniversitede seksen öğrenciyle bir deney yapmışlar. Öğrenciler önce kelime öğrenmiş, sonra yarısı yirmi dakika uyumuş, diğer yarısı belgesel izlemiş. Akşam test yapınca uyuyanların daha çok kelime hatırladığı ortaya çıkmış. Kısacası, kısa bir uyku öğrendiklerimizi korumaya yardımcı olabilir. Bir başka deyişle, sınavdan önce biraz dinlenmek kötü bir fikir değil. Ama yanlış anlaşılmasın: Bu küçük bir çalışma, sadece gençlerle yapılmış ve uykunun hafızayı nasıl etkilediğini açıklamıyor.",
+      "expected": [
+        "kısacası",
+        "bir başka deyişle",
+        "yanlış anlaşılmasın"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "Tekrarlanabilirlik, bilimsel yöntemin vazgeçilmez bir parçasıdır."
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You must explain a complex study on local TV in 30 seconds. What do you prioritise?",
+        "de": "30 Sekunden im Fernsehen.",
+        "bs": "30 sekundi na TV-u."
+      },
+      "options": [
+        {
+          "en": "one clear main finding, one analogy and one honest limitation",
+          "de": "ein Hauptergebnis, eine Analogie, eine Einschränkung",
+          "bs": "jedan glavni nalaz, jedna analogija, jedno ograničenje"
+        },
+        {
+          "en": "all the statistics",
+          "de": "alle Statistiken",
+          "bs": "sve statistike"
+        },
+        {
+          "en": "technical terms to sound expert",
+          "de": "Fachbegriffe",
+          "bs": "stručne termine"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

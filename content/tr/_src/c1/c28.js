@@ -1,0 +1,266 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { fin } = require('./_x');
+
+// C1 c28 — Sanat Eleştirisi (stylistic-word-order). Painter Leyla Ersoy, her exhibition, the museum, the curator and the dialogue are fictional.
+const ch = {
+  1: {
+    i: 'Art vocabulary: canvas, oil and watercolour, sculpture, installation, abstract vs. figurative, brushstroke. // Kunstwortschatz. // Vokabular umjetnosti.',
+    r: 'eser sergi elestirmen akim ozgun',
+    v: [
+      n('tuval', 'canvas // die Leinwand // platno'),
+      ph('yağlı boya', 'oil paint|oil painting // die Ölfarbe|das Ölgemälde // uljana boja|ulje na platnu'),
+      n('suluboya', 'watercolour // das Aquarell // akvarel'),
+      n('heykel', 'sculpture|statue // die Skulptur|Statue // skulptura|kip'),
+      n('enstalasyon', 'installation (art) // die Installation // instalacija'),
+      adj('soyut', 'abstract // abstrakt // apstraktan'),
+      adj('figüratif', 'figurative // figurativ // figurativan'),
+      ph('fırça darbesi', 'brushstroke // der Pinselstrich // potez kistom'),
+    ],
+    s: [
+      s('Sanatçı, büyük boyutlu tuvallerde çalışmayı tercih ediyor.', 'The artist prefers to work on large canvases. // Große Leinwände. // Umjetnica radije radi na platnima velikog formata.', 'tuvallerde'),
+      s('Yağlı boya kuruması uzun sürdüğü için ressama düzeltme imkânı tanır.', 'Because oil paint takes a long time to dry, it allows the painter to make corrections. // Ölfarbe trocknet langsam. // Pošto se uljana boja dugo suši, slikaru omogućava ispravke.', 'Yağlı boya'),
+      s('Suluboya resimlerde kâğıdın beyazı da ışık gibi kullanılır.', 'In watercolours, the white of the paper is also used like light. // Im Aquarell. // U akvarelima se bjelina papira koristi i kao svjetlost.', 'Suluboya'),
+      s('Meydandaki bronz heykel, şehrin simgelerinden biri olmuş.', 'The bronze statue in the square has become one of the city\'s symbols. // Die Bronzestatue. // Bronzana skulptura na trgu postala je jedan od simbola grada.', 'heykel'),
+      s('Salonun ortasındaki enstalasyon, izleyiciyi aynaların arasında dolaşmaya davet ediyor.', 'The installation in the middle of the hall invites viewers to walk among mirrors. // Die Installation. // Instalacija u sredini sale poziva posmatrača da šeta među ogledalima.', 'enstalasyon'),
+      s('Soyut resimde biçimler, gerçek nesneleri taklit etmek zorunda değildir.', 'In abstract painting, forms don\'t have to imitate real objects. // In der abstrakten Malerei. // U apstraktnom slikarstvu oblici ne moraju oponašati stvarne predmete.', 'Soyut'),
+      s('Ressam, soyut dönemden sonra yeniden figüratif resme döndü.', 'After her abstract period, the painter returned to figurative painting. // Zurück zur figurativen Malerei. // Nakon apstraktnog perioda slikarka se vratila figurativnom slikarstvu.', 'figüratif'),
+      s('Hızlı ve kalın fırça darbeleri, tabloya güçlü bir hareket duygusu katıyor.', 'Fast, thick brushstrokes give the painting a strong sense of movement. // Schnelle, dicke Pinselstriche. // Brzi i debeli potezi kistom daju slici snažan osjećaj pokreta.', 'fırça darbeleri'),
+    ],
+    x: [
+      M('word_matching', [['tuval', 'canvas // Leinwand // platno'], ['suluboya', 'watercolour // Aquarell // akvarel'], ['heykel', 'sculpture // Skulptur // skulptura'], ['enstalasyon', 'installation // Installation // instalacija'], ['fırça darbesi', 'brushstroke // Pinselstrich // potez kistom']]),
+      C('antonym_selection', 'Opposite of "soyut" in painting? // Gegenteil? // Suprotno?', ['figüratif', 'suluboya', 'kalın'], 0),
+      K('word_categorization', [['materials and techniques // Materialien und Techniken // materijali i tehnike', ['yağlı boya', 'suluboya', 'tuval']], ['kinds of work // Werkarten // vrste djela', ['heykel', 'enstalasyon', 'portre']]]),
+      Z('fill_blank', 'Bronz bir ___ için önce kilden bir model yapılır. · Bu tabloda tek tek ___ darbeleri bile görülebiliyor.', ['heykel :: heykel,tuval,suluboya', 'fırça :: fırça,boya,tuval']),
+      C('contextual_vocabulary', '"Tabloda tanınabilir hiçbir nesne yok; yalnızca renk alanları ve çizgiler var." The painting is… // Das Bild ist … // Slika je…', ['soyut', 'figüratif', 'gerçekçi'], 0),
+    ],
+  },
+  2: {
+    i: 'Reading: a newspaper review of a (fictional) retrospective – description, interpretation, evaluation; how the critic balances praise and criticism. // Lesen: Rezension einer fiktiven Retrospektive. // Čitanje: recenzija izmišljene retrospektive.',
+    v: [
+      n('küratör', 'curator // der Kurator // kustos'),
+      n('retrospektif', 'retrospective (exhibition) // die Retrospektive // retrospektiva'),
+      ph('çağdaş sanat', 'contemporary art // die zeitgenössische Kunst // savremena umjetnost'),
+      ph('kavramsal sanat', 'conceptual art // die Konzeptkunst // konceptualna umjetnost'),
+      adj('kışkırtıcı', 'provocative // provokativ // provokativan'),
+    ],
+    s: [
+      s('Serginin küratörü, eserleri kronolojik değil tematik bir düzende sergilemiş.', 'The exhibition\'s curator has displayed the works in a thematic rather than chronological order. // Thematisch statt chronologisch. // Kustos izložbe izložio je djela tematskim, a ne hronološkim redom.', 'küratörü'),
+      s('Retrospektif, sanatçının kırk yıllık üretimini tek bir çatı altında topluyor.', 'The retrospective brings together forty years of the artist\'s work under one roof. // Vierzig Jahre Schaffen. // Retrospektiva pod jednim krovom okuplja četrdeset godina umjetničinog stvaralaštva.', 'Retrospektif'),
+      s('Çağdaş sanat, izleyiciden çoğu zaman etkin bir katılım bekler.', 'Contemporary art often expects active participation from the viewer. // Erwartet aktive Teilnahme. // Savremena umjetnost često od posmatrača očekuje aktivno učešće.', 'Çağdaş sanat'),
+      s('Kavramsal sanatta fikir, nesnenin kendisinden daha önemli sayılır.', 'In conceptual art the idea is considered more important than the object itself. // Die Idee zählt mehr. // U konceptualnoj umjetnosti ideja se smatra važnijom od samog predmeta.', 'Kavramsal sanatta'),
+      s('Sanatçının kışkırtıcı işleri, açılış gecesinde hararetli tartışmalara yol açtı.', 'The artist\'s provocative works caused heated debates on the opening night. // Provokative Arbeiten. // Umjetnikovi provokativni radovi izazvali su žustre rasprave na večeri otvaranja.', 'kışkırtıcı'),
+    ],
+    rd: rd('Kıyıya Vuran Sessizlik: Leyla Ersoy Retrospektifi Üzerine', 'article',
+      '(Bu kurgusal bir sergi eleştirisidir. Ressam Leyla Ersoy, sergi ve müze uydurmadır.)\n\nKurgusal Kıyı Müzesi\'nde açılan "Sessiz Kıyılar", Leyla Ersoy\'un kırk yıla yayılan üretimini ilk kez bu kapsamda bir araya getiriyor. Serginin küratörü, eserleri kronolojik bir çizgide dizmek yerine "Su", "Bekleyiş" ve "Kalabalık" adlı üç tematik bölüme ayırmayı seçmiş. Bu tercih, ilk bakışta izleyicinin kafasını karıştırabilir; ne var ki salonlar arasında dolaştıkça, ressamın yıllar içinde aynı sorulara farklı biçimlerde nasıl döndüğü çok daha açık biçimde görülüyor.\n\nSerginin en güçlü bölümü kuşkusuz "Su". Ersoy\'un seksenli yıllarda yaptığı figüratif liman resimleri, yerini doksanlarda neredeyse tamamen soyut, mavi ve gri tonlarda geniş renk alanlarına bırakıyor. İlginç olan, bu dönüşümün bir kopuş değil, bir damıtma gibi hissettirmesi: İlk resimlerdeki balıkçı tekneleri kaybolmuş, ama dalganın ritmi kalın ve sabırlı fırça darbelerinde yaşamaya devam ediyor. Özellikle "Gece Feneri" adlı büyük yağlı boya tablo, sınırlı bir renk paletiyle ne kadar derin bir atmosfer yaratılabileceğinin ustalıklı bir örneği.\n\n"Bekleyiş" bölümü ise aynı ölçüde ikna edici değil. Ersoy\'un iki binli yıllarda denediği enstalasyonlar – bavullardan, eski fotoğraflardan ve kum dolu cam kutulardan oluşan düzenlemeler – göç ve ayrılık gibi önemli temalara değiniyor; ancak resimlerdeki incelikli anlatımın yanında zaman zaman fazla açık, hatta öğretici kalıyor. İzleyiciye düşünecek alan bırakmak yerine, ne hissetmesi gerektiğini söylüyor gibiler.\n\nSon salondaki "Kalabalık" serisi, ressamın son dönemde figüre yeniden döndüğünü gösteriyor. Silik yüzlerle dolu bu tuvaller, büyük şehirdeki anonimliği hem şefkatli hem de ürkütücü bir dille anlatıyor. Bu resimlerin, sergiyi açan liman manzaralarıyla sessiz bir diyalog kurduğunu söylemek abartı olmaz.\n\nSonuç olarak "Sessiz Kıyılar", bazı inişlere rağmen, kendi yolunu ısrarla ve tutarlılıkla çizmiş bir sanatçıyı tanımak için kaçırılmaması gereken bir sergi. Tavsiyem şu: Salonları acele etmeden gezin ve "Gece Feneri"nin karşısında birkaç dakika durun.',
+      null,
+      [
+        q('main_idea', 'Eleştirmenin sergi hakkındaki genel yargısı nedir?', ['Bazı zayıf yönlerine rağmen görülmeye değer, güçlü bir sergi', 'Tamamen başarısız bir sergi', 'Yalnızca enstalasyonları ilginç bir sergi'], 0),
+        q('specific_information', 'Küratör eserleri nasıl düzenlemiş?', ['Üç tematik bölüm hâlinde', 'Kronolojik sırayla', 'Boyutlarına göre'], 0),
+        q('mc_comprehension', 'Eleştirmene göre figüratiften soyuta geçiş nasıl bir süreç?', ['Bir kopuştan çok bir damıtma', 'Ani ve anlamsız bir kopuş', 'Ticari bir karar'], 0),
+        q('mc_comprehension', 'Eleştirmen "Bekleyiş" bölümündeki enstalasyonları neden eleştiriyor?', ['Fazla açık ve öğretici olup izleyiciye düşünecek alan bırakmadıkları için', 'Çok küçük oldukları için', 'Göç temasını hiç ele almadıkları için'], 0),
+        q('contextual_vocabulary', '"Damıtma" kelimesi metinde ne anlamda kullanılıyor?', ['Gereksiz ayrıntıları atıp özü korumak', 'Suyu kaynatmak', 'Resmi silmek'], 0),
+        q('true_false', 'Eleştirmen, okuyuculara "Gece Feneri"nin önünde biraz durmalarını öneriyor.', ['Doğru', 'Yanlış'], 0),
+      ],
+      [['damıtma', 'distillation // Destillation // destilacija'], ['kopuş', 'rupture, break // Bruch // prekid, raskid'], ['ikna edici', 'convincing // überzeugend // uvjerljiv'], ['silik', 'faint, blurred // verwischt // blijed, nejasan'], ['ürkütücü', 'unsettling // beunruhigend // zastrašujući'], ['iniş', 'low point (lit. descent) // Tiefpunkt // pad, slabija tačka']]),
+    x: [
+      K('word_categorization', [['praise // Lob // pohvala', ['ustalıklı bir örnek', 'en güçlü bölüm', 'kaçırılmaması gereken']], ['criticism // Kritik // kritika', ['aynı ölçüde ikna edici değil', 'fazla açık, hatta öğretici', 'bazı inişler']]]),
+      O('sentence_ordering', 'Order the parts of the review. // Ordne die Teile. // Poredaj dijelove recenzije.', 'Sergiyi ve düzenini tanıtma || En güçlü bölümü değerlendirme || Zayıf bölümü eleştirme || Son bölümü yorumlama || Genel yargı ve tavsiye'),
+      C('long_reading', 'Which painting does the critic single out as masterly? // Welches Bild hebt der Kritiker hervor? // Koju sliku kritičar izdvaja?', ['"Gece Feneri"', '"Kalabalık"', '"Bekleyiş"'], 0),
+      M('definition_matching', [['retrospektif', 'bir sanatçının uzun dönemli üretimini bir arada sunan sergi'], ['küratör', 'sergiyi kavramsal olarak tasarlayan ve düzenleyen kişi'], ['enstalasyon', 'mekânla birlikte düşünülen, çeşitli nesnelerden oluşan sanat düzenlemesi'], ['figüratif', 'tanınabilir figürleri ve nesneleri betimleyen']]),
+    ],
+  },
+  3: {
+    i: 'Grammar: evaluative language – graded adjectives (vasat, sığ, derinlikli, ustalıklı), evaluative adverbs (ustalıkla, ne yazık ki, şaşırtıcı biçimde) and where to place them for effect. // Grammatik: wertende Sprache. // Gramatika: evaluativni jezik.',
+    v: [
+      adj('vasat', 'mediocre // mittelmäßig // osrednji'),
+      adj('sığ', 'shallow|superficial // seicht|oberflächlich // plitak|površan'),
+      adj('derinlikli', 'profound|in-depth // tiefgründig // dubok|promišljen'),
+      adj('ustalıklı', 'masterly|skilful // meisterhaft // majstorski'),
+      adj('özensiz', 'careless|sloppy // nachlässig // nemaran|aljkav'),
+    ],
+    s: [
+      s('Teknik açıdan kusursuz, ama duygusal açıdan vasat bir sergiydi.', 'It was a technically flawless but emotionally mediocre exhibition. // Emotional mittelmäßig. // Bila je to tehnički besprijekorna, ali emocionalno osrednja izložba.', 'vasat'),
+      s('Göç gibi karmaşık bir konuyu bu kadar sığ bir biçimde ele almak hayal kırıklığı yaratıyor.', 'Dealing with such a complex topic as migration in such a shallow way is disappointing. // So oberflächlich. // Razočaravajuće je tako složenu temu kao što je migracija obraditi tako površno.', 'sığ'),
+      s('Yönetmen, yalnızlığı derinlikli bir dille anlatıyor.', 'The director portrays loneliness in a profound way. // Tiefgründig. // Režiser na dubok način prikazuje usamljenost.', 'derinlikli'),
+      s('Işık ve gölgenin ustalıklı kullanımı, sahneye neredeyse tiyatral bir hava katıyor.', 'The masterly use of light and shadow gives the scene an almost theatrical air. // Meisterhafter Einsatz. // Majstorska upotreba svjetla i sjene daje sceni gotovo teatralnu atmosferu.', 'ustalıklı'),
+      s('Katalogdaki özensiz çeviriler, serginin genel kalitesini gölgeliyor.', 'The careless translations in the catalogue overshadow the exhibition\'s overall quality. // Nachlässige Übersetzungen. // Nemarni prijevodi u katalogu zasjenjuju opći kvalitet izložbe.', 'özensiz'),
+    ],
+    g: gn('tr-g-stylistic-word-order', 'Evaluative language in criticism. Graded adjectives: kötü → vasat → fena değil → başarılı → ustalıklı → kusursuz; sığ ↔ derinlikli; özensiz ↔ özenli. Evaluative adverbs: ustalıkla, incelikle, ne yazık ki, şaşırtıcı biçimde, kuşkusuz. Placement = emphasis: an evaluative adverb at the start frames the whole sentence (Ne yazık ki son bölüm aynı etkiyi bırakmıyor); directly before the verb it is the focus (Ressam ışığı ustalıkla kullanıyor). Contrast with ama / ne var ki / buna karşın to balance praise and criticism (Teknik açıdan kusursuz, ne var ki duygusal açıdan sığ). Hedged evaluation: … gibi geliyor, … diyebiliriz, … söylemek abartı olmaz. // Wertende Sprache: abgestufte Adjektive (vasat, ustalıklı, sığ/derinlikli), wertende Adverbien (ustalıkla, ne yazık ki). Am Satzanfang rahmt das Adverb den Satz, direkt vor dem Verb ist es Fokus. Lob und Kritik mit ne var ki / buna karşın ausbalancieren. // Evaluativni jezik: stepenovani pridjevi (vasat, ustalıklı, sığ/derinlikli), evaluativni prilozi (ustalıkla, ne yazık ki). Na početku prilog uokviruje rečenicu, neposredno pred glagolom je fokus. Pohvalu i kritiku uravnotežiti s ne var ki / buna karşın.', [
+      ['Ne yazık ki sergideki yeni işler, eski resimlerin derinliğine ulaşamıyor.', 'Unfortunately, the new works in the exhibition do not reach the depth of the old paintings. // Leider erreichen die neuen Werke nicht … // Nažalost, novi radovi na izložbi ne dosežu dubinu starih slika.'],
+      ['Ressam, sınırlı bir renk paletini şaşırtıcı bir ustalıkla kullanıyor.', 'The painter uses a limited palette with surprising mastery. // Mit überraschender Meisterschaft. // Slikar koristi ograničenu paletu boja s iznenađujućim majstorstvom.'],
+    ]),
+    x: [
+      O('word_ordering', 'Order from most negative to most positive. // Von negativ nach positiv. // Od najnegativnijeg do najpozitivnijeg.', 'kötü vasat başarılı ustalıklı'),
+      C('antonym_selection', 'Opposite of "sığ"? // Gegenteil? // Suprotno?', ['derinlikli', 'özensiz', 'vasat'], 0),
+      I('sentence_transformation', 'Balance the evaluation with "ne var ki": "Sergi teknik açıdan kusursuz. Sergi duygusal açıdan sığ." // Ausbalancieren. // Uravnoteži.', 'Sergi teknik açıdan kusursuz, ne var ki duygusal açıdan sığ.|Sergi teknik açıdan kusursuz; ne var ki duygusal açıdan sığ.'),
+      C('correct_sentence_selection', 'Which sentence puts "ustalıkla" in focus position? // Wo steht „ustalıkla“ im Fokus? // Gdje je „ustalıkla“ u fokusu?', ['Ressam ışığı ustalıkla kullanıyor.', 'Ustalıkla ressam ışığı kullanıyor.', 'Ressam kullanıyor ışığı, ustalıkla da.'], 0),
+      Z('multiple_blanks', 'Bu kadar önemli bir konunun ___ bir biçimde işlenmesi üzücü. · Katalogdaki ___ yazım hataları dikkat dağıtıyor. · Işığın ___ kullanımı tabloyu canlandırıyor.', ['sığ :: sığ,derinlikli,ustalıklı', 'özensiz :: özensiz,ustalıklı,derinlikli', 'ustalıklı :: ustalıklı,vasat,sığ']),
+    ],
+  },
+  4: {
+    i: 'Listening: a (fictional) curator guides visitors through a painting – composition, perspective, texture, contrast. // Hören: Führung einer fiktiven Kuratorin. // Slušanje: vođenje izmišljene kustosice.',
+    v: [
+      n('kompozisyon', 'composition // die Komposition // kompozicija'),
+      n('perspektif', 'perspective // die Perspektive // perspektiva'),
+      n('doku', 'texture // die Textur // tekstura'),
+      n('kontrast', 'contrast // der Kontrast // kontrast'),
+    ],
+    s: [
+      s('Tablonun kompozisyonu, bakışı soldan sağa doğru yönlendiriyor.', 'The painting\'s composition guides the gaze from left to right. // Die Komposition lenkt den Blick. // Kompozicija slike vodi pogled slijeva nadesno.', 'kompozisyonu'),
+      s('Rönesans ressamları, perspektifi derinlik yaratmak için sistemli biçimde kullandı.', 'Renaissance painters used perspective systematically to create depth. // Perspektive für Tiefe. // Renesansni slikari sistematski su koristili perspektivu za stvaranje dubine.', 'perspektifi'),
+      s('Kalın boya katmanları, yüzeye neredeyse dokunulabilir bir doku kazandırıyor.', 'Thick layers of paint give the surface an almost tangible texture. // Fast greifbare Textur. // Debeli slojevi boje daju površini gotovo opipljivu teksturu.', 'doku'),
+      s('Koyu arka planla parlak sarı arasındaki kontrast hemen göze çarpıyor.', 'The contrast between the dark background and the bright yellow catches the eye immediately. // Der Kontrast fällt auf. // Kontrast između tamne pozadine i jarko žute odmah upada u oči.', 'kontrast'),
+    ],
+    x: [
+      C('extended_listening', 'What is the curator\'s main point about the painting? // Hauptpunkt? // Glavna poenta?', ['composition, contrast and texture all lead the eye to the small lighthouse, which carries the meaning // alles führt zum Leuchtturm // kompozicija, kontrast i tekstura vode pogled ka svjetioniku', 'the painting is a copy // eine Kopie // slika je kopija', 'the colours have faded badly // verblasst // boje su jako izblijedjele'], 0, { a: '(Kurgusal bir müze turu.) Küratör: Şimdi sergimizin belki de en çok konuşulan eseri "Gece Feneri"nin önündeyiz. Lütfen biraz geri çekilin; bu tablo uzaktan bakılmak için yapılmış. Kompozisyona dikkat edin: Tuvalin büyük bölümü koyu mavi ve gri tonlarla kaplı; neredeyse hiçbir şey olmuyor gibi. Ama gözünüz kendiliğinden sağ alt köşedeki o küçük sarı ışığa, yani fenere gidiyor. Bunun nedeni kontrast: Bu kadar karanlığın içinde küçücük bir parlak nokta, bütün dikkati üzerine çekiyor. Şimdi biraz yaklaşın. Yüzeydeki dokuyu görüyor musunuz? Ressam boyayı bazen bıçakla sürmüş; dalgaların sesini neredeyse duyar gibi oluyoruz. Klasik anlamda bir perspektif yok; ufuk çizgisi bilinçli olarak silinmiş. Bu yüzden deniz ile gökyüzü birbirine karışıyor. Peki fener neden bu kadar küçük? Ressam, kurgusal bir söyleşide bunu şöyle açıklamıştı: "Umut hiçbir zaman büyük değildir, ama görünür olması yeter."' }),
+      C('specific_information', 'Why does the eye go to the lighthouse? // Warum geht der Blick zum Leuchtturm? // Zašto pogled ide ka svjetioniku?', ['because of the contrast between the dark surface and the small bright point // wegen des Kontrasts // zbog kontrasta', 'because it is in the centre // in der Mitte // jer je u sredini', 'because it is very large // sehr groß // jer je velik'], 0, { a: 'Bunun nedeni kontrast: Bu kadar karanlığın içinde küçücük bir parlak nokta, bütün dikkati üzerine çekiyor.' }),
+      C('listen_select', 'What has the painter deliberately removed? // Was wurde bewusst entfernt? // Šta je slikar namjerno uklonio?', ['the horizon line // die Horizontlinie // liniju horizonta', 'the lighthouse // den Leuchtturm // svjetionik', 'the colour blue // die Farbe Blau // plavu boju'], 0, { a: 'Klasik anlamda bir perspektif yok; ufuk çizgisi bilinçli olarak silinmiş.' }),
+      C('speaker_intention', '"Lütfen biraz geri çekilin." The curator wants visitors to… // Die Kuratorin will … // Kustosica želi…', ['see the composition as a whole from a distance // die Gesamtkomposition sehen // vidjeti kompoziciju u cjelini', 'leave the room // den Raum verlassen // napustiti salu', 'protect the painting from touching // Berührung vermeiden // zaštititi sliku od dodira'], 0, { a: 'Lütfen biraz geri çekilin; bu tablo uzaktan bakılmak için yapılmış.' }),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Ufuk çizgisi bilinçli olarak silinmiş.', { a: 'Ufuk çizgisi bilinçli olarak silinmiş.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: an art review – describe, interpret, evaluate, recommend; balance praise and criticism; vary word order for emphasis. // Schreiben: eine Kunstkritik. // Pisanje: likovna kritika.',
+    v: [
+      n('estetik', 'aesthetics // die Ästhetik // estetika'),
+      vb('çağrıştırmak', 'çağrıştırıyorum', 'to evoke|to call to mind // assoziieren lassen|erinnern an // asocirati|podsjećati na'),
+      adj('yenilikçi', 'innovative // innovativ // inovativan'),
+    ],
+    s: [
+      s('Sanatçının minimalist estetiği, sergi mekânıyla uyum içinde.', 'The artist\'s minimalist aesthetic is in harmony with the exhibition space. // Minimalistische Ästhetik. // Umjetnikova minimalistička estetika u skladu je s izložbenim prostorom.', 'estetiği'),
+      s('Mavi tonlar, izleyiciye denizin sonsuzluğunu çağrıştırıyor.', 'The blue tones evoke the endlessness of the sea for the viewer. // Erinnern an die Unendlichkeit des Meeres. // Plave nijanse posmatraču asociraju beskraj mora.', 'çağrıştırıyor'),
+      s('Geleneksel teknikleri dijital araçlarla birleştiren yenilikçi bir yaklaşım bu.', 'This is an innovative approach that combines traditional techniques with digital tools. // Ein innovativer Ansatz. // Ovo je inovativan pristup koji spaja tradicionalne tehnike s digitalnim alatima.', 'yenilikçi'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order a short review. // Ordne die Kurzkritik. // Poredaj kratku kritiku.', 'Kurgusal Liman Galerisi\'ndeki "Toprak ve Işık" sergisi, genç bir seramik sanatçısının ilk kişisel sergisi. || Eserlerin çoğu, Anadolu çömleklerinin biçimlerini çağrıştırıyor. || Sanatçı bu biçimleri, ışık geçiren ince yüzeylerle yenilikçi bir biçimde yorumluyor. || Ne yazık ki duvar metinleri, eserlerin sessiz gücünü gereksiz açıklamalarla bastırıyor. || Yine de sergi, yeni bir sesin doğuşuna tanıklık etmek isteyenler için görülmeye değer.'),
+      C('correct_sentence_selection', 'Which sentence is the best interpretation (not just description)? // Beste Interpretation? // Najbolja interpretacija?', ['Silik yüzler, büyük şehirde birbirine yabancılaşan insanları çağrıştırıyor.', 'Tabloda on iki yüz var.', 'Tablonun boyutu iki metreye üç metre.'], 0),
+      K('word_categorization', [['description // Beschreibung // opis', ['tuvalin büyük bölümü maviyle kaplı', 'sergide otuz eser var']], ['interpretation // Deutung // tumačenje', ['fener umudu simgeliyor olabilir', 'silik yüzler yabancılaşmayı çağrıştırıyor']], ['evaluation // Bewertung // vrednovanje', ['ustalıklı bir kompozisyon', 'ne yazık ki fazla öğretici']]]),
+      I('grammar_correction', 'Correct the collocation: "Bu resim bana denizi hatırlatma yapıyor." → Bu resim denizi … // Korrigiere. // Ispravi.', 'çağrıştırıyor|Bu resim denizi çağrıştırıyor.|hatırlatıyor|Bu resim denizi hatırlatıyor.'),
+      W('essay', 'Write a review (150–180 words) of an exhibition, film or concert you have seen, or of a clearly fictional one. Describe, interpret and evaluate, balance praise with at least one criticism, use graded evaluative adjectives and end with a recommendation. If it is fictional, say so in Turkish. // Schreibe eine Kritik. // Napiši kritiku.', 150, 180, 'Bu kurgusal bir örnektir.\n\nKurgusal Liman Galerisi\'nde açılan "Toprak ve Işık", genç seramik sanatçısı Ada Yalın\'ın ilk kişisel sergisi. Salona girer girmez sizi karşılayan şey, beyaz kaidelerin üzerinde sıralanmış, ışığı geçiren ince porselen kaplar oluyor.\n\nEserlerin çoğu, Anadolu çömleklerinin tanıdık biçimlerini çağrıştırıyor; ancak sanatçı bu biçimleri neredeyse kâğıt inceliğindeki yüzeylerle yeniden yorumluyor. Böylece ağırlıkla hafiflik, gelenekle yenilik arasında incelikli bir gerilim kuruluyor. Özellikle salonun sonundaki, arkadan aydınlatılan büyük kâse, serginin en ustalıklı işi.\n\nNe var ki her eser aynı etkiyi bırakmıyor. Renkli sırla denenen küçük heykeller, sergideki sade estetiğin yanında vasat ve biraz da aceleye getirilmiş görünüyor. Duvar metinleri de eserleri gereğinden fazla açıklayarak izleyicinin kendi yorumunu yapmasına pek fırsat tanımıyor.\n\nBu küçük kusurlara rağmen sergi, yeni ve cesur bir sesin doğuşuna tanıklık etmek isteyenler için görülmeye değer. Tavsiyem: Akşamüstü gidin; kapların içinden geçen gün ışığı, eserlere bambaşka bir hava katıyor.', ['describe, interpret, evaluate // beschreiben, deuten, bewerten // opisati, protumačiti, ocijeniti', 'balanced judgement // ausgewogen // uravnotežen sud', 'evaluative language // wertende Sprache // evaluativni jezik', 'recommendation // Empfehlung // preporuka'], { rubric: ['structure', 'vocabulary', 'coherence', 'task'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: "Is it art?" Two friends disagree about a conceptual work sold at auction; the art market, value and taste. // Dialog: „Ist das Kunst?“ // Dijalog: „Je li to umjetnost?“',
+    v: [
+      ph('sanat piyasası', 'art market // der Kunstmarkt // tržište umjetnina'),
+      n('müzayede', 'auction // die Auktion|Versteigerung // aukcija'),
+      adj('naif', 'naive (also naive art) // naiv // naivan'),
+    ],
+    s: [
+      s('Sanat piyasasında fiyatlar her zaman eserin niteliğini yansıtmaz.', 'On the art market, prices do not always reflect the quality of the work. // Auf dem Kunstmarkt. // Na tržištu umjetnina cijene ne odražavaju uvijek kvalitet djela.', 'Sanat piyasasında'),
+      s('Tablo, bir müzayedede beklenenin çok üzerinde bir fiyata satıldı.', 'The painting was sold at an auction for a price far above what was expected. // Bei einer Auktion. // Slika je prodata na aukciji po cijeni daleko iznad očekivane.', 'müzayedede'),
+      s('Naif ressamlar, akademik kurallara bağlı kalmadan resim yapar.', 'Naive painters paint without being bound by academic rules. // Naive Maler. // Naivni slikari slikaju ne držeći se akademskih pravila.', 'Naif'),
+    ],
+    d: dl('Bu Sanat mı? // Ist das Kunst? // Je li ovo umjetnost?', 'Fictional: Burak and Lejla (a design student from Banja Luka) read about a fictional conceptual work – a single chair on a white podium – sold at auction. // Fiktiv. // Izmišljeno.', [
+      ['Burak', 'Şu habere bak: Beyaz bir kaidenin üzerinde duran sıradan bir sandalye, müzayedede bir servete satılmış. Bu sanat mı şimdi? Ben de evdeki sandalyeyi koyayım kaideye!', 'Look at this news: an ordinary chair on a white podium sold for a fortune at auction. Is that art now? I\'ll put my chair at home on a podium too! // Ist das jetzt Kunst? // Pogledaj ovu vijest: obična stolica na bijelom postolju prodata je na aukciji za čitavo bogatstvo. Je li to sad umjetnost? Stavit ću i ja svoju stolicu na postolje!'],
+      ['Lejla', 'Haklısın, ilk bakışta saçma görünüyor. Ama kavramsal sanatta mesele nesnenin kendisi değil, onu sanat bağlamına koyma fikri. Sanatçı aslında "Bir şeyi sanat yapan nedir?" diye soruyor.', 'You\'re right, at first glance it looks absurd. But in conceptual art the point isn\'t the object itself, it\'s the idea of putting it into an art context. The artist is actually asking, "What makes something art?" // Was macht etwas zu Kunst? // U pravu si, na prvi pogled izgleda besmisleno. Ali u konceptualnoj umjetnosti nije poenta u samom predmetu, nego u ideji da se on stavi u umjetnički kontekst. Umjetnik zapravo pita: „Šta nešto čini umjetnošću?“'],
+      ['Burak', 'Bu soru bir kez sorulduysa yeterli değil mi? Yüz yıldır aynı numarayı tekrarlıyorlar bence.', 'If the question has been asked once, isn\'t that enough? I think they\'ve been repeating the same trick for a hundred years. // Derselbe Trick seit hundert Jahren. // Ako je to pitanje jednom postavljeno, zar to nije dovoljno? Mislim da već sto godina ponavljaju isti trik.'],
+      ['Lejla', 'Bu eleştiriye kısmen katılıyorum. Fiyatların bu kadar yükselmesi, sanattan çok sanat piyasasıyla, yatırımla ve prestijle ilgili olabilir. Ama piyasanın abartısı, sorunun kendisini değersiz kılmaz.', 'I partly agree with that criticism. Prices rising so high may have more to do with the art market, investment and prestige than with art. But the market\'s excesses don\'t make the question itself worthless. // Der Markt übertreibt, aber … // Djelimično se slažem s tom kritikom. Toliki rast cijena možda ima više veze s tržištem umjetnina, investicijama i prestižem nego s umjetnošću. Ali pretjerivanja tržišta ne čine samo pitanje bezvrijednim.'],
+      ['Burak', 'Peki sana göre iyi sanatı kötüsünden nasıl ayırırız? Herkesin zevki farklı.', 'So how do we tell good art from bad, in your view? Everyone\'s taste is different. // Wie unterscheiden wir gute von schlechter Kunst? // A kako po tebi razlikujemo dobru umjetnost od loše? Svako ima drugačiji ukus.'],
+      ['Lejla', 'Zevk elbette öznel. Yine de bir eserin bize yeni bir şey düşündürüp düşündürmediğine, kendi döneminde neyi değiştirdiğine bakabiliriz. Bazen bir köy kahvesinin duvarındaki naif bir resim, milyonluk bir sandalyeden çok daha fazlasını anlatır.', 'Taste is subjective, of course. Still, we can look at whether a work makes us think something new and what it changed in its own time. Sometimes a naive painting on the wall of a village café says much more than a million-dollar chair. // Ein naives Bild sagt mehr. // Ukus je naravno subjektivan. Ipak, možemo gledati da li nas djelo navodi da razmislimo o nečemu novom i šta je promijenilo u svom vremenu. Ponekad naivna slika na zidu seoske kafane govori mnogo više od stolice od milion.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'According to Lejla, what is the point of the chair work? // Worum geht es laut Lejla? // U čemu je poenta po Lejli?', ['asking what makes something art // fragen, was Kunst ausmacht // pitanje šta nešto čini umjetnošću', 'showing a beautiful chair // einen schönen Stuhl zeigen // pokazati lijepu stolicu', 'selling furniture // Möbel verkaufen // prodaja namještaja'], 0),
+      C('dialogue_comprehension', 'Which of Burak\'s criticisms does Lejla partly accept? // Welche Kritik akzeptiert Lejla teilweise? // Koju kritiku Lejla djelimično prihvata?', ['that high prices may reflect the market and prestige more than art // Preise spiegeln den Markt // da visoke cijene više odražavaju tržište nego umjetnost', 'that the chair is ugly // hässlich // da je stolica ružna', 'that conceptual art is illegal // illegal // da je konceptualna umjetnost nezakonita'], 0),
+      K('word_categorization', [['Burak (sceptical) // skeptisch // skeptičan', ['Bu sanat mı şimdi?', 'Aynı numarayı tekrarlıyorlar.']], ['Lejla (nuanced) // differenziert // nijansiran', ['Kısmen katılıyorum.', 'Piyasanın abartısı sorunu değersiz kılmaz.']]]),
+      C('contextual_vocabulary', '"Aynı numarayı tekrarlıyorlar." Here "numara" means… // „numara“ bedeutet … // „numara“ znači…', ['trick // Trick // trik', 'number // Zahl // broj', 'size // Größe // veličina'], 0),
+      R('roleplay', 'Debate in a gallery café: defend or criticise a conceptual work (e.g. an empty white room). Concede one point and use evaluative language. // Verteidige oder kritisiere ein Konzeptkunstwerk. // Brani ili kritikuj konceptualno djelo.', [
+        ['Arkadaş', 'Bomboş beyaz bir oda… Buna sanat demek, izleyiciyle dalga geçmek değil mi?', 'An empty white room… Isn\'t calling this art just making fun of the viewer? // Macht man sich über den Betrachter lustig? // Potpuno prazna bijela soba… Zar nazvati ovo umjetnošću nije ismijavanje posmatrača?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Ama bunu herkes yapabilir.', 'But anyone could do that. // Das kann jeder. // Ali to može svako.'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: 'Grammar: focus and order in descriptions – preverbal focus, order of descriptive adjectives, starting with the setting, and devrik (inverted) sentences for effect in a review. // Grammatik: Fokus und Reihenfolge in Beschreibungen. // Gramatika: fokus i red riječi u opisima.',
+    v: [
+      n('natürmort', 'still life // das Stillleben // mrtva priroda'),
+      n('portre', 'portrait // das Porträt // portret'),
+      n('otoportre', 'self-portrait // das Selbstporträt // autoportret'),
+      n('peyzaj', 'landscape (painting) // die Landschaft(smalerei) // pejzaž'),
+    ],
+    s: [
+      s('Masadaki limonlar ve kırık bir bardak, bu natürmortun tek kahramanları.', 'The lemons on the table and a broken glass are the only protagonists of this still life. // Die einzigen Helden dieses Stilllebens. // Limuni na stolu i jedna razbijena čaša jedini su junaci ove mrtve prirode.', 'natürmortun'),
+      s('Portrede kadının bakışı doğrudan izleyiciye yönelmiş.', 'In the portrait, the woman\'s gaze is directed straight at the viewer. // Im Porträt. // Na portretu je pogled žene usmjeren ravno prema posmatraču.', 'Portrede'),
+      s('Ressam, hayatının her döneminde en az bir otoportre yapmış.', 'The painter made at least one self-portrait in every period of his life. // Selbstporträt. // Slikar je u svakom periodu života napravio barem jedan autoportret.', 'otoportre'),
+      s('Bu peyzajda insan figürü neredeyse kaybolmuş gibi.', 'In this landscape, the human figure seems almost lost. // In dieser Landschaft. // Na ovom pejzažu ljudska figura gotovo kao da je nestala.', 'peyzajda'),
+    ],
+    g: gn('tr-g-stylistic-word-order', 'Word order in descriptions. 1) Setting first, then the detail, then the verb: Tablonun sol köşesinde, yarı karanlıkta, küçük bir kız oturuyor. 2) Focus = the element right before the verb: Kızın elinde bir mektup var (what?) vs. Mektup kızın elinde (where?). 3) Adjective order: evaluative/subjective → size/shape → age → colour → material → noun: güzel, küçük, eski, mavi, porselen bir vazo (but keep it to 2–3 adjectives). 4) In reviews, an inverted sentence can create a personal, emphatic tone: Ne kadar da yalnız görünüyor o kız! / Unutulmuyor kolay kolay bu tablo. Use sparingly; formal reports avoid it. 5) "bir" before the noun after adjectives (küçük bir oda) vs. before the adjective for emphasis on "one" (bir küçük oda – literary). // Reihenfolge in Beschreibungen: Ort zuerst, Fokus direkt vor dem Verb, Adjektivfolge (wertend → Größe → Alter → Farbe → Material), Inversion für persönlichen Ton in Kritiken (sparsam), küçük bir oda vs. bir küçük oda (literarisch). // Red riječi u opisima: prvo mjesto, fokus neposredno pred glagolom, red pridjeva (vrednujući → veličina → starost → boja → materijal), inverzija za lični ton u kritikama (umjereno), küçük bir oda i bir küçük oda (književno).', [
+      ['Tablonun sağ köşesinde, pencerenin önünde, eski ahşap bir masa duruyor.', 'In the right corner of the painting, in front of the window, stands an old wooden table. // Ein alter Holztisch. // U desnom uglu slike, ispred prozora, stoji stari drveni sto.'],
+      ['Unutulmuyor kolay kolay o bakış.', 'That gaze is not easily forgotten. (inverted, emphatic) // Dieser Blick vergisst sich nicht so leicht. // Taj pogled se ne zaboravlja lako.'],
+    ]),
+    x: [
+      O('word_ordering', 'Order the adjectives naturally: "a beautiful small old blue porcelain vase" // Natürliche Reihenfolge. // Prirodan red.', 'güzel küçük eski mavi porselen bir vazo'),
+      C('mc_comprehension', '"Mektubu kız değil, annesi yazmış." What is in focus? // Was ist im Fokus? // Šta je u fokusu?', ['annesi (who wrote it) // die Mutter // majka', 'mektubu // der Brief // pismo', 'yazmış // schreiben // pisati'], 0),
+      I('sentence_transformation', 'Rewrite with the setting first: "Küçük bir kız tablonun sol köşesinde oturuyor." → Tablonun sol köşesinde … // Ort zuerst. // Prvo mjesto.', 'küçük bir kız oturuyor|Tablonun sol köşesinde küçük bir kız oturuyor.'),
+      C('correct_sentence_selection', 'Which sentence is an emphatic inverted sentence suitable for a personal review? // Welcher Satz ist eine emphatische Inversion? // Koja rečenica je emfatična inverzija?', ['Ne kadar da hüzünlü bakıyor bu kadın!', 'Bu kadın hüzünlü bakıyor.', 'Hüzünlü bakan bu kadındır.'], 0),
+      K('word_categorization', [['portre // Porträt // portret', ['bir kadının yüzü', 'yaşlı bir balıkçı']], ['natürmort // Stillleben // mrtva priroda', ['masadaki meyveler', 'bir vazo çiçek']], ['peyzaj // Landschaft // pejzaž', ['dağlar ve göl', 'sisli bir orman']]]),
+    ],
+  },
+  8: {
+    i: 'Culture: traditional arts – ebru (marbling), miniature painting, calligraphy (hat) and illumination (tezhip); masters, techniques and links to Bosnia. // Kultur: Ebru, Miniatur und Kalligrafie. // Kultura: ebru, minijatura i kaligrafija.',
+    v: [
+      n('ebru', 'marbling (paper marbling art) // die Marmorierkunst (Ebru) // ebru (umjetnost mramoriranja papira)'),
+      n('minyatür', 'miniature (painting) // die Miniatur(malerei) // minijatura'),
+      n('tezhip', 'illumination (of manuscripts) // die Buchmalerei|Illumination // iluminacija (rukopisa)'),
+      n('motif', 'motif // das Motiv // motiv'),
+      n('nakkaş', 'miniaturist|court painter-decorator (historical) // der Hofmaler|Miniaturist // nakaš|minijaturist'),
+    ],
+    s: [
+      s('Ebru sanatçısı, kitreli suyun üzerine boyaları fırçayla serpiyor.', 'The marbling artist sprinkles the paints onto the thickened water with a brush. // Auf das verdickte Wasser. // Umjetnik ebrua kistom prska boje na zgusnutu vodu.', 'Ebru'),
+      s('Osmanlı minyatürlerinde perspektif, Batı resmindekinden farklı işler.', 'In Ottoman miniatures, perspective works differently than in Western painting. // In osmanischen Miniaturen. // U osmanskim minijaturama perspektiva funkcioniše drugačije nego u zapadnom slikarstvu.', 'minyatürlerinde'),
+      s('Tezhip ustaları, sayfa kenarlarını altın varak ve ince motiflerle süslerdi.', 'Illumination masters decorated page margins with gold leaf and fine motifs. // Mit Blattgold. // Majstori iluminacije ukrašavali su rubove stranica zlatnim listićima i finim motivima.', 'Tezhip'),
+      s('Lale ve karanfil, Osmanlı süsleme sanatında sık kullanılan motiflerdir.', 'Tulips and carnations are motifs often used in Ottoman decorative art. // Häufige Motive. // Lale i karanfil česti su motivi u osmanskoj dekorativnoj umjetnosti.', 'motiflerdir'),
+      s('Saraydaki nakkaşhanede çalışan nakkaşlar, el yazması kitapları resimlerdi.', 'The court painters working in the palace workshop illustrated manuscript books. // In der Hofwerkstatt. // Nakaši koji su radili u dvorskoj radionici ilustrovali su rukopisne knjige.', 'nakkaşlar'),
+    ],
+    c: 'Several traditional arts are closely tied to the book and to calligraphy. Ebru (paper marbling): paints mixed with ox gall are sprinkled onto water thickened with a plant gum (kitre, tragacanth); the patterns are shaped with a stylus or comb and then transferred to paper laid on the surface – each sheet is unique. "Traditional Turkish art of Ebru" was inscribed on UNESCO\'s Representative List of the Intangible Cultural Heritage of Humanity in 2014; marbled papers were used, among other things, for book covers and the borders of calligraphy panels. Miniature painting (minyatür): illustrations in manuscripts – histories, poetry, festival books – produced by court painters (nakkaş) in the palace workshop (nakkaşhane). Ottoman miniatures often show events from several viewpoints at once and use flat, bright colours rather than Western single-point perspective. Well-known names include Matrakçı Nasuh (16th century), known for his topographical city views, and Levnî (early 18th century), known for his elegant figures and festival scenes. Calligraphy (hat) was regarded as one of the highest arts; Şeyh Hamdullah (15th–16th century) is traditionally honoured as a founding master of the Ottoman school. Illumination (tezhip) decorates manuscripts with gold and fine floral motifs such as tulips, carnations and rumi scrolls. Since the late 20th century, these arts have been revived through workshops and master–apprentice teaching. In Bosnia and Herzegovina, too, calligraphic inscriptions on mosques, fountains and tombstones (nišani) and illuminated manuscripts in historic libraries belong to the shared Ottoman-era heritage; the word nakaš is understood, and "ebru" workshops are offered in some cultural centres. // Mehrere traditionelle Künste sind mit dem Buch verbunden. Ebru: Farben mit Ochsengalle werden auf mit Tragant (kitre) verdicktes Wasser gesprengt, mit Stift oder Kamm geformt und auf Papier übertragen; seit 2014 auf der UNESCO-Liste des immateriellen Kulturerbes. Miniaturen: Illustrationen in Handschriften, von Hofmalern (nakkaş) im nakkaşhane; mehrere Blickwinkel, flache, leuchtende Farben; bekannt: Matrakçı Nasuh (16. Jh., Stadtansichten), Levnî (frühes 18. Jh., Figuren, Festszenen). Kalligrafie (hat): Şeyh Hamdullah (15./16. Jh.) gilt als Begründer der osmanischen Schule. Tezhip: Gold und florale Motive (Tulpe, Nelke, rumi). Wiederbelebung seit dem späten 20. Jh. In Bosnien: kalligrafische Inschriften an Moscheen, Brunnen und Grabsteinen (nišani), illuminierte Handschriften; das Wort nakaš ist bekannt. // Nekoliko tradicionalnih umjetnosti vezano je za knjigu. Ebru: boje s volovskom žuči prskaju se na vodu zgusnutu tragakantom (kitre), oblikuju se iglom ili češljem i prenose na papir; od 2014. na UNESCO-ovoj listi nematerijalne baštine. Minijature: ilustracije u rukopisima, rad dvorskih slikara (nakkaş) u nakkaşhani; više uglova gledanja, ravne, jarke boje; poznati: Matrakçı Nasuh (16. st., vedute gradova), Levnî (rano 18. st., figure, prizori svečanosti). Kaligrafija (hat): Şeyh Hamdullah (15./16. st.) smatra se utemeljiteljem osmanske škole. Tezhip: zlato i cvjetni motivi (lala, karanfil, rumi). Oživljavanje od kraja 20. st. U Bosni: kaligrafski natpisi na džamijama, česmama i nišanima, iluminirani rukopisi; riječ nakaš je poznata.',
+    x: [
+      C('mc_comprehension', 'Why is each ebru sheet unique? // Warum ist jedes Blatt einzigartig? // Zašto je svaki list jedinstven?', ['the pattern on the water is transferred once to one sheet // das Muster wird einmal übertragen // šara s vode prenosi se jednom na jedan list', 'it is printed by machine // maschinell gedruckt // štampa se mašinom', 'the paper is very old // altes Papier // papir je jako star'], 0),
+      M('word_matching', [['ebru', 'marbling, UNESCO list 2014 // Marmorieren, UNESCO 2014 // mramoriranje, UNESCO 2014'], ['Matrakçı Nasuh', '16th c., city views // 16. Jh., Stadtansichten // 16. st., vedute gradova'], ['Levnî', 'early 18th c., figures and festivals // frühes 18. Jh. // rano 18. st., figure i svečanosti'], ['Şeyh Hamdullah', 'master of calligraphy // Meister der Kalligrafie // majstor kaligrafije']]),
+      C('true_false', 'Ottoman miniatures typically use Western single-point perspective. // Zentralperspektive? // Centralna perspektiva?', TF, 1),
+      K('word_categorization', [['ebru', ['kitreli su', 'öd', 'tarak']], ['tezhip', ['altın varak', 'rumi motifi', 'sayfa kenarı']], ['minyatür', ['nakkaşhane', 'el yazması', 'düz renkler']]]),
+      W('description', 'Describe a traditional art object you know (from Turkey, Bosnia or elsewhere) in 80–100 words: material, technique, motifs and what it evokes. Put the setting first and use focus deliberately. Use only facts you are sure of. // Beschreibe ein traditionelles Kunstobjekt. // Opiši tradicionalni umjetnički predmet.', 80, 100, 'Babaannemin evinde, oturma odasının duvarında, eski bir ebru çerçevesi asılı duruyordu. Koyu mavi bir zeminin üzerinde kırmızı ve sarı lale motifleri, sanki suyun içinde açılıyormuş gibi görünüyordu. Ebru, kitreyle yoğunlaştırılmış suyun üzerine boyaların serpilmesi ve desenin kâğıda aktarılmasıyla yapılıyor; bu yüzden her eser tek. Çocukken o çerçevenin önünde dakikalarca durur, desenlerde yüzler ve hayvanlar arardım. Bugün bana bu ebru, sabrı ve geri dönülemeyen anların güzelliğini çağrıştırıyor.', ['material and technique // Material, Technik // materijal i tehnika', 'motifs // Motive // motivi', 'word order and focus // Wortstellung, Fokus // red riječi i fokus']),
+    ],
+  },
+  9: {
+    i: 'Speaking: presenting an artwork – a short museum-style talk: context, description, interpretation, personal evaluation; managing questions. // Sprechen: ein Kunstwerk vorstellen. // Govor: predstavljanje umjetničkog djela.',
+    v: [
+      n('eskiz', 'sketch (preparatory) // die Skizze // skica'),
+      n('şaheser', 'masterpiece (formal) // das Meisterwerk // remek-djelo', { reg: 'formal' }),
+      ph('renk paleti', 'colour palette // die Farbpalette // paleta boja'),
+    ],
+    s: [
+      s('Sergide, büyük tablonun hazırlık eskizleri de yer alıyor.', 'The preparatory sketches for the large painting are also on display. // Die Vorbereitungsskizzen. // Na izložbi su i pripremne skice za veliku sliku.', 'eskizleri'),
+      s('Pek çok eleştirmen bu eseri, sanatçının şaheseri olarak görüyor.', 'Many critics regard this work as the artist\'s masterpiece. // Als Meisterwerk. // Mnogi kritičari ovo djelo smatraju umjetnikovim remek-djelom.', 'şaheseri'),
+      s('Ressamın son dönemdeki renk paleti giderek koyulaşıyor.', 'The painter\'s colour palette in the late period is becoming increasingly dark. // Die Farbpalette wird dunkler. // Slikarova paleta boja u kasnom periodu postaje sve tamnija.', 'renk paleti'),
+    ],
+    x: [
+      P('presentation', { q: 'Museum talk (about 90 seconds): present a painting or object you know well, or a clearly fictional one. Give context, describe (setting first, then focus), interpret cautiously and evaluate. End by inviting questions. // Stelle ein Kunstwerk vor. // Predstavi umjetničko djelo.', m: 'Şimdi önünde durduğumuz eser, kurgusal ressam Leyla Ersoy\'un "Gece Feneri" adlı tablosu. Doksanlı yılların sonunda, ressamın figüratiften soyuta geçtiği dönemde yapılmış. Tuvalin büyük bölümü koyu mavi ve gri tonlarla kaplı; sağ alt köşede ise küçük, sarı bir ışık var. Gözünüz kendiliğinden o ışığa gidiyor, değil mi? Ressam renk paletini bilinçli olarak sınırlamış; bu sayede küçük bir parlak nokta bile büyük bir etki yaratıyor. Bana göre fener, karanlık dönemlerde bile kaybolmayan umudu simgeliyor olabilir; ama tablo başka yorumlara da açık. Benim için bu, sergideki en ustalıklı eser. Sorularınızı almaktan memnuniyet duyarım.', e: ['context // Kontext // kontekst', 'description with focus // Beschreibung mit Fokus // opis s fokusom', 'cautious interpretation // vorsichtige Deutung // oprezno tumačenje', 'evaluation // Bewertung // ocjena'] }),
+      C('scenario_decision', 'A visitor asks: "Peki bu tablo neden bu kadar pahalı?" You don\'t know the price history. Best answer? // Beste Antwort? // Najbolji odgovor?', ['Fiyat konusunda kesin bilgim yok; ama eserin sanatçının en önemli dönemini temsil ettiğini söyleyebilirim.', 'Çünkü milyonlarca dolar değerinde, herkes biliyor.', 'Bu soru saçma.'], 0),
+      C('mc_comprehension', 'Why does the speaker say "tablo başka yorumlara da açık"? // Warum? // Zašto?', ['to present her interpretation as one possibility, not a fact // Deutung als Möglichkeit // da predstavi tumačenje kao mogućnost', 'because she does not like the painting // mag es nicht // jer joj se ne sviđa', 'to end the talk // um zu enden // da završi'], 0),
+      R('guided_conversation', 'After your talk, answer two visitor questions: one about technique, one asking for your personal opinion. Stay polite and use hedged evaluation. // Beantworte Besucherfragen. // Odgovori na pitanja posjetilaca.', [
+        ['Ziyaretçi', 'Yüzeydeki o kabarık doku nasıl yapılmış?', 'How was that raised texture on the surface made? // Wie entstand die Textur? // Kako je napravljena ta ispupčena tekstura?'],
+        ['Sen', '…', true],
+        ['Ziyaretçi', 'Siz şahsen bu soyut dönemi mi, yoksa önceki figüratif dönemi mi daha başarılı buluyorsunuz?', 'Do you personally find the abstract period or the earlier figurative period more successful? // Welche Phase finden Sie gelungener? // Smatrate li lično uspješnijim apstraktni ili raniji figurativni period?'],
+        ['Sen', '…', true],
+      ]),
+      C('reverse_translation', 'The preparatory sketches show how carefully the composition was planned. // Die Skizzen zeigen … // Skice pokazuju …', ['Hazırlık eskizleri, kompozisyonun ne kadar özenle planlandığını gösteriyor.', 'Eskizler, kompozisyonun özensiz olduğunu iddia ediyor.', 'Kompozisyon eskizleri planladı.'], 0),
+    ],
+  },
+  10: {
+    i: 'Chapter review: art vocabulary, evaluative language, focus and word order in descriptions, traditional arts. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('İyi bir eleştiri, okuru ikna etmekten çok ona yeniden bakmayı öğretir.', 'A good review teaches the reader to look again rather than trying to persuade them. // Lehrt, neu hinzuschauen. // Dobra kritika više uči čitaoca da ponovo pogleda nego što ga pokušava uvjeriti.', 'yeniden bakmayı'),
+    ],
+    x: [
+      M('word_matching', [['natürmort', 'still life // Stillleben // mrtva priroda'], ['tezhip', 'illumination // Buchmalerei // iluminacija'], ['müzayede', 'auction // Auktion // aukcija'], ['kontrast', 'contrast // Kontrast // kontrast'], ['vasat', 'mediocre // mittelmäßig // osrednji']]),
+      Z('multiple_blanks', 'Bu kadar karmaşık bir konuyu bu kadar ___ işlemek hayal kırıklığı yaratıyor. · Ressam ışığı ___ kullanıyor. · Tablonun sol köşesinde, pencerenin önünde, eski ___ bir masa duruyor.', ['sığ :: sığ,derinlikli,ustalıklı', 'ustalıkla :: ustalıkla,özensiz,vasat', 'ahşap :: ahşap,ustalıklı,soyut']),
+      C('correct_sentence_selection', 'Which sentence is a balanced evaluation? // Ausgewogene Bewertung? // Uravnotežena ocjena?', ['Renk kullanımı ustalıklı, ne var ki kompozisyon zaman zaman dağınık.', 'Her şey mükemmel, hiçbir kusuru yok!', 'Berbat, hiçbir şeyi beğenmedim.'], 0),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'İyi bir eleştiri, okuru ikna etmekten çok ona yeniden bakmayı öğretir.', { a: 'İyi bir eleştiri, okuru ikna etmekten çok ona yeniden bakmayı öğretir.' }),
+      W('argument', 'Argumentative essay (170–200 words): "Bir eserin değerini piyasa mı belirler, eleştirmen mi, izleyici mi?" Consider all three, use evaluative language and concessive structures, and give a nuanced conclusion. Do not invent prices or sales. // Erörterung. // Argumentativni esej.', 170, 200, 'Bir sanat eserinin değeri sorusu, sanat tarihi kadar eski. Günümüzde bu soruya üç farklı yanıt verildiği söylenebilir: piyasa, eleştirmen ve izleyici.\n\nPiyasanın belirleyici olduğunu savunanlar, müzayedelerde ödenen fiyatları somut bir ölçüt olarak görür. Ne var ki fiyatlar çoğu zaman yatırım beklentisinden, modadan ve prestijden etkilenir; dolayısıyla eserin sanatsal niteliğini tek başına yansıtmaz.\n\nEleştirmenler ise eseri bağlamına yerleştirerek, tekniğini ve yeniliğini değerlendirerek daha derinlikli bir ölçüt sunabilir. Bununla birlikte eleştirmenlerin de kendi zevkleri, akımları ve yanılgıları vardır; tarihte görmezden gelinip sonradan şaheser sayılan pek çok eser bulunur.\n\nİzleyici açısından bakıldığında, bir eserin değeri onun insanlarda uyandırdığı duygu ve düşüncede yatar. Ancak yalnızca "beğenilme" ölçütü, zor ve rahatsız edici eserlerin değerini gözden kaçırmamıza neden olabilir.\n\nKanımca bir eserin değeri, bu üç sesin hiçbirine tek başına bırakılamaz. Piyasa görünürlük, eleştirmen bağlam, izleyici ise yaşayan bir ilişki sağlar. Gerçek değer belki de zamanla, bu seslerin uzun bir tartışmasının sonunda ortaya çıkar.', ['three perspectives // drei Perspektiven // tri perspektive', 'evaluative language // wertende Sprache // evaluativni jezik', 'concession // Konzession // dopuštanje', 'nuanced conclusion // differenziertes Fazit // nijansiran zaključak'], { rubric: ['structure', 'coherence', 'vocabulary', 'task'] }),
+    ],
+  },
+};
+module.exports = fin(ch);

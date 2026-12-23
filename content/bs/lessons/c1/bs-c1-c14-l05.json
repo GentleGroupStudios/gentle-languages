@@ -1,0 +1,255 @@
+{
+  "id": "bs-c1-c14-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Policy language: mjere, ciljevi, provedba, nositelji, rokovi – structuring a policy argument.",
+    "de": "Politiksprache: Maßnahmen, Ziele, Umsetzung.",
+    "tr": "Politika dili: önlemler, hedefler, uygulama."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-provedba",
+      "t": "provedba",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "implementation"
+        ],
+        "de": [
+          "die Umsetzung",
+          "Umsetzung"
+        ],
+        "tr": [
+          "uygulama"
+        ]
+      },
+      "notes": {
+        "en": "Also implementacija, sprovođenje.",
+        "de": "Auch implementacija.",
+        "tr": "implementacija da denir."
+      }
+    },
+    {
+      "id": "bs-v-nositelj",
+      "t": "nositelj",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "nositelji",
+      "translations": {
+        "en": [
+          "responsible body",
+          "lead (of a measure)"
+        ],
+        "de": [
+          "der Träger",
+          "Träger",
+          "die zuständige Stelle",
+          "zuständige Stelle"
+        ],
+        "tr": [
+          "sorumlu kurum"
+        ]
+      },
+      "notes": {
+        "en": "Also nosilac.",
+        "de": "Auch nosilac.",
+        "tr": "nosilac da denir."
+      }
+    },
+    {
+      "id": "bs-v-kratkorocno-srednjorocno-i-dugorocno",
+      "t": "kratkoročno, srednjoročno i dugoročno",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "in the short, medium and long term"
+        ],
+        "de": [
+          "kurz-, mittel- und langfristig"
+        ],
+        "tr": [
+          "kısa, orta ve uzun vadede"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-mjerljiv-cilj",
+      "t": "mjerljiv cilj",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "mjerljivi ciljevi",
+      "translations": {
+        "en": [
+          "measurable objective"
+        ],
+        "de": [
+          "das messbare Ziel",
+          "messbare Ziel"
+        ],
+        "tr": [
+          "ölçülebilir hedef"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-mjera-b1",
+    "bs-v-cilj",
+    "bs-v-rok"
+  ],
+  "sentences": [
+    {
+      "t": "Za svaku mjeru potrebno je odrediti nositelja, rok i mjerljiv cilj.",
+      "translations": {
+        "en": [
+          "For each measure a responsible body, a deadline and a measurable objective must be defined."
+        ],
+        "de": [
+          "Für jede Maßnahme sind Träger, Frist und messbares Ziel festzulegen."
+        ],
+        "tr": [
+          "Her önlem için sorumlu kurum, süre ve ölçülebilir hedef belirlenmeli."
+        ]
+      },
+      "focus": "nositelja"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-argument-structure",
+    "summary": {
+      "en": "A policy argument typically moves: problem (Problem predstavlja …) → objective (Cilj je …, Mjerljivi cilj: …) → measures (Predlaže se uvođenje …; Mjera 1: …) → implementation (Nositelj: …, Rok: …, Sredstva: …) → expected effects (Očekuje se da će …) → risks and counter-arguments (Moguća zamjerka je …, ali …). Connectors: prvo/drugo/konačno, s tim u vezi, imajući u vidu, nadalje, stoga. Timeframes: kratkoročno / srednjoročno / dugoročno.",
+      "de": "Politikargument: Problem → Ziel → Maßnahmen → Umsetzung (Träger, Frist, Mittel) → erwartete Wirkung → Risiken; Konnektoren: s tim u vezi, imajući u vidu, stoga.",
+      "tr": "Politika argümanı: sorun → hedef → önlemler → uygulama (sorumlu, süre, kaynak) → beklenen etki → riskler; bağlaçlar: s tim u vezi, imajući u vidu, stoga."
+    },
+    "examples": [
+      {
+        "t": "Imajući u vidu zdravstvene troškove, predlaže se postepeno uvođenje strožih standarda.",
+        "translations": {
+          "en": "Bearing in mind health costs, the gradual introduction of stricter standards is proposed.",
+          "de": "Angesichts der Gesundheitskosten wird vorgeschlagen …",
+          "tr": "Sağlık maliyetleri göz önünde bulundurularak … önerilmektedir."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the policy-brief elements.",
+        "de": "Ordne die Elemente.",
+        "tr": "Öğeleri sıralayın."
+      },
+      "items": [
+        "Problem predstavlja visoko zagađenje zraka zimi.",
+        "Cilj je smanjiti broj dana s prekomjernim zagađenjem za polovinu.",
+        "Predlaže se subvencioniranje prelaska na toplotne pumpe.",
+        "Nositelj je gradska uprava, a rok je pet godina.",
+        "Moguća zamjerka su troškovi, ali dugoročno su zdravstveni troškovi veći."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "kratkoročno",
+          "right": "u narednih godinu dana"
+        },
+        {
+          "left": "srednjoročno",
+          "right": "u narednih tri do pet godina"
+        },
+        {
+          "left": "dugoročno",
+          "right": "u narednih deset i više godina"
+        },
+        {
+          "left": "nositelj",
+          "right": "ko je odgovoran za provedbu"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which objective is measurable?",
+        "de": "Welches Ziel ist messbar?",
+        "tr": "Hangi hedef ölçülebilir?"
+      },
+      "options": [
+        "Smanjiti emisije čestica za 30 % do 2030.",
+        "Poboljšati kvalitet života.",
+        "Raditi na boljem okolišu."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ u vidu troškove, mjeru treba uvoditi postepeno.",
+      "translation": {
+        "en": "Bearing the costs in mind, the measure should be introduced gradually.",
+        "de": "Angesichts der Kosten …",
+        "tr": "Maliyetleri göz önünde bulundurarak …"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Imajući"
+          ],
+          "options": [
+            "Imajući",
+            "Imati",
+            "Imao"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “For each measure a responsible body, a deadline and a measurable objective must be defined.”",
+        "de": "Ordne: „Für jede Maßnahme sind Träger, Frist und messbares Ziel festzulegen.“",
+        "tr": "Sıralayın: “Her önlem için sorumlu kurum, süre ve ölçülebilir hedef belirlenmeli.”"
+      },
+      "items": [
+        "Za",
+        "svaku",
+        "mjeru",
+        "potrebno",
+        "je",
+        "odrediti",
+        "nositelja,",
+        "rok",
+        "i",
+        "mjerljiv",
+        "cilj."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “For each measure a responsible body, a deadline and a measurable objective must be defined.”",
+        "de": "Übersetze: „Für jede Maßnahme sind Träger, Frist und messbares Ziel festzulegen.“",
+        "tr": "Çevirin: “Her önlem için sorumlu kurum, süre ve ölçülebilir hedef belirlenmeli.”"
+      },
+      "answers": [
+        "Za svaku mjeru potrebno je odrediti nositelja, rok i mjerljiv cilj."
+      ]
+    }
+  ]
+}

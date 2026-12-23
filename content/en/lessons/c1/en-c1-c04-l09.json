@@ -1,0 +1,203 @@
+{
+  "id": "en-c1-c04-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Eine E-Mail (220–260 Wörter) schreiben, die einen Bericht für eine vielbeschäftigte Vorgesetzte zusammenfasst.",
+    "tr": "Meşgul bir yönetici için bir raporu aktaran bir e-posta yazmak (220–260 kelime).",
+    "bs": "Napisati e-mail (220–260 riječi) koji prenosi izvještaj zauzetoj nadređenoj."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-extraneous",
+      "t": "extraneous",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "unwesentlich",
+          "nicht zur Sache gehörend"
+        ],
+        "tr": [
+          "konu dışı",
+          "ilgisiz"
+        ],
+        "bs": [
+          "nebitan",
+          "nevezan za temu"
+        ]
+      },
+      "ipa": "/ɪkˈstreɪniəs/",
+      "example": {
+        "t": "Remove any extraneous information from the email.",
+        "translations": {
+          "de": "Entferne alle unwesentlichen Informationen aus der E-Mail.",
+          "tr": "E-postadan konu dışı bilgileri çıkar.",
+          "bs": "Ukloni sve nebitne informacije iz e-maila."
+        }
+      },
+      "register": "formal",
+      "topic": "summarizing"
+    },
+    {
+      "id": "en-v-omit",
+      "t": "omit",
+      "pos": "verb",
+      "forms": {
+        "3sg": "omits",
+        "past": "omitted",
+        "pp": "omitted",
+        "ing": "omitting"
+      },
+      "translations": {
+        "de": [
+          "weglassen",
+          "auslassen"
+        ],
+        "tr": [
+          "atlamak",
+          "çıkarmak"
+        ],
+        "bs": [
+          "izostaviti"
+        ]
+      },
+      "ipa": "/oʊˈmɪt/",
+      "example": {
+        "t": "I have omitted the technical details for clarity.",
+        "translations": {
+          "de": "Ich habe die technischen Details der Klarheit halber weggelassen.",
+          "tr": "Anlaşılırlık için teknik ayrıntıları çıkardım.",
+          "bs": "Radi jasnoće izostavio sam tehničke detalje."
+        }
+      },
+      "register": "neutral",
+      "topic": "summarizing"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-relay",
+    "en-v-condense",
+    "en-v-gist",
+    "en-v-brevity",
+    "en-v-superfluous"
+  ],
+  "sentences": [
+    {
+      "t": "I have omitted the detailed figures, but I can send them if you need them.",
+      "translations": {
+        "de": [
+          "Ich habe die detaillierten Zahlen weggelassen, kann sie aber schicken, falls du sie brauchst."
+        ],
+        "tr": [
+          "Ayrıntılı rakamları çıkardım ama ihtiyacınız olursa gönderebilirim."
+        ],
+        "bs": [
+          "Izostavio sam detaljne brojke, ali ih mogu poslati ako vam trebaju."
+        ]
+      },
+      "focus": "omitted"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "in die E-Mail",
+            "tr": "e-postaya",
+            "bs": "u e-mail"
+          },
+          "items": [
+            "the main recommendation",
+            "the decision needed",
+            "key risks",
+            "the deadline"
+          ]
+        },
+        {
+          "label": {
+            "de": "weglassen",
+            "tr": "çıkarılmalı",
+            "bs": "izostaviti"
+          },
+          "items": [
+            "the full methodology",
+            "anecdotes from the meeting",
+            "extraneous background",
+            "your personal feelings about colleagues"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which subject line is best for a busy manager?",
+      "options": [
+        "Four-day week review: key findings and decision needed by Friday",
+        "Report",
+        "Some thoughts I had after reading a long document last weekend",
+        "URGENT!!! READ NOW"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "de": "Deine Vorgesetzte hat keine Zeit, den (fiktiven) Bericht über die Viertagewoche bei Lumen Logistics zu lesen. Schreib ihr eine E-Mail (220–260 Wörter): Hauptergebnisse, Probleme, Empfehlung, nötige Entscheidung. Nutze Nominalisierung und Ellipse.",
+        "tr": "Yöneticinizin Lumen Logistics'teki dört günlük hafta hakkındaki (kurgusal) raporu okumaya vakti yok. Ona bir e-posta yazın (220–260 kelime): ana bulgular, sorunlar, öneri, gereken karar. Adlaştırma ve eksiltme kullanın.",
+        "bs": "Vaša nadređena nema vremena pročitati (izmišljeni) izvještaj o četverodnevnoj sedmici u Lumen Logisticsu. Napišite joj e-mail (220–260 riječi): glavni nalazi, problemi, preporuka, potrebna odluka. Koristite nominalizaciju i elipsu."
+      },
+      "minWords": 220,
+      "maxWords": 260,
+      "rubric": [
+        "task",
+        "structure",
+        "formality",
+        "coherence"
+      ],
+      "modelAnswer": "Subject: Four-day week review – key points and decision needed\n\nDear Ms. Ortiz,\n\nAs requested, here is a short summary of the Lumen Logistics review of their four-day week trial (a fictional case study we were asked to look at). I have omitted the detailed figures, but I can send them if you need them.\n\nKey findings\nThe reduction in working days did not lead to a fall in output, and customer satisfaction remained stable. Most office staff reported higher motivation and less fatigue, and there was a noticeable decline in sick days.\n\nProblems\nThe benefits were not evenly distributed. Some employees simply compressed their workload into four days, which intensified pressure, particularly at the end of the week. In addition, drivers and warehouse staff were excluded, and some of them regarded the scheme as unfair. The authors also point out that the wellbeing data are based on self-reporting.\n\nRecommendation\nThe review suggests that a shorter week can work, but only if unnecessary tasks are cut, workloads are monitored and all groups of staff benefit in some way. If we decide to run a pilot of our own, I would recommend that we include at least one operational team from the start rather than office staff only.\n\nDecision needed\nCould you let me know by Friday whether you would like me to draft a proposal for a pilot? If so, I will prepare an outline for the next management meeting; if not, I will file the review for future reference.\n\nKind regards,\nEmir Hodžić",
+      "checklist": [
+        {
+          "de": "klarer Betreff",
+          "tr": "net konu satırı",
+          "bs": "jasan predmet"
+        },
+        {
+          "de": "Überschriften",
+          "tr": "başlıklar",
+          "bs": "naslovi"
+        },
+        {
+          "de": "Entscheidung + Frist",
+          "tr": "karar + son tarih",
+          "bs": "odluka + rok"
+        },
+        {
+          "de": "nichts Unwesentliches",
+          "tr": "konu dışı bilgi yok",
+          "bs": "ništa nebitno"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "de": "Welcher Satz ist am prägnantesten?",
+        "tr": "Hangisi en özlü?",
+        "bs": "Koja rečenica je najsažetija?"
+      },
+      "options": [
+        "Please confirm by Friday whether you approve the pilot.",
+        "I was wondering whether you might possibly be able to let me know at some point, ideally before Friday, whether or not you approve.",
+        "Approve or not approve, Friday, please tell.",
+        "It would be good to know about the pilot, maybe."
+      ],
+      "correct": 0
+    }
+  ]
+}

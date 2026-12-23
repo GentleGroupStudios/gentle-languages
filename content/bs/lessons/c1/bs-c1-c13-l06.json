@@ -1,0 +1,226 @@
+{
+  "id": "bs-c1-c13-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A doctor explains a diagnosis to a patient (invented).",
+    "de": "Eine Ärztin erklärt eine Diagnose.",
+    "tr": "Bir doktor teşhisi açıklıyor."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-nije-razlog-za-paniku",
+      "t": "nije razlog za paniku",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "no reason to panic"
+        ],
+        "de": [
+          "kein Grund zur Panik"
+        ],
+        "tr": [
+          "paniğe gerek yok"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kontrolni-pregled",
+      "t": "kontrolni pregled",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kontrolni pregledi",
+      "translations": {
+        "en": [
+          "follow-up check-up"
+        ],
+        "de": [
+          "die Kontrolluntersuchung",
+          "Kontrolluntersuchung"
+        ],
+        "tr": [
+          "kontrol muayenesi"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pridrzavati-se",
+      "t": "pridržavati se",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to stick to",
+          "to comply with"
+        ],
+        "de": [
+          "sich halten an"
+        ],
+        "tr": [
+          "uymak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Dijagnoza",
+      "de": "Die Diagnose",
+      "tr": "Teşhis"
+    },
+    "context": {
+      "en": "Dr. Mehmedović explains test results to Mr. Kovač.",
+      "de": "Dr. Mehmedović erklärt Ergebnisse.",
+      "tr": "Dr. Mehmedović sonuçları açıklıyor."
+    },
+    "lines": [
+      {
+        "speaker": "Dr. Mehmedović",
+        "t": "Gospodine Kovač, nalazi pokazuju da imate dijabetes tipa 2. Znam da to zvuči ozbiljno, ali nije razlog za paniku.",
+        "translations": {
+          "en": "Mr Kovač, the results show that you have type 2 diabetes. I know it sounds serious, but it’s no reason to panic.",
+          "de": "Herr Kovač, Sie haben Typ-2-Diabetes. Kein Grund zur Panik.",
+          "tr": "Bay Kovač, sonuçlar tip 2 diyabetiniz olduğunu gösteriyor. Ciddi geliyor ama paniğe gerek yok."
+        }
+      },
+      {
+        "speaker": "Kovač",
+        "t": "Šta to tačno znači? Moram li odmah na inzulin?",
+        "translations": {
+          "en": "What exactly does that mean? Do I have to go on insulin straight away?",
+          "de": "Was heißt das genau? Muss ich sofort Insulin nehmen?",
+          "tr": "Bu tam olarak ne demek? Hemen insüline mi başlamalıyım?"
+        }
+      },
+      {
+        "speaker": "Dr. Mehmedović",
+        "t": "Najčešće ne. Jednostavno rečeno, vaše tijelo ne koristi šećer onako kako bi trebalo. Prvi korak su promjena ishrane, više kretanja i, vjerovatno, tablete.",
+        "translations": {
+          "en": "Usually not. Simply put, your body doesn’t use sugar the way it should. The first step is a change of diet, more exercise and probably tablets.",
+          "de": "Meist nicht. Einfach gesagt nutzt Ihr Körper Zucker nicht richtig …",
+          "tr": "Çoğu zaman hayır. Basitçe söylemek gerekirse vücudunuz şekeri olması gerektiği gibi kullanmıyor …"
+        }
+      },
+      {
+        "speaker": "Kovač",
+        "t": "A ako se budem pridržavao svega toga?",
+        "translations": {
+          "en": "And if I stick to all that?",
+          "de": "Und wenn ich mich an alles halte?",
+          "tr": "Peki bunların hepsine uyarsam?"
+        }
+      },
+      {
+        "speaker": "Dr. Mehmedović",
+        "t": "Onda su šanse dobre da bolest držimo pod kontrolom. Vidimo se na kontrolnom pregledu za tri mjeseca, a ako imate pitanja prije toga, slobodno nazovite.",
+        "translations": {
+          "en": "Then the chances are good that we keep the disease under control. See you at the check-up in three months, and if you have questions before then, feel free to call.",
+          "de": "Dann stehen die Chancen gut … Kontrolle in drei Monaten.",
+          "tr": "O zaman hastalığı kontrol altında tutma şansımız yüksek. Üç ay sonra kontrolde görüşürüz …"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is the first step of treatment?",
+        "de": "Erster Behandlungsschritt?",
+        "tr": "Tedavinin ilk adımı?"
+      },
+      "options": [
+        {
+          "en": "diet, exercise and probably tablets",
+          "de": "Ernährung, Bewegung, ggf. Tabletten",
+          "tr": "beslenme, hareket ve muhtemelen tablet"
+        },
+        {
+          "en": "insulin immediately",
+          "de": "sofort Insulin",
+          "tr": "hemen insülin"
+        },
+        {
+          "en": "surgery",
+          "de": "Operation",
+          "tr": "ameliyat"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Why does the doctor say “Jednostavno rečeno …”?",
+        "de": "Warum „Jednostavno rečeno“?",
+        "tr": "Doktor neden “Jednostavno rečeno” diyor?"
+      },
+      "options": [
+        {
+          "en": "to signal a simplified explanation for a lay person",
+          "de": "um eine vereinfachte Erklärung anzukündigen",
+          "tr": "sade bir açıklama yapacağını belirtmek için"
+        },
+        {
+          "en": "to end the conversation",
+          "de": "um das Gespräch zu beenden",
+          "tr": "konuşmayı bitirmek için"
+        },
+        {
+          "en": "to criticise the patient",
+          "de": "um den Patienten zu kritisieren",
+          "tr": "hastayı eleştirmek için"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You are a doctor. Explain a (simple, invented) diagnosis of high blood pressure to a worried patient: reassure, explain simply, give two steps, arrange a check-up.",
+        "de": "Du bist Ärztin/Arzt. Erkläre eine Diagnose.",
+        "tr": "Doktor olarak bir teşhisi açıklayın."
+      },
+      "turns": [
+        {
+          "speaker": "Pacijentica",
+          "t": "Doktore, je li nešto ozbiljno? Jako sam zabrinuta.",
+          "translations": {
+            "en": "Doctor, is it something serious? I’m very worried.",
+            "de": "Herr Doktor, ist es ernst?",
+            "tr": "Doktor, ciddi bir şey mi? Çok endişeliyim."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Razumijem vašu zabrinutost. Imate povišen pritisak, ali to se dobro liječi.",
+            "Da, vrlo je ozbiljno, ne znam šta da vam kažem.",
+            "Pročitajte na internetu."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Pacijentica",
+          "t": "Šta trebam raditi?",
+          "translations": {
+            "en": "What should I do?",
+            "de": "Was soll ich tun?",
+            "tr": "Ne yapmalıyım?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

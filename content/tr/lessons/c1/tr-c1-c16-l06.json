@@ -1,0 +1,325 @@
+{
+  "id": "tr-c1-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: checking understanding in a project meeting – paraphrasing what someone said to make sure you got it right.",
+    "de": "Dialog: Verständnis prüfen.",
+    "bs": "Dijalog: provjera razumijevanja."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-anladigim-kadariyla",
+      "t": "anladığım kadarıyla",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "as far as I understand"
+        ],
+        "de": [
+          "soweit ich verstehe"
+        ],
+        "bs": [
+          "koliko sam razumio"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-netlestirmek",
+      "t": "netleştirmek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "netleştiriyorum"
+      },
+      "translations": {
+        "en": [
+          "to clarify",
+          "to make precise"
+        ],
+        "de": [
+          "präzisieren",
+          "klären"
+        ],
+        "bs": [
+          "razjasniti",
+          "precizirati"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-aciklik-getirmek",
+      "t": "açıklık getirmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to shed light on",
+          "to clarify"
+        ],
+        "de": [
+          "Klarheit schaffen"
+        ],
+        "bs": [
+          "rasvijetliti",
+          "razjasniti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-ayiklamak",
+    "tr-v-yogunlastirmak",
+    "tr-v-kisaltmak"
+  ],
+  "sentences": [
+    {
+      "t": "Anladığım kadarıyla toplantı yarına ertelendi, değil mi?",
+      "translations": {
+        "en": [
+          "As far as I understand, the meeting has been postponed to tomorrow, right?"
+        ],
+        "de": [
+          "Soweit ich verstehe …"
+        ],
+        "bs": [
+          "Koliko sam razumio, sastanak je odgođen za sutra, zar ne?"
+        ]
+      },
+      "focus": "Anladığım kadarıyla"
+    },
+    {
+      "t": "Başlamadan önce hedefleri netleştirelim.",
+      "translations": {
+        "en": [
+          "Before we start, let's clarify the goals."
+        ],
+        "de": [
+          "Lasst uns die Ziele klären."
+        ],
+        "bs": [
+          "Prije početka, razjasnimo ciljeve."
+        ]
+      },
+      "focus": "netleştirelim"
+    },
+    {
+      "t": "Bakanlık, tartışmalı konuya bir açıklamayla açıklık getirdi.",
+      "translations": {
+        "en": [
+          "The ministry clarified the controversial issue with a statement."
+        ],
+        "de": [
+          "Das Ministerium schuf Klarheit."
+        ],
+        "bs": [
+          "Ministarstvo je saopćenjem rasvijetlilo sporno pitanje."
+        ]
+      },
+      "focus": "açıklık getirdi"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Doğru anladım mı?",
+      "de": "Habe ich richtig verstanden?",
+      "bs": "Jesam li dobro razumio?"
+    },
+    "context": {
+      "en": "Fictional: project manager Zeynep explains changes; new team member Emir checks his understanding.",
+      "de": "Fiktiv: Projektbesprechung.",
+      "bs": "Izmišljeno: sastanak tima."
+    },
+    "lines": [
+      {
+        "speaker": "Zeynep",
+        "t": "Müşteri, uygulamanın ilk sürümünü Mart yerine Nisan sonunda istiyor, ama bunun karşılığında iki yeni özellik ekletmek istiyor: çevrimdışı mod ve karanlık tema. Bütçe değişmiyor.",
+        "translations": {
+          "en": "The client wants the first version of the app at the end of April instead of March, but in return wants two new features: offline mode and dark theme. The budget stays the same.",
+          "de": "Später, aber zwei neue Funktionen; Budget gleich.",
+          "bs": "Klijent želi prvu verziju aplikacije krajem aprila umjesto marta, ali zauzvrat želi dvije nove funkcije: offline način i tamnu temu. Budžet se ne mijenja."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "Anladığım kadarıyla, bir ay fazladan süremiz var ama iş yükü de artıyor. Başka bir deyişle, ek süre aslında yeni özelliklere gidiyor; değil mi?",
+        "translations": {
+          "en": "As far as I understand, we have an extra month, but the workload also increases. In other words, the extra time actually goes to the new features, right?",
+          "de": "Mit anderen Worten …",
+          "bs": "Koliko sam razumio, imamo mjesec dana više, ali se i obim posla povećava. Drugim riječima, dodatno vrijeme zapravo ide na nove funkcije, zar ne?"
+        }
+      },
+      {
+        "speaker": "Zeynep",
+        "t": "Aynen öyle. Bir de şunu netleştireyim: Karanlık tema kolay, ama çevrimdışı mod veritabanı yapısını etkiliyor.",
+        "translations": {
+          "en": "Exactly. And let me clarify this: the dark theme is easy, but offline mode affects the database structure.",
+          "de": "Lass mich präzisieren …",
+          "bs": "Upravo tako. I da razjasnim: tamna tema je laka, ali offline način utiče na strukturu baze podataka."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "Yani şunu mu demek istiyorsunuz: Veritabanı ekibinin planı da değişmeli ve onlarla bu hafta konuşmamız gerekiyor?",
+        "translations": {
+          "en": "So do you mean that the database team's plan must change too, and we need to talk to them this week?",
+          "de": "Meinen Sie also … ?",
+          "bs": "Znači, hoćete reći da se i plan tima za bazu podataka mora promijeniti i da s njima trebamo razgovarati ove sedmice?"
+        }
+      },
+      {
+        "speaker": "Zeynep",
+        "t": "Evet, tam olarak bunu kastediyorum. İyi ki sordun; toplantı notlarına da bunu yazalım ki herkes aynı şeyi anlasın.",
+        "translations": {
+          "en": "Yes, that's exactly what I mean. Good thing you asked; let's put that in the meeting notes too, so that everyone understands the same thing.",
+          "de": "Genau das meine ich.",
+          "bs": "Da, upravo to mislim. Dobro je što si pitao; zapišimo to i u zapisnik da svi isto razumiju."
+        }
+      },
+      {
+        "speaker": "Emir",
+        "t": "O zaman kısaca özetleyeyim: Teslim Nisan sonu, iki yeni özellik, bütçe aynı, veritabanı ekibiyle bu hafta toplantı. Eksik bir şey var mı?",
+        "translations": {
+          "en": "Then let me sum up briefly: delivery end of April, two new features, same budget, meeting with the database team this week. Anything missing?",
+          "de": "Kurze Zusammenfassung.",
+          "bs": "Onda da ukratko sumiram: isporuka krajem aprila, dvije nove funkcije, isti budžet, sastanak s timom za bazu ove sedmice. Nedostaje li nešto?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is the trade-off the client proposes?",
+        "de": "Welcher Tausch?",
+        "bs": "Koja je razmjena?"
+      },
+      "options": [
+        {
+          "en": "one more month but two extra features, same budget",
+          "de": "ein Monat mehr, zwei Funktionen, gleiches Budget",
+          "bs": "mjesec više, dvije funkcije, isti budžet"
+        },
+        {
+          "en": "less time and more money",
+          "de": "weniger Zeit, mehr Geld",
+          "bs": "manje vremena, više novca"
+        },
+        {
+          "en": "no changes",
+          "de": "keine Änderungen",
+          "bs": "bez promjena"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "checking / paraphrasing",
+            "de": "prüfen",
+            "bs": "provjeravanje"
+          },
+          "items": [
+            "Anladığım kadarıyla …",
+            "Yani şunu mu demek istiyorsunuz: …",
+            "Başka bir deyişle …"
+          ]
+        },
+        {
+          "label": {
+            "en": "confirming",
+            "de": "bestätigen",
+            "bs": "potvrđivanje"
+          },
+          "items": [
+            "Aynen öyle.",
+            "Tam olarak bunu kastediyorum."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Why does Emir summarise at the end?",
+        "de": "Warum fasst Emir zusammen?",
+        "bs": "Zašto Emir sumira?"
+      },
+      "options": [
+        {
+          "en": "to make sure nothing is missing or misunderstood",
+          "de": "um Missverständnisse zu vermeiden",
+          "bs": "da se uvjeri da ništa ne nedostaje"
+        },
+        {
+          "en": "to end the meeting quickly",
+          "de": "um schnell zu enden",
+          "bs": "da brzo završi"
+        },
+        {
+          "en": "to criticise Zeynep",
+          "de": "um Zeynep zu kritisieren",
+          "bs": "da kritikuje Zeynep"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete the checking question: Yani şunu mu demek …",
+        "de": "Vervollständige.",
+        "bs": "Dovrši."
+      },
+      "answers": [
+        "istiyorsunuz",
+        "istiyorsun"
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Your landlord explains a complicated change in the service charges. Paraphrase what you understood, ask a clarifying question and summarise.",
+        "de": "Paraphrasiere die Erklärung des Vermieters.",
+        "bs": "Parafraziraj objašnjenje stanodavca."
+      },
+      "turns": [
+        {
+          "speaker": "Ev sahibi",
+          "t": "Önümüzdeki aydan itibaren aidat yüzde on artacak, ama asansör bakımı artık aidattan değil, ayrı bir fondan karşılanacak. O fona da yılda bir kez ödeme yapacaksınız.",
+          "translations": {
+            "en": "From next month the service charge goes up by ten per cent, but lift maintenance will no longer come from it but from a separate fund, which you'll pay into once a year.",
+            "de": "Nebenkosten +10 %, Aufzug aus separatem Fonds.",
+            "bs": "Od idućeg mjeseca zajednički troškovi rastu deset posto, ali održavanje lifta ide iz posebnog fonda u koji ćete uplaćivati jednom godišnje."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Ev sahibi",
+          "t": "Evet, doğru anlamışsınız. Başka sorunuz var mı?",
+          "translations": {
+            "en": "Yes, you've understood correctly. Any other questions?",
+            "de": "Richtig verstanden.",
+            "bs": "Da, dobro ste razumjeli. Imate li još pitanja?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

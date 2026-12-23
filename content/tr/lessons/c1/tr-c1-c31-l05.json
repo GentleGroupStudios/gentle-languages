@@ -1,0 +1,235 @@
+{
+  "id": "tr-c1-c31-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: standardising a dialect text – transcription, standard version, and an editorial note; deciding what to keep.",
+    "de": "Schreiben: einen Dialekttext standardisieren.",
+    "bs": "Pisanje: standardizacija dijalekatskog teksta."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-transkripsiyon",
+      "t": "transkripsiyon",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "transcription"
+        ],
+        "de": [
+          "die Transkription",
+          "Transkription"
+        ],
+        "bs": [
+          "transkripcija"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-editor-notu",
+      "t": "editör notu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "editor's note"
+        ],
+        "de": [
+          "die Anmerkung des Herausgebers"
+        ],
+        "bs": [
+          "urednička napomena"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ozgun-bicim",
+      "t": "özgün biçim",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "original form"
+        ],
+        "de": [
+          "die Originalform"
+        ],
+        "bs": [
+          "izvorni oblik"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-gari",
+    "tr-v-yoruk",
+    "tr-v-sozlu-tarih"
+  ],
+  "sentences": [
+    {
+      "t": "Ses kaydının transkripsiyonu, konuşmacının duraklamalarını da gösteriyor.",
+      "translations": {
+        "en": [
+          "The transcription of the recording also shows the speaker's pauses."
+        ],
+        "de": [
+          "Die Transkription."
+        ],
+        "bs": [
+          "Transkripcija snimka pokazuje i pauze govornika."
+        ]
+      },
+      "focus": "transkripsiyonu"
+    },
+    {
+      "t": "Kitabın başındaki editör notu, metinlerin nasıl düzenlendiğini açıklıyor.",
+      "translations": {
+        "en": [
+          "The editor's note at the beginning of the book explains how the texts were edited."
+        ],
+        "de": [
+          "Die Anmerkung des Herausgebers."
+        ],
+        "bs": [
+          "Urednička napomena na početku knjige objašnjava kako su tekstovi uređeni."
+        ]
+      },
+      "focus": "editör notu"
+    },
+    {
+      "t": "Bazı hitaplar, konuşmacının sesini korumak için özgün biçimleriyle bırakıldı.",
+      "translations": {
+        "en": [
+          "Some forms of address were left in their original form to preserve the speaker's voice."
+        ],
+        "de": [
+          "In der Originalform belassen."
+        ],
+        "bs": [
+          "Neka obraćanja ostavljena su u izvornom obliku kako bi se sačuvao glas govornika."
+        ]
+      },
+      "focus": "özgün biçimleriyle"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Standardise: \"Anam gara çadırı gurardı, babam goyunları güderdi.\"",
+        "de": "Standardisiere.",
+        "bs": "Standardizuj."
+      },
+      "answers": [
+        "Annem kara çadırı kurardı, babam koyunları güderdi.",
+        "Anam kara çadırı kurardı, babam koyunları güderdi."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which editor's note is most appropriate for an oral-history book?",
+        "de": "Welche Anmerkung passt?",
+        "bs": "Koja napomena odgovara?"
+      },
+      "options": [
+        "Metinler okunabilirlik için ölçünlü dile aktarılmış; konuşmacıların sesini yansıtan bazı yerel söyleyişler korunmuştur.",
+        "Metinlerdeki bütün yanlış kelimeler düzeltilmiştir.",
+        "Konuşmacılar düzgün Türkçe bilmediği için metinler yeniden yazılmıştır."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "keep (voice)",
+            "de": "behalten",
+            "bs": "zadržati"
+          },
+          "items": [
+            "gari",
+            "uşak",
+            "Gızım"
+          ]
+        },
+        {
+          "label": {
+            "en": "standardise (readability)",
+            "de": "standardisieren",
+            "bs": "standardizovati"
+          },
+          "items": [
+            "gış → kış",
+            "goyun → koyun",
+            "galdı → kaldı"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ses kaydının ___ yapılırken duraklamalar da işaretlendi. · Kitabın başına, düzenleme ilkelerini açıklayan bir ___ notu eklendi.",
+      "blanks": [
+        {
+          "answers": [
+            "transkripsiyonu"
+          ],
+          "options": [
+            "transkripsiyonu",
+            "derlemesi",
+            "ötümlüleşmesi"
+          ]
+        },
+        {
+          "answers": [
+            "editör"
+          ],
+          "options": [
+            "editör",
+            "yerel",
+            "sözlü"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "You are editing an oral-history booklet. Rewrite the following dialect passage in standard Turkish and add a 40–60-word editor's note explaining what you kept and why: \"Biz Yörüğüz, bilisin mi? Gış gelince ovaya inerdik. Gızım, sen bunları yaz da unudulmasın.\" (Total 70–100 words.)",
+        "de": "Standardisiere und schreibe eine Anmerkung.",
+        "bs": "Standardizuj i napiši napomenu."
+      },
+      "minWords": 70,
+      "maxWords": 100,
+      "rubric": [
+        "task",
+        "grammar",
+        "formality",
+        "clarity"
+      ],
+      "modelAnswer": "Ölçünlü dil: Biz Yörüğüz, biliyor musun? Kış gelince ovaya inerdik. Kızım, sen bunları yaz da unutulmasın.\n\nEditör notu: Bu kitapta yer alan anlatılar, okunabilirliği kolaylaştırmak amacıyla ölçünlü dile aktarılmıştır. Bununla birlikte, konuşmacının sesini ve duygusunu yansıtan bazı söyleyişler – örneğin hitaplar ve \"gari\" gibi söylem sözcükleri – özgün biçimleriyle korunmuştur. Özgün ses kayıtlarının transkripsiyonu, kitabın sonundaki ekte okurların bilgisine sunulmaktadır.",
+      "checklist": [
+        {
+          "en": "correct standardisation",
+          "de": "korrekte Übertragung",
+          "bs": "tačna standardizacija"
+        },
+        {
+          "en": "reasoned note",
+          "de": "begründete Anmerkung",
+          "bs": "obrazložena napomena"
+        },
+        {
+          "en": "formal register",
+          "de": "formelles Register",
+          "bs": "formalni registar"
+        }
+      ]
+    }
+  ]
+}

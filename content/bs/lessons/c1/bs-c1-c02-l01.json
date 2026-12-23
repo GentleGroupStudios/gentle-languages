@@ -1,0 +1,409 @@
+{
+  "id": "bs-c1-c02-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The vocabulary of argument: premises, counter-examples, refuting and substantiating.",
+    "de": "Wortschatz der Argumentation: Prämissen, Gegenbeispiele, widerlegen, untermauern.",
+    "tr": "Tartışma dili: öncüller, karşı örnekler, çürütmek, desteklemek."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-premisa",
+      "t": "premisa",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "premise",
+      "translations": {
+        "en": [
+          "premise"
+        ],
+        "de": [
+          "die Prämisse",
+          "Prämisse"
+        ],
+        "tr": [
+          "öncül"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-sofizam",
+      "t": "sofizam",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "sofizmi",
+      "translations": {
+        "en": [
+          "sophism",
+          "specious argument"
+        ],
+        "de": [
+          "der Sophismus",
+          "Sophismus",
+          "der Scheinbeweis",
+          "Scheinbeweis"
+        ],
+        "tr": [
+          "safsata"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-kontraprimjer",
+      "t": "kontraprimjer",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kontraprimjeri",
+      "translations": {
+        "en": [
+          "counter-example"
+        ],
+        "de": [
+          "das Gegenbeispiel",
+          "Gegenbeispiel"
+        ],
+        "tr": [
+          "karşı örnek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-uopcavanje",
+      "t": "uopćavanje",
+      "pos": "noun",
+      "gender": "n",
+      "plural": "uopćavanja",
+      "translations": {
+        "en": [
+          "generalisation"
+        ],
+        "de": [
+          "die Verallgemeinerung",
+          "Verallgemeinerung"
+        ],
+        "tr": [
+          "genelleme"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zakljucivanje",
+      "t": "zaključivanje",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "reasoning",
+          "inference"
+        ],
+        "de": [
+          "das Schlussfolgern",
+          "Schlussfolgern"
+        ],
+        "tr": [
+          "akıl yürütme",
+          "çıkarım"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-valjan",
+      "t": "valjan",
+      "pos": "adjective",
+      "forms": {
+        "f": "valjana",
+        "n": "valjano"
+      },
+      "translations": {
+        "en": [
+          "valid",
+          "sound"
+        ],
+        "de": [
+          "gültig",
+          "stichhaltig"
+        ],
+        "tr": [
+          "geçerli"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-potkrijepiti",
+      "t": "potkrijepiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "potkrijepim",
+        "3pl": "potkrijepe",
+        "perfekat-m": "potkrijepio"
+      },
+      "translations": {
+        "en": [
+          "to substantiate",
+          "to back up"
+        ],
+        "de": [
+          "untermauern",
+          "belegen"
+        ],
+        "tr": [
+          "desteklemek",
+          "kanıtlamak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pobiti",
+      "t": "pobiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pobijem",
+        "3pl": "pobiju",
+        "perfekat-m": "pobio"
+      },
+      "translations": {
+        "en": [
+          "to refute",
+          "to rebut"
+        ],
+        "de": [
+          "widerlegen"
+        ],
+        "tr": [
+          "çürütmek"
+        ]
+      },
+      "notes": {
+        "en": "pobiti argument / tezu; do not confuse with pobiti = to kill (many).",
+        "de": "Nicht verwechseln mit pobiti = töten (viele).",
+        "tr": "pobiti (çok kişiyi) öldürmek anlamıyla karıştırmayın."
+      }
+    },
+    {
+      "id": "bs-v-logicka-greska",
+      "t": "logička greška",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "logičke greške",
+      "translations": {
+        "en": [
+          "logical fallacy"
+        ],
+        "de": [
+          "der Fehlschluss",
+          "Fehlschluss"
+        ],
+        "tr": [
+          "mantık hatası"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pozivati-se",
+      "t": "pozivati se",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pozivam se",
+        "3pl": "pozivaju se",
+        "perfekat-m": "pozivao se"
+      },
+      "translations": {
+        "en": [
+          "to invoke",
+          "to appeal to (a source)"
+        ],
+        "de": [
+          "sich berufen auf"
+        ],
+        "tr": [
+          "(bir kaynağa) dayanmak"
+        ]
+      },
+      "notes": {
+        "en": "pozivati se na + acc.: pozivati se na autoritet",
+        "de": "sich auf eine Autorität berufen",
+        "tr": "bir otoriteye dayanmak"
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-tvrdnja",
+    "bs-v-dokaz",
+    "bs-v-argument",
+    "bs-v-opovrgnuti",
+    "bs-v-stav",
+    "bs-v-protuargument"
+  ],
+  "sentences": [
+    {
+      "t": "Jedan kontraprimjer dovoljan je da se pobije uopćavanje „svi studenti varaju“.",
+      "translations": {
+        "en": [
+          "A single counter-example is enough to refute the generalisation “all students cheat”."
+        ],
+        "de": [
+          "Ein Gegenbeispiel genügt, um die Verallgemeinerung „alle Studierenden schummeln“ zu widerlegen."
+        ],
+        "tr": [
+          "“Bütün öğrenciler kopya çeker” genellemesini çürütmek için tek bir karşı örnek yeterlidir."
+        ]
+      },
+      "focus": "kontraprimjer"
+    },
+    {
+      "t": "Tvrdnju morate potkrijepiti podacima, a ne pozivanjem na autoritet.",
+      "translations": {
+        "en": [
+          "You must back up your claim with data, not by appealing to authority."
+        ],
+        "de": [
+          "Sie müssen Ihre Behauptung mit Daten belegen, nicht mit Berufung auf eine Autorität."
+        ],
+        "tr": [
+          "İddianızı otoriteye dayanarak değil, verilerle desteklemelisiniz."
+        ]
+      },
+      "focus": "potkrijepiti"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "premisa",
+          "right": "pretpostavka iz koje se izvodi zaključak"
+        },
+        {
+          "left": "kontraprimjer",
+          "right": "slučaj koji pokazuje da pravilo ne važi uvijek"
+        },
+        {
+          "left": "uopćavanje",
+          "right": "zaključak o svima na osnovu nekolicine"
+        },
+        {
+          "left": "logička greška",
+          "right": "pogrešan način zaključivanja"
+        }
+      ],
+      "instruction": {
+        "en": "Match the words with their definitions.",
+        "de": "Ordne die Wörter den Definitionen zu.",
+        "tr": "Kelimeleri tanımlarıyla eşleştirin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "potkrijepiti tvrdnju ↔ ?",
+      "options": [
+        "pobiti tvrdnju",
+        "iznijeti tvrdnju",
+        "ponoviti tvrdnju"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the opposite.",
+        "de": "Wähle das Gegenteil.",
+        "tr": "Zıt anlamlısını seçin."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Argument je ___ samo ako zaključak zaista slijedi iz premisa.",
+      "options": [
+        "valjan",
+        "opširan",
+        "zanimljiv"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "strengthens an argument",
+            "de": "stärkt ein Argument",
+            "tr": "argümanı güçlendirir"
+          },
+          "items": [
+            "potkrijepiti podacima",
+            "navesti primjer",
+            "valjano zaključivanje"
+          ]
+        },
+        {
+          "label": {
+            "en": "weakens an argument",
+            "de": "schwächt ein Argument",
+            "tr": "argümanı zayıflatır"
+          },
+          "items": [
+            "kontraprimjer",
+            "logička greška",
+            "brzopleto uopćavanje"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “A single counter-example is enough to refute the generalisation “all students cheat”.”",
+        "de": "Ordne: „Ein Gegenbeispiel genügt, um die Verallgemeinerung „alle Studierenden schummeln“ zu widerlegen.“",
+        "tr": "Sıralayın: ““Bütün öğrenciler kopya çeker” genellemesini çürütmek için tek bir karşı örnek yeterlidir.”"
+      },
+      "items": [
+        "Jedan",
+        "kontraprimjer",
+        "dovoljan",
+        "je",
+        "da",
+        "se",
+        "pobije",
+        "uopćavanje",
+        "„svi",
+        "studenti",
+        "varaju“."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “You must back up your claim with data, not by appealing to authority.”",
+        "de": "Übersetze: „Sie müssen Ihre Behauptung mit Daten belegen, nicht mit Berufung auf eine Autorität.“",
+        "tr": "Çevirin: “İddianızı otoriteye dayanarak değil, verilerle desteklemelisiniz.”"
+      },
+      "answers": [
+        "Tvrdnju morate potkrijepiti podacima, a ne pozivanjem na autoritet."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın."
+      },
+      "answers": [
+        "Tvrdnju morate potkrijepiti podacima, a ne pozivanjem na autoritet."
+      ],
+      "audioText": "Tvrdnju morate potkrijepiti podacima, a ne pozivanjem na autoritet."
+    }
+  ]
+}

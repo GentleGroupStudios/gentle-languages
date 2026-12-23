@@ -1,0 +1,235 @@
+{
+  "id": "bs-c1-c05-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Recognising and using aorist and imperfect in literary narration: pisaše, reče, bijaše.",
+    "de": "Aorist und Imperfekt in literarischer Erzählung.",
+    "tr": "Edebî anlatıda aorist ve imperfekt."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-nestati-c1",
+      "t": "nestati",
+      "pos": "verb",
+      "forms": {
+        "1sg": "nestanem",
+        "3pl": "nestanu",
+        "perfekat-m": "nestao",
+        "aorist": "nestade"
+      },
+      "translations": {
+        "en": [
+          "to disappear",
+          "to vanish"
+        ],
+        "de": [
+          "verschwinden"
+        ],
+        "tr": [
+          "kaybolmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-rece",
+      "t": "reče",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "said (aorist 3sg of reći)"
+        ],
+        "de": [
+          "sagte (Aorist)"
+        ],
+        "tr": [
+          "dedi (aorist)"
+        ]
+      },
+      "register": "literary"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-bijase"
+  ],
+  "sentences": [
+    {
+      "t": "Bijaše kasna jesen kad starac stiže na most i sjede na kapiju.",
+      "translations": {
+        "en": [
+          "It was late autumn when the old man reached the bridge and sat down on the terrace."
+        ],
+        "de": [
+          "Es war Spätherbst, als der Alte die Brücke erreichte und sich auf die Terrasse setzte."
+        ],
+        "tr": [
+          "Yaşlı adam köprüye varıp sekiye oturduğunda geç sonbahardı."
+        ]
+      },
+      "focus": "Bijaše"
+    },
+    {
+      "t": "Pisaše noćima, a ujutro ne reče nikome ni riječi.",
+      "translations": {
+        "en": [
+          "He would write at night, and in the morning he said not a word to anyone."
+        ],
+        "de": [
+          "Nächtelang schrieb er, und am Morgen sagte er niemandem ein Wort."
+        ],
+        "tr": [
+          "Geceleri yazar, sabah kimseye tek kelime söylemezdi."
+        ]
+      },
+      "focus": "Pisaše"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-imperfect",
+    "summary": {
+      "en": "In literary narration the aorist (perfective, completed, sudden: reče, stiže, sjede, nestade) moves the plot forward; the imperfect (imperfective, background, duration or repetition: pisaše, bijaše, govorahu) paints the background. Imperfect endings: -ah, -aše, -aše, -asmo, -aste, -ahu (pisah, pisaše, pisahu); bijah/bijaše/bijahu for biti. In modern speech both are replaced by the perfekat; in writing the imperfect is now mainly literary or archaic, the aorist is still used for vividness.",
+      "de": "Literarisch: Aorist (perfektiv, plötzlich: reče, stiže) treibt die Handlung, Imperfekt (imperfektiv, Hintergrund: pisaše, bijaše) malt den Hintergrund. Endungen -ah, -aše, -asmo, -aste, -ahu. Heute meist durch Perfekt ersetzt.",
+      "tr": "Edebî anlatı: aorist (tamamlanmış, ani: reče, stiže) olayı ilerletir, imperfekt (süreklilik, arka plan: pisaše, bijaše) arka planı çizer. Ekler -ah, -aše, -asmo, -aste, -ahu. Bugün çoğunlukla perfekat kullanılır."
+    },
+    "examples": [
+      {
+        "t": "Kiša padaše cijelu noć, a pred zoru odjednom prestade.",
+        "translations": {
+          "en": "Rain fell all night, and just before dawn it suddenly stopped.",
+          "de": "Die ganze Nacht fiel Regen, und vor dem Morgengrauen hörte er plötzlich auf.",
+          "tr": "Bütün gece yağmur yağdı, şafaktan hemen önce birden durdu."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "aorist (event)",
+            "de": "Aorist (Ereignis)",
+            "tr": "aorist (olay)"
+          },
+          "items": [
+            "reče",
+            "stiže",
+            "nestade",
+            "sjede"
+          ]
+        },
+        {
+          "label": {
+            "en": "imperfect (background)",
+            "de": "Imperfekt (Hintergrund)",
+            "tr": "imperfekt (arka plan)"
+          },
+          "items": [
+            "pisaše",
+            "bijaše",
+            "govorahu",
+            "padaše"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Modern style: “Bijaše tiho, a onda neko pokuca.” →",
+        "de": "Moderner Stil:",
+        "tr": "Günümüz üslubu:"
+      },
+      "answers": [
+        "Bilo je tiho, a onda je neko pokucao."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Dok starac ___ (pričati – background), djeca slušahu bez riječi.",
+      "options": [
+        "pričaše",
+        "ispriča",
+        "priča"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Oni ___ (govoriti, imperfect) tiho, da ih niko ne čuje.",
+      "translation": {
+        "en": "They were speaking quietly so that nobody would hear them.",
+        "de": "Sie sprachen leise, damit niemand sie höre.",
+        "tr": "Kimse duymasın diye sessizce konuşuyorlardı."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "govorahu"
+          ],
+          "options": [
+            "govorahu",
+            "rekoše",
+            "govoriše"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence uses the aorist for a sudden event?",
+        "de": "Welcher Satz hat den Aorist für ein plötzliches Ereignis?",
+        "tr": "Hangi cümle ani bir olay için aorist kullanıyor?"
+      },
+      "options": [
+        "Vrata se odjednom otvoriše.",
+        "Vrata se otvarahu svako jutro.",
+        "Vrata su bila otvorena."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “It was late autumn when the old man reached the bridge and sat down on the terrace.”",
+        "de": "Ordne: „Es war Spätherbst, als der Alte die Brücke erreichte und sich auf die Terrasse setzte.“",
+        "tr": "Sıralayın: “Yaşlı adam köprüye varıp sekiye oturduğunda geç sonbahardı.”"
+      },
+      "items": [
+        "Bijaše",
+        "kasna",
+        "jesen",
+        "kad",
+        "starac",
+        "stiže",
+        "na",
+        "most",
+        "i",
+        "sjede",
+        "na",
+        "kapiju."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “He would write at night, and in the morning he said not a word to anyone.”",
+        "de": "Übersetze: „Nächtelang schrieb er, und am Morgen sagte er niemandem ein Wort.“",
+        "tr": "Çevirin: “Geceleri yazar, sabah kimseye tek kelime söylemezdi.”"
+      },
+      "answers": [
+        "Pisaše noćima, a ujutro ne reče nikome ni riječi."
+      ]
+    }
+  ]
+}

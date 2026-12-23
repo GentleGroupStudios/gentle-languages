@@ -1,0 +1,353 @@
+{
+  "id": "tr-c1-c10-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: an editor and a young writer argue about clarity vs. complexity in a magazine article.",
+    "de": "Dialog: Klarheit oder Komplexität.",
+    "bs": "Dijalog: jasnoća ili složenost."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-girift",
+      "t": "girift",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "intricate",
+          "convoluted"
+        ],
+        "de": [
+          "verschachtelt",
+          "verworren"
+        ],
+        "bs": [
+          "zamršen",
+          "isprepleten"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "tr-v-dolambacli",
+      "t": "dolambaçlı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "roundabout",
+          "winding"
+        ],
+        "de": [
+          "umständlich",
+          "gewunden"
+        ],
+        "bs": [
+          "zaobilazan",
+          "vijugav"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-parcalamak",
+      "t": "parçalamak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "parçalıyorum"
+      },
+      "translations": {
+        "en": [
+          "to break into pieces",
+          "to split up"
+        ],
+        "de": [
+          "zerlegen",
+          "zerstückeln"
+        ],
+        "bs": [
+          "rascjepkati",
+          "razbiti na dijelove"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-okunabilirlik",
+    "tr-v-kesik-kesik",
+    "tr-v-baglanti-kurmak"
+  ],
+  "sentences": [
+    {
+      "t": "Romanın girift kurgusu ilk okumada pek anlaşılmıyor.",
+      "translations": {
+        "en": [
+          "The novel's intricate plot is hard to grasp on first reading."
+        ],
+        "de": [
+          "Die verschachtelte Handlung …"
+        ],
+        "bs": [
+          "Zamršen zaplet romana teško se razumije pri prvom čitanju."
+        ]
+      },
+      "focus": "girift"
+    },
+    {
+      "t": "Sorunu dolambaçlı yollardan anlatmak yerine doğrudan söyle.",
+      "translations": {
+        "en": [
+          "Instead of explaining the problem in a roundabout way, say it directly."
+        ],
+        "de": [
+          "Sag es direkt statt umständlich."
+        ],
+        "bs": [
+          "Umjesto da problem objašnjavaš zaobilazno, reci ga direktno."
+        ]
+      },
+      "focus": "dolambaçlı"
+    },
+    {
+      "t": "Uzun cümleyi üç parçaya parçaladım.",
+      "translations": {
+        "en": [
+          "I split the long sentence into three pieces."
+        ],
+        "de": [
+          "Ich zerlegte den Satz in drei Teile."
+        ],
+        "bs": [
+          "Dugu rečenicu sam razbio na tri dijela."
+        ]
+      },
+      "focus": "parçaladım"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Uzun cümle mi, kısa cümle mi?",
+      "de": "Langer oder kurzer Satz?",
+      "bs": "Duga ili kratka rečenica?"
+    },
+    "context": {
+      "en": "Fictional: editor Nermin Hanım and young writer Deniz discuss Deniz's article.",
+      "de": "Fiktiv: Redakteurin und junger Autor.",
+      "bs": "Izmišljeno: urednica i mladi autor."
+    },
+    "lines": [
+      {
+        "speaker": "Nermin Hanım",
+        "t": "Deniz, yazının fikirleri çok güzel ama ilk paragraf tek bir cümle ve tam yetmiş iki kelime. Okur ikinci satırda kayboluyor.",
+        "translations": {
+          "en": "Deniz, the ideas in your article are great, but the first paragraph is a single sentence of exactly seventy-two words. The reader gets lost in the second line.",
+          "de": "Ein Satz mit 72 Wörtern.",
+          "bs": "Deniz, ideje u tekstu su odlične, ali prvi paragraf je jedna rečenica od tačno sedamdeset dvije riječi. Čitalac se izgubi već u drugom redu."
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Ama ben bilerek öyle yazdım. Şehrin karmaşasını cümlenin kendisiyle hissettirmek istedim. Tanpınar da uzun cümleler kurmuyor mu?",
+        "translations": {
+          "en": "But I wrote it that way on purpose. I wanted the sentence itself to make you feel the chaos of the city. Doesn't Tanpınar write long sentences too?",
+          "de": "Absichtlich – wie Tanpınar.",
+          "bs": "Ali namjerno sam tako napisao. Htio sam da sama rečenica dočara gradski haos. Zar i Tanpınar ne piše duge rečenice?"
+        }
+      },
+      {
+        "speaker": "Nermin Hanım",
+        "t": "Kuruyor, ama onun uzun cümleleri bir müzik gibi akar; her yan cümle bir öncekini taşır. Seninkinde ise üç ayrı fikir girift biçimde iç içe geçmiş. Bu bir deneme değil, bir dergi haberi.",
+        "translations": {
+          "en": "He does, but his long sentences flow like music; each clause carries the previous one. In yours, three separate ideas are intricately tangled. This is not an essay, it's a magazine report.",
+          "de": "Seine fließen wie Musik; deine sind verworren.",
+          "bs": "Piše, ali njegove duge rečenice teku kao muzika; svaka zavisna rečenica nosi prethodnu. Kod tebe su tri odvojene ideje zamršeno isprepletene. Ovo nije esej, nego članak u časopisu."
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Peki, kısa kısa yazarsam metin kesik kesik olmaz mı? Çocuk kitabı gibi?",
+        "translations": {
+          "en": "Well, if I write in short bursts, won't the text become choppy? Like a children's book?",
+          "de": "Wird es dann nicht abgehackt?",
+          "bs": "Dobro, ako pišem kratko, neće li tekst biti isprekidan? Kao dječija knjiga?"
+        }
+      },
+      {
+        "speaker": "Nermin Hanım",
+        "t": "Ortası var. Cümleyi üçe parçala ama bağlantıyı koru: \"ardından\", \"bu yüzden\", \"oysa\". İstersen tek bir uzun cümleyi bırak, ama onu paragrafın en sonuna, okur ısındıktan sonra koy.",
+        "translations": {
+          "en": "There's a middle way. Split the sentence into three but keep the links: \"then\", \"that's why\", \"whereas\". If you like, keep one long sentence, but put it at the very end of the paragraph, once the reader has warmed up.",
+          "de": "Teile, aber verbinde; einen langen Satz ans Ende.",
+          "bs": "Postoji sredina. Razbij rečenicu na tri, ali zadrži vezu: „potom“, „zato“, „dok“. Ako hoćeš, zadrži jednu dugu rečenicu, ali je stavi na sam kraj paragrafa, kad se čitalac zagrije."
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Uzun cümleyi ödül gibi sona saklamak… Bu hoşuma gitti.",
+        "translations": {
+          "en": "Saving the long sentence for the end like a reward… I like that.",
+          "de": "Den langen Satz als Belohnung…",
+          "bs": "Sačuvati dugu rečenicu za kraj kao nagradu… To mi se sviđa."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Deniz defend the long sentence?",
+        "de": "Warum verteidigt Deniz den langen Satz?",
+        "bs": "Zašto Deniz brani dugu rečenicu?"
+      },
+      "options": [
+        {
+          "en": "to make the reader feel the city's chaos through the form",
+          "de": "um das Chaos spürbar zu machen",
+          "bs": "da forma dočara gradski haos"
+        },
+        {
+          "en": "because he had no time",
+          "de": "keine Zeit",
+          "bs": "nije imao vremena"
+        },
+        {
+          "en": "because the editor asked for it",
+          "de": "die Redakteurin wollte es",
+          "bs": "urednica je to tražila"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What compromise does Nermin Hanım suggest?",
+        "de": "Welchen Kompromiss?",
+        "bs": "Koji kompromis?"
+      },
+      "options": [
+        {
+          "en": "split the sentence with connectors and keep one long sentence for the end",
+          "de": "teilen und einen langen Satz ans Ende",
+          "bs": "razbiti uz veznike i jednu dugu rečenicu na kraj"
+        },
+        {
+          "en": "delete the paragraph",
+          "de": "Absatz löschen",
+          "bs": "obrisati paragraf"
+        },
+        {
+          "en": "write only short sentences",
+          "de": "nur kurze Sätze",
+          "bs": "samo kratke rečenice"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Bu bir deneme değil, bir dergi haberi.\" – Nermin Hanım is…",
+        "de": "Nermin Hanım …",
+        "bs": "Nermin Hanım…"
+      },
+      "options": [
+        {
+          "en": "pointing out that the genre requires clarity",
+          "de": "die Textsorte verlangt Klarheit",
+          "bs": "ukazuje da žanr traži jasnoću"
+        },
+        {
+          "en": "praising the essay",
+          "de": "lobt den Essay",
+          "bs": "hvali esej"
+        },
+        {
+          "en": "refusing the article",
+          "de": "lehnt ab",
+          "bs": "odbija članak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "girift",
+          "right": {
+            "en": "intricate",
+            "de": "verschachtelt",
+            "bs": "zamršen"
+          }
+        },
+        {
+          "left": "dolambaçlı",
+          "right": {
+            "en": "roundabout",
+            "de": "umständlich",
+            "bs": "zaobilazan"
+          }
+        },
+        {
+          "left": "kesik kesik",
+          "right": {
+            "en": "choppy",
+            "de": "abgehackt",
+            "bs": "isprekidan"
+          }
+        },
+        {
+          "left": "parçalamak",
+          "right": {
+            "en": "to split up",
+            "de": "zerlegen",
+            "bs": "razbiti"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are an editor. A colleague insists that long, complicated sentences make a report \"sound more professional\". Disagree politely and propose a solution.",
+        "de": "Widersprich höflich.",
+        "bs": "Učtivo se ne složi."
+      },
+      "turns": [
+        {
+          "speaker": "Meslektaş",
+          "t": "Bence uzun cümleler raporu daha profesyonel gösteriyor. Kısa cümleler çok basit duruyor.",
+          "translations": {
+            "en": "I think long sentences make the report look more professional. Short sentences look too simple.",
+            "de": "Lange Sätze wirken professioneller.",
+            "bs": "Mislim da duge rečenice čine izvještaj profesionalnijim. Kratke izgledaju prejednostavno."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Meslektaş",
+          "t": "Peki ama hepsini kısaltırsak metin çocukça olmaz mı?",
+          "translations": {
+            "en": "But if we shorten everything, won't it sound childish?",
+            "de": "Wirkt das nicht kindisch?",
+            "bs": "Ali ako sve skratimo, neće li zvučati djetinjasto?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

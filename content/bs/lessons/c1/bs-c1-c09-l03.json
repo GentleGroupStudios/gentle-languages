@@ -1,0 +1,215 @@
+{
+  "id": "bs-c1-c09-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Conditional conjunctions: ukoliko, ukoliko ne, osim ako, pod uslovom da, u slučaju da.",
+    "de": "Konditionale Konjunktionen.",
+    "tr": "Koşul bağlaçları."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-osim-ako",
+      "t": "osim ako",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "unless"
+        ],
+        "de": [
+          "es sei denn",
+          "außer wenn"
+        ],
+        "tr": [
+          "-medikçe",
+          "… olmadıkça"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-samo-ukoliko",
+      "t": "samo ukoliko",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "only if"
+        ],
+        "de": [
+          "nur wenn",
+          "nur sofern"
+        ],
+        "tr": [
+          "ancak … ise"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-ukoliko",
+    "bs-v-pod-uslovom-da",
+    "bs-v-u-slucaju-da"
+  ],
+  "sentences": [
+    {
+      "t": "Ukoliko ne razumijemo pitanje, ne možemo ni tražiti odgovor.",
+      "translations": {
+        "en": [
+          "If we don’t understand the question, we can’t even look for an answer.",
+          "If we don't understand the question, we can't even look for an answer."
+        ],
+        "de": [
+          "Sofern wir die Frage nicht verstehen, können wir keine Antwort suchen."
+        ],
+        "tr": [
+          "Soruyu anlamazsak cevap da arayamayız."
+        ]
+      },
+      "focus": "Ukoliko ne"
+    },
+    {
+      "t": "Ne možemo govoriti o slobodi, osim ako ne govorimo i o odgovornosti.",
+      "translations": {
+        "en": [
+          "We cannot talk about freedom unless we also talk about responsibility.",
+          "We can't talk about freedom unless we also talk about responsibility."
+        ],
+        "de": [
+          "Wir können nicht über Freiheit sprechen, es sei denn, wir sprechen auch über Verantwortung."
+        ],
+        "tr": [
+          "Sorumluluktan da söz etmedikçe özgürlükten söz edemeyiz."
+        ]
+      },
+      "focus": "osim ako"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-complex-subordination",
+    "summary": {
+      "en": "Conditional and restrictive conjunctions at C1: ukoliko (formal “if”), ukoliko ne (if not), osim ako (ne) (unless; the ne is often added and does not make it negative twice), samo ukoliko / samo ako (only if), pod uslovom da (on condition that), u slučaju da (in case), ako bi / kad bi (hypothetical). Tense: present for real conditions (Ukoliko dođe …), conditional for hypothetical ones (Ukoliko bi došao …). Several clauses can be nested: Ukoliko prihvatimo da je sloboda zadatak, onda moramo pitati ko je odgovoran ukoliko taj zadatak ne bude ispunjen.",
+      "de": "Bedingungs-Konjunktionen: ukoliko (formell „wenn“), ukoliko ne, osim ako (ne) (es sei denn), samo ukoliko, pod uslovom da, u slučaju da. Präsens für reale, Konditional für hypothetische Bedingungen; Verschachtelung möglich.",
+      "tr": "Koşul bağlaçları: ukoliko (resmî “eğer”), ukoliko ne, osim ako (ne) (-medikçe), samo ukoliko, pod uslovom da, u slučaju da. Gerçek koşulda şimdiki zaman, varsayımsalda şart kipi; iç içe yapılar mümkün."
+    },
+    "examples": [
+      {
+        "t": "Prijedlog će biti usvojen samo ukoliko ga podrži većina.",
+        "translations": {
+          "en": "The proposal will be adopted only if the majority supports it.",
+          "de": "Der Vorschlag wird nur angenommen, sofern die Mehrheit zustimmt.",
+          "tr": "Öneri ancak çoğunluk desteklerse kabul edilecek."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Use “osim ako”: “Ako ne pada kiša, idemo u šetnju.” → Idemo u šetnju, …",
+        "de": "Mit „osim ako“:",
+        "tr": "“osim ako” ile:"
+      },
+      "answers": [
+        "Idemo u šetnju, osim ako ne pada kiša.",
+        "Idemo u šetnju, osim ako pada kiša."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ prihvatimo tvoju tezu, moramo prihvatiti i njene posljedice, ___ ne pokažeš da su premise pogrešne.",
+      "translation": {
+        "en": "If we accept your thesis, we must accept its consequences too, unless you show the premises are wrong.",
+        "de": "Sofern wir deine These annehmen …, es sei denn …",
+        "tr": "Tezini kabul edersek sonuçlarını da kabul etmeliyiz, öncüllerin yanlış olduğunu göstermedikçe."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Ukoliko"
+          ],
+          "options": [
+            "Ukoliko",
+            "Iako",
+            "Dok"
+          ]
+        },
+        {
+          "answers": [
+            "osim ako"
+          ],
+          "options": [
+            "osim ako",
+            "jer",
+            "čim"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence expresses a hypothetical condition?",
+        "de": "Welcher Satz ist hypothetisch?",
+        "tr": "Hangi cümle varsayımsal koşul bildiriyor?"
+      },
+      "options": [
+        "Ukoliko bi svi lagali, riječ „istina“ izgubila bi smisao.",
+        "Ukoliko svi lažu, riječ gubi smisao.",
+        "Svi lažu, pa riječ gubi smisao."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "pod uslovom da = ?",
+      "options": [
+        "samo ako",
+        "iako",
+        "jer"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the word with the closest meaning.",
+        "de": "Wähle das Wort mit der ähnlichsten Bedeutung.",
+        "tr": "Anlamca en yakın kelimeyi seçin."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “If we don’t understand the question, we can’t even look for an answer.”",
+        "de": "Ordne: „Sofern wir die Frage nicht verstehen, können wir keine Antwort suchen.“",
+        "tr": "Sıralayın: “Soruyu anlamazsak cevap da arayamayız.”"
+      },
+      "items": [
+        "Ukoliko",
+        "ne",
+        "razumijemo",
+        "pitanje,",
+        "ne",
+        "možemo",
+        "ni",
+        "tražiti",
+        "odgovor."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “We cannot talk about freedom unless we also talk about responsibility.”",
+        "de": "Übersetze: „Wir können nicht über Freiheit sprechen, es sei denn, wir sprechen auch über Verantwortung.“",
+        "tr": "Çevirin: “Sorumluluktan da söz etmedikçe özgürlükten söz edemeyiz.”"
+      },
+      "answers": [
+        "Ne možemo govoriti o slobodi, osim ako ne govorimo i o odgovornosti."
+      ]
+    }
+  ]
+}

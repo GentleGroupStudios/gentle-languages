@@ -1,0 +1,172 @@
+{
+  "id": "bs-c1-c12-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Lead a meeting: open, keep to the agenda, give the floor, summarise, close.",
+    "de": "Eine Sitzung leiten.",
+    "tr": "Bir toplantıyı yönetin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-dati-rijec",
+      "t": "dati riječ",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to give the floor"
+        ],
+        "de": [
+          "das Wort erteilen"
+        ],
+        "tr": [
+          "söz vermek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vratimo-se-na-temu",
+      "t": "vratimo se na temu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "let’s get back to the topic",
+          "let's get back to the topic"
+        ],
+        "de": [
+          "kommen wir zurück zum Thema"
+        ],
+        "tr": [
+          "konuya dönelim"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-sumirati-c1",
+      "t": "sumirati",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to sum up"
+        ],
+        "de": [
+          "zusammenfassen"
+        ],
+        "tr": [
+          "özetlemek"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-dnevni-red"
+  ],
+  "sentences": [
+    {
+      "t": "Hvala, Emire, a sada bih dala riječ Sanji.",
+      "translations": {
+        "en": [
+          "Thank you, Emir, and now I would give the floor to Sanja."
+        ],
+        "de": [
+          "Danke, Emir, jetzt erteile ich Sanja das Wort."
+        ],
+        "tr": [
+          "Teşekkürler Emir, şimdi sözü Sanja’ya vermek istiyorum.",
+          "Teşekkürler Emir, şimdi sözü Sanja'ya vermek istiyorum."
+        ]
+      },
+      "focus": "dala riječ"
+    },
+    {
+      "t": "Zanimljivo, ali vratimo se na temu – imamo još dvadeset minuta.",
+      "translations": {
+        "en": [
+          "Interesting, but let’s get back to the topic – we have twenty minutes left.",
+          "Interesting, but let's get back to the topic – we have twenty minutes left."
+        ],
+        "de": [
+          "Interessant, aber zurück zum Thema."
+        ],
+        "tr": [
+          "İlginç, ama konuya dönelim – yirmi dakikamız kaldı."
+        ]
+      },
+      "focus": "vratimo se na temu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the meeting phases.",
+        "de": "Ordne die Phasen.",
+        "tr": "Toplantı aşamalarını sıralayın."
+      },
+      "items": [
+        "Dobar dan svima, hvala što ste došli.",
+        "Na dnevnom redu imamo tri tačke.",
+        "Prvo bih dala riječ voditelju projekta.",
+        "Da sumiram: dogovorili smo novi rok.",
+        "Hvala svima, vidimo se sljedeće sedmice."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Two colleagues start a side discussion about football. You say:",
+        "de": "Zwei Kollegen reden über Fußball.",
+        "tr": "İki meslektaş futbol konuşmaya başladı."
+      },
+      "options": [
+        "Zanimljivo, ali vratimo se na temu, molim vas.",
+        "Ko je pobijedio?",
+        "Šutite!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Lead a 2-minute meeting simulation: open, present the agenda (3 points), give the floor, deal with an interruption, summarise decisions, close.",
+        "de": "Leite eine 2-minütige Sitzung.",
+        "tr": "2 dakikalık bir toplantı yönetin."
+      },
+      "modelAnswer": "Dobar dan svima, hvala što ste došli na vrijeme. Danas imamo tri tačke: budžet, novi raspored i ljetni odmori. Počnimo s budžetom – Amela, izvoli. … Hvala. Emire, razumijem da imaš pitanje o odmorima, ali vratimo se na to pod trećom tačkom. … Da sumiram: budžet usvajamo uz jednu izmjenu, raspored stupa na snagu od prvog, a za odmore šaljete želje do petka. Hvala svima."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Zanimljivo, ali vratimo se na temu – imamo još dvadeset minuta."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Thank you, Emir, and now I would give the floor to Sanja.”",
+        "de": "Ordne: „Danke, Emir, jetzt erteile ich Sanja das Wort.“",
+        "tr": "Sıralayın: “Teşekkürler Emir, şimdi sözü Sanja’ya vermek istiyorum.”"
+      },
+      "items": [
+        "Hvala,",
+        "Emire,",
+        "a",
+        "sada",
+        "bih",
+        "dala",
+        "riječ",
+        "Sanji."
+      ],
+      "unit": "word"
+    }
+  ]
+}

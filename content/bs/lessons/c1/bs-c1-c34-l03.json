@@ -1,0 +1,204 @@
+{
+  "id": "bs-c1-c34-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Prediction with hedging: vjerovatno će, moguće je da, teško da će, sve upućuje na to da, ne treba očekivati da.",
+    "de": "Vorhersagen mit Vorsicht.",
+    "tr": "Temkinli tahmin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-tesko-da-ce",
+      "t": "teško da će",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "is unlikely to"
+        ],
+        "de": [
+          "wird kaum"
+        ],
+        "tr": [
+          "pek olası değil ki"
+        ]
+      },
+      "notes": {
+        "en": "Teško da će se to desiti = It is unlikely to happen.",
+        "de": "Kaum zu erwarten.",
+        "tr": "Pek olacağa benzemiyor."
+      }
+    },
+    {
+      "id": "bs-v-sve-upucuje-na-to-da",
+      "t": "sve upućuje na to da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "everything suggests that"
+        ],
+        "de": [
+          "alles deutet darauf hin, dass"
+        ],
+        "tr": [
+          "her şey … işaret ediyor"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Teško da će roboti u skorije vrijeme zamijeniti medicinske sestre.",
+      "translations": {
+        "en": [
+          "Robots are unlikely to replace nurses any time soon."
+        ],
+        "de": [
+          "Roboter werden kaum bald Pflegekräfte ersetzen."
+        ],
+        "tr": [
+          "Robotların yakın zamanda hemşirelerin yerini alması pek olası değil."
+        ]
+      },
+      "focus": "Teško da će"
+    },
+    {
+      "t": "Sve upućuje na to da će rad na daljinu ostati dio poslovne prakse.",
+      "translations": {
+        "en": [
+          "Everything suggests that remote work will remain part of business practice."
+        ],
+        "de": [
+          "Alles deutet darauf hin …"
+        ],
+        "tr": [
+          "Her şey uzaktan çalışmanın iş hayatının bir parçası olarak kalacağına işaret ediyor."
+        ]
+      },
+      "focus": "Sve upućuje na to da"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-hedging",
+    "summary": {
+      "en": "Hedged predictions form a scale of probability: (almost certain) gotovo sigurno će, sve upućuje na to da će; (likely) vjerovatno će, može se očekivati da će; (possible) moguće je da će, moglo bi se desiti da; (unlikely) teško da će, malo je vjerovatno da će, ne treba očekivati da će; (very unlikely) gotovo je isključeno da. Combine with time frames (u narednoj deceniji, srednjoročno) and conditions (ukoliko se nastavi trend). Avoid absolute predictions (sigurno će nestati) unless quoting someone; attribute forecasts (prema procjenama …) and mark invented figures.",
+      "de": "Wahrscheinlichkeitsskala: gotovo sigurno – vjerovatno – moguće – teško da – gotovo isključeno; mit Zeitrahmen und Bedingungen; keine absoluten Prognosen; Prognosen zuschreiben.",
+      "tr": "Olasılık ölçeği: gotovo sigurno – vjerovatno – moguće – teško da – gotovo isključeno; zaman çerçevesi ve koşullarla; mutlak tahminden kaçının; tahminleri kaynağa dayandırın."
+    },
+    "examples": [
+      {
+        "t": "Ukoliko se nastavi sadašnji trend, moguće je da će se radna sedmica skratiti.",
+        "translations": {
+          "en": "If the current trend continues, the working week may become shorter.",
+          "de": "Wenn der Trend anhält …",
+          "tr": "Mevcut eğilim sürerse çalışma haftası kısalabilir."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order from most to least certain:",
+        "de": "Von sicher bis unwahrscheinlich ordnen.",
+        "tr": "En kesinden en az kesine sıralayın."
+      },
+      "items": [
+        "Gotovo sigurno će se promijeniti.",
+        "Vjerovatno će se promijeniti.",
+        "Moguće je da će se promijeniti.",
+        "Teško da će se promijeniti."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Hedge: “Umjetna inteligencija će uništiti sve poslove.”",
+        "de": "Abschwächen.",
+        "tr": "Yumuşatın."
+      },
+      "answers": [
+        "Moguće je da će umjetna inteligencija promijeniti mnoge poslove.",
+        "Vjerovatno je da će umjetna inteligencija promijeniti mnoge poslove.",
+        "Umjetna inteligencija vjerovatno će promijeniti mnoge poslove."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which expresses “unlikely”?",
+        "de": "Was heißt „unwahrscheinlich“?",
+        "tr": "Hangisi “olası değil” anlamında?"
+      },
+      "options": [
+        "Teško da će se to desiti do 2030.",
+        "Sve upućuje na to da će se to desiti do 2030.",
+        "Gotovo sigurno će se to desiti do 2030."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "___ se nastavi trend, broj frilensera mogao bi rasti.",
+      "translation": {
+        "en": "If the trend continues, the number of freelancers could grow.",
+        "de": "Falls der Trend anhält …",
+        "tr": "Eğilim sürerse …"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Ukoliko"
+          ],
+          "options": [
+            "Ukoliko",
+            "Iako",
+            "Mada"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Robots are unlikely to replace nurses any time soon.”",
+        "de": "Ordne: „Roboter werden kaum bald Pflegekräfte ersetzen.“",
+        "tr": "Sıralayın: “Robotların yakın zamanda hemşirelerin yerini alması pek olası değil.”"
+      },
+      "items": [
+        "Teško",
+        "da",
+        "će",
+        "roboti",
+        "u",
+        "skorije",
+        "vrijeme",
+        "zamijeniti",
+        "medicinske",
+        "sestre."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Everything suggests that remote work will remain part of business practice.”",
+        "de": "Übersetze: „Alles deutet darauf hin …“",
+        "tr": "Çevirin: “Her şey uzaktan çalışmanın iş hayatının bir parçası olarak kalacağına işaret ediyor.”"
+      },
+      "answers": [
+        "Sve upućuje na to da će rad na daljinu ostati dio poslovne prakse."
+      ]
+    }
+  ]
+}

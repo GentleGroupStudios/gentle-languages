@@ -1,0 +1,335 @@
+{
+  "id": "tr-c1-c14-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: a freelance designer and a client negotiate the terms of a project – advance payment, revisions and deadlines.",
+    "de": "Dialog: Verhandlung über Projektbedingungen.",
+    "bs": "Dijalog: pregovori o uslovima projekta."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-avans",
+      "t": "avans",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "advance (payment)"
+        ],
+        "de": [
+          "der Vorschuss",
+          "Vorschuss"
+        ],
+        "bs": [
+          "avans"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-revizyon",
+      "t": "revizyon",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "revision"
+        ],
+        "de": [
+          "die Überarbeitung",
+          "Überarbeitung"
+        ],
+        "bs": [
+          "revizija",
+          "izmjena"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-teslim-tarihi",
+      "t": "teslim tarihi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "delivery date",
+          "deadline"
+        ],
+        "de": [
+          "der Liefertermin"
+        ],
+        "bs": [
+          "rok isporuke"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tadil",
+    "tr-v-ek-protokol",
+    "tr-v-senet"
+  ],
+  "sentences": [
+    {
+      "t": "İşe başlamadan önce yüzde otuz avans istiyorum.",
+      "translations": {
+        "en": [
+          "I ask for a thirty per cent advance before starting work."
+        ],
+        "de": [
+          "Ich verlange 30 % Vorschuss."
+        ],
+        "bs": [
+          "Prije početka rada tražim avans od trideset posto."
+        ]
+      },
+      "focus": "avans"
+    },
+    {
+      "t": "Fiyata iki revizyon dahil, fazlası ücretli.",
+      "translations": {
+        "en": [
+          "Two revisions are included in the price; more cost extra."
+        ],
+        "de": [
+          "Zwei Überarbeitungen inklusive."
+        ],
+        "bs": [
+          "Cijena uključuje dvije revizije, svaka dodatna se plaća."
+        ]
+      },
+      "focus": "revizyon"
+    },
+    {
+      "t": "Teslim tarihini bir hafta ileri alabilir miyiz?",
+      "translations": {
+        "en": [
+          "Can we move the deadline forward by a week?"
+        ],
+        "de": [
+          "Können wir den Termin vorziehen?"
+        ],
+        "bs": [
+          "Možemo li pomjeriti rok isporuke sedmicu ranije?"
+        ]
+      },
+      "focus": "Teslim tarihini"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Şartları konuşalım",
+      "de": "Lass uns über Bedingungen reden",
+      "bs": "Razgovarajmo o uslovima"
+    },
+    "context": {
+      "en": "Fictional: graphic designer Deniz and café owner Bora negotiate a logo and menu design.",
+      "de": "Fiktiv: Designerin und Cafébesitzer.",
+      "bs": "Izmišljeno: dizajnerica i vlasnik kafića."
+    },
+    "lines": [
+      {
+        "speaker": "Bora",
+        "t": "Deniz Hanım, teklifinizi inceledim. Fiyat uygun ama yüzde elli avans biraz fazla değil mi?",
+        "translations": {
+          "en": "Ms Deniz, I've looked at your offer. The price is fine, but isn't a fifty per cent advance a bit much?",
+          "de": "50 % Vorschuss ist viel.",
+          "bs": "Gospođo Deniz, pregledao sam vašu ponudu. Cijena je u redu, ali zar nije pedeset posto avansa malo previše?"
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Anlıyorum. Geçmişte işi teslim ettiğim hâlde ödemesini alamadığım projeler oldu. Ama şöyle yapabiliriz: İlk taslakları beğenmeniz şartıyla yüzde otuz avansla başlarım, kalanı teslimde.",
+        "translations": {
+          "en": "I understand. In the past I've had projects where I delivered the work but wasn't paid. But we could do this: provided you like the first drafts, I'll start with a thirty per cent advance, the rest on delivery.",
+          "de": "30 % unter der Bedingung …",
+          "bs": "Razumijem. Ranije sam imala projekte gdje sam isporučila posao, a nisam dobila novac. Ali možemo ovako: pod uslovom da vam se svide prve skice, počinjem s trideset posto avansa, ostatak pri isporuci."
+        }
+      },
+      {
+        "speaker": "Bora",
+        "t": "Bu daha makul. Revizyonlar konusunda ne diyorsunuz? Ortağım çok titizdir, birkaç kez değiştirmek isteyebilir.",
+        "translations": {
+          "en": "That's more reasonable. What about revisions? My partner is very meticulous; he may want to change things several times.",
+          "de": "Mein Partner ist pingelig.",
+          "bs": "To je razumnije. A revizije? Moj partner je vrlo pedantan, možda će htjeti mijenjati više puta."
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Fiyata üç revizyon dahil. Kapsam değişmediği sürece küçük düzeltmeleri saymıyorum. Ama tasarımın tamamen değiştirilmesi hâlinde bunu yeni bir iş olarak değerlendirmem gerekir.",
+        "translations": {
+          "en": "Three revisions are included in the price. As long as the scope doesn't change, I don't count small corrections. But if the design is completely changed, I'd have to treat it as a new job.",
+          "de": "Solange sich der Umfang nicht ändert …",
+          "bs": "Cijena uključuje tri revizije. Dok god se obim ne mijenja, sitne ispravke ne računam. Ali ako se dizajn potpuno promijeni, to moram smatrati novim poslom."
+        }
+      },
+      {
+        "speaker": "Bora",
+        "t": "Anlaşılır. Son olarak teslim tarihi: Açılış ayın yirmisinde. Yetişir mi?",
+        "translations": {
+          "en": "Understood. Finally, the deadline: the opening is on the twentieth. Will it be ready?",
+          "de": "Schaffen Sie es bis zum 20.?",
+          "bs": "Jasno. Na kraju, rok: otvaranje je dvadesetog. Hoćete li stići?"
+        }
+      },
+      {
+        "speaker": "Deniz",
+        "t": "Geri bildirimlerinizi iki gün içinde vermeniz kaydıyla evet. Aksi hâlde tarihi birlikte yeniden konuşuruz. Bunların hepsini kısa bir sözleşmeye yazalım, olur mu? Yazılı olması ikimizi de korur.",
+        "translations": {
+          "en": "Yes, provided you give your feedback within two days. Otherwise we'll discuss the date again together. Let's put all this in a short contract, shall we? Having it in writing protects us both.",
+          "de": "Schriftlich schützt beide.",
+          "bs": "Da, pod uslovom da povratne informacije date u roku od dva dana. U suprotnom ćemo ponovo razgovarati o datumu. Hajde da sve to stavimo u kratak ugovor? Pismeno nas oboje štiti."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Deniz want an advance?",
+        "de": "Warum Vorschuss?",
+        "bs": "Zašto avans?"
+      },
+      "options": [
+        {
+          "en": "she has had clients who didn't pay",
+          "de": "schlechte Erfahrungen",
+          "bs": "imala je klijente koji nisu platili"
+        },
+        {
+          "en": "she needs a new computer",
+          "de": "neuer Computer",
+          "bs": "treba joj novi kompjuter"
+        },
+        {
+          "en": "it is the law",
+          "de": "Gesetz",
+          "bs": "to je zakon"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When would a change count as a new job?",
+        "de": "Wann ist es ein neuer Auftrag?",
+        "bs": "Kad je izmjena novi posao?"
+      },
+      "options": [
+        {
+          "en": "if the design is changed completely",
+          "de": "bei kompletter Änderung",
+          "bs": "ako se dizajn potpuno promijeni"
+        },
+        {
+          "en": "after one revision",
+          "de": "nach einer Überarbeitung",
+          "bs": "nakon jedne revizije"
+        },
+        {
+          "en": "never",
+          "de": "nie",
+          "bs": "nikad"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "condition",
+            "de": "Bedingung",
+            "bs": "uslov"
+          },
+          "items": [
+            "beğenmeniz şartıyla",
+            "değişmediği sürece",
+            "değiştirilmesi hâlinde",
+            "vermeniz kaydıyla"
+          ]
+        },
+        {
+          "label": {
+            "en": "alternative",
+            "de": "Alternative",
+            "bs": "alternativa"
+          },
+          "items": [
+            "Aksi hâlde"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Yazılı olması ikimizi de korur.\" Deniz is…",
+        "de": "Deniz …",
+        "bs": "Deniz…"
+      },
+      "options": [
+        {
+          "en": "presenting the contract as fair to both sides",
+          "de": "als fair für beide",
+          "bs": "predstavlja ugovor kao pravičan za oboje"
+        },
+        {
+          "en": "threatening Bora",
+          "de": "droht Bora",
+          "bs": "prijeti Bori"
+        },
+        {
+          "en": "refusing the job",
+          "de": "lehnt ab",
+          "bs": "odbija posao"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You rent out a holiday flat. A guest wants to bring a dog and check out late. Negotiate using formal conditionals (-mAk şartıyla, -mAsI hâlinde, aksi hâlde).",
+        "de": "Verhandle mit einem Gast.",
+        "bs": "Pregovaraj s gostom."
+      },
+      "turns": [
+        {
+          "speaker": "Misafir",
+          "t": "Köpeğimi getirebilir miyim? Çok uslu bir köpektir.",
+          "translations": {
+            "en": "Can I bring my dog? He's very well-behaved.",
+            "de": "Darf ich meinen Hund mitbringen?",
+            "bs": "Mogu li dovesti psa? Vrlo je dobar."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Misafir",
+          "t": "Bir de son gün akşama kadar kalabilir miyiz?",
+          "translations": {
+            "en": "Also, could we stay until the evening on the last day?",
+            "de": "Dürfen wir länger bleiben?",
+            "bs": "Možemo li ostati do večeri posljednji dan?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

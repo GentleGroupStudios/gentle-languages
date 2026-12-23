@@ -155,12 +155,13 @@ function genLessons() {
   genLevel('a2', path.join(HERE, 'a2'));
   genLevel('b1', path.join(HERE, 'b1'));
   genLevel('b2', path.join(HERE, 'b2'));
+  genLevel('c1', path.join(HERE, 'c1'));
 }
 
 // ------------------------------------------------------------- grammar
 const grammarSeen = new Set();
 function genGrammar() {
-  for (const dir of [path.join(HERE, 'g'), path.join(HERE, 'a2', 'g'), path.join(HERE, 'b1', 'g'), path.join(HERE, 'b2', 'g')]) {
+  for (const dir of [path.join(HERE, 'g'), path.join(HERE, 'a2', 'g'), path.join(HERE, 'b1', 'g'), path.join(HERE, 'b2', 'g'), path.join(HERE, 'c1', 'g')]) {
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js')).sort()) {
     const mod = require(path.join(dir, f));

@@ -1,0 +1,207 @@
+{
+  "id": "tr-c1-c25-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: presenting economic data – describing a (fictional) chart, comparing periods, highlighting the key trend, adding cautious interpretation.",
+    "de": "Sprechen: Wirtschaftsdaten präsentieren.",
+    "bs": "Govor: predstavljanje ekonomskih podataka."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-mevsimsellik",
+      "t": "mevsimsellik",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "seasonality"
+        ],
+        "de": [
+          "die Saisonalität",
+          "Saisonalität"
+        ],
+        "bs": [
+          "sezonalnost"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yillik-bazda",
+      "t": "yıllık bazda",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on an annual basis",
+          "year on year"
+        ],
+        "de": [
+          "auf Jahresbasis"
+        ],
+        "bs": [
+          "na godišnjem nivou"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-belirgin",
+      "t": "belirgin",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "marked",
+          "clear",
+          "noticeable"
+        ],
+        "de": [
+          "deutlich"
+        ],
+        "bs": [
+          "primjetan",
+          "izražen"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-ipek-yolu",
+    "tr-v-kervan",
+    "tr-v-takas"
+  ],
+  "sentences": [
+    {
+      "t": "Turizm gelirlerinde güçlü bir mevsimsellik görülüyor.",
+      "translations": {
+        "en": [
+          "Tourism revenue shows strong seasonality."
+        ],
+        "de": [
+          "Starke Saisonalität."
+        ],
+        "bs": [
+          "Prihodi od turizma pokazuju izraženu sezonalnost."
+        ]
+      },
+      "focus": "mevsimsellik"
+    },
+    {
+      "t": "Kira artışı yıllık bazda yavaşladı.",
+      "translations": {
+        "en": [
+          "Rent increases slowed on an annual basis."
+        ],
+        "de": [
+          "Auf Jahresbasis."
+        ],
+        "bs": [
+          "Rast kirija usporio se na godišnjem nivou."
+        ]
+      },
+      "focus": "yıllık bazda"
+    },
+    {
+      "t": "Grafikte üçüncü çeyrekte belirgin bir sıçrama var.",
+      "translations": {
+        "en": [
+          "The chart shows a marked jump in the third quarter."
+        ],
+        "de": [
+          "Ein deutlicher Sprung."
+        ],
+        "bs": [
+          "Na grafikonu je primjetan skok u trećem kvartalu."
+        ]
+      },
+      "focus": "belirgin"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Present this fictional chart in about 60 seconds: \"Kurgusal Ada\" – tourist arrivals per quarter: Q1 low, Q2 rising, Q3 peak, Q4 sharp fall; compared with last year, every quarter is about 10% higher. Describe the trend, mention seasonality, compare years and give one cautious interpretation.",
+        "de": "Präsentiere ein fiktives Diagramm.",
+        "bs": "Predstavi izmišljeni grafikon."
+      },
+      "modelAnswer": "Bu grafik, Kurgusal Ada'ya gelen turist sayısını çeyrekler hâlinde gösteriyor; veriler kurgusaldır. İlk dikkat çeken nokta, belirgin bir mevsimsellik. Birinci çeyrekte turist sayısı oldukça düşük. İkinci çeyrekte istikrarlı bir yükseliş başlıyor ve üçüncü çeyrekte, yani yaz aylarında, zirveye ulaşıyor. Dördüncü çeyrekte ise keskin bir düşüş görülüyor. Geçen yılla karşılaştırdığımızda, her çeyrekte yaklaşık yüzde on oranında bir artış var; yani yıllık bazda büyüme dengeli görünüyor. Bunun olası nedenlerinden biri yeni uçuş bağlantıları olabilir, ancak bu konuda kesin bir şey söylemek için daha fazla veriye ihtiyacımız var. Özetle: güçlü bir mevsimsellik ve ılımlı ama istikrarlı bir büyüme.",
+      "expected": [
+        "mevsimsellik",
+        "zirveye ulaşmak",
+        "keskin bir düşüş",
+        "yıllık bazda",
+        "olabilir"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "What should come first when presenting a chart?",
+        "de": "Was zuerst?",
+        "bs": "Šta prvo?"
+      },
+      "options": [
+        {
+          "en": "what the chart shows (topic, units, period)",
+          "de": "was das Diagramm zeigt",
+          "bs": "šta grafikon prikazuje"
+        },
+        {
+          "en": "your personal opinion",
+          "de": "persönliche Meinung",
+          "bs": "lično mišljenje"
+        },
+        {
+          "en": "a joke",
+          "de": "ein Witz",
+          "bs": "šala"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "İşsizlik oranı, geçen yılın aynı dönemine göre 0,8 puan gerileyerek yüzde 9,1'e indi."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "After your presentation, a (fictional) manager asks critical questions about your data. Answer precisely and cautiously.",
+        "de": "Beantworte kritische Fragen.",
+        "bs": "Odgovori na kritična pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Yönetici",
+          "t": "Üçüncü çeyrekteki artışın kalıcı olduğunu söyleyebilir miyiz?",
+          "translations": {
+            "en": "Can we say the increase in the third quarter is permanent?",
+            "de": "Ist der Anstieg dauerhaft?",
+            "bs": "Možemo li reći da je rast u trećem kvartalu trajan?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Yönetici",
+          "t": "Peki gelecek yıl için ne öngörüyorsunuz?",
+          "translations": {
+            "en": "And what do you forecast for next year?",
+            "de": "Prognose?",
+            "bs": "A šta predviđate za sljedeću godinu?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

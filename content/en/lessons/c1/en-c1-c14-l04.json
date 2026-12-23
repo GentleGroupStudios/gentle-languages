@@ -1,0 +1,153 @@
+{
+  "id": "en-c1-c14-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Sarkasmus an Intonation und Kontext erkennen (fiktive Stand-up-Nummer).",
+    "tr": "Alayı tonlama ve bağlamdan tanımak (kurgusal stand-up gösterisi).",
+    "bs": "Prepoznati sarkazam po intonaciji i kontekstu (izmišljena stand-up točka)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-stand-up-comedy",
+      "t": "stand-up comedy",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Stand-up-Comedy"
+        ],
+        "tr": [
+          "stand-up komedi"
+        ],
+        "bs": [
+          "stand-up komedija"
+        ]
+      },
+      "example": {
+        "t": "She started doing stand-up comedy at university.",
+        "translations": {
+          "de": "Sie begann an der Uni mit Stand-up-Comedy.",
+          "tr": "Üniversitede stand-up yapmaya başladı.",
+          "bs": "Počela je raditi stand-up komediju na fakultetu."
+        }
+      },
+      "register": "neutral",
+      "topic": "humour-irony"
+    },
+    {
+      "id": "en-v-sarcastic",
+      "t": "sarcastic",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "sarkastisch"
+        ],
+        "tr": [
+          "alaycı",
+          "iğneleyici"
+        ],
+        "bs": [
+          "sarkastičan"
+        ]
+      },
+      "ipa": "/sɑːrˈkæstɪk/",
+      "example": {
+        "t": "I can't tell if he's being sarcastic or serious.",
+        "translations": {
+          "de": "Ich weiß nicht, ob er sarkastisch oder ernst ist.",
+          "tr": "Alay mı ediyor, ciddi mi, anlayamıyorum.",
+          "bs": "Ne mogu shvatiti je li sarkastičan ili ozbiljan."
+        }
+      },
+      "register": "neutral",
+      "topic": "humour-irony"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-intonation",
+    "en-v-sarcasm",
+    "en-v-deadpan",
+    "en-v-punchline"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This stand-up routine is fictional and was written for this course. Comedian: So I went to the supermarket yesterday. I love the self-service checkouts. Love them. Nothing says \"we value you as a customer\" like making you do the cashier's job for free. And the machines are so friendly, aren't they? \"Unexpected item in the bagging area.\" Unexpected? It's a banana. In a supermarket. Who could possibly have predicted that? So I put the banana in the bag – carefully, like it's a bomb – and the machine says, \"Please wait for assistance.\" Oh, brilliant. Now I'm in trouble. A teenager comes over, sighs as if I've ruined his entire life, types in a secret code, and walks off. Not a word. Lovely. Very reassuring. And then, at the end, the machine says, \"Thank you for shopping with us.\" You're welcome! It was a pleasure working for you! Same time next week?",
+      "question": "What is the main target of the comedian's jokes?",
+      "options": [
+        "Self-service checkouts and the way they treat customers.",
+        "Politicians.",
+        "His own family.",
+        "Bad weather."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "And the machine says, \"Please wait for assistance.\" Oh, brilliant. Now I'm in trouble.",
+      "question": "When the comedian says \"Oh, brilliant. Now I'm in trouble\", what does \"brilliant\" express?",
+      "options": [
+        "frustration – he means the opposite",
+        "genuine admiration",
+        "surprise at the machine's intelligence",
+        "happiness about the banana"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "audioText": "I love the self-service checkouts. … The machines are so friendly. … Very reassuring. … It's a banana. … A teenager comes over. … I went to the supermarket yesterday.",
+      "categories": [
+        {
+          "label": {
+            "de": "ironisch gemeint",
+            "tr": "ironik",
+            "bs": "ironično"
+          },
+          "items": [
+            "I love the self-service checkouts.",
+            "The machines are so friendly.",
+            "Very reassuring."
+          ]
+        },
+        {
+          "label": {
+            "de": "wörtlich gemeint",
+            "tr": "gerçek anlamıyla",
+            "bs": "doslovno"
+          },
+          "items": [
+            "It's a banana.",
+            "A teenager comes over.",
+            "I went to the supermarket yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "audioText": "Unexpected item in the bagging area.",
+      "question": {
+        "de": "Hör zu und schreib die Maschinenansage.",
+        "tr": "Dinleyin ve makinenin anonsunu yazın.",
+        "bs": "Slušajte i napišite poruku aparata."
+      },
+      "answers": [
+        "Unexpected item in the bagging area.",
+        "Unexpected item in the bagging area",
+        "unexpected item in the bagging area"
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "Oh, brilliant. That's just what I needed."
+    }
+  ]
+}

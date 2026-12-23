@@ -1,0 +1,228 @@
+{
+  "id": "tr-c1-c30-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: simulating a summit – opening statements, taking the floor, proposing, objecting, abstaining and reaching consensus (Model UN style; fictional states).",
+    "de": "Sprechen: eine Gipfelsimulation.",
+    "bs": "Govor: simulacija samita."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-cekimser",
+      "t": "çekimser",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "abstaining"
+        ],
+        "de": [
+          "sich enthaltend"
+        ],
+        "bs": [
+          "suzdržan (pri glasanju)"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-karar-tasarisi",
+      "t": "karar tasarısı",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "draft resolution"
+        ],
+        "de": [
+          "der Resolutionsentwurf"
+        ],
+        "bs": [
+          "nacrt rezolucije"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-delege",
+      "t": "delege",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "delegate"
+        ],
+        "de": [
+          "der Delegierte",
+          "Delegierte"
+        ],
+        "bs": [
+          "delegat"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-rumeli",
+    "tr-v-soydas",
+    "tr-v-ortak-tarih",
+    "tr-v-kulturel-bag"
+  ],
+  "sentences": [
+    {
+      "t": "Üç ülke oylamada çekimser kaldı.",
+      "translations": {
+        "en": [
+          "Three countries abstained in the vote."
+        ],
+        "de": [
+          "Enthielten sich."
+        ],
+        "bs": [
+          "Tri zemlje bile su suzdržane pri glasanju."
+        ]
+      },
+      "focus": "çekimser"
+    },
+    {
+      "t": "Karar tasarısı, iki değişiklikle oya sunuldu.",
+      "translations": {
+        "en": [
+          "The draft resolution was put to the vote with two amendments."
+        ],
+        "de": [
+          "Der Resolutionsentwurf."
+        ],
+        "bs": [
+          "Nacrt rezolucije stavljen je na glasanje s dva amandmana."
+        ]
+      },
+      "focus": "Karar tasarısı"
+    },
+    {
+      "t": "Oturum başkanı, her delegeye üç dakika söz hakkı verdi.",
+      "translations": {
+        "en": [
+          "The chair gave each delegate three minutes to speak."
+        ],
+        "de": [
+          "Der Vorsitzende gab jedem Delegierten drei Minuten."
+        ],
+        "bs": [
+          "Predsjedavajući je svakom delegatu dao tri minute za riječ."
+        ]
+      },
+      "focus": "delegeye"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Model summit (about 90 seconds): as the delegate of a fictional state, give an opening statement on regional water cooperation. Address the chair, state your position, propose one measure, acknowledge others' concerns and express readiness for consensus.",
+        "de": "Eröffnungsrede eines Delegierten.",
+        "bs": "Uvodni govor delegata."
+      },
+      "modelAnswer": "Sayın Oturum Başkanı, değerli delegeler. Öncelikle bu önemli toplantıya ev sahipliği yaptığı için Lavera Cumhuriyeti'ne teşekkür ederim. Norvadia Krallığı olarak, bölgemizdeki su kaynaklarının sürdürülebilir ve adil kullanımına büyük önem atfediyoruz. Kuraklık dönemlerinin giderek sıklaştığı bir dönemde, hiçbir ülkenin bu sorunu tek başına çözemeyeceğine inanıyoruz. Bu nedenle, bütün kıyıdaş ülkelerin katılımıyla ortak bir teknik izleme komisyonu kurulmasını öneriyoruz. Bazı delegasyonların egemenlik haklarına ilişkin kaygılarını anlıyoruz ve komisyonun yalnızca danışma niteliğinde olmasına açığız. Ülkemiz, uzlaşı temelinde bir karar tasarısı üzerinde çalışmaya hazırdır. Teşekkür ederim.",
+      "expected": [
+        "address the chair // Vorsitz anreden // obratiti se predsjedavajućem",
+        "position and proposal // Position, Vorschlag // stav i prijedlog",
+        "acknowledge concerns // Bedenken anerkennen // uvažiti zabrinutosti",
+        "consensus // Konsens // konsenzus"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You want to take the floor in a formal session. What do you say?",
+        "de": "Wie bitten Sie ums Wort?",
+        "bs": "Kako tražite riječ?"
+      },
+      "options": [
+        "Sayın Başkan, söz almak istiyorum.",
+        "Hey, ben de bir şey diyeceğim!",
+        "Susun da ben konuşayım."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "A delegate says: \"Ülkem bu tasarı karşısında çekimser kalacaktır.\" This means…",
+        "de": "Das bedeutet …",
+        "bs": "To znači…"
+      },
+      "options": [
+        {
+          "en": "the country will abstain",
+          "de": "enthält sich",
+          "bs": "zemlja će biti suzdržana"
+        },
+        {
+          "en": "the country will vote yes",
+          "de": "stimmt zu",
+          "bs": "glasat će za"
+        },
+        {
+          "en": "the country will leave",
+          "de": "verlässt",
+          "bs": "napustit će"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Summit negotiation: another delegate objects to your proposal. Respond diplomatically, offer a compromise and ask for support.",
+        "de": "Kompromiss anbieten.",
+        "bs": "Ponudi kompromis."
+      },
+      "turns": [
+        {
+          "speaker": "Delege",
+          "t": "Sayın Başkan, önerilen komisyonun ülkemizin egemenlik haklarını kısıtlayabileceğinden endişe duyuyoruz.",
+          "translations": {
+            "en": "Madam Chair, we are concerned that the proposed commission could restrict our country's sovereign rights.",
+            "de": "Sorge um Souveränität.",
+            "bs": "Gospođo predsjedavajuća, zabrinuti smo da bi predložena komisija mogla ograničiti suverena prava naše zemlje."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Delege",
+          "t": "Komisyonun kararları bağlayıcı olmayacaksa, tasarıyı destekleyebiliriz.",
+          "translations": {
+            "en": "If the commission's decisions are not binding, we could support the draft.",
+            "de": "Wenn nicht bindend …",
+            "bs": "Ako odluke komisije ne budu obavezujuće, mogli bismo podržati nacrt."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "reverse_translation",
+      "question": {
+        "en": "Our country is ready to work on a draft resolution on the basis of consensus.",
+        "de": "Unser Land ist bereit …",
+        "bs": "Naša zemlja je spremna …"
+      },
+      "options": [
+        "Ülkemiz, uzlaşı temelinde bir karar tasarısı üzerinde çalışmaya hazırdır.",
+        "Ülkemiz karar tasarısını kesinlikle reddeder.",
+        "Uzlaşı ülkemizin tasarısıdır."
+      ],
+      "correct": 0
+    }
+  ]
+}

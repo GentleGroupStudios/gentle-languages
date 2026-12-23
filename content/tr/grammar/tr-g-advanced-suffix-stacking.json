@@ -1,0 +1,241 @@
+{
+  "id": "tr-g-advanced-suffix-stacking",
+  "targetLanguage": "tr",
+  "level": "C1",
+  "category": "morphology",
+  "title": {
+    "en": "Suffix order and long words",
+    "de": "Suffixreihenfolge und lange Wörter",
+    "bs": "Redoslijed nastavaka i duge riječi",
+    "tr": "Ek yığılması ve ek sırası"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## The verb template\n**root – voice – negation – ability – tense/aspect/mood – copula (past/evidential/conditional) – person – (question)**\n\n| slot | example suffixes |\n|---|---|\n| voice | -(I)l passive, -DIr/-t causative, -(I)n reflexive, -(I)ş reciprocal |\n| negation / ability | -mA, -(y)AmA (cannot), -(y)Abil (can) |\n| tense / mood | -DI, -mIş, -(I)yor, -(y)AcAk, -Ar/-Ir, -mAlI, -sA |\n| copula | -(y)DI, -(y)mIş, -(y)sA |\n| person | -m, -n, -k, -nIz, -lAr … |\n\n*gör-üş-tür-ül-e-me-yecek-miş-ler* → \"apparently they will not be able to be made to meet\"\n**Voice before negation, negation before tense, copula after tense, person last.**\n\n## The noun template\n**root – derivation – plural – possessive – case – (-ki) – copula/person**\n*ev-ler-imiz-de-ki-ler-den-miş* → \"apparently (it is) from the ones in our houses\"\n- plural before possessive: *kitap-lar-ım*, never *kitab-ım-lar*\n- -ki can restart the template: *masa-da-ki-ler-i*\n\n## Reading strategy for long words\n1. Find the root (look it up). 2. Peel derivational suffixes (-lIk, -lAş, -sIz, -CI). 3. Identify voice and negation. 4. Read tense, then copula, then person. 5. Translate from the root outwards.",
+    "de": "## Verbschablone\n**Wurzel – Diathese – Verneinung – Fähigkeit – Tempus/Modus – Kopula – Person – (Frage)**\n*gör-üş-tür-ül-e-me-yecek-miş-ler* → „offenbar wird man sie nicht zusammenbringen können“.\nDiathese vor Verneinung, Verneinung vor Tempus, Kopula nach Tempus, Person zuletzt.\n\n## Nominalschablone\n**Wurzel – Ableitung – Plural – Possessiv – Kasus – (-ki) – Kopula/Person**\n*ev-ler-imiz-de-ki-ler-den-miş*. Plural vor Possessiv: *kitaplarım*. -ki startet die Schablone neu.\n\n## Lesestrategie\nWurzel finden → Ableitungen abziehen → Diathese/Verneinung → Tempus → Kopula → Person → von innen nach außen übersetzen.",
+    "bs": "## Glagolski obrazac\n**korijen – glagolski rod – negacija – mogućnost – vrijeme/način – kopula – lice – (pitanje)**\n*gör-üş-tür-ül-e-me-yecek-miş-ler* → „navodno ih neće moći spojiti“.\nRod prije negacije, negacija prije vremena, kopula poslije vremena, lice na kraju.\n\n## Imenički obrazac\n**korijen – tvorba – množina – posvojni – padež – (-ki) – kopula/lice**\n*ev-ler-imiz-de-ki-ler-den-miş*. Množina prije posvojnog: *kitaplarım*. -ki ponovo pokreće obrazac.\n\n## Strategija čitanja\nNaći korijen → skinuti tvorbene nastavke → rod/negacija → vrijeme → kopula → lice → prevoditi iznutra prema van."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Verb order",
+        "de": "Verbreihenfolge",
+        "bs": "Glagolski red"
+      },
+      "body": {
+        "en": "root + voice + NEG + tense + copula + person",
+        "de": "root + voice + NEG + tense + copula + person",
+        "bs": "root + voice + NEG + tense + copula + person"
+      },
+      "examples": [
+        {
+          "t": "Bu kapı anahtarsız açılamazmış.",
+          "translations": {
+            "en": "Apparently this door can't be opened without a key.",
+            "de": "Diese Tür lässt sich angeblich nicht ohne Schlüssel öffnen.",
+            "bs": "Navodno se ova vrata ne mogu otvoriti bez ključa."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Noun order",
+        "de": "Nominalreihenfolge",
+        "bs": "Imenički red"
+      },
+      "body": {
+        "en": "root + PL + POSS + CASE (+ki)",
+        "de": "root + PL + POSS + CASE (+ki)",
+        "bs": "root + PL + POSS + CASE (+ki)"
+      },
+      "examples": [
+        {
+          "t": "Arkadaşlarımızdakiler daha yeni.",
+          "translations": {
+            "en": "The ones at our friends' place are newer.",
+            "de": "Die bei unseren Freunden sind neuer.",
+            "bs": "Oni kod naših prijatelja su noviji."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "kitabımlar",
+      "right": "kitaplarım",
+      "explanation": {
+        "en": "Plural comes before possessive.",
+        "de": "Plural vor Possessiv.",
+        "bs": "Množina prije posvojnog."
+      }
+    },
+    {
+      "wrong": "gelmeyebilemem",
+      "right": "gelemeyebilirim",
+      "explanation": {
+        "en": "Ability/negation order: -(y)AmA (cannot) or -mAyAbil (may not).",
+        "de": "Reihenfolge beachten.",
+        "bs": "Paziti na redoslijed."
+      }
+    },
+    {
+      "wrong": "yapılmadırdı",
+      "right": "yaptırılmadı",
+      "explanation": {
+        "en": "Causative before passive: yap-tır-ıl-ma-dı.",
+        "de": "Kausativ vor Passiv.",
+        "bs": "Kauzativ prije pasiva."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order the suffixes of \"they could not be made to wait\": bekle + …",
+        "de": "Ordne die Suffixe.",
+        "bs": "Poredaj nastavke."
+      },
+      "items": [
+        "bekle",
+        "t",
+        "il",
+        "eme",
+        "di",
+        "ler"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "gör___ül___ (cannot be seen, aorist neg.: görülemez) · ev___ ___ de (in our houses)",
+      "blanks": [
+        {
+          "answers": [
+            "ül"
+          ],
+          "options": [
+            "ül",
+            "ün",
+            "üş"
+          ]
+        },
+        {
+          "answers": [
+            "emez"
+          ],
+          "options": [
+            "emez",
+            "mez",
+            "amaz"
+          ]
+        },
+        {
+          "answers": [
+            "ler"
+          ],
+          "options": [
+            "ler",
+            "lar",
+            "leri"
+          ]
+        },
+        {
+          "answers": [
+            "imiz"
+          ],
+          "options": [
+            "imiz",
+            "ımız",
+            "iniz"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"yaptırılamayacakmış\" (yap-tır-ıl-ama-yacak-mış) means…",
+        "de": "bedeutet …",
+        "bs": "znači…"
+      },
+      "options": [
+        {
+          "en": "apparently it will not be possible to have it done",
+          "de": "angeblich wird man es nicht machen lassen können",
+          "bs": "navodno se to neće moći dati uraditi"
+        },
+        {
+          "en": "he will not do it",
+          "de": "er wird es nicht tun",
+          "bs": "on to neće uraditi"
+        },
+        {
+          "en": "it was done yesterday",
+          "de": "es wurde gestern gemacht",
+          "bs": "urađeno je jučer"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "derivational",
+            "de": "Ableitung",
+            "bs": "tvorbeni"
+          },
+          "items": [
+            "-lIk",
+            "-sIz",
+            "-lAş"
+          ]
+        },
+        {
+          "label": {
+            "en": "inflectional",
+            "de": "Flexion",
+            "bs": "pregibni"
+          },
+          "items": [
+            "-lAr",
+            "-DI",
+            "-DA"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which form is correct?",
+        "de": "Welche Form ist korrekt?",
+        "bs": "Koji oblik je ispravan?"
+      },
+      "options": [
+        "arkadaşlarımızdan",
+        "arkadaşımızlardan",
+        "arkadaşdanlarımız"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "tr-g-word-formation",
+    "tr-g-causative",
+    "tr-g-double-causative",
+    "tr-g-passive-voice",
+    "tr-g-possessive-suffixes",
+    "tr-g-suffix-ki",
+    "tr-g-compound-tenses"
+  ]
+}

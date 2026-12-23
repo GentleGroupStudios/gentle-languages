@@ -1,0 +1,216 @@
+{
+  "id": "tr-c1-c35-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: a mediation summary (uzlaşma tutanağı) – formal, neutral, structured: parties, subject, agreed points, follow-up; impersonal -mIştIr and conditional clauses.",
+    "de": "Schreiben: ein Einigungsprotokoll.",
+    "bs": "Pisanje: zapisnik o nagodbi."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-on-kosul",
+      "t": "ön koşul",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "precondition"
+        ],
+        "de": [
+          "die Vorbedingung"
+        ],
+        "bs": [
+          "preduslov"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-taahhut-etmek",
+      "t": "taahhüt etmek",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "taahhüt ediyorum"
+      },
+      "translations": {
+        "en": [
+          "to undertake",
+          "to commit (formally)"
+        ],
+        "de": [
+          "sich verpflichten"
+        ],
+        "bs": [
+          "obavezati se"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-yuz-kaybetmek",
+    "tr-v-araci",
+    "tr-v-zorunlu-arabuluculuk"
+  ],
+  "sentences": [
+    {
+      "t": "Görüşmelerin başlaması için tarafların hiçbir ön koşulu yoktu.",
+      "translations": {
+        "en": [
+          "The parties had no preconditions for starting the talks."
+        ],
+        "de": [
+          "Keine Vorbedingungen."
+        ],
+        "bs": [
+          "Strane nisu imale nikakve preduslove za početak razgovora."
+        ]
+      },
+      "focus": "ön koşulu"
+    },
+    {
+      "t": "Taraflar, belirlenen saatlerden sonra yüksek sesle müzik dinlememeyi taahhüt etmiştir.",
+      "translations": {
+        "en": [
+          "The parties have undertaken not to play loud music after the agreed hours."
+        ],
+        "de": [
+          "Haben sich verpflichtet."
+        ],
+        "bs": [
+          "Strane su se obavezale da poslije dogovorenih sati neće glasno puštati muziku."
+        ]
+      },
+      "focus": "taahhüt etmiştir"
+    },
+    {
+      "t": "Anlaşma, imzalandığı tarihte yürürlüğe girer.",
+      "translations": {
+        "en": [
+          "The agreement enters into force on the date it is signed.",
+          "The agreement enters into force on the date it's signed."
+        ],
+        "de": [
+          "Tritt in Kraft."
+        ],
+        "bs": [
+          "Sporazum stupa na snagu danom potpisivanja."
+        ]
+      },
+      "focus": "yürürlüğe girer"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the settlement record.",
+        "de": "Ordne das Protokoll.",
+        "bs": "Poredaj zapisnik."
+      },
+      "items": [
+        "Taraflar ve arabulucu",
+        "Uyuşmazlığın konusu",
+        "Üzerinde anlaşılan hususlar",
+        "İzleme ve değerlendirme tarihi",
+        "İmzalar"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence fits a neutral settlement record?",
+        "de": "Welcher Satz ist neutral?",
+        "bs": "Koja rečenica je neutralna?"
+      },
+      "options": [
+        "Taraflar, ortak alanın temizliğinin haftalık sırayla yapılması konusunda mutabık kalmıştır.",
+        "Ayşe Hanım'ın haksız olduğu sonunda anlaşılmıştır.",
+        "Komşular nihayet akıllandı."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Make it formal and impersonal: \"Ahmet Bey gürültü yapmayacağına söz verdi.\" → Ahmet Bey, saat 22.00'den sonra gürültü yapmamayı …",
+        "de": "Formell.",
+        "bs": "Formalno."
+      },
+      "answers": [
+        "taahhüt etmiştir",
+        "Ahmet Bey, saat 22.00'den sonra gürültü yapmamayı taahhüt etmiştir."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Bu anlaşma, imzalandığı tarihte ___ girer. · Görüşmeye başlamak için tarafların herhangi bir ___ koşulu bulunmamaktadır.",
+      "blanks": [
+        {
+          "answers": [
+            "yürürlüğe"
+          ],
+          "options": [
+            "yürürlüğe",
+            "taahhüde",
+            "uzlaşmaya"
+          ]
+        },
+        {
+          "answers": [
+            "ön"
+          ],
+          "options": [
+            "ön",
+            "son",
+            "ara"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a (fictional) settlement record (120–150 words) for a dispute between two neighbours about noise and a shared parking space. Include parties (fictional names), mediator, subject, at least three agreed points (with conditions: -mAsI hâlinde, … koşuluyla), a review date and closing line. Neutral, impersonal register. Not legal advice.",
+        "de": "Einigungsprotokoll.",
+        "bs": "Zapisnik o nagodbi."
+      },
+      "minWords": 120,
+      "maxWords": 150,
+      "rubric": [
+        "formality",
+        "structure",
+        "clarity",
+        "task"
+      ],
+      "modelAnswer": "UZLAŞMA TUTANAĞI (kurgusal örnek)\n\nTaraflar: Ayşe Demir (Daire 4) ve Burak Yılmaz (Daire 7)\nArabulucu: Nesrin Aydın\nTarih: 12 Mart\n\nUyuşmazlığın konusu: Gece saatlerindeki gürültü ve apartmanın ortak otopark alanının kullanımı.\n\nÜzerinde anlaşılan hususlar:\n1. Burak Yılmaz, hafta içi saat 22.00'den sonra yüksek sesle müzik dinlememeyi taahhüt etmiştir. Hafta sonları için bu saat 23.30 olarak belirlenmiştir.\n2. Misafir ağırlanacak günlerde Burak Yılmaz'ın Ayşe Demir'e önceden bilgi vermesi kararlaştırılmıştır.\n3. Ortak otopark alanında tarafların araçları için birer yer ayrılmıştır; bu yerlerin üçüncü kişilerce kullanılması hâlinde site yönetimine başvurulacaktır.\n4. Kuralların ihlal edilmesi hâlinde taraflar, doğrudan şikâyet etmeden önce birbirleriyle yüz yüze görüşmeyi kabul etmiştir.\n\nİzleme: Uygulama, üç ay sonra tarafların katılımıyla değerlendirilecektir.\n\nİşbu tutanak, tarafların özgür iradeleriyle imzalanmıştır.",
+      "checklist": [
+        {
+          "en": "structure",
+          "de": "Aufbau",
+          "bs": "struktura"
+        },
+        {
+          "en": "neutral register",
+          "de": "neutraler Ton",
+          "bs": "neutralan registar"
+        },
+        {
+          "en": "conditions",
+          "de": "Bedingungen",
+          "bs": "uslovi"
+        },
+        {
+          "en": "fictional label",
+          "de": "fiktiv markiert",
+          "bs": "oznaka izmišljenog"
+        }
+      ]
+    }
+  ]
+}

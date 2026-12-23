@@ -1,0 +1,169 @@
+{
+  "id": "en-c1-c09-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Mit Kohäsionshinweisen Absätze ordnen und einen fehlenden Absatz finden (fiktiver Text).",
+    "tr": "Bağdaşıklık ipuçlarıyla paragrafları sıralamak ve eksik paragrafı bulmak (kurgusal metin).",
+    "bs": "Pomoću kohezivnih tragova poredati pasuse i pronaći nedostajući (izmišljeni tekst)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-connective",
+      "t": "connective",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Bindewort",
+          "Konnektor"
+        ],
+        "tr": [
+          "bağlaç",
+          "bağlayıcı"
+        ],
+        "bs": [
+          "veznik",
+          "konektor"
+        ]
+      },
+      "ipa": "/kəˈnɛktɪv/",
+      "example": {
+        "t": "Connectives such as \"however\" signal contrast.",
+        "translations": {
+          "de": "Konnektoren wie „however“ signalisieren einen Gegensatz.",
+          "tr": "\"However\" gibi bağlaçlar karşıtlık bildirir.",
+          "bs": "Konektori poput „however“ signaliziraju kontrast."
+        }
+      },
+      "register": "technical",
+      "topic": "cohesion"
+    },
+    {
+      "id": "en-v-backdrop",
+      "t": "backdrop",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Hintergrund",
+          "Kulisse"
+        ],
+        "tr": [
+          "arka plan",
+          "fon"
+        ],
+        "bs": [
+          "pozadina",
+          "kulisa"
+        ]
+      },
+      "ipa": "/ˈbækˌdrɑːp/",
+      "example": {
+        "t": "The talks took place against a backdrop of rising tension.",
+        "translations": {
+          "de": "Die Gespräche fanden vor dem Hintergrund wachsender Spannungen statt.",
+          "tr": "Görüşmeler artan gerginlik ortamında yapıldı.",
+          "bs": "Pregovori su se odvijali u pozadini rastućih napetosti."
+        }
+      },
+      "register": "neutral",
+      "topic": "cohesion"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-the-former",
+    "en-v-the-latter",
+    "en-v-cohesion",
+    "en-v-antecedent",
+    "en-v-phenomenon"
+  ],
+  "sentences": [
+    {
+      "t": "Against this backdrop, the decision to open a new library seemed almost reckless.",
+      "translations": {
+        "de": [
+          "Vor diesem Hintergrund erschien die Entscheidung, eine neue Bibliothek zu eröffnen, fast leichtsinnig."
+        ],
+        "tr": [
+          "Bu arka plan karşısında yeni bir kütüphane açma kararı neredeyse pervasızca görünüyordu."
+        ],
+        "bs": [
+          "U toj pozadini, odluka da se otvori nova biblioteka činila se gotovo nepromišljenom."
+        ]
+      },
+      "focus": "Against this backdrop"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Ordne die Absätze des (fiktiven) Textes mithilfe der Kohäsionshinweise.",
+        "tr": "Bağdaşıklık ipuçlarıyla (kurgusal) metnin paragraflarını sıralayın.",
+        "bs": "Poredajte pasuse (izmišljenog) teksta pomoću kohezivnih tragova."
+      },
+      "items": [
+        "(This text is fictional.) In 2015, the small town of Elmsworth lost its last bookshop.",
+        "Against this backdrop, a group of retired teachers proposed something unusual: a bookshop run entirely by volunteers.",
+        "Such an idea was met with skepticism. Few believed that a shop with no paid staff could survive.",
+        "Nonetheless, the initiative not only survived but expanded, opening a children's corner within two years.",
+        "This development has since inspired similar projects in several nearby towns."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "missing_paragraph",
+      "question": "Which sentence best fills the gap? \"…Few believed that a shop with no paid staff could survive. ___ Nonetheless, the initiative not only survived but expanded.\"",
+      "options": [
+        "Their doubts seemed justified during the first difficult winter, when the shop was often empty.",
+        "Elmsworth is a town in the north.",
+        "Books are made of paper.",
+        "The latter opened a café."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "In the text, what does \"This development\" (last paragraph) refer to?",
+      "options": [
+        "the survival and expansion of the volunteer bookshop",
+        "the loss of the last bookshop",
+        "the skepticism of residents",
+        "the children's corner only"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "Verweis",
+            "tr": "gönderim",
+            "bs": "upućivanje"
+          },
+          "items": [
+            "this backdrop",
+            "such an idea",
+            "this development"
+          ]
+        },
+        {
+          "label": {
+            "de": "Konnektor",
+            "tr": "bağlaç",
+            "bs": "veznik"
+          },
+          "items": [
+            "nonetheless",
+            "hence",
+            "thereby"
+          ]
+        }
+      ]
+    }
+  ]
+}

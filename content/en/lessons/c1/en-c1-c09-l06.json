@@ -1,0 +1,160 @@
+{
+  "id": "en-c1-c09-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ideen in einem längeren Redebeitrag flüssig verknüpfen: Which brings me to …",
+    "tr": "Uzun bir konuşmada fikirleri akıcı biçimde bağlamak: Which brings me to …",
+    "bs": "Tečno povezivati ideje u dužem izlaganju: Which brings me to …"
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-segue",
+      "t": "segue",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Überleitung"
+        ],
+        "tr": [
+          "geçiş"
+        ],
+        "bs": [
+          "prijelaz",
+          "prelazak"
+        ]
+      },
+      "ipa": "/ˈsɛɡweɪ/",
+      "example": {
+        "t": "That was a perfect segue into the next topic.",
+        "translations": {
+          "de": "Das war eine perfekte Überleitung zum nächsten Thema.",
+          "tr": "Bu bir sonraki konuya mükemmel bir geçişti.",
+          "bs": "To je bio savršen prijelaz na sljedeću temu."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "Auch Verb: segue into something.",
+        "tr": "Fiil olarak da: segue into something.",
+        "bs": "I glagol: segue into something."
+      },
+      "topic": "cohesion"
+    },
+    {
+      "id": "en-v-seamless",
+      "t": "seamless",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "nahtlos"
+        ],
+        "tr": [
+          "pürüzsüz",
+          "kesintisiz"
+        ],
+        "bs": [
+          "besprijekoran",
+          "neprimjetan"
+        ]
+      },
+      "ipa": "/ˈsiːmləs/",
+      "example": {
+        "t": "The transition between the two speakers was seamless.",
+        "translations": {
+          "de": "Der Übergang zwischen den beiden Rednern war nahtlos.",
+          "tr": "İki konuşmacı arasındaki geçiş kusursuzdu.",
+          "bs": "Prijelaz između dva govornika bio je neprimjetan."
+        }
+      },
+      "register": "neutral",
+      "topic": "cohesion"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-cohesion",
+    "en-v-transition",
+    "en-v-signposting",
+    "en-v-hence"
+  ],
+  "sentences": [
+    {
+      "t": "Which brings me to my next point: what can individuals actually do?",
+      "translations": {
+        "de": [
+          "Was mich zu meinem nächsten Punkt bringt: Was können Einzelne eigentlich tun?"
+        ],
+        "tr": [
+          "Bu da beni bir sonraki noktama getiriyor: Bireyler aslında ne yapabilir?"
+        ],
+        "bs": [
+          "Što me dovodi do sljedeće tačke: šta pojedinci zapravo mogu uraditi?"
+        ]
+      },
+      "focus": "Which brings me to"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "So that's the problem in a nutshell. Which brings me to the question of solutions. Some of these are expensive; others, surprisingly, cost almost nothing. Let's start with the latter."
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which phrase provides the smoothest segue from describing a problem to proposing solutions?",
+      "options": [
+        "Which brings me to the question of what we can do about it.",
+        "Anyway, solutions.",
+        "Problem finished.",
+        "And now something completely different."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Give a 60–90-second talk on \"Why we should protect urban green spaces\". Link at least four ideas fluently using expressions such as \"which brings me to\", \"the former… the latter\", \"be that as it may\", \"hence\".",
+      "modelAnswer": "I'd like to talk briefly about why we should protect green spaces in cities. The first reason is health. Parks give people somewhere to walk, run and simply breathe, hence their value for both physical and mental wellbeing. Which brings me to my second point: community. Parks are among the few places where people of different ages and backgrounds meet without paying anything. Now, some people argue that cities need housing more than parks. Be that as it may, the two don't have to be in conflict – we can build densely and still leave space for trees. Finally, there's the environment. Green spaces help cool the city in summer and provide habitats for wildlife, including bees. So, to bring it all together: parks are not a luxury; they're part of what makes a city livable."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "de": "Du erklärst einem Kollegen in einem langen Redebeitrag ein neues Verfahren. Er unterbricht mit Fragen. Verknüpfe deine Antworten flüssig.",
+        "tr": "Bir iş arkadaşınıza yeni bir prosedürü uzun bir konuşmayla anlatıyorsunuz. Sorularla araya giriyor. Yanıtlarınızı akıcı biçimde bağlayın.",
+        "bs": "Kolegi u dužem izlaganju objašnjavate novi postupak. On prekida pitanjima. Tečno povežite odgovore."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "So why are we changing the booking system at all?"
+        },
+        {
+          "speaker": "You",
+          "t": "Mainly because the old one caused double bookings – hence all the complaints last month.",
+          "learner": true
+        },
+        {
+          "speaker": "Colleague",
+          "t": "OK. And will the new one be harder to use?"
+        },
+        {
+          "speaker": "You",
+          "t": "Slightly, at first. Be that as it may, most people get used to it within a week. Which brings me to training – there'll be two short sessions.",
+          "learner": true
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Which one should I go to?"
+        },
+        {
+          "speaker": "You",
+          "t": "There's one on Monday and one on Thursday. The former is for managers, the latter for everyone else, so Thursday for you.",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

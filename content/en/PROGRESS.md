@@ -161,3 +161,58 @@ Grammar still open: none.
 | c34 | A Global World | comparatives-advanced, relative-clauses-non-defining | done (10 lessons, 28 new words, 49 exercises, 30 types) |
 | c35 | Final Review and Exam Practice | third-conditional, mixed-conditionals, wish-if-only, passive-advanced, impersonal-passive, causative-have-get, reporting-verbs, modals-past, participle-clauses, noun-clauses | done (10 lessons, 21 new words, 61 exercises, 34 types) |
 <!-- B2-STATUS-END -->
+
+<!-- C1-STATUS-START -->
+# English (en) C1 authoring progress
+
+All content status: `draft`. Plan: `_plan/C1-PLAN.md`. Outlines c01–c40: `_src/c1/outline-a…d.js` + `_src/c1/meta.js` → `node build.js c1 outline`
+(writes `curriculum/C1.json` and `curriculum/C1/c01–c40.json`). Lesson sources: `_src/c1/cNN.js` → `cd content/en/_src && node build.js c1 cNN`.
+Grammar: `_src/g/c1-1…4.js` → `node build.js grammar <id> …` (always pass ids). This table: `node c1/progress.js`.
+C1 readings have a glossary and English comprehension questions, no full translation.
+
+**Status:** 22 of 40 chapters built (220 of 400 lessons); 20 of 20 C1 grammar topics authored (16 registry topics + 4 new: hedging-boosting, phrasal-verb-nuance, relative-clauses-advanced, advanced-passive-structures).
+Totals so far: 660 new vocabulary items, 207 example sentences, 1049 exercises, 61 distinct exercise types.
+
+| Chapter | Title | Grammar | Status |
+|---|---|---|---|
+| c01 | The Academic Voice | academic-style, nominalization | done (10 lessons, 35 new words, 50 exercises, 36 types) |
+| c02 | Stance and Certainty | hedging-boosting, modal-nuance | done (10 lessons, 32 new words, 51 exercises, 31 types) |
+| c03 | Working with Sources | relative-clauses-advanced, advanced-passive-structures | done (10 lessons, 31 new words, 50 exercises, 34 types) |
+| c04 | Summarizing and Paraphrasing | nominalization, ellipsis-substitution | done (10 lessons, 28 new words, 49 exercises, 30 types) |
+| c05 | Reports and Proposals | subjunctive, academic-style | done (10 lessons, 29 new words, 48 exercises, 35 types) |
+| c06 | Lectures and Seminars | discourse-markers-advanced, cleft-sentences | done (10 lessons, 32 new words, 48 exercises, 30 types) |
+| c07 | Putting Things in Focus | cleft-sentences, fronting-emphasis | done (10 lessons, 26 new words, 50 exercises, 30 types) |
+| c08 | Rarely Have We Seen … | inversion, fronting-emphasis | done (10 lessons, 29 new words, 49 exercises, 28 types) |
+| c09 | Holding a Text Together | discourse-markers-advanced, ellipsis-substitution | done (10 lessons, 32 new words, 47 exercises, 26 types) |
+| c10 | Choosing Your Register | register-style, phrasal-verb-nuance | done (10 lessons, 28 new words, 46 exercises, 25 types) |
+| c11 | Figures of Speech | advanced-idioms, collocations-advanced | done (10 lessons, 30 new words, 46 exercises, 26 types) |
+| c12 | Phrasal Verbs Unpacked | phrasal-verb-nuance, register-style | done (10 lessons, 28 new words, 47 exercises, 36 types) |
+| c13 | The Right Word | collocations-advanced, nominalization | done (10 lessons, 36 new words, 47 exercises, 26 types) |
+| c14 | Not Bad at All | irony-understatement, unreal-past | done (10 lessons, 30 new words, 46 exercises, 29 types) |
+| c15 | Law: Principles and Rights | subjunctive, advanced-passive-structures | done (10 lessons, 36 new words, 46 exercises, 32 types) |
+| c16 | Law: In Court | advanced-conditionals, relative-clauses-advanced | done (10 lessons, 28 new words, 46 exercises, 27 types) |
+| c17 | Science: How We Know | hedging-boosting, advanced-participle-clauses | done (10 lessons, 25 new words, 46 exercises, 31 types) |
+| c18 | Science in Public | academic-style, modal-nuance | done (10 lessons, 26 new words, 46 exercises, 28 types) |
+| c19 | Economics: Markets and Incentives | advanced-conditionals, nominalization | done (10 lessons, 35 new words, 46 exercises, 27 types) |
+| c20 | Economics: Growth and Inequality | discourse-markers-advanced, inversion | done (10 lessons, 25 new words, 51 exercises, 30 types) |
+| c21 | Politics: How Democracies Work | relative-clauses-advanced, register-style | done (10 lessons, 36 new words, 47 exercises, 28 types) |
+| c22 | Politics: The Language of Persuasion | inversion, fronting-emphasis | done (10 lessons, 23 new words, 47 exercises, 31 types) |
+| c23 | Media: News and Newsrooms | advanced-passive-structures, advanced-idioms | outline only |
+| c24 | Media: Opinion, Bias and Framing | hedging-boosting, irony-understatement | outline only |
+| c25 | Literature: Prose Fiction | advanced-participle-clauses, unreal-past | outline only |
+| c26 | Literature: Poetry and Drama | fronting-emphasis, advanced-idioms | outline only |
+| c27 | Philosophy: Thought Experiments | advanced-conditionals, unreal-past | outline only |
+| c28 | Mind and Behavior | modal-nuance, cleft-sentences | outline only |
+| c29 | Technology and Society | advanced-passive-structures, hedging-boosting | outline only |
+| c30 | Global Challenges | subjunctive, discourse-markers-advanced | outline only |
+| c31 | High-Stakes Emails | register-style, subjunctive | outline only |
+| c32 | Leading Meetings | ellipsis-substitution, modal-nuance | outline only |
+| c33 | Negotiation: Positions and Interests | advanced-conditionals, hedging-boosting | outline only |
+| c34 | Conflict and Mediation | unreal-past, discourse-markers-advanced | outline only |
+| c35 | Mediating Texts and Ideas | nominalization, ellipsis-substitution | outline only |
+| c36 | Presentations and Public Speaking | cleft-sentences, inversion | outline only |
+| c37 | The Debate Chamber | discourse-markers-advanced, irony-understatement | outline only |
+| c38 | Senior Careers | fronting-emphasis, collocations-advanced | outline only |
+| c39 | Data, Trends and Reports | nominalization, advanced-participle-clauses | outline only |
+| c40 | C1 Exam Practice | all C1 topics | outline only |
+<!-- C1-STATUS-END -->

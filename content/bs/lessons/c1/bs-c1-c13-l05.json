@@ -1,0 +1,268 @@
+{
+  "id": "bs-c1-c13-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Causality and correlation: povezano je s, dovodi do, uzrokuje, ukazuje na, ne znači nužno.",
+    "de": "Kausalität und Korrelation.",
+    "tr": "Nedensellik ve korelasyon."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-povezan-s",
+      "t": "povezan s",
+      "pos": "phrase",
+      "forms": {
+        "f": "povezana s",
+        "n": "povezano s"
+      },
+      "translations": {
+        "en": [
+          "associated with",
+          "linked to"
+        ],
+        "de": [
+          "verbunden mit"
+        ],
+        "tr": [
+          "… ile ilişkili"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-uzrocnost",
+      "t": "uzročnost",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "causality"
+        ],
+        "de": [
+          "die Kausalität",
+          "Kausalität"
+        ],
+        "tr": [
+          "nedensellik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dovoditi-do-c1",
+      "t": "dovoditi do",
+      "pos": "verb",
+      "forms": {
+        "1sg": "dovodim",
+        "3pl": "dovode",
+        "perfekat-m": "dovodio"
+      },
+      "translations": {
+        "en": [
+          "to lead to (result in)"
+        ],
+        "de": [
+          "führen zu"
+        ],
+        "tr": [
+          "yol açmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-zbunjujuci-faktor",
+      "t": "zbunjujući faktor",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "zbunjujući faktori",
+      "translations": {
+        "en": [
+          "confounding factor"
+        ],
+        "de": [
+          "der Störfaktor",
+          "Störfaktor"
+        ],
+        "tr": [
+          "karıştırıcı faktör"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-korelacija"
+  ],
+  "sentences": [
+    {
+      "t": "Konzumiranje kahve povezano je s dužim životom, ali to ne znači nužno da kahva produžava život.",
+      "translations": {
+        "en": [
+          "Coffee consumption is associated with a longer life, but that does not necessarily mean coffee prolongs life.",
+          "Coffee consumption is associated with a longer life, but that doesn't necessarily mean coffee prolongs life."
+        ],
+        "de": [
+          "Kaffeekonsum ist mit längerem Leben verbunden, das heißt aber nicht unbedingt …"
+        ],
+        "tr": [
+          "Kahve tüketimi daha uzun yaşamla ilişkili ama bu kahvenin ömrü uzattığı anlamına gelmez."
+        ]
+      },
+      "focus": "povezano je s"
+    },
+    {
+      "t": "Mogući zbunjujući faktor je to što ljudi koji piju kahvu češće rade u kancelariji.",
+      "translations": {
+        "en": [
+          "A possible confounding factor is that people who drink coffee more often work in offices."
+        ],
+        "de": [
+          "Ein möglicher Störfaktor …"
+        ],
+        "tr": [
+          "Olası bir karıştırıcı faktör …"
+        ]
+      },
+      "focus": "zbunjujući faktor",
+      "noOrder": true
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-academic-style",
+    "summary": {
+      "en": "Correlation is reported with povezan je s, u korelaciji je s, prati ga, češće se javlja kod … . Causality needs stronger verbs: uzrokuje, dovodi do, izaziva, doprinosi (partial cause), utiče na. Careful writers mark the step from one to the other: To ne znači nužno da …, Uzročna veza nije dokazana, Moguće objašnjenje je …, Ne može se isključiti da … . Prepositions: povezan s + instr., uticaj na + acc., doprinos + dat.",
+      "de": "Korrelation: povezan je s, u korelaciji je s; Kausalität: uzrokuje, dovodi do, doprinosi; Vorsicht: To ne znači nužno da …, Ne može se isključiti da …",
+      "tr": "Korelasyon: povezan je s; nedensellik: uzrokuje, dovodi do, doprinosi; ihtiyat: To ne znači nužno da …, Ne može se isključiti da …"
+    },
+    "examples": [
+      {
+        "t": "Ne može se isključiti da su rezultati posljedica drugih faktora.",
+        "translations": {
+          "en": "It cannot be ruled out that the results are due to other factors.",
+          "de": "Es ist nicht auszuschließen …",
+          "tr": "Sonuçların başka faktörlerden kaynaklandığı göz ardı edilemez."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "correlation",
+            "de": "Korrelation",
+            "tr": "korelasyon"
+          },
+          "items": [
+            "povezan je s",
+            "u korelaciji je s",
+            "češće se javlja kod"
+          ]
+        },
+        {
+          "label": {
+            "en": "causation",
+            "de": "Kausalität",
+            "tr": "nedensellik"
+          },
+          "items": [
+            "uzrokuje",
+            "dovodi do",
+            "izaziva"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "A study found that people with dogs are healthier. Which conclusion is careful?",
+        "de": "Welche Schlussfolgerung ist vorsichtig?",
+        "tr": "Hangi sonuç ihtiyatlı?"
+      },
+      "options": [
+        "Posjedovanje psa povezano je s boljim zdravljem, ali uzročna veza nije dokazana.",
+        "Psi liječe bolesti.",
+        "Ko nema psa, bit će bolestan."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Pušenje ___ do brojnih bolesti pluća.",
+      "translation": {
+        "en": "Smoking leads to numerous lung diseases.",
+        "de": "Rauchen führt zu …",
+        "tr": "Sigara birçok akciğer hastalığına yol açar."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "dovodi"
+          ],
+          "options": [
+            "dovodi",
+            "povezuje",
+            "ukazuje"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete carefully: “Rezultati su zanimljivi, ali to ne znači ___ da …”",
+        "de": "Ergänze.",
+        "tr": "Tamamlayın."
+      },
+      "answers": [
+        "nužno",
+        "obavezno"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Coffee consumption is associated with a longer life, but that does not necessarily mean coffee prolongs life.”",
+        "de": "Ordne: „Kaffeekonsum ist mit längerem Leben verbunden, das heißt aber nicht unbedingt …“",
+        "tr": "Sıralayın: “Kahve tüketimi daha uzun yaşamla ilişkili ama bu kahvenin ömrü uzattığı anlamına gelmez.”"
+      },
+      "items": [
+        "Konzumiranje",
+        "kahve",
+        "povezano",
+        "je",
+        "s",
+        "dužim",
+        "životom,",
+        "ali",
+        "to",
+        "ne",
+        "znači",
+        "nužno",
+        "da",
+        "kahva",
+        "produžava",
+        "život."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “A possible confounding factor is that people who drink coffee more often work in offices.”",
+        "de": "Übersetze: „Ein möglicher Störfaktor …“",
+        "tr": "Çevirin: “Olası bir karıştırıcı faktör …”"
+      },
+      "answers": [
+        "Mogući zbunjujući faktor je to što ljudi koji piju kahvu češće rade u kancelariji."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "bs-c1-c20-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Calques from German, English and Turkish: na kraju dana, uzeti mjesto, napraviti smisla …",
+    "de": "Lehnübersetzungen.",
+    "tr": "Öykünmeler."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-kalk",
+      "t": "kalk",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "kalkovi",
+      "translations": {
+        "en": [
+          "calque (loan translation)"
+        ],
+        "de": [
+          "die Lehnübersetzung",
+          "Lehnübersetzung"
+        ],
+        "tr": [
+          "öykünme",
+          "kalk"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-germanizam",
+    "bs-v-turcizam"
+  ],
+  "sentences": [
+    {
+      "t": "Izraz „na kraju dana“ je kalk iz engleskog; bolje je reći „u konačnici“.",
+      "translations": {
+        "en": [
+          "The expression “na kraju dana” is a calque from English; it is better to say “u konačnici”.",
+          "The expression “na kraju dana” is a calque from English; it's better to say “u konačnici”."
+        ],
+        "de": [
+          "„na kraju dana“ ist eine Lehnübersetzung …"
+        ],
+        "tr": [
+          "“na kraju dana” İngilizceden bir öykünmedir; “u konačnici” demek daha iyidir."
+        ]
+      },
+      "focus": "kalk"
+    },
+    {
+      "t": "Riječi „šraf“ i „šlag“ su germanizmi, a „čaršija“ i „komšija“ turcizmi.",
+      "translations": {
+        "en": [
+          "“Šraf” and “šlag” are Germanisms, and “čaršija” and “komšija” are Turkisms."
+        ],
+        "de": [
+          "„šraf“ und „šlag“ sind Germanismen …"
+        ],
+        "tr": [
+          "“šraf” ve “šlag” Almanca kökenli, “čaršija” ve “komšija” Türkçe kökenlidir."
+        ]
+      },
+      "focus": "germanizmi"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-false-friends",
+    "summary": {
+      "en": "Calques copy foreign structures word for word. Recent English calques: napraviti smisla (← make sense) → imati smisla; uzeti mjesto (← take place) → održati se; na kraju dana (← at the end of the day) → u konačnici; biti u mogućnosti (← be in a position) → moći. German-influenced: imati za cilj (← zum Ziel haben) is accepted; dati do znanja (← zu verstehen geben) is established. Turkish/Ottoman loans are usually whole words (turcizmi: komšija, čaršija, avlija, merak), often stylistically marked (warm, traditional, colloquial). Older calques and loans can be fully standard; editors mostly correct newer, unnecessary ones.",
+      "de": "Lehnübersetzungen: napraviti smisla → imati smisla; uzeti mjesto → održati se; na kraju dana → u konačnici. Ältere Germanismen (dati do znanja) etabliert. Turzismen meist ganze Wörter, stilistisch markiert.",
+      "tr": "Öykünmeler: napraviti smisla → imati smisla; uzeti mjesto → održati se; na kraju dana → u konačnici. Eski Almanca etkili yapılar yerleşik (dati do znanja). Türkçe kökenli sözcükler (komšija, čaršija, merak) genellikle bütün sözcük olarak alınmıştır ve üslupça işaretlidir."
+    },
+    "examples": [
+      {
+        "t": "Konferencija će se održati u junu. (not: uzet će mjesto)",
+        "translations": {
+          "en": "The conference will take place in June.",
+          "de": "Die Konferenz findet im Juni statt.",
+          "tr": "Konferans haziranda yapılacak."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Replace the calque: “To ne pravi nikakvog smisla.”",
+        "de": "Ersetze die Lehnübersetzung.",
+        "tr": "Öykünmeyi düzeltin."
+      },
+      "answers": [
+        "To nema nikakvog smisla.",
+        "To nema smisla."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "Turkisms",
+            "de": "Turzismen",
+            "tr": "Türkçe kökenli"
+          },
+          "items": [
+            "komšija",
+            "čaršija",
+            "avlija"
+          ]
+        },
+        {
+          "label": {
+            "en": "Germanisms",
+            "de": "Germanismen",
+            "tr": "Almanca kökenli"
+          },
+          "items": [
+            "šraf",
+            "šlag",
+            "šnicla"
+          ]
+        },
+        {
+          "label": {
+            "en": "English calques",
+            "de": "englische Lehnübersetzungen",
+            "tr": "İngilizce öykünme"
+          },
+          "items": [
+            "na kraju dana",
+            "uzeti mjesto",
+            "napraviti smisla"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is stylistically best for a formal report?",
+        "de": "Was ist stilistisch am besten?",
+        "tr": "Resmî rapor için en uygun cümle?"
+      },
+      "options": [
+        "U konačnici, odluka je na upravi.",
+        "Na kraju dana, odluka je na upravi.",
+        "Na kraju dana, uprava pravi smisla."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Sastanak će se ___ u srijedu.",
+      "translation": {
+        "en": "The meeting will take place on Wednesday.",
+        "de": "Das Treffen findet am Mittwoch statt.",
+        "tr": "Toplantı çarşamba günü yapılacak."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "održati"
+          ],
+          "options": [
+            "održati",
+            "uzeti mjesto",
+            "napraviti"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The expression “na kraju dana” is a calque from English; it is better to say “u konačnici”.”",
+        "de": "Ordne: „„na kraju dana“ ist eine Lehnübersetzung …“",
+        "tr": "Sıralayın: ““na kraju dana” İngilizceden bir öykünmedir; “u konačnici” demek daha iyidir.”"
+      },
+      "items": [
+        "Izraz",
+        "„na",
+        "kraju",
+        "dana“",
+        "je",
+        "kalk",
+        "iz",
+        "engleskog;",
+        "bolje",
+        "je",
+        "reći",
+        "„u",
+        "konačnici“."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: ““Šraf” and “šlag” are Germanisms, and “čaršija” and “komšija” are Turkisms.”",
+        "de": "Übersetze: „„šraf“ und „šlag“ sind Germanismen …“",
+        "tr": "Çevirin: ““šraf” ve “šlag” Almanca kökenli, “čaršija” ve “komšija” Türkçe kökenlidir.”"
+      },
+      "answers": [
+        "Riječi „šraf“ i „šlag“ su germanizmi, a „čaršija“ i „komšija“ turcizmi."
+      ]
+    }
+  ]
+}

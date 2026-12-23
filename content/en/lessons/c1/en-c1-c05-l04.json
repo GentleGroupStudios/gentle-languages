@@ -1,0 +1,215 @@
+{
+  "id": "en-c1-c05-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein Lagebericht in einer Teamsitzung (fiktiv): Zahlen, Probleme und Maßnahmen heraushören.",
+    "tr": "Bir ekip toplantısında durum değerlendirmesi (kurgusal): rakamları, sorunları ve eylemleri çıkarın.",
+    "bs": "Brifing na sastanku tima (izmišljeno): izdvojite brojke, probleme i mjere."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-bottleneck",
+      "t": "bottleneck",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Engpass"
+        ],
+        "tr": [
+          "darboğaz"
+        ],
+        "bs": [
+          "usko grlo"
+        ]
+      },
+      "ipa": "/ˈbɑːtəlˌnɛk/",
+      "example": {
+        "t": "The approval process is the main bottleneck.",
+        "translations": {
+          "de": "Das Genehmigungsverfahren ist der größte Engpass.",
+          "tr": "Onay süreci ana darboğaz.",
+          "bs": "Proces odobravanja je glavno usko grlo."
+        }
+      },
+      "register": "neutral",
+      "topic": "reports-proposals"
+    },
+    {
+      "id": "en-v-backlog",
+      "t": "backlog",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Rückstand"
+        ],
+        "tr": [
+          "birikmiş iş"
+        ],
+        "bs": [
+          "zaostatak",
+          "nagomilani posao"
+        ]
+      },
+      "ipa": "/ˈbækˌlɔːɡ/",
+      "example": {
+        "t": "We have a backlog of over three hundred requests.",
+        "translations": {
+          "de": "Wir haben einen Rückstand von über dreihundert Anfragen.",
+          "tr": "Üç yüzden fazla birikmiş talebimiz var.",
+          "bs": "Imamo zaostatak od preko tri stotine zahtjeva."
+        }
+      },
+      "register": "neutral",
+      "topic": "reports-proposals"
+    },
+    {
+      "id": "en-v-briefing",
+      "t": "briefing",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Lagebesprechung",
+          "Briefing"
+        ],
+        "tr": [
+          "bilgilendirme toplantısı",
+          "brifing"
+        ],
+        "bs": [
+          "brifing",
+          "informativni sastanak"
+        ]
+      },
+      "ipa": "/ˈbriːfɪŋ/",
+      "example": {
+        "t": "There will be a short briefing before the shift starts.",
+        "translations": {
+          "de": "Vor Schichtbeginn gibt es eine kurze Lagebesprechung.",
+          "tr": "Vardiya başlamadan önce kısa bir bilgilendirme olacak.",
+          "bs": "Prije početka smjene bit će kratak brifing."
+        }
+      },
+      "register": "neutral",
+      "topic": "reports-proposals"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-shortfall",
+    "en-v-deliverable",
+    "en-v-implementation",
+    "en-v-milestone"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This briefing is fictional and was written for this course. Manager: Right, let's start. I'll keep this brief, because I know you're all busy. Where we stand: we currently have a backlog of around four hundred applications, which is roughly double what it was in January. The main bottleneck is the document-checking stage. Two posts in that team have been vacant since the spring, so the remaining three people are doing the work of five. The good news is that the online form, which we introduced last month, has reduced errors in incoming applications quite noticeably – so once we've cleared the backlog, things should move faster. In terms of actions: first, HR has agreed that the two posts be advertised this week. Second, until they're filled, I'm asking each of the other teams to lend one person for two afternoons a week to help with checking. Rachel will draw up a rota by Wednesday. Third, we'll send applicants an automatic message explaining the delay, so that we're not flooded with phone calls. I'd like us to review the figures again in four weeks. Any questions?",
+      "question": "What is the main reason for the delay in processing applications?",
+      "options": [
+        "A bottleneck at the document-checking stage caused by two unfilled posts.",
+        "A computer virus.",
+        "A sudden fall in applications.",
+        "A strike by managers."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "We currently have a backlog of around four hundred applications, which is roughly double what it was in January.",
+      "question": "How big is the backlog compared with January?",
+      "options": [
+        "About twice as big.",
+        "About the same.",
+        "Half as big.",
+        "Four times as big."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "First, HR has agreed that the two posts be advertised this week. Second, until they're filled, I'm asking each of the other teams to lend one person for two afternoons a week to help with checking. Rachel will draw up a rota by Wednesday. Third, we'll send applicants an automatic message explaining the delay.",
+      "pairs": [
+        {
+          "left": "HR",
+          "right": "advertise the two posts this week"
+        },
+        {
+          "left": "other teams",
+          "right": "lend one person two afternoons a week"
+        },
+        {
+          "left": "Rachel",
+          "right": "draw up a rota by Wednesday"
+        },
+        {
+          "left": "the system",
+          "right": "send applicants an automatic message"
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "The main bottleneck is the document-checking stage. Two posts in that team have been vacant since the spring.",
+      "text": "The main ___ is the document-checking stage. Two posts in that team have been ___ since the spring.",
+      "blanks": [
+        {
+          "answers": [
+            "bottleneck"
+          ]
+        },
+        {
+          "answers": [
+            "vacant"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "The good news is that the online form, which we introduced last month, has reduced errors in incoming applications quite noticeably – so once we've cleared the backlog, things should move faster.",
+      "question": "Why does the manager mention the online form?",
+      "options": [
+        "To show that there is some good news and that things should improve later.",
+        "To blame the IT team.",
+        "To announce that the form will be removed.",
+        "To ask staff to fill it in."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "de": "Schreib eine Nachricht (50–70 Wörter) an einen Kollegen, der nicht im Briefing war: Lage, Ursache, Maßnahmen.",
+        "tr": "Brifingde olmayan bir iş arkadaşınıza mesaj yazın (50–70 kelime): durum, neden, eylemler.",
+        "bs": "Napišite poruku (50–70 riječi) kolegi koji nije bio na brifingu: stanje, uzrok, mjere."
+      },
+      "minWords": 50,
+      "maxWords": 70,
+      "rubric": [
+        "task",
+        "coherence",
+        "vocabulary"
+      ],
+      "modelAnswer": "Quick update from the briefing: the backlog is now about 400 applications, roughly double January's. The bottleneck is document checking, where two posts are still vacant. HR will advertise them this week, and meanwhile each team lends one person two afternoons a week – Rachel's doing the rota by Wednesday. Applicants will get an automatic message about the delay. Review in four weeks.",
+      "checklist": [
+        {
+          "de": "Zahlen korrekt",
+          "tr": "rakamlar doğru",
+          "bs": "brojke tačne"
+        },
+        {
+          "de": "alle Maßnahmen",
+          "tr": "tüm eylemler",
+          "bs": "sve mjere"
+        }
+      ]
+    }
+  ]
+}

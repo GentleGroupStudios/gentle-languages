@@ -3,6 +3,8 @@
 //   node build.js b1 meta | b1 cNN ... | b1 all                     -> B1 (sources: _src/b1/cNN.js, b1/meta.js)
 //   node build.js b2 outline | b2 cNN ... | b2 all                  -> B2 (outline: _src/b2/outline-*.js -> curriculum/B2/c08-c35.json;
 //                                                                    c01-c07 outlines are kept as they are; lesson sources: _src/b2/cNN.js)
+//   node build.js c1 outline | c1 cNN ... | c1 all                  -> C1 (outline: _src/c1/outline-*.js + c1/meta.js -> curriculum/C1.json + C1/c01-c40.json;
+//                                                                    lesson sources: _src/c1/cNN.js -> lessons/c1/en-c1-cNN-lMM.json)
 //   node build.js grammar [id ...]                                  -> grammar/en-g-*.json from g/*.js (all levels)
 // Guards: every written file is checked for Cyrillic characters (Bosnian must be Latin script) and status "draft";
 // a vocabulary id defined twice inside one chapter source, or a reading/dialogue id used twice, stops the build.
@@ -30,6 +32,7 @@ const TYPES = (() => {
 const LEVELS = {
   A2: { src: __dirname, meta: './a2meta', perChapter: 8, grammarLevels: ['A1', 'A2'], prior: ['a1'], minFor: (k) => (k === 'grammar' || k === 'review' ? 15 : 12) },
   B2: { src: path.join(__dirname, 'b2'), meta: null, perChapter: 10, grammarLevels: ['A1', 'A2', 'B1', 'B2'], prior: ['a1', 'a2', 'b1'], minFor: (k) => (['grammar', 'review', 'reading', 'writing'].includes(k) ? 20 : 15) },
+  C1: { src: path.join(__dirname, 'c1'), meta: './c1/meta', perChapter: 10, grammarLevels: ['A1', 'A2', 'B1', 'B2', 'C1'], prior: ['a1', 'a2', 'b1', 'b2'], minFor: (k) => (['review', 'reading', 'writing', 'checkpoint'].includes(k) ? 25 : (k === 'grammar' ? 20 : 18)) },
   B1: { src: path.join(__dirname, 'b1'), meta: './b1/meta', perChapter: 10, grammarLevels: ['A1', 'A2', 'B1'], prior: ['a1', 'a2'], minFor: (k) => (['grammar', 'review', 'reading', 'writing'].includes(k) ? 20 : 15) },
 };
 
@@ -126,13 +129,14 @@ function knownIds(LV, chNum) {
 const textIds = new Map(); // reading/dialogue ids seen in this run
 
 /** B2: write curriculum/B2/cNN.json from the compact outline modules (_src/b2/outline-*.js). c01-c07 are never rewritten. */
-function buildOutlineB2() {
-  const dir = path.join(__dirname, 'b2');
-  const cfg = LEVELS.B2;
+function buildOutlineB2(LV = 'B2') {
+  const cfg = LEVELS[LV];
+  const dir = cfg.src;
+  const lc = LV.toLowerCase();
   for (const f of fs.readdirSync(dir).filter((x) => /^outline-.*\.js$/.test(x)).sort()) {
     for (const ch of require(path.join(dir, f))) {
-      if (ch.n <= 7) throw new Error('outline must not rewrite c01-c07');
-      const tag = pad(ch.n); const cid = `en-b2-c${tag}`;
+      if (LV === 'B2' && ch.n <= 7) throw new Error('outline must not rewrite c01-c07');
+      const tag = pad(ch.n); const cid = `en-${lc}-c${tag}`;
       (ch.grammar || []).forEach((g) => checkGrammarId(g, cid, cfg.grammarLevels));
       let num = 0;
       const units = ch.units.map(([title, ls], ui) => ({
@@ -150,17 +154,17 @@ function buildOutlineB2() {
         }),
       }));
       if (num !== 10) throw new Error(`${cid}: ${num} lessons`);
-      writeJson(path.join(ROOT, 'curriculum', 'B2', `c${tag}.json`), {
+      writeJson(path.join(ROOT, 'curriculum', LV, `c${tag}.json`), {
         id: cid, order: ch.n, title: LE(ch.title), description: LE(ch.desc), topic: ch.topic,
         objectives: ch.obj.map(LE), grammarTopics: ch.grammar || [], units,
       });
-      console.log('curriculum/B2/c' + tag + '.json');
+      console.log(`curriculum/${LV}/c` + tag + '.json');
     }
   }
 }
 
 function buildChapter(LV, cc) {
-  if (LV === 'B2') return buildChapterB2(cc);
+  if (LV === 'B2' || LV === 'C1') return buildChapterB2(cc, LV);
   const cfg = LEVELS[LV];
   const lc = LV.toLowerCase();
   const chNum = Number(String(cc).replace(/\D/g, ''));
@@ -265,15 +269,15 @@ function buildChapter(LV, cc) {
 }
 
 /** B2 chapter: outline is read from curriculum/B2/cNN.json (never rewritten here); the source only holds lesson content. */
-function buildChapterB2(cc) {
-  const LV = 'B2'; const cfg = LEVELS.B2; const lc = 'b2';
+function buildChapterB2(cc, LV = 'B2') {
+  const cfg = LEVELS[LV]; const lc = LV.toLowerCase();
   const chNum = Number(String(cc).replace(/\D/g, ''));
   const tag = pad(chNum);
   const file = path.join(cfg.src, `c${tag}.js`);
   delete require.cache[require.resolve(file)];
   const src = require(file);
-  const cid = `en-b2-c${tag}`;
-  const outline = JSON.parse(fs.readFileSync(path.join(ROOT, 'curriculum', 'B2', `c${tag}.json`), 'utf8'));
+  const cid = `en-${lc}-c${tag}`;
+  const outline = JSON.parse(fs.readFileSync(path.join(ROOT, 'curriculum', LV, `c${tag}.json`), 'utf8'));
   const plan = outline.units.flatMap((u) => u.lessons);
   if (plan.length !== cfg.perChapter) throw new Error(`${cid}: outline has ${plan.length} lessons`);
   for (const k of Object.keys(src.lessons)) if (!plan.some((p) => p.order === Number(k))) throw new Error(`${cid}: lesson ${k} not in outline`);
@@ -366,8 +370,8 @@ function buildAll(LV) {
 
 let args = process.argv.slice(2);
 let LV = 'A2';
-if (args[0] && /^(a2|b1|b2)$/i.test(args[0])) { LV = args[0].toUpperCase(); args = args.slice(1); }
-if (args[0] === 'outline' && LV === 'B2') buildOutlineB2();
+if (args[0] && /^(a2|b1|b2|c1)$/i.test(args[0])) { LV = args[0].toUpperCase(); args = args.slice(1); }
+if (args[0] === 'outline' && (LV === 'B2' || LV === 'C1')) { buildOutlineB2(LV); if (LV === 'C1') buildMeta(LV); }
 else if (args[0] === 'meta') buildMeta(LV);
 else if (args[0] === 'grammar') buildGrammar(args.slice(1).length ? args.slice(1) : null);
 else if (args[0] === 'all') {

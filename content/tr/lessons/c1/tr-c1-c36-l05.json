@@ -1,0 +1,191 @@
+{
+  "id": "tr-c1-c36-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: translating a short text – a (fictional) museum leaflet into Turkish; then writing a short translator's note explaining two choices.",
+    "de": "Schreiben: einen kurzen Text übersetzen.",
+    "bs": "Pisanje: prevođenje kratkog teksta."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-cevirmen-notu",
+      "t": "çevirmen notu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "translator's note"
+        ],
+        "de": [
+          "die Anmerkung des Übersetzers"
+        ],
+        "bs": [
+          "napomena prevodioca"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-aslina-uygun-olmak",
+      "t": "aslına uygun olmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "aslına uygunum"
+      },
+      "translations": {
+        "en": [
+          "to be faithful to the original"
+        ],
+        "de": [
+          "dem Original treu sein"
+        ],
+        "bs": [
+          "biti vjeran originalu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-not-alma-teknigi",
+    "tr-v-simge",
+    "tr-v-agizdan-cikmak"
+  ],
+  "sentences": [
+    {
+      "t": "Çevirmen notunda, şiirdeki uyağı korumak için bazı sözcükleri değiştirdiğini açıkladı.",
+      "translations": {
+        "en": [
+          "In the translator's note she explained that she had changed some words to keep the rhyme of the poem."
+        ],
+        "de": [
+          "In der Anmerkung des Übersetzers."
+        ],
+        "bs": [
+          "U napomeni prevodioca objasnila je da je promijenila neke riječi kako bi sačuvala rimu."
+        ]
+      },
+      "focus": "Çevirmen notunda"
+    },
+    {
+      "t": "Bu çeviri hem akıcı hem de aslına uygun.",
+      "translations": {
+        "en": [
+          "This translation is both fluent and faithful to the original."
+        ],
+        "de": [
+          "Treu dem Original."
+        ],
+        "bs": [
+          "Ovaj prevod je i tečan i vjeran originalu."
+        ]
+      },
+      "focus": "aslına uygun"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Best Turkish rendering of \"Please do not touch the exhibits.\" for a museum sign",
+        "de": "Beste Wiedergabe für ein Schild?",
+        "bs": "Najbolji prevod za natpis?"
+      },
+      "options": [
+        "Lütfen eserlere dokunmayınız.",
+        "Lütfen sergilenmiş şeylere dokunmamayı yapınız.",
+        "Sergiyi dokunmak yok lütfen."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: \"The museum, which was founded in a former tobacco warehouse, hosts temporary exhibitions every year.\"",
+        "de": "Übersetze.",
+        "bs": "Prevedi."
+      },
+      "answers": [
+        "Eski bir tütün deposunda kurulan müze, her yıl geçici sergilere ev sahipliği yapıyor.",
+        "Eski bir tütün deposunda kurulan müze her yıl geçici sergilere ev sahipliği yapar.",
+        "Eski bir tütün deposunda kurulmuş olan müze, her yıl geçici sergilere ev sahipliği yapıyor."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the calque: \"Müze sabah 9'dan açıktır akşam 6'ya kadar.\"",
+        "de": "Korrigiere.",
+        "bs": "Ispravi."
+      },
+      "answers": [
+        "Müze sabah 9'dan akşam 6'ya kadar açıktır."
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Improve this machine-like translation so that it sounds natural in Turkish: \"Ziyaretçiler hangi ki fotoğraf çekmek isterler, flaş kullanmamaya rica olunurlar. Kafe zemin katta bulunur ve sunar sıcak içecekleri.\"",
+        "de": "Verbessere die Übersetzung.",
+        "bs": "Popravi prevod."
+      },
+      "minWords": 20,
+      "maxWords": 40,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Fotoğraf çekmek isteyen ziyaretçilerin flaş kullanmamaları rica olunur. Zemin kattaki kafede sıcak içecekler sunulmaktadır.",
+      "checklist": [
+        {
+          "en": "natural word order",
+          "de": "natürliche Wortstellung",
+          "bs": "prirodan red riječi"
+        },
+        {
+          "en": "participle instead of \"hangi ki\"",
+          "de": "Partizip statt „hangi ki“",
+          "bs": "particip umjesto „hangi ki“"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Translate this (fictional) museum leaflet text into Turkish (about 100 words), then add a 30–40-word translator's note explaining two of your choices: \"Welcome to the Old Mill Museum. This is a fictional example. Housed in a nineteenth-century flour mill, the museum tells the story of the people who lived and worked along the river. On the ground floor you can see the original millstones; the upper floor is devoted to photographs donated by local families. Guided tours start every hour. Children under twelve enter free of charge.\"",
+        "de": "Übersetze und kommentiere.",
+        "bs": "Prevedi i komentariši."
+      },
+      "minWords": 120,
+      "maxWords": 150,
+      "rubric": [
+        "task",
+        "grammar",
+        "vocabulary",
+        "clarity"
+      ],
+      "modelAnswer": "Eski Değirmen Müzesi'ne hoş geldiniz. (Bu kurgusal bir örnektir.) On dokuzuncu yüzyıldan kalma bir un değirmeninde kurulan müze, nehir kıyısında yaşamış ve çalışmış insanların hikâyesini anlatıyor. Zemin katta özgün değirmen taşlarını görebilirsiniz; üst kat ise yöre ailelerinin bağışladığı fotoğraflara ayrılmıştır. Rehberli turlar her saat başı başlar. On iki yaşından küçük çocuklar için giriş ücretsizdir.\n\nÇevirmen notu: \"Housed in\" ifadesini birebir çevirmek yerine \"kurulan\" sıfat-fiilini kullandım; böylece cümle Türkçede daha doğal oldu. \"Local families\" için \"yerel aileler\" yerine, müze diline daha uygun bulduğum \"yöre aileleri\"ni seçtim.",
+      "checklist": [
+        {
+          "en": "accuracy",
+          "de": "Genauigkeit",
+          "bs": "tačnost"
+        },
+        {
+          "en": "natural Turkish",
+          "de": "natürliches Türkisch",
+          "bs": "prirodan turski"
+        },
+        {
+          "en": "translator's note",
+          "de": "Anmerkung",
+          "bs": "napomena"
+        }
+      ]
+    }
+  ]
+}

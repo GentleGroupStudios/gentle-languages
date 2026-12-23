@@ -75,7 +75,7 @@ const ch = {
     i: 'Grammar: the formal present -mAktAdIr and its family (-mIştIr, -AcAktIr) in institutional writing. // Grammatik: formelles Präsens -mAktAdIr. // Gramatika: formalni prezent -mAktAdIr.',
     v: [
       ph('kamuoyuyla paylaşmak', 'to make public|to share with the public // veröffentlichen|der Öffentlichkeit mitteilen // podijeliti s javnošću'),
-      adv('itibarıyla', 'as of|with effect from // ab|mit Wirkung vom // od|zaključno sa', { reg: 'formal' }),
+      v('itibarıyla', 'adverb', 'as of|with effect from // ab|mit Wirkung vom // od|zaključno sa', { reg: 'formal' }),
       ph('olup', 'is … and (formal linking) // ist … und // je … i', { reg: 'formal', n: 'Formal converb of olmak: X yayımlanmış olup incelenmektedir = X has been published and is being examined. // Formelles Konverb von olmak. // Formalni glagolski prilog od olmak.' }),
     ],
     s: [
@@ -195,11 +195,11 @@ const ch = {
     ],
   },
   8: {
+    r: 'beyin-gocu',
     i: 'Culture: Aziz Sancar and other scientists from Türkiye and the region. // Kultur: Aziz Sancar und andere Wissenschaftler. // Kultura: Aziz Sancar i drugi naučnici.',
     v: [
       ph('DNA onarımı', 'DNA repair // die DNA-Reparatur // popravak DNK', { reg: 'technical' }),
       n('biyokimyacı', 'biochemist // der Biochemiker // biohemičar'),
-      ph('beyin göçü', 'brain drain // die Abwanderung von Fachkräften|Brain-Drain // odliv mozgova'),
     ],
     s: [
       s('Sancar, DNA onarımı üzerine yaptığı çalışmalarla tanınıyor.', 'Sancar is known for his work on DNA repair. // Sancar ist für seine Arbeiten zur DNA-Reparatur bekannt. // Sancar je poznat po radu na popravku DNK.', 'DNA onarımı'),
@@ -216,9 +216,9 @@ const ch = {
     ],
   },
   9: {
+    r: 'kisacasi dna-onarimi biyokimyaci',
     i: 'Speaking: explaining a study simply to a non-expert – what, how, result, what it does not mean. // Sprechen: eine Studie einfach erklären. // Govor: jednostavno objasniti studiju.',
     v: [
-      ph('kısacası', 'in short // kurz gesagt // ukratko'),
       ph('yanlış anlaşılmasın', 'don\'t get me wrong|to avoid misunderstanding // damit kein Missverständnis entsteht // da se ne shvati pogrešno'),
       ph('bir başka deyişle', 'in other words // mit anderen Worten // drugim riječima', { reg: 'formal' }),
     ],

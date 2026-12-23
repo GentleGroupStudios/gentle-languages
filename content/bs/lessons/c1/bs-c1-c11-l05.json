@@ -1,0 +1,222 @@
+{
+  "id": "bs-c1-c11-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Approximation and precision: oko, gotovo, nešto više od, znatno, neznatno, tek.",
+    "de": "Annäherung und Genauigkeit.",
+    "tr": "Yaklaşık ve kesin ifadeler."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-nesto-vise-od",
+      "t": "nešto više od",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "slightly more than"
+        ],
+        "de": [
+          "etwas mehr als"
+        ],
+        "tr": [
+          "… biraz fazlası"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-neznatno",
+      "t": "neznatno",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "slightly",
+          "insignificantly"
+        ],
+        "de": [
+          "geringfügig"
+        ],
+        "tr": [
+          "önemsiz ölçüde"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-gotovo-almost",
+      "t": "gotovo",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "almost",
+          "nearly"
+        ],
+        "de": [
+          "fast",
+          "beinahe"
+        ],
+        "tr": [
+          "neredeyse"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Cijena hljeba neznatno je porasla, ali cijena struje gotovo se udvostručila.",
+      "translations": {
+        "en": [
+          "The price of bread rose slightly, but the price of electricity almost doubled."
+        ],
+        "de": [
+          "Der Brotpreis stieg geringfügig, der Strompreis verdoppelte sich fast."
+        ],
+        "tr": [
+          "Ekmek fiyatı biraz arttı ama elektrik fiyatı neredeyse iki katına çıktı."
+        ]
+      },
+      "focus": "neznatno"
+    },
+    {
+      "t": "Anketu je popunilo nešto više od polovine ispitanika.",
+      "translations": {
+        "en": [
+          "Slightly more than half of the respondents filled in the survey."
+        ],
+        "de": [
+          "Etwas mehr als die Hälfte der Befragten füllte die Umfrage aus."
+        ],
+        "tr": [
+          "Katılımcıların yarısından biraz fazlası anketi doldurdu."
+        ]
+      },
+      "focus": "nešto više od"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-statistics-language",
+    "summary": {
+      "en": "Graduating numbers: oko / otprilike / približno (about), gotovo / skoro (almost), nešto više/manje od (slightly more/less than), tek / samo (only), čak (as many as – surprise), više od polovine, svaki treći (one in three), većina / manjina. Degree adverbs: neznatno < blago < umjereno < znatno < drastično. Genitive after numbers and quantities: pet posto ispitanika, većina građana, oko hiljadu ljudi. Verb agreement with većina/polovina is usually singular: Većina je glasala …",
+      "de": "Ungefähre Angaben: oko, gotovo, nešto više od, tek, čak, svaki treći; Gradadverbien neznatno < blago < znatno < drastično; Genitiv nach Mengen; većina meist mit Singular.",
+      "tr": "Yaklaşık ifadeler: oko, gotovo, nešto više od, tek, čak, svaki treći; derece zarfları neznatno < blago < znatno < drastično; miktarlardan sonra -in hâli; većina genellikle tekil fiille."
+    },
+    "examples": [
+      {
+        "t": "Čak svaki treći mladi čovjek razmišlja o odlasku.",
+        "translations": {
+          "en": "As many as one young person in three is thinking of leaving.",
+          "de": "Sogar jeder dritte junge Mensch denkt ans Weggehen.",
+          "tr": "Her üç gençten biri gitmeyi düşünüyor."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order from weakest to strongest.",
+        "de": "Von schwach nach stark ordnen.",
+        "tr": "Zayıftan güçlüye sıralayın."
+      },
+      "items": [
+        "neznatno",
+        "blago",
+        "umjereno",
+        "znatno",
+        "drastično"
+      ],
+      "unit": "sentence",
+      "explanation": {
+        "en": "Single words, ordered by intensity.",
+        "de": "Einzelwörter nach Intensität.",
+        "tr": "Yoğunluğa göre sözcükler."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence expresses surprise at a large number?",
+        "de": "Welcher Satz drückt Erstaunen aus?",
+        "tr": "Hangi cümle büyük sayıya şaşkınlık bildiriyor?"
+      },
+      "options": [
+        "Na koncert je došlo čak deset hiljada ljudi.",
+        "Na koncert je došlo tek deset ljudi.",
+        "Na koncert je došlo oko sto ljudi."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which agreement is standard?",
+        "de": "Welche Kongruenz ist standardsprachlich?",
+        "tr": "Hangi uyum standart?"
+      },
+      "options": [
+        "Većina građana je glasala za prijedlog.",
+        "Većina građana smo glasali za prijedlog.",
+        "Većina građana su glasala za prijedlog."
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "većina + singular verb (neuter/feminine agreement).",
+        "de": "Singular.",
+        "tr": "Tekil fiil."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete with an approximation word: “Na sastanku je bilo ___ pedeset ljudi, ne znam tačno.”",
+        "de": "Ergänze ein Wort für „ungefähr“.",
+        "tr": "“Yaklaşık” anlamında bir sözcük ekleyin."
+      },
+      "answers": [
+        "oko",
+        "otprilike",
+        "približno"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The price of bread rose slightly, but the price of electricity almost doubled.”",
+        "de": "Ordne: „Der Brotpreis stieg geringfügig, der Strompreis verdoppelte sich fast.“",
+        "tr": "Sıralayın: “Ekmek fiyatı biraz arttı ama elektrik fiyatı neredeyse iki katına çıktı.”"
+      },
+      "items": [
+        "Cijena",
+        "hljeba",
+        "neznatno",
+        "je",
+        "porasla,",
+        "ali",
+        "cijena",
+        "struje",
+        "gotovo",
+        "se",
+        "udvostručila."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “Slightly more than half of the respondents filled in the survey.”",
+        "de": "Übersetze: „Etwas mehr als die Hälfte der Befragten füllte die Umfrage aus.“",
+        "tr": "Çevirin: “Katılımcıların yarısından biraz fazlası anketi doldurdu.”"
+      },
+      "answers": [
+        "Anketu je popunilo nešto više od polovine ispitanika."
+      ]
+    }
+  ]
+}

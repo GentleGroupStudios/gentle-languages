@@ -1,0 +1,228 @@
+{
+  "id": "bs-c1-c26-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Gender-sensitive forms in legal and official texts: građani i građanke, podnosilac/podnositeljica zahtjeva.",
+    "de": "Geschlechtergerechte Formen.",
+    "tr": "Cinsiyete duyarlı biçimler."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-rodno-osjetljiv-jezik",
+      "t": "rodno osjetljiv jezik",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "gender-sensitive language"
+        ],
+        "de": [
+          "geschlechtergerechte Sprache"
+        ],
+        "tr": [
+          "cinsiyete duyarlı dil"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-podnositeljica-zahtjeva",
+      "t": "podnositeljica zahtjeva",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "podnositeljice zahtjeva",
+      "translations": {
+        "en": [
+          "applicant (f.)"
+        ],
+        "de": [
+          "die Antragstellerin",
+          "Antragstellerin"
+        ],
+        "tr": [
+          "başvuran (kadın)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-genericki-muski-rod",
+      "t": "generički muški rod",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "generic masculine"
+        ],
+        "de": [
+          "das generische Maskulinum"
+        ],
+        "tr": [
+          "genel eril biçim"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Pozivaju se svi građani i građanke da učestvuju u javnoj raspravi.",
+      "translations": {
+        "en": [
+          "All citizens (men and women) are invited to take part in the public consultation."
+        ],
+        "de": [
+          "Alle Bürgerinnen und Bürger sind eingeladen …"
+        ],
+        "tr": [
+          "Tüm kadın ve erkek vatandaşlar kamuoyu istişaresine katılmaya davet ediliyor."
+        ]
+      },
+      "focus": "građani i građanke"
+    },
+    {
+      "t": "Podnosilac odnosno podnositeljica zahtjeva dužan je priložiti izvod iz matične knjige.",
+      "translations": {
+        "en": [
+          "The applicant (m./f.) must attach an extract from the civil register."
+        ],
+        "de": [
+          "Der Antragsteller bzw. die Antragstellerin …"
+        ],
+        "tr": [
+          "Başvuran (erkek/kadın) nüfus kaydı örneği eklemekle yükümlüdür."
+        ]
+      },
+      "focus": "podnositeljica zahtjeva"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-gender-sensitive-language",
+    "summary": {
+      "en": "Gender-sensitive language in official texts uses: paired forms (građani i građanke, učenici i učenice), slash or “odnosno” forms (podnosilac/podnositeljica, podnosilac odnosno podnositeljica zahtjeva), feminine titles (ministrica, sutkinja, advokatica, direktorica), and neutral wording (osoba koja podnosi zahtjev, zaposleni). Many legal texts include a clause that grammatical masculine forms apply to all genders. Agreement must follow the chosen form: Sutkinja je odlučila … . Practice varies between institutions; consistency within one document is essential.",
+      "de": "Geschlechtergerechte Sprache: Paarformen, Schrägstrich/„odnosno“, feminine Titel (ministrica, sutkinja), neutrale Formulierungen; Generalklausel; Kongruenz beachten; im Dokument einheitlich.",
+      "tr": "Cinsiyete duyarlı dil: çift biçimler, eğik çizgi/“odnosno”, dişil unvanlar (ministrica, sutkinja), tarafsız ifadeler; genel madde; uyum; belge içinde tutarlılık."
+    },
+    "examples": [
+      {
+        "t": "Sutkinja je presudu donijela nakon saslušanja oba roditelja.",
+        "translations": {
+          "en": "The judge (f.) delivered the judgment after hearing both parents.",
+          "de": "Die Richterin fällte das Urteil …",
+          "tr": "Hâkime her iki ebeveyni dinledikten sonra kararını verdi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "sudija",
+          "right": "sutkinja"
+        },
+        {
+          "left": "advokat",
+          "right": "advokatica"
+        },
+        {
+          "left": "ministar",
+          "right": "ministrica"
+        },
+        {
+          "left": "podnosilac",
+          "right": "podnositeljica"
+        }
+      ],
+      "instruction": {
+        "en": "Match masculine and feminine forms.",
+        "de": "Maskulin ↔ feminin.",
+        "tr": "Eril ↔ dişil."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Gender-sensitive: “Svi učenici trebaju donijeti saglasnost roditelja.”",
+        "de": "Geschlechtergerecht.",
+        "tr": "Cinsiyete duyarlı."
+      },
+      "answers": [
+        "Svi učenici i učenice trebaju donijeti saglasnost roditelja.",
+        "Sve učenice i učenici trebaju donijeti saglasnost roditelja."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which agreement is correct?",
+        "de": "Welche Kongruenz stimmt?",
+        "tr": "Hangi uyum doğru?"
+      },
+      "options": [
+        "Ministrica je potpisala odluku.",
+        "Ministrica je potpisao odluku.",
+        "Ministar je potpisala odluku."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Zahtjev podnosi roditelj, ___ staratelj djeteta.",
+      "translation": {
+        "en": "The application is submitted by the parent or the child’s guardian.",
+        "de": "… bzw. der Vormund …",
+        "tr": "Başvuruyu ebeveyn ya da çocuğun vasisi yapar."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "odnosno"
+          ],
+          "options": [
+            "odnosno",
+            "ali",
+            "jer"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The applicant (m./f.) must attach an extract from the civil register.”",
+        "de": "Ordne: „Der Antragsteller bzw. die Antragstellerin …“",
+        "tr": "Sıralayın: “Başvuran (erkek/kadın) nüfus kaydı örneği eklemekle yükümlüdür.”"
+      },
+      "items": [
+        "Podnosilac",
+        "odnosno",
+        "podnositeljica",
+        "zahtjeva",
+        "dužan",
+        "je",
+        "priložiti",
+        "izvod",
+        "iz",
+        "matične",
+        "knjige."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “All citizens (men and women) are invited to take part in the public consultation.”",
+        "de": "Übersetze: „Alle Bürgerinnen und Bürger sind eingeladen …“",
+        "tr": "Çevirin: “Tüm kadın ve erkek vatandaşlar kamuoyu istişaresine katılmaya davet ediliyor.”"
+      },
+      "answers": [
+        "Pozivaju se svi građani i građanke da učestvuju u javnoj raspravi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "bs-c1-c32-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Give a press statement and handle questions.",
+    "de": "Eine Pressestatement abgeben.",
+    "tr": "Basın açıklaması yapın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ne-bih-prejudicirao",
+      "t": "ne bih prejudicirao",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I wouldn’t want to prejudge",
+          "I wouldn't want to prejudge"
+        ],
+        "de": [
+          "ich möchte nicht vorgreifen"
+        ],
+        "tr": [
+          "önceden yargıda bulunmak istemem"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-u-ovom-trenutku",
+      "t": "u ovom trenutku",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "at this moment"
+        ],
+        "de": [
+          "zum jetzigen Zeitpunkt"
+        ],
+        "tr": [
+          "şu an için"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "U ovom trenutku ne bih prejudicirao ishod pregovora.",
+      "translations": {
+        "en": [
+          "At this moment I wouldn’t want to prejudge the outcome of the negotiations.",
+          "At this moment I wouldn't want to prejudge the outcome of the negotiations."
+        ],
+        "de": [
+          "Zum jetzigen Zeitpunkt möchte ich nicht vorgreifen."
+        ],
+        "tr": [
+          "Şu an için müzakerelerin sonucunu önceden yargılamak istemem."
+        ]
+      },
+      "focus": "ne bih prejudicirao"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "You are an invented ministry spokesperson. Give a short statement on talks with a neighbouring state and answer journalists without revealing confidential details.",
+        "de": "Sprecher/in: Statement und Fragen.",
+        "tr": "Sözcü olarak açıklama ve sorular."
+      },
+      "turns": [
+        {
+          "speaker": "Novinar",
+          "t": "Možete li nam reći da li je postignut dogovor?",
+          "translations": {
+            "en": "Can you tell us whether an agreement was reached?",
+            "de": "Gibt es eine Einigung?",
+            "tr": "Anlaşmaya varıldı mı söyleyebilir misiniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Novinarka",
+          "t": "Da li je tačno da je druga strana postavila ultimatum?",
+          "translations": {
+            "en": "Is it true that the other side issued an ultimatum?",
+            "de": "Stimmt es, dass es ein Ultimatum gab?",
+            "tr": "Karşı tarafın ültimatom verdiği doğru mu?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Journalist: “Hoće li prelaz biti otvoren do ljeta?” Most diplomatic answer:",
+        "de": "Diplomatischste Antwort?",
+        "tr": "En diplomatik cevap?"
+      },
+      "options": [
+        "U ovom trenutku ne bih prejudicirao; radimo na tome da rješenje bude pronađeno što prije.",
+        "Sigurno, za dva dana.",
+        "Ne znam i ne zanima me."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "U ovom trenutku ne bih prejudicirao ishod pregovora."
+    }
+  ]
+}

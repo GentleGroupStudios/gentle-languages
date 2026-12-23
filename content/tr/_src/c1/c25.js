@@ -1,0 +1,265 @@
+const { TF, v, n, vb, adj, ph, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn } = require('../h');
+const { fin } = require('./_x');
+
+// C1 c25 — Ekonomi ve Küreselleşme (academic-nominalization). The central bank, all figures, the lecture and dialogue are fictional.
+const ch = {
+  1: {
+    i: 'Macroeconomic vocabulary: globalisation, GDP, growth rate, employment, exports, imports, current account deficit, capital flows. // Makroökonomischer Wortschatz. // Makroekonomski rječnik.',
+    r: 'enflasyon issizlik faiz doviz-kuru verimlilik',
+    v: [
+      n('küreselleşme', 'globalisation // die Globalisierung // globalizacija'),
+      ph('gayrisafi yurt içi hasıla', 'gross domestic product (GDP) // das Bruttoinlandsprodukt (BIP) // bruto domaći proizvod (BDP)', { n: 'Abbreviation: GSYH. // Abk.: GSYH. // Skraćeno: GSYH.' }),
+      ph('büyüme oranı', 'growth rate // die Wachstumsrate // stopa rasta'),
+      n('istihdam', 'employment // die Beschäftigung // zaposlenost'),
+      n('ihracat', 'exports // der Export|die Ausfuhr // izvoz'),
+      n('ithalat', 'imports // der Import|die Einfuhr // uvoz'),
+      ph('cari açık', 'current account deficit // das Leistungsbilanzdefizit // deficit tekućeg računa'),
+      ph('sermaye akışı', 'capital flow(s) // der Kapitalfluss // tok kapitala'),
+    ],
+    s: [
+      s('Küreselleşme, ülkeler arasındaki ekonomik bağları güçlendirdi.', 'Globalisation strengthened economic ties between countries. // Die Globalisierung stärkte die Bindungen. // Globalizacija je ojačala ekonomske veze među zemljama.', 'Küreselleşme'),
+      s('Gayrisafi yurt içi hasıla, bir ülkede üretilen mal ve hizmetlerin toplam değeridir.', 'Gross domestic product is the total value of goods and services produced in a country. // Das BIP ist der Gesamtwert … // Bruto domaći proizvod je ukupna vrijednost dobara i usluga proizvedenih u jednoj zemlji.', 'Gayrisafi yurt içi hasıla'),
+      s('Uzmanlar, büyüme oranının gelecek yıl yavaşlamasını bekliyor.', 'Experts expect the growth rate to slow next year. // Die Wachstumsrate. // Stručnjaci očekuju da će se stopa rasta sljedeće godine usporiti.', 'büyüme oranının'),
+      s('Yeni fabrika, bölgede istihdamı artırdı.', 'The new factory increased employment in the region. // Die Beschäftigung stieg. // Nova fabrika povećala je zaposlenost u regiji.', 'istihdamı'),
+      s('Şirketin ihracatının büyük kısmı komşu ülkelere yapılıyor.', 'Most of the company\'s exports go to neighbouring countries. // Der Großteil des Exports. // Najveći dio izvoza firme ide u susjedne zemlje.', 'ihracatının'),
+      s('Enerji ithalatı, dış ticaret dengesini doğrudan etkiliyor.', 'Energy imports directly affect the trade balance. // Energieimporte. // Uvoz energije direktno utiče na trgovinski bilans.', 'ithalatı'),
+      s('Cari açığın kapanması için ihracatın artması gerekiyor.', 'For the current account deficit to close, exports need to rise. // Das Leistungsbilanzdefizit. // Da bi se deficit tekućeg računa zatvorio, izvoz mora porasti.', 'Cari açığın'),
+      s('Ani sermaye akışları, gelişmekte olan piyasalarda dalgalanmaya yol açabilir.', 'Sudden capital flows can cause volatility in emerging markets. // Plötzliche Kapitalflüsse. // Nagli tokovi kapitala mogu izazvati oscilacije na tržištima u razvoju.', 'sermaye akışları'),
+    ],
+    x: [
+      M('word_matching', [['gayrisafi yurt içi hasıla', 'GDP // BIP // BDP'], ['istihdam', 'employment // Beschäftigung // zaposlenost'], ['cari açık', 'current account deficit // Leistungsbilanzdefizit // deficit tekućeg računa'], ['ihracat', 'exports // Export // izvoz'], ['ithalat', 'imports // Import // uvoz']]),
+      K('word_categorization', [['trade // Handel // trgovina', ['ihracat', 'ithalat', 'cari açık']], ['growth & labour // Wachstum & Arbeit // rast i rad', ['büyüme oranı', 'istihdam', 'gayrisafi yurt içi hasıla']]]),
+      C('vocabulary_in_context', 'Bir ülke sattığından fazlasını satın alırsa ___ verebilir.', ['cari açık', 'istihdam', 'büyüme oranı'], 0),
+      Z('fill_blank', 'Turizm gelirleri ___ açığın kapanmasına katkı sağlıyor. · Yabancı sermaye ___ son aylarda yavaşladı.', ['cari :: cari,yıllık,ani', 'akışı :: akışı,açığı,oranı']),
+      C('antonym_selection', 'Opposite of "ihracat"? // Gegenteil? // Suprotno?', ['ithalat', 'istihdam', 'küreselleşme'], 0),
+    ],
+  },
+  2: {
+    i: 'Reading: a (fictional) central bank\'s quarterly report – nominal style, cautious forecasts, policy language. // Lesen: ein fiktiver Zentralbankbericht. // Čitanje: izmišljeni izvještaj centralne banke.',
+    v: [
+      ph('para politikası', 'monetary policy // die Geldpolitik // monetarna politika'),
+      ph('politika faizi', 'policy interest rate // der Leitzins // referentna kamatna stopa'),
+      ph('fiyat istikrarı', 'price stability // die Preisstabilität // stabilnost cijena'),
+      ph('parasal sıkılaştırma', 'monetary tightening // die geldpolitische Straffung // monetarno pooštravanje'),
+    ],
+    s: [
+      s('Para politikası, merkez bankasının temel araçlarından biridir.', 'Monetary policy is one of the central bank\'s main tools. // Die Geldpolitik. // Monetarna politika jedan je od glavnih alata centralne banke.', 'Para politikası'),
+      s('Kurul, politika faizini sabit tutma kararı aldı.', 'The committee decided to keep the policy rate unchanged. // Den Leitzins unverändert lassen. // Odbor je odlučio zadržati referentnu kamatnu stopu nepromijenjenom.', 'politika faizini'),
+      s('Bankanın öncelikli amacı fiyat istikrarını sağlamaktır.', 'The bank\'s primary objective is to ensure price stability. // Preisstabilität. // Primarni cilj banke je osigurati stabilnost cijena.', 'fiyat istikrarını'),
+      s('Parasal sıkılaştırmanın etkileri genellikle birkaç ay sonra görülür.', 'The effects of monetary tightening are usually seen after a few months. // Die Wirkung der Straffung. // Učinci monetarnog pooštravanja obično se vide nakon nekoliko mjeseci.', 'Parasal sıkılaştırmanın'),
+    ],
+    rd: rd('Kurgusal Merkez Bankası – Üç Aylık Değerlendirme Raporu (Özet)', 'professional',
+      '(Bu kurgusal bir metindir. "Kurgusal Merkez Bankası" gerçek bir kurum değildir; metindeki rakamlar uydurmadır ve yalnızca dil çalışması amacıyla kullanılmıştır.)\n\n1. Genel Görünüm\nYılın üçüncü çeyreğinde iktisadi faaliyetin ılımlı bir seyir izlediği gözlenmiştir. İç talepteki yavaşlamaya karşın ihracatın güçlü seyri, büyümenin desteklenmesinde belirleyici olmuştur. Bununla birlikte, küresel talebe ilişkin belirsizliklerin sürmesi, önümüzdeki dönemde dış talebin zayıflayabileceğine işaret etmektedir.\n\n2. Enflasyon Gelişmeleri\nYıllık tüketici enflasyonu, önceki çeyreğe göre 1,5 puan gerileyerek yüzde 6,8 seviyesine inmiştir (kurgusal veri). Gerilemede, gıda fiyatlarındaki artışın yavaşlaması ve enerji fiyatlarının yatay seyri etkili olmuştur. Ne var ki hizmet fiyatlarındaki katılığın sürmesi, enflasyonun hedeflenen düzeye kalıcı biçimde inmesinin zaman alabileceğini göstermektedir.\n\n3. Para Politikası\nKurul, fiyat istikrarı hedefi doğrultusunda politika faizinin yüzde 9 düzeyinde sabit tutulmasına karar vermiştir. Geçmiş dönemde uygulanan parasal sıkılaştırmanın etkilerinin kademeli olarak ortaya çıktığı değerlendirilmektedir. Enflasyon görünümünde beklenmedik bir bozulma yaşanması durumunda ilave adımların atılabileceği vurgulanmıştır.\n\n4. Riskler\nRaporda öne çıkan başlıca riskler şunlardır: küresel büyümenin beklenenden fazla yavaşlaması, enerji fiyatlarında ani yükselişler ve sermaye akışlarındaki oynaklığın artması. Buna karşılık, verimlilik artışına yönelik yapısal reformların hayata geçirilmesi, orta vadede büyümeyi destekleyici bir unsur olarak görülmektedir.\n\n5. Değerlendirme\nGenel olarak, enflasyondaki düşüş eğiliminin sürmesi beklenmekle birlikte, belirsizliklerin yüksekliği temkinli bir yaklaşımın korunmasını gerekli kılmaktadır.',
+      null,
+      [
+        q('main_idea', 'Raporun genel mesajı nedir?', ['Enflasyon düşüyor, ancak belirsizlikler nedeniyle temkinli olunmalı.', 'Ekonomi çöküyor, acil önlem gerekiyor.', 'Hiçbir risk kalmadı.'], 0),
+        q('specific_information', 'Kurul politika faizi konusunda ne karar verdi?', ['Sabit tutmaya', 'Artırmaya', 'Düşürmeye'], 0),
+        q('mc_comprehension', 'Büyümeyi destekleyen temel unsur neydi?', ['İhracatın güçlü seyri', 'İç talepteki hızlı artış', 'Enerji ithalatı'], 0),
+        q('contextual_vocabulary', '"Hizmet fiyatlarındaki katılık" ne anlama geliyor?', ['Hizmet fiyatlarının kolayca düşmemesi', 'Hizmetlerin kalitesinin artması', 'Hizmetlerin ucuzlaması'], 0),
+        q('true_false', 'Raporda yapısal reformlar bir risk olarak sunuluyor.', ['Doğru', 'Yanlış'], 1),
+        q('mc_comprehension', 'Rapordaki dil hangi özelliği taşıyor?', ['Adlaşmış ve edilgen yapılar, temkinli ifadeler', 'Günlük konuşma dili ve deyimler', 'Kişisel duygular'], 0),
+      ],
+      [['iktisadi faaliyet', 'economic activity // Wirtschaftstätigkeit // ekonomska aktivnost'], ['iç talep', 'domestic demand // Binnennachfrage // domaća potražnja'], ['katılık', 'rigidity // Starrheit // krutost'], ['oynaklık', 'volatility // Volatilität // volatilnost'], ['yapısal reform', 'structural reform // Strukturreform // strukturna reforma'], ['temkinli', 'cautious // vorsichtig // oprezan']]),
+    x: [
+      K('word_categorization', [['nominalised / passive // nominal / passiv // nominalno/pasivno', ['politika faizinin sabit tutulmasına', 'etkilerinin kademeli olarak ortaya çıktığı', 'reformların hayata geçirilmesi']], ['hedged forecast // vorsichtige Prognose // oprezna prognoza', ['zayıflayabileceğine işaret etmektedir', 'zaman alabileceğini göstermektedir', 'atılabileceği vurgulanmıştır']]]),
+      C('long_reading', 'Why does the report say "ilave adımların atılabileceği"? // Warum diese Formulierung? // Zašto ova formulacija?', ['to signal possible future action without committing // mögliche Schritte ohne Festlegung // da signalizira moguće korake bez obaveze', 'to announce a rate cut // Zinssenkung ankündigen // da najavi smanjenje kamate', 'to criticise the government // Regierung kritisieren // da kritikuje vladu'], 0),
+      M('definition_matching', [['iç talep', 'ülke içindeki harcama ve tüketim isteği'], ['oynaklık', 'fiyatların sık ve sert biçimde değişmesi'], ['temkinli', 'dikkatli, ihtiyatlı'], ['yapısal reform', 'ekonominin temel işleyişini değiştiren düzenleme']]),
+      W('summarization', 'Summarise the report in plain Turkish for a general audience (60–80 words). Avoid jargon where possible. // Fasse für Laien zusammen. // Sažmi za širu publiku.', 60, 80, 'Kurgusal Merkez Bankası\'na göre ekonomi son üç ayda yavaş ama istikrarlı büyüdü; bunu en çok ihracat destekledi. Fiyat artışları biraz yavaşladı, ancak özellikle hizmetler hâlâ pahalılaşıyor. Banka faizleri değiştirmedi ve gerekirse yeniden önlem alabileceğini söyledi. Dünya ekonomisindeki belirsizlikler ve enerji fiyatları en büyük riskler olarak görülüyor. Kısacası durum biraz düzeliyor, ama dikkatli olmak gerekiyor.', ['plain language // einfache Sprache // jednostavan jezik', 'key points // Kernpunkte // ključne tačke'], { rubric: ['task', 'clarity', 'vocabulary'] }),
+    ],
+  },
+  3: {
+    i: 'Grammar: nominal style in economics – -mA / -mAsI, -(I)ş, passive nominals, "artış göstermek / düşüş kaydetmek", -e ilişkin, -e yönelik, itibarıyla. // Grammatik: Nominalstil in der Wirtschaftssprache. // Gramatika: nominalni stil u ekonomiji.',
+    v: [
+      n('rezerv', 'reserve(s) // die Reserve(n) // rezerve'),
+      n('likidite', 'liquidity // die Liquidität // likvidnost'),
+      n('dalgalanma', 'fluctuation|volatility // die Schwankung // oscilacija|kolebanje'),
+      n('istikrar', 'stability // die Stabilität // stabilnost'),
+    ],
+    s: [
+      s('Merkez bankasının döviz rezervleri son çeyrekte arttı.', 'The central bank\'s foreign currency reserves increased in the last quarter. // Devisenreserven. // Devizne rezerve centralne banke porasle su u posljednjem kvartalu.', 'rezervleri'),
+      s('Bankalar, likidite sıkıntısı nedeniyle kredi vermekte zorlanıyor.', 'Banks are struggling to lend because of a liquidity shortage. // Liquiditätsengpass. // Banke teško odobravaju kredite zbog nedostatka likvidnosti.', 'likidite'),
+      s('Kurdaki dalgalanma, ithalatçıları tedirgin ediyor.', 'Exchange-rate fluctuation is worrying importers. // Wechselkursschwankung. // Kolebanje kursa uznemirava uvoznike.', 'dalgalanma'),
+      s('Yatırımcılar her şeyden önce istikrar bekliyor.', 'Investors expect stability above all. // Stabilität. // Investitori prije svega očekuju stabilnost.', 'istikrar'),
+    ],
+    g: gn('tr-g-academic-nominalization', 'Nominal style in economic texts: actions become nouns – fiyatların artması (prices rising), faizlerin düşürülmesi (interest rates being lowered), ihracatın artırılması, büyümenin yavaşlaması. Typical light-verb patterns: artış göstermek / kaydetmek (to show an increase), düşüş yaşanmak, gerileme kaydetmek, -e yol açmak, -i beraberinde getirmek. Relational postpositions: -e ilişkin / -e dair (concerning), -e yönelik (aimed at), -e bağlı olarak (depending on), … itibarıyla (as of: Eylül itibarıyla), … doğrultusunda (in line with), … kaynaklı (originating in: enerji kaynaklı). Long noun chains are common but should stay readable: enerji fiyatlarındaki artışın enflasyon üzerindeki etkisi. // Nominalstil: fiyatların artması, faizlerin düşürülmesi; artış göstermek/kaydetmek, düşüş yaşanmak, gerileme kaydetmek; -e ilişkin/dair, -e yönelik, -e bağlı olarak, itibarıyla, doğrultusunda, kaynaklı. Lange Nominalketten lesbar halten. // Nominalni stil: fiyatların artması, faizlerin düşürülmesi; artış göstermek/kaydetmek, düşüş yaşanmak, gerileme kaydetmek; -e ilişkin/dair, -e yönelik, -e bağlı olarak, itibarıyla, doğrultusunda, kaynaklı. Duge nominalne lance držati čitljivim.', [
+      ['Eylül ayı itibarıyla ihracat, geçen yılın aynı dönemine göre artış göstermiştir.', 'As of September, exports have shown an increase compared to the same period last year. // Ab September … // Od septembra izvoz pokazuje rast u odnosu na isti period prošle godine.'],
+      ['Enerji kaynaklı fiyat artışlarının etkisinin azalması bekleniyor.', 'The effect of energy-driven price increases is expected to decline. // Energiebedingte Preissteigerungen. // Očekuje se da će se smanjiti utjecaj poskupljenja izazvanih energijom.'],
+    ]),
+    x: [
+      I('sentence_transformation', 'Nominalise: "Faizler düşürüldü, krediler arttı." → Faizlerin … kredilerin artmasına yol açtı. // Nominalisieren. // Nominaliziraj.', 'düşürülmesi|Faizlerin düşürülmesi kredilerin artmasına yol açtı.'),
+      Z('multiple_blanks', 'Ekim ayı ___ işsizlik oranı geriledi. · Gençlere ___ istihdam programı başlatıldı. · Enerji ___ enflasyon hâlâ yüksek.', ['itibarıyla :: itibarıyla,yönelik,kaynaklı', 'yönelik :: yönelik,itibarıyla,dair', 'kaynaklı :: kaynaklı,yönelik,itibarıyla']),
+      C('correct_sentence_selection', 'Which sentence uses economic nominal style correctly? // Welcher Satz ist korrekt nominal? // Koja rečenica ispravno koristi nominalni stil?', ['İhracatta son üç ayda belirgin bir artış kaydedilmiştir.', 'İhracat son üç ayda çok çok arttı ya!', 'İhracatın artmak kaydedildi.'], 0),
+      M('word_matching', [['-e ilişkin', 'concerning // bezüglich // u vezi s'], ['-e yönelik', 'aimed at // gerichtet auf // usmjeren na'], ['itibarıyla', 'as of // ab, Stand // od, zaključno s'], ['doğrultusunda', 'in line with // im Einklang mit // u skladu s']]),
+      O('word_ordering', 'Order: "Price stability is the bank\'s main goal." // Ordne. // Poredaj.', 'Fiyat istikrarının sağlanması bankanın temel amacıdır'),
+    ],
+  },
+  4: {
+    i: 'Listening: a (fictional) economics lecture on global supply chains – structure, examples, cautious claims. // Hören: eine fiktive Vorlesung über globale Lieferketten. // Slušanje: izmišljeno predavanje o globalnim lancima snabdijevanja.',
+    v: [
+      ph('tedarik zinciri', 'supply chain // die Lieferkette // lanac snabdijevanja'),
+      ph('çok uluslu şirket', 'multinational company // der multinationale Konzern // multinacionalna kompanija'),
+      ph('rekabet gücü', 'competitiveness // die Wettbewerbsfähigkeit // konkurentnost'),
+      ph('doğrudan yabancı yatırım', 'foreign direct investment (FDI) // die ausländische Direktinvestition // direktna strana investicija'),
+    ],
+    s: [
+      s('Tek bir fabrikadaki arıza, bütün tedarik zincirini aksatabilir.', 'A breakdown in a single factory can disrupt the whole supply chain. // Die ganze Lieferkette. // Kvar u samo jednoj fabrici može poremetiti cijeli lanac snabdijevanja.', 'tedarik zincirini'),
+      s('Çok uluslu şirketler, üretimi farklı ülkelere dağıtıyor.', 'Multinational companies distribute production across different countries. // Multinationale Konzerne. // Multinacionalne kompanije raspoređuju proizvodnju u različite zemlje.', 'Çok uluslu şirketler'),
+      s('Eğitimli iş gücü, bir ülkenin rekabet gücünü artırır.', 'An educated workforce increases a country\'s competitiveness. // Wettbewerbsfähigkeit. // Obrazovana radna snaga povećava konkurentnost zemlje.', 'rekabet gücünü'),
+      s('Doğrudan yabancı yatırım, yeni teknolojilerin ülkeye girmesini sağlayabilir.', 'Foreign direct investment can bring new technologies into the country. // Ausländische Direktinvestitionen. // Direktne strane investicije mogu omogućiti ulazak novih tehnologija u zemlju.', 'Doğrudan yabancı yatırım'),
+    ],
+    x: [
+      C('extended_listening', 'What is the lecturer\'s main point? // Hauptaussage? // Glavna poenta?', ['global supply chains are efficient but fragile; firms now balance cost and resilience // effizient, aber anfällig // efikasni, ali krhki; firme sad balansiraju trošak i otpornost', 'globalisation has ended // die Globalisierung ist vorbei // globalizacija je završena', 'supply chains have no risks // keine Risiken // nema rizika'], 0, { a: '(Kurgusal bir ders.) Arkadaşlar, bugün küresel tedarik zincirlerini konuşacağız. Elinizdeki telefonu düşünün. Tasarımı bir ülkede yapılmış olabilir, işlemcisi başka bir ülkede, ekranı bir üçüncüsünde üretilmiş, montajı ise bambaşka bir yerde yapılmış olabilir. Çok uluslu şirketler, her aşamayı en düşük maliyetle ve en yüksek verimlilikle yapılabileceği yere taşıyarak rekabet gücünü artırmaya çalıştı. Bu model uzun yıllar boyunca fiyatların düşmesine katkıda bulundu. Ne var ki son yıllarda bu sistemin bir zayıf noktası belirginleşti: kırılganlık. Bir limanın kapanması ya da tek bir tedarikçinin üretimi durdurması, zincirin tamamını etkileyebiliyor. Bu nedenle pek çok şirket artık yalnızca maliyete değil, dayanıklılığa da bakıyor. Bazıları üretimin bir kısmını kendi ülkesine ya da yakın ülkelere taşıyor; buna yakın kıyı üretimi deniyor. Bazıları ise tek bir tedarikçi yerine birkaç tedarikçiyle çalışıyor. Bunun küreselleşmenin sonu olduğunu söylemek bence aceleci bir yorum olur. Daha doğru bir ifadeyle, küreselleşme yeni bir biçim alıyor gibi görünüyor: daha az verimli belki, ama daha dayanıklı.' }),
+      C('specific_information', 'What is "yakın kıyı üretimi"? // Was ist „yakın kıyı üretimi“? // Šta je „yakın kıyı üretimi“?', ['moving production to one\'s own or nearby countries // Produktion in nahe Länder verlagern // premještanje proizvodnje u svoju ili obližnje zemlje', 'producing on the coast // an der Küste produzieren // proizvodnja na obali', 'stopping production // Produktion stoppen // zaustavljanje proizvodnje'], 0, { a: 'Bazıları üretimin bir kısmını kendi ülkesine ya da yakın ülkelere taşıyor; buna yakın kıyı üretimi deniyor.' }),
+      C('listen_select', 'Which weakness of the system does the lecturer mention? // Welche Schwäche? // Koju slabost?', ['fragility // Anfälligkeit // krhkost', 'high prices // hohe Preise // visoke cijene', 'too few products // zu wenige Produkte // premalo proizvoda'], 0, { a: 'Ne var ki son yıllarda bu sistemin bir zayıf noktası belirginleşti: kırılganlık.' }),
+      C('speaker_intention', '"Bunun küreselleşmenin sonu olduğunu söylemek bence aceleci bir yorum olur." The lecturer is… // Die Dozentin … // Predavač…', ['cautioning against an overstatement // warnt vor Übertreibung // upozorava na pretjeranu tvrdnju', 'announcing the end of globalisation // verkündet das Ende // najavljuje kraj', 'changing the topic // wechselt das Thema // mijenja temu'], 0, { a: 'Bunun küreselleşmenin sonu olduğunu söylemek bence aceleci bir yorum olur.' }),
+      I('dictation', 'Write the last sentence. // Schreib den letzten Satz. // Napiši posljednju rečenicu.', 'Küreselleşme yeni bir biçim alıyor gibi görünüyor.', { a: 'Küreselleşme yeni bir biçim alıyor gibi görünüyor.' }),
+    ],
+  },
+  5: {
+    i: 'Writing: an analytical report – describing (fictional) data, explaining causes, assessing risks, using nominal style and hedged forecasts. // Schreiben: ein analytischer Bericht. // Pisanje: analitički izvještaj.',
+    v: [
+      n('yavaşlama', 'slowdown // die Verlangsamung // usporavanje'),
+      n('toparlanma', 'recovery // die Erholung // oporavak'),
+      n('daralma', 'contraction|shrinkage // die Schrumpfung // smanjenje|kontrakcija'),
+    ],
+    s: [
+      s('Uzmanlar, ekonomide geçici bir yavaşlama bekliyor.', 'Experts expect a temporary slowdown in the economy. // Eine vorübergehende Verlangsamung. // Stručnjaci očekuju privremeno usporavanje ekonomije.', 'yavaşlama'),
+      s('Turizm sektöründe güçlü bir toparlanma yaşandı.', 'There was a strong recovery in the tourism sector. // Eine starke Erholung. // U turističkom sektoru došlo je do snažnog oporavka.', 'toparlanma'),
+      s('İnşaat sektöründeki daralma, istihdamı olumsuz etkiledi.', 'The contraction in the construction sector had a negative effect on employment. // Schrumpfung im Bausektor. // Kontrakcija u građevinskom sektoru negativno je uticala na zaposlenost.', 'daralma'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order the sections of an analytical report. // Ordne die Abschnitte. // Poredaj dijelove izvještaja.', 'Amaç ve kapsam || Verilerin sunumu || Nedenlerin analizi || Riskler ve belirsizlikler || Sonuç ve öneriler'),
+      C('correct_sentence_selection', 'Which sentence is the best hedged forecast for a report? // Beste vorsichtige Prognose? // Najbolja oprezna prognoza?', ['Mevcut eğilimlerin sürmesi hâlinde, toparlanmanın gelecek yılın ikinci yarısında belirginleşmesi beklenmektedir.', 'Ekonomi kesinlikle gelecek yıl düzelecek.', 'Gelecek yıl ne olur bilinmez, bakarız.'], 0),
+      Z('fill_blank', 'İnşaat sektöründe ikinci çeyrekte sert bir ___ yaşandı. · Turizmde ise güçlü bir ___ gözlendi.', ['daralma :: daralma,toparlanma,artış', 'toparlanma :: toparlanma,daralma,yavaşlama']),
+      W('formal_email', 'Write a short analytical report (150–180 words) for the (fictional) chamber of commerce of "Kurgusal Liman" on the following invented data: exports +8% year on year, domestic sales −3%, unemployment stable, energy costs rising. Describe the data, give possible causes, assess one risk and make one recommendation. State that the data is fictional. // Analytischer Bericht mit fiktiven Daten. // Analitički izvještaj s izmišljenim podacima.', 150, 180, 'Konu: Kurgusal Liman ekonomisine ilişkin üç aylık değerlendirme (veriler kurgusaldır)\n\n1. Veriler: İncelenen dönemde ihracat, geçen yılın aynı dönemine göre yüzde 8 oranında artış göstermiştir. Buna karşılık iç satışlarda yüzde 3\'lük bir gerileme kaydedilmiştir. İşsizlik oranı ise yatay seyretmiştir.\n\n2. Analiz: İhracattaki artışın, başlıca ticaret ortaklarındaki talebin canlanmasından kaynaklandığı değerlendirilmektedir. İç satışlardaki düşüşte ise hane halkının satın alma gücündeki zayıflamanın etkili olduğu düşünülmektedir.\n\n3. Riskler: Enerji maliyetlerinin artmaya devam etmesi, özellikle küçük ve orta ölçekli işletmelerin rekabet gücünü olumsuz etkileyebilir.\n\n4. Öneri: İşletmelerin enerji verimliliğine yönelik yatırımlarının desteklenmesi, orta vadede maliyet baskısının hafifletilmesine katkı sağlayabilir.\n\nSonuç olarak, dış talebin güçlü seyrine karşın iç piyasadaki zayıflığın yakından izlenmesi önerilmektedir.', ['data // Daten // podaci', 'causes // Ursachen // uzroci', 'risk // Risiko // rizik', 'recommendation // Empfehlung // preporuka'], { rubric: ['structure', 'formality', 'grammar', 'task'] }),
+    ],
+  },
+  6: {
+    i: 'Dialogue: winners and losers of globalisation – a balanced discussion between two friends with different experiences. // Dialog: Gewinner und Verlierer der Globalisierung. // Dijalog: dobitnici i gubitnici globalizacije.',
+    v: [
+      n('korumacılık', 'protectionism // der Protektionismus // protekcionizam'),
+      ph('serbest ticaret', 'free trade // der Freihandel // slobodna trgovina'),
+      ph('gümrük vergisi', 'customs duty|tariff // der Zoll // carina'),
+      ph('gelir eşitsizliği', 'income inequality // die Einkommensungleichheit // nejednakost prihoda'),
+      ph('dışa bağımlılık', 'external dependence // die Auslandsabhängigkeit // vanjska zavisnost'),
+    ],
+    s: [
+      s('Bazı ülkeler, yerli üreticiyi korumak için korumacılığa yöneliyor.', 'Some countries are turning to protectionism to protect domestic producers. // Protektionismus. // Neke zemlje se okreću protekcionizmu da zaštite domaće proizvođače.', 'korumacılığa'),
+      s('İki ülke arasında serbest ticaret anlaşması imzalandı.', 'A free trade agreement was signed between the two countries. // Freihandelsabkommen. // Između dvije zemlje potpisan je sporazum o slobodnoj trgovini.', 'serbest ticaret'),
+      s('İthal arabalara yüksek gümrük vergisi uygulanıyor.', 'High customs duties are applied to imported cars. // Hohe Zölle. // Na uvozne automobile primjenjuje se visoka carina.', 'gümrük vergisi'),
+      s('Gelir eşitsizliği, toplumsal güveni zayıflatabilir.', 'Income inequality can weaken social trust. // Einkommensungleichheit. // Nejednakost prihoda može oslabiti društveno povjerenje.', 'Gelir eşitsizliği'),
+      s('Enerjide dışa bağımlılığı azaltmak için yenilenebilir kaynaklara yatırım yapılıyor.', 'Investment is being made in renewables to reduce external dependence in energy. // Auslandsabhängigkeit verringern. // Ulaže se u obnovljive izvore da se smanji vanjska zavisnost u energiji.', 'dışa bağımlılığı'),
+    ],
+    d: dl('Kim Kazandı, Kim Kaybetti? // Wer gewann, wer verlor? // Ko je dobio, ko izgubio?', 'Fictional: Emre, a software developer working for foreign clients, and Senada (from Zenica), whose father worked in a steel plant, discuss globalisation. // Fiktiv. // Izmišljeno.', [
+      ['Emre', 'Ben küreselleşmeden memnunum açıkçası. Evden, üç farklı ülkedeki müşterilere yazılım geliştiriyorum. On beş yıl önce bu mümkün değildi.', 'Frankly, I\'m happy with globalisation. I develop software from home for clients in three different countries. Fifteen years ago that wasn\'t possible. // Ich bin zufrieden. // Iskreno, zadovoljan sam globalizacijom. Od kuće razvijam softver za klijente u tri različite zemlje. Prije petnaest godina to nije bilo moguće.'],
+      ['Senada', 'Senin için öyle, haklısın. Ama babamın hikâyesi farklı. Zenica\'da yıllarca çelik fabrikasında çalıştı. Ucuz ithalat artınca üretim azaldı, pek çok arkadaşı işini kaybetti. Onlar için küreselleşme bir fırsat değil, bir kayıptı.', 'That\'s true for you, you\'re right. But my father\'s story is different. He worked for years in a steel plant in Zenica. When cheap imports increased, production fell and many of his friends lost their jobs. For them globalisation was a loss, not an opportunity. // Für sie ein Verlust. // Za tebe je tako, u pravu si. Ali priča mog oca je drugačija. Godinama je radio u čeličani u Zenici. Kad je porastao jeftini uvoz, proizvodnja se smanjila, mnogi njegovi prijatelji ostali su bez posla. Za njih globalizacija nije bila prilika, nego gubitak.'],
+      ['Emre', 'Bu çok önemli bir nokta. Zaten iktisatçılar da, serbest ticaretin toplamda refahı artırabileceğini ama kazançların eşit dağılmadığını söylüyor. Kazananlar ve kaybedenler farklı insanlar oluyor.', 'That\'s a very important point. Economists also say that free trade can increase overall prosperity but the gains are not evenly distributed. The winners and the losers are different people. // Gewinne ungleich verteilt. // To je vrlo važna tačka. I ekonomisti kažu da slobodna trgovina može povećati ukupno blagostanje, ali dobici nisu ravnomjerno raspoređeni. Dobitnici i gubitnici su različiti ljudi.'],
+      ['Senada', 'Peki çözüm ne? Korumacılık mı? Yüksek gümrük vergileri koyarsak bu sefer de fiyatlar artar, herkes daha pahalıya alışveriş yapar.', 'So what\'s the solution? Protectionism? If we impose high tariffs, prices go up and everyone pays more. // Protektionismus? // A šta je rješenje? Protekcionizam? Ako uvedemo visoke carine, cijene će porasti i svi će skuplje kupovati.'],
+      ['Emre', 'Bence tek başına korumacılık çözüm değil. Daha çok, kaybeden bölgelere yönelik yeniden eğitim programları, yeni yatırımlar ve güçlü bir sosyal güvenlik ağı gerekiyor. Yoksa gelir eşitsizliği büyür, insanlar sisteme olan güvenini kaybeder.', 'I don\'t think protectionism alone is the answer. What\'s needed is retraining programmes aimed at the regions that lose out, new investment and a strong social safety net. Otherwise income inequality grows and people lose trust in the system. // Umschulung, Investitionen, soziales Netz. // Mislim da sam protekcionizam nije rješenje. Potrebni su programi prekvalifikacije za regije koje gube, nove investicije i snažna mreža socijalne sigurnosti. Inače raste nejednakost prihoda i ljudi gube povjerenje u sistem.'],
+      ['Senada', 'Katılıyorum. Babam da hep şunu söyler: "Dünya değişti, ona itirazım yok. Ama bizi bu değişimin ortasında yalnız bıraktılar." Belki asıl mesele de bu.', 'I agree. My father always says: "The world has changed, I don\'t object to that. But they left us alone in the middle of this change." Maybe that\'s the real issue. // Man ließ uns allein. // Slažem se. Moj otac uvijek kaže: „Svijet se promijenio, nemam ništa protiv toga. Ali ostavili su nas same usred te promjene.“ Možda je upravo to suština.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Why does Senada see globalisation differently from Emre? // Warum sieht Senada es anders? // Zašto Senada drugačije gleda?', ['her father\'s steel plant lost jobs because of cheap imports // Jobverluste durch Billigimporte // čeličana njenog oca izgubila je radna mjesta zbog jeftinog uvoza', 'she works in software // sie arbeitet in Software // radi u softveru', 'she has never travelled // nie gereist // nikad nije putovala'], 0),
+      C('dialogue_comprehension', 'What solution does Emre propose? // Emres Lösung? // Emreovo rješenje?', ['retraining, new investment and a social safety net // Umschulung, Investitionen, soziales Netz // prekvalifikacija, investicije i socijalna mreža', 'high tariffs only // nur hohe Zölle // samo visoke carine', 'stopping all trade // Handel stoppen // zaustaviti svu trgovinu'], 0),
+      K('word_categorization', [['arguments for globalisation // Pro // za globalizaciju', ['uzaktan çalışma imkânı', 'toplam refahın artması', 'daha ucuz ürünler']], ['arguments against / concerns // Contra // protiv', ['iş kayıpları', 'gelir eşitsizliği', 'dışa bağımlılık']]]),
+      C('mc_comprehension', 'Which sentence best summarises the dialogue\'s conclusion? // Fazit? // Zaključak?', ['Globalisation creates winners and losers; the losers need active support. // Gewinner und Verlierer; Verlierer brauchen Hilfe // Globalizacija stvara dobitnike i gubitnike; gubitnicima treba podrška', 'Globalisation helps everyone equally. // Hilft allen gleich // Pomaže svima jednako', 'Globalisation should be stopped. // Stoppen // Treba je zaustaviti'], 0),
+      R('roleplay', 'A friend says: "Yerli ürün alalım, ithal ürünlere yüksek vergi konsun." Discuss pros and cons in a balanced way and suggest a nuanced position. // Diskutiere ausgewogen. // Raspravi uravnoteženo.', [
+        ['Arkadaş', 'Bence yerli üretimi korumak için ithal ürünlere yüksek vergi konmalı. Ne dersin?', 'I think high taxes should be put on imported products to protect domestic production. What do you think? // Was meinst du? // Mislim da treba uvesti visoke poreze na uvozne proizvode da se zaštiti domaća proizvodnja. Šta misliš?'],
+        ['Sen', '…', true],
+        ['Arkadaş', 'Ama yerli üretici rekabet edemiyorsa ne olacak?', 'But what if domestic producers can\'t compete? // Und wenn sie nicht konkurrieren können? // A šta ako domaći proizvođači ne mogu konkurisati?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  7: {
+    i: 'Grammar: expressing trends precisely – verbs and adjectives of change, degree words, "yüzde … oranında", "… seviyesine", "yatay seyretmek", "zirveye ulaşmak". // Grammatik: Trends präzise beschreiben. // Gramatika: precizno opisivanje trendova.',
+    v: [
+      n('yükseliş', 'rise|upturn // der Anstieg // rast|uspon'),
+      n('azalış', 'decrease // die Abnahme // smanjenje'),
+      ph('yatay seyir', 'sideways movement|flat trend // die Seitwärtsbewegung // stagnacija|bočno kretanje'),
+      n('zirve', 'peak|summit // der Höhepunkt|Gipfel // vrhunac'),
+      adj('keskin', 'sharp (rise/fall) // scharf|steil // oštar|nagao'),
+      adj('ılımlı', 'moderate // gemäßigt|moderat // umjeren'),
+    ],
+    s: [
+      s('Konut fiyatlarındaki yükseliş yılın ikinci yarısında yavaşladı.', 'The rise in house prices slowed in the second half of the year. // Der Anstieg verlangsamte sich. // Rast cijena stanova usporio se u drugoj polovini godine.', 'yükseliş'),
+      s('Kış aylarında turist sayısında belirgin bir azalış görülür.', 'In the winter months there is a marked decrease in tourist numbers. // Eine deutliche Abnahme. // U zimskim mjesecima primjetno je smanjenje broja turista.', 'azalış'),
+      s('Borsa, gün boyunca yatay bir seyir izledi.', 'The stock market moved sideways throughout the day. // Seitwärtsbewegung. // Berza je tokom dana stagnirala.', 'yatay bir seyir'),
+      s('Elektrik tüketimi, ağustosta yılın zirvesine ulaştı.', 'Electricity consumption reached the year\'s peak in August. // Erreichte den Höhepunkt. // Potrošnja struje u augustu dostigla je godišnji vrhunac.', 'zirvesine'),
+      s('Hisse senedi fiyatlarında keskin bir düşüş yaşandı.', 'There was a sharp fall in share prices. // Ein scharfer Rückgang. // Došlo je do naglog pada cijena dionica.', 'keskin'),
+      s('Ücretlerde ılımlı bir artış bekleniyor.', 'A moderate increase in wages is expected. // Ein moderater Anstieg. // Očekuje se umjeren rast plata.', 'ılımlı'),
+    ],
+    g: gn('tr-g-academic-nominalization', 'Describing trends: verbs – artmak / yükselmek / tırmanmak (rise, climb), azalmak / düşmek / gerilemek (fall, decline), yatay seyretmek / sabit kalmak (stay flat), dalgalanmak (fluctuate), zirveye ulaşmak / dibe vurmak (peak / hit bottom), toparlanmak (recover). Nouns + light verbs: artış göstermek / kaydetmek, düşüş yaşanmak, gerileme kaydetmek. Degree: hafif / sınırlı / ılımlı (slight, limited, moderate) < belirgin / kayda değer (marked, notable) < keskin / sert / çarpıcı (sharp, steep, striking). Quantity: yüzde 5 oranında arttı (by 5%), yüzde 5\'e yükseldi (to 5%), 2 puan geriledi (by 2 points), 50 baz puan (basis points), … seviyesine indi (fell to the level of). Comparisons: geçen yılın aynı dönemine göre (year on year), bir önceki aya göre (month on month), yıllık bazda (on an annual basis). // Verben: artmak, yükselmek, tırmanmak; azalmak, düşmek, gerilemek; yatay seyretmek; dalgalanmak; zirveye ulaşmak/dibe vurmak. Grad: hafif/sınırlı/ılımlı < belirgin < keskin/sert. Menge: yüzde 5 oranında (um 5 %), yüzde 5\'e (auf 5 %), puan, baz puan. Vergleich: geçen yılın aynı dönemine göre, yıllık bazda. // Glagoli: artmak, yükselmek, tırmanmak; azalmak, düşmek, gerilemek; yatay seyretmek; dalgalanmak; zirveye ulaşmak/dibe vurmak. Stepen: hafif/sınırlı/ılımlı < belirgin < keskin/sert. Količina: yüzde 5 oranında (za 5 %), yüzde 5\'e (na 5 %), puan, baz puan. Poređenje: geçen yılın aynı dönemine göre, yıllık bazda.', [
+      ['İşsizlik oranı, bir önceki çeyreğe göre 0,4 puan gerileyerek yüzde 9,2\'ye indi (kurgusal veri).', 'The unemployment rate fell by 0.4 points compared to the previous quarter, to 9.2% (fictional data). // Sank um 0,4 Punkte auf 9,2 % (fiktiv). // Stopa nezaposlenosti pala je za 0,4 boda u odnosu na prethodni kvartal, na 9,2 % (izmišljeni podatak).'],
+      ['Satışlar yaz aylarında zirveye ulaştıktan sonra kademeli olarak geriledi.', 'After peaking in the summer months, sales gradually declined. // Nach dem Höhepunkt allmählich gesunken. // Nakon što je prodaja ljeti dostigla vrhunac, postepeno je opadala.'],
+    ]),
+    x: [
+      Z('multiple_blanks', 'Fiyatlar yüzde 5 ___ arttı (by). · Enflasyon yüzde 7\'___ geriledi (to). · Satışlar ağustosta zirve___ ulaştı.', ['oranında :: oranında,seviyesinde,yüzünden', 'ye :: ye,de,den', 'ye :: ye,de,yi']),
+      K('word_categorization', [['upward // aufwärts // uzlazno', ['yükselmek', 'tırmanmak', 'zirveye ulaşmak']], ['downward // abwärts // silazno', ['gerilemek', 'dibe vurmak', 'azalmak']], ['flat // seitwärts // ravno', ['yatay seyretmek', 'sabit kalmak']]]),
+      O('sentence_ordering', 'Order the degree words from weakest to strongest. // Ordne von schwach nach stark. // Poredaj od najslabijeg do najjačeg.', 'hafif bir artış || ılımlı bir artış || belirgin bir artış || keskin bir artış'),
+      I('sentence_transformation', 'Rewrite with a noun + light verb: "İhracat geçen yıla göre çok arttı." → İhracat geçen yıla göre belirgin bir … // Mit Nomen + Funktionsverb. // S imenicom + glagolom.', 'artış gösterdi|artış kaydetti|İhracat geçen yıla göre belirgin bir artış gösterdi.'),
+      C('mc_comprehension', '(Fictional) "Faiz oranı 50 baz puan artırılarak yüzde 8,5\'e çıkarıldı." What was the rate before? // Vorheriger Zins? // Prethodna stopa?', ['8% // 8 % // 8 %', '8.45% // 8,45 % // 8,45 %', '9% // 9 % // 9 %'], 0),
+    ],
+  },
+  8: {
+    i: 'Culture: the Silk Road and trade history – caravans, caravanserais, bazaars and the exchange of goods and ideas across Anatolia. // Kultur: die Seidenstraße und Handelsgeschichte. // Kultura: Put svile i historija trgovine.',
+    v: [
+      ph('İpek Yolu', 'the Silk Road // die Seidenstraße // Put svile'),
+      n('kervan', 'caravan // die Karawane // karavan'),
+      n('takas', 'barter|exchange // der Tauschhandel // trampa'),
+    ],
+    s: [
+      s('İpek Yolu, yüzyıllar boyunca Doğu ile Batı arasında bir köprü oldu.', 'For centuries the Silk Road was a bridge between East and West. // Eine Brücke zwischen Ost und West. // Put svile je stoljećima bio most između Istoka i Zapada.', 'İpek Yolu'),
+      s('Kervanlar, geceyi kervansaraylarda geçirirdi.', 'Caravans spent the night in caravanserais. // Karawanen übernachteten. // Karavani su noćili u karavan-sarajima.', 'Kervanlar'),
+      s('Paranın yaygınlaşmasından önce takas önemli bir ticaret yöntemiydi.', 'Before money became widespread, barter was an important method of trade. // Tauschhandel. // Prije nego što se novac raširio, trampa je bila važan način trgovine.', 'takas'),
+    ],
+    c: '"İpek Yolu" (Silk Road) is a modern name – the German geographer Ferdinand von Richthofen popularised the term "Seidenstraße" in the 19th century – for a network of land and sea routes that for many centuries connected China, Central Asia, Iran, Anatolia and the Mediterranean. Not only silk travelled along it, but also spices, paper, porcelain, glass, horses and, just as importantly, ideas, technologies, religions and stories. Anatolia was a key crossroads. In the Seljuk period (especially the 13th century), many caravanserais (kervansaray, han) were built along trade routes, roughly a day\'s journey apart; they offered merchants, animals and goods safe shelter, food, water and often a small mosque and a bath. Sultanhanı near Aksaray is one of the best-known and largest surviving examples. In Ottoman cities, trade concentrated in covered markets (bedesten) and inns (han), and craftsmen were organised in guilds (lonca, linked earlier with the Ahi tradition). Istanbul\'s Kapalıçarşı (Grand Bazaar) grew around its bedesten. Bosnian towns preserve the same vocabulary and architecture: čaršija, bezistan (bedesten) and han – Morića han in Sarajevo is a surviving Ottoman-era inn. Today, the idea of the Silk Road is revived in tourism, cultural projects and also in modern infrastructure and trade initiatives; these are discussed and evaluated differently by different countries and observers. For learners, the Silk Road is a reminder that "globalisation" is not a completely new phenomenon, although its speed and scale today are unprecedented. // „Seidenstraße“ ist ein moderner Name (popularisiert von Ferdinand von Richthofen im 19. Jh.) für ein Netz von Land- und Seewegen zwischen China, Zentralasien, Iran, Anatolien und dem Mittelmeer. Transportiert wurden Seide, Gewürze, Papier, Porzellan – und Ideen, Techniken, Religionen. In seldschukischer Zeit (v. a. 13. Jh.) entstanden Karawansereien etwa eine Tagesreise voneinander entfernt; Sultanhanı bei Aksaray ist eines der bekanntesten Beispiele. Osmanische Städte: Bedesten, Han, Zünfte (lonca). Der Kapalıçarşı wuchs um seinen Bedesten. In Bosnien: čaršija, bezistan, han (z. B. Morića han in Sarajevo). Heute wird die Idee in Tourismus, Kultur und Infrastrukturprojekten wiederbelebt, die unterschiedlich bewertet werden. Globalisierung ist also nicht völlig neu, aber Tempo und Umfang sind beispiellos. // „Put svile“ je moderan naziv (popularizovao ga je Ferdinand von Richthofen u 19. st.) za mrežu kopnenih i morskih puteva između Kine, Centralne Azije, Irana, Anadolije i Mediterana. Prenosili su se svila, začini, papir, porculan – ali i ideje, tehnike, religije. U seldžučkom periodu (naročito 13. st.) građeni su karavan-saraji na otprilike dan hoda jedan od drugog; Sultanhanı kod Aksaraya jedan je od najpoznatijih. Osmanski gradovi: bezistan, han, esnafi (lonca). Kapalıçarşı je izrastao oko svog bezistana. U Bosni: čaršija, bezistan, han (npr. Morića han u Sarajevu). Danas se ideja oživljava u turizmu, kulturi i infrastrukturnim projektima, koji se različito ocjenjuju. Globalizacija dakle nije sasvim nova, ali su njen tempo i obim bez presedana.',
+    x: [
+      C('mc_comprehension', 'What travelled along the Silk Road besides goods? // Was außer Waren? // Šta se osim robe prenosilo?', ['ideas, technologies, religions and stories // Ideen, Technik, Religion, Geschichten // ideje, tehnologije, religije i priče', 'only silk // nur Seide // samo svila', 'nothing else // nichts // ništa drugo'], 0),
+      C('specific_information', 'About how far apart were Seljuk caravanserais built? // Abstand? // Razmak?', ['about a day\'s journey // etwa eine Tagesreise // otprilike dan hoda', 'a week\'s journey // eine Woche // sedmica', 'one hour // eine Stunde // jedan sat'], 0),
+      M('word_matching', [['bedesten', 'bezistan (covered market) // überdachter Markt // bezistan'], ['han', 'inn for merchants // Herberge // han'], ['lonca', 'guild // Zunft // esnaf'], ['kervansaray', 'caravanserai // Karawanserei // karavan-saraj']]),
+      C('true_false', 'According to the text, globalisation is a completely new phenomenon. // Völlig neu? // Sasvim nova pojava?', TF, 1),
+      W('open_question', 'Is there a han, bezistan or old market in a town you know (in Bosnia or elsewhere)? Describe it and its history briefly (60–80 words); if you are not sure of facts, say so. // Beschreibe einen alten Markt. // Opiši stari han ili čaršiju.', 60, 80, 'Saraybosna\'daki Morića hanı, şehrin eski çarşısı Başçarşı\'nın içinde yer alıyor. Osmanlı döneminde tüccarlar ve kervanlar burada konaklarmış; avlusunda hayvanlar dinlenir, üst kattaki odalarda yolcular uyurmuş. Bugün hanın içinde kafeler ve küçük dükkânlar var. Tam olarak hangi yılda yapıldığını bilmiyorum, ama yüzyıllardır şehrin ticaret hayatının bir parçası olduğu biliniyor. Bence bu han, Saraybosna\'nın İpek Yolu dünyasıyla bağını gösteriyor.', ['description // Beschreibung // opis', 'history // Geschichte // historija', 'honesty about uncertain facts // Ehrlichkeit // iskrenost']),
+    ],
+  },
+  9: {
+    i: 'Speaking: presenting economic data – describing a (fictional) chart, comparing periods, highlighting the key trend, adding cautious interpretation. // Sprechen: Wirtschaftsdaten präsentieren. // Govor: predstavljanje ekonomskih podataka.',
+    v: [
+      n('mevsimsellik', 'seasonality // die Saisonalität // sezonalnost'),
+      ph('yıllık bazda', 'on an annual basis|year on year // auf Jahresbasis // na godišnjem nivou'),
+      adj('belirgin', 'marked|clear|noticeable // deutlich // primjetan|izražen'),
+    ],
+    s: [
+      s('Turizm gelirlerinde güçlü bir mevsimsellik görülüyor.', 'Tourism revenue shows strong seasonality. // Starke Saisonalität. // Prihodi od turizma pokazuju izraženu sezonalnost.', 'mevsimsellik'),
+      s('Kira artışı yıllık bazda yavaşladı.', 'Rent increases slowed on an annual basis. // Auf Jahresbasis. // Rast kirija usporio se na godišnjem nivou.', 'yıllık bazda'),
+      s('Grafikte üçüncü çeyrekte belirgin bir sıçrama var.', 'The chart shows a marked jump in the third quarter. // Ein deutlicher Sprung. // Na grafikonu je primjetan skok u trećem kvartalu.', 'belirgin'),
+    ],
+    x: [
+      P('presentation', { q: 'Present this fictional chart in about 60 seconds: "Kurgusal Ada" – tourist arrivals per quarter: Q1 low, Q2 rising, Q3 peak, Q4 sharp fall; compared with last year, every quarter is about 10% higher. Describe the trend, mention seasonality, compare years and give one cautious interpretation. // Präsentiere ein fiktives Diagramm. // Predstavi izmišljeni grafikon.', m: 'Bu grafik, Kurgusal Ada\'ya gelen turist sayısını çeyrekler hâlinde gösteriyor; veriler kurgusaldır. İlk dikkat çeken nokta, belirgin bir mevsimsellik. Birinci çeyrekte turist sayısı oldukça düşük. İkinci çeyrekte istikrarlı bir yükseliş başlıyor ve üçüncü çeyrekte, yani yaz aylarında, zirveye ulaşıyor. Dördüncü çeyrekte ise keskin bir düşüş görülüyor. Geçen yılla karşılaştırdığımızda, her çeyrekte yaklaşık yüzde on oranında bir artış var; yani yıllık bazda büyüme dengeli görünüyor. Bunun olası nedenlerinden biri yeni uçuş bağlantıları olabilir, ancak bu konuda kesin bir şey söylemek için daha fazla veriye ihtiyacımız var. Özetle: güçlü bir mevsimsellik ve ılımlı ama istikrarlı bir büyüme.', e: ['mevsimsellik', 'zirveye ulaşmak', 'keskin bir düşüş', 'yıllık bazda', 'olabilir'] }),
+      C('mc_comprehension', 'What should come first when presenting a chart? // Was zuerst? // Šta prvo?', ['what the chart shows (topic, units, period) // was das Diagramm zeigt // šta grafikon prikazuje', 'your personal opinion // persönliche Meinung // lično mišljenje', 'a joke // ein Witz // šala'], 0),
+      P('read_aloud', { t: 'İşsizlik oranı, geçen yılın aynı dönemine göre 0,8 puan gerileyerek yüzde 9,1\'e indi.' }),
+      R('guided_conversation', 'After your presentation, a (fictional) manager asks critical questions about your data. Answer precisely and cautiously. // Beantworte kritische Fragen. // Odgovori na kritična pitanja.', [
+        ['Yönetici', 'Üçüncü çeyrekteki artışın kalıcı olduğunu söyleyebilir miyiz?', 'Can we say the increase in the third quarter is permanent? // Ist der Anstieg dauerhaft? // Možemo li reći da je rast u trećem kvartalu trajan?'],
+        ['Sen', '…', true],
+        ['Yönetici', 'Peki gelecek yıl için ne öngörüyorsunuz?', 'And what do you forecast for next year? // Prognose? // A šta predviđate za sljedeću godinu?'],
+        ['Sen', '…', true],
+      ]),
+    ],
+  },
+  10: {
+    i: 'Chapter review: macroeconomic vocabulary, nominal style, trends, globalisation debate, Silk Road. // Kapitelwiederholung. // Ponavljanje poglavlja.',
+    v: [],
+    s: [
+      s('Küreselleşmenin kazanımlarının daha adil paylaşılması, toplumsal güvenin korunması açısından önem taşımaktadır.', 'A fairer distribution of the gains of globalisation is important for maintaining social trust. // Gerechtere Verteilung. // Pravednija raspodjela dobiti od globalizacije važna je za očuvanje društvenog povjerenja.', 'paylaşılması'),
+    ],
+    x: [
+      Z('multiple_blanks', 'İhracat yüzde 6 ___ arttı. · Ekim ayı ___ işsizlik geriledi. · Fiyatlar yaz aylarında zirve___ ulaştı.', ['oranında :: oranında,seviyesine,sayesinde', 'itibarıyla :: itibarıyla,yönelik,dair', 'ye :: ye,de,den']),
+      M('word_matching', [['cari açık', 'current account deficit // Leistungsbilanzdefizit // deficit tekućeg računa'], ['korumacılık', 'protectionism // Protektionismus // protekcionizam'], ['tedarik zinciri', 'supply chain // Lieferkette // lanac snabdijevanja'], ['toparlanma', 'recovery // Erholung // oporavak'], ['mevsimsellik', 'seasonality // Saisonalität // sezonalnost']]),
+      C('reverse_translation', 'Exports have shown a marked increase year on year. // Der Export zeigte einen deutlichen Anstieg. // Izvoz je pokazao primjetan rast na godišnjem nivou.', ['İhracat yıllık bazda belirgin bir artış göstermiştir.', 'İhracat yıllık çok arttı galiba.', 'İhracatın artması yıllıktır.'], 0),
+      I('dictation', 'Write what you hear. // Schreib, was du hörst. // Napiši šta čuješ.', 'Küreselleşmenin kazanımlarının daha adil paylaşılması, toplumsal güvenin korunması açısından önem taşımaktadır.|Küreselleşmenin kazanımlarının daha adil paylaşılması toplumsal güvenin korunması açısından önem taşımaktadır.', { a: 'Küreselleşmenin kazanımlarının daha adil paylaşılması, toplumsal güvenin korunması açısından önem taşımaktadır.' }),
+      C('listen_select', 'What happened to inflation (fictional)? // Was geschah mit der Inflation? // Šta se desilo s inflacijom?', ['it fell by 1.2 points to 5.6% // um 1,2 Punkte auf 5,6 % gesunken // pala je za 1,2 boda na 5,6 %', 'it rose to 6.8% // auf 6,8 % gestiegen // porasla na 6,8 %', 'it stayed flat // unverändert // ostala ista'], 0, { a: 'Kurgusal verilere göre yıllık enflasyon, 1,2 puan gerileyerek yüzde 5,6\'ya indi.' }),
+      W('essay', 'Write an analytical essay (170–200 words): "Globalisation: opportunity or threat for small economies?" Use nominal style, precise trend language (no invented real statistics; you may use clearly labelled fictional examples), balanced arguments and a hedged conclusion. // Analytischer Essay. // Analitički esej.', 170, 200, 'Küreselleşme, küçük ekonomiler için hem önemli fırsatlar hem de ciddi riskler barındırmaktadır.\n\nFırsatlar açısından değerlendirildiğinde, dış pazarlara erişimin kolaylaşması, küçük ülkelerin ihracatını artırmasına olanak tanımaktadır. Doğrudan yabancı yatırımların ülkeye girmesi, yeni teknolojilerin ve yönetim bilgisinin yayılmasına katkı sağlayabilir. Ayrıca dijitalleşme sayesinde hizmet ihracatı, fiziksel mesafenin önemini azaltmaktadır.\n\nNe var ki küçük ekonomilerin dış şoklara karşı kırılganlığı da göz ardı edilmemelidir. Tek bir sektöre ya da birkaç ticaret ortağına bağımlılık, küresel talepteki bir daralmanın ekonomiyi keskin biçimde etkilemesine yol açabilir. Kurgusal bir örnek vermek gerekirse, gelirinin büyük kısmını turizmden elde eden bir ada ülkesinde, ziyaretçi sayısındaki sert bir düşüş istihdamı doğrudan tehdit edebilir.\n\nBu nedenle soru, küreselleşmeye katılıp katılmamak değil, nasıl katılmaktır. Ekonomik çeşitliliğin artırılması, eğitime yapılan yatırımlar ve güçlü bir sosyal güvenlik ağı, risklerin hafifletilmesine yardımcı olabilir. Sonuç olarak küreselleşmenin, doğru politikalarla desteklendiği ölçüde küçük ekonomiler için bir tehditten çok bir fırsat olabileceği söylenebilir.', ['nominal style // Nominalstil // nominalni stil', 'balanced // ausgewogen // uravnoteženo', 'no invented real data // keine erfundenen Echtdaten // bez izmišljenih stvarnih podataka', 'hedged conclusion // vorsichtiges Fazit // oprezan zaključak'], { rubric: ['structure', 'formality', 'coherence', 'task'] }),
+    ],
+  },
+};
+module.exports = fin(ch);

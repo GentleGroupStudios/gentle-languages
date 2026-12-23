@@ -1,0 +1,224 @@
+{
+  "id": "bs-c1-c10-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Nominalisation in legal procedure: postupak donošenja odluke, pokretanje postupka, izricanje kazne.",
+    "de": "Nominalisierung im Verfahren.",
+    "tr": "Usulde isimleştirme."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pokretanje-postupka",
+      "t": "pokretanje postupka",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "initiation of proceedings"
+        ],
+        "de": [
+          "die Einleitung des Verfahrens",
+          "Einleitung des Verfahrens"
+        ],
+        "tr": [
+          "davanın açılması",
+          "sürecin başlatılması"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izricanje-presude",
+      "t": "izricanje presude",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "pronouncement of the judgment"
+        ],
+        "de": [
+          "die Urteilsverkündung",
+          "Urteilsverkündung"
+        ],
+        "tr": [
+          "kararın açıklanması"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-donosenje"
+  ],
+  "sentences": [
+    {
+      "t": "Postupak donošenja zakona počinje utvrđivanjem prijedloga u vladi.",
+      "translations": {
+        "en": [
+          "The procedure for passing a law begins with the government adopting a draft."
+        ],
+        "de": [
+          "Das Gesetzgebungsverfahren beginnt mit der Festlegung des Entwurfs durch die Regierung."
+        ],
+        "tr": [
+          "Kanun yapım süreci hükümetin tasarıyı belirlemesiyle başlar."
+        ]
+      },
+      "focus": "donošenja"
+    },
+    {
+      "t": "Nakon pokretanja postupka stranka ima pravo uvida u spis.",
+      "translations": {
+        "en": [
+          "After proceedings are initiated, the party has the right to inspect the file."
+        ],
+        "de": [
+          "Nach Einleitung des Verfahrens hat die Partei das Recht auf Akteneinsicht."
+        ],
+        "tr": [
+          "Süreç başlatıldıktan sonra tarafın dosyayı inceleme hakkı vardır."
+        ]
+      },
+      "focus": "pokretanja postupka"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-nominalisation",
+    "summary": {
+      "en": "Legal procedure is described as a chain of verbal nouns: pokretanje postupka → provođenje dokaza → izricanje presude → izvršenje presude. Each noun takes its object in the genitive; the agent can appear with od strane (bureaucratic) or better as a possessive/attribute (sudsko izricanje, tužiteljevo pokretanje is rare) or in a separate clause. To explain the procedure to a client, turn it back into verbs: Prvo tužilac pokreće postupak, zatim sud izvodi dokaze i na kraju izriče presudu.",
+      "de": "Rechtsverfahren als Kette von Verbalnomen: pokretanje postupka → provođenje dokaza → izricanje presude → izvršenje. Objekt im Genitiv; für Klienten wieder in Verben umwandeln.",
+      "tr": "Hukuki süreç eylem adı zinciri olarak anlatılır: pokretanje postupka → provođenje dokaza → izricanje presude → izvršenje. Nesne -in hâlinde; müvekkile anlatırken fiile çevirin."
+    },
+    "examples": [
+      {
+        "t": "Izvršenje presude odgođeno je do odluke po žalbi.",
+        "translations": {
+          "en": "Enforcement of the judgment has been postponed until the decision on the appeal.",
+          "de": "Die Vollstreckung wurde bis zur Berufungsentscheidung aufgeschoben.",
+          "tr": "Kararın infazı itiraz kararına kadar ertelendi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the stages of criminal proceedings.",
+        "de": "Ordne die Phasen.",
+        "tr": "Aşamaları sıralayın."
+      },
+      "items": [
+        "pokretanje postupka",
+        "podizanje optužnice",
+        "provođenje dokaza",
+        "izricanje presude",
+        "izvršenje presude"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Plain style: “Nakon izricanja presude uslijedilo je podnošenje žalbe.” → Nakon što …",
+        "de": "Einfach:",
+        "tr": "Sade:"
+      },
+      "answers": [
+        "Nakon što je sud izrekao presudu, podnesena je žalba.",
+        "Nakon što je izrečena presuda, stranka se žalila."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "donijeti → dono___; izreći → izrica___; pokrenuti → pokreta___",
+      "translation": {
+        "en": "adoption; pronouncement; initiation",
+        "de": "Erlass; Verkündung; Einleitung",
+        "tr": "kabul; açıklama; başlatma"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "šenje"
+          ],
+          "options": [
+            "šenje",
+            "senje",
+            "nje"
+          ]
+        },
+        {
+          "answers": [
+            "nje"
+          ],
+          "options": [
+            "nje",
+            "nja",
+            "ti"
+          ]
+        },
+        {
+          "answers": [
+            "nje"
+          ],
+          "options": [
+            "nje",
+            "nja",
+            "ti"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Complete the word with the correct affix.",
+        "de": "Ergänze das Wort mit dem richtigen Affix.",
+        "tr": "Kelimeyi doğru ekle tamamlayın."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Postupak ___ (donošenje) zakona trajao je dvije godine.",
+      "options": [
+        "donošenja",
+        "donošenje",
+        "donošenju"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The procedure for passing a law begins with the government adopting a draft.”",
+        "de": "Ordne: „Das Gesetzgebungsverfahren beginnt mit der Festlegung des Entwurfs durch die Regierung.“",
+        "tr": "Sıralayın: “Kanun yapım süreci hükümetin tasarıyı belirlemesiyle başlar.”"
+      },
+      "items": [
+        "Postupak",
+        "donošenja",
+        "zakona",
+        "počinje",
+        "utvrđivanjem",
+        "prijedloga",
+        "u",
+        "vladi."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “After proceedings are initiated, the party has the right to inspect the file.”",
+        "de": "Übersetze: „Nach Einleitung des Verfahrens hat die Partei das Recht auf Akteneinsicht.“",
+        "tr": "Çevirin: “Süreç başlatıldıktan sonra tarafın dosyayı inceleme hakkı vardır.”"
+      },
+      "answers": [
+        "Nakon pokretanja postupka stranka ima pravo uvida u spis."
+      ]
+    }
+  ]
+}

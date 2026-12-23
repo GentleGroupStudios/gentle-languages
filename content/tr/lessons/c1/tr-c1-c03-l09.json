@@ -1,0 +1,182 @@
+{
+  "id": "tr-c1-c03-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: speculating about causes – why might something have happened? Use the full certainty scale.",
+    "de": "Sprechen: über Ursachen spekulieren.",
+    "bs": "Govor: nagađanje o uzrocima."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-varsayimsal",
+      "t": "varsayımsal",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "hypothetical"
+        ],
+        "de": [
+          "hypothetisch"
+        ],
+        "bs": [
+          "hipotetički"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-akla-yatkin",
+      "t": "akla yatkın",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "plausible",
+          "reasonable"
+        ],
+        "de": [
+          "plausibel",
+          "einleuchtend"
+        ],
+        "bs": [
+          "uvjerljiv",
+          "razuman"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-olasi-neden",
+      "t": "olası neden",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "possible cause"
+        ],
+        "de": [
+          "mögliche Ursache"
+        ],
+        "bs": [
+          "mogući uzrok"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-dolaylilik",
+    "tr-v-ima-etmek",
+    "tr-v-ustu-kapali",
+    "tr-v-lafi-dolandirmak"
+  ],
+  "sentences": [
+    {
+      "t": "Bu tamamen varsayımsal bir senaryo, gerçek bir olaya dayanmıyor.",
+      "translations": {
+        "en": [
+          "This is an entirely hypothetical scenario; it isn't based on a real event."
+        ],
+        "de": [
+          "Ein rein hypothetisches Szenario."
+        ],
+        "bs": [
+          "Ovo je potpuno hipotetički scenarij, ne zasniva se na stvarnom događaju."
+        ]
+      },
+      "focus": "varsayımsal"
+    },
+    {
+      "t": "Açıklaman akla yatkın ama kanıta ihtiyacımız var.",
+      "translations": {
+        "en": [
+          "Your explanation is plausible, but we need evidence."
+        ],
+        "de": [
+          "Plausibel, aber wir brauchen Belege."
+        ],
+        "bs": [
+          "Tvoje objašnjenje je uvjerljivo, ali trebaju nam dokazi."
+        ]
+      },
+      "focus": "akla yatkın"
+    },
+    {
+      "t": "Arızanın olası nedenlerinden biri eski kablolar.",
+      "translations": {
+        "en": [
+          "One possible cause of the fault is the old wiring."
+        ],
+        "de": [
+          "Eine mögliche Ursache sind alte Kabel."
+        ],
+        "bs": [
+          "Jedan od mogućih uzroka kvara su stari kablovi."
+        ]
+      },
+      "focus": "olası nedenlerinden"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the speculation from most to least likely.",
+        "de": "Von wahrscheinlich bis unwahrscheinlich.",
+        "bs": "Od najvjerovatnijeg do najmanje vjerovatnog."
+      },
+      "items": [
+        "En akla yatkın açıklama, otobüsün trafiğe takılmış olması.",
+        "Şoförün hasta olması da muhtemel.",
+        "Belki de güzergâh değişmiştir.",
+        "Otobüsün uzaylılar tarafından kaçırılması ise pek olası değil."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Bir sabah şehrinizdeki bütün kafelerin kapalı olduğunu görüyorsunuz. Olası nedenler neler olabilir? En olasıdan en az olasıya doğru tahmin yürütün.",
+      "modelAnswer": "İlginç bir durum. Bence en akla yatkın açıklama, bugünün resmî bir tatil olması; belki de bunu unutmuşumdur. İkinci bir olasılık, şehirde büyük bir elektrik kesintisi olmuş olması; kafeler elektriksiz çalışamaz. Kafe sahipleri ortak bir eylem yapıyor da olabilir, mesela kira artışlarını protesto etmek için. Bütün kafelerin aynı gün tesadüfen kapanması ise pek olası değil. Kesin bir şey söylemek için haberlere bakmam lazım.",
+      "expected": [
+        "akla yatkın",
+        "olasılık",
+        "olabilir",
+        "pek olası değil"
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "en": "Imagine a photo: a street flooded with water, a car stuck in the middle, people on balconies watching. Describe it and speculate about what happened and why (about 1 minute).",
+        "de": "Stell dir ein Foto vor und spekuliere.",
+        "bs": "Zamisli fotografiju i nagađaj."
+      },
+      "modelAnswer": "Fotoğrafta sular altında kalmış bir sokak görüyoruz. Ortada bir araba mahsur kalmış, insanlar balkonlardan izliyor. Gökyüzü hâlâ bulutlu; demek ki kısa süre önce çok şiddetli bir yağmur yağmış olmalı. Kanalizasyon bu kadar suyu taşıyamamış olsa gerek. Arabanın sahibi büyük olasılıkla suyun bu kadar yükseleceğini tahmin etmemiştir. İnsanların sakin görünmesinden, bu mahallede böyle olayların daha önce de yaşandığını çıkarsayabiliriz.",
+      "expected": [
+        "olmalı",
+        "olsa gerek",
+        "büyük olasılıkla",
+        "çıkarsayabiliriz"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Someone says: \"Kesin elektrik şirketinin suçu!\" Best cautious reply?",
+        "de": "Vorsichtige Antwort?",
+        "bs": "Oprezan odgovor?"
+      },
+      "options": [
+        "Olabilir, ama başka nedenleri de dışlamadan önce kesin konuşmayalım.",
+        "Evet, kesin onların suçu.",
+        "Elektrik diye bir şey yok."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "En akla yatkın açıklama bu gibi görünüyor, ama başka olasılıkları da dışlamamalıyız."
+    }
+  ]
+}

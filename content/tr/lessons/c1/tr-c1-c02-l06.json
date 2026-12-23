@@ -1,0 +1,333 @@
+{
+  "id": "tr-c1-c02-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: a (fictional) science journalist interviews a researcher who worries her study will be misrepresented.",
+    "de": "Dialog: Wissenschaftsjournalist trifft Forscherin (fiktiv).",
+    "bs": "Dijalog: novinar i naučnica (izmišljeno)."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-abarti",
+      "t": "abartı",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "exaggeration"
+        ],
+        "de": [
+          "die Übertreibung",
+          "Übertreibung"
+        ],
+        "bs": [
+          "pretjerivanje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-carpitmak",
+      "t": "çarpıtmak",
+      "pos": "verb",
+      "forms": {
+        "present-1sg": "çarpıtıyorum"
+      },
+      "translations": {
+        "en": [
+          "to distort",
+          "to twist"
+        ],
+        "de": [
+          "verzerren",
+          "verdrehen"
+        ],
+        "bs": [
+          "iskriviti",
+          "izvrnuti"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ihtiyatla-yaklasmak",
+      "t": "ihtiyatla yaklaşmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to approach with caution"
+        ],
+        "de": [
+          "mit Vorsicht begegnen"
+        ],
+        "bs": [
+          "pristupiti s oprezom"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-benzetme",
+    "tr-v-somutlastirmak",
+    "tr-v-teknik-terim"
+  ],
+  "sentences": [
+    {
+      "t": "Bu başlık biraz abartı olmuş, haberin içeriğiyle uyuşmuyor.",
+      "translations": {
+        "en": [
+          "This headline is a bit of an exaggeration; it doesn't match the content."
+        ],
+        "de": [
+          "Die Schlagzeile übertreibt."
+        ],
+        "bs": [
+          "Ovaj naslov je malo pretjeran, ne odgovara sadržaju vijesti."
+        ]
+      },
+      "focus": "abartı"
+    },
+    {
+      "t": "Röportajda söylediklerim tamamen çarpıtılmış.",
+      "translations": {
+        "en": [
+          "What I said in the interview was completely distorted."
+        ],
+        "de": [
+          "Meine Aussagen wurden verdreht."
+        ],
+        "bs": [
+          "Ono što sam rekla u intervjuu potpuno je izvrnuto."
+        ]
+      },
+      "focus": "çarpıtılmış"
+    },
+    {
+      "t": "Tek bir çalışmaya dayanan iddialara ihtiyatla yaklaşmak gerekir.",
+      "translations": {
+        "en": [
+          "Claims based on a single study must be approached with caution."
+        ],
+        "de": [
+          "Behauptungen aus einer einzigen Studie mit Vorsicht begegnen."
+        ],
+        "bs": [
+          "Tvrdnjama zasnovanim na jednoj studiji treba pristupiti s oprezom."
+        ]
+      },
+      "focus": "ihtiyatla yaklaşmak"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Gazeteci ve bilim insanı",
+      "de": "Journalist und Forscherin",
+      "bs": "Novinar i naučnica"
+    },
+    "context": {
+      "en": "Fictional: journalist Mert Yalçın interviews marine biologist Dr. Selma Kara about her study on a fish species in the Sea of Marmara.",
+      "de": "Fiktiv: Interview über eine Studie zu Fischen im Marmarameer.",
+      "bs": "Izmišljeno: intervju o studiji o ribama u Mramornom moru."
+    },
+    "lines": [
+      {
+        "speaker": "Mert",
+        "t": "Hocam, çalışmanızı okurlarımıza tek cümleyle nasıl anlatırsınız?",
+        "translations": {
+          "en": "Professor, how would you explain your study to our readers in one sentence?",
+          "de": "Wie erklären Sie Ihre Studie in einem Satz?",
+          "bs": "Profesorice, kako biste našim čitaocima objasnili svoju studiju jednom rečenicom?"
+        }
+      },
+      {
+        "speaker": "Dr. Kara",
+        "t": "Deniz suyu ısındıkça bazı balık türlerinin daha kuzeydeki sulara göç ettiğini gözlemledik. Ama lütfen \"Marmara'da balık kalmadı\" diye yazmayın.",
+        "translations": {
+          "en": "We observed that as sea water warms, some fish species migrate to more northern waters. But please don't write \"There are no fish left in the Marmara.\"",
+          "de": "Bitte schreiben Sie nicht „Keine Fische mehr im Marmarameer“.",
+          "bs": "Primijetili smo da kako se morska voda zagrijava, neke vrste riba migriraju u sjevernije vode. Ali molim vas, nemojte napisati „U Mramornom moru nema više ribe“."
+        }
+      },
+      {
+        "speaker": "Mert",
+        "t": "(Gülerek) Anlaşıldı. Peki bu göçün nedeni kesin olarak ısınma mı?",
+        "translations": {
+          "en": "(Laughing) Understood. But is warming definitely the cause of this migration?",
+          "de": "Ist die Erwärmung sicher die Ursache?",
+          "bs": "(Smijući se) Jasno. A je li zagrijavanje sigurno uzrok te migracije?"
+        }
+      },
+      {
+        "speaker": "Dr. Kara",
+        "t": "İşte burada ihtiyatla yaklaşmak gerekiyor. Sıcaklık ile göç arasında güçlü bir ilişki var; ama aşırı avlanma ve kirlilik gibi başka etkenleri de dışlayamıyoruz. Nedensellik iddia etmek için daha uzun süreli veri lazım.",
+        "translations": {
+          "en": "This is where caution is needed. There is a strong relationship between temperature and migration, but we can't rule out other factors such as overfishing and pollution. We need longer-term data to claim causality.",
+          "de": "Hier ist Vorsicht nötig: Überfischung und Verschmutzung können wir nicht ausschließen.",
+          "bs": "Tu treba biti oprezan. Postoji jaka veza između temperature i migracije, ali ne možemo isključiti druge faktore poput prekomjernog izlova i zagađenja. Za tvrdnju o uzročnosti potrebni su dugoročniji podaci."
+        }
+      },
+      {
+        "speaker": "Mert",
+        "t": "Okurlar genelde net cevap ister ama. \"Belki\", \"olabilir\" deyince ilgilerini kaybediyorlar.",
+        "translations": {
+          "en": "But readers usually want a clear answer. When you say \"maybe\", \"could be\", they lose interest.",
+          "de": "Leser wollen klare Antworten.",
+          "bs": "Ali čitaoci obično žele jasan odgovor. Kad kažete „možda“, „moguće je“, gube interes."
+        }
+      },
+      {
+        "speaker": "Dr. Kara",
+        "t": "Anlıyorum. Belirsizliği de bir hikâye olarak anlatabilirsiniz: Bilim insanları bir dedektif gibi ipuçlarını topluyor, ama dava henüz kapanmadı. Bu da ilgi çekici değil mi?",
+        "translations": {
+          "en": "I understand. You can tell uncertainty as a story too: scientists are collecting clues like a detective, but the case isn't closed yet. Isn't that interesting too?",
+          "de": "Unsicherheit als Detektivgeschichte erzählen.",
+          "bs": "Razumijem. I neizvjesnost možete ispričati kao priču: naučnici kao detektivi skupljaju tragove, ali slučaj još nije zatvoren. Nije li i to zanimljivo?"
+        }
+      },
+      {
+        "speaker": "Mert",
+        "t": "Çok güzel bir benzetme, başlığı buldunuz bile: \"Marmara'daki gizemli göç: Dava henüz kapanmadı.\"",
+        "translations": {
+          "en": "A lovely analogy – you've already found the headline: \"The mysterious migration in the Marmara: the case isn't closed yet.\"",
+          "de": "Schöne Analogie – die Schlagzeile steht.",
+          "bs": "Divna analogija, već ste našli naslov: „Misteriozna migracija u Mramornom moru: slučaj još nije zatvoren.“"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does the researcher hesitate to call warming \"the cause\"?",
+        "de": "Warum zögert die Forscherin?",
+        "bs": "Zašto naučnica oklijeva?"
+      },
+      "options": [
+        {
+          "en": "other factors like overfishing and pollution cannot be ruled out yet",
+          "de": "andere Faktoren nicht ausgeschlossen",
+          "bs": "drugi faktori još nisu isključeni"
+        },
+        {
+          "en": "she has no data at all",
+          "de": "keine Daten",
+          "bs": "nema podataka"
+        },
+        {
+          "en": "the newspaper forbids it",
+          "de": "die Zeitung verbietet es",
+          "bs": "novine to zabranjuju"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What solution does she propose for writing about uncertainty?",
+        "de": "Welche Lösung schlägt sie vor?",
+        "bs": "Koje rješenje predlaže?"
+      },
+      "options": [
+        {
+          "en": "tell it as a detective story with an unsolved case",
+          "de": "als Detektivgeschichte",
+          "bs": "ispričati kao detektivsku priču"
+        },
+        {
+          "en": "leave out the uncertainty",
+          "de": "Unsicherheit weglassen",
+          "bs": "izostaviti neizvjesnost"
+        },
+        {
+          "en": "only publish numbers",
+          "de": "nur Zahlen",
+          "bs": "samo brojke"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Ama lütfen 'Marmara'da balık kalmadı' diye yazmayın.\" – she is…",
+        "de": "Sie …",
+        "bs": "Ona…"
+      },
+      "options": [
+        {
+          "en": "pre-empting a likely exaggeration, half-jokingly",
+          "de": "beugt einer Übertreibung halb scherzhaft vor",
+          "bs": "poluu šali sprečava pretjerivanje"
+        },
+        {
+          "en": "giving an order she will enforce legally",
+          "de": "droht rechtlich",
+          "bs": "prijeti pravnim koracima"
+        },
+        {
+          "en": "admitting the fish have disappeared",
+          "de": "gibt zu, die Fische sind weg",
+          "bs": "priznaje da je riba nestala"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "complete_sentence",
+      "question": {
+        "en": "Complete Dr. Kara's idea: Nedensellik iddia etmek için …",
+        "de": "Vervollständige.",
+        "bs": "Dovrši."
+      },
+      "answers": [
+        "daha uzun süreli veri lazım",
+        "daha uzun süreli veri gerekiyor",
+        "daha uzun süreli veriye ihtiyaç var",
+        "daha uzun süreli veri gerekir"
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You are a researcher. A journalist pushes you for a dramatic, simple claim. Stay friendly, refuse the exaggeration and offer an accurate but attractive alternative.",
+        "de": "Lehne die Übertreibung freundlich ab.",
+        "bs": "Ljubazno odbij pretjerivanje."
+      },
+      "turns": [
+        {
+          "speaker": "Gazeteci",
+          "t": "Hocam, başlığı şöyle atsak: \"Çikolata kalp krizini önlüyor!\" Ne dersiniz?",
+          "translations": {
+            "en": "Professor, what if our headline were: \"Chocolate prevents heart attacks!\"?",
+            "de": "Schlagzeile: „Schokolade verhindert Herzinfarkt!“?",
+            "bs": "Profesore, šta kažete na naslov: „Čokolada sprečava srčani udar!“?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Gazeteci",
+          "t": "Ama bu kadar temkinli bir başlığı kimse okumaz.",
+          "translations": {
+            "en": "But nobody will read such a cautious headline.",
+            "de": "So vorsichtig liest das keiner.",
+            "bs": "Ali niko neće čitati tako oprezan naslov."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

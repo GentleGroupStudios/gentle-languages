@@ -1,0 +1,131 @@
+{
+  "id": "bs-c1-c28-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Debate social-media regulation.",
+    "de": "Debatte über die Regulierung sozialer Medien.",
+    "tr": "Sosyal medya düzenlemesi üzerine münazara."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-dozvolite-mi-da-se-ne-slozim",
+      "t": "dozvolite mi da se ne složim",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "allow me to disagree"
+        ],
+        "de": [
+          "erlauben Sie mir zu widersprechen"
+        ],
+        "tr": [
+          "izninizle katılmıyorum"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-to-je-samo-pola-price",
+      "t": "to je samo pola priče",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that’s only half the story",
+          "that's only half the story"
+        ],
+        "de": [
+          "das ist nur die halbe Wahrheit"
+        ],
+        "tr": [
+          "bu hikâyenin sadece yarısı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Dozvolite mi da se ne složim: regulacija nije isto što i cenzura.",
+      "translations": {
+        "en": [
+          "Allow me to disagree: regulation is not the same as censorship.",
+          "Allow me to disagree: regulation isn't the same as censorship."
+        ],
+        "de": [
+          "Erlauben Sie mir zu widersprechen …"
+        ],
+        "tr": [
+          "İzninizle katılmıyorum: düzenleme sansürle aynı şey değildir."
+        ]
+      },
+      "focus": "Dozvolite mi da se ne složim"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "TV debate: argue that the state should regulate large platforms more strictly. Rebut the opponent politely.",
+        "de": "Fernsehdebatte: für strengere Regulierung.",
+        "tr": "TV tartışması: daha sıkı düzenleme lehine."
+      },
+      "turns": [
+        {
+          "speaker": "Voditeljica",
+          "t": "Vi zagovarate strožu regulaciju. Zašto?",
+          "translations": {
+            "en": "You advocate stricter regulation. Why?",
+            "de": "Sie fordern strengere Regulierung. Warum?",
+            "tr": "Daha sıkı düzenlemeyi savunuyorsunuz. Neden?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Protivnik",
+          "t": "Svaka regulacija je prvi korak ka cenzuri. Država ne treba odlučivati šta smijemo pisati.",
+          "translations": {
+            "en": "Every regulation is the first step to censorship. The state shouldn’t decide what we may write.",
+            "de": "Jede Regulierung ist der erste Schritt zur Zensur.",
+            "tr": "Her düzenleme sansüre ilk adımdır. Ne yazabileceğimize devlet karar vermemeli."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Opponent: “Platforme su privatne firme, mogu raditi šta hoće.” Best rebuttal:",
+        "de": "Beste Erwiderung?",
+        "tr": "En iyi karşılık?"
+      },
+      "options": [
+        "To je samo pola priče: kad privatna firma oblikuje javnu raspravu milionâ ljudi, ona ima i javnu odgovornost.",
+        "Vi ste trol.",
+        "Ne znam, možda."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Dozvolite mi da se ne složim: regulacija nije isto što i cenzura."
+    }
+  ]
+}

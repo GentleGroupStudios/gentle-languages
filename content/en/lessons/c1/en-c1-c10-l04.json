@@ -1,0 +1,161 @@
+{
+  "id": "en-c1-c10-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Code-Switching im Beruf: Wie eine Sprecherin ihr Register je nach Gesprächspartner ändert (fiktiv).",
+    "tr": "İşte üslup değiştirme: bir konuşmacı farklı dinleyicilerle üslubunu nasıl değiştiriyor (kurgusal).",
+    "bs": "Promjena koda na poslu: kako govornica mijenja registar ovisno o sagovorniku (izmišljeno)."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-interlocutor",
+      "t": "interlocutor",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Gesprächspartner(in)"
+        ],
+        "tr": [
+          "muhatap",
+          "konuşma ortağı"
+        ],
+        "bs": [
+          "sagovornik"
+        ]
+      },
+      "ipa": "/ˌɪntɚˈlɑːkjətɚ/",
+      "example": {
+        "t": "Good speakers adapt their language to their interlocutor.",
+        "translations": {
+          "de": "Gute Sprecher passen ihre Sprache an ihr Gegenüber an.",
+          "tr": "İyi konuşmacılar dillerini muhataplarına göre uyarlar.",
+          "bs": "Dobri govornici prilagođavaju jezik sagovorniku."
+        }
+      },
+      "register": "formal",
+      "topic": "register"
+    },
+    {
+      "id": "en-v-code-switch",
+      "t": "code-switch",
+      "pos": "verb",
+      "forms": {
+        "3sg": "code-switches",
+        "past": "code-switched",
+        "pp": "code-switched",
+        "ing": "code-switching"
+      },
+      "translations": {
+        "de": [
+          "zwischen Sprachen/Registern wechseln"
+        ],
+        "tr": [
+          "dil/üslup değiştirmek"
+        ],
+        "bs": [
+          "mijenjati jezik/registar"
+        ]
+      },
+      "example": {
+        "t": "Many bilingual people code-switch without thinking about it.",
+        "translations": {
+          "de": "Viele zweisprachige Menschen wechseln die Sprache, ohne darüber nachzudenken.",
+          "tr": "Birçok iki dilli insan farkında olmadan dil değiştirir.",
+          "bs": "Mnogi dvojezični ljudi mijenjaju jezik bez razmišljanja."
+        }
+      },
+      "register": "neutral",
+      "topic": "register"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-code-switching",
+    "en-v-register",
+    "en-v-colloquial",
+    "en-v-deferential"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "audioText": "This scene is fictional and was written for this course. [Rachel to her colleague Carlos] Rachel: Hey, Carlos – any news on the Henley order? Carlos: Nope, still stuck at the warehouse. Rachel: Ugh, seriously? They promised it'd be out by Tuesday. OK, I'll chase them. [Rachel answers the phone to a client] Rachel: Good morning, Ms. Henley, thank you for calling. I'm afraid I don't have good news yet regarding your order. It appears there has been a delay at our warehouse. I'm currently looking into it, and I'll be able to give you a firm delivery date by the end of the day. I do apologize for the inconvenience. [Rachel calls the warehouse manager, whom she knows well] Rachel: Hi Dev, it's Rachel. Look, I've got a pretty unhappy client on my hands. Any chance you could get the Henley order out today? I'd really owe you one. [Rachel writes a short report to her director] Rachel (reading aloud as she types): Following a delay at the warehouse, the Henley order is now expected to be dispatched today. The client has been informed and a revised delivery date will be confirmed this afternoon.",
+      "question": "How does Rachel's language change when she speaks to the client?",
+      "options": [
+        "It becomes more formal and polite, with fewer contractions and slang.",
+        "It becomes more informal.",
+        "It stays exactly the same.",
+        "She switches to another language."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "listen_match",
+      "audioText": "Rachel: Ugh, seriously? They promised it'd be out by Tuesday. … Rachel: I do apologize for the inconvenience. … Rachel: Any chance you could get the Henley order out today? I'd really owe you one. … Rachel: The client has been informed and a revised delivery date will be confirmed this afternoon.",
+      "pairs": [
+        {
+          "left": "to Carlos (colleague)",
+          "right": "\"Ugh, seriously?\""
+        },
+        {
+          "left": "to Ms. Henley (client)",
+          "right": "\"I do apologize for the inconvenience.\""
+        },
+        {
+          "left": "to Dev (warehouse manager)",
+          "right": "\"I'd really owe you one.\""
+        },
+        {
+          "left": "to the director (report)",
+          "right": "\"The client has been informed.\""
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "audioText": "Good morning, Ms. Henley, thank you for calling. I'm afraid I don't have good news yet regarding your order.",
+      "question": "Which phrase does Rachel use with the client to introduce bad news?",
+      "options": [
+        "I'm afraid I don't have good news yet.",
+        "Ugh, seriously?",
+        "Nope, still stuck.",
+        "I'd really owe you one."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "Following a delay at the warehouse, the Henley order is now expected to be dispatched today. The client has been informed.",
+      "question": "Why does Rachel use a passive structure in the report to the director?",
+      "options": [
+        "To sound objective and focus on the actions, not the people.",
+        "To hide a mistake.",
+        "Because she is angry.",
+        "Because the director dislikes active verbs."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "audioText": "I'm currently looking into it, and I'll be able to give you a firm delivery date by the end of the day.",
+      "text": "I'm currently ___ into it, and I'll be able to give you a ___ delivery date by the end of the day.",
+      "blanks": [
+        {
+          "answers": [
+            "looking"
+          ]
+        },
+        {
+          "answers": [
+            "firm"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "tr-c1-c03-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: rewriting over-confident claims in a cautious, academic way.",
+    "de": "Schreiben: überzogene Behauptungen vorsichtig umformulieren.",
+    "bs": "Pisanje: oprezno preformulisanje pretjeranih tvrdnji."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-iddiali",
+      "t": "iddialı",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "bold",
+          "assertive",
+          "ambitious (claim)"
+        ],
+        "de": [
+          "anspruchsvoll",
+          "gewagt"
+        ],
+        "bs": [
+          "pretenciozan",
+          "smion"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-genellemeden-kacinmak",
+      "t": "genellemeden kaçınmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to avoid generalising"
+        ],
+        "de": [
+          "Verallgemeinerungen vermeiden"
+        ],
+        "bs": [
+          "izbjegavati generalizacije"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-belirli-kosullarda",
+      "t": "belirli koşullarda",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "under certain conditions"
+        ],
+        "de": [
+          "unter bestimmten Bedingungen"
+        ],
+        "bs": [
+          "pod određenim uslovima"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-panelist",
+    "tr-v-cekince",
+    "tr-v-spekulasyon"
+  ],
+  "sentences": [
+    {
+      "t": "Başlık fazla iddialı; araştırma bu kadarını göstermiyor.",
+      "translations": {
+        "en": [
+          "The title is too bold; the research doesn't show that much."
+        ],
+        "de": [
+          "Der Titel ist zu gewagt."
+        ],
+        "bs": [
+          "Naslov je previše smion; istraživanje ne pokazuje toliko."
+        ]
+      },
+      "focus": "iddialı"
+    },
+    {
+      "t": "İyi bir araştırmacı tek bir örnekten genellemeden kaçınır.",
+      "translations": {
+        "en": [
+          "A good researcher avoids generalising from a single example."
+        ],
+        "de": [
+          "Gute Forschende verallgemeinern nicht aus einem Beispiel."
+        ],
+        "bs": [
+          "Dobar istraživač izbjegava generalizacije na osnovu jednog primjera."
+        ]
+      },
+      "focus": "genellemeden kaçınır"
+    },
+    {
+      "t": "Bu ilaç ancak belirli koşullarda etkili oluyor.",
+      "translations": {
+        "en": [
+          "This medicine is only effective under certain conditions."
+        ],
+        "de": [
+          "Das Mittel wirkt nur unter bestimmten Bedingungen."
+        ],
+        "bs": [
+          "Ovaj lijek djeluje samo pod određenim uslovima."
+        ]
+      },
+      "focus": "belirli koşullarda"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Hedge: Sosyal medya gençleri mutsuz ediyor. → Sosyal medyanın … (use bazı gençleri / -Abil- / görünmektedir)",
+        "de": "Abschwächen.",
+        "bs": "Ublaži."
+      },
+      "answers": [
+        "Sosyal medyanın bazı gençleri mutsuz edebileceği görünmektedir.",
+        "Sosyal medyanın bazı gençlerin mutluluğunu olumsuz etkileyebileceği görünmektedir.",
+        "Sosyal medyanın bazı gençleri mutsuz ettiği görünmektedir."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Best hedged version of \"Bu yöntem her öğrencide işe yarar.\"",
+        "de": "Beste Abschwächung?",
+        "bs": "Najbolje ublažavanje?"
+      },
+      "options": [
+        "Bu yöntemin belirli koşullarda birçok öğrenci için yararlı olabileceği söylenebilir.",
+        "Bu yöntem kuşkusuz her öğrencide işe yarar.",
+        "Bu yöntem hiçbir öğrencide işe yaramaz."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this paragraph in cautious academic Turkish (80–110 words). Keep the content, change the certainty: \"Araştırmamız kesin olarak kanıtladı ki uzaktan çalışma herkesin verimliliğini artırıyor. Bütün şirketler hemen uzaktan çalışmaya geçmeli. Ofislerin artık hiçbir anlamı yok. Bu sonuç bütün ülkeler için geçerlidir.\"",
+        "de": "Formuliere vorsichtig um (80–110 Wörter).",
+        "bs": "Preformuliši oprezno (80–110 riječi)."
+      },
+      "minWords": 80,
+      "maxWords": 110,
+      "rubric": [
+        "formality",
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Araştırmamızın bulguları, uzaktan çalışmanın katılımcıların önemli bir bölümünde verimliliği artırdığını düşündürmektedir. Ancak bu etkinin her meslek ve her çalışan için aynı olmadığı görülmüştür. Bu nedenle şirketlerin, uzaktan çalışmayı kendi koşullarını göz önünde bulundurarak belirli ölçüde ve aşamalı biçimde uygulamaları önerilebilir. Ofislerin işlevinin değişmesi muhtemel olmakla birlikte, tamamen ortadan kalkması pek olası görünmemektedir. Son olarak, araştırmanın tek bir ülkede yürütüldüğü göz önüne alındığında, bulguların başka ülkelere genellenmesinden kaçınılmalıdır.",
+      "checklist": [
+        {
+          "en": "no absolute claims",
+          "de": "keine absoluten Aussagen",
+          "bs": "bez apsolutnih tvrdnji"
+        },
+        {
+          "en": "scope limiters",
+          "de": "Einschränker",
+          "bs": "ograničivači"
+        },
+        {
+          "en": "varied hedges",
+          "de": "verschiedene Abschwächungen",
+          "bs": "različita ublažavanja"
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "kesin olarak kanıtladı",
+          "right": "düşündürmektedir"
+        },
+        {
+          "left": "herkes",
+          "right": "katılımcıların önemli bir bölümü"
+        },
+        {
+          "left": "hemen geçmeli",
+          "right": "aşamalı biçimde uygulanabilir"
+        },
+        {
+          "left": "hiçbir anlamı yok",
+          "right": "işlevi değişebilir"
+        }
+      ],
+      "instruction": {
+        "en": "Match each over-confident phrase with its hedged version.",
+        "de": "Ordne zu.",
+        "bs": "Poveži."
+      }
+    }
+  ]
+}

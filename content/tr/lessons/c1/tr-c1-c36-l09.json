@@ -1,0 +1,201 @@
+{
+  "id": "tr-c1-c36-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: interpreting a short exchange – act as a liaison interpreter between a Turkish host and an English/German-speaking guest: render meaning, not words; manage turns; handle what you didn't understand.",
+    "de": "Sprechen: ein kurzes Gespräch dolmetschen.",
+    "bs": "Govor: prevođenje kratkog razgovora."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-soz-sirasi",
+      "t": "söz sırası",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "turn (in conversation)"
+        ],
+        "de": [
+          "das Rederecht",
+          "die Redereihenfolge"
+        ],
+        "bs": [
+          "red govora",
+          "riječ"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-tekrar-rica-etmek",
+      "t": "tekrar rica etmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to ask (someone) to repeat"
+        ],
+        "de": [
+          "um Wiederholung bitten"
+        ],
+        "bs": [
+          "zamoliti da se ponovi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-dunya-klasikleri",
+    "tr-v-dragoman",
+    "tr-v-ceviri-hareketi"
+  ],
+  "sentences": [
+    {
+      "t": "Tercüman, konuşmacılar aynı anda konuşmaya başlayınca söz sırasını nazikçe düzenledi.",
+      "translations": {
+        "en": [
+          "When the speakers started talking at the same time, the interpreter politely managed the turns."
+        ],
+        "de": [
+          "Regelte das Rederecht."
+        ],
+        "bs": [
+          "Kad su govornici počeli istovremeno govoriti, prevoditeljica je ljubazno uredila red govora."
+        ]
+      },
+      "focus": "söz sırasını"
+    },
+    {
+      "t": "Bir rakamı kaçırdığında konuşmacıdan tekrar rica etti.",
+      "translations": {
+        "en": [
+          "When she missed a figure she asked the speaker to repeat it."
+        ],
+        "de": [
+          "Bat um Wiederholung."
+        ],
+        "bs": [
+          "Kad je propustila jedan broj, zamolila je govornika da ga ponovi."
+        ]
+      },
+      "focus": "tekrar rica etti"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Interpreter's opening (about 60 seconds): introduce yourself to both parties in Turkish, explain how you will work (consecutive, short segments, first person), and ask them to pause regularly.",
+        "de": "Eröffnung als Dolmetscher.",
+        "bs": "Uvod prevodioca."
+      },
+      "modelAnswer": "Merhaba, ben bugünkü görüşmenin tercümanıyım. Çalışma şeklimi kısaca anlatmak istiyorum: Ardıl çeviri yapacağım; yani siz bir bölümü bitirdikten sonra ben aynı bölümü diğer dile aktaracağım. Söylediklerinizi birinci tekil şahısla çevireceğim; örneğin siz \"Ben memnunum\" derseniz, ben de \"Ben memnunum\" diyeceğim, \"O memnun olduğunu söylüyor\" demeyeceğim. Rica etsem, iki üç cümlede bir kısa bir ara verin; böylece hiçbir şeyi atlamam. Bir şeyi kaçırırsam tekrar rica edebilirim. Görüştüklerimiz gizli kalacaktır. Başlayabiliriz.",
+      "expected": [
+        "role // Rolle // uloga",
+        "method: consecutive, first person // Methode // metoda",
+        "request pauses // um Pausen bitten // zamoliti za pauze",
+        "confidentiality // Vertraulichkeit // povjerljivost"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "The host uses an idiom you don't know. What do you do?",
+        "de": "Unbekannte Redewendung. Was tun?",
+        "bs": "Nepoznat idiom. Šta raditi?"
+      },
+      "options": [
+        {
+          "en": "briefly ask the host to clarify, then render the meaning",
+          "de": "kurz nachfragen, dann sinngemäß dolmetschen",
+          "bs": "kratko pitati domaćina pa prenijeti značenje"
+        },
+        {
+          "en": "translate it word for word",
+          "de": "wörtlich übersetzen",
+          "bs": "prevesti doslovno"
+        },
+        {
+          "en": "skip it silently",
+          "de": "stillschweigend auslassen",
+          "bs": "tiho izostaviti"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "The guest says \"That's an interesting idea\" in a cool tone after the host's offer. What is the best Turkish rendering?",
+        "de": "Kühle Reaktion – Wiedergabe?",
+        "bs": "Hladna reakcija – prevod?"
+      },
+      "options": [
+        {
+          "en": "\"İlginç bir fikir.\" – keeping the neutral, non-committal tone",
+          "de": "neutraler, unverbindlicher Ton",
+          "bs": "neutralan, neobavezujući ton"
+        },
+        "\"Harika, hemen kabul ediyorum!\"",
+        "\"Bu fikir çok kötü.\""
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Liaison interpreting: render each turn into the other language (the guest's lines are given in English).",
+        "de": "Dolmetschen.",
+        "bs": "Prevođenje."
+      },
+      "turns": [
+        {
+          "speaker": "Ev sahibi",
+          "t": "Hoş geldiniz! Yolculuğunuz nasıl geçti? Umarım yorulmamışsınızdır.",
+          "translations": {
+            "en": "Welcome! How was your journey? I hope you are not too tired.",
+            "de": "Willkommen!",
+            "bs": "Dobro došli!"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Konuk",
+          "t": "Thank you, the flight was fine, just a bit delayed. I'm looking forward to seeing the factory.",
+          "translations": {
+            "en": "Thank you, the flight was fine, just a bit delayed.",
+            "de": "Der Flug war gut, etwas verspätet.",
+            "bs": "Hvala, let je bio dobar, samo malo kasnio."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "reverse_translation",
+      "question": {
+        "en": "When she missed a figure she asked the speaker to repeat it.",
+        "de": "Als sie eine Zahl verpasste …",
+        "bs": "Kad je propustila broj …"
+      },
+      "options": [
+        "Bir rakamı kaçırdığında konuşmacıdan tekrar rica etti.",
+        "Konuşmacı rakamı kaçırınca tekrar etti.",
+        "Rakam tekrar kaçtığında rica etti."
+      ],
+      "correct": 0
+    }
+  ]
+}

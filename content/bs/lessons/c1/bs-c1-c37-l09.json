@@ -1,0 +1,115 @@
+{
+  "id": "bs-c1-c37-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Debate a health reform.",
+    "de": "Eine Gesundheitsreform debattieren.",
+    "tr": "Bir sağlık reformunu tartışın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-na-cemu-zasnivate-tu-tvrdnju",
+      "t": "na čemu zasnivate tu tvrdnju",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "what do you base that claim on"
+        ],
+        "de": [
+          "worauf stützen Sie diese Behauptung"
+        ],
+        "tr": [
+          "bu iddiayı neye dayandırıyorsunuz"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-pod-pretpostavkom-da"
+  ],
+  "sentences": [
+    {
+      "t": "Na čemu zasnivate tvrdnju da će reforma smanjiti liste čekanja?",
+      "translations": {
+        "en": [
+          "What do you base the claim on that the reform will reduce waiting lists?"
+        ],
+        "de": [
+          "Worauf stützen Sie …"
+        ],
+        "tr": [
+          "Reformun bekleme listelerini kısaltacağı iddiasını neye dayandırıyorsunuz?"
+        ]
+      },
+      "focus": "Na čemu zasnivate"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Debate: argue AGAINST compulsory years of service for doctors after specialist training. Ask your opponent for evidence and weigh it.",
+        "de": "Debatte: gegen Pflichtdienst.",
+        "tr": "Münazara: zorunlu hizmete karşı."
+      },
+      "turns": [
+        {
+          "speaker": "Protivnica",
+          "t": "Država plaća specijalizaciju, pa je normalno da ljekar vrati dug radom ovdje.",
+          "translations": {
+            "en": "The state pays for specialist training, so it’s normal for the doctor to repay the debt by working here.",
+            "de": "Der Staat zahlt … Schuld zurückzahlen.",
+            "tr": "Uzmanlığı devlet ödüyor, doktorun borcunu burada çalışarak ödemesi normal."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Protivnica",
+          "t": "U nekim zemljama to funkcioniše.",
+          "translations": {
+            "en": "In some countries that works.",
+            "de": "In einigen Ländern funktioniert das.",
+            "tr": "Bazı ülkelerde bu işe yarıyor."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Opponent: “Svi ljekari odlaze samo zbog novca.” Best evidence-based reply:",
+        "de": "Beste evidenzbasierte Antwort?",
+        "tr": "En iyi kanıta dayalı cevap?"
+      },
+      "options": [
+        "Na čemu zasnivate tu tvrdnju? Ljekari u istraživanjima navode i uslove rada i napredovanje, ne samo platu.",
+        "To je laž.",
+        "Možda, ne znam."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Na čemu zasnivate tvrdnju da će reforma smanjiti liste čekanja?"
+    }
+  ]
+}

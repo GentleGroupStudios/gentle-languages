@@ -1,0 +1,219 @@
+{
+  "id": "tr-c1-c25-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: an analytical report – describing (fictional) data, explaining causes, assessing risks, using nominal style and hedged forecasts.",
+    "de": "Schreiben: ein analytischer Bericht.",
+    "bs": "Pisanje: analitički izvještaj."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-yavaslama",
+      "t": "yavaşlama",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "slowdown"
+        ],
+        "de": [
+          "die Verlangsamung",
+          "Verlangsamung"
+        ],
+        "bs": [
+          "usporavanje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-toparlanma",
+      "t": "toparlanma",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "recovery"
+        ],
+        "de": [
+          "die Erholung",
+          "Erholung"
+        ],
+        "bs": [
+          "oporavak"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-daralma",
+      "t": "daralma",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "contraction",
+          "shrinkage"
+        ],
+        "de": [
+          "die Schrumpfung",
+          "Schrumpfung"
+        ],
+        "bs": [
+          "smanjenje",
+          "kontrakcija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-tedarik-zinciri",
+    "tr-v-cok-uluslu-sirket",
+    "tr-v-rekabet-gucu",
+    "tr-v-dogrudan-yabanci-yatirim"
+  ],
+  "sentences": [
+    {
+      "t": "Uzmanlar, ekonomide geçici bir yavaşlama bekliyor.",
+      "translations": {
+        "en": [
+          "Experts expect a temporary slowdown in the economy."
+        ],
+        "de": [
+          "Eine vorübergehende Verlangsamung."
+        ],
+        "bs": [
+          "Stručnjaci očekuju privremeno usporavanje ekonomije."
+        ]
+      },
+      "focus": "yavaşlama"
+    },
+    {
+      "t": "Turizm sektöründe güçlü bir toparlanma yaşandı.",
+      "translations": {
+        "en": [
+          "There was a strong recovery in the tourism sector."
+        ],
+        "de": [
+          "Eine starke Erholung."
+        ],
+        "bs": [
+          "U turističkom sektoru došlo je do snažnog oporavka."
+        ]
+      },
+      "focus": "toparlanma"
+    },
+    {
+      "t": "İnşaat sektöründeki daralma, istihdamı olumsuz etkiledi.",
+      "translations": {
+        "en": [
+          "The contraction in the construction sector had a negative effect on employment."
+        ],
+        "de": [
+          "Schrumpfung im Bausektor."
+        ],
+        "bs": [
+          "Kontrakcija u građevinskom sektoru negativno je uticala na zaposlenost."
+        ]
+      },
+      "focus": "daralma"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the sections of an analytical report.",
+        "de": "Ordne die Abschnitte.",
+        "bs": "Poredaj dijelove izvještaja."
+      },
+      "items": [
+        "Amaç ve kapsam",
+        "Verilerin sunumu",
+        "Nedenlerin analizi",
+        "Riskler ve belirsizlikler",
+        "Sonuç ve öneriler"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is the best hedged forecast for a report?",
+        "de": "Beste vorsichtige Prognose?",
+        "bs": "Najbolja oprezna prognoza?"
+      },
+      "options": [
+        "Mevcut eğilimlerin sürmesi hâlinde, toparlanmanın gelecek yılın ikinci yarısında belirginleşmesi beklenmektedir.",
+        "Ekonomi kesinlikle gelecek yıl düzelecek.",
+        "Gelecek yıl ne olur bilinmez, bakarız."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "İnşaat sektöründe ikinci çeyrekte sert bir ___ yaşandı. · Turizmde ise güçlü bir ___ gözlendi.",
+      "blanks": [
+        {
+          "answers": [
+            "daralma"
+          ],
+          "options": [
+            "daralma",
+            "toparlanma",
+            "artış"
+          ]
+        },
+        {
+          "answers": [
+            "toparlanma"
+          ],
+          "options": [
+            "toparlanma",
+            "daralma",
+            "yavaşlama"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write a short analytical report (150–180 words) for the (fictional) chamber of commerce of \"Kurgusal Liman\" on the following invented data: exports +8% year on year, domestic sales −3%, unemployment stable, energy costs rising. Describe the data, give possible causes, assess one risk and make one recommendation. State that the data is fictional.",
+        "de": "Analytischer Bericht mit fiktiven Daten.",
+        "bs": "Analitički izvještaj s izmišljenim podacima."
+      },
+      "minWords": 150,
+      "maxWords": 180,
+      "rubric": [
+        "structure",
+        "formality",
+        "grammar",
+        "task"
+      ],
+      "modelAnswer": "Konu: Kurgusal Liman ekonomisine ilişkin üç aylık değerlendirme (veriler kurgusaldır)\n\n1. Veriler: İncelenen dönemde ihracat, geçen yılın aynı dönemine göre yüzde 8 oranında artış göstermiştir. Buna karşılık iç satışlarda yüzde 3'lük bir gerileme kaydedilmiştir. İşsizlik oranı ise yatay seyretmiştir.\n\n2. Analiz: İhracattaki artışın, başlıca ticaret ortaklarındaki talebin canlanmasından kaynaklandığı değerlendirilmektedir. İç satışlardaki düşüşte ise hane halkının satın alma gücündeki zayıflamanın etkili olduğu düşünülmektedir.\n\n3. Riskler: Enerji maliyetlerinin artmaya devam etmesi, özellikle küçük ve orta ölçekli işletmelerin rekabet gücünü olumsuz etkileyebilir.\n\n4. Öneri: İşletmelerin enerji verimliliğine yönelik yatırımlarının desteklenmesi, orta vadede maliyet baskısının hafifletilmesine katkı sağlayabilir.\n\nSonuç olarak, dış talebin güçlü seyrine karşın iç piyasadaki zayıflığın yakından izlenmesi önerilmektedir.",
+      "checklist": [
+        {
+          "en": "data",
+          "de": "Daten",
+          "bs": "podaci"
+        },
+        {
+          "en": "causes",
+          "de": "Ursachen",
+          "bs": "uzroci"
+        },
+        {
+          "en": "risk",
+          "de": "Risiko",
+          "bs": "rizik"
+        },
+        {
+          "en": "recommendation",
+          "de": "Empfehlung",
+          "bs": "preporuka"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "bs-c1-c37-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Weighing evidence: strength of evidence, anecdote vs. data, correlation vs. causation, conflicting studies.",
+    "de": "Evidenz abwägen.",
+    "tr": "Kanıtları tartmak."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-pojedinacan-slucaj",
+      "t": "pojedinačan slučaj",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "individual case",
+          "anecdote"
+        ],
+        "de": [
+          "der Einzelfall"
+        ],
+        "tr": [
+          "tekil vaka"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pouzdanost",
+      "t": "pouzdanost",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "reliability"
+        ],
+        "de": [
+          "die Zuverlässigkeit",
+          "Zuverlässigkeit"
+        ],
+        "tr": [
+          "güvenilirlik"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-dokazi-su-oprecni",
+      "t": "dokazi su oprečni",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "the evidence is conflicting"
+        ],
+        "de": [
+          "die Belege widersprechen sich"
+        ],
+        "tr": [
+          "kanıtlar çelişkili"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Pojedinačan slučaj može biti potresan, ali ne govori ništa o cijelom sistemu.",
+      "translations": {
+        "en": [
+          "An individual case can be moving, but it says nothing about the whole system."
+        ],
+        "de": [
+          "Ein Einzelfall … sagt nichts über das System."
+        ],
+        "tr": [
+          "Tekil bir vaka sarsıcı olabilir ama bütün sistem hakkında bir şey söylemez."
+        ]
+      },
+      "focus": "Pojedinačan slučaj"
+    },
+    {
+      "t": "Kada su dokazi oprečni, treba ispitati pouzdanost svakog izvora.",
+      "translations": {
+        "en": [
+          "When the evidence is conflicting, the reliability of each source must be examined."
+        ],
+        "de": [
+          "Wenn die Belege sich widersprechen …"
+        ],
+        "tr": [
+          "Kanıtlar çelişkili olduğunda her kaynağın güvenilirliği incelenmelidir."
+        ]
+      },
+      "focus": "dokazi oprečni"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-argument-structure",
+    "summary": {
+      "en": "Weighing evidence in argument: grade the evidence (snažni/čvrsti dokazi, ograničeni dokazi, pojedinačni slučajevi, anegdotski dokazi); evaluate sources (pouzdanost, reprezentativnost uzorka, metodologija, sukob interesa); distinguish correlation and causation (povezano je s vs. uzrokuje); handle conflicting findings (Dokazi su oprečni: dok jedna studija …, druga …); conclude proportionally (Na osnovu raspoloživih dokaza, čini se da …; Dokazi ne podržavaju tvrdnju da …). Typical connectors: s obzirom na, uprkos tome, štaviše, naprotiv.",
+      "de": "Evidenz abwägen: Stärke einstufen, Quellen bewerten, Korrelation ≠ Kausalität, widersprüchliche Befunde, verhältnismäßig schließen (Na osnovu raspoloživih dokaza …).",
+      "tr": "Kanıt tartma: gücünü derecelendirin, kaynakları değerlendirin, korelasyon ≠ nedensellik, çelişkili bulgular, orantılı sonuç (Na osnovu raspoloživih dokaza …)."
+    },
+    "examples": [
+      {
+        "t": "Dokazi ne podržavaju tvrdnju da su privatne klinike same po sebi efikasnije.",
+        "translations": {
+          "en": "The evidence does not support the claim that private clinics are inherently more efficient.",
+          "de": "Die Belege stützen die Behauptung nicht …",
+          "tr": "Kanıtlar özel kliniklerin kendiliğinden daha verimli olduğu iddiasını desteklemiyor."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order from strongest to weakest evidence:",
+        "de": "Von stärkster zu schwächster Evidenz.",
+        "tr": "En güçlüden en zayıfa sıralayın."
+      },
+      "items": [
+        "Pregled više velikih studija s istim rezultatom.",
+        "Jedna velika, dobro osmišljena studija.",
+        "Mala anketa u jednoj bolnici.",
+        "Priča jednog pacijenta na društvenim mrežama."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which conclusion is proportional to an invented small survey?",
+        "de": "Welche Schlussfolgerung ist angemessen?",
+        "tr": "Hangi sonuç orantılı?"
+      },
+      "options": [
+        "Na osnovu ove male ankete može se samo pretpostaviti da je problem prisutan.",
+        "Ova anketa dokazuje da je cijeli sistem propao.",
+        "Anketa je potpuno bezvrijedna."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Correct the causal overclaim: “Privatne klinike uzrokuju duže liste čekanja u javnim bolnicama.”",
+        "de": "Kausale Übertreibung korrigieren.",
+        "tr": "Nedensel abartıyı düzeltin."
+      },
+      "answers": [
+        "Rast broja privatnih klinika povezan je s dužim listama čekanja u javnim bolnicama.",
+        "Privatne klinike povezane su s dužim listama čekanja u javnim bolnicama.",
+        "Rast privatnih klinika mogao bi biti povezan s dužim listama čekanja."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Dokazi su ___: dok jedna studija pokazuje poboljšanje, ___ ne pokazuje nikakvu razliku.",
+      "translation": {
+        "en": "The evidence is conflicting: while one study shows improvement, another shows no difference.",
+        "de": "… widersprüchlich: während …",
+        "tr": "Kanıtlar çelişkili: bir çalışma iyileşme gösterirken diğeri hiçbir fark göstermiyor."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "oprečni"
+          ],
+          "options": [
+            "oprečni",
+            "čvrsti",
+            "jasni"
+          ]
+        },
+        {
+          "answers": [
+            "druga"
+          ],
+          "options": [
+            "druga",
+            "ista",
+            "svaka"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “An individual case can be moving, but it says nothing about the whole system.”",
+        "de": "Ordne: „Ein Einzelfall … sagt nichts über das System.“",
+        "tr": "Sıralayın: “Tekil bir vaka sarsıcı olabilir ama bütün sistem hakkında bir şey söylemez.”"
+      },
+      "items": [
+        "Pojedinačan",
+        "slučaj",
+        "može",
+        "biti",
+        "potresan,",
+        "ali",
+        "ne",
+        "govori",
+        "ništa",
+        "o",
+        "cijelom",
+        "sistemu."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “When the evidence is conflicting, the reliability of each source must be examined.”",
+        "de": "Übersetze: „Wenn die Belege sich widersprechen …“",
+        "tr": "Çevirin: “Kanıtlar çelişkili olduğunda her kaynağın güvenilirliği incelenmelidir.”"
+      },
+      "answers": [
+        "Kada su dokazi oprečni, treba ispitati pouzdanost svakog izvora."
+      ]
+    }
+  ]
+}

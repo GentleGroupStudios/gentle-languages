@@ -1,0 +1,219 @@
+{
+  "id": "bs-c1-c30-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Technical description of a building: dimensions, materials, structure; se-passive for processes.",
+    "de": "Technische Beschreibung.",
+    "tr": "Teknik betimleme."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-raspon",
+      "t": "raspon",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "span"
+        ],
+        "de": [
+          "die Spannweite",
+          "Spannweite"
+        ],
+        "tr": [
+          "açıklık (köprü)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-izveden-od",
+      "t": "izveden od",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "made of",
+          "executed in (material)"
+        ],
+        "de": [
+          "ausgeführt aus"
+        ],
+        "tr": [
+          "… ile yapılmış"
+        ]
+      },
+      "register": "technical"
+    },
+    {
+      "id": "bs-v-osnova-plan",
+      "t": "osnova",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "ground plan",
+          "floor plan"
+        ],
+        "de": [
+          "der Grundriss",
+          "Grundriss"
+        ],
+        "tr": [
+          "zemin planı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Luk je izveden od klesanih kamenih blokova povezanih metalnim sponama.",
+      "translations": {
+        "en": [
+          "The arch is made of dressed stone blocks joined by metal clamps."
+        ],
+        "de": [
+          "Der Bogen ist aus behauenen Steinblöcken …"
+        ],
+        "tr": [
+          "Kemer, metal kenetlerle birbirine bağlanmış yontma taş bloklardan yapılmıştır."
+        ]
+      },
+      "focus": "izveden od"
+    },
+    {
+      "t": "Kuća ima pravougaonu osnovu, a krov je pokriven kamenim pločama.",
+      "translations": {
+        "en": [
+          "The house has a rectangular ground plan and the roof is covered with stone slabs."
+        ],
+        "de": [
+          "Rechteckiger Grundriss, Dach mit Steinplatten."
+        ],
+        "tr": [
+          "Evin dikdörtgen bir planı var ve çatısı taş levhalarla örtülü."
+        ]
+      },
+      "focus": "pravougaonu osnovu"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-descriptive-style",
+    "summary": {
+      "en": "Technical description is impersonal and precise: passive participles for states (krov je pokriven, zid je ožbukan), se-passive for processes (kamen se kleše, blokovi se povezuju), existential and nominal constructions (Objekat ima pravougaonu osnovu; Riječ je o jednokatnici), measurements with exact units (raspon luka, visina, širina), ordered spatial description (od temelja prema krovu, izvana prema unutra), and technical vocabulary instead of evaluative adjectives (lijep, divan are avoided).",
+      "de": "Technische Beschreibung: unpersönlich, präzise; Partizipien für Zustände, se-Passiv für Prozesse, Nominalkonstruktionen, genaue Maßangaben, geordnete räumliche Abfolge, Fachwörter statt Wertungen.",
+      "tr": "Teknik betimleme: kişisiz ve kesin; durumlar için edilgen ortaç, süreçler için se-edilgen, isim yapıları, kesin ölçüler, düzenli mekânsal sıra, değer yargısı yerine terimler."
+    },
+    "examples": [
+      {
+        "t": "Zidovi su izvedeni od lomljenog kamena, a unutrašnjost je ožbukana krečom.",
+        "translations": {
+          "en": "The walls are made of rubble stone and the interior is plastered with lime.",
+          "de": "Wände aus Bruchstein, innen mit Kalk verputzt.",
+          "tr": "Duvarlar moloz taştan yapılmış, iç kısım kireçle sıvanmıştır."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the technical description from the foundations up:",
+        "de": "Ordne von unten nach oben.",
+        "tr": "Temelden yukarı sıralayın."
+      },
+      "items": [
+        "Objekat je položen na kamene temelje.",
+        "Zidovi prizemlja izvedeni su od lomljenog kamena.",
+        "Sprat je izveden u drvenoj konstrukciji ispunjenoj ćerpičem.",
+        "Krov je četverovodan i pokriven kamenim pločama."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence suits a technical report?",
+        "de": "Was passt in einen technischen Bericht?",
+        "tr": "Teknik rapora hangisi uyar?"
+      },
+      "options": [
+        "Raspon luka iznosi približno dvadeset osam metara.",
+        "Luk je predivan i ogroman.",
+        "Most mi se jako sviđa."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Se-passive for the process: “Majstori kleše kamen ručno.” →",
+        "de": "se-Passiv.",
+        "tr": "se-edilgen."
+      },
+      "answers": [
+        "Kamen se kleše ručno."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Krov je ___ kamenim pločama.",
+      "translation": {
+        "en": "The roof is covered with stone slabs.",
+        "de": "Das Dach ist mit Steinplatten gedeckt.",
+        "tr": "Çatı taş levhalarla örtülü."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "pokriven"
+          ],
+          "options": [
+            "pokriven",
+            "pokrivena",
+            "pokrivao"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The arch is made of dressed stone blocks joined by metal clamps.”",
+        "de": "Ordne: „Der Bogen ist aus behauenen Steinblöcken …“",
+        "tr": "Sıralayın: “Kemer, metal kenetlerle birbirine bağlanmış yontma taş bloklardan yapılmıştır.”"
+      },
+      "items": [
+        "Luk",
+        "je",
+        "izveden",
+        "od",
+        "klesanih",
+        "kamenih",
+        "blokova",
+        "povezanih",
+        "metalnim",
+        "sponama."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The house has a rectangular ground plan and the roof is covered with stone slabs.”",
+        "de": "Übersetze: „Rechteckiger Grundriss, Dach mit Steinplatten.“",
+        "tr": "Çevirin: “Evin dikdörtgen bir planı var ve çatısı taş levhalarla örtülü.”"
+      },
+      "answers": [
+        "Kuća ima pravougaonu osnovu, a krov je pokriven kamenim pločama."
+      ]
+    }
+  ]
+}

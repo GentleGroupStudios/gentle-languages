@@ -1,0 +1,200 @@
+{
+  "id": "en-c1-c04-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Einen Text mündlich für jemanden zusammenfassen, der ihn nicht gelesen hat.",
+    "tr": "Bir metni okumamış birine sözlü olarak özetlemek.",
+    "bs": "Usmeno sažeti tekst za nekoga ko ga nije pročitao."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-gloss-over",
+      "t": "gloss over",
+      "pos": "verb",
+      "forms": {
+        "3sg": "glosses over",
+        "past": "glossed over",
+        "pp": "glossed over",
+        "ing": "glossing over"
+      },
+      "translations": {
+        "de": [
+          "übergehen",
+          "beschönigen"
+        ],
+        "tr": [
+          "geçiştirmek",
+          "üstünden geçmek"
+        ],
+        "bs": [
+          "prelaziti preko",
+          "zataškati"
+        ]
+      },
+      "ipa": "/ɡlɑːs ˈoʊvɚ/",
+      "example": {
+        "t": "The report glosses over the problems with the drivers.",
+        "translations": {
+          "de": "Der Bericht übergeht die Probleme mit den Fahrern.",
+          "tr": "Rapor sürücülerle yaşanan sorunları geçiştiriyor.",
+          "bs": "Izvještaj prelazi preko problema s vozačima."
+        }
+      },
+      "register": "neutral",
+      "topic": "summarizing"
+    },
+    {
+      "id": "en-v-digest-information",
+      "t": "digest",
+      "pos": "verb",
+      "forms": {
+        "3sg": "digests",
+        "past": "digested",
+        "pp": "digested",
+        "ing": "digesting"
+      },
+      "translations": {
+        "de": [
+          "verarbeiten",
+          "verdauen"
+        ],
+        "tr": [
+          "sindirmek",
+          "kavramak"
+        ],
+        "bs": [
+          "svariti",
+          "probaviti (informacije)"
+        ]
+      },
+      "ipa": "/daɪˈdʒɛst/",
+      "example": {
+        "t": "It's a lot of information to digest in one meeting.",
+        "translations": {
+          "de": "Das sind viele Informationen, die man in einer Sitzung verarbeiten muss.",
+          "tr": "Tek toplantıda sindirilmesi gereken çok fazla bilgi var.",
+          "bs": "To je mnogo informacija za probaviti na jednom sastanku."
+        }
+      },
+      "register": "neutral",
+      "topic": "summarizing"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-gist",
+    "en-v-essence",
+    "en-v-crux",
+    "en-v-relay"
+  ],
+  "sentences": [
+    {
+      "t": "So basically, what they're saying is that the problem isn't the number of days but how the work is organized.",
+      "translations": {
+        "de": [
+          "Im Grunde sagen sie also, dass nicht die Anzahl der Tage das Problem ist, sondern wie die Arbeit organisiert ist."
+        ],
+        "tr": [
+          "Yani temelde söyledikleri şu: Sorun gün sayısı değil, işin nasıl düzenlendiği."
+        ],
+        "bs": [
+          "Dakle, u osnovi kažu da problem nije broj dana nego kako je posao organizovan."
+        ]
+      },
+      "focus": "what they're saying is"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "So basically, the gist of it is that the trial worked – but only up to a point."
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "A colleague who missed the article asks: \"So what did that four-day week article say?\" Summarize it orally in 45–60 seconds. Use phrases such as \"So basically…\", \"The main point is…\", \"They do say, though, that…\".",
+      "modelAnswer": "So basically, it was about a delivery company – a made-up example – that let its office staff work four days a week for a year. The main point is that they got the same amount of work done, and most people said they felt better. They do say, though, that it wasn't all positive. Some people just crammed five days of work into four and felt more stressed, and the drivers weren't included, which caused some resentment. Their conclusion is that it can work, but only if you actually cut unnecessary tasks and share the benefits fairly. So, not a miracle, but not a disaster either."
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Your manager says: \"I don't have time to read the report. Just give me the headline.\" What is the best start?",
+      "options": [
+        "In a nutshell: the trial kept output stable, but there are fairness issues we'd need to fix.",
+        "Well, on page one it says that the company was founded…",
+        "I would rather not summarize it.",
+        "It is too complicated to explain."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Du fasst für einen Kollegen einen Bericht mündlich zusammen. Er stellt Rückfragen.",
+        "tr": "Bir iş arkadaşınıza bir raporu sözlü olarak özetliyorsunuz. Sorular soruyor.",
+        "bs": "Kolegi usmeno sažimate izvještaj. On postavlja pitanja."
+      },
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "t": "I haven't had time to digest the report. What's the gist?"
+        },
+        {
+          "speaker": "You",
+          "t": "In essence, it says the new software saves time, but staff need more training.",
+          "learner": true,
+          "options": [
+            "In essence, it says the new software saves time, but staff need more training.",
+            "It is forty pages long.",
+            "I didn't read it either."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "Does it say anything about costs?"
+        },
+        {
+          "speaker": "You",
+          "t": "It does, but rather briefly – I'd say it glosses over the long-term costs a bit.",
+          "learner": true,
+          "options": [
+            "It does, but rather briefly – I'd say it glosses over the long-term costs a bit.",
+            "No.",
+            "Costs are always high."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Colleague",
+          "t": "So would they recommend buying it?"
+        },
+        {
+          "speaker": "You",
+          "t": "Yes, on condition that training is included. If not, they think the benefits may be limited.",
+          "learner": true,
+          "options": [
+            "Yes, on condition that training is included. If not, they think the benefits may be limited.",
+            "They recommend it for everyone without conditions.",
+            "I think so not."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "\"The minister glossed over the rising costs.\" What did the minister do?",
+      "options": [
+        "Mentioned them only briefly or avoided discussing them properly.",
+        "Explained them in great detail.",
+        "Denied that costs existed.",
+        "Paid the costs personally."
+      ],
+      "correct": 0
+    }
+  ]
+}

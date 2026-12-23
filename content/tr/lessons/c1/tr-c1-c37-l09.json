@@ -1,0 +1,228 @@
+{
+  "id": "tr-c1-c37-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: briefing a committee – present a short, structured briefing (brifing) to a (fictional) council committee: purpose, background, options, recommendation, next steps; answer questions concisely.",
+    "de": "Sprechen: einen Ausschuss informieren.",
+    "bs": "Govor: informisanje komisije."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-brifing",
+      "t": "brifing",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "briefing"
+        ],
+        "de": [
+          "das Briefing",
+          "Briefing"
+        ],
+        "bs": [
+          "brifing"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-karar-alternatifi",
+      "t": "karar alternatifi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "decision option"
+        ],
+        "de": [
+          "die Entscheidungsoption"
+        ],
+        "bs": [
+          "opcija odluke"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-il-ozel-idaresi",
+      "t": "il özel idaresi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "special provincial administration"
+        ],
+        "de": [
+          "die Sonderverwaltung der Provinz"
+        ],
+        "bs": [
+          "posebna pokrajinska uprava"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-merkeziyetcilik",
+    "tr-v-yerinden-yonetim",
+    "tr-v-idari-vesayet",
+    "tr-v-buyuksehir"
+  ],
+  "sentences": [
+    {
+      "t": "Komisyon üyelerine toplantıdan önce kısa bir brifing verildi.",
+      "translations": {
+        "en": [
+          "Committee members were given a short briefing before the meeting."
+        ],
+        "de": [
+          "Ein kurzes Briefing."
+        ],
+        "bs": [
+          "Članovima komisije prije sastanka dat je kratak brifing."
+        ]
+      },
+      "focus": "brifing"
+    },
+    {
+      "t": "Raporda üç karar alternatifi, maliyetleri ve riskleriyle birlikte sunuldu.",
+      "translations": {
+        "en": [
+          "The report presented three decision options together with their costs and risks."
+        ],
+        "de": [
+          "Drei Entscheidungsoptionen."
+        ],
+        "bs": [
+          "U izvještaju su predstavljene tri opcije odluke zajedno s troškovima i rizicima."
+        ]
+      },
+      "focus": "karar alternatifi"
+    },
+    {
+      "t": "Köy yollarının bakımı bazı illerde il özel idaresinin görevleri arasındaydı.",
+      "translations": {
+        "en": [
+          "In some provinces the maintenance of village roads was among the duties of the special provincial administration."
+        ],
+        "de": [
+          "Aufgaben der Sonderverwaltung."
+        ],
+        "bs": [
+          "U nekim provincijama održavanje seoskih puteva bilo je među zadacima posebne pokrajinske uprave."
+        ]
+      },
+      "focus": "il özel idaresinin"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Briefing (about 2 minutes): brief a (fictional) council committee on whether to extend library opening hours. Cover purpose, background (requests from students; no invented statistics), two options with pros and cons, your recommendation and next steps.",
+        "de": "Briefing vor dem Ausschuss.",
+        "bs": "Brifing komisiji."
+      },
+      "modelAnswer": "Sayın Başkan, değerli komisyon üyeleri; bu kısa brifingin amacı, kent kütüphanesinin çalışma saatlerinin uzatılması konusunda karar vermenize yardımcı olmaktır. (Kurgusal bir örnektir.) Son aylarda özellikle sınava hazırlanan öğrencilerden, kütüphanenin akşamları daha geç kapanması yönünde çok sayıda talep aldık. Önümüzde iki karar alternatifi bulunuyor. Birincisi, kütüphaneyi hafta içi her gün saat 22.00'ye kadar açık tutmak. Bu seçenek talebi tam olarak karşılar; ancak ek personel ve enerji maliyeti doğurur. İkincisi, yalnızca sınav dönemlerinde saatleri uzatmak. Bu seçenek daha düşük maliyetlidir, ama yıl boyunca çalışan öğrencilere çözüm sunmaz. Önerimiz, ikinci seçenekle başlamak ve altı aylık kullanım verilerine göre kararı yeniden değerlendirmektir. Uygun görmeniz hâlinde maliyet hesabını gelecek toplantıya kadar hazırlayacağız. Sorularınızı yanıtlamaktan memnuniyet duyarım.",
+      "expected": [
+        "purpose // Zweck // svrha",
+        "background // Hintergrund // pozadina",
+        "two options with pros and cons // zwei Optionen // dvije opcije",
+        "recommendation and next steps // Empfehlung, nächste Schritte // preporuka i sljedeći koraci"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "A committee member asks a question you can't answer precisely. Best response?",
+        "de": "Frage, die Sie nicht genau beantworten können?",
+        "bs": "Pitanje na koje ne znate tačan odgovor?"
+      },
+      "options": [
+        "Bu konuda kesin bir rakam vermem şu an mümkün değil; inceleyip yazılı olarak bilgi sunacağım.",
+        "Herhalde yüzde elli falandır.",
+        "Bu soru gereksiz."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "Why should a briefing present options before the recommendation?",
+        "de": "Warum zuerst Optionen?",
+        "bs": "Zašto prvo opcije?"
+      },
+      "options": [
+        {
+          "en": "so that the committee can decide on an informed basis",
+          "de": "damit der Ausschuss informiert entscheidet",
+          "bs": "da komisija odlučuje informisano"
+        },
+        {
+          "en": "to make it longer",
+          "de": "um es zu verlängern",
+          "bs": "da bude duže"
+        },
+        {
+          "en": "to hide the recommendation",
+          "de": "um die Empfehlung zu verstecken",
+          "bs": "da sakrije preporuku"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Q&A after your briefing: answer the committee members concisely and formally.",
+        "de": "Fragen nach dem Briefing.",
+        "bs": "Pitanja nakon brifinga."
+      },
+      "turns": [
+        {
+          "speaker": "Üye 1",
+          "t": "Ek personel ihtiyacını nasıl karşılamayı düşünüyorsunuz?",
+          "translations": {
+            "en": "How do you plan to cover the need for extra staff?",
+            "de": "Zusatzpersonal?",
+            "bs": "Kako planirate pokriti potrebu za dodatnim osobljem?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Üye 2",
+          "t": "Altı ay sonra neye bakarak karar vereceğiz?",
+          "translations": {
+            "en": "What will we base the decision on after six months?",
+            "de": "Worauf stützen wir die Entscheidung?",
+            "bs": "Na osnovu čega ćemo odlučiti nakon šest mjeseci?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "reverse_translation",
+      "question": {
+        "en": "Committee members were given a short briefing before the meeting.",
+        "de": "Den Ausschussmitgliedern wurde …",
+        "bs": "Članovima komisije …"
+      },
+      "options": [
+        "Komisyon üyelerine toplantıdan önce kısa bir brifing verildi.",
+        "Komisyon üyeleri toplantıdan önce kısa brifing verdi.",
+        "Toplantı kısa bir brifingle komisyon oldu."
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "tr-c1-c22-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Grammar: ellipsis and pronoun dropping in texts – subject drop, shared verbs, shared suffixes (suspended affixation), converbs.",
+    "de": "Grammatik: Ellipse und Pronomenweglassung.",
+    "bs": "Gramatika: elipsa i izostavljanje zamjenica."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-eksiltme",
+      "t": "eksiltme",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "ellipsis"
+        ],
+        "de": [
+          "die Ellipse",
+          "Ellipse",
+          "Auslassung"
+        ],
+        "bs": [
+          "elipsa",
+          "izostavljanje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-eksiltili",
+      "t": "eksiltili",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "elliptical (sentence)"
+        ],
+        "de": [
+          "elliptisch"
+        ],
+        "bs": [
+          "eliptičan"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-ongonderim",
+      "t": "öngönderim",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "cataphora (forward reference)"
+        ],
+        "de": [
+          "der Vorverweis",
+          "Vorverweis",
+          "die Katapher",
+          "Katapher"
+        ],
+        "bs": [
+          "katafora"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-duzeltmen",
+    "tr-v-noktalama",
+    "tr-v-yazim-kilavuzu"
+  ],
+  "sentences": [
+    {
+      "t": "Eksiltme, metni kısaltır ama anlamı korur.",
+      "translations": {
+        "en": [
+          "Ellipsis shortens a text but keeps the meaning."
+        ],
+        "de": [
+          "Ellipse kürzt den Text."
+        ],
+        "bs": [
+          "Elipsa skraćuje tekst, ali čuva značenje."
+        ]
+      },
+      "focus": "Eksiltme"
+    },
+    {
+      "t": "\"Ben çay, sen kahve\" eksiltili bir cümledir.",
+      "translations": {
+        "en": [
+          "\"Me tea, you coffee\" is an elliptical sentence."
+        ],
+        "de": [
+          "Ein elliptischer Satz."
+        ],
+        "bs": [
+          "„Ja čaj, ti kafu“ je eliptična rečenica."
+        ]
+      },
+      "focus": "eksiltili"
+    },
+    {
+      "t": "\"Size şunu söyleyeyim\" cümlesi bir öngönderim içerir.",
+      "translations": {
+        "en": [
+          "The sentence \"Let me tell you this\" contains a forward reference."
+        ],
+        "de": [
+          "Ein Vorverweis."
+        ],
+        "bs": [
+          "Rečenica „Reći ću vam ovo“ sadrži kataforu."
+        ]
+      },
+      "focus": "öngönderim"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-discourse-cohesion",
+    "summary": {
+      "en": "Ellipsis in Turkish texts: (1) Subject drop – once the subject is clear, pronouns are omitted: Selin eve geldi. Çantasını bıraktı, mutfağa geçti. Using \"o\" repeatedly sounds unnatural. (2) Shared verb (gapping): Ali İzmir'e, Ayşe Ankara'ya gitti. Ben çay, sen kahve. (3) Suspended affixation – one suffix after the last item covers all coordinated items: yorgun ve açım; okumuş ve anlamıştır; kitap ve defterleri; ev ve bahçede. (4) Converbs instead of repeating finite verbs: Eve gelip yemeğini yedi. Kapıyı açarak içeri girdi. (5) In answers: – Kim geldi? – Ahmet. Ellipsis must not create ambiguity: if two people are involved, name the subject again.",
+      "de": "Ellipse: Subjektweglassung; gemeinsames Verb (Ali İzmir'e, Ayşe Ankara'ya gitti); aufgeschobene Suffigierung (yorgun ve açım, okumuş ve anlamıştır); Konverben (Eve gelip yemeğini yedi); Kurzantworten. Keine Mehrdeutigkeit!",
+      "bs": "Elipsa: izostavljanje subjekta; zajednički glagol (Ali İzmir'e, Ayşe Ankara'ya gitti); odgođeni nastavak (yorgun ve açım, okumuş ve anlamıştır); glagolski prilozi (Eve gelip yemeğini yedi); kratki odgovori. Bez dvosmislenosti!"
+    },
+    "examples": [
+      {
+        "t": "Komisyon raporu incelemiş ve onaylamıştır.",
+        "translations": {
+          "en": "The committee has examined and approved the report.",
+          "de": "Geprüft und genehmigt.",
+          "bs": "Komisija je pregledala i odobrila izvještaj."
+        }
+      },
+      {
+        "t": "Annem Sarajevo'yu, babam İstanbul'u daha çok seviyor.",
+        "translations": {
+          "en": "My mother prefers Sarajevo, my father Istanbul.",
+          "de": "Mutter Sarajevo, Vater Istanbul.",
+          "bs": "Mama više voli Sarajevo, a tata Istanbul."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Use suspended affixation: \"Çok yorgunum ve çok açım.\" → Çok yorgun ve …",
+        "de": "Aufgeschobenes Suffix.",
+        "bs": "Odgođeni nastavak."
+      },
+      "answers": [
+        "açım",
+        "Çok yorgun ve açım."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Remove the repeated subject and use a converb: \"Ahmet sabah kalktı. Ahmet kahvaltı yaptı. Ahmet işe gitti.\" → …",
+        "de": "Subjekt weglassen, Konverb.",
+        "bs": "Izostavi subjekt, glagolski prilog."
+      },
+      "answers": [
+        "Ahmet sabah kalkıp kahvaltı yaptı ve işe gitti.",
+        "Ahmet sabah kalkıp kahvaltısını yaptı, sonra işe gitti.",
+        "Ahmet sabah kalktı, kahvaltı yapıp işe gitti."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is ambiguous because of ellipsis?",
+        "de": "Welcher Satz ist mehrdeutig?",
+        "bs": "Koja je rečenica dvosmislena?"
+      },
+      "options": [
+        "Ayşe Zeynep'i aradı; eve geç geldiğini söyledi.",
+        "Ayşe eve geç geldi; Zeynep'i arayıp özür diledi.",
+        "Ayşe Zeynep'i arayıp kendisinin eve geç geleceğini söyledi."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order (shared verb): \"I'll take the tea, you the coffee.\"",
+        "de": "Ordne.",
+        "bs": "Poredaj."
+      },
+      "items": [
+        "Ben",
+        "çayı",
+        "sen",
+        "de",
+        "kahveyi",
+        "alırsın"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Rapor hazırlanmış ve teslim edilmiş___. · Ali Bursa'ya, Ayşe ___ İzmir'e taşındı. · Eve gel___ duş aldı.",
+      "blanks": [
+        {
+          "answers": [
+            "tir"
+          ],
+          "options": [
+            "tir",
+            "ti",
+            "ken"
+          ]
+        },
+        {
+          "answers": [
+            "de"
+          ],
+          "options": [
+            "de",
+            "da",
+            "ki"
+          ]
+        },
+        {
+          "answers": [
+            "ip"
+          ],
+          "options": [
+            "ip",
+            "ince",
+            "erek"
+          ]
+        }
+      ]
+    }
+  ]
+}

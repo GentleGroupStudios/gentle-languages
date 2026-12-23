@@ -1,0 +1,154 @@
+{
+  "id": "bs-g-nominalisation",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "style",
+  "title": {
+    "en": "Nominalisation: provođenje istraživanja, utvrđivanje uzroka",
+    "de": "Nominalisierung",
+    "tr": "İsimleştirme"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Nominalisation** turns a verb (an action) into a noun, usually a verbal noun in *-nje/-enje/-anje* or a noun in *-ija, -ba, -ak*, and attaches the participants in the **genitive**:\n\n| verbal | nominal |\n|---|---|\n| *provodimo istraživanje* | *provođenje istraživanja* |\n| *utvrdili su uzroke* | *utvrđivanje uzroka* |\n| *grad obnavlja most* | *obnova mosta* |\n| *analizirali smo podatke* | *analiza podataka* |\n\n**Why?** Nominal style is compact, impersonal and abstract, which suits titles, aims, summaries, laws and reports: *Cilj rada je utvrđivanje uzroka …*. The agent can disappear or be added with *od strane* (bureaucratic) or better with an instrumental / *koje je proveo …*.\n\n**Typical frames:** *vršiti/izvršiti* + noun (*izvršiti analizu*), *doći do* + gen. (*došlo je do povećanja*), *u cilju* + gen., *u svrhu* + gen., *nakon/prilikom/tokom* + gen. (*prilikom provođenja ankete*).\n\n**Limits:** more than three genitives in a row (*analiza utvrđivanja uzroka smanjenja broja učenika*) is hard to read. Break the chain with a verb or a relative clause. *Od strane* is widely criticised as a calque; prefer an active verb when possible.",
+    "de": "Die **Nominalisierung** macht aus einem Verb ein Nomen (meist Verbalnomen auf *-nje/-enje/-anje* oder Nomen auf *-ija, -ba, -ak*) und schließt die Beteiligten im **Genitiv** an: *provođenje istraživanja, utvrđivanje uzroka, obnova mosta*. Sie ist knapp und unpersönlich – passend für Titel, Ziele, Zusammenfassungen, Gesetze und Berichte. Typische Rahmen: *izvršiti analizu, došlo je do povećanja, u cilju, prilikom* + Genitiv. Grenzen: mehr als drei Genitive hintereinander sind schwer lesbar; *od strane* gilt als Lehnübersetzung – besser aktiv formulieren.",
+    "tr": "**İsimleştirme**, bir fiili isme (çoğunlukla *-nje/-enje/-anje* eylem adı ya da *-ija, -ba, -ak* isim) dönüştürür ve katılanları **-in hâli** ile bağlar: *provođenje istraživanja, utvrđivanje uzroka, obnova mosta*. Kısa ve kişisizdir; başlık, amaç, özet, kanun ve raporlara uygundur. Tipik kalıplar: *izvršiti analizu, došlo je do povećanja, u cilju, prilikom* + -in hâli. Sınırlar: arka arkaya üçten fazla -in hâli zor okunur; *od strane* çeviri kalıbı sayılır, mümkünse etken fiil kullanın."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Verb → noun + genitive",
+        "de": "Verb → Nomen + Genitiv",
+        "tr": "Fiil → isim + -in hâli"
+      },
+      "body": {
+        "en": "The object of the verb becomes a genitive: obnoviti most → obnova mosta.",
+        "de": "Das Objekt wird Genitiv.",
+        "tr": "Fiilin nesnesi -in hâline geçer."
+      },
+      "examples": [
+        {
+          "t": "Obnova mosta trajala je tri godine.",
+          "translations": {
+            "en": "The renovation of the bridge took three years.",
+            "de": "Die Renovierung der Brücke dauerte drei Jahre.",
+            "tr": "Köprünün yenilenmesi üç yıl sürdü."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "doći do + genitive",
+        "de": "doći do + Genitiv",
+        "tr": "doći do + -in hâli"
+      },
+      "body": {
+        "en": "Neutral, impersonal way to report change: došlo je do povećanja/pada/zastoja.",
+        "de": "Unpersönlich: es kam zu …",
+        "tr": "Kişisiz değişim bildirimi."
+      },
+      "examples": [
+        {
+          "t": "U prvom kvartalu došlo je do pada cijena.",
+          "translations": {
+            "en": "In the first quarter prices fell.",
+            "de": "Im ersten Quartal kam es zu einem Preisrückgang.",
+            "tr": "İlk çeyrekte fiyatlarda düşüş yaşandı."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Break long chains",
+        "de": "Lange Ketten aufbrechen",
+        "tr": "Uzun zincirleri bölün"
+      },
+      "body": {
+        "en": "Use a verb or relative clause after two or three genitives.",
+        "de": "Nach zwei, drei Genitiven Verb oder Relativsatz.",
+        "tr": "İki üç -in hâlinden sonra fiil ya da ilgi cümlesi kullanın."
+      },
+      "examples": [
+        {
+          "t": "Analiziramo zašto se smanjuje broj učenika.",
+          "translations": {
+            "en": "We analyse why the number of pupils is decreasing.",
+            "de": "Wir analysieren, warum die Schülerzahl sinkt.",
+            "tr": "Öğrenci sayısının neden azaldığını inceliyoruz."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Analiza od strane autora je pokazala …",
+      "right": "Autorova analiza pokazala je … / Autor je analizom pokazao …",
+      "explanation": {
+        "en": "“Od strane” is a heavy calque; use a possessive or an active verb.",
+        "de": "„Od strane“ ist schwerfällig.",
+        "tr": "“Od strane” ağır bir çeviri kalıbıdır."
+      }
+    },
+    {
+      "wrong": "Provođenje istraživanju je trajalo dugo.",
+      "right": "Provođenje istraživanja trajalo je dugo.",
+      "explanation": {
+        "en": "The complement of a verbal noun is in the genitive.",
+        "de": "Ergänzung im Genitiv.",
+        "tr": "Eylem adının tümleci -in hâlindedir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Nominal style: “Općina je obnovila školu.” → Obnovu …",
+        "de": "Nominalstil:",
+        "tr": "İsim üslubu:"
+      },
+      "answers": [
+        "Obnovu škole izvršila je općina.",
+        "Obnovu škole provela je općina."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Nakon provođenja ankete uslijedili su intervjui.",
+        "Nakon provođenje ankete uslijedili su intervjui.",
+        "Nakon provođenju ankete uslijedili su intervjui."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Plain style: “Došlo je do povećanja broja korisnika.” → Broj korisnika …",
+        "de": "Einfach:",
+        "tr": "Sade:"
+      },
+      "answers": [
+        "Broj korisnika se povećao.",
+        "Broj korisnika je porastao."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-nominal-style",
+    "bs-g-verbal-nouns-advanced",
+    "bs-g-academic-style",
+    "bs-g-legal-style"
+  ]
+}

@@ -44,7 +44,7 @@ Edit the `_src` files, not the generated JSON (or keep both in sync).
 | A2 | 25 × 8 (titles authored, objectives templated by lesson kind) | 200/200 (966 words, 46 grammar topics) — complete, all draft |
 | B1 | 30 × 10 | done, draft (see B1 section) |
 | B2 | 35 × 10 | complete, draft (see B2 section) |
-| C1 | 40 × 10 | 0 |
+| C1 | 40 × 10 | complete (400/400), all draft, not reviewed (see C1 section) |
 
 ### A1 chapters
 
@@ -253,3 +253,65 @@ Notes on B2:
 - Copyright: no texts by Mak Dizdar or Ivo Andrić are quoted (c32); all poems and literary excerpts are original course texts.
 - Lemma overlaps kept on purpose under their own id (different sense): e.g. izvor (source), poruka-ad-b2, kora-pastry-b2,
   mjera-cooking-b2, kuharica-cook-b2, kadar-film-b2, snimiti-film-b2, literatura-sources-b2.
+
+## C1 (complete: 400/400 lessons, all draft, not reviewed)
+
+Sources: `_src/c1/cNN.js` (lessons → `lessons/c1/`), `_src/c1/g/gNN.js` (C1 grammar topics → `grammar/`),
+`_src/c1/x.js` (C1 helper module: re-exports `b2/x.js`; adds instruction templates `I3`, checklist items `ck3()`
+and the rubric `R4`). Generator change: `genLevel('c1', …)` and grammar dir `c1/g` added to `gen.js`; A1–B2 output
+is unchanged (git shows no diff under `lessons/{a1,a2,b1,b2}`, `grammar/`, `curriculum/`).
+All guards unchanged (Cyrillic, draft-only status, duplicate vocabulary/grammar ids, unknown review ids).
+
+C1 conventions: as B2 (Bosnian-only reading questions with glossary, invented content marked
+"(Ovo je izmišljen primjer.)" or "izmišljen/izmišljena …" in the Bosnian text and in the intro, real facts listed in
+REVIEW_NOTES.md ## C1). Literary works are discussed in original course essays; no quotations from copyrighted texts.
+Words already taught in A1–B2 are review references (`r:`), not new entries.
+
+| Ch | Title | Lessons | Grammar topics | Validator |
+|---|---|---|---|---|
+| c01 | Akademski jezik | 10/10 | nominalisation, academic-style | 0 errors |
+| c02 | Argumentacija | 10/10 | reported-speech-academic, hedging | 0 errors |
+| c03 | Administrativni stil | 10/10 | administrative-style, passive-se-formal | 0 errors |
+| c04 | Publicistika | 10/10 | stylistic-devices, word-order-emphasis (B2) | 0 errors |
+| c05 | Klasici | 10/10 | imperfect, literary-style, aorist (B2) | 0 errors |
+| c06 | Savremena književnost | 10/10 | narrative-perspective, colloquial-style | 0 errors |
+| c07 | Usmena tradicija | 10/10 | poetic-language, aorist (B2) | 0 errors |
+| c08 | Lingvistika | 10/10 | accent-system, word-formation-advanced | 0 errors |
+| c09 | Filozofija | 10/10 | abstract-nouns, complex-subordination | 0 errors |
+| c10 | Država i pravo | 10/10 | legal-style, nominalisation | 0 errors |
+| c11 | Finansije | 10/10 | statistics-language (g03), nominalisation | 0 errors |
+| c12 | Liderstvo | 10/10 | formal-register, persuasive-language | 0 errors |
+| c13 | Medicina | 10/10 | academic-style, passive-biti | 0 errors |
+| c14 | Ekološka politika | 10/10 | conditional-past, argument-structure | 0 errors |
+| c15 | Identitet | 10/10 | abstract-nouns, concessive-advanced (g03) | 0 errors |
+| c16 | Pomirenje | 10/10 | pluperfect, complex-subordination | 0 errors |
+| c17 | Likovna kritika | 10/10 | descriptive-style, stylistic-devices | 0 errors |
+| c18 | Pozorište | 10/10 | dramatic-dialogue (g03), register-styles | 0 errors |
+| c19 | Analiza medija | 10/10 | stylistic-devices, reported-speech-academic | 0 errors |
+| c20 | Prevođenje | 10/10 | false-friends (g03), register-styles | 0 errors |
+| c21 | Retorika | 10/10 | stylistic-devices, persuasive-language, rhetoric (g03) | 0 errors |
+| c22 | Urbana kultura | 10/10 | colloquial-style, slang (g03) | 0 errors |
+| c23 | Religija i društvo | 10/10 | abstract-nouns, argument-structure | 0 errors |
+| c24 | Naučna fantastika | 10/10 | future-exact, conditional-past | 0 errors |
+| c25 | Pedagogija | 10/10 | academic-style, hedging | 0 errors |
+| c26 | Porodično pravo | 10/10 | legal-style, gender-sensitive-language | 0 errors |
+| c27 | Putopis | 10/10 | descriptive-style, narrative-perspective | 0 errors |
+| c28 | Digitalna kultura | 10/10 | neologisms, colloquial-style | 0 errors |
+| c29 | Društvena psihologija | 10/10 | hedging, cause-effect | 0 errors |
+| c30 | Kulturno naslijeđe | 10/10 | passive-biti, descriptive-style | 0 errors |
+| c31 | Ironija | 10/10 | wordplay, idioms | 0 errors |
+| c32 | Međunarodni odnosi | 10/10 | diplomatic-language, nominalisation | 0 errors |
+| c33 | Jezik i misao | 10/10 | complex-subordination, abstract-nouns | 0 errors |
+| c34 | Budućnost rada | 10/10 | hedging, future-exact | 0 errors |
+| c35 | Održivi život | 10/10 | argument-structure, conditional-past | 0 errors |
+| c36 | Film i društvo | 10/10 | narrative-perspective, stylistic-devices | 0 errors |
+| c37 | Zdravstvena politika | 10/10 | nominalisation, argument-structure | 0 errors |
+| c38 | Bosanski kroz registre | 10/10 | register-styles, stylistic-devices | 0 errors |
+| c39 | Završni projekat | 10/10 | academic-style, rhetoric | 0 errors |
+| c40 | Ponavljanje C1 | 10/10 | register-styles, complex-subordination, stylistic-devices | 0 errors |
+<!-- C1-ROWS -->
+
+C1 totals (2026-12-23): 400 lessons, 1,918 exercises (≈4.8 per lesson), 66 distinct exercise types, 44 readings,
+1,024 new C1 vocabulary items (5,132 total minus 4,108 from A1–B2), 26 new C1 grammar topics (175 grammar files in total).
+Validator: `npx tsx content/validate.ts --lang bs` → 0 errors, 0 warnings; `npx tsx content/build.ts` succeeds.
+Open: native-speaker review of all C1 content (see REVIEW_NOTES.md → C1).

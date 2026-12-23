@@ -1,0 +1,148 @@
+{
+  "id": "bs-g-narrative-perspective",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "style",
+  "title": {
+    "en": "Narrative perspective: ja-pripovijedanje, sveznajući pripovjedač, slobodni neupravni govor",
+    "de": "Erzählperspektive",
+    "tr": "Anlatı bakış açısı"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Who tells the story and what can they know?**\n\n| perspective | Bosnian term | features |\n|---|---|---|\n| first person | *ja-pripovijedanje, pripovjedač u prvom licu* | subjective, close, possibly unreliable |\n| third person, omniscient | *sveznajući pripovjedač* | knows all thoughts, comments, may judge |\n| third person, limited | *personalni pripovjedač* | sees through one character |\n| second person | *ti-pripovijedanje* | rare, creates intimacy or accusation |\n\n**Free indirect speech** (*slobodni neupravni govor*) keeps the third person and the past tense but adopts the character’s words, exclamations and questions: *Opet je kasnio. Pa šta, neka ga čeka!*\n\n**Signals of unreliability:** self-justification (*valjda, tako bar kažem sebi*), contradictions, gaps (*prešućivanje*), excessive certainty.\n\n**Tenses:** a past narrative may switch to the **historical present** for vividness (*Ulazim u sobu i vidim …*). Literary texts may use aorist and imperfect. When analysing, name the perspective **and** its effect: *Prvo lice stvara blizinu, ali i sumnju.*",
+    "de": "**Wer erzählt, und was kann er wissen?** Ich-Erzählung (subjektiv, evtl. unzuverlässig), allwissender Erzähler, personaler Erzähler, selten Du-Erzählung. **Erlebte Rede** (*slobodni neupravni govor*): dritte Person, Vergangenheit, aber Worte und Ausrufe der Figur: *Opet je kasnio. Pa šta, neka ga čeka!* Signale der Unzuverlässigkeit: Selbstrechtfertigung (*valjda*), Widersprüche, Lücken. Historisches Präsens für Lebendigkeit. Analyse: Perspektive **und** Wirkung benennen.",
+    "tr": "**Kim anlatıyor, ne bilebilir?** Birinci şahıs (öznel, güvenilmez olabilir), her şeyi bilen anlatıcı, tek karaktere bağlı anlatıcı, nadiren ikinci şahıs. **Serbest dolaylı anlatım** (*slobodni neupravni govor*): üçüncü şahıs ve geçmiş zaman korunur ama karakterin sözleri ve ünlemleri kullanılır: *Opet je kasnio. Pa šta, neka ga čeka!* Güvenilmezlik işaretleri: kendini haklı çıkarma (*valjda*), çelişkiler, boşluklar. Canlılık için anlatı şimdiki zamanı. Çözümlemede bakış açısını **ve** etkisini belirtin."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Free indirect speech",
+        "de": "Erlebte Rede",
+        "tr": "Serbest dolaylı anlatım"
+      },
+      "body": {
+        "en": "Third person + character’s voice.",
+        "de": "Dritte Person + Stimme der Figur.",
+        "tr": "Üçüncü şahıs + karakterin sesi."
+      },
+      "examples": [
+        {
+          "t": "Pogledala je pismo. Zar opet on? Nikad mu neće oprostiti.",
+          "translations": {
+            "en": "She looked at the letter. Him again? She would never forgive him.",
+            "de": "Sie sah den Brief an. Schon wieder er? Nie würde sie ihm verzeihen.",
+            "tr": "Mektuba baktı. Yine mi o? Onu asla affetmeyecekti."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Historical present",
+        "de": "Historisches Präsens",
+        "tr": "Anlatı şimdiki zamanı"
+      },
+      "body": {
+        "en": "Present tense inside a past story for immediacy.",
+        "de": "Präsens in einer Vergangenheitserzählung.",
+        "tr": "Geçmiş anlatıda canlılık için şimdiki zaman."
+      },
+      "examples": [
+        {
+          "t": "Bilo je kasno. Otvaram vrata, a u hodniku – niko.",
+          "translations": {
+            "en": "It was late. I open the door, and in the hallway – nobody.",
+            "de": "Es war spät. Ich öffne die Tür, und im Flur – niemand.",
+            "tr": "Geç olmuştu. Kapıyı açıyorum, koridorda – kimse yok."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Mixing persons accidentally: „Ušla sam u sobu i ona je sjela.“ (same person)",
+      "right": "Ušla sam u sobu i sjela.",
+      "explanation": {
+        "en": "Keep the narrator’s person consistent.",
+        "de": "Person konsistent halten.",
+        "tr": "Şahsı tutarlı tutun."
+      }
+    },
+    {
+      "wrong": "Calling every first-person narrator unreliable",
+      "right": "Look for signals: contradictions, self-justification.",
+      "explanation": {
+        "en": "First person ≠ unreliable by default.",
+        "de": "Ich-Form ist nicht automatisch unzuverlässig.",
+        "tr": "Birinci şahıs kendiliğinden güvenilmez değildir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence contains free indirect speech?",
+        "de": "Welcher Satz enthält erlebte Rede?",
+        "tr": "Hangisi serbest dolaylı anlatım?"
+      },
+      "options": [
+        "Sjeo je za sto. Koliko još mora čekati, za ime Boga?",
+        "Rekao je: „Koliko još moram čekati?“",
+        "Pitao je koliko još mora čekati."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Third person: “Nisam znala šta da kažem.” →",
+        "de": "Dritte Person:",
+        "tr": "Üçüncü şahıs:"
+      },
+      "answers": [
+        "Nije znala šta da kaže."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "signals of unreliability",
+            "de": "Signale der Unzuverlässigkeit",
+            "tr": "güvenilmezlik işaretleri"
+          },
+          "items": [
+            "valjda",
+            "tako bar kažem sebi",
+            "nije važno šta sam tada mislio"
+          ]
+        },
+        {
+          "label": {
+            "en": "neutral narration",
+            "de": "neutrales Erzählen",
+            "tr": "tarafsız anlatım"
+          },
+          "items": [
+            "Bilo je osam sati.",
+            "Voz je kasnio.",
+            "Ušla je u sobu."
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-narrative-tenses",
+    "bs-g-literary-style",
+    "bs-g-colloquial-style",
+    "bs-g-reported-speech-advanced"
+  ]
+}

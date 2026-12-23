@@ -1,0 +1,230 @@
+{
+  "id": "en-c1-c18-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Risiko und Wahrscheinlichkeit: relatives und absolutes Risiko, Wahrscheinlichkeit, Konsens, Irrglaube.",
+    "tr": "Risk ve olasılık: göreli ve mutlak risk, olasılık, uzlaşı, yanlış kanı.",
+    "bs": "Rizik i vjerovatnoća: relativni i apsolutni rizik, vjerovatnoća, konsenzus, zabluda."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-relative-risk",
+      "t": "relative risk",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "relatives Risiko"
+        ],
+        "tr": [
+          "göreli risk"
+        ],
+        "bs": [
+          "relativni rizik"
+        ]
+      },
+      "example": {
+        "t": "A 50% increase in relative risk may sound alarming.",
+        "translations": {
+          "de": "Ein Anstieg des relativen Risikos um 50 % kann alarmierend klingen.",
+          "tr": "Göreli riskte %50 artış kulağa endişe verici gelebilir.",
+          "bs": "Povećanje relativnog rizika od 50 % može zvučati alarmantno."
+        }
+      },
+      "register": "technical",
+      "topic": "science-communication"
+    },
+    {
+      "id": "en-v-absolute-risk",
+      "t": "absolute risk",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "absolutes Risiko"
+        ],
+        "tr": [
+          "mutlak risk"
+        ],
+        "bs": [
+          "apsolutni rizik"
+        ]
+      },
+      "example": {
+        "t": "The absolute risk rose from two in a thousand to three in a thousand.",
+        "translations": {
+          "de": "Das absolute Risiko stieg von zwei auf drei von tausend.",
+          "tr": "Mutlak risk binde ikiden binde üçe çıktı.",
+          "bs": "Apsolutni rizik porastao je s dva na tri od hiljadu."
+        }
+      },
+      "register": "technical",
+      "topic": "science-communication"
+    },
+    {
+      "id": "en-v-misconception",
+      "t": "misconception",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Irrglaube",
+          "Fehlvorstellung"
+        ],
+        "tr": [
+          "yanlış kanı"
+        ],
+        "bs": [
+          "zabluda",
+          "pogrešno shvatanje"
+        ]
+      },
+      "ipa": "/ˌmɪskənˈsɛpʃən/",
+      "example": {
+        "t": "It is a common misconception that we only use 10% of our brains.",
+        "translations": {
+          "de": "Es ist ein verbreiteter Irrglaube, dass wir nur 10 % unseres Gehirns nutzen.",
+          "tr": "Beynimizin yalnızca %10'unu kullandığımız yaygın bir yanlış kanıdır.",
+          "bs": "Česta je zabluda da koristimo samo 10 % mozga."
+        }
+      },
+      "register": "neutral",
+      "topic": "science-communication"
+    },
+    {
+      "id": "en-v-scientific-consensus",
+      "t": "scientific consensus",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "wissenschaftlicher Konsens"
+        ],
+        "tr": [
+          "bilimsel uzlaşı"
+        ],
+        "bs": [
+          "naučni konsenzus"
+        ]
+      },
+      "example": {
+        "t": "There is a strong scientific consensus on the safety of this vaccine.",
+        "translations": {
+          "de": "Es gibt einen starken wissenschaftlichen Konsens über die Sicherheit dieses Impfstoffs.",
+          "tr": "Bu aşının güvenliği konusunda güçlü bir bilimsel uzlaşı var.",
+          "bs": "Postoji snažan naučni konsenzus o sigurnosti ove vakcine."
+        }
+      },
+      "register": "neutral",
+      "topic": "science-communication"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-likelihood",
+    "en-v-consensus",
+    "en-v-layperson"
+  ],
+  "sentences": [
+    {
+      "t": "The headline reported the relative risk but not the absolute risk.",
+      "translations": {
+        "de": [
+          "Die Schlagzeile nannte das relative, aber nicht das absolute Risiko."
+        ],
+        "tr": [
+          "Başlık göreli riski verdi ama mutlak riski vermedi."
+        ],
+        "bs": [
+          "Naslov je naveo relativni, ali ne i apsolutni rizik."
+        ]
+      },
+      "focus": "the absolute risk"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "relative risk",
+          "right": "how much more or less likely something is compared with a baseline"
+        },
+        {
+          "left": "absolute risk",
+          "right": "the actual chance of something happening"
+        },
+        {
+          "left": "likelihood",
+          "right": "how probable something is"
+        },
+        {
+          "left": "misconception",
+          "right": "a widely held but wrong belief"
+        },
+        {
+          "left": "scientific consensus",
+          "right": "general agreement among experts in a field"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "A risk rises from 1 in 10,000 to 2 in 10,000. Which statement is accurate?",
+      "options": [
+        "The relative risk has doubled, but the absolute risk is still very small.",
+        "The absolute risk has doubled to 50%.",
+        "Most people will now be affected.",
+        "The risk has not changed."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "In all ___, the side effect is extremely rare. It is a common ___ that cold weather causes colds.",
+      "translation": {
+        "de": "Aller Wahrscheinlichkeit nach ist die Nebenwirkung äußerst selten. Es ist ein verbreiteter Irrglaube, dass kaltes Wetter Erkältungen verursacht.",
+        "tr": "Büyük ihtimalle yan etki son derece nadir. Soğuk havanın soğuk algınlığına yol açtığı yaygın bir yanlış kanıdır.",
+        "bs": "Po svoj prilici, nuspojava je izuzetno rijetka. Česta je zabluda da hladno vrijeme uzrokuje prehladu."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "likelihood",
+            "probability"
+          ]
+        },
+        {
+          "answers": [
+            "misconception",
+            "myth"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "\"There is a broad scientific consensus that human activity is warming the climate.\" What does this mean?",
+      "options": [
+        "Most experts in the field agree.",
+        "All scientists disagree.",
+        "Only one study has found this.",
+        "The public has voted on it."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "de": "Wie nennt man die tatsächliche Wahrscheinlichkeit, dass etwas passiert (im Gegensatz zum relativen Risiko)? (zwei Wörter)",
+        "tr": "Bir şeyin gerçekte olma olasılığına (göreli riskin aksine) ne denir? (iki kelime)",
+        "bs": "Kako se zove stvarna vjerovatnoća da se nešto desi (za razliku od relativnog rizika)? (dvije riječi)"
+      },
+      "answers": [
+        "absolute risk"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

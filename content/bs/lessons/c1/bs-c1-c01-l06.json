@@ -1,0 +1,309 @@
+{
+  "id": "bs-c1-c01-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Consultations with a thesis supervisor: deadlines, topic registration, plagiarism.",
+    "de": "Sprechstunde beim Betreuer: Fristen, Themenanmeldung, Plagiat.",
+    "tr": "Tez danışmanıyla görüşme: süreler, konu kaydı, intihal."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-konsultacije",
+      "t": "konsultacije",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "office hours",
+          "consultation"
+        ],
+        "de": [
+          "die Sprechstunde",
+          "Sprechstunde"
+        ],
+        "tr": [
+          "görüşme saati",
+          "danışma"
+        ]
+      },
+      "notes": {
+        "en": "Plural only.",
+        "de": "Nur Plural.",
+        "tr": "Yalnızca çoğul."
+      }
+    },
+    {
+      "id": "bs-v-prijava-teme",
+      "t": "prijava teme",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "prijave tema",
+      "translations": {
+        "en": [
+          "topic registration",
+          "thesis proposal"
+        ],
+        "de": [
+          "die Themenanmeldung",
+          "Themenanmeldung"
+        ],
+        "tr": [
+          "konu başvurusu"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-preraditi",
+      "t": "preraditi",
+      "pos": "verb",
+      "forms": {
+        "1sg": "preradim",
+        "3pl": "prerade",
+        "perfekat-m": "preradio"
+      },
+      "translations": {
+        "en": [
+          "to rework",
+          "to revise"
+        ],
+        "de": [
+          "überarbeiten"
+        ],
+        "tr": [
+          "yeniden işlemek",
+          "elden geçirmek"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-plagijat",
+      "t": "plagijat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "plagijati",
+      "translations": {
+        "en": [
+          "plagiarism"
+        ],
+        "de": [
+          "das Plagiat",
+          "Plagiat"
+        ],
+        "tr": [
+          "intihal"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-produziti-c1",
+      "t": "produžiti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "produžim",
+        "3pl": "produže",
+        "perfekat-m": "produžio"
+      },
+      "translations": {
+        "en": [
+          "to extend"
+        ],
+        "de": [
+          "verlängern"
+        ],
+        "tr": [
+          "uzatmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-rok-za-predaju"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Konsultacije",
+      "de": "Sprechstunde",
+      "tr": "Danışman görüşmesi"
+    },
+    "context": {
+      "en": "Master’s student Lejla meets her supervisor, Professor Hadžić (invented).",
+      "de": "Masterstudentin Lejla trifft ihren Betreuer, Prof. Hadžić (erfunden).",
+      "tr": "Yüksek lisans öğrencisi Lejla, danışmanı Prof. Hadžić ile görüşüyor (uydurma)."
+    },
+    "lines": [
+      {
+        "speaker": "Lejla",
+        "t": "Dobar dan, profesore. Hvala što ste me primili izvan termina konsultacija.",
+        "translations": {
+          "en": "Good afternoon, Professor. Thank you for seeing me outside your office hours.",
+          "de": "Guten Tag, Herr Professor. Danke, dass Sie mich außerhalb der Sprechstunde empfangen.",
+          "tr": "İyi günler hocam. Görüşme saatleri dışında beni kabul ettiğiniz için teşekkürler."
+        }
+      },
+      {
+        "speaker": "Prof. Hadžić",
+        "t": "Nema problema. Pročitao sam vašu prijavu teme. Ideja je dobra, ali je preširoka. „Jezik i identitet u BiH“ – o tome se mogu napisati tri disertacije.",
+        "translations": {
+          "en": "No problem. I read your topic proposal. The idea is good but too broad. “Language and identity in BiH” – you could write three dissertations on that.",
+          "de": "Kein Problem. Ich habe Ihre Themenanmeldung gelesen. Die Idee ist gut, aber zu breit – darüber kann man drei Dissertationen schreiben.",
+          "tr": "Sorun değil. Konu başvurunuzu okudum. Fikir iyi ama çok geniş; bu konuda üç doktora tezi yazılabilir."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Razumijem. Možda bih se mogla ograničiti na jezik u školskim udžbenicima?",
+        "translations": {
+          "en": "I see. Perhaps I could limit myself to the language of school textbooks?",
+          "de": "Verstehe. Vielleicht könnte ich mich auf die Sprache von Schulbüchern beschränken?",
+          "tr": "Anlıyorum. Belki okul ders kitaplarındaki dille sınırlayabilirim?"
+        }
+      },
+      {
+        "speaker": "Prof. Hadžić",
+        "t": "To je već mnogo bolje. I još nešto: u poglavlju o teoriji dva pasusa su gotovo doslovno preuzeta iz jednog članka, bez navođenja izvora. To se smatra plagijatom, čak i ako nije namjerno.",
+        "translations": {
+          "en": "That’s much better. And one more thing: in the theory chapter, two paragraphs are taken almost word for word from an article without citing the source. That counts as plagiarism, even if it isn’t intentional.",
+          "de": "Viel besser. Und noch etwas: Im Theoriekapitel sind zwei Absätze fast wörtlich ohne Quellenangabe übernommen. Das gilt als Plagiat, auch wenn es nicht absichtlich ist.",
+          "tr": "Bu çok daha iyi. Bir şey daha: kuram bölümünde iki paragraf neredeyse kelimesi kelimesine kaynak gösterilmeden alınmış. Kasıtlı olmasa bile bu intihal sayılır."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Izvinjavam se, to su bile moje bilješke koje sam zaboravila preraditi. Hoću li sve stići do roka za predaju?",
+        "translations": {
+          "en": "I apologise, those were my notes that I forgot to rework. Will I manage everything by the submission deadline?",
+          "de": "Entschuldigung, das waren Notizen, die ich vergessen habe zu überarbeiten. Schaffe ich alles bis zur Abgabefrist?",
+          "tr": "Özür dilerim, onlar yeniden yazmayı unuttuğum notlarımdı. Her şeyi teslim tarihine yetiştirebilir miyim?"
+        }
+      },
+      {
+        "speaker": "Prof. Hadžić",
+        "t": "Ako ne stignete, možete podnijeti zahtjev da se rok produži. Ali bolje je da radite sedmično i da mi šaljete poglavlja na vrijeme.",
+        "translations": {
+          "en": "If you don’t, you can apply for an extension. But it’s better to work weekly and send me chapters on time.",
+          "de": "Wenn nicht, können Sie eine Verlängerung beantragen. Besser aber wöchentlich arbeiten und Kapitel rechtzeitig schicken.",
+          "tr": "Yetişmezse sürenin uzatılması için başvurabilirsiniz. Ama haftalık çalışıp bölümleri zamanında göndermeniz daha iyi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is the professor’s first criticism?",
+        "de": "Was kritisiert der Professor zuerst?",
+        "tr": "Hocanın ilk eleştirisi ne?"
+      },
+      "options": [
+        {
+          "en": "the topic is too broad",
+          "de": "das Thema ist zu breit",
+          "tr": "konu çok geniş"
+        },
+        {
+          "en": "the text is too short",
+          "de": "der Text ist zu kurz",
+          "tr": "metin çok kısa"
+        },
+        {
+          "en": "the student is late",
+          "de": "die Studentin ist spät",
+          "tr": "öğrenci geç kaldı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How does the professor describe unintentional copying?",
+        "de": "Wie bewertet er unabsichtliches Abschreiben?",
+        "tr": "Kasıtsız kopyalamayı nasıl değerlendiriyor?"
+      },
+      "options": [
+        {
+          "en": "still plagiarism",
+          "de": "trotzdem Plagiat",
+          "tr": "yine de intihal"
+        },
+        {
+          "en": "acceptable in notes",
+          "de": "in Notizen akzeptabel",
+          "tr": "notlarda kabul edilebilir"
+        },
+        {
+          "en": "not important",
+          "de": "unwichtig",
+          "tr": "önemsiz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Lejla: Hvala što ste me primili ___ termina konsultacija.",
+      "options": [
+        "izvan",
+        "između",
+        "uprkos"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Complete the dialogue.",
+        "de": "Ergänze den Dialog.",
+        "tr": "Diyaloğu tamamlayın."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Ask your supervisor for a two-week extension. Give a reason, propose a plan and accept a condition.",
+        "de": "Bitte deinen Betreuer um zwei Wochen Verlängerung.",
+        "tr": "Danışmanınızdan iki haftalık uzatma isteyin."
+      },
+      "turns": [
+        {
+          "speaker": "Mentorica",
+          "t": "Izvolite, o čemu ste htjeli razgovarati?",
+          "translations": {
+            "en": "Go ahead, what did you want to talk about?",
+            "de": "Bitte, worüber wollten Sie sprechen?",
+            "tr": "Buyurun, ne hakkında konuşmak istediniz?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Htjela bih zamoliti da mi se rok za predaju produži za dvije sedmice, jer je prikupljanje podataka potrajalo duže od planiranog.",
+            "Daj mi još dvije sedmice.",
+            "Rok je glup."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Mentorica",
+          "t": "U redu, ali do petka mi pošaljite plan preostalog rada.",
+          "translations": {
+            "en": "All right, but send me a plan of the remaining work by Friday.",
+            "de": "In Ordnung, aber schicken Sie mir bis Freitag einen Plan.",
+            "tr": "Tamam ama cumaya kadar kalan çalışmanın planını gönderin."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

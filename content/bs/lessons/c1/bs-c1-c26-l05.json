@@ -1,0 +1,221 @@
+{
+  "id": "bs-c1-c26-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Legal conditionals: u slučaju da, ukoliko, ako … ne, pod uslovom da.",
+    "de": "Rechtliche Bedingungssätze.",
+    "tr": "Hukuki koşul cümleleri."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ukoliko-nije-drugacije-odredjeno",
+      "t": "ukoliko nije drugačije određeno",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "unless otherwise specified"
+        ],
+        "de": [
+          "sofern nicht anders bestimmt"
+        ],
+        "tr": [
+          "aksi belirtilmedikçe"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-u-slucaju-da",
+    "bs-v-pod-uslovom-da"
+  ],
+  "sentences": [
+    {
+      "t": "U slučaju da roditelji ne postignu sporazum, o izdržavanju odlučuje sud.",
+      "translations": {
+        "en": [
+          "In the event that the parents do not reach an agreement, the court decides on maintenance.",
+          "In the event that the parents don't reach an agreement, the court decides on maintenance."
+        ],
+        "de": [
+          "Für den Fall, dass die Eltern sich nicht einigen …"
+        ],
+        "tr": [
+          "Ebeveynler anlaşmaya varamazsa nafakaya mahkeme karar verir."
+        ]
+      },
+      "focus": "U slučaju da"
+    },
+    {
+      "t": "Dijete može putovati s jednim roditeljem pod uslovom da drugi roditelj da pisanu saglasnost.",
+      "translations": {
+        "en": [
+          "The child may travel with one parent provided that the other parent gives written consent."
+        ],
+        "de": [
+          "… unter der Bedingung schriftlicher Zustimmung."
+        ],
+        "tr": [
+          "Çocuk, diğer ebeveynin yazılı onay vermesi şartıyla bir ebeveynle seyahat edebilir."
+        ]
+      },
+      "focus": "pod uslovom da"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-legal-style",
+    "summary": {
+      "en": "Legal conditions are expressed with: ako / ukoliko + present (general rule: Ukoliko roditelj ne plaća …), u slučaju da + present (contingency: U slučaju da se roditelji ne dogovore …), pod uslovom da (proviso), osim ako / izuzev ako (exception), ukoliko nije drugačije određeno (default clause). Consequences use the present tense with obligation or authority: sud odlučuje, roditelj je dužan, organ može. Avoid the colloquial kad bi … in legal texts. Nominal variants: u slučaju nepostizanja sporazuma (= u slučaju da se sporazum ne postigne).",
+      "de": "Rechtliche Bedingungen: ako/ukoliko + Präsens, u slučaju da, pod uslovom da, osim ako, ukoliko nije drugačije određeno; Rechtsfolge im Präsens (sud odlučuje, dužan je). Nominal: u slučaju nepostizanja sporazuma.",
+      "tr": "Hukuki koşullar: ako/ukoliko + şimdiki zaman, u slučaju da, pod uslovom da, osim ako, ukoliko nije drugačije određeno; sonuç şimdiki zamanda (sud odlučuje, dužan je). İsim biçimi: u slučaju nepostizanja sporazuma."
+    },
+    "examples": [
+      {
+        "t": "U slučaju nepostizanja sporazuma, odluku donosi nadležni sud.",
+        "translations": {
+          "en": "If no agreement is reached, the competent court decides.",
+          "de": "Bei Nichteinigung entscheidet das zuständige Gericht.",
+          "tr": "Anlaşma sağlanamaması durumunda kararı yetkili mahkeme verir."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Nominal: “U slučaju da roditelj ne plati izdržavanje …” → U slučaju ___ …",
+        "de": "Nominal.",
+        "tr": "İsim biçimi."
+      },
+      "answers": [
+        "U slučaju neplaćanja izdržavanja …",
+        "U slučaju neplaćanja izdržavanja"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ nije drugačije određeno, dijete živi s majkom, ___ uslovom da je to u njegovom interesu.",
+      "translation": {
+        "en": "Unless otherwise determined, the child lives with the mother, provided that this is in its interest.",
+        "de": "Sofern nicht anders bestimmt …",
+        "tr": "Aksi belirlenmedikçe çocuk annesiyle yaşar, bunun onun yararına olması şartıyla."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Ukoliko"
+          ],
+          "options": [
+            "Ukoliko",
+            "Ukoliko da",
+            "Kad bi"
+          ]
+        },
+        {
+          "answers": [
+            "pod"
+          ],
+          "options": [
+            "pod",
+            "na",
+            "u"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which fits a legal text?",
+        "de": "Was passt in einen Rechtstext?",
+        "tr": "Hukuk metnine hangisi uyar?"
+      },
+      "options": [
+        "Ukoliko roditelj ne izvršava obavezu, sud može izreći mjeru.",
+        "Kad bi roditelj ne plaćao, sud bi možda nešto uradio.",
+        "Ako tata ne plati, ide na sud, ono."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "condition",
+            "de": "Bedingung",
+            "tr": "koşul"
+          },
+          "items": [
+            "ako",
+            "ukoliko",
+            "u slučaju da"
+          ]
+        },
+        {
+          "label": {
+            "en": "proviso",
+            "de": "Vorbehalt",
+            "tr": "şart"
+          },
+          "items": [
+            "pod uslovom da",
+            "uz uslov da"
+          ]
+        },
+        {
+          "label": {
+            "en": "exception",
+            "de": "Ausnahme",
+            "tr": "istisna"
+          },
+          "items": [
+            "osim ako",
+            "izuzev ako"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In the event that the parents do not reach an agreement, the court decides on maintenance.”",
+        "de": "Ordne: „Für den Fall, dass die Eltern sich nicht einigen …“",
+        "tr": "Sıralayın: “Ebeveynler anlaşmaya varamazsa nafakaya mahkeme karar verir.”"
+      },
+      "items": [
+        "U",
+        "slučaju",
+        "da",
+        "roditelji",
+        "ne",
+        "postignu",
+        "sporazum,",
+        "o",
+        "izdržavanju",
+        "odlučuje",
+        "sud."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The child may travel with one parent provided that the other parent gives written consent.”",
+        "de": "Übersetze: „… unter der Bedingung schriftlicher Zustimmung.“",
+        "tr": "Çevirin: “Çocuk, diğer ebeveynin yazılı onay vermesi şartıyla bir ebeveynle seyahat edebilir.”"
+      },
+      "answers": [
+        "Dijete može putovati s jednim roditeljem pod uslovom da drugi roditelj da pisanu saglasnost."
+      ]
+    }
+  ]
+}

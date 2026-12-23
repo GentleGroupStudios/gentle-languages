@@ -1,0 +1,221 @@
+{
+  "id": "tr-c1-c07-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Writing: analysing long words – a step-by-step morphological breakdown and a short explanatory text.",
+    "de": "Schreiben: lange Wörter analysieren.",
+    "bs": "Pisanje: analiza dugih riječi."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-bilesen",
+      "t": "bileşen",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "component"
+        ],
+        "de": [
+          "der Bestandteil",
+          "Bestandteil"
+        ],
+        "bs": [
+          "sastavni dio",
+          "komponenta"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-turemis",
+      "t": "türemiş",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "derived"
+        ],
+        "de": [
+          "abgeleitet"
+        ],
+        "bs": [
+          "izveden"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-unlu-uyumu",
+      "t": "ünlü uyumu",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "vowel harmony"
+        ],
+        "de": [
+          "die Vokalharmonie"
+        ],
+        "bs": [
+          "vokalna harmonija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-edilgen",
+    "tr-v-ettirgen",
+    "tr-v-donuslu",
+    "tr-v-istes"
+  ],
+  "sentences": [
+    {
+      "t": "Bu bileşik kelimenin bileşenlerini tek tek ayırın.",
+      "translations": {
+        "en": [
+          "Separate the components of this compound word one by one."
+        ],
+        "de": [
+          "Zerlegen Sie die Bestandteile."
+        ],
+        "bs": [
+          "Razdvojite sastavne dijelove ove složenice jedan po jedan."
+        ]
+      },
+      "focus": "bileşenlerini"
+    },
+    {
+      "t": "\"Bilgisayar\" kelimesi \"bilgi\" ve \"saymak\"tan türemiş bir kelimedir.",
+      "translations": {
+        "en": [
+          "\"Bilgisayar\" is a word derived from \"bilgi\" and \"saymak\"."
+        ],
+        "de": [
+          "„bilgisayar“ ist abgeleitet."
+        ],
+        "bs": [
+          "„Bilgisayar“ je riječ izvedena od „bilgi“ i „saymak“."
+        ]
+      },
+      "focus": "türemiş"
+    },
+    {
+      "t": "Ünlü uyumu, eklerin hangi ünlüyle kullanılacağını belirler.",
+      "translations": {
+        "en": [
+          "Vowel harmony determines which vowel the suffixes take."
+        ],
+        "de": [
+          "Die Vokalharmonie bestimmt die Vokale."
+        ],
+        "bs": [
+          "Vokalna harmonija određuje koji će samoglasnik imati nastavci."
+        ]
+      },
+      "focus": "Ünlü uyumu"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the analysis of \"anlaşılamayacaklarından\".",
+        "de": "Ordne die Analyse.",
+        "bs": "Poredaj analizu."
+      },
+      "items": [
+        "Kök: anla- (anlamak)",
+        "-ş-: işteş/türetme → anlaş-",
+        "-ıl-: edilgen → anlaşıl-",
+        "-ama-: yeterliliğin olumsuzu",
+        "-yacak-: gelecek zaman sıfat-fiili",
+        "-lar-ı-ndan: çoğul, iyelik ve ayrılma"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "\"Avrupalılaştıramadıklarımızdan\" – what is the root?",
+        "de": "Was ist die Wurzel?",
+        "bs": "Šta je korijen?"
+      },
+      "options": [
+        "Avrupa",
+        "Avrupalı",
+        "laştır"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "göz + -lIk → göz___ · göz + -lIk + -çI → göz___ · göz + -lIk + -çI + -lIk → gözlükçü___",
+      "blanks": [
+        {
+          "answers": [
+            "lük"
+          ],
+          "options": [
+            "lük",
+            "lik",
+            "luk"
+          ]
+        },
+        {
+          "answers": [
+            "lükçü"
+          ],
+          "options": [
+            "lükçü",
+            "lükçi",
+            "lukçu"
+          ]
+        },
+        {
+          "answers": [
+            "lük"
+          ],
+          "options": [
+            "lük",
+            "lik",
+            "luk"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Choose one long word (e.g. \"güzelleştirebileceklerimizden\", \"yaptırılmayacakmış\" or one you find) and write a clear explanation (100–130 words) for an A2 learner: root, each suffix in order with its function, vowel harmony, and a natural translation.",
+        "de": "Erkläre ein langes Wort (100–130 Wörter).",
+        "bs": "Objasni dugu riječ (100–130 riječi)."
+      },
+      "minWords": 100,
+      "maxWords": 130,
+      "rubric": [
+        "clarity",
+        "structure",
+        "task"
+      ],
+      "modelAnswer": "\"Güzelleştirebileceklerimizden\" kelimesi ilk bakışta korkutucu görünüyor, ama adım adım çözümleyebiliriz. Kök \"güzel\" (lijep), bir sıfat. \"-leş-\" eki sıfattan fiil yapar: \"güzelleşmek\" (postati lijep). \"-tir-\" ettirgen ekidir: \"güzelleştirmek\" (uljepšati). \"-ebil-\" yeterlilik bildirir: \"güzelleştirebilmek\" (moći uljepšati). \"-ecek\" gelecek zaman sıfat-fiilidir; \"-ler\" çoğul, \"-imiz\" birinci çoğul iyelik, \"-den\" ise ayrılma durumudur. Bütün eklerde ince ünlüler var, çünkü kökteki ünlüler \"ü\" ve \"e\"; bu ünlü uyumunun sonucudur. Doğal bir çeviri: \"od onih koje ćemo moći uljepšati\". Görüldüğü gibi uzun bir Türkçe kelime, çoğu zaman bütün bir Boşnakça ifadeye karşılık gelir.",
+      "checklist": [
+        {
+          "en": "root + each suffix",
+          "de": "Wurzel + jedes Suffix",
+          "bs": "korijen + svaki nastavak"
+        },
+        {
+          "en": "vowel harmony",
+          "de": "Vokalharmonie",
+          "bs": "vokalna harmonija"
+        },
+        {
+          "en": "translation",
+          "de": "Übersetzung",
+          "bs": "prijevod"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "bs-c1-c14-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Defend a policy in front of critics: concede, counter, reaffirm.",
+    "de": "Eine Politik verteidigen.",
+    "tr": "Bir politikayı savunun."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-to-je-opravdana-zabrinutost-ali",
+      "t": "to je opravdana zabrinutost, ali",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that is a justified concern, but"
+        ],
+        "de": [
+          "das ist eine berechtigte Sorge, aber"
+        ],
+        "tr": [
+          "bu haklı bir endişe, ama"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ostajem-pri-stavu-da",
+      "t": "ostajem pri stavu da",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "I maintain that"
+        ],
+        "de": [
+          "ich bleibe dabei, dass"
+        ],
+        "tr": [
+          "… görüşümü koruyorum"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "To je opravdana zabrinutost, ali ostajem pri stavu da je cijena nečinjenja veća.",
+      "translations": {
+        "en": [
+          "That is a justified concern, but I maintain that the cost of doing nothing is higher.",
+          "That's a justified concern, but I maintain that the cost of doing nothing is higher."
+        ],
+        "de": [
+          "Das ist eine berechtigte Sorge, aber ich bleibe dabei, dass Nichtstun teurer ist."
+        ],
+        "tr": [
+          "Bu haklı bir endişe ama hiçbir şey yapmamanın bedelinin daha yüksek olduğu görüşümü koruyorum."
+        ]
+      },
+      "focus": "ostajem pri stavu da"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Defend the policy brief from lesson 8 against two critics. Concede one point each time, then counter.",
+        "de": "Verteidige das Policy Brief gegen Kritik.",
+        "tr": "Politika notunu eleştirilere karşı savunun."
+      },
+      "turns": [
+        {
+          "speaker": "Kritičar 1",
+          "t": "Vaše subvencije će isprazniti gradski budžet.",
+          "translations": {
+            "en": "Your subsidies will empty the city budget.",
+            "de": "Ihre Subventionen leeren den Haushalt.",
+            "tr": "Teşvikleriniz şehir bütçesini boşaltacak."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Kritičarka 2",
+          "t": "Ljudi neće htjeti mijenjati grijanje, navikli su na ugalj.",
+          "translations": {
+            "en": "People won’t want to change their heating, they are used to coal.",
+            "de": "Die Leute sind an Kohle gewöhnt.",
+            "tr": "İnsanlar ısınmayı değiştirmek istemez, kömüre alışkınlar."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "A critic says: “Ovo je preskupo.” The best defence:",
+        "de": "Beste Verteidigung?",
+        "tr": "En iyi savunma?"
+      },
+      "options": [
+        "Trošak jeste visok, ali ostajem pri stavu da je cijena nečinjenja – u zdravlju i novcu – veća.",
+        "Niste u pravu, tačka.",
+        "Pa šta ako je skupo?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "To je opravdana zabrinutost, ali ostajem pri stavu da je cijena nečinjenja veća."
+    }
+  ]
+}

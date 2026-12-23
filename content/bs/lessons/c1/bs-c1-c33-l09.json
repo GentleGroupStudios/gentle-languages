@@ -1,0 +1,130 @@
+{
+  "id": "bs-c1-c33-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Discuss multilingualism in a panel.",
+    "de": "Über Mehrsprachigkeit diskutieren.",
+    "tr": "Çok dilliliği tartışın."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-nadovezujuci-se-na",
+      "t": "nadovezujući se na",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "following on from"
+        ],
+        "de": [
+          "anknüpfend an"
+        ],
+        "tr": [
+          "… -e ek olarak"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-ako-smijem-dodati",
+      "t": "ako smijem dodati",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "if I may add"
+        ],
+        "de": [
+          "wenn ich ergänzen darf"
+        ],
+        "tr": [
+          "ekleyebilirsem"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Nadovezujući se na ono što je kolegica rekla, želim dodati jedan primjer.",
+      "translations": {
+        "en": [
+          "Following on from what my colleague said, I’d like to add an example.",
+          "Following on from what my colleague said, I'd like to add an example."
+        ],
+        "de": [
+          "Anknüpfend an meine Kollegin …"
+        ],
+        "tr": [
+          "Meslektaşımın söylediğine ek olarak bir örnek eklemek istiyorum."
+        ]
+      },
+      "focus": "Nadovezujući se na"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Panel: “Treba li škola podsticati maternje jezike učenika?” Present your view, follow on from another speaker and respond to a sceptic.",
+        "de": "Podium: Herkunftssprachen fördern?",
+        "tr": "Panel: okul anadilleri desteklemeli mi?"
+      },
+      "turns": [
+        {
+          "speaker": "Moderatorica",
+          "t": "Kakav je vaš stav o tome?",
+          "translations": {
+            "en": "What is your position on this?",
+            "de": "Ihre Haltung?",
+            "tr": "Bu konudaki tutumunuz ne?"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Skeptik",
+          "t": "Škola ima dovoljno posla s jednim jezikom. Ostalo je stvar porodice.",
+          "translations": {
+            "en": "School has enough to do with one language. The rest is the family’s business.",
+            "de": "Schule hat genug mit einer Sprache …",
+            "tr": "Okulun tek dille yeterince işi var. Gerisi ailenin işi."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "How do you politely add to a previous speaker?",
+        "de": "Höflich ergänzen?",
+        "tr": "Önceki konuşmacıya nazikçe ekleme?"
+      },
+      "options": [
+        "Nadovezujući se na ono što je rečeno, ako smijem dodati …",
+        "Pogrešno ste rekli, sad ja.",
+        "Hajde dalje."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Nadovezujući se na ono što je kolegica rekla, želim dodati jedan primjer."
+    }
+  ]
+}

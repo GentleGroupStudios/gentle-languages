@@ -1,0 +1,163 @@
+{
+  "id": "en-c1-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Betonung und Intonation nutzen, um Information hervorzuheben und zu kontrastieren.",
+    "tr": "Bilgiyi vurgulamak ve karşılaştırmak için vurgu ve tonlamayı kullanmak.",
+    "bs": "Koristiti naglasak i intonaciju za isticanje i kontrastiranje informacija."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-enunciate",
+      "t": "enunciate",
+      "pos": "verb",
+      "forms": {
+        "3sg": "enunciates",
+        "past": "enunciated",
+        "pp": "enunciated",
+        "ing": "enunciating"
+      },
+      "translations": {
+        "de": [
+          "deutlich aussprechen",
+          "artikulieren"
+        ],
+        "tr": [
+          "tane tane söylemek"
+        ],
+        "bs": [
+          "jasno izgovarati"
+        ]
+      },
+      "ipa": "/ɪˈnʌnsiˌeɪt/",
+      "example": {
+        "t": "When you give directions on the phone, enunciate the numbers clearly.",
+        "translations": {
+          "de": "Wenn du am Telefon den Weg beschreibst, sprich die Zahlen deutlich aus.",
+          "tr": "Telefonda yol tarif ederken sayıları tane tane söyle.",
+          "bs": "Kad telefonom objašnjavaš put, jasno izgovaraj brojeve."
+        }
+      },
+      "register": "neutral",
+      "topic": "emphasis"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-contrastive",
+    "en-v-intonation",
+    "en-v-stress",
+    "en-v-emphatic"
+  ],
+  "sentences": [
+    {
+      "t": "I asked for the BLUE folder, not the red one.",
+      "translations": {
+        "de": [
+          "Ich habe um den BLAUEN Ordner gebeten, nicht um den roten."
+        ],
+        "tr": [
+          "Kırmızı değil, MAVİ dosyayı istedim."
+        ],
+        "bs": [
+          "Tražio sam PLAVI fascikl, ne crveni."
+        ]
+      },
+      "focus": "BLUE"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "pronunciation",
+      "text": "I said TUESDAY, not Thursday. And it's room FOUR, not fourteen."
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Speaker A: \"So the meeting is on Thursday at four?\" Speaker B: \"No, it's on Thursday at FIVE.\" Which information is B correcting?",
+      "options": [
+        "the time",
+        "the day",
+        "the place",
+        "the topic"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "audioText": "I didn't take your charger. Ask Jonas.",
+      "question": "Listen. What does the speaker mean by stressing \"I\"?",
+      "options": [
+        "Someone else may have done it, but not the speaker.",
+        "The speaker is proud of what they did.",
+        "The speaker is asking a question.",
+        "The speaker is talking about the future."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Correct these three mistakes in a colleague's message, using stress and/or cleft sentences: \"The conference is in Vienna on 12 May, and Dr. Patel is giving the keynote.\" (Correct facts: Vienna → Graz, 12 May → 21 May, Dr. Patel → Dr. Lin.)",
+      "modelAnswer": "Just a few corrections. It's in GRAZ, not Vienna. And it's on the TWENTY-first of May, not the twelfth. Oh, and it isn't Dr. Patel who's giving the keynote – it's Dr. LIN. Dr. Patel is chairing the first panel, I think."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "de": "Am Telefon: Ein Kunde hat deine Angaben falsch verstanden. Korrigiere freundlich mit Betonung.",
+        "tr": "Telefonda: bir müşteri bilgilerinizi yanlış anladı. Vurguyla nazikçe düzeltin.",
+        "bs": "Na telefonu: klijent je pogrešno razumio vaše podatke. Ljubazno ispravite naglaskom."
+      },
+      "turns": [
+        {
+          "speaker": "Customer",
+          "t": "So I need to send the form to you by the fifteenth, right?"
+        },
+        {
+          "speaker": "You",
+          "t": "Almost – the deadline is the FIFTH, not the fifteenth.",
+          "learner": true,
+          "options": [
+            "Almost – the deadline is the FIFTH, not the fifteenth.",
+            "Yes, the fifteenth.",
+            "I have no idea."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Customer",
+          "t": "The fifth? Of next month?"
+        },
+        {
+          "speaker": "You",
+          "t": "No, of THIS month – so in two days. What matters most is the signature.",
+          "learner": true,
+          "options": [
+            "No, of THIS month – so in two days. What matters most is the signature.",
+            "Of next year.",
+            "Maybe."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Customer",
+          "t": "Oh! Thanks for clarifying."
+        },
+        {
+          "speaker": "You",
+          "t": "No problem. I'll enunciate more clearly next time – these numbers do sound very similar.",
+          "learner": true,
+          "options": [
+            "No problem. I'll enunciate more clearly next time – these numbers do sound very similar.",
+            "You should listen better.",
+            "Bye."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

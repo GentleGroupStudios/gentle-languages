@@ -1,0 +1,144 @@
+{
+  "id": "bs-g-false-friends",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "vocabulary",
+  "title": {
+    "en": "False friends and calques: simpatičan, eventualno, aktuelan, ordinacija …",
+    "de": "Falsche Freunde und Lehnübersetzungen",
+    "tr": "Yanıltıcı benzer sözcükler ve öykünmeler"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**False friends** look like words in English, German or Turkish but mean something else:\n\n| Bosnian | means | not |\n|---|---|---|\n| *simpatičan* | nice, likeable | sympathetic (= *saosjećajan*) |\n| *eventualno* | possibly, if need be | eventually (= *na kraju*) |\n| *aktuelan* | current, topical | actual (= *stvaran*) |\n| *ordinacija* | doctor’s surgery | ordination |\n| *gimnazija* | academic secondary school | gym (= *teretana*) |\n| *kompozicija (voza)* | train set | only composition |\n| *rezervisan* | reserved (booked) **and** reserved (shy) | — |\n| *dekan* | dean of a faculty | — |\n| *kompletan* | complete, whole | — |\n\n**German traps:** German *Rat* (advice) vs. Bosnian *rat* (war); German *Akademiker* (graduate) vs. Bosnian *akademik* (member of an academy of sciences).\n\n**Calques** (*kalkovi*) copy foreign structures: *napraviti smisla* (← make sense) instead of *imati smisla*; *uzeti mjesto* (← take place) instead of *održati se*; *na kraju dana* (← at the end of the day) instead of *u konačnici*. Some calques are accepted (*neboder* ← skyscraper); in formal texts editors usually correct the newer ones.",
+    "de": "**Falsche Freunde:** *simpatičan* = nett (nicht mitfühlend), *eventualno* = möglicherweise (nicht schließlich), *aktuelan* = aktuell (nicht tatsächlich), *ordinacija* = Arztpraxis, *gimnazija* = Gymnasium (nicht Fitnessstudio – *teretana*). Deutsche Fallen: *Gift* ≠ *gift*, *Rat* ≠ *rat* (Krieg). **Lehnübersetzungen:** *napraviti smisla* statt *imati smisla*, *uzeti mjesto* statt *održati se*, *na kraju dana* statt *u konačnici*; manche sind akzeptiert (*neboder*).",
+    "tr": "**Yanıltıcı benzerler:** *simpatičan* = sevimli (şefkatli değil), *eventualno* = belki, gerekirse (sonunda değil), *aktuelan* = güncel (gerçek değil), *ordinacija* = muayenehane, *gimnazija* = lise (spor salonu değil – *teretana*). Türkçe kökenli sözcüklerde de anlam kayması olabilir: *ćeif/ćejf* = keyif ama daha çok “istek, kapris”; *sevdah* = özlem, aşk acısı. **Öykünmeler:** *napraviti smisla* yerine *imati smisla*, *uzeti mjesto* yerine *održati se*, *na kraju dana* yerine *u konačnici*."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "eventualno ≠ eventually",
+        "de": "eventualno ≠ eventuell?",
+        "tr": "eventualno"
+      },
+      "body": {
+        "en": "eventualno = possibly / if necessary.",
+        "de": "eventualno = eventuell, gegebenenfalls.",
+        "tr": "eventualno = belki, gerekirse."
+      },
+      "examples": [
+        {
+          "t": "Eventualno možemo pomjeriti sastanak na petak.",
+          "translations": {
+            "en": "We could possibly move the meeting to Friday.",
+            "de": "Eventuell können wir das Treffen auf Freitag verschieben.",
+            "tr": "Gerekirse toplantıyı cumaya alabiliriz."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Calques in formal style",
+        "de": "Lehnübersetzungen im formellen Stil",
+        "tr": "Resmî üslupta öykünmeler"
+      },
+      "body": {
+        "en": "Prefer the established expression.",
+        "de": "Etablierten Ausdruck bevorzugen.",
+        "tr": "Yerleşik ifadeyi tercih edin."
+      },
+      "examples": [
+        {
+          "t": "Konferencija će se održati u Mostaru. (not: uzet će mjesto)",
+          "translations": {
+            "en": "The conference will take place in Mostar.",
+            "de": "Die Konferenz findet in Mostar statt.",
+            "tr": "Konferans Mostar’da yapılacak."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "On je vrlo simpatičan prema žrtvama. (= sympathetic)",
+      "right": "On je vrlo saosjećajan prema žrtvama.",
+      "explanation": {
+        "en": "simpatičan = likeable.",
+        "de": "simpatičan = sympathisch.",
+        "tr": "simpatičan = sevimli."
+      }
+    },
+    {
+      "wrong": "To ne pravi smisla.",
+      "right": "To nema smisla.",
+      "explanation": {
+        "en": "Calque of “make sense”.",
+        "de": "Lehnübersetzung.",
+        "tr": "Öykünme."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "“He eventually agreed.” = On je ___ pristao.",
+      "options": [
+        "na kraju",
+        "eventualno",
+        "aktuelno"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Sastanak će se održati u ponedjeljak.",
+        "Sastanak će uzeti mjesto u ponedjeljak.",
+        "Sastanak će napraviti mjesto u ponedjeljak."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "simpatičan",
+          "right": "drag, prijatan"
+        },
+        {
+          "left": "aktuelan",
+          "right": "savremen, trenutno važan"
+        },
+        {
+          "left": "ordinacija",
+          "right": "ljekarska prostorija"
+        },
+        {
+          "left": "gimnazija",
+          "right": "opća srednja škola"
+        }
+      ],
+      "instruction": {
+        "en": "Match the word and its real meaning.",
+        "de": "Ordne die wirkliche Bedeutung zu.",
+        "tr": "Gerçek anlamıyla eşleştirin."
+      }
+    }
+  ],
+  "related": [
+    "bs-g-register-styles",
+    "bs-g-word-formation-advanced",
+    "bs-g-standard-variants",
+    "bs-g-idioms"
+  ]
+}

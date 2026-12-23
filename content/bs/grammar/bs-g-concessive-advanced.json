@@ -1,0 +1,140 @@
+{
+  "id": "bs-g-concessive-advanced",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "syntax",
+  "title": {
+    "en": "Advanced concession: ma koliko, ma kako, makar, i pored toga što, bez obzira na",
+    "de": "Erweiterte Konzessivsätze",
+    "tr": "İleri düzey ödünleme"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Beyond *iako* and *mada*:**\n\n| form | meaning | example |\n|---|---|---|\n| *ma koliko (god) + present* | however much | *Ma koliko se trudio, ne uspijeva.* |\n| *ma kako / ma ko / ma gdje* | however / whoever / wherever | *Ma kako to zvučalo, istina je.* |\n| *makar (i) + present/perfect* | even if | *Uradit ću to, makar ostao sam.* |\n| *i pored toga što / uprkos tome što* | despite the fact that | *Uprkos tome što je kasno, nastavljamo.* |\n| *bez obzira na + acc. / bez obzira (na to) da li* | regardless of | *Bez obzira na ishod, ponosni smo.* |\n| *pa ipak / ipak / svejedno* | and yet | *Bilo je teško. Pa ipak, uspjeli smo.* |\n\n*Ma* + question word is emphatic and common in essays; *god* can be added (*ma koliko god*). The conditional gives a hypothetical concession: *Ma koliko to bilo skupo, isplatilo bi se.*\n\n**In argumentation**, concession prepares a counter-argument: *Iako je tačno da …, ipak treba imati u vidu …*",
+    "de": "**Über *iako/mada* hinaus:** *ma koliko (god)* = wie sehr auch, *ma kako/ko/gdje* = wie/wer/wo auch immer, *makar (i)* = selbst wenn, *i pored toga što / uprkos tome što* = obwohl, trotz der Tatsache, *bez obzira na* = unabhängig von, *pa ipak / svejedno* = und doch. Mit Konditional hypothetisch: *Ma koliko to bilo skupo, isplatilo bi se.* In Argumenten: Einräumen, dann Gegenargument: *Iako je tačno da …, ipak …*",
+    "tr": "***iako/mada*’nın ötesi:** *ma koliko (god)* = ne kadar … -se de, *ma kako/ko/gdje* = nasıl/kim/nerede olursa olsun, *makar (i)* = … -se bile, *i pored toga što / uprkos tome što* = -e rağmen, *bez obzira na* = … ne olursa olsun, *pa ipak / svejedno* = yine de. Şart kipiyle varsayımsal: *Ma koliko to bilo skupo, isplatilo bi se.* Tartışmada önce kabul, sonra karşı argüman: *Iako je tačno da …, ipak …*"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "ma + question word",
+        "de": "ma + Fragewort",
+        "tr": "ma + soru sözcüğü"
+      },
+      "body": {
+        "en": "Emphatic “however / whatever”.",
+        "de": "Emphatisch „wie … auch immer“.",
+        "tr": "Vurgulu “ne … olursa olsun”."
+      },
+      "examples": [
+        {
+          "t": "Ma ko bio na vlasti, problemi ostaju isti.",
+          "translations": {
+            "en": "Whoever is in power, the problems stay the same.",
+            "de": "Wer auch immer regiert …",
+            "tr": "Kim iktidarda olursa olsun sorunlar aynı kalıyor."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Concede, then counter",
+        "de": "Einräumen, dann widersprechen",
+        "tr": "Kabul et, sonra karşı çık"
+      },
+      "body": {
+        "en": "Iako je tačno da … , ipak …",
+        "de": "Iako … , ipak …",
+        "tr": "Iako … , ipak …"
+      },
+      "examples": [
+        {
+          "t": "Iako je tačno da je mjera skupa, ipak treba imati u vidu dugoročne uštede.",
+          "translations": {
+            "en": "Although it is true that the measure is expensive, the long-term savings should be borne in mind.",
+            "de": "Zwar ist die Maßnahme teuer, doch …",
+            "tr": "Önlemin pahalı olduğu doğru olsa da uzun vadeli tasarruflar göz önünde tutulmalı."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Uprkos što je kasno …",
+      "right": "Uprkos tome što je kasno …",
+      "explanation": {
+        "en": "uprkos needs tome before što.",
+        "de": "uprkos tome što.",
+        "tr": "uprkos tome što şeklinde."
+      }
+    },
+    {
+      "wrong": "Iako je kiša, ali smo izašli.",
+      "right": "Iako je padala kiša, izašli smo.",
+      "explanation": {
+        "en": "Do not combine iako with ali.",
+        "de": "iako nicht mit ali kombinieren.",
+        "tr": "iako ile ali birlikte kullanılmaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?"
+      },
+      "options": [
+        "Ma koliko se trudila, nije mogla zaspati.",
+        "Ma koliko se trudila, ali nije mogla zaspati.",
+        "Ma koliko trudila, nije mogla zaspati se."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Bez ___ na ishod, ponosni smo na tim.",
+      "translation": {
+        "en": "Regardless of the outcome, we are proud of the team.",
+        "de": "Unabhängig vom Ergebnis …",
+        "tr": "Sonuç ne olursa olsun …"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "obzira"
+          ],
+          "options": [
+            "obzira",
+            "obzir",
+            "obzirom"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with “uprkos tome što”: “Iako je bio umoran, nastavio je.”",
+        "de": "Umformen.",
+        "tr": "Dönüştürün."
+      },
+      "answers": [
+        "Uprkos tome što je bio umoran, nastavio je."
+      ]
+    }
+  ],
+  "related": [
+    "bs-g-concessive-clauses",
+    "bs-g-argument-structure",
+    "bs-g-complex-subordination",
+    "bs-g-conditional-past"
+  ]
+}

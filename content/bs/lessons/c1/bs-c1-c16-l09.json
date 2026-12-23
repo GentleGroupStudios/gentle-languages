@@ -1,0 +1,138 @@
+{
+  "id": "bs-c1-c16-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Moderate a sensitive discussion: set rules, de-escalate, rephrase, keep balance.",
+    "de": "Eine sensible Diskussion moderieren.",
+    "tr": "Hassas bir tartışmayı yönetin."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ako-sam-dobro-razumjela",
+      "t": "ako sam dobro razumjela",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "if I understood correctly"
+        ],
+        "de": [
+          "wenn ich richtig verstanden habe"
+        ],
+        "tr": [
+          "doğru anladıysam"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-vratimo-se-na-pravila",
+      "t": "vratimo se na pravila",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "let’s return to our rules",
+          "let's return to our rules"
+        ],
+        "de": [
+          "kommen wir zu unseren Regeln zurück"
+        ],
+        "tr": [
+          "kurallarımıza dönelim"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Ako sam dobro razumjela, vama je najvažnije da se priča vaše porodice ne zaboravi.",
+      "translations": {
+        "en": [
+          "If I understood correctly, what matters most to you is that your family’s story is not forgotten.",
+          "If I understood correctly, what matters most to you is that your family’s story isn't forgotten.",
+          "If I understood correctly, what matters most to you is that your family's story is not forgotten.",
+          "If I understood correctly, what matters most to you is that your family's story isn't forgotten."
+        ],
+        "de": [
+          "Wenn ich richtig verstanden habe …"
+        ],
+        "tr": [
+          "Doğru anladıysam sizin için en önemlisi ailenizin hikâyesinin unutulmaması."
+        ]
+      },
+      "focus": "Ako sam dobro razumjela"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "You moderate a discussion. One participant generalises about a whole group; another becomes upset. De-escalate, rephrase and return to the rules.",
+        "de": "Moderiere: Verallgemeinerung, Aufregung.",
+        "tr": "Tartışmayı yönetin: genelleme ve öfke."
+      },
+      "turns": [
+        {
+          "speaker": "Učesnik 1",
+          "t": "Ma svi su oni isti, nikad se neće promijeniti!",
+          "translations": {
+            "en": "Oh, they’re all the same, they’ll never change!",
+            "de": "Die sind doch alle gleich!",
+            "tr": "Hepsi aynı, asla değişmeyecekler!"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Razumijem da ste ljuti. Ali dogovorili smo da govorimo u svoje ime i ne generalizujemo. Možete li reći šta vi lično ste doživjeli?",
+            "Tačno, svi su isti.",
+            "Izađite napolje."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Učesnica 2",
+          "t": "Ovo me jako vrijeđa, ja nisam takva!",
+          "translations": {
+            "en": "This offends me a lot, I’m not like that!",
+            "de": "Das verletzt mich!",
+            "tr": "Bu beni çok kırıyor, ben öyle değilim!"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "A participant falls silent after telling a painful story. You say:",
+        "de": "Ein Teilnehmer verstummt.",
+        "tr": "Bir katılımcı susuyor."
+      },
+      "options": [
+        "Hvala vam što ste ovo podijelili. Uzmite vremena koliko vam treba.",
+        "Hajde, nastavite, nemamo vremena.",
+        "Sljedeći!"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin."
+      },
+      "text": "Ako sam dobro razumjela, vama je najvažnije da se priča vaše porodice ne zaboravi."
+    }
+  ]
+}

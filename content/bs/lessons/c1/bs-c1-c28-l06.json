@@ -1,0 +1,207 @@
+{
+  "id": "bs-c1-c28-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Moderating comments: a newsroom meeting (invented portal).",
+    "de": "Kommentare moderieren (erfundenes Portal).",
+    "tr": "Yorum moderasyonu (uydurma portal)."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ukloniti-komentar",
+      "t": "ukloniti komentar",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to remove a comment"
+        ],
+        "de": [
+          "einen Kommentar entfernen"
+        ],
+        "tr": [
+          "yorumu kaldırmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pravila-zajednice",
+      "t": "pravila zajednice",
+      "pos": "noun",
+      "gender": "n",
+      "translations": {
+        "en": [
+          "community rules (pl.)"
+        ],
+        "de": [
+          "die Community-Regeln",
+          "Community-Regeln"
+        ],
+        "tr": [
+          "topluluk kuralları"
+        ]
+      },
+      "notes": {
+        "en": "Plural.",
+        "de": "Plural.",
+        "tr": "Çoğul."
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Šta brišemo?",
+      "de": "Was löschen wir?",
+      "tr": "Neyi siliyoruz?"
+    },
+    "context": {
+      "en": "Three editors of the invented portal “Most info” discuss comments under a news story.",
+      "de": "Drei Redakteure des erfundenen Portals diskutieren.",
+      "tr": "Uydurma portalın üç editörü tartışıyor."
+    },
+    "lines": [
+      {
+        "speaker": "Lejla",
+        "t": "Ispod teksta o migrantima imamo tristo komentara. Dio je čista mržnja, to brišem bez razmišljanja.",
+        "translations": {
+          "en": "Under the article on migrants we have three hundred comments. Some are pure hatred – I delete those without thinking.",
+          "de": "Dreihundert Kommentare … reiner Hass, lösche ich.",
+          "tr": "Göçmenlerle ilgili yazının altında üç yüz yorum var. Bir kısmı düpedüz nefret, onları düşünmeden siliyorum."
+        }
+      },
+      {
+        "speaker": "Adnan",
+        "t": "Slažem se za prijetnje i vrijeđanje. Ali neki ljudi samo kritikuju politiku vlasti, oštro, ali bez uvreda. To ne smijemo brisati.",
+        "translations": {
+          "en": "I agree about threats and insults. But some people are just criticising government policy – harshly, but without insults. We mustn’t delete that.",
+          "de": "Kritik an der Politik dürfen wir nicht löschen.",
+          "tr": "Tehdit ve hakaret konusunda katılıyorum. Ama bazıları sadece hükümet politikasını sert ama hakaretsiz eleştiriyor. Onları silemeyiz."
+        }
+      },
+      {
+        "speaker": "Marija",
+        "t": "A šta s ironičnim komentarima? „Baš lijepo, još gostiju.“ To može biti i bezazleno i otrovno.",
+        "translations": {
+          "en": "And what about ironic comments? “How lovely, more guests.” That can be harmless or poisonous.",
+          "de": "Und ironische Kommentare? … harmlos oder giftig.",
+          "tr": "Peki ironik yorumlar? “Ne güzel, daha çok misafir.” Bu hem zararsız hem zehirli olabilir."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Gledajmo kontekst. Ako je cijela nit puna mržnje, ironija je dio toga. Ako nije, ostavljamo.",
+        "translations": {
+          "en": "Let’s look at the context. If the whole thread is full of hate, the irony is part of it. If not, we leave it.",
+          "de": "Kontext beachten …",
+          "tr": "Bağlama bakalım. Bütün başlık nefretle doluysa ironi de bunun parçası. Değilse bırakıyoruz."
+        }
+      },
+      {
+        "speaker": "Adnan",
+        "t": "I napišimo jasno pravila zajednice, da ljudi znaju zašto im je komentar uklonjen.",
+        "translations": {
+          "en": "And let’s write clear community rules so that people know why their comment was removed.",
+          "de": "Und klare Community-Regeln …",
+          "tr": "Topluluk kurallarını da açıkça yazalım ki insanlar yorumlarının neden kaldırıldığını bilsin."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Adnan want to protect?",
+        "de": "Was will Adnan schützen?",
+        "tr": "Adnan neyi korumak istiyor?"
+      },
+      "options": [
+        {
+          "en": "harsh but non-insulting political criticism",
+          "de": "scharfe, nicht beleidigende Kritik",
+          "tr": "sert ama hakaretsiz siyasi eleştiriyi"
+        },
+        {
+          "en": "all comments",
+          "de": "alle Kommentare",
+          "tr": "tüm yorumları"
+        },
+        {
+          "en": "anonymous threats",
+          "de": "anonyme Drohungen",
+          "tr": "anonim tehditleri"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "A comment says: “Ovakve kao ti treba protjerati iz grada.” What should a moderator do according to the editors’ logic?",
+        "de": "Was tun?",
+        "tr": "Ne yapmalı?"
+      },
+      "options": [
+        {
+          "en": "remove it – it is a threat/exclusion aimed at a person",
+          "de": "entfernen – Drohung",
+          "tr": "kaldırmalı – kişiye yönelik bir tehdit/dışlama"
+        },
+        {
+          "en": "leave it – it is political criticism",
+          "de": "stehen lassen",
+          "tr": "bırakmalı – siyasi eleştiri"
+        },
+        {
+          "en": "reply with an insult",
+          "de": "beleidigen",
+          "tr": "hakaretle cevap vermeli"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are a moderator. A user complains that their comment was deleted. Explain the community rule politely, distinguish criticism from insult and offer a way to repost.",
+        "de": "Erkläre die Regel höflich.",
+        "tr": "Kuralı nazikçe açıklayın."
+      },
+      "turns": [
+        {
+          "speaker": "Korisnik",
+          "t": "Zašto ste mi obrisali komentar? Ovo je cenzura!",
+          "translations": {
+            "en": "Why did you delete my comment? This is censorship!",
+            "de": "Warum gelöscht? Zensur!",
+            "tr": "Yorumumu neden sildiniz? Bu sansür!"
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Korisnik",
+          "t": "Pa samo sam rekao da je ministar idiot.",
+          "translations": {
+            "en": "Well, I only said the minister is an idiot.",
+            "de": "Ich habe nur gesagt, der Minister ist ein Idiot.",
+            "tr": "Sadece bakan aptal dedim."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

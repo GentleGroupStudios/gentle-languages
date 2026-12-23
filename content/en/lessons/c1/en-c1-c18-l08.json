@@ -1,0 +1,204 @@
+{
+  "id": "en-c1-c18-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein wissenschaftliches Konzept mit Analogien für ein allgemeines Publikum erklären.",
+    "tr": "Bilimsel bir kavramı genel bir kitleye benzetmelerle açıklamak.",
+    "bs": "Objasniti naučni koncept analogijama za opću publiku."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-analogy",
+      "t": "analogy",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Analogie",
+          "Vergleich"
+        ],
+        "tr": [
+          "benzetme",
+          "analoji"
+        ],
+        "bs": [
+          "analogija"
+        ]
+      },
+      "ipa": "/əˈnælədʒi/",
+      "example": {
+        "t": "She used the analogy of a swimming pool to explain dilution.",
+        "translations": {
+          "de": "Sie benutzte die Analogie eines Schwimmbeckens, um Verdünnung zu erklären.",
+          "tr": "Seyreltmeyi açıklamak için yüzme havuzu benzetmesini kullandı.",
+          "bs": "Koristila je analogiju bazena da objasni razrjeđivanje."
+        }
+      },
+      "register": "neutral",
+      "topic": "science-communication"
+    },
+    {
+      "id": "en-v-visualize",
+      "t": "visualize",
+      "pos": "verb",
+      "forms": {
+        "3sg": "visualizes",
+        "past": "visualized",
+        "pp": "visualized",
+        "ing": "visualizing"
+      },
+      "translations": {
+        "de": [
+          "sich vorstellen",
+          "veranschaulichen"
+        ],
+        "tr": [
+          "gözünde canlandırmak"
+        ],
+        "bs": [
+          "vizualizovati",
+          "predočiti"
+        ]
+      },
+      "ipa": "/ˈvɪʒuəˌlaɪz/",
+      "example": {
+        "t": "It is hard to visualize a billion of anything.",
+        "translations": {
+          "de": "Es ist schwer, sich eine Milliarde von irgendetwas vorzustellen.",
+          "tr": "Herhangi bir şeyin milyarını gözünde canlandırmak zor.",
+          "bs": "Teško je predočiti milijardu bilo čega."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "BrE auch: visualise.",
+        "tr": "BrE'de ayrıca: visualise.",
+        "bs": "BrE također: visualise."
+      },
+      "topic": "science-communication"
+    },
+    {
+      "id": "en-v-break-down-explain",
+      "t": "break down",
+      "pos": "verb",
+      "forms": {
+        "3sg": "breaks down",
+        "past": "broke down",
+        "pp": "broken down",
+        "ing": "breaking down"
+      },
+      "translations": {
+        "de": [
+          "aufschlüsseln",
+          "zerlegen"
+        ],
+        "tr": [
+          "parçalara ayırmak",
+          "açıklamak"
+        ],
+        "bs": [
+          "raščlaniti"
+        ]
+      },
+      "example": {
+        "t": "Let me break the process down into three steps.",
+        "translations": {
+          "de": "Lassen Sie mich den Prozess in drei Schritte aufschlüsseln.",
+          "tr": "Süreci üç adıma ayırayım.",
+          "bs": "Dozvolite da proces raščlanim na tri koraka."
+        }
+      },
+      "register": "neutral",
+      "topic": "science-communication"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-lay-audience",
+    "en-v-oversimplify",
+    "en-v-get-across"
+  ],
+  "sentences": [
+    {
+      "t": "Imagine a swimming pool filled with water, and then add a single drop of ink.",
+      "translations": {
+        "de": [
+          "Stellen Sie sich ein mit Wasser gefülltes Schwimmbecken vor und geben Sie dann einen einzigen Tropfen Tinte hinein."
+        ],
+        "tr": [
+          "Suyla dolu bir yüzme havuzu düşünün, sonra içine tek bir damla mürekkep ekleyin."
+        ],
+        "bs": [
+          "Zamislite bazen pun vode, a onda dodajte jednu kap mastila."
+        ]
+      },
+      "focus": "Imagine a swimming pool"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "instruction": {
+        "de": "Verbinde Konzept und Analogie.",
+        "tr": "Kavramı benzetmeyle eşleştirin.",
+        "bs": "Povežite koncept i analogiju."
+      },
+      "pairs": [
+        {
+          "left": "the immune system",
+          "right": "like an army that learns to recognize invaders"
+        },
+        {
+          "left": "DNA",
+          "right": "like a recipe book for building a body"
+        },
+        {
+          "left": "an electrical circuit",
+          "right": "like water flowing through pipes"
+        },
+        {
+          "left": "a vaccine",
+          "right": "like a training exercise for the immune system"
+        },
+        {
+          "left": "parts per million",
+          "right": "a few drops in a bathtub"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "What is the main risk of using an analogy to explain science?",
+      "options": [
+        "It may oversimplify and suggest things that are not true about the real concept.",
+        "It makes the explanation too long.",
+        "Analogies are always wrong.",
+        "Audiences dislike analogies."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Explain a scientific idea of your choice (for example, how vaccines work, why the sky is blue, or how a greenhouse gas traps heat) for a general audience in about 90 seconds. Use at least one analogy, break the idea down into steps, and mention one limitation of your analogy.",
+      "modelAnswer": "I'd like to explain how vaccines work. Imagine your immune system as a security team guarding a building. Normally, when an intruder – a virus – breaks in, the team has never seen it before, so it takes them a while to recognize it and respond. During that time, you get ill. A vaccine is like showing the security team a photo of the intruder in advance, or letting them practice on a harmless dummy. So, step one: the vaccine introduces a harmless piece or version of the virus. Step two: the immune system learns to recognize it and produces defenses. Step three: if the real virus arrives later, the team recognizes it straight away and can respond much faster. Of course, the analogy has limits: the immune system isn't a group of people making decisions, and protection can fade over time, which is why some vaccines need boosters. But I hope it gives you the basic idea."
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "Mach den Satz für Laien verständlich (mit Analogie): The concentration is 1 part per million.",
+        "tr": "Cümleyi uzman olmayanlar için anlaşılır hâle getirin (benzetmeyle): …",
+        "bs": "Učinite rečenicu razumljivom laicima (s analogijom): …"
+      },
+      "answers": [
+        "That's like one drop in about fifty liters of water.",
+        "It's roughly like one drop of ink in a large bathtub.",
+        "That's like a single drop in a big bathtub of water.",
+        "It is like one drop of ink in a bathtub full of water."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

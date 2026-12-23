@@ -1,0 +1,341 @@
+{
+  "id": "tr-c1-c36-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: translator and client – a (fictional) freelance translator negotiates a brochure translation with a client: deadline, terminology, machine translation, sworn translation.",
+    "de": "Dialog: Übersetzerin und Kunde.",
+    "bs": "Dijalog: prevoditeljica i klijent."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-fiyat-teklifi",
+      "t": "fiyat teklifi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "price quote",
+          "quotation"
+        ],
+        "de": [
+          "das Preisangebot"
+        ],
+        "bs": [
+          "ponuda cijene"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-terim-listesi",
+      "t": "terim listesi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "glossary of terms",
+          "term list"
+        ],
+        "de": [
+          "die Terminologieliste"
+        ],
+        "bs": [
+          "lista termina"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-son-okuma",
+      "t": "son okuma",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "final proofreading"
+        ],
+        "de": [
+          "das Schlusslektorat"
+        ],
+        "bs": [
+          "završna lektura"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-cevirmen-notu",
+    "tr-v-aslina-uygun-olmak"
+  ],
+  "sentences": [
+    {
+      "t": "Müşteri, fiyat teklifinin teslim süresine göre değişip değişmeyeceğini sordu.",
+      "translations": {
+        "en": [
+          "The client asked whether the price quote would change depending on the delivery time."
+        ],
+        "de": [
+          "Ob sich das Preisangebot ändert."
+        ],
+        "bs": [
+          "Klijent je pitao hoće li se ponuda cijene mijenjati ovisno o roku isporuke."
+        ]
+      },
+      "focus": "fiyat teklifinin"
+    },
+    {
+      "t": "Şirketin terim listesi sayesinde bütün belgelerde aynı karşılıklar kullanıldı.",
+      "translations": {
+        "en": [
+          "Thanks to the company's term list the same equivalents were used in all documents."
+        ],
+        "de": [
+          "Dank der Terminologieliste."
+        ],
+        "bs": [
+          "Zahvaljujući listi termina firme, u svim dokumentima korišteni su isti ekvivalenti."
+        ]
+      },
+      "focus": "terim listesi"
+    },
+    {
+      "t": "Son okumada iki küçük yazım hatası fark edildi.",
+      "translations": {
+        "en": [
+          "Two small typos were noticed in the final proofreading."
+        ],
+        "de": [
+          "Beim Schlusslektorat."
+        ],
+        "bs": [
+          "U završnoj lekturi primijećene su dvije sitne pravopisne greške."
+        ]
+      },
+      "focus": "Son okumada"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Çevirmen ve Müşteri",
+      "de": "Übersetzerin und Kunde",
+      "bs": "Prevoditeljica i klijent"
+    },
+    "context": {
+      "en": "Fictional: freelance translator Elif Hanım talks to Kerem Bey, marketing manager of a small (invented) furniture company.",
+      "de": "Fiktiv.",
+      "bs": "Izmišljeno."
+    },
+    "lines": [
+      {
+        "speaker": "Kerem",
+        "t": "Elif Hanım merhaba. Yeni katalogumuzun Almancaya çevrilmesini istiyoruz. Yaklaşık on iki sayfa. Cuma gününe yetişir mi?",
+        "translations": {
+          "en": "Hello, Elif Hanım. We'd like our new catalogue translated into German. About twelve pages. Can it be ready by Friday?",
+          "de": "Bis Freitag?",
+          "bs": "Zdravo, gospođo Elif. Želimo da se naš novi katalog prevede na njemački. Otprilike dvanaest stranica. Može li biti gotovo do petka?"
+        }
+      },
+      {
+        "speaker": "Elif",
+        "t": "Metni görmeden kesin bir şey söylemem zor, ama on iki sayfa için cuma biraz sıkışık. Kaliteli bir iş istiyorsanız pazartesi daha gerçekçi olur. Bir de şunu sorayım: Daha önce çevrilmiş belgeleriniz ya da bir terim listeniz var mı?",
+        "translations": {
+          "en": "It's hard to say anything definite without seeing the text, but Friday is a bit tight for twelve pages. If you want quality, Monday would be more realistic. Let me also ask: do you have previously translated documents or a term list?",
+          "de": "Montag ist realistischer.",
+          "bs": "Teško je reći bez teksta, ali petak je malo tijesan. Ponedjeljak bi bio realniji. Imate li ranije prevedene dokumente ili listu termina?"
+        }
+      },
+      {
+        "speaker": "Kerem",
+        "t": "Geçen yılın katalogu var, ama açıkçası o çeviriden pek memnun kalmadık. Biraz makine çevirisi gibiydi.",
+        "translations": {
+          "en": "There's last year's catalogue, but frankly we weren't very happy with that translation. It was a bit like machine translation.",
+          "de": "Wie maschinell übersetzt.",
+          "bs": "Ima prošlogodišnji katalog, ali iskreno, nismo bili zadovoljni tim prevodom. Bio je pomalo kao mašinski."
+        }
+      },
+      {
+        "speaker": "Elif",
+        "t": "Anlıyorum. Katalog bir pazarlama metni; yani amaç yalnızca bilgi vermek değil, okuru etkilemek. Bu yüzden bazı yerlerde serbest çeviri yapmam gerekecek. Örneğin \"evinizin kalbi\" gibi bir slogan Almancada aynı etkiyi bırakmayabilir.",
+        "translations": {
+          "en": "I understand. A catalogue is a marketing text; in other words, the aim is not just to inform but to persuade. So in some places I'll need to translate freely. For example, a slogan like \"the heart of your home\" might not have the same effect in German.",
+          "de": "Also freie Übersetzung.",
+          "bs": "Razumijem. Katalog je marketinški tekst, dakle cilj nije samo informisati nego i uvjeriti. Zato ću ponegdje morati slobodno prevoditi."
+        }
+      },
+      {
+        "speaker": "Kerem",
+        "t": "Olur, o konuda size güveniyoruz. Ama ürün adları ve ölçüler kesinlikle değişmemeli.",
+        "translations": {
+          "en": "Fine, we trust you on that. But product names and measurements must definitely not change.",
+          "de": "Produktnamen und Maße nicht ändern.",
+          "bs": "Dobro, u tome vam vjerujemo. Ali nazivi proizvoda i mjere ne smiju se mijenjati."
+        }
+      },
+      {
+        "speaker": "Elif",
+        "t": "Elbette. Teknik kısımlarda aslına tamamen uygun kalırım. Son okumayı da Almanca anadilli bir meslektaşım yapar. Ayrıca belgenin yeminli tercüman onayı gerekiyor mu?",
+        "translations": {
+          "en": "Of course. In the technical parts I'll stay completely faithful to the original. A colleague who is a native German speaker will do the final proofreading. Also, does the document need certification by a sworn translator?",
+          "de": "Beeidigte Übersetzung?",
+          "bs": "Naravno. U tehničkim dijelovima ostaću potpuno vjerna originalu. Završnu lekturu radi koleginica kojoj je njemački maternji. Treba li dokumentu ovjera sudskog tumača?"
+        }
+      },
+      {
+        "speaker": "Kerem",
+        "t": "Hayır, katalog için gerekmiyor. O zaman pazartesi diyelim. Fiyat teklifinizi e-postayla gönderir misiniz?",
+        "translations": {
+          "en": "No, it's not needed for a catalogue. Let's say Monday then. Could you send your quote by e-mail?",
+          "de": "Angebot per E-Mail.",
+          "bs": "Ne, za katalog nije potrebno. Onda recimo ponedjeljak. Možete li poslati ponudu e-mailom?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Elif Hanım suggest Monday instead of Friday?",
+        "de": "Warum Montag?",
+        "bs": "Zašto ponedjeljak?"
+      },
+      "options": [
+        {
+          "en": "for quality: Friday is too tight for twelve pages",
+          "de": "wegen der Qualität",
+          "bs": "zbog kvaliteta: petak je pretijesan"
+        },
+        {
+          "en": "she is on holiday on Friday",
+          "de": "Urlaub",
+          "bs": "ona je u petak na odmoru"
+        },
+        {
+          "en": "the client is not available",
+          "de": "Kunde nicht da",
+          "bs": "klijent nije dostupan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which parts must be translated strictly?",
+        "de": "Was streng übersetzen?",
+        "bs": "Šta se mora prevesti strogo?"
+      },
+      "options": [
+        {
+          "en": "product names and measurements",
+          "de": "Produktnamen und Maße",
+          "bs": "nazivi proizvoda i mjere"
+        },
+        {
+          "en": "the slogans",
+          "de": "die Slogans",
+          "bs": "slogani"
+        },
+        {
+          "en": "the whole catalogue word for word",
+          "de": "alles wörtlich",
+          "bs": "cijeli katalog doslovno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "free translation",
+            "de": "frei",
+            "bs": "slobodno"
+          },
+          "items": [
+            "slogan",
+            "reklam başlığı"
+          ]
+        },
+        {
+          "label": {
+            "en": "faithful / strict",
+            "de": "treu / streng",
+            "bs": "vjerno / strogo"
+          },
+          "items": [
+            "ürün adı",
+            "ölçüler",
+            "teknik bilgi"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "What does Elif Hanım mean by \"yani amaç yalnızca bilgi vermek değil, okuru etkilemek\"?",
+        "de": "Was meint sie?",
+        "bs": "Šta misli?"
+      },
+      "options": [
+        {
+          "en": "a marketing text has a persuasive function that the translation must keep",
+          "de": "die Überzeugungsfunktion bewahren",
+          "bs": "marketinški tekst ima funkciju uvjeravanja koju prevod mora zadržati"
+        },
+        {
+          "en": "the catalogue is not important",
+          "de": "unwichtig",
+          "bs": "katalog nije važan"
+        },
+        {
+          "en": "readers do not read catalogues",
+          "de": "niemand liest Kataloge",
+          "bs": "niko ne čita kataloge"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Role-play: you are the translator. A client wants a 20-page legal contract translated by tomorrow using only machine translation \"to save money\". Explain the risks politely, propose an alternative and agree on terms.",
+        "de": "Rollenspiel: Übersetzer.",
+        "bs": "Igra uloga: prevodilac."
+      },
+      "turns": [
+        {
+          "speaker": "Müşteri",
+          "t": "Sözleşmeyi makineye çevirtin, siz sadece göz gezdirin. Yarın sabaha lazım.",
+          "translations": {
+            "en": "Have the contract machine-translated, you just skim it. We need it by tomorrow morning.",
+            "de": "Maschinell übersetzen lassen.",
+            "bs": "Neka mašina prevede ugovor, vi samo preletite. Treba nam do sutra ujutro."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Müşteri",
+          "t": "Peki, en erken ne zaman olur ve fiyat ne kadar değişir?",
+          "translations": {
+            "en": "All right, what is the earliest and how much does the price change?",
+            "de": "Wann frühestens?",
+            "bs": "Dobro, kada najranije i koliko se mijenja cijena?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

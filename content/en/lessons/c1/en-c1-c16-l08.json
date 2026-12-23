@@ -1,0 +1,137 @@
+{
+  "id": "en-c1-c16-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Ein kurzes, strukturiertes Schlussplädoyer für einen fiktiven Fall halten.",
+    "tr": "Kurgusal bir dava için kısa, yapılandırılmış bir kapanış konuşması yapmak.",
+    "bs": "Održati kratku, strukturiranu završnu riječ u izmišljenom slučaju."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-closing-argument",
+      "t": "closing argument",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Schlussplädoyer"
+        ],
+        "tr": [
+          "kapanış konuşması",
+          "son savunma"
+        ],
+        "bs": [
+          "završna riječ"
+        ]
+      },
+      "example": {
+        "t": "In her closing argument, she summarized the weaknesses of the prosecution.",
+        "translations": {
+          "de": "In ihrem Schlussplädoyer fasste sie die Schwächen der Anklage zusammen.",
+          "tr": "Kapanış konuşmasında iddia makamının zayıf noktalarını özetledi.",
+          "bs": "U završnoj riječi sažela je slabosti optužbe."
+        }
+      },
+      "register": "neutral",
+      "notes": {
+        "de": "BrE auch: closing speech.",
+        "tr": "BrE'de ayrıca: closing speech.",
+        "bs": "BrE također: closing speech."
+      },
+      "topic": "law-courts"
+    },
+    {
+      "id": "en-v-implore",
+      "t": "implore",
+      "pos": "verb",
+      "forms": {
+        "3sg": "implores",
+        "past": "implored",
+        "pp": "implored",
+        "ing": "imploring"
+      },
+      "translations": {
+        "de": [
+          "inständig bitten",
+          "anflehen"
+        ],
+        "tr": [
+          "yalvarmak",
+          "rica etmek"
+        ],
+        "bs": [
+          "preklinjati",
+          "usrdno moliti"
+        ]
+      },
+      "ipa": "/ɪmˈplɔːr/",
+      "example": {
+        "t": "I implore you to consider the evidence carefully.",
+        "translations": {
+          "de": "Ich bitte Sie inständig, die Beweise sorgfältig zu prüfen.",
+          "tr": "Delilleri dikkatle değerlendirmenizi rica ediyorum.",
+          "bs": "Usrdno vas molim da pažljivo razmotrite dokaze."
+        }
+      },
+      "register": "formal",
+      "topic": "law-courts"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-jury",
+    "en-v-beyond-reasonable-doubt",
+    "en-v-burden-of-proof",
+    "en-v-circumstantial"
+  ],
+  "sentences": [],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "de": "Bring die Teile eines Schlussplädoyers der Verteidigung in eine wirkungsvolle Reihenfolge.",
+        "tr": "Savunmanın kapanış konuşmasının bölümlerini etkili bir sıraya koyun.",
+        "bs": "Poredajte dijelove završne riječi odbrane efektnim redom."
+      },
+      "items": [
+        "Members of the jury, you have now heard all the evidence in this case.",
+        "The prosecution must prove guilt beyond reasonable doubt; my client does not have to prove anything.",
+        "Consider the evidence: a key, a rota that was changed, a witness who could not see a face.",
+        "Each of these points raises a question, but none of them provides an answer.",
+        "If you have any reasonable doubt, the law requires you to acquit."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which sentence would be most effective and appropriate in a closing argument?",
+      "options": [
+        "Had the prosecution had real evidence, they would have shown it to you.",
+        "My client is obviously a wonderful person, so he is innocent.",
+        "The witness is a liar and everyone knows it.",
+        "I think maybe he did not do it, possibly."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": "Deliver a closing argument (about 90 seconds) for the defense in the fictional case of the missing painting. Address the jury, summarize the weaknesses in the evidence, use at least one inverted conditional and end with a clear request.",
+      "modelAnswer": "Members of the jury, you have heard a great deal of evidence over the past three days. I would like to remind you of one simple principle: it is not for Mr. Reeve to prove his innocence. It is for the prosecution to prove his guilt – beyond reasonable doubt. Have they done so? Consider what they have shown you. A key – but four people held keys, and one set had gone missing. A rota – but the rota had been changed that very week. A witness – but one who, on her own admission, could not see the man's face. And then consider the receipt, which places Mr. Reeve in a restaurant twenty minutes away at 7:25. Had the prosecution been able to explain that receipt, they would surely have done so. They could not. Suspicion is not proof. If you have any reasonable doubt – and I suggest you must – then the law requires only one verdict: not guilty."
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "Formuliere eindringlicher mit Inversion: If my client had been in the gallery, the cameras would have recorded him.",
+        "tr": "Devrik yapıyla daha etkileyici hâle getirin: …",
+        "bs": "Preformulišite upečatljivije inverzijom: …"
+      },
+      "answers": [
+        "Had my client been in the gallery, the cameras would have recorded him."
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "en-c1-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Forschungsmethoden: Hypothese, Variable, Kontrollgruppe, Stichprobe, Verzerrung – und neue Begriffe wie Störvariable und Stichprobengröße.",
+    "tr": "Araştırma yöntemleri: hipotez, değişken, kontrol grubu, örneklem, yanlılık ve karıştırıcı değişken, örneklem büyüklüğü gibi yeni kavramlar.",
+    "bs": "Istraživačke metode: hipoteza, varijabla, kontrolna grupa, uzorak, pristranost – i novi pojmovi kao zbunjujuća varijabla i veličina uzorka."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-confounding-variable",
+      "t": "confounding variable",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Störvariable"
+        ],
+        "tr": [
+          "karıştırıcı değişken"
+        ],
+        "bs": [
+          "zbunjujuća varijabla"
+        ]
+      },
+      "example": {
+        "t": "Age may be a confounding variable in this study.",
+        "translations": {
+          "de": "Das Alter könnte in dieser Studie eine Störvariable sein.",
+          "tr": "Yaş bu çalışmada karıştırıcı bir değişken olabilir.",
+          "bs": "Dob bi mogla biti zbunjujuća varijabla u ovoj studiji."
+        }
+      },
+      "register": "technical",
+      "topic": "scientific-method"
+    },
+    {
+      "id": "en-v-sample-size",
+      "t": "sample size",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Stichprobengröße"
+        ],
+        "tr": [
+          "örneklem büyüklüğü"
+        ],
+        "bs": [
+          "veličina uzorka"
+        ]
+      },
+      "example": {
+        "t": "With such a small sample size, the results are not reliable.",
+        "translations": {
+          "de": "Bei einer so kleinen Stichprobe sind die Ergebnisse nicht zuverlässig.",
+          "tr": "Bu kadar küçük bir örneklemle sonuçlar güvenilir değil.",
+          "bs": "S tako malom veličinom uzorka rezultati nisu pouzdani."
+        }
+      },
+      "register": "neutral",
+      "topic": "scientific-method"
+    },
+    {
+      "id": "en-v-randomized",
+      "t": "randomized",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "randomisiert"
+        ],
+        "tr": [
+          "rastgele atamalı",
+          "randomize"
+        ],
+        "bs": [
+          "randomizovan"
+        ]
+      },
+      "ipa": "/ˈrændəˌmaɪzd/",
+      "example": {
+        "t": "A randomized controlled trial is often considered the strongest test of a treatment.",
+        "translations": {
+          "de": "Eine randomisierte kontrollierte Studie gilt oft als stärkster Test einer Behandlung.",
+          "tr": "Randomize kontrollü bir çalışma çoğu zaman bir tedavinin en güçlü sınavı kabul edilir.",
+          "bs": "Randomizovano kontrolisano ispitivanje često se smatra najjačim testom liječenja."
+        }
+      },
+      "register": "technical",
+      "notes": {
+        "de": "BrE auch: randomised.",
+        "tr": "BrE'de ayrıca: randomised.",
+        "bs": "BrE također: randomised."
+      },
+      "topic": "scientific-method"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-methodology",
+    "en-v-rigorous",
+    "en-v-hypothesis",
+    "en-v-variable",
+    "en-v-control-group",
+    "en-v-sample",
+    "en-v-bias",
+    "en-v-placebo"
+  ],
+  "sentences": [
+    {
+      "t": "Participants were randomly assigned to the treatment group or the control group.",
+      "translations": {
+        "de": [
+          "Die Teilnehmer wurden zufällig der Behandlungs- oder der Kontrollgruppe zugeteilt."
+        ],
+        "tr": [
+          "Katılımcılar rastgele tedavi grubuna ya da kontrol grubuna atandı."
+        ],
+        "bs": [
+          "Učesnici su nasumično raspoređeni u grupu za liječenje ili kontrolnu grupu."
+        ]
+      },
+      "focus": "the control group"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "hypothesis",
+          "right": "a testable prediction or explanation"
+        },
+        {
+          "left": "control group",
+          "right": "participants who do not receive the treatment"
+        },
+        {
+          "left": "confounding variable",
+          "right": "a hidden factor that affects both cause and effect"
+        },
+        {
+          "left": "sample size",
+          "right": "the number of participants in a study"
+        },
+        {
+          "left": "bias",
+          "right": "a systematic error that distorts results"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "A study finds that people who drink more coffee live longer. Which could be a confounding variable?",
+      "options": [
+        "Coffee drinkers may have higher incomes and better healthcare.",
+        "The color of the coffee cups.",
+        "The name of the researcher.",
+        "The day the study was published."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "The study used a ___ controlled trial. Its ___ size of 2,000 people makes the findings more reliable. The ___ was criticized for relying on self-reported data.",
+      "translation": {
+        "de": "Die Studie verwendete eine randomisierte kontrollierte Studie. Die Stichprobengröße von 2.000 Personen macht die Ergebnisse zuverlässiger. Die Methodik wurde kritisiert, weil sie auf Selbstauskünften beruhte.",
+        "tr": "Çalışmada randomize kontrollü bir deney kullanıldı. 2.000 kişilik örneklem büyüklüğü bulguları daha güvenilir kılıyor. Metodoloji, kişilerin kendi bildirdiği verilere dayandığı için eleştirildi.",
+        "bs": "Studija je koristila randomizovano kontrolisano ispitivanje. Veličina uzorka od 2.000 ljudi čini nalaze pouzdanijim. Metodologija je kritikovana jer se oslanjala na podatke koje su ispitanici sami dali."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "randomized",
+            "randomised"
+          ]
+        },
+        {
+          "answers": [
+            "sample"
+          ]
+        },
+        {
+          "answers": [
+            "methodology"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "de": "stärkt eine Studie",
+            "tr": "çalışmayı güçlendirir",
+            "bs": "jača studiju"
+          },
+          "items": [
+            "a large sample size",
+            "random assignment",
+            "a control group"
+          ]
+        },
+        {
+          "label": {
+            "de": "schwächt eine Studie",
+            "tr": "çalışmayı zayıflatır",
+            "bs": "slabi studiju"
+          },
+          "items": [
+            "a small sample",
+            "self-selection bias",
+            "no control group"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "de": "Wie nennt man eine verborgene Größe, die sowohl Ursache als auch Wirkung beeinflusst? (zwei Wörter)",
+        "tr": "Hem nedeni hem sonucu etkileyen gizli bir etkene ne denir? (iki kelime)",
+        "bs": "Kako se zove skriveni faktor koji utječe i na uzrok i na posljedicu? (dvije riječi)"
+      },
+      "answers": [
+        "confounding variable",
+        "a confounding variable",
+        "confounder"
+      ],
+      "answerLang": "target"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "bs-g-statistics-language",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "style",
+  "title": {
+    "en": "The language of statistics and trends: porast za/na, procentni poen, oko/gotovo/čak",
+    "de": "Sprache der Statistik",
+    "tr": "İstatistik ve eğilim dili"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Describing change**\n\n| | noun | verb |\n|---|---|---|\n| up | *porast, rast, povećanje* | *rasti/porasti, povećati se, udvostručiti se* |\n| down | *pad, smanjenje* | *pasti/opasti, smanjiti se, prepoloviti se* |\n| no change | *stagnacija* | *stagnirati, ostati nepromijenjen* |\n| peak | *vrhunac* | *dostići vrhunac* |\n\n**Prepositions:** *za* = the difference (*porastao je **za** 5 %*), *na* = the new level (*porastao je **na** 15 %*), *s(a) … na* = from … to, *u odnosu na* = compared with.\n\n**Percent vs. percentage point:** 10 % → 12 % is *porast za dva procentna poena*, i.e. *za 20 %*. Journalists often confuse the two.\n\n**Approximation and emphasis:** *oko, otprilike, približno* (about), *gotovo, skoro* (almost), *nešto više/manje od*, *tek, samo* (only – disappointing), *čak* (as many as – surprising), *svaki treći* (one in three).\n\n**Degree:** *neznatno < blago < umjereno < znatno < drastično*.\n\n**Agreement:** quantities take the genitive (*pet posto ispitanika, većina građana*); *većina, polovina* usually take a singular verb (*Većina je glasala*).",
+    "de": "**Veränderung:** *porast/rast, povećanje* – *pad, smanjenje* – *stagnacija*; Verben *porasti, pasti, udvostručiti se, prepoloviti se, stagnirati*. **Präpositionen:** *za* = Differenz, *na* = neuer Stand, *s … na* = von … auf, *u odnosu na* = im Vergleich zu. **Prozent vs. Prozentpunkt:** 10 % → 12 % = *za dva procentna poena* (= um 20 %). **Annäherung:** *oko, gotovo, nešto više od, tek* (enttäuschend), *čak* (überraschend), *svaki treći*. **Grad:** *neznatno < blago < umjereno < znatno < drastično*. Mengen + Genitiv; *većina* meist mit Singular.",
+    "tr": "**Değişim:** *porast/rast, povećanje* – *pad, smanjenje* – *stagnacija*; fiiller *porasti, pasti, udvostručiti se, prepoloviti se, stagnirati*. **Edatlar:** *za* = fark, *na* = yeni düzey, *s … na* = …’den …’e, *u odnosu na* = …’e göre. **Yüzde – yüzde puan:** %10 → %12 = *za dva procentna poena* (= %20). **Yaklaşık:** *oko, gotovo, nešto više od, tek* (hayal kırıklığı), *čak* (şaşkınlık), *svaki treći*. **Derece:** *neznatno < blago < umjereno < znatno < drastično*. Miktarlar + -in hâli; *većina* genellikle tekil fiille."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "za vs. na",
+        "de": "za vs. na",
+        "tr": "za – na"
+      },
+      "body": {
+        "en": "za = by (difference), na = to (new level).",
+        "de": "za = um, na = auf.",
+        "tr": "za = kadar (fark), na = …’e (yeni düzey)."
+      },
+      "examples": [
+        {
+          "t": "Izvoz je porastao za trećinu, na 1,2 milijarde.",
+          "translations": {
+            "en": "Exports rose by a third, to 1.2 billion.",
+            "de": "Der Export stieg um ein Drittel auf 1,2 Milliarden.",
+            "tr": "İhracat üçte bir artarak 1,2 milyara çıktı."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Percentage points",
+        "de": "Prozentpunkte",
+        "tr": "Yüzde puan"
+      },
+      "body": {
+        "en": "Differences between percentages are given in procentni poeni.",
+        "de": "Differenzen zwischen Prozentwerten in Prozentpunkten.",
+        "tr": "Yüzdeler arası fark yüzde puanla verilir."
+      },
+      "examples": [
+        {
+          "t": "Izlaznost je pala s 54 na 50 posto, odnosno za četiri procentna poena.",
+          "translations": {
+            "en": "Turnout fell from 54 to 50 per cent, i.e. by four percentage points.",
+            "de": "Die Wahlbeteiligung sank um vier Prozentpunkte.",
+            "tr": "Katılım yüzde 54’ten 50’ye, yani dört yüzde puan düştü."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Plate su porasle na 5 % (meaning: by 5 %)",
+      "right": "Plate su porasle za 5 %.",
+      "explanation": {
+        "en": "za = difference, na = new level.",
+        "de": "za = Differenz.",
+        "tr": "za = fark."
+      }
+    },
+    {
+      "wrong": "Nezaposlenost je pala za dva posto (from 18 % to 16 %)",
+      "right": "Nezaposlenost je pala za dva procentna poena.",
+      "explanation": {
+        "en": "Use percentage points for differences between percentages.",
+        "de": "Prozentpunkte verwenden.",
+        "tr": "Yüzde puan kullanın."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Cijena je porasla s 2 ___ 3 KM, dakle za 50 %.",
+      "translation": {
+        "en": "The price rose from 2 to 3 KM, i.e. by 50 %.",
+        "de": "Der Preis stieg von 2 auf 3 KM.",
+        "tr": "Fiyat 2’den 3 KM’ye çıktı."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "na"
+          ],
+          "options": [
+            "na",
+            "za",
+            "od"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which expresses surprise at a high number?",
+        "de": "Was drückt Erstaunen aus?",
+        "tr": "Hangisi yüksek sayıya şaşkınlık bildirir?"
+      },
+      "options": [
+        "Na protest je došlo čak dvadeset hiljada ljudi.",
+        "Na protest je došlo tek dvadeset ljudi.",
+        "Na protest je došlo oko dvadeset ljudi."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order from weakest to strongest.",
+        "de": "Von schwach nach stark.",
+        "tr": "Zayıftan güçlüye."
+      },
+      "items": [
+        "neznatno",
+        "blago",
+        "umjereno",
+        "znatno",
+        "drastično"
+      ],
+      "unit": "sentence"
+    }
+  ],
+  "related": [
+    "bs-g-numbers-statistics",
+    "bs-g-nominalisation",
+    "bs-g-academic-style",
+    "bs-g-hedging"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "bs-c1-c33-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Complex relative structures: što vs. koji, prepositional relatives (o kojem, na koji način), čiji, ono što, relative chains.",
+    "de": "Komplexe Relativsätze.",
+    "tr": "Karmaşık ilgi yapıları."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-ono-na-sta",
+      "t": "ono na šta",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "that which … at",
+          "to"
+        ],
+        "de": [
+          "das, worauf"
+        ],
+        "tr": [
+          "… -e (o şey ki)"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-ciji-c1",
+      "t": "čiji",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "whose"
+        ],
+        "de": [
+          "dessen",
+          "deren"
+        ],
+        "tr": [
+          "ki onun"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Jezik oblikuje ono na šta obraćamo pažnju, a ne ono što možemo misliti.",
+      "translations": {
+        "en": [
+          "Language shapes what we pay attention to, not what we are able to think.",
+          "Language shapes what we pay attention to, not what we're able to think."
+        ],
+        "de": [
+          "Sprache formt, worauf wir achten, nicht was wir denken können."
+        ],
+        "tr": [
+          "Dil, düşünebileceklerimizi değil, dikkat ettiklerimizi biçimlendirir."
+        ]
+      },
+      "focus": "ono na šta"
+    },
+    {
+      "t": "Lingvista čiji su radovi pokrenuli raspravu nije stigao da ih sve objavi.",
+      "translations": {
+        "en": [
+          "The linguist whose works started the debate did not manage to publish them all.",
+          "The linguist whose works started the debate didn't manage to publish them all."
+        ],
+        "de": [
+          "Der Linguist, dessen Arbeiten …"
+        ],
+        "tr": [
+          "Çalışmaları tartışmayı başlatan dilbilimci hepsini yayımlayamadı."
+        ]
+      },
+      "focus": "čiji su radovi"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-complex-subordination",
+    "summary": {
+      "en": "Complex relative structures at C1: koji declines and agrees with the antecedent (pojam o kojem govorimo, način na koji mislimo); što is used after pronouns and whole clauses (sve što znamo; ono što je važno; Kasnio je, što je sve iznenadilo); čiji agrees with the possessed noun (lingvista čiji su radovi; autorica čija je knjiga); prepositional relatives keep the preposition in front (s kojim, zbog čega, na šta). Chains of relatives (pitanje o kojem postoji literatura koja …) should not exceed two levels; split long sentences. Avoid colloquial što + resumptive pronoun in formal writing (*čovjek što sam ga vidio → čovjek kojeg sam vidio).",
+      "de": "Komplexe Relativsätze: koji dekliniert (o kojem, na koji), što nach Pronomen/ganzen Sätzen, čiji kongruiert mit dem Besessenen, Präposition vorn; nicht mehr als zwei Ebenen; što + Resumptivpronomen ist umgangssprachlich.",
+      "tr": "Karmaşık ilgi yapıları: koji çekimlenir (o kojem, na koji), što zamir/tüm cümleden sonra, čiji sahip olunan isme uyar, edat başta; iki düzeyden fazla değil; što + tekrar zamiri gündelik dildir."
+    },
+    "examples": [
+      {
+        "t": "Problem zbog kojeg je rasprava počela nije riješen, što mnoge ne čudi.",
+        "translations": {
+          "en": "The problem because of which the debate began has not been solved, which does not surprise many.",
+          "de": "Das Problem, wegen dessen … was viele nicht wundert.",
+          "tr": "Tartışmanın başlamasına neden olan sorun çözülmedi, bu da pek çok kişiyi şaşırtmıyor."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Autorica ___ je knjiga prevedena na deset jezika govorila je o pojmu o ___ se rijetko piše.",
+      "translation": {
+        "en": "The author whose book has been translated into ten languages spoke about a concept that is rarely written about.",
+        "de": "Die Autorin, deren Buch … über einen Begriff, über den …",
+        "tr": "Kitabı on dile çevrilen yazar, hakkında nadiren yazılan bir kavramdan söz etti."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "čija"
+          ],
+          "options": [
+            "čija",
+            "čiji",
+            "koja"
+          ]
+        },
+        {
+          "answers": [
+            "kojem"
+          ],
+          "options": [
+            "kojem",
+            "kojeg",
+            "što"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Formal register: “To je knjiga što sam je juče kupio.”",
+        "de": "Formell korrigieren.",
+        "tr": "Resmî üslupla düzeltin."
+      },
+      "answers": [
+        "To je knjiga koju sam juče kupio.",
+        "To je knjiga koju sam jučer kupio."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist korrekt?",
+        "tr": "Hangisi doğru?"
+      },
+      "options": [
+        "Sve što znamo o tome zasniva se na malom broju istraživanja.",
+        "Sve koje znamo o tome zasniva se na malom broju istraživanja.",
+        "Sve čije znamo o tome zasniva se na malom broju istraživanja."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with a relative clause: “Postoji hipoteza. O toj hipotezi se mnogo raspravlja.”",
+        "de": "Mit Relativsatz verbinden.",
+        "tr": "İlgi cümlesiyle birleştirin."
+      },
+      "answers": [
+        "Postoji hipoteza o kojoj se mnogo raspravlja."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Language shapes what we pay attention to, not what we are able to think.”",
+        "de": "Ordne: „Sprache formt, worauf wir achten, nicht was wir denken können.“",
+        "tr": "Sıralayın: “Dil, düşünebileceklerimizi değil, dikkat ettiklerimizi biçimlendirir.”"
+      },
+      "items": [
+        "Jezik",
+        "oblikuje",
+        "ono",
+        "na",
+        "šta",
+        "obraćamo",
+        "pažnju,",
+        "a",
+        "ne",
+        "ono",
+        "što",
+        "možemo",
+        "misliti."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The linguist whose works started the debate did not manage to publish them all.”",
+        "de": "Übersetze: „Der Linguist, dessen Arbeiten …“",
+        "tr": "Çevirin: “Çalışmaları tartışmayı başlatan dilbilimci hepsini yayımlayamadı.”"
+      },
+      "answers": [
+        "Lingvista čiji su radovi pokrenuli raspravu nije stigao da ih sve objavi."
+      ]
+    }
+  ]
+}

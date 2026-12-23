@@ -1,0 +1,206 @@
+{
+  "id": "bs-c1-c25-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Hedging in academic claims: čini se da, moglo bi se zaključiti, rezultati upućuju na, u izvjesnoj mjeri.",
+    "de": "Vorsichtige Formulierungen.",
+    "tr": "Akademik iddialarda ihtiyat."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-moglo-bi-se-zakljuciti",
+      "t": "moglo bi se zaključiti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "one might conclude"
+        ],
+        "de": [
+          "man könnte schließen"
+        ],
+        "tr": [
+          "… sonucuna varılabilir"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-ne-moze-se-iskljuciti",
+      "t": "ne može se isključiti",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it cannot be ruled out"
+        ],
+        "de": [
+          "es kann nicht ausgeschlossen werden"
+        ],
+        "tr": [
+          "göz ardı edilemez"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-u-izvjesnoj-mjeri"
+  ],
+  "sentences": [
+    {
+      "t": "Rezultati u izvjesnoj mjeri potvrđuju hipotezu, ali ne može se isključiti uticaj drugih faktora.",
+      "translations": {
+        "en": [
+          "The results confirm the hypothesis to a certain extent, but the influence of other factors cannot be ruled out.",
+          "The results confirm the hypothesis to a certain extent, but the influence of other factors can't be ruled out."
+        ],
+        "de": [
+          "Die Ergebnisse bestätigen die Hypothese in gewissem Maße …"
+        ],
+        "tr": [
+          "Sonuçlar hipotezi belli ölçüde doğruluyor ama başka faktörlerin etkisi göz ardı edilemez."
+        ]
+      },
+      "focus": "u izvjesnoj mjeri"
+    },
+    {
+      "t": "Na osnovu ovih podataka moglo bi se zaključiti da kraći časovi poboljšavaju pažnju.",
+      "translations": {
+        "en": [
+          "Based on these data one might conclude that shorter lessons improve attention."
+        ],
+        "de": [
+          "Auf Grundlage dieser Daten könnte man schließen …"
+        ],
+        "tr": [
+          "Bu verilere dayanarak kısa derslerin dikkati artırdığı sonucuna varılabilir."
+        ]
+      },
+      "focus": "moglo bi se zaključiti"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-hedging",
+    "summary": {
+      "en": "Academic claims are graded by certainty: strong (Rezultati pokazuju da …, Utvrđeno je da …), medium (Rezultati upućuju na to da …, Podaci sugerišu …), weak (Čini se da …, Moglo bi se zaključiti …, Moguće je da …), and limiting (u izvjesnoj mjeri, barem djelimično, u ovom uzorku). Hedging also includes acknowledging limits (Ne može se isključiti …, Rezultati se ne mogu generalizovati …). Overhedging (Možda bi se moglo, eventualno, reći da …) makes a text vague – choose one hedge per claim.",
+      "de": "Abstufung der Sicherheit: stark (pokazuju), mittel (upućuju na), schwach (čini se), einschränkend (u izvjesnoj mjeri); Grenzen nennen; nicht überhäufen.",
+      "tr": "Kesinlik dereceleri: güçlü (pokazuju), orta (upućuju na), zayıf (čini se), sınırlayıcı (u izvjesnoj mjeri); sınırları belirtin; aşırı ihtiyattan kaçının."
+    },
+    "examples": [
+      {
+        "t": "Podaci sugerišu da je program barem djelimično uspješan.",
+        "translations": {
+          "en": "The data suggest that the programme is at least partly successful.",
+          "de": "Die Daten legen nahe …",
+          "tr": "Veriler programın en azından kısmen başarılı olduğunu düşündürüyor."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order from most to least certain.",
+        "de": "Von sicher nach unsicher.",
+        "tr": "En kesinden en az kesine."
+      },
+      "items": [
+        "Rezultati pokazuju da …",
+        "Rezultati upućuju na to da …",
+        "Čini se da …",
+        "Moguće je da …"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Hedge the claim: “Ova metoda je najbolja za sve učenike.”",
+        "de": "Abschwächen.",
+        "tr": "İhtiyatlı hale getirin."
+      },
+      "answers": [
+        "Čini se da je ova metoda djelotvorna za mnoge učenike.",
+        "Rezultati upućuju na to da je ova metoda djelotvorna za većinu učenika.",
+        "Moguće je da je ova metoda korisna za mnoge učenike."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is over-hedged?",
+        "de": "Welcher Satz ist überabgeschwächt?",
+        "tr": "Hangisi aşırı ihtiyatlı?"
+      },
+      "options": [
+        "Možda bi se eventualno moglo reći da bi program mogao biti donekle koristan.",
+        "Čini se da je program koristan.",
+        "Program je, u izvjesnoj mjeri, koristan."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Ne može se ___ da su rezultati posljedica sezone.",
+      "translation": {
+        "en": "It cannot be ruled out that the results are due to the season.",
+        "de": "… nicht auszuschließen …",
+        "tr": "… göz ardı edilemez."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "isključiti"
+          ],
+          "options": [
+            "isključiti",
+            "uključiti",
+            "zaključiti"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Based on these data one might conclude that shorter lessons improve attention.”",
+        "de": "Ordne: „Auf Grundlage dieser Daten könnte man schließen …“",
+        "tr": "Sıralayın: “Bu verilere dayanarak kısa derslerin dikkati artırdığı sonucuna varılabilir.”"
+      },
+      "items": [
+        "Na",
+        "osnovu",
+        "ovih",
+        "podataka",
+        "moglo",
+        "bi",
+        "se",
+        "zaključiti",
+        "da",
+        "kraći",
+        "časovi",
+        "poboljšavaju",
+        "pažnju."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The results confirm the hypothesis to a certain extent, but the influence of other factors cannot be ruled out.”",
+        "de": "Übersetze: „Die Ergebnisse bestätigen die Hypothese in gewissem Maße …“",
+        "tr": "Çevirin: “Sonuçlar hipotezi belli ölçüde doğruluyor ama başka faktörlerin etkisi göz ardı edilemez.”"
+      },
+      "answers": [
+        "Rezultati u izvjesnoj mjeri potvrđuju hipotezu, ali ne može se isključiti uticaj drugih faktora."
+      ]
+    }
+  ]
+}

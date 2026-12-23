@@ -1,0 +1,220 @@
+{
+  "id": "bs-c1-c25-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describing methods academically: primjenom metode, na uzorku od, provedeno je, korišten je upitnik.",
+    "de": "Methoden beschreiben.",
+    "tr": "Yöntem betimleme."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-primjenom-metode",
+      "t": "primjenom metode",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "by applying the method"
+        ],
+        "de": [
+          "durch Anwendung der Methode"
+        ],
+        "tr": [
+          "yöntemin uygulanmasıyla"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-na-uzorku-od",
+      "t": "na uzorku od",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on a sample of"
+        ],
+        "de": [
+          "an einer Stichprobe von"
+        ],
+        "tr": [
+          "… kişilik bir örneklemde"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-upitnik-c1",
+      "t": "upitnik",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "upitnici",
+      "translations": {
+        "en": [
+          "questionnaire"
+        ],
+        "de": [
+          "der Fragebogen",
+          "Fragebogen"
+        ],
+        "tr": [
+          "anket formu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-polustrukturirani-intervju"
+  ],
+  "sentences": [
+    {
+      "t": "Istraživanje je provedeno na uzorku od 120 nastavnika primjenom upitnika i polustrukturiranih intervjua.",
+      "translations": {
+        "en": [
+          "The study was carried out on a sample of 120 teachers using a questionnaire and semi-structured interviews."
+        ],
+        "de": [
+          "Die Studie wurde an 120 Lehrkräften mit Fragebogen und Interviews durchgeführt."
+        ],
+        "tr": [
+          "Araştırma 120 öğretmenlik bir örneklemde anket ve yarı yapılandırılmış görüşmeler kullanılarak yapıldı."
+        ]
+      },
+      "focus": "na uzorku od",
+      "noOrder": true
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-academic-style",
+    "summary": {
+      "en": "Method sections are impersonal and nominal: biti-passive (Istraživanje je provedeno …, Podaci su prikupljeni …), se-forms for procedure (Uzorak se sastojao od …), instrumental of means (primjenom metode, korištenjem upitnika, putem intervjua), precise numbers (na uzorku od 120 ispitanika, u periodu od … do …), and sequence markers (Najprije …, Zatim …, Na kraju …). Instrumental chains with verbal nouns are typical but should not become too long: prefer “Podaci su prikupljeni upitnikom” over “Prikupljanje podataka izvršeno je primjenom upitnika”.",
+      "de": "Methodenteil: Passiv mit biti, se-Formen, Instrumental der Mittel (primjenom metode), genaue Zahlen, Reihenfolgemarker; Nominalketten nicht überdehnen.",
+      "tr": "Yöntem bölümü: biti edilgeni, se yapıları, araç belirten -la hâli (primjenom metode), kesin sayılar, sıra belirteçleri; isim zincirlerini uzatmayın."
+    },
+    "examples": [
+      {
+        "t": "Najprije je proveden upitnik, a zatim su s dijelom ispitanika vođeni intervjui.",
+        "translations": {
+          "en": "First a questionnaire was administered, and then interviews were held with some of the respondents.",
+          "de": "Zuerst Fragebogen, dann Interviews.",
+          "tr": "Önce anket uygulandı, ardından katılımcıların bir kısmıyla görüşmeler yapıldı."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Simplify the nominal chain: “Prikupljanje podataka izvršeno je primjenom upitnika.”",
+        "de": "Vereinfache.",
+        "tr": "Sadeleştirin."
+      },
+      "answers": [
+        "Podaci su prikupljeni upitnikom.",
+        "Podaci su prikupljeni pomoću upitnika.",
+        "Podaci su prikupljeni putem upitnika."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Istraživanje je ___ na uzorku od 80 učenika, a podaci su ___ statistički.",
+      "translation": {
+        "en": "The study was conducted on a sample of 80 pupils, and the data were analysed statistically.",
+        "de": "Die Studie wurde an 80 Schülern durchgeführt …",
+        "tr": "Araştırma 80 öğrencilik bir örneklemde yapıldı, veriler istatistiksel olarak analiz edildi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "provedeno"
+          ],
+          "options": [
+            "provedeno",
+            "provela",
+            "provodi"
+          ]
+        },
+        {
+          "answers": [
+            "analizirani"
+          ],
+          "options": [
+            "analizirani",
+            "analizirao",
+            "analiza"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the method description.",
+        "de": "Ordne die Methodenbeschreibung.",
+        "tr": "Yöntem betimlemesini sıralayın."
+      },
+      "items": [
+        "Uzorak se sastojao od 80 učenika osmog razreda.",
+        "Najprije je proveden upitnik o navikama učenja.",
+        "Zatim su s dvanaest učenika vođeni intervjui.",
+        "Na kraju su podaci analizirani statistički i kvalitativno."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is typical of a method section?",
+        "de": "Was ist typisch für den Methodenteil?",
+        "tr": "Yöntem bölümüne özgü olan hangisi?"
+      },
+      "options": [
+        "Podaci su prikupljeni u periodu od marta do juna 2025.",
+        "Mislim da su podaci super.",
+        "Hajde da vidimo šta smo dobili!"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The study was carried out on a sample of 120 teachers using a questionnaire and semi-structured interviews.”",
+        "de": "Ordne: „Die Studie wurde an 120 Lehrkräften mit Fragebogen und Interviews durchgeführt.“",
+        "tr": "Sıralayın: “Araştırma 120 öğretmenlik bir örneklemde anket ve yarı yapılandırılmış görüşmeler kullanılarak yapıldı.”"
+      },
+      "items": [
+        "Istraživanje",
+        "je",
+        "provedeno",
+        "na",
+        "uzorku",
+        "od",
+        "120",
+        "nastavnika",
+        "primjenom",
+        "upitnika",
+        "i",
+        "polustrukturiranih",
+        "intervjua."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “The study was carried out on a sample of 120 teachers using a questionnaire and semi-structured interviews.”",
+        "de": "Übersetze: „Die Studie wurde an 120 Lehrkräften mit Fragebogen und Interviews durchgeführt.“",
+        "tr": "Çevirin: “Araştırma 120 öğretmenlik bir örneklemde anket ve yarı yapılandırılmış görüşmeler kullanılarak yapıldı.”"
+      },
+      "answers": [
+        "Istraživanje je provedeno na uzorku od 120 nastavnika primjenom upitnika i polustrukturiranih intervjua."
+      ]
+    }
+  ]
+}

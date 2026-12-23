@@ -1,0 +1,186 @@
+{
+  "id": "bs-c1-c37-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A town hall meeting on a local clinic (invented).",
+    "de": "Bürgerversammlung zur Ambulanz (erfunden).",
+    "tr": "Yerel sağlık ocağı hakkında halk toplantısı."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-dezurna-sluzba",
+      "t": "dežurna služba",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "on-call service (out-of-hours)"
+        ],
+        "de": [
+          "der Bereitschaftsdienst"
+        ],
+        "tr": [
+          "nöbetçi hizmet"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-dati-rijec"
+  ],
+  "sentences": [],
+  "dialogue": {
+    "title": {
+      "en": "Ambulanta u Rječici",
+      "de": "Ambulanz in Rječica",
+      "tr": "Rječica sağlık ocağı"
+    },
+    "context": {
+      "en": "An invented village, its residents and a health-centre director.",
+      "de": "Erfundenes Dorf.",
+      "tr": "Uydurma bir köy."
+    },
+    "lines": [
+      {
+        "speaker": "Direktor doma zdravlja",
+        "t": "Zbog kadrovskog deficita ambulanta u Rječici od iduće godine radit će samo tri dana sedmično.",
+        "translations": {
+          "en": "Due to the staff shortage, the clinic in Rječica will open only three days a week from next year.",
+          "de": "Wegen Personalmangel nur drei Tage pro Woche.",
+          "tr": "Personel açığı nedeniyle Rječica sağlık ocağı gelecek yıldan itibaren haftada sadece üç gün açık olacak."
+        }
+      },
+      {
+        "speaker": "Mještanka",
+        "t": "A šta s nama starijima koji nemamo auto? Do grada je trideset kilometara.",
+        "translations": {
+          "en": "And what about us older people who don’t have a car? It’s thirty kilometres to town.",
+          "de": "Und wir Älteren ohne Auto?",
+          "tr": "Peki arabası olmayan biz yaşlılar ne olacak? Şehre otuz kilometre."
+        }
+      },
+      {
+        "speaker": "Direktor doma zdravlja",
+        "t": "Razumijem vašu zabrinutost. Predviđeno je da medicinska sestra jednom sedmično obilazi nepokretne pacijente.",
+        "translations": {
+          "en": "I understand your concern. It is planned for a nurse to visit immobile patients once a week.",
+          "de": "Eine Pflegekraft soll Immobile wöchentlich besuchen.",
+          "tr": "Endişenizi anlıyorum. Hareket edemeyen hastaları haftada bir bir hemşirenin ziyaret etmesi öngörülüyor."
+        }
+      },
+      {
+        "speaker": "Mještanin",
+        "t": "Uz dužno poštovanje, to je premalo. Da li ste razmišljali o telemedicini ili o stanu za mladog ljekara?",
+        "translations": {
+          "en": "With all due respect, that is too little. Have you considered telemedicine or a flat for a young doctor?",
+          "de": "Telemedizin oder eine Wohnung für eine junge Ärztin?",
+          "tr": "Kusura bakmayın ama bu çok az. Teletıp ya da genç bir doktor için konut düşündünüz mü?"
+        }
+      },
+      {
+        "speaker": "Direktor doma zdravlja",
+        "t": "To su konstruktivni prijedlozi. Ako općina obezbijedi stan, mogli bismo raspisati konkurs.",
+        "translations": {
+          "en": "Those are constructive suggestions. If the municipality provides a flat, we could advertise a position.",
+          "de": "Wenn die Gemeinde eine Wohnung stellt …",
+          "tr": "Yapıcı öneriler. Belediye konut sağlarsa ilan açabiliriz."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What condition does the director set for hiring a doctor?",
+        "de": "Welche Bedingung?",
+        "tr": "Hangi koşul?"
+      },
+      "options": [
+        {
+          "en": "that the municipality provides a flat",
+          "de": "Gemeinde stellt Wohnung",
+          "tr": "belediyenin konut sağlaması"
+        },
+        {
+          "en": "that residents pay more",
+          "de": "höhere Beiträge",
+          "tr": "halkın daha fazla ödemesi"
+        },
+        {
+          "en": "that the clinic closes",
+          "de": "Schließung",
+          "tr": "ocağın kapanması"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "Mještanin: “Uz dužno poštovanje, to je premalo.” – Register and function?",
+        "de": "Register und Funktion?",
+        "tr": "Üslup ve işlev?"
+      },
+      "options": [
+        {
+          "en": "polite but firm disagreement",
+          "de": "höflich, aber bestimmt",
+          "tr": "kibar ama kararlı itiraz"
+        },
+        {
+          "en": "rude insult",
+          "de": "grobe Beleidigung",
+          "tr": "kaba hakaret"
+        },
+        {
+          "en": "full agreement",
+          "de": "volle Zustimmung",
+          "tr": "tam onay"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are a resident at the town hall. Ask the director for specifics (when, how often, who pays), weigh his evidence and propose one alternative.",
+        "de": "Du bist Bewohner/in.",
+        "tr": "Bir köylüsünüz."
+      },
+      "turns": [
+        {
+          "speaker": "Direktor",
+          "t": "Naši podaci pokazuju da ambulantu ionako posjećuje malo ljudi.",
+          "translations": {
+            "en": "Our data show that few people visit the clinic anyway.",
+            "de": "Unsere Daten zeigen … wenige Besucher.",
+            "tr": "Verilerimiz zaten ocağa az kişinin geldiğini gösteriyor."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Direktor",
+          "t": "Podaci su iz prošle godine, kada je ljekar često bio odsutan.",
+          "translations": {
+            "en": "The data are from last year, when the doctor was often absent.",
+            "de": "Daten aus dem Vorjahr, als der Arzt oft fehlte.",
+            "tr": "Veriler geçen yıldan, doktorun sık sık bulunmadığı dönemden."
+          }
+        },
+        {
+          "speaker": "Ti",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "bs-g-legal-style",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "style",
+  "title": {
+    "en": "Legal style: present of obligation, definitions, legal fictions, cross-references",
+    "de": "Rechtssprache",
+    "tr": "Hukuk dili"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "**Laws and contracts** have a fixed, highly predictable style.\n\n**Structure:** *Dio – Glava – Odjeljak – Član – Stav – Tačka – Alineja*. Citation: *član 12. stav 2. tačka a) ovog zakona*.\n\n**Obligation and permission:**\n- present tense = obligation: *Stranka podnosi zahtjev u roku od 15 dana.*\n- *je dužan/dužna* + inf.: *Poslodavac je dužan …*\n- *može* = may: *Rok se može produžiti.*\n- prohibition: *Zabranjeno je …, Ne smije se …*\n\n**Formulas:**\n- *U smislu ovog zakona, pojedini izrazi imaju sljedeće značenje: …* (definitions)\n- *Ako zakonom nije drugačije propisano …* (default rule)\n- *Izuzetno od stava 1. ovog člana …* (exception)\n- *Smatra se da … / … se smatra …* (legal fiction or presumption)\n- *Na pitanja koja nisu uređena ovim zakonom primjenjuju se odredbe …* (subsidiarity)\n- *Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u Službenom glasniku.*\n\n**Gender-sensitive formulation:** newer texts add *Izrazi koji se koriste u muškom rodu obuhvataju i ženski rod* or use doublets (*građanin/građanka*).\n\n**Contracts:** *Ugovorne strane su saglasne da …; Zakupac se obavezuje …; U slučaju spora nadležan je sud u …*",
+    "de": "**Gesetzessprache**: Gliederung *član – stav – tačka*; Präsens = Pflicht (*Stranka podnosi zahtjev*), *je dužan*, *može* = darf, *Zabranjeno je*. Formeln: Begriffsbestimmungen (*U smislu ovog zakona …*), Grundregel (*Ako zakonom nije drugačije propisano*), Ausnahme (*Izuzetno od stava 1.*), Fiktion (*Smatra se da …*), Subsidiarität, Inkrafttreten. Gendergerecht: Hinweis, dass maskuline Formen beide Geschlechter umfassen, oder Doppelformen. Verträge: *Ugovorne strane su saglasne …; Zakupac se obavezuje …*",
+    "tr": "**Kanun dili**: yapı *član – stav – tačka*; şimdiki zaman = yükümlülük (*Stranka podnosi zahtjev*), *je dužan*, *može* = -ebilir, *Zabranjeno je*. Kalıplar: tanımlar (*U smislu ovog zakona …*), genel kural (*Ako zakonom nije drugačije propisano*), istisna (*Izuzetno od stava 1.*), varsayım (*Smatra se da …*), tamamlayıcılık, yürürlüğe giriş. Cinsiyete duyarlı dil: eril biçimlerin her iki cinsi kapsadığı notu ya da çift biçimler. Sözleşmeler: *Ugovorne strane su saglasne …; Zakupac se obavezuje …*"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Present = obligation",
+        "de": "Präsens = Pflicht",
+        "tr": "Şimdiki zaman = yükümlülük"
+      },
+      "body": {
+        "en": "Organ donosi rješenje u roku od 30 dana.",
+        "de": "Die Behörde erlässt binnen 30 Tagen …",
+        "tr": "Makam 30 gün içinde karar verir."
+      },
+      "examples": [
+        {
+          "t": "Poslodavac isplaćuje platu najkasnije do 15. u mjesecu.",
+          "translations": {
+            "en": "The employer pays wages by the 15th of the month at the latest.",
+            "de": "Der Arbeitgeber zahlt den Lohn spätestens bis zum 15.",
+            "tr": "İşveren maaşı en geç ayın 15’ine kadar öder."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Exception and default",
+        "de": "Ausnahme und Grundregel",
+        "tr": "İstisna ve genel kural"
+      },
+      "body": {
+        "en": "Izuzetno od … / Ako zakonom nije drugačije propisano …",
+        "de": "Abweichend von … / Sofern nicht anders bestimmt …",
+        "tr": "… istisna olarak / aksi belirtilmedikçe"
+      },
+      "examples": [
+        {
+          "t": "Izuzetno od stava 1. ovog člana, maloljetnik može zaključiti ugovor uz saglasnost roditelja.",
+          "translations": {
+            "en": "By way of exception to paragraph 1, a minor may conclude a contract with parental consent.",
+            "de": "Abweichend von Absatz 1 kann ein Minderjähriger mit Zustimmung der Eltern …",
+            "tr": "1. fıkraya istisna olarak, küçük ebeveyn onayıyla sözleşme yapabilir."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Stranka mora da podnese zahtjev (in a law)",
+      "right": "Stranka podnosi zahtjev / Stranka je dužna podnijeti zahtjev",
+      "explanation": {
+        "en": "Laws prefer the present or je dužan.",
+        "de": "Präsens oder je dužan.",
+        "tr": "Şimdiki zaman ya da je dužan."
+      }
+    },
+    {
+      "wrong": "člana 5 stava 2",
+      "right": "člana 5. stav 2.",
+      "explanation": {
+        "en": "Ordinal full stop; stav stays in the nominative in citations.",
+        "de": "Ordinalpunkt; stav im Nominativ.",
+        "tr": "Sıra noktası; stav yalın hâlde."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Legal style: “Vlasnik mora održavati zgradu.” → Vlasnik je …",
+        "de": "Rechtsstil:",
+        "tr": "Hukuk üslubu:"
+      },
+      "answers": [
+        "Vlasnik je dužan održavati zgradu.",
+        "Vlasnik održava zgradu."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence introduces an exception?",
+        "de": "Welcher Satz führt eine Ausnahme ein?",
+        "tr": "Hangi cümle istisna getirir?"
+      },
+      "options": [
+        "Izuzetno od stava 1. ovog člana, rok se može produžiti.",
+        "Ovaj zakon stupa na snagu osmog dana.",
+        "U smislu ovog zakona, „stan“ je prostor za stanovanje."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the units of a law from largest to smallest.",
+        "de": "Von groß nach klein.",
+        "tr": "Büyükten küçüğe sıralayın."
+      },
+      "items": [
+        "glava",
+        "član",
+        "stav",
+        "tačka"
+      ],
+      "unit": "sentence"
+    }
+  ],
+  "related": [
+    "bs-g-administrative-style",
+    "bs-g-nominalisation",
+    "bs-g-passive-se-formal",
+    "bs-g-gender-sensitive-language"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "bs-c1-c12-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Constructive criticism in formal register: Bilo bi korisno kada bi …, Predlažem da razmislimo o …",
+    "de": "Konstruktive Kritik im formellen Register.",
+    "tr": "Resmî dilde yapıcı eleştiri."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-bilo-bi-korisno-kada-bi",
+      "t": "bilo bi korisno kada bi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "it would be useful if …"
+        ],
+        "de": [
+          "es wäre hilfreich, wenn …"
+        ],
+        "tr": [
+          "… olsa faydalı olur"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-ostaviti-prostor-za-poboljsanje",
+      "t": "ostaviti prostor za poboljšanje",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to leave room for improvement"
+        ],
+        "de": [
+          "Raum für Verbesserung lassen"
+        ],
+        "tr": [
+          "geliştirmeye yer bırakmak"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-pohvala",
+      "t": "pohvala",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "pohvale",
+      "translations": {
+        "en": [
+          "praise"
+        ],
+        "de": [
+          "das Lob",
+          "Lob"
+        ],
+        "tr": [
+          "övgü"
+        ]
+      }
+    },
+    {
+      "id": "bs-v-konstruktivan",
+      "t": "konstruktivan",
+      "pos": "adjective",
+      "forms": {
+        "f": "konstruktivna",
+        "n": "konstruktivno"
+      },
+      "translations": {
+        "en": [
+          "constructive"
+        ],
+        "de": [
+          "konstruktiv"
+        ],
+        "tr": [
+          "yapıcı"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-kritika"
+  ],
+  "sentences": [
+    {
+      "t": "Bilo bi korisno kada bi izvještaj stigao dan prije sastanka.",
+      "translations": {
+        "en": [
+          "It would be useful if the report arrived a day before the meeting."
+        ],
+        "de": [
+          "Es wäre hilfreich, wenn der Bericht einen Tag vorher käme."
+        ],
+        "tr": [
+          "Rapor toplantıdan bir gün önce gelse faydalı olur."
+        ]
+      },
+      "focus": "Bilo bi korisno kada bi"
+    },
+    {
+      "t": "Prezentacija je bila jasna, ali u dijelu o troškovima ostaje prostora za poboljšanje.",
+      "translations": {
+        "en": [
+          "The presentation was clear, but there is room for improvement in the cost section.",
+          "The presentation was clear, but there's room for improvement in the cost section."
+        ],
+        "de": [
+          "Die Präsentation war klar, im Kostenteil gibt es aber Verbesserungspotenzial."
+        ],
+        "tr": [
+          "Sunum netti ama maliyet kısmında geliştirmeye yer var."
+        ]
+      },
+      "focus": "prostora za poboljšanje"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-formal-register",
+    "summary": {
+      "en": "Softening criticism: conditional (Bilo bi dobro/korisno kada/kad bi + conditional: kada bi tim ranije poslao …), indirect suggestions (Predlažem da razmotrimo …, Možda bismo mogli …, Vrijedilo bi razmisliti o …), the “sandwich” (pohvala – prijedlog – ohrabrenje), and impersonal phrasing that targets the work, not the person (U izvještaju nedostaje … instead of Ti nisi …). Kada bi + conditional is more formal than ako + present.",
+      "de": "Kritik abschwächen: Konditional (Bilo bi korisno kada bi …), indirekte Vorschläge (Predlažem da …, Možda bismo mogli …), Sandwich-Methode, unpersönliche Formulierung.",
+      "tr": "Eleştiriyi yumuşatma: şart kipi (Bilo bi korisno kada bi …), dolaylı öneriler (Predlažem da …, Možda bismo mogli …), sandviç yöntemi, kişiye değil işe yönelik ifade."
+    },
+    "examples": [
+      {
+        "t": "Možda bismo mogli rok pomjeriti za sedmicu dana.",
+        "translations": {
+          "en": "Perhaps we could move the deadline by a week.",
+          "de": "Vielleicht könnten wir die Frist um eine Woche verschieben.",
+          "tr": "Belki son tarihi bir hafta erteleyebiliriz."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Soften: “Kasniš sa svakim izvještajem.” → Bilo bi korisno kada bi …",
+        "de": "Abschwächen.",
+        "tr": "Yumuşatın."
+      },
+      "answers": [
+        "Bilo bi korisno kada bi izvještaji stizali na vrijeme.",
+        "Bilo bi korisno kada bi izvještaje slao na vrijeme.",
+        "Bilo bi korisno kada bi izvještaji stizali ranije."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence criticises the work, not the person?",
+        "de": "Welcher Satz kritisiert die Arbeit, nicht die Person?",
+        "tr": "Hangi cümle kişiyi değil işi eleştiriyor?"
+      },
+      "options": [
+        "U analizi nedostaju podaci za prošlu godinu.",
+        "Ti nikad ne gledaš podatke.",
+        "Opet si sve zabrljao."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Možda ___ mogli razmisliti o novom rasporedu. Bilo bi dobro kada ___ svi dobili materijal ranije.",
+      "translation": {
+        "en": "Perhaps we could think about a new schedule. It would be good if everyone got the material earlier.",
+        "de": "Vielleicht könnten wir … Es wäre gut, wenn alle …",
+        "tr": "Belki … düşünebiliriz. Herkes materyali erken alsa iyi olur."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "bismo"
+          ],
+          "options": [
+            "bismo",
+            "bi",
+            "biste"
+          ]
+        },
+        {
+          "answers": [
+            "bi"
+          ],
+          "options": [
+            "bi",
+            "bismo",
+            "bih"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order the words.",
+        "de": "Ordne die Wörter.",
+        "tr": "Sözcükleri sıralayın."
+      },
+      "items": [
+        "Vrijedilo",
+        "bi",
+        "razmisliti",
+        "o",
+        "drugačijem",
+        "pristupu"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The presentation was clear, but there is room for improvement in the cost section.”",
+        "de": "Ordne: „Die Präsentation war klar, im Kostenteil gibt es aber Verbesserungspotenzial.“",
+        "tr": "Sıralayın: “Sunum netti ama maliyet kısmında geliştirmeye yer var.”"
+      },
+      "items": [
+        "Prezentacija",
+        "je",
+        "bila",
+        "jasna,",
+        "ali",
+        "u",
+        "dijelu",
+        "o",
+        "troškovima",
+        "ostaje",
+        "prostora",
+        "za",
+        "poboljšanje."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “It would be useful if the report arrived a day before the meeting.”",
+        "de": "Übersetze: „Es wäre hilfreich, wenn der Bericht einen Tag vorher käme.“",
+        "tr": "Çevirin: “Rapor toplantıdan bir gün önce gelse faydalı olur.”"
+      },
+      "answers": [
+        "Bilo bi korisno kada bi izvještaj stigao dan prije sastanka."
+      ]
+    }
+  ]
+}

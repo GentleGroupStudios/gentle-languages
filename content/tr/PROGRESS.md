@@ -15,7 +15,8 @@ Everything is `"status": "draft"`. Validate with `cd scripts && npx tsx content/
 - A2 lessons authored: all 200 (c01–c25, sources in `_src/a2/cNN.js`), 1,048 new vocab ids. All 32 A2 grammar ids
   resolve (27 generated from `_src/g/` + 5 pre-existing hand-maintained). Status: draft, awaiting native review.
 - B1 lessons authored: all 300 (c01–c30 × 10, sources in `_src/b1/cNN.js`), 1,163 new vocab ids (no clashes with A1/A2). 37 B1 grammar topics generated from `_src/g/`; every B1 grammar id resolves. Status: draft, awaiting native review. See "B1 log" below.
-- B2 lessons authored: all 350 (c01–c35 × 10, sources in `_src/b2/cNN.js`), 1,366 new vocab ids, 27 B2 grammar topics (`_src/g/`), 1,755 exercises / 63 exercise types. Status: draft, awaiting native review. See "B2 log" below. Next: C1.
+- B2 lessons authored: all 350 (c01–c35 × 10, sources in `_src/b2/cNN.js`), 1,366 new vocab ids, 27 B2 grammar topics (`_src/g/`), 1,755 exercises / 63 exercise types. Status: draft, awaiting native review. See "B2 log" below.
+- C1 lessons authored: all 400 (c01–c40 × 10, sources in `_src/c1/cNN.js`), 1,416 new C1 vocab ids (checked against A1–B2), 23 C1 grammar topics (`_src/g/`), 1,951 exercises / 60 exercise types. Validation: 0 errors, 2 warnings (pre-existing A2 repeated sentences); `scripts/content/build.ts` succeeds (tr: 1,410 lessons). Status: draft, awaiting native review. See "C1 log" below and REVIEW_NOTES.md "## C1".
 
 ## Design principles of the Turkish syllabus
 
@@ -248,4 +249,56 @@ See curriculum/B2/*.json and curriculum/C1/*.json (chapter topics follow the CEF
 | 35 | Toplumun Geleceği | irrealis-conditional, concessive-clauses, compound-tenses | done |
 
 - **B2 complete: 350 lessons (c01–c35 × 10), 1,366 new B2 vocab ids (checked against A1–B1), 27 B2 grammar topics, 1,755 exercises across 63 distinct exercise types.** All files have status "draft". Validation: 0 errors, 25 warnings (2 pre-existing A1/A2 repeated sentences and 23 references to C1 grammar topics that are not written yet; no B2 file references a missing topic). `scripts/content/build.ts` succeeds (tr: 1,010 lessons).
-- Open: native review of all B2 content (see REVIEW_NOTES.md "## B2"). C1 lessons and the C1 grammar topics have not been written.
+- Open: native review of all B2 content (see REVIEW_NOTES.md "## B2"). C1 has since been written (see C1 log).
+
+## C1 log
+
+- Sources: `_src/c1/cNN.js` (same compact format as B2; `_src/c1/_x.js` `fin()` fills review lists: lesson n reviews lesson n-1, lesson 10 reviews the whole chapter). Grammar in `_src/g/*.js` (level C1). gen.js reads `_src/c1/` → `lessons/c1/`; A1–B2 output unchanged.
+- Lesson pattern per chapter (from outline-c1.js): v r g l w d g c s x. Readings: Turkish text + glossary + Turkish questions, no parallel translation. Fictional texts are labelled in the Turkish text ("Bu kurgusal bir örnektir.") and in the intro.
+- Status: 400 C1 lessons, 1416 new C1 vocab ids (checked against A1–B2), 1951 exercises, 60 exercise types, 23 C1 grammar topics. All status "draft".
+
+| # | Chapter | Grammar topic | Status |
+|---|---|---|---|
+| 01 | Akademik Yazım | academic-nominalization | done |
+| 02 | Bilim İletişimi | mektedir-formal | done |
+| 03 | Kesinlik ve Olasılık | hedging-modality | done |
+| 04 | Alıntı Zarflar | loan-adverbs-en | done |
+| 05 | Devrik Cümle ve Vurgu | stylistic-word-order | done |
+| 06 | Edebî Dil | casina-cesine | done |
+| 07 | Ek Yığılması | advanced-suffix-stacking | done |
+| 08 | Hitabet ve Söylev | rhetorical-devices | done |
+| 09 | Kaynak Gösterme | reporting-verbs | done |
+| 10 | Uzun Cümleler | complex-sentence-chaining | done |
+| 11 | Osmanlıca Mirası | ottoman-loan-patterns | done |
+| 12 | Edebî Anlatıda Zamanlar | literary-narrative-tenses | done |
+| 13 | Hukuk ve Yönetim Dili | legal-administrative-language | done |
+| 14 | Resmî Şart Yapıları | conditional-formal | done |
+| 15 | Üslup Farklılıkları | register-variation | done |
+| 16 | Özetleme ve Yeniden İfade | paraphrase-summary-structures | done |
+| 17 | Olumsuzluğun İncelikleri | negation-advanced | done |
+| 18 | İleri Düzey Karşıtlık | concessive-advanced | done |
+| 19 | Neden ve Sonuç | causal-advanced | done |
+| 20 | İleri Düzey Deyimler | advanced-idioms | done |
+| 21 | Mizah ve İroni | humor-irony | done |
+| 22 | Metinde Bağdaşıklık | discourse-cohesion | done |
+| 23 | Vurgu ve Odak | emphasis-focus | done |
+| 24 | Felsefe ve Etik | hedging-modality | done |
+| 25 | Ekonomi ve Küreselleşme | academic-nominalization | done |
+| 26 | Tıp ve Biyoetik | mektedir-formal | done |
+| 27 | Psikoloji ve Toplum | reporting-verbs | done |
+| 28 | Sanat Eleştirisi | stylistic-word-order | done |
+| 29 | Gazetecilik ve Köşe Yazıları | rhetorical-devices | done |
+| 30 | Diplomasi ve Uluslararası İlişkiler | register-variation | done |
+| 31 | Ağızlar ve Bölgesel Farklılıklar | register-variation | done |
+| 32 | Türk Şiiri | ottoman-loan-patterns casina-cesine | done |
+| 33 | Tiyatro ve Sahne Sanatları | literary-narrative-tenses | done |
+| 34 | Liderlik ve Yönetim | discourse-cohesion | done |
+| 35 | Çatışma Çözümü | concessive-advanced | done |
+| 36 | Çeviri ve Tercümanlık | paraphrase-summary-structures | done |
+| 37 | Kamu Yönetimi | legal-administrative-language | done |
+| 38 | Sürdürülebilirlik ve Enerji | causal-advanced | done |
+| 39 | Medya Okuryazarlığı | reporting-verbs hedging-modality | done |
+| 40 | C1 Bitirme | academic-nominalization hedging-modality discourse-cohesion emphasis-focus | done |
+
+- **C1 complete: 400 lessons (c01–c40 × 10).** Schema limits met: reading questions limited to true_false / mc_comprehension / main_idea / specific_information / contextual_vocabulary; fixed genre and rubric lists; unknown types (e.g. `report`, `register_choice`, `error_detection`, `listen_order`) rejected – reports written as `description` / `formal_email` / `essay`; no postposition POS (`preposition` used). `speaker_intention` needs audio or a lesson dialogue.
+- Open: native review of all C1 content and verification of every factual claim listed in REVIEW_NOTES.md "## C1".

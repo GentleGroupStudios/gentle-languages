@@ -1,0 +1,231 @@
+{
+  "id": "tr-c1-c36-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Grammar: restructuring sentences in translation – Turkish SOV and long left-branching participle phrases vs. English/German/Bosnian right-branching clauses; splitting long sentences, turning nominalisations into verbs, changing voice.",
+    "de": "Grammatik: Sätze beim Übersetzen umbauen.",
+    "bs": "Gramatika: preoblikovanje rečenica u prevodu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-oge-dizilisi",
+      "t": "öğe dizilişi",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "constituent order",
+          "word order"
+        ],
+        "de": [
+          "die Satzgliedstellung"
+        ],
+        "bs": [
+          "red rečeničnih dijelova"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-sol-dallanma",
+      "t": "sol dallanma",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "left-branching"
+        ],
+        "de": [
+          "die Linksverzweigung"
+        ],
+        "bs": [
+          "lijevo grananje"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yeniden-kurmak",
+      "t": "yeniden kurmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to restructure",
+          "to rebuild"
+        ],
+        "de": [
+          "umbauen",
+          "neu aufbauen"
+        ],
+        "bs": [
+          "preoblikovati",
+          "ponovo izgraditi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-yakamoz",
+    "tr-v-karsiligi-olmamak",
+    "tr-v-anlam-yuku",
+    "tr-v-dolayli-anlatmak"
+  ],
+  "sentences": [
+    {
+      "t": "Çok uzun Türkçe cümleyi Almancaya aktarırken üç ayrı cümleye böldü.",
+      "translations": {
+        "en": [
+          "When rendering the very long Turkish sentence into German, she split it into three separate sentences."
+        ],
+        "de": [
+          "Teilte ihn in drei Sätze."
+        ],
+        "bs": [
+          "Pri prenošenju vrlo duge turske rečenice na njemački, podijelila ju je na tri zasebne."
+        ]
+      },
+      "focus": "böldü"
+    },
+    {
+      "t": "Türkçenin öğe dizilişinde yüklem genellikle sondadır; sıfat-fiil grupları ise sol dallanma gösterir.",
+      "translations": {
+        "en": [
+          "In Turkish constituent order the predicate usually comes last, and participle phrases branch to the left."
+        ],
+        "de": [
+          "Satzgliedstellung und Linksverzweigung."
+        ],
+        "bs": [
+          "U turskom redu rečeničnih dijelova predikat je obično na kraju, a participske grupe granaju se ulijevo."
+        ]
+      },
+      "focus": "öğe dizilişinde"
+    },
+    {
+      "t": "İyi bir çevirmen, anlamı korumak için cümleyi gerektiğinde baştan yeniden kurar.",
+      "translations": {
+        "en": [
+          "A good translator rebuilds the sentence from scratch when necessary to keep the meaning."
+        ],
+        "de": [
+          "Baut den Satz neu auf."
+        ],
+        "bs": [
+          "Dobar prevodilac po potrebi iznova preoblikuje rečenicu kako bi sačuvao značenje."
+        ]
+      },
+      "focus": "yeniden kurar"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "tr-g-paraphrase-summary-structures",
+    "summary": {
+      "en": "Restructuring in translation. 1) Left-branching participles → relative clauses: \"Geçen yıl Ankara'da açılan ve kısa sürede çok ziyaretçi çeken sergi\" → \"The exhibition that opened in Ankara last year and quickly attracted many visitors\". Going into Turkish, move the relative clause in front of the noun: \"the book that I lent you\" → sana ödünç verdiğim kitap. 2) Split long chains: a Turkish sentence with several -Ip / -ArAk / -DIktAn sonra converbs often becomes two or three sentences in English or German. 3) Nominalisation ↔ verb: \"Projenin zamanında tamamlanmasının önemi\" → \"It is important that the project is finished on time\". 4) Voice: Turkish impersonal passive (\"Burada sigara içilmez\") often becomes an active or \"man/se\" construction (No smoking here / Hier wird nicht geraucht / Ovdje se ne puši). 5) Information order: Turkish places new or focused information just before the verb; keep that emphasis by word order or cleft sentences in the other language. Useful paraphrase markers when you explain your choice: yani, başka bir deyişle, diğer bir ifadeyle, kısacası.",
+      "de": "Umbauen beim Übersetzen: linksverzweigte Partizipien ↔ Relativsätze; lange Konverb-Ketten teilen; Nominalisierung ↔ Verb; Passiv/unpersönlich ↔ aktiv bzw. „man“; Fokus vor dem Verb beibehalten.",
+      "bs": "Preoblikovanje u prevodu: lijevo granati participi ↔ odnosne rečenice; dijeljenje dugih lanaca glagolskih priloga; nominalizacija ↔ glagol; pasiv/bezlično ↔ aktiv ili „se“; zadržati fokus ispred glagola."
+    },
+    "examples": [
+      {
+        "t": "Geçen yıl açılan ve kısa sürede çok ziyaretçi çeken sergi, bu yıl başka bir şehre taşınıyor.",
+        "translations": {
+          "en": "The exhibition that opened last year and quickly attracted many visitors is moving to another city this year.",
+          "de": "Die Ausstellung, die letztes Jahr eröffnet wurde …",
+          "bs": "Izložba koja je otvorena prošle godine i brzo privukla mnogo posjetilaca ove godine se seli u drugi grad."
+        }
+      },
+      {
+        "t": "Raporun zamanında teslim edilmesinin önemi bir kez daha vurgulandı.",
+        "translations": {
+          "en": "It was stressed once again that it is important for the report to be submitted on time.",
+          "de": "Es wurde betont, dass …",
+          "bs": "Ponovo je naglašeno da je važno da se izvještaj preda na vrijeme."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Translate into Turkish with a participle before the noun: \"the colleague who translated the contract\" → … meslektaş",
+        "de": "Partizip vor dem Nomen.",
+        "bs": "Particip ispred imenice."
+      },
+      "answers": [
+        "sözleşmeyi çeviren meslektaş",
+        "sözleşmeyi çeviren meslektaşım"
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Turn the nominalisation into a verb clause: \"Toplantının ertelenmesinin nedeni açıklanmadı.\" → Toplantının neden … açıklanmadı.",
+        "de": "Mit Verb umformen.",
+        "bs": "Preoblikuj glagolom."
+      },
+      "answers": [
+        "ertelendiği",
+        "Toplantının neden ertelendiği açıklanmadı."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Best English rendering of \"Kapıyı açan, içeri giren ve hiçbir şey söylemeden oturan adam babamdı.\"",
+        "de": "Beste Wiedergabe?",
+        "bs": "Najbolji prevod?"
+      },
+      "options": [
+        "The man who opened the door, came in and sat down without a word was my father.",
+        "Opened the door, came in, sat without saying man was my father.",
+        "My father was opening the door man who came in."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Order the words: \"the book that you recommended to me\"",
+        "de": "Ordne.",
+        "bs": "Poredaj."
+      },
+      "items": [
+        "bana",
+        "önerdiğin",
+        "kitap",
+        "çok",
+        "beğenildi"
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "keep as one sentence",
+            "de": "ein Satz",
+            "bs": "jedna rečenica"
+          },
+          "items": [
+            "kısa bir sıfat-fiil grubu",
+            "tek bir yüklem"
+          ]
+        },
+        {
+          "label": {
+            "en": "split into several",
+            "de": "teilen",
+            "bs": "podijeliti"
+          },
+          "items": [
+            "dört -Ip zinciri",
+            "iki iç içe sıfat-fiil grubu ve uzun bir açıklama"
+          ]
+        }
+      ]
+    }
+  ]
+}

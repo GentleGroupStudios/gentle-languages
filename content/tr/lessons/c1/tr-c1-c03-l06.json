@@ -1,0 +1,335 @@
+{
+  "id": "tr-c1-c03-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: two (fictional) researchers discuss unexpected, uncertain results before a deadline.",
+    "de": "Dialog: zwei Forschende über unsichere Ergebnisse (fiktiv).",
+    "bs": "Dijalog: dvoje istraživača o nesigurnim rezultatima (izmišljeno)."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-tutarsizlik",
+      "t": "tutarsızlık",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "inconsistency"
+        ],
+        "de": [
+          "die Inkonsistenz",
+          "Inkonsistenz",
+          "Widersprüchlichkeit"
+        ],
+        "bs": [
+          "nedosljednost"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-yanilgi",
+      "t": "yanılgı",
+      "pos": "noun",
+      "translations": {
+        "en": [
+          "error",
+          "fallacy",
+          "misconception"
+        ],
+        "de": [
+          "der Irrtum",
+          "Irrtum",
+          "Trugschluss"
+        ],
+        "bs": [
+          "zabluda",
+          "pogreška"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-kesinlik-kazanmak",
+      "t": "kesinlik kazanmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to become certain",
+          "to be confirmed"
+        ],
+        "de": [
+          "Gewissheit erlangen"
+        ],
+        "bs": [
+          "postati izvjesno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-iddiali",
+    "tr-v-genellemeden-kacinmak",
+    "tr-v-belirli-kosullarda"
+  ],
+  "sentences": [
+    {
+      "t": "Raporun iki bölümü arasında ciddi bir tutarsızlık var.",
+      "translations": {
+        "en": [
+          "There is a serious inconsistency between two sections of the report.",
+          "There's a serious inconsistency between two sections of the report."
+        ],
+        "de": [
+          "Zwischen zwei Teilen gibt es eine Inkonsistenz."
+        ],
+        "bs": [
+          "Između dva dijela izvještaja postoji ozbiljna nedosljednost."
+        ]
+      },
+      "focus": "tutarsızlık"
+    },
+    {
+      "t": "Korelasyonu nedensellik sanmak yaygın bir yanılgıdır.",
+      "translations": {
+        "en": [
+          "Mistaking correlation for causation is a common fallacy."
+        ],
+        "de": [
+          "Ein verbreiteter Trugschluss."
+        ],
+        "bs": [
+          "Zamijeniti korelaciju s uzročnošću česta je zabluda."
+        ]
+      },
+      "focus": "yanılgıdır"
+    },
+    {
+      "t": "Tarih henüz kesinlik kazanmadı, haftaya belli olur.",
+      "translations": {
+        "en": [
+          "The date is not confirmed yet; it'll be clear next week.",
+          "The date isn't confirmed yet; it'll be clear next week."
+        ],
+        "de": [
+          "Der Termin steht noch nicht fest."
+        ],
+        "bs": [
+          "Datum još nije izvjestan, znat će se sljedeće sedmice."
+        ]
+      },
+      "focus": "kesinlik kazanmadı"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Belirsiz sonuçlar",
+      "de": "Unsichere Ergebnisse",
+      "bs": "Nesigurni rezultati"
+    },
+    "context": {
+      "en": "Fictional: Emre and Amra are preparing a conference paper. The data do not show what they expected.",
+      "de": "Fiktiv: Emre und Amra bereiten einen Vortrag vor.",
+      "bs": "Izmišljeno: Emre i Amra pripremaju rad za konferenciju."
+    },
+    "lines": [
+      {
+        "speaker": "Emre",
+        "t": "Amra, son analizleri gördün mü? Etki beklediğimizden çok daha zayıf çıktı.",
+        "translations": {
+          "en": "Amra, have you seen the latest analyses? The effect came out much weaker than we expected.",
+          "de": "Der Effekt ist viel schwächer.",
+          "bs": "Amra, jesi li vidjela posljednje analize? Efekat je ispao mnogo slabiji nego što smo očekivali."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Gördüm. Hatta iki okul arasında bir tutarsızlık da var: Birinde etki var, ötekinde neredeyse yok.",
+        "translations": {
+          "en": "I saw. There's even an inconsistency between the two schools: in one there's an effect, in the other almost none.",
+          "de": "Zwischen den Schulen gibt es eine Inkonsistenz.",
+          "bs": "Vidjela sam. Čak postoji i nedosljednost između dvije škole: u jednoj ima efekta, u drugoj skoro nikako."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Bildiriyi yine de \"Yöntemimiz başarıyı artırıyor\" diye mi sunsak? Teslim tarihi cuma.",
+        "translations": {
+          "en": "Should we still present the paper as \"Our method increases achievement\"? The deadline is Friday.",
+          "de": "Sollen wir trotzdem „Methode steigert Erfolg“ schreiben?",
+          "bs": "Da ipak predstavimo rad kao „Naša metoda povećava uspjeh“? Rok je u petak."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Bence bu bir yanılgı olur. Veriler bunu desteklemiyor. \"Yöntemin belirli koşullarda başarıyı artırabileceğine işaret eden ön bulgular\" desek daha dürüst olur.",
+        "translations": {
+          "en": "I think that would be a mistake. The data don't support it. It would be more honest to say \"preliminary findings indicating that the method may increase achievement under certain conditions\".",
+          "de": "Das wäre unehrlich; besser vorsichtig formulieren.",
+          "bs": "Mislim da bi to bila greška. Podaci to ne podržavaju. Poštenije bi bilo reći „preliminarni nalazi koji ukazuju da metoda pod određenim uslovima može povećati uspjeh“."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Ama o zaman kimse ilgilenmez ki.",
+        "translations": {
+          "en": "But then nobody will be interested.",
+          "de": "Dann interessiert sich keiner.",
+          "bs": "Ali onda niko neće biti zainteresovan."
+        }
+      },
+      {
+        "speaker": "Amra",
+        "t": "Bence tam tersi. İki okul arasındaki fark asıl ilginç olan. Belki öğretmenin tutumu belirleyici; bu da yeni bir soru. Sonuç henüz kesinlik kazanmadı, bunu açıkça söyleyelim.",
+        "translations": {
+          "en": "I think it's the opposite. The difference between the two schools is what's really interesting. Maybe the teacher's attitude is decisive – that's a new question. The result isn't certain yet; let's say so openly.",
+          "de": "Der Unterschied ist das Spannende.",
+          "bs": "Mislim da je obrnuto. Razlika između škola je ono što je zaista zanimljivo. Možda je stav nastavnika presudan; to je novo pitanje. Rezultat još nije izvjestan, recimo to otvoreno."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Haklısın. Başlığı değiştirelim: \"Aynı yöntem, farklı sonuçlar: Öğretmen etkisi üzerine bir ön çalışma.\" Nasıl?",
+        "translations": {
+          "en": "You're right. Let's change the title: \"Same method, different results: a pilot study on the teacher effect.\" How's that?",
+          "de": "Neuer Titel.",
+          "bs": "U pravu si. Promijenimo naslov: „Ista metoda, različiti rezultati: preliminarna studija o uticaju nastavnika.“ Kako ti se čini?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Amra reject Emre's first title?",
+        "de": "Warum lehnt Amra den Titel ab?",
+        "bs": "Zašto Amra odbija naslov?"
+      },
+      "options": [
+        {
+          "en": "the data don't support such a strong claim",
+          "de": "die Daten stützen es nicht",
+          "bs": "podaci ne podržavaju tako jaku tvrdnju"
+        },
+        {
+          "en": "it is too long",
+          "de": "zu lang",
+          "bs": "predug je"
+        },
+        {
+          "en": "the deadline has passed",
+          "de": "Frist vorbei",
+          "bs": "rok je prošao"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Amra find interesting about the results?",
+        "de": "Was findet Amra spannend?",
+        "bs": "Šta Amri je zanimljivo?"
+      },
+      "options": [
+        {
+          "en": "the difference between the two schools",
+          "de": "den Unterschied zwischen den Schulen",
+          "bs": "razlika između dvije škole"
+        },
+        {
+          "en": "the strong overall effect",
+          "de": "den starken Effekt",
+          "bs": "jak ukupan efekat"
+        },
+        {
+          "en": "nothing",
+          "de": "nichts",
+          "bs": "ništa"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "\"Ama o zaman kimse ilgilenmez ki.\" – Emre is…",
+        "de": "Emre …",
+        "bs": "Emre…"
+      },
+      "options": [
+        {
+          "en": "worried that a cautious claim will attract no attention",
+          "de": "fürchtet mangelndes Interesse",
+          "bs": "brine da oprezna tvrdnja neće privući pažnju"
+        },
+        {
+          "en": "agreeing enthusiastically",
+          "de": "stimmt begeistert zu",
+          "bs": "oduševljeno se slaže"
+        },
+        {
+          "en": "refusing to present",
+          "de": "verweigert den Vortrag",
+          "bs": "odbija predstaviti"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: The result is not certain yet; let's say so openly.",
+        "de": "Übersetze.",
+        "bs": "Prevedi."
+      },
+      "answers": [
+        "Sonuç henüz kesinlik kazanmadı, bunu açıkça söyleyelim.",
+        "Sonuç henüz kesin değil, bunu açıkça söyleyelim.",
+        "Sonuç henüz kesinleşmedi, bunu açıkça söyleyelim."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Your colleague wants to overstate weak results. Disagree politely, propose a hedged formulation and point out something genuinely interesting in the data.",
+        "de": "Widersprich höflich und schlage eine vorsichtige Formulierung vor.",
+        "bs": "Ljubazno se ne složi i predloži opreznu formulaciju."
+      },
+      "turns": [
+        {
+          "speaker": "Meslektaş",
+          "t": "Sonuçlar tam istediğimiz gibi değil ama raporda \"kesin bir başarı\" diye yazalım, kimse fark etmez.",
+          "translations": {
+            "en": "The results aren't exactly what we wanted, but let's write \"a clear success\" in the report – nobody will notice.",
+            "de": "Schreiben wir „klarer Erfolg“.",
+            "bs": "Rezultati nisu baš kakve smo htjeli, ali napišimo u izvještaju „jasan uspjeh“, niko neće primijetiti."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Meslektaş",
+          "t": "Peki sence raporu nasıl yazalım?",
+          "translations": {
+            "en": "So how do you think we should write the report?",
+            "de": "Wie sollen wir es schreiben?",
+            "bs": "Pa kako misliš da napišemo izvještaj?"
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "tr-g-stylistic-word-order",
+  "targetLanguage": "tr",
+  "level": "C1",
+  "category": "word-order",
+  "title": {
+    "en": "Stylistic word order and inverted sentences",
+    "de": "Stilistische Wortstellung und invertierte Sätze",
+    "bs": "Stilski red riječi i inverzija",
+    "tr": "Devrik cümle ve vurgu"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "## Neutral order and the focus position\nNeutral Turkish is **SOV**, and the **focus** (new or contrasted information) sits **immediately before the verb**:\n- *Ali kitabı **dün** aldı.* (when? yesterday)\n- *Kitabı dün **Ali** aldı.* (who? Ali – not someone else)\n- *Ali dün **kitabı** aldı.* (what? the book)\nMoving a constituent next to the verb is the main grammatical way to emphasise it; stress falls on it.\n\n## Inverted sentences (devrik cümle)\nMaterial **after the verb** is backgrounded: already known, an afterthought, or emotional colouring.\n- *Geldi mi **Ahmet**?* – Ahmet is known; the question is about coming.\n- *Çok yoruldum **bugün**.* – \"today\" added as an afterthought.\n- *Gidiyorum **ben**, haberin olsun!* – emotional emphasis on the speaker.\nPost-verbal elements cannot be the focus and cannot carry the main stress.\n\n## Where you meet it\n- everyday speech (very frequent), chat, songs\n- columnists writing in a conversational voice\n- poetry, for rhythm and emphasis: *İstanbul'u dinliyorum, gözlerim kapalı* (Orhan Veli)\n- formal academic and legal prose: **avoid** inversion.",
+    "de": "## Neutrale Stellung und Fokus\nNeutral ist **SOV**; der **Fokus** (neue/kontrastierte Information) steht **direkt vor dem Verb**:\n*Ali kitabı **dün** aldı* (wann?) · *Kitabı dün **Ali** aldı* (wer?) · *Ali dün **kitabı** aldı* (was?).\n\n## Invertierte Sätze (devrik cümle)\nWas **nach dem Verb** steht, ist Hintergrund: bekannt, nachgeschoben oder emotional.\n*Geldi mi Ahmet? · Çok yoruldum bugün. · Gidiyorum ben, haberin olsun!*\nNachgestellte Elemente können nicht Fokus sein.\n\n## Vorkommen\nAlltagssprache, Chat, Lieder, Kolumnen im Plauderton, Lyrik (*İstanbul'u dinliyorum, gözlerim kapalı* – Orhan Veli). In formeller Wissenschafts- und Rechtssprache **vermeiden**.",
+    "bs": "## Neutralni red i fokus\nNeutralno je **SOV**; **fokus** (nova/kontrastirana informacija) stoji **neposredno ispred glagola**:\n*Ali kitabı **dün** aldı* (kada?) · *Kitabı dün **Ali** aldı* (ko?) · *Ali dün **kitabı** aldı* (šta?).\n\n## Inverzija (devrik cümle)\nOno što stoji **iza glagola** je u pozadini: poznato, naknadno dodano ili emotivno.\n*Geldi mi Ahmet? · Çok yoruldum bugün. · Gidiyorum ben, haberin olsun!*\nElementi iza glagola ne mogu biti fokus.\n\n## Gdje se javlja\nSvakodnevni govor, ćaskanje, pjesme, kolumne u razgovornom tonu, poezija (*İstanbul'u dinliyorum, gözlerim kapalı* – Orhan Veli). U formalnom naučnom i pravnom jeziku **izbjegavati**."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Focus before the verb",
+        "de": "Fokus vor dem Verb",
+        "bs": "Fokus ispred glagola"
+      },
+      "body": {
+        "en": "S … [FOCUS] V",
+        "de": "S … [FOCUS] V",
+        "bs": "S … [FOCUS] V"
+      },
+      "examples": [
+        {
+          "t": "Bu projeyi aslında Elif başlattı.",
+          "translations": {
+            "en": "It was actually Elif who started this project.",
+            "de": "Eigentlich hat Elif das Projekt begonnen.",
+            "bs": "Ovaj projekat je zapravo pokrenula Elif."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "After the verb = background",
+        "de": "Nach dem Verb = Hintergrund",
+        "bs": "Iza glagola = pozadina"
+      },
+      "body": {
+        "en": "V + known/afterthought",
+        "de": "V + known/afterthought",
+        "bs": "V + known/afterthought"
+      },
+      "examples": [
+        {
+          "t": "Bitti mi o rapor sonunda?",
+          "translations": {
+            "en": "Is that report finally finished?",
+            "de": "Ist der Bericht endlich fertig?",
+            "bs": "Je li taj izvještaj konačno gotov?"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "(answering \"Kim aradı?\") Aradı Ayşe.",
+      "right": "Ayşe aradı.",
+      "explanation": {
+        "en": "The answer to a question is focus and must precede the verb.",
+        "de": "Die Antwort ist Fokus, vor dem Verb.",
+        "bs": "Odgovor je fokus, ide ispred glagola."
+      }
+    },
+    {
+      "wrong": "Akademik makalede: Önemlidir bu bulgu.",
+      "right": "Bu bulgu önemlidir.",
+      "explanation": {
+        "en": "No inversion in formal academic prose.",
+        "de": "Keine Inversion in Fachtexten.",
+        "bs": "Bez inverzije u naučnim tekstovima."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Question: \"Bu pastayı kim yaptı?\" Best answer?",
+        "de": "Beste Antwort?",
+        "bs": "Najbolji odgovor?"
+      },
+      "options": [
+        "Bu pastayı annem yaptı.",
+        "Annem bu pastayı yaptı.",
+        "Bu pastayı yaptı annem."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Answer \"Ne zaman taşınıyorsunuz?\" with focus on the time.",
+        "de": "Fokus auf der Zeit.",
+        "bs": "Fokus na vremenu."
+      },
+      "items": [
+        "Biz",
+        "yeni",
+        "eve",
+        "gelecek",
+        "ay",
+        "taşınıyoruz."
+      ],
+      "unit": "word"
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "normal order",
+            "de": "normale Stellung",
+            "bs": "normalan red"
+          },
+          "items": [
+            "Ahmet geldi mi?",
+            "Bugün çok yoruldum."
+          ]
+        },
+        {
+          "label": {
+            "en": "inverted",
+            "de": "invertiert",
+            "bs": "inverzija"
+          },
+          "items": [
+            "Geldi mi Ahmet?",
+            "Çok yoruldum bugün."
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite the inverted sentence in neutral written order: Unutma sakın bu sözümü! → …",
+        "de": "Neutral umschreiben.",
+        "bs": "Prepiši neutralno."
+      },
+      "answers": [
+        "Bu sözümü sakın unutma!",
+        "Sakın bu sözümü unutma!"
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Who broke the glass? – Bardağı ___ kırdı. (the cat)",
+      "blanks": [
+        {
+          "answers": [
+            "kedi"
+          ],
+          "options": [
+            "kedi",
+            "kediyi",
+            "kedinin"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "tr-g-word-order-sov",
+    "tr-g-emphasis-particles",
+    "tr-g-colloquial-forms",
+    "tr-g-emphasis-focus"
+  ]
+}

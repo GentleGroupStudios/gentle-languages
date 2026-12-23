@@ -1,0 +1,216 @@
+{
+  "id": "bs-c1-c13-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reporting findings: biti-passive and impersonal academic forms (uključeno je, zabilježen je, utvrđeno je).",
+    "de": "Ergebnisse berichten: Passiv mit biti.",
+    "tr": "Bulguları raporlama: biti edilgeni."
+  },
+  "vocabulary": [
+    {
+      "id": "bs-v-zabiljezen-je",
+      "t": "zabilježen je",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "was recorded",
+          "was observed"
+        ],
+        "de": [
+          "wurde verzeichnet"
+        ],
+        "tr": [
+          "kaydedildi"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "bs-v-doprinijeti-c1",
+      "t": "doprinijeti",
+      "pos": "verb",
+      "forms": {
+        "1sg": "doprinesem",
+        "3pl": "doprinesu",
+        "perfekat-m": "doprinio"
+      },
+      "translations": {
+        "en": [
+          "to contribute (to)"
+        ],
+        "de": [
+          "beitragen"
+        ],
+        "tr": [
+          "katkıda bulunmak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "bs-v-pokazati",
+    "bs-v-ukazivati-na",
+    "bs-v-utvrdjeno-je-da"
+  ],
+  "sentences": [
+    {
+      "t": "Utvrđeno je da je razlika među grupama statistički značajna.",
+      "translations": {
+        "en": [
+          "It was established that the difference between the groups was statistically significant."
+        ],
+        "de": [
+          "Es wurde festgestellt, dass der Unterschied signifikant war."
+        ],
+        "tr": [
+          "Gruplar arasındaki farkın istatistiksel olarak anlamlı olduğu tespit edildi."
+        ]
+      },
+      "focus": "Utvrđeno je da"
+    },
+    {
+      "t": "Podaci su prikupljeni anketom i analizirani statističkim softverom.",
+      "translations": {
+        "en": [
+          "The data were collected by questionnaire and analysed with statistical software."
+        ],
+        "de": [
+          "Die Daten wurden per Fragebogen erhoben und statistisch ausgewertet."
+        ],
+        "tr": [
+          "Veriler anketle toplandı ve istatistik yazılımıyla analiz edildi."
+        ]
+      },
+      "focus": "prikupljeni",
+      "noOrder": true
+    }
+  ],
+  "grammarNote": {
+    "topicId": "bs-g-passive-biti",
+    "summary": {
+      "en": "In the Methods and Results sections Bosnian academic prose prefers the biti-passive (passive participle + biti, agreeing in gender and number): Ispitanici su raspoređeni … , Pritisak je mjeren … , Podaci su analizirani … The agent is usually omitted; if needed: od strane + gen. (use sparingly – often criticised as a calque) or instrumental of means (analizirani softverom). Impersonal formulas: Utvrđeno je da …, Pokazalo se da …, Zabilježen je pad … . Se-passive (mjeri se) describes general procedure; biti-passive reports what was done in this study.",
+      "de": "Methoden/Ergebnisse: Passiv mit biti (Ispitanici su raspoređeni …), Agens meist weggelassen; od strane sparsam; unpersönlich: Utvrđeno je da … Se-Passiv für allgemeine Verfahren, biti-Passiv für das in der Studie Getane.",
+      "tr": "Yöntem/bulgular: biti edilgeni (Ispitanici su raspoređeni …), eden genellikle belirtilmez; od strane az kullanılır; kişisiz kalıplar: Utvrđeno je da … Se-edilgeni genel işlem, biti-edilgeni bu çalışmada yapılan için."
+    },
+    "examples": [
+      {
+        "t": "Uzorci su pohranjeni na minus 80 stepeni.",
+        "translations": {
+          "en": "The samples were stored at minus 80 degrees.",
+          "de": "Die Proben wurden bei minus 80 Grad gelagert.",
+          "tr": "Numuneler eksi 80 derecede saklandı."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Passive: “Istraživači su mjerili pritisak dva puta.” → Pritisak …",
+        "de": "Passiv.",
+        "tr": "Edilgen."
+      },
+      "answers": [
+        "Pritisak je mjeren dva puta.",
+        "Pritisak je izmjeren dva puta."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Ispitanici ___ podijeljeni u dvije grupe, a podaci ___ analizirani na kraju studije.",
+      "translation": {
+        "en": "The participants were divided into two groups, and the data were analysed at the end.",
+        "de": "Die Teilnehmer wurden aufgeteilt …",
+        "tr": "Katılımcılar iki gruba ayrıldı …"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "su"
+          ],
+          "options": [
+            "su",
+            "je",
+            "smo"
+          ]
+        },
+        {
+          "answers": [
+            "su"
+          ],
+          "options": [
+            "su",
+            "je",
+            "bi"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which agrees correctly?",
+        "de": "Was ist korrekt kongruent?",
+        "tr": "Hangisi doğru uyumlu?"
+      },
+      "options": [
+        "Anketa je provedena u tri grada.",
+        "Anketa je proveden u tri grada.",
+        "Anketa su provedeni u tri grada."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": {
+        "en": "General procedure vs. this study: “U ovakvim studijama pritisak ___ ujutro.”",
+        "de": "Allgemeines Verfahren:",
+        "tr": "Genel işlem:"
+      },
+      "options": [
+        "se mjeri",
+        "je izmjeren",
+        "bio je mjeren"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The data were collected by questionnaire and analysed with statistical software.”",
+        "de": "Ordne: „Die Daten wurden per Fragebogen erhoben und statistisch ausgewertet.“",
+        "tr": "Sıralayın: “Veriler anketle toplandı ve istatistik yazılımıyla analiz edildi.”"
+      },
+      "items": [
+        "Podaci",
+        "su",
+        "prikupljeni",
+        "anketom",
+        "i",
+        "analizirani",
+        "statističkim",
+        "softverom."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate: “It was established that the difference between the groups was statistically significant.”",
+        "de": "Übersetze: „Es wurde festgestellt, dass der Unterschied signifikant war.“",
+        "tr": "Çevirin: “Gruplar arasındaki farkın istatistiksel olarak anlamlı olduğu tespit edildi.”"
+      },
+      "answers": [
+        "Utvrđeno je da je razlika među grupama statistički značajna."
+      ]
+    }
+  ]
+}

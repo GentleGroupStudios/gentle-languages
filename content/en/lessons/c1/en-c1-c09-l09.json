@@ -1,0 +1,173 @@
+{
+  "id": "en-c1-c09-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "de": "Einen Text (250–300 Wörter) umschreiben, um Fluss und Kohäsion zu verbessern.",
+    "tr": "Akışı ve bağdaşıklığı iyileştirmek için bir metni yeniden yazmak (250–300 kelime).",
+    "bs": "Preraditi tekst (250–300 riječi) kako bi se poboljšali tok i kohezija."
+  },
+  "vocabulary": [
+    {
+      "id": "en-v-disjointed",
+      "t": "disjointed",
+      "pos": "adjective",
+      "translations": {
+        "de": [
+          "unzusammenhängend",
+          "zerfahren"
+        ],
+        "tr": [
+          "kopuk",
+          "dağınık"
+        ],
+        "bs": [
+          "nepovezan",
+          "isprekidan"
+        ]
+      },
+      "ipa": "/dɪsˈdʒɔɪntɪd/",
+      "example": {
+        "t": "The report felt disjointed, as if written by five different people.",
+        "translations": {
+          "de": "Der Bericht wirkte unzusammenhängend, als hätten ihn fünf verschiedene Leute geschrieben.",
+          "tr": "Rapor sanki beş farklı kişi yazmış gibi kopuktu.",
+          "bs": "Izvještaj je djelovao nepovezano, kao da ga je pisalo pet različitih ljudi."
+        }
+      },
+      "register": "neutral",
+      "topic": "cohesion"
+    },
+    {
+      "id": "en-v-flow-text",
+      "t": "flow",
+      "pos": "noun",
+      "translations": {
+        "de": [
+          "Fluss",
+          "Lesefluss"
+        ],
+        "tr": [
+          "akış"
+        ],
+        "bs": [
+          "tok",
+          "tečnost"
+        ]
+      },
+      "ipa": "/floʊ/",
+      "example": {
+        "t": "Linking words improve the flow of your writing.",
+        "translations": {
+          "de": "Bindewörter verbessern den Fluss deines Textes.",
+          "tr": "Bağlaçlar yazının akışını iyileştirir.",
+          "bs": "Veznici poboljšavaju tok tvog pisanja."
+        }
+      },
+      "register": "neutral",
+      "topic": "cohesion"
+    }
+  ],
+  "reviewVocabulary": [
+    "en-v-cohesion",
+    "en-v-coherence",
+    "en-v-hence",
+    "en-v-thereby",
+    "en-v-the-former",
+    "en-v-the-latter"
+  ],
+  "sentences": [
+    {
+      "t": "The draft was full of good ideas, but it felt disjointed.",
+      "translations": {
+        "de": [
+          "Der Entwurf war voller guter Ideen, wirkte aber unzusammenhängend."
+        ],
+        "tr": [
+          "Taslak iyi fikirlerle doluydu ama kopuk görünüyordu."
+        ],
+        "bs": [
+          "Nacrt je bio pun dobrih ideja, ali je djelovao nepovezano."
+        ]
+      },
+      "focus": "disjointed"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "Which revision improves the flow of \"Remote work saves time. Remote work can be lonely. Companies should offer both options.\"?",
+      "options": [
+        "Remote work saves time; however, it can also be lonely. Hence, companies should offer both options.",
+        "Remote work saves time. Remote work can be lonely. Companies should offer both options, moreover.",
+        "Remote work, which saves time, remote work can be lonely.",
+        "Furthermore remote work saves time. Moreover it is lonely. Furthermore companies should offer both."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "de": "Verbinde flüssig mit „which“ und „thereby“: The council closed the road. This reduced traffic. It made the area quieter.",
+        "tr": "\"which\" ve \"thereby\" ile akıcı biçimde birleştirin: …",
+        "bs": "Tečno spojite s „which“ i „thereby“: …"
+      },
+      "answers": [
+        "The council closed the road, which reduced traffic, thereby making the area quieter.",
+        "The council closed the road, thereby reducing traffic and making the area quieter.",
+        "The council closed the road, which reduced traffic and thereby made the area quieter."
+      ],
+      "answerLang": "target"
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "What is the main problem in this text? \"The museum reopened in May. It has a new café. It was very popular. It closes at six.\"",
+      "options": [
+        "The repeated \"it\" makes the antecedent unclear and the text disjointed.",
+        "It uses the passive too often.",
+        "It has too many connectives.",
+        "It is too formal."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "de": "Schreib den folgenden (fiktiven) Text neu (250–300 Wörter), sodass er flüssig und zusammenhängend ist. Nutze Pronomen, zusammenfassende Nomen, Konnektoren, the former/the latter und Ellipse. Inhalt beibehalten.",
+        "tr": "Aşağıdaki (kurgusal) metni akıcı ve bağdaşık olacak şekilde yeniden yazın (250–300 kelime). Zamirler, özetleyici isimler, bağlaçlar, the former/the latter ve eksiltme kullanın. İçeriği koruyun.",
+        "bs": "Prepišite sljedeći (izmišljeni) tekst (250–300 riječi) tako da bude tečan i povezan. Koristite zamjenice, sažimajuće imenice, veznike, the former/the latter i elipsu. Zadržite sadržaj."
+      },
+      "minWords": 250,
+      "maxWords": 300,
+      "rubric": [
+        "coherence",
+        "structure",
+        "grammar",
+        "vocabulary"
+      ],
+      "modelAnswer": "(This text is fictional.)\n\nThe town of Harwick has two main options for reducing traffic in its historic center: a congestion charge and a new park-and-ride scheme. Both have been discussed at length by the council, and each has its supporters.\n\nThe former would require drivers to pay a daily fee to enter the center. Its supporters argue that such a charge would quickly reduce the number of cars and, at the same time, raise money for public transport. Critics, however, fear that it would harm local shops, many of which depend on customers who arrive by car. They also point out that the charge would fall most heavily on people who have no realistic alternative.\n\nThe latter would involve building large car parks on the edge of town, with frequent buses to the center. This approach is generally seen as less controversial, since nobody would be forced to pay. Nonetheless, it would be expensive to build, and it would only work if the buses were reliable and cheap. Some residents doubt that they would be.\n\nThe council has commissioned a study to compare the two options. Its preliminary findings suggest that a combination might be most effective: a modest charge, introduced only after the park-and-ride scheme is fully operating. Such a solution would give drivers a genuine alternative before asking them to pay, thereby reducing opposition.\n\nWhether residents will accept this compromise remains to be seen. Be that as it may, most people agree that something must be done, and that doing nothing is no longer an option.",
+      "sourceText": "(This text is fictional.) The town of Harwick has two options for reducing traffic in its historic center. One option is a congestion charge. Another option is a park-and-ride scheme. The council has discussed the congestion charge. The council has discussed the park-and-ride scheme. The congestion charge would make drivers pay a daily fee to enter the center. Supporters of the congestion charge say the congestion charge would reduce cars. Supporters of the congestion charge say the congestion charge would raise money for public transport. Critics of the congestion charge say the congestion charge would harm local shops. Local shops depend on customers who come by car. Critics say the congestion charge would be unfair to people with no alternative. The park-and-ride scheme would build car parks on the edge of town. The park-and-ride scheme would have buses to the center. The park-and-ride scheme is less controversial. Nobody would have to pay. The park-and-ride scheme would be expensive. The park-and-ride scheme would only work if the buses were reliable and cheap. Some residents think the buses would not be reliable and cheap. The council asked for a study. The study suggests a combination. The combination is a small charge after the park-and-ride scheme is working. The combination would give drivers an alternative. The combination would reduce opposition. Residents may or may not accept the combination. Most people agree that something must be done.",
+      "checklist": [
+        {
+          "de": "the former/the latter",
+          "tr": "the former/the latter",
+          "bs": "the former/the latter"
+        },
+        {
+          "de": "zusammenfassende Nomen (such a charge, this approach)",
+          "tr": "özetleyici isimler",
+          "bs": "sažimajuće imenice"
+        },
+        {
+          "de": "Konnektoren nicht überladen",
+          "tr": "bağlaçlar abartılmadan",
+          "bs": "veznici bez pretjerivanja"
+        }
+      ]
+    }
+  ]
+}

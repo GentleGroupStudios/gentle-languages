@@ -1,0 +1,210 @@
+{
+  "id": "tr-c1-c35-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: mediating a dispute – lead a short mediation: opening and ground rules, letting each side speak, reflecting and reframing, finding options, summarising agreement.",
+    "de": "Sprechen: einen Konflikt vermitteln.",
+    "bs": "Govor: posredovanje u sporu."
+  },
+  "vocabulary": [
+    {
+      "id": "tr-v-secenek-uretmek",
+      "t": "seçenek üretmek",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to generate options"
+        ],
+        "de": [
+          "Optionen entwickeln"
+        ],
+        "bs": [
+          "osmisliti opcije"
+        ]
+      }
+    },
+    {
+      "id": "tr-v-uzlasmaya-varmak",
+      "t": "uzlaşmaya varmak",
+      "pos": "phrase",
+      "translations": {
+        "en": [
+          "to reach a settlement"
+        ],
+        "de": [
+          "eine Einigung erzielen"
+        ],
+        "bs": [
+          "postići nagodbu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "tr-v-helallesmek",
+    "tr-v-araya-girmek",
+    "tr-v-hatir-icin"
+  ],
+  "sentences": [
+    {
+      "t": "Lütfen birbirinizin sözünü kesmeden konuşalım.",
+      "translations": {
+        "en": [
+          "Please let's speak without interrupting each other."
+        ],
+        "de": [
+          "Ohne einander zu unterbrechen."
+        ],
+        "bs": [
+          "Molim vas, razgovarajmo bez prekidanja."
+        ]
+      },
+      "focus": "sözünü kesmeden"
+    },
+    {
+      "t": "Arabulucu, taraflardan önce kendi aralarında seçenek üretmelerini istedi.",
+      "translations": {
+        "en": [
+          "The mediator asked the parties first to generate options among themselves."
+        ],
+        "de": [
+          "Optionen entwickeln."
+        ],
+        "bs": [
+          "Medijator je zatražio od strana da prvo same osmisle opcije."
+        ]
+      },
+      "focus": "seçenek üretmelerini"
+    },
+    {
+      "t": "Üç oturumun sonunda taraflar uzlaşmaya vardı.",
+      "translations": {
+        "en": [
+          "After three sessions the parties reached a settlement."
+        ],
+        "de": [
+          "Erzielten eine Einigung."
+        ],
+        "bs": [
+          "Nakon tri sesije strane su postigle nagodbu."
+        ]
+      },
+      "focus": "uzlaşmaya vardı"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Mediation opening (about 90 seconds): you mediate between two flatmates arguing about cleaning and guests. Welcome them, explain your role (neutral, you don't decide), set ground rules, and invite the first person to speak.",
+        "de": "Eröffnung einer Mediation.",
+        "bs": "Otvaranje medijacije."
+      },
+      "modelAnswer": "Hoş geldiniz, ikinize de bugün burada olduğunuz için teşekkür ederim. Önce kendi rolümü açıklamak istiyorum: Ben burada kimin haklı olduğuna karar vermek için değil, ikinizin de kabul edebileceği bir çözümü bulmanıza yardımcı olmak için varım. Tarafsızım ve burada konuşulanlar bu odada kalacak. Görüşmenin rahat geçmesi için birkaç kural önermek istiyorum: Birbirimizin sözünü kesmeyelim, kişiler hakkında değil olaylar hakkında konuşalım ve her birimiz kendi duygularını \"ben\" diliyle anlatsın. Bu kurallar size uygun mu? Güzel. O zaman isterseniz Zeynep, siz başlayın: Sizin açınızdan durum nasıl?",
+      "expected": [
+        "role and neutrality // Rolle und Neutralität // uloga i neutralnost",
+        "ground rules // Grundregeln // osnovna pravila",
+        "check agreement // Zustimmung prüfen // provjeriti saglasnost",
+        "invite first speaker // ersten Sprecher einladen // pozvati prvog govornika"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "One party says: \"O tam bir bencil!\" As mediator, what do you say?",
+        "de": "Was sagen Sie als Vermittler?",
+        "bs": "Šta kažete kao posrednik?"
+      },
+      "options": [
+        "Anladığım kadarıyla sizin ihtiyaçlarınızın da dikkate alınması sizin için çok önemli.",
+        "Haklısınız, gerçekten bencil.",
+        "Böyle konuşursanız görüşmeyi bitiririm."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "Why does a mediator summarise the agreement at the end?",
+        "de": "Warum zusammenfassen?",
+        "bs": "Zašto sažeti dogovor?"
+      },
+      "options": [
+        {
+          "en": "to make sure both sides understand it the same way",
+          "de": "gleiches Verständnis sichern",
+          "bs": "da obje strane isto razumiju"
+        },
+        {
+          "en": "to take credit",
+          "de": "Lob ernten",
+          "bs": "da preuzme zasluge"
+        },
+        {
+          "en": "to end quickly",
+          "de": "schnell enden",
+          "bs": "da brzo završi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Mediation practice: the two flatmates have spoken. Reflect their interests, ask for options and help them agree on two concrete points.",
+        "de": "Mediationsübung.",
+        "bs": "Vježba medijacije."
+      },
+      "turns": [
+        {
+          "speaker": "Zeynep",
+          "t": "Ben her hafta sonu temizlik yapıyorum, o hiç yapmıyor. Bir de habersiz misafir getiriyor.",
+          "translations": {
+            "en": "I clean every weekend, he never does. And he brings guests without telling me.",
+            "de": "Er putzt nie.",
+            "bs": "Ja čistim svaki vikend, on nikad. A i dovodi goste bez najave."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Emir",
+          "t": "Temizlik konusunda haklı, kabul ediyorum. Ama misafirlerim her zaman sessiz.",
+          "translations": {
+            "en": "She's right about cleaning, I admit. But my guests are always quiet.",
+            "de": "Sie hat recht, aber …",
+            "bs": "U pravu je za čišćenje, priznajem. Ali moji gosti su uvijek tihi."
+          }
+        },
+        {
+          "speaker": "Sen",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "reverse_translation",
+      "question": {
+        "en": "After three sessions the parties reached a settlement.",
+        "de": "Nach drei Sitzungen …",
+        "bs": "Nakon tri sesije …"
+      },
+      "options": [
+        "Üç oturumun sonunda taraflar uzlaşmaya vardı.",
+        "Taraflar üç oturumda uzlaşmazdı.",
+        "Uzlaşma üç tarafa vardı."
+      ],
+      "correct": 0
+    }
+  ]
+}

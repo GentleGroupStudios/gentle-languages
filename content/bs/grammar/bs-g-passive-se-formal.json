@@ -1,0 +1,139 @@
+{
+  "id": "bs-g-passive-se-formal",
+  "targetLanguage": "bs",
+  "level": "C1",
+  "category": "verbs",
+  "title": {
+    "en": "The formal se-passive: Odobrava se, Odbija se, Nalaže se",
+    "de": "Das formelle se-Passiv",
+    "tr": "Resmî se-edilgen"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "In official decisions, regulations and minutes, the **se-passive in the present tense** states what is decided, regardless of who does it:\n\n- *Zahtjev se odobrava.* (The application is approved.)\n- *Odbija se zahtjev …* (rejected on the merits)\n- *Odbacuje se žalba kao neblagovremena.* (dismissed on formal grounds: late, incomplete, no standing)\n- *Uvažava se žalba i poništava rješenje.* (the appeal is upheld)\n- *Nalaže se investitoru da …* (dative + *da*)\n- *Obavezuje se korisnik da …* (accusative + *da*)\n\n**Agreement:** the verb agrees with the grammatical subject: *Odobravaju se dva zahtjeva; Usvaja se zapisnik.*\n**Word order:** in the operative part the verb often comes first for emphasis: *Odobrava se …*.\n**In regulations:** *Ovim pravilnikom propisuju se uslovi …* (instrumental of the instrument).\n**Contrast with biti-passive:** *Zahtjev je odobren* reports a result; *Zahtjev se odobrava* performs the decision.",
+    "de": "In Bescheiden und Vorschriften drückt das **se-Passiv im Präsens** die Entscheidung aus: *Zahtjev se odobrava; Odbija se* (in der Sache); *Odbacuje se* (aus formalen Gründen); *Uvažava se žalba; Nalaže se* + Dativ + *da*; *Obavezuje se* + Akkusativ + *da*. Kongruenz mit dem Subjekt (*Odobravaju se dva zahtjeva*). In Vorschriften: *Ovim pravilnikom propisuju se …*. *Zahtjev je odobren* berichtet ein Ergebnis, *Zahtjev se odobrava* vollzieht die Entscheidung.",
+    "tr": "Resmî kararlarda **şimdiki zaman se-edilgen** kararı bildirir: *Zahtjev se odobrava; Odbija se* (esastan); *Odbacuje se* (şekil yönünden); *Uvažava se žalba; Nalaže se* + yönelme + *da*; *Obavezuje se* + belirtme + *da*. Fiil özneyle uyumlu (*Odobravaju se dva zahtjeva*). Mevzuatta: *Ovim pravilnikom propisuju se …*. *Zahtjev je odobren* sonucu bildirir, *Zahtjev se odobrava* kararı verir."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Odbija se vs. Odbacuje se",
+        "de": "Odbija se vs. Odbacuje se",
+        "tr": "Odbija se – Odbacuje se"
+      },
+      "body": {
+        "en": "odbiti = reject on the merits; odbaciti = dismiss on formal grounds",
+        "de": "in der Sache vs. formal",
+        "tr": "esastan – şekil yönünden"
+      },
+      "examples": [
+        {
+          "t": "Žalba se odbacuje jer je izjavljena nakon isteka roka.",
+          "translations": {
+            "en": "The appeal is dismissed because it was lodged after the deadline.",
+            "de": "Die Berufung wird verworfen, da verspätet.",
+            "tr": "İtiraz süre dolduktan sonra yapıldığı için reddedilir."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Nalaže se + dative + da",
+        "de": "Nalaže se + Dativ + da",
+        "tr": "Nalaže se + yönelme + da"
+      },
+      "body": {
+        "en": "The person ordered is in the dative.",
+        "de": "Die verpflichtete Person im Dativ.",
+        "tr": "Emredilen kişi yönelme hâlinde."
+      },
+      "examples": [
+        {
+          "t": "Vlasniku se nalaže da u roku od osam dana ukloni otpad.",
+          "translations": {
+            "en": "The owner is ordered to remove the waste within eight days.",
+            "de": "Dem Eigentümer wird aufgegeben, den Abfall binnen acht Tagen zu entfernen.",
+            "tr": "Sahibine atıkları sekiz gün içinde kaldırması emredilir."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Odobrava se dva zahtjeva.",
+      "right": "Odobravaju se dva zahtjeva.",
+      "explanation": {
+        "en": "Plural subject → plural verb.",
+        "de": "Pluralsubjekt.",
+        "tr": "Çoğul özne."
+      }
+    },
+    {
+      "wrong": "Nalaže se vlasnika da …",
+      "right": "Nalaže se vlasniku da …",
+      "explanation": {
+        "en": "Nalagati takes the dative.",
+        "de": "+ Dativ.",
+        "tr": "+ yönelme hâli."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Nalaže se ___ (investitor) da ukloni objekat.",
+      "options": [
+        "investitoru",
+        "investitora",
+        "investitorom"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "___ se zapisnik s prethodne sjednice.",
+      "translation": {
+        "en": "The minutes of the previous session are adopted.",
+        "de": "Das Protokoll wird angenommen.",
+        "tr": "Önceki oturumun tutanağı kabul edilir."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Usvaja"
+          ],
+          "options": [
+            "Usvaja",
+            "Usvajaju",
+            "Usvajamo"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is about a late appeal?",
+        "de": "Welcher Satz betrifft eine verspätete Berufung?",
+        "tr": "Hangi cümle geç yapılan itirazla ilgili?"
+      },
+      "options": [
+        "Žalba se odbacuje kao neblagovremena.",
+        "Žalba se uvažava.",
+        "Zahtjev se odobrava."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "bs-g-passive-se",
+    "bs-g-administrative-style",
+    "bs-g-passive-biti",
+    "bs-g-impersonal-se"
+  ]
+}
