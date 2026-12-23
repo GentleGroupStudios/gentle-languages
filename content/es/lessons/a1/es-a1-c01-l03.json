@@ -1,0 +1,591 @@
+{
+  "id": "es-a1-c01-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The subject pronouns and the verb ser (to be): soy, eres, es …",
+    "de": "Die Subjektpronomen und das Verb ser (sein): soy, eres, es …",
+    "tr": "Özne zamirleri ve ser (olmak) fiili: soy, eres, es …",
+    "bs": "Lične zamjenice i glagol ser (biti): soy, eres, es …"
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-yo",
+      "t": "yo",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "I"
+        ],
+        "de": [
+          "ich"
+        ],
+        "tr": [
+          "ben"
+        ],
+        "bs": [
+          "ja"
+        ]
+      },
+      "example": {
+        "t": "Yo soy Ana.",
+        "translations": {
+          "en": "I am Ana.",
+          "de": "Ich bin Ana.",
+          "tr": "Ben Ana’yım.",
+          "bs": "Ja sam Ana."
+        }
+      }
+    },
+    {
+      "id": "es-v-tu",
+      "t": "tú",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "you"
+        ],
+        "de": [
+          "du"
+        ],
+        "tr": [
+          "sen"
+        ],
+        "bs": [
+          "ti"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Informal “you” for one person. Written with an accent: tú (you) ≠ tu (your).",
+        "de": "Informelles „du“. Mit Akzent: tú (du) ≠ tu (dein).",
+        "tr": "Tek kişiye samimi “sen”. Vurgulu yazılır: tú (sen) ≠ tu (senin).",
+        "bs": "Neformalno „ti“. Piše se s akcentom: tú (ti) ≠ tu (tvoj)."
+      }
+    },
+    {
+      "id": "es-v-el",
+      "t": "él",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "he"
+        ],
+        "de": [
+          "er"
+        ],
+        "tr": [
+          "o (erkek)"
+        ],
+        "bs": [
+          "on"
+        ]
+      },
+      "notes": {
+        "en": "With an accent: él (he) ≠ el (the).",
+        "de": "Mit Akzent: él (er) ≠ el (der).",
+        "tr": "Vurgulu: él (o) ≠ el (artikel).",
+        "bs": "S akcentom: él (on) ≠ el (član)."
+      }
+    },
+    {
+      "id": "es-v-ella",
+      "t": "ella",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "she"
+        ],
+        "de": [
+          "sie"
+        ],
+        "tr": [
+          "o (kadın)"
+        ],
+        "bs": [
+          "ona"
+        ]
+      }
+    },
+    {
+      "id": "es-v-nosotros",
+      "t": "nosotros",
+      "pos": "pronoun",
+      "forms": {
+        "f": "nosotras"
+      },
+      "translations": {
+        "en": [
+          "we"
+        ],
+        "de": [
+          "wir"
+        ],
+        "tr": [
+          "biz"
+        ],
+        "bs": [
+          "mi"
+        ]
+      },
+      "notes": {
+        "en": "nosotras for a group of women only.",
+        "de": "nosotras nur für eine Gruppe von Frauen.",
+        "tr": "nosotras yalnızca kadınlardan oluşan bir grup için.",
+        "bs": "nosotras samo za grupu žena."
+      }
+    },
+    {
+      "id": "es-v-vosotros",
+      "t": "vosotros",
+      "pos": "pronoun",
+      "forms": {
+        "f": "vosotras"
+      },
+      "translations": {
+        "en": [
+          "you (plural)",
+          "you all"
+        ],
+        "de": [
+          "ihr"
+        ],
+        "tr": [
+          "siz (çoğul)"
+        ],
+        "bs": [
+          "vi (množina)"
+        ]
+      },
+      "register": "informal",
+      "region": "Spain",
+      "notes": {
+        "en": "Informal plural “you”, used in Spain. In Latin America (and in the Canary Islands and parts of Andalusia) people use ustedes instead.",
+        "de": "Informelles „ihr“, in Spanien. In Lateinamerika (und auf den Kanaren und in Teilen Andalusiens) sagt man ustedes.",
+        "tr": "İspanya’da kullanılan samimi çoğul “siz”. Latin Amerika’da (ve Kanarya Adaları ile Endülüs’ün bazı yerlerinde) bunun yerine ustedes kullanılır.",
+        "bs": "Neformalno „vi“ za više osoba, u Španiji. U Latinskoj Americi (te na Kanarskim ostrvima i u dijelovima Andaluzije) koristi se ustedes."
+      }
+    },
+    {
+      "id": "es-v-ellos",
+      "t": "ellos",
+      "pos": "pronoun",
+      "forms": {
+        "f": "ellas"
+      },
+      "translations": {
+        "en": [
+          "they"
+        ],
+        "de": [
+          "sie (Plural)"
+        ],
+        "tr": [
+          "onlar"
+        ],
+        "bs": [
+          "oni"
+        ]
+      },
+      "notes": {
+        "en": "ellas for women only; ellos for men or mixed groups.",
+        "de": "ellas nur für Frauen; ellos für Männer oder gemischte Gruppen.",
+        "tr": "ellas yalnızca kadınlar için; ellos erkekler ya da karışık gruplar için.",
+        "bs": "ellas samo za žene; ellos za muškarce ili mješovite grupe."
+      }
+    },
+    {
+      "id": "es-v-ser",
+      "t": "ser",
+      "pos": "verb",
+      "forms": {
+        "1sg": "soy",
+        "3sg": "es",
+        "2sg": "eres",
+        "1pl": "somos",
+        "2pl": "sois",
+        "3pl": "son"
+      },
+      "translations": {
+        "en": [
+          "to be"
+        ],
+        "de": [
+          "sein"
+        ],
+        "tr": [
+          "olmak"
+        ],
+        "bs": [
+          "biti"
+        ]
+      },
+      "notes": {
+        "en": "soy, eres, es, somos, sois, son. The pronoun is usually dropped: Soy Ana.",
+        "de": "soy, eres, es, somos, sois, son. Das Pronomen fällt meist weg: Soy Ana.",
+        "tr": "soy, eres, es, somos, sois, son. Zamir genellikle söylenmez: Soy Ana.",
+        "bs": "soy, eres, es, somos, sois, son. Zamjenica se obično izostavlja: Soy Ana."
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Yo soy Ana.",
+      "alt": [
+        "Soy Ana."
+      ],
+      "translations": {
+        "en": [
+          "I am Ana.",
+          "I'm Ana."
+        ],
+        "de": [
+          "Ich bin Ana."
+        ],
+        "tr": [
+          "Ben Ana’yım.",
+          "Ben Ana'yım."
+        ],
+        "bs": [
+          "Ja sam Ana."
+        ]
+      },
+      "focus": "soy"
+    },
+    {
+      "t": "Tú eres Pablo.",
+      "alt": [
+        "Eres Pablo."
+      ],
+      "translations": {
+        "en": [
+          "You are Pablo.",
+          "You're Pablo."
+        ],
+        "de": [
+          "Du bist Pablo."
+        ],
+        "tr": [
+          "Sen Pablo’sun.",
+          "Sen Pablo'sun."
+        ],
+        "bs": [
+          "Ti si Pablo."
+        ]
+      },
+      "focus": "eres"
+    },
+    {
+      "t": "Ella es Lucía.",
+      "translations": {
+        "en": [
+          "She is Lucía.",
+          "She's Lucía."
+        ],
+        "de": [
+          "Sie ist Lucía."
+        ],
+        "tr": [
+          "O Lucía."
+        ],
+        "bs": [
+          "Ona je Lucía."
+        ]
+      },
+      "focus": "es"
+    },
+    {
+      "t": "Nosotros somos Tom y Anna.",
+      "alt": [
+        "Somos Tom y Anna."
+      ],
+      "translations": {
+        "en": [
+          "We are Tom and Anna.",
+          "We're Tom and Anna."
+        ],
+        "de": [
+          "Wir sind Tom und Anna."
+        ],
+        "tr": [
+          "Biz Tom ve Anna’yız.",
+          "Biz Tom ve Anna'yız."
+        ],
+        "bs": [
+          "Mi smo Tom i Anna."
+        ]
+      },
+      "focus": "somos"
+    },
+    {
+      "t": "Vosotros sois Elif y Emir.",
+      "alt": [
+        "Sois Elif y Emir."
+      ],
+      "translations": {
+        "en": [
+          "You are Elif and Emir.",
+          "You're Elif and Emir."
+        ],
+        "de": [
+          "Ihr seid Elif und Emir."
+        ],
+        "tr": [
+          "Siz Elif ve Emir’siniz.",
+          "Siz Elif ve Emir'siniz."
+        ],
+        "bs": [
+          "Vi ste Elif i Emir."
+        ]
+      },
+      "focus": "sois"
+    },
+    {
+      "t": "Ellos son Javier y Marta.",
+      "alt": [
+        "Son Javier y Marta."
+      ],
+      "translations": {
+        "en": [
+          "They are Javier and Marta.",
+          "They're Javier and Marta."
+        ],
+        "de": [
+          "Sie sind Javier und Marta."
+        ],
+        "tr": [
+          "Onlar Javier ve Marta."
+        ],
+        "bs": [
+          "Oni su Javier i Marta."
+        ]
+      },
+      "focus": "son"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-ser-present",
+    "summary": {
+      "en": "Ser (to be): yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ellas/ustedes son. The verb ending already shows the person, so the pronoun is usually left out: Soy Ana.",
+      "de": "Ser (sein): yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ellas/ustedes son. Die Verbform zeigt schon die Person, daher lässt man das Pronomen meist weg: Soy Ana.",
+      "tr": "Ser (olmak): yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ellas/ustedes son. Fiil sonu kişiyi zaten gösterdiği için zamir genellikle söylenmez: Soy Ana.",
+      "bs": "Ser (biti): yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ellas/ustedes son. Oblik glagola već pokazuje lice, pa se zamjenica obično izostavlja: Soy Ana."
+    },
+    "examples": [
+      {
+        "t": "Soy Tom. Soy de Londres.",
+        "translations": {
+          "en": "I am Tom. I am from London.",
+          "de": "Ich bin Tom. Ich komme aus London.",
+          "tr": "Ben Tom. Londralıyım.",
+          "bs": "Ja sam Tom. Iz Londona sam."
+        }
+      },
+      {
+        "t": "¿Sois hermanos?",
+        "translations": {
+          "en": "Are you brothers?",
+          "de": "Seid ihr Geschwister?",
+          "tr": "Kardeş misiniz?",
+          "bs": "Jeste li braća?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "word_matching",
+      "archetype": "match",
+      "instruction": {
+        "en": "Match the Spanish words with their meanings.",
+        "de": "Ordne die spanischen Wörter ihrer Bedeutung zu.",
+        "tr": "İspanyolca kelimeleri anlamlarıyla eşleştirin.",
+        "bs": "Povežite španske riječi s njihovim značenjem."
+      },
+      "pairs": [
+        {
+          "left": "yo",
+          "right": {
+            "en": "I",
+            "de": "ich",
+            "tr": "ben",
+            "bs": "ja"
+          }
+        },
+        {
+          "left": "tú",
+          "right": {
+            "en": "you",
+            "de": "du",
+            "tr": "sen",
+            "bs": "ti"
+          }
+        },
+        {
+          "left": "él",
+          "right": {
+            "en": "he",
+            "de": "er",
+            "tr": "o (erkek)",
+            "bs": "on"
+          }
+        },
+        {
+          "left": "nosotros",
+          "right": {
+            "en": "we",
+            "de": "wir",
+            "tr": "biz",
+            "bs": "mi"
+          }
+        },
+        {
+          "left": "vosotros",
+          "right": {
+            "en": "you (plural)",
+            "de": "ihr",
+            "tr": "siz (çoğul)",
+            "bs": "vi (množina)"
+          }
+        },
+        {
+          "left": "ellos",
+          "right": {
+            "en": "they",
+            "de": "sie (Plural)",
+            "tr": "onlar",
+            "bs": "oni"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Yo ___ Ana. Tú ___ Pablo. Ella ___ Lucía.",
+      "translation": {
+        "en": "I am Ana. You are Pablo. She is Lucía.",
+        "de": "Ich bin Ana. Du bist Pablo. Sie ist Lucía.",
+        "tr": "Ben Ana’yım. Sen Pablo’sun. O Lucía.",
+        "bs": "Ja sam Ana. Ti si Pablo. Ona je Lucía."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "soy"
+          ]
+        },
+        {
+          "answers": [
+            "eres"
+          ]
+        },
+        {
+          "answers": [
+            "es"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "yo",
+          "right": "soy"
+        },
+        {
+          "left": "tú",
+          "right": "eres"
+        },
+        {
+          "left": "ella",
+          "right": "es"
+        },
+        {
+          "left": "nosotros",
+          "right": "somos"
+        },
+        {
+          "left": "vosotros",
+          "right": "sois"
+        },
+        {
+          "left": "ellos",
+          "right": "son"
+        }
+      ],
+      "instruction": {
+        "en": "Match the pronoun with the form of ser.",
+        "de": "Verbinde das Pronomen mit der Form von ser.",
+        "tr": "Zamiri ser fiilinin biçimiyle eşleştirin.",
+        "bs": "Povežite zamjenicu s oblikom glagola ser."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Somos Tom y Anna.",
+        "Son Tom y Anna somos.",
+        "Nosotros es Tom y Anna."
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "nosotros → somos; the pronoun can be dropped.",
+        "de": "nosotros → somos; das Pronomen kann wegfallen.",
+        "tr": "nosotros → somos; zamir söylenmeyebilir.",
+        "bs": "nosotros → somos; zamjenica se može izostaviti."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Elif y Emir ___ de Turquía.",
+      "options": [
+        "son",
+        "somos",
+        "es"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin.",
+        "bs": "Izaberite tačan oblik."
+      },
+      "explanation": {
+        "en": "Two people (they) → son.",
+        "de": "Zwei Personen (sie) → son.",
+        "tr": "İki kişi (onlar) → son.",
+        "bs": "Dvije osobe (oni) → son."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “We are Tom and Anna.”",
+        "de": "Ordne: „Wir sind Tom und Anna.“",
+        "tr": "Sıralayın: “Biz Tom ve Anna’yız.”",
+        "bs": "Poredajte: „Mi smo Tom i Anna.“"
+      },
+      "items": [
+        "Nosotros",
+        "somos",
+        "Tom",
+        "y",
+        "Anna."
+      ],
+      "unit": "word"
+    }
+  ]
+}

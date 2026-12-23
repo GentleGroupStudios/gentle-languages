@@ -1,0 +1,516 @@
+{
+  "id": "es-a1-c18-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the doctor’s: explain your symptoms and understand the advice.",
+    "de": "Beim Arzt: Symptome erklären und Ratschläge verstehen.",
+    "tr": "Doktorda: belirtilerinizi anlatın ve tavsiyeleri anlayın.",
+    "bs": "Kod doktora: objasnite simptome i razumijte savjete."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-consulta",
+      "t": "consulta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las consultas",
+      "translations": {
+        "en": [
+          "doctor’s surgery",
+          "consultation",
+          "doctor's surgery"
+        ],
+        "de": [
+          "die Sprechstunde",
+          "Sprechstunde",
+          "die Praxis",
+          "Praxis"
+        ],
+        "tr": [
+          "muayenehane",
+          "muayene"
+        ],
+        "bs": [
+          "ordinacija",
+          "pregled"
+        ]
+      }
+    },
+    {
+      "id": "es-v-receta",
+      "t": "receta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las recetas",
+      "translations": {
+        "en": [
+          "prescription",
+          "recipe"
+        ],
+        "de": [
+          "das Rezept",
+          "Rezept"
+        ],
+        "tr": [
+          "reçete",
+          "tarif"
+        ],
+        "bs": [
+          "recept"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pastilla",
+      "t": "pastilla",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las pastillas",
+      "translations": {
+        "en": [
+          "tablet",
+          "pill"
+        ],
+        "de": [
+          "die Tablette",
+          "Tablette"
+        ],
+        "tr": [
+          "hap"
+        ],
+        "bs": [
+          "tableta"
+        ]
+      }
+    },
+    {
+      "id": "es-v-desde-cuando",
+      "t": "desde cuándo",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "since when",
+          "how long"
+        ],
+        "de": [
+          "seit wann"
+        ],
+        "tr": [
+          "ne zamandan beri"
+        ],
+        "bs": [
+          "od kada"
+        ]
+      }
+    },
+    {
+      "id": "es-v-que-te-mejores",
+      "t": "que te mejores",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "get well soon"
+        ],
+        "de": [
+          "gute Besserung"
+        ],
+        "tr": [
+          "geçmiş olsun"
+        ],
+        "bs": [
+          "brzo ozdravi"
+        ]
+      },
+      "notes": {
+        "en": "Formal: que se mejore.",
+        "de": "Formell: que se mejore.",
+        "tr": "Resmî: que se mejore.",
+        "bs": "Formalno: que se mejore."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-medico",
+    "es-v-doler",
+    "es-v-fiebre",
+    "es-v-tos",
+    "es-v-gripe",
+    "es-v-dolor"
+  ],
+  "sentences": [
+    {
+      "t": "Tengo cita en la consulta a las diez.",
+      "translations": {
+        "en": [
+          "I have an appointment at the doctor’s at ten.",
+          "I've an appointment at the doctor’s at ten.",
+          "I have an appointment at the doctor's at ten.",
+          "I've an appointment at the doctor's at ten."
+        ],
+        "de": [
+          "Ich habe um zehn einen Termin in der Praxis."
+        ],
+        "tr": [
+          "Saat onda muayenehanede randevum var."
+        ],
+        "bs": [
+          "Imam termin u ordinaciji u deset."
+        ]
+      },
+      "focus": "consulta"
+    },
+    {
+      "t": "Aquí tiene la receta.",
+      "translations": {
+        "en": [
+          "Here is the prescription."
+        ],
+        "de": [
+          "Hier ist das Rezept."
+        ],
+        "tr": [
+          "Buyurun reçeteniz."
+        ],
+        "bs": [
+          "Izvolite recept."
+        ]
+      },
+      "focus": "receta",
+      "register": "formal"
+    },
+    {
+      "t": "Tome una pastilla cada ocho horas.",
+      "translations": {
+        "en": [
+          "Take one tablet every eight hours."
+        ],
+        "de": [
+          "Nehmen Sie alle acht Stunden eine Tablette."
+        ],
+        "tr": [
+          "Her sekiz saatte bir hap alın."
+        ],
+        "bs": [
+          "Uzimajte jednu tabletu svakih osam sati."
+        ]
+      },
+      "focus": "pastilla",
+      "register": "formal"
+    },
+    {
+      "t": "¿Desde cuándo tiene fiebre?",
+      "translations": {
+        "en": [
+          "How long have you had a temperature?"
+        ],
+        "de": [
+          "Seit wann haben Sie Fieber?"
+        ],
+        "tr": [
+          "Ne zamandan beri ateşiniz var?"
+        ],
+        "bs": [
+          "Od kada imate temperaturu?"
+        ]
+      },
+      "focus": "Desde cuándo",
+      "register": "formal"
+    },
+    {
+      "t": "¡Que te mejores!",
+      "translations": {
+        "en": [
+          "Get well soon!"
+        ],
+        "de": [
+          "Gute Besserung!"
+        ],
+        "tr": [
+          "Geçmiş olsun!"
+        ],
+        "bs": [
+          "Brzo ozdravi!"
+        ]
+      },
+      "focus": "mejores",
+      "register": "informal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the doctor’s",
+      "de": "Beim Arzt",
+      "tr": "Doktorda",
+      "bs": "Kod doktora"
+    },
+    "context": {
+      "en": "Amir is not well and sees a doctor at a health centre in Murcia.",
+      "de": "Amir geht es nicht gut; er ist beim Arzt in einem Gesundheitszentrum in Murcia.",
+      "tr": "Amir iyi değil, Murcia’da bir sağlık merkezinde doktora gidiyor.",
+      "bs": "Amiru nije dobro i ide kod doktora u dom zdravlja u Murciji."
+    },
+    "lines": [
+      {
+        "speaker": "Doctora",
+        "t": "Buenos días. Siéntese, por favor. ¿Qué le pasa?",
+        "translations": {
+          "en": "Good morning. Please sit down. What’s the matter?",
+          "de": "Guten Morgen. Setzen Sie sich bitte. Was fehlt Ihnen?",
+          "tr": "Günaydın. Lütfen oturun. Neyiniz var?",
+          "bs": "Dobro jutro. Sjedite, molim Vas. Šta Vam je?"
+        }
+      },
+      {
+        "speaker": "Amir",
+        "t": "Me duele mucho la garganta y tengo tos.",
+        "translations": {
+          "en": "I have a very sore throat and a cough.",
+          "de": "Mein Hals tut sehr weh und ich habe Husten.",
+          "tr": "Boğazım çok ağrıyor ve öksürüyorum.",
+          "bs": "Jako me boli grlo i kašljem."
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "¿Desde cuándo?",
+        "translations": {
+          "en": "Since when?",
+          "de": "Seit wann?",
+          "tr": "Ne zamandan beri?",
+          "bs": "Od kada?"
+        }
+      },
+      {
+        "speaker": "Amir",
+        "t": "Desde el lunes. Y anoche tenía fiebre, treinta y ocho grados.",
+        "translations": {
+          "en": "Since Monday. And last night I had a temperature, thirty-eight degrees.",
+          "de": "Seit Montag. Und gestern Abend hatte ich Fieber, achtunddreißig Grad.",
+          "tr": "Pazartesiden beri. Dün gece de ateşim vardı, otuz sekiz derece.",
+          "bs": "Od ponedjeljka. A sinoć sam imao temperaturu, trideset osam stepeni."
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "A ver… abra la boca. Sí, tiene la garganta muy roja. Es un resfriado fuerte.",
+        "translations": {
+          "en": "Let’s see… open your mouth. Yes, your throat is very red. It’s a bad cold.",
+          "de": "Mal sehen… Machen Sie den Mund auf. Ja, der Hals ist sehr rot. Es ist eine starke Erkältung.",
+          "tr": "Bakalım… ağzınızı açın. Evet, boğazınız çok kırmızı. Ağır bir soğuk algınlığı.",
+          "bs": "Da vidimo… otvorite usta. Da, grlo je jako crveno. Jaka prehlada."
+        }
+      },
+      {
+        "speaker": "Amir",
+        "t": "¿Tengo que tomar algo?",
+        "translations": {
+          "en": "Do I have to take anything?",
+          "de": "Muss ich etwas nehmen?",
+          "tr": "Bir şey almam gerekiyor mu?",
+          "bs": "Moram li nešto uzimati?"
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "Tome estas pastillas cada ocho horas, beba mucha agua y descanse. Tiene que quedarse en casa dos o tres días.",
+        "translations": {
+          "en": "Take these tablets every eight hours, drink plenty of water and rest. You have to stay at home for two or three days.",
+          "de": "Nehmen Sie diese Tabletten alle acht Stunden, trinken Sie viel Wasser und ruhen Sie sich aus. Sie müssen zwei oder drei Tage zu Hause bleiben.",
+          "tr": "Bu hapları her sekiz saatte bir alın, bol su için ve dinlenin. İki üç gün evde kalmanız gerekiyor.",
+          "bs": "Uzimajte ove tablete svakih osam sati, pijte mnogo vode i odmarajte se. Morate ostati kod kuće dva-tri dana."
+        }
+      },
+      {
+        "speaker": "Amir",
+        "t": "Muy bien. Muchas gracias, doctora.",
+        "translations": {
+          "en": "All right. Thank you very much, doctor.",
+          "de": "In Ordnung. Vielen Dank, Frau Doktor.",
+          "tr": "Tamam. Çok teşekkürler doktor hanım.",
+          "bs": "U redu. Hvala lijepa, doktorice."
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "De nada. Que se mejore.",
+        "translations": {
+          "en": "You’re welcome. Get well soon.",
+          "de": "Gern geschehen. Gute Besserung.",
+          "tr": "Rica ederim. Geçmiş olsun.",
+          "bs": "Nema na čemu. Brzo ozdravite."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What are Amir’s symptoms?",
+        "de": "Welche Symptome hat Amir?",
+        "tr": "Amir’in belirtileri neler?",
+        "bs": "Koji su Amirovi simptomi?"
+      },
+      "options": [
+        {
+          "en": "sore throat, cough, fever",
+          "de": "Halsschmerzen, Husten, Fieber",
+          "tr": "boğaz ağrısı, öksürük, ateş",
+          "bs": "grlobolja, kašalj, temperatura"
+        },
+        {
+          "en": "stomach ache and back pain",
+          "de": "Bauch- und Rückenschmerzen",
+          "tr": "mide ve sırt ağrısı",
+          "bs": "bolovi u stomaku i leđima"
+        },
+        {
+          "en": "a broken leg",
+          "de": "ein gebrochenes Bein",
+          "tr": "kırık bacak",
+          "bs": "slomljena noga"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How often must he take the tablets?",
+        "de": "Wie oft muss er die Tabletten nehmen?",
+        "tr": "Hapları ne sıklıkla alması gerekiyor?",
+        "bs": "Koliko često mora uzimati tablete?"
+      },
+      "options": [
+        {
+          "en": "every 8 hours",
+          "de": "alle 8 Stunden",
+          "tr": "her 8 saatte",
+          "bs": "svakih 8 sati"
+        },
+        {
+          "en": "once a day",
+          "de": "einmal am Tag",
+          "tr": "günde bir kez",
+          "bs": "jednom dnevno"
+        },
+        {
+          "en": "every 3 days",
+          "de": "alle 3 Tage",
+          "tr": "3 günde bir",
+          "bs": "svaka 3 dana"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Why does the doctor use “usted” (siéntese, tome, beba)?",
+        "de": "Warum benutzt die Ärztin „usted“?",
+        "tr": "Doktor neden “usted” kullanıyor?",
+        "bs": "Zašto doktorica koristi „usted“?"
+      },
+      "options": [
+        {
+          "en": "It is a polite, professional situation.",
+          "de": "Es ist eine höfliche, berufliche Situation.",
+          "tr": "Kibar, profesyonel bir durum.",
+          "bs": "To je učtiva, profesionalna situacija."
+        },
+        {
+          "en": "Amir is a child.",
+          "de": "Amir ist ein Kind.",
+          "tr": "Amir bir çocuk.",
+          "bs": "Amir je dijete."
+        },
+        {
+          "en": "She is angry.",
+          "de": "Sie ist wütend.",
+          "tr": "Kızgın.",
+          "bs": "Ljuta je."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are at the doctor’s with a headache and a temperature.",
+        "de": "Du bist beim Arzt mit Kopfschmerzen und Fieber.",
+        "tr": "Baş ağrısı ve ateşle doktordasınız.",
+        "bs": "Kod doktora ste s glavoboljom i temperaturom."
+      },
+      "turns": [
+        {
+          "speaker": "Médico",
+          "t": "Buenas tardes. ¿Qué le pasa?",
+          "translations": {
+            "en": "Good afternoon. What’s the matter?",
+            "de": "Guten Tag. Was fehlt Ihnen?",
+            "tr": "İyi günler. Neyiniz var?",
+            "bs": "Dobar dan. Šta Vam je?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Me duele la cabeza y tengo fiebre.",
+          "learner": true,
+          "options": [
+            "Me duele la cabeza y tengo fiebre.",
+            "Me duelo la cabeza y soy fiebre.",
+            "Tengo la cabeza de fiebre."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Médico",
+          "t": "¿Desde cuándo?",
+          "translations": {
+            "en": "Since when?",
+            "de": "Seit wann?",
+            "tr": "Ne zamandan beri?",
+            "bs": "Od kada?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Desde ayer.",
+          "learner": true,
+          "options": [
+            "Desde ayer.",
+            "Hasta mañana.",
+            "A las ayer."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Médico",
+          "t": "Tiene que descansar y beber mucha agua.",
+          "translations": {
+            "en": "You have to rest and drink plenty of water.",
+            "de": "Sie müssen sich ausruhen und viel Wasser trinken.",
+            "tr": "Dinlenmeniz ve bol su içmeniz gerekiyor.",
+            "bs": "Morate se odmarati i piti mnogo vode."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Muy bien, gracias.",
+          "learner": true,
+          "options": [
+            "Muy bien, gracias.",
+            "¡Felicidades!",
+            "Que se mejore."
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -21,3 +21,22 @@ language, but no Spanish course content has been authored yet. The build writes 
 - Nouns: `gender` m/f and `plural`; verbs: `forms` with at least `1sg`, `3sg` and `preterite`/`perfect` where useful.
 - Every L10n map in `content/es` must contain **en, de, tr and bs** (required by the validator).
 - Audio/TTS: Azure voice `es-ES-ElviraNeural`, locale `es-ES`.
+
+## A1 authoring status (generator: `content/es/_src`, run `node gen.js`)
+
+All files are `"status": "draft"` (AI-authored, awaiting native review). Chapters done:
+
+| Chapter | Topic | Lessons | Status |
+|---|---|---:|---|
+| c01 | ¡Hola! | 8 | draft written |
+| c02 | ¿Quién eres? | 8 | draft written |
+| c03 | Países e idiomas | 8 | draft written |
+| c04 | ¿Qué es esto? | 8 | draft written |
+| c05 | Números y datos | 8 | draft written |
+| c06 | Trabajo y estudios | 8 | draft written |
+| c07 | Mi familia | 8 | draft written |
+| c08 | Personas y colores | 8 | draft written |
+| c09 | Comer y beber | 8 | draft written |
+| c10 | De compras | 8 | draft written |
+| c11 | Días y meses | 8 | draft written |
+| c12 | ¿Qué hora es? | 8 | draft written |

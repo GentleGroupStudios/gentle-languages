@@ -1,0 +1,507 @@
+{
+  "id": "es-a1-c17-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Three verbs for the weather: hace (sol, calor, frío, viento, buen/mal tiempo), hay (niebla, tormenta, nubes), está (nublado, despejado). And llueve / nieva on their own.",
+    "de": "Drei Verben fürs Wetter: hace (sol, calor, frío, viento, buen/mal tiempo), hay (niebla, tormenta, nubes), está (nublado, despejado). Und llueve / nieva allein.",
+    "tr": "Hava için üç fiil: hace (sol, calor, frío, viento, buen/mal tiempo), hay (niebla, tormenta, nubes), está (nublado, despejado). Bir de tek başına llueve / nieva.",
+    "bs": "Tri glagola za vrijeme: hace (sol, calor, frío, viento, buen/mal tiempo), hay (niebla, tormenta, nubes), está (nublado, despejado). I samostalno llueve / nieva."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-hacer",
+      "t": "hacer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "hago",
+        "3sg": "hace"
+      },
+      "translations": {
+        "en": [
+          "to do",
+          "to make"
+        ],
+        "de": [
+          "machen",
+          "tun"
+        ],
+        "tr": [
+          "yapmak"
+        ],
+        "bs": [
+          "raditi",
+          "praviti"
+        ]
+      },
+      "notes": {
+        "en": "Irregular yo form: hago. With weather: hace calor (it’s hot).",
+        "de": "Unregelmäßig: hago. Beim Wetter: hace calor.",
+        "tr": "Düzensiz: hago. Havayla: hace calor.",
+        "bs": "Nepravilno: hago. Za vrijeme: hace calor."
+      }
+    },
+    {
+      "id": "es-v-niebla",
+      "t": "niebla",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las nieblas",
+      "translations": {
+        "en": [
+          "fog"
+        ],
+        "de": [
+          "der Nebel",
+          "Nebel"
+        ],
+        "tr": [
+          "sis"
+        ],
+        "bs": [
+          "magla"
+        ]
+      }
+    },
+    {
+      "id": "es-v-tormenta",
+      "t": "tormenta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las tormentas",
+      "translations": {
+        "en": [
+          "storm",
+          "thunderstorm"
+        ],
+        "de": [
+          "das Gewitter",
+          "Gewitter",
+          "der Sturm",
+          "Sturm"
+        ],
+        "tr": [
+          "fırtına"
+        ],
+        "bs": [
+          "oluja"
+        ]
+      }
+    },
+    {
+      "id": "es-v-nublado",
+      "t": "nublado",
+      "pos": "adjective",
+      "forms": {
+        "f": "nublada"
+      },
+      "translations": {
+        "en": [
+          "cloudy"
+        ],
+        "de": [
+          "bewölkt"
+        ],
+        "tr": [
+          "bulutlu"
+        ],
+        "bs": [
+          "oblačno"
+        ]
+      }
+    },
+    {
+      "id": "es-v-despejado",
+      "t": "despejado",
+      "pos": "adjective",
+      "forms": {
+        "f": "despejada"
+      },
+      "translations": {
+        "en": [
+          "clear (sky)"
+        ],
+        "de": [
+          "klar",
+          "wolkenlos"
+        ],
+        "tr": [
+          "açık (gökyüzü)"
+        ],
+        "bs": [
+          "vedro"
+        ]
+      }
+    },
+    {
+      "id": "es-v-buen-tiempo",
+      "t": "buen tiempo",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "good weather",
+          "nice weather"
+        ],
+        "de": [
+          "schönes Wetter"
+        ],
+        "tr": [
+          "güzel hava"
+        ],
+        "bs": [
+          "lijepo vrijeme"
+        ]
+      }
+    },
+    {
+      "id": "es-v-mal-tiempo",
+      "t": "mal tiempo",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "bad weather"
+        ],
+        "de": [
+          "schlechtes Wetter"
+        ],
+        "tr": [
+          "kötü hava"
+        ],
+        "bs": [
+          "ružno vrijeme"
+        ]
+      }
+    },
+    {
+      "id": "es-v-grado",
+      "t": "grado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los grados",
+      "translations": {
+        "en": [
+          "degree (temperature)"
+        ],
+        "de": [
+          "das Grad",
+          "Grad"
+        ],
+        "tr": [
+          "derece"
+        ],
+        "bs": [
+          "stepen"
+        ]
+      },
+      "example": {
+        "t": "Estamos a veinte grados.",
+        "translations": {
+          "en": "It’s twenty degrees.",
+          "de": "Es sind zwanzig Grad.",
+          "tr": "Hava yirmi derece.",
+          "bs": "Dvadeset je stepeni."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-sol",
+    "es-v-calor",
+    "es-v-frio",
+    "es-v-viento",
+    "es-v-nube",
+    "es-v-llover"
+  ],
+  "sentences": [
+    {
+      "t": "¿Qué tiempo hace hoy?",
+      "translations": {
+        "en": [
+          "What is the weather like today?",
+          "What’s the weather like today?",
+          "What's the weather like today?"
+        ],
+        "de": [
+          "Wie ist das Wetter heute?"
+        ],
+        "tr": [
+          "Bugün hava nasıl?"
+        ],
+        "bs": [
+          "Kakvo je vrijeme danas?"
+        ]
+      },
+      "focus": "tiempo"
+    },
+    {
+      "t": "Hace buen tiempo.",
+      "translations": {
+        "en": [
+          "The weather is nice.",
+          "It’s nice weather.",
+          "It's nice weather."
+        ],
+        "de": [
+          "Es ist schönes Wetter."
+        ],
+        "tr": [
+          "Hava güzel."
+        ],
+        "bs": [
+          "Vrijeme je lijepo."
+        ]
+      },
+      "focus": "buen tiempo"
+    },
+    {
+      "t": "Hay niebla en la carretera.",
+      "translations": {
+        "en": [
+          "There is fog on the road.",
+          "It’s foggy on the road.",
+          "There's fog on the road.",
+          "It's foggy on the road."
+        ],
+        "de": [
+          "Auf der Straße ist Nebel."
+        ],
+        "tr": [
+          "Yolda sis var."
+        ],
+        "bs": [
+          "Na cesti je magla."
+        ]
+      },
+      "focus": "niebla"
+    },
+    {
+      "t": "Esta noche hay tormenta.",
+      "translations": {
+        "en": [
+          "There is a storm tonight.",
+          "There’s a thunderstorm tonight.",
+          "There's a storm tonight.",
+          "There's a thunderstorm tonight."
+        ],
+        "de": [
+          "Heute Nacht gibt es ein Gewitter."
+        ],
+        "tr": [
+          "Bu gece fırtına var."
+        ],
+        "bs": [
+          "Večeras je oluja."
+        ]
+      },
+      "focus": "tormenta"
+    },
+    {
+      "t": "El cielo está nublado.",
+      "translations": {
+        "en": [
+          "The sky is cloudy."
+        ],
+        "de": [
+          "Der Himmel ist bewölkt."
+        ],
+        "tr": [
+          "Gökyüzü bulutlu."
+        ],
+        "bs": [
+          "Nebo je oblačno."
+        ]
+      },
+      "focus": "nublado"
+    },
+    {
+      "t": "Mañana va a estar despejado.",
+      "translations": {
+        "en": [
+          "Tomorrow it is going to be clear.",
+          "Tomorrow will be clear.",
+          "Tomorrow it's going to be clear."
+        ],
+        "de": [
+          "Morgen wird es klar."
+        ],
+        "tr": [
+          "Yarın hava açık olacak."
+        ],
+        "bs": [
+          "Sutra će biti vedro."
+        ]
+      },
+      "focus": "despejado"
+    },
+    {
+      "t": "Hace mal tiempo, ¿qué hacemos?",
+      "translations": {
+        "en": [
+          "The weather is bad, what shall we do?"
+        ],
+        "de": [
+          "Das Wetter ist schlecht, was machen wir?"
+        ],
+        "tr": [
+          "Hava kötü, ne yapalım?"
+        ],
+        "bs": [
+          "Vrijeme je ružno, šta ćemo raditi?"
+        ]
+      },
+      "focus": "mal tiempo"
+    },
+    {
+      "t": "En Sevilla en verano a veces estamos a más de cuarenta grados.",
+      "translations": {
+        "en": [
+          "In Seville in summer it is sometimes over forty degrees.",
+          "In Seville in summer it's sometimes over forty degrees."
+        ],
+        "de": [
+          "In Sevilla hat es im Sommer manchmal über vierzig Grad."
+        ],
+        "tr": [
+          "Sevilla’da yazın bazen kırk derecenin üstüne çıkar.",
+          "Sevilla'da yazın bazen kırk derecenin üstüne çıkar."
+        ],
+        "bs": [
+          "U Sevilli je ljeti ponekad preko četrdeset stepeni."
+        ]
+      },
+      "focus": "grados"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-weather-expressions",
+    "summary": {
+      "en": "hace + noun: hace sol, hace calor, hace frío, hace viento, hace buen/mal tiempo. Intensify with mucho: hace mucho calor (not *muy calor). hay + noun: hay niebla, hay tormenta, hay nubes. está + adjective: está nublado, está despejado. Weather verbs alone: llueve, nieva. Question: ¿Qué tiempo hace? Temperature: Estamos a 20 grados / Hace 20 grados.",
+      "de": "hace + Nomen: hace sol, hace calor, hace frío, hace viento, hace buen/mal tiempo. Verstärkung mit mucho: hace mucho calor (nicht *muy calor). hay + Nomen: hay niebla, hay tormenta. está + Adjektiv: está nublado, está despejado. Allein: llueve, nieva. Frage: ¿Qué tiempo hace? Temperatur: Estamos a 20 grados.",
+      "tr": "hace + isim: hace sol, hace calor, hace frío, hace viento, hace buen/mal tiempo. mucho ile güçlendirilir: hace mucho calor (*muy calor değil). hay + isim: hay niebla, hay tormenta. está + sıfat: está nublado, está despejado. Tek başına: llueve, nieva. Soru: ¿Qué tiempo hace? Sıcaklık: Estamos a 20 grados.",
+      "bs": "hace + imenica: hace sol, hace calor, hace frío, hace viento, hace buen/mal tiempo. Pojačanje s mucho: hace mucho calor (ne *muy calor). hay + imenica: hay niebla, hay tormenta. está + pridjev: está nublado, está despejado. Samostalno: llueve, nieva. Pitanje: ¿Qué tiempo hace? Temperatura: Estamos a 20 grados."
+    },
+    "examples": [
+      {
+        "t": "Hace mucho frío y está nublado.",
+        "translations": {
+          "en": "It’s very cold and cloudy.",
+          "de": "Es ist sehr kalt und bewölkt.",
+          "tr": "Hava çok soğuk ve bulutlu.",
+          "bs": "Jako je hladno i oblačno."
+        }
+      },
+      {
+        "t": "No llueve, pero hay niebla.",
+        "translations": {
+          "en": "It isn’t raining, but it’s foggy.",
+          "de": "Es regnet nicht, aber es ist neblig.",
+          "tr": "Yağmur yağmıyor ama sis var.",
+          "bs": "Ne pada kiša, ali je magla."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "hace …",
+          "items": [
+            "sol",
+            "calor",
+            "viento"
+          ]
+        },
+        {
+          "label": "hay …",
+          "items": [
+            "niebla",
+            "tormenta",
+            "nubes"
+          ]
+        },
+        {
+          "label": "está …",
+          "items": [
+            "nublado",
+            "despejado"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Hoy ___ frío, ___ nublado y ___ niebla.",
+      "translation": {
+        "en": "Today it is cold, cloudy and foggy.",
+        "de": "Heute ist es kalt, bewölkt und neblig.",
+        "tr": "Bugün hava soğuk, bulutlu ve sisli.",
+        "bs": "Danas je hladno, oblačno i maglovito."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hace"
+          ],
+          "options": [
+            "hace",
+            "hay",
+            "está"
+          ]
+        },
+        {
+          "answers": [
+            "está"
+          ],
+          "options": [
+            "hace",
+            "hay",
+            "está"
+          ]
+        },
+        {
+          "answers": [
+            "hay"
+          ],
+          "options": [
+            "hace",
+            "hay",
+            "está"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Hace muy calor.”",
+        "de": "Korrigiere: „Hace muy calor.“",
+        "tr": "Düzeltin: “Hace muy calor.”",
+        "bs": "Ispravite: „Hace muy calor.“"
+      },
+      "answers": [
+        "Hace mucho calor."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Hoy llueve mucho.",
+        "Hoy hace lluvia.",
+        "Hoy está llueve."
+      ],
+      "correct": 0
+    }
+  ]
+}

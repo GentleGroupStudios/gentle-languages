@@ -1,0 +1,560 @@
+{
+  "id": "es-a1-c09-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a “menú del día”: a fixed-price lunch with a first course, a second course, dessert, bread and a drink.",
+    "de": "Lies ein „menú del día“: ein Mittagsmenü zum Festpreis mit Vorspeise, Hauptgericht, Nachtisch, Brot und Getränk.",
+    "tr": "Bir “menú del día” okuyun: birinci yemek, ikinci yemek, tatlı, ekmek ve içecekten oluşan sabit fiyatlı öğle menüsü.",
+    "bs": "Pročitajte „menú del día“: ručak po fiksnoj cijeni s predjelom, glavnim jelom, desertom, hljebom i pićem."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-menu",
+      "t": "menú",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los menús",
+      "translations": {
+        "en": [
+          "menu",
+          "set menu"
+        ],
+        "de": [
+          "die Speisekarte",
+          "Speisekarte",
+          "das Menü",
+          "Menü"
+        ],
+        "tr": [
+          "menü"
+        ],
+        "bs": [
+          "jelovnik",
+          "meni"
+        ]
+      }
+    },
+    {
+      "id": "es-v-plato",
+      "t": "plato",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los platos",
+      "translations": {
+        "en": [
+          "dish",
+          "course",
+          "plate"
+        ],
+        "de": [
+          "das Gericht",
+          "Gericht",
+          "der Gang",
+          "Gang",
+          "der Teller",
+          "Teller"
+        ],
+        "tr": [
+          "yemek",
+          "tabak"
+        ],
+        "bs": [
+          "jelo",
+          "tanjir"
+        ]
+      },
+      "example": {
+        "t": "De primer plato, sopa.",
+        "translations": {
+          "en": "For the first course, soup.",
+          "de": "Als Vorspeise Suppe.",
+          "tr": "Birinci yemek olarak çorba.",
+          "bs": "Za predjelo supa."
+        }
+      }
+    },
+    {
+      "id": "es-v-postre",
+      "t": "postre",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los postres",
+      "translations": {
+        "en": [
+          "dessert"
+        ],
+        "de": [
+          "der Nachtisch",
+          "Nachtisch",
+          "das Dessert",
+          "Dessert"
+        ],
+        "tr": [
+          "tatlı"
+        ],
+        "bs": [
+          "desert"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ensalada",
+      "t": "ensalada",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las ensaladas",
+      "translations": {
+        "en": [
+          "salad"
+        ],
+        "de": [
+          "der Salat",
+          "Salat"
+        ],
+        "tr": [
+          "salata"
+        ],
+        "bs": [
+          "salata"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sopa",
+      "t": "sopa",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las sopas",
+      "translations": {
+        "en": [
+          "soup"
+        ],
+        "de": [
+          "die Suppe",
+          "Suppe"
+        ],
+        "tr": [
+          "çorba"
+        ],
+        "bs": [
+          "supa",
+          "čorba"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pollo",
+      "t": "pollo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los pollos",
+      "translations": {
+        "en": [
+          "chicken"
+        ],
+        "de": [
+          "das Hähnchen",
+          "Hähnchen",
+          "das Huhn",
+          "Huhn"
+        ],
+        "tr": [
+          "tavuk"
+        ],
+        "bs": [
+          "piletina",
+          "pile"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-comida",
+    "es-v-pan",
+    "es-v-agua",
+    "es-v-vino",
+    "es-v-pescado",
+    "es-v-carne"
+  ],
+  "sentences": [
+    {
+      "t": "De primero, ensalada mixta.",
+      "translations": {
+        "en": [
+          "For the first course, mixed salad."
+        ],
+        "de": [
+          "Als Vorspeise gemischter Salat."
+        ],
+        "tr": [
+          "Birinci yemek olarak karışık salata."
+        ],
+        "bs": [
+          "Za predjelo miješana salata."
+        ]
+      },
+      "focus": "ensalada"
+    },
+    {
+      "t": "De segundo, pollo con patatas.",
+      "translations": {
+        "en": [
+          "For the main course, chicken with potatoes."
+        ],
+        "de": [
+          "Als Hauptgericht Hähnchen mit Kartoffeln."
+        ],
+        "tr": [
+          "İkinci yemek olarak patatesli tavuk."
+        ],
+        "bs": [
+          "Za glavno jelo piletina s krompirom."
+        ]
+      },
+      "focus": "pollo"
+    },
+    {
+      "t": "¿Qué hay de postre?",
+      "translations": {
+        "en": [
+          "What is there for dessert?",
+          "What’s for dessert?",
+          "What's there for dessert?",
+          "What's for dessert?"
+        ],
+        "de": [
+          "Was gibt es als Nachtisch?"
+        ],
+        "tr": [
+          "Tatlı olarak ne var?"
+        ],
+        "bs": [
+          "Šta ima za desert?"
+        ]
+      },
+      "focus": "postre"
+    },
+    {
+      "t": "La sopa está muy caliente.",
+      "translations": {
+        "en": [
+          "The soup is very hot."
+        ],
+        "de": [
+          "Die Suppe ist sehr heiß."
+        ],
+        "tr": [
+          "Çorba çok sıcak."
+        ],
+        "bs": [
+          "Supa je vrlo vruća."
+        ]
+      },
+      "focus": "sopa"
+    },
+    {
+      "t": "El menú incluye pan y bebida.",
+      "translations": {
+        "en": [
+          "The set menu includes bread and a drink."
+        ],
+        "de": [
+          "Das Menü enthält Brot und ein Getränk."
+        ],
+        "tr": [
+          "Menüye ekmek ve içecek dahil."
+        ],
+        "bs": [
+          "Meni uključuje hljeb i piće."
+        ]
+      },
+      "focus": "menú"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "Menu of the day",
+      "de": "Tagesmenü",
+      "tr": "Günün menüsü",
+      "bs": "Dnevni meni"
+    },
+    "genre": "culture",
+    "text": "Restaurante de ejemplo (ficticio) — MENÚ DEL DÍA\n\nPrimeros platos: sopa de verduras / ensalada mixta / gazpacho\n\nSegundos platos: pollo asado con patatas / pescado a la plancha con verduras / tortilla de patatas\n\nPostres: fruta del tiempo / flan / helado\n\nIncluye pan y bebida (agua, refresco o vino).\nDe lunes a viernes, de 13:30 a 16:00.",
+    "translation": {
+      "en": "Sample restaurant (fictional) — MENU OF THE DAY\n\nFirst courses: vegetable soup / mixed salad / gazpacho\n\nMain courses: roast chicken with potatoes / grilled fish with vegetables / Spanish potato omelette\n\nDesserts: seasonal fruit / crème caramel / ice cream\n\nIncludes bread and a drink (water, soft drink or wine).\nMonday to Friday, 1:30 to 4 p.m.",
+      "de": "Beispielrestaurant (fiktiv) — TAGESMENÜ\n\nVorspeisen: Gemüsesuppe / gemischter Salat / Gazpacho\n\nHauptgerichte: Brathähnchen mit Kartoffeln / gegrillter Fisch mit Gemüse / Kartoffeltortilla\n\nNachtisch: Obst der Saison / Karamellpudding / Eis\n\nInklusive Brot und Getränk (Wasser, Erfrischungsgetränk oder Wein).\nMontag bis Freitag, 13:30 bis 16:00 Uhr.",
+      "tr": "Örnek restoran (kurgusal) — GÜNÜN MENÜSÜ\n\nBirinci yemekler: sebze çorbası / karışık salata / gazpacho\n\nİkinci yemekler: patatesli fırın tavuk / ızgara balık ve sebze / patatesli tortilla\n\nTatlılar: mevsim meyvesi / krem karamel / dondurma\n\nEkmek ve içecek dahil (su, meşrubat ya da şarap).\nPazartesiden cumaya, 13.30–16.00.",
+      "bs": "Primjer restorana (izmišljen) — DNEVNI MENI\n\nPredjela: supa od povrća / miješana salata / gaspačo\n\nGlavna jela: pečena piletina s krompirom / riba sa žara s povrćem / tortilja s krompirom\n\nDeserti: sezonsko voće / krem karamel / sladoled\n\nUključeni hljeb i piće (voda, sok ili vino).\nOd ponedjeljka do petka, od 13:30 do 16:00."
+    },
+    "glossary": [
+      {
+        "t": "a la plancha",
+        "translations": {
+          "en": "grilled (on a hot plate)",
+          "de": "gegrillt (auf der Platte)",
+          "tr": "ızgara (sacda)",
+          "bs": "na žaru (na ploči)"
+        }
+      },
+      {
+        "t": "flan",
+        "translations": {
+          "en": "crème caramel",
+          "de": "Karamellpudding",
+          "tr": "krem karamel",
+          "bs": "krem karamel"
+        }
+      },
+      {
+        "t": "gazpacho",
+        "translations": {
+          "en": "cold tomato soup",
+          "de": "kalte Tomatensuppe",
+          "tr": "soğuk domates çorbası",
+          "bs": "hladna supa od paradajza"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Which dish is a vegetarian main course?",
+          "de": "Welches Hauptgericht ist vegetarisch?",
+          "tr": "Hangi ana yemek vejetaryen?",
+          "bs": "Koje glavno jelo je vegetarijansko?"
+        },
+        "options": [
+          "tortilla de patatas",
+          "pollo asado",
+          "pescado a la plancha"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "The menu of the day is available on Saturdays.",
+          "de": "Das Tagesmenü gibt es samstags.",
+          "tr": "Günün menüsü cumartesi günleri de var.",
+          "bs": "Dnevni meni postoji i subotom."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "Only from Monday to Friday.",
+          "de": "Nur von Montag bis Freitag.",
+          "tr": "Yalnızca pazartesiden cumaya.",
+          "bs": "Samo od ponedjeljka do petka."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What is included in the price?",
+          "de": "Was ist im Preis inbegriffen?",
+          "tr": "Fiyata ne dahil?",
+          "bs": "Šta je uključeno u cijenu?"
+        },
+        "options": [
+          {
+            "en": "bread and a drink",
+            "de": "Brot und ein Getränk",
+            "tr": "ekmek ve içecek",
+            "bs": "hljeb i piće"
+          },
+          {
+            "en": "only the dessert",
+            "de": "nur der Nachtisch",
+            "tr": "yalnızca tatlı",
+            "bs": "samo desert"
+          },
+          {
+            "en": "coffee",
+            "de": "Kaffee",
+            "tr": "kahve",
+            "bs": "kafa"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“Fruta del tiempo” means …",
+          "de": "„Fruta del tiempo“ bedeutet …",
+          "tr": "“Fruta del tiempo” ne demek?",
+          "bs": "„Fruta del tiempo“ znači …"
+        },
+        "options": [
+          {
+            "en": "seasonal fruit",
+            "de": "Obst der Saison",
+            "tr": "mevsim meyvesi",
+            "bs": "sezonsko voće"
+          },
+          {
+            "en": "fruit juice",
+            "de": "Fruchtsaft",
+            "tr": "meyve suyu",
+            "bs": "voćni sok"
+          },
+          {
+            "en": "fruit cake",
+            "de": "Obstkuchen",
+            "tr": "meyveli kek",
+            "bs": "voćni kolač"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What kind of text is this?",
+          "de": "Was für ein Text ist das?",
+          "tr": "Bu ne tür bir metin?",
+          "bs": "Kakav je ovo tekst?"
+        },
+        "options": [
+          {
+            "en": "a lunch menu",
+            "de": "ein Mittagsmenü",
+            "tr": "bir öğle yemeği menüsü",
+            "bs": "jelovnik za ručak"
+          },
+          {
+            "en": "a recipe",
+            "de": "ein Rezept",
+            "tr": "bir tarif",
+            "bs": "recept"
+          },
+          {
+            "en": "a shopping list",
+            "de": "eine Einkaufsliste",
+            "tr": "bir alışveriş listesi",
+            "bs": "spisak za kupovinu"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Order the menu of the day.",
+        "de": "Bestell das Tagesmenü.",
+        "tr": "Günün menüsünü sipariş edin.",
+        "bs": "Naručite dnevni meni."
+      },
+      "turns": [
+        {
+          "speaker": "Camarera",
+          "t": "¿Qué van a tomar de primero?",
+          "translations": {
+            "en": "What will you have as a first course?",
+            "de": "Was nehmen Sie als Vorspeise?",
+            "tr": "Birinci yemek olarak ne alırsınız?",
+            "bs": "Šta ćete za predjelo?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "De primero, sopa de verduras.",
+          "learner": true,
+          "options": [
+            "De primero, sopa de verduras.",
+            "De postre, la cuenta.",
+            "Soy de primero."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Camarera",
+          "t": "¿Y de segundo?",
+          "translations": {
+            "en": "And for the main course?",
+            "de": "Und als Hauptgericht?",
+            "tr": "Ya ikinci yemek?",
+            "bs": "A za glavno jelo?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Pescado a la plancha, por favor.",
+          "learner": true,
+          "options": [
+            "Pescado a la plancha, por favor.",
+            "Un agua de segundo.",
+            "Me gusta el lunes."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Camarera",
+          "t": "¿Para beber?",
+          "translations": {
+            "en": "To drink?",
+            "de": "Zum Trinken?",
+            "tr": "İçecek olarak?",
+            "bs": "Za piće?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Agua sin gas.",
+          "learner": true,
+          "options": [
+            "Agua sin gas.",
+            "Flan con gas.",
+            "Pollo, gracias."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write your own menu of the day with two first courses, two main courses and two desserts.",
+        "de": "Schreib dein eigenes Tagesmenü mit zwei Vorspeisen, zwei Hauptgerichten und zwei Desserts.",
+        "tr": "İki birinci yemek, iki ana yemek ve iki tatlıdan oluşan kendi günün menünüzü yazın.",
+        "bs": "Napišite svoj dnevni meni s dva predjela, dva glavna jela i dva deserta."
+      },
+      "minWords": 10,
+      "maxWords": 40,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Primeros: sopa de pescado, ensalada verde. Segundos: pollo con arroz, verduras a la plancha. Postres: helado, fruta.",
+      "checklist": [
+        {
+          "en": "I used primeros, segundos and postres",
+          "de": "Ich habe primeros, segundos und postres benutzt",
+          "tr": "primeros, segundos ve postres kullandım",
+          "bs": "Koristio/la sam primeros, segundos i postres"
+        }
+      ]
+    }
+  ]
+}

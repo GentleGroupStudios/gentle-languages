@@ -1,0 +1,509 @@
+{
+  "id": "es-a1-c11-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read an invitation and reply to it.",
+    "de": "Eine Einladung lesen und darauf antworten.",
+    "tr": "Bir daveti okuyun ve cevap verin.",
+    "bs": "Pročitajte pozivnicu i odgovorite na nju."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-invitacion",
+      "t": "invitación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las invitaciones",
+      "translations": {
+        "en": [
+          "invitation"
+        ],
+        "de": [
+          "die Einladung",
+          "Einladung"
+        ],
+        "tr": [
+          "davet"
+        ],
+        "bs": [
+          "pozivnica",
+          "poziv"
+        ]
+      }
+    },
+    {
+      "id": "es-v-invitar",
+      "t": "invitar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "invito",
+        "3sg": "invita"
+      },
+      "translations": {
+        "en": [
+          "to invite"
+        ],
+        "de": [
+          "einladen"
+        ],
+        "tr": [
+          "davet etmek"
+        ],
+        "bs": [
+          "pozvati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-venir",
+      "t": "venir",
+      "pos": "verb",
+      "forms": {
+        "1sg": "vengo",
+        "3sg": "viene"
+      },
+      "translations": {
+        "en": [
+          "to come"
+        ],
+        "de": [
+          "kommen"
+        ],
+        "tr": [
+          "gelmek"
+        ],
+        "bs": [
+          "doći"
+        ]
+      },
+      "example": {
+        "t": "¿Vienes a mi fiesta?",
+        "translations": {
+          "en": "Are you coming to my party?",
+          "de": "Kommst du zu meiner Party?",
+          "tr": "Partime gelir misin?",
+          "bs": "Dolaziš li na moju zabavu?"
+        }
+      },
+      "notes": {
+        "en": "Irregular: vengo, vienes, viene, venimos, venís, vienen.",
+        "de": "Unregelmäßig.",
+        "tr": "Düzensiz.",
+        "bs": "Nepravilan."
+      }
+    },
+    {
+      "id": "es-v-a-las",
+      "t": "a las",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "at (time)"
+        ],
+        "de": [
+          "um (Uhrzeit)"
+        ],
+        "tr": [
+          "saat …’de",
+          "saat …'de"
+        ],
+        "bs": [
+          "u (sati)"
+        ]
+      },
+      "example": {
+        "t": "a las ocho",
+        "translations": {
+          "en": "at eight",
+          "de": "um acht",
+          "tr": "saat sekizde",
+          "bs": "u osam"
+        }
+      }
+    },
+    {
+      "id": "es-v-confirmar",
+      "t": "confirmar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "confirmo",
+        "3sg": "confirma"
+      },
+      "translations": {
+        "en": [
+          "to confirm"
+        ],
+        "de": [
+          "bestätigen"
+        ],
+        "tr": [
+          "onaylamak"
+        ],
+        "bs": [
+          "potvrditi"
+        ]
+      }
+    },
+    {
+      "id": "es-v-desde",
+      "t": "desde",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "from",
+          "since"
+        ],
+        "de": [
+          "ab",
+          "seit"
+        ],
+        "tr": [
+          "…’den beri",
+          "…’den itibaren",
+          "…'den beri",
+          "…'den itibaren"
+        ],
+        "bs": [
+          "od"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-cumpleanos",
+    "es-v-fiesta",
+    "es-v-sabado",
+    "es-v-celebrar",
+    "es-v-regalo"
+  ],
+  "sentences": [
+    {
+      "t": "Te invito a mi cumpleaños.",
+      "translations": {
+        "en": [
+          "I am inviting you to my birthday.",
+          "I’m inviting you to my birthday party.",
+          "I'm inviting you to my birthday.",
+          "I'm inviting you to my birthday party."
+        ],
+        "de": [
+          "Ich lade dich zu meinem Geburtstag ein."
+        ],
+        "tr": [
+          "Seni doğum günüme davet ediyorum."
+        ],
+        "bs": [
+          "Pozivam te na svoj rođendan."
+        ]
+      },
+      "focus": "invito"
+    },
+    {
+      "t": "La fiesta es el sábado a las ocho.",
+      "translations": {
+        "en": [
+          "The party is on Saturday at eight."
+        ],
+        "de": [
+          "Die Party ist am Samstag um acht."
+        ],
+        "tr": [
+          "Parti cumartesi saat sekizde."
+        ],
+        "bs": [
+          "Zabava je u subotu u osam."
+        ]
+      },
+      "focus": "a las"
+    },
+    {
+      "t": "Gracias por la invitación.",
+      "translations": {
+        "en": [
+          "Thank you for the invitation."
+        ],
+        "de": [
+          "Danke für die Einladung."
+        ],
+        "tr": [
+          "Davet için teşekkürler."
+        ],
+        "bs": [
+          "Hvala na pozivu."
+        ]
+      },
+      "focus": "invitación"
+    },
+    {
+      "t": "Lo siento, el sábado no puedo venir.",
+      "translations": {
+        "en": [
+          "I am sorry, I cannot come on Saturday.",
+          "Sorry, I can’t come on Saturday.",
+          "I'm sorry, I can't come on Saturday.",
+          "Sorry, I can't come on Saturday."
+        ],
+        "de": [
+          "Tut mir leid, am Samstag kann ich nicht kommen."
+        ],
+        "tr": [
+          "Üzgünüm, cumartesi gelemem."
+        ],
+        "bs": [
+          "Žao mi je, u subotu ne mogu doći."
+        ]
+      },
+      "focus": "venir"
+    },
+    {
+      "t": "Por favor, confirma antes del jueves.",
+      "translations": {
+        "en": [
+          "Please confirm before Thursday."
+        ],
+        "de": [
+          "Bitte bestätige vor Donnerstag."
+        ],
+        "tr": [
+          "Lütfen perşembeden önce onayla."
+        ],
+        "bs": [
+          "Molim te, potvrdi prije četvrtka."
+        ]
+      },
+      "focus": "confirma",
+      "register": "informal"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "An invitation",
+      "de": "Eine Einladung",
+      "tr": "Bir davet",
+      "bs": "Pozivnica"
+    },
+    "genre": "message",
+    "text": "¡Hola a todos!\n\nEl sábado 14 de junio cumplo cuarenta años y quiero celebrarlo con vosotros. Os invito a una fiesta en mi casa, en la calle del Sol, 8 (dirección de ejemplo), desde las nueve de la noche. Hay música, comida y una tarta muy grande.\n\nNo necesitáis traer regalos, ¡solo buen humor! Por favor, confirmad antes del miércoles.\n\nUn beso,\nCarmen (persona ficticia)",
+    "translation": {
+      "en": "Hi everyone!\n\nOn Saturday 14 June I turn forty and I want to celebrate it with you. I’m inviting you to a party at my place, Calle del Sol 8 (sample address), from nine in the evening. There is music, food and a very big cake.\n\nYou don’t need to bring presents, just good humour! Please confirm before Wednesday.\n\nLove,\nCarmen (fictional person)",
+      "de": "Hallo zusammen!\n\nAm Samstag, dem 14. Juni, werde ich vierzig und möchte das mit euch feiern. Ich lade euch zu einer Party bei mir ein, Calle del Sol 8 (Beispieladresse), ab neun Uhr abends. Es gibt Musik, Essen und eine sehr große Torte.\n\nIhr müsst keine Geschenke mitbringen, nur gute Laune! Bitte bestätigt bis Mittwoch.\n\nLiebe Grüße,\nCarmen (fiktive Person)",
+      "tr": "Herkese merhaba!\n\n14 Haziran cumartesi günü kırk yaşıma giriyorum ve bunu sizinle kutlamak istiyorum. Sizi evimde bir partiye davet ediyorum, Calle del Sol 8 (örnek adres), akşam dokuzdan itibaren. Müzik, yemek ve çok büyük bir pasta var.\n\nHediye getirmenize gerek yok, sadece neşenizi getirin! Lütfen çarşambadan önce haber verin.\n\nÖpüyorum,\nCarmen (kurgusal kişi)",
+      "bs": "Zdravo svima!\n\nU subotu 14. juna punim četrdeset godina i želim to proslaviti s vama. Pozivam vas na zabavu kod mene, Calle del Sol 8 (primjer adrese), od devet navečer. Ima muzike, hrane i jedna vrlo velika torta.\n\nNe morate nositi poklone, samo dobro raspoloženje! Molim vas, potvrdite prije srijede.\n\nPoljubac,\nCarmen (izmišljena osoba)"
+    },
+    "glossary": [
+      {
+        "t": "traer",
+        "translations": {
+          "en": "to bring",
+          "de": "mitbringen",
+          "tr": "getirmek",
+          "bs": "donijeti"
+        }
+      },
+      {
+        "t": "os",
+        "translations": {
+          "en": "you (plural, object)",
+          "de": "euch",
+          "tr": "sizi",
+          "bs": "vas"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "At what time does the party start?",
+          "de": "Um wie viel Uhr beginnt die Party?",
+          "tr": "Parti saat kaçta başlıyor?",
+          "bs": "U koliko sati počinje zabava?"
+        },
+        "options": [
+          {
+            "en": "at 9 p.m.",
+            "de": "um 21 Uhr",
+            "tr": "saat 21.00’de",
+            "bs": "u 21 sat"
+          },
+          {
+            "en": "at 8 p.m.",
+            "de": "um 20 Uhr",
+            "tr": "saat 20.00’de",
+            "bs": "u 20 sati"
+          },
+          {
+            "en": "at 2 p.m.",
+            "de": "um 14 Uhr",
+            "tr": "saat 14.00’te",
+            "bs": "u 14 sati"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Guests must bring a present.",
+          "de": "Die Gäste müssen ein Geschenk mitbringen.",
+          "tr": "Misafirler hediye getirmek zorunda.",
+          "bs": "Gosti moraju donijeti poklon."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "No necesitáis traer regalos.",
+          "de": "No necesitáis traer regalos.",
+          "tr": "No necesitáis traer regalos.",
+          "bs": "No necesitáis traer regalos."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "How old is Carmen turning?",
+          "de": "Wie alt wird Carmen?",
+          "tr": "Carmen kaç yaşına giriyor?",
+          "bs": "Koliko godina Carmen puni?"
+        },
+        "options": [
+          "40",
+          "14",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“Buen humor” means …",
+          "de": "„Buen humor“ bedeutet …",
+          "tr": "“Buen humor” ne demek?",
+          "bs": "„Buen humor“ znači …"
+        },
+        "options": [
+          {
+            "en": "good mood",
+            "de": "gute Laune",
+            "tr": "neşe|iyi ruh hâli",
+            "bs": "dobro raspoloženje"
+          },
+          {
+            "en": "good food",
+            "de": "gutes Essen",
+            "tr": "iyi yemek",
+            "bs": "dobra hrana"
+          },
+          {
+            "en": "good weather",
+            "de": "gutes Wetter",
+            "tr": "güzel hava",
+            "bs": "lijepo vrijeme"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "Why does Carmen write?",
+          "de": "Warum schreibt Carmen?",
+          "tr": "Carmen neden yazıyor?",
+          "bs": "Zašto Carmen piše?"
+        },
+        "options": [
+          {
+            "en": "to invite friends to her birthday party",
+            "de": "um Freunde zu ihrer Geburtstagsparty einzuladen",
+            "tr": "arkadaşlarını doğum günü partisine davet etmek için",
+            "bs": "da pozove prijatelje na rođendansku zabavu"
+          },
+          {
+            "en": "to sell a cake",
+            "de": "um eine Torte zu verkaufen",
+            "tr": "pasta satmak için",
+            "bs": "da proda tortu"
+          },
+          {
+            "en": "to cancel a party",
+            "de": "um eine Party abzusagen",
+            "tr": "bir partiyi iptal etmek için",
+            "bs": "da otkaže zabavu"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Reply to Carmen: say thank you, say whether you can come, and ask a question.",
+        "de": "Antworte Carmen: Bedanke dich, sag, ob du kommen kannst, und stell eine Frage.",
+        "tr": "Carmen’e cevap verin: teşekkür edin, gelip gelemeyeceğinizi söyleyin ve bir soru sorun.",
+        "bs": "Odgovorite Carmen: zahvalite se, recite možete li doći i postavite pitanje."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "task",
+        "formality",
+        "grammar",
+        "spelling"
+      ],
+      "modelAnswer": "¡Hola, Carmen! Muchas gracias por la invitación. El sábado puedo venir, ¡qué bien! ¿Llevo algo de beber? Un beso, Elif.",
+      "checklist": [
+        {
+          "en": "I said thank you",
+          "de": "Ich habe mich bedankt",
+          "tr": "Teşekkür ettim",
+          "bs": "Zahvalio/la sam se"
+        },
+        {
+          "en": "I said yes or no",
+          "de": "Ich habe zu- oder abgesagt",
+          "tr": "Evet ya da hayır dedim",
+          "bs": "Rekao/la sam da ili ne"
+        },
+        {
+          "en": "I asked a question",
+          "de": "Ich habe eine Frage gestellt",
+          "tr": "Bir soru sordum",
+          "bs": "Postavio/la sam pitanje"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "Which reply fits a message to a good friend?",
+        "de": "Welche Antwort passt zu einer Nachricht an eine gute Freundin?",
+        "tr": "Hangi cevap iyi bir arkadaşa yazılan mesaja uyar?",
+        "bs": "Koji odgovor pristaje poruci dobroj prijateljici?"
+      },
+      "options": [
+        "¡Hola, Carmen! Claro que voy. ¡Un beso!",
+        "Estimada señora: Le confirmo mi asistencia.",
+        "Muy señora mía: Atentamente."
+      ],
+      "correct": 0
+    }
+  ]
+}

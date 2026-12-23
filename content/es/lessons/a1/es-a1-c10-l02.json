@@ -1,0 +1,453 @@
+{
+  "id": "es-a1-c10-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Prices in euros: ¿Cuánto cuesta? — Cuesta dos euros con cincuenta (céntimos).",
+    "de": "Preise in Euro: ¿Cuánto cuesta? — Cuesta dos euros con cincuenta (céntimos).",
+    "tr": "Euro ile fiyatlar: ¿Cuánto cuesta? — Cuesta dos euros con cincuenta (céntimos).",
+    "bs": "Cijene u eurima: ¿Cuánto cuesta? — Cuesta dos euros con cincuenta (céntimos)."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-euro",
+      "t": "euro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los euros",
+      "translations": {
+        "en": [
+          "euro"
+        ],
+        "de": [
+          "der Euro",
+          "Euro"
+        ],
+        "tr": [
+          "avro",
+          "euro"
+        ],
+        "bs": [
+          "euro"
+        ]
+      }
+    },
+    {
+      "id": "es-v-centimo",
+      "t": "céntimo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los céntimos",
+      "translations": {
+        "en": [
+          "cent"
+        ],
+        "de": [
+          "der Cent",
+          "Cent"
+        ],
+        "tr": [
+          "sent"
+        ],
+        "bs": [
+          "cent"
+        ]
+      },
+      "region": "Spain",
+      "notes": {
+        "en": "In Latin America: el centavo.",
+        "de": "In Lateinamerika: el centavo.",
+        "tr": "Latin Amerika’da: el centavo.",
+        "bs": "U Latinskoj Americi: el centavo."
+      }
+    },
+    {
+      "id": "es-v-precio",
+      "t": "precio",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los precios",
+      "translations": {
+        "en": [
+          "price"
+        ],
+        "de": [
+          "der Preis",
+          "Preis"
+        ],
+        "tr": [
+          "fiyat"
+        ],
+        "bs": [
+          "cijena"
+        ]
+      }
+    },
+    {
+      "id": "es-v-caro",
+      "t": "caro",
+      "pos": "adjective",
+      "forms": {
+        "f": "cara"
+      },
+      "translations": {
+        "en": [
+          "expensive"
+        ],
+        "de": [
+          "teuer"
+        ],
+        "tr": [
+          "pahalı"
+        ],
+        "bs": [
+          "skup"
+        ]
+      },
+      "example": {
+        "t": "Es muy caro.",
+        "translations": {
+          "en": "It’s very expensive.",
+          "de": "Das ist sehr teuer.",
+          "tr": "Çok pahalı.",
+          "bs": "Vrlo je skupo."
+        }
+      }
+    },
+    {
+      "id": "es-v-barato",
+      "t": "barato",
+      "pos": "adjective",
+      "forms": {
+        "f": "barata"
+      },
+      "translations": {
+        "en": [
+          "cheap",
+          "inexpensive"
+        ],
+        "de": [
+          "billig",
+          "günstig"
+        ],
+        "tr": [
+          "ucuz"
+        ],
+        "bs": [
+          "jeftin"
+        ]
+      }
+    },
+    {
+      "id": "es-v-costar",
+      "t": "costar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "cuesto",
+        "3sg": "cuesta",
+        "3pl": "cuestan"
+      },
+      "translations": {
+        "en": [
+          "to cost"
+        ],
+        "de": [
+          "kosten"
+        ],
+        "tr": [
+          "tutmak",
+          "… lira olmak"
+        ],
+        "bs": [
+          "koštati"
+        ]
+      },
+      "example": {
+        "t": "¿Cuánto cuestan?",
+        "translations": {
+          "en": "How much are they?",
+          "de": "Wie viel kosten sie?",
+          "tr": "Bunlar ne kadar?",
+          "bs": "Koliko koštaju?"
+        }
+      },
+      "notes": {
+        "en": "o → ue: cuesta, cuestan.",
+        "de": "o → ue: cuesta, cuestan.",
+        "tr": "o → ue: cuesta, cuestan.",
+        "bs": "o → ue: cuesta, cuestan."
+      }
+    },
+    {
+      "id": "es-v-pagar",
+      "t": "pagar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "pago",
+        "3sg": "paga"
+      },
+      "translations": {
+        "en": [
+          "to pay"
+        ],
+        "de": [
+          "bezahlen",
+          "zahlen"
+        ],
+        "tr": [
+          "ödemek"
+        ],
+        "bs": [
+          "platiti"
+        ]
+      },
+      "example": {
+        "t": "¿Puedo pagar con tarjeta?",
+        "translations": {
+          "en": "Can I pay by card?",
+          "de": "Kann ich mit Karte zahlen?",
+          "tr": "Kartla ödeyebilir miyim?",
+          "bs": "Mogu li platiti karticom?"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-cien",
+    "es-v-numero",
+    "es-v-comprar"
+  ],
+  "sentences": [
+    {
+      "t": "¿Cuánto cuesta este libro?",
+      "translations": {
+        "en": [
+          "How much is this book?",
+          "How much does this book cost?"
+        ],
+        "de": [
+          "Wie viel kostet dieses Buch?"
+        ],
+        "tr": [
+          "Bu kitap ne kadar?"
+        ],
+        "bs": [
+          "Koliko košta ova knjiga?"
+        ]
+      },
+      "focus": "cuesta"
+    },
+    {
+      "t": "Cuesta doce euros con cincuenta.",
+      "translations": {
+        "en": [
+          "It costs twelve euros fifty.",
+          "It’s twelve fifty.",
+          "It's twelve fifty."
+        ],
+        "de": [
+          "Es kostet zwölf Euro fünfzig."
+        ],
+        "tr": [
+          "On iki avro elli sent."
+        ],
+        "bs": [
+          "Košta dvanaest eura i pedeset centi."
+        ]
+      },
+      "focus": "euros"
+    },
+    {
+      "t": "Los tomates cuestan dos euros el kilo.",
+      "translations": {
+        "en": [
+          "Tomatoes cost two euros a kilo."
+        ],
+        "de": [
+          "Die Tomaten kosten zwei Euro das Kilo."
+        ],
+        "tr": [
+          "Domatesin kilosu iki avro."
+        ],
+        "bs": [
+          "Paradajz košta dva eura kilogram."
+        ]
+      },
+      "focus": "cuestan"
+    },
+    {
+      "t": "Es un poco caro.",
+      "translations": {
+        "en": [
+          "It is a bit expensive.",
+          "It’s a little expensive.",
+          "It's a bit expensive.",
+          "It's a little expensive."
+        ],
+        "de": [
+          "Das ist ein bisschen teuer."
+        ],
+        "tr": [
+          "Biraz pahalı."
+        ],
+        "bs": [
+          "Malo je skupo."
+        ]
+      },
+      "focus": "caro"
+    },
+    {
+      "t": "Aquí la fruta es muy barata.",
+      "translations": {
+        "en": [
+          "Fruit is very cheap here."
+        ],
+        "de": [
+          "Hier ist das Obst sehr billig."
+        ],
+        "tr": [
+          "Burada meyve çok ucuz."
+        ],
+        "bs": [
+          "Ovdje je voće vrlo jeftino."
+        ]
+      },
+      "focus": "barata"
+    },
+    {
+      "t": "¿Pago en efectivo o con tarjeta?",
+      "translations": {
+        "en": [
+          "Shall I pay in cash or by card?"
+        ],
+        "de": [
+          "Zahle ich bar oder mit Karte?"
+        ],
+        "tr": [
+          "Nakit mi ödeyeyim kartla mı?"
+        ],
+        "bs": [
+          "Da platim gotovinom ili karticom?"
+        ]
+      },
+      "focus": "Pago",
+      "noOrder": true
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-numbers",
+    "summary": {
+      "en": "Hundreds: cien (100), ciento uno (101), doscientos (200), trescientos, cuatrocientos, quinientos (500), seiscientos, setecientos (700), ochocientos, novecientos (900), mil (1,000). The hundreds agree with feminine nouns: doscientas personas. Prices: 3,50 € = tres euros con cincuenta (céntimos) or tres cincuenta. Spain uses a comma for decimals.",
+      "de": "Hunderter: cien (100), ciento uno (101), doscientos (200), trescientos, cuatrocientos, quinientos (500), seiscientos, setecientos (700), ochocientos, novecientos (900), mil (1000). Hunderter passen sich an feminine Nomen an: doscientas personas. Preise: 3,50 € = tres euros con cincuenta (céntimos) oder tres cincuenta.",
+      "tr": "Yüzler: cien (100), ciento uno (101), doscientos (200), trescientos, cuatrocientos, quinientos (500), seiscientos, setecientos (700), ochocientos, novecientos (900), mil (1000). Yüzler dişil isimlere uyar: doscientas personas. Fiyatlar: 3,50 € = tres euros con cincuenta (céntimos) ya da tres cincuenta. İspanya’da ondalık için virgül kullanılır.",
+      "bs": "Stotine: cien (100), ciento uno (101), doscientos (200), trescientos, cuatrocientos, quinientos (500), seiscientos, setecientos (700), ochocientos, novecientos (900), mil (1000). Stotine se slažu s imenicama ženskog roda: doscientas personas. Cijene: 3,50 € = tres euros con cincuenta (céntimos) ili tres cincuenta."
+    },
+    "examples": [
+      {
+        "t": "quinientos euros",
+        "translations": {
+          "en": "500 euros",
+          "de": "500 Euro",
+          "tr": "500 avro",
+          "bs": "500 eura"
+        }
+      },
+      {
+        "t": "doscientas cincuenta personas",
+        "translations": {
+          "en": "250 people",
+          "de": "250 Personen",
+          "tr": "250 kişi",
+          "bs": "250 osoba"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "doscientos",
+          "right": "200"
+        },
+        {
+          "left": "quinientos",
+          "right": "500"
+        },
+        {
+          "left": "setecientos",
+          "right": "700"
+        },
+        {
+          "left": "novecientos",
+          "right": "900"
+        },
+        {
+          "left": "mil",
+          "right": "1000"
+        },
+        {
+          "left": "ciento diez",
+          "right": "110"
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Listen and write the price in digits (e.g. 4,20).",
+        "de": "Hör zu und schreib den Preis in Ziffern (z. B. 4,20).",
+        "tr": "Dinleyin ve fiyatı rakamla yazın (ör. 4,20).",
+        "bs": "Slušajte i napišite cijenu ciframa (npr. 4,20)."
+      },
+      "answers": [
+        "7,80",
+        "7,80 €",
+        "7.80"
+      ],
+      "audioText": "Son siete euros con ochenta."
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "What is the opposite of “caro”?",
+        "de": "Was ist das Gegenteil von „caro“?",
+        "tr": "“Caro”nun zıt anlamlısı nedir?",
+        "bs": "Šta je suprotno od „caro“?"
+      },
+      "options": [
+        "barato",
+        "bonito",
+        "corto"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Las manzanas ___ tres euros.",
+      "translation": {
+        "en": "The apples cost three euros.",
+        "de": "Die Äpfel kosten drei Euro.",
+        "tr": "Elmalar üç avro.",
+        "bs": "Jabuke koštaju tri eura."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "cuestan"
+          ],
+          "options": [
+            "cuesta",
+            "cuestan",
+            "costan"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "id": "es-a1-c14-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Furniture and things at home.",
+    "de": "Möbel und Dinge in der Wohnung.",
+    "tr": "Mobilya ve evdeki eşyalar.",
+    "bs": "Namještaj i stvari u stanu."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-mueble",
+      "t": "mueble",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los muebles",
+      "translations": {
+        "en": [
+          "piece of furniture"
+        ],
+        "de": [
+          "das Möbelstück",
+          "Möbelstück"
+        ],
+        "tr": [
+          "mobilya parçası"
+        ],
+        "bs": [
+          "komad namještaja"
+        ]
+      },
+      "notes": {
+        "en": "los muebles = furniture.",
+        "de": "los muebles = die Möbel.",
+        "tr": "los muebles = mobilya.",
+        "bs": "los muebles = namještaj."
+      }
+    },
+    {
+      "id": "es-v-sofa",
+      "t": "sofá",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los sofás",
+      "translations": {
+        "en": [
+          "sofa"
+        ],
+        "de": [
+          "das Sofa",
+          "Sofa"
+        ],
+        "tr": [
+          "kanepe"
+        ],
+        "bs": [
+          "kauč",
+          "sofa"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cama",
+      "t": "cama",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las camas",
+      "translations": {
+        "en": [
+          "bed"
+        ],
+        "de": [
+          "das Bett",
+          "Bett"
+        ],
+        "tr": [
+          "yatak"
+        ],
+        "bs": [
+          "krevet"
+        ]
+      }
+    },
+    {
+      "id": "es-v-armario",
+      "t": "armario",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los armarios",
+      "translations": {
+        "en": [
+          "wardrobe",
+          "cupboard"
+        ],
+        "de": [
+          "der Schrank",
+          "Schrank"
+        ],
+        "tr": [
+          "dolap",
+          "gardırop"
+        ],
+        "bs": [
+          "ormar"
+        ]
+      }
+    },
+    {
+      "id": "es-v-estanteria",
+      "t": "estantería",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las estanterías",
+      "translations": {
+        "en": [
+          "shelves",
+          "bookcase"
+        ],
+        "de": [
+          "das Regal",
+          "Regal"
+        ],
+        "tr": [
+          "raf",
+          "kitaplık"
+        ],
+        "bs": [
+          "polica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-lampara",
+      "t": "lámpara",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las lámparas",
+      "translations": {
+        "en": [
+          "lamp"
+        ],
+        "de": [
+          "die Lampe",
+          "Lampe"
+        ],
+        "tr": [
+          "lamba"
+        ],
+        "bs": [
+          "lampa"
+        ]
+      }
+    },
+    {
+      "id": "es-v-nevera",
+      "t": "nevera",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las neveras",
+      "translations": {
+        "en": [
+          "fridge",
+          "refrigerator"
+        ],
+        "de": [
+          "der Kühlschrank",
+          "Kühlschrank"
+        ],
+        "tr": [
+          "buzdolabı"
+        ],
+        "bs": [
+          "frižider"
+        ]
+      },
+      "notes": {
+        "en": "Also el frigorífico (Spain), el refrigerador (Latin America).",
+        "de": "Auch el frigorífico (Spanien), el refrigerador (Lateinamerika).",
+        "tr": "Ayrıca el frigorífico (İspanya), el refrigerador (Latin Amerika).",
+        "bs": "Također el frigorífico (Španija), el refrigerador (Latinska Amerika)."
+      }
+    },
+    {
+      "id": "es-v-espejo",
+      "t": "espejo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los espejos",
+      "translations": {
+        "en": [
+          "mirror"
+        ],
+        "de": [
+          "der Spiegel",
+          "Spiegel"
+        ],
+        "tr": [
+          "ayna"
+        ],
+        "bs": [
+          "ogledalo"
+        ]
+      }
+    },
+    {
+      "id": "es-v-alfombra",
+      "t": "alfombra",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las alfombras",
+      "translations": {
+        "en": [
+          "rug",
+          "carpet"
+        ],
+        "de": [
+          "der Teppich",
+          "Teppich"
+        ],
+        "tr": [
+          "halı"
+        ],
+        "bs": [
+          "tepih"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cuadro",
+      "t": "cuadro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los cuadros",
+      "translations": {
+        "en": [
+          "picture",
+          "painting"
+        ],
+        "de": [
+          "das Bild",
+          "Bild",
+          "das Gemälde",
+          "Gemälde"
+        ],
+        "tr": [
+          "tablo",
+          "resim"
+        ],
+        "bs": [
+          "slika"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pared",
+      "t": "pared",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las paredes",
+      "translations": {
+        "en": [
+          "wall"
+        ],
+        "de": [
+          "die Wand",
+          "Wand"
+        ],
+        "tr": [
+          "duvar"
+        ],
+        "bs": [
+          "zid"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-mesa",
+    "es-v-silla",
+    "es-v-puerta",
+    "es-v-ventana",
+    "es-v-habitacion"
+  ],
+  "sentences": [
+    {
+      "t": "En el salón hay un sofá azul.",
+      "translations": {
+        "en": [
+          "In the living room there is a blue sofa.",
+          "In the living room there's a blue sofa."
+        ],
+        "de": [
+          "Im Wohnzimmer steht ein blaues Sofa."
+        ],
+        "tr": [
+          "Salonda mavi bir kanepe var."
+        ],
+        "bs": [
+          "U dnevnoj sobi je plavi kauč."
+        ]
+      },
+      "focus": "sofá"
+    },
+    {
+      "t": "La cama es muy cómoda.",
+      "translations": {
+        "en": [
+          "The bed is very comfortable."
+        ],
+        "de": [
+          "Das Bett ist sehr bequem."
+        ],
+        "tr": [
+          "Yatak çok rahat."
+        ],
+        "bs": [
+          "Krevet je vrlo udoban."
+        ]
+      },
+      "focus": "cama"
+    },
+    {
+      "t": "La ropa está en el armario.",
+      "translations": {
+        "en": [
+          "The clothes are in the wardrobe."
+        ],
+        "de": [
+          "Die Kleidung ist im Schrank."
+        ],
+        "tr": [
+          "Giysiler dolapta."
+        ],
+        "bs": [
+          "Odjeća je u ormaru."
+        ]
+      },
+      "focus": "armario"
+    },
+    {
+      "t": "Tengo muchos libros en la estantería.",
+      "translations": {
+        "en": [
+          "I have a lot of books on the shelves.",
+          "I've a lot of books on the shelves."
+        ],
+        "de": [
+          "Ich habe viele Bücher im Regal."
+        ],
+        "tr": [
+          "Rafta çok kitabım var."
+        ],
+        "bs": [
+          "Imam mnogo knjiga na polici."
+        ]
+      },
+      "focus": "estantería"
+    },
+    {
+      "t": "La leche está en la nevera.",
+      "translations": {
+        "en": [
+          "The milk is in the fridge."
+        ],
+        "de": [
+          "Die Milch ist im Kühlschrank."
+        ],
+        "tr": [
+          "Süt buzdolabında."
+        ],
+        "bs": [
+          "Mlijeko je u frižideru."
+        ]
+      },
+      "focus": "nevera"
+    },
+    {
+      "t": "Hay un cuadro bonito en la pared.",
+      "translations": {
+        "en": [
+          "There is a nice picture on the wall.",
+          "There's a nice picture on the wall."
+        ],
+        "de": [
+          "An der Wand hängt ein schönes Bild."
+        ],
+        "tr": [
+          "Duvarda güzel bir tablo var."
+        ],
+        "bs": [
+          "Na zidu je lijepa slika."
+        ]
+      },
+      "focus": "cuadro"
+    },
+    {
+      "t": "Necesito una lámpara para el dormitorio.",
+      "translations": {
+        "en": [
+          "I need a lamp for the bedroom."
+        ],
+        "de": [
+          "Ich brauche eine Lampe fürs Schlafzimmer."
+        ],
+        "tr": [
+          "Yatak odası için bir lambaya ihtiyacım var."
+        ],
+        "bs": [
+          "Treba mi lampa za spavaću sobu."
+        ]
+      },
+      "focus": "lámpara"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ mueble",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "mueble (piece of furniture) is masculine.",
+        "de": "mueble (das Möbelstück) ist maskulin.",
+        "tr": "mueble (mobilya parçası) eril bir isimdir.",
+        "bs": "mueble (komad namještaja) je muškog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ sofá",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "sofá (sofa) is masculine.",
+        "de": "sofá (das Sofa) ist maskulin.",
+        "tr": "sofá (kanepe) eril bir isimdir.",
+        "bs": "sofá (kauč) je muškog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ cama",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "cama (bed) is feminine.",
+        "de": "cama (das Bett) ist feminin.",
+        "tr": "cama (yatak) dişil bir isimdir.",
+        "bs": "cama (krevet) je ženskog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ armario",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "armario (wardrobe) is masculine.",
+        "de": "armario (der Schrank) ist maskulin.",
+        "tr": "armario (dolap) eril bir isimdir.",
+        "bs": "armario (ormar) je muškog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ estantería",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "estantería (shelves) is feminine.",
+        "de": "estantería (das Regal) ist feminin.",
+        "tr": "estantería (raf) dişil bir isimdir.",
+        "bs": "estantería (polica) je ženskog roda."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "dormitorio",
+            "de": "Schlafzimmer",
+            "tr": "yatak odası",
+            "bs": "spavaća soba"
+          },
+          "items": [
+            "la cama",
+            "el armario"
+          ]
+        },
+        {
+          "label": {
+            "en": "cocina",
+            "de": "Küche",
+            "tr": "mutfak",
+            "bs": "kuhinja"
+          },
+          "items": [
+            "la nevera",
+            "el horno"
+          ]
+        },
+        {
+          "label": {
+            "en": "salón",
+            "de": "Wohnzimmer",
+            "tr": "oturma odası",
+            "bs": "dnevna soba"
+          },
+          "items": [
+            "el sofá",
+            "la alfombra"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": {
+        "en": "In Spain, “la nevera” can also be called …",
+        "de": "In Spanien heißt „la nevera“ auch …",
+        "tr": "İspanya’da “la nevera”ya şu da denir:",
+        "bs": "U Španiji se „la nevera“ zove i …"
+      },
+      "options": [
+        "el frigorífico",
+        "el armario",
+        "el espejo"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "What is this? 🛋️",
+        "de": "Was ist das? 🛋️",
+        "tr": "Bu nedir? 🛋️",
+        "bs": "Šta je ovo? 🛋️"
+      },
+      "options": [
+        "el sofá",
+        "la cama",
+        "la lámpara"
+      ],
+      "correct": 0
+    }
+  ]
+}

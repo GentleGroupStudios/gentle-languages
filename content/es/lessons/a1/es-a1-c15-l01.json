@@ -1,0 +1,604 @@
+{
+  "id": "es-a1-c15-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Places in town.",
+    "de": "Orte in der Stadt.",
+    "tr": "Şehirdeki yerler.",
+    "bs": "Mjesta u gradu."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-parque",
+      "t": "parque",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los parques",
+      "translations": {
+        "en": [
+          "park"
+        ],
+        "de": [
+          "der Park",
+          "Park"
+        ],
+        "tr": [
+          "park"
+        ],
+        "bs": [
+          "park"
+        ]
+      }
+    },
+    {
+      "id": "es-v-plaza",
+      "t": "plaza",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las plazas",
+      "translations": {
+        "en": [
+          "square (town square)"
+        ],
+        "de": [
+          "der Platz",
+          "Platz"
+        ],
+        "tr": [
+          "meydan"
+        ],
+        "bs": [
+          "trg"
+        ]
+      }
+    },
+    {
+      "id": "es-v-estacion",
+      "t": "estación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las estaciones",
+      "translations": {
+        "en": [
+          "station"
+        ],
+        "de": [
+          "der Bahnhof",
+          "Bahnhof",
+          "die Station",
+          "Station"
+        ],
+        "tr": [
+          "istasyon"
+        ],
+        "bs": [
+          "stanica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-iglesia",
+      "t": "iglesia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las iglesias",
+      "translations": {
+        "en": [
+          "church"
+        ],
+        "de": [
+          "die Kirche",
+          "Kirche"
+        ],
+        "tr": [
+          "kilise"
+        ],
+        "bs": [
+          "crkva"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ayuntamiento",
+      "t": "ayuntamiento",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los ayuntamientos",
+      "translations": {
+        "en": [
+          "town hall",
+          "city council"
+        ],
+        "de": [
+          "das Rathaus",
+          "Rathaus"
+        ],
+        "tr": [
+          "belediye binası"
+        ],
+        "bs": [
+          "gradska vijećnica",
+          "općina"
+        ]
+      }
+    },
+    {
+      "id": "es-v-biblioteca",
+      "t": "biblioteca",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las bibliotecas",
+      "translations": {
+        "en": [
+          "library"
+        ],
+        "de": [
+          "die Bibliothek",
+          "Bibliothek",
+          "die Bücherei",
+          "Bücherei"
+        ],
+        "tr": [
+          "kütüphane"
+        ],
+        "bs": [
+          "biblioteka"
+        ]
+      }
+    },
+    {
+      "id": "es-v-hotel",
+      "t": "hotel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los hoteles",
+      "translations": {
+        "en": [
+          "hotel"
+        ],
+        "de": [
+          "das Hotel",
+          "Hotel"
+        ],
+        "tr": [
+          "otel"
+        ],
+        "bs": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "id": "es-v-bar",
+      "t": "bar",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los bares",
+      "translations": {
+        "en": [
+          "bar",
+          "café-bar"
+        ],
+        "de": [
+          "die Bar",
+          "Bar",
+          "die Kneipe",
+          "Kneipe"
+        ],
+        "tr": [
+          "bar",
+          "kafe"
+        ],
+        "bs": [
+          "kafić",
+          "bar"
+        ]
+      },
+      "notes": {
+        "en": "In Spain a bar also serves coffee, breakfast and tapas.",
+        "de": "In Spanien gibt es in der Bar auch Kaffee, Frühstück und Tapas.",
+        "tr": "İspanya’da barda kahve, kahvaltı ve tapas da servis edilir.",
+        "bs": "U Španiji bar služi i kafu, doručak i tapas."
+      }
+    },
+    {
+      "id": "es-v-parada",
+      "t": "parada",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las paradas",
+      "translations": {
+        "en": [
+          "stop (bus, tram)"
+        ],
+        "de": [
+          "die Haltestelle",
+          "Haltestelle"
+        ],
+        "tr": [
+          "durak"
+        ],
+        "bs": [
+          "stanica (autobuska)"
+        ]
+      }
+    },
+    {
+      "id": "es-v-centro-comercial",
+      "t": "centro comercial",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los centros comerciales",
+      "translations": {
+        "en": [
+          "shopping centre",
+          "mall"
+        ],
+        "de": [
+          "das Einkaufszentrum",
+          "Einkaufszentrum"
+        ],
+        "tr": [
+          "alışveriş merkezi"
+        ],
+        "bs": [
+          "tržni centar"
+        ]
+      }
+    },
+    {
+      "id": "es-v-mezquita",
+      "t": "mezquita",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las mezquitas",
+      "translations": {
+        "en": [
+          "mosque"
+        ],
+        "de": [
+          "die Moschee",
+          "Moschee"
+        ],
+        "tr": [
+          "cami"
+        ],
+        "bs": [
+          "džamija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-ciudad",
+    "es-v-calle",
+    "es-v-banco",
+    "es-v-farmacia",
+    "es-v-museo",
+    "es-v-hospital"
+  ],
+  "sentences": [
+    {
+      "t": "En mi barrio hay un parque muy bonito.",
+      "translations": {
+        "en": [
+          "In my neighbourhood there is a very nice park.",
+          "In my neighbourhood there's a very nice park."
+        ],
+        "de": [
+          "In meinem Viertel gibt es einen sehr schönen Park."
+        ],
+        "tr": [
+          "Mahallemde çok güzel bir park var."
+        ],
+        "bs": [
+          "U mom naselju ima vrlo lijep park."
+        ]
+      },
+      "focus": "parque"
+    },
+    {
+      "t": "La estación está lejos del centro.",
+      "translations": {
+        "en": [
+          "The station is far from the centre."
+        ],
+        "de": [
+          "Der Bahnhof ist weit vom Zentrum."
+        ],
+        "tr": [
+          "İstasyon merkeze uzak."
+        ],
+        "bs": [
+          "Stanica je daleko od centra."
+        ]
+      },
+      "focus": "estación"
+    },
+    {
+      "t": "El ayuntamiento está en la plaza.",
+      "translations": {
+        "en": [
+          "The town hall is on the square."
+        ],
+        "de": [
+          "Das Rathaus ist am Platz."
+        ],
+        "tr": [
+          "Belediye binası meydanda."
+        ],
+        "bs": [
+          "Vijećnica je na trgu."
+        ]
+      },
+      "focus": "ayuntamiento"
+    },
+    {
+      "t": "Estudio en la biblioteca por las tardes.",
+      "translations": {
+        "en": [
+          "I study in the library in the afternoons."
+        ],
+        "de": [
+          "Nachmittags lerne ich in der Bibliothek."
+        ],
+        "tr": [
+          "Öğleden sonraları kütüphanede ders çalışırım."
+        ],
+        "bs": [
+          "Popodne učim u biblioteci."
+        ]
+      },
+      "focus": "biblioteca"
+    },
+    {
+      "t": "La parada del autobús está delante del hotel.",
+      "translations": {
+        "en": [
+          "The bus stop is in front of the hotel."
+        ],
+        "de": [
+          "Die Bushaltestelle ist vor dem Hotel."
+        ],
+        "tr": [
+          "Otobüs durağı otelin önünde."
+        ],
+        "bs": [
+          "Autobuska stanica je ispred hotela."
+        ]
+      },
+      "focus": "parada"
+    },
+    {
+      "t": "En Córdoba hay una mezquita muy famosa.",
+      "translations": {
+        "en": [
+          "In Córdoba there is a very famous mosque.",
+          "In Córdoba there's a very famous mosque."
+        ],
+        "de": [
+          "In Córdoba gibt es eine sehr berühmte Moschee."
+        ],
+        "tr": [
+          "Córdoba’da çok ünlü bir cami var.",
+          "Córdoba'da çok ünlü bir cami var."
+        ],
+        "bs": [
+          "U Córdobi postoji vrlo poznata džamija."
+        ]
+      },
+      "focus": "mezquita"
+    },
+    {
+      "t": "Desayunamos en el bar de la esquina.",
+      "translations": {
+        "en": [
+          "We have breakfast at the bar on the corner.",
+          "We've breakfast at the bar on the corner."
+        ],
+        "de": [
+          "Wir frühstücken in der Bar an der Ecke."
+        ],
+        "tr": [
+          "Köşedeki barda kahvaltı ederiz."
+        ],
+        "bs": [
+          "Doručkujemo u kafiću na uglu."
+        ]
+      },
+      "focus": "bar"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ parque",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "parque (park) is masculine.",
+        "de": "parque (der Park) ist maskulin.",
+        "tr": "parque (park) eril bir isimdir.",
+        "bs": "parque (park) je muškog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ plaza",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "plaza (square (town square)) is feminine.",
+        "de": "plaza (der Platz) ist feminin.",
+        "tr": "plaza (meydan) dişil bir isimdir.",
+        "bs": "plaza (trg) je ženskog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ estación",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "estación (station) is feminine.",
+        "de": "estación (der Bahnhof) ist feminin.",
+        "tr": "estación (istasyon) dişil bir isimdir.",
+        "bs": "estación (stanica) je ženskog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ iglesia",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "iglesia (church) is feminine.",
+        "de": "iglesia (die Kirche) ist feminin.",
+        "tr": "iglesia (kilise) dişil bir isimdir.",
+        "bs": "iglesia (crkva) je ženskog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ ayuntamiento",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "ayuntamiento (town hall) is masculine.",
+        "de": "ayuntamiento (das Rathaus) ist maskulin.",
+        "tr": "ayuntamiento (belediye binası) eril bir isimdir.",
+        "bs": "ayuntamiento (gradska vijećnica) je muškog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": {
+        "en": "Quiero leer un libro y no quiero comprarlo. Voy a la ___ .",
+        "de": "Ich will ein Buch lesen, aber nicht kaufen. Ich gehe in die ___ .",
+        "tr": "Bir kitap okumak istiyorum ama almak istemiyorum. ___ giderim.",
+        "bs": "Želim čitati knjigu, ali je ne želim kupiti. Idem u ___ ."
+      },
+      "options": [
+        "biblioteca",
+        "estación",
+        "iglesia"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "la estación",
+          "right": "Aquí tomas el tren."
+        },
+        {
+          "left": "el hotel",
+          "right": "Aquí duermes cuando viajas."
+        },
+        {
+          "left": "la farmacia",
+          "right": "Aquí compras medicinas."
+        },
+        {
+          "left": "el parque",
+          "right": "Aquí paseas entre árboles."
+        }
+      ],
+      "instruction": {
+        "en": "Match the place with its description.",
+        "de": "Ordne den Ort seiner Beschreibung zu.",
+        "tr": "Yeri tanımıyla eşleştirin.",
+        "bs": "Povežite mjesto s opisom."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "What is this? 🏨",
+        "de": "Was ist das? 🏨",
+        "tr": "Bu nedir? 🏨",
+        "bs": "Šta je ovo? 🏨"
+      },
+      "options": [
+        "el hotel",
+        "el ayuntamiento",
+        "el bar"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The town hall is on the square.”",
+        "de": "Ordne: „Das Rathaus ist am Platz.“",
+        "tr": "Sıralayın: “Belediye binası meydanda.”",
+        "bs": "Poredajte: „Vijećnica je na trgu.“"
+      },
+      "items": [
+        "El",
+        "ayuntamiento",
+        "está",
+        "en",
+        "la",
+        "plaza."
+      ],
+      "unit": "word"
+    }
+  ]
+}

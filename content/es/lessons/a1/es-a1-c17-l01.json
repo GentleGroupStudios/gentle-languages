@@ -1,0 +1,494 @@
+{
+  "id": "es-a1-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Weather words: el sol, la lluvia, la nieve, el viento. Llueve (it rains), nieva (it snows).",
+    "de": "Wetterwörter: el sol, la lluvia, la nieve, el viento. Llueve (es regnet), nieva (es schneit).",
+    "tr": "Hava durumu sözcükleri: el sol, la lluvia, la nieve, el viento. Llueve (yağmur yağıyor), nieva (kar yağıyor).",
+    "bs": "Riječi o vremenu: el sol, la lluvia, la nieve, el viento. Llueve (pada kiša), nieva (pada snijeg)."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-sol",
+      "t": "sol",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los soles",
+      "translations": {
+        "en": [
+          "sun"
+        ],
+        "de": [
+          "die Sonne",
+          "Sonne"
+        ],
+        "tr": [
+          "güneş"
+        ],
+        "bs": [
+          "sunce"
+        ]
+      }
+    },
+    {
+      "id": "es-v-lluvia",
+      "t": "lluvia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las lluvias",
+      "translations": {
+        "en": [
+          "rain"
+        ],
+        "de": [
+          "der Regen",
+          "Regen"
+        ],
+        "tr": [
+          "yağmur"
+        ],
+        "bs": [
+          "kiša"
+        ]
+      }
+    },
+    {
+      "id": "es-v-llover",
+      "t": "llover",
+      "pos": "verb",
+      "forms": {
+        "1sg": "llueve",
+        "3sg": "llueve"
+      },
+      "translations": {
+        "en": [
+          "to rain"
+        ],
+        "de": [
+          "regnen"
+        ],
+        "tr": [
+          "yağmur yağmak"
+        ],
+        "bs": [
+          "padati (kiša)"
+        ]
+      },
+      "notes": {
+        "en": "Only used in the 3rd person: llueve. o → ue.",
+        "de": "Nur 3. Person: llueve.",
+        "tr": "Yalnızca 3. tekil şahıs: llueve.",
+        "bs": "Samo 3. lice: llueve."
+      }
+    },
+    {
+      "id": "es-v-nieve",
+      "t": "nieve",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "snow"
+        ],
+        "de": [
+          "der Schnee",
+          "Schnee"
+        ],
+        "tr": [
+          "kar"
+        ],
+        "bs": [
+          "snijeg"
+        ]
+      }
+    },
+    {
+      "id": "es-v-nevar",
+      "t": "nevar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "nieva",
+        "3sg": "nieva"
+      },
+      "translations": {
+        "en": [
+          "to snow"
+        ],
+        "de": [
+          "schneien"
+        ],
+        "tr": [
+          "kar yağmak"
+        ],
+        "bs": [
+          "padati (snijeg)"
+        ]
+      },
+      "notes": {
+        "en": "Only used in the 3rd person: nieva. e → ie.",
+        "de": "Nur 3. Person: nieva.",
+        "tr": "Yalnızca 3. tekil şahıs: nieva.",
+        "bs": "Samo 3. lice: nieva."
+      }
+    },
+    {
+      "id": "es-v-viento",
+      "t": "viento",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los vientos",
+      "translations": {
+        "en": [
+          "wind"
+        ],
+        "de": [
+          "der Wind",
+          "Wind"
+        ],
+        "tr": [
+          "rüzgâr"
+        ],
+        "bs": [
+          "vjetar"
+        ]
+      }
+    },
+    {
+      "id": "es-v-nube",
+      "t": "nube",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las nubes",
+      "translations": {
+        "en": [
+          "cloud"
+        ],
+        "de": [
+          "die Wolke",
+          "Wolke"
+        ],
+        "tr": [
+          "bulut"
+        ],
+        "bs": [
+          "oblak"
+        ]
+      }
+    },
+    {
+      "id": "es-v-calor",
+      "t": "calor",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "heat",
+          "warmth"
+        ],
+        "de": [
+          "die Hitze",
+          "Hitze",
+          "die Wärme",
+          "Wärme"
+        ],
+        "tr": [
+          "sıcak",
+          "sıcaklık"
+        ],
+        "bs": [
+          "vrućina",
+          "toplina"
+        ]
+      }
+    },
+    {
+      "id": "es-v-frio",
+      "t": "frío",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "cold"
+        ],
+        "de": [
+          "die Kälte",
+          "Kälte"
+        ],
+        "tr": [
+          "soğuk"
+        ],
+        "bs": [
+          "hladnoća"
+        ]
+      },
+      "notes": {
+        "en": "Also an adjective: frío, fría (cold).",
+        "de": "Auch Adjektiv: frío, fría.",
+        "tr": "Sıfat olarak da: frío, fría.",
+        "bs": "I pridjev: frío, fría."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-tiempo",
+    "es-v-verano",
+    "es-v-invierno",
+    "es-v-hoy"
+  ],
+  "sentences": [
+    {
+      "t": "Hoy hace sol.",
+      "translations": {
+        "en": [
+          "It is sunny today.",
+          "It’s sunny today.",
+          "It's sunny today."
+        ],
+        "de": [
+          "Heute scheint die Sonne."
+        ],
+        "tr": [
+          "Bugün hava güneşli."
+        ],
+        "bs": [
+          "Danas je sunčano."
+        ]
+      },
+      "focus": "sol"
+    },
+    {
+      "t": "En noviembre llueve mucho.",
+      "translations": {
+        "en": [
+          "In November it rains a lot."
+        ],
+        "de": [
+          "Im November regnet es viel."
+        ],
+        "tr": [
+          "Kasımda çok yağmur yağar."
+        ],
+        "bs": [
+          "U novembru mnogo pada kiša."
+        ]
+      },
+      "focus": "llueve"
+    },
+    {
+      "t": "Me gusta la lluvia.",
+      "translations": {
+        "en": [
+          "I like the rain."
+        ],
+        "de": [
+          "Ich mag den Regen."
+        ],
+        "tr": [
+          "Yağmuru severim."
+        ],
+        "bs": [
+          "Volim kišu."
+        ]
+      },
+      "focus": "lluvia"
+    },
+    {
+      "t": "En la montaña nieva en invierno.",
+      "translations": {
+        "en": [
+          "In the mountains it snows in winter."
+        ],
+        "de": [
+          "In den Bergen schneit es im Winter."
+        ],
+        "tr": [
+          "Dağda kışın kar yağar."
+        ],
+        "bs": [
+          "U planinama zimi pada snijeg."
+        ]
+      },
+      "focus": "nieva"
+    },
+    {
+      "t": "Hace mucho viento en la playa.",
+      "translations": {
+        "en": [
+          "It is very windy on the beach.",
+          "It’s very windy at the beach.",
+          "It's very windy on the beach.",
+          "It's very windy at the beach."
+        ],
+        "de": [
+          "Am Strand ist es sehr windig."
+        ],
+        "tr": [
+          "Plajda çok rüzgâr var."
+        ],
+        "bs": [
+          "Na plaži je jako vjetrovito."
+        ]
+      },
+      "focus": "viento"
+    },
+    {
+      "t": "Hoy no hay ni una nube.",
+      "translations": {
+        "en": [
+          "Today there is not a single cloud.",
+          "There isn’t a single cloud today.",
+          "Today there's not a single cloud.",
+          "There isn't a single cloud today."
+        ],
+        "de": [
+          "Heute gibt es keine einzige Wolke."
+        ],
+        "tr": [
+          "Bugün tek bir bulut bile yok."
+        ],
+        "bs": [
+          "Danas nema ni oblačka."
+        ]
+      },
+      "focus": "nube"
+    },
+    {
+      "t": "¡Qué calor hace hoy!",
+      "translations": {
+        "en": [
+          "It is so hot today!",
+          "It’s so hot today!",
+          "It's so hot today!"
+        ],
+        "de": [
+          "Wie heiß es heute ist!"
+        ],
+        "tr": [
+          "Bugün ne kadar sıcak!"
+        ],
+        "bs": [
+          "Kako je danas vruće!"
+        ]
+      },
+      "focus": "calor"
+    },
+    {
+      "t": "En enero hace mucho frío.",
+      "translations": {
+        "en": [
+          "In January it is very cold.",
+          "It’s very cold in January.",
+          "In January it's very cold.",
+          "It's very cold in January."
+        ],
+        "de": [
+          "Im Januar ist es sehr kalt."
+        ],
+        "tr": [
+          "Ocakta hava çok soğuk."
+        ],
+        "bs": [
+          "U januaru je jako hladno."
+        ]
+      },
+      "focus": "frío"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "What is the weather like? 🌧️",
+        "de": "Wie ist das Wetter? 🌧️",
+        "tr": "Hava nasıl? 🌧️",
+        "bs": "Kakvo je vrijeme? 🌧️"
+      },
+      "options": [
+        "Llueve.",
+        "Hace sol.",
+        "Nieva."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "What is the weather like? ❄️",
+        "de": "Wie ist das Wetter? ❄️",
+        "tr": "Hava nasıl? ❄️",
+        "bs": "Kakvo je vrijeme? ❄️"
+      },
+      "options": [
+        "Nieva.",
+        "Hace calor.",
+        "Hace viento."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "el sol",
+          "right": {
+            "en": "sun",
+            "de": "Sonne",
+            "tr": "güneş",
+            "bs": "sunce"
+          }
+        },
+        {
+          "left": "la lluvia",
+          "right": {
+            "en": "rain",
+            "de": "Regen",
+            "tr": "yağmur",
+            "bs": "kiša"
+          }
+        },
+        {
+          "left": "la nieve",
+          "right": {
+            "en": "snow",
+            "de": "Schnee",
+            "tr": "kar",
+            "bs": "snijeg"
+          }
+        },
+        {
+          "left": "el viento",
+          "right": {
+            "en": "wind",
+            "de": "Wind",
+            "tr": "rüzgâr",
+            "bs": "vjetar"
+          }
+        },
+        {
+          "left": "la nube",
+          "right": {
+            "en": "cloud",
+            "de": "Wolke",
+            "tr": "bulut",
+            "bs": "oblak"
+          }
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Hoy hace sol."
+    }
+  ]
+}

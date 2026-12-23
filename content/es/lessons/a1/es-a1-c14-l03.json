@@ -1,0 +1,408 @@
+{
+  "id": "es-a1-c14-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "hay = there is / there are (things in general, with un/una or a number). estar = to be located (specific things, with el/la): Hay un sofá. El sofá está en el salón.",
+    "de": "hay = es gibt (allgemein, mit un/una oder Zahl). estar = sich befinden (bestimmte Dinge, mit el/la): Hay un sofá. El sofá está en el salón.",
+    "tr": "hay = var (genel, un/una ya da sayıyla). estar = bulunmak (belirli şeyler, el/la ile): Hay un sofá. El sofá está en el salón.",
+    "bs": "hay = ima (općenito, s un/una ili brojem). estar = nalaziti se (određene stvari, s el/la): Hay un sofá. El sofá está en el salón."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-edificio",
+      "t": "edificio",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los edificios",
+      "translations": {
+        "en": [
+          "building"
+        ],
+        "de": [
+          "das Gebäude",
+          "Gebäude"
+        ],
+        "tr": [
+          "bina"
+        ],
+        "bs": [
+          "zgrada"
+        ]
+      }
+    },
+    {
+      "id": "es-v-planta",
+      "t": "planta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las plantas",
+      "translations": {
+        "en": [
+          "floor (storey)",
+          "plant"
+        ],
+        "de": [
+          "das Stockwerk",
+          "Stockwerk",
+          "die Pflanze",
+          "Pflanze"
+        ],
+        "tr": [
+          "kat",
+          "bitki"
+        ],
+        "bs": [
+          "sprat",
+          "biljka"
+        ]
+      },
+      "example": {
+        "t": "Vivo en la tercera planta.",
+        "translations": {
+          "en": "I live on the third floor.",
+          "de": "Ich wohne im dritten Stock.",
+          "tr": "Üçüncü katta oturuyorum.",
+          "bs": "Živim na trećem spratu."
+        }
+      }
+    },
+    {
+      "id": "es-v-vecino",
+      "t": "vecino",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los vecinos",
+      "forms": {
+        "f": "vecina"
+      },
+      "translations": {
+        "en": [
+          "neighbour"
+        ],
+        "de": [
+          "der Nachbar",
+          "Nachbar"
+        ],
+        "tr": [
+          "komşu"
+        ],
+        "bs": [
+          "komšija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-horno",
+      "t": "horno",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los hornos",
+      "translations": {
+        "en": [
+          "oven"
+        ],
+        "de": [
+          "der Backofen",
+          "Backofen"
+        ],
+        "tr": [
+          "fırın"
+        ],
+        "bs": [
+          "rerna"
+        ]
+      }
+    },
+    {
+      "id": "es-v-lavadora",
+      "t": "lavadora",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las lavadoras",
+      "translations": {
+        "en": [
+          "washing machine"
+        ],
+        "de": [
+          "die Waschmaschine",
+          "Waschmaschine"
+        ],
+        "tr": [
+          "çamaşır makinesi"
+        ],
+        "bs": [
+          "mašina za veš"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-hay",
+    "es-v-estar",
+    "es-v-sofa",
+    "es-v-cama",
+    "es-v-mueble"
+  ],
+  "sentences": [
+    {
+      "t": "En mi edificio hay seis plantas.",
+      "translations": {
+        "en": [
+          "In my building there are six floors."
+        ],
+        "de": [
+          "Mein Gebäude hat sechs Stockwerke."
+        ],
+        "tr": [
+          "Binamda altı kat var."
+        ],
+        "bs": [
+          "Moja zgrada ima šest spratova."
+        ]
+      },
+      "focus": "plantas"
+    },
+    {
+      "t": "¿Hay lavadora en el piso?",
+      "translations": {
+        "en": [
+          "Is there a washing machine in the flat?"
+        ],
+        "de": [
+          "Gibt es eine Waschmaschine in der Wohnung?"
+        ],
+        "tr": [
+          "Dairede çamaşır makinesi var mı?"
+        ],
+        "bs": [
+          "Ima li mašina za veš u stanu?"
+        ]
+      },
+      "focus": "lavadora"
+    },
+    {
+      "t": "La lavadora está en la cocina.",
+      "translations": {
+        "en": [
+          "The washing machine is in the kitchen."
+        ],
+        "de": [
+          "Die Waschmaschine ist in der Küche."
+        ],
+        "tr": [
+          "Çamaşır makinesi mutfakta."
+        ],
+        "bs": [
+          "Mašina za veš je u kuhinji."
+        ]
+      },
+      "focus": "está"
+    },
+    {
+      "t": "No hay horno, pero hay microondas.",
+      "translations": {
+        "en": [
+          "There is no oven, but there is a microwave.",
+          "There's no oven, but there's a microwave."
+        ],
+        "de": [
+          "Es gibt keinen Backofen, aber eine Mikrowelle."
+        ],
+        "tr": [
+          "Fırın yok ama mikrodalga var."
+        ],
+        "bs": [
+          "Nema rerne, ali ima mikrovalna."
+        ]
+      },
+      "focus": "horno"
+    },
+    {
+      "t": "Mis vecinos son muy simpáticos.",
+      "translations": {
+        "en": [
+          "My neighbours are very nice."
+        ],
+        "de": [
+          "Meine Nachbarn sind sehr nett."
+        ],
+        "tr": [
+          "Komşularım çok sevimli."
+        ],
+        "bs": [
+          "Moje komšije su vrlo simpatične."
+        ]
+      },
+      "focus": "vecinos"
+    },
+    {
+      "t": "Hay dos baños: uno está al lado del dormitorio.",
+      "translations": {
+        "en": [
+          "There are two bathrooms: one is next to the bedroom."
+        ],
+        "de": [
+          "Es gibt zwei Bäder: eins ist neben dem Schlafzimmer."
+        ],
+        "tr": [
+          "İki banyo var: biri yatak odasının yanında."
+        ],
+        "bs": [
+          "Ima dva kupatila: jedno je pored spavaće sobe."
+        ]
+      },
+      "focus": "Hay"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-hay-estar",
+    "summary": {
+      "en": "hay (from haber) is the same for singular and plural: hay un sofá, hay dos sillas. Use it with un/una, numbers, mucho, algún or no article: ¿Hay pan? Use estar for the location of a specific thing or person (el, la, mi, este …, names): El sofá está en el salón. Mis llaves están en la mesa. Not: *Hay el sofá. *El sofá hay en el salón.",
+      "de": "hay (von haber) ist für Singular und Plural gleich: hay un sofá, hay dos sillas. Man benutzt es mit un/una, Zahlen, mucho oder ohne Artikel: ¿Hay pan? estar für den Ort von etwas Bestimmtem (el, la, mi, este …, Namen): El sofá está en el salón. Falsch: *Hay el sofá.",
+      "tr": "hay (haber’den) tekil ve çoğulda aynıdır: hay un sofá, hay dos sillas. un/una, sayılar, mucho ile ya da artikelsiz kullanılır: ¿Hay pan? Belirli bir şeyin ya da kişinin yeri için estar (el, la, mi, este …, isimler): El sofá está en el salón. Yanlış: *Hay el sofá.",
+      "bs": "hay (od haber) je isto za jedninu i množinu: hay un sofá, hay dos sillas. Koristi se s un/una, brojevima, mucho ili bez člana: ¿Hay pan? estar za mjesto određene stvari ili osobe (el, la, mi, este …, imena): El sofá está en el salón. Pogrešno: *Hay el sofá."
+    },
+    "examples": [
+      {
+        "t": "Hay una farmacia en mi calle.",
+        "translations": {
+          "en": "There is a pharmacy in my street.",
+          "de": "In meiner Straße gibt es eine Apotheke.",
+          "tr": "Sokağımda bir eczane var.",
+          "bs": "U mojoj ulici ima apoteka."
+        }
+      },
+      {
+        "t": "La farmacia está en mi calle.",
+        "translations": {
+          "en": "The pharmacy is in my street.",
+          "de": "Die Apotheke ist in meiner Straße.",
+          "tr": "Eczane benim sokağımda.",
+          "bs": "Apoteka je u mojoj ulici."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "En el salón ___ una alfombra.",
+      "translation": {
+        "en": "In the living room there is a rug.",
+        "de": "Im Wohnzimmer liegt ein Teppich.",
+        "tr": "Salonda bir halı var.",
+        "bs": "U dnevnoj sobi je tepih."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hay"
+          ],
+          "options": [
+            "hay",
+            "está",
+            "es"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "La alfombra ___ en el salón.",
+      "translation": {
+        "en": "The rug is in the living room.",
+        "de": "Der Teppich liegt im Wohnzimmer.",
+        "tr": "Halı salonda.",
+        "bs": "Tepih je u dnevnoj sobi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "está"
+          ],
+          "options": [
+            "hay",
+            "está",
+            "es"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "¿Dónde ___ las llaves? — ___ en la mesa. ¿___ agua en la nevera?",
+      "translation": {
+        "en": "Where are the keys? — They are on the table. Is there water in the fridge?",
+        "de": "Wo sind die Schlüssel? — Auf dem Tisch. Gibt es Wasser im Kühlschrank?",
+        "tr": "Anahtarlar nerede? — Masada. Buzdolabında su var mı?",
+        "bs": "Gdje su ključevi? — Na stolu. Ima li vode u frižideru?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "están"
+          ],
+          "options": [
+            "hay",
+            "están",
+            "está"
+          ]
+        },
+        {
+          "answers": [
+            "Están"
+          ],
+          "options": [
+            "Hay",
+            "Están",
+            "Es"
+          ]
+        },
+        {
+          "answers": [
+            "Hay"
+          ],
+          "options": [
+            "Hay",
+            "Está",
+            "Están"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Hay el horno en la cocina.”",
+        "de": "Korrigiere: „Hay el horno en la cocina.“",
+        "tr": "Düzeltin: “Hay el horno en la cocina.”",
+        "bs": "Ispravite: „Hay el horno en la cocina.“"
+      },
+      "answers": [
+        "El horno está en la cocina.",
+        "Hay un horno en la cocina."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "Hay dos camas en el dormitorio.",
+        "Hay las camas en el dormitorio.",
+        "Están dos camas en el dormitorio."
+      ],
+      "correct": 0
+    }
+  ]
+}

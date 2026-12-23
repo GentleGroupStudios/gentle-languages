@@ -1,0 +1,438 @@
+{
+  "id": "es-a1-c16-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Buy a train ticket at the ticket office.",
+    "de": "Am Schalter eine Zugfahrkarte kaufen.",
+    "tr": "Gişeden tren bileti alın.",
+    "bs": "Kupite kartu za voz na šalteru."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-taquilla",
+      "t": "taquilla",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las taquillas",
+      "translations": {
+        "en": [
+          "ticket office",
+          "box office"
+        ],
+        "de": [
+          "der Fahrkartenschalter",
+          "Fahrkartenschalter",
+          "die Kasse",
+          "Kasse"
+        ],
+        "tr": [
+          "bilet gişesi"
+        ],
+        "bs": [
+          "blagajna",
+          "šalter za karte"
+        ]
+      }
+    },
+    {
+      "id": "es-v-tarjeta",
+      "t": "tarjeta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las tarjetas",
+      "translations": {
+        "en": [
+          "card (bank card)"
+        ],
+        "de": [
+          "die Karte (Bankkarte)",
+          "Karte (Bankkarte)"
+        ],
+        "tr": [
+          "kart (banka kartı)"
+        ],
+        "bs": [
+          "kartica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-proximo",
+      "t": "próximo",
+      "pos": "adjective",
+      "forms": {
+        "f": "próxima"
+      },
+      "translations": {
+        "en": [
+          "next"
+        ],
+        "de": [
+          "nächster"
+        ],
+        "tr": [
+          "bir sonraki",
+          "gelecek"
+        ],
+        "bs": [
+          "sljedeći"
+        ]
+      }
+    },
+    {
+      "id": "es-v-directo",
+      "t": "directo",
+      "pos": "adjective",
+      "forms": {
+        "f": "directa"
+      },
+      "translations": {
+        "en": [
+          "direct",
+          "non-stop"
+        ],
+        "de": [
+          "direkt"
+        ],
+        "tr": [
+          "aktarmasız",
+          "direkt"
+        ],
+        "bs": [
+          "direktan"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cambiar",
+      "t": "cambiar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "cambio",
+        "3sg": "cambia"
+      },
+      "translations": {
+        "en": [
+          "to change"
+        ],
+        "de": [
+          "wechseln",
+          "umsteigen",
+          "ändern"
+        ],
+        "tr": [
+          "değiştirmek",
+          "aktarma yapmak"
+        ],
+        "bs": [
+          "promijeniti",
+          "presjesti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-billete",
+    "es-v-de-ida-y-vuelta",
+    "es-v-anden",
+    "es-v-salir",
+    "es-v-poder",
+    "es-v-a-las"
+  ],
+  "sentences": [
+    {
+      "t": "¿La taquilla está abierta?",
+      "translations": {
+        "en": [
+          "Is the ticket office open?"
+        ],
+        "de": [
+          "Ist der Schalter geöffnet?"
+        ],
+        "tr": [
+          "Gişe açık mı?"
+        ],
+        "bs": [
+          "Je li blagajna otvorena?"
+        ]
+      },
+      "focus": "taquilla"
+    },
+    {
+      "t": "¿Puedo pagar con tarjeta?",
+      "translations": {
+        "en": [
+          "Can I pay by card?"
+        ],
+        "de": [
+          "Kann ich mit Karte zahlen?"
+        ],
+        "tr": [
+          "Kartla ödeyebilir miyim?"
+        ],
+        "bs": [
+          "Mogu li platiti karticom?"
+        ]
+      },
+      "focus": "tarjeta"
+    },
+    {
+      "t": "El próximo tren sale a las once.",
+      "translations": {
+        "en": [
+          "The next train leaves at eleven."
+        ],
+        "de": [
+          "Der nächste Zug fährt um elf."
+        ],
+        "tr": [
+          "Bir sonraki tren on birde kalkıyor."
+        ],
+        "bs": [
+          "Sljedeći voz polazi u jedanaest."
+        ]
+      },
+      "focus": "próximo"
+    },
+    {
+      "t": "¿Es directo o tengo que cambiar?",
+      "translations": {
+        "en": [
+          "Is it direct or do I have to change?",
+          "Is it direct or do I've to change?"
+        ],
+        "de": [
+          "Ist er direkt oder muss ich umsteigen?"
+        ],
+        "tr": [
+          "Aktarmasız mı, yoksa aktarma yapmam mı gerekiyor?"
+        ],
+        "bs": [
+          "Je li direktan ili moram presjedati?"
+        ]
+      },
+      "focus": "cambiar"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the ticket office",
+      "de": "Am Fahrkartenschalter",
+      "tr": "Bilet gişesinde",
+      "bs": "Na šalteru za karte"
+    },
+    "context": {
+      "en": "Emre buys a train ticket in Madrid.",
+      "de": "Emre kauft in Madrid eine Zugfahrkarte.",
+      "tr": "Emre Madrid’de tren bileti alıyor.",
+      "bs": "Emre kupuje kartu za voz u Madridu."
+    },
+    "lines": [
+      {
+        "speaker": "Emre",
+        "t": "Buenos días. Un billete para Segovia, por favor.",
+        "translations": {
+          "en": "Good morning. A ticket to Segovia, please.",
+          "de": "Guten Morgen. Eine Fahrkarte nach Segovia, bitte.",
+          "tr": "Günaydın. Segovia’ya bir bilet lütfen.",
+          "bs": "Dobro jutro. Jednu kartu za Segoviju, molim."
+        }
+      },
+      {
+        "speaker": "Empleada",
+        "t": "¿De ida o de ida y vuelta?",
+        "translations": {
+          "en": "One-way or return?",
+          "de": "Einfach oder hin und zurück?",
+          "tr": "Tek yön mü, gidiş-dönüş mü?",
+          "bs": "U jednom smjeru ili povratnu?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "De ida y vuelta. Vuelvo esta tarde.",
+        "translations": {
+          "en": "Return. I’m coming back this afternoon.",
+          "de": "Hin und zurück. Ich komme heute Nachmittag zurück.",
+          "tr": "Gidiş-dönüş. Bu akşamüstü dönüyorum.",
+          "bs": "Povratnu. Vraćam se danas popodne."
+        }
+      },
+      {
+        "speaker": "Empleada",
+        "t": "El próximo tren sale a las diez y veinte. ¿Le va bien?",
+        "translations": {
+          "en": "The next train leaves at twenty past ten. Does that suit you?",
+          "de": "Der nächste Zug fährt um zehn Uhr zwanzig. Passt Ihnen das?",
+          "tr": "Bir sonraki tren onu yirmi geçe kalkıyor. Size uyar mı?",
+          "bs": "Sljedeći voz polazi u deset i dvadeset. Odgovara li Vam?"
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "Sí, perfecto. ¿Es directo?",
+        "translations": {
+          "en": "Yes, perfect. Is it direct?",
+          "de": "Ja, perfekt. Ist er direkt?",
+          "tr": "Evet, harika. Aktarmasız mı?",
+          "bs": "Da, odlično. Je li direktan?"
+        }
+      },
+      {
+        "speaker": "Empleada",
+        "t": "Sí, es directo. Sale del andén siete.",
+        "translations": {
+          "en": "Yes, it’s direct. It leaves from platform seven.",
+          "de": "Ja, direkt. Er fährt von Gleis sieben.",
+          "tr": "Evet, aktarmasız. Yedi numaralı perondan kalkıyor.",
+          "bs": "Da, direktan je. Polazi s perona sedam."
+        }
+      },
+      {
+        "speaker": "Emre",
+        "t": "¿Puedo pagar con tarjeta?",
+        "translations": {
+          "en": "Can I pay by card?",
+          "de": "Kann ich mit Karte zahlen?",
+          "tr": "Kartla ödeyebilir miyim?",
+          "bs": "Mogu li platiti karticom?"
+        }
+      },
+      {
+        "speaker": "Empleada",
+        "t": "Claro. Aquí tiene su billete. ¡Buen viaje!",
+        "translations": {
+          "en": "Of course. Here is your ticket. Have a good trip!",
+          "de": "Natürlich. Hier ist Ihre Fahrkarte. Gute Reise!",
+          "tr": "Tabii. Buyurun biletiniz. İyi yolculuklar!",
+          "bs": "Naravno. Izvolite kartu. Sretan put!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What kind of ticket does Emre buy?",
+        "de": "Was für eine Fahrkarte kauft Emre?",
+        "tr": "Emre nasıl bir bilet alıyor?",
+        "bs": "Kakvu kartu kupuje Emre?"
+      },
+      "options": [
+        {
+          "en": "a return ticket",
+          "de": "eine Rückfahrkarte",
+          "tr": "gidiş-dönüş bileti",
+          "bs": "povratnu kartu"
+        },
+        {
+          "en": "a one-way ticket",
+          "de": "eine einfache Fahrkarte",
+          "tr": "tek yön bilet",
+          "bs": "kartu u jednom smjeru"
+        },
+        {
+          "en": "a bus ticket",
+          "de": "eine Busfahrkarte",
+          "tr": "otobüs bileti",
+          "bs": "kartu za autobus"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which platform?",
+        "de": "Welches Gleis?",
+        "tr": "Hangi peron?",
+        "bs": "Koji peron?"
+      },
+      "options": [
+        "7",
+        "10",
+        "20"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "— ¿De ida o de ida y vuelta? — ___",
+      "options": [
+        "Solo de ida, por favor.",
+        "Sí, tengo que irme.",
+        "A las diez y veinte."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Buy a one-way ticket to Valencia for the next train.",
+        "de": "Kauf eine einfache Fahrkarte nach Valencia für den nächsten Zug.",
+        "tr": "Bir sonraki trenle Valencia’ya tek yön bilet alın.",
+        "bs": "Kupite kartu u jednom smjeru za Valenciju za sljedeći voz."
+      },
+      "turns": [
+        {
+          "speaker": "Empleado",
+          "t": "Buenas tardes, ¿qué desea?",
+          "translations": {
+            "en": "Good afternoon, what would you like?",
+            "de": "Guten Tag, was wünschen Sie?",
+            "tr": "İyi günler, ne istersiniz?",
+            "bs": "Dobar dan, šta želite?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Un billete de ida para Valencia, por favor.",
+          "learner": true,
+          "options": [
+            "Un billete de ida para Valencia, por favor.",
+            "Una ida en Valencia andén.",
+            "Voy Valencia billete."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Empleado",
+          "t": "El próximo sale a las cinco y cuarto.",
+          "translations": {
+            "en": "The next one leaves at quarter past five.",
+            "de": "Der nächste fährt um Viertel nach fünf.",
+            "tr": "Bir sonraki beşi çeyrek geçe kalkıyor.",
+            "bs": "Sljedeći polazi u pet i petnaest."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Vale. ¿De qué andén sale?",
+          "learner": true,
+          "options": [
+            "Vale. ¿De qué andén sale?",
+            "Vale. ¿Qué hora es?",
+            "Vale. ¿Dónde está usted?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Empleado",
+          "t": "Del andén dos.",
+          "translations": {
+            "en": "From platform two.",
+            "de": "Von Gleis zwei.",
+            "tr": "İki numaralı perondan.",
+            "bs": "S perona dva."
+          }
+        }
+      ]
+    }
+  ]
+}
