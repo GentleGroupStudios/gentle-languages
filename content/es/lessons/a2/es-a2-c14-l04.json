@@ -1,0 +1,456 @@
+{
+  "id": "es-a2-c14-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Calling to make an appointment at the hairdresser’s: pedir cita, ¿tiene algún hueco?, anular, aplazar.",
+    "de": "Anrufen, um einen Termin beim Friseur zu vereinbaren.",
+    "tr": "Kuaförden randevu almak için aramak.",
+    "bs": "Poziv za zakazivanje termina kod frizera."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-pedir-cita",
+      "t": "pedir cita",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to make an appointment"
+        ],
+        "de": [
+          "einen Termin vereinbaren"
+        ],
+        "tr": [
+          "randevu almak"
+        ],
+        "bs": [
+          "zakazati termin"
+        ]
+      },
+      "example": {
+        "t": "Llamo para pedir cita.",
+        "translations": {
+          "en": "I’m calling to make an appointment.",
+          "de": "Ich rufe an, um einen Termin zu vereinbaren.",
+          "tr": "Randevu almak için arıyorum.",
+          "bs": "Zovem da zakažem termin."
+        }
+      }
+    },
+    {
+      "id": "es-v-hueco",
+      "t": "hueco",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los huecos",
+      "translations": {
+        "en": [
+          "free slot",
+          "gap",
+          "hole"
+        ],
+        "de": [
+          "ein freier Termin",
+          "die Lücke",
+          "Lücke"
+        ],
+        "tr": [
+          "boş yer",
+          "aralık"
+        ],
+        "bs": [
+          "slobodan termin",
+          "rupa"
+        ]
+      }
+    },
+    {
+      "id": "es-v-anular",
+      "t": "anular",
+      "pos": "verb",
+      "forms": {
+        "1sg": "anulo",
+        "3sg": "anula"
+      },
+      "translations": {
+        "en": [
+          "to cancel (an appointment, an order)"
+        ],
+        "de": [
+          "absagen",
+          "stornieren"
+        ],
+        "tr": [
+          "iptal etmek"
+        ],
+        "bs": [
+          "otkazati",
+          "poništiti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-aplazar",
+      "t": "aplazar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "aplazo",
+        "3sg": "aplaza",
+        "preterite": "aplazó"
+      },
+      "translations": {
+        "en": [
+          "to postpone"
+        ],
+        "de": [
+          "verschieben"
+        ],
+        "tr": [
+          "ertelemek"
+        ],
+        "bs": [
+          "odgoditi"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-cita",
+    "es-v-peluqueria",
+    "es-v-disponible",
+    "es-v-le-importaria",
+    "es-v-llamada"
+  ],
+  "sentences": [
+    {
+      "t": "Llamo para pedir cita con el dentista.",
+      "translations": {
+        "en": [
+          "I’m calling to make an appointment with the dentist.",
+          "I'm calling to make an appointment with the dentist."
+        ],
+        "de": [
+          "Ich rufe an, um einen Termin beim Zahnarzt zu vereinbaren."
+        ],
+        "tr": [
+          "Dişçiden randevu almak için arıyorum."
+        ],
+        "bs": [
+          "Zovem da zakažem termin kod zubara."
+        ]
+      },
+      "focus": "pedir cita"
+    },
+    {
+      "t": "¿Tiene algún hueco el viernes por la mañana?",
+      "translations": {
+        "en": [
+          "Do you have a free slot on Friday morning?"
+        ],
+        "de": [
+          "Haben Sie am Freitagvormittag einen Termin frei?"
+        ],
+        "tr": [
+          "Cuma sabahı boş bir yeriniz var mı?"
+        ],
+        "bs": [
+          "Imate li slobodan termin u petak ujutro?"
+        ]
+      },
+      "focus": "hueco",
+      "register": "formal"
+    },
+    {
+      "t": "Tengo que anular la cita de mañana.",
+      "translations": {
+        "en": [
+          "I have to cancel tomorrow’s appointment.",
+          "I've to cancel tomorrow’s appointment.",
+          "I have to cancel tomorrow's appointment.",
+          "I've to cancel tomorrow's appointment."
+        ],
+        "de": [
+          "Ich muss den Termin morgen absagen."
+        ],
+        "tr": [
+          "Yarınki randevuyu iptal etmem gerekiyor."
+        ],
+        "bs": [
+          "Moram otkazati sutrašnji termin."
+        ]
+      },
+      "focus": "anular"
+    },
+    {
+      "t": "¿Podemos aplazar la reunión una semana?",
+      "translations": {
+        "en": [
+          "Can we postpone the meeting for a week?"
+        ],
+        "de": [
+          "Können wir die Besprechung um eine Woche verschieben?"
+        ],
+        "tr": [
+          "Toplantıyı bir hafta erteleyebilir miyiz?"
+        ],
+        "bs": [
+          "Možemo li odgoditi sastanak za sedmicu?"
+        ]
+      },
+      "focus": "aplazar"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Calling for an appointment",
+      "de": "Einen Termin vereinbaren",
+      "tr": "Randevu için aramak",
+      "bs": "Zakazivanje termina"
+    },
+    "context": {
+      "en": "Clara calls a hairdresser’s in Valencia. (Fictional characters and salon.)",
+      "de": "Clara ruft bei einem Friseur in Valencia an. (Fiktive Personen und fiktiver Salon.)",
+      "tr": "Clara Valensiya’da bir kuaförü arıyor. (Kurgusal kişiler ve salon.)",
+      "bs": "Clara zove frizerski salon u Valenciji. (Izmišljeni likovi i salon.)"
+    },
+    "lines": [
+      {
+        "speaker": "Peluquero",
+        "t": "Peluquería Tijeras de Oro, ¿dígame?",
+        "translations": {
+          "en": "Golden Scissors hairdresser’s, hello?",
+          "de": "Friseursalon Tijeras de Oro, ja bitte?",
+          "tr": "Tijeras de Oro Kuaförü, buyurun?",
+          "bs": "Frizerski salon Tijeras de Oro, izvolite?"
+        }
+      },
+      {
+        "speaker": "Clara",
+        "t": "Hola, buenos días. Llamo para pedir cita. ¿Tienen algún hueco esta semana?",
+        "translations": {
+          "en": "Hello, good morning. I’m calling to make an appointment. Do you have a free slot this week?",
+          "de": "Hallo, guten Morgen. Ich rufe an, um einen Termin zu machen. Haben Sie diese Woche etwas frei?",
+          "tr": "Merhaba, günaydın. Randevu almak için arıyorum. Bu hafta boş yeriniz var mı?",
+          "bs": "Zdravo, dobro jutro. Zovem da zakažem termin. Imate li slobodno ove sedmice?"
+        }
+      },
+      {
+        "speaker": "Peluquero",
+        "t": "Un momento, que estoy mirando la agenda… El miércoles a las once o el viernes a las seis.",
+        "translations": {
+          "en": "One moment, I’m looking at the diary… Wednesday at eleven or Friday at six.",
+          "de": "Einen Moment, ich schaue gerade in den Kalender … Mittwoch um elf oder Freitag um sechs.",
+          "tr": "Bir dakika, ajandaya bakıyorum… Çarşamba on birde ya da cuma altıda.",
+          "bs": "Trenutak, gledam rokovnik… Srijeda u jedanaest ili petak u šest."
+        }
+      },
+      {
+        "speaker": "Clara",
+        "t": "El miércoles por la mañana estoy trabajando. Mejor el viernes a las seis.",
+        "translations": {
+          "en": "On Wednesday morning I’m working. Friday at six is better.",
+          "de": "Mittwochvormittag arbeite ich. Lieber Freitag um sechs.",
+          "tr": "Çarşamba sabahı çalışıyorum. Cuma saat altı daha iyi.",
+          "bs": "U srijedu ujutro radim. Bolje petak u šest."
+        }
+      },
+      {
+        "speaker": "Peluquero",
+        "t": "Perfecto. ¿Qué se va a hacer?",
+        "translations": {
+          "en": "Perfect. What would you like to have done?",
+          "de": "Perfekt. Was möchten Sie machen lassen?",
+          "tr": "Mükemmel. Ne yaptırmak istersiniz?",
+          "bs": "Savršeno. Šta želite uraditi?"
+        }
+      },
+      {
+        "speaker": "Clara",
+        "t": "Cortar y secar, por favor. ¿Y si necesito anular la cita?",
+        "translations": {
+          "en": "Cut and blow-dry, please. And if I need to cancel the appointment?",
+          "de": "Schneiden und föhnen, bitte. Und wenn ich den Termin absagen muss?",
+          "tr": "Kesim ve fön, lütfen. Ya randevuyu iptal etmem gerekirse?",
+          "bs": "Šišanje i feniranje, molim. A ako moram otkazati termin?"
+        }
+      },
+      {
+        "speaker": "Peluquero",
+        "t": "Llámenos un día antes, por favor. ¿A nombre de quién la pongo?",
+        "translations": {
+          "en": "Call us a day before, please. What name shall I put it under?",
+          "de": "Rufen Sie uns bitte einen Tag vorher an. Auf welchen Namen trage ich ihn ein?",
+          "tr": "Lütfen bir gün önce arayın. Kimin adına yazayım?",
+          "bs": "Nazovite nas dan ranije, molim. Na koje ime da upišem?"
+        }
+      },
+      {
+        "speaker": "Clara",
+        "t": "A nombre de Clara Ferrer. Muchas gracias, hasta el viernes.",
+        "translations": {
+          "en": "In the name of Clara Ferrer. Thank you very much, see you on Friday.",
+          "de": "Auf den Namen Clara Ferrer. Vielen Dank, bis Freitag.",
+          "tr": "Clara Ferrer adına. Çok teşekkürler, cuma görüşmek üzere.",
+          "bs": "Na ime Clara Ferrer. Hvala lijepa, vidimo se u petak."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why can’t Clara go on Wednesday?",
+        "de": "Warum kann Clara am Mittwoch nicht?",
+        "tr": "Clara çarşamba neden gidemiyor?",
+        "bs": "Zašto Clara ne može u srijedu?"
+      },
+      "options": [
+        {
+          "en": "She is working.",
+          "de": "Sie arbeitet.",
+          "tr": "Çalışıyor.",
+          "bs": "Radi."
+        },
+        {
+          "en": "She is travelling.",
+          "de": "Sie ist verreist.",
+          "tr": "Seyahatte.",
+          "bs": "Putuje."
+        },
+        {
+          "en": "She is ill.",
+          "de": "Sie ist krank.",
+          "tr": "Hasta.",
+          "bs": "Bolesna je."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What must Clara do if she cancels?",
+        "de": "Was muss Clara tun, wenn sie absagt?",
+        "tr": "Clara iptal ederse ne yapmalı?",
+        "bs": "Šta Clara mora uraditi ako otkaže?"
+      },
+      "options": [
+        {
+          "en": "call a day before",
+          "de": "einen Tag vorher anrufen",
+          "tr": "bir gün önce aramak",
+          "bs": "nazvati dan ranije"
+        },
+        {
+          "en": "pay a fee",
+          "de": "eine Gebühr zahlen",
+          "tr": "ücret ödemek",
+          "bs": "platiti naknadu"
+        },
+        {
+          "en": "send an e-mail",
+          "de": "eine E-Mail schicken",
+          "tr": "e-posta göndermek",
+          "bs": "poslati e-mail"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The appointment is on Friday at six.",
+        "de": "Der Termin ist am Freitag um sechs.",
+        "tr": "Randevu cuma saat altıda.",
+        "bs": "Termin je u petak u šest."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Call a dentist’s practice to make an appointment. You can’t go in the mornings because you are working.",
+        "de": "Ruf in einer Zahnarztpraxis an, um einen Termin zu machen. Vormittags kannst du nicht.",
+        "tr": "Randevu almak için bir diş muayenehanesini arayın. Sabahları çalıştığınız için gidemiyorsunuz.",
+        "bs": "Nazovite zubnu ordinaciju da zakažete termin. Ujutro ne možete jer radite."
+      },
+      "turns": [
+        {
+          "speaker": "Recepcionista",
+          "t": "Clínica dental, buenos días.",
+          "translations": {
+            "en": "Dental clinic, good morning.",
+            "de": "Zahnklinik, guten Morgen.",
+            "tr": "Diş kliniği, günaydın.",
+            "bs": "Zubna klinika, dobro jutro."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Buenos días. Llamo para pedir cita con el dentista.",
+          "learner": true
+        },
+        {
+          "speaker": "Recepcionista",
+          "t": "¿Le va bien el martes a las diez?",
+          "translations": {
+            "en": "Does Tuesday at ten suit you?",
+            "de": "Passt Ihnen Dienstag um zehn?",
+            "tr": "Salı saat on size uyar mı?",
+            "bs": "Odgovara li vam utorak u deset?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Por la mañana no puedo, estoy trabajando. ¿Tiene algún hueco por la tarde?",
+          "learner": true
+        },
+        {
+          "speaker": "Recepcionista",
+          "t": "Sí, el jueves a las cinco y media.",
+          "translations": {
+            "en": "Yes, Thursday at half past five.",
+            "de": "Ja, Donnerstag um halb sechs.",
+            "tr": "Evet, perşembe beş buçukta.",
+            "bs": "Da, u četvrtak u pola šest."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Perfecto, el jueves a las cinco y media. Muchas gracias.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "¿Podemos aplazar la reunión una semana?"
+    }
+  ]
+}

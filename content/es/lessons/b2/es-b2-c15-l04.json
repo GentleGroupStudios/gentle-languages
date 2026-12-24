@@ -1,0 +1,365 @@
+{
+  "id": "es-b2-c15-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A customer calls an online shop because the wrong item arrived. Notice emphasis: “No es eso lo que pedí.” “Lo que quiero es que me devuelvan el dinero.” Words: el embalaje (packaging), la devolución, el reembolso (revise), el cambio (exchange), el comprobante.",
+    "de": "Reklamation einer Online-Bestellung.",
+    "tr": "İnternet siparişini iade etme.",
+    "bs": "Vraćanje online narudžbe."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-embalaje",
+      "t": "embalaje",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los embalajes",
+      "translations": {
+        "en": [
+          "packaging",
+          "wrapping"
+        ],
+        "de": [
+          "die Verpackung",
+          "Verpackung"
+        ],
+        "tr": [
+          "ambalaj"
+        ],
+        "bs": [
+          "pakovanje"
+        ]
+      }
+    },
+    {
+      "id": "es-v-comprobante",
+      "t": "comprobante",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los comprobantes",
+      "translations": {
+        "en": [
+          "proof (of purchase)",
+          "receipt"
+        ],
+        "de": [
+          "der Beleg",
+          "Beleg"
+        ],
+        "tr": [
+          "fiş",
+          "belge"
+        ],
+        "bs": [
+          "potvrda",
+          "priznanica"
+        ]
+      },
+      "synonyms": [
+        "el justificante"
+      ]
+    },
+    {
+      "id": "es-v-hacerse-cargo-de",
+      "t": "hacerse cargo de",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to take responsibility for",
+          "to cover"
+        ],
+        "de": [
+          "übernehmen"
+        ],
+        "tr": [
+          "üstlenmek"
+        ],
+        "bs": [
+          "preuzeti (troškove/odgovornost)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-devolucion",
+    "es-v-reembolso",
+    "es-v-devolver",
+    "es-v-plazo-de-devolucion",
+    "es-v-garantia",
+    "es-v-reclamar"
+  ],
+  "sentences": [
+    {
+      "t": "Guarde el embalaje original por si tiene que devolver el producto.",
+      "translations": {
+        "en": [
+          "Keep the original packaging in case you have to return the product."
+        ],
+        "de": [
+          "Bewahren Sie die Originalverpackung auf, falls Sie das Produkt zurückgeben müssen."
+        ],
+        "tr": [
+          "Ürünü iade etmeniz gerekirse diye orijinal ambalajı saklayın."
+        ],
+        "bs": [
+          "Sačuvajte originalno pakovanje u slučaju da morate vratiti proizvod."
+        ]
+      },
+      "focus": "embalaje",
+      "register": "formal"
+    },
+    {
+      "t": "Necesito el comprobante de compra para la garantía.",
+      "translations": {
+        "en": [
+          "I need the proof of purchase for the warranty."
+        ],
+        "de": [
+          "Ich brauche den Kaufbeleg für die Garantie."
+        ],
+        "tr": [
+          "Garanti için satın alma belgesine ihtiyacım var."
+        ],
+        "bs": [
+          "Treba mi potvrda o kupovini za garanciju."
+        ]
+      },
+      "focus": "comprobante"
+    },
+    {
+      "t": "La tienda se hace cargo de los gastos de envío.",
+      "translations": {
+        "en": [
+          "The shop covers the shipping costs."
+        ],
+        "de": [
+          "Der Laden übernimmt die Versandkosten."
+        ],
+        "tr": [
+          "Mağaza kargo masraflarını üstleniyor."
+        ],
+        "bs": [
+          "Radnja preuzima troškove slanja."
+        ]
+      },
+      "focus": "se hace cargo de"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Returning an online order",
+      "de": "Eine Online-Bestellung zurückgeben",
+      "tr": "İnternet siparişini iade etmek",
+      "bs": "Vraćanje online narudžbe"
+    },
+    "context": {
+      "en": "Iratxe calls the customer service of a fictional online shop, Casa Brisa. (Fictional characters and company.)",
+      "de": "Iratxe ruft den Kundenservice an. (Fiktive Personen und Firma.)",
+      "tr": "Iratxe müşteri hizmetlerini arıyor. (Kurgusal kişiler ve şirket.)",
+      "bs": "Iratxe zove službu za kupce. (Izmišljeni likovi i firma.)"
+    },
+    "lines": [
+      {
+        "speaker": "Agente",
+        "t": "Casa Brisa, atención al cliente. Le atiende Jaime. ¿En qué puedo ayudarla?",
+        "translations": {
+          "en": "Casa Brisa, customer service. Jaime speaking. How can I help you?",
+          "de": "Casa Brisa, Kundenservice. Sie sprechen mit Jaime. Wie kann ich helfen?",
+          "tr": "Casa Brisa, müşteri hizmetleri. Ben Jaime. Nasıl yardımcı olabilirim?",
+          "bs": "Casa Brisa, služba za kupce. Javlja se Jaime. Kako Vam mogu pomoći?"
+        }
+      },
+      {
+        "speaker": "Iratxe",
+        "t": "Hola, buenas tardes. Hice un pedido la semana pasada, una lámpara de mesa blanca, y me ha llegado una de pie, negra. No es eso lo que pedí.",
+        "translations": {
+          "en": "Hello, good afternoon. I placed an order last week, a white table lamp, and I’ve received a black floor lamp. That’s not what I ordered.",
+          "de": "Hallo, guten Tag. Ich habe letzte Woche eine weiße Tischlampe bestellt und eine schwarze Stehlampe bekommen. Das habe ich nicht bestellt.",
+          "tr": "Merhaba, iyi günler. Geçen hafta beyaz bir masa lambası sipariş ettim, bana siyah bir ayaklı lamba geldi. Sipariş ettiğim bu değil.",
+          "bs": "Dobar dan. Prošle sedmice sam naručila bijelu stonu lampu, a stigla mi je crna stojeća. To nije ono što sam naručila."
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "Vaya, lo siento mucho. ¿Me facilita el número de pedido, por favor?",
+        "translations": {
+          "en": "Oh, I’m very sorry. Could you give me the order number, please?",
+          "de": "Oh, das tut mir sehr leid. Können Sie mir die Bestellnummer geben?",
+          "tr": "Çok üzgünüm. Sipariş numarasını verebilir misiniz lütfen?",
+          "bs": "Jako mi je žao. Možete li mi dati broj narudžbe, molim Vas?"
+        }
+      },
+      {
+        "speaker": "Iratxe",
+        "t": "Sí, es el que empieza por CB y termina en 4471. Lo tengo en el comprobante.",
+        "translations": {
+          "en": "Yes, it starts with CB and ends in 4471. I have it on the receipt.",
+          "de": "Ja, sie beginnt mit CB und endet auf 4471. Sie steht auf dem Beleg.",
+          "tr": "Evet, CB ile başlayıp 4471 ile bitiyor. Fişte yazıyor.",
+          "bs": "Da, počinje s CB i završava se na 4471. Imam ga na potvrdi."
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "Efectivamente, veo que ha sido un error nuestro en el almacén. Podemos enviarle la lámpara correcta o hacerle un reembolso. ¿Qué prefiere?",
+        "translations": {
+          "en": "Indeed, I can see it was our mistake in the warehouse. We can send you the correct lamp or give you a refund. Which do you prefer?",
+          "de": "Tatsächlich, ich sehe, es war ein Fehler in unserem Lager. Wir können Ihnen die richtige Lampe schicken oder das Geld erstatten. Was möchten Sie?",
+          "tr": "Gerçekten de depomuzda bir hata olmuş. Size doğru lambayı gönderebilir ya da para iadesi yapabiliriz. Hangisini tercih edersiniz?",
+          "bs": "Zaista, vidim da je greška bila u našem skladištu. Možemo Vam poslati pravu lampu ili vratiti novac. Šta više volite?"
+        }
+      },
+      {
+        "speaker": "Iratxe",
+        "t": "Lo que quiero es la lámpara que encargué; la necesito para el escritorio. Pero no pienso pagar yo el envío de vuelta.",
+        "translations": {
+          "en": "What I want is the lamp I ordered; I need it for my desk. But I’m not going to pay for the return shipping myself.",
+          "de": "Was ich will, ist die Lampe, die ich bestellt habe. Aber den Rückversand zahle ich nicht.",
+          "tr": "İstediğim, sipariş ettiğim lamba; masam için lazım. Ama iade kargosunu ben ödemeyeceğim.",
+          "bs": "Ono što želim je lampa koju sam naručila; treba mi za radni sto. Ali neću ja plaćati povratnu poštarinu."
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "Por supuesto que no. Como el error ha sido nuestro, nos hacemos cargo de todos los gastos. Un mensajero pasará a recoger la lámpara y, al mismo tiempo, le entregará la correcta.",
+        "translations": {
+          "en": "Of course not. As the mistake was ours, we’ll cover all the costs. A courier will come to collect the lamp and will deliver the correct one at the same time.",
+          "de": "Natürlich nicht. Da es unser Fehler war, übernehmen wir alle Kosten. Ein Kurier holt die Lampe ab und bringt gleichzeitig die richtige.",
+          "tr": "Elbette hayır. Hata bizim olduğu için tüm masrafları üstleniyoruz. Bir kurye lambayı alacak ve aynı anda doğrusunu teslim edecek.",
+          "bs": "Naravno da ne. Pošto je greška naša, preuzimamo sve troškove. Kurir će doći po lampu i istovremeno Vam predati pravu."
+        }
+      },
+      {
+        "speaker": "Iratxe",
+        "t": "Perfecto. ¿Tengo que devolverla en el embalaje original?",
+        "translations": {
+          "en": "Perfect. Do I have to return it in the original packaging?",
+          "de": "Perfekt. Muss ich sie in der Originalverpackung zurückschicken?",
+          "tr": "Harika. Orijinal ambalajında mı iade etmem gerekiyor?",
+          "bs": "Savršeno. Moram li je vratiti u originalnom pakovanju?"
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "Si puede, sí. Lo que sí es importante es que esté completa. Le envío ahora mismo un correo con todos los detalles.",
+        "translations": {
+          "en": "If you can, yes. What is important is that it’s complete. I’ll send you an email with all the details right now.",
+          "de": "Wenn möglich, ja. Wichtig ist, dass sie vollständig ist. Ich schicke Ihnen gleich eine E-Mail mit allen Details.",
+          "tr": "Mümkünse evet. Önemli olan eksiksiz olması. Şimdi size tüm ayrıntıları içeren bir e-posta gönderiyorum.",
+          "bs": "Ako možete, da. Ono što je bitno jeste da bude kompletna. Odmah Vam šaljem mejl sa svim detaljima."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Cuál es el problema de Iratxe?",
+      "options": [
+        "Ha recibido una lámpara diferente de la que pidió.",
+        "La lámpara ha llegado rota.",
+        "No le ha llegado nada."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Quién paga el envío de vuelta?",
+      "options": [
+        "La tienda, porque el error fue suyo.",
+        "Iratxe.",
+        "Lo pagan a medias."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make it emphatic: “Quiero la lámpara que encargué.” → Lo que …",
+        "de": "Hebe hervor.",
+        "tr": "Vurgulayın.",
+        "bs": "Naglasite."
+      },
+      "answers": [
+        "Lo que quiero es la lámpara que encargué."
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You received a jumper in the wrong size. Call the shop and use at least two emphatic structures.",
+        "de": "Du hast einen Pullover in der falschen Größe bekommen.",
+        "tr": "Yanlış bedende bir kazak geldi.",
+        "bs": "Stigao Vam je džemper pogrešne veličine."
+      },
+      "turns": [
+        {
+          "speaker": "Agente",
+          "t": "Atención al cliente, buenos días. ¿En qué puedo ayudarle?",
+          "translations": {
+            "en": "Customer service, good morning. How can I help you?",
+            "de": "Kundenservice, guten Morgen. Wie kann ich helfen?",
+            "tr": "Müşteri hizmetleri, günaydın. Nasıl yardımcı olabilirim?",
+            "bs": "Služba za kupce, dobro jutro. Kako Vam mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Buenos días. El problema es que … No es eso lo que …",
+          "learner": true
+        },
+        {
+          "speaker": "Agente",
+          "t": "Entiendo. ¿Prefiere un cambio o un reembolso?",
+          "translations": {
+            "en": "I understand. Would you prefer an exchange or a refund?",
+            "de": "Verstehe. Möchten Sie einen Umtausch oder eine Erstattung?",
+            "tr": "Anlıyorum. Değişim mi yoksa para iadesi mi tercih edersiniz?",
+            "bs": "Razumijem. Želite li zamjenu ili povrat novca?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Lo que necesito es …",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Guarde el embalaje original por si tiene que devolver el producto."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Necesito el comprobante de compra para la garantía."
+      ],
+      "audioText": "Necesito el comprobante de compra para la garantía."
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "id": "es-b1-c24-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a book review of a novel (fictional novel and author). Words: el / la novelista, el autor / la autora, la página, la editorial (publishing house), la lectura (reading), el superventas (bestseller). Notice -ísimo and valuation language.",
+    "de": "Lies eine Buchrezension.",
+    "tr": "Bir kitap eleştirisi okuyun.",
+    "bs": "Pročitajte recenziju knjige."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-novelista",
+      "t": "novelista",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los novelistas",
+      "translations": {
+        "en": [
+          "novelist"
+        ],
+        "de": [
+          "der Romanautor",
+          "Romanautor"
+        ],
+        "tr": [
+          "romancı"
+        ],
+        "bs": [
+          "romanopisac"
+        ]
+      },
+      "notes": {
+        "en": "el / la novelista.",
+        "de": "der / die.",
+        "tr": "eril / dişil.",
+        "bs": "muški / ženski rod."
+      }
+    },
+    {
+      "id": "es-v-autor",
+      "t": "autor",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los autores",
+      "forms": {
+        "feminine": "autora"
+      },
+      "translations": {
+        "en": [
+          "author"
+        ],
+        "de": [
+          "der Autor",
+          "Autor"
+        ],
+        "tr": [
+          "yazar"
+        ],
+        "bs": [
+          "autor"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pagina",
+      "t": "página",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las páginas",
+      "translations": {
+        "en": [
+          "page"
+        ],
+        "de": [
+          "die Seite",
+          "Seite"
+        ],
+        "tr": [
+          "sayfa"
+        ],
+        "bs": [
+          "stranica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-editorial",
+      "t": "editorial",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las editoriales",
+      "translations": {
+        "en": [
+          "publishing house",
+          "publisher"
+        ],
+        "de": [
+          "der Verlag",
+          "Verlag"
+        ],
+        "tr": [
+          "yayınevi"
+        ],
+        "bs": [
+          "izdavačka kuća"
+        ]
+      },
+      "notes": {
+        "en": "el editorial = newspaper editorial.",
+        "de": "el editorial = Leitartikel.",
+        "tr": "el editorial = başyazı.",
+        "bs": "el editorial = uvodnik."
+      }
+    },
+    {
+      "id": "es-v-lectura",
+      "t": "lectura",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las lecturas",
+      "translations": {
+        "en": [
+          "reading"
+        ],
+        "de": [
+          "die Lektüre",
+          "Lektüre",
+          "das Lesen",
+          "Lesen"
+        ],
+        "tr": [
+          "okuma"
+        ],
+        "bs": [
+          "čitanje",
+          "štivo"
+        ]
+      }
+    },
+    {
+      "id": "es-v-superventas",
+      "t": "superventas",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los superventas",
+      "translations": {
+        "en": [
+          "bestseller"
+        ],
+        "de": [
+          "der Bestseller",
+          "Bestseller"
+        ],
+        "tr": [
+          "çok satan kitap"
+        ],
+        "bs": [
+          "bestseler"
+        ]
+      },
+      "notes": {
+        "en": "Same form in singular and plural.",
+        "de": "Gleiche Form.",
+        "tr": "Tekil ve çoğul aynı.",
+        "bs": "Isti oblik u jednini i množini."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-novela",
+    "es-v-escritor",
+    "es-v-lector",
+    "es-v-publicar",
+    "es-v-personaje",
+    "es-v-trama",
+    "es-v-desenlace"
+  ],
+  "sentences": [
+    {
+      "t": "Es la novelista más leída del país este año.",
+      "translations": {
+        "en": [
+          "She is the most widely read novelist in the country this year.",
+          "She's the most widely read novelist in the country this year."
+        ],
+        "de": [
+          "Sie ist die meistgelesene Romanautorin des Landes dieses Jahr."
+        ],
+        "tr": [
+          "Bu yıl ülkenin en çok okunan romancısı."
+        ],
+        "bs": [
+          "Ona je ove godine najčitanija romanopiska u zemlji."
+        ]
+      },
+      "focus": "novelista"
+    },
+    {
+      "t": "La autora firmará libros en la feria del sábado.",
+      "translations": {
+        "en": [
+          "The author will sign books at Saturday’s fair.",
+          "The author will sign books at Saturday's fair."
+        ],
+        "de": [
+          "Die Autorin signiert am Samstag auf der Messe Bücher."
+        ],
+        "tr": [
+          "Yazar cumartesi fuarda kitap imzalayacak."
+        ],
+        "bs": [
+          "Autorica će potpisivati knjige na sajmu u subotu."
+        ]
+      },
+      "focus": "autora"
+    },
+    {
+      "t": "El libro tiene más de seiscientas páginas.",
+      "translations": {
+        "en": [
+          "The book has more than six hundred pages."
+        ],
+        "de": [
+          "Das Buch hat über sechshundert Seiten."
+        ],
+        "tr": [
+          "Kitap altı yüz sayfadan fazla."
+        ],
+        "bs": [
+          "Knjiga ima više od šesto stranica."
+        ]
+      },
+      "focus": "páginas"
+    },
+    {
+      "t": "La editorial publicará su segunda novela en otoño.",
+      "translations": {
+        "en": [
+          "The publisher will release her second novel in autumn."
+        ],
+        "de": [
+          "Der Verlag bringt ihren zweiten Roman im Herbst heraus."
+        ],
+        "tr": [
+          "Yayınevi ikinci romanını sonbaharda yayımlayacak."
+        ],
+        "bs": [
+          "Izdavačka kuća objavit će njen drugi roman na jesen."
+        ]
+      },
+      "focus": "editorial"
+    },
+    {
+      "t": "La lectura es mi forma favorita de desconectar.",
+      "translations": {
+        "en": [
+          "Reading is my favourite way of switching off."
+        ],
+        "de": [
+          "Lesen ist meine liebste Art abzuschalten."
+        ],
+        "tr": [
+          "Okumak kafa dağıtmanın en sevdiğim yolu."
+        ],
+        "bs": [
+          "Čitanje je moj omiljeni način da se isključim."
+        ]
+      },
+      "focus": "lectura"
+    },
+    {
+      "t": "Su primer libro fue un superventas.",
+      "translations": {
+        "en": [
+          "His first book was a bestseller."
+        ],
+        "de": [
+          "Sein erstes Buch war ein Bestseller."
+        ],
+        "tr": [
+          "İlk kitabı çok satanlar arasına girdi."
+        ],
+        "bs": [
+          "Njegova prva knjiga bila je bestseler."
+        ]
+      },
+      "focus": "superventas"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "Book review",
+      "de": "Buchrezension",
+      "tr": "Kitap eleştirisi",
+      "bs": "Recenzija knjige"
+    },
+    "genre": "article",
+    "text": "RESEÑA: «EL JARDÍN DE LAS HORAS», DE MARTA ESCOBAR\n(novela y autora ficticias)\n\nDespués del éxito de su primera novela, que se convirtió en un superventas, la novelista sevillana Marta Escobar vuelve con «El jardín de las horas», publicada por la editorial Cometa (ficticia). Y lo hace con una historia muy distinta.\n\nLa novela va de tres generaciones de mujeres de una misma familia y de la casa con jardín donde todas vivieron. La abuela, Carmen, cuida el jardín desde los años cincuenta; su hija, Lucía, se marchó joven a Buenos Aires y nunca quiso volver; y la nieta, Paula, llega a la casa para venderla después de la muerte de su abuela. Allí encuentra unas cartas que cambian todo lo que sabía de su familia.\n\nLo mejor del libro son los personajes: son realistas, complejos y humanísimos. La autora escribe con un estilo sencillo, pero lleno de detalles, y algunas páginas sobre el jardín son bellísimas. La trama avanza despacio al principio, pero a partir de la mitad es dificilísimo dejar de leer.\n\n¿Algún defecto? En mi opinión, el libro es un poco largo: más de quinientas páginas, y algunos capítulos se podrían haber recortado. El desenlace, además, quizás resulte demasiado previsible para los lectores con experiencia.\n\nAun así, es una lectura muy recomendable para las vacaciones o para las tardes de invierno. Valoración: cuatro de cinco estrellas.",
+    "translation": {
+      "en": "REVIEW: “THE GARDEN OF HOURS” BY MARTA ESCOBAR\n(fictional novel and author)\n\nAfter the success of her first novel, which became a bestseller, the Sevillian novelist Marta Escobar is back with “The Garden of Hours”, published by Cometa (fictional publisher). And she does it with a very different story.\n\nThe novel is about three generations of women of the same family and the house with a garden where they all lived. The grandmother, Carmen, has looked after the garden since the fifties; her daughter, Lucía, left young for Buenos Aires and never wanted to come back; and the granddaughter, Paula, arrives at the house to sell it after her grandmother’s death. There she finds some letters that change everything she knew about her family.\n\nThe best thing about the book is the characters: they are realistic, complex and deeply human. The author writes in a simple style, but full of detail, and some pages about the garden are extremely beautiful. The plot moves slowly at first, but from the middle onwards it’s extremely hard to stop reading.\n\nAny faults? In my opinion, the book is a little long: more than five hundred pages, and some chapters could have been cut. The ending, moreover, may be too predictable for experienced readers.\n\nEven so, it’s a highly recommended read for the holidays or for winter afternoons. Rating: four out of five stars.",
+      "de": "REZENSION: „DER GARTEN DER STUNDEN“ VON MARTA ESCOBAR\n(fiktiver Roman, fiktive Autorin)\n\nNach dem Erfolg ihres ersten Romans, der ein Bestseller wurde, meldet sich die Sevillaner Autorin Marta Escobar mit „El jardín de las horas“ zurück, erschienen im Verlag Cometa (fiktiv). Und zwar mit einer ganz anderen Geschichte.\n\nDer Roman handelt von drei Generationen von Frauen einer Familie und dem Haus mit Garten, in dem alle lebten. Die Großmutter Carmen pflegt den Garten seit den Fünfzigern; ihre Tochter Lucía ging jung nach Buenos Aires und wollte nie zurück; und die Enkelin Paula kommt nach dem Tod der Großmutter, um das Haus zu verkaufen. Dort findet sie Briefe, die alles verändern, was sie über ihre Familie wusste.\n\nDas Beste am Buch sind die Figuren: realistisch, vielschichtig und zutiefst menschlich. Die Autorin schreibt einfach, aber detailreich, und manche Seiten über den Garten sind wunderschön. Die Handlung kommt anfangs langsam voran, aber ab der Mitte kann man kaum aufhören zu lesen.\n\nSchwächen? Meiner Meinung nach ist das Buch etwas lang: über fünfhundert Seiten, und manche Kapitel hätte man kürzen können. Das Ende ist außerdem für erfahrene Leser vielleicht zu vorhersehbar.\n\nTrotzdem ist es eine sehr empfehlenswerte Lektüre für den Urlaub oder Winternachmittage. Bewertung: vier von fünf Sternen.",
+      "tr": "ELEŞTİRİ: MARTA ESCOBAR’DAN «SAATLERİN BAHÇESİ»\n(kurgusal roman ve yazar)\n\nİlk romanı çok satanlar arasına girdikten sonra Sevillalı romancı Marta Escobar, Cometa yayınevinden (kurgusal) çıkan «El jardín de las horas» ile dönüyor. Ve bunu çok farklı bir hikâyeyle yapıyor.\n\nRoman aynı aileden üç kuşak kadını ve hepsinin yaşadığı bahçeli evi anlatıyor. Büyükanne Carmen elli yılından beri bahçeye bakıyor; kızı Lucía gençken Buenos Aires’e gitti ve hiç dönmek istemedi; torunu Paula ise büyükannesinin ölümünden sonra evi satmak için geliyor. Orada ailesi hakkında bildiği her şeyi değiştiren mektuplar buluyor.\n\nKitabın en iyi yanı karakterler: gerçekçi, karmaşık ve son derece insani. Yazar sade ama ayrıntı dolu bir üslupla yazıyor ve bahçe hakkındaki bazı sayfalar çok güzel. Olay örgüsü başta yavaş ilerliyor ama ortasından sonra okumayı bırakmak çok zor.\n\nKusuru var mı? Bence kitap biraz uzun: beş yüz sayfadan fazla ve bazı bölümler kısaltılabilirdi. Ayrıca son, deneyimli okurlar için fazla tahmin edilebilir olabilir.\n\nYine de tatil ya da kış öğleden sonraları için çok tavsiye edilen bir okuma. Puan: beş üzerinden dört yıldız.",
+      "bs": "RECENZIJA: „VRT SATI“, MARTA ESCOBAR\n(izmišljeni roman i autorica)\n\nNakon uspjeha prvog romana, koji je postao bestseler, romanopiska iz Seville Marta Escobar vraća se s „El jardín de las horas“, u izdanju kuće Cometa (izmišljena). I to s vrlo drugačijom pričom.\n\nRoman govori o tri generacije žena iz iste porodice i o kući s vrtom u kojoj su sve živjele. Baka Carmen brine o vrtu od pedesetih; njena kćerka Lucía otišla je mlada u Buenos Aires i nikad se nije htjela vratiti; a unuka Paula dolazi u kuću da je proda nakon bakine smrti. Tamo pronalazi pisma koja mijenjaju sve što je znala o svojoj porodici.\n\nNajbolji dio knjige su likovi: realistični, složeni i duboko ljudski. Autorica piše jednostavnim stilom, ali punim detalja, a neke stranice o vrtu su predivne. Radnja na početku sporo napreduje, ali od sredine je izuzetno teško prestati čitati.\n\nNeka mana? Po mom mišljenju, knjiga je malo duga: više od petsto stranica, a neka poglavlja su se mogla skratiti. Rasplet bi, osim toga, mogao biti previše predvidiv za iskusne čitaoce.\n\nIpak, to je vrlo preporučljivo štivo za odmor ili zimska popodneva. Ocjena: četiri od pet zvjezdica."
+    },
+    "glossary": [
+      {
+        "t": "marcharse",
+        "translations": {
+          "en": "to leave|go away",
+          "de": "weggehen",
+          "tr": "gitmek",
+          "bs": "otići"
+        }
+      },
+      {
+        "t": "previsible",
+        "translations": {
+          "en": "predictable",
+          "de": "vorhersehbar",
+          "tr": "tahmin edilebilir",
+          "bs": "predvidiv"
+        }
+      },
+      {
+        "t": "recortar",
+        "translations": {
+          "en": "to cut|shorten",
+          "de": "kürzen",
+          "tr": "kısaltmak",
+          "bs": "skratiti"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What is the reviewer’s overall opinion?",
+          "de": "Was ist die Gesamtmeinung?",
+          "tr": "Eleştirmenin genel görüşü ne?",
+          "bs": "Kakvo je ukupno mišljenje?"
+        },
+        "options": [
+          {
+            "en": "positive, with some small faults",
+            "de": "positiv, mit kleinen Schwächen",
+            "tr": "olumlu, küçük kusurlarla",
+            "bs": "pozitivno, uz manje mane"
+          },
+          {
+            "en": "very negative",
+            "de": "sehr negativ",
+            "tr": "çok olumsuz",
+            "bs": "vrlo negativno"
+          },
+          {
+            "en": "neutral, no opinion",
+            "de": "neutral",
+            "tr": "tarafsız",
+            "bs": "neutralno"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "What does Paula find in the house?",
+          "de": "Was findet Paula?",
+          "tr": "Paula evde ne buluyor?",
+          "bs": "Šta Paula nalazi u kući?"
+        },
+        "options": [
+          {
+            "en": "some letters",
+            "de": "Briefe",
+            "tr": "mektuplar",
+            "bs": "pisma"
+          },
+          {
+            "en": "money",
+            "de": "Geld",
+            "tr": "para",
+            "bs": "novac"
+          },
+          {
+            "en": "a garden plan",
+            "de": "einen Gartenplan",
+            "tr": "bahçe planı",
+            "bs": "plan vrta"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "According to the reviewer, the plot is fast from the beginning.",
+          "de": "Die Handlung ist von Anfang an schnell.",
+          "tr": "Olay örgüsü baştan hızlı.",
+          "bs": "Radnja je brza od početka."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "Avanza despacio al principio.",
+          "de": "Anfangs langsam.",
+          "tr": "Başta yavaş.",
+          "bs": "Na početku sporo."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What is criticised?",
+          "de": "Was wird kritisiert?",
+          "tr": "Ne eleştiriliyor?",
+          "bs": "Šta se kritikuje?"
+        },
+        "options": [
+          {
+            "en": "the length and the predictable ending",
+            "de": "die Länge und das vorhersehbare Ende",
+            "tr": "uzunluk ve tahmin edilebilir son",
+            "bs": "dužina i predvidiv kraj"
+          },
+          {
+            "en": "the characters",
+            "de": "die Figuren",
+            "tr": "karakterler",
+            "bs": "likovi"
+          },
+          {
+            "en": "the style",
+            "de": "der Stil",
+            "tr": "üslup",
+            "bs": "stil"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“se podrían haber recortado” means …",
+          "de": "bedeutet …",
+          "tr": "… demek.",
+          "bs": "znači …"
+        },
+        "options": [
+          {
+            "en": "could have been shortened",
+            "de": "hätten gekürzt werden können",
+            "tr": "kısaltılabilirdi",
+            "bs": "mogla su se skratiti"
+          },
+          {
+            "en": "were very good",
+            "de": "waren sehr gut",
+            "tr": "çok iyiydi",
+            "bs": "bila su vrlo dobra"
+          },
+          {
+            "en": "were missing",
+            "de": "fehlten",
+            "tr": "eksikti",
+            "bs": "nedostajala su"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the parts of a book review in a logical order.",
+        "de": "Ordne die Teile einer Rezension.",
+        "tr": "Bir eleştirinin bölümlerini sıralayın.",
+        "bs": "Poredajte dijelove recenzije."
+      },
+      "items": [
+        "título, autor y editorial",
+        "de qué va el libro",
+        "lo mejor",
+        "los defectos",
+        "recomendación y valoración"
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Los personajes son ___ (humano) y algunas páginas son ___ (bello).",
+      "translation": {
+        "en": "The characters are deeply human and some pages are extremely beautiful.",
+        "de": "Die Figuren sind zutiefst menschlich und manche Seiten wunderschön.",
+        "tr": "Karakterler son derece insani ve bazı sayfalar çok güzel.",
+        "bs": "Likovi su duboko ljudski, a neke stranice predivne."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "humanísimos"
+          ]
+        },
+        {
+          "answers": [
+            "bellísimas"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “She is the most widely read novelist in the country this year.”",
+        "de": "Ordne: „Sie ist die meistgelesene Romanautorin des Landes dieses Jahr.“",
+        "tr": "Sıralayın: “Bu yıl ülkenin en çok okunan romancısı.”",
+        "bs": "Poredajte: „Ona je ove godine najčitanija romanopiska u zemlji.“"
+      },
+      "items": [
+        "Es",
+        "la",
+        "novelista",
+        "más",
+        "leída",
+        "del",
+        "país",
+        "este",
+        "año."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “The book has more than six hundred pages.”",
+        "de": "Übersetze ins Spanische: „Das Buch hat über sechshundert Seiten.“",
+        "tr": "İspanyolcaya çevirin: “Kitap altı yüz sayfadan fazla.”",
+        "bs": "Prevedite na španski: „Knjiga ima više od šesto stranica.“"
+      },
+      "answers": [
+        "El libro tiene más de seiscientas páginas."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Su primer libro fue un superventas."
+      ],
+      "audioText": "Su primer libro fue un superventas."
+    }
+  ]
+}

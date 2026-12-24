@@ -1,0 +1,167 @@
+{
+  "id": "es-g-impersonal-advanced",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "verbs",
+  "title": {
+    "en": "Impersonal forms in institutional language",
+    "de": "Unpersönliche Formen in der Amtssprache",
+    "tr": "Kurumsal dilde kişisiz yapılar",
+    "bs": "Bezlične forme u institucionalnom jeziku"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Institutional and formal texts avoid naming the agent. Passive se agrees with the noun: Se convocan dos plazas; Se ha aprobado la norma. Impersonal se keeps the verb singular when the object is a person with a: Se informa a los vecinos; Se busca a los responsables; and with intransitive verbs: Se vive bien aquí. Other options: 3rd person plural (Han subido los impuestos – agent unknown), uno/una (Uno no sabe qué pensar), la gente, hay que + infinitive, and legal formulas such as Queda prohibido / Se prohíbe + infinitive. Do not combine impersonal se with another se verb (*Se se arrepiente) – use uno: Uno se arrepiente.",
+    "de": "Passives se (kongruiert), unpersönliches se mit a + Person (Singular), 3. Person Plural, uno/una, hay que, Queda prohibido. Bei Reflexivverben uno statt doppeltem se.",
+    "tr": "Edilgen se (uyumlu), a + kişi ile kişisiz se (tekil), 3. çoğul kişi, uno/una, hay que, Queda prohibido. Dönüşlü fiillerde uno.",
+    "bs": "Pasivno se (slaže se), bezlično se s a + osoba (jednina), 3. lice množine, uno/una, hay que, Queda prohibido. Kod povratnih glagola uno."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Passive se vs. impersonal se",
+        "de": "Passives vs. unpersönliches se",
+        "tr": "Edilgen ve kişisiz se",
+        "bs": "Pasivno i bezlično se"
+      },
+      "body": {
+        "en": "Se venden pisos (agrees). Se busca a dos testigos (singular + a).",
+        "de": "Kongruenz vs. Singular.",
+        "tr": "Uyum ve tekil.",
+        "bs": "Slaganje i jednina."
+      },
+      "examples": [
+        {
+          "t": "Se convocan elecciones para el mes de junio.",
+          "translations": {
+            "en": "Elections are called for June.",
+            "de": "Für Juni werden Wahlen angesetzt.",
+            "tr": "Haziran ayı için seçim ilan edildi.",
+            "bs": "Raspisani su izbori za juni."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Reflexive verbs: uno",
+        "de": "Reflexive Verben: uno",
+        "tr": "Dönüşlü fiiller: uno",
+        "bs": "Povratni glagoli: uno"
+      },
+      "body": {
+        "en": "Con los años, uno se acostumbra a todo.",
+        "de": "Mit den Jahren gewöhnt man sich an alles.",
+        "tr": "Yıllar içinde insan her şeye alışıyor.",
+        "bs": "S godinama se čovjek navikne na sve."
+      },
+      "examples": [
+        {
+          "t": "Cuando uno se equivoca, lo mejor es reconocerlo.",
+          "translations": {
+            "en": "When you make a mistake, the best thing is to admit it.",
+            "de": "Wenn man sich irrt, gibt man es am besten zu.",
+            "tr": "İnsan hata yapınca en iyisi kabul etmektir.",
+            "bs": "Kad čovjek pogriješi, najbolje je priznati."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Se informan a los vecinos.",
+      "right": "Se informa a los vecinos.",
+      "explanation": {
+        "en": "With a + person, impersonal se is singular.",
+        "de": "Mit a + Person Singular.",
+        "tr": "a + kişi ile tekil.",
+        "bs": "Uz a + osoba jednina."
+      }
+    },
+    {
+      "wrong": "Se se ducha por la mañana.",
+      "right": "Uno se ducha por la mañana.",
+      "explanation": {
+        "en": "Use uno with reflexive verbs.",
+        "de": "uno bei Reflexivverben.",
+        "tr": "Dönüşlü fiillerde uno.",
+        "bs": "Uz povratne glagole uno."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Koja je tačna?"
+      },
+      "options": [
+        "Se buscan voluntarios para la fiesta.",
+        "Se busca voluntarios para la fiesta.",
+        "Se buscan a voluntarios para la fiesta."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Make impersonal with “uno”: “En esta ciudad la gente se siente segura.” → En esta ciudad, uno …",
+        "de": "Mit „uno“.",
+        "tr": "“uno” ile.",
+        "bs": "Sa „uno“."
+      },
+      "answers": [
+        "En esta ciudad, uno se siente seguro.",
+        "En esta ciudad uno se siente seguro."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "passive se",
+            "de": "passives se",
+            "tr": "edilgen se",
+            "bs": "pasivno se"
+          },
+          "items": [
+            "Se alquilan habitaciones.",
+            "Se han reparado las farolas."
+          ]
+        },
+        {
+          "label": {
+            "en": "impersonal se",
+            "de": "unpersönliches se",
+            "tr": "kişisiz se",
+            "bs": "bezlično se"
+          },
+          "items": [
+            "Se atiende a los clientes por orden.",
+            "Aquí se come muy bien."
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    }
+  ],
+  "related": [
+    "es-g-se-impersonal",
+    "es-g-passive-se",
+    "es-g-passive-advanced",
+    "es-g-impersonal-forms"
+  ]
+}

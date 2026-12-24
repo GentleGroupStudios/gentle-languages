@@ -1,0 +1,540 @@
+{
+  "id": "es-a2-c11-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Lines and connections: la línea, hacer transbordo, el trayecto, el tren de cercanías, la frecuencia, validar el billete.",
+    "de": "Linien und Verbindungen: la línea, umsteigen, die Strecke, die S-Bahn, die Taktung, die Fahrkarte entwerten.",
+    "tr": "Hatlar ve bağlantılar: la línea, aktarma yapmak, güzergâh, banliyö treni, sefer sıklığı, bileti okutmak.",
+    "bs": "Linije i veze: la línea, presjedanje, relacija, prigradski voz, učestalost, poništiti kartu."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-linea",
+      "t": "línea",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las líneas",
+      "translations": {
+        "en": [
+          "line (metro, bus)"
+        ],
+        "de": [
+          "die Linie",
+          "Linie"
+        ],
+        "tr": [
+          "hat"
+        ],
+        "bs": [
+          "linija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-transbordo",
+      "t": "transbordo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los transbordos",
+      "translations": {
+        "en": [
+          "change",
+          "transfer (between lines)"
+        ],
+        "de": [
+          "das Umsteigen",
+          "Umsteigen"
+        ],
+        "tr": [
+          "aktarma"
+        ],
+        "bs": [
+          "presjedanje"
+        ]
+      }
+    },
+    {
+      "id": "es-v-hacer-transbordo",
+      "t": "hacer transbordo",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to change (trains, lines)"
+        ],
+        "de": [
+          "umsteigen"
+        ],
+        "tr": [
+          "aktarma yapmak"
+        ],
+        "bs": [
+          "presjesti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-trayecto",
+      "t": "trayecto",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los trayectos",
+      "translations": {
+        "en": [
+          "journey",
+          "route",
+          "trip"
+        ],
+        "de": [
+          "die Strecke",
+          "Strecke",
+          "die Fahrt",
+          "Fahrt"
+        ],
+        "tr": [
+          "yolculuk",
+          "güzergâh"
+        ],
+        "bs": [
+          "relacija",
+          "vožnja"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cercanias",
+      "t": "cercanías",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "commuter train (Spain)"
+        ],
+        "de": [
+          "die S-Bahn",
+          "S-Bahn",
+          "der Nahverkehrszug",
+          "Nahverkehrszug"
+        ],
+        "tr": [
+          "banliyö treni"
+        ],
+        "bs": [
+          "prigradski voz"
+        ]
+      },
+      "notes": {
+        "en": "In Spain, el tren de cercanías (or just Cercanías) connects cities with nearby towns.",
+        "de": "In Spanien verbindet Cercanías Städte mit dem Umland.",
+        "tr": "İspanya’da Cercanías şehirleri yakın kasabalara bağlar.",
+        "bs": "U Španiji Cercanías povezuje gradove s okolnim mjestima."
+      }
+    },
+    {
+      "id": "es-v-frecuencia",
+      "t": "frecuencia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las frecuencias",
+      "translations": {
+        "en": [
+          "frequency"
+        ],
+        "de": [
+          "die Häufigkeit",
+          "Häufigkeit",
+          "der Takt",
+          "Takt"
+        ],
+        "tr": [
+          "sıklık"
+        ],
+        "bs": [
+          "učestalost",
+          "frekvencija"
+        ]
+      },
+      "example": {
+        "t": "¿Con qué frecuencia pasa el autobús?",
+        "translations": {
+          "en": "How often does the bus come?",
+          "de": "Wie oft fährt der Bus?",
+          "tr": "Otobüs ne sıklıkla geçiyor?",
+          "bs": "Koliko često prolazi autobus?"
+        }
+      }
+    },
+    {
+      "id": "es-v-puntual",
+      "t": "puntual",
+      "pos": "adjective",
+      "forms": {},
+      "translations": {
+        "en": [
+          "punctual",
+          "on time"
+        ],
+        "de": [
+          "pünktlich"
+        ],
+        "tr": [
+          "dakik",
+          "zamanında"
+        ],
+        "bs": [
+          "tačan",
+          "na vrijeme"
+        ]
+      }
+    },
+    {
+      "id": "es-v-validar",
+      "t": "validar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "valido",
+        "3sg": "valida"
+      },
+      "translations": {
+        "en": [
+          "to validate (a ticket)"
+        ],
+        "de": [
+          "entwerten"
+        ],
+        "tr": [
+          "(bileti) okutmak",
+          "onaylatmak"
+        ],
+        "bs": [
+          "poništiti (kartu)"
+        ]
+      }
+    },
+    {
+      "id": "es-v-conexion",
+      "t": "conexión",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las conexiones",
+      "translations": {
+        "en": [
+          "connection"
+        ],
+        "de": [
+          "die Verbindung",
+          "Verbindung"
+        ],
+        "tr": [
+          "bağlantı"
+        ],
+        "bs": [
+          "veza"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pasar-autobus",
+      "t": "pasar (el autobús)",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to come (by) (bus, train)"
+        ],
+        "de": [
+          "fahren",
+          "kommen (Bus)"
+        ],
+        "tr": [
+          "geçmek (otobüs)"
+        ],
+        "bs": [
+          "proći",
+          "dolaziti (autobus)"
+        ]
+      },
+      "example": {
+        "t": "El 27 pasa cada diez minutos.",
+        "translations": {
+          "en": "The number 27 comes every ten minutes.",
+          "de": "Der 27er fährt alle zehn Minuten.",
+          "tr": "27 numara on dakikada bir geçiyor.",
+          "bs": "Broj 27 prolazi svakih deset minuta."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-metro",
+    "es-v-autobus",
+    "es-v-parada",
+    "es-v-estacion",
+    "es-v-anden",
+    "es-v-billete"
+  ],
+  "sentences": [
+    {
+      "t": "Coge la línea 1 y bájate en la tercera parada.",
+      "translations": {
+        "en": [
+          "Take line 1 and get off at the third stop."
+        ],
+        "de": [
+          "Nimm die Linie 1 und steig an der dritten Haltestelle aus."
+        ],
+        "tr": [
+          "1 numaralı hatta bin ve üçüncü durakta in."
+        ],
+        "bs": [
+          "Uzmi liniju 1 i siđi na trećoj stanici."
+        ]
+      },
+      "focus": "línea",
+      "register": "informal"
+    },
+    {
+      "t": "Para ir al aeropuerto hay que hacer transbordo.",
+      "translations": {
+        "en": [
+          "To get to the airport you have to change."
+        ],
+        "de": [
+          "Zum Flughafen muss man umsteigen."
+        ],
+        "tr": [
+          "Havalimanına gitmek için aktarma yapmak gerekiyor."
+        ],
+        "bs": [
+          "Do aerodroma treba presjesti."
+        ]
+      },
+      "focus": "hacer transbordo"
+    },
+    {
+      "t": "El trayecto dura unos cuarenta minutos.",
+      "translations": {
+        "en": [
+          "The journey takes about forty minutes."
+        ],
+        "de": [
+          "Die Fahrt dauert etwa vierzig Minuten."
+        ],
+        "tr": [
+          "Yolculuk yaklaşık kırk dakika sürüyor."
+        ],
+        "bs": [
+          "Vožnja traje oko četrdeset minuta."
+        ]
+      },
+      "focus": "trayecto"
+    },
+    {
+      "t": "Vivo en las afueras y voy al trabajo en cercanías.",
+      "translations": {
+        "en": [
+          "I live on the outskirts and go to work by commuter train."
+        ],
+        "de": [
+          "Ich wohne am Stadtrand und fahre mit der S-Bahn zur Arbeit."
+        ],
+        "tr": [
+          "Şehir dışında oturuyorum ve işe banliyö treniyle gidiyorum."
+        ],
+        "bs": [
+          "Živim na periferiji i na posao idem prigradskim vozom."
+        ]
+      },
+      "focus": "cercanías"
+    },
+    {
+      "t": "Los fines de semana el metro pasa con menos frecuencia.",
+      "translations": {
+        "en": [
+          "At weekends the underground runs less often."
+        ],
+        "de": [
+          "Am Wochenende fährt die U-Bahn seltener."
+        ],
+        "tr": [
+          "Hafta sonları metro daha seyrek geçiyor."
+        ],
+        "bs": [
+          "Vikendom metro prolazi rjeđe."
+        ]
+      },
+      "focus": "frecuencia"
+    },
+    {
+      "t": "Este autobús casi nunca es puntual.",
+      "translations": {
+        "en": [
+          "This bus is almost never on time."
+        ],
+        "de": [
+          "Dieser Bus ist fast nie pünktlich."
+        ],
+        "tr": [
+          "Bu otobüs neredeyse hiç zamanında gelmiyor."
+        ],
+        "bs": [
+          "Ovaj autobus skoro nikad nije tačan."
+        ]
+      },
+      "focus": "puntual"
+    },
+    {
+      "t": "No olvides validar el billete al subir.",
+      "translations": {
+        "en": [
+          "Don’t forget to validate your ticket when you get on.",
+          "Don't forget to validate your ticket when you get on."
+        ],
+        "de": [
+          "Vergiss nicht, beim Einsteigen die Fahrkarte zu entwerten."
+        ],
+        "tr": [
+          "Binerken bileti okutmayı unutma."
+        ],
+        "bs": [
+          "Ne zaboravi poništiti kartu kad uđeš."
+        ]
+      },
+      "focus": "validar",
+      "register": "informal"
+    }
+  ],
+  "culturalNote": {
+    "en": "Words for “bus” vary: autobús (Spain and many countries), guagua (Canary Islands, Cuba, Puerto Rico), colectivo (Argentina), camión (Mexico). The metro of Buenos Aires is called el subte.",
+    "de": "Wörter für „Bus“ variieren: autobús, guagua (Kanaren, Kuba, Puerto Rico), colectivo (Argentinien), camión (Mexiko). Die U-Bahn von Buenos Aires heißt el subte.",
+    "tr": "“Otobüs” için kelimeler değişir: autobús, guagua (Kanarya Adaları, Küba, Porto Riko), colectivo (Arjantin), camión (Meksika). Buenos Aires metrosuna el subte denir.",
+    "bs": "Riječi za „autobus“ se razlikuju: autobús, guagua (Kanarska ostrva, Kuba, Portoriko), colectivo (Argentina), camión (Meksiko). Metro u Buenos Airesu zove se el subte."
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "autobús",
+          "right": "España"
+        },
+        {
+          "left": "guagua",
+          "right": "Canarias y Cuba"
+        },
+        {
+          "left": "colectivo",
+          "right": "Argentina"
+        },
+        {
+          "left": "camión",
+          "right": "México"
+        }
+      ],
+      "instruction": {
+        "en": "Match the word for “bus” with the place (see the cultural note).",
+        "de": "Ordne das Wort für „Bus“ dem Ort zu.",
+        "tr": "“Otobüs” kelimesini yerle eşleştirin.",
+        "bs": "Povežite riječ za „autobus“ s mjestom."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "No hay metro directo: tienes que ___ en Sol.",
+      "options": [
+        "hacer transbordo",
+        "validar",
+        "ser puntual"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "“El trayecto” ≈ ?",
+      "options": [
+        "el viaje / el recorrido",
+        "el billete",
+        "el andén"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "¿Con qué ___ pasa la línea 2? —Cada cinco minutos.",
+      "translation": {
+        "en": "How often does line 2 run? —Every five minutes.",
+        "de": "Wie oft fährt die Linie 2? —Alle fünf Minuten.",
+        "tr": "2 numaralı hat ne sıklıkla geçiyor? —Beş dakikada bir.",
+        "bs": "Koliko često prolazi linija 2? —Svakih pet minuta."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "frecuencia"
+          ],
+          "options": [
+            "frecuencia",
+            "conexión",
+            "línea"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The journey takes about forty minutes.”",
+        "de": "Ordne: „Die Fahrt dauert etwa vierzig Minuten.“",
+        "tr": "Sıralayın: “Yolculuk yaklaşık kırk dakika sürüyor.”",
+        "bs": "Poredajte: „Vožnja traje oko četrdeset minuta.“"
+      },
+      "items": [
+        "El",
+        "trayecto",
+        "dura",
+        "unos",
+        "cuarenta",
+        "minutos."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “This bus is almost never on time.”",
+        "de": "Übersetze ins Spanische: „Dieser Bus ist fast nie pünktlich.“",
+        "tr": "İspanyolcaya çevirin: “Bu otobüs neredeyse hiç zamanında gelmiyor.”",
+        "bs": "Prevedite na španski: „Ovaj autobus skoro nikad nije tačan.“"
+      },
+      "answers": [
+        "Este autobús casi nunca es puntual."
+      ]
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "Vivo en las afueras y voy al trabajo en cercanías."
+      ],
+      "audioText": "Vivo en las afueras y voy al trabajo en cercanías."
+    }
+  ]
+}

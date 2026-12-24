@@ -1,0 +1,161 @@
+{
+  "id": "es-g-subj-c1-review",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "moods",
+  "title": {
+    "en": "Indicative or subjunctive: C1 overview",
+    "de": "Indikativ oder Subjunktiv: Überblick C1",
+    "tr": "Bildirme mi dilek mi: C1 genel bakış",
+    "bs": "Indikativ ili subjunktiv: pregled C1"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "A general principle helps with most C1 cases: the indicative asserts (the speaker presents the content as true information), the subjunctive does not assert (the content is wished, doubted, denied, evaluated, hypothetical, unknown or already known and only commented on). Apply it to: (1) evaluation of information: Es posible / probable / dudoso que + subj.; Es evidente / seguro que + ind.; No consta que + subj. (there is no record that). (2) Relative clauses with unknown or non-existent antecedents: No hay nadie que lo sepa. (3) Time clauses about the future: cuando llegues. (4) Hypotheses: si tuviera, de haberlo sabido, como si fuera. (5) Concession and condition: aunque, siempre que, a menos que. (6) Parenthetical formulas: que yo sepa, que digamos, o sea. Some cases allow both moods with a change of meaning (aunque, el hecho de que, decir, sentir, suponer, comprender).",
+    "de": "Grundprinzip: Indikativ behauptet, Subjunktiv behauptet nicht (Wunsch, Zweifel, Verneinung, Bewertung, Hypothese, Unbekanntes, bereits Bekanntes). Anwendungen: Bewertung, Relativsätze, Zukunft in Temporalsätzen, Hypothesen, Konzession, Formeln.",
+    "tr": "Temel ilke: bildirme kipi öne sürer, dilek kipi öne sürmez (istek, şüphe, olumsuzlama, değerlendirme, varsayım, bilinmeyen, zaten bilinen). Uygulamalar: değerlendirme, ilgi cümleleri, gelecek zaman cümleleri, varsayımlar, kabul, kalıplar.",
+    "bs": "Osnovno načelo: indikativ tvrdi, subjunktiv ne tvrdi (želja, sumnja, negacija, vrednovanje, hipoteza, nepoznato, već poznato). Primjene: vrednovanje, relativne rečenice, budućnost u vremenskim rečenicama, hipoteze, dopuštanje, formule."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Evaluating information",
+        "de": "Information bewerten",
+        "tr": "Bilgiyi değerlendirmek",
+        "bs": "Vrednovanje informacija"
+      },
+      "body": {
+        "en": "Es probable que + subj. / Es evidente que + ind. / No consta que + subj.",
+        "de": "Wahrscheinlich / offensichtlich.",
+        "tr": "Olası / açık.",
+        "bs": "Vjerovatno / očito."
+      },
+      "examples": [
+        {
+          "t": "No consta que el acusado estuviera allí esa noche.",
+          "translations": {
+            "en": "There is no record that the accused was there that night.",
+            "de": "Es ist nicht belegt, dass der Angeklagte in jener Nacht dort war.",
+            "tr": "Sanığın o gece orada olduğuna dair kayıt yok.",
+            "bs": "Nema dokaza da je optuženi bio tamo te noći."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Assert or not?",
+        "de": "Behaupten oder nicht?",
+        "tr": "Öne sürmek mi, sürmemek mi?",
+        "bs": "Tvrditi ili ne?"
+      },
+      "body": {
+        "en": "Busco el libro que trata de esto (I know it exists) / Busco un libro que trate de esto (any).",
+        "de": "Bekannt / unbekannt.",
+        "tr": "Bilinen / bilinmeyen.",
+        "bs": "Poznato / nepoznato."
+      },
+      "examples": [
+        {
+          "t": "¿Hay alguien aquí que hable portugués?",
+          "translations": {
+            "en": "Is there anyone here who speaks Portuguese?",
+            "de": "Gibt es hier jemanden, der Portugiesisch spricht?",
+            "tr": "Burada Portekizce konuşan biri var mı?",
+            "bs": "Ima li ovdje neko ko govori portugalski?"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Es evidente que tenga razón.",
+      "right": "Es evidente que tiene razón.",
+      "explanation": {
+        "en": "Evidence → indicative.",
+        "de": "Offensichtlich → Ind.",
+        "tr": "Açık → bildirme.",
+        "bs": "Očito → ind."
+      }
+    },
+    {
+      "wrong": "Es posible que viene mañana.",
+      "right": "Es posible que venga mañana.",
+      "explanation": {
+        "en": "Possibility → subjunctive.",
+        "de": "Möglichkeit → Subj.",
+        "tr": "Olasılık → dilek.",
+        "bs": "Mogućnost → subj."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "indicative",
+            "de": "Indikativ",
+            "tr": "bildirme",
+            "bs": "indikativ"
+          },
+          "items": [
+            "Es obvio que…",
+            "Está claro que…",
+            "No cabe duda de que…"
+          ]
+        },
+        {
+          "label": {
+            "en": "subjunctive",
+            "de": "Subjunktiv",
+            "tr": "dilek",
+            "bs": "subjunktiv"
+          },
+          "items": [
+            "Es dudoso que…",
+            "No consta que…",
+            "Puede que…"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Which mood follows?",
+        "de": "Welcher Modus folgt?",
+        "tr": "Hangi kip gelir?",
+        "bs": "Koji način slijedi?"
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "No conozco a nadie que ___ (haber) leído el informe entero.",
+      "options": [
+        "haya",
+        "ha",
+        "habría"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "No cabe duda de que el sistema ___ (necesitar) una reforma.",
+      "options": [
+        "necesita",
+        "necesite",
+        "necesitara"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-subj-overview",
+    "es-g-subj-vs-ind-b2",
+    "es-g-mood-shifts-c1",
+    "es-g-el-hecho-de-que"
+  ]
+}

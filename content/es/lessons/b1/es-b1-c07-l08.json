@@ -1,0 +1,250 @@
+{
+  "id": "es-b1-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Agree and disagree politely in a conversation. Useful phrases: Entiendo tu punto de vista, pero …; Puede ser, pero …; Yo no lo veo así; Tienes toda la razón; Hasta cierto punto; ¿No crees que …? Remember no creo que + subjunctive.",
+    "de": "Höflich zustimmen und widersprechen.",
+    "tr": "Kibarca katılmak ve katılmamak.",
+    "bs": "Pristojno se slagati i ne slagati."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-hasta-cierto-punto",
+      "t": "hasta cierto punto",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "up to a point"
+        ],
+        "de": [
+          "bis zu einem gewissen Grad"
+        ],
+        "tr": [
+          "bir dereceye kadar"
+        ],
+        "bs": [
+          "donekle"
+        ]
+      }
+    },
+    {
+      "id": "es-v-no-lo-veo-asi",
+      "t": "yo no lo veo así",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "I don’t see it that way",
+          "I don't see it that way"
+        ],
+        "de": [
+          "ich sehe das anders"
+        ],
+        "tr": [
+          "ben öyle düşünmüyorum"
+        ],
+        "bs": [
+          "ja to ne vidim tako"
+        ]
+      }
+    },
+    {
+      "id": "es-v-puede-ser",
+      "t": "puede ser",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "maybe",
+          "could be"
+        ],
+        "de": [
+          "kann sein"
+        ],
+        "tr": [
+          "olabilir"
+        ],
+        "bs": [
+          "može biti"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-punto-de-vista",
+    "es-v-en-parte",
+    "es-v-al-contrario",
+    "es-v-depende",
+    "es-v-estar-de-acuerdo"
+  ],
+  "sentences": [
+    {
+      "t": "Estoy de acuerdo contigo hasta cierto punto.",
+      "translations": {
+        "en": [
+          "I agree with you up to a point."
+        ],
+        "de": [
+          "Ich stimme dir bis zu einem gewissen Grad zu."
+        ],
+        "tr": [
+          "Sana bir dereceye kadar katılıyorum."
+        ],
+        "bs": [
+          "Donekle se slažem s tobom."
+        ]
+      },
+      "focus": "hasta cierto punto"
+    },
+    {
+      "t": "Respeto tu opinión, pero yo no lo veo así.",
+      "translations": {
+        "en": [
+          "I respect your opinion, but I don’t see it that way.",
+          "I respect your opinion, but I don't see it that way."
+        ],
+        "de": [
+          "Ich respektiere deine Meinung, aber ich sehe das anders."
+        ],
+        "tr": [
+          "Fikrine saygı duyuyorum ama ben öyle düşünmüyorum."
+        ],
+        "bs": [
+          "Poštujem tvoje mišljenje, ali ja to ne vidim tako."
+        ]
+      },
+      "focus": "no lo veo así"
+    },
+    {
+      "t": "Puede ser, pero no creo que sea tan sencillo.",
+      "translations": {
+        "en": [
+          "Maybe, but I don’t think it’s that simple.",
+          "Maybe, but I don't think it's that simple."
+        ],
+        "de": [
+          "Kann sein, aber ich glaube nicht, dass es so einfach ist."
+        ],
+        "tr": [
+          "Olabilir ama o kadar basit olduğunu sanmıyorum."
+        ],
+        "bs": [
+          "Može biti, ali ne mislim da je tako jednostavno."
+        ]
+      },
+      "focus": "Puede ser"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "—Creo que todos los museos deberían ser gratis. (You partly agree.) —…",
+      "options": [
+        "Hasta cierto punto, sí, pero alguien tiene que pagar el mantenimiento.",
+        "¡Ni hablar! Es una idea absurda.",
+        "Sí, tienes toda la razón."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "—Los jóvenes de hoy no leen nada. —Yo no lo veo ___ . De hecho, mi sobrina lee muchísimo.",
+      "options": [
+        "así",
+        "bien",
+        "claro"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A friend says that it’s better to live in a big city. Disagree politely.",
+        "de": "Ein Freund sagt, eine Großstadt ist besser. Widersprich höflich.",
+        "tr": "Bir arkadaşınız büyük şehirde yaşamanın daha iyi olduğunu söylüyor. Kibarca karşı çıkın.",
+        "bs": "Prijatelj kaže da je bolje živjeti u velikom gradu. Pristojno se ne složite."
+      },
+      "turns": [
+        {
+          "speaker": "Amigo",
+          "t": "Para mí, vivir en una ciudad grande es lo mejor: hay de todo.",
+          "translations": {
+            "en": "For me, living in a big city is the best: there’s everything.",
+            "de": "Für mich ist eine Großstadt das Beste: Es gibt alles.",
+            "tr": "Bence büyük şehirde yaşamak en iyisi: her şey var.",
+            "bs": "Za mene je život u velikom gradu najbolji: ima svega."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Entiendo tu punto de vista, pero no creo que sea lo mejor para todos.",
+          "learner": true,
+          "options": [
+            "Entiendo tu punto de vista, pero no creo que sea lo mejor para todos.",
+            "Entiendo tu punto de vista, pero no creo que es lo mejor para todos.",
+            "No entiendo nada, ni hablar."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Amigo",
+          "t": "¿Por qué? ¿No te gustan los conciertos, los museos…?",
+          "translations": {
+            "en": "Why? Don’t you like concerts, museums…?",
+            "de": "Warum? Magst du keine Konzerte, Museen …?",
+            "tr": "Neden? Konserleri, müzeleri sevmiyor musun?",
+            "bs": "Zašto? Zar ne voliš koncerte, muzeje…?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Sí, pero el ruido y los precios me parecen un problema.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Tu compañera dice: «Aprender idiomas ya no es necesario, porque tenemos traductores en el móvil». Responde: di si estás de acuerdo, en qué sí y en qué no, y da un ejemplo.",
+      "modelAnswer": "Entiendo tu punto de vista: los traductores son muy útiles para viajar. Pero no creo que sustituyan a una persona que habla el idioma. De hecho, cuando hablas con alguien en su lengua, la relación es diferente. Así que estoy de acuerdo solo hasta cierto punto."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Estoy de acuerdo contigo hasta cierto punto."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Respeto tu opinión, pero yo no lo veo así."
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “Maybe, but I don’t think it’s that simple.”",
+        "de": "Übersetze ins Spanische: „Kann sein, aber ich glaube nicht, dass es so einfach ist.“",
+        "tr": "İspanyolcaya çevirin: “Olabilir ama o kadar basit olduğunu sanmıyorum.”",
+        "bs": "Prevedite na španski: „Može biti, ali ne mislim da je tako jednostavno.“"
+      },
+      "answers": [
+        "Puede ser, pero no creo que sea tan sencillo."
+      ]
+    }
+  ]
+}

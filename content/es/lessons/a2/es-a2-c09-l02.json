@@ -1,0 +1,547 @@
+{
+  "id": "es-a2-c09-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "In the kitchen: la sartén, la olla, el bol, el fuego; ingredients: harina, mantequilla, ajo, pimienta, perejil; quantities: una cucharada, una pizca.",
+    "de": "In der Küche: la sartén, la olla, el bol, el fuego; Zutaten: harina, mantequilla, ajo, pimienta, perejil; Mengen: una cucharada, una pizca.",
+    "tr": "Mutfakta: la sartén, la olla, el bol, el fuego; malzemeler: harina, mantequilla, ajo, pimienta, perejil; ölçüler: una cucharada, una pizca.",
+    "bs": "U kuhinji: la sartén, la olla, el bol, el fuego; sastojci: harina, mantequilla, ajo, pimienta, perejil; količine: una cucharada, una pizca."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-sarten",
+      "t": "sartén",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las sartenes",
+      "translations": {
+        "en": [
+          "frying pan"
+        ],
+        "de": [
+          "die Pfanne",
+          "Pfanne"
+        ],
+        "tr": [
+          "tava"
+        ],
+        "bs": [
+          "tava",
+          "tiganj"
+        ]
+      },
+      "notes": {
+        "en": "Feminine in Spain (la sartén); in parts of Latin America also el sartén.",
+        "de": "In Spanien feminin; in Teilen Lateinamerikas auch el sartén.",
+        "tr": "İspanya’da dişil; Latin Amerika’nın bazı yerlerinde el sartén.",
+        "bs": "U Španiji ženskog roda; u dijelovima Latinske Amerike i el sartén."
+      }
+    },
+    {
+      "id": "es-v-olla",
+      "t": "olla",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las ollas",
+      "translations": {
+        "en": [
+          "pot",
+          "saucepan"
+        ],
+        "de": [
+          "der Topf",
+          "Topf"
+        ],
+        "tr": [
+          "tencere"
+        ],
+        "bs": [
+          "lonac"
+        ]
+      }
+    },
+    {
+      "id": "es-v-bol",
+      "t": "bol",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los boles",
+      "translations": {
+        "en": [
+          "bowl"
+        ],
+        "de": [
+          "die Schüssel",
+          "Schüssel"
+        ],
+        "tr": [
+          "kâse",
+          "karıştırma kabı"
+        ],
+        "bs": [
+          "zdjela",
+          "činija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-fuego",
+      "t": "fuego",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los fuegos",
+      "translations": {
+        "en": [
+          "fire",
+          "heat (cooker)"
+        ],
+        "de": [
+          "das Feuer",
+          "Feuer",
+          "die Hitze",
+          "Hitze"
+        ],
+        "tr": [
+          "ateş"
+        ],
+        "bs": [
+          "vatra"
+        ]
+      },
+      "example": {
+        "t": "a fuego lento",
+        "translations": {
+          "en": "over a low heat",
+          "de": "bei schwacher Hitze",
+          "tr": "kısık ateşte",
+          "bs": "na laganoj vatri"
+        }
+      }
+    },
+    {
+      "id": "es-v-harina",
+      "t": "harina",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las harinas",
+      "translations": {
+        "en": [
+          "flour"
+        ],
+        "de": [
+          "das Mehl",
+          "Mehl"
+        ],
+        "tr": [
+          "un"
+        ],
+        "bs": [
+          "brašno"
+        ]
+      }
+    },
+    {
+      "id": "es-v-mantequilla",
+      "t": "mantequilla",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "butter"
+        ],
+        "de": [
+          "die Butter",
+          "Butter"
+        ],
+        "tr": [
+          "tereyağı"
+        ],
+        "bs": [
+          "maslac",
+          "puter"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ajo",
+      "t": "ajo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los ajos",
+      "translations": {
+        "en": [
+          "garlic"
+        ],
+        "de": [
+          "der Knoblauch",
+          "Knoblauch"
+        ],
+        "tr": [
+          "sarımsak"
+        ],
+        "bs": [
+          "bijeli luk"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pimienta",
+      "t": "pimienta",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "pepper (spice)"
+        ],
+        "de": [
+          "der Pfeffer",
+          "Pfeffer"
+        ],
+        "tr": [
+          "karabiber"
+        ],
+        "bs": [
+          "biber (začin)"
+        ]
+      },
+      "notes": {
+        "en": "pimienta = black pepper; pimiento = pepper (vegetable).",
+        "de": "pimienta = Pfeffer; pimiento = Paprika.",
+        "tr": "pimienta = karabiber; pimiento = biber (sebze).",
+        "bs": "pimienta = biber (začin); pimiento = paprika."
+      }
+    },
+    {
+      "id": "es-v-pimiento",
+      "t": "pimiento",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los pimientos",
+      "translations": {
+        "en": [
+          "pepper (vegetable)"
+        ],
+        "de": [
+          "die Paprika(schote)",
+          "Paprika(schote)"
+        ],
+        "tr": [
+          "biber (sebze)"
+        ],
+        "bs": [
+          "paprika"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cucharada",
+      "t": "cucharada",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las cucharadas",
+      "translations": {
+        "en": [
+          "spoonful",
+          "tablespoon"
+        ],
+        "de": [
+          "der Esslöffel (voll)",
+          "Esslöffel (voll)"
+        ],
+        "tr": [
+          "yemek kaşığı (ölçü)"
+        ],
+        "bs": [
+          "kašika (mjera)"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pizca",
+      "t": "pizca",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las pizcas",
+      "translations": {
+        "en": [
+          "pinch"
+        ],
+        "de": [
+          "die Prise",
+          "Prise"
+        ],
+        "tr": [
+          "tutam"
+        ],
+        "bs": [
+          "prstohvat",
+          "malo"
+        ]
+      },
+      "example": {
+        "t": "una pizca de sal",
+        "translations": {
+          "en": "a pinch of salt",
+          "de": "eine Prise Salz",
+          "tr": "bir tutam tuz",
+          "bs": "prstohvat soli"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-aceite",
+    "es-v-sal",
+    "es-v-azucar",
+    "es-v-horno",
+    "es-v-cuchara"
+  ],
+  "sentences": [
+    {
+      "t": "Necesito una sartén grande.",
+      "translations": {
+        "en": [
+          "I need a big frying pan."
+        ],
+        "de": [
+          "Ich brauche eine große Pfanne."
+        ],
+        "tr": [
+          "Büyük bir tavaya ihtiyacım var."
+        ],
+        "bs": [
+          "Trebam veliku tavu."
+        ]
+      },
+      "focus": "sartén"
+    },
+    {
+      "t": "Pongo la olla con agua en el fuego.",
+      "translations": {
+        "en": [
+          "I put the pot of water on the heat."
+        ],
+        "de": [
+          "Ich stelle den Topf mit Wasser auf den Herd."
+        ],
+        "tr": [
+          "Su dolu tencereyi ateşe koyuyorum."
+        ],
+        "bs": [
+          "Stavljam lonac s vodom na vatru."
+        ]
+      },
+      "focus": "olla"
+    },
+    {
+      "t": "La harina está en el armario de arriba.",
+      "translations": {
+        "en": [
+          "The flour is in the top cupboard."
+        ],
+        "de": [
+          "Das Mehl ist im oberen Schrank."
+        ],
+        "tr": [
+          "Un üstteki dolapta."
+        ],
+        "bs": [
+          "Brašno je u gornjem ormariću."
+        ]
+      },
+      "focus": "harina"
+    },
+    {
+      "t": "Esta receta lleva mantequilla y dos dientes de ajo.",
+      "translations": {
+        "en": [
+          "This recipe has butter and two cloves of garlic."
+        ],
+        "de": [
+          "Dieses Rezept enthält Butter und zwei Knoblauchzehen."
+        ],
+        "tr": [
+          "Bu tarifte tereyağı ve iki diş sarımsak var."
+        ],
+        "bs": [
+          "Ovaj recept ima maslac i dva čena bijelog luka."
+        ]
+      },
+      "focus": "lleva"
+    },
+    {
+      "t": "Me gustan los pimientos rojos asados.",
+      "translations": {
+        "en": [
+          "I like roasted red peppers."
+        ],
+        "de": [
+          "Ich mag geröstete rote Paprika."
+        ],
+        "tr": [
+          "Közlenmiş kırmızı biberi severim."
+        ],
+        "bs": [
+          "Volim pečene crvene paprike."
+        ]
+      },
+      "focus": "pimientos"
+    },
+    {
+      "t": "Añade una cucharada de aceite y una pizca de pimienta.",
+      "translations": {
+        "en": [
+          "Add a tablespoon of oil and a pinch of pepper."
+        ],
+        "de": [
+          "Gib einen Esslöffel Öl und eine Prise Pfeffer dazu."
+        ],
+        "tr": [
+          "Bir yemek kaşığı yağ ve bir tutam karabiber ekle."
+        ],
+        "bs": [
+          "Dodaj kašiku ulja i prstohvat bibera."
+        ]
+      },
+      "focus": "cucharada",
+      "register": "informal"
+    }
+  ],
+  "culturalNote": {
+    "en": "In Spanish recipes, llevar often means “to contain”: ¿Qué lleva la paella? = What goes into paella?",
+    "de": "In spanischen Rezepten bedeutet llevar oft „enthalten“: ¿Qué lleva la paella?",
+    "tr": "İspanyolca tariflerde llevar genellikle “içermek” demektir: ¿Qué lleva la paella?",
+    "bs": "U španskim receptima llevar često znači „sadržavati“: ¿Qué lleva la paella?"
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ sartén",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "sartén (frying pan) is feminine.",
+        "de": "sartén (die Pfanne) ist feminin.",
+        "tr": "sartén (tava) dişil bir isimdir.",
+        "bs": "sartén (tava) je ženskog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "la sartén",
+      "options": [
+        "🍳",
+        "🥣",
+        "🔥"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "el ajo",
+      "options": [
+        "🧄",
+        "🧅",
+        "🫑"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "olla",
+          "right": "recipiente para hacer sopa o hervir agua"
+        },
+        {
+          "left": "sartén",
+          "right": "recipiente para freír"
+        },
+        {
+          "left": "bol",
+          "right": "recipiente para mezclar o batir"
+        },
+        {
+          "left": "horno",
+          "right": "aparato para hacer pasteles y asar"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her kelimeyi tanımıyla eşleştirin.",
+        "bs": "Povežite riječ s definicijom."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Para la tortilla, echa una ___ de sal.",
+      "options": [
+        "pizca",
+        "olla",
+        "sartén"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": "“¿Qué lleva la sopa?” = ?",
+      "options": [
+        "¿Qué ingredientes tiene la sopa?",
+        "¿Quién lleva la sopa?",
+        "¿Dónde está la sopa?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I put the pot of water on the heat.”",
+        "de": "Ordne: „Ich stelle den Topf mit Wasser auf den Herd.“",
+        "tr": "Sıralayın: “Su dolu tencereyi ateşe koyuyorum.”",
+        "bs": "Poredajte: „Stavljam lonac s vodom na vatru.“"
+      },
+      "items": [
+        "Pongo",
+        "la",
+        "olla",
+        "con",
+        "agua",
+        "en",
+        "el",
+        "fuego."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “Add a tablespoon of oil and a pinch of pepper.”",
+        "de": "Übersetze ins Spanische: „Gib einen Esslöffel Öl und eine Prise Pfeffer dazu.“",
+        "tr": "İspanyolcaya çevirin: “Bir yemek kaşığı yağ ve bir tutam karabiber ekle.”",
+        "bs": "Prevedite na španski: „Dodaj kašiku ulja i prstohvat bibera.“"
+      },
+      "answers": [
+        "Añade una cucharada de aceite y una pizca de pimienta."
+      ]
+    }
+  ]
+}

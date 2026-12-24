@@ -1,0 +1,235 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const MT = 'Match. // Ordne zu. // Eşleştirin. // Povežite.';
+const A4 = 'Debate en un programa de radio ficticio, «Pensar en voz alta» (programa ficticio). Participan dos profesores de filosofía (personajes ficticios). — Moderadora: Imaginen un tranvía sin frenos que va directo hacia cinco personas. Ustedes están junto a una palanca: si la accionan, el tranvía se desvía hacia otra vía, donde hay una sola persona. ¿La accionarían? Profesor Ruiz: Yo sí. Desde un punto de vista utilitarista, lo correcto es la acción que produce el menor daño posible. Cinco vidas valen más que una. Si no hiciera nada, sería tan responsable como si hubiera actuado. Profesora Lema: Ahí discrepo. No es lo mismo dejar morir que matar. Si acciono la palanca, soy yo quien causa la muerte de esa persona, que no tenía nada que ver. Hay cosas que no deberían hacerse aunque las consecuencias fueran mejores. Moderadora: ¿Y si, en lugar de una palanca, tuvieran que empujar a una persona desde un puente para detener el tranvía? Profesor Ruiz: Reconozco que la intuición cambia, aunque el cálculo sea el mismo. Profesora Lema: Precisamente: eso demuestra que nuestra moral no es solo una cuenta. De haber sido solo números, nadie dudaría. Moderadora: Muchos dicen que el experimento es artificial. ¿Para qué sirve? Profesora Lema: Sirve para aislar un principio. En la vida real nunca tenemos certezas, pero los coches autónomos, por ejemplo, tendrán que programarse con algún criterio. Profesor Ruiz: En eso coincidimos: conviene pensarlo antes de que la máquina tenga que decidir.';
+
+module.exports = {
+  1: {
+    i: 'Words for reasoning and thought experiments: el supuesto (assumption, hypothetical case), la paradoja, el dilema, el experimento mental, la intuición, contraintuitivo, hipotético, plantear un supuesto, llevar al extremo. Revise: la hipótesis, la premisa, la consecuencia. // Wortschatz für Gedankenexperimente. // Düşünce deneyleri sözcükleri. // Rječnik za misaone eksperimente.',
+    r: 'hipotesis premisa consecuencia absurdo',
+    v: [
+      n('supuesto', 'm', 'supuestos', 'assumption|hypothetical case // die Annahme|der Fall // varsayım // pretpostavka|slučaj', { id: 'supuesto-hipotesis' }),
+      n('paradoja', 'f', 'paradojas', 'paradox // das Paradox // paradoks // paradoks'),
+      aj('paradójico', 'paradójica', 'paradoxical // paradox // paradoksal // paradoksalan', { id: 'paradojico' }),
+      n('dilema', 'm', 'dilemas', 'dilemma // das Dilemma // ikilem // dilema'),
+      v('experimento mental', 'noun', 'thought experiment // das Gedankenexperiment // düşünce deneyi // misaoni eksperiment', { id: 'experimento-mental', g: 'm', pl: 'experimentos mentales' }),
+      n('intuición', 'f', 'intuiciones', 'intuition // die Intuition // sezgi // intuicija', { id: 'intuicion' }),
+      aj('contraintuitivo', 'contraintuitiva', 'counterintuitive // kontraintuitiv // sezgiye aykırı // kontraintuitivan'),
+      aj('hipotético', 'hipotética', 'hypothetical // hypothetisch // varsayımsal // hipotetički', { id: 'hipotetico' }),
+      v('llevar al extremo', 'expression', 'to take to the extreme // auf die Spitze treiben // uç noktaya götürmek // dovesti do krajnosti', { id: 'llevar-al-extremo' }),
+      aj('coherente', 'coherente', 'coherent|consistent // kohärent|stimmig // tutarlı // koherentan|dosljedan'),
+      aj('incoherente', 'incoherente', 'incoherent|inconsistent // widersprüchlich // tutarsız // nekoherentan'),
+    ],
+    s: [
+      s('Partamos de un supuesto: que nadie supiera quién eres.', 'Let’s start from an assumption: that nobody knew who you are. // Gehen wir von einer Annahme aus: dass niemand wüsste, wer du bist. // Bir varsayımdan başlayalım: kimse kim olduğunu bilmeseydi. // Pođimo od pretpostavke: da niko ne zna ko si.', 'supuesto'),
+      s('Es una paradoja: cuanto más sabemos, más conscientes somos de lo que ignoramos.', 'It’s a paradox: the more we know, the more aware we are of what we don’t know. // Es ist ein Paradox: Je mehr wir wissen, desto bewusster ist uns, was wir nicht wissen. // Bu bir paradoks: ne kadar çok bilirsek, bilmediklerimizin o kadar farkına varırız. // To je paradoks: što više znamo, to smo svjesniji onoga što ne znamo.', 'paradoja'),
+      s('Resulta paradójico que la mayor comodidad nos haga más impacientes.', 'It is paradoxical that greater comfort makes us more impatient. // Es ist paradox, dass mehr Komfort uns ungeduldiger macht. // Daha fazla konforun bizi daha sabırsız yapması paradoksal. // Paradoksalno je da nas veća udobnost čini nestrpljivijim.', 'paradójico'),
+      s('Me encuentro ante un dilema: aceptar el trabajo o quedarme cerca de mi familia.', 'I’m facing a dilemma: accept the job or stay near my family. // Ich stehe vor einem Dilemma: den Job annehmen oder bei meiner Familie bleiben. // Bir ikilemle karşı karşıyayım: işi kabul etmek ya da ailemin yanında kalmak. // Pred dilemom sam: prihvatiti posao ili ostati blizu porodice.', 'dilema'),
+      s('Un experimento mental no necesita laboratorio, solo imaginación y rigor.', 'A thought experiment needs no laboratory, only imagination and rigour. // Ein Gedankenexperiment braucht kein Labor, nur Vorstellungskraft und Strenge. // Bir düşünce deneyi laboratuvar gerektirmez, yalnızca hayal gücü ve titizlik ister. // Misaoni eksperiment ne treba laboratoriju, samo maštu i strogost.', 'experimento mental'),
+      s('Mi intuición me dice que algo no encaja.', 'My intuition tells me that something doesn’t fit. // Meine Intuition sagt mir, dass etwas nicht stimmt. // Sezgim bir şeylerin uymadığını söylüyor. // Intuicija mi govori da nešto ne štima.', 'intuición'),
+      s('El resultado es contraintuitivo, pero los datos son sólidos.', 'The result is counterintuitive, but the data are solid. // Das Ergebnis ist kontraintuitiv, aber die Daten sind solide. // Sonuç sezgiye aykırı ama veriler sağlam. // Rezultat je kontraintuitivan, ali podaci su čvrsti.', 'contraintuitivo'),
+      s('Es una situación hipotética; no tiene por qué ocurrir nunca.', 'It’s a hypothetical situation; it need never happen. // Es ist eine hypothetische Situation; sie muss nie eintreten. // Bu varsayımsal bir durum; hiç yaşanması gerekmiyor. // To je hipotetička situacija; ne mora se nikad dogoditi.', 'hipotética'),
+      s('Si llevamos tu argumento al extremo, nadie sería responsable de nada.', 'If we take your argument to the extreme, nobody would be responsible for anything. // Wenn wir dein Argument auf die Spitze treiben, wäre niemand für irgendetwas verantwortlich. // Argümanını uç noktaya götürürsek kimse hiçbir şeyden sorumlu olmaz. // Ako tvoj argument dovedemo do krajnosti, niko ne bi bio odgovoran ni za šta.', 'llevamos tu argumento al extremo'),
+      s('Tu postura es coherente, aunque no la comparta.', 'Your position is consistent, although I don’t share it. // Deine Position ist stimmig, auch wenn ich sie nicht teile. // Tutumun tutarlı, paylaşmasam da. // Tvoj stav je dosljedan, iako ga ne dijelim.', 'coherente'),
+      s('Sería incoherente defender la libertad y prohibir todas las críticas.', 'It would be inconsistent to defend freedom and ban all criticism. // Es wäre widersprüchlich, die Freiheit zu verteidigen und jede Kritik zu verbieten. // Özgürlüğü savunup tüm eleştirileri yasaklamak tutarsız olur. // Bilo bi nedosljedno braniti slobodu i zabraniti svaku kritiku.', 'incoherente'),
+    ],
+    x: [
+      M('definition_matching', [['paradoja', 'idea que parece contradictoria pero puede ser cierta'], ['dilema', 'situación en la que hay que elegir entre dos opciones difíciles'], ['supuesto', 'caso que se imagina para razonar'], ['intuición', 'conocimiento inmediato, sin razonamiento']], { i: MT }),
+      C('antonym_selection', 'Antónimo de «coherente»:', ['incoherente', 'hipotético', 'paradójico'], 0),
+      Z('fill_blank', 'El resultado parece ___: va en contra de lo que esperaríamos.', ['contraintuitivo :: contraintuitivo,coherente,hipotético'], 'The result seems counterintuitive: it goes against what we would expect. // Das Ergebnis scheint kontraintuitiv. // Sonuç sezgiye aykırı görünüyor. // Rezultat se čini kontraintuitivnim.'),
+    ],
+    xa: 'o0 t3 d5 a10',
+  },
+  2: {
+    i: 'Hypotheses at C1: Supongamos que / Pongamos que / Imaginemos que + imperfect subjunctive (unreal) or present subjunctive (possible); mixed conditionals: Si hubiera estudiado medicina, ahora sería médica (past condition, present result); Si no fuera tan tímido, se lo habría dicho (present condition, past result). // Hypothesen und gemischte Bedingungssätze. // Varsayımlar ve karışık koşul cümleleri. // Hipoteze i miješane kondicionalne rečenice.',
+    r: 'supuesto-hipotesis hipotetico',
+    s: [
+      s('Supongamos que tuvieras que vivir mil años: ¿qué harías con tanto tiempo?', 'Suppose you had to live a thousand years: what would you do with so much time? // Angenommen, du müsstest tausend Jahre leben: Was würdest du mit so viel Zeit tun? // Bin yıl yaşamak zorunda olsaydın, bu kadar zamanla ne yapardın? // Pretpostavimo da moraš živjeti hiljadu godina: šta bi radio s tolikim vremenom?', 'Supongamos que tuvieras'),
+      s('Si hubiera estudiado medicina, ahora sería cirujana.', 'If I had studied medicine, I would now be a surgeon. // Hätte ich Medizin studiert, wäre ich jetzt Chirurgin. // Tıp okusaydım şimdi cerrah olurdum. // Da sam studirala medicinu, sada bih bila hirurginja.', 'Si hubiera estudiado'),
+      s('Si no fuera tan tímido, ya se lo habría dicho.', 'If he weren’t so shy, he would already have told her. // Wäre er nicht so schüchtern, hätte er es ihr schon gesagt. // Bu kadar utangaç olmasaydı ona çoktan söylemiş olurdu. // Da nije tako stidljiv, već bi joj rekao.', 'Si no fuera tan tímido'),
+    ],
+    g: gn('es-g-conditional-advanced', 'Introducing hypotheses: Supongamos / Pongamos / Imaginemos que + subjunctive (Supongamos que no hubiera petróleo…); En el supuesto de que + subjunctive (formal). Mixed conditionals: si + pluperfect subjunctive → conditional (past cause, present effect: Si hubiera aceptado aquel trabajo, ahora viviría en Chile); si + imperfect subjunctive → conditional perfect (permanent cause, past effect: Si fuera más organizada, no habría perdido el tren). // Hypothesen; gemischte Bedingungssätze. // Varsayım; karışık koşul. // Hipoteze; miješani kondicional.',
+      [['Pongamos que mañana desapareciera internet: ¿cómo nos comunicaríamos?', 'Let’s say the internet disappeared tomorrow: how would we communicate? // Angenommen, morgen verschwände das Internet: Wie würden wir kommunizieren? // Diyelim ki yarın internet yok oldu: nasıl iletişim kurardık? // Recimo da sutra nestane interneta: kako bismo komunicirali?']]),
+    x: [
+      C('tense_selection', 'Si ___ (aceptar, yo) aquella beca, ahora viviría en Montevideo.', ['hubiera aceptado', 'aceptara', 'habría aceptado'], 0),
+      C('tense_selection', 'Si fuera más prudente, no ___ (decir) aquello ayer.', ['habría dicho', 'diría', 'dijera'], 0),
+      I('sentence_transformation', 'Mixed conditional: “No estudié idiomas. Ahora no trabajo en el extranjero.” → Si … // Gemischter Konditional. // Karışık koşul. // Miješani kondicional.', 'Si hubiera estudiado idiomas, ahora trabajaría en el extranjero.|Si hubiese estudiado idiomas, ahora trabajaría en el extranjero.'),
+    ],
+    xa: 'o0 t1',
+  },
+  3: {
+    i: 'Read an essay on the ship of Theseus: if every plank of a ship is replaced, is it still the same ship? Words: la pieza, la tabla, reemplazar, la identidad personal, conservar, seguir siendo. // Das Schiff des Theseus. // Theseus’un gemisi. // Tezejev brod.',
+    r: 'identidad sustituir experimento-mental paradoja',
+    v: [
+      n('pieza', 'f', 'piezas', 'piece|part // das Teil|Stück // parça // dio|komad'),
+      n('tabla', 'f', 'tablas', 'plank|board // das Brett|die Planke // tahta // daska'),
+      vb('reemplazar', 'reemplazo,reemplaza', 'to replace // ersetzen // yerine koymak // zamijeniti'),
+      v('identidad personal', 'noun', 'personal identity // die personale Identität // kişisel kimlik // lični identitet', { id: 'identidad-personal', g: 'f', pl: '-' }),
+    ],
+    s: [
+      s('Falta una pieza y la máquina no funciona.', 'A part is missing and the machine doesn’t work. // Ein Teil fehlt und die Maschine funktioniert nicht. // Bir parça eksik ve makine çalışmıyor. // Nedostaje dio i mašina ne radi.', 'pieza'),
+      s('Cambiaron todas las tablas del suelo de la casa.', 'They changed all the floorboards of the house. // Sie haben alle Dielen im Haus ausgetauscht. // Evin bütün döşeme tahtalarını değiştirdiler. // Promijenili su sve daske poda u kući.', 'tablas'),
+      s('Han reemplazado el viejo puente por uno de acero.', 'They have replaced the old bridge with a steel one. // Sie haben die alte Brücke durch eine aus Stahl ersetzt. // Eski köprünün yerine çelik bir köprü yaptılar. // Stari most zamijenili su čeličnim.', 'reemplazado'),
+      s('La identidad personal es uno de los grandes temas de la filosofía.', 'Personal identity is one of the great topics of philosophy. // Die personale Identität ist eines der großen Themen der Philosophie. // Kişisel kimlik felsefenin büyük konularından biridir. // Lični identitet jedna je od velikih tema filozofije.', 'identidad personal'),
+    ],
+    rd: rd('Is it still the same ship? // Ist es noch dasselbe Schiff? // Hâlâ aynı gemi mi? // Je li to i dalje isti brod?', 'essay',
+      '¿SIGUE SIENDO EL MISMO BARCO?\nEnsayo escrito para este curso.\n\nCuenta una antigua tradición griega, recogida por Plutarco, que los atenienses conservaron durante mucho tiempo el barco con el que el héroe Teseo había regresado de Creta. Como la madera se pudría, iban sustituyendo las tablas viejas por otras nuevas, de modo que, con el tiempo, quizá no quedara ni una sola pieza original. Los filósofos se preguntaron entonces si aquel barco seguía siendo el barco de Teseo.\n\nLa pregunta parece un juego, pero no lo es. Supongamos que respondemos que no: que, al cambiar todas las piezas, el barco es otro. Entonces tendríamos que decir en qué momento dejó de ser el mismo. ¿Al cambiar la primera tabla? Sería absurdo. ¿Al cambiar la mitad más una? La frontera parece arbitraria. Si, por el contrario, respondemos que sí, que es el mismo barco porque ha conservado su forma y su función, el problema reaparece de otra manera. El filósofo inglés Thomas Hobbes añadió una variante: imaginemos que alguien hubiera guardado todas las tablas viejas y hubiera construido con ellas un segundo barco. ¿Cuál de los dos sería el auténtico?\n\nEl interés del experimento está en que nos obliga a explicitar lo que damos por supuesto. En la vida cotidiana no nos preguntamos si un río es el mismo aunque su agua cambie, ni si un equipo de fútbol es el mismo aunque cambien todos sus jugadores. Pero cuando la pregunta se aplica a las personas, se vuelve inquietante. Las células de nuestro cuerpo se renuevan, nuestros gustos cambian, olvidamos gran parte de lo que vivimos. ¿Qué nos hace ser la misma persona que éramos de niños? Algunos filósofos apuntan a la memoria; otros, a la continuidad del cuerpo; otros, a la narración que hacemos de nosotros mismos.\n\nQuizá la conclusión más prudente sea que la identidad no es una cosa, sino una relación: algo que se mantiene, precisamente, porque cambia de manera continua. Si el barco hubiera permanecido intacto en el puerto, sin reparaciones, hoy no existiría. Lo que lo conservó fue, paradójicamente, que se lo transformara.',
+      null,
+      [
+        q('main_idea', '¿Qué pregunta plantea el experimento del barco de Teseo?', ['Si algo sigue siendo lo mismo cuando se reemplazan todas sus piezas.', 'Cómo se construye un barco.', 'Quién fue Teseo.'], 0),
+        q('specific_information', '¿Qué variante añadió Hobbes?', ['Un segundo barco construido con las tablas viejas.', 'Un barco que se hunde.', 'Un barco sin capitán.'], 0),
+        q('mc_comprehension', '¿Por qué es difícil responder que «el barco es otro»?', ['Porque no sabríamos en qué momento exacto dejó de ser el mismo.', 'Porque los barcos no cambian.', 'Porque Plutarco lo prohibió.'], 0),
+        q('true_false', 'El texto aplica la pregunta también a la identidad de las personas.', TF, 0),
+        q('mc_comprehension', '¿Qué sugiere la última frase del ensayo?', ['Que el cambio fue lo que permitió que el barco se conservara.', 'Que el barco nunca existió.', 'Que habría sido mejor no repararlo.'], 0),
+      ], [['pudrirse', 'to rot // verrotten // çürümek // istrunuti'], ['explicitar', 'to make explicit // explizit machen // açıkça belirtmek // eksplicitno iskazati'], ['inquietante', 'unsettling // beunruhigend // tedirgin edici // uznemirujući']]),
+    x: [
+      W('open_question', 'Answer in 60–90 words: What makes you the same person you were at ten? Memory, body, character, your story about yourself? Use at least one hypothesis with supongamos que. // Was macht dich zur selben Person? // Seni aynı kişi yapan ne? // Šta te čini istom osobom?', 60, 90, 'Creo que lo que me hace ser la misma persona es, sobre todo, la memoria. Supongamos que mañana perdiera todos mis recuerdos: mi cuerpo sería el mismo, pero no sé si yo seguiría siendo yo. Sin embargo, también es cierto que he olvidado casi todo lo que viví a los diez años, y nadie diría que soy otra persona. Quizá lo importante sea la continuidad, no los recuerdos concretos.', ['hypothesis with supongamos que // Hypothese mit supongamos que // supongamos que ile varsayım // hipoteza sa supongamos que', 'clear position // klare Position // net görüş // jasan stav'], { rubric: ['grammar', 'coherence', 'task'] }),
+    ],
+    xa: 'o0 t2',
+  },
+  4: {
+    i: 'Listen to a (fictional) radio debate on the trolley problem. Words: la palanca (lever), accionar, desviar, utilitarista, dejar morir / matar, empujar, el coche autónomo. // Das Trolley-Problem. // Tramvay problemi. // Problem tramvaja.',
+    r: 'tranvia dilema experimento-mental intuicion consecuencia',
+    v: [
+      n('palanca', 'f', 'palancas', 'lever // der Hebel // kol|manivela // poluga'),
+      vb('accionar', 'acciono,acciona', 'to operate|to activate // betätigen // çalıştırmak|devreye sokmak // aktivirati|pokrenuti'),
+      vb('desviar', 'desvío,desvía', 'to divert // umleiten|ablenken // saptırmak|yönünü değiştirmek // skrenuti|preusmjeriti'),
+      aj('utilitarista', 'utilitarista', 'utilitarian // utilitaristisch // faydacı // utilitaristički'),
+      v('coche autónomo', 'noun', 'self-driving car // das autonome Auto // sürücüsüz araba // autonomni automobil', { id: 'coche-autonomo', g: 'm', pl: 'coches autónomos' }),
+    ],
+    s: [
+      s('Basta con bajar la palanca para que la máquina se detenga.', 'You only have to pull the lever down for the machine to stop. // Man muss nur den Hebel herunterdrücken, damit die Maschine anhält. // Makinenin durması için kolu indirmek yeterli. // Dovoljno je spustiti polugu da se mašina zaustavi.', 'palanca'),
+      s('El conductor accionó el freno de emergencia.', 'The driver activated the emergency brake. // Der Fahrer betätigte die Notbremse. // Sürücü acil freni çekti. // Vozač je aktivirao kočnicu za slučaj nužde.', 'accionó'),
+      s('Desviaron el tráfico por la carretera vieja.', 'They diverted the traffic along the old road. // Der Verkehr wurde über die alte Straße umgeleitet. // Trafiği eski yola yönlendirdiler. // Saobraćaj su preusmjerili starim putem.', 'Desviaron'),
+      s('Un enfoque utilitarista mide las acciones por sus consecuencias.', 'A utilitarian approach measures actions by their consequences. // Ein utilitaristischer Ansatz misst Handlungen an ihren Folgen. // Faydacı bir yaklaşım eylemleri sonuçlarına göre ölçer. // Utilitaristički pristup mjeri postupke po njihovim posljedicama.', 'utilitarista'),
+      s('¿Quién es responsable si un coche autónomo tiene un accidente?', 'Who is responsible if a self-driving car has an accident? // Wer ist verantwortlich, wenn ein autonomes Auto einen Unfall hat? // Sürücüsüz bir araba kaza yaparsa kim sorumlu? // Ko je odgovoran ako autonomni automobil izazove nesreću?', 'coche autónomo'),
+    ],
+    x: [
+      C('extended_listening', '¿Qué haría el profesor Ruiz en el primer caso?', ['Accionaría la palanca para salvar a cinco personas.', 'No haría nada.', 'Pararía el tranvía con su cuerpo.'], 0, { a: A4 }),
+      C('extended_listening', '¿En qué distinción se basa la profesora Lema?', ['No es lo mismo dejar morir que matar.', 'Cinco vidas valen más que una.', 'Los tranvías deberían prohibirse.'], 0, { a: A4 }),
+      C('extended_listening', '¿Qué reconoce el profesor Ruiz en el caso del puente?', ['Que la intuición cambia aunque el cálculo sea el mismo.', 'Que empujaría a la persona sin dudar.', 'Que el experimento es inútil.'], 0, { a: A4 }),
+      C('extended_listening', '¿En qué coinciden al final?', ['En que conviene pensar los criterios antes de que las máquinas decidan.', 'En que el utilitarismo es correcto.', 'En que no hay que usar coches.'], 0, { a: A4 }),
+      C('speaker_intention', '¿Qué quiere mostrar la profesora Lema con «De haber sido solo números, nadie dudaría»?', ['Que la moral no se reduce a un cálculo.', 'Que las matemáticas son difíciles.', 'Que el profesor Ruiz se equivoca en las cuentas.'], 0, { a: A4 }),
+    ],
+    xa: 'l0 d3',
+  },
+  5: {
+    i: 'Mood in hypotheses — review: si + imperfect / pluperfect subjunctive; de + infinitive (De haberlo sabido, no habría venido = If I had known); como si + imperfect / pluperfect subjunctive (Habla como si lo supiera todo); a no ser que / salvo que + subjunctive; en caso de que + subjunctive; never present subjunctive after si. // Modus in Hypothesen. // Varsayımlarda kip. // Način u hipotezama.',
+    r: 'supuesto-hipotesis hipotetico',
+    s: [
+      s('De haberlo sabido, no habría venido.', 'Had I known, I wouldn’t have come. // Hätte ich das gewusst, wäre ich nicht gekommen. // Bilseydim gelmezdim. // Da sam to znao, ne bih došao.', 'De haberlo sabido'),
+      s('Me miró como si nunca me hubiera visto.', 'She looked at me as if she had never seen me. // Sie sah mich an, als hätte sie mich nie gesehen. // Bana sanki beni hiç görmemiş gibi baktı. // Pogledala me kao da me nikad nije vidjela.', 'como si nunca me hubiera visto'),
+      s('Iremos andando, a no ser que llueva.', 'We’ll walk, unless it rains. // Wir gehen zu Fuß, es sei denn, es regnet. // Yağmur yağmazsa yürüyerek gideriz. // Ići ćemo pješice, osim ako ne bude kiše.', 'a no ser que llueva'),
+    ],
+    g: gn('es-g-subj-c1-review', 'Review of mood in hypotheses: si + present indicative (real: Si llueve, no salgo); si + imperfect subjunctive (unreal present: Si lloviera…); si + pluperfect subjunctive (unreal past: Si hubiera llovido…). Never *si + present subjunctive. Alternatives: de + infinitive (De ser cierto…, De haberlo sabido…), gerund (Siguiendo así, acabarás agotado), como si + imperfect / pluperfect subjunctive, en caso de que / a no ser que / salvo que / siempre que (condition) + subjunctive. // Modus in Hypothesen: Wiederholung. // Varsayımlarda kip: tekrar. // Način u hipotezama: ponavljanje.',
+      [['De ser cierto lo que dices, tendríamos un problema.', 'If what you say is true, we would have a problem. // Wenn stimmt, was du sagst, hätten wir ein Problem. // Söylediğin doğruysa bir sorunumuz olur. // Ako je tačno to što kažeš, imali bismo problem.']]),
+    x: [
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Si tuviera tiempo, te ayudaría.', 'Si tenga tiempo, te ayudaría.', 'Si tendría tiempo, te ayudaría.'], 0),
+      I('grammar_correction', 'Correct: “Habla como si lo sabe todo.” // Korrigiere. // Düzeltin. // Ispravite.', 'Habla como si lo supiera todo.|Habla como si lo supiese todo.'),
+      I('sentence_transformation', 'Use de + infinitive: “Si lo hubiera sabido antes, te habría avisado.” // Mit de + Infinitiv. // de + mastar ile. // Sa de + infinitiv.', 'De haberlo sabido antes, te habría avisado.'),
+      Z('multiple_blanks', 'Iremos a la playa, a no ser que ___ (hacer) frío. En caso de que ___ (llover), nos quedaremos en casa.', ['haga :: haga,hace,hiciera', 'llueva :: llueva,llueve,lloverá'], 'We’ll go to the beach unless it’s cold. If it rains, we’ll stay home. // Wir gehen an den Strand, es sei denn, es ist kalt. Falls es regnet, bleiben wir zu Hause. // Soğuk olmazsa plaja gideriz. Yağmur yağarsa evde kalırız. // Ići ćemo na plažu, osim ako bude hladno. Ako bude kiše, ostat ćemo kod kuće.'),
+    ],
+    xa: 'o0 t1',
+  },
+  6: {
+    i: 'Dialogue: two engineers at a (fictional) start-up discuss how a self-driving car should decide in an unavoidable accident. Words: el algoritmo, programar, el criterio, atropellar, priorizar, la máquina. // Wie soll ein autonomes Auto entscheiden? // Sürücüsüz araba nasıl karar vermeli? // Kako treba odlučiti autonomni automobil?',
+    r: 'algoritmo coche-autonomo dilema utilitarista priorizar',
+    v: [
+      n('máquina', 'f', 'máquinas', 'machine // die Maschine // makine // mašina', { id: 'maquina' }),
+      vb('atropellar', 'atropello,atropella', 'to run over|to knock down // überfahren // (araçla) çarpmak|ezmek // pregaziti|udariti (vozilom)'),
+    ],
+    s: [
+      s('Las máquinas no tienen intenciones; las tienen quienes las programan.', 'Machines have no intentions; those who program them do. // Maschinen haben keine Absichten; die haben die, die sie programmieren. // Makinelerin niyeti yoktur; onları programlayanların vardır. // Mašine nemaju namjere; imaju ih oni koji ih programiraju.', 'máquinas'),
+      s('Un coche estuvo a punto de atropellar a un ciclista.', 'A car nearly ran over a cyclist. // Ein Auto hätte fast einen Radfahrer überfahren. // Bir araba neredeyse bir bisikletliye çarpıyordu. // Automobil je zamalo udario biciklistu.', 'atropellar'),
+      s('Hay que priorizar la seguridad de los peatones.', 'Pedestrian safety must be prioritised. // Die Sicherheit der Fußgänger muss Vorrang haben. // Yayaların güvenliğine öncelik verilmeli. // Treba dati prioritet sigurnosti pješaka.', 'priorizar'),
+    ],
+    d: dl('What if the car had to choose? // Und wenn das Auto wählen müsste? // Ya araba seçmek zorunda kalsaydı? // A ako bi auto morao birati?', 'Iker and Valeria, engineers at Movilia (fictional company), discuss a design question. (Fictional characters.) // Iker und Valeria, Ingenieure bei Movilia (fiktiv). // Iker ve Valeria, Movilia’da (kurgusal) mühendis. // Iker i Valeria, inženjeri u Moviliji (izmišljeno).', [
+      ['Iker', 'El comité de ética nos pide un criterio: si el coche no pudiera evitar el choque, ¿qué debería priorizar?', 'The ethics committee wants a criterion: if the car couldn’t avoid the crash, what should it prioritise? // Die Ethikkommission will ein Kriterium: Wenn das Auto den Zusammenstoß nicht vermeiden könnte, was sollte es priorisieren? // Etik kurul bir ölçüt istiyor: araba çarpışmayı önleyemeseydi neye öncelik vermeli? // Etički odbor traži kriterij: ako auto ne bi mogao izbjeći sudar, čemu bi trebao dati prioritet?'],
+      ['Valeria', 'Para empezar, no me gusta la pregunta. Plantea el problema como si el coche eligiera entre víctimas, cuando lo que tenemos que hacer es que frene antes.', 'To start with, I don’t like the question. It frames the problem as if the car chose between victims, when what we have to do is make it brake earlier. // Zunächst mag ich die Frage nicht. Sie stellt es so dar, als wählte das Auto zwischen Opfern, dabei müssen wir es früher bremsen lassen. // Öncelikle soruyu sevmiyorum. Sorunu arabanın kurbanlar arasında seçim yapıyormuş gibi sunuyor; oysa yapmamız gereken onu daha erken frenletmek. // Za početak, ne sviđa mi se pitanje. Postavlja problem kao da auto bira između žrtava, a mi treba da ga natjeramo da prije zakoči.'],
+      ['Iker', 'De acuerdo, pero supongamos que, aun frenando, tuviera que desviarse: o atropella a un peatón o choca contra un muro.', 'Agreed, but suppose that, even braking, it had to swerve: either it hits a pedestrian or it crashes into a wall. // Einverstanden, aber angenommen, es müsste trotz Bremsens ausweichen: Entweder überfährt es einen Fußgänger oder es prallt gegen eine Mauer. // Tamam ama diyelim ki fren yapsa bile yön değiştirmesi gerekti: ya bir yayaya çarpacak ya da duvara. // Dobro, ali pretpostavimo da bi, i uz kočenje, morao skrenuti: ili udari pješaka ili se zabije u zid.'],
+      ['Valeria', 'Si me lo hubieras preguntado hace un año, te habría dicho que proteger siempre a quien va fuera del coche. Ahora no lo tengo tan claro.', 'If you had asked me a year ago, I’d have said always protect whoever is outside the car. Now I’m not so sure. // Hättest du mich vor einem Jahr gefragt, hätte ich gesagt: immer die schützen, die außerhalb des Autos sind. Jetzt bin ich mir nicht so sicher. // Bir yıl önce sorsaydın, her zaman arabanın dışındakini korumak derdim. Şimdi o kadar emin değilim. // Da si me pitao prije godinu dana, rekla bih uvijek štititi onoga ko je izvan auta. Sada nisam tako sigurna.'],
+      ['Iker', '¿Por qué?', 'Why? // Warum? // Neden? // Zašto?'],
+      ['Valeria', 'Porque, de ser así, ¿quién compraría un coche que, en caso de duda, sacrifica a sus pasajeros? Es una paradoja: lo más ético podría hacer que menos gente usara coches más seguros.', 'Because, if that were the case, who would buy a car that, when in doubt, sacrifices its passengers? It’s a paradox: the most ethical option might make fewer people use safer cars. // Denn wenn das so wäre, wer würde ein Auto kaufen, das im Zweifel seine Insassen opfert? Es ist ein Paradox: Das Ethischste könnte dazu führen, dass weniger Menschen sicherere Autos nutzen. // Çünkü öyle olsaydı, şüphe durumunda yolcularını feda eden bir arabayı kim alırdı? Bu bir paradoks: en etik olan, daha az insanın daha güvenli arabalar kullanmasına yol açabilir. // Jer, kad bi bilo tako, ko bi kupio auto koji u slučaju sumnje žrtvuje putnike? To je paradoks: najetičnije bi moglo dovesti do toga da manje ljudi koristi sigurnije automobile.'],
+      ['Iker', 'Entonces, propongamos al comité que el criterio sea público y que no dependa del precio del coche. Eso, al menos, sería coherente.', 'Then let’s propose to the committee that the criterion be public and not depend on the car’s price. That, at least, would be consistent. // Dann schlagen wir der Kommission vor, dass das Kriterium öffentlich ist und nicht vom Preis des Autos abhängt. Das wäre wenigstens stimmig. // O zaman kurula ölçütün kamuya açık olmasını ve arabanın fiyatına bağlı olmamasını önerelim. Bu en azından tutarlı olur. // Onda predložimo odboru da kriterij bude javan i da ne zavisi od cijene auta. To bi barem bilo dosljedno.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Por qué no le gusta a Valeria la pregunta del comité?', ['Porque presenta el problema como una elección entre víctimas en vez de evitar el choque.', 'Porque no entiende de coches.', 'Porque el comité no existe.'], 0),
+      C('dialogue_comprehension', '¿Qué paradoja menciona Valeria?', ['Un coche que sacrifica a sus pasajeros podría venderse menos, aunque fuera más seguro.', 'Que los coches autónomos son más baratos.', 'Que los peatones conducen mal.'], 0),
+      C('dialogue_comprehension', '¿Qué proponen al final?', ['Un criterio público que no dependa del precio del coche.', 'No fabricar coches autónomos.', 'Dejar que cada cliente elija.'], 0),
+      C('mc_comprehension', '«Si me lo hubieras preguntado hace un año, te habría dicho…» expresa…', ['una situación pasada no real.', 'una condición posible en el futuro.', 'una orden.'], 0),
+    ],
+    xa: 'd0 r1',
+  },
+  7: {
+    i: 'Culture: utopias in Spanish. The word utopia comes from Thomas More (1516); in the Spanish-speaking world it inspired projects and debates, from the hospital-towns founded by Vasco de Quiroga in 16th-century Michoacán (Mexico), inspired by More, to literary utopias and dystopias. Words: la utopía, la distopía, utópico, la armonía, la ciudad ideal. // Utopien. // Ütopyalar. // Utopije.',
+    r: 'idealizar',
+    v: [
+      n('utopía', 'f', 'utopías', 'utopia // die Utopie // ütopya // utopija', { id: 'utopia' }),
+      n('distopía', 'f', 'distopías', 'dystopia // die Dystopie // distopya // distopija', { id: 'distopia' }),
+      aj('utópico', 'utópica', 'utopian // utopisch // ütopik // utopijski', { id: 'utopico' }),
+      n('armonía', 'f', 'armonías', 'harmony // die Harmonie // uyum // harmonija', { id: 'armonia' }),
+    ],
+    s: [
+      s('Para algunos, una sociedad sin conflictos es una utopía.', 'For some, a society without conflicts is a utopia. // Für manche ist eine Gesellschaft ohne Konflikte eine Utopie. // Bazılarına göre çatışmasız bir toplum ütopyadır. // Za neke je društvo bez sukoba utopija.', 'utopía'),
+      s('La novela describe una distopía en la que todo está vigilado.', 'The novel describes a dystopia in which everything is monitored. // Der Roman beschreibt eine Dystopie, in der alles überwacht wird. // Roman her şeyin gözetlendiği bir distopyayı anlatıyor. // Roman opisuje distopiju u kojoj je sve pod nadzorom.', 'distopía'),
+      s('Su plan parece utópico, pero algunas ideas son aprovechables.', 'His plan seems utopian, but some ideas are usable. // Sein Plan wirkt utopisch, aber einige Ideen sind brauchbar. // Planı ütopik görünüyor ama bazı fikirler kullanılabilir. // Njegov plan djeluje utopijski, ali neke ideje su upotrebljive.', 'utópico'),
+      s('Los vecinos vivían en armonía con el entorno.', 'The residents lived in harmony with their surroundings. // Die Bewohner lebten im Einklang mit ihrer Umgebung. // Sakinler çevreyle uyum içinde yaşıyordu. // Stanovnici su živjeli u harmoniji s okolinom.', 'armonía'),
+    ],
+    c: 'The word “utopia” was coined by Thomas More in his book Utopia (1516), from Greek roots meaning “no place” (and, by a pun, “good place”). In the Spanish-speaking world the idea had practical echoes: in the 16th century, Vasco de Quiroga, a judge and later bishop in Michoacán (Mexico), founded hospital-towns for Indigenous communities that were inspired by More’s book; historians debate how far they matched the ideal. Later, utopian and dystopian themes appear in Spanish and Latin American literature, essays and film, often as a way of criticising the present. Today “utopía” is also used in everyday Spanish for any goal that seems unattainable (“Eso es una utopía”), while “distopía” is common in discussions about technology and surveillance. // Utopien in der spanischsprachigen Welt. // İspanyolca konuşulan dünyada ütopyalar. // Utopije u španskom govornom svijetu.',
+    x: [
+      C('mc_comprehension', '¿Quién acuñó la palabra «utopía»?', ['Tomás Moro (Thomas More), en 1516.', 'Vasco de Quiroga.', 'Platón, en Atenas.'], 0),
+      C('mc_comprehension', 'En el uso cotidiano, «Eso es una utopía» significa…', ['que el objetivo parece inalcanzable.', 'que algo es peligroso.', 'que algo es muy antiguo.'], 0),
+      W('short_message', 'Describe your ideal city in 50–70 words. Use the conditional and at least one relative clause. // Beschreibe deine ideale Stadt. // İdeal şehrinizi anlatın. // Opišite svoj idealni grad.', 50, 70, 'Mi ciudad ideal sería pequeña, con barrios en los que todo estuviera a quince minutos a pie. Habría muchos árboles, bibliotecas abiertas hasta tarde y un transporte público que funcionara de verdad. Las calles, que serían de los peatones, estarían llenas de gente de todas las edades. Quizá sea una utopía, pero no me parece imposible.', ['conditional // Konditional // şart kipi // kondicional', 'relative clause // Relativsatz // ilgi cümlesi // relativna rečenica'], { rubric: ['grammar', 'vocabulary', 'task'] }),
+    ],
+    xa: 'o0 t1',
+  },
+  8: {
+    i: 'Speaking: discuss a dilemma. Take a position, imagine yourself in someone else’s place and evaluate consequences: Yo, en su lugar, …; Si yo estuviera en esa situación, …; Habría que ver si…; Lo que está en juego es…; Por un lado…, por otro…; Me inclino por… Words: estar en juego, ponerse en el lugar de alguien, inclinarse por. // Ein Dilemma diskutieren. // Bir ikilemi tartışmak. // Raspravljati o dilemi.',
+    r: 'dilema supuesto-hipotesis intuicion',
+    v: [
+      v('estar en juego', 'expression', 'to be at stake // auf dem Spiel stehen // tehlikede olmak|söz konusu olmak // biti u pitanju', { id: 'estar-en-juego' }),
+      v('ponerse en el lugar de', 'expression', 'to put oneself in someone’s shoes // sich in jemandes Lage versetzen // birinin yerine koymak (kendini) // staviti se u nečiju kožu', { id: 'ponerse-en-el-lugar-de' }),
+      v('inclinarse por', 'verb', 'to lean towards|to favour // zu etwas neigen // … -e eğilim göstermek // prikloniti se', { id: 'inclinarse-por' }),
+    ],
+    s: [
+      s('Lo que está en juego es la confianza de los clientes.', 'What’s at stake is customer trust. // Was auf dem Spiel steht, ist das Vertrauen der Kunden. // Söz konusu olan müşterilerin güveni. // U pitanju je povjerenje klijenata.', 'está en juego'),
+      s('Intenta ponerte en el lugar de tu hermano.', 'Try to put yourself in your brother’s shoes. // Versuch, dich in die Lage deines Bruders zu versetzen. // Kendini kardeşinin yerine koymaya çalış. // Pokušaj se staviti u kožu svog brata.', 'ponerte en el lugar de'),
+      s('Después de pensarlo mucho, me inclino por la segunda opción.', 'After thinking about it a lot, I lean towards the second option. // Nach langem Überlegen neige ich zur zweiten Option. // Uzun uzun düşündükten sonra ikinci seçeneğe eğilimliyim. // Nakon dugog razmišljanja, priklanjam se drugoj opciji.', 'me inclino por'),
+    ],
+    x: [
+      R('guided_conversation', 'A friend has found a wallet with 300 euros and an ID card. Nobody saw it. Discuss what she should do, consider her position and the owner’s. // Diskutiert ein Dilemma. // Bir ikilemi tartışın. // Razgovarajte o dilemi.', [
+        ['Amiga', 'He encontrado una cartera con trescientos euros y el carné de identidad. Nadie me ha visto. ¿Tú qué harías?', 'I found a wallet with 300 euros and an ID card. Nobody saw me. What would you do? // Ich habe eine Geldbörse mit 300 Euro und Ausweis gefunden. Niemand hat mich gesehen. Was würdest du tun? // İçinde üç yüz avro ve kimlik kartı olan bir cüzdan buldum. Kimse beni görmedi. Sen ne yapardın? // Našla sam novčanik s tristo eura i ličnom kartom. Niko me nije vidio. Šta bi ti uradila?'],
+        ['Tú', 'Yo, en tu lugar, la devolvería. Ponte en el lugar de la persona que la ha perdido.', true],
+        ['Amiga', 'Ya, pero ando muy mal de dinero este mes…', 'Yes, but I’m very short of money this month… // Ja, aber ich bin diesen Monat sehr knapp bei Kasse… // Evet ama bu ay çok parasızım… // Da, ali ovaj mjesec mi baš fali novca…'],
+        ['Tú', 'Lo entiendo, pero lo que está en juego es más que el dinero. Si fuera tuya, te gustaría recuperarla.', true],
+      ]),
+      P('answer_spoken_question', { q: 'Answer orally (1 minute): “Si pudieras saber la fecha exacta de tu muerte, ¿querrías saberla?” Give reasons for and against and say which you lean towards. // Antworte mündlich. // Sözlü cevap verin. // Odgovorite usmeno.', m: 'Es una pregunta difícil. Por un lado, saberlo me permitiría organizar mi vida y no perder el tiempo. Por otro, creo que viviría con miedo y contaría los días. Después de pensarlo, me inclino por no saberlo: prefiero vivir como si tuviera mucho tiempo por delante.' }),
+    ],
+    xa: 'r0 r1',
+  },
+  9: {
+    i: 'Writing: respond to a thought experiment, the “experience machine”: a machine could give you, for the rest of your life, any experiences you wanted, and you would believe they were real. Would you connect? Present the experiment, argue with hypotheses and mixed conditionals, consider an objection and conclude. // Auf ein Gedankenexperiment antworten. // Bir düşünce deneyine yanıt vermek. // Odgovoriti na misaoni eksperiment.',
+    r: 'experimento-mental maquina supuesto-hipotesis hedonismo placer coherente',
+    s: [
+      s('Si me conectara a esa máquina, no sabría que lo que vivo no es real.', 'If I connected to that machine, I wouldn’t know that what I live isn’t real. // Würde ich mich an diese Maschine anschließen, wüsste ich nicht, dass das Erlebte nicht real ist. // O makineye bağlansaydım, yaşadıklarımın gerçek olmadığını bilmezdim. // Kad bih se priključio na tu mašinu, ne bih znao da ono što doživljavam nije stvarno.', 'Si me conectara'),
+    ],
+    x: [
+      W('argument', 'Write a response (220–260 words) to the experience machine thought experiment. Present it, take a position, use at least two hypotheses (supongamos que, si + subjunctive, de + infinitive), discuss one objection and conclude. // Schreibe eine Stellungnahme. // Bir yanıt yazın. // Napišite odgovor.', 220, 260, 'LA MÁQUINA DE EXPERIENCIAS\n\nImaginemos una máquina capaz de proporcionarnos, durante el resto de nuestra vida, todas las experiencias que deseemos: escribir una gran novela, tener amigos fieles, viajar por el mundo. Mientras estuviéramos conectados, creeríamos que todo es real. ¿Nos conectaríamos?\n\nA primera vista, la oferta es tentadora. Si lo único que importara fuera sentir placer o satisfacción, no habría ninguna razón para rechazarla. Sin embargo, sospecho que la mayoría de las personas no aceptaría, y creo que esa resistencia dice algo importante.\n\nEn primer lugar, no solo queremos sentir que hacemos cosas: queremos hacerlas de verdad. De haber escrito una novela en la máquina, el mérito sería de quien la programó. En segundo lugar, queremos relacionarnos con personas reales, no con imágenes que nos dan la razón. Supongamos que mis amigos de la máquina fueran perfectos: precisamente por eso no serían amigos, porque nunca me sorprenderían ni me necesitarían.\n\nCabe una objeción: ¿cómo sabemos que la vida que llevamos ahora no es ya una especie de máquina? Es una pregunta interesante, pero no cambia la cuestión de fondo. Aunque no pudiéramos demostrarlo, seguiríamos prefiriendo que nuestra vida fuera real.\n\nEn conclusión, yo no me conectaría. El experimento muestra que valoramos algo más que el placer: el contacto con la realidad, con todas sus imperfecciones. Si eligiera la máquina, ganaría comodidad, pero perdería lo que hace que una vida sea mía.', ['presents the experiment // stellt das Experiment vor // deneyi tanıtır // predstavlja eksperiment', 'two hypotheses // zwei Hypothesen // iki varsayım // dvije hipoteze', 'objection // Einwand // itiraz // prigovor', 'conclusion // Schluss // sonuç // zaključak'], { rubric: ['structure', 'coherence', 'grammar', 'task'] }),
+    ],
+    xa: 'o0',
+  },
+  10: {
+    i: 'Review: reasoning vocabulary, hypotheses and mixed conditionals, mood in hypotheses (si, de + infinitive, como si, a no ser que), utopias and discussing dilemmas. // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('De no ser por la intuición, nunca habría encontrado el error.', 'If it hadn’t been for intuition, I would never have found the mistake. // Ohne Intuition hätte ich den Fehler nie gefunden. // Sezgim olmasaydı hatayı asla bulamazdım. // Da nije bilo intuicije, nikad ne bih pronašao grešku.', 'De no ser por'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      C('tense_selection', 'Si ___ (nacer, yo) en otra época, quizá ahora pensaría de otra manera.', ['hubiera nacido', 'naciera', 'habría nacido'], 0),
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Actúa como si no pasara nada.', 'Actúa como si no pase nada.', 'Actúa como si no pasará nada.'], 0),
+      M('definition_matching', [['estar en juego', 'depender del resultado de algo'], ['utopía', 'proyecto ideal difícil de realizar'], ['contraintuitivo', 'contrario a lo que se espera'], ['priorizar', 'dar más importancia a algo']], { i: MT }),
+    ],
+    xa: 'd0 o0 l0',
+  },
+};

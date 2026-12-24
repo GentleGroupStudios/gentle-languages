@@ -1,0 +1,184 @@
+{
+  "id": "es-g-ellipsis-cohesion",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "sentence-structure",
+  "title": {
+    "en": "Ellipsis and cohesion",
+    "de": "Ellipse und Kohäsion",
+    "tr": "Eksilti ve bağdaşıklık",
+    "bs": "Elipsa i kohezija"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "A cohesive text links sentences without repeating words. Devices: (1) ellipsis: leave out what is understood: Ana estudia Derecho, y su hermano, Medicina (the comma marks the omitted verb); ¿Quién ha llamado? – Tu madre. (2) pronouns and demonstratives: este, ese, aquel; este último / el primero (the latter / the former); lo cual, lo que; (3) anaphoric words of formal style: dicho, tal, el citado, el mencionado (dicho informe, tal propuesta); (4) lexical substitution: synonyms, hypernyms (el Prado → la pinacoteca → el museo) and summarising nouns (este fenómeno, esta medida, dicha situación); (5) connectors. Avoid ambiguity: if two nouns of the same gender come before, use este último or repeat the noun. Spanish drops subject pronouns, so subject reference is also a cohesion device: changing the subject usually requires naming it.",
+    "de": "Kohäsion ohne Wiederholung: Ellipse (mit Komma), Pronomen und Demonstrativa (este último, el primero), formelle Verweiswörter (dicho, tal, el citado), lexikalische Ersetzung (Synonyme, Oberbegriffe, zusammenfassende Nomen), Konnektoren; Mehrdeutigkeit vermeiden.",
+    "tr": "Tekrarsız bağdaşıklık: eksilti (virgülle), zamir ve işaret sözcükleri (este último, el primero), resmî gönderim sözcükleri (dicho, tal, el citado), sözcüksel değiştirme (eş anlamlı, üst kavram, özetleyici ad), bağlaçlar; belirsizlikten kaçının.",
+    "bs": "Kohezija bez ponavljanja: elipsa (sa zarezom), zamjenice i pokazne riječi (este último, el primero), formalne riječi upućivanja (dicho, tal, el citado), leksička zamjena (sinonimi, hiperonimi, sažimajuće imenice), veznici; izbjegavati dvosmislenost."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Ellipsis with a comma",
+        "de": "Ellipse mit Komma",
+        "tr": "Virgüllü eksilti",
+        "bs": "Elipsa sa zarezom"
+      },
+      "body": {
+        "en": "Yo prefiero el mar; ella, la montaña.",
+        "de": "Ausgelassenes Verb.",
+        "tr": "Atlanan fiil.",
+        "bs": "Izostavljeni glagol."
+      },
+      "examples": [
+        {
+          "t": "Mi hermano vive en Lima, y mi hermana, en Quito.",
+          "translations": {
+            "en": "My brother lives in Lima and my sister in Quito.",
+            "de": "Mein Bruder lebt in Lima und meine Schwester in Quito.",
+            "tr": "Erkek kardeşim Lima’da, kız kardeşim de Quito’da yaşıyor.",
+            "bs": "Brat mi živi u Limi, a sestra u Quitu."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The former, the latter",
+        "de": "Ersterer, Letzterer",
+        "tr": "İlki, sonuncusu",
+        "bs": "Prvi, posljednji"
+      },
+      "body": {
+        "en": "Hablé con Marta y con Laura; esta última no sabía nada.",
+        "de": "Verweis.",
+        "tr": "Gönderim.",
+        "bs": "Upućivanje."
+      },
+      "examples": [
+        {
+          "t": "Se reunieron el alcalde y la concejala; esta última presentó el proyecto.",
+          "translations": {
+            "en": "The mayor and the councillor met; the latter presented the project.",
+            "de": "Der Bürgermeister und die Stadträtin trafen sich; Letztere stellte das Projekt vor.",
+            "tr": "Belediye başkanı ve meclis üyesi toplandı; ikincisi projeyi sundu.",
+            "bs": "Sastali su se gradonačelnik i vijećnica; potonja je predstavila projekat."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Summarising nouns",
+        "de": "Zusammenfassende Nomen",
+        "tr": "Özetleyici adlar",
+        "bs": "Sažimajuće imenice"
+      },
+      "body": {
+        "en": "Este fenómeno, dicha medida, tal situación.",
+        "de": "Zusammenfassung.",
+        "tr": "Özet.",
+        "bs": "Sažimanje."
+      },
+      "examples": [
+        {
+          "t": "Muchos jóvenes vuelven a casa de sus padres; este fenómeno tiene varias causas.",
+          "translations": {
+            "en": "Many young people move back in with their parents; this phenomenon has several causes.",
+            "de": "Viele junge Leute ziehen wieder zu ihren Eltern; dieses Phänomen hat mehrere Ursachen.",
+            "tr": "Pek çok genç ailesinin evine dönüyor; bu olgunun birkaç nedeni var.",
+            "bs": "Mnogo mladih se vraća roditeljima; ovaj fenomen ima više uzroka."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "La propuesta fue presentada. La propuesta fue aprobada. La propuesta…",
+      "right": "La propuesta fue presentada y, tras un breve debate, aprobada. Dicha propuesta…",
+      "explanation": {
+        "en": "Avoid repetition.",
+        "de": "Wiederholung vermeiden.",
+        "tr": "Tekrardan kaçının.",
+        "bs": "Izbjegavati ponavljanje."
+      }
+    },
+    {
+      "wrong": "Dicho informe (in a chat message)",
+      "right": "Ese informe",
+      "explanation": {
+        "en": "Dicho is formal.",
+        "de": "Dicho ist formell.",
+        "tr": "Dicho resmîdir.",
+        "bs": "Dicho je formalno."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Se presentaron dos propuestas: la de la alcaldía y la de los vecinos. ___ última fue la más votada, y ___ propuesta se aplicará en otoño.",
+      "translation": {
+        "en": "Two proposals were presented: the council’s and the residents’. The latter got the most votes, and that proposal will be implemented in autumn.",
+        "de": "Zwei Vorschläge wurden vorgelegt. Letzterer erhielt die meisten Stimmen und wird im Herbst umgesetzt.",
+        "tr": "İki öneri sunuldu. Sonuncusu en çok oyu aldı ve sonbaharda uygulanacak.",
+        "bs": "Predstavljena su dva prijedloga. Potonji je dobio najviše glasova i provest će se na jesen."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Esta"
+          ],
+          "options": [
+            "Esta",
+            "Aquella",
+            "Dicha"
+          ]
+        },
+        {
+          "answers": [
+            "dicha"
+          ],
+          "options": [
+            "dicha",
+            "esta última",
+            "la primera"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Use ellipsis: “Marta pidió una ensalada y Jorge pidió una sopa.” → …",
+        "de": "Ellipse verwenden.",
+        "tr": "Eksilti kullanın.",
+        "bs": "Upotrijebite elipsu."
+      },
+      "answers": [
+        "Marta pidió una ensalada, y Jorge, una sopa.",
+        "Marta pidió una ensalada y Jorge, una sopa."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "El número de bibliotecas ha caído un 10 % (datos ficticios). ___ descenso preocupa a los lectores.",
+      "options": [
+        "Este",
+        "Esto",
+        "Aquello"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-nominal-style",
+    "es-g-markers-academic",
+    "es-g-relative-lo-cual",
+    "es-g-demonstratives"
+  ]
+}

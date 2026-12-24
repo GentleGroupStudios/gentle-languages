@@ -1,0 +1,148 @@
+{
+  "id": "es-g-emphatic-structures",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "clauses",
+  "title": {
+    "en": "Emphatic structures: es … quien / lo que … es",
+    "de": "Hervorhebende Strukturen",
+    "tr": "Vurgulu yapılar",
+    "bs": "Naglašene strukture"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "To highlight one element, Spanish uses cleft sentences with ser + relative: Fue Ana quien lo dijo (It was Ana who said it); Es aquí donde nací; Fue en 2010 cuando nos conocimos; Es por eso por lo que no vine. The relative agrees with the highlighted element: person → quien / el que / la que; place → donde; time → cuando; manner → como. Pseudo-clefts start with lo que / lo único que / lo que más: Lo que necesito es tiempo; Lo que más me gusta es leer. The verb ser usually agrees in tense with the main verb (Fue Juan quien llamó) and in number with the noun (Lo que quiero son vacaciones).",
+    "de": "Spaltsätze mit ser + Relativ (Fue Ana quien…; Es aquí donde…) und Sätze mit lo que … es. Relativ passt zum Element; ser passt sich in Zeit und Zahl an.",
+    "tr": "ser + ilgi zamiri ile vurgu (Fue Ana quien…; Es aquí donde…) ve lo que … es yapıları. İlgi zamiri vurgulanan öğeye uyar; ser zaman ve sayıda uyum gösterir.",
+    "bs": "Rascijepljene rečenice sa ser + odnosna riječ (Fue Ana quien…; Es aquí donde…) i lo que … es. Odnosna riječ prati element; ser se slaže u vremenu i broju."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Ser + element + relative",
+        "de": "Ser + Element + Relativ",
+        "tr": "Ser + öğe + ilgi zamiri",
+        "bs": "Ser + element + odnosna riječ"
+      },
+      "body": {
+        "en": "Fue mi hermana quien me lo contó. Es en verano cuando más turistas vienen.",
+        "de": "Personen: quien; Ort: donde; Zeit: cuando.",
+        "tr": "Kişi: quien; yer: donde; zaman: cuando.",
+        "bs": "Osoba: quien; mjesto: donde; vrijeme: cuando."
+      },
+      "examples": [
+        {
+          "t": "Fue en Sevilla donde aprendí a bailar.",
+          "translations": {
+            "en": "It was in Seville that I learnt to dance.",
+            "de": "In Sevilla habe ich tanzen gelernt.",
+            "tr": "Dans etmeyi Sevilla’da öğrendim.",
+            "bs": "U Sevilji sam naučio plesati."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Lo que … es",
+        "de": "Lo que … es",
+        "tr": "Lo que … es",
+        "bs": "Lo que … es"
+      },
+      "body": {
+        "en": "Lo que me preocupa es el precio. Lo que quiero son respuestas (ser agrees with the plural noun).",
+        "de": "Lo que … ist.",
+        "tr": "Lo que … dır.",
+        "bs": "Ono što … je."
+      },
+      "examples": [
+        {
+          "t": "Lo único que te pido es que seas puntual.",
+          "translations": {
+            "en": "The only thing I ask is that you are on time.",
+            "de": "Das Einzige, worum ich dich bitte, ist Pünktlichkeit.",
+            "tr": "Senden tek istediğim dakik olman.",
+            "bs": "Jedino što tražim jest da budeš tačan."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Fue Ana que lo dijo.",
+      "right": "Fue Ana quien lo dijo.|Fue Ana la que lo dijo.",
+      "explanation": {
+        "en": "With people use quien or el/la que, not que alone.",
+        "de": "Bei Personen quien / la que.",
+        "tr": "Kişilerde quien / la que.",
+        "bs": "Za osobe quien / la que."
+      }
+    },
+    {
+      "wrong": "Es por eso que no vine.",
+      "right": "Es por eso por lo que no vine.",
+      "explanation": {
+        "en": "Careful style repeats the preposition: por eso por lo que (the short form is common in speech, especially in America).",
+        "de": "Gepflegter Stil wiederholt die Präposition.",
+        "tr": "Özenli üslupta edat tekrarlanır.",
+        "bs": "Njegovani stil ponavlja prijedlog."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Koja je tačna?"
+      },
+      "options": [
+        "Fue en 2015 cuando nos mudamos.",
+        "Fue en 2015 donde nos mudamos.",
+        "Fue en 2015 quien nos mudamos."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Emphasise the subject: “Mi abuela me enseñó a cocinar.” → Fue …",
+        "de": "Hebe das Subjekt hervor.",
+        "tr": "Özneyi vurgulayın.",
+        "bs": "Naglasite subjekt."
+      },
+      "answers": [
+        "Fue mi abuela quien me enseñó a cocinar.",
+        "Fue mi abuela la que me enseñó a cocinar."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Lo que más me gusta de esta ciudad ___ la gente.",
+      "translation": {
+        "en": "What I like most about this city is the people.",
+        "de": "Was mir an dieser Stadt am besten gefällt, sind die Menschen.",
+        "tr": "Bu şehirde en sevdiğim şey insanları.",
+        "bs": "Ono što mi se najviše sviđa u ovom gradu su ljudi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "es"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-relative-pronouns",
+    "es-g-relative-donde-quien",
+    "es-g-lo-neutral"
+  ]
+}

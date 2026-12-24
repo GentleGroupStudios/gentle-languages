@@ -1,0 +1,545 @@
+{
+  "id": "es-a2-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "School subjects: las matemáticas, la física, la química, la biología, la geografía, la educación física; aprobar / suspender, la nota, el instituto.",
+    "de": "Schulfächer: Mathe, Physik, Chemie, Biologie, Erdkunde, Sport; bestehen / durchfallen, Note, Gymnasium.",
+    "tr": "Okul dersleri: matematik, fizik, kimya, biyoloji, coğrafya, beden eğitimi; geçmek / kalmak, not, lise.",
+    "bs": "Školski predmeti: matematika, fizika, hemija, biologija, geografija, tjelesni; položiti / pasti, ocjena, srednja škola."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-asignatura",
+      "t": "asignatura",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las asignaturas",
+      "translations": {
+        "en": [
+          "subject (school)"
+        ],
+        "de": [
+          "das (Schul)fach",
+          "(Schul)fach"
+        ],
+        "tr": [
+          "ders"
+        ],
+        "bs": [
+          "predmet"
+        ]
+      }
+    },
+    {
+      "id": "es-v-matematicas",
+      "t": "matemáticas",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las matemáticas",
+      "translations": {
+        "en": [
+          "mathematics",
+          "maths"
+        ],
+        "de": [
+          "die Mathematik",
+          "Mathematik"
+        ],
+        "tr": [
+          "matematik"
+        ],
+        "bs": [
+          "matematika"
+        ]
+      },
+      "notes": {
+        "en": "Usually plural: las matemáticas; colloquially las mates.",
+        "de": "Meist Plural; umgangssprachlich las mates.",
+        "tr": "Genellikle çoğul; günlük dilde las mates.",
+        "bs": "Obično množina; razgovorno las mates."
+      }
+    },
+    {
+      "id": "es-v-biologia",
+      "t": "biología",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "biology"
+        ],
+        "de": [
+          "die Biologie",
+          "Biologie"
+        ],
+        "tr": [
+          "biyoloji"
+        ],
+        "bs": [
+          "biologija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-fisica",
+      "t": "física",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "physics"
+        ],
+        "de": [
+          "die Physik",
+          "Physik"
+        ],
+        "tr": [
+          "fizik"
+        ],
+        "bs": [
+          "fizika"
+        ]
+      }
+    },
+    {
+      "id": "es-v-quimica",
+      "t": "química",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "chemistry"
+        ],
+        "de": [
+          "die Chemie",
+          "Chemie"
+        ],
+        "tr": [
+          "kimya"
+        ],
+        "bs": [
+          "hemija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-educacion-fisica",
+      "t": "educación física",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "physical education",
+          "PE"
+        ],
+        "de": [
+          "der Sportunterricht",
+          "Sportunterricht"
+        ],
+        "tr": [
+          "beden eğitimi"
+        ],
+        "bs": [
+          "tjelesni odgoj"
+        ]
+      }
+    },
+    {
+      "id": "es-v-geografia",
+      "t": "geografía",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "geography"
+        ],
+        "de": [
+          "die Erdkunde",
+          "Erdkunde",
+          "die Geografie",
+          "Geografie"
+        ],
+        "tr": [
+          "coğrafya"
+        ],
+        "bs": [
+          "geografija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-suspender",
+      "t": "suspender",
+      "pos": "verb",
+      "forms": {
+        "1sg": "suspendo",
+        "3sg": "suspende"
+      },
+      "translations": {
+        "en": [
+          "to fail (an exam)"
+        ],
+        "de": [
+          "durchfallen",
+          "nicht bestehen"
+        ],
+        "tr": [
+          "(sınavdan) kalmak"
+        ],
+        "bs": [
+          "pasti (ispit)"
+        ]
+      },
+      "notes": {
+        "en": "In Spain: suspender un examen. In much of Latin America: reprobar.",
+        "de": "In Spanien suspender; in Lateinamerika oft reprobar.",
+        "tr": "İspanya’da suspender; Latin Amerika’da çoğu zaman reprobar.",
+        "bs": "U Španiji suspender; u Latinskoj Americi često reprobar."
+      }
+    },
+    {
+      "id": "es-v-nota",
+      "t": "nota",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las notas",
+      "translations": {
+        "en": [
+          "mark",
+          "grade",
+          "note"
+        ],
+        "de": [
+          "die Note",
+          "Note",
+          "die Notiz",
+          "Notiz"
+        ],
+        "tr": [
+          "not"
+        ],
+        "bs": [
+          "ocjena",
+          "bilješka"
+        ]
+      }
+    },
+    {
+      "id": "es-v-instituto",
+      "t": "instituto",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los institutos",
+      "translations": {
+        "en": [
+          "secondary school (Spain)"
+        ],
+        "de": [
+          "das Gymnasium",
+          "Gymnasium",
+          "die weiterführende Schule",
+          "weiterführende Schule"
+        ],
+        "tr": [
+          "lise",
+          "ortaokul (İspanya)"
+        ],
+        "bs": [
+          "srednja škola (Španija)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-colegio",
+    "es-v-clase",
+    "es-v-examen",
+    "es-v-aprobar",
+    "es-v-estudiar"
+  ],
+  "sentences": [
+    {
+      "t": "Mi asignatura favorita era la historia.",
+      "translations": {
+        "en": [
+          "My favourite subject was history."
+        ],
+        "de": [
+          "Mein Lieblingsfach war Geschichte."
+        ],
+        "tr": [
+          "En sevdiğim ders tarihti."
+        ],
+        "bs": [
+          "Moj omiljeni predmet je bila historija."
+        ]
+      },
+      "focus": "asignatura"
+    },
+    {
+      "t": "Las matemáticas nunca fueron mi fuerte.",
+      "translations": {
+        "en": [
+          "Maths was never my strong point."
+        ],
+        "de": [
+          "Mathe war nie meine Stärke."
+        ],
+        "tr": [
+          "Matematik hiçbir zaman güçlü yanım olmadı."
+        ],
+        "bs": [
+          "Matematika mi nikad nije bila jača strana."
+        ]
+      },
+      "focus": "matemáticas"
+    },
+    {
+      "t": "En biología estudiamos las plantas.",
+      "translations": {
+        "en": [
+          "In biology we study plants."
+        ],
+        "de": [
+          "In Biologie lernen wir über Pflanzen."
+        ],
+        "tr": [
+          "Biyolojide bitkileri çalışıyoruz."
+        ],
+        "bs": [
+          "Na biologiji učimo o biljkama."
+        ]
+      },
+      "focus": "biología"
+    },
+    {
+      "t": "Hoy tenemos examen de física y química.",
+      "translations": {
+        "en": [
+          "Today we have a physics and chemistry exam.",
+          "Today we've a physics and chemistry exam."
+        ],
+        "de": [
+          "Heute haben wir eine Prüfung in Physik und Chemie."
+        ],
+        "tr": [
+          "Bugün fizik ve kimya sınavımız var."
+        ],
+        "bs": [
+          "Danas imamo ispit iz fizike i hemije."
+        ]
+      },
+      "focus": "física"
+    },
+    {
+      "t": "En educación física jugamos al voleibol.",
+      "translations": {
+        "en": [
+          "In PE we play volleyball."
+        ],
+        "de": [
+          "Im Sportunterricht spielen wir Volleyball."
+        ],
+        "tr": [
+          "Beden eğitiminde voleybol oynuyoruz."
+        ],
+        "bs": [
+          "Na tjelesnom igramo odbojku."
+        ]
+      },
+      "focus": "educación física"
+    },
+    {
+      "t": "Suspendí geografía, pero aprobé todo lo demás.",
+      "translations": {
+        "en": [
+          "I failed geography, but passed everything else."
+        ],
+        "de": [
+          "Ich bin in Erdkunde durchgefallen, aber habe alles andere bestanden."
+        ],
+        "tr": [
+          "Coğrafyadan kaldım ama geri kalan her şeyi geçtim."
+        ],
+        "bs": [
+          "Pao sam geografiju, ali sam položio sve ostalo."
+        ]
+      },
+      "focus": "Suspendí"
+    },
+    {
+      "t": "¿Qué nota has sacado en el examen?",
+      "translations": {
+        "en": [
+          "What mark did you get in the exam?"
+        ],
+        "de": [
+          "Welche Note hast du in der Prüfung bekommen?"
+        ],
+        "tr": [
+          "Sınavdan kaç aldın?"
+        ],
+        "bs": [
+          "Koju ocjenu si dobio na ispitu?"
+        ]
+      },
+      "focus": "nota",
+      "register": "informal"
+    },
+    {
+      "t": "Mi hermana pequeña empieza el instituto en septiembre.",
+      "translations": {
+        "en": [
+          "My little sister starts secondary school in September."
+        ],
+        "de": [
+          "Meine kleine Schwester kommt im September aufs Gymnasium."
+        ],
+        "tr": [
+          "Küçük kız kardeşim eylülde liseye başlıyor."
+        ],
+        "bs": [
+          "Moja mlađa sestra u septembru počinje srednju školu."
+        ]
+      },
+      "focus": "instituto"
+    }
+  ],
+  "culturalNote": {
+    "en": "In Spain, marks usually go from 0 to 10; 5 is a pass (aprobado). Many other countries use different scales, so don’t compare marks directly.",
+    "de": "In Spanien gehen Noten meist von 0 bis 10; 5 ist bestanden. Andere Länder haben andere Skalen.",
+    "tr": "İspanya’da notlar genellikle 0’dan 10’a kadardır; 5 geçer nottur. Başka ülkelerde farklı ölçekler vardır.",
+    "bs": "U Španiji ocjene obično idu od 0 do 10; 5 je prolazna. Druge zemlje imaju drugačije skale."
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "🧪",
+          "right": "química"
+        },
+        {
+          "left": "🌍",
+          "right": "geografía"
+        },
+        {
+          "left": "🔢",
+          "right": "matemáticas"
+        },
+        {
+          "left": "🌱",
+          "right": "biología"
+        },
+        {
+          "left": "⚽",
+          "right": "educación física"
+        }
+      ],
+      "instruction": {
+        "en": "Match the picture and the subject.",
+        "de": "Ordne Bild und Fach zu.",
+        "tr": "Resmi dersle eşleştirin.",
+        "bs": "Povežite sliku i predmet."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "Opposite of “aprobar”?",
+        "de": "Gegenteil von „aprobar“?",
+        "tr": "“aprobar”ın zıttı?",
+        "bs": "Suprotno od „aprobar“?"
+      },
+      "options": [
+        "suspender",
+        "sacar",
+        "estudiar"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "He sacado un nueve en el examen: ¡es mi mejor ___ !",
+      "options": [
+        "nota",
+        "asignatura",
+        "instituto"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "Spanish for “subject” (at school):",
+        "de": "Spanisch für „Schulfach“:",
+        "tr": "“ders” (okulda) İspanyolcada:",
+        "bs": "Španski za „predmet“ (u školi):"
+      },
+      "answers": [
+        "asignatura",
+        "la asignatura",
+        "materia"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I failed geography, but passed everything else.”",
+        "de": "Ordne: „Ich bin in Erdkunde durchgefallen, aber habe alles andere bestanden.“",
+        "tr": "Sıralayın: “Coğrafyadan kaldım ama geri kalan her şeyi geçtim.”",
+        "bs": "Poredajte: „Pao sam geografiju, ali sam položio sve ostalo.“"
+      },
+      "items": [
+        "Suspendí",
+        "geografía,",
+        "pero",
+        "aprobé",
+        "todo",
+        "lo",
+        "demás."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “Maths was never my strong point.”",
+        "de": "Übersetze ins Spanische: „Mathe war nie meine Stärke.“",
+        "tr": "İspanyolcaya çevirin: “Matematik hiçbir zaman güçlü yanım olmadı.”",
+        "bs": "Prevedite na španski: „Matematika mi nikad nije bila jača strana.“"
+      },
+      "answers": [
+        "Las matemáticas nunca fueron mi fuerte."
+      ]
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "Mi hermana pequeña empieza el instituto en septiembre."
+      ],
+      "audioText": "Mi hermana pequeña empieza el instituto en septiembre."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "es-g-passive-advanced",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "sentence-structure",
+  "title": {
+    "en": "The passive in formal and news texts",
+    "de": "Das Passiv in formellen Texten und Nachrichten",
+    "tr": "Resmî ve haber metinlerinde edilgen",
+    "bs": "Pasiv u formalnim tekstovima i vijestima"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Spanish has three ways of focusing on the action rather than the agent. (1) Ser + participle (agreeing with the subject), with por + agent if needed: typical of news and formal texts, mostly in the indefinido or future (El puente fue inaugurado en 1990; Los resultados serán publicados mañana). (2) Pasiva refleja: se + verb in the 3rd person agreeing with the noun (Se venden pisos; Se han registrado lluvias). It is the most frequent passive in everyday Spanish and normally has no agent. (3) Estar + participle describes the resulting state, not the action (La tienda está cerrada; El contrato ya está firmado). In news, the ser-passive and the pasiva refleja often appear with expressions of source (según, informó). Avoid overusing the ser-passive in speech: it can sound heavy or like a translation.",
+    "de": "ser + Partizip (Vorgang, Nachrichten), se-Passiv (häufigste Form), estar + Partizip (Zustand).",
+    "tr": "ser + ortaç (eylem, haber dili), se’li edilgen (en sık), estar + ortaç (durum).",
+    "bs": "ser + particip (radnja, vijesti), pasiv sa se (najčešći), estar + particip (stanje)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "ser + participle",
+        "de": "ser + Partizip",
+        "tr": "ser + ortaç",
+        "bs": "ser + particip"
+      },
+      "body": {
+        "en": "Action, formal register; participle agrees: fue detenida, fueron rescatados.",
+        "de": "Vorgang, formell.",
+        "tr": "Eylem, resmî.",
+        "bs": "Radnja, formalno."
+      },
+      "examples": [
+        {
+          "t": "El acusado fue detenido el martes por la policía.",
+          "translations": {
+            "en": "The accused was arrested on Tuesday by the police.",
+            "de": "Der Angeklagte wurde am Dienstag von der Polizei festgenommen.",
+            "tr": "Sanık salı günü polis tarafından gözaltına alındı.",
+            "bs": "Optuženi je uhapšen u utorak od strane policije."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Pasiva refleja",
+        "de": "se-Passiv",
+        "tr": "Se’li edilgen",
+        "bs": "Pasiv sa se"
+      },
+      "body": {
+        "en": "se + verb agreeing with the noun; no agent.",
+        "de": "Verb kongruiert.",
+        "tr": "Fiil isimle uyumlu.",
+        "bs": "Glagol se slaže s imenicom."
+      },
+      "examples": [
+        {
+          "t": "Se han detectado varios errores en el informe.",
+          "translations": {
+            "en": "Several errors have been detected in the report.",
+            "de": "Im Bericht wurden mehrere Fehler entdeckt.",
+            "tr": "Raporda birkaç hata tespit edildi.",
+            "bs": "U izvještaju je otkriveno nekoliko grešaka."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "estar + participle",
+        "de": "estar + Partizip",
+        "tr": "estar + ortaç",
+        "bs": "estar + particip"
+      },
+      "body": {
+        "en": "Resulting state.",
+        "de": "Ergebniszustand.",
+        "tr": "Sonuç durumu.",
+        "bs": "Rezultirajuće stanje."
+      },
+      "examples": [
+        {
+          "t": "La carretera está cortada desde ayer.",
+          "translations": {
+            "en": "The road has been closed since yesterday.",
+            "de": "Die Straße ist seit gestern gesperrt.",
+            "tr": "Yol dünden beri kapalı.",
+            "bs": "Put je zatvoren od juče."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Se vende pisos.",
+      "right": "Se venden pisos.",
+      "explanation": {
+        "en": "In the pasiva refleja the verb agrees with the noun.",
+        "de": "Verb kongruiert mit dem Nomen.",
+        "tr": "Fiil isimle uyumlu olmalı.",
+        "bs": "Glagol se slaže s imenicom."
+      }
+    },
+    {
+      "wrong": "La ley fue aprobado.",
+      "right": "La ley fue aprobada.",
+      "explanation": {
+        "en": "The participle agrees with the subject.",
+        "de": "Partizip kongruiert.",
+        "tr": "Ortaç özneye uyar.",
+        "bs": "Particip se slaže sa subjektom."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with the ser-passive: “El ayuntamiento inauguró la biblioteca en 2019.”",
+        "de": "Ins ser-Passiv.",
+        "tr": "ser ile edilgen yapın.",
+        "bs": "Pretvorite u pasiv sa ser."
+      },
+      "answers": [
+        "La biblioteca fue inaugurada por el ayuntamiento en 2019.",
+        "La biblioteca fue inaugurada en 2019 por el ayuntamiento."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence describes a state?",
+        "de": "Welcher Satz beschreibt einen Zustand?",
+        "tr": "Hangi cümle bir durumu anlatıyor?",
+        "bs": "Koja rečenica opisuje stanje?"
+      },
+      "options": [
+        "La puerta está abierta.",
+        "La puerta fue abierta a las ocho.",
+        "Se abrió la puerta a las ocho."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "En la reunión ___ (aprobar, pasiva refleja) los nuevos horarios.",
+      "translation": {
+        "en": "The new timetables were approved at the meeting.",
+        "de": "In der Sitzung wurden die neuen Zeiten beschlossen.",
+        "tr": "Toplantıda yeni saatler onaylandı.",
+        "bs": "Na sastanku su usvojena nova radna vremena."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "se aprobaron"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-passive-ser",
+    "es-g-passive-se",
+    "es-g-impersonal-advanced",
+    "es-g-se-impersonal",
+    "es-g-nominalisation"
+  ]
+}

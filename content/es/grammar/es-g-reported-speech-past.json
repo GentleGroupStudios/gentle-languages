@@ -1,0 +1,201 @@
+{
+  "id": "es-g-reported-speech-past",
+  "targetLanguage": "es",
+  "level": "B1",
+  "category": "sentence-structure",
+  "title": {
+    "en": "Reported speech (2): dijo que … and the tense shift",
+    "de": "Indirekte Rede (2): dijo que … und die Zeitverschiebung",
+    "tr": "Dolaylı anlatım (2): dijo que … ve zaman kayması",
+    "bs": "Indirektni govor (2): dijo que … i pomak vremena"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "When the introducing verb is in the past (dijo, contó, explicó, aseguró), the tenses usually move one step back: present → imperfecto (está → estaba); pretérito perfecto and indefinido → pluscuamperfecto (ha terminado / terminó → había terminado); future → conditional (vendrá → vendría); ir a + infinitive → iba a + infinitive; present subjunctive → imperfect subjunctive (que venga → que viniera). The imperfecto, the pluscuamperfecto and the conditional stay the same. Time and place words change too: hoy → aquel día, ayer → el día anterior, mañana → al día siguiente, aquí → allí. If the information is still true now, the present can stay: Me dijo que es de Bilbao.",
+    "de": "Nach einem Verb in der Vergangenheit verschieben sich die Zeiten: Präsens → imperfecto, perfecto/indefinido → pluscuamperfecto, Futur → Konditional. Zeit- und Ortsangaben ändern sich.",
+    "tr": "Geçmiş zamanlı giriş fiilinden sonra zamanlar bir adım geri kayar; zaman ve yer sözcükleri de değişir.",
+    "bs": "Poslije glagola u prošlosti vremena se pomjeraju za korak unazad; mijenjaju se i riječi za vrijeme i mjesto."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Tense shift",
+        "de": "Zeitverschiebung",
+        "tr": "Zaman kayması",
+        "bs": "Pomak vremena"
+      },
+      "body": {
+        "en": "está → estaba; ha ido / fue → había ido; irá → iría.",
+        "de": "Verschiebung.",
+        "tr": "Kayma.",
+        "bs": "Pomak."
+      },
+      "examples": [
+        {
+          "t": "«He perdido el tren y llegaré tarde». → Dijo que había perdido el tren y que llegaría tarde.",
+          "translations": {
+            "en": "“I’ve missed the train and I’ll be late.” → He said he had missed the train and would be late.",
+            "de": "„Ich habe den Zug verpasst und komme zu spät.“ → Er sagte, er habe den Zug verpasst und werde zu spät kommen.",
+            "tr": "“Treni kaçırdım, geç kalacağım.” → Treni kaçırdığını ve geç kalacağını söyledi.",
+            "bs": "„Propustio sam voz i zakasnit ću.“ → Rekao je da je propustio voz i da će zakasniti."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No change",
+        "de": "Keine Änderung",
+        "tr": "Değişmeyenler",
+        "bs": "Bez promjene"
+      },
+      "body": {
+        "en": "imperfecto, pluscuamperfecto and conditional stay.",
+        "de": "bleiben.",
+        "tr": "aynı kalır.",
+        "bs": "ostaju."
+      },
+      "examples": [
+        {
+          "t": "«Yo vivía en Lima». → Dijo que vivía en Lima.",
+          "translations": {
+            "en": "“I used to live in Lima.” → She said she used to live in Lima.",
+            "de": "„Ich wohnte in Lima.“ → Sie sagte, sie habe in Lima gewohnt.",
+            "tr": "“Lima’da yaşıyordum.” → Lima’da yaşadığını söyledi.",
+            "bs": "„Živjela sam u Limi.“ → Rekla je da je živjela u Limi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Time and place",
+        "de": "Zeit und Ort",
+        "tr": "Zaman ve yer",
+        "bs": "Vrijeme i mjesto"
+      },
+      "body": {
+        "en": "hoy → aquel día; mañana → al día siguiente; aquí → allí; venir → ir.",
+        "de": "Wörter ändern sich.",
+        "tr": "Sözcükler değişir.",
+        "bs": "Riječi se mijenjaju."
+      },
+      "examples": [
+        {
+          "t": "«Mañana vengo aquí». → Dijo que al día siguiente iría allí.",
+          "translations": {
+            "en": "“Tomorrow I’ll come here.” → He said he would go there the next day.",
+            "de": "„Morgen komme ich her.“ → Er sagte, er werde am nächsten Tag dorthin gehen.",
+            "tr": "“Yarın buraya geliyorum.” → Ertesi gün oraya gideceğini söyledi.",
+            "bs": "„Sutra dolazim ovamo.“ → Rekao je da će sutradan otići tamo."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Me dijo que está enfermo ayer.",
+      "right": "Ayer me dijo que estaba enfermo.",
+      "explanation": {
+        "en": "Past introducing verb → imperfecto.",
+        "de": "→ imperfecto.",
+        "tr": "→ imperfecto.",
+        "bs": "→ imperfekt."
+      }
+    },
+    {
+      "wrong": "Prometió que vendrá.",
+      "right": "Prometió que vendría.",
+      "explanation": {
+        "en": "Future → conditional after a past verb.",
+        "de": "Futur → Konditional.",
+        "tr": "Gelecek → şart kipi.",
+        "bs": "Futur → kondicional."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "→ estaba",
+          "items": [
+            "estoy",
+            "está"
+          ]
+        },
+        {
+          "label": "→ había estado",
+          "items": [
+            "he estado",
+            "estuve"
+          ]
+        },
+        {
+          "label": "→ estaría",
+          "items": [
+            "estaré",
+            "estaría"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "What does each form become after “dijo que”?",
+        "de": "Was wird daraus?",
+        "tr": "Neye dönüşür?",
+        "bs": "Šta postaje?"
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "«Mañana voy al médico porque me duele la espalda». → Dijo que al día ___ ___ al médico porque le ___ la espalda.",
+      "translation": {
+        "en": "He said that the next day he was going to the doctor because his back hurt.",
+        "de": "Er sagte, er gehe am nächsten Tag zum Arzt, weil ihm der Rücken wehtue.",
+        "tr": "Ertesi gün sırtı ağrıdığı için doktora gideceğini söyledi.",
+        "bs": "Rekao je da sutradan ide doktoru jer ga boli leđa."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "siguiente"
+          ]
+        },
+        {
+          "answers": [
+            "iba"
+          ]
+        },
+        {
+          "answers": [
+            "dolía"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Nos aseguró que el paquete llegará el lunes pasado.”",
+        "de": "Korrigiere.",
+        "tr": "Düzeltin.",
+        "bs": "Ispravite."
+      },
+      "answers": [
+        "Nos aseguró que el paquete llegaría el lunes.",
+        "Nos aseguró que el paquete llegaría el lunes siguiente."
+      ]
+    }
+  ],
+  "related": [
+    "es-g-reported-speech-present",
+    "es-g-reported-questions-orders",
+    "es-g-pluscuamperfecto",
+    "es-g-conditional-simple"
+  ]
+}

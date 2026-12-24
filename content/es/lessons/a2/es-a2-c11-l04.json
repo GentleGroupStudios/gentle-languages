@@ -1,0 +1,545 @@
+{
+  "id": "es-a2-c11-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Car, bike and scooter: aparcar, el aparcamiento, la gasolinera, el patinete, el carril bici, el casco, la multa, el peatón.",
+    "de": "Auto, Fahrrad und Roller: parken, Parkplatz, Tankstelle, Roller, Radweg, Helm, Strafzettel, Fußgänger.",
+    "tr": "Araba, bisiklet ve scooter: park etmek, otopark, benzin istasyonu, scooter, bisiklet yolu, kask, ceza, yaya.",
+    "bs": "Auto, bicikl i romobil: parkirati, parking, benzinska pumpa, romobil, biciklistička staza, kaciga, kazna, pješak."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-aparcar",
+      "t": "aparcar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "aparco",
+        "3sg": "aparca",
+        "preterite": "aparcó"
+      },
+      "translations": {
+        "en": [
+          "to park"
+        ],
+        "de": [
+          "parken"
+        ],
+        "tr": [
+          "park etmek"
+        ],
+        "bs": [
+          "parkirati"
+        ]
+      },
+      "notes": {
+        "en": "Latin America: estacionar, parquear.",
+        "de": "Lateinamerika: estacionar, parquear.",
+        "tr": "Latin Amerika: estacionar, parquear.",
+        "bs": "Latinska Amerika: estacionar, parquear."
+      }
+    },
+    {
+      "id": "es-v-aparcamiento",
+      "t": "aparcamiento",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los aparcamientos",
+      "translations": {
+        "en": [
+          "car park",
+          "parking space"
+        ],
+        "de": [
+          "der Parkplatz",
+          "Parkplatz",
+          "das Parkhaus",
+          "Parkhaus"
+        ],
+        "tr": [
+          "otopark",
+          "park yeri"
+        ],
+        "bs": [
+          "parking",
+          "parking mjesto"
+        ]
+      },
+      "notes": {
+        "en": "Latin America: estacionamiento, parqueadero.",
+        "de": "Lateinamerika: estacionamiento, parqueadero.",
+        "tr": "Latin Amerika: estacionamiento, parqueadero.",
+        "bs": "Latinska Amerika: estacionamiento, parqueadero."
+      }
+    },
+    {
+      "id": "es-v-gasolina",
+      "t": "gasolina",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "petrol",
+          "gasoline"
+        ],
+        "de": [
+          "das Benzin",
+          "Benzin"
+        ],
+        "tr": [
+          "benzin"
+        ],
+        "bs": [
+          "benzin"
+        ]
+      }
+    },
+    {
+      "id": "es-v-gasolinera",
+      "t": "gasolinera",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las gasolineras",
+      "translations": {
+        "en": [
+          "petrol station"
+        ],
+        "de": [
+          "die Tankstelle",
+          "Tankstelle"
+        ],
+        "tr": [
+          "benzin istasyonu"
+        ],
+        "bs": [
+          "benzinska pumpa"
+        ]
+      }
+    },
+    {
+      "id": "es-v-patinete",
+      "t": "patinete",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los patinetes",
+      "translations": {
+        "en": [
+          "scooter (kick or electric)"
+        ],
+        "de": [
+          "der Roller",
+          "Roller",
+          "der E-Scooter",
+          "E-Scooter"
+        ],
+        "tr": [
+          "scooter",
+          "trotinet"
+        ],
+        "bs": [
+          "romobil"
+        ]
+      },
+      "example": {
+        "t": "un patinete eléctrico",
+        "translations": {
+          "en": "an e-scooter",
+          "de": "ein E-Scooter",
+          "tr": "elektrikli scooter",
+          "bs": "električni romobil"
+        }
+      }
+    },
+    {
+      "id": "es-v-carril-bici",
+      "t": "carril bici",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los carriles bici",
+      "translations": {
+        "en": [
+          "cycle lane"
+        ],
+        "de": [
+          "der Radweg",
+          "Radweg"
+        ],
+        "tr": [
+          "bisiklet yolu"
+        ],
+        "bs": [
+          "biciklistička staza"
+        ]
+      }
+    },
+    {
+      "id": "es-v-casco",
+      "t": "casco",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los cascos",
+      "translations": {
+        "en": [
+          "helmet"
+        ],
+        "de": [
+          "der Helm",
+          "Helm"
+        ],
+        "tr": [
+          "kask"
+        ],
+        "bs": [
+          "kaciga"
+        ]
+      }
+    },
+    {
+      "id": "es-v-multa",
+      "t": "multa",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las multas",
+      "translations": {
+        "en": [
+          "fine",
+          "ticket"
+        ],
+        "de": [
+          "die Strafe",
+          "Strafe",
+          "der Strafzettel",
+          "Strafzettel"
+        ],
+        "tr": [
+          "ceza"
+        ],
+        "bs": [
+          "kazna"
+        ]
+      }
+    },
+    {
+      "id": "es-v-peaton",
+      "t": "peatón",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los peatones",
+      "forms": {
+        "f": "peatona"
+      },
+      "translations": {
+        "en": [
+          "pedestrian"
+        ],
+        "de": [
+          "der Fußgänger",
+          "Fußgänger"
+        ],
+        "tr": [
+          "yaya"
+        ],
+        "bs": [
+          "pješak"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-coche",
+    "es-v-bici",
+    "es-v-conducir",
+    "es-v-atasco",
+    "es-v-semaforo"
+  ],
+  "sentences": [
+    {
+      "t": "En el centro es muy difícil aparcar.",
+      "translations": {
+        "en": [
+          "In the centre it is very hard to park.",
+          "In the centre it's very hard to park."
+        ],
+        "de": [
+          "Im Zentrum ist es sehr schwer zu parken."
+        ],
+        "tr": [
+          "Merkezde park etmek çok zor."
+        ],
+        "bs": [
+          "U centru je jako teško parkirati."
+        ]
+      },
+      "focus": "aparcar"
+    },
+    {
+      "t": "Hay un aparcamiento público detrás del mercado.",
+      "translations": {
+        "en": [
+          "There’s a public car park behind the market.",
+          "There's a public car park behind the market."
+        ],
+        "de": [
+          "Hinter dem Markt gibt es ein öffentliches Parkhaus."
+        ],
+        "tr": [
+          "Pazarın arkasında halka açık bir otopark var."
+        ],
+        "bs": [
+          "Iza pijace je javni parking."
+        ]
+      },
+      "focus": "aparcamiento"
+    },
+    {
+      "t": "Tenemos que parar en una gasolinera: no queda gasolina.",
+      "translations": {
+        "en": [
+          "We have to stop at a petrol station: there’s no petrol left.",
+          "We've to stop at a petrol station: there’s no petrol left.",
+          "We have to stop at a petrol station: there's no petrol left.",
+          "We've to stop at a petrol station: there's no petrol left."
+        ],
+        "de": [
+          "Wir müssen an einer Tankstelle halten: Es ist kein Benzin mehr da."
+        ],
+        "tr": [
+          "Bir benzin istasyonunda durmalıyız: benzin kalmadı."
+        ],
+        "bs": [
+          "Moramo stati na benzinskoj pumpi: nema više benzina."
+        ]
+      },
+      "focus": "gasolinera"
+    },
+    {
+      "t": "Voy a clase en patinete eléctrico.",
+      "translations": {
+        "en": [
+          "I go to class on an e-scooter."
+        ],
+        "de": [
+          "Ich fahre mit dem E-Scooter zum Unterricht."
+        ],
+        "tr": [
+          "Derse elektrikli scooterla gidiyorum."
+        ],
+        "bs": [
+          "Na predavanja idem električnim romobilom."
+        ]
+      },
+      "focus": "patinete"
+    },
+    {
+      "t": "Mi calle tiene carril bici desde el año pasado.",
+      "translations": {
+        "en": [
+          "My street has had a cycle lane since last year."
+        ],
+        "de": [
+          "Meine Straße hat seit letztem Jahr einen Radweg."
+        ],
+        "tr": [
+          "Sokağımda geçen yıldan beri bisiklet yolu var."
+        ],
+        "bs": [
+          "Moja ulica ima biciklističku stazu od prošle godine."
+        ]
+      },
+      "focus": "carril bici"
+    },
+    {
+      "t": "Ponte el casco, que es más seguro.",
+      "translations": {
+        "en": [
+          "Put your helmet on, it’s safer.",
+          "Put your helmet on, it's safer."
+        ],
+        "de": [
+          "Setz den Helm auf, das ist sicherer."
+        ],
+        "tr": [
+          "Kaskını tak, daha güvenli."
+        ],
+        "bs": [
+          "Stavi kacigu, sigurnije je."
+        ]
+      },
+      "focus": "casco",
+      "register": "informal"
+    },
+    {
+      "t": "Me pusieron una multa por aparcar mal.",
+      "translations": {
+        "en": [
+          "I got a fine for parking badly."
+        ],
+        "de": [
+          "Ich habe einen Strafzettel wegen Falschparkens bekommen."
+        ],
+        "tr": [
+          "Yanlış park ettiğim için ceza yedim."
+        ],
+        "bs": [
+          "Dobio sam kaznu zbog lošeg parkiranja."
+        ]
+      },
+      "focus": "multa"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ aparcamiento",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "aparcamiento (car park) is masculine.",
+        "de": "aparcamiento (der Parkplatz) ist maskulin.",
+        "tr": "aparcamiento (otopark) eril bir isimdir.",
+        "bs": "aparcamiento (parking) je muškog roda."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": "⛽ → ?",
+      "options": [
+        "la gasolinera",
+        "el aparcamiento",
+        "el carril bici"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "el patinete",
+      "options": [
+        "🛴",
+        "🚲",
+        "🚗"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "car",
+            "de": "Auto",
+            "tr": "araba",
+            "bs": "auto"
+          },
+          "items": [
+            "aparcar",
+            "gasolina",
+            "atasco"
+          ]
+        },
+        {
+          "label": {
+            "en": "bike / scooter",
+            "de": "Fahrrad / Roller",
+            "tr": "bisiklet / scooter",
+            "bs": "bicikl / romobil"
+          },
+          "items": [
+            "carril bici",
+            "casco",
+            "patinete"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Los ___ tienen que cruzar por el paso de cebra.",
+      "options": [
+        "peatones",
+        "patinetes",
+        "cascos"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "Spanish for “to park” (Spain):",
+        "de": "Spanisch für „parken“ (Spanien):",
+        "tr": "“park etmek” İspanyolcada (İspanya):",
+        "bs": "Španski za „parkirati“ (Španija):"
+      },
+      "answers": [
+        "aparcar"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In the centre it is very hard to park.”",
+        "de": "Ordne: „Im Zentrum ist es sehr schwer zu parken.“",
+        "tr": "Sıralayın: “Merkezde park etmek çok zor.”",
+        "bs": "Poredajte: „U centru je jako teško parkirati.“"
+      },
+      "items": [
+        "En",
+        "el",
+        "centro",
+        "es",
+        "muy",
+        "difícil",
+        "aparcar."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “I got a fine for parking badly.”",
+        "de": "Übersetze ins Spanische: „Ich habe einen Strafzettel wegen Falschparkens bekommen.“",
+        "tr": "İspanyolcaya çevirin: “Yanlış park ettiğim için ceza yedim.”",
+        "bs": "Prevedite na španski: „Dobio sam kaznu zbog lošeg parkiranja.“"
+      },
+      "answers": [
+        "Me pusieron una multa por aparcar mal."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Mi calle tiene carril bici desde el año pasado."
+      ],
+      "audioText": "Mi calle tiene carril bici desde el año pasado."
+    }
+  ]
+}

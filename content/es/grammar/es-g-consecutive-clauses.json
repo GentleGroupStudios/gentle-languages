@@ -1,0 +1,180 @@
+{
+  "id": "es-g-consecutive-clauses",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "connectors",
+  "title": {
+    "en": "Consecutive clauses",
+    "de": "Konsekutivsätze",
+    "tr": "Sonuç cümleleri",
+    "bs": "Posljedične rečenice"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Consequence can be expressed with connectors: así que, de modo que, de manera que, por lo tanto / por tanto, por consiguiente (formal), así pues; with intensity: tan + adjective/adverb + que, tanto/a/os/as + noun + que, verb + tanto que (Estaba tan cansado que me dormí; Había tanta gente que no entramos). De ahí que always takes the subjunctive (Llovió mucho; de ahí que se suspendiera el partido). De modo que / de manera que + indicative = consequence; + subjunctive = purpose (Habla alto de modo que te oigan). With negation in the main clause, the subjunctive appears: No es tan difícil que no puedas hacerlo.",
+    "de": "así que, de modo que, por lo tanto, por consiguiente; tan … que, tanto … que; de ahí que + Subjunktiv; de modo que + Indikativ = Folge, + Subj. = Zweck.",
+    "tr": "así que, de modo que, por lo tanto, por consiguiente; tan … que, tanto … que; de ahí que + dilek kipi; de modo que + bildirme = sonuç, + dilek = amaç.",
+    "bs": "así que, de modo que, por lo tanto, por consiguiente; tan … que, tanto … que; de ahí que + subjunktiv; de modo que + indikativ = posljedica, + subj. = svrha."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Tan / tanto … que",
+        "de": "Tan / tanto … que",
+        "tr": "Tan / tanto … que",
+        "bs": "Tan / tanto … que"
+      },
+      "body": {
+        "en": "Hablaba tan rápido que nadie lo entendía. Comí tanto que me sentí mal.",
+        "de": "Intensität + Folge.",
+        "tr": "Yoğunluk + sonuç.",
+        "bs": "Intenzitet + posljedica."
+      },
+      "examples": [
+        {
+          "t": "Había tanto tráfico que llegamos una hora tarde.",
+          "translations": {
+            "en": "There was so much traffic that we arrived an hour late.",
+            "de": "Es gab so viel Verkehr, dass wir eine Stunde zu spät kamen.",
+            "tr": "O kadar trafik vardı ki bir saat geç kaldık.",
+            "bs": "Bilo je toliko saobraćaja da smo zakasnili sat vremena."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "De ahí que + subjunctive",
+        "de": "De ahí que + Subjunktiv",
+        "tr": "De ahí que + dilek kipi",
+        "bs": "De ahí que + subjunktiv"
+      },
+      "body": {
+        "en": "The cause is known, so the result is presented as a consequence: Era festivo; de ahí que todo estuviera cerrado.",
+        "de": "Folge eines bekannten Grundes.",
+        "tr": "Bilinen nedenin sonucu.",
+        "bs": "Posljedica poznatog uzroka."
+      },
+      "examples": [
+        {
+          "t": "No había dormido; de ahí que estuviera de mal humor.",
+          "translations": {
+            "en": "He hadn’t slept; hence his bad mood.",
+            "de": "Er hatte nicht geschlafen, daher seine schlechte Laune.",
+            "tr": "Uyumamıştı; bu yüzden keyifsizdi.",
+            "bs": "Nije spavao; otuda njegovo loše raspoloženje."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Llovía; de ahí que nos quedamos en casa.",
+      "right": "Llovía; de ahí que nos quedáramos en casa.",
+      "explanation": {
+        "en": "De ahí que + subjunctive.",
+        "de": "+ Subjunktiv.",
+        "tr": "+ dilek kipi.",
+        "bs": "+ subjunktiv."
+      }
+    },
+    {
+      "wrong": "Era tanto cansado que se durmió.",
+      "right": "Estaba tan cansado que se durmió.",
+      "explanation": {
+        "en": "Tan + adjective; tanto + noun.",
+        "de": "tan + Adjektiv.",
+        "tr": "tan + sıfat.",
+        "bs": "tan + pridjev."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "El tren llegó tarde; de ahí que ___ (perder, nosotros) la conexión.",
+      "options": [
+        "perdiéramos",
+        "perdimos",
+        "perdemos"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Estaba ___ nervioso que no podía hablar. Había ___ gente que no cabíamos.",
+      "translation": {
+        "en": "He was so nervous he couldn’t speak. There were so many people we didn’t fit.",
+        "de": "Er war so nervös, dass er nicht sprechen konnte. Es waren so viele Leute da, dass wir nicht reinpassten.",
+        "tr": "O kadar gergindi ki konuşamıyordu. O kadar kalabalıktı ki sığmadık.",
+        "bs": "Bio je toliko nervozan da nije mogao govoriti. Bilo je toliko ljudi da nismo stali."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "tan"
+          ],
+          "options": [
+            "tan",
+            "tanto",
+            "tanta"
+          ]
+        },
+        {
+          "answers": [
+            "tanta"
+          ],
+          "options": [
+            "tanta",
+            "tan",
+            "tanto"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "consequence (ind.)",
+            "de": "Folge",
+            "tr": "sonuç",
+            "bs": "posljedica"
+          },
+          "items": [
+            "Llovía, de modo que nos quedamos.",
+            "Era tarde, así que nos fuimos."
+          ]
+        },
+        {
+          "label": {
+            "en": "purpose (subj.)",
+            "de": "Zweck",
+            "tr": "amaç",
+            "bs": "svrha"
+          },
+          "items": [
+            "Explícalo de modo que lo entiendan.",
+            "Colócalo de manera que se vea."
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    }
+  ],
+  "related": [
+    "es-g-connectors-consequence",
+    "es-g-cause-clauses-b2",
+    "es-g-modal-clauses"
+  ]
+}

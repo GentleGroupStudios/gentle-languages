@@ -1,0 +1,177 @@
+{
+  "id": "es-g-passive-se",
+  "targetLanguage": "es",
+  "level": "B1",
+  "category": "sentence-structure",
+  "title": {
+    "en": "The pasiva refleja: se vende, se venden",
+    "de": "Das reflexive Passiv: se vende, se venden",
+    "tr": "Dönüşlü edilgen: se vende, se venden",
+    "bs": "Refleksivni pasiv: se vende, se venden"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "The most common passive in Spanish is se + verb in the 3rd person, which agrees with the thing: Se vende piso. Se venden pisos. Se ha detenido a dos personas (with people, use a + person and a singular verb). Use it when the agent is unknown or unimportant, in news (Se han registrado lluvias), notices (Se alquila habitación), instructions and recipes (Se pela la cebolla). Unlike the passive with ser, you do not mention the agent. Compare with impersonal se (no subject, always singular): Se vive bien aquí. Se busca a los responsables.",
+    "de": "se + Verb (3. Person, angeglichen); ohne Urheber; Nachrichten, Anzeigen, Rezepte.",
+    "tr": "se + fiil (3. şahıs, uyumlu); yapan belirtilmez; haber, ilan, tarif.",
+    "bs": "se + glagol (3. lice, slaže se); bez vršioca; vijesti, oglasi, recepti."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Agreement",
+        "de": "Angleichung",
+        "tr": "Uyum",
+        "bs": "Slaganje"
+      },
+      "body": {
+        "en": "singular thing → singular verb; plural → plural.",
+        "de": "Singular/Plural.",
+        "tr": "tekil/çoğul.",
+        "bs": "jednina/množina."
+      },
+      "examples": [
+        {
+          "t": "Se reparan bicicletas. Se vende coche.",
+          "translations": {
+            "en": "Bicycles repaired. Car for sale.",
+            "de": "Fahrräder werden repariert. Auto zu verkaufen.",
+            "tr": "Bisiklet tamir edilir. Satılık araba.",
+            "bs": "Popravljaju se bicikli. Prodaje se auto."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "News",
+        "de": "Nachrichten",
+        "tr": "Haberler",
+        "bs": "Vijesti"
+      },
+      "body": {
+        "en": "often with pretérito perfecto.",
+        "de": "oft mit Perfekt.",
+        "tr": "çoğunlukla perfekt ile.",
+        "bs": "često s perfektom."
+      },
+      "examples": [
+        {
+          "t": "Se han recuperado los cuadros robados.",
+          "translations": {
+            "en": "The stolen paintings have been recovered.",
+            "de": "Die gestohlenen Bilder wurden wiedergefunden.",
+            "tr": "Çalınan tablolar bulundu.",
+            "bs": "Ukradene slike su pronađene."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "People: se + a",
+        "de": "Personen: se + a",
+        "tr": "Kişiler: se + a",
+        "bs": "Osobe: se + a"
+      },
+      "body": {
+        "en": "with people, singular verb + a.",
+        "de": "bei Personen Singular + a.",
+        "tr": "kişilerde tekil + a.",
+        "bs": "kod osoba jednina + a."
+      },
+      "examples": [
+        {
+          "t": "Se ha detenido a tres personas.",
+          "translations": {
+            "en": "Three people have been arrested.",
+            "de": "Drei Personen wurden festgenommen.",
+            "tr": "Üç kişi gözaltına alındı.",
+            "bs": "Uhapšene su tri osobe."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Se vende pisos.",
+      "right": "Se venden pisos.",
+      "explanation": {
+        "en": "Plural thing → plural verb.",
+        "de": "Plural.",
+        "tr": "Çoğul.",
+        "bs": "Množina."
+      }
+    },
+    {
+      "wrong": "Se ha construido un puente por el ayuntamiento.",
+      "right": "El ayuntamiento ha construido un puente. / Se ha construido un puente.",
+      "explanation": {
+        "en": "No agent with se.",
+        "de": "Kein Urheber mit se.",
+        "tr": "se ile yapan belirtilmez.",
+        "bs": "Bez vršioca sa se."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "En esta tienda se ___ (arreglar) móviles y se ___ (vender) fundas.",
+      "translation": {
+        "en": "In this shop, mobile phones are repaired and cases are sold.",
+        "de": "In diesem Laden werden Handys repariert und Hüllen verkauft.",
+        "tr": "Bu dükkânda telefon tamir edilir ve kılıf satılır.",
+        "bs": "U ovoj radnji se popravljaju mobiteli i prodaju maske."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "arreglan"
+          ]
+        },
+        {
+          "answers": [
+            "venden"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with se: “Han cancelado todos los vuelos.”",
+        "de": "Mit se.",
+        "tr": "se ile.",
+        "bs": "Sa se."
+      },
+      "answers": [
+        "Se han cancelado todos los vuelos."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which notice is correct?",
+        "de": "Welche Anzeige ist richtig?",
+        "tr": "Hangi ilan doğru?",
+        "bs": "Koji oglas je tačan?"
+      },
+      "options": [
+        "Se alquilan habitaciones para estudiantes.",
+        "Se alquila habitaciones para estudiantes.",
+        "Se alquilan habitaciones por el dueño."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-passive-ser",
+    "es-g-se-impersonal",
+    "es-g-impersonal-forms"
+  ]
+}

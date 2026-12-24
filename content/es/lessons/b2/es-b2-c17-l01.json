@@ -1,0 +1,584 @@
+{
+  "id": "es-b2-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Migration: la migración, el/la migrante, la inmigración / la emigración, inmigrar, el/la refugiado/a, el asilo, el/la exiliado/a, la integración, el país de origen / el país de acogida, la frontera, el visado (Spain) / la visa (Latin America). Revise: emigrar, el/la inmigrante, el/la emigrante, el exilio, integrarse, la acogida.",
+    "de": "Migration.",
+    "tr": "Göç.",
+    "bs": "Migracije."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-migracion",
+      "t": "migración",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las migraciones",
+      "translations": {
+        "en": [
+          "migration"
+        ],
+        "de": [
+          "die Migration",
+          "Migration"
+        ],
+        "tr": [
+          "göç"
+        ],
+        "bs": [
+          "migracija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-migrante",
+      "t": "migrante",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los migrantes",
+      "forms": {
+        "feminine": "migrante"
+      },
+      "translations": {
+        "en": [
+          "migrant"
+        ],
+        "de": [
+          "der Migrant",
+          "Migrant"
+        ],
+        "tr": [
+          "göçmen"
+        ],
+        "bs": [
+          "migrant"
+        ]
+      }
+    },
+    {
+      "id": "es-v-inmigracion",
+      "t": "inmigración",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "immigration"
+        ],
+        "de": [
+          "die Einwanderung",
+          "Einwanderung"
+        ],
+        "tr": [
+          "göç (gelen)"
+        ],
+        "bs": [
+          "imigracija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-emigracion",
+      "t": "emigración",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "emigration"
+        ],
+        "de": [
+          "die Auswanderung",
+          "Auswanderung"
+        ],
+        "tr": [
+          "göç (giden)"
+        ],
+        "bs": [
+          "emigracija",
+          "iseljavanje"
+        ]
+      }
+    },
+    {
+      "id": "es-v-inmigrar",
+      "t": "inmigrar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "inmigro",
+        "3sg": "inmigra"
+      },
+      "translations": {
+        "en": [
+          "to immigrate"
+        ],
+        "de": [
+          "einwandern"
+        ],
+        "tr": [
+          "göç etmek (bir ülkeye)"
+        ],
+        "bs": [
+          "doseliti se",
+          "imigrirati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-refugiado",
+      "t": "refugiado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los refugiados",
+      "forms": {
+        "feminine": "refugiada"
+      },
+      "translations": {
+        "en": [
+          "refugee"
+        ],
+        "de": [
+          "der Flüchtling",
+          "Flüchtling"
+        ],
+        "tr": [
+          "mülteci"
+        ],
+        "bs": [
+          "izbjeglica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-asilo",
+      "t": "asilo",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "asylum"
+        ],
+        "de": [
+          "das Asyl",
+          "Asyl"
+        ],
+        "tr": [
+          "sığınma"
+        ],
+        "bs": [
+          "azil"
+        ]
+      },
+      "example": {
+        "t": "pedir asilo",
+        "translations": {
+          "en": "to apply for asylum",
+          "de": "Asyl beantragen",
+          "tr": "sığınma talep etmek",
+          "bs": "tražiti azil"
+        }
+      }
+    },
+    {
+      "id": "es-v-exiliado",
+      "t": "exiliado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los exiliados",
+      "forms": {
+        "feminine": "exiliada"
+      },
+      "translations": {
+        "en": [
+          "exile (person)"
+        ],
+        "de": [
+          "der Exilant",
+          "Exilant"
+        ],
+        "tr": [
+          "sürgün"
+        ],
+        "bs": [
+          "izgnanik",
+          "emigrant"
+        ]
+      }
+    },
+    {
+      "id": "es-v-integracion",
+      "t": "integración",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "integration"
+        ],
+        "de": [
+          "die Integration",
+          "Integration"
+        ],
+        "tr": [
+          "uyum",
+          "entegrasyon"
+        ],
+        "bs": [
+          "integracija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pais-de-acogida",
+      "t": "país de acogida",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "países de acogida",
+      "translations": {
+        "en": [
+          "host country"
+        ],
+        "de": [
+          "das Aufnahmeland",
+          "Aufnahmeland"
+        ],
+        "tr": [
+          "ev sahibi ülke"
+        ],
+        "bs": [
+          "zemlja domaćin"
+        ]
+      }
+    },
+    {
+      "id": "es-v-frontera",
+      "t": "frontera",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las fronteras",
+      "translations": {
+        "en": [
+          "border"
+        ],
+        "de": [
+          "die Grenze",
+          "Grenze"
+        ],
+        "tr": [
+          "sınır"
+        ],
+        "bs": [
+          "granica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-visado",
+      "t": "visado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los visados",
+      "translations": {
+        "en": [
+          "visa"
+        ],
+        "de": [
+          "das Visum",
+          "Visum"
+        ],
+        "tr": [
+          "vize"
+        ],
+        "bs": [
+          "viza"
+        ]
+      },
+      "synonyms": [
+        "la visa"
+      ],
+      "region": "Spain",
+      "notes": {
+        "en": "Latin America: la visa.",
+        "de": "Lateinamerika: la visa.",
+        "tr": "Latin Amerika: la visa.",
+        "bs": "Latinska Amerika: la visa."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-emigrar",
+    "es-v-inmigrante",
+    "es-v-emigrante",
+    "es-v-exilio",
+    "es-v-integrarse",
+    "es-v-acogida"
+  ],
+  "sentences": [
+    {
+      "t": "La migración es tan antigua como la humanidad.",
+      "translations": {
+        "en": [
+          "Migration is as old as humanity."
+        ],
+        "de": [
+          "Migration ist so alt wie die Menschheit."
+        ],
+        "tr": [
+          "Göç insanlık kadar eskidir."
+        ],
+        "bs": [
+          "Migracije su stare koliko i čovječanstvo."
+        ]
+      },
+      "focus": "migración"
+    },
+    {
+      "t": "Muchos migrantes envían dinero a sus familias.",
+      "translations": {
+        "en": [
+          "Many migrants send money to their families."
+        ],
+        "de": [
+          "Viele Migranten schicken Geld an ihre Familien."
+        ],
+        "tr": [
+          "Birçok göçmen ailesine para gönderiyor."
+        ],
+        "bs": [
+          "Mnogi migranti šalju novac porodicama."
+        ]
+      },
+      "focus": "migrantes"
+    },
+    {
+      "t": "España pasó de ser un país de emigración a ser también un país de inmigración.",
+      "translations": {
+        "en": [
+          "Spain went from being a country of emigration to also being a country of immigration."
+        ],
+        "de": [
+          "Spanien wurde von einem Auswanderungs- auch zu einem Einwanderungsland."
+        ],
+        "tr": [
+          "İspanya göç veren bir ülkeyken aynı zamanda göç alan bir ülke oldu."
+        ],
+        "bs": [
+          "Španija je od zemlje emigracije postala i zemlja imigracije."
+        ]
+      },
+      "focus": "emigración"
+    },
+    {
+      "t": "Mis abuelos inmigraron a Argentina en los años cincuenta.",
+      "translations": {
+        "en": [
+          "My grandparents immigrated to Argentina in the fifties."
+        ],
+        "de": [
+          "Meine Großeltern wanderten in den Fünfzigern nach Argentinien ein."
+        ],
+        "tr": [
+          "Büyükannem ve büyükbabam ellili yıllarda Arjantin’e göç etti.",
+          "Büyükannem ve büyükbabam ellili yıllarda Arjantin'e göç etti."
+        ],
+        "bs": [
+          "Moji djed i baka su doselili u Argentinu pedesetih godina."
+        ]
+      },
+      "focus": "inmigraron"
+    },
+    {
+      "t": "La familia pidió asilo al llegar al aeropuerto.",
+      "translations": {
+        "en": [
+          "The family applied for asylum on arriving at the airport."
+        ],
+        "de": [
+          "Die Familie beantragte bei der Ankunft am Flughafen Asyl."
+        ],
+        "tr": [
+          "Aile havaalanına varınca sığınma talep etti."
+        ],
+        "bs": [
+          "Porodica je tražila azil po dolasku na aerodrom."
+        ]
+      },
+      "focus": "asilo"
+    },
+    {
+      "t": "Tras la Guerra Civil, muchos exiliados españoles se establecieron en México.",
+      "translations": {
+        "en": [
+          "After the Civil War, many Spanish exiles settled in Mexico."
+        ],
+        "de": [
+          "Nach dem Bürgerkrieg ließen sich viele spanische Exilanten in Mexiko nieder."
+        ],
+        "tr": [
+          "İç Savaş’tan sonra birçok İspanyol sürgün Meksika’ya yerleşti.",
+          "İç Savaş'tan sonra birçok İspanyol sürgün Meksika'ya yerleşti."
+        ],
+        "bs": [
+          "Nakon građanskog rata mnogi španski izgnanici nastanili su se u Meksiku."
+        ]
+      },
+      "focus": "exiliados"
+    },
+    {
+      "t": "Aprender el idioma facilita la integración.",
+      "translations": {
+        "en": [
+          "Learning the language makes integration easier."
+        ],
+        "de": [
+          "Die Sprache zu lernen erleichtert die Integration."
+        ],
+        "tr": [
+          "Dili öğrenmek uyumu kolaylaştırır."
+        ],
+        "bs": [
+          "Učenje jezika olakšava integraciju."
+        ]
+      },
+      "focus": "integración"
+    },
+    {
+      "t": "Para entrar en algunos países se necesita un visado.",
+      "translations": {
+        "en": [
+          "To enter some countries you need a visa."
+        ],
+        "de": [
+          "Für einige Länder braucht man ein Visum."
+        ],
+        "tr": [
+          "Bazı ülkelere girmek için vize gerekir."
+        ],
+        "bs": [
+          "Za ulazak u neke zemlje potrebna je viza."
+        ]
+      },
+      "focus": "visado"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "refugiado",
+          "right": "persona que huye de su país por guerra o persecución"
+        },
+        {
+          "left": "exiliado",
+          "right": "persona que vive fuera de su país por motivos políticos"
+        },
+        {
+          "left": "país de acogida",
+          "right": "país que recibe a los inmigrantes"
+        },
+        {
+          "left": "integración",
+          "right": "proceso de incorporarse a una nueva sociedad"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "Opposite of “la emigración”:",
+        "de": "Gegenteil:",
+        "tr": "Zıt anlamlısı:",
+        "bs": "Suprotno:"
+      },
+      "options": [
+        "la inmigración",
+        "la integración",
+        "la frontera"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Cruzamos la ___ entre España y Portugal sin darnos cuenta.",
+      "options": [
+        "frontera",
+        "acogida",
+        "migración"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Migration is as old as humanity.”",
+        "de": "Ordne: „Migration ist so alt wie die Menschheit.“",
+        "tr": "Sıralayın: “Göç insanlık kadar eskidir.”",
+        "bs": "Poredajte: „Migracije su stare koliko i čovječanstvo.“"
+      },
+      "items": [
+        "La",
+        "migración",
+        "es",
+        "tan",
+        "antigua",
+        "como",
+        "la",
+        "humanidad."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “Spain went from being a country of emigration to also being a country of immigration.”",
+        "de": "Übersetze ins Spanische: „Spanien wurde von einem Auswanderungs- auch zu einem Einwanderungsland.“",
+        "tr": "İspanyolcaya çevirin: “İspanya göç veren bir ülkeyken aynı zamanda göç alan bir ülke oldu.”",
+        "bs": "Prevedite na španski: „Španija je od zemlje emigracije postala i zemlja imigracije.“"
+      },
+      "answers": [
+        "España pasó de ser un país de emigración a ser también un país de inmigración."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Aprender el idioma facilita la integración."
+      ],
+      "audioText": "Aprender el idioma facilita la integración."
+    },
+    {
+      "type": "read_aloud",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Read aloud.",
+        "de": "Lies laut vor.",
+        "tr": "Sesli okuyun.",
+        "bs": "Pročitajte naglas."
+      },
+      "text": "Para entrar en algunos países se necesita un visado."
+    }
+  ]
+}

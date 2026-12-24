@@ -1,0 +1,176 @@
+{
+  "id": "es-g-discourse-markers",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "connectors",
+  "title": {
+    "en": "Discourse markers in speech",
+    "de": "Diskursmarker im Gespräch",
+    "tr": "Konuşmada söylem belirleyicileri",
+    "bs": "Diskursni markeri u govoru"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Spoken Spanish uses markers to organise talk and show attitude. Taking the floor or changing topic: bueno, pues, a ver, por cierto (by the way), a propósito. Gaining time: o sea, este (America), pues nada, ¿cómo te diría? Checking understanding: ¿sabes?, ¿no?, ¿vale? (Spain), ¿me explico?, ¿me entiendes? Showing agreement: claro, desde luego, por supuesto, vale (Spain), dale (Río de la Plata), ándale (Mexico). Softening a disagreement: hombre / mujer (Spain, friendly), la verdad es que…, no sé, yo diría que… Closing: total, que…; en fin; bueno, pues eso. Their meaning depends on intonation; they are informal and should be used sparingly in formal writing.",
+    "de": "Gesprächsorganisation und Haltung: bueno, pues, a ver, por cierto; o sea; ¿sabes?, ¿vale?; claro, desde luego; hombre, la verdad es que; en fin. Informell, sparsam schriftlich.",
+    "tr": "Konuşmayı düzenleme ve tutum: bueno, pues, a ver, por cierto; o sea; ¿sabes?, ¿vale?; claro, desde luego; hombre, la verdad es que; en fin. Gayri resmî.",
+    "bs": "Organizacija razgovora i stav: bueno, pues, a ver, por cierto; o sea; ¿sabes?, ¿vale?; claro, desde luego; hombre, la verdad es que; en fin. Neformalno."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Por cierto",
+        "de": "Por cierto",
+        "tr": "Por cierto",
+        "bs": "Por cierto"
+      },
+      "body": {
+        "en": "Introduces a side topic: Por cierto, ¿has hablado con Luis?",
+        "de": "Nebenbei.",
+        "tr": "Bu arada.",
+        "bs": "Usput."
+      },
+      "examples": [
+        {
+          "t": "Por cierto, mañana cierran la biblioteca por la tarde.",
+          "translations": {
+            "en": "By the way, the library closes tomorrow afternoon.",
+            "de": "Übrigens schließt die Bibliothek morgen Nachmittag.",
+            "tr": "Bu arada, kütüphane yarın öğleden sonra kapalı.",
+            "bs": "Usput, biblioteka sutra poslijepodne ne radi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Softening",
+        "de": "Abschwächen",
+        "tr": "Yumuşatma",
+        "bs": "Ublažavanje"
+      },
+      "body": {
+        "en": "Hombre, tanto como eso no… / La verdad es que no lo veo claro.",
+        "de": "Weicher Widerspruch.",
+        "tr": "Yumuşak itiraz.",
+        "bs": "Blago neslaganje."
+      },
+      "examples": [
+        {
+          "t": "La verdad es que no estoy muy convencida.",
+          "translations": {
+            "en": "To be honest, I’m not very convinced.",
+            "de": "Ehrlich gesagt bin ich nicht sehr überzeugt.",
+            "tr": "Açıkçası pek ikna olmadım.",
+            "bs": "Iskreno, nisam baš uvjerena."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Por cierto, en conclusión, …",
+      "right": "En conclusión, …",
+      "explanation": {
+        "en": "Por cierto opens a side topic; it does not conclude.",
+        "de": "por cierto ist kein Schluss.",
+        "tr": "por cierto sonuç bildirmez.",
+        "bs": "por cierto nije zaključak."
+      }
+    },
+    {
+      "wrong": "(formal letter) Bueno, pues le escribo…",
+      "right": "Le escribo para…",
+      "explanation": {
+        "en": "Avoid oral markers in formal writing.",
+        "de": "Keine mündlichen Marker im Brief.",
+        "tr": "Resmî yazıda sözlü belirleyiciler yok.",
+        "bs": "Bez usmenih markera u formalnom pismu."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "change topic",
+            "de": "Themenwechsel",
+            "tr": "konu değiştirme",
+            "bs": "promjena teme"
+          },
+          "items": [
+            "por cierto",
+            "a propósito"
+          ]
+        },
+        {
+          "label": {
+            "en": "agree",
+            "de": "zustimmen",
+            "tr": "katılma",
+            "bs": "slaganje"
+          },
+          "items": [
+            "claro",
+            "desde luego"
+          ]
+        },
+        {
+          "label": {
+            "en": "check understanding",
+            "de": "Verständnis prüfen",
+            "tr": "anlaşıldığını kontrol",
+            "bs": "provjera razumijevanja"
+          },
+          "items": [
+            "¿me explico?",
+            "¿sabes?"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "—¿Me ayudas con la mudanza el sábado? —___, ¿a qué hora quedamos?",
+      "options": [
+        "Claro",
+        "Por cierto",
+        "O sea"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the conversation.",
+        "de": "Ordne das Gespräch.",
+        "tr": "Konuşmayı sıralayın.",
+        "bs": "Poredajte razgovor."
+      },
+      "items": [
+        "—Bueno, ¿empezamos?",
+        "—Vale. A ver, el primer punto es el horario.",
+        "—Por cierto, ¿ha llegado ya Marta?",
+        "—Todavía no. En fin, sigamos."
+      ],
+      "unit": "sentence"
+    }
+  ],
+  "related": [
+    "es-g-argumentative-connectors",
+    "es-g-reformulation-markers",
+    "es-g-formal-register"
+  ]
+}

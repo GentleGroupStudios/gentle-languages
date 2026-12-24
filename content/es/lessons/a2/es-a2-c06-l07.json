@@ -1,0 +1,418 @@
+{
+  "id": "es-a2-c06-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a short online review of a restaurant: la comida, el servicio, el ambiente, la relación calidad-precio. ¿Es recomendable?",
+    "de": "Schreib eine kurze Online-Bewertung eines Restaurants: Essen, Service, Atmosphäre, Preis-Leistungs-Verhältnis. Ist es empfehlenswert?",
+    "tr": "Bir restoran için kısa bir çevrimiçi yorum yazın: yemek, servis, ortam, fiyat-performans. Tavsiye edilir mi?",
+    "bs": "Napišite kratku online recenziju restorana: hrana, usluga, atmosfera, omjer cijene i kvaliteta. Je li preporučljiv?"
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-servicio",
+      "t": "servicio",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los servicios",
+      "translations": {
+        "en": [
+          "service",
+          "toilet (in Spain: los servicios)"
+        ],
+        "de": [
+          "der Service",
+          "Service",
+          "die Toilette",
+          "Toilette"
+        ],
+        "tr": [
+          "servis",
+          "tuvalet"
+        ],
+        "bs": [
+          "usluga",
+          "toalet"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ambiente",
+      "t": "ambiente",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los ambientes",
+      "translations": {
+        "en": [
+          "atmosphere"
+        ],
+        "de": [
+          "die Atmosphäre",
+          "Atmosphäre",
+          "die Stimmung",
+          "Stimmung"
+        ],
+        "tr": [
+          "ortam",
+          "hava"
+        ],
+        "bs": [
+          "atmosfera",
+          "ambijent"
+        ]
+      }
+    },
+    {
+      "id": "es-v-relacion-calidad-precio",
+      "t": "relación calidad-precio",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "value for money"
+        ],
+        "de": [
+          "das Preis-Leistungs-Verhältnis",
+          "Preis-Leistungs-Verhältnis"
+        ],
+        "tr": [
+          "fiyat-performans"
+        ],
+        "bs": [
+          "omjer cijene i kvaliteta"
+        ]
+      }
+    },
+    {
+      "id": "es-v-atento",
+      "t": "atento",
+      "pos": "adjective",
+      "forms": {
+        "f": "atenta"
+      },
+      "translations": {
+        "en": [
+          "attentive",
+          "helpful"
+        ],
+        "de": [
+          "aufmerksam"
+        ],
+        "tr": [
+          "ilgili",
+          "özenli"
+        ],
+        "bs": [
+          "pažljiv"
+        ]
+      }
+    },
+    {
+      "id": "es-v-recomendable",
+      "t": "recomendable",
+      "pos": "adjective",
+      "forms": {},
+      "translations": {
+        "en": [
+          "recommendable"
+        ],
+        "de": [
+          "empfehlenswert"
+        ],
+        "tr": [
+          "tavsiye edilir"
+        ],
+        "bs": [
+          "preporučljiv"
+        ]
+      }
+    },
+    {
+      "id": "es-v-lento",
+      "t": "lento",
+      "pos": "adjective",
+      "forms": {
+        "f": "lenta"
+      },
+      "translations": {
+        "en": [
+          "slow"
+        ],
+        "de": [
+          "langsam"
+        ],
+        "tr": [
+          "yavaş"
+        ],
+        "bs": [
+          "spor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-restaurante",
+    "es-v-camarero",
+    "es-v-comida",
+    "es-v-caro",
+    "es-v-barato"
+  ],
+  "sentences": [
+    {
+      "t": "El servicio fue rápido y muy amable.",
+      "translations": {
+        "en": [
+          "The service was quick and very friendly."
+        ],
+        "de": [
+          "Der Service war schnell und sehr freundlich."
+        ],
+        "tr": [
+          "Servis hızlı ve çok nazikti."
+        ],
+        "bs": [
+          "Usluga je bila brza i vrlo ljubazna."
+        ]
+      },
+      "focus": "servicio"
+    },
+    {
+      "t": "El restaurante tiene un ambiente muy agradable.",
+      "translations": {
+        "en": [
+          "The restaurant has a very pleasant atmosphere."
+        ],
+        "de": [
+          "Das Restaurant hat eine sehr angenehme Atmosphäre."
+        ],
+        "tr": [
+          "Restoranın çok hoş bir ortamı var."
+        ],
+        "bs": [
+          "Restoran ima vrlo ugodnu atmosferu."
+        ]
+      },
+      "focus": "ambiente"
+    },
+    {
+      "t": "La relación calidad-precio es excelente.",
+      "translations": {
+        "en": [
+          "The value for money is excellent."
+        ],
+        "de": [
+          "Das Preis-Leistungs-Verhältnis ist ausgezeichnet."
+        ],
+        "tr": [
+          "Fiyat-performans mükemmel."
+        ],
+        "bs": [
+          "Omjer cijene i kvaliteta je odličan."
+        ]
+      },
+      "focus": "relación calidad-precio"
+    },
+    {
+      "t": "Los camareros fueron muy atentos con nosotros.",
+      "translations": {
+        "en": [
+          "The waiters were very attentive to us."
+        ],
+        "de": [
+          "Die Kellner waren sehr aufmerksam zu uns."
+        ],
+        "tr": [
+          "Garsonlar bize karşı çok ilgiliydi."
+        ],
+        "bs": [
+          "Konobari su bili vrlo pažljivi prema nama."
+        ]
+      },
+      "focus": "atentos"
+    },
+    {
+      "t": "Es un sitio muy recomendable para ir con niños.",
+      "translations": {
+        "en": [
+          "It’s a highly recommendable place to go with children.",
+          "It's a highly recommendable place to go with children."
+        ],
+        "de": [
+          "Es ist ein sehr empfehlenswerter Ort für Familien mit Kindern."
+        ],
+        "tr": [
+          "Çocuklarla gitmek için çok tavsiye edilen bir yer."
+        ],
+        "bs": [
+          "To je vrlo preporučljivo mjesto za izlazak s djecom."
+        ]
+      },
+      "focus": "recomendable"
+    },
+    {
+      "t": "El único problema: el servicio fue un poco lento.",
+      "translations": {
+        "en": [
+          "The only problem: the service was a bit slow."
+        ],
+        "de": [
+          "Das einzige Problem: Der Service war etwas langsam."
+        ],
+        "tr": [
+          "Tek sorun: servis biraz yavaştı."
+        ],
+        "bs": [
+          "Jedini problem: usluga je bila malo spora."
+        ]
+      },
+      "focus": "lento"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "positive",
+            "de": "positiv",
+            "tr": "olumlu",
+            "bs": "pozitivno"
+          },
+          "items": [
+            "muy recomendable",
+            "los camareros fueron atentos",
+            "buena relación calidad-precio"
+          ]
+        },
+        {
+          "label": {
+            "en": "negative",
+            "de": "negativ",
+            "tr": "olumsuz",
+            "bs": "negativno"
+          },
+          "items": [
+            "el servicio fue lento",
+            "la carne estaba cruda",
+            "demasiado caro"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "Opposite of “lento”?",
+        "de": "Gegenteil von „lento“?",
+        "tr": "“lento”nun zıttı?",
+        "bs": "Suprotno od „lento“?"
+      },
+      "options": [
+        "rápido",
+        "atento",
+        "casero"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct the review: there are four mistakes with pronouns and past tenses.",
+        "de": "Korrigiere die Bewertung: vier Fehler bei Pronomen und Vergangenheit.",
+        "tr": "Yorumu düzeltin: zamir ve geçmiş zamanlarla ilgili dört hata var.",
+        "bs": "Ispravite recenziju: četiri greške u zamjenicama i prošlim vremenima."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "spelling"
+      ],
+      "modelAnswer": "Fuimos el sábado. El camarero nos trajo la carta enseguida y nos recomendó el pescado. Estaba muy rico. Le dejamos una buena propina.",
+      "sourceText": "Fuimos el sábado. El camarero los trajo la carta enseguida y nos recomendaba el pescado. Estuvo muy rico. Lo dejamos una buena propina.",
+      "checklist": [
+        {
+          "en": "I corrected the four mistakes",
+          "de": "Ich habe die vier Fehler korrigiert",
+          "tr": "Dört hatayı düzelttim",
+          "bs": "Ispravio/la sam četiri greške"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write an online review (title + 4–6 sentences) of a restaurant you visited. Mention the food, the service, the atmosphere and the value for money.",
+        "de": "Schreib eine Online-Bewertung (Titel + 4–6 Sätze) eines Restaurants.",
+        "tr": "Gittiğiniz bir restoran için çevrimiçi yorum yazın (başlık + 4–6 cümle).",
+        "bs": "Napišite online recenziju (naslov + 4–6 rečenica) restorana koji ste posjetili."
+      },
+      "minWords": 40,
+      "maxWords": 90,
+      "rubric": [
+        "task",
+        "vocabulary",
+        "grammar",
+        "structure"
+      ],
+      "modelAnswer": "¡Muy recomendable! Fuimos a cenar el viernes con unos amigos. La comida era casera y muy rica: pedimos croquetas y pescado a la plancha. Los camareros fueron muy atentos. El ambiente era tranquilo y la relación calidad-precio, muy buena. Volveremos.",
+      "checklist": [
+        {
+          "en": "I gave a title",
+          "de": "Ich habe einen Titel geschrieben",
+          "tr": "Bir başlık yazdım",
+          "bs": "Napisao/la sam naslov"
+        },
+        {
+          "en": "I mentioned food, service, atmosphere and price",
+          "de": "Ich habe Essen, Service, Atmosphäre und Preis erwähnt",
+          "tr": "Yemek, servis, ortam ve fiyattan söz ettim",
+          "bs": "Spomenuo/la sam hranu, uslugu, atmosferu i cijenu"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The value for money is excellent.”",
+        "de": "Ordne: „Das Preis-Leistungs-Verhältnis ist ausgezeichnet.“",
+        "tr": "Sıralayın: “Fiyat-performans mükemmel.”",
+        "bs": "Poredajte: „Omjer cijene i kvaliteta je odličan.“"
+      },
+      "items": [
+        "La",
+        "relación",
+        "calidad-precio",
+        "es",
+        "excelente."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "El único problema: el servicio fue un poco lento."
+      ],
+      "audioText": "El único problema: el servicio fue un poco lento."
+    }
+  ]
+}

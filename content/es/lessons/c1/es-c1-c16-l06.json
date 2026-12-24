@@ -1,0 +1,209 @@
+{
+  "id": "es-c1-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Information or opinion? Markers of subjectivity: evaluative adjectives (lamentable, brillante), adverbs (afortunadamente, lamentablemente, por desgracia), modal verbs and expressions (debería, es inadmisible que…), first person (creo, a mi juicio), exclamations and rhetorical questions, ironic quotation marks (los «expertos»). News should minimise them; opinion uses them openly.",
+    "de": "Information oder Meinung?",
+    "tr": "Bilgi mi görüş mü?",
+    "bs": "Informacija ili mišljenje?"
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-comillas-ironicas",
+      "t": "comillas irónicas",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "scare quotes"
+        ],
+        "de": [
+          "ironische Anführungszeichen"
+        ],
+        "tr": [
+          "ironik tırnak"
+        ],
+        "bs": [
+          "ironični navodnici"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-inadmisible",
+    "es-v-subjetividad",
+    "es-v-objetividad",
+    "es-v-lamentablemente",
+    "es-v-a-mi-juicio"
+  ],
+  "sentences": [
+    {
+      "t": "Es inadmisible que los vecinos no fueran avisados a tiempo.",
+      "translations": {
+        "en": [
+          "It is unacceptable that residents weren’t warned in time.",
+          "It's unacceptable that residents weren’t warned in time.",
+          "It is unacceptable that residents weren't warned in time.",
+          "It's unacceptable that residents weren't warned in time."
+        ],
+        "de": [
+          "Es ist inakzeptabel, dass die Anwohner nicht rechtzeitig gewarnt wurden."
+        ],
+        "tr": [
+          "Komşuların zamanında uyarılmaması kabul edilemez."
+        ],
+        "bs": [
+          "Nedopustivo je da stanari nisu na vrijeme upozoreni."
+        ]
+      },
+      "focus": "inadmisible"
+    },
+    {
+      "t": "Escribió «expertos» entre comillas irónicas.",
+      "translations": {
+        "en": [
+          "He wrote “experts” in scare quotes."
+        ],
+        "de": [
+          "Er schrieb „Experten“ in ironischen Anführungszeichen."
+        ],
+        "tr": [
+          "«Uzmanlar» kelimesini ironik tırnak içinde yazdı."
+        ],
+        "bs": [
+          "Napisao je „stručnjaci“ u ironičnim navodnicima."
+        ]
+      },
+      "focus": "comillas irónicas"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-journalistic-style",
+    "summary": {
+      "en": "Subjectivity markers: evaluative adjectives and adverbs (lamentable, afortunadamente), modality (debería, es necesario que, es inadmisible que + subjunctive), first person (creo, a mi juicio), exclamations, rhetorical questions, scare quotes. Objective news uses attribution (según…, declaró…), precise data and neutral verbs. Hedging (al parecer, podría) is not opinion: it signals uncertainty.",
+      "de": "Subjektivitätsmarker.",
+      "tr": "Öznellik belirteçleri.",
+      "bs": "Markeri subjektivnosti."
+    },
+    "examples": [
+      {
+        "t": "Afortunadamente, nadie resultó herido. (opinión) / No se registraron heridos. (información)",
+        "translations": {
+          "en": "Fortunately, nobody was hurt. (opinion) / No injuries were recorded. (information)",
+          "de": "Glücklicherweise wurde niemand verletzt. (Meinung) / Es gab keine Verletzten. (Information)",
+          "tr": "Neyse ki kimse yaralanmadı. (görüş) / Yaralı kaydedilmedi. (bilgi)",
+          "bs": "Srećom, niko nije povrijeđen. (mišljenje) / Nije bilo povrijeđenih. (informacija)"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "opinion",
+            "de": "Meinung",
+            "tr": "görüş",
+            "bs": "mišljenje"
+          },
+          "items": [
+            "Lamentablemente, el pleno rechazó la propuesta.",
+            "Es inadmisible que se cierre el centro.",
+            "Los «expertos» volvieron a fallar."
+          ]
+        },
+        {
+          "label": {
+            "en": "information",
+            "de": "Information",
+            "tr": "bilgi",
+            "bs": "informacija"
+          },
+          "items": [
+            "El pleno rechazó la propuesta por doce votos a nueve.",
+            "El centro cerrará el 1 de julio, según el ayuntamiento."
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite this sentence as neutral information (one sentence): “El desastroso concejal, como siempre, volvió a meter la pata con su ridícula propuesta.”",
+        "de": "Neutral formulieren.",
+        "tr": "Nesnel yazın.",
+        "bs": "Neutralno formulišite."
+      },
+      "minWords": 10,
+      "maxWords": 40,
+      "rubric": [
+        "formality",
+        "task"
+      ],
+      "modelAnswer": "El concejal presentó una propuesta que fue rechazada por el pleno.",
+      "sourceText": "El desastroso concejal, como siempre, volvió a meter la pata con su ridícula propuesta.",
+      "checklist": [
+        {
+          "en": "no evaluative adjectives",
+          "de": "keine wertenden Adjektive",
+          "tr": "değerlendirici sıfat yok",
+          "bs": "bez vrednujućih pridjeva"
+        },
+        {
+          "en": "neutral verb",
+          "de": "neutrales Verb",
+          "tr": "nötr fiil",
+          "bs": "neutralan glagol"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “It is unacceptable that residents weren’t warned in time.”",
+        "de": "Ordne: „Es ist inakzeptabel, dass die Anwohner nicht rechtzeitig gewarnt wurden.“",
+        "tr": "Sıralayın: “Komşuların zamanında uyarılmaması kabul edilemez.”",
+        "bs": "Poredajte: „Nedopustivo je da stanari nisu na vrijeme upozoreni.“"
+      },
+      "items": [
+        "Es",
+        "inadmisible",
+        "que",
+        "los",
+        "vecinos",
+        "no",
+        "fueran",
+        "avisados",
+        "a",
+        "tiempo."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “He wrote “experts” in scare quotes.”",
+        "de": "Übersetze ins Spanische: „Er schrieb „Experten“ in ironischen Anführungszeichen.“",
+        "tr": "İspanyolcaya çevirin: “«Uzmanlar» kelimesini ironik tırnak içinde yazdı.”",
+        "bs": "Prevedite na španski: „Napisao je „stručnjaci“ u ironičnim navodnicima.“"
+      },
+      "answers": [
+        "Escribió «expertos» entre comillas irónicas."
+      ]
+    }
+  ]
+}

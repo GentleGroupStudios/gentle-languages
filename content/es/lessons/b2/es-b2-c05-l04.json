@@ -1,0 +1,411 @@
+{
+  "id": "es-b2-c05-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Two students visit a flat in Valencia and talk to the landlady about the conditions. Words: el arrendador / la arrendadora (landlord, formal), subarrendar (to sublet), el aval (guarantee). Revise: la fianza, el inquilino, la mascota, el desperfecto. New: el garante (guarantor).",
+    "de": "Zwei Studierende besichtigen eine Wohnung in Valencia.",
+    "tr": "İki öğrenci Valencia’da bir daireye bakıyor.",
+    "bs": "Dvoje studenata razgledaju stan u Valenciji."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-arrendador",
+      "t": "arrendador",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los arrendadores",
+      "forms": {
+        "feminine": "arrendadora"
+      },
+      "translations": {
+        "en": [
+          "landlord",
+          "lessor"
+        ],
+        "de": [
+          "der Vermieter",
+          "Vermieter"
+        ],
+        "tr": [
+          "kiraya veren"
+        ],
+        "bs": [
+          "zakupodavac",
+          "stanodavac"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "es-v-subarrendar",
+      "t": "subarrendar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "subarriendo",
+        "3sg": "subarrienda"
+      },
+      "translations": {
+        "en": [
+          "to sublet"
+        ],
+        "de": [
+          "untervermieten"
+        ],
+        "tr": [
+          "alt kiraya vermek"
+        ],
+        "bs": [
+          "dati u podzakup"
+        ]
+      }
+    },
+    {
+      "id": "es-v-garante",
+      "t": "garante",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los garantes",
+      "forms": {
+        "feminine": "garante"
+      },
+      "translations": {
+        "en": [
+          "guarantor"
+        ],
+        "de": [
+          "der Bürge",
+          "Bürge"
+        ],
+        "tr": [
+          "kefil"
+        ],
+        "bs": [
+          "jemac",
+          "garant"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "es-v-aval",
+      "t": "aval",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los avales",
+      "translations": {
+        "en": [
+          "guarantee",
+          "guarantor"
+        ],
+        "de": [
+          "die Bürgschaft",
+          "Bürgschaft"
+        ],
+        "tr": [
+          "kefalet",
+          "teminat"
+        ],
+        "bs": [
+          "garancija",
+          "jemstvo"
+        ]
+      },
+      "example": {
+        "t": "un aval bancario",
+        "translations": {
+          "en": "a bank guarantee",
+          "de": "eine Bankbürgschaft",
+          "tr": "banka teminatı",
+          "bs": "bankarska garancija"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-fianza",
+    "es-v-inquilino",
+    "es-v-propietario",
+    "es-v-mascota",
+    "es-v-averia",
+    "es-v-desperfecto"
+  ],
+  "sentences": [
+    {
+      "t": "La fianza se devuelve siempre que no haya desperfectos.",
+      "translations": {
+        "en": [
+          "The deposit is returned provided there is no damage.",
+          "The deposit is returned provided there's no damage."
+        ],
+        "de": [
+          "Die Kaution wird zurückgezahlt, sofern es keine Schäden gibt."
+        ],
+        "tr": [
+          "Hasar olmadığı sürece depozito iade edilir."
+        ],
+        "bs": [
+          "Depozit se vraća pod uslovom da nema oštećenja."
+        ]
+      },
+      "focus": "desperfectos"
+    },
+    {
+      "t": "Está prohibido subarrendar las habitaciones.",
+      "translations": {
+        "en": [
+          "Subletting the rooms is not allowed.",
+          "Subletting the rooms isn't allowed."
+        ],
+        "de": [
+          "Es ist verboten, die Zimmer unterzuvermieten."
+        ],
+        "tr": [
+          "Odaları alt kiraya vermek yasaktır."
+        ],
+        "bs": [
+          "Zabranjeno je izdavati sobe u podzakup."
+        ]
+      },
+      "focus": "subarrendar"
+    },
+    {
+      "t": "Algunos arrendadores piden un aval bancario.",
+      "translations": {
+        "en": [
+          "Some landlords ask for a bank guarantee."
+        ],
+        "de": [
+          "Manche Vermieter verlangen eine Bankbürgschaft."
+        ],
+        "tr": [
+          "Bazı ev sahipleri banka teminatı istiyor."
+        ],
+        "bs": [
+          "Neki stanodavci traže bankarsku garanciju."
+        ]
+      },
+      "focus": "aval"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Renting a flat: the conditions",
+      "de": "Eine Wohnung mieten: die Bedingungen",
+      "tr": "Daire kiralamak: koşullar",
+      "bs": "Iznajmljivanje stana: uslovi"
+    },
+    "context": {
+      "en": "Two students, Íñigo and Marta, visit a flat in Valencia with the owner, Mrs Ferrando. (Fictional characters.)",
+      "de": "Zwei Studierende besichtigen mit der Vermieterin eine Wohnung in Valencia. (Fiktive Personen.)",
+      "tr": "İki öğrenci ev sahibiyle Valencia’da bir daireye bakıyor. (Kurgusal kişiler.)",
+      "bs": "Dvoje studenata s vlasnicom razgledaju stan u Valenciji. (Izmišljeni likovi.)"
+    },
+    "lines": [
+      {
+        "speaker": "Sra. Ferrando",
+        "t": "Bueno, este es el piso. Tres habitaciones, la cocina reformada y mucha luz. El alquiler incluye la comunidad.",
+        "translations": {
+          "en": "Well, this is the flat. Three bedrooms, a renovated kitchen and lots of light. The rent includes the building charges.",
+          "de": "So, das ist die Wohnung. Drei Zimmer, renovierte Küche, viel Licht. Die Nebenkosten der Gemeinschaft sind inbegriffen.",
+          "tr": "Evet, daire bu. Üç oda, yenilenmiş mutfak ve bol ışık. Kiraya aidat dahil.",
+          "bs": "Evo, ovo je stan. Tri sobe, renovirana kuhinja i mnogo svjetla. Kirija uključuje troškove zgrade."
+        }
+      },
+      {
+        "speaker": "Marta",
+        "t": "Nos gusta mucho. ¿Qué condiciones pide usted?",
+        "translations": {
+          "en": "We like it a lot. What conditions do you ask for?",
+          "de": "Sie gefällt uns sehr. Welche Bedingungen haben Sie?",
+          "tr": "Çok beğendik. Koşullarınız neler?",
+          "bs": "Jako nam se sviđa. Koje uslove tražite?"
+        }
+      },
+      {
+        "speaker": "Sra. Ferrando",
+        "t": "Un mes de fianza, que es lo que marca la ley, y otro mes por adelantado. Y, como sois estudiantes, os pediría un aval, a no ser que vuestros padres firmen como garantes.",
+        "translations": {
+          "en": "One month’s deposit, which is what the law sets, and another month in advance. And as you’re students, I’d ask you for a guarantee, unless your parents sign as guarantors.",
+          "de": "Eine Monatsmiete Kaution, wie es das Gesetz vorsieht, und eine Monatsmiete im Voraus. Und da ihr Studenten seid, bräuchte ich eine Bürgschaft, es sei denn, eure Eltern unterschreiben als Bürgen.",
+          "tr": "Yasanın öngördüğü gibi bir aylık depozito ve bir ay peşin. Öğrenci olduğunuz için de, aileleriniz kefil olarak imzalamadıkça teminat isterim.",
+          "bs": "Jedan mjesec depozita, kako zakon propisuje, i još jedan mjesec unaprijed. A pošto ste studenti, tražila bih garanciju, osim ako vaši roditelji ne potpišu kao jemci."
+        }
+      },
+      {
+        "speaker": "Íñigo",
+        "t": "Mis padres pueden firmar, sin problema. ¿Y se pueden tener mascotas? Tengo un gato muy tranquilo.",
+        "translations": {
+          "en": "My parents can sign, no problem. And are pets allowed? I have a very quiet cat.",
+          "de": "Meine Eltern können unterschreiben, kein Problem. Und sind Haustiere erlaubt? Ich habe eine sehr ruhige Katze.",
+          "tr": "Ailem imzalayabilir, sorun değil. Evcil hayvan beslenebilir mi? Çok sakin bir kedim var.",
+          "bs": "Moji roditelji mogu potpisati, nema problema. A smiju li se držati kućni ljubimci? Imam vrlo mirnu mačku."
+        }
+      },
+      {
+        "speaker": "Sra. Ferrando",
+        "t": "Bueno… con tal de que no estropee los muebles, no me importa. Pero si hay desperfectos, se descuentan de la fianza.",
+        "translations": {
+          "en": "Well… as long as it doesn’t ruin the furniture, I don’t mind. But if there’s any damage, it comes out of the deposit.",
+          "de": "Na ja… solange sie die Möbel nicht kaputt macht, ist es mir egal. Aber Schäden werden von der Kaution abgezogen.",
+          "tr": "Peki… mobilyalara zarar vermediği sürece sorun değil. Ama hasar olursa depozitodan düşülür.",
+          "bs": "Pa… samo da ne uništi namještaj, ne smeta mi. Ali ako bude oštećenja, odbijaju se od depozita."
+        }
+      },
+      {
+        "speaker": "Marta",
+        "t": "Entendido. ¿Y si alguno de nosotros se va de Erasmus un semestre? ¿Podríamos subarrendar su habitación?",
+        "translations": {
+          "en": "Understood. And if one of us goes on Erasmus for a semester? Could we sublet their room?",
+          "de": "Verstanden. Und wenn einer von uns ein Semester ins Erasmus geht? Könnten wir sein Zimmer untervermieten?",
+          "tr": "Anlaşıldı. Peki birimiz bir dönem Erasmus’a giderse? Odasını alt kiraya verebilir miyiz?",
+          "bs": "Jasno. A ako neko od nas ode na Erasmus jedan semestar? Možemo li dati njegovu sobu u podzakup?"
+        }
+      },
+      {
+        "speaker": "Sra. Ferrando",
+        "t": "Eso no, lo siento. Salvo que me lo pidáis antes por escrito y yo conozca a la persona. En ese caso, lo hablamos.",
+        "translations": {
+          "en": "Not that, I’m sorry. Unless you ask me first in writing and I meet the person. In that case, we can talk about it.",
+          "de": "Das nicht, tut mir leid. Außer ihr fragt mich vorher schriftlich und ich lerne die Person kennen. Dann reden wir darüber.",
+          "tr": "O olmaz, üzgünüm. Önceden yazılı olarak sormadıkça ve ben o kişiyi tanımadıkça. O durumda konuşuruz.",
+          "bs": "To ne, žao mi je. Osim ako me prije pismeno ne pitate i ako ja upoznam tu osobu. U tom slučaju, razgovaraćemo."
+        }
+      },
+      {
+        "speaker": "Íñigo",
+        "t": "Nos parece justo. ¿Cuándo podríamos firmar?",
+        "translations": {
+          "en": "That seems fair to us. When could we sign?",
+          "de": "Das finden wir fair. Wann könnten wir unterschreiben?",
+          "tr": "Bize adil görünüyor. Ne zaman imzalayabiliriz?",
+          "bs": "Čini nam se pošteno. Kad bismo mogli potpisati?"
+        }
+      },
+      {
+        "speaker": "Sra. Ferrando",
+        "t": "El lunes, siempre que me traigáis la documentación antes.",
+        "translations": {
+          "en": "On Monday, as long as you bring me the documents beforehand.",
+          "de": "Am Montag, vorausgesetzt, ihr bringt mir vorher die Unterlagen.",
+          "tr": "Belgeleri önceden getirmeniz şartıyla pazartesi.",
+          "bs": "U ponedjeljak, pod uslovom da mi prije donesete dokumentaciju."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Cuánto es la fianza?",
+      "options": [
+        "Un mes de alquiler.",
+        "Dos meses de alquiler.",
+        "No hay fianza."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿En qué condición puede Íñigo tener el gato?",
+      "options": [
+        "Con tal de que no estropee los muebles.",
+        "A condición de que pague más.",
+        "No puede tenerlo."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Sra. Ferrando: “Salvo que me lo pidáis antes por escrito …” What does she do?",
+        "de": "Was macht sie?",
+        "tr": "Ne yapıyor?",
+        "bs": "Šta ona radi?"
+      },
+      "options": [
+        {
+          "en": "She refuses but leaves an exception.",
+          "de": "Sie lehnt ab, lässt aber eine Ausnahme zu.",
+          "tr": "Reddediyor ama bir istisna bırakıyor.",
+          "bs": "Odbija, ali ostavlja izuzetak."
+        },
+        {
+          "en": "She accepts without conditions.",
+          "de": "Sie akzeptiert ohne Bedingungen.",
+          "tr": "Koşulsuz kabul ediyor.",
+          "bs": "Prihvata bez uslova."
+        },
+        {
+          "en": "She ends the visit.",
+          "de": "Sie beendet den Besuch.",
+          "tr": "Ziyareti bitiriyor.",
+          "bs": "Završava posjetu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la fianza",
+          "right": "un mes, según la ley"
+        },
+        {
+          "left": "el aval",
+          "right": "a no ser que firmen los padres"
+        },
+        {
+          "left": "la mascota",
+          "right": "con tal de que no estropee nada"
+        },
+        {
+          "left": "subarrendar",
+          "right": "solo con permiso por escrito"
+        }
+      ],
+      "instruction": {
+        "en": "Match each topic and the condition.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "La fianza se devuelve siempre que no haya desperfectos."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Algunos arrendadores piden un aval bancario."
+      ],
+      "audioText": "Algunos arrendadores piden un aval bancario."
+    }
+  ]
+}

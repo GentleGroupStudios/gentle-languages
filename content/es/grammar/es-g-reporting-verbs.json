@@ -1,0 +1,157 @@
+{
+  "id": "es-g-reporting-verbs",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "verbs",
+  "title": {
+    "en": "Reporting verbs and mood",
+    "de": "Redeeinleitende Verben und Modus",
+    "tr": "Aktarma fiilleri ve kip",
+    "bs": "Glagoli govorenja i način"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Precise reporting verbs make a text richer than decir: afirmar, asegurar, señalar, explicar, añadir, comentar, recalcar, reconocer, admitir, negar, confesar, revelar, advertir, recordar, prometer, sugerir, aconsejar, pedir, rogar, exigir, insistir en, amenazar con, quejarse de, reprochar, alegar. Mood: verbs of communication + indicative when they transmit information (Afirmó que estaba de acuerdo); verbs of influence + subjunctive (Nos aconsejó que descansáramos). Some verbs have both uses: decir, escribir, advertir, avisar, recordar, insistir en (+ indicative = inform / claim; + subjunctive = order / ask). Negar and no decir / no creer usually take the subjunctive (Negó que lo hubiera visto). Prometer, jurar and amenazar con can take a future / conditional or an infinitive.",
+    "de": "Präzise Redeverben; Information → Indikativ, Einfluss → Subjunktiv; doppelte Verwendung bei decir, advertir, recordar, insistir; negar meist mit Subjunktiv.",
+    "tr": "Kesin aktarma fiilleri; bilgi → bildirme, etki → dilek; decir, advertir, recordar, insistir’de iki kullanım; negar genelde dilek kipiyle.",
+    "bs": "Precizni glagoli govorenja; informacija → indikativ, utjecaj → subjunktiv; dvojaka upotreba kod decir, advertir, recordar, insistir; negar obično sa subjunktivom."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Information vs. influence",
+        "de": "Information vs. Einfluss",
+        "tr": "Bilgi ve etki",
+        "bs": "Informacija i utjecaj"
+      },
+      "body": {
+        "en": "Le recordé que la reunión era a las diez. / Le recordé que llevara el informe.",
+        "de": "zwei Bedeutungen.",
+        "tr": "iki anlam.",
+        "bs": "dva značenja."
+      },
+      "examples": [
+        {
+          "t": "Le avisé de que había un atasco.",
+          "translations": {
+            "en": "I warned him that there was a traffic jam.",
+            "de": "Ich warnte ihn, dass es einen Stau gab.",
+            "tr": "Ona trafik sıkışıklığı olduğunu haber verdim.",
+            "bs": "Upozorio sam ga da je gužva."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Negation",
+        "de": "Verneinung",
+        "tr": "Olumsuzluk",
+        "bs": "Negacija"
+      },
+      "body": {
+        "en": "Negó que … / No dijo que … + subjunctive.",
+        "de": "+ Subjunktiv.",
+        "tr": "+ dilek kipi.",
+        "bs": "+ subjunktiv."
+      },
+      "examples": [
+        {
+          "t": "Negó que hubiera cogido el dinero.",
+          "translations": {
+            "en": "He denied having taken the money.",
+            "de": "Er bestritt, das Geld genommen zu haben.",
+            "tr": "Parayı aldığını inkâr etti.",
+            "bs": "Negirao je da je uzeo novac."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Me aconsejó que tomaba vacaciones.",
+      "right": "Me aconsejó que tomara vacaciones.",
+      "explanation": {
+        "en": "Advice → subjunctive.",
+        "de": "Rat → Subjunktiv.",
+        "tr": "Tavsiye → dilek kipi.",
+        "bs": "Savjet → subjunktiv."
+      }
+    },
+    {
+      "wrong": "Insistió en que era inocente → Insistió en que fuera inocente.",
+      "right": "Insistió en que era inocente.",
+      "explanation": {
+        "en": "When claiming a fact, insistir en que takes the indicative.",
+        "de": "Bei Behauptung Indikativ.",
+        "tr": "İddia ederken bildirme kipi.",
+        "bs": "Pri tvrdnji indikativ."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "El médico le recomendó que ___ menos café.",
+      "options": [
+        "tomara",
+        "tomaba",
+        "tomará"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Le dije que venía.",
+          "right": {
+            "en": "information",
+            "de": "Information",
+            "tr": "bilgi",
+            "bs": "informacija"
+          }
+        },
+        {
+          "left": "Le dije que viniera.",
+          "right": {
+            "en": "request",
+            "de": "Aufforderung",
+            "tr": "rica",
+            "bs": "molba"
+          }
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Negó que lo había hecho.” (more natural form)",
+        "de": "Korrigiere.",
+        "tr": "Düzeltin.",
+        "bs": "Ispravite."
+      },
+      "answers": [
+        "Negó que lo hubiera hecho.",
+        "Negó que lo hubiese hecho.",
+        "Negó haberlo hecho."
+      ]
+    }
+  ],
+  "related": [
+    "es-g-reported-speech-advanced",
+    "es-g-reported-questions-orders",
+    "es-g-subj-recommendations",
+    "es-g-subj-doubt"
+  ]
+}

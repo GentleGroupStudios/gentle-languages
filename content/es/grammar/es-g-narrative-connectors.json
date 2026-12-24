@@ -1,0 +1,133 @@
+{
+  "id": "es-g-narrative-connectors",
+  "targetLanguage": "es",
+  "level": "A2",
+  "category": "connectors",
+  "title": {
+    "en": "Connectors for telling a story",
+    "de": "Konnektoren zum Erzählen",
+    "tr": "Hikâye anlatma bağlaçları",
+    "bs": "Veznici za pripovijedanje"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "To organise a story: beginning — al principio, un día, una vez, aquel día; sequence — primero, luego, después, más tarde, entonces, a los pocos minutos, al día siguiente; surprise — de repente, de pronto; simultaneity — mientras, mientras tanto; cause and consequence — porque, como (at the start of a sentence), así que, por eso; contrast — pero, sin embargo; end — al final, por fin, finalmente. Como + cause goes at the beginning: Como llovía, nos quedamos en casa.",
+    "de": "Zum Erzählen: Anfang — al principio, un día; Abfolge — primero, luego, después, entonces, al día siguiente; Überraschung — de repente; Gleichzeitigkeit — mientras; Grund und Folge — porque, como (am Satzanfang), así que, por eso; Gegensatz — pero, sin embargo; Ende — al final, por fin.",
+    "tr": "Hikâyeyi düzenlemek için: başlangıç — al principio, un día; sıra — primero, luego, después, entonces, al día siguiente; sürpriz — de repente; eşzamanlılık — mientras; neden-sonuç — porque, como (cümle başında), así que, por eso; zıtlık — pero, sin embargo; son — al final, por fin.",
+    "bs": "Za organizaciju priče: početak — al principio, un día; redoslijed — primero, luego, después, entonces, al día siguiente; iznenađenje — de repente; istovremenost — mientras; uzrok i posljedica — porque, como (na početku rečenice), así que, por eso; suprotnost — pero, sin embargo; kraj — al final, por fin."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "como vs. porque",
+        "de": "como vs. porque",
+        "tr": "como vs. porque",
+        "bs": "como vs. porque"
+      },
+      "body": {
+        "en": "como + cause at the start; porque + cause after the main clause.",
+        "de": "como am Anfang; porque nach dem Hauptsatz.",
+        "tr": "como başta; porque ana cümleden sonra.",
+        "bs": "como na početku; porque poslije glavne rečenice."
+      },
+      "examples": [
+        {
+          "t": "Como no tenía dinero, no fui al concierto. / No fui al concierto porque no tenía dinero.",
+          "translations": {
+            "en": "As I had no money, I didn’t go to the concert. / I didn’t go because I had no money.",
+            "de": "Da ich kein Geld hatte, ging ich nicht zum Konzert.",
+            "tr": "Param olmadığı için konsere gitmedim.",
+            "bs": "Pošto nisam imao novca, nisam išao na koncert."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "al final vs. por fin",
+        "de": "al final vs. por fin",
+        "tr": "al final vs. por fin",
+        "bs": "al final vs. por fin"
+      },
+      "body": {
+        "en": "al final = in the end (result); por fin = at last (after waiting, with relief).",
+        "de": "al final = am Ende; por fin = endlich.",
+        "tr": "al final = sonunda (sonuç); por fin = nihayet (rahatlamayla).",
+        "bs": "al final = na kraju; por fin = konačno."
+      },
+      "examples": [
+        {
+          "t": "Esperamos dos horas y por fin llegó el tren.",
+          "translations": {
+            "en": "We waited two hours and at last the train came.",
+            "de": "Wir warteten zwei Stunden, und endlich kam der Zug.",
+            "tr": "İki saat bekledik ve nihayet tren geldi.",
+            "bs": "Čekali smo dva sata i konačno je stigao voz."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Porque llovía, nos quedamos en casa.",
+      "right": "Como llovía, nos quedamos en casa.",
+      "explanation": {
+        "en": "At the start of a sentence use como, not porque.",
+        "de": "Am Satzanfang como.",
+        "tr": "Cümle başında como kullanılır.",
+        "bs": "Na početku rečenice como."
+      }
+    },
+    {
+      "wrong": "De repentemente se fue la luz.",
+      "right": "De repente se fue la luz.",
+      "explanation": {
+        "en": "The expression is de repente.",
+        "de": "Der Ausdruck heißt de repente.",
+        "tr": "İfade de repente’dir.",
+        "bs": "Izraz je de repente."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the story in order.",
+        "de": "Bring die Geschichte in Ordnung.",
+        "tr": "Hikâyeyi sıraya koyun.",
+        "bs": "Poredajte priču."
+      },
+      "items": [
+        "Un día de verano salí a correr por el parque.",
+        "Al principio todo iba bien.",
+        "De repente empezó a llover muchísimo.",
+        "Entonces me metí en una cafetería.",
+        "Al final volví a casa en taxi."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Como estaba cansada, me acosté pronto.",
+        "Porque estaba cansada, me acosté pronto.",
+        "Como me acosté pronto, porque estaba cansada."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-indefinido-imperfecto",
+    "es-g-past-tenses-review"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "es-g-adjective-agreement",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "adjectives",
+  "title": {
+    "en": "Adjective agreement",
+    "de": "Kongruenz der Adjektive",
+    "tr": "Sıfat uyumu",
+    "bs": "Slaganje pridjeva"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Adjectives agree with the noun in gender and number and usually come after it: un chico alto, una chica alta, unos chicos altos, unas chicas altas. Adjectives in -o change to -a; adjectives in -e or a consonant usually have one form for both genders (inteligente, azul, fácil); nationalities in a consonant add -a (español → española, alemán → alemana). Plural: vowel + -s, consonant + -es (azul → azules).",
+    "de": "Adjektive richten sich in Genus und Numerus nach dem Nomen und stehen meist danach: un chico alto, una chica alta, unos chicos altos, unas chicas altas. -o → -a; Adjektive auf -e oder Konsonant haben meist eine Form (inteligente, azul, fácil); Nationalitäten auf Konsonant + -a (español → española). Plural: Vokal + -s, Konsonant + -es.",
+    "tr": "Sıfatlar cinsiyet ve sayıda isme uyar ve genellikle ondan sonra gelir: un chico alto, una chica alta, unos chicos altos, unas chicas altas. -o → -a; -e ya da ünsüzle biten sıfatların çoğu iki cins için tek biçimlidir (inteligente, azul, fácil); ünsüzle biten milliyetler -a alır (español → española). Çoğul: ünlü + -s, ünsüz + -es.",
+    "bs": "Pridjevi se slažu s imenicom u rodu i broju i obično stoje iza nje: un chico alto, una chica alta, unos chicos altos, unas chicas altas. -o → -a; pridjevi na -e ili suglasnik obično imaju jedan oblik (inteligente, azul, fácil); nacionalnosti na suglasnik dobivaju -a (español → española). Množina: samoglasnik + -s, suglasnik + -es."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Mixed groups",
+        "de": "Gemischte Gruppen",
+        "tr": "Karma gruplar",
+        "bs": "Mješovite grupe"
+      },
+      "body": {
+        "en": "A mixed group takes the masculine plural: Juan y Lucía son simpáticos.",
+        "de": "Gemischte Gruppen: maskuliner Plural.",
+        "tr": "Karma grup eril çoğul alır.",
+        "bs": "Mješovita grupa dobiva muški rod množine."
+      },
+      "examples": [
+        {
+          "t": "Mis padres son muy altos.",
+          "translations": {
+            "en": "My parents are very tall.",
+            "de": "Meine Eltern sind sehr groß.",
+            "tr": "Annemle babam çok uzun.",
+            "bs": "Moji roditelji su jako visoki."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "una casa blanco",
+      "right": "una casa blanca",
+      "explanation": {
+        "en": "casa is feminine → blanca.",
+        "de": "casa ist feminin.",
+        "tr": "casa dişil → blanca.",
+        "bs": "casa je ženskog roda."
+      }
+    },
+    {
+      "wrong": "las chicas inteligentas",
+      "right": "las chicas inteligentes",
+      "explanation": {
+        "en": "Adjectives in -e don’t change for gender.",
+        "de": "Adjektive auf -e ändern das Genus nicht.",
+        "tr": "-e ile biten sıfatlar cinsiyete göre değişmez.",
+        "bs": "Pridjevi na -e ne mijenjaju rod."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Mi amiga es muy ___ (simpático).",
+      "translation": {
+        "en": "My friend is very nice.",
+        "de": "Meine Freundin ist sehr nett.",
+        "tr": "Arkadaşım çok sevimli.",
+        "bs": "Moja prijateljica je vrlo simpatična."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "simpática"
+          ],
+          "options": [
+            "simpático",
+            "simpática",
+            "simpáticas"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "unas faldas roj___ y unos coches azul___",
+      "translation": {
+        "en": "some red skirts and some blue cars",
+        "de": "rote Röcke und blaue Autos",
+        "tr": "kırmızı etekler ve mavi arabalar",
+        "bs": "crvene suknje i plavi auti"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "answers": [
+            "es"
+          ]
+        }
+      ],
+      "explanation": {
+        "en": "Consonant + -es: azul → azules.",
+        "de": "Konsonant + -es.",
+        "tr": "Ünsüz + -es.",
+        "bs": "Suglasnik + -es."
+      }
+    }
+  ],
+  "related": [
+    "es-g-noun-gender",
+    "es-g-plural-nouns"
+  ]
+}

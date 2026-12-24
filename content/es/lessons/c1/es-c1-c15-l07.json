@@ -1,0 +1,258 @@
+{
+  "id": "es-c1-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: an editorial meeting in a (fictional) newspaper. The editor asks whether a story has been checked with enough sources. Words: tener contrastado, la segunda fuente, el plazo de cierre (deadline), publicar en abierto.",
+    "de": "Redaktionskonferenz.",
+    "tr": "Yayın toplantısı.",
+    "bs": "Redakcijski sastanak."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-hora-de-cierre",
+      "t": "hora de cierre",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "horas de cierre",
+      "translations": {
+        "en": [
+          "deadline (newspaper)"
+        ],
+        "de": [
+          "der Redaktionsschluss",
+          "Redaktionsschluss"
+        ],
+        "tr": [
+          "baskı saati"
+        ],
+        "bs": [
+          "rok za zaključenje broja"
+        ]
+      }
+    },
+    {
+      "id": "es-v-segunda-fuente",
+      "t": "segunda fuente",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "segundas fuentes",
+      "translations": {
+        "en": [
+          "second source"
+        ],
+        "de": [
+          "die zweite Quelle",
+          "zweite Quelle"
+        ],
+        "tr": [
+          "ikinci kaynak"
+        ],
+        "bs": [
+          "drugi izvor"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-contrastar",
+    "es-v-fuente-oficial",
+    "es-v-fuentes-cercanas-a",
+    "es-v-primicia",
+    "es-v-desmentir",
+    "es-v-verificar",
+    "es-v-redaccion"
+  ],
+  "sentences": [
+    {
+      "t": "Tenemos que entregar el texto antes de la hora de cierre.",
+      "translations": {
+        "en": [
+          "We have to hand in the text before the deadline.",
+          "We've to hand in the text before the deadline."
+        ],
+        "de": [
+          "Wir müssen den Text vor Redaktionsschluss abgeben."
+        ],
+        "tr": [
+          "Metni baskı saatinden önce teslim etmeliyiz."
+        ],
+        "bs": [
+          "Moramo predati tekst prije zaključenja broja."
+        ]
+      },
+      "focus": "hora de cierre"
+    },
+    {
+      "t": "Sin una segunda fuente, no podemos publicarlo.",
+      "translations": {
+        "en": [
+          "Without a second source, we can’t publish it.",
+          "Without a second source, we can't publish it."
+        ],
+        "de": [
+          "Ohne zweite Quelle können wir es nicht veröffentlichen."
+        ],
+        "tr": [
+          "İkinci bir kaynak olmadan yayımlayamayız."
+        ],
+        "bs": [
+          "Bez drugog izvora, ne možemo to objaviti."
+        ]
+      },
+      "focus": "segunda fuente"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Have we checked it?",
+      "de": "Haben wir es geprüft?",
+      "tr": "Doğruladık mı?",
+      "bs": "Jesmo li to provjerili?"
+    },
+    "context": {
+      "en": "Editorial meeting at a (fictional) newspaper, La Voz del Arce. (Fictional characters.)",
+      "de": "Redaktionskonferenz. (Fiktiv.)",
+      "tr": "Yayın toplantısı. (Kurgusal.)",
+      "bs": "Redakcijski sastanak. (Izmišljeno.)"
+    },
+    "lines": [
+      {
+        "speaker": "Directora",
+        "t": "Vamos con la portada. Pablo, ¿cómo va lo de Textiles del Norte?",
+        "translations": {
+          "en": "Let’s do the front page. Pablo, how’s the Textiles del Norte story going?",
+          "de": "Kommen wir zur Titelseite. Pablo, wie steht es mit Textiles del Norte?",
+          "tr": "Kapak sayfasıyla başlayalım. Pablo, Textiles del Norte haberi ne durumda?",
+          "bs": "Idemo na naslovnu. Pablo, kako ide priča o Textiles del Norte?"
+        }
+      },
+      {
+        "speaker": "Pablo",
+        "t": "Tengo a un trabajador que me asegura que la empresa va a trasladar la producción. Sería una primicia.",
+        "translations": {
+          "en": "I have a worker who assures me that the company is going to move production. It would be a scoop.",
+          "de": "Ich habe einen Arbeiter, der mir versichert, dass das Unternehmen die Produktion verlagern wird. Das wäre ein Knüller.",
+          "tr": "Şirketin üretimi taşıyacağına beni temin eden bir çalışan var. Bu bir atlatma haber olur.",
+          "bs": "Imam radnika koji me uvjerava da će kompanija premjestiti proizvodnju. To bi bila ekskluziva."
+        }
+      },
+      {
+        "speaker": "Directora",
+        "t": "¿Y lo tenemos contrastado? Un trabajador es una fuente, no una confirmación.",
+        "translations": {
+          "en": "And have we checked it? One worker is a source, not a confirmation.",
+          "de": "Und haben wir das geprüft? Ein Arbeiter ist eine Quelle, keine Bestätigung.",
+          "tr": "Peki doğruladık mı? Bir çalışan bir kaynaktır, doğrulama değil.",
+          "bs": "A jesmo li to provjerili? Jedan radnik je izvor, a ne potvrda."
+        }
+      },
+      {
+        "speaker": "Pablo",
+        "t": "Llamé a la empresa y no quisieron ni confirmar ni desmentir.",
+        "translations": {
+          "en": "I called the company and they didn’t want to confirm or deny it.",
+          "de": "Ich habe das Unternehmen angerufen, sie wollten weder bestätigen noch dementieren.",
+          "tr": "Şirketi aradım, ne doğruladılar ne yalanladılar.",
+          "bs": "Zvao sam kompaniju i nisu htjeli ni potvrditi ni demantovati."
+        }
+      },
+      {
+        "speaker": "Directora",
+        "t": "Entonces no basta. Necesitamos una segunda fuente independiente antes de la hora de cierre. Si no, lo publicamos con el condicional y bien atribuido, o lo dejamos para mañana.",
+        "translations": {
+          "en": "Then it’s not enough. We need a second independent source before the deadline. Otherwise, we publish it with the conditional and properly attributed, or we leave it for tomorrow.",
+          "de": "Dann reicht das nicht. Wir brauchen vor Redaktionsschluss eine zweite unabhängige Quelle. Sonst bringen wir es im Konditional und sauber zugeordnet, oder wir verschieben es auf morgen.",
+          "tr": "O zaman yetmez. Baskı saatinden önce bağımsız ikinci bir kaynak lazım. Yoksa şart kipiyle ve kaynağını belirterek yayımlarız ya da yarına bırakırız.",
+          "bs": "Onda nije dovoljno. Treba nam drugi nezavisan izvor prije zaključenja broja. Inače, objavljujemo to u kondicionalu i jasno pripisano, ili ostavljamo za sutra."
+        }
+      },
+      {
+        "speaker": "Pablo",
+        "t": "El comité de empresa tiene una reunión esta tarde. Puedo intentar hablar con la portavoz.",
+        "translations": {
+          "en": "The works council has a meeting this afternoon. I can try to talk to the spokeswoman.",
+          "de": "Der Betriebsrat hat heute Nachmittag eine Sitzung. Ich kann versuchen, mit der Sprecherin zu reden.",
+          "tr": "İşyeri temsilcileri bu öğleden sonra toplanıyor. Sözcüyle konuşmayı deneyebilirim.",
+          "bs": "Radničko vijeće ima sastanak poslijepodne. Mogu pokušati razgovarati s portparolkom."
+        }
+      },
+      {
+        "speaker": "Directora",
+        "t": "Hazlo. Prefiero llegar un día tarde que tener que rectificar. Una exclusiva que hay que desmentir no es una exclusiva, es un problema.",
+        "translations": {
+          "en": "Do it. I’d rather be a day late than have to correct it. An exclusive that has to be denied isn’t an exclusive, it’s a problem.",
+          "de": "Mach das. Lieber einen Tag später als eine Richtigstellung. Ein Exklusivbericht, der dementiert werden muss, ist kein Exklusivbericht, sondern ein Problem.",
+          "tr": "Yap. Düzeltme yapmaktansa bir gün geç kalmayı tercih ederim. Yalanlanması gereken bir özel haber, özel haber değil, sorundur.",
+          "bs": "Uradi to. Radije ću zakasniti dan nego morati ispravljati. Ekskluziva koju treba demantovati nije ekskluziva, nego problem."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Por qué no está segura la directora de publicar la noticia?",
+      "options": [
+        "Porque solo hay una fuente y la empresa no confirma.",
+        "Porque no le interesa el tema.",
+        "Porque ya la publicó otro diario."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué opciones da la directora?",
+      "options": [
+        "Conseguir una segunda fuente, publicar con condicional atribuido o esperar.",
+        "Publicar sin más.",
+        "Inventar una fuente oficial."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué quiere decir la directora con su última frase?",
+      "options": [
+        "Que la exactitud es más importante que la rapidez.",
+        "Que las exclusivas no sirven.",
+        "Que Pablo debe dejar el periódico."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Tenemos que entregar el texto antes de la hora de cierre."
+      ],
+      "audioText": "Tenemos que entregar el texto antes de la hora de cierre."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Sin una segunda fuente, no podemos publicarlo."
+    }
+  ]
+}

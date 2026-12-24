@@ -1,0 +1,160 @@
+{
+  "id": "es-g-nominal-style",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "nouns",
+  "title": {
+    "en": "Nominal style in formal texts",
+    "de": "Nominalstil in formellen Texten",
+    "tr": "Resmî metinlerde ad ağırlıklı üslup",
+    "bs": "Nominalni stil u formalnim tekstovima"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Formal, academic, administrative and journalistic Spanish often turns verbs and adjectives into nouns to pack information: Los precios subieron, por eso la gente consume menos → La subida de los precios ha provocado una caída del consumo. Typical suffixes: -ción/-sión (reducir → reducción), -miento (crecer → crecimiento), -ncia (tolerar → tolerancia), -da (subir → subida, caer → caída), -dad/-idad (eficaz → eficacia, viable → viabilidad), -eza (pobre → pobreza). Nominal style uses chains with de (la mejora de la calidad de los servicios), light verbs (llevar a cabo un análisis, realizar una evaluación, tomar una decisión) and prepositional phrases (tras la aprobación de, ante la falta de). Benefits: density and objectivity. Risks: heavy, vague texts (who does what?). At C1 you should be able to move in both directions: nominalise for a report, and “denominalise” for plain language.",
+    "de": "Verben/Adjektive werden zu Nomen (subida, reducción, crecimiento, viabilidad); de-Ketten, Funktionsverben (llevar a cabo, realizar), Präpositionalgruppen (tras la aprobación de). Dicht, aber schwer; in beide Richtungen umformen können.",
+    "tr": "Fiil/sıfatlar ada dönüşür (subida, reducción, crecimiento, viabilidad); de zincirleri, destek fiiller (llevar a cabo, realizar), edat öbekleri (tras la aprobación de). Yoğun ama ağır; iki yönde de dönüştürebilmek.",
+    "bs": "Glagoli/pridjevi postaju imenice (subida, reducción, crecimiento, viabilidad); nizovi s de, funkcijski glagoli (llevar a cabo, realizar), prijedložne fraze (tras la aprobación de). Gusto, ali teško; znati preoblikovati u oba smjera."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "From clause to noun phrase",
+        "de": "Vom Satz zur Nominalgruppe",
+        "tr": "Cümleden ad öbeğine",
+        "bs": "Od rečenice do imeničke fraze"
+      },
+      "body": {
+        "en": "Cuando se aprobó la ley → Tras la aprobación de la ley.",
+        "de": "Nominalisierung.",
+        "tr": "Adlaştırma.",
+        "bs": "Nominalizacija."
+      },
+      "examples": [
+        {
+          "t": "Tras la aprobación del plan, comenzará la fase de ejecución.",
+          "translations": {
+            "en": "After the plan is approved, the implementation phase will begin.",
+            "de": "Nach der Genehmigung des Plans beginnt die Umsetzungsphase.",
+            "tr": "Planın onaylanmasının ardından uygulama aşaması başlayacak.",
+            "bs": "Nakon odobrenja plana počet će faza provedbe."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Light verbs",
+        "de": "Funktionsverben",
+        "tr": "Destek fiiller",
+        "bs": "Funkcijski glagoli"
+      },
+      "body": {
+        "en": "Analizar → llevar a cabo un análisis; decidir → tomar una decisión.",
+        "de": "Funktionsverb.",
+        "tr": "Destek fiil.",
+        "bs": "Funkcijski glagol."
+      },
+      "examples": [
+        {
+          "t": "El equipo llevó a cabo una evaluación completa del programa.",
+          "translations": {
+            "en": "The team carried out a full evaluation of the programme.",
+            "de": "Das Team führte eine vollständige Evaluation des Programms durch.",
+            "tr": "Ekip programın kapsamlı bir değerlendirmesini yaptı.",
+            "bs": "Tim je proveo potpunu evaluaciju programa."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "La reducción de los gastos de los costes de la empresa.",
+      "right": "La reducción de los costes de la empresa.",
+      "explanation": {
+        "en": "Avoid redundant chains.",
+        "de": "Redundanz vermeiden.",
+        "tr": "Gereksiz zincirden kaçının.",
+        "bs": "Izbjegavati suvišne nizove."
+      }
+    },
+    {
+      "wrong": "Se procedió a la realización de la revisión.",
+      "right": "Se revisó. / Se realizó la revisión.",
+      "explanation": {
+        "en": "Do not stack nominalisations.",
+        "de": "Nicht stapeln.",
+        "tr": "Üst üste yığmayın.",
+        "bs": "Ne gomilati."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "crecer",
+          "right": "el crecimiento"
+        },
+        {
+          "left": "caer",
+          "right": "la caída"
+        },
+        {
+          "left": "viable",
+          "right": "la viabilidad"
+        },
+        {
+          "left": "tolerar",
+          "right": "la tolerancia"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Nominalise: “Como los alquileres subieron, muchas familias se mudaron.” → La subida …",
+        "de": "Nominalisiere.",
+        "tr": "Adlaştırın.",
+        "bs": "Nominalizirajte."
+      },
+      "answers": [
+        "La subida de los alquileres provocó la mudanza de muchas familias.",
+        "La subida de los alquileres obligó a muchas familias a mudarse.",
+        "La subida de los alquileres llevó a muchas familias a mudarse."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which version is plain language for citizens?",
+        "de": "Welche Version ist einfache Sprache?",
+        "tr": "Hangisi vatandaş için sade dil?",
+        "bs": "Koja verzija je jednostavan jezik?"
+      },
+      "options": [
+        "Debe presentar el formulario antes del 30 de junio.",
+        "Se procederá a la no admisión de las solicitudes cuya presentación se realice con posterioridad al plazo.",
+        "La presentación en plazo de la solicitud es requisito de admisión."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-nominalisation",
+    "es-g-word-formation",
+    "es-g-administrative-legal-style",
+    "es-g-journalistic-style"
+  ]
+}

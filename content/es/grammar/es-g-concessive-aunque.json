@@ -1,0 +1,195 @@
+{
+  "id": "es-g-concessive-aunque",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "clauses",
+  "title": {
+    "en": "Aunque with indicative or subjunctive",
+    "de": "Aunque mit Indikativ oder Subjunktiv",
+    "tr": "Aunque: bildirme ya da dilek kipi",
+    "bs": "Aunque s indikativom ili subjunktivom"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Aunque introduces a concession: something that could be an obstacle but does not prevent the main action. The mood changes the meaning. Indicative: the speaker presents a fact as new or relevant information (Aunque llueve, salimos = it is raining). Present subjunctive: (a) a possibility in the future (Aunque llueva mañana, saldremos = maybe it will rain), or (b) a fact that both speakers know and that the speaker treats as irrelevant (Aunque seas mi hermano, no te lo presto = I know you are, it doesn’t matter). Imperfect subjunctive: unlikely or contrary to fact in the present (Aunque tuviera dinero, no lo compraría). Pluperfect subjunctive: contrary to fact in the past (Aunque me lo hubieras pedido, no habría ido). Aunque can also mean “but” after a main clause: Es caro, aunque merece la pena.",
+    "de": "Indikativ = Tatsache als Information; Subjunktiv Präsens = Möglichkeit oder bekannte, irrelevante Tatsache; Subjunktiv Imperfekt = unwahrscheinlich/irreal; Plusquamperfekt = irreal in der Vergangenheit.",
+    "tr": "Bildirme = bilgi olarak olgu; şimdiki dilek = olasılık ya da bilinen önemsiz olgu; dilek geçmişi = olasılık dışı; miş’li geçmiş = geçmişte gerçek dışı.",
+    "bs": "Indikativ = činjenica kao informacija; prezent subjunktiva = mogućnost ili poznata nevažna činjenica; imperfekt = malo vjerovatno/nestvarno; pluskvamperfekt = nestvarno u prošlosti."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Fact (indicative)",
+        "de": "Tatsache (Indikativ)",
+        "tr": "Olgu (bildirme)",
+        "bs": "Činjenica (indikativ)"
+      },
+      "body": {
+        "en": "Aunque + indicative = I inform you that it is so.",
+        "de": "Ich informiere dich.",
+        "tr": "Seni bilgilendiriyorum.",
+        "bs": "Obavještavam te."
+      },
+      "examples": [
+        {
+          "t": "Aunque no tengo mucha experiencia, aprendo rápido.",
+          "translations": {
+            "en": "Although I don’t have much experience, I learn fast.",
+            "de": "Obwohl ich nicht viel Erfahrung habe, lerne ich schnell.",
+            "tr": "Çok deneyimim olmasa da hızlı öğrenirim.",
+            "bs": "Iako nemam mnogo iskustva, brzo učim."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Possibility or irrelevant fact (present subjunctive)",
+        "de": "Möglichkeit oder irrelevante Tatsache",
+        "tr": "Olasılık ya da önemsiz olgu",
+        "bs": "Mogućnost ili nevažna činjenica"
+      },
+      "body": {
+        "en": "Aunque + present subjunctive.",
+        "de": "+ Subjunktiv Präsens.",
+        "tr": "+ şimdiki dilek kipi.",
+        "bs": "+ prezent subjunktiva."
+      },
+      "examples": [
+        {
+          "t": "Aunque no te guste, tienes que ir.",
+          "translations": {
+            "en": "Even if you don’t like it, you have to go.",
+            "de": "Auch wenn es dir nicht gefällt, musst du hingehen.",
+            "tr": "Hoşuna gitmese de gitmek zorundasın.",
+            "bs": "Iako ti se ne sviđa, moraš ići."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Hypothetical (imperfect / pluperfect subjunctive)",
+        "de": "Hypothetisch",
+        "tr": "Varsayımsal",
+        "bs": "Hipotetično"
+      },
+      "body": {
+        "en": "Aunque tuviera … / Aunque hubiera tenido …",
+        "de": "irreal.",
+        "tr": "gerçek dışı.",
+        "bs": "nestvarno."
+      },
+      "examples": [
+        {
+          "t": "Aunque hubiera salido antes, habría perdido el tren.",
+          "translations": {
+            "en": "Even if I had left earlier, I would have missed the train.",
+            "de": "Selbst wenn ich früher losgegangen wäre, hätte ich den Zug verpasst.",
+            "tr": "Daha erken çıksaydım bile treni kaçırırdım.",
+            "bs": "Čak i da sam ranije krenuo, propustio bih voz."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Aunque mañana hace frío, iremos.",
+      "right": "Aunque mañana haga frío, iremos.",
+      "explanation": {
+        "en": "A future possibility needs the subjunctive.",
+        "de": "Zukünftige Möglichkeit → Subjunktiv.",
+        "tr": "Gelecekteki olasılık → dilek kipi.",
+        "bs": "Buduća mogućnost → subjunktiv."
+      }
+    },
+    {
+      "wrong": "Aunque tendría tiempo, no iría.",
+      "right": "Aunque tuviera tiempo, no iría.",
+      "explanation": {
+        "en": "Hypothetical aunque takes the imperfect subjunctive, not the conditional.",
+        "de": "Hypothetisch → Subjunktiv Imperfekt, nicht Konditional.",
+        "tr": "Varsayımsal → dilek geçmişi, şart kipi değil.",
+        "bs": "Hipotetično → imperfekt subjunktiva, ne kondicional."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Ya sé que estás cansado, pero aunque ___ cansado, tienes que terminar.",
+      "options": [
+        "estés",
+        "estás",
+        "estarás"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Aunque ___ (ganar, yo) la lotería, seguiría trabajando.",
+      "translation": {
+        "en": "Even if I won the lottery, I would keep working.",
+        "de": "Selbst wenn ich im Lotto gewinnen würde, würde ich weiterarbeiten.",
+        "tr": "Piyangoyu kazansam bile çalışmaya devam ederdim.",
+        "bs": "Čak i da dobijem na lotu, nastavio bih raditi."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "ganara",
+            "ganase"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Aunque hace sol, …",
+          "right": {
+            "en": "fact",
+            "de": "Tatsache",
+            "tr": "olgu",
+            "bs": "činjenica"
+          }
+        },
+        {
+          "left": "Aunque haga sol, …",
+          "right": {
+            "en": "possibility",
+            "de": "Möglichkeit",
+            "tr": "olasılık",
+            "bs": "mogućnost"
+          }
+        },
+        {
+          "left": "Aunque hiciera sol, …",
+          "right": {
+            "en": "unlikely",
+            "de": "unwahrscheinlich",
+            "tr": "olası değil",
+            "bs": "malo vjerovatno"
+          }
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    }
+  ],
+  "related": [
+    "es-g-concessive-other",
+    "es-g-connectors-contrast",
+    "es-g-subj-vs-indicative",
+    "es-g-si-hypothetical"
+  ]
+}

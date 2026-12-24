@@ -1,0 +1,326 @@
+{
+  "id": "es-a2-c13-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a booking request to a hotel: dates, type of room, questions about availability and price. Use the conditional of courtesy.",
+    "de": "Schreib eine Reservierungsanfrage an ein Hotel.",
+    "tr": "Bir otele rezervasyon talebi yazın.",
+    "bs": "Napišite zahtjev za rezervaciju hotelu."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-solicitud",
+      "t": "solicitud",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las solicitudes",
+      "translations": {
+        "en": [
+          "request",
+          "application"
+        ],
+        "de": [
+          "die Anfrage",
+          "Anfrage",
+          "der Antrag",
+          "Antrag"
+        ],
+        "tr": [
+          "talep",
+          "başvuru"
+        ],
+        "bs": [
+          "zahtjev",
+          "molba"
+        ]
+      }
+    },
+    {
+      "id": "es-v-disponibilidad",
+      "t": "disponibilidad",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "availability"
+        ],
+        "de": [
+          "die Verfügbarkeit",
+          "Verfügbarkeit"
+        ],
+        "tr": [
+          "müsaitlik"
+        ],
+        "bs": [
+          "dostupnost",
+          "raspoloživost"
+        ]
+      }
+    },
+    {
+      "id": "es-v-incluido",
+      "t": "incluido",
+      "pos": "adjective",
+      "forms": {
+        "f": "incluida"
+      },
+      "translations": {
+        "en": [
+          "included"
+        ],
+        "de": [
+          "inbegriffen",
+          "inklusive"
+        ],
+        "tr": [
+          "dahil"
+        ],
+        "bs": [
+          "uključen"
+        ]
+      }
+    },
+    {
+      "id": "es-v-por-adelantado",
+      "t": "por adelantado",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "in advance (payment)"
+        ],
+        "de": [
+          "im Voraus"
+        ],
+        "tr": [
+          "peşin",
+          "önceden"
+        ],
+        "bs": [
+          "unaprijed"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cancelar",
+      "t": "cancelar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "cancelo",
+        "3sg": "cancela"
+      },
+      "translations": {
+        "en": [
+          "to cancel"
+        ],
+        "de": [
+          "stornieren",
+          "absagen"
+        ],
+        "tr": [
+          "iptal etmek"
+        ],
+        "bs": [
+          "otkazati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-reserva",
+    "es-v-habitacion-doble",
+    "es-v-media-pension",
+    "es-v-llegada",
+    "es-v-confirmar"
+  ],
+  "sentences": [
+    {
+      "t": "Le envío una solicitud de reserva para julio.",
+      "translations": {
+        "en": [
+          "I am sending you a booking request for July.",
+          "I'm sending you a booking request for July."
+        ],
+        "de": [
+          "Ich schicke Ihnen eine Reservierungsanfrage für Juli."
+        ],
+        "tr": [
+          "Size temmuz için bir rezervasyon talebi gönderiyorum."
+        ],
+        "bs": [
+          "Šaljem vam zahtjev za rezervaciju za juli."
+        ]
+      },
+      "focus": "solicitud",
+      "register": "formal"
+    },
+    {
+      "t": "¿Tienen disponibilidad del 3 al 6 de agosto?",
+      "translations": {
+        "en": [
+          "Do you have availability from the 3rd to the 6th of August?"
+        ],
+        "de": [
+          "Haben Sie vom 3. bis 6. August etwas frei?"
+        ],
+        "tr": [
+          "3–6 Ağustos arası müsaitliğiniz var mı?"
+        ],
+        "bs": [
+          "Imate li slobodnih soba od 3. do 6. augusta?"
+        ]
+      },
+      "focus": "disponibilidad",
+      "register": "formal"
+    },
+    {
+      "t": "¿El desayuno está incluido en el precio?",
+      "translations": {
+        "en": [
+          "Is breakfast included in the price?"
+        ],
+        "de": [
+          "Ist das Frühstück im Preis inbegriffen?"
+        ],
+        "tr": [
+          "Kahvaltı fiyata dahil mi?"
+        ],
+        "bs": [
+          "Je li doručak uključen u cijenu?"
+        ]
+      },
+      "focus": "incluido"
+    },
+    {
+      "t": "¿Hay que pagar por adelantado?",
+      "translations": {
+        "en": [
+          "Do we have to pay in advance?",
+          "Do we've to pay in advance?"
+        ],
+        "de": [
+          "Muss man im Voraus bezahlen?"
+        ],
+        "tr": [
+          "Peşin ödemek gerekiyor mu?"
+        ],
+        "bs": [
+          "Treba li platiti unaprijed?"
+        ]
+      },
+      "focus": "por adelantado"
+    },
+    {
+      "t": "¿Se puede cancelar la reserva sin coste?",
+      "translations": {
+        "en": [
+          "Can the booking be cancelled free of charge?"
+        ],
+        "de": [
+          "Kann man die Reservierung kostenlos stornieren?"
+        ],
+        "tr": [
+          "Rezervasyon ücretsiz iptal edilebilir mi?"
+        ],
+        "bs": [
+          "Može li se rezervacija otkazati bez troškova?"
+        ]
+      },
+      "focus": "cancelar"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "formal_email",
+      "task": {
+        "en": "Write an e-mail to a hotel (usted): you want a double room for three nights (choose the dates), with half board. Ask about availability, the price per night, whether parking is included and the cancellation conditions. Use at least two conditional forms.",
+        "de": "Schreib eine E-Mail an ein Hotel: Doppelzimmer, drei Nächte, Halbpension. Frag nach Verfügbarkeit, Preis, Parkplatz und Stornobedingungen. Benutze mindestens zwei Konditionalformen.",
+        "tr": "Bir otele e-posta yazın: üç gece, yarım pansiyon, çift kişilik oda. Müsaitlik, gecelik fiyat, otopark ve iptal koşullarını sorun. En az iki şart kipi kullanın.",
+        "bs": "Napišite e-mail hotelu: dvokrevetna soba, tri noći, polupansion. Pitajte o dostupnosti, cijeni po noći, parkingu i uslovima otkazivanja. Koristite barem dva oblika kondicionala."
+      },
+      "minWords": 70,
+      "maxWords": 140,
+      "rubric": [
+        "task",
+        "formality",
+        "structure",
+        "grammar",
+        "clarity"
+      ],
+      "modelAnswer": "Estimados señores:\n\nMe gustaría reservar una habitación doble con media pensión del 14 al 17 de septiembre (tres noches). ¿Podrían decirme si tienen disponibilidad para esas fechas? También querría saber el precio por noche y si el aparcamiento está incluido.\n\nPor último, ¿sería posible cancelar la reserva sin coste unos días antes?\n\nMuchas gracias de antemano. Quedo a la espera de su respuesta.\n\nUn cordial saludo,\nSelma Kovač",
+      "checklist": [
+        {
+          "en": "I used a formal greeting and closing",
+          "de": "Ich habe formelle Anrede und Gruß benutzt",
+          "tr": "Resmî selamlama ve kapanış kullandım",
+          "bs": "Koristio/la sam formalni pozdrav i završetak"
+        },
+        {
+          "en": "I gave the dates, room type and board",
+          "de": "Ich habe Daten, Zimmertyp und Verpflegung genannt",
+          "tr": "Tarihleri, oda türünü ve pansiyonu belirttim",
+          "bs": "Naveo/la sam datume, vrstu sobe i pansion"
+        },
+        {
+          "en": "I asked at least three questions politely (podría, querría, sería posible)",
+          "de": "Ich habe mindestens drei höfliche Fragen gestellt",
+          "tr": "En az üç kibar soru sordum",
+          "bs": "Postavio/la sam barem tri pristojna pitanja"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which ending is formal?",
+        "de": "Welcher Schluss ist formell?",
+        "tr": "Hangi kapanış resmî?",
+        "bs": "Koji završetak je formalan?"
+      },
+      "options": [
+        "Un cordial saludo,",
+        "¡Besos!",
+        "¡Hasta luego, guapo!"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct the request: “Querría saber si el desayuno es incluido.”",
+        "de": "Korrigiere die Anfrage.",
+        "tr": "Talebi düzeltin.",
+        "bs": "Ispravite zahtjev."
+      },
+      "minWords": 6,
+      "maxWords": 20,
+      "rubric": [
+        "grammar"
+      ],
+      "modelAnswer": "Querría saber si el desayuno está incluido.",
+      "sourceText": "Querría saber si el desayuno es incluido.",
+      "checklist": [
+        {
+          "en": "I used estar with incluido",
+          "de": "Ich habe estar mit incluido benutzt",
+          "tr": "incluido ile estar kullandım",
+          "bs": "Koristio/la sam estar uz incluido"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "¿Se puede cancelar la reserva sin coste?"
+    }
+  ]
+}

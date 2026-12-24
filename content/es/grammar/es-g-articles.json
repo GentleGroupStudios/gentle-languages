@@ -1,0 +1,133 @@
+{
+  "id": "es-g-articles",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "articles",
+  "title": {
+    "en": "Definite and indefinite articles",
+    "de": "Bestimmte und unbestimmte Artikel",
+    "tr": "Belirli ve belirsiz artikeller",
+    "bs": "Određeni i neodređeni član"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Definite: el (m. sg.), la (f. sg.), los (m. pl.), las (f. pl.). Indefinite: un, una, unos, unas (unos/unas = some). Turkish and Bosnian have no articles, so pay special attention: Spanish uses the definite article for things in general (Me gusta el café), with days (el lunes), with señor/señora when talking about someone (el señor López), and with body parts (Me duele la cabeza). No article after ser + profession (Es médico) and after hay with plural or uncountable nouns (Hay agua). Contractions: a + el = al, de + el = del.",
+    "de": "Bestimmt: el, la, los, las. Unbestimmt: un, una, unos, unas (unos/unas = einige). Spanisch benutzt den bestimmten Artikel für Dinge allgemein (Me gusta el café), bei Wochentagen (el lunes), bei señor/señora, wenn man über jemanden spricht (el señor López), und bei Körperteilen. Kein Artikel nach ser + Beruf (Es médico) und oft nach hay (Hay agua). a + el = al, de + el = del.",
+    "tr": "Belirli: el, la, los, las. Belirsiz: un, una, unos, unas (unos/unas = birkaç). Türkçede artikel olmadığı için dikkat edin: İspanyolca genel anlamda belirli artikel kullanır (Me gusta el café), günlerle (el lunes), birinden söz ederken señor/señora ile (el señor López) ve vücut bölümleriyle. ser + meslekten sonra (Es médico) ve çoğu zaman hay’den sonra artikel yoktur (Hay agua). a + el = al, de + el = del.",
+    "bs": "Određeni: el, la, los, las. Neodređeni: un, una, unos, unas (unos/unas = neki). Bosanski nema članova, zato pazite: španski koristi određeni član za stvari općenito (Me gusta el café), uz dane (el lunes), uz señor/señora kad se govori o nekome (el señor López) i uz dijelove tijela. Nema člana poslije ser + zanimanje (Es médico) i često poslije hay (Hay agua). a + el = al, de + el = del."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "General statements",
+        "de": "Allgemeine Aussagen",
+        "tr": "Genel ifadeler",
+        "bs": "Opće tvrdnje"
+      },
+      "body": {
+        "en": "Use the definite article when you talk about something in general: Los perros son simpáticos. El fútbol es muy popular.",
+        "de": "Bestimmter Artikel bei allgemeinen Aussagen: Los perros son simpáticos.",
+        "tr": "Genel konuşurken belirli artikel: Los perros son simpáticos.",
+        "bs": "Određeni član kad govorite općenito: Los perros son simpáticos."
+      },
+      "examples": [
+        {
+          "t": "Me encanta la música.",
+          "translations": {
+            "en": "I love music.",
+            "de": "Ich liebe Musik.",
+            "tr": "Müziğe bayılırım.",
+            "bs": "Obožavam muziku."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "señor / señora",
+        "de": "señor / señora",
+        "tr": "señor / señora",
+        "bs": "señor / señora"
+      },
+      "body": {
+        "en": "Talking about someone: El señor García es mi vecino. Talking to someone: no article — Buenos días, señor García.",
+        "de": "Über jemanden: El señor García … Zu jemandem: ohne Artikel — Buenos días, señor García.",
+        "tr": "Birinden söz ederken: El señor García … Biriyle konuşurken artikel yok: Buenos días, señor García.",
+        "bs": "O nekome: El señor García … Nekome: bez člana — Buenos días, señor García."
+      },
+      "examples": [
+        {
+          "t": "La señora Ruiz no está.",
+          "translations": {
+            "en": "Mrs Ruiz isn’t here.",
+            "de": "Frau Ruiz ist nicht da.",
+            "tr": "Ruiz Hanım burada değil.",
+            "bs": "Gospođa Ruiz nije tu."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Me gusta café.",
+      "right": "Me gusta el café.",
+      "explanation": {
+        "en": "General statements need the article.",
+        "de": "Allgemeine Aussagen brauchen den Artikel.",
+        "tr": "Genel ifadelerde artikel gerekir.",
+        "bs": "Opće tvrdnje trebaju član."
+      }
+    },
+    {
+      "wrong": "Vengo de el mercado.",
+      "right": "Vengo del mercado.",
+      "explanation": {
+        "en": "de + el = del.",
+        "de": "de + el = del.",
+        "tr": "de + el = del.",
+        "bs": "de + el = del."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "Me gustan ___ manzanas.",
+      "options": [
+        "las",
+        "unas",
+        "—"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "En mi calle hay ___ farmacia.",
+      "translation": {
+        "en": "In my street there is a pharmacy.",
+        "de": "In meiner Straße gibt es eine Apotheke.",
+        "tr": "Sokağımda bir eczane var.",
+        "bs": "U mojoj ulici ima apoteka."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "una"
+          ],
+          "options": [
+            "una",
+            "la",
+            "el"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-noun-gender",
+    "es-g-plural-nouns"
+  ]
+}

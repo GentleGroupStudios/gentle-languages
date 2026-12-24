@@ -1,0 +1,224 @@
+{
+  "id": "es-b2-c02-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: make a polite but firm complaint in person or by phone. Useful: Quisiera que me explicaran por qué …, Le agradecería que …, Les pedí que … y no lo hicieron, Entiendo la situación, pero …, ¿Qué solución me proponen? Words: tener a bien (formal: to be so kind as to), lamentablemente.",
+    "de": "Höflich, aber bestimmt reklamieren.",
+    "tr": "Kibar ama kararlı şikâyet edin.",
+    "bs": "Uljudno, ali odlučno se požalite."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-tener-a-bien",
+      "t": "tener a bien",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to be so kind as to (formal)"
+        ],
+        "de": [
+          "geneigt sein",
+          "so freundlich sein"
+        ],
+        "tr": [
+          "lütfedip … etmek"
+        ],
+        "bs": [
+          "biti ljubazan pa …"
+        ]
+      },
+      "register": "formal",
+      "notes": {
+        "en": "Very formal: Le ruego que tenga a bien revisar mi caso.",
+        "de": "Sehr formell.",
+        "tr": "Çok resmî.",
+        "bs": "Vrlo formalno."
+      }
+    },
+    {
+      "id": "es-v-lamentablemente",
+      "t": "lamentablemente",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "unfortunately",
+          "regrettably"
+        ],
+        "de": [
+          "bedauerlicherweise",
+          "leider"
+        ],
+        "tr": [
+          "maalesef",
+          "ne yazık ki"
+        ],
+        "bs": [
+          "nažalost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-reclamar",
+    "es-v-demora",
+    "es-v-disculparse",
+    "es-v-inadmisible"
+  ],
+  "sentences": [
+    {
+      "t": "Le ruego que tenga a bien revisar mi expediente.",
+      "translations": {
+        "en": [
+          "I would ask you to be so kind as to review my file.",
+          "I'd ask you to be so kind as to review my file."
+        ],
+        "de": [
+          "Ich bitte Sie, meine Akte zu überprüfen."
+        ],
+        "tr": [
+          "Dosyamı incelemeyi lütfetmenizi rica ederim."
+        ],
+        "bs": [
+          "Molim Vas da ljubazno pregledate moj predmet."
+        ]
+      },
+      "focus": "tenga a bien",
+      "register": "formal"
+    },
+    {
+      "t": "Lamentablemente, el problema no se ha resuelto.",
+      "translations": {
+        "en": [
+          "Unfortunately, the problem has not been solved.",
+          "Unfortunately, the problem hasn't been solved."
+        ],
+        "de": [
+          "Leider ist das Problem nicht gelöst worden."
+        ],
+        "tr": [
+          "Maalesef sorun çözülmedi."
+        ],
+        "bs": [
+          "Nažalost, problem nije riješen."
+        ]
+      },
+      "focus": "Lamentablemente"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You bought a washing machine that arrived with a dent. You phoned twice and asked them to replace it. Call again and complain politely but firmly.",
+        "de": "Deine Waschmaschine kam beschädigt an. Ruf erneut an.",
+        "tr": "Çamaşır makineniz hasarlı geldi. Tekrar arayın.",
+        "bs": "Mašina za veš stigla je oštećena. Nazovite ponovo."
+      },
+      "turns": [
+        {
+          "speaker": "Empleada",
+          "t": "Electro Hogar Sur (tienda ficticia), dígame.",
+          "translations": {
+            "en": "Electro Hogar Sur (fictional shop), how can I help?",
+            "de": "Electro Hogar Sur (fiktives Geschäft), bitte?",
+            "tr": "Electro Hogar Sur (kurgusal mağaza), buyurun.",
+            "bs": "Electro Hogar Sur (izmišljena radnja), izvolite."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Buenos días. Llamo por tercera vez por una lavadora que llegó con un golpe.",
+          "learner": true,
+          "options": [
+            "Buenos días. Llamo por tercera vez por una lavadora que llegó con un golpe.",
+            "Hola. ¿Qué tal? Nada, una cosilla de una lavadora.",
+            "Ustedes son un desastre y quiero hablar con el jefe ya."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Empleada",
+          "t": "Lo siento. ¿Qué le dijeron mis compañeros?",
+          "translations": {
+            "en": "I’m sorry. What did my colleagues tell you?",
+            "de": "Das tut mir leid. Was haben meine Kollegen Ihnen gesagt?",
+            "tr": "Üzgünüm. Arkadaşlarım size ne dedi?",
+            "bs": "Žao mi je. Šta su vam rekle moje kolege?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Les pedí que me la cambiaran y me dijeron que me llamarían, pero nadie me ha llamado.",
+          "learner": true,
+          "options": [
+            "Les pedí que me la cambiaran y me dijeron que me llamarían, pero nadie me ha llamado.",
+            "Les pido que me la cambiaran y me dicen que me llaman.",
+            "Les pedí que me la cambian y me dijeron que me llamaron."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Empleada",
+          "t": "Entiendo. ¿Qué solución le gustaría?",
+          "translations": {
+            "en": "I understand. What solution would you like?",
+            "de": "Verstehe. Welche Lösung hätten Sie gern?",
+            "tr": "Anlıyorum. Nasıl bir çözüm istersiniz?",
+            "bs": "Razumijem. Kakvo rješenje biste željeli?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Quisiera que me la cambiaran esta semana o que me devolvieran el dinero.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Has esperado dos horas en la consulta del médico sin ninguna explicación. Habla con la recepcionista: explica la situación, di qué te parece y pide una solución. Usa al menos dos verbos + imperfecto de subjuntivo.",
+      "modelAnswer": "Perdone, tenía cita a las diez y son las doce. Nadie nos ha explicado nada. Entiendo que haya urgencias, pero me habría gustado que nos avisaran. Le agradecería que me dijera cuánto tiempo más voy a esperar o que me dieran otra cita hoy mismo."
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The receptionist says: “Lo siento, el sistema no funciona.” What is a polite but firm answer?",
+        "de": "Was ist eine höfliche, aber bestimmte Antwort?",
+        "tr": "Kibar ama kararlı bir cevap hangisi?",
+        "bs": "Koji je uljudan, ali odlučan odgovor?"
+      },
+      "options": [
+        "Entiendo, pero necesito una solución. ¿Podría anotarlo a mano?",
+        "Me da igual su sistema.",
+        "Vale, pues nada, me voy."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Le ruego que tenga a bien revisar mi expediente."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Lamentablemente, el problema no se ha resuelto."
+    }
+  ]
+}

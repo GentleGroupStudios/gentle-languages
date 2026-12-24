@@ -1,0 +1,178 @@
+{
+  "id": "es-g-markers-academic",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "connectors",
+  "title": {
+    "en": "Organising markers in formal texts",
+    "de": "Ordnende Marker in formellen Texten",
+    "tr": "Resmî metinlerde düzenleyici belirleyiciler",
+    "bs": "Markeri organizacije u formalnim tekstovima"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Formal texts guide the reader with markers. Opening: en primer lugar / término, para empezar, ante todo. Continuing: en segundo lugar, asimismo, a su vez (in turn), por su parte, de igual modo, del mismo modo. Adding a further point: cabe añadir que, a ello se suma, es más. Changing topic: en otro orden de cosas, por otra parte, en lo que respecta a / en cuanto a / por lo que se refiere a. Digression: por cierto (informal), a propósito, dicho sea de paso. Exemplifying: así, por ejemplo, a saber (namely), en concreto, tal es el caso de. Closing: por último, finalmente, en suma, en definitiva, en conclusión, a modo de conclusión. Markers are usually set off by commas: Asimismo, se observó… / Se observó, asimismo, que… Do not overuse them; one marker per sentence is usually enough.",
+    "de": "Eröffnen, fortsetzen (asimismo, a su vez, por su parte), ergänzen (cabe añadir, a ello se suma), Themenwechsel (en otro orden de cosas, en lo que respecta a), Exkurs (dicho sea de paso), Beispiel (a saber, tal es el caso de), Abschluss (en suma, en definitiva); Kommas; sparsam.",
+    "tr": "Açılış, devam (asimismo, a su vez, por su parte), ekleme (cabe añadir, a ello se suma), konu değişikliği (en otro orden de cosas, en lo que respecta a), ara söz (dicho sea de paso), örnek (a saber, tal es el caso de), kapanış (en suma, en definitiva); virgüller; ölçülü kullanım.",
+    "bs": "Uvod, nastavak (asimismo, a su vez, por su parte), dodavanje (cabe añadir, a ello se suma), promjena teme (en otro orden de cosas, en lo que respecta a), digresija (dicho sea de paso), primjer (a saber, tal es el caso de), zaključak (en suma, en definitiva); zarezi; umjereno."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Continuing and adding",
+        "de": "Fortsetzen und ergänzen",
+        "tr": "Sürdürmek ve eklemek",
+        "bs": "Nastavljanje i dodavanje"
+      },
+      "body": {
+        "en": "Asimismo, a su vez, a ello se suma…",
+        "de": "Fortsetzung.",
+        "tr": "Devam.",
+        "bs": "Nastavak."
+      },
+      "examples": [
+        {
+          "t": "Los alquileres han subido; a ello se suma la falta de vivienda pública.",
+          "translations": {
+            "en": "Rents have risen; added to this is the lack of public housing.",
+            "de": "Die Mieten sind gestiegen; hinzu kommt der Mangel an Sozialwohnungen.",
+            "tr": "Kiralar arttı; buna kamu konutu eksikliği de ekleniyor.",
+            "bs": "Kirije su porasle; tome se dodaje nedostatak javnih stanova."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Changing topic and concluding",
+        "de": "Themenwechsel und Abschluss",
+        "tr": "Konu değiştirme ve bitirme",
+        "bs": "Promjena teme i zaključak"
+      },
+      "body": {
+        "en": "En otro orden de cosas…; en suma…",
+        "de": "Wechsel / Schluss.",
+        "tr": "Değişiklik / sonuç.",
+        "bs": "Promjena / zaključak."
+      },
+      "examples": [
+        {
+          "t": "En suma, el programa ha cumplido sus objetivos principales.",
+          "translations": {
+            "en": "In short, the programme has met its main objectives.",
+            "de": "Kurz, das Programm hat seine Hauptziele erreicht.",
+            "tr": "Kısacası program ana hedeflerine ulaştı.",
+            "bs": "Ukratko, program je ispunio glavne ciljeve."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Asimismo se observó un aumento.",
+      "right": "Asimismo, se observó un aumento.",
+      "explanation": {
+        "en": "Comma after the marker.",
+        "de": "Komma.",
+        "tr": "Virgül.",
+        "bs": "Zarez."
+      }
+    },
+    {
+      "wrong": "A su vez (meaning “at the same time”) …",
+      "right": "A su vez = in turn; al mismo tiempo = at the same time.",
+      "explanation": {
+        "en": "Different meanings.",
+        "de": "Verschiedene Bedeutungen.",
+        "tr": "Farklı anlamlar.",
+        "bs": "Različita značenja."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the paragraph in order.",
+        "de": "Bringe den Absatz in Ordnung.",
+        "tr": "Paragrafı sıralayın.",
+        "bs": "Poredajte pasus."
+      },
+      "items": [
+        "En primer lugar, el proyecto redujo el tráfico en el centro.",
+        "Asimismo, mejoró la calidad del aire.",
+        "A ello se suma un aumento del comercio local.",
+        "En suma, los resultados son positivos."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "adding",
+            "de": "ergänzen",
+            "tr": "eklemek",
+            "bs": "dodavanje"
+          },
+          "items": [
+            "asimismo",
+            "a ello se suma",
+            "cabe añadir que"
+          ]
+        },
+        {
+          "label": {
+            "en": "changing topic",
+            "de": "Themenwechsel",
+            "tr": "konu değiştirme",
+            "bs": "promjena teme"
+          },
+          "items": [
+            "en otro orden de cosas",
+            "en lo que respecta a"
+          ]
+        },
+        {
+          "label": {
+            "en": "concluding",
+            "de": "abschließen",
+            "tr": "bitirmek",
+            "bs": "zaključivanje"
+          },
+          "items": [
+            "en suma",
+            "en definitiva"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Varios países, ___ Chile y Uruguay, han aprobado leyes similares.",
+      "options": [
+        "a saber,",
+        "en suma,",
+        "en otro orden de cosas,"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-discourse-markers",
+    "es-g-reformulation-markers",
+    "es-g-argumentative-connectors",
+    "es-g-ellipsis-cohesion"
+  ]
+}

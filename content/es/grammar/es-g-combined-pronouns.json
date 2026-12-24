@@ -1,0 +1,124 @@
+{
+  "id": "es-g-combined-pronouns",
+  "targetLanguage": "es",
+  "level": "A2",
+  "category": "pronouns",
+  "title": {
+    "en": "Combined pronouns (me lo, se lo)",
+    "de": "Kombinierte Pronomen (me lo, se lo)",
+    "tr": "Birleşik zamirler (me lo, se lo)",
+    "bs": "Kombinovane zamjenice (me lo, se lo)"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "When two object pronouns appear together, the indirect one comes first: me lo, te la, nos los, os las. Le and les become se before lo, la, los, las: Le doy el libro → Se lo doy (never *le lo). Both pronouns go together before a conjugated verb (Te lo explico) or attached to an infinitive, gerund or affirmative imperative, often with a written accent: Voy a dártelo, Estoy explicándoselo, Dímelo. Because se can mean a él, a ella, a usted, a ellos …, add a + pronoun for clarity: Se lo di a ella.",
+    "de": "Bei zwei Objektpronomen steht das indirekte zuerst: me lo, te la, nos los. Le / les werden vor lo, la, los, las zu se: Se lo doy (nie *le lo). Beide stehen vor dem konjugierten Verb oder hängen am Infinitiv, Gerundium oder Imperativ, oft mit Akzent: dártelo, dímelo. Zur Klarheit: Se lo di a ella.",
+    "tr": "İki nesne zamiri birlikte geldiğinde önce dolaylı olan gelir: me lo, te la, nos los. Le / les, lo, la, los, las’tan önce se olur: Se lo doy (asla *le lo). İkisi birlikte çekimli fiilden önce gelir ya da mastara, ulaca, olumlu emre bitişir, sık sık vurgu işaretiyle: dártelo, dímelo. Açıklık için: Se lo di a ella.",
+    "bs": "Kad dvije objekatske zamjenice idu zajedno, indirektna je prva: me lo, te la, nos los. Le / les ispred lo, la, los, las postaju se: Se lo doy (nikad *le lo). Obje idu ispred konjugiranog glagola ili se spajaju s infinitivom, gerundom ili imperativom, često s akcentom: dártelo, dímelo. Radi jasnoće: Se lo di a ella."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Order: indirect + direct",
+        "de": "Reihenfolge: indirekt + direkt",
+        "tr": "Sıra: dolaylı + dolaysız",
+        "bs": "Red: indirektna + direktna"
+      },
+      "body": {
+        "en": "me / te / se / nos / os + lo / la / los / las.",
+        "de": "me / te / se … + lo / la …",
+        "tr": "me / te / se … + lo / la …",
+        "bs": "me / te / se … + lo / la …"
+      },
+      "examples": [
+        {
+          "t": "—¿Me dejas el coche? —Sí, te lo dejo.",
+          "translations": {
+            "en": "—Will you lend me the car? —Yes, I’ll lend it to you.",
+            "de": "—Leihst du mir das Auto? —Ja, ich leihe es dir.",
+            "tr": "—Arabayı bana ödünç verir misin? —Evet, veririm.",
+            "bs": "—Hoćeš li mi posuditi auto? —Da, posudit ću ti ga."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "le / les → se",
+        "de": "le / les → se",
+        "tr": "le / les → se",
+        "bs": "le / les → se"
+      },
+      "body": {
+        "en": "le + lo = se lo; les + las = se las.",
+        "de": "le + lo = se lo.",
+        "tr": "le + lo = se lo.",
+        "bs": "le + lo = se lo."
+      },
+      "examples": [
+        {
+          "t": "—¿Le has dado las llaves a Marta? —Sí, ya se las he dado.",
+          "translations": {
+            "en": "—Have you given Marta the keys? —Yes, I’ve already given them to her.",
+            "de": "—Hast du Marta die Schlüssel gegeben? —Ja, schon.",
+            "tr": "—Anahtarları Marta’ya verdin mi? —Evet, verdim bile.",
+            "bs": "—Jesi li dao ključeve Marti? —Da, već sam joj ih dao."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Le lo compré.",
+      "right": "Se lo compré.",
+      "explanation": {
+        "en": "le becomes se before lo.",
+        "de": "le → se vor lo.",
+        "tr": "lo’dan önce le → se.",
+        "bs": "le → se ispred lo."
+      }
+    },
+    {
+      "wrong": "Lo me explicas.",
+      "right": "Me lo explicas.",
+      "explanation": {
+        "en": "Indirect pronoun first.",
+        "de": "Indirektes Pronomen zuerst.",
+        "tr": "Önce dolaylı zamir.",
+        "bs": "Prvo indirektna zamjenica."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Replace with pronouns: “Le regalé la bufanda a mi madre.”",
+        "de": "Ersetze durch Pronomen.",
+        "tr": "Zamirlerle değiştirin.",
+        "bs": "Zamijenite zamjenicama."
+      },
+      "answers": [
+        "Se la regalé.",
+        "Se la regalé a mi madre."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": "“Can you send it (el archivo) to me?” → ?",
+      "options": [
+        "¿Me lo puedes enviar?",
+        "¿Lo me puedes enviar?",
+        "¿Me le puedes enviar?"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-indirect-object-pronouns",
+    "es-g-direct-object-pronouns"
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "id": "es-b1-c08-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read an article from a local newspaper about a (fictional) community garden. Words: el huerto urbano, cultivar, sembrar (to sow), regar (to water), la cosecha (harvest), el voluntario, el solar (empty plot), la subvención (grant).",
+    "de": "Lies einen Artikel über einen (fiktiven) Gemeinschaftsgarten.",
+    "tr": "(Kurgusal) bir mahalle bahçesi hakkında bir makale okuyun.",
+    "bs": "Pročitajte članak o (izmišljenom) gradskom vrtu."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-huerto-urbano",
+      "t": "huerto urbano",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los huertos urbanos",
+      "translations": {
+        "en": [
+          "urban garden",
+          "community garden"
+        ],
+        "de": [
+          "der Stadtgarten",
+          "Stadtgarten"
+        ],
+        "tr": [
+          "kent bostanı"
+        ],
+        "bs": [
+          "gradski vrt"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cultivar",
+      "t": "cultivar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "cultivo",
+        "3sg": "cultiva"
+      },
+      "translations": {
+        "en": [
+          "to grow",
+          "to cultivate"
+        ],
+        "de": [
+          "anbauen"
+        ],
+        "tr": [
+          "yetiştirmek"
+        ],
+        "bs": [
+          "uzgajati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sembrar",
+      "t": "sembrar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "siembro",
+        "3sg": "siembra"
+      },
+      "translations": {
+        "en": [
+          "to sow",
+          "to plant"
+        ],
+        "de": [
+          "säen"
+        ],
+        "tr": [
+          "ekmek (tohum)"
+        ],
+        "bs": [
+          "sijati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-regar",
+      "t": "regar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "riego",
+        "3sg": "riega"
+      },
+      "translations": {
+        "en": [
+          "to water"
+        ],
+        "de": [
+          "gießen"
+        ],
+        "tr": [
+          "sulamak"
+        ],
+        "bs": [
+          "zalijevati"
+        ]
+      },
+      "notes": {
+        "en": "Stem change e → ie; spelling: regué.",
+        "de": "e → ie; regué.",
+        "tr": "e → ie; regué.",
+        "bs": "e → ie; regué."
+      }
+    },
+    {
+      "id": "es-v-cosecha",
+      "t": "cosecha",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las cosechas",
+      "translations": {
+        "en": [
+          "harvest",
+          "crop"
+        ],
+        "de": [
+          "die Ernte",
+          "Ernte"
+        ],
+        "tr": [
+          "hasat",
+          "ürün"
+        ],
+        "bs": [
+          "žetva",
+          "berba"
+        ]
+      }
+    },
+    {
+      "id": "es-v-voluntario",
+      "t": "voluntario",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los voluntarios",
+      "forms": {
+        "feminine": "voluntaria"
+      },
+      "translations": {
+        "en": [
+          "volunteer"
+        ],
+        "de": [
+          "der Freiwillige",
+          "Freiwillige"
+        ],
+        "tr": [
+          "gönüllü"
+        ],
+        "bs": [
+          "volonter"
+        ]
+      }
+    },
+    {
+      "id": "es-v-solar-terreno",
+      "t": "solar",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los solares",
+      "translations": {
+        "en": [
+          "empty plot",
+          "building site"
+        ],
+        "de": [
+          "das unbebaute Grundstück",
+          "unbebaute Grundstück"
+        ],
+        "tr": [
+          "boş arsa"
+        ],
+        "bs": [
+          "prazna parcela",
+          "plac"
+        ]
+      },
+      "notes": {
+        "en": "Also adjective: energía solar.",
+        "de": "Auch Adjektiv: Solarenergie.",
+        "tr": "Sıfat olarak: güneş enerjisi.",
+        "bs": "I pridjev: solarna energija."
+      }
+    },
+    {
+      "id": "es-v-subvencion",
+      "t": "subvención",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las subvenciones",
+      "translations": {
+        "en": [
+          "grant",
+          "subsidy"
+        ],
+        "de": [
+          "der Zuschuss",
+          "Zuschuss"
+        ],
+        "tr": [
+          "hibe",
+          "teşvik"
+        ],
+        "bs": [
+          "subvencija",
+          "dotacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-huerto",
+    "es-v-vecino",
+    "es-v-ayuntamiento",
+    "es-v-proyecto"
+  ],
+  "sentences": [
+    {
+      "t": "En el huerto urbano cultivamos tomates y lechugas.",
+      "translations": {
+        "en": [
+          "In the urban garden we grow tomatoes and lettuces."
+        ],
+        "de": [
+          "Im Stadtgarten bauen wir Tomaten und Salat an."
+        ],
+        "tr": [
+          "Kent bostanında domates ve marul yetiştiriyoruz."
+        ],
+        "bs": [
+          "U gradskom vrtu uzgajamo paradajz i salatu."
+        ]
+      },
+      "focus": "huerto urbano"
+    },
+    {
+      "t": "Mis abuelos cultivaban patatas en el pueblo.",
+      "translations": {
+        "en": [
+          "My grandparents used to grow potatoes in the village."
+        ],
+        "de": [
+          "Meine Großeltern bauten im Dorf Kartoffeln an."
+        ],
+        "tr": [
+          "Dedemler köyde patates yetiştirirdi."
+        ],
+        "bs": [
+          "Moji djed i nana su na selu uzgajali krompir."
+        ]
+      },
+      "focus": "cultivaban"
+    },
+    {
+      "t": "En primavera sembramos las semillas.",
+      "translations": {
+        "en": [
+          "In spring we sow the seeds."
+        ],
+        "de": [
+          "Im Frühling säen wir die Samen."
+        ],
+        "tr": [
+          "İlkbaharda tohumları ekeriz."
+        ],
+        "bs": [
+          "U proljeće sijemo sjeme."
+        ]
+      },
+      "focus": "sembramos"
+    },
+    {
+      "t": "¿Puedes regar las plantas mientras estoy fuera?",
+      "translations": {
+        "en": [
+          "Can you water the plants while I’m away?",
+          "Can you water the plants while I'm away?"
+        ],
+        "de": [
+          "Kannst du die Pflanzen gießen, während ich weg bin?"
+        ],
+        "tr": [
+          "Ben yokken bitkileri sulayabilir misin?"
+        ],
+        "bs": [
+          "Možeš li zalijevati biljke dok me nema?"
+        ]
+      },
+      "focus": "regar",
+      "register": "informal"
+    },
+    {
+      "t": "Este año la cosecha de aceitunas ha sido buena.",
+      "translations": {
+        "en": [
+          "This year the olive harvest has been good."
+        ],
+        "de": [
+          "Dieses Jahr war die Olivenernte gut."
+        ],
+        "tr": [
+          "Bu yıl zeytin hasadı iyi oldu."
+        ],
+        "bs": [
+          "Ove godine je berba maslina bila dobra."
+        ]
+      },
+      "focus": "cosecha"
+    },
+    {
+      "t": "Buscamos voluntarios para limpiar la playa.",
+      "translations": {
+        "en": [
+          "We are looking for volunteers to clean the beach.",
+          "We're looking for volunteers to clean the beach."
+        ],
+        "de": [
+          "Wir suchen Freiwillige, um den Strand zu säubern."
+        ],
+        "tr": [
+          "Plajı temizlemek için gönüllü arıyoruz."
+        ],
+        "bs": [
+          "Tražimo volontere za čišćenje plaže."
+        ]
+      },
+      "focus": "voluntarios"
+    },
+    {
+      "t": "Detrás del colegio hay un solar abandonado.",
+      "translations": {
+        "en": [
+          "Behind the school there is an abandoned plot.",
+          "Behind the school there's an abandoned plot."
+        ],
+        "de": [
+          "Hinter der Schule gibt es ein verlassenes Grundstück."
+        ],
+        "tr": [
+          "Okulun arkasında terk edilmiş bir arsa var."
+        ],
+        "bs": [
+          "Iza škole je napuštena parcela."
+        ]
+      },
+      "focus": "solar"
+    },
+    {
+      "t": "La asociación ha pedido una subvención al ayuntamiento.",
+      "translations": {
+        "en": [
+          "The association has applied to the town hall for a grant."
+        ],
+        "de": [
+          "Der Verein hat beim Rathaus einen Zuschuss beantragt."
+        ],
+        "tr": [
+          "Dernek belediyeden hibe istedi."
+        ],
+        "bs": [
+          "Udruženje je zatražilo subvenciju od općine."
+        ]
+      },
+      "focus": "subvención"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "The neighbourhood garden",
+      "de": "Der Garten im Viertel",
+      "tr": "Mahalle bahçesi",
+      "bs": "Vrt u kvartu"
+    },
+    "genre": "news",
+    "text": "UN SOLAR SE CONVIERTE EN HUERTO\nBarrio de Los Almendros (barrio ficticio), Valencia.\n\nHace dos años, el solar que hay detrás del mercado era un lugar sucio y abandonado. Hoy es un huerto urbano lleno de tomates, pimientos, hierbas aromáticas y flores. La idea fue de la asociación de vecinos, que pidió permiso al ayuntamiento para usar el terreno.\n\n«Queríamos un espacio para que los vecinos se conocieran y para que los niños supieran de dónde vienen las verduras», explica Carmen Lloret (nombre ficticio), presidenta de la asociación. El proyecto se organizó en tres fases: primero limpiaron el solar; después construyeron las parcelas y un sistema de riego; y por último empezaron a sembrar.\n\nHoy participan unos cuarenta voluntarios de todas las edades. Cada familia se encarga de una parcela, y los sábados por la mañana hay talleres para escolares. «Antes no conocía a nadie en el edificio; ahora riego mis lechugas al lado de mi vecino del quinto», cuenta Samir, un jubilado que vive en el barrio desde hace treinta años.\n\nLa asociación quiere ahora poner placas solares en el almacén de herramientas. «Cuando llegue la subvención, empezaremos las obras», dice Lloret. Y añade: «Esperamos que la cosecha de este año sea tan buena como la del anterior, para que podamos repartir verdura en el comedor social del barrio».",
+    "translation": {
+      "en": "AN EMPTY PLOT BECOMES A GARDEN\nLos Almendros neighbourhood (fictional neighbourhood), Valencia.\n\nTwo years ago, the plot behind the market was a dirty, abandoned place. Today it is an urban garden full of tomatoes, peppers, herbs and flowers. The idea came from the residents’ association, which asked the town hall for permission to use the land.\n\n“We wanted a space where neighbours could get to know each other and where children could learn where vegetables come from,” explains Carmen Lloret (fictional name), president of the association. The project was organised in three phases: first they cleaned the plot; then they built the beds and an irrigation system; and finally they started sowing.\n\nToday about forty volunteers of all ages take part. Each family looks after a bed, and on Saturday mornings there are workshops for schoolchildren. “Before, I didn’t know anyone in the building; now I water my lettuces next to my neighbour from the fifth floor,” says Samir, a pensioner who has lived in the neighbourhood for thirty years.\n\nThe association now wants to put solar panels on the tool shed. “When the grant arrives, we’ll start the work,” says Lloret. And she adds: “We hope this year’s harvest will be as good as last year’s, so that we can share vegetables with the neighbourhood soup kitchen.”",
+      "de": "EIN GRUNDSTÜCK WIRD ZUM GARTEN\nViertel Los Almendros (fiktives Viertel), Valencia.\n\nVor zwei Jahren war das Grundstück hinter dem Markt ein schmutziger, verlassener Ort. Heute ist es ein Stadtgarten voller Tomaten, Paprika, Kräuter und Blumen. Die Idee kam vom Nachbarschaftsverein, der beim Rathaus um Erlaubnis bat, das Gelände zu nutzen.\n\n„Wir wollten einen Ort, an dem sich die Nachbarn kennenlernen und an dem die Kinder erfahren, woher das Gemüse kommt“, erklärt Carmen Lloret (fiktiver Name), Vorsitzende des Vereins. Das Projekt lief in drei Phasen: Zuerst räumten sie das Grundstück auf, dann bauten sie die Beete und eine Bewässerungsanlage, und schließlich begannen sie zu säen.\n\nHeute machen etwa vierzig Freiwillige jeden Alters mit. Jede Familie kümmert sich um ein Beet, und samstagmorgens gibt es Workshops für Schulkinder. „Früher kannte ich niemanden im Haus; jetzt gieße ich meinen Salat neben meinem Nachbarn aus dem fünften Stock“, erzählt Samir, ein Rentner, der seit dreißig Jahren im Viertel wohnt.\n\nDer Verein möchte jetzt Solarmodule auf dem Geräteschuppen anbringen. „Wenn der Zuschuss kommt, beginnen wir mit den Arbeiten“, sagt Lloret. Und sie fügt hinzu: „Wir hoffen, dass die Ernte dieses Jahr so gut wird wie im letzten, damit wir Gemüse an die Sozialküche im Viertel verteilen können.“",
+      "tr": "BİR ARSA BOSTANA DÖNÜŞÜYOR\nLos Almendros mahallesi (kurgusal mahalle), Valensiya.\n\nİki yıl önce pazarın arkasındaki arsa kirli ve terk edilmiş bir yerdi. Bugün domates, biber, aromatik otlar ve çiçeklerle dolu bir kent bostanı. Fikir, araziyi kullanmak için belediyeden izin isteyen mahalle derneğinden çıktı.\n\nDerneğin başkanı Carmen Lloret (kurgusal isim), “Komşuların birbirini tanıyacağı ve çocukların sebzelerin nereden geldiğini öğreneceği bir alan istedik” diye açıklıyor. Proje üç aşamada düzenlendi: önce arsayı temizlediler; sonra parselleri ve bir sulama sistemi kurdular; en son da ekime başladılar.\n\nBugün her yaştan yaklaşık kırk gönüllü katılıyor. Her aile bir parselden sorumlu ve cumartesi sabahları öğrenciler için atölyeler var. Otuz yıldır mahallede yaşayan emekli Samir, “Eskiden binada kimseyi tanımazdım; şimdi marullarımı beşinci kattaki komşumun yanında suluyorum” diye anlatıyor.\n\nDernek şimdi alet deposunun üzerine güneş panelleri koymak istiyor. Lloret, “Hibe gelince çalışmalara başlayacağız” diyor ve ekliyor: “Bu yılki hasadın geçen yılki kadar iyi olmasını umuyoruz, böylece mahalledeki aşevine sebze dağıtabiliriz.”",
+      "bs": "PARCELA POSTAJE VRT\nKvart Los Almendros (izmišljeni kvart), Valencija.\n\nPrije dvije godine parcela iza pijace bila je prljavo i napušteno mjesto. Danas je to gradski vrt pun paradajza, paprika, začinskog bilja i cvijeća. Ideja je potekla od udruženja stanara, koje je od općine zatražilo dozvolu da koristi zemljište.\n\n„Željeli smo prostor da se komšije upoznaju i da djeca saznaju odakle dolazi povrće“, objašnjava Carmen Lloret (izmišljeno ime), predsjednica udruženja. Projekat je organizovan u tri faze: prvo su očistili parcelu; zatim su napravili leje i sistem za navodnjavanje; i na kraju su počeli sijati.\n\nDanas učestvuje oko četrdeset volontera svih uzrasta. Svaka porodica brine o jednoj leji, a subotom ujutro ima radionica za školarce. „Prije nisam poznavao nikoga u zgradi; sada zalijevam svoju salatu pored komšije s petog sprata“, priča Samir, penzioner koji u kvartu živi trideset godina.\n\nUdruženje sada želi postaviti solarne panele na spremište za alat. „Kad stigne subvencija, počet ćemo radove“, kaže Lloret. I dodaje: „Nadamo se da će ovogodišnja berba biti dobra kao prošlogodišnja, da bismo mogli dijeliti povrće u narodnoj kuhinji u kvartu.“"
+    },
+    "glossary": [
+      {
+        "t": "la parcela",
+        "translations": {
+          "en": "bed|plot (of land)",
+          "de": "das Beet|die Parzelle",
+          "tr": "parsel",
+          "bs": "leja|parcela"
+        }
+      },
+      {
+        "t": "el riego",
+        "translations": {
+          "en": "irrigation|watering",
+          "de": "die Bewässerung",
+          "tr": "sulama",
+          "bs": "navodnjavanje"
+        }
+      },
+      {
+        "t": "la placa solar",
+        "translations": {
+          "en": "solar panel",
+          "de": "das Solarmodul",
+          "tr": "güneş paneli",
+          "bs": "solarni panel"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What is the article about?",
+          "de": "Worum geht es?",
+          "tr": "Makale ne hakkında?",
+          "bs": "O čemu je članak?"
+        },
+        "options": [
+          {
+            "en": "how an empty plot became a community garden",
+            "de": "wie ein Grundstück zum Gemeinschaftsgarten wurde",
+            "tr": "boş bir arsanın nasıl mahalle bahçesine dönüştüğü",
+            "bs": "kako je prazna parcela postala zajednički vrt"
+          },
+          {
+            "en": "a new supermarket",
+            "de": "ein neuer Supermarkt",
+            "tr": "yeni bir süpermarket",
+            "bs": "novi supermarket"
+          },
+          {
+            "en": "a problem with the town hall",
+            "de": "ein Problem mit dem Rathaus",
+            "tr": "belediyeyle bir sorun",
+            "bs": "problem s općinom"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "What was the second phase of the project?",
+          "de": "Was war die zweite Phase?",
+          "tr": "Projenin ikinci aşaması neydi?",
+          "bs": "Koja je bila druga faza projekta?"
+        },
+        "options": [
+          {
+            "en": "building the beds and an irrigation system",
+            "de": "Beete und Bewässerung bauen",
+            "tr": "parselleri ve sulama sistemini kurmak",
+            "bs": "izgradnja leja i navodnjavanja"
+          },
+          {
+            "en": "cleaning the plot",
+            "de": "das Grundstück säubern",
+            "tr": "arsayı temizlemek",
+            "bs": "čišćenje parcele"
+          },
+          {
+            "en": "sowing",
+            "de": "säen",
+            "tr": "ekmek",
+            "bs": "sijanje"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Samir has known his neighbours for thirty years.",
+          "de": "Samir kennt seine Nachbarn seit dreißig Jahren.",
+          "tr": "Samir komşularını otuz yıldır tanıyor.",
+          "bs": "Samir poznaje komšije trideset godina."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "He has lived there for thirty years, but he met his neighbours thanks to the garden.",
+          "de": "Er wohnt seit dreißig Jahren dort, lernte die Nachbarn aber erst durch den Garten kennen.",
+          "tr": "Orada otuz yıldır yaşıyor ama komşularıyla bostan sayesinde tanıştı.",
+          "bs": "Tamo živi trideset godina, ali je komšije upoznao zahvaljujući vrtu."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What will they do when the grant arrives?",
+          "de": "Was machen sie, wenn der Zuschuss kommt?",
+          "tr": "Hibe gelince ne yapacaklar?",
+          "bs": "Šta će uraditi kad stigne subvencija?"
+        },
+        "options": [
+          {
+            "en": "put solar panels on the shed",
+            "de": "Solarmodule auf den Schuppen",
+            "tr": "depoya güneş paneli koymak",
+            "bs": "postaviti solarne panele na spremište"
+          },
+          {
+            "en": "buy a new plot",
+            "de": "ein neues Grundstück kaufen",
+            "tr": "yeni bir arsa almak",
+            "bs": "kupiti novu parcelu"
+          },
+          {
+            "en": "pay the volunteers",
+            "de": "die Freiwilligen bezahlen",
+            "tr": "gönüllülere ödeme yapmak",
+            "bs": "platiti volontere"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“el comedor social” is …",
+          "de": "ist …",
+          "tr": "… demektir.",
+          "bs": "je …"
+        },
+        "options": [
+          {
+            "en": "a place that gives free meals to people in need",
+            "de": "eine Sozialküche",
+            "tr": "ihtiyaç sahiplerine ücretsiz yemek veren yer",
+            "bs": "mjesto koje dijeli besplatne obroke"
+          },
+          {
+            "en": "a school canteen",
+            "de": "eine Schulkantine",
+            "tr": "okul yemekhanesi",
+            "bs": "školska menza"
+          },
+          {
+            "en": "an expensive restaurant",
+            "de": "ein teures Restaurant",
+            "tr": "pahalı bir restoran",
+            "bs": "skup restoran"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the phases of the project in order.",
+        "de": "Ordne die Phasen.",
+        "tr": "Aşamaları sıraya koyun.",
+        "bs": "Poredajte faze."
+      },
+      "items": [
+        "Pidieron permiso al ayuntamiento.",
+        "Limpiaron el solar.",
+        "Construyeron las parcelas y el riego.",
+        "Empezaron a sembrar.",
+        "Pidieron una subvención para placas solares."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Is there a project in your neighbourhood or town that you would like to start or join? Describe it: what, for whom, why (para / para que) and when it could start (cuando + subjunctive).",
+        "de": "Beschreib ein Projekt in deinem Viertel.",
+        "tr": "Mahallenizde başlatmak ya da katılmak istediğiniz bir projeyi anlatın.",
+        "bs": "Opišite projekat u svom kvartu."
+      },
+      "minWords": 60,
+      "maxWords": 110,
+      "rubric": [
+        "task",
+        "grammar",
+        "vocabulary"
+      ],
+      "modelAnswer": "Me gustaría crear una biblioteca de intercambio en mi barrio, en la entrada del centro cultural. La idea es que los vecinos dejen libros que ya han leído para que otros los lean gratis. Sería útil para las familias con niños y para las personas mayores. Cuando tengamos permiso del centro, pondremos una estantería y buscaremos voluntarios para organizarla.",
+      "checklist": [
+        {
+          "en": "what, for whom and why",
+          "de": "was, für wen, warum",
+          "tr": "ne, kimin için, neden",
+          "bs": "šta, za koga, zašto"
+        },
+        {
+          "en": "para que + subjunctive and cuando + subjunctive",
+          "de": "para que und cuando + Subjunktiv",
+          "tr": "para que ve cuando + dilek kipi",
+          "bs": "para que i cuando + subjunktiv"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “My grandparents used to grow potatoes in the village.”",
+        "de": "Ordne: „Meine Großeltern bauten im Dorf Kartoffeln an.“",
+        "tr": "Sıralayın: “Dedemler köyde patates yetiştirirdi.”",
+        "bs": "Poredajte: „Moji djed i nana su na selu uzgajali krompir.“"
+      },
+      "items": [
+        "Mis",
+        "abuelos",
+        "cultivaban",
+        "patatas",
+        "en",
+        "el",
+        "pueblo."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “This year the olive harvest has been good.”",
+        "de": "Übersetze ins Spanische: „Dieses Jahr war die Olivenernte gut.“",
+        "tr": "İspanyolcaya çevirin: “Bu yıl zeytin hasadı iyi oldu.”",
+        "bs": "Prevedite na španski: „Ove godine je berba maslina bila dobra.“"
+      },
+      "answers": [
+        "Este año la cosecha de aceitunas ha sido buena."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Detrás del colegio hay un solar abandonado."
+      ],
+      "audioText": "Detrás del colegio hay un solar abandonado."
+    }
+  ]
+}

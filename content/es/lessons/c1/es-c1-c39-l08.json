@@ -1,0 +1,309 @@
+{
+  "id": "es-c1-c39-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: a (fictional) Model UN session at the fictional Instituto Sierra Alta. Students represent two fictional countries, Valdemar and Kalmia, that share a river. They negotiate with diplomatic language: La delegación de Valdemar propone…; Nuestra delegación no puede aceptar que…; Estaríamos dispuestos a… siempre que…; Proponemos que se cree… Words: la delegación, la resolución, el borrador de resolución, abstenerse.",
+    "de": "Eine Model-UN-Sitzung.",
+    "tr": "Model BM oturumu.",
+    "bs": "Sjednica Modela UN-a."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-delegacion",
+      "t": "delegación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las delegaciones",
+      "translations": {
+        "en": [
+          "delegation"
+        ],
+        "de": [
+          "die Delegation",
+          "Delegation"
+        ],
+        "tr": [
+          "heyet"
+        ],
+        "bs": [
+          "delegacija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-resolucion-onu",
+      "t": "resolución",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las resoluciones",
+      "translations": {
+        "en": [
+          "resolution (formal decision)"
+        ],
+        "de": [
+          "die Resolution",
+          "Resolution"
+        ],
+        "tr": [
+          "karar (BM vb.)"
+        ],
+        "bs": [
+          "rezolucija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-cuenca-hidrografica",
+    "es-v-caudal",
+    "es-v-gobernanza",
+    "es-v-multilateral",
+    "es-v-cooperacion",
+    "es-v-siempre-que",
+    "es-v-abstenerse"
+  ],
+  "sentences": [
+    {
+      "t": "La delegación de Kalmia pidió la palabra.",
+      "translations": {
+        "en": [
+          "The Kalmia delegation asked for the floor."
+        ],
+        "de": [
+          "Die Delegation von Kalmia bat ums Wort."
+        ],
+        "tr": [
+          "Kalmia heyeti söz istedi."
+        ],
+        "bs": [
+          "Delegacija Kalmije zatražila je riječ."
+        ]
+      },
+      "focus": "delegación"
+    },
+    {
+      "t": "La resolución fue aprobada por amplia mayoría.",
+      "translations": {
+        "en": [
+          "The resolution was passed by a large majority."
+        ],
+        "de": [
+          "Die Resolution wurde mit großer Mehrheit angenommen."
+        ],
+        "tr": [
+          "Karar büyük bir çoğunlukla kabul edildi."
+        ],
+        "bs": [
+          "Rezolucija je usvojena velikom većinom."
+        ]
+      },
+      "focus": "resolución"
+    },
+    {
+      "t": "Dos países decidieron abstenerse en la votación.",
+      "translations": {
+        "en": [
+          "Two countries decided to abstain in the vote."
+        ],
+        "de": [
+          "Zwei Länder beschlossen, sich bei der Abstimmung zu enthalten."
+        ],
+        "tr": [
+          "İki ülke oylamada çekimser kalmaya karar verdi."
+        ],
+        "bs": [
+          "Dvije zemlje su odlučile suzdržati se od glasanja."
+        ]
+      },
+      "focus": "abstenerse"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The Valdemar delegation proposes…",
+      "de": "Die Delegation von Valdemar schlägt vor…",
+      "tr": "Valdemar heyeti öneriyor…",
+      "bs": "Delegacija Valdemara predlaže…"
+    },
+    "context": {
+      "en": "Model UN simulation at Instituto Sierra Alta (fictional school). Valdemar (upstream) and Kalmia (downstream) are fictional countries that share the river Arce (fictional). Delegates: Inés (Valdemar), Samuel (Kalmia), and the chair, Paula.",
+      "de": "Model-UN-Simulation; fiktive Länder und Schule.",
+      "tr": "Model BM simülasyonu; kurgusal ülkeler ve okul.",
+      "bs": "Simulacija Modela UN-a; izmišljene zemlje i škola."
+    },
+    "lines": [
+      {
+        "speaker": "Paula (presidencia)",
+        "t": "Se abre la sesión. Tiene la palabra la delegación de Valdemar.",
+        "translations": {
+          "en": "The session is open. The Valdemar delegation has the floor.",
+          "de": "Die Sitzung ist eröffnet. Die Delegation von Valdemar hat das Wort.",
+          "tr": "Oturum açılmıştır. Söz Valdemar heyetinde.",
+          "bs": "Sjednica je otvorena. Riječ ima delegacija Valdemara."
+        }
+      },
+      {
+        "speaker": "Inés (Valdemar)",
+        "t": "Gracias, señora presidenta. La delegación de Valdemar propone construir una nueva presa en el curso alto del río Arce para garantizar el abastecimiento de nuestras ciudades.",
+        "translations": {
+          "en": "Thank you, Madam Chair. The Valdemar delegation proposes building a new dam on the upper course of the river Arce to guarantee supply to our cities.",
+          "de": "Danke, Frau Vorsitzende. Die Delegation von Valdemar schlägt vor, am Oberlauf des Arce einen neuen Staudamm zu bauen, um die Versorgung unserer Städte zu sichern.",
+          "tr": "Teşekkürler Sayın Başkan. Valdemar heyeti şehirlerimizin su teminini güvenceye almak için Arce nehrinin yukarı kesiminde yeni bir baraj yapılmasını öneriyor.",
+          "bs": "Hvala, gospođo predsjedavajuća. Delegacija Valdemara predlaže izgradnju nove brane na gornjem toku rijeke Arce kako bi se osiguralo snabdijevanje naših gradova."
+        }
+      },
+      {
+        "speaker": "Samuel (Kalmia)",
+        "t": "Con todo respeto, nuestra delegación no puede aceptar que se reduzca el caudal sin un acuerdo previo. Nuestros agricultores dependen de ese río.",
+        "translations": {
+          "en": "With all due respect, our delegation cannot accept the flow being reduced without a prior agreement. Our farmers depend on that river.",
+          "de": "Bei allem Respekt kann unsere Delegation nicht akzeptieren, dass die Wasserführung ohne vorherige Vereinbarung verringert wird. Unsere Bauern sind auf diesen Fluss angewiesen.",
+          "tr": "Saygılarımla, heyetimiz önceden bir anlaşma olmadan debinin azaltılmasını kabul edemez. Çiftçilerimiz o nehre bağımlı.",
+          "bs": "Uz dužno poštovanje, naša delegacija ne može prihvatiti da se protok smanji bez prethodnog sporazuma. Naši poljoprivrednici zavise od te rijeke."
+        }
+      },
+      {
+        "speaker": "Inés (Valdemar)",
+        "t": "Entendemos su preocupación. Estaríamos dispuestos a garantizar un caudal mínimo, siempre que Kalmia participe en la financiación del mantenimiento.",
+        "translations": {
+          "en": "We understand your concern. We would be willing to guarantee a minimum flow, provided that Kalmia participates in funding maintenance.",
+          "de": "Wir verstehen Ihre Sorge. Wir wären bereit, eine Mindestwasserführung zu garantieren, sofern Kalmia sich an der Finanzierung der Instandhaltung beteiligt.",
+          "tr": "Kaygınızı anlıyoruz. Kalmia bakım finansmanına katılmak şartıyla asgari bir debiyi garanti etmeye hazırız.",
+          "bs": "Razumijemo vašu zabrinutost. Bili bismo spremni garantovati minimalni protok, pod uslovom da Kalmija učestvuje u finansiranju održavanja."
+        }
+      },
+      {
+        "speaker": "Samuel (Kalmia)",
+        "t": "Es un paso. Pero proponemos además que se cree una comisión conjunta, con técnicos de ambos países, que vigile el caudal y publique los datos.",
+        "translations": {
+          "en": "It’s a step. But we also propose that a joint commission be created, with technicians from both countries, to monitor the flow and publish the data.",
+          "de": "Das ist ein Schritt. Wir schlagen aber zusätzlich vor, eine gemeinsame Kommission mit Fachleuten beider Länder einzurichten, die die Wasserführung überwacht und die Daten veröffentlicht.",
+          "tr": "Bu bir adım. Ama ayrıca her iki ülkeden teknisyenlerin yer aldığı, debiyi izleyip verileri yayımlayacak ortak bir komisyon kurulmasını öneriyoruz.",
+          "bs": "To je korak. Ali predlažemo i da se osnuje zajednička komisija, s tehničarima iz obje zemlje, koja bi pratila protok i objavljivala podatke."
+        }
+      },
+      {
+        "speaker": "Paula (presidencia)",
+        "t": "¿Acepta la delegación de Valdemar incluir la comisión en el borrador de resolución?",
+        "translations": {
+          "en": "Does the Valdemar delegation agree to include the commission in the draft resolution?",
+          "de": "Ist die Delegation von Valdemar einverstanden, die Kommission in den Resolutionsentwurf aufzunehmen?",
+          "tr": "Valdemar heyeti komisyonun karar taslağına eklenmesini kabul ediyor mu?",
+          "bs": "Prihvata li delegacija Valdemara da se komisija uvrsti u nacrt rezolucije?"
+        }
+      },
+      {
+        "speaker": "Inés (Valdemar)",
+        "t": "Sí, siempre que la comisión tenga una presidencia rotatoria. Así ninguna de las partes podrá sentirse en desventaja.",
+        "translations": {
+          "en": "Yes, provided the commission has a rotating chair. That way neither side will feel at a disadvantage.",
+          "de": "Ja, sofern die Kommission einen rotierenden Vorsitz hat. So fühlt sich keine Seite benachteiligt.",
+          "tr": "Evet, komisyonun dönüşümlü bir başkanlığı olması şartıyla. Böylece hiçbir taraf kendini dezavantajlı hissetmez.",
+          "bs": "Da, pod uslovom da komisija ima rotirajuće predsjedavanje. Tako se nijedna strana neće osjećati u nepovoljnom položaju."
+        }
+      },
+      {
+        "speaker": "Paula (presidencia)",
+        "t": "Excelente. Se someterá el borrador a votación esta tarde. Recuerdo a las delegaciones que pueden votar a favor, en contra o abstenerse.",
+        "translations": {
+          "en": "Excellent. The draft will be put to the vote this afternoon. I remind delegations that they may vote in favour, against or abstain.",
+          "de": "Ausgezeichnet. Der Entwurf wird heute Nachmittag zur Abstimmung gestellt. Ich erinnere daran, dass man dafür, dagegen stimmen oder sich enthalten kann.",
+          "tr": "Mükemmel. Taslak bu öğleden sonra oylamaya sunulacak. Heyetlere lehte, aleyhte oy verebileceklerini ya da çekimser kalabileceklerini hatırlatırım.",
+          "bs": "Odlično. Nacrt će biti stavljen na glasanje danas poslijepodne. Podsjećam delegacije da mogu glasati za, protiv ili se suzdržati."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué propone inicialmente Valdemar?",
+      "options": [
+        "Construir una presa en el curso alto del río.",
+        "Compartir el agua a partes iguales.",
+        "Desalinizar agua de mar."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué condición pone Valdemar para garantizar un caudal mínimo?",
+      "options": [
+        "Que Kalmia participe en la financiación del mantenimiento.",
+        "Que Kalmia abandone la agricultura.",
+        "Que no haya comisión."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué añade Kalmia a la propuesta?",
+      "options": [
+        "Una comisión conjunta que vigile el caudal y publique los datos.",
+        "Una nueva presa propia.",
+        "Una multa a Valdemar."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "In a formal negotiation, you want to accept with a condition. Best option?",
+        "de": "Mit Bedingung zustimmen?",
+        "tr": "Şartlı kabul?",
+        "bs": "Prihvatiti uz uslov?"
+      },
+      "options": [
+        "Estaríamos dispuestos a aceptarlo, siempre que se publiquen los datos.",
+        "Vale, lo que queráis.",
+        "Ni de broma."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "La delegación de Kalmia pidió la palabra."
+      ],
+      "audioText": "La delegación de Kalmia pidió la palabra."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The Kalmia delegation asked for the floor.”",
+        "de": "Ordne: „Die Delegation von Kalmia bat ums Wort.“",
+        "tr": "Sıralayın: “Kalmia heyeti söz istedi.”",
+        "bs": "Poredajte: „Delegacija Kalmije zatražila je riječ.“"
+      },
+      "items": [
+        "La",
+        "delegación",
+        "de",
+        "Kalmia",
+        "pidió",
+        "la",
+        "palabra."
+      ],
+      "unit": "word"
+    }
+  ]
+}

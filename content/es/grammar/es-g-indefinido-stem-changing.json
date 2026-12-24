@@ -1,0 +1,139 @@
+{
+  "id": "es-g-indefinido-stem-changing",
+  "targetLanguage": "es",
+  "level": "A2",
+  "category": "tenses",
+  "title": {
+    "en": "Pretérito indefinido: stem-changing -ir verbs",
+    "de": "Pretérito indefinido: -ir-Verben mit Stammwechsel",
+    "tr": "Pretérito indefinido: kök değiştiren -ir fiilleri",
+    "bs": "Pretérito indefinido: -ir glagoli s promjenom osnove"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Only -ir verbs that change their stem in the present also change in the indefinido, and only in the 3rd persons (él / ella / usted and ellos / ellas / ustedes): e → i (pedir → pidió, pidieron; repetir, servir, preferir → prefirió, sentir → sintió, vestirse → se vistió) and o → u (dormir → durmió, durmieron; morir → murió). -ar and -er verbs never change in the indefinido: pensé, pensó; volví, volvió.",
+    "de": "Nur -ir-Verben mit Stammwechsel im Präsens ändern sich auch im indefinido, und nur in der 3. Person Singular und Plural: e → i (pidió, prefirió, sintió), o → u (durmió, murió). -ar- und -er-Verben ändern sich nie.",
+    "tr": "Yalnızca şimdiki zamanda kök değiştiren -ir fiilleri indefinido’da da değişir ve yalnızca 3. tekil ve çoğul şahıslarda: e → i (pidió, prefirió, sintió), o → u (durmió, murió). -ar ve -er fiilleri hiç değişmez.",
+    "bs": "Samo -ir glagoli koji mijenjaju osnovu u prezentu mijenjaju je i u indefinidu, i to samo u 3. licu jednine i množine: e → i (pidió, prefirió, sintió), o → u (durmió, murió). Glagoli na -ar i -er se ne mijenjaju."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "e → i",
+        "de": "e → i",
+        "tr": "e → i",
+        "bs": "e → i"
+      },
+      "body": {
+        "en": "pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
+        "de": "pedí, pediste, pidió … pidieron.",
+        "tr": "pedí, pediste, pidió … pidieron.",
+        "bs": "pedí, pediste, pidió … pidieron."
+      },
+      "examples": [
+        {
+          "t": "El camarero nos sirvió la paella y repitió la pregunta.",
+          "translations": {
+            "en": "The waiter served us the paella and repeated the question.",
+            "de": "Der Kellner servierte uns die Paella und wiederholte die Frage.",
+            "tr": "Garson bize paellayı servis etti ve soruyu tekrarladı.",
+            "bs": "Konobar nam je poslužio paellu i ponovio pitanje."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "o → u",
+        "de": "o → u",
+        "tr": "o → u",
+        "bs": "o → u"
+      },
+      "body": {
+        "en": "dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+        "de": "dormí … durmió … durmieron.",
+        "tr": "dormí … durmió … durmieron.",
+        "bs": "dormí … durmió … durmieron."
+      },
+      "examples": [
+        {
+          "t": "Los niños durmieron todo el viaje.",
+          "translations": {
+            "en": "The children slept the whole journey.",
+            "de": "Die Kinder schliefen die ganze Fahrt.",
+            "tr": "Çocuklar bütün yolculuk boyunca uyudu.",
+            "bs": "Djeca su spavala cijeli put."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Yo pidí una ensalada.",
+      "right": "Yo pedí una ensalada.",
+      "explanation": {
+        "en": "The change is only in the 3rd persons.",
+        "de": "Nur in der 3. Person.",
+        "tr": "Değişim yalnızca 3. şahıslarda.",
+        "bs": "Promjena samo u 3. licu."
+      }
+    },
+    {
+      "wrong": "Mi abuelo dormió la siesta.",
+      "right": "Mi abuelo durmió la siesta.",
+      "explanation": {
+        "en": "dormir → durmió.",
+        "de": "dormir → durmió.",
+        "tr": "dormir → durmió.",
+        "bs": "dormir → durmió."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Anoche mi hermana ___ (pedir) una pizza y ___ (dormir) muy mal.",
+      "translation": {
+        "en": "Last night my sister ordered a pizza and slept very badly.",
+        "de": "Gestern Abend hat meine Schwester eine Pizza bestellt und sehr schlecht geschlafen.",
+        "tr": "Dün gece kız kardeşim pizza sipariş etti ve çok kötü uyudu.",
+        "bs": "Sinoć je sestra naručila picu i jako loše spavala."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "pidió"
+          ]
+        },
+        {
+          "answers": [
+            "durmió"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Ellos prefirieron quedarse en casa.",
+        "Ellos preferieron quedarse en casa.",
+        "Ellos prifirieron quedarse en casa."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-indefinido-irregular",
+    "es-g-stem-changing-e-ie",
+    "es-g-stem-changing-o-ue"
+  ]
+}

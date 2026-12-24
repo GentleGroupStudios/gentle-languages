@@ -1,0 +1,282 @@
+{
+  "id": "es-b2-c03-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Three types of conditions together. Type 1 (real): si + present → present / future / imperative. Type 2 (unreal now): si + imperfect subjunctive → conditional. Type 3 (unreal past): si + pluperfect subjunctive → conditional perfect or pluperfect subjunctive. Also de + perfect infinitive: De haberlo sabido, …",
+    "de": "Drei Bedingungstypen.",
+    "tr": "Üç koşul tipi.",
+    "bs": "Tri tipa uslova."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-de-haberlo-sabido",
+      "t": "de haberlo sabido",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "had I known"
+        ],
+        "de": [
+          "hätte ich das gewusst"
+        ],
+        "tr": [
+          "bunu bilseydim"
+        ],
+        "bs": [
+          "da sam to znao"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-consecuencia"
+  ],
+  "sentences": [
+    {
+      "t": "Si tengo tiempo esta tarde, te ayudo con la mudanza.",
+      "translations": {
+        "en": [
+          "If I have time this afternoon, I’ll help you with the move.",
+          "If I've time this afternoon, I’ll help you with the move.",
+          "If I have time this afternoon, I'll help you with the move.",
+          "If I've time this afternoon, I'll help you with the move."
+        ],
+        "de": [
+          "Wenn ich heute Nachmittag Zeit habe, helfe ich dir beim Umzug."
+        ],
+        "tr": [
+          "Bu öğleden sonra vaktim olursa taşınmana yardım ederim."
+        ],
+        "bs": [
+          "Ako danas popodne budem imao vremena, pomoći ću ti oko selidbe."
+        ]
+      },
+      "focus": "tengo"
+    },
+    {
+      "t": "Si tuviera tiempo, te ayudaría, pero hoy trabajo hasta tarde.",
+      "translations": {
+        "en": [
+          "If I had time, I would help you, but today I’m working late.",
+          "If I had time, I'd help you, but today I’m working late.",
+          "If I had time, I would help you, but today I'm working late.",
+          "If I had time, I'd help you, but today I'm working late."
+        ],
+        "de": [
+          "Wenn ich Zeit hätte, würde ich dir helfen, aber heute arbeite ich lange."
+        ],
+        "tr": [
+          "Vaktim olsa yardım ederdim ama bugün geç saate kadar çalışıyorum."
+        ],
+        "bs": [
+          "Kad bih imao vremena, pomogao bih ti, ali danas radim do kasno."
+        ]
+      },
+      "focus": "tuviera"
+    },
+    {
+      "t": "De haberlo sabido, habría traído el coche.",
+      "translations": {
+        "en": [
+          "Had I known, I would have brought the car.",
+          "Had I known, I'd have brought the car."
+        ],
+        "de": [
+          "Hätte ich das gewusst, hätte ich das Auto mitgebracht."
+        ],
+        "tr": [
+          "Bunu bilseydim arabayı getirirdim."
+        ],
+        "bs": [
+          "Da sam to znao, donio bih auto."
+        ]
+      },
+      "focus": "De haberlo sabido"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-si-past-unreal",
+    "summary": {
+      "en": "Type 1: Si llueve, no salimos. Type 2: Si lloviera, no saldríamos. Type 3: Si hubiera llovido, no habríamos salido / no hubiéramos salido. Never conditional, future or present subjunctive after si. De + perfect infinitive = si + pluperfect subjunctive (formal).",
+      "de": "Typ 1, 2, 3; nach si nie Konditional.",
+      "tr": "1., 2., 3. tip; si’den sonra şart kipi yok.",
+      "bs": "Tip 1, 2, 3; poslije si nikad kondicional."
+    },
+    "examples": [
+      {
+        "t": "Si no hubiera llovido, habríamos cenado en la terraza.",
+        "translations": {
+          "en": "If it hadn’t rained, we would have had dinner on the terrace.",
+          "de": "Hätte es nicht geregnet, hätten wir auf der Terrasse gegessen.",
+          "tr": "Yağmur yağmasaydı terasta yemek yerdik.",
+          "bs": "Da nije padala kiša, večerali bismo na terasi."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "type 1",
+            "de": "Typ 1",
+            "tr": "1. tip",
+            "bs": "tip 1"
+          },
+          "items": [
+            "Si llamas, contesto.",
+            "Si estudias, aprobarás."
+          ]
+        },
+        {
+          "label": {
+            "en": "type 2",
+            "de": "Typ 2",
+            "tr": "2. tip",
+            "bs": "tip 2"
+          },
+          "items": [
+            "Si llamaras, contestaría.",
+            "Si estudiaras, aprobarías."
+          ]
+        },
+        {
+          "label": {
+            "en": "type 3",
+            "de": "Typ 3",
+            "tr": "3. tip",
+            "bs": "tip 3"
+          },
+          "items": [
+            "Si hubieras llamado, habría contestado.",
+            "Si hubieras estudiado, habrías aprobado."
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the conditions.",
+        "de": "Ordne die Bedingungen.",
+        "tr": "Koşulları sınıflandırın.",
+        "bs": "Razvrstajte uslove."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with “De + haber …”: “Si hubiera sabido que estabas enfermo, te habría llamado.”",
+        "de": "Umformulieren.",
+        "tr": "Yeniden yazın.",
+        "bs": "Preformulišite."
+      },
+      "answers": [
+        "De haber sabido que estabas enfermo, te habría llamado.",
+        "De haber sabido que estabas enfermo, te hubiera llamado."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is NOT correct?",
+        "de": "Welcher Satz ist NICHT richtig?",
+        "tr": "Hangi cümle doğru DEĞİL?",
+        "bs": "Koja rečenica NIJE tačna?"
+      },
+      "options": [
+        "Si habría tenido dinero, habría viajado.",
+        "Si hubiera tenido dinero, habría viajado.",
+        "Si hubiese tenido dinero, hubiera viajado."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Si mañana ___ (hacer) bueno, iremos a la playa. Si ___ (hacer) bueno ahora, estaríamos en la playa. Si ayer ___ (hacer) bueno, habríamos ido a la playa.",
+      "translation": {
+        "en": "If the weather is good tomorrow, we’ll go to the beach. If the weather were good now, we’d be at the beach. If the weather had been good yesterday, we would have gone to the beach.",
+        "de": "Wenn morgen schönes Wetter ist, gehen wir an den Strand. Wäre jetzt schönes Wetter, wären wir am Strand. Wäre gestern schönes Wetter gewesen, wären wir an den Strand gegangen.",
+        "tr": "Yarın hava güzel olursa plaja gideceğiz. Şimdi hava güzel olsa plajda olurduk. Dün hava güzel olsaydı plaja giderdik.",
+        "bs": "Ako sutra bude lijepo, ići ćemo na plažu. Da je sada lijepo, bili bismo na plaži. Da je jučer bilo lijepo, išli bismo na plažu."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hace"
+          ]
+        },
+        {
+          "answers": [
+            "hiciera",
+            "hiciese"
+          ]
+        },
+        {
+          "answers": [
+            "hubiera hecho",
+            "hubiese hecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Had I known, I would have brought the car.”",
+        "de": "Ordne: „Hätte ich das gewusst, hätte ich das Auto mitgebracht.“",
+        "tr": "Sıralayın: “Bunu bilseydim arabayı getirirdim.”",
+        "bs": "Poredajte: „Da sam to znao, donio bih auto.“"
+      },
+      "items": [
+        "De",
+        "haberlo",
+        "sabido,",
+        "habría",
+        "traído",
+        "el",
+        "coche."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “If I had time, I would help you, but today I’m working late.”",
+        "de": "Übersetze ins Spanische: „Wenn ich Zeit hätte, würde ich dir helfen, aber heute arbeite ich lange.“",
+        "tr": "İspanyolcaya çevirin: “Vaktim olsa yardım ederdim ama bugün geç saate kadar çalışıyorum.”",
+        "bs": "Prevedite na španski: „Kad bih imao vremena, pomogao bih ti, ali danas radim do kasno.“"
+      },
+      "answers": [
+        "Si tuviera tiempo, te ayudaría, pero hoy trabajo hasta tarde."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Si tengo tiempo esta tarde, te ayudo con la mudanza."
+      ],
+      "audioText": "Si tengo tiempo esta tarde, te ayudo con la mudanza."
+    }
+  ]
+}

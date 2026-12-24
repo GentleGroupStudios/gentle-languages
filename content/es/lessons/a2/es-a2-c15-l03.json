@@ -1,0 +1,582 @@
+{
+  "id": "es-a2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the health centre (centro de salud): a patient explains her symptoms to the family doctor.",
+    "de": "Im Gesundheitszentrum: Eine Patientin erklärt der Hausärztin ihre Symptome.",
+    "tr": "Sağlık merkezinde: bir hasta belirtilerini aile hekimine anlatıyor.",
+    "bs": "U domu zdravlja: pacijentica objašnjava simptome porodičnoj doktorici."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-centro-de-salud",
+      "t": "centro de salud",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los centros de salud",
+      "translations": {
+        "en": [
+          "health centre (primary care)"
+        ],
+        "de": [
+          "das Gesundheitszentrum",
+          "Gesundheitszentrum"
+        ],
+        "tr": [
+          "sağlık merkezi"
+        ],
+        "bs": [
+          "dom zdravlja"
+        ]
+      }
+    },
+    {
+      "id": "es-v-medico-de-familia",
+      "t": "médico de familia",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los médicos de familia",
+      "forms": {
+        "f": "médica de familia"
+      },
+      "translations": {
+        "en": [
+          "family doctor",
+          "GP"
+        ],
+        "de": [
+          "der Hausarzt",
+          "Hausarzt"
+        ],
+        "tr": [
+          "aile hekimi"
+        ],
+        "bs": [
+          "porodični doktor"
+        ]
+      },
+      "notes": {
+        "en": "Also médico de cabecera.",
+        "de": "Auch médico de cabecera.",
+        "tr": "médico de cabecera da denir.",
+        "bs": "Također médico de cabecera."
+      }
+    },
+    {
+      "id": "es-v-tarjeta-sanitaria",
+      "t": "tarjeta sanitaria",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las tarjetas sanitarias",
+      "translations": {
+        "en": [
+          "health card"
+        ],
+        "de": [
+          "die Krankenversicherungskarte",
+          "Krankenversicherungskarte"
+        ],
+        "tr": [
+          "sağlık kartı"
+        ],
+        "bs": [
+          "zdravstvena kartica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-analisis",
+      "t": "análisis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los análisis",
+      "translations": {
+        "en": [
+          "test",
+          "analysis (medical)"
+        ],
+        "de": [
+          "die Untersuchung",
+          "Untersuchung",
+          "die Analyse",
+          "Analyse"
+        ],
+        "tr": [
+          "tahlil"
+        ],
+        "bs": [
+          "analiza",
+          "nalaz"
+        ]
+      },
+      "example": {
+        "t": "un análisis de sangre",
+        "translations": {
+          "en": "a blood test",
+          "de": "eine Blutuntersuchung",
+          "tr": "kan tahlili",
+          "bs": "analiza krvi"
+        }
+      }
+    },
+    {
+      "id": "es-v-tension",
+      "t": "tensión",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "blood pressure",
+          "tension"
+        ],
+        "de": [
+          "der Blutdruck",
+          "Blutdruck",
+          "die Spannung",
+          "Spannung"
+        ],
+        "tr": [
+          "tansiyon",
+          "gerginlik"
+        ],
+        "bs": [
+          "krvni pritisak",
+          "napetost"
+        ]
+      },
+      "example": {
+        "t": "tomar la tensión",
+        "translations": {
+          "en": "to take someone’s blood pressure",
+          "de": "den Blutdruck messen",
+          "tr": "tansiyon ölçmek",
+          "bs": "izmjeriti pritisak"
+        }
+      }
+    },
+    {
+      "id": "es-v-recetar",
+      "t": "recetar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "receto",
+        "3sg": "receta"
+      },
+      "translations": {
+        "en": [
+          "to prescribe"
+        ],
+        "de": [
+          "verschreiben"
+        ],
+        "tr": [
+          "reçete yazmak"
+        ],
+        "bs": [
+          "propisati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-antibiotico",
+      "t": "antibiótico",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los antibióticos",
+      "translations": {
+        "en": [
+          "antibiotic"
+        ],
+        "de": [
+          "das Antibiotikum",
+          "Antibiotikum"
+        ],
+        "tr": [
+          "antibiyotik"
+        ],
+        "bs": [
+          "antibiotik"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-medico",
+    "es-v-cita",
+    "es-v-sintoma",
+    "es-v-fiebre",
+    "es-v-receta"
+  ],
+  "sentences": [
+    {
+      "t": "Tengo cita en el centro de salud a las diez.",
+      "translations": {
+        "en": [
+          "I have an appointment at the health centre at ten.",
+          "I've an appointment at the health centre at ten."
+        ],
+        "de": [
+          "Ich habe um zehn einen Termin im Gesundheitszentrum."
+        ],
+        "tr": [
+          "Saat onda sağlık merkezinde randevum var."
+        ],
+        "bs": [
+          "Imam termin u domu zdravlja u deset."
+        ]
+      },
+      "focus": "centro de salud"
+    },
+    {
+      "t": "Mi médico de familia es muy simpático.",
+      "translations": {
+        "en": [
+          "My family doctor is very nice."
+        ],
+        "de": [
+          "Mein Hausarzt ist sehr nett."
+        ],
+        "tr": [
+          "Aile hekimim çok sevimli."
+        ],
+        "bs": [
+          "Moj porodični doktor je vrlo drag."
+        ]
+      },
+      "focus": "médico de familia"
+    },
+    {
+      "t": "No olvides la tarjeta sanitaria.",
+      "translations": {
+        "en": [
+          "Don’t forget your health card.",
+          "Don't forget your health card."
+        ],
+        "de": [
+          "Vergiss die Krankenversicherungskarte nicht."
+        ],
+        "tr": [
+          "Sağlık kartını unutma."
+        ],
+        "bs": [
+          "Ne zaboravi zdravstvenu karticu."
+        ]
+      },
+      "focus": "tarjeta sanitaria",
+      "register": "informal"
+    },
+    {
+      "t": "Mañana me hacen un análisis de sangre.",
+      "translations": {
+        "en": [
+          "Tomorrow they’re doing a blood test on me.",
+          "Tomorrow they're doing a blood test on me."
+        ],
+        "de": [
+          "Morgen machen sie bei mir eine Blutuntersuchung."
+        ],
+        "tr": [
+          "Yarın kan tahlili yapacaklar."
+        ],
+        "bs": [
+          "Sutra mi rade analizu krvi."
+        ]
+      },
+      "focus": "análisis"
+    },
+    {
+      "t": "La enfermera me ha tomado la tensión.",
+      "translations": {
+        "en": [
+          "The nurse has taken my blood pressure."
+        ],
+        "de": [
+          "Die Krankenschwester hat meinen Blutdruck gemessen."
+        ],
+        "tr": [
+          "Hemşire tansiyonumu ölçtü."
+        ],
+        "bs": [
+          "Medicinska sestra mi je izmjerila pritisak."
+        ]
+      },
+      "focus": "tensión"
+    },
+    {
+      "t": "Los antibióticos no sirven para la gripe.",
+      "translations": {
+        "en": [
+          "Antibiotics don’t work for flu.",
+          "Antibiotics don't work for flu."
+        ],
+        "de": [
+          "Antibiotika helfen nicht gegen Grippe."
+        ],
+        "tr": [
+          "Antibiyotikler gribe iyi gelmez."
+        ],
+        "bs": [
+          "Antibiotici ne pomažu kod gripe."
+        ]
+      },
+      "focus": "antibióticos"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the health centre",
+      "de": "Im Gesundheitszentrum",
+      "tr": "Sağlık merkezinde",
+      "bs": "U domu zdravlja"
+    },
+    "context": {
+      "en": "Esma visits her family doctor in Zaragoza. (Fictional characters.)",
+      "de": "Esma besucht ihre Hausärztin in Zaragoza. (Fiktive Personen.)",
+      "tr": "Esma Zaragoza’da aile hekimine gidiyor. (Kurgusal kişiler.)",
+      "bs": "Esma posjećuje porodičnu doktoricu u Zaragozi. (Izmišljeni likovi.)"
+    },
+    "lines": [
+      {
+        "speaker": "Doctora",
+        "t": "Buenos días, Esma. Siéntese. ¿Qué le pasa?",
+        "translations": {
+          "en": "Good morning, Esma. Sit down. What’s the matter?",
+          "de": "Guten Morgen, Esma. Setzen Sie sich. Was fehlt Ihnen?",
+          "tr": "Günaydın Esma. Oturun. Neyiniz var?",
+          "bs": "Dobro jutro, Esma. Sjednite. Šta vam je?"
+        }
+      },
+      {
+        "speaker": "Esma",
+        "t": "Desde hace tres días me duele mucho la garganta y tengo tos. Anoche tuve fiebre.",
+        "translations": {
+          "en": "For three days I’ve had a very sore throat and a cough. Last night I had a temperature.",
+          "de": "Seit drei Tagen habe ich starke Halsschmerzen und Husten. Gestern Abend hatte ich Fieber.",
+          "tr": "Üç gündür boğazım çok ağrıyor ve öksürüyorum. Dün gece ateşim vardı.",
+          "bs": "Već tri dana me jako boli grlo i kašljem. Sinoć sam imala temperaturu."
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "A ver, abra la boca… Sí, tiene la garganta muy roja. ¿Es alérgica a algún medicamento?",
+        "translations": {
+          "en": "Let’s see, open your mouth… Yes, your throat is very red. Are you allergic to any medicine?",
+          "de": "Mal sehen, öffnen Sie den Mund … Ja, Ihr Hals ist sehr rot. Sind Sie gegen ein Medikament allergisch?",
+          "tr": "Bakalım, ağzınızı açın… Evet, boğazınız çok kırmızı. Herhangi bir ilaca alerjiniz var mı?",
+          "bs": "Da vidimo, otvorite usta… Da, grlo vam je jako crveno. Jeste li alergični na neki lijek?"
+        }
+      },
+      {
+        "speaker": "Esma",
+        "t": "No, a ninguno. ¿Necesito antibióticos?",
+        "translations": {
+          "en": "No, none. Do I need antibiotics?",
+          "de": "Nein, gegen keins. Brauche ich Antibiotika?",
+          "tr": "Hayır, hiçbirine. Antibiyotiğe ihtiyacım var mı?",
+          "bs": "Ne, ni na jedan. Trebaju li mi antibiotici?"
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "No, parece un virus. Los antibióticos no sirven para esto. Le voy a recetar algo para el dolor y la fiebre.",
+        "translations": {
+          "en": "No, it looks like a virus. Antibiotics don’t help here. I’m going to prescribe something for the pain and the fever.",
+          "de": "Nein, es sieht nach einem Virus aus. Antibiotika helfen hier nicht. Ich verschreibe Ihnen etwas gegen Schmerzen und Fieber.",
+          "tr": "Hayır, virüse benziyor. Antibiyotikler buna iyi gelmez. Size ağrı ve ateş için bir şey yazacağım.",
+          "bs": "Ne, izgleda kao virus. Antibiotici tu ne pomažu. Prepisat ću vam nešto za bol i temperaturu."
+        }
+      },
+      {
+        "speaker": "Esma",
+        "t": "¿Y puedo ir a trabajar?",
+        "translations": {
+          "en": "And can I go to work?",
+          "de": "Und kann ich arbeiten gehen?",
+          "tr": "İşe gidebilir miyim?",
+          "bs": "A mogu li ići na posao?"
+        }
+      },
+      {
+        "speaker": "Doctora",
+        "t": "Mejor no. Haga reposo dos o tres días, beba mucha agua y no hable mucho. Y no se preocupe: en unos días estará mejor.",
+        "translations": {
+          "en": "Better not. Rest for two or three days, drink lots of water and don’t talk much. And don’t worry: in a few days you’ll be better.",
+          "de": "Lieber nicht. Schonen Sie sich zwei, drei Tage, trinken Sie viel Wasser und sprechen Sie wenig. Und keine Sorge: In ein paar Tagen geht es Ihnen besser.",
+          "tr": "Gitmeseniz iyi olur. İki üç gün dinlenin, bol su için ve çok konuşmayın. Endişelenmeyin: birkaç güne iyileşirsiniz.",
+          "bs": "Bolje ne. Mirujte dva-tri dana, pijte mnogo vode i nemojte mnogo pričati. I ne brinite: za nekoliko dana bit ćete bolje."
+        }
+      },
+      {
+        "speaker": "Esma",
+        "t": "Muchas gracias, doctora.",
+        "translations": {
+          "en": "Thank you very much, doctor.",
+          "de": "Vielen Dank, Frau Doktor.",
+          "tr": "Çok teşekkürler doktor hanım.",
+          "bs": "Hvala lijepa, doktorice."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How long has Esma had a sore throat?",
+        "de": "Seit wann hat Esma Halsschmerzen?",
+        "tr": "Esma’nın boğazı ne zamandır ağrıyor?",
+        "bs": "Koliko dugo Esmu boli grlo?"
+      },
+      "options": [
+        {
+          "en": "for three days",
+          "de": "seit drei Tagen",
+          "tr": "üç gündür",
+          "bs": "tri dana"
+        },
+        {
+          "en": "since last night",
+          "de": "seit gestern Abend",
+          "tr": "dün geceden beri",
+          "bs": "od sinoć"
+        },
+        {
+          "en": "for a week",
+          "de": "seit einer Woche",
+          "tr": "bir haftadır",
+          "bs": "sedmicu dana"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why doesn’t the doctor prescribe antibiotics?",
+        "de": "Warum verschreibt die Ärztin keine Antibiotika?",
+        "tr": "Doktor neden antibiyotik yazmıyor?",
+        "bs": "Zašto doktorica ne prepisuje antibiotike?"
+      },
+      "options": [
+        {
+          "en": "It looks like a virus.",
+          "de": "Es sieht nach einem Virus aus.",
+          "tr": "Virüse benziyor.",
+          "bs": "Izgleda kao virus."
+        },
+        {
+          "en": "Esma is allergic.",
+          "de": "Esma ist allergisch.",
+          "tr": "Esma’nın alerjisi var.",
+          "bs": "Esma je alergična."
+        },
+        {
+          "en": "They are too expensive.",
+          "de": "Sie sind zu teuer.",
+          "tr": "Çok pahalılar.",
+          "bs": "Preskupi su."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "The doctor says “do”",
+            "de": "Die Ärztin sagt „tun“",
+            "tr": "Doktor “yap” diyor",
+            "bs": "Doktorica kaže „uradi“"
+          },
+          "items": [
+            "hacer reposo",
+            "beber mucha agua"
+          ]
+        },
+        {
+          "label": {
+            "en": "The doctor says “don’t”",
+            "de": "Die Ärztin sagt „nicht tun“",
+            "tr": "Doktor “yapma” diyor",
+            "bs": "Doktorica kaže „nemoj“"
+          },
+          "items": [
+            "hablar mucho",
+            "ir a trabajar",
+            "preocuparse"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You are the patient. Choose the best answers.",
+        "de": "Du bist der Patient. Wähle die besten Antworten.",
+        "tr": "Hasta sizsiniz. En iyi cevapları seçin.",
+        "bs": "Vi ste pacijent. Izaberite najbolje odgovore."
+      },
+      "turns": [
+        {
+          "speaker": "Médico",
+          "t": "¿Qué le pasa?",
+          "translations": {
+            "en": "What’s the matter?",
+            "de": "Was fehlt Ihnen?",
+            "tr": "Neyiniz var?",
+            "bs": "Šta vam je?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Me duele la cabeza y estoy mareado desde ayer.",
+            "Me duelo la cabeza desde ayer.",
+            "Estoy dolor de cabeza ayer."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Médico",
+          "t": "¿Es alérgico a algún medicamento?",
+          "translations": {
+            "en": "Are you allergic to any medicine?",
+            "de": "Sind Sie gegen ein Medikament allergisch?",
+            "tr": "Herhangi bir ilaca alerjiniz var mı?",
+            "bs": "Jeste li alergični na neki lijek?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Sí, soy alérgico a la penicilina.",
+            "Sí, estoy alergia a la penicilina.",
+            "No, a nadie."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Mi médico de familia es muy simpático."
+    }
+  ]
+}

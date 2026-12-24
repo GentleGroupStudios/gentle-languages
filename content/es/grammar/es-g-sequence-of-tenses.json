@@ -1,0 +1,184 @@
+{
+  "id": "es-g-sequence-of-tenses",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "verbs",
+  "title": {
+    "en": "Sequence of tenses (correlación de tiempos)",
+    "de": "Zeitenfolge (correlación de tiempos)",
+    "tr": "Zamanların uyumu (correlación de tiempos)",
+    "bs": "Slaganje vremena (correlación de tiempos)"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "In a sentence with a subjunctive clause, the tense of the main verb usually decides the tense of the subjunctive. Present, perfect, future or imperative in the main clause → present subjunctive (or perfect subjunctive for something already completed): Quiero / He pedido / Pediré que vengas; Dile que venga. Past (indefinido, imperfecto, pluscuamperfecto) or conditional in the main clause → imperfect subjunctive (or pluperfect subjunctive for an earlier action): Quería / Pedí / Había pedido / Querría que vinieras. There are natural exceptions: if the subordinate action is still valid now or still in the future, a past main verb can take the present subjunctive: Ayer me pidió que lo llame mañana (both forms are heard; llamara is the safe choice in writing).",
+    "de": "Präsens, Perfekt, Futur, Imperativ im Hauptsatz → Subjunktiv Präsens (oder Perfekt); Vergangenheit oder Konditional → Subjunktiv Imperfekt (oder Plusquamperfekt). Ausnahme: Was noch gilt oder noch kommt, kann im Präsens stehen.",
+    "tr": "Ana cümlede şimdiki, perfecto, gelecek, emir → şimdiki dilek kipi (ya da perfecto); geçmiş ya da şart kipi → dilek kipinin geçmişi (ya da miş’li geçmişi). İstisna: hâlâ geçerli olan şimdiki zamanda olabilir.",
+    "bs": "Prezent, perfekt, futur, imperativ u glavnoj → prezent subjunktiva (ili perfekt); prošlost ili kondicional → imperfekt subjunktiva (ili pluskvamperfekt). Izuzetak: ono što još važi može biti u prezentu."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Present frame",
+        "de": "Gegenwartsrahmen",
+        "tr": "Şimdiki zaman çerçevesi",
+        "bs": "Sadašnji okvir"
+      },
+      "body": {
+        "en": "quiero / he querido / querré / quiere que + present subjunctive.",
+        "de": "+ Subjunktiv Präsens.",
+        "tr": "+ şimdiki dilek kipi.",
+        "bs": "+ prezent subjunktiva."
+      },
+      "examples": [
+        {
+          "t": "Te he pedido mil veces que cierres la puerta.",
+          "translations": {
+            "en": "I’ve asked you a thousand times to close the door.",
+            "de": "Ich habe dich tausendmal gebeten, die Tür zu schließen.",
+            "tr": "Kapıyı kapatmanı bin kez rica ettim.",
+            "bs": "Hiljadu puta sam te zamolio da zatvoriš vrata."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Past frame",
+        "de": "Vergangenheitsrahmen",
+        "tr": "Geçmiş zaman çerçevesi",
+        "bs": "Prošli okvir"
+      },
+      "body": {
+        "en": "quería / quise / había querido / querría que + imperfect subjunctive.",
+        "de": "+ Subjunktiv Imperfekt.",
+        "tr": "+ dilek kipinin geçmişi.",
+        "bs": "+ imperfekt subjunktiva."
+      },
+      "examples": [
+        {
+          "t": "Te había pedido que cerraras la puerta.",
+          "translations": {
+            "en": "I had asked you to close the door.",
+            "de": "Ich hatte dich gebeten, die Tür zu schließen.",
+            "tr": "Kapıyı kapatmanı rica etmiştim.",
+            "bs": "Bio sam te zamolio da zatvoriš vrata."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Earlier action",
+        "de": "Vorzeitige Handlung",
+        "tr": "Daha önceki eylem",
+        "bs": "Ranija radnja"
+      },
+      "body": {
+        "en": "Me alegra que hayas venido (present frame) / Me alegró que hubieras venido (past frame).",
+        "de": "vorzeitig: Perfekt / Plusquamperfekt.",
+        "tr": "önce olan: perfecto / miş’li geçmiş.",
+        "bs": "ranije: perfekt / pluskvamperfekt."
+      },
+      "examples": [
+        {
+          "t": "No creía que lo hubieran terminado tan pronto.",
+          "translations": {
+            "en": "I didn’t think they had finished it so soon.",
+            "de": "Ich glaubte nicht, dass sie es so schnell beendet hatten.",
+            "tr": "Bu kadar çabuk bitirdiklerine inanmıyordum.",
+            "bs": "Nisam vjerovao da su to tako brzo završili."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Le pedí que me ayude ayer.",
+      "right": "Le pedí que me ayudara ayer.",
+      "explanation": {
+        "en": "Past request about a past action → imperfect subjunctive.",
+        "de": "Vergangene Bitte → Subjunktiv Imperfekt.",
+        "tr": "Geçmişteki rica → dilek kipinin geçmişi.",
+        "bs": "Prošla molba → imperfekt subjunktiva."
+      }
+    },
+    {
+      "wrong": "Espero que vinieras mañana.",
+      "right": "Espero que vengas mañana.",
+      "explanation": {
+        "en": "Present main verb → present subjunctive.",
+        "de": "Präsens → Subjunktiv Präsens.",
+        "tr": "Şimdiki ana fiil → şimdiki dilek kipi.",
+        "bs": "Prezent → prezent subjunktiva."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Quiero que …",
+          "right": "lo hagas"
+        },
+        {
+          "left": "Quería que …",
+          "right": "lo hicieras"
+        },
+        {
+          "left": "Me alegra que …",
+          "right": "lo hayas hecho"
+        },
+        {
+          "left": "Me alegró que …",
+          "right": "lo hubieras hecho"
+        }
+      ],
+      "instruction": {
+        "en": "Match the main clause with the right subjunctive.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Put into the past: “Les aconsejo que no firmen nada.” → Les aconsejé …",
+        "de": "In die Vergangenheit.",
+        "tr": "Geçmişe çevirin.",
+        "bs": "U prošlost."
+      },
+      "answers": [
+        "Les aconsejé que no firmaran nada.",
+        "Les aconsejé que no firmasen nada."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence follows the sequence of tenses?",
+        "de": "Welcher Satz folgt der Zeitenfolge?",
+        "tr": "Hangi cümle zamanların uyumuna uyuyor?",
+        "bs": "Koja rečenica poštuje slaganje vremena?"
+      },
+      "options": [
+        "Sería fantástico que nos visitarais en verano.",
+        "Sería fantástico que nos visitéis en verano.",
+        "Es fantástico que nos visitarais mañana."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-subj-imperfect-uses",
+    "es-g-subj-pluperfect",
+    "es-g-reported-speech-advanced",
+    "es-g-subj-overview"
+  ]
+}

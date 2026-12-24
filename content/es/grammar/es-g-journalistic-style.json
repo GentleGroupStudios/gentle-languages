@@ -1,0 +1,184 @@
+{
+  "id": "es-g-journalistic-style",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "expressions",
+  "title": {
+    "en": "Journalistic style",
+    "de": "Journalistischer Stil",
+    "tr": "Gazetecilik üslubu",
+    "bs": "Novinarski stil"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "News language has recognisable features. Headlines: often without a finite verb (Detenido un hombre tras…; Nuevo récord de visitantes en…), with the present for past events (El Gobierno aprueba…) and the future for announced plans (El ayuntamiento reducirá…). Leads (entradilla) answer qué, quién, cuándo, dónde, cómo, por qué. Attribution: según fuentes de…, ha declarado, ha asegurado, ha señalado, fuentes cercanas a… The conditional of rumour (condicional de rumor) presents unconfirmed information: El acusado habría huido del país (reportedly). Style guides of Spanish media and FundéuRAE consider it acceptable when the source is clear, but recommend not to abuse it. Presuntamente / supuestamente protect the presumption of innocence. Neutral vocabulary avoids loaded words; opinion goes in columns and editorials, not in news.",
+    "de": "Schlagzeilen ohne finites Verb, Präsens für Vergangenes; Lead mit W-Fragen; Quellenangabe (según fuentes, ha declarado); Konditional der Vermutung (habría huido) für Unbestätigtes; presuntamente; neutraler Wortschatz; Meinung in Kolumnen.",
+    "tr": "Çekimli fiilsiz başlıklar, geçmiş için şimdiki zaman; 5N1K girişi; kaynak gösterme (según fuentes, ha declarado); doğrulanmamış bilgi için söylenti şart kipi (habría huido); presuntamente; tarafsız sözcükler; görüş köşe yazısında.",
+    "bs": "Naslovi bez finitnog glagola, prezent za prošle događaje; uvod sa 5 pitanja; navođenje izvora (según fuentes, ha declarado); kondicional glasina (habría huido) za nepotvrđeno; presuntamente; neutralan rječnik; mišljenje u kolumnama."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Headlines",
+        "de": "Schlagzeilen",
+        "tr": "Başlıklar",
+        "bs": "Naslovi"
+      },
+      "body": {
+        "en": "Detenido un conductor tras…; El Gobierno aprueba…",
+        "de": "Nominal / Präsens.",
+        "tr": "Adlı / şimdiki.",
+        "bs": "Nominalno / prezent."
+      },
+      "examples": [
+        {
+          "t": "Cerrado el puerto por el temporal.",
+          "translations": {
+            "en": "Port closed due to the storm.",
+            "de": "Hafen wegen des Sturms geschlossen.",
+            "tr": "Fırtına nedeniyle liman kapatıldı.",
+            "bs": "Luka zatvorena zbog nevremena."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Conditional of rumour",
+        "de": "Konditional der Vermutung",
+        "tr": "Söylenti şart kipi",
+        "bs": "Kondicional glasine"
+      },
+      "body": {
+        "en": "Según fuentes policiales, el sospechoso habría salido del país.",
+        "de": "Unbestätigt.",
+        "tr": "Doğrulanmamış.",
+        "bs": "Nepotvrđeno."
+      },
+      "examples": [
+        {
+          "t": "Según medios locales, la empresa habría recibido varias ofertas.",
+          "translations": {
+            "en": "According to local media, the company has reportedly received several offers.",
+            "de": "Laut lokalen Medien soll das Unternehmen mehrere Angebote erhalten haben.",
+            "tr": "Yerel medyaya göre şirketin birkaç teklif aldığı belirtiliyor.",
+            "bs": "Prema lokalnim medijima, kompanija je navodno primila nekoliko ponuda."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "El sospechoso robó el banco (before a trial).",
+      "right": "El presunto autor del robo…",
+      "explanation": {
+        "en": "Respect the presumption of innocence.",
+        "de": "Unschuldsvermutung.",
+        "tr": "Masumiyet karinesi.",
+        "bs": "Pretpostavka nevinosti."
+      }
+    },
+    {
+      "wrong": "Según el ministro dijo que…",
+      "right": "Según el ministro, … / El ministro dijo que…",
+      "explanation": {
+        "en": "Según + noun, or a reporting verb – not both.",
+        "de": "Nicht beides.",
+        "tr": "İkisi birden değil.",
+        "bs": "Ne oboje."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "«El alcalde habría dimitido esta mañana, según fuentes municipales.» What does the conditional show?",
+        "de": "Was zeigt der Konditional?",
+        "tr": "Şart kipi neyi gösterir?",
+        "bs": "Šta pokazuje kondicional?"
+      },
+      "options": [
+        {
+          "en": "The information is not confirmed.",
+          "de": "Die Information ist unbestätigt.",
+          "tr": "Bilgi doğrulanmamış.",
+          "bs": "Informacija nije potvrđena."
+        },
+        {
+          "en": "The mayor would resign in the future.",
+          "de": "Er würde zurücktreten.",
+          "tr": "Gelecekte istifa ederdi.",
+          "bs": "Dao bi ostavku u budućnosti."
+        },
+        {
+          "en": "The journalist wants him to resign.",
+          "de": "Der Journalist wünscht es.",
+          "tr": "Gazeteci bunu istiyor.",
+          "bs": "Novinar to želi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Write a headline without a finite verb: “La policía ha detenido a dos personas tras el robo en el museo.” → Detenidas …",
+        "de": "Schlagzeile ohne finites Verb.",
+        "tr": "Çekimli fiilsiz başlık.",
+        "bs": "Naslov bez finitnog glagola."
+      },
+      "answers": [
+        "Detenidas dos personas tras el robo en el museo",
+        "Detenidas dos personas tras el robo en el museo."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "news",
+            "de": "Nachricht",
+            "tr": "haber",
+            "bs": "vijest"
+          },
+          "items": [
+            "según fuentes oficiales",
+            "presuntamente",
+            "ha declarado"
+          ]
+        },
+        {
+          "label": {
+            "en": "opinion",
+            "de": "Meinung",
+            "tr": "görüş",
+            "bs": "mišljenje"
+          },
+          "items": [
+            "a mi juicio",
+            "resulta lamentable",
+            "lo diré claramente"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    }
+  ],
+  "related": [
+    "es-g-tense-nuances-c1",
+    "es-g-reporting-verbs",
+    "es-g-nominal-style",
+    "es-g-hedging"
+  ]
+}

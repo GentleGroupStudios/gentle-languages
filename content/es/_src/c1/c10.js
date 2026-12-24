@@ -1,0 +1,235 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const MT = 'Match. // Ordne zu. // Eşleştirin. // Povežite.';
+const A6 = 'Entrevista con Teresa Gallardo, mediadora comunitaria (personaje ficticio), en un programa de radio ficticio. — Periodista: Teresa, ¿qué hace exactamente una mediadora? — Teresa: Ayudar a que dos partes enfrentadas hablen entre sí y, si es posible, encuentren una solución que ambas acepten. Yo no decido nada: no soy jueza ni árbitra. Mi trabajo es crear las condiciones para que hablen. — Periodista: ¿Qué tipo de conflictos ve? — Teresa: Sobre todo, vecinales: ruidos, obras, una comunidad de propietarios que no se pone de acuerdo sobre el ascensor. Parecen problemas pequeños, pero cuando se enquistan pueden amargar la vida durante años. — Periodista: ¿Cuál es la clave? — Teresa: Escuchar antes de responder. Parece obvio, pero casi nadie lo hace. Al llegar a la primera sesión, cada parte trae su discurso preparado y solo espera su turno para soltarlo. Con escuchar de verdad, ya cambia mucho el clima. Yo les pido que resuman lo que ha dicho el otro antes de contestar. Al principio les cuesta; nada más intentarlo, muchos se dan cuenta de que no habían entendido bien al vecino. — Periodista: ¿Y si alguien se pone a la defensiva? — Teresa: Es normal. Entonces intento reconducir la conversación: pasar de las posiciones a los intereses. «Quiero que quiten el aire acondicionado» es una posición; «necesito dormir» es un interés. Las posiciones chocan; los intereses, a veces, se pueden combinar. — Periodista: ¿Siempre se llega a un acuerdo? — Teresa: No, y no pasa nada. A veces el mayor logro es que las partes vuelvan a saludarse en la escalera.';
+
+module.exports = {
+  1: {
+    i: 'Crisis vocabulary: encauzar (to channel), apaciguar (to appease, calm), la crispación (tension, irritation), serenar, desescalar (to de-escalate), enquistarse (to become entrenched), la reputación, dar la cara (to face up to things), echar balones fuera (to pass the buck), el afectado / la afectada. Revise: el malestar, la indignación, la tensión, asumir la responsabilidad. // Krisenwortschatz. // Kriz sözcükleri. // Riječi za krize.',
+    r: 'malestar indignacion tension tenso asumir-la-responsabilidad conflicto',
+    v: [
+      vb('encauzar', 'encauzo,encauza', 'to channel|to steer // in geordnete Bahnen lenken // yönlendirmek|kanalize etmek // usmjeriti'),
+      vb('apaciguar', 'apaciguo,apacigua', 'to appease|to calm // beschwichtigen // yatıştırmak // smiriti'),
+      n('crispación', 'f', '-', 'tension|irritation // die Gereiztheit|Anspannung // gerginlik // napetost|razdražljivost', { id: 'crispacion' }),
+      vb('serenar', 'sereno,serena', 'to calm (down) // beruhigen // sakinleştirmek // smiriti'),
+      vb('desescalar', 'desescalo,desescala', 'to de-escalate // deeskalieren // gerginliği azaltmak // deeskalirati'),
+      vb('enquistarse', 'me enquisto,se enquista', 'to become entrenched // sich verfestigen // kronikleşmek // ukorijeniti se'),
+      n('reputación', 'f', '-', 'reputation // der Ruf // itibar // ugled', { id: 'reputacion' }),
+      v('dar la cara', 'expression', 'to face up to things|to take responsibility // Verantwortung übernehmen|sich stellen // sorumluluğu üstlenip ortaya çıkmak // preuzeti odgovornost|stati pred ljude', { id: 'dar-la-cara' }),
+      v('echar balones fuera', 'expression', 'to pass the buck|to dodge the issue // die Verantwortung abschieben // topu taca atmak // prebacivati odgovornost', { id: 'echar-balones-fuera', reg: 'informal' }),
+      n('afectado', 'm', 'afectados', 'person affected // der Betroffene // etkilenen kişi // pogođena osoba', { id: 'afectado-persona', f: { feminine: 'afectada' } }),
+    ],
+    s: [
+      s('La asociación intenta encauzar las quejas de los vecinos.', 'The association tries to channel the residents’ complaints. // Der Verein versucht, die Beschwerden der Anwohner zu bündeln. // Dernek komşuların şikâyetlerini yönlendirmeye çalışıyor. // Udruženje pokušava usmjeriti pritužbe stanara.', 'encauzar'),
+      s('Sus palabras no consiguieron apaciguar a los manifestantes.', 'His words did not manage to calm the protesters. // Seine Worte konnten die Demonstranten nicht beschwichtigen. // Sözleri göstericileri yatıştıramadı. // Njegove riječi nisu uspjele smiriti demonstrante.', 'apaciguar'),
+      s('Se nota mucha crispación en las redes sociales.', 'There is a lot of tension on social media. // In den sozialen Netzwerken spürt man viel Gereiztheit. // Sosyal medyada çok gerginlik hissediliyor. // Na društvenim mrežama osjeća se velika napetost.', 'crispación'),
+      s('Respiró hondo para serenarse antes de hablar.', 'She took a deep breath to calm down before speaking. // Sie atmete tief durch, um sich zu beruhigen, bevor sie sprach. // Konuşmadan önce sakinleşmek için derin bir nefes aldı. // Duboko je udahnula da se smiri prije nego što progovori.', 'serenarse'),
+      s('El objetivo de la reunión es desescalar el conflicto.', 'The goal of the meeting is to de-escalate the conflict. // Ziel des Treffens ist es, den Konflikt zu deeskalieren. // Toplantının amacı çatışmayı yatıştırmak. // Cilj sastanka je deeskalirati sukob.', 'desescalar'),
+      s('Si no se habla a tiempo, el problema se enquista.', 'If it isn’t talked about in time, the problem becomes entrenched. // Wenn man nicht rechtzeitig spricht, verfestigt sich das Problem. // Zamanında konuşulmazsa sorun kronikleşir. // Ako se ne razgovara na vrijeme, problem se ukorijeni.', 'se enquista'),
+      s('Una buena reputación tarda años en construirse.', 'A good reputation takes years to build. // Ein guter Ruf braucht Jahre, um aufgebaut zu werden. // İyi bir itibar yıllar içinde kurulur. // Dobar ugled gradi se godinama.', 'reputación'),
+      s('En una crisis, la dirección tiene que dar la cara.', 'In a crisis, the management has to face up to things. // In einer Krise muss sich die Geschäftsführung stellen. // Krizde yönetim ortaya çıkıp sorumluluk almalı. // U krizi uprava mora stati pred ljude.', 'dar la cara'),
+      s('En lugar de echar balones fuera, reconoció el error.', 'Instead of passing the buck, he admitted the mistake. // Statt die Verantwortung abzuschieben, gab er den Fehler zu. // Topu taca atmak yerine hatayı kabul etti. // Umjesto da prebacuje odgovornost, priznao je grešku.', 'echar balones fuera', { reg: 'informal' }),
+      s('La empresa se ha puesto en contacto con todos los afectados.', 'The company has contacted all the people affected. // Das Unternehmen hat alle Betroffenen kontaktiert. // Şirket tüm etkilenenlerle iletişime geçti. // Kompanija je kontaktirala sve pogođene.', 'afectados'),
+    ],
+    x: [
+      K('word_categorization', [['calm a conflict // beruhigen // yatıştırmak // smiriti', ['apaciguar', 'serenar', 'desescalar', 'encauzar']], ['make it worse // verschlimmern // kötüleştirmek // pogoršati', ['echar balones fuera', 'enquistarse', 'la crispación']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+      C('antonym_selection', '¿Qué expresión se opone a «dar la cara»?', ['echar balones fuera', 'asumir la responsabilidad', 'pedir perdón'], 0),
+      M('definition_matching', [['enquistarse', 'quedarse un problema sin resolver durante mucho tiempo'], ['encauzar', 'dirigir algo por el camino adecuado'], ['crispación', 'irritación y tensión colectiva'], ['afectado', 'persona que sufre las consecuencias de algo']], { i: MT }),
+    ],
+    xa: 'o0 t7 d5 a8',
+  },
+  2: {
+    i: 'Al + infinitive = when / on (doing): Al enterarse de la noticia, llamó a su abogada. Nada más + infinitive = as soon as, immediately after: Nada más llegar, pidió hablar con el director. Both refer to simultaneous or immediately preceding actions; the subject can follow the infinitive (Al salir el sol…). // Al / nada más + Infinitiv. // Al / nada más + mastar. // Al / nada más + infinitiv.',
+    r: 'enterarse',
+    v: [
+      v('nada más', 'expression', 'as soon as (+ infinitive) // gleich nach|sobald // … -er -mez // čim', { id: 'nada-mas-inf', n: 'Nada más llegar = as soon as he/she arrived. // Gleich nach der Ankunft. // Varır varmaz. // Čim je stigao.' }),
+    ],
+    s: [
+      s('Al enterarse del fallo, la empresa retiró el producto.', 'On learning of the defect, the company withdrew the product. // Als das Unternehmen von dem Fehler erfuhr, nahm es das Produkt zurück. // Hatayı öğrenince şirket ürünü geri çekti. // Kad je saznala za grešku, kompanija je povukla proizvod.', 'Al enterarse'),
+      s('Nada más llegar, pidió hablar con la directora.', 'As soon as she arrived, she asked to speak with the director. // Gleich nach ihrer Ankunft bat sie, mit der Direktorin zu sprechen. // Varır varmaz müdürle görüşmek istedi. // Čim je stigla, zatražila je razgovor s direktoricom.', 'Nada más llegar'),
+      s('Al salir el comunicado, las acciones se recuperaron.', 'When the statement came out, the shares recovered. // Als die Mitteilung herauskam, erholten sich die Aktien. // Açıklama çıkınca hisseler toparlandı. // Kad je saopštenje izašlo, dionice su se oporavile.', 'Al salir'),
+    ],
+    g: gn('es-g-infinitive-constructions', 'Al + infinitive: time or cause (Al ver el precio, se fue = when / because he saw…). Nada más + infinitive: immediate succession (Nada más abrir, se llenó). The infinitive may have its own subject after it (Al llegar los bomberos, el fuego ya estaba apagado). Compound infinitive for completed actions (Al haber firmado, ya no puede echarse atrás). // Al / nada más + Infinitiv. // Al / nada más + mastar. // Al / nada más + infinitiv.',
+      [['Nada más publicarse la noticia, el teléfono no dejó de sonar.', 'As soon as the news was published, the phone didn’t stop ringing. // Gleich nachdem die Nachricht veröffentlicht war, klingelte das Telefon pausenlos. // Haber yayımlanır yayımlanmaz telefon susmadı. // Čim je vijest objavljena, telefon nije prestajao zvoniti.']]),
+    x: [
+      I('sentence_transformation', 'Rewrite with al + infinitive: “Cuando vio los datos, la ministra pidió explicaciones.” // Mit al + Infinitiv. // al + mastar ile. // S al + infinitiv.', 'Al ver los datos, la ministra pidió explicaciones.'),
+      I('sentence_transformation', 'Rewrite with nada más: “En cuanto abrieron la tienda, se formó una cola.” // Mit nada más. // nada más ile. // S nada más.', 'Nada más abrir la tienda, se formó una cola.|Nada más abrirse la tienda, se formó una cola.'),
+      C('mc_comprehension', '«Al no tener respuesta, volvimos a escribir.» ¿Qué valor tiene «al» aquí?', ['Causal: como no teníamos respuesta.', 'Temporal futuro.', 'Concesivo.'], 0),
+    ],
+    xa: 'o0 t1',
+  },
+  3: {
+    i: 'Read a case study in crisis communication about a (fictional) company whose product failed. Notice the infinitive constructions and the evaluation of what went right and wrong. Words: el lote (batch), retirar del mercado, la retirada, el reembolso, la alerta. // Krisenkommunikation. // Kriz iletişimi. // Krizna komunikacija.',
+    r: 'reputacion dar-la-cara echar-balones-fuera afectado-persona comunicado transparencia credibilidad reembolso portavoz redes-sociales',
+    v: [
+      n('lote', 'm', 'lotes', 'batch|lot // die Charge|das Los // parti|lot // serija|lot'),
+      v('retirar del mercado', 'expression', 'to withdraw from the market // vom Markt nehmen // piyasadan çekmek // povući s tržišta', { id: 'retirar-del-mercado' }),
+      n('retirada', 'f', 'retiradas', 'withdrawal|recall // der Rückruf|Rückzug // geri çekme // povlačenje', { id: 'retirada-producto' }),
+      n('alerta', 'f', 'alertas', 'alert|warning // die Warnung|der Alarm // uyarı|alarm // upozorenje'),
+    ],
+    s: [
+      s('Solo el lote fabricado en marzo presentaba el defecto.', 'Only the batch manufactured in March had the defect. // Nur die im März hergestellte Charge hatte den Fehler. // Sadece martta üretilen partide kusur vardı. // Samo serija proizvedena u martu imala je nedostatak.', 'lote'),
+      s('Decidieron retirar del mercado todas las unidades vendidas.', 'They decided to withdraw all the units sold from the market. // Sie beschlossen, alle verkauften Einheiten vom Markt zu nehmen. // Satılan tüm ürünleri piyasadan çekmeye karar verdiler. // Odlučili su povući s tržišta sve prodane jedinice.', 'retirar del mercado'),
+      s('La retirada del producto costó mucho dinero, pero salvó la marca.', 'The product recall cost a lot of money, but it saved the brand. // Der Rückruf kostete viel Geld, rettete aber die Marke. // Ürünün geri çekilmesi çok pahalıya mal oldu ama markayı kurtardı. // Povlačenje proizvoda koštalo je mnogo novca, ali je spasilo brend.', 'retirada'),
+      s('Las autoridades emitieron una alerta para los consumidores.', 'The authorities issued an alert for consumers. // Die Behörden gaben eine Warnung an die Verbraucher heraus. // Yetkililer tüketiciler için bir uyarı yayımladı. // Vlasti su izdale upozorenje za potrošače.', 'alerta'),
+    ],
+    rd: rd('When the product fails // Wenn das Produkt versagt // Ürün başarısız olunca // Kad proizvod zakaže', 'professional',
+      'CUANDO EL PRODUCTO FALLA: ANÁLISIS DE UN CASO\nCaso didáctico. La empresa Kalmia, sus productos, sus directivos y los hechos son ficticios.\n\nKalmia, una empresa mediana que fabrica pequeños electrodomésticos, lanzó en primavera una batidora que se convirtió rápidamente en un éxito de ventas. A finales de verano empezaron a aparecer en redes sociales vídeos de usuarios cuyas batidoras se habían sobrecalentado. Nadie resultó herido, pero las imágenes se hicieron virales.\n\nLa primera reacción de la empresa fue, en palabras de una de sus directivas, «un error de manual». Al aparecer los primeros vídeos, el departamento de comunicación publicó una nota breve en la que sugería que los usuarios no habían seguido las instrucciones. Lejos de apaciguar a los afectados, la nota avivó la crispación: muchos usuarios demostraron, con fotos, que habían usado el aparato correctamente. Durante tres días, la empresa guardó silencio mientras la polémica crecía.\n\nEl giro se produjo cuando la consejera delegada decidió dar la cara. Nada más reunirse con el equipo técnico y confirmar que un lote concreto tenía un defecto en el motor, grabó un vídeo en el que reconocía el fallo, pedía disculpas sin rodeos y anunciaba la retirada del mercado de todas las unidades de ese lote, con reembolso completo o sustitución a elección del cliente. La empresa abrió, además, una página con información actualizada y un teléfono gratuito.\n\nLas reacciones posteriores fueron, en general, más favorables. Al reconocer el error, la empresa dejó de discutir con sus clientes y pasó a ayudarles. Con publicar una nota no bastaba; hacía falta asumir la responsabilidad públicamente y ofrecer soluciones concretas.\n\n¿Qué lecciones pueden extraerse? En primer lugar, que el tiempo es decisivo: cada día de silencio se interpreta como indiferencia o como algo que ocultar. En segundo lugar, que culpar al cliente, aunque a veces pueda tener parte de razón, rara vez resulta eficaz. Y, por último, que la transparencia tiene un coste —la retirada fue cara—, pero suele salir más barata que la pérdida de credibilidad.',
+      null,
+      [
+        q('main_idea', '¿Cuál es la lección principal del caso?', ['Reconocer el error pronto y ofrecer soluciones concretas protege más la credibilidad que culpar al cliente.', 'Las empresas nunca deben retirar productos.', 'Las redes sociales no influyen en las crisis.'], 0),
+        q('specific_information', '¿Qué hizo la empresa en su primera reacción?', ['Sugerir que los usuarios no habían seguido las instrucciones.', 'Retirar todo el producto.', 'Grabar un vídeo de disculpas.'], 0),
+        q('mc_comprehension', '¿Qué ofreció la empresa a los clientes afectados?', ['Reembolso completo o sustitución.', 'Un descuento en otro producto.', 'Nada.'], 0),
+        q('true_false', 'Según el texto, varias personas resultaron heridas.', TF, 1),
+        q('contextual_vocabulary', '«Pedir disculpas sin rodeos» significa …', ['pedir perdón de forma directa y clara', 'pedir perdón con muchas excusas', 'no pedir perdón'], 0),
+      ], [['avivar', 'to fan|stir up // anfachen // alevlendirmek // raspiriti'], ['giro', 'turn|change // Wende // dönüm // preokret'], ['consejera delegada', 'CEO // Geschäftsführerin // CEO|genel müdür // izvršna direktorica']]),
+    x: [
+      O('sentence_ordering', 'Order the events of the case. // Ordne die Ereignisse. // Olayları sıralayın. // Poredajte događaje.', 'Lanzamiento con éxito de ventas || Vídeos virales de batidoras sobrecalentadas || Nota que culpa a los usuarios || Tres días de silencio || Vídeo de la consejera delegada y retirada del lote'),
+      C('mc_comprehension', '¿Por qué la primera nota empeoró la situación?', ['Porque culpaba a los usuarios y estos demostraron que la usaban bien.', 'Porque era demasiado larga.', 'Porque anunciaba la retirada.'], 0),
+    ],
+    xa: 'o0',
+  },
+  4: {
+    i: 'Con + infinitive: (1) condition, often with “enough” (Con pedir perdón no basta = Asking for forgiveness is not enough; Con que me avises, me vale); (2) concession (Con ser tan rico, vive modestamente — literary). De + infinitive: condition (De haberlo sabido…). // Con + Infinitiv. // Con + mastar. // Con + infinitiv.',
+    r: 'pedir-perdon',
+    s: [
+      s('Con pedir perdón no basta: hay que reparar el daño.', 'Asking for forgiveness is not enough: the damage must be repaired. // Sich zu entschuldigen reicht nicht: Der Schaden muss behoben werden. // Özür dilemek yetmez: zararı gidermek gerek. // Nije dovoljno samo se izviniti: treba popraviti štetu.', 'Con pedir perdón'),
+      s('Con estudiar una hora al día, aprobarás sin problemas.', 'If you study an hour a day, you’ll pass without problems. // Wenn du eine Stunde am Tag lernst, bestehst du problemlos. // Günde bir saat çalışırsan rahatça geçersin. // Ako učiš sat dnevno, položit ćeš bez problema.', 'Con estudiar'),
+      s('Con que me avises un día antes, me organizo.', 'As long as you let me know a day before, I’ll organise myself. // Wenn du mir einen Tag vorher Bescheid sagst, organisiere ich mich. // Bir gün önceden haber vermen yeter, ayarlarım. // Samo mi javi dan ranije, pa ću se organizovati.', 'Con que me avises'),
+    ],
+    g: gn('es-g-infinitive-constructions', 'Con + infinitive expresses a sufficient condition (Con llamar, basta; Con tener paciencia, todo se arregla). The negative form often appears with bastar (Con disculparse no basta). Con que + subjunctive is equivalent (Con que llegues a las nueve, vale). In literary style, con + infinitive can also be concessive (Con ser tan joven, sabe mucho = although he is so young). // Con + Infinitiv = ausreichende Bedingung. // Con + mastar = yeterli koşul. // Con + infinitiv = dovoljan uslov.',
+      [['Con reconocer el error a tiempo, la empresa se habría ahorrado la polémica.', 'By admitting the mistake in time, the company would have saved itself the controversy. // Hätte das Unternehmen den Fehler rechtzeitig zugegeben, wäre ihm die Kontroverse erspart geblieben. // Hatayı zamanında kabul etseydi şirket tartışmadan kurtulurdu. // Da je na vrijeme priznala grešku, kompanija bi izbjegla polemiku.']]),
+    x: [
+      C('mc_comprehension', '«Con publicar una nota no bastaba.» ¿Qué significa?', ['Publicar una nota no era suficiente.', 'No publicaron ninguna nota.', 'Publicar una nota estaba prohibido.'], 0),
+      C('tense_selection', 'Con que me ___ (decir) la verdad, me conformo.', ['digas', 'dices', 'dirás'], 0),
+      I('sentence_transformation', 'Rewrite with con + infinitive: “Si llamas al servicio técnico, te lo cambian.” // Mit con + Infinitiv. // con + mastar. // S con + infinitiv.', 'Con llamar al servicio técnico, te lo cambian.'),
+    ],
+    xa: 'o0 t1',
+  },
+  5: {
+    i: 'Dialogue: a (fictional) mediation session between two neighbours in conflict over an air-conditioning unit. The mediator reframes positions into interests. // Eine Mediationssitzung. // Bir arabuluculuk oturumu. // Sesija medijacije.',
+    r: 'mediador mediacion imparcial a-la-defensiva desahogarse confidencialidad enquistarse',
+    v: [
+      n('aparato de aire acondicionado', 'm', 'aparatos de aire acondicionado', 'air-conditioning unit // die Klimaanlage // klima cihazı // klima uređaj', { id: 'aparato-de-aire-acondicionado' }),
+      n('comunidad de propietarios', 'f', 'comunidades de propietarios', 'owners’ association (of a building) // die Eigentümergemeinschaft // apartman yönetimi|kat malikleri // zajednica etažnih vlasnika', { id: 'comunidad-de-propietarios', region: 'ES' }),
+    ],
+    s: [
+      s('El aparato de aire acondicionado hace un ruido constante.', 'The air-conditioning unit makes a constant noise. // Die Klimaanlage macht ein ständiges Geräusch. // Klima cihazı sürekli ses çıkarıyor. // Klima uređaj stalno bruji.', 'aparato de aire acondicionado'),
+      s('La comunidad de propietarios se reúne una vez al año.', 'The owners’ association meets once a year. // Die Eigentümergemeinschaft trifft sich einmal im Jahr. // Kat malikleri yılda bir toplanıyor. // Zajednica etažnih vlasnika sastaje se jednom godišnje.', 'comunidad de propietarios'),
+    ],
+    d: dl('What I propose is … // Was ich vorschlage, ist … // Önerim şu … // Ono što predlažem je …', 'A mediator meets Rosa and Felipe, two neighbours. (Fictional characters.) // Eine Mediatorin trifft Rosa und Felipe. (Fiktiv.) // Bir arabulucu Rosa ve Felipe ile görüşüyor. (Kurgusal.) // Medijatorica se sastaje s Rosom i Felipeom. (Izmišljeno.)', [
+      ['Mediadora', 'Gracias por venir. Recuerdo que todo lo que se diga aquí es confidencial. Rosa, ¿quiere empezar?', 'Thank you for coming. I remind you that everything said here is confidential. Rosa, would you like to start? // Danke fürs Kommen. Alles, was hier gesagt wird, ist vertraulich. Rosa, möchten Sie anfangen? // Geldiğiniz için teşekkürler. Burada söylenen her şeyin gizli olduğunu hatırlatırım. Rosa, başlamak ister misiniz? // Hvala što ste došli. Podsjećam da je sve što se ovdje kaže povjerljivo. Rosa, želite li početi?'],
+      ['Rosa', 'El aparato del señor Felipe está justo debajo de mi dormitorio. Desde junio no duermo. Quiero que lo quite.', 'Mr Felipe’s unit is right below my bedroom. I haven’t slept since June. I want him to remove it. // Das Gerät von Herrn Felipe ist direkt unter meinem Schlafzimmer. Seit Juni schlafe ich nicht. Ich will, dass er es entfernt. // Felipe Bey’in cihazı tam yatak odamın altında. Hazirandan beri uyuyamıyorum. Kaldırmasını istiyorum. // Uređaj gospodina Felipea je tačno ispod moje spavaće sobe. Od juna ne spavam. Želim da ga ukloni.'],
+      ['Felipe', 'Pues yo tengo un bebé y sin aire en agosto es imposible estar en casa. No lo voy a quitar.', 'Well, I have a baby and without air conditioning in August it’s impossible to be at home. I’m not going to remove it. // Ich habe ein Baby, und ohne Klimaanlage ist es im August unmöglich, zu Hause zu sein. Ich nehme es nicht weg. // Benim bebeğim var, ağustosta klimasız evde durmak imkânsız. Kaldırmayacağım. // Pa ja imam bebu i bez klime u avgustu je nemoguće biti kod kuće. Neću ga ukloniti.'],
+      ['Mediadora', 'Antes de seguir, Felipe, ¿podría resumir con sus palabras lo que le preocupa a Rosa?', 'Before we go on, Felipe, could you summarise in your own words what worries Rosa? // Bevor wir weitermachen, Felipe, könnten Sie mit Ihren Worten zusammenfassen, was Rosa beunruhigt? // Devam etmeden önce Felipe, Rosa’yı neyin endişelendirdiğini kendi sözlerinizle özetleyebilir misiniz? // Prije nego što nastavimo, Felipe, možete li svojim riječima sažeti šta brine Rosu?'],
+      ['Felipe', 'Bueno… que el ruido no la deja dormir. Eso lo entiendo, la verdad. No sabía que daba justo a su dormitorio.', 'Well… that the noise doesn’t let her sleep. I understand that, honestly. I didn’t know it was right under her bedroom. // Nun ja … dass der Lärm sie nicht schlafen lässt. Das verstehe ich, ehrlich. Ich wusste nicht, dass es genau unter ihrem Schlafzimmer ist. // Şey… gürültünün onu uyutmadığı. Bunu anlıyorum açıkçası. Tam yatak odasının altında olduğunu bilmiyordum. // Pa… da je buka ne pušta da spava. To razumijem, iskreno. Nisam znao da je baš ispod njene spavaće sobe.'],
+      ['Mediadora', 'Gracias. Entonces, lo que necesita Rosa es dormir, y lo que necesita Felipe es que su casa sea habitable en verano. Lo que les propongo es buscar soluciones que respondan a las dos cosas.', 'Thank you. So what Rosa needs is to sleep, and what Felipe needs is for his home to be habitable in summer. What I propose is to look for solutions that address both. // Danke. Rosa braucht also Schlaf, und Felipe braucht eine im Sommer bewohnbare Wohnung. Ich schlage vor, Lösungen zu suchen, die beides berücksichtigen. // Teşekkürler. Yani Rosa’nın ihtiyacı uyumak, Felipe’nin ihtiyacı yazın evinin yaşanabilir olması. Önerim, ikisine de yanıt veren çözümler aramak. // Hvala. Dakle, Rosi treba san, a Felipeu treba da mu je stan ljeti useljiv. Predlažem da potražimo rješenja koja odgovaraju na oboje.'],
+      ['Rosa', 'Si lo apagara por la noche, o lo cambiara de sitio, a mí ya me valdría.', 'If he switched it off at night, or moved it, that would be enough for me. // Wenn er es nachts ausschalten oder versetzen würde, wäre mir das schon recht. // Gece kapatsa ya da yerini değiştirse bana yeter. // Kad bi ga noću gasio ili premjestio, meni bi to bilo dovoljno.'],
+      ['Felipe', 'Moverlo es caro… pero puedo programarlo para que se apague a medianoche y preguntar por un soporte antivibración.', 'Moving it is expensive… but I can set it to switch off at midnight and ask about an anti-vibration mount. // Es zu versetzen ist teuer … aber ich kann es so programmieren, dass es um Mitternacht ausgeht, und nach einer schwingungsdämpfenden Halterung fragen. // Taşımak pahalı… ama gece yarısı kapanacak şekilde ayarlayıp titreşim önleyici bir ayak sorabilirim. // Premještanje je skupo… ali mogu ga programirati da se gasi u ponoć i raspitati se za antivibracioni nosač.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Qué pide la mediadora a Felipe antes de seguir?', ['Que resuma lo que le preocupa a Rosa.', 'Que quite el aparato.', 'Que firme un acuerdo.'], 0),
+      C('dialogue_comprehension', '¿Qué técnica usa la mediadora en su segunda intervención?', ['Pasa de las posiciones a los intereses de cada parte.', 'Decide quién tiene razón.', 'Amenaza con una multa.'], 0),
+      C('dialogue_comprehension', '¿Qué propone finalmente Felipe?', ['Programar el aparato para que se apague a medianoche y buscar un soporte antivibración.', 'Quitar el aparato inmediatamente.', 'Mudarse.'], 0),
+      C('speaker_intention', '¿Por qué recuerda la mediadora que todo es confidencial?', ['Para crear confianza y que hablen con libertad.', 'Para terminar la sesión.', 'Para amenazar a las partes.'], 0),
+    ],
+    xa: 'd0 r1',
+  },
+  6: {
+    i: 'Listen to an interview with a (fictional) community mediator. Words: las partes (the parties), el árbitro, vecinal (between neighbours), soltar (to blurt out), chocar (to clash), la posición vs. el interés. // Interview mit einer Mediatorin. // Arabulucuyla röportaj. // Intervju s medijatoricom.',
+    r: 'mediador mediacion enquistarse a-la-defensiva comunidad-de-propietarios',
+    v: [
+      n('parte', 'f', 'partes', 'party (in a dispute or contract) // die Partei // taraf // strana', { id: 'parte-conflicto' }),
+      n('árbitro', 'm', 'árbitros', 'arbitrator|referee // der Schiedsrichter // hakem // arbitar|sudija', { id: 'arbitro', f: { feminine: 'árbitra' } }),
+      aj('vecinal', 'vecinal', 'neighbourhood (adj.)|between neighbours // nachbarschaftlich // komşuluk|mahalle (sıfat) // susjedski'),
+      vb('chocar', 'choco,choca', 'to clash|to collide // aufeinanderprallen|kollidieren // çatışmak|çarpmak // sukobiti se|sudariti se', { id: 'chocar-posiciones' }),
+    ],
+    s: [
+      s('Las dos partes aceptaron la propuesta de la mediadora.', 'Both parties accepted the mediator’s proposal. // Beide Parteien nahmen den Vorschlag der Mediatorin an. // İki taraf da arabulucunun önerisini kabul etti. // Obje strane prihvatile su prijedlog medijatorice.', 'partes'),
+      s('Un árbitro decide; un mediador ayuda a decidir.', 'An arbitrator decides; a mediator helps people decide. // Ein Schiedsrichter entscheidet; ein Mediator hilft beim Entscheiden. // Hakem karar verir; arabulucu karar vermeye yardım eder. // Arbitar odlučuje; medijator pomaže da se odluči.', 'árbitro'),
+      s('Los conflictos vecinales son los más frecuentes en el servicio.', 'Disputes between neighbours are the most frequent in the service. // Nachbarschaftsstreitigkeiten sind im Dienst am häufigsten. // Komşuluk anlaşmazlıkları hizmette en sık görülenler. // Susjedski sukobi su najčešći u službi.', 'vecinales'),
+      s('Sus ideas chocan, pero sus intereses no son tan distintos.', 'Their ideas clash, but their interests are not so different. // Ihre Ideen prallen aufeinander, aber ihre Interessen sind nicht so verschieden. // Fikirleri çatışıyor ama çıkarları o kadar farklı değil. // Njihove ideje se sukobljavaju, ali interesi im nisu toliko različiti.', 'chocan'),
+    ],
+    x: [
+      C('extended_listening', '¿Qué diferencia a una mediadora de una jueza, según Teresa?', ['La mediadora no decide; crea condiciones para que las partes hablen.', 'La mediadora puede poner multas.', 'No hay ninguna diferencia.'], 0, { a: A6 }),
+      C('extended_listening', '¿Qué conflictos ve con más frecuencia?', ['Vecinales: ruidos, obras, comunidades de propietarios.', 'Laborales.', 'Internacionales.'], 0, { a: A6 }),
+      C('extended_listening', '¿Qué pide a las partes antes de contestar?', ['Que resuman lo que ha dicho el otro.', 'Que escriban una carta.', 'Que hablen más alto.'], 0, { a: A6 }),
+      C('extended_listening', '¿Cuál es la diferencia entre posición e interés?', ['La posición es lo que se exige; el interés, la necesidad que hay detrás.', 'Son sinónimos.', 'El interés es económico; la posición, política.'], 0, { a: A6 }),
+      C('speaker_intention', '¿Qué quiere transmitir Teresa con su última frase?', ['Que el éxito de una mediación no se mide solo por el acuerdo.', 'Que la mediación no sirve.', 'Que los vecinos siempre se pelean.'], 0, { a: A6 }),
+    ],
+    xa: 'l0 d1',
+  },
+  7: {
+    i: 'Reframing: replantear (to rethink, to reframe), reconducir (to steer back), reformular, poner el foco en, desdramatizar (to play down), relativizar (to put into perspective), ponerse en el lugar del otro. Reframing phrases: Lo que entiendo es que…, Si lo miramos desde otro ángulo…, ¿Qué necesitaría usted para…? // Umdeuten. // Yeniden çerçeveleme. // Preformulisanje.',
+    r: 'reformular',
+    v: [
+      vb('replantear', 'replanteo,replantea', 'to rethink|to reframe // neu überdenken // yeniden ele almak // preispitati'),
+      vb('reconducir', 'reconduzco,reconduce', 'to steer back|to redirect // in andere Bahnen lenken // yeniden yönlendirmek // preusmjeriti', { f: { preterite: 'recondujo' } }),
+      v('poner el foco en', 'expression', 'to focus on // den Fokus legen auf // … üzerine odaklanmak // staviti fokus na', { id: 'poner-el-foco-en' }),
+      vb('desdramatizar', 'desdramatizo,desdramatiza', 'to play down|to de-dramatise // entdramatisieren // dramatize etmemek|abartmamak // dedramatizovati'),
+      vb('relativizar', 'relativizo,relativiza', 'to put into perspective // relativieren // göreceleştirmek // relativizirati'),
+      v('ponerse en el lugar del otro', 'expression', 'to put oneself in someone else’s shoes // sich in den anderen hineinversetzen // kendini karşısındakinin yerine koymak // staviti se u tuđu kožu', { id: 'ponerse-en-el-lugar-del-otro' }),
+    ],
+    s: [
+      s('Quizá debamos replantear el problema desde el principio.', 'Perhaps we should rethink the problem from the beginning. // Vielleicht sollten wir das Problem von Grund auf neu überdenken. // Belki sorunu baştan yeniden ele almalıyız. // Možda bismo trebali preispitati problem od početka.', 'replantear'),
+      s('La moderadora reconduce el debate cuando se desvía.', 'The moderator steers the debate back when it goes off track. // Die Moderatorin lenkt die Debatte zurück, wenn sie abschweift. // Moderatör tartışma saptığında onu yeniden yönlendiriyor. // Moderatorica preusmjerava debatu kad skrene.', 'reconduce'),
+      s('Pongamos el foco en lo que podemos cambiar.', 'Let’s focus on what we can change. // Legen wir den Fokus auf das, was wir ändern können. // Değiştirebileceklerimize odaklanalım. // Stavimo fokus na ono što možemo promijeniti.', 'Pongamos el foco en'),
+      s('Intentó desdramatizar la situación con un poco de humor.', 'He tried to play down the situation with a bit of humour. // Er versuchte, die Situation mit etwas Humor zu entdramatisieren. // Durumu biraz mizahla yumuşatmaya çalıştı. // Pokušao je dedramatizovati situaciju s malo humora.', 'desdramatizar'),
+      s('Con el tiempo aprendes a relativizar los problemas.', 'With time you learn to put problems into perspective. // Mit der Zeit lernt man, Probleme zu relativieren. // Zamanla sorunları göreceleştirmeyi öğreniyorsun. // S vremenom naučiš relativizirati probleme.', 'relativizar'),
+      s('Si te pones en el lugar del otro, entiendes su enfado.', 'If you put yourself in the other person’s shoes, you understand their anger. // Wenn du dich in den anderen hineinversetzt, verstehst du seinen Ärger. // Kendini onun yerine koyarsan öfkesini anlarsın. // Ako se staviš u tuđu kožu, razumiješ njegovu ljutnju.', 'te pones en el lugar del otro'),
+    ],
+    x: [
+      M('definition_matching', [['replantear', 'volver a pensar algo desde otro enfoque'], ['reconducir', 'llevar de nuevo por el buen camino'], ['desdramatizar', 'quitar gravedad a algo'], ['relativizar', 'dar a algo su justa importancia']], { i: MT }),
+      C('appropriate_response', 'A neighbour shouts: “¡Ustedes no respetan a nadie!” Which reframing is best? // Welche Umdeutung ist am besten? // En iyi yeniden çerçeveleme hangisi? // Koje preformulisanje je najbolje?', ['Lo que entiendo es que para usted es muy importante sentirse respetado. ¿Qué necesitaría para que eso cambie?', 'Usted tampoco respeta a nadie.', 'Cálmese, no es para tanto.'], 0),
+      W('text_correction', 'Reframe this position as an interest (one or two sentences): “Quiero que prohíban las bicicletas en el parque.” // Deute um. // Yeniden çerçeveleyin. // Preformulišite.', 10, 40, 'Lo que usted necesita es poder pasear con tranquilidad y seguridad por el parque.', ['need behind the position // Bedürfnis hinter der Position // talebin ardındaki ihtiyaç // potreba iza stava', 'neutral tone // neutraler Ton // tarafsız ton // neutralan ton'], { src: 'Quiero que prohíban las bicicletas en el parque.', rubric: ['task', 'clarity'] }),
+    ],
+    xa: 'o0 t2 d4',
+  },
+  8: {
+    i: 'Speaking: calm a tense situation. Acknowledge the emotion (Entiendo que esté molesto; Es lógico que se sienta así — subjunctive after expressions of understanding), avoid blaming, show what you will do (Lo que voy a hacer es…) and agree on next steps. // Eine angespannte Situation beruhigen. // Gergin bir durumu yatıştırmak. // Smiriti napetu situaciju.',
+    r: 'apaciguar desescalar serenar a-la-defensiva ponerse-en-el-lugar-del-otro',
+    s: [
+      s('Entiendo que esté molesto; yo en su lugar también lo estaría.', 'I understand that you’re upset; in your place I would be too. // Ich verstehe, dass Sie verärgert sind; an Ihrer Stelle wäre ich es auch. // Kızgın olmanızı anlıyorum; yerinizde ben de olurdum. // Razumijem da ste uznemireni; na Vašem mjestu i ja bih bio.', 'Entiendo que esté'),
+      s('Es lógico que se sienta así después de tres llamadas.', 'It’s understandable that you feel that way after three calls. // Es ist verständlich, dass Sie sich nach drei Anrufen so fühlen. // Üç aramadan sonra böyle hissetmeniz çok doğal. // Logično je da se tako osjećate nakon tri poziva.', 'Es lógico que'),
+    ],
+    x: [
+      R('roleplay', 'You work at a (fictional) airline desk. A passenger is very angry because his flight has been cancelled. Calm the situation: acknowledge, apologise, explain the options. // Beruhige einen verärgerten Fluggast. // Kızgın bir yolcuyu sakinleştirin. // Smirite ljutitog putnika.', [
+        ['Pasajero', '¡Esto es una vergüenza! Llevo cuatro horas aquí y nadie me dice nada.', 'This is a disgrace! I’ve been here four hours and nobody tells me anything. // Das ist eine Schande! Ich bin seit vier Stunden hier und niemand sagt mir etwas. // Bu bir rezalet! Dört saattir buradayım, kimse bir şey söylemiyor. // Ovo je sramota! Četiri sata sam ovdje i niko mi ništa ne govori.'],
+        ['Tú', 'Entiendo que esté…', { o: ['Entiendo que esté indignado, y tiene razón en que debíamos haberle informado antes. Lo que voy a hacer ahora mismo es buscarle la mejor alternativa.', 'Cálmese, señor, aquí todos esperamos.', 'No es culpa mía, hable con la compañía.'], c: 0 }],
+        ['Pasajero', 'Tengo una reunión mañana a las nueve en Bilbao.', 'I have a meeting tomorrow at nine in Bilbao. // Ich habe morgen um neun ein Treffen in Bilbao. // Yarın saat dokuzda Bilbao’da toplantım var. // Sutra u devet imam sastanak u Bilbau.'],
+        ['Tú', '…', true],
+        ['Pasajero', 'Bueno… si sale a las siete, me vale. Gracias.', 'Well… if it leaves at seven, that works. Thank you. // Na gut … wenn er um sieben fliegt, passt das. Danke. // Peki… yedide kalkıyorsa olur. Teşekkürler. // Dobro… ako polazi u sedam, odgovara mi. Hvala.'],
+      ]),
+      C('tense_selection', 'Es normal que ___ (estar) nervioso antes de la reunión.', ['estés', 'estás', 'estarás'], 0),
+      P('pronunciation', { q: 'Read aloud slowly and calmly, with falling intonation: “Entiendo que esté molesto. Vamos a buscar una solución juntos.” // Lies ruhig vor. // Sakin okuyun. // Pročitajte mirno.', m: 'Entiendo que esté molesto. Vamos a buscar una solución juntos.' }),
+    ],
+    xa: 'r0 a1',
+  },
+  9: {
+    i: 'Writing: a public statement (comunicado) from a company after an incident. Structure: what happened (facts only), acknowledgement and apology, measures taken, what affected people should do, contact, commitment. Avoid blaming and vague promises. // Eine öffentliche Stellungnahme. // Kamuya açıklama. // Javno saopštenje.',
+    r: 'comunicado retirada-producto lote afectado-persona reembolso asumir-la-responsabilidad transparencia',
+    s: [
+      s('Lamentamos profundamente las molestias ocasionadas.', 'We deeply regret the inconvenience caused. // Wir bedauern die entstandenen Unannehmlichkeiten zutiefst. // Yaşanan rahatsızlıktan dolayı derin üzüntü duyuyoruz. // Duboko žalimo zbog nastalih neugodnosti.', 'Lamentamos profundamente'),
+      s('Al detectar el problema, activamos el protocolo de seguridad.', 'On detecting the problem, we activated the safety protocol. // Als wir das Problem erkannten, aktivierten wir das Sicherheitsprotokoll. // Sorunu tespit edince güvenlik protokolünü devreye soktuk. // Kad smo otkrili problem, aktivirali smo sigurnosni protokol.', 'Al detectar'),
+    ],
+    x: [
+      W('formal_email', 'Write a public statement (150–200 words) from a (fictional) company after a problem: e.g. a data leak, a delayed train service, a faulty product. Follow the structure, use at least two infinitive constructions (al + inf., nada más + inf.) and keep to facts. // Schreibe eine Stellungnahme. // Bir açıklama yazın. // Napišite saopštenje.', 150, 200, 'COMUNICADO DE TRANSPORTES RÍO VERDE (empresa ficticia)\n\nEl pasado lunes, una avería en el sistema de señalización obligó a suspender durante cinco horas el servicio de la línea 2. Miles de viajeros se vieron afectados en plena hora punta.\n\nQueremos, en primer lugar, pedir disculpas a todas las personas que sufrieron retrasos. Somos conscientes de que muchas de ellas llegaron tarde a su trabajo o a citas importantes, y asumimos nuestra responsabilidad.\n\nAl detectar la avería, nuestro equipo técnico activó el protocolo de emergencia y se organizaron autobuses alternativos; sin embargo, reconocemos que la información en las estaciones fue insuficiente. Nada más restablecerse el servicio, iniciamos una revisión completa del sistema, cuyos resultados haremos públicos.\n\nLas personas afectadas pueden solicitar el reembolso del billete en nuestra web o en cualquier taquilla durante los próximos treinta días. Para cualquier consulta, está disponible nuestro teléfono gratuito de atención al cliente.\n\nNos comprometemos a mejorar la información en tiempo real para que una situación así no vuelva a repetirse.\n\nLa Dirección', ['facts only // nur Fakten // yalnızca olgular // samo činjenice', 'apology and responsibility // Entschuldigung und Verantwortung // özür ve sorumluluk // izvinjenje i odgovornost', 'concrete measures // konkrete Maßnahmen // somut önlemler // konkretne mjere', 'two infinitive constructions // zwei Infinitivkonstruktionen // iki mastar yapısı // dvije infinitivne konstrukcije'], { rubric: ['formality', 'structure', 'task', 'grammar'] }),
+      C('correct_sentence_selection', 'Which sentence is appropriate for a public statement? // Welcher Satz passt? // Hangi cümle uygun? // Koja rečenica odgovara?', ['Asumimos nuestra responsabilidad y hemos activado las medidas necesarias.', 'La culpa es de los usuarios, que no leyeron las instrucciones.', 'No pasa nada, esto le ocurre a cualquiera.'], 0),
+    ],
+    xa: 'o0 t1',
+  },
+  10: {
+    i: 'Review: crisis vocabulary, al / nada más / con + infinitive, mediation and reframing, calming tense situations and public statements. // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('Nada más conocer la noticia, la empresa dio la cara.', 'As soon as the news broke, the company faced up to it. // Gleich nach Bekanntwerden der Nachricht stellte sich das Unternehmen. // Haberi öğrenir öğrenmez şirket sorumluluğu üstlendi. // Čim je saznala vijest, kompanija je stala pred javnost.', 'Nada más conocer'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      I('sentence_transformation', 'Al + infinitive: “Cuando recibió la queja, el director llamó al cliente.” // Al + Infinitiv. // al + mastar. // Al + infinitiv.', 'Al recibir la queja, el director llamó al cliente.'),
+      C('vocabulary_in_context', 'Si no se resuelve pronto, el conflicto puede ___.', ['enquistarse', 'desescalar', 'serenarse'], 0),
+      M('definition_matching', [['echar balones fuera', 'eludir la responsabilidad'], ['lote', 'conjunto de productos fabricados a la vez'], ['árbitro', 'persona que decide en un conflicto'], ['ponerse en el lugar del otro', 'intentar entender lo que siente otra persona']], { i: MT }),
+    ],
+    xa: 'd0 o0 l0',
+  },
+};

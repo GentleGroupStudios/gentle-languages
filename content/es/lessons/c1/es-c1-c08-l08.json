@@ -1,0 +1,198 @@
+{
+  "id": "es-c1-c08-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: run a short meeting. Open (Si os parece, empezamos), set the agenda (Tenemos tres puntos), give the floor (Adelante, Marta; ¿Alguien quiere añadir algo?), redirect (Volviendo al tema…), summarise agreements (Entonces, quedamos en que…) and close.",
+    "de": "Eine Besprechung leiten.",
+    "tr": "Toplantı yönetmek.",
+    "bs": "Voditi sastanak."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-quedar-en",
+      "t": "quedar en",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to agree on"
+        ],
+        "de": [
+          "vereinbaren"
+        ],
+        "tr": [
+          "… -de anlaşmak"
+        ],
+        "bs": [
+          "dogovoriti se"
+        ]
+      }
+    },
+    {
+      "id": "es-v-volviendo-al-tema",
+      "t": "volviendo al tema",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "getting back to the point"
+        ],
+        "de": [
+          "um zum Thema zurückzukommen"
+        ],
+        "tr": [
+          "konuya dönersek"
+        ],
+        "bs": [
+          "da se vratimo na temu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-orden-del-dia",
+    "es-v-turno-de-palabra",
+    "es-v-moderar",
+    "es-v-consenso",
+    "es-v-acordar"
+  ],
+  "sentences": [
+    {
+      "t": "Entonces, quedamos en que Ana prepara el presupuesto.",
+      "translations": {
+        "en": [
+          "So we agree that Ana prepares the budget."
+        ],
+        "de": [
+          "Also, wir vereinbaren, dass Ana das Budget vorbereitet."
+        ],
+        "tr": [
+          "O halde bütçeyi Ana’nın hazırlaması konusunda anlaştık.",
+          "O halde bütçeyi Ana'nın hazırlaması konusunda anlaştık."
+        ],
+        "bs": [
+          "Dakle, dogovorili smo se da Ana pripremi budžet."
+        ]
+      },
+      "focus": "quedamos en"
+    },
+    {
+      "t": "Volviendo al tema, ¿qué hacemos con las fechas?",
+      "translations": {
+        "en": [
+          "Getting back to the point, what do we do about the dates?"
+        ],
+        "de": [
+          "Um zum Thema zurückzukommen: Was machen wir mit den Terminen?"
+        ],
+        "tr": [
+          "Konuya dönersek, tarihleri ne yapıyoruz?"
+        ],
+        "bs": [
+          "Da se vratimo na temu, šta ćemo s datumima?"
+        ]
+      },
+      "focus": "Volviendo al tema"
+    },
+    {
+      "t": "Si os parece, empezamos ya, que somos casi todos.",
+      "translations": {
+        "en": [
+          "If that’s OK with you, let’s start now, as almost everyone is here.",
+          "If that's OK with you, let's start now, as almost everyone is here."
+        ],
+        "de": [
+          "Wenn es euch recht ist, fangen wir an, wir sind fast alle da."
+        ],
+        "tr": [
+          "Uygunsa başlayalım, neredeyse herkes burada."
+        ],
+        "bs": [
+          "Ako vam odgovara, počnimo, skoro svi smo tu."
+        ]
+      },
+      "focus": "Si os parece"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You chair a team meeting with two colleagues. Open the meeting, give the floor, redirect when someone goes off topic, and summarise the agreement.",
+        "de": "Leite die Besprechung.",
+        "tr": "Toplantıyı yönetin.",
+        "bs": "Vodite sastanak."
+      },
+      "turns": [
+        {
+          "speaker": "Tú",
+          "t": "Si os parece, empezamos. Tenemos dos puntos: …",
+          "learner": true
+        },
+        {
+          "speaker": "Laura",
+          "t": "Antes de nada, ¿alguien sabe si este año habrá cena de Navidad?",
+          "translations": {
+            "en": "Before anything else, does anyone know if there’ll be a Christmas dinner this year?",
+            "de": "Bevor wir anfangen: Weiß jemand, ob es dieses Jahr ein Weihnachtsessen gibt?",
+            "tr": "Her şeyden önce, bu yıl yılbaşı yemeği olacak mı bilen var mı?",
+            "bs": "Prije svega, zna li neko hoće li ove godine biti novogodišnja večera?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Lo vemos al final, si te parece. Volviendo al tema…",
+          "learner": true
+        },
+        {
+          "speaker": "Pedro",
+          "t": "Yo puedo encargarme de los contactos con los proveedores.",
+          "translations": {
+            "en": "I can take care of contacts with suppliers.",
+            "de": "Ich kann mich um die Kontakte zu den Lieferanten kümmern.",
+            "tr": "Tedarikçilerle iletişimi ben üstlenebilirim.",
+            "bs": "Ja se mogu pobrinuti za kontakte s dobavljačima."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Perfecto. Entonces, quedamos en que…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Close the meeting: summarise two agreements, name who does what and set the next meeting.",
+        "de": "Schließe die Besprechung.",
+        "tr": "Toplantıyı kapatın.",
+        "bs": "Zatvorite sastanak."
+      },
+      "modelAnswer": "Bueno, vamos terminando. Entonces, quedamos en que Pedro se encarga de los proveedores y Laura prepara el calendario. Nos vemos el martes que viene a la misma hora para ver cómo va todo. Gracias a todos."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Entonces, quedamos en que Ana prepara el presupuesto."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Si os parece, empezamos ya, que somos casi todos."
+    }
+  ]
+}

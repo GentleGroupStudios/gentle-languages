@@ -1,0 +1,159 @@
+{
+  "id": "es-g-cleft-sentences",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "sentence-structure",
+  "title": {
+    "en": "Cleft sentences for focus",
+    "de": "Spaltsätze zur Hervorhebung",
+    "tr": "Vurgu için yarık cümleler",
+    "bs": "Rascijepljene rečenice za fokus"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "A cleft sentence (oración hendida or perífrasis de relativo) splits a sentence to highlight one element. Pattern 1: ser + focus + relative: Fue Marta quien lo descubrió (It was Marta who…); Es aquí donde nos conocimos; Fue en 2010 cuando empezó todo; Es así como se hace. The relative matches the focus: quien/el que for people, donde for place, cuando for time, como for manner, lo que for things. Pattern 2: relative first (pseudo-cleft): Lo que quiero decir es que…; Lo que necesitamos es tiempo; Quien tiene la última palabra es el jurado; Donde mejor se come es en casa. Pattern 3: with prepositions, repeat the preposition: Es de eso de lo que quiero hablar (formal) – in speech, Es de eso que quiero hablar is frequent in Latin America and parts of Spain but the version with de lo que is recommended in careful writing. Ser agrees with the focus in number: Fueron ellos los que llamaron. Lo que pasa es que… is a very common way to introduce an explanation.",
+    "de": "Spaltsatz: ser + Fokus + Relativwort (fue Marta quien, es aquí donde, fue en 2010 cuando); Pseudo-Spaltsatz (lo que quiero decir es que …); Präposition wiederholen (es de eso de lo que); ser kongruiert.",
+    "tr": "Yarık cümle: ser + odak + ilgi sözcüğü (fue Marta quien, es aquí donde, fue en 2010 cuando); sözde yarık (lo que quiero decir es que…); edatı tekrarlayın (es de eso de lo que); ser uyumu.",
+    "bs": "Rascijepljena rečenica: ser + fokus + relativna riječ (fue Marta quien, es aquí donde, fue en 2010 cuando); pseudo-rascijepljena (lo que quiero decir es que…); ponoviti prijedlog (es de eso de lo que); slaganje glagola ser."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "It was … who …",
+        "de": "Es war … , der …",
+        "tr": "… olan … idi",
+        "bs": "Bio je … koji …"
+      },
+      "body": {
+        "en": "Fue Pedro quien llamó; fue entonces cuando lo entendí.",
+        "de": "Fokus.",
+        "tr": "Odak.",
+        "bs": "Fokus."
+      },
+      "examples": [
+        {
+          "t": "Fue entonces cuando me di cuenta del error.",
+          "translations": {
+            "en": "It was then that I realised the mistake.",
+            "de": "Erst da bemerkte ich den Fehler.",
+            "tr": "Hatayı işte o zaman fark ettim.",
+            "bs": "Tada sam shvatio grešku."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What … is …",
+        "de": "Was … ist …",
+        "tr": "… olan şey …",
+        "bs": "Ono što … jest …"
+      },
+      "body": {
+        "en": "Lo que necesitamos es más tiempo.",
+        "de": "Pseudo-Spaltsatz.",
+        "tr": "Sözde yarık.",
+        "bs": "Pseudo-rascijepljena."
+      },
+      "examples": [
+        {
+          "t": "Lo que me preocupa no es el precio, sino el plazo.",
+          "translations": {
+            "en": "What worries me is not the price but the deadline.",
+            "de": "Was mich beunruhigt, ist nicht der Preis, sondern die Frist.",
+            "tr": "Beni endişelendiren fiyat değil, süre.",
+            "bs": "Ono što me brine nije cijena, nego rok."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Fue Marta que lo descubrió.",
+      "right": "Fue Marta quien / la que lo descubrió.",
+      "explanation": {
+        "en": "For people use quien or el/la que.",
+        "de": "Für Personen quien/la que.",
+        "tr": "Kişiler için quien/la que.",
+        "bs": "Za osobe quien/la que."
+      }
+    },
+    {
+      "wrong": "Es por eso que…",
+      "right": "Es por eso por lo que… (careful style)",
+      "explanation": {
+        "en": "Repeat the preposition in formal writing.",
+        "de": "Präposition wiederholen.",
+        "tr": "Edatı tekrarlayın.",
+        "bs": "Ponoviti prijedlog."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Focus on “la directora”: “La directora tomó la decisión.” → Fue …",
+        "de": "Hebe „la directora“ hervor.",
+        "tr": "“la directora”yı vurgulayın.",
+        "bs": "Istaknite „la directora“."
+      },
+      "answers": [
+        "Fue la directora quien tomó la decisión.",
+        "Fue la directora la que tomó la decisión."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Fue en Salamanca ___ estudió. Es así ___ se resuelven los conflictos. Lo ___ te pido es paciencia.",
+      "translation": {
+        "en": "It was in Salamanca that she studied. That is how conflicts are resolved. What I ask you is patience.",
+        "de": "In Salamanca hat sie studiert. So löst man Konflikte. Was ich von dir verlange, ist Geduld.",
+        "tr": "Okuduğu yer Salamanca’ydı. Çatışmalar işte böyle çözülür. Senden istediğim sabır.",
+        "bs": "U Salamanki je studirala. Tako se rješavaju sukobi. Ono što tražim od tebe je strpljenje."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "donde"
+          ]
+        },
+        {
+          "answers": [
+            "como"
+          ]
+        },
+        {
+          "answers": [
+            "que"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Fueron los vecinos los que avisaron a la policía.",
+        "Fue los vecinos los que avisaron a la policía.",
+        "Fueron los vecinos quien avisaron a la policía."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-emphatic-structures",
+    "es-g-word-order-focus",
+    "es-g-relatives-c1",
+    "es-g-lo-neutral"
+  ]
+}

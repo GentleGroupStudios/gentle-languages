@@ -1,0 +1,299 @@
+{
+  "id": "es-b1-c20-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: make a complaint in a shop. Explain the problem calmly, say what you want (reembolso, cambio, reparación), insist politely and, if necessary, ask for the manager or the complaints form. Words: el encargado / la encargada (manager), hacerse cargo de (to take responsibility for), el efectivo (cash).",
+    "de": "Sprechen: sich im Geschäft beschweren.",
+    "tr": "Konuşma: mağazada şikâyet.",
+    "bs": "Govor: žalba u trgovini."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-encargado",
+      "t": "encargado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los encargados",
+      "forms": {
+        "feminine": "encargada"
+      },
+      "translations": {
+        "en": [
+          "manager (of a shop)",
+          "person in charge"
+        ],
+        "de": [
+          "der Filialleiter",
+          "Filialleiter",
+          "Verantwortliche"
+        ],
+        "tr": [
+          "sorumlu",
+          "müdür"
+        ],
+        "bs": [
+          "poslovođa",
+          "odgovorna osoba"
+        ]
+      }
+    },
+    {
+      "id": "es-v-hacerse-cargo",
+      "t": "hacerse cargo",
+      "pos": "verb",
+      "forms": {
+        "1sg": "me hago cargo",
+        "3sg": "se hace cargo"
+      },
+      "translations": {
+        "en": [
+          "to take responsibility (for)",
+          "to take charge"
+        ],
+        "de": [
+          "die Verantwortung übernehmen"
+        ],
+        "tr": [
+          "sorumluluğu üstlenmek"
+        ],
+        "bs": [
+          "preuzeti odgovornost"
+        ]
+      },
+      "notes": {
+        "en": "hacerse cargo de algo.",
+        "de": "de algo.",
+        "tr": "de algo.",
+        "bs": "de algo."
+      }
+    },
+    {
+      "id": "es-v-efectivo",
+      "t": "efectivo",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "cash"
+        ],
+        "de": [
+          "das Bargeld",
+          "Bargeld"
+        ],
+        "tr": [
+          "nakit"
+        ],
+        "bs": [
+          "gotovina"
+        ]
+      },
+      "example": {
+        "t": "pagar en efectivo",
+        "translations": {
+          "en": "to pay in cash",
+          "de": "bar bezahlen",
+          "tr": "nakit ödemek",
+          "bs": "platiti gotovinom"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-hoja-de-reclamaciones",
+    "es-v-reembolso",
+    "es-v-defectuoso",
+    "es-v-garantia",
+    "es-v-ticket",
+    "es-v-derecho",
+    "es-v-exigir"
+  ],
+  "sentences": [
+    {
+      "t": "¿Puedo hablar con el encargado, por favor?",
+      "translations": {
+        "en": [
+          "Can I speak to the manager, please?"
+        ],
+        "de": [
+          "Kann ich bitte mit dem Filialleiter sprechen?"
+        ],
+        "tr": [
+          "Sorumluyla konuşabilir miyim lütfen?"
+        ],
+        "bs": [
+          "Mogu li razgovarati s poslovođom, molim?"
+        ]
+      },
+      "focus": "encargado"
+    },
+    {
+      "t": "La tienda se hace cargo de la reparación.",
+      "translations": {
+        "en": [
+          "The shop takes responsibility for the repair."
+        ],
+        "de": [
+          "Der Laden übernimmt die Reparatur."
+        ],
+        "tr": [
+          "Tamirin sorumluluğunu mağaza üstleniyor."
+        ],
+        "bs": [
+          "Trgovina preuzima odgovornost za popravak."
+        ]
+      },
+      "focus": "se hace cargo"
+    },
+    {
+      "t": "Pagué en efectivo, pero tengo el tique.",
+      "translations": {
+        "en": [
+          "I paid in cash, but I have the receipt.",
+          "I paid in cash, but I've the receipt."
+        ],
+        "de": [
+          "Ich habe bar bezahlt, habe aber den Kassenbon."
+        ],
+        "tr": [
+          "Nakit ödedim ama fişim var."
+        ],
+        "bs": [
+          "Platio sam gotovinom, ali imam račun."
+        ]
+      },
+      "focus": "efectivo"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "Your new mobile phone stopped working after a month. The shop assistant only wants to send it to the technical service. You want a new one.",
+        "de": "Dein Handy funktioniert nicht mehr.",
+        "tr": "Telefonunuz bozuldu.",
+        "bs": "Mobitel Vam je prestao raditi."
+      },
+      "turns": [
+        {
+          "speaker": "Dependiente",
+          "t": "Buenas tardes, dígame.",
+          "translations": {
+            "en": "Good afternoon, how can I help?",
+            "de": "Guten Tag, bitte?",
+            "tr": "İyi günler, buyurun.",
+            "bs": "Dobar dan, izvolite."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Buenas tardes. Compré este móvil hace un mes y ya no funciona.",
+          "learner": true,
+          "options": [
+            "Buenas tardes. Compré este móvil hace un mes y ya no funciona.",
+            "Oye, este móvil no vale para nada, devuélveme el dinero.",
+            "Buenas tardes. Compraba este móvil por un mes y ya no funcionaba."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Dependiente",
+          "t": "Lo siento. Tenemos que enviarlo al servicio técnico. Tardará unas tres semanas.",
+          "translations": {
+            "en": "I’m sorry. We have to send it to the technical service. It will take about three weeks.",
+            "de": "Tut mir leid. Wir müssen es zum Kundendienst schicken. Es dauert etwa drei Wochen.",
+            "tr": "Üzgünüm. Teknik servise göndermemiz gerekiyor. Yaklaşık üç hafta sürer.",
+            "bs": "Žao mi je. Moramo ga poslati u servis. Trajat će oko tri sedmice."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Entiendo, pero lo necesito para trabajar. ¿No podrían cambiármelo por uno nuevo?",
+          "learner": true,
+          "options": [
+            "Entiendo, pero lo necesito para trabajar. ¿No podrían cambiármelo por uno nuevo?",
+            "Entiendo, pero lo necesito por trabajar. ¿No podrían cambiármelo para uno nuevo?",
+            "Vale, adiós."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Dependiente",
+          "t": "No depende de mí, lo siento.",
+          "translations": {
+            "en": "It doesn’t depend on me, I’m sorry.",
+            "de": "Das liegt nicht an mir, tut mir leid.",
+            "tr": "Bana bağlı değil, üzgünüm.",
+            "bs": "Ne zavisi od mene, žao mi je."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "En ese caso, me gustaría hablar con el encargado. Y si no hay solución, …",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Act out the complaint with a partner or alone (1–2 minutes): describe the problem, say what you want, insist politely, ask for the complaints form.",
+        "de": "Spiele die Beschwerde.",
+        "tr": "Şikâyeti canlandırın.",
+        "bs": "Odglumite žalbu."
+      },
+      "modelAnswer": "Buenas tardes. Compré esta cafetera aquí hace dos semanas y no calienta el agua. Aquí tiene el tique. Me gustaría que me devolvieran el importe, porque es defectuosa. ¿No es posible? Entiendo que usted no puede decidirlo, pero tengo derecho a una solución. ¿Puedo hablar con la encargada? Si no se hacen cargo, me gustaría que me dieran la hoja de reclamaciones, por favor."
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "The assistant says: “Sin tique no puedo hacer nada.” You paid by card. What do you say?",
+        "de": "Was sagst du?",
+        "tr": "Ne dersiniz?",
+        "bs": "Šta kažete?"
+      },
+      "options": [
+        "Pagué con tarjeta; ¿pueden comprobar el pago con el extracto?",
+        "Pues entonces me voy a llevar otro sin pagar.",
+        "Usted no sabe hacer su trabajo."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Can I speak to the manager, please?”",
+        "de": "Ordne: „Kann ich bitte mit dem Filialleiter sprechen?“",
+        "tr": "Sıralayın: “Sorumluyla konuşabilir miyim lütfen?”",
+        "bs": "Poredajte: „Mogu li razgovarati s poslovođom, molim?“"
+      },
+      "items": [
+        "¿Puedo",
+        "hablar",
+        "con",
+        "el",
+        "encargado,",
+        "por",
+        "favor?"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “The shop takes responsibility for the repair.”",
+        "de": "Übersetze ins Spanische: „Der Laden übernimmt die Reparatur.“",
+        "tr": "İspanyolcaya çevirin: “Tamirin sorumluluğunu mağaza üstleniyor.”",
+        "bs": "Prevedite na španski: „Trgovina preuzima odgovornost za popravak.“"
+      },
+      "answers": [
+        "La tienda se hace cargo de la reparación."
+      ]
+    }
+  ]
+}

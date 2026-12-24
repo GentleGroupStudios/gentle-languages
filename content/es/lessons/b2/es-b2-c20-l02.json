@@ -1,0 +1,426 @@
+{
+  "id": "es-b2-c20-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read an opinion article: is AI an ally or a threat? Notice consecutive connectors (así que, por lo tanto, de ahí que, tan … que). Words: la regulación, sesgado, generar, la transparencia.",
+    "de": "Lies einen Meinungsartikel über KI.",
+    "tr": "Yapay zekâ üzerine bir görüş yazısı okuyun.",
+    "bs": "Pročitajte članak o mišljenju o UI."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-regulacion",
+      "t": "regulación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las regulaciones",
+      "translations": {
+        "en": [
+          "regulation"
+        ],
+        "de": [
+          "die Regulierung",
+          "Regulierung"
+        ],
+        "tr": [
+          "düzenleme"
+        ],
+        "bs": [
+          "regulacija",
+          "regulisanje"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sesgado",
+      "t": "sesgado",
+      "pos": "adjective",
+      "forms": {
+        "f": "sesgada"
+      },
+      "translations": {
+        "en": [
+          "biased"
+        ],
+        "de": [
+          "voreingenommen",
+          "verzerrt"
+        ],
+        "tr": [
+          "önyargılı",
+          "taraflı"
+        ],
+        "bs": [
+          "pristrasan"
+        ]
+      }
+    },
+    {
+      "id": "es-v-generar",
+      "t": "generar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "genero",
+        "3sg": "genera"
+      },
+      "translations": {
+        "en": [
+          "to generate",
+          "to create"
+        ],
+        "de": [
+          "erzeugen"
+        ],
+        "tr": [
+          "üretmek"
+        ],
+        "bs": [
+          "generisati",
+          "stvoriti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-transparencia",
+      "t": "transparencia",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "transparency"
+        ],
+        "de": [
+          "die Transparenz",
+          "Transparenz"
+        ],
+        "tr": [
+          "şeffaflık"
+        ],
+        "bs": [
+          "transparentnost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-inteligencia-artificial",
+    "es-v-normativa",
+    "es-v-sesgo",
+    "es-v-por-lo-tanto"
+  ],
+  "sentences": [
+    {
+      "t": "La Unión Europea aprobó en 2024 una regulación sobre inteligencia artificial.",
+      "translations": {
+        "en": [
+          "In 2024 the European Union adopted a regulation on artificial intelligence."
+        ],
+        "de": [
+          "Die EU verabschiedete 2024 eine Verordnung über künstliche Intelligenz."
+        ],
+        "tr": [
+          "Avrupa Birliği 2024’te yapay zekâ üzerine bir düzenleme kabul etti.",
+          "Avrupa Birliği 2024'te yapay zekâ üzerine bir düzenleme kabul etti."
+        ],
+        "bs": [
+          "Evropska unija je 2024. usvojila propis o umjetnoj inteligenciji."
+        ]
+      },
+      "focus": "regulación"
+    },
+    {
+      "t": "Si los datos de entrenamiento están sesgados, los resultados también lo estarán.",
+      "translations": {
+        "en": [
+          "If the training data are biased, the results will be too."
+        ],
+        "de": [
+          "Wenn die Trainingsdaten verzerrt sind, sind es die Ergebnisse auch."
+        ],
+        "tr": [
+          "Eğitim verileri taraflıysa sonuçlar da öyle olur."
+        ],
+        "bs": [
+          "Ako su podaci za učenje pristrasni, i rezultati će biti."
+        ]
+      },
+      "focus": "sesgados"
+    },
+    {
+      "t": "Estos programas pueden generar textos e imágenes en segundos.",
+      "translations": {
+        "en": [
+          "These programs can generate texts and images in seconds."
+        ],
+        "de": [
+          "Diese Programme können in Sekunden Texte und Bilder erzeugen."
+        ],
+        "tr": [
+          "Bu programlar saniyeler içinde metin ve görsel üretebilir."
+        ],
+        "bs": [
+          "Ovi programi mogu generisati tekstove i slike za nekoliko sekundi."
+        ]
+      },
+      "focus": "generar"
+    },
+    {
+      "t": "Los ciudadanos piden más transparencia sobre cómo se usan sus datos.",
+      "translations": {
+        "en": [
+          "Citizens are asking for more transparency about how their data is used."
+        ],
+        "de": [
+          "Bürger fordern mehr Transparenz darüber, wie ihre Daten verwendet werden."
+        ],
+        "tr": [
+          "Vatandaşlar verilerinin nasıl kullanıldığı konusunda daha fazla şeffaflık istiyor."
+        ],
+        "bs": [
+          "Građani traže više transparentnosti o tome kako se koriste njihovi podaci."
+        ]
+      },
+      "focus": "transparencia"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "AI: ally or threat?",
+      "de": "KI: Verbündete oder Bedrohung?",
+      "tr": "Yapay zekâ: müttefik mi tehdit mi?",
+      "bs": "UI: saveznik ili prijetnja?"
+    },
+    "genre": "essay",
+    "text": "INTELIGENCIA ARTIFICIAL: ¿ALIADA O AMENAZA?\nArtículo de opinión de Daniel Ferrer (autor ficticio)\n\nPocas tecnologías han despertado tantas esperanzas y tantos miedos en tan poco tiempo. Hace apenas unos años, hablar con una máquina parecía cosa de ciencia ficción; hoy, millones de personas usan a diario programas capaces de generar textos, traducir o resumir documentos. El cambio ha sido tan rápido que a muchos nos cuesta todavía entender qué hacen exactamente estos sistemas y qué no.\n\nNo hay duda de que la inteligencia artificial puede ser una gran aliada. En medicina, ayuda a detectar patrones en imágenes; en la administración, puede agilizar trámites; en la educación, ofrece explicaciones adaptadas a cada estudiante. Para quien tiene alguna discapacidad, herramientas como el reconocimiento de voz pueden marcar una diferencia enorme.\n\nSin embargo, sería ingenuo ignorar los riesgos. Estos sistemas aprenden de datos producidos por personas, de ahí que puedan reproducir prejuicios presentes en esos datos. Además, a veces ofrecen respuestas falsas con total seguridad, de modo que el usuario que no verifica puede acabar difundiendo errores. A ello se suma la preocupación por el empleo y por la privacidad.\n\n¿Qué hacer, entonces? Prohibirla no parece realista ni deseable. Lo razonable, en mi opinión, es regularla con inteligencia: exigir transparencia a las empresas, proteger los datos personales y enseñar a los ciudadanos a usarla de forma crítica. La Unión Europea ha dado un paso en esa dirección con una normativa aprobada en 2024 que clasifica los usos según su nivel de riesgo. Habrá quien piense que regular frena la innovación; yo creo, por el contrario, que sin confianza no hay innovación que dure. La herramienta no es buena ni mala en sí misma: todo depende de cómo la usemos.",
+    "glossary": [
+      {
+        "t": "agilizar",
+        "translations": {
+          "en": "to speed up",
+          "de": "beschleunigen",
+          "tr": "hızlandırmak",
+          "bs": "ubrzati"
+        }
+      },
+      {
+        "t": "la discapacidad",
+        "translations": {
+          "en": "disability",
+          "de": "die Behinderung",
+          "tr": "engellilik",
+          "bs": "invaliditet"
+        }
+      },
+      {
+        "t": "ingenuo",
+        "translations": {
+          "en": "naive",
+          "de": "naiv",
+          "tr": "saf",
+          "bs": "naivan"
+        }
+      },
+      {
+        "t": "frenar",
+        "translations": {
+          "en": "to slow down|to hold back",
+          "de": "bremsen",
+          "tr": "frenlemek",
+          "bs": "kočiti"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": "¿Cuál es la postura del autor?",
+        "options": [
+          "La IA puede ser una aliada, pero hay que regularla y usarla de forma crítica.",
+          "La IA debe prohibirse.",
+          "La IA no tiene ningún riesgo."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": "¿Por qué pueden los sistemas de IA reproducir prejuicios, según el texto?",
+        "options": [
+          "Porque aprenden de datos producidos por personas.",
+          "Porque los programadores lo quieren.",
+          "Porque no tienen datos."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "El autor considera que prohibir la IA es lo más razonable.",
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "¿Qué hace la normativa europea mencionada en el texto?",
+        "options": [
+          "Clasifica los usos de la IA según su nivel de riesgo.",
+          "Prohíbe todos los chatbots.",
+          "Obliga a usar la IA en los colegios."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "«Sería ingenuo ignorar los riesgos» significa que …",
+        "options": [
+          "no tener en cuenta los riesgos sería poco realista",
+          "los riesgos no existen",
+          "es inteligente no pensar en los riesgos"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "match_headings",
+      "pairs": [
+        {
+          "left": {
+            "en": "Paragraph 1",
+            "de": "Absatz 1",
+            "tr": "Paragraf 1",
+            "bs": "Pasus 1"
+          },
+          "right": "Un cambio muy rápido."
+        },
+        {
+          "left": {
+            "en": "Paragraph 2",
+            "de": "Absatz 2",
+            "tr": "Paragraf 2",
+            "bs": "Pasus 2"
+          },
+          "right": "Las ventajas."
+        },
+        {
+          "left": {
+            "en": "Paragraph 3",
+            "de": "Absatz 3",
+            "tr": "Paragraf 3",
+            "bs": "Pasus 3"
+          },
+          "right": "Los riesgos."
+        },
+        {
+          "left": {
+            "en": "Paragraph 4",
+            "de": "Absatz 4",
+            "tr": "Paragraf 4",
+            "bs": "Pasus 4"
+          },
+          "right": "La propuesta del autor."
+        }
+      ],
+      "instruction": {
+        "en": "Match each paragraph and its heading.",
+        "de": "Ordne Überschriften zu.",
+        "tr": "Başlıkları eşleştirin.",
+        "bs": "Povežite naslove."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "long_reading",
+      "question": "¿Qué responde el autor a quienes piensan que regular frena la innovación?",
+      "options": [
+        "Que sin confianza no hay innovación que dure.",
+        "Que tienen toda la razón.",
+        "Que la innovación no importa."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "open_question",
+      "task": {
+        "en": "Do you agree with the author? Answer in 70–100 words using at least two consecutive connectors.",
+        "de": "Stimmst du zu?",
+        "tr": "Katılıyor musunuz?",
+        "bs": "Slažete li se?"
+      },
+      "minWords": 70,
+      "maxWords": 100,
+      "rubric": [
+        "task",
+        "coherence",
+        "grammar"
+      ],
+      "modelAnswer": "Estoy bastante de acuerdo con el autor. La inteligencia artificial me ayuda mucho en el trabajo, así que no me gustaría que se prohibiera. Sin embargo, he visto que a veces se inventa datos, de modo que siempre compruebo lo que me dice. Por lo tanto, creo que lo más importante es la educación: si sabemos cómo funciona, la usaremos mejor.",
+      "checklist": [
+        {
+          "en": "opinion + reasons",
+          "de": "Meinung + Gründe",
+          "tr": "görüş + gerekçe",
+          "bs": "mišljenje + razlozi"
+        },
+        {
+          "en": "two consecutive connectors",
+          "de": "zwei Folgekonnektoren",
+          "tr": "iki sonuç bağlacı",
+          "bs": "dva posljedična veznika"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In 2024 the European Union adopted a regulation on artificial intelligence.”",
+        "de": "Ordne: „Die EU verabschiedete 2024 eine Verordnung über künstliche Intelligenz.“",
+        "tr": "Sıralayın: “Avrupa Birliği 2024’te yapay zekâ üzerine bir düzenleme kabul etti.”",
+        "bs": "Poredajte: „Evropska unija je 2024. usvojila propis o umjetnoj inteligenciji.“"
+      },
+      "items": [
+        "La",
+        "Unión",
+        "Europea",
+        "aprobó",
+        "en",
+        "2024",
+        "una",
+        "regulación",
+        "sobre",
+        "inteligencia",
+        "artificial."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “These programs can generate texts and images in seconds.”",
+        "de": "Übersetze ins Spanische: „Diese Programme können in Sekunden Texte und Bilder erzeugen.“",
+        "tr": "İspanyolcaya çevirin: “Bu programlar saniyeler içinde metin ve görsel üretebilir.”",
+        "bs": "Prevedite na španski: „Ovi programi mogu generisati tekstove i slike za nekoliko sekundi.“"
+      },
+      "answers": [
+        "Estos programas pueden generar textos e imágenes en segundos."
+      ]
+    }
+  ]
+}

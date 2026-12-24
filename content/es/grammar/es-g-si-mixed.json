@@ -1,0 +1,176 @@
+{
+  "id": "es-g-si-mixed",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "clauses",
+  "title": {
+    "en": "Mixed conditionals",
+    "de": "Gemischte Bedingungssätze",
+    "tr": "Karışık koşul cümleleri",
+    "bs": "Miješane kondicionalne rečenice"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "In mixed conditionals the condition and the result refer to different times. (1) Past condition → present result: si + pluperfect subjunctive, conditional: Si hubiera estudiado Medicina, ahora sería médica (I didn’t study it, so I am not a doctor now). (2) Present / permanent condition → past result: si + imperfect subjunctive, conditional perfect: Si no fuera tan tímido, le habría hablado ayer (he is shy in general, so he didn’t speak to her). Time expressions (ahora, hoy, ayer, el año pasado) help to make the meaning clear.",
+    "de": "Bedingung und Folge in verschiedenen Zeiten: Vergangenheit → Gegenwart (si + Plusquamperfekt, Konditional); Gegenwart → Vergangenheit (si + Imperfekt, Konditional II).",
+    "tr": "Koşul ve sonuç farklı zamanlarda: geçmiş → şimdi (si + miş’li geçmiş, şart kipi); şimdi → geçmiş (si + dilek geçmişi, bileşik şart).",
+    "bs": "Uslov i posljedica u različitim vremenima: prošlost → sadašnjost (si + pluskvamperfekt, kondicional); sadašnjost → prošlost (si + imperfekt, kondicional II)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Past → present",
+        "de": "Vergangenheit → Gegenwart",
+        "tr": "Geçmiş → şimdi",
+        "bs": "Prošlost → sadašnjost"
+      },
+      "body": {
+        "en": "si + hubiera + participle, conditional.",
+        "de": "si + Plusquamperfekt, Konditional.",
+        "tr": "si + miş’li geçmiş, şart kipi.",
+        "bs": "si + pluskvamperfekt, kondicional."
+      },
+      "examples": [
+        {
+          "t": "Si no hubiera aceptado aquel trabajo, hoy viviría en Bilbao.",
+          "translations": {
+            "en": "If I hadn’t accepted that job, I would live in Bilbao today.",
+            "de": "Hätte ich die Stelle nicht angenommen, würde ich heute in Bilbao leben.",
+            "tr": "O işi kabul etmeseydim bugün Bilbao’da yaşıyor olurdum.",
+            "bs": "Da nisam prihvatio taj posao, danas bih živio u Bilbau."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Present → past",
+        "de": "Gegenwart → Vergangenheit",
+        "tr": "Şimdi → geçmiş",
+        "bs": "Sadašnjost → prošlost"
+      },
+      "body": {
+        "en": "si + imperfect subjunctive, conditional perfect.",
+        "de": "si + Imperfekt, Konditional II.",
+        "tr": "si + dilek geçmişi, bileşik şart.",
+        "bs": "si + imperfekt, kondicional II."
+      },
+      "examples": [
+        {
+          "t": "Si hablara francés, habría aceptado el puesto en Lyon.",
+          "translations": {
+            "en": "If I spoke French, I would have accepted the job in Lyon.",
+            "de": "Wenn ich Französisch spräche, hätte ich die Stelle in Lyon angenommen.",
+            "tr": "Fransızca konuşsaydım Lyon’daki işi kabul ederdim.",
+            "bs": "Kad bih govorio francuski, prihvatio bih posao u Lyonu."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Time markers",
+        "de": "Zeitangaben",
+        "tr": "Zaman belirteçleri",
+        "bs": "Vremenski markeri"
+      },
+      "body": {
+        "en": "ahora, hoy, en este momento vs. ayer, entonces, aquel día.",
+        "de": "helfen beim Verstehen.",
+        "tr": "anlamı netleştirir.",
+        "bs": "pomažu razumijevanju."
+      },
+      "examples": [
+        {
+          "t": "Si me hubieras escuchado entonces, ahora no estaríamos así.",
+          "translations": {
+            "en": "If you had listened to me then, we wouldn’t be in this situation now.",
+            "de": "Hättest du damals auf mich gehört, wären wir jetzt nicht in dieser Lage.",
+            "tr": "O zaman beni dinleseydin şimdi bu durumda olmazdık.",
+            "bs": "Da si me tada poslušao, sada ne bismo bili ovako."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Si hubiera ahorrado, ahora habría tenido dinero.",
+      "right": "Si hubiera ahorrado, ahora tendría dinero.",
+      "explanation": {
+        "en": "Present result (ahora) → simple conditional.",
+        "de": "Ergebnis jetzt → Konditional I.",
+        "tr": "Sonuç şimdi → basit şart.",
+        "bs": "Posljedica sada → kondicional I."
+      }
+    },
+    {
+      "wrong": "Si fuera más valiente, se lo diría ayer.",
+      "right": "Si fuera más valiente, se lo habría dicho ayer.",
+      "explanation": {
+        "en": "Past result (ayer) → conditional perfect.",
+        "de": "Ergebnis gestern → Konditional II.",
+        "tr": "Sonuç dün → bileşik şart.",
+        "bs": "Posljedica jučer → kondicional II."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Si hubiera nacido en Argentina, ahora ___ con acento porteño.",
+      "options": [
+        "hablaría",
+        "habría hablado",
+        "hablara"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "Si hubiera estudiado Derecho,",
+          "right": "ahora sería abogada."
+        },
+        {
+          "left": "Si no tuviera miedo a volar,",
+          "right": "habría ido a México el verano pasado."
+        },
+        {
+          "left": "Si me hubieras hecho caso,",
+          "right": "no estaríamos perdidos."
+        }
+      ],
+      "instruction": {
+        "en": "Match the halves.",
+        "de": "Verbinde.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “If I had saved money, I would have a car now.”",
+        "de": "Übersetze.",
+        "tr": "Çevirin.",
+        "bs": "Prevedite."
+      },
+      "answers": [
+        "Si hubiera ahorrado dinero, ahora tendría coche.",
+        "Si hubiera ahorrado dinero, ahora tendría un coche.",
+        "Si hubiese ahorrado dinero, ahora tendría coche.",
+        "Si hubiera ahorrado, ahora tendría coche."
+      ]
+    }
+  ],
+  "related": [
+    "es-g-si-past-unreal",
+    "es-g-si-hypothetical",
+    "es-g-conditional-perfect"
+  ]
+}

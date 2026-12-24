@@ -1,0 +1,233 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const MT = 'Match. // Ordne zu. // Eşleştirin. // Povežite.';
+const A4 = 'Discurso de graduación de la profesora Elvira Montes (personaje ficticio) en la Facultad de Ciencias de la Universidad de Montealto (universidad ficticia). — Queridas graduadas, queridos graduados; familias, compañeros: Hace cuatro años llegasteis a esta facultad con una mochila llena de preguntas. Hoy os vais con la mochila más pesada, pero no porque tengáis todas las respuestas, sino porque tenéis mejores preguntas. Y eso, creedme, es lo que de verdad cuenta. Os voy a pedir tres cosas. La primera: no dejéis de dudar. La duda no es debilidad; es el motor de la ciencia. Fue dudando como alguien se preguntó por qué caían las cosas, por qué enfermaban las personas, por qué cambiaba el clima. La segunda: no dejéis de explicar. De nada sirve saber si no sabemos contarlo. Es en la explicación donde el conocimiento se vuelve útil para los demás. Y la tercera: no dejéis de equivocaros. Os equivocaréis, y mucho. Lo importante no es no caer, sino saber levantarse y entender por qué se ha caído. Dudar, explicar, equivocarse: tres verbos que no salen en ningún título, pero que llevaréis siempre con vosotros. Hoy celebramos lo que habéis aprendido; mañana empezaréis a aprender lo que nadie os ha enseñado. Enhorabuena, y buen viaje.';
+
+module.exports = {
+  1: {
+    i: 'Presentation language: el hilo conductor (common thread), la intervención (talk, contribution), hacer hincapié en (to stress), el énfasis, enfatizar, pertinente (relevant), pedir la palabra, la muletilla (filler word), titubear (to hesitate), el atril (lectern), el estrado (platform). Revise: el ponente, el auditorio, la oratoria, el guion, subrayar, recalcar, captar la atención. // Präsentationssprache. // Sunum dili. // Jezik prezentacija.',
+    r: 'hacer-hincapie-en ponente auditorio oratoria orador guion subrayar recalcar captar-la-atencion diapositiva',
+    v: [
+      v('hilo conductor', 'noun', 'common thread|guiding thread // der rote Faden // ana tema|ortak bağ // crvena nit', { id: 'hilo-conductor', g: 'm', pl: 'hilos conductores' }),
+      n('intervención', 'f', 'intervenciones', 'talk|contribution|speech // der Redebeitrag // konuşma|söz alma // izlaganje|istup', { id: 'intervencion-oral' }),
+      n('énfasis', 'm', '-', 'emphasis // der Nachdruck|die Betonung // vurgu // naglasak', { id: 'enfasis' }),
+      vb('enfatizar', 'enfatizo,enfatiza', 'to emphasise // betonen // vurgulamak // naglasiti'),
+      aj('pertinente', 'pertinente', 'relevant|pertinent // relevant|angebracht // yerinde|ilgili // relevantan|umjestan'),
+      v('pedir la palabra', 'expression', 'to ask to speak // ums Wort bitten // söz istemek // tražiti riječ', { id: 'pedir-la-palabra' }),
+      n('muletilla', 'f', 'muletillas', 'filler word|verbal tic // das Füllwort // dolgu sözcük|takıntı söz // poštapalica'),
+      vb('titubear', 'titubeo,titubea', 'to hesitate|to falter // zögern|stocken // duraksamak|kekelemek // oklijevati|zamuckivati'),
+      n('atril', 'm', 'atriles', 'lectern // das Rednerpult // kürsü // govornica|pult'),
+      n('estrado', 'm', 'estrados', 'platform|stage // das Podium // kürsü|sahne // podij'),
+    ],
+    s: [
+      s('Necesitas un hilo conductor que una las tres partes de la charla.', 'You need a common thread linking the three parts of the talk. // Du brauchst einen roten Faden, der die drei Teile des Vortrags verbindet. // Konuşmanın üç bölümünü birleştiren bir ana tema gerekiyor. // Treba ti crvena nit koja povezuje tri dijela predavanja.', 'hilo conductor'),
+      s('Cada intervención durará un máximo de diez minutos.', 'Each talk will last a maximum of ten minutes. // Jeder Redebeitrag dauert höchstens zehn Minuten. // Her konuşma en fazla on dakika sürecek. // Svako izlaganje trajat će najviše deset minuta.', 'intervención'),
+      s('Quiero hacer hincapié en la importancia de la prevención.', 'I want to stress the importance of prevention. // Ich möchte die Bedeutung der Prävention betonen. // Önlemenin önemi üzerinde durmak istiyorum. // Želim naglasiti važnost prevencije.', 'hacer hincapié en'),
+      s('Puso mucho énfasis en la última frase.', 'She put a lot of emphasis on the last sentence. // Sie betonte den letzten Satz sehr. // Son cümleye çok vurgu yaptı. // Stavila je veliki naglasak na posljednju rečenicu.', 'énfasis'),
+      s('El ponente enfatizó que los datos eran provisionales.', 'The speaker emphasised that the data were provisional. // Der Redner betonte, dass die Daten vorläufig waren. // Konuşmacı verilerin geçici olduğunu vurguladı. // Predavač je naglasio da su podaci privremeni.', 'enfatizó'),
+      s('Es una pregunta muy pertinente; gracias por plantearla.', 'It’s a very relevant question; thank you for raising it. // Das ist eine sehr berechtigte Frage; danke, dass Sie sie stellen. // Çok yerinde bir soru; sorduğunuz için teşekkürler. // To je vrlo umjesno pitanje; hvala što ste ga postavili.', 'pertinente'),
+      s('Al final del debate, una estudiante pidió la palabra.', 'At the end of the debate, a student asked to speak. // Am Ende der Debatte bat eine Studentin ums Wort. // Tartışmanın sonunda bir öğrenci söz istedi. // Na kraju debate, jedna studentica je zatražila riječ.', 'pidió la palabra'),
+      s('Su muletilla es «o sea»: la repite en cada frase.', 'His filler is “o sea”: he repeats it in every sentence. // Sein Füllwort ist „o sea“: Er wiederholt es in jedem Satz. // Dolgu sözü “o sea”: her cümlede tekrarlıyor. // Njegova poštapalica je „o sea“: ponavlja je u svakoj rečenici.', 'muletilla'),
+      s('Cuando le preguntaron por el presupuesto, titubeó.', 'When they asked him about the budget, he faltered. // Als man ihn nach dem Budget fragte, geriet er ins Stocken. // Bütçeyi sorduklarında duraksadı. // Kad su ga pitali za budžet, zamucao je.', 'titubeó'),
+      s('Dejó los papeles en el atril y miró al público.', 'She left her papers on the lectern and looked at the audience. // Sie legte die Papiere aufs Rednerpult und sah ins Publikum. // Kâğıtlarını kürsüye bıraktı ve seyircilere baktı. // Ostavila je papire na govornici i pogledala publiku.', 'atril'),
+      s('Los premiados subieron al estrado uno por uno.', 'The prizewinners went up onto the stage one by one. // Die Preisträger stiegen einer nach dem anderen aufs Podium. // Ödül alanlar tek tek kürsüye çıktı. // Dobitnici nagrada popeli su se na podij jedan po jedan.', 'estrado'),
+    ],
+    x: [
+      M('definition_matching', [['muletilla', 'palabra que se repite sin necesidad al hablar'], ['hilo conductor', 'idea que da unidad a un discurso'], ['atril', 'mueble para apoyar los papeles al hablar'], ['titubear', 'dudar al hablar']], { i: MT }),
+      C('synonym_selection', '¿Qué expresión es sinónima de «hacer hincapié en»?', ['subrayar', 'titubear', 'pedir la palabra'], 0),
+      K('word_categorization', [['good presentation habits // gute Gewohnheiten // iyi alışkanlıklar // dobre navike', ['tener un hilo conductor', 'hacer pausas', 'captar la atención']], ['bad presentation habits // schlechte Gewohnheiten // kötü alışkanlıklar // loše navike', ['abusar de las muletillas', 'titubear constantemente', 'leer las diapositivas']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+    ],
+    xa: 'o0 t2 d5 a7',
+  },
+  2: {
+    i: 'Cleft sentences to highlight: Lo que quiero subrayar es… (What I want to stress is…), Lo que más me preocupa es que + subj., Lo importante es que…, El que / La que / Quien + verb + ser… (Quien tomó la decisión fue la directora), Lo que pasa es que… (colloquial). // Spaltsätze zur Hervorhebung. // Vurgu için yarık cümleler. // Rascijepljene rečenice za isticanje.',
+    r: 'subrayar recalcar',
+    s: [
+      s('Lo que quiero subrayar es que nadie sabía nada.', 'What I want to stress is that nobody knew anything. // Was ich betonen möchte, ist, dass niemand etwas wusste. // Vurgulamak istediğim şey, kimsenin bir şey bilmediği. // Ono što želim naglasiti jeste da niko ništa nije znao.', 'Lo que quiero subrayar es'),
+      s('Quien tomó la decisión fue la directora, no el equipo.', 'It was the director who made the decision, not the team. // Die Entscheidung traf die Direktorin, nicht das Team. // Kararı veren ekip değil, müdürdü. // Odluku je donijela direktorica, a ne tim.', 'Quien tomó la decisión fue'),
+      s('Lo que más me preocupa es que no haya tiempo para preguntas.', 'What worries me most is that there may not be time for questions. // Was mich am meisten beunruhigt, ist, dass keine Zeit für Fragen bleibt. // Beni en çok endişelendiren, sorulara zaman kalmaması. // Ono što me najviše brine jeste da neće biti vremena za pitanja.', 'Lo que más me preocupa es que'),
+    ],
+    g: gn('es-g-cleft-sentences', 'Pseudo-cleft: lo que / el que / quien + clause + ser + highlighted element (Lo que necesitamos es tiempo; Quien lo dijo fue Ana). The relative agrees with the highlighted element (Los que protestaron fueron los vecinos). Ser agrees in tense with the clause (Lo que me molestó fue…). Lo que + emotional verb + es que + subjunctive (Lo que me sorprende es que no lo sepa). // Pseudo-Spaltsätze. // Sözde yarık cümleler. // Pseudorascijepljene rečenice.',
+      [['Lo que necesitamos no son más reuniones, sino decisiones.', 'What we need is not more meetings but decisions. // Was wir brauchen, sind nicht mehr Besprechungen, sondern Entscheidungen. // İhtiyacımız olan daha çok toplantı değil, kararlar. // Ono što nam treba nisu novi sastanci, nego odluke.']]),
+    x: [
+      I('sentence_transformation', 'Highlight “la falta de tiempo”: “Me preocupa la falta de tiempo.” → Lo que … // Hebe hervor. // Vurgulayın. // Istaknite.', 'Lo que me preocupa es la falta de tiempo.'),
+      I('sentence_transformation', 'Highlight the subject: “Marta presentó el proyecto.” → Quien … // Hebe das Subjekt hervor. // Özneyi vurgulayın. // Istaknite subjekt.', 'Quien presentó el proyecto fue Marta.|La que presentó el proyecto fue Marta.'),
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Los que protestaron fueron los vecinos.', 'Lo que protestaron fue los vecinos.', 'Los que protestaron fue los vecinos.'], 0),
+      C('tense_selection', 'Lo que me sorprende es que no ___ (saber) nada del asunto.', ['sepa', 'sabe', 'sabrá'], 0),
+    ],
+    xa: 'o0 t1',
+  },
+  3: {
+    i: 'Read an article on how to begin a talk. Notice the advice, the examples and the emphatic structures. Words: el arranque (opening), romper el hielo, la pregunta retórica, cautivar, la expectativa. // Wie man einen Vortrag beginnt. // Bir konuşmaya nasıl başlanır. // Kako početi predavanje.',
+    r: 'expectativa captar-la-atencion anecdota engancharse hilo-conductor pregunta oratoria miedo-escenico',
+    v: [
+      n('arranque', 'm', 'arranques', 'start|opening // der Anfang|Einstieg // başlangıç|açılış // početak|uvod', { id: 'arranque-discurso' }),
+      v('pregunta retórica', 'noun', 'rhetorical question // die rhetorische Frage // retorik soru // retoričko pitanje', { id: 'pregunta-retorica', g: 'f', pl: 'preguntas retóricas' }),
+      vb('cautivar', 'cautivo,cautiva', 'to captivate // fesseln|bezaubern // büyülemek // očarati'),
+    ],
+    s: [
+      s('Un buen arranque marca el tono de toda la charla.', 'A good opening sets the tone for the whole talk. // Ein guter Einstieg prägt den Ton des ganzen Vortrags. // İyi bir açılış tüm konuşmanın tonunu belirler. // Dobar početak određuje ton cijelog predavanja.', 'arranque'),
+      s('Empezó con una pregunta retórica: «¿Quién no ha mentido nunca?».', 'He started with a rhetorical question: “Who has never lied?” // Er begann mit einer rhetorischen Frage: „Wer hat nie gelogen?“ // Retorik bir soruyla başladı: «Kim hiç yalan söylemedi ki?» // Počeo je retoričkim pitanjem: «Ko nikad nije slagao?»', 'pregunta retórica'),
+      s('La narradora cautivó a los niños desde la primera frase.', 'The storyteller captivated the children from the first sentence. // Die Erzählerin fesselte die Kinder vom ersten Satz an. // Anlatıcı ilk cümleden çocukları büyüledi. // Pripovjedačica je očarala djecu od prve rečenice.', 'cautivó'),
+      s('El público llegó con muchas expectativas.', 'The audience arrived with high expectations. // Das Publikum kam mit hohen Erwartungen. // Seyirciler yüksek beklentilerle geldi. // Publika je došla s velikim očekivanjima.', 'expectativas'),
+    ],
+    rd: rd('The first thirty seconds // Die ersten dreißig Sekunden // İlk otuz saniye // Prvih trideset sekundi', 'article',
+      'LOS PRIMEROS TREINTA SEGUNDOS\nArtículo de una revista ficticia de comunicación.\n\n«Buenos días, me llamo Fulano, trabajo en el departamento tal y hoy les voy a hablar de…». Así empiezan, con pequeñas variaciones, la mayoría de las presentaciones que escuchamos. No es un mal comienzo, pero tampoco es un comienzo. Es, como mucho, un trámite. Y lo que ocurre durante ese trámite es que una parte del público decide, sin saberlo, si va a escuchar o a mirar el móvil.\n\nLos especialistas en oratoria coinciden en que el arranque es el momento de máxima atención, y también el de máxima fragilidad. Lo que se diga en esos primeros segundos condiciona las expectativas del auditorio. Por eso merece la pena prepararlo con especial cuidado, incluso palabra por palabra, aunque el resto de la charla se improvise a partir de un guion.\n\n¿Cómo empezar, entonces? No hay una fórmula única, pero sí algunos recursos que suelen funcionar. Una pregunta retórica obliga al público a pensar una respuesta y, por tanto, a implicarse. Una anécdota breve y concreta —mejor si es propia— crea una conexión inmediata, siempre que guarde relación con el tema. Un dato sorprendente, si es verificable y se cita la fuente, despierta la curiosidad. Y una imagen potente, proyectada en silencio durante unos segundos, puede decir más que un párrafo.\n\nHay también errores frecuentes. Pedir disculpas por anticipado («no soy un experto», «seré breve, que ya es tarde») resta autoridad antes de haber empezado. Contar un chiste que no tiene nada que ver con el tema puede funcionar con un público y caer en el vacío con otro. Y leer la primera diapositiva en voz alta es, quizá, la manera más eficaz de perder a la gente.\n\nEn cualquier caso, el arranque no es un adorno: es una promesa. Lo que el orador promete en esos treinta segundos es lo que el público esperará durante el resto de la charla. Y es precisamente ahí, en la coherencia entre lo prometido y lo cumplido, donde se juega la credibilidad de quien habla.',
+      null,
+      [
+        q('main_idea', '¿Qué idea central defiende el artículo?', ['El arranque de una presentación es decisivo y debe prepararse con cuidado.', 'Las presentaciones deben empezar siempre con un chiste.', 'Es mejor improvisar el comienzo.'], 0),
+        q('specific_information', '¿Qué condición pone el texto para usar un dato sorprendente?', ['Que sea verificable y se cite la fuente.', 'Que sea muy largo.', 'Que esté en inglés.'], 0),
+        q('mc_comprehension', '¿Por qué es un error pedir disculpas al principio?', ['Porque resta autoridad antes de empezar.', 'Porque es de mala educación.', 'Porque alarga la charla.'], 0),
+        q('true_false', 'Según el texto, leer la primera diapositiva en voz alta es un buen recurso.', TF, 1),
+        q('contextual_vocabulary', '«Caer en el vacío» significa …', ['no tener ninguna reacción del público', 'tener mucho éxito', 'equivocarse de tema'], 0),
+      ], [['trámite', 'formality // Formalität // formalite // formalnost'], ['fragilidad', 'fragility // Zerbrechlichkeit // kırılganlık // krhkost'], ['por anticipado', 'in advance // im Voraus // önceden // unaprijed']]),
+    x: [
+      K('word_categorization', [['good openings // gute Anfänge // iyi açılışlar // dobri počeci', ['una pregunta retórica', 'una anécdota breve y pertinente', 'un dato verificable y citado']], ['bad openings // schlechte Anfänge // kötü açılışlar // loši počeci', ['pedir disculpas por anticipado', 'leer la primera diapositiva', 'un chiste sin relación con el tema']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+      W('short_message', 'Write the first 30 seconds (40–60 words) of a talk on a topic you know well. Use one of the recommended openings. // Schreibe den Anfang eines Vortrags. // Bir konuşmanın açılışını yazın. // Napišite početak predavanja.', 40, 60, '¿Cuántas veces habéis mirado el móvil hoy? No hace falta que respondáis en voz alta. Yo, esta mañana, lo he mirado antes de lavarme la cara. Y lo que quiero contaros hoy no es que el móvil sea malo, sino cómo podemos recuperar el control de nuestra atención.', ['clear opening technique // klare Einstiegstechnik // net açılış tekniği // jasna tehnika početka', 'link to topic // Bezug zum Thema // konuyla bağlantı // veza s temom'], { rubric: ['task', 'vocabulary'] }),
+    ],
+    xa: 'o0',
+  },
+  4: {
+    i: 'Listen to a (fictional) graduation speech. Notice the rhetorical devices: the rule of three, repetition (anaphora: no dejéis de…), antithesis (no caer / saber levantarse), cleft sentences (Fue dudando como…, Es en la explicación donde…) and the circular closing. Words: la graduación, la promoción (graduating class), enhorabuena. // Eine Abschlussrede. // Bir mezuniyet konuşması. // Govor na diplomiranju.',
+    r: 'discurso brindis ovacion',
+    v: [
+      n('graduación', 'f', 'graduaciones', 'graduation // die Abschlussfeier // mezuniyet // diplomiranje|promocija', { id: 'graduacion' }),
+      n('promoción', 'f', 'promociones', 'graduating class|year group // der Jahrgang // dönem|mezun sınıfı // generacija', { id: 'promocion-curso' }),
+      n('graduado', 'm', 'graduados', 'graduate // der Absolvent // mezun // diplomac', { f: { feminine: 'graduada' } }),
+      v('regla de tres', 'noun', 'rule of three (rhetoric) // die Dreierregel // üçleme kuralı // pravilo trojke', { id: 'regla-de-tres-retorica', g: 'f', pl: '-', n: 'In maths, regla de tres = rule of three (proportions). // In Mathe: Dreisatz. // Matematikte orantı. // U matematici: proporcija.' }),
+    ],
+    s: [
+      s('La ceremonia de graduación será en el paraninfo.', 'The graduation ceremony will be in the great hall. // Die Abschlussfeier findet in der Aula statt. // Mezuniyet töreni büyük salonda yapılacak. // Ceremonija diplomiranja bit će u svečanoj dvorani.', 'graduación'),
+      s('Somos de la misma promoción, pero de distinta especialidad.', 'We are from the same year group but a different specialisation. // Wir sind aus demselben Jahrgang, aber aus verschiedenen Fachrichtungen. // Aynı dönemdeniz ama farklı bölümdeniz. // Iz iste smo generacije, ali različitog smjera.', 'promoción'),
+      s('Los graduados lanzaron los birretes al aire.', 'The graduates threw their caps into the air. // Die Absolventen warfen ihre Hüte in die Luft. // Mezunlar keplerini havaya fırlattı. // Diplomci su bacili kape u zrak.', 'graduados'),
+      s('Muchos discursos se apoyan en la regla de tres.', 'Many speeches rely on the rule of three. // Viele Reden stützen sich auf die Dreierregel. // Birçok konuşma üçleme kuralına dayanır. // Mnogi govori se oslanjaju na pravilo trojke.', 'regla de tres'),
+    ],
+    x: [
+      C('extended_listening', '¿Por qué, según la profesora, la mochila de los graduados pesa más?', ['Porque tienen mejores preguntas.', 'Porque tienen todas las respuestas.', 'Porque llevan muchos libros.'], 0, { a: A4 }),
+      C('extended_listening', '¿Cuáles son las tres cosas que pide?', ['No dejar de dudar, de explicar y de equivocarse.', 'Estudiar, trabajar y viajar.', 'Leer, escribir y callar.'], 0, { a: A4 }),
+      C('extended_listening', '¿Qué recurso retórico es «No dejéis de dudar… No dejéis de explicar… No dejéis de equivocaros»?', ['Anáfora (repetición al principio).', 'Pregunta retórica.', 'Hipérbole.'], 0, { a: A4 }),
+      C('extended_listening', '¿Qué antítesis aparece en el discurso?', ['«Hoy celebramos lo que habéis aprendido; mañana empezaréis a aprender lo que nadie os ha enseñado».', '«Queridas graduadas, queridos graduados».', '«Enhorabuena, y buen viaje».'], 0, { a: A4 }),
+      I('dictation', 'Write what you hear: “Es en la explicación donde el conocimiento se vuelve útil.” // Schreibe. // Yazın. // Napišite.', 'Es en la explicación donde el conocimiento se vuelve útil.', { a: 'Es en la explicación donde el conocimiento se vuelve útil.' }),
+    ],
+    xa: 'l0 d1',
+  },
+  5: {
+    i: 'Cleft sentences with ser + adverbial: Es aquí donde…, Fue entonces cuando…, Fue así como…, Es por eso por lo que / Es por eso que… The relative adverb matches the highlighted element: place → donde, time → cuando, manner → como, cause → por lo que. // Spaltsätze mit Adverbialen. // Zarflı yarık cümleler. // Rascijepljene rečenice s priložnim oznakama.',
+    s: [
+      s('Es aquí donde nació la idea del proyecto.', 'It is here that the idea for the project was born. // Hier ist die Idee für das Projekt entstanden. // Projenin fikri burada doğdu. // Upravo ovdje je nastala ideja projekta.', 'Es aquí donde'),
+      s('Fue entonces cuando comprendí el problema.', 'It was then that I understood the problem. // Erst da verstand ich das Problem. // Sorunu o zaman anladım. // Tada sam shvatio problem.', 'Fue entonces cuando'),
+      s('Fue así como empezó todo.', 'That is how it all began. // So hat alles angefangen. // Her şey böyle başladı. // Tako je sve počelo.', 'Fue así como'),
+      s('Es por eso por lo que hemos cambiado el horario.', 'That is why we have changed the timetable. // Deshalb haben wir den Zeitplan geändert. // Bu yüzden programı değiştirdik. // Zbog toga smo promijenili raspored.', 'Es por eso por lo que'),
+    ],
+    g: gn('es-g-cleft-sentences', 'Ser + highlighted adverbial + relative: place → donde (Fue en Sevilla donde se conocieron), time → cuando (Es ahora cuando hay que actuar), manner → como (Fue así como lo consiguió), cause → por lo que / (colloquial) que (Es por eso por lo que…). Tense of ser usually matches the clause. Avoid *Fue en Sevilla que… in careful style (common in Latin America but criticised in normative grammar). // Spaltsätze mit Adverbialen. // Zarflı yarık cümleler. // Rascijepljene rečenice s priložnim oznakama.',
+      [['Fue en esta sala donde se firmó el acuerdo.', 'It was in this room that the agreement was signed. // In diesem Saal wurde das Abkommen unterzeichnet. // Anlaşma bu salonda imzalandı. // Upravo u ovoj sali potpisan je sporazum.']]),
+    x: [
+      Z('multiple_blanks', 'Fue en 2019 ___ cambié de trabajo. Fue en Quito ___ conocí a mi socia. Y fue así ___ nació la empresa.', ['cuando :: cuando,donde,como', 'donde :: donde,cuando,que', 'como :: como,cuando,donde'], 'It was in 2019 that I changed jobs. It was in Quito that I met my partner. And that is how the company was born. // 2019 wechselte ich den Job. In Quito lernte ich meine Partnerin kennen. Und so entstand die Firma. // 2019’da iş değiştirdim. Ortağımla Quito’da tanıştım. Şirket de böyle doğdu. // 2019. sam promijenio posao. U Quitu sam upoznao partnericu. I tako je nastala firma.'),
+      I('sentence_transformation', 'Highlight the place: “Se conocieron en la biblioteca.” → Fue en … // Hebe den Ort hervor. // Yeri vurgulayın. // Istaknite mjesto.', 'Fue en la biblioteca donde se conocieron.'),
+      C('correct_sentence_selection', 'Which version is recommended in careful written Spanish? // Welche Version wird empfohlen? // Hangi biçim önerilir? // Koja verzija se preporučuje?', ['Es por eso por lo que no vine.', 'Es por eso que no vine.', 'Es por eso donde no vine.'], 0),
+    ],
+    xa: 'o0 t1 d2',
+  },
+  6: {
+    i: 'Dialogue: a speaker rehearses her presentation with a colleague, who gives feedback on pauses, filler words and emphasis. // Probe einer Präsentation. // Sunum provası. // Proba prezentacije.',
+    r: 'ensayar muletilla pausa enfasis hilo-conductor diapositiva hacer-hincapie-en',
+    v: [
+      v('ir demasiado deprisa', 'expression', 'to go too fast // zu schnell sein // çok hızlı gitmek // ići prebrzo', { id: 'ir-demasiado-deprisa' }),
+    ],
+    s: [
+      s('Haz una pausa ahí: deja que la idea llegue al público.', 'Pause there: let the idea reach the audience. // Mach da eine Pause: Lass die Idee beim Publikum ankommen. // Orada dur: fikrin seyirciye ulaşmasına izin ver. // Napravi pauzu tu: pusti da ideja stigne do publike.', 'Haz una pausa'),
+      s('Cuando estoy nervioso, voy demasiado deprisa.', 'When I’m nervous, I go too fast. // Wenn ich nervös bin, bin ich zu schnell. // Gerginken çok hızlı konuşuyorum. // Kad sam nervozan, idem prebrzo.', 'voy demasiado deprisa'),
+    ],
+    d: dl('Pause there // Mach da eine Pause // Orada dur // Napravi pauzu tu', 'Lucía rehearses her talk for a conference with her colleague Álvaro. (Fictional characters.) // Lucía probt ihren Vortrag mit Álvaro. (Fiktiv.) // Lucía konuşmasını Álvaro ile prova ediyor. (Kurgusal.) // Lucía vježba predavanje s Álvarom. (Izmišljeno.)', [
+      ['Lucía', '…y eso es, o sea, lo que quería contaros. ¿Qué tal? Sé sincero.', '…and that is, I mean, what I wanted to tell you. How was it? Be honest. // … und das ist, also, was ich euch erzählen wollte. Wie war’s? Sei ehrlich. // …ve işte, yani, anlatmak istediğim buydu. Nasıldı? Dürüst ol. // …i to je, mislim, ono što sam vam htjela reći. Kako je bilo? Budi iskren.'],
+      ['Álvaro', 'El contenido es muy bueno. Pero vas demasiado deprisa, y has dicho «o sea» unas quince veces.', 'The content is very good. But you go too fast, and you said “o sea” about fifteen times. // Der Inhalt ist sehr gut. Aber du bist zu schnell, und du hast etwa fünfzehnmal „o sea“ gesagt. // İçerik çok iyi. Ama çok hızlı gidiyorsun ve on beş kez “o sea” dedin. // Sadržaj je odličan. Ali ideš prebrzo, i rekla si „o sea“ petnaestak puta.'],
+      ['Lucía', '¿Quince? Ni me había dado cuenta. Es mi muletilla cuando estoy nerviosa.', 'Fifteen? I hadn’t even noticed. It’s my filler when I’m nervous. // Fünfzehn? Das habe ich gar nicht gemerkt. Das ist mein Füllwort, wenn ich nervös bin. // On beş mi? Fark etmemiştim bile. Gergin olunca bu benim dolgu sözüm. // Petnaest? Nisam ni primijetila. To mi je poštapalica kad sam nervozna.'],
+      ['Álvaro', 'Prueba a sustituirla por un silencio. Un silencio de dos segundos parece una eternidad, pero el público lo agradece.', 'Try replacing it with a silence. A two-second silence feels like an eternity, but the audience appreciates it. // Versuch, es durch eine Pause zu ersetzen. Zwei Sekunden Stille wirken wie eine Ewigkeit, aber das Publikum dankt es dir. // Onu bir sessizlikle değiştirmeyi dene. İki saniyelik sessizlik sonsuzluk gibi gelir ama seyirci minnettar olur. // Pokušaj je zamijeniti tišinom. Dvije sekunde tišine izgledaju kao vječnost, ali publika to cijeni.'],
+      ['Lucía', '¿Y dónde hago las pausas?', 'And where do I pause? // Und wo mache ich Pausen? // Peki nerede duraklayayım? // A gdje da pravim pauze?'],
+      ['Álvaro', 'Después de cada idea importante. Por ejemplo, cuando dices que el setenta por ciento de los usuarios no lee las instrucciones: haz una pausa ahí. Por cierto, ¿ese dato de dónde sale?', 'After each important idea. For example, when you say seventy per cent of users don’t read the instructions: pause there. By the way, where does that figure come from? // Nach jeder wichtigen Idee. Zum Beispiel, wenn du sagst, siebzig Prozent der Nutzer lesen die Anleitung nicht: Mach da eine Pause. Übrigens, woher stammt die Zahl? // Her önemli fikirden sonra. Örneğin kullanıcıların yüzde yetmişinin talimatları okumadığını söylediğinde orada dur. Bu arada o veri nereden geliyor? // Nakon svake važne ideje. Na primjer, kad kažeš da sedamdeset posto korisnika ne čita uputstva: tu napravi pauzu. Usput, odakle taj podatak?'],
+      ['Lucía', 'De nuestra propia encuesta interna. Tienes razón: tengo que decirlo, y aclarar que es solo de nuestros clientes.', 'From our own internal survey. You’re right: I have to say so, and clarify that it’s only about our customers. // Aus unserer eigenen internen Umfrage. Du hast recht: Das muss ich sagen und klarstellen, dass es nur unsere Kunden betrifft. // Kendi iç anketimizden. Haklısın: bunu söylemeli ve sadece müşterilerimizle ilgili olduğunu belirtmeliyim. // Iz naše interne ankete. Imaš pravo: moram to reći i pojasniti da se odnosi samo na naše klijente.'],
+      ['Álvaro', 'Exacto. Y en la conclusión, en lugar de «o sea, eso es todo», termina con la idea que quieres que recuerden. Lo que más se recuerda es lo último que se oye.', 'Exactly. And in the conclusion, instead of “I mean, that’s all”, end with the idea you want them to remember. What people remember most is the last thing they hear. // Genau. Und am Schluss, statt „also, das war’s“, ende mit der Idee, die sie sich merken sollen. Am meisten erinnert man sich an das, was man zuletzt hört. // Aynen. Sonuçta da “yani, hepsi bu” yerine akılda kalmasını istediğin fikirle bitir. En çok son duyulan hatırlanır. // Tačno. I u zaključku, umjesto „mislim, to je sve“, završi idejom koju želiš da zapamte. Najviše se pamti ono što se posljednje čuje.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Qué dos problemas señala Álvaro?', ['Que Lucía va muy deprisa y repite mucho «o sea».', 'Que el contenido es malo y aburrido.', 'Que las diapositivas tienen errores.'], 0),
+      C('dialogue_comprehension', '¿Qué le aconseja en lugar de la muletilla?', ['Un silencio de dos segundos.', 'Otra muletilla.', 'Hablar más alto.'], 0),
+      C('dialogue_comprehension', '¿Qué debe aclarar Lucía sobre el dato del setenta por ciento?', ['Que procede de una encuesta interna y solo se refiere a sus clientes.', 'Que es un dato oficial del Gobierno.', 'Que es inventado.'], 0),
+      C('dialogue_comprehension', '¿Por qué debe cambiar el final?', ['Porque lo que más se recuerda es lo último que se oye.', 'Porque es demasiado largo.', 'Porque no tiene diapositiva.'], 0),
+    ],
+    xa: 'd0 r1',
+  },
+  7: {
+    i: 'Voice and body: la dicción (diction), vocalizar (to articulate clearly), proyectar la voz, el volumen, el ritmo, el tono, el contacto visual, gesticular, la postura, carraspear (to clear one’s throat), la mirada. Revise: la entonación, el lenguaje corporal, el gesto. // Stimme und Körper. // Ses ve beden. // Glas i tijelo.',
+    r: 'entonacion lenguaje-corporal gesto postura ritmo pausa',
+    v: [
+      n('dicción', 'f', '-', 'diction // die Aussprache|Diktion // diksiyon // dikcija', { id: 'diccion' }),
+      vb('vocalizar', 'vocalizo,vocaliza', 'to articulate clearly // deutlich artikulieren // tane tane konuşmak // jasno artikulisati'),
+      v('proyectar la voz', 'expression', 'to project one’s voice // die Stimme tragen lassen // sesini yansıtmak // projektovati glas', { id: 'proyectar-la-voz' }),
+      v('contacto visual', 'noun', 'eye contact // der Blickkontakt // göz teması // kontakt očima', { id: 'contacto-visual', g: 'm', pl: '-' }),
+      vb('gesticular', 'gesticulo,gesticula', 'to gesticulate // gestikulieren // el kol hareketi yapmak // gestikulirati'),
+      vb('carraspear', 'carraspeo,carraspea', 'to clear one’s throat // sich räuspern // boğazını temizlemek // nakašljati se'),
+      n('mirada', 'f', 'miradas', 'look|gaze // der Blick // bakış // pogled'),
+    ],
+    s: [
+      s('Los actores trabajan mucho la dicción.', 'Actors work a lot on their diction. // Schauspieler arbeiten viel an ihrer Aussprache. // Oyuncular diksiyonlarına çok çalışır. // Glumci mnogo rade na dikciji.', 'dicción'),
+      s('Si no vocalizas, desde el fondo de la sala no se te entiende.', 'If you don’t articulate, people at the back of the room can’t understand you. // Wenn du nicht deutlich sprichst, versteht man dich hinten im Saal nicht. // Tane tane konuşmazsan salonun arkasından anlaşılmazsın. // Ako ne artikulišeš jasno, iz dna sale te ne razumiju.', 'vocalizas'),
+      s('Sin micrófono, hay que proyectar la voz sin gritar.', 'Without a microphone, you have to project your voice without shouting. // Ohne Mikrofon muss man die Stimme tragen lassen, ohne zu schreien. // Mikrofonsuz, bağırmadan sesini yansıtmalısın. // Bez mikrofona, treba projektovati glas bez vikanja.', 'proyectar la voz'),
+      s('Mantén el contacto visual con distintas personas del público.', 'Keep eye contact with different people in the audience. // Halte Blickkontakt mit verschiedenen Personen im Publikum. // Seyircilerden farklı kişilerle göz teması kur. // Održavaj kontakt očima s različitim ljudima u publici.', 'contacto visual'),
+      s('Gesticula tanto que distrae a la audiencia.', 'He gesticulates so much that he distracts the audience. // Er gestikuliert so viel, dass er das Publikum ablenkt. // O kadar çok el kol hareketi yapıyor ki seyirciyi dağıtıyor. // Toliko gestikulira da odvlači pažnju publike.', 'Gesticula'),
+      s('Carraspeó un par de veces antes de empezar.', 'He cleared his throat a couple of times before starting. // Er räusperte sich ein paarmal, bevor er anfing. // Başlamadan önce birkaç kez boğazını temizledi. // Nakašljao se par puta prije nego što je počeo.', 'Carraspeó'),
+      s('Con una sola mirada le pidió que se callara.', 'With a single look she asked him to be quiet. // Mit einem einzigen Blick bat sie ihn zu schweigen. // Tek bir bakışla susmasını istedi. // Jednim pogledom ga je zamolila da ušuti.', 'mirada'),
+    ],
+    x: [
+      K('word_categorization', [['voice // Stimme // ses // glas', ['vocalizar', 'proyectar la voz', 'la dicción', 'carraspear']], ['body // Körper // beden // tijelo', ['el contacto visual', 'gesticular', 'la postura', 'la mirada']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+      C('vocabulary_in_context', 'En una sala grande sin micrófono, es fundamental ___.', ['proyectar la voz', 'carraspear', 'titubear'], 0),
+      M('definition_matching', [['vocalizar', 'pronunciar con claridad'], ['gesticular', 'mover mucho las manos y la cara al hablar'], ['dicción', 'manera de pronunciar'], ['carraspear', 'aclararse la garganta']], { i: MT }),
+    ],
+    xa: 'o0 t2 a3',
+  },
+  8: {
+    i: 'Speaking: answer difficult questions after a talk. Buy time (Es una pregunta muy pertinente; Me alegra que lo pregunte), reformulate (Si he entendido bien, lo que plantea es…), answer briefly, admit what you do not know (No tengo ese dato aquí, pero se lo puedo enviar) and return to your message (Lo que sí quiero subrayar es…). // Schwierige Fragen beantworten. // Zor soruları yanıtlamak. // Odgovaranje na teška pitanja.',
+    r: 'pertinente turno-de-preguntas reformular',
+    s: [
+      s('Me alegra que lo pregunte, porque es un punto clave.', 'I’m glad you ask, because it’s a key point. // Schön, dass Sie das fragen, denn es ist ein zentraler Punkt. // Bunu sormanıza sevindim, çünkü önemli bir nokta. // Drago mi je da to pitate, jer je to ključna tačka.', 'Me alegra que lo pregunte'),
+      s('No tengo ese dato aquí, pero se lo puedo enviar mañana.', 'I don’t have that figure here, but I can send it to you tomorrow. // Diese Zahl habe ich nicht hier, aber ich kann sie Ihnen morgen schicken. // O veri yanımda yok ama yarın size gönderebilirim. // Nemam taj podatak ovdje, ali mogu Vam ga poslati sutra.', 'No tengo ese dato aquí'),
+    ],
+    x: [
+      R('guided_conversation', 'You have just presented a (fictional) project to reduce paper use at your university. Answer the audience’s questions. // Beantworte Fragen aus dem Publikum. // Seyircinin sorularını yanıtlayın. // Odgovorite na pitanja publike.', [
+        ['Asistente 1', '¿Cuánto dinero se ahorraría exactamente?', 'How much money exactly would be saved? // Wie viel Geld würde genau gespart? // Tam olarak ne kadar tasarruf edilir? // Koliko bi se tačno novca uštedjelo?'],
+        ['Tú', 'Es una pregunta muy pertinente. No tengo…', true],
+        ['Asistente 2', '¿No cree que muchos profesores mayores se van a resistir?', 'Don’t you think many older lecturers will resist? // Glauben Sie nicht, dass sich viele ältere Dozenten wehren werden? // Pek çok yaşlı öğretim üyesinin direneceğini düşünmüyor musunuz? // Zar ne mislite da će se mnogi stariji profesori opirati?'],
+        ['Tú', 'Si he entendido bien, lo que plantea es…', true],
+        ['Asistente 3', 'Para terminar, ¿cuál es para usted la idea más importante?', 'To finish, what is for you the most important idea? // Zum Schluss: Was ist für Sie die wichtigste Idee? // Son olarak, sizce en önemli fikir nedir? // Za kraj, koja je za Vas najvažnija ideja?'],
+        ['Tú', 'Lo que sí quiero subrayar es…', true],
+      ]),
+      C('appropriate_response', 'Someone asks a question you cannot answer. What is the best reaction? // Was ist die beste Reaktion? // En iyi tepki hangisi? // Koja je najbolja reakcija?', ['Reconocer que no tienes el dato y ofrecer enviarlo después.', 'Inventar una cifra aproximada.', 'Cambiar de tema sin responder.'], 0),
+    ],
+    xa: 'r0 r1',
+  },
+  9: {
+    i: 'Speaking: give a short speech (2–3 minutes) for an occasion: a farewell, an award, the end of a course. Structure: hook, three ideas, a closing that returns to the beginning. Use at least one cleft sentence and one rhetorical device (anaphora, antithesis, rhetorical question). // Eine kurze Rede halten. // Kısa bir konuşma yapmak. // Održati kratak govor.',
+    r: 'regla-de-tres-retorica pregunta-retorica hilo-conductor hacer-hincapie-en cierre',
+    s: [
+      s('Fue en este equipo donde aprendí a trabajar de verdad.', 'It was in this team that I really learned how to work. // In diesem Team habe ich wirklich arbeiten gelernt. // Gerçekten çalışmayı bu ekipte öğrendim. // Upravo u ovom timu sam zaista naučio raditi.', 'Fue en este equipo donde'),
+    ],
+    x: [
+      P('presentation', { q: 'Give a short farewell speech (2–3 minutes) for a (fictional) colleague who is retiring. Use a hook, three ideas (rule of three), one cleft sentence, one anaphora and a circular closing. // Halte eine Abschiedsrede. // Bir veda konuşması yapın. // Održite oproštajni govor.', m: '¿Cuántos cafés habremos tomado con Antonio en estos veinte años? Yo he perdido la cuenta. Pero hoy no quiero hablar de cafés, sino de tres cosas que nos ha enseñado. Nos ha enseñado a escuchar: nunca respondía sin haber entendido la pregunta. Nos ha enseñado a dudar: cuando todos estábamos seguros, él preguntaba «¿y si no?». Y nos ha enseñado a reírnos de nosotros mismos, que no es poca cosa. Fue en su despacho donde muchos de nosotros aprendimos que equivocarse no es un drama. Antonio, hoy te vas, pero lo que nos has enseñado se queda. Y el café de mañana, te lo prometo, lo tomaremos a tu salud.' }),
+      W('short_message', 'Write the closing (40–60 words) of a speech for the end of your Spanish course, returning to an image from the opening. // Schreibe den Schluss einer Rede. // Bir konuşmanın kapanışını yazın. // Napišite završetak govora.', 40, 60, 'Al principio os dije que aprender una lengua es como abrir una ventana. Hoy puedo decir que no hemos abierto una ventana, sino una casa entera, con muchas habitaciones que todavía no conocemos. Lo que os deseo es que sigáis abriendo puertas. Gracias por este viaje.', ['returns to the opening image // greift das Anfangsbild auf // açılış imgesine döner // vraća se na početnu sliku', 'memorable final idea // einprägsame Schlussidee // akılda kalan son fikir // upečatljiva završna ideja'], { rubric: ['task', 'coherence', 'vocabulary'] }),
+    ],
+    xa: 'r0',
+  },
+  10: {
+    i: 'Review: presentation vocabulary, cleft sentences, openings, rhetorical devices, voice and body, difficult questions. // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('Lo que más recuerda el público es el arranque y el cierre.', 'What the audience remembers most is the opening and the closing. // Was das Publikum am meisten behält, sind Anfang und Schluss. // Seyircinin en çok hatırladığı açılış ve kapanıştır. // Ono što publika najviše pamti su početak i kraj.', 'Lo que más recuerda'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      I('sentence_transformation', 'Cleft sentence: “Entonces decidí cambiar de carrera.” → Fue entonces … // Spaltsatz. // Yarık cümle. // Rascijepljena rečenica.', 'Fue entonces cuando decidí cambiar de carrera.'),
+      C('vocabulary_in_context', 'Repite tanto «vale» que se ha convertido en su ___.', ['muletilla', 'dicción', 'atril'], 0),
+      M('definition_matching', [['pregunta retórica', 'pregunta que no espera respuesta'], ['arranque', 'comienzo de un discurso'], ['proyectar la voz', 'hacer que la voz llegue lejos'], ['promoción', 'conjunto de personas que terminan los estudios a la vez']], { i: MT }),
+    ],
+    xa: 'd0 o0 l0',
+  },
+};

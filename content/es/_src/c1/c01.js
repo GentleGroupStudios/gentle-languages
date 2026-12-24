@@ -1,0 +1,247 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const MT = 'Match. // Ordne zu. // Eşleştirin. // Povežite.';
+const A7 = 'Conferencia en un ciclo de divulgación lingüística. Ponente: la profesora Inés Varela (ficticia). — Buenas tardes. Muchos estudiantes me preguntan para qué sirve el subjuntivo, si en inglés casi ha desaparecido y en otras lenguas apenas existe. Mi respuesta es que el subjuntivo no es un adorno, sino una herramienta para decir cómo nos situamos ante lo que decimos. Si digo «Creo que viene», afirmo algo: presento la llegada como información. Si digo «No creo que venga», no afirmo nada sobre su llegada; la pongo en duda. Esa es la idea central: el indicativo declara, el subjuntivo no declara. Fíjense en un caso curioso: «El hecho de que haya llegado tarde me molesta». Aquí sabemos perfectamente que ha llegado tarde. Entonces, ¿por qué el subjuntivo? Porque no estoy informando de su retraso, sino valorándolo; el dato ya se da por conocido. Por eso decimos que el subjuntivo también marca lo presupuesto, lo que no es nuevo para el oyente. Algo parecido ocurre con «aunque»: «Aunque es tarde, seguimos» informa de la hora; «Aunque sea tarde, seguimos» la da por sabida o la plantea como hipótesis. Ahora bien, no todo se explica con una sola regla. Hay construcciones fijas, como «que yo sepa», y hay variación entre hablantes y regiones. Mi consejo es que no memoricen listas interminables de verbos, sino que se pregunten siempre: ¿estoy afirmando esto o no? En la mayoría de los casos, esa pregunta les dará la respuesta.';
+
+module.exports = {
+  1: {
+    i: 'C1 starts with precision: the difference between stating a fact and evaluating it. Words: constatar (to establish, note as fact), la constatación, el juicio de valor (value judgement), subjetivo/a, presuponer (to presuppose), implicar (to imply, involve), inferir (to infer), aseverar (to assert, formal), la certeza, la incertidumbre, cuestionable. Revise: valorar, matizar, el matiz, la premisa, deducir, el dato. // Fakten feststellen und bewerten. // Olguları saptamak ve değerlendirmek. // Utvrđivanje i vrednovanje činjenica.',
+    r: 'valorar matizar matiz premisa deducir dato',
+    v: [
+      vb('constatar', 'constato,constata', 'to establish|to note|to confirm // feststellen // saptamak|tespit etmek // utvrditi|konstatovati', { reg: 'formal', def: 'Comprobar un hecho y dejar constancia de él.' }),
+      n('constatación', 'f', 'constataciones', 'confirmation|observation (of a fact) // die Feststellung // tespit // konstatacija|utvrđivanje', { id: 'constatacion', reg: 'formal' }),
+      v('juicio de valor', 'noun', 'value judgement // das Werturteil // değer yargısı // vrijednosni sud', { id: 'juicio-de-valor', g: 'm', pl: 'juicios de valor' }),
+      aj('subjetivo', 'subjetiva', 'subjective // subjektiv // öznel // subjektivan', { ant: ['objetivo'] }),
+      vb('presuponer', 'presupongo,presupone', 'to presuppose // voraussetzen // varsaymak|önceden kabul etmek // pretpostavljati', { f: { preterite: 'presupuso' } }),
+      vb('implicar', 'implico,implica', 'to imply|to involve // implizieren|mit sich bringen // ima etmek|gerektirmek // podrazumijevati|uključivati'),
+      vb('inferir', 'infiero,infiere', 'to infer // folgern|schließen // çıkarsamak // zaključiti|izvesti', { reg: 'formal', f: { preterite: 'infirió' } }),
+      vb('aseverar', 'asevero,asevera', 'to assert|to affirm // behaupten|versichern // kesinlikle söylemek|ileri sürmek // tvrditi|ustvrditi', { reg: 'formal' }),
+      n('certeza', 'f', 'certezas', 'certainty // die Gewissheit // kesinlik // izvjesnost|sigurnost', { syn: ['seguridad'] }),
+      n('incertidumbre', 'f', 'incertidumbres', 'uncertainty // die Ungewissheit // belirsizlik // neizvjesnost'),
+      aj('cuestionable', 'cuestionable', 'questionable|debatable // fragwürdig // tartışmalı|şüpheli // upitan|sporan'),
+    ],
+    s: [
+      s('Los inspectores constataron varias irregularidades en el contrato.', 'The inspectors found several irregularities in the contract. // Die Prüfer stellten mehrere Unregelmäßigkeiten im Vertrag fest. // Müfettişler sözleşmede birkaç usulsüzlük tespit etti. // Inspektori su utvrdili nekoliko nepravilnosti u ugovoru.', 'constataron', { reg: 'formal' }),
+      s('La constatación de un problema no es todavía su solución.', 'Noting a problem is not yet solving it. // Ein Problem festzustellen, heißt noch nicht, es zu lösen. // Bir sorunu tespit etmek henüz onu çözmek değildir. // Utvrđivanje problema još nije njegovo rješenje.', 'constatación'),
+      s('Decir que una película es aburrida es un juicio de valor, no un dato.', 'Saying a film is boring is a value judgement, not a fact. // Zu sagen, ein Film sei langweilig, ist ein Werturteil, keine Tatsache. // Bir filmin sıkıcı olduğunu söylemek bir değer yargısıdır, veri değil. // Reći da je film dosadan je vrijednosni sud, a ne podatak.', 'juicio de valor'),
+      s('Su análisis es demasiado subjetivo para un informe técnico.', 'His analysis is too subjective for a technical report. // Seine Analyse ist für einen Fachbericht zu subjektiv. // Analizi teknik bir rapor için fazla öznel. // Njegova analiza je previše subjektivna za tehnički izvještaj.', 'subjetivo'),
+      s('Esa pregunta presupone que el acusado mintió.', 'That question presupposes that the accused lied. // Diese Frage setzt voraus, dass der Angeklagte gelogen hat. // Bu soru sanığın yalan söylediğini varsayıyor. // To pitanje pretpostavlja da je optuženi lagao.', 'presupone'),
+      s('Aceptar el puesto implicaría mudarme a otra ciudad.', 'Accepting the job would mean moving to another city. // Die Stelle anzunehmen hieße, in eine andere Stadt zu ziehen. // İşi kabul etmek başka bir şehre taşınmayı gerektirirdi. // Prihvatanje posla značilo bi preseljenje u drugi grad.', 'implicaría'),
+      s('De sus palabras se infiere que no está de acuerdo.', 'From her words one can infer that she does not agree. // Aus ihren Worten lässt sich schließen, dass sie nicht einverstanden ist. // Sözlerinden aynı fikirde olmadığı anlaşılıyor. // Iz njenih riječi može se zaključiti da se ne slaže.', 'se infiere'),
+      s('El testigo aseveró que había visto el coche esa noche.', 'The witness asserted that he had seen the car that night. // Der Zeuge versicherte, er habe das Auto in jener Nacht gesehen. // Tanık o gece arabayı gördüğünü ileri sürdü. // Svjedok je ustvrdio da je te noći vidio automobil.', 'aseveró', { reg: 'formal' }),
+      s('No tenemos la certeza de que el método funcione en todos los casos.', 'We are not certain that the method works in every case. // Wir haben keine Gewissheit, dass die Methode in allen Fällen funktioniert. // Yöntemin her durumda işe yaradığından emin değiliz. // Nemamo sigurnost da metoda funkcioniše u svim slučajevima.', 'certeza'),
+      s('La incertidumbre económica frena muchas decisiones.', 'Economic uncertainty holds back many decisions. // Die wirtschaftliche Ungewissheit bremst viele Entscheidungen. // Ekonomik belirsizlik birçok kararı frenliyor. // Ekonomska neizvjesnost koči mnoge odluke.', 'incertidumbre'),
+      s('Me parece una decisión bastante cuestionable.', 'It seems to me a rather questionable decision. // Ich halte das für eine ziemlich fragwürdige Entscheidung. // Bana oldukça tartışmalı bir karar gibi geliyor. // Čini mi se prilično upitnom odlukom.', 'cuestionable'),
+    ],
+    x: [
+      K('word_categorization', [['fact // Tatsache // olgu // činjenica', ['El edificio tiene seis plantas.', 'La reunión duró dos horas.']], ['value judgement // Werturteil // değer yargısı // vrijednosni sud', ['El edificio es horrible.', 'La reunión fue una pérdida de tiempo.']]], { i: 'Sort the statements. // Ordne die Aussagen. // İfadeleri sınıflandırın. // Razvrstajte izjave.' }),
+      M('definition_matching', [['constatar', 'comprobar y dejar claro un hecho'], ['inferir', 'sacar una conclusión a partir de algo'], ['presuponer', 'dar algo por supuesto'], ['incertidumbre', 'falta de seguridad sobre algo']], { i: MT }),
+      C('antonym_selection', '¿Cuál es el antónimo de «subjetivo»?', ['objetivo', 'cuestionable', 'implícito'], 0),
+    ],
+    xa: 'o2 t9 d6 a10',
+  },
+  2: {
+    i: 'El hecho de que usually takes the subjunctive, because the clause is commented on or evaluated rather than reported: El hecho de que sea gratis no significa que sea bueno. The indicative is possible when the fact is presented as new, objective information (El estudio confirma el hecho de que la población ha envejecido). The same applies to que at the start of a sentence (Que no llames me preocupa) and to lo de que. // Nach el hecho de que meist Subjunktiv. // el hecho de que’den sonra çoğunlukla dilek kipi. // Poslije el hecho de que uglavnom subjunktiv.',
+    r: 'el-hecho-de-que valoracion',
+    v: [
+      v('lo de que', 'expression', 'the business about|the fact that (informal) // die Sache, dass // … meselesi // ono da', { id: 'lo-de-que', reg: 'informal' }),
+      vb('obedecer a', 'obedezco a,obedece a', 'to be due to|to stem from // zurückzuführen sein auf // … -den kaynaklanmak // biti posljedica|proizlaziti iz', { id: 'obedecer-a', reg: 'formal' }),
+    ],
+    s: [
+      s('El hecho de que no haya protestado nadie no significa que todos estén contentos.', 'The fact that nobody has protested doesn’t mean everyone is happy. // Dass niemand protestiert hat, heißt nicht, dass alle zufrieden sind. // Kimsenin itiraz etmemiş olması herkesin memnun olduğu anlamına gelmez. // To što niko nije protestovao ne znači da su svi zadovoljni.', 'El hecho de que no haya protestado'),
+      s('Que el tren llegue tarde ya no sorprende a nadie.', 'The train being late no longer surprises anyone. // Dass der Zug zu spät kommt, überrascht niemanden mehr. // Trenin geç gelmesi artık kimseyi şaşırtmıyor. // To što voz kasni više nikoga ne iznenađuje.', 'Que el tren llegue'),
+      s('Lo de que vayan a cerrar la biblioteca es solo un rumor.', 'The story that they are going to close the library is just a rumour. // Die Sache mit der Schließung der Bibliothek ist nur ein Gerücht. // Kütüphaneyi kapatacakları meselesi sadece bir söylenti. // Ono da će zatvoriti biblioteku samo je glasina.', 'Lo de que', { reg: 'informal' }),
+      s('El retraso obedece a problemas técnicos en la estación.', 'The delay is due to technical problems at the station. // Die Verspätung ist auf technische Probleme im Bahnhof zurückzuführen. // Gecikme istasyondaki teknik sorunlardan kaynaklanıyor. // Kašnjenje je posljedica tehničkih problema na stanici.', 'obedece a', { reg: 'formal' }),
+      s('El informe confirma el hecho de que la población ha envejecido.', 'The report confirms the fact that the population has aged. // Der Bericht bestätigt, dass die Bevölkerung gealtert ist. // Rapor nüfusun yaşlandığını doğruluyor. // Izvještaj potvrđuje činjenicu da je stanovništvo ostarilo.', 'ha envejecido'),
+    ],
+    g: gn('es-g-el-hecho-de-que', 'El hecho de que / que at the start / lo de que + subjunctive when the fact is commented on, judged or used as a premise (the usual case): El hecho de que sea joven no le quita mérito. Indicative when the fact is asserted as new information, often after verbs like confirmar, demostrar, indicar: Los datos demuestran el hecho de que el consumo ha bajado. Tip: if you can add “which we all know” or “and I find this…”, use the subjunctive. // Bewertung → Subj.; neue Information → Ind. // Değerlendirme → dilek; yeni bilgi → bildirme. // Vrednovanje → subj.; nova informacija → ind.',
+      [['El hecho de que vivamos lejos complica las cosas.', 'The fact that we live far away complicates things. // Dass wir weit weg wohnen, macht es kompliziert. // Uzakta yaşamamız işleri zorlaştırıyor. // To što živimo daleko komplicira stvari.'], ['Que no me avisaras me dolió.', 'It hurt me that you didn’t tell me. // Dass du mir nicht Bescheid gesagt hast, hat mich verletzt. // Bana haber vermemen beni üzdü. // Povrijedilo me što mi nisi javio.']]),
+    x: [
+      C('tense_selection', 'El hecho de que el curso ___ (ser) online no significa que sea más fácil.', ['sea', 'es', 'será'], 0),
+      C('tense_selection', 'Que no me ___ (llamar, tú) ayer me pareció muy raro.', ['llamaras', 'llamaste', 'llamarás'], 0),
+      Z('multiple_blanks', 'Lo ___ que suban los precios del transporte ha indignado a muchos vecinos; el aumento ___ a la subida del combustible, según el ayuntamiento.', ['de :: de,que,en', 'obedece :: obedece,implica,constata'], 'The fact that transport prices are going up has angered many residents; according to the council, the rise is due to higher fuel prices. // Dass die Fahrpreise steigen, hat viele Anwohner empört; laut Stadt liegt das am teureren Kraftstoff. // Ulaşım fiyatlarının artması birçok mahalle sakinini kızdırdı; belediyeye göre artış yakıt zammından kaynaklanıyor. // To što poskupljuje prevoz naljutilo je mnoge stanovnike; prema općini, poskupljenje je posljedica rasta cijene goriva.'),
+      I('grammar_correction', 'Correct the sentence: “El hecho de que es barato no quiere decir que es bueno.” // Korrigiere den Satz. // Cümleyi düzeltin. // Ispravite rečenicu.', 'El hecho de que sea barato no quiere decir que sea bueno.'),
+    ],
+    xa: 'o1 t0 l3',
+  },
+  3: {
+    i: 'Read an essay about working from home. Notice how the author separates facts (indicative) from evaluations (subjunctive after el hecho de que, que at the start, es lógico que …). Words: la presencialidad (being physically present), desdibujar (to blur), el arraigo (roots, attachment). // Essay über Homeoffice. // Evden çalışma üzerine deneme. // Esej o radu od kuće.',
+    r: 'teletrabajo hibrido conciliacion productividad desplazamiento aislamiento el-hecho-de-que arraigo',
+    v: [
+      n('presencialidad', 'f', '-', 'being physically present (at work or school) // die Präsenz(pflicht) // fiziksel olarak bulunma // fizičko prisustvo', { reg: 'formal' }),
+      vb('desdibujar', 'desdibujo,desdibuja', 'to blur // verwischen // bulanıklaştırmak // zamagliti|izbrisati granice'),
+    ],
+    s: [
+      s('Muchas universidades han vuelto a la presencialidad total.', 'Many universities have gone back to full in-person attendance. // Viele Universitäten sind zum vollständigen Präsenzbetrieb zurückgekehrt. // Birçok üniversite tamamen yüz yüze eğitime döndü. // Mnogi univerziteti su se vratili potpunoj nastavi uživo.', 'presencialidad'),
+      s('El trabajo desde casa desdibuja la frontera entre la vida laboral y la personal.', 'Working from home blurs the boundary between work and private life. // Homeoffice verwischt die Grenze zwischen Beruf und Privatleben. // Evden çalışmak iş ve özel hayat arasındaki sınırı bulanıklaştırıyor. // Rad od kuće briše granicu između poslovnog i privatnog života.', 'desdibuja'),
+      s('Mis abuelos tenían un gran arraigo en el pueblo.', 'My grandparents had deep roots in the village. // Meine Großeltern waren im Dorf tief verwurzelt. // Büyükannemle büyükbabamın köye derin bir bağlılığı vardı. // Moji djed i nana bili su duboko ukorijenjeni u selu.', 'arraigo'),
+    ],
+    rd: rd('Essay: the office we left behind // Essay: das Büro, das wir verlassen haben // Deneme: geride bıraktığımız ofis // Esej: kancelarija koju smo napustili', 'essay',
+      'LA OFICINA QUE DEJAMOS ATRÁS\nEnsayo de Julián Robles (autor ficticio).\n\nDurante décadas, ir a la oficina fue algo tan obvio que nadie se preguntaba para qué servía. Hoy, en cambio, millones de personas en España y en América Latina combinan días en casa con días en la empresa, y la pregunta se ha vuelto inevitable.\n\nEl hecho de que muchos trabajos puedan hacerse desde cualquier lugar no significa que deban hacerse desde cualquier lugar. Es un error frecuente en este debate: pasar de una posibilidad técnica a una obligación moral. Que una tarea sea posible a distancia dice poco sobre si se hace mejor a distancia.\n\nLos defensores del teletrabajo tienen argumentos sólidos. Se ahorran horas de desplazamiento, se concilia mejor la vida familiar y, en algunos puestos, la productividad no parece resentirse. Quienes viven en zonas rurales ven, además, una oportunidad para mantener su arraigo sin renunciar a un empleo cualificado.\n\nSus críticos, por su parte, señalan riesgos que no conviene despreciar. El trabajo en casa desdibuja los horarios, favorece el aislamiento y hace invisibles a quienes acaban de llegar a una empresa. No es que la oficina sea un paraíso, sino que en ella se aprenden cosas que no aparecen en ningún manual: cómo se resuelve un conflicto, a quién se pregunta, qué se espera de uno.\n\nQue el debate se haya polarizado tanto es, a mi juicio, lo más preocupante. No hay una respuesta única para un médico, un programador y una cajera. Lo razonable sería preguntarse, puesto por puesto, qué se gana y qué se pierde con la presencialidad, y aceptar que la respuesta puede cambiar con el tiempo.\n\nAl fin y al cabo, la oficina nunca fue solo un lugar. Fue también una forma de estar con los demás. Si la dejamos atrás, tendremos que inventar otras.',
+      null,
+      [
+        q('main_idea', '¿Cuál es la tesis del autor?', ['La decisión sobre la presencialidad debe tomarse según cada puesto, sin respuestas únicas.', 'El teletrabajo debería prohibirse.', 'Todos los trabajos deben hacerse desde casa.'], 0),
+        q('specific_information', '¿Qué error frecuente señala el autor?', ['Pasar de que algo sea posible a que sea obligatorio.', 'Creer que la oficina es cara.', 'Pensar que los trabajadores rurales no quieren trabajar.'], 0),
+        q('true_false', 'Según el texto, en la oficina se aprenden cosas que no están en los manuales.', TF, 0),
+        q('mc_comprehension', '¿Por qué usa el autor el subjuntivo en «Que el debate se haya polarizado tanto es … lo más preocupante»?', ['Porque valora un hecho conocido.', 'Porque duda de que el debate exista.', 'Porque habla del futuro.'], 0),
+        q('contextual_vocabulary', 'En el texto, «resentirse» significa …', ['empeorar, sufrir un efecto negativo', 'enfadarse con alguien', 'sentir algo de nuevo'], 0),
+      ], [['resentirse', 'to suffer|be affected // leiden|beeinträchtigt werden // olumsuz etkilenmek // trpjeti|biti pogođen'], ['despreciar', 'to dismiss|disregard // geringschätzen // küçümsemek // potcjenjivati'], ['la cajera', 'cashier // die Kassiererin // kasiyer // blagajnica']]),
+    x: [
+      K('word_categorization', [['arguments for remote work // Argumente für Telearbeit // uzaktan çalışma lehine // argumenti za rad na daljinu', ['ahorro de desplazamientos', 'mejor conciliación', 'mantener el arraigo rural']], ['arguments against // Argumente dagegen // aleyhine // argumenti protiv', ['aislamiento', 'horarios difusos', 'invisibilidad de los nuevos']]], { i: 'Sort the arguments from the essay. // Ordne die Argumente. // Argümanları sınıflandırın. // Razvrstajte argumente.' }),
+      C('missing_paragraph', '¿Qué frase podría cerrar el cuarto párrafo (el de los críticos)?', ['Por eso, sostienen, una empresa no es solo la suma de sus tareas.', 'Por eso, sostienen, la oficina debe estar en el centro de la ciudad.', 'Por eso, sostienen, los programadores ganan más.'], 0),
+      W('summarization', 'Summarise the essay in 60–80 words in Spanish: the author’s thesis, one argument for and one against remote work, and his conclusion. Use at least one subjunctive after “el hecho de que” or “que” at the start of a sentence. // Fasse den Essay zusammen. // Denemeyi özetleyin. // Sažmite esej.', 60, 80, 'Julián Robles sostiene que no existe una respuesta única al debate sobre el teletrabajo. El hecho de que una tarea pueda hacerse a distancia no implica que deba hacerse así. Reconoce ventajas, como el ahorro de desplazamientos y la conciliación, pero también riesgos, como el aislamiento. Que el debate se haya polarizado le preocupa; propone decidir puesto por puesto y buscar nuevas formas de estar con los demás.', ['thesis in one sentence // These in einem Satz // tez tek cümlede // teza u jednoj rečenici', 'one argument for, one against // je ein Argument dafür und dagegen // bir lehte, bir aleyhte // po jedan argument za i protiv', 'subjunctive after el hecho de que // Subjunktiv nach el hecho de que // el hecho de que’den sonra dilek kipi // subjunktiv poslije el hecho de que'], { rubric: ['task', 'grammar', 'coherence'] }),
+    ],
+    xa: 'o1 t0',
+  },
+  4: {
+    i: 'No es que + subjunctive rejects an explanation; es que / sino que + indicative gives the real one: No es que no quiera, es que no puedo. Also: no porque + subj., sino porque + ind.; no se trata de que + subj.; tampoco es que + subj. (it’s not as if …). // Nicht, dass …, sondern … // … değil, … // Nije da …, nego …',
+    r: 'excusa malentendido',
+    v: [
+      v('tampoco es que', 'expression', 'it’s not as if // es ist ja nicht so, dass // … değil ya // nije baš da', { id: 'tampoco-es-que', reg: 'informal' }),
+      v('no se trata de que', 'expression', 'it’s not a matter of // es geht nicht darum, dass // mesele … değil // ne radi se o tome da', { id: 'no-se-trata-de-que' }),
+    ],
+    s: [
+      s('No es que no me guste tu idea, es que llega en mal momento.', 'It’s not that I don’t like your idea; it’s that it comes at a bad time. // Nicht, dass mir deine Idee nicht gefällt, sie kommt nur zu einem ungünstigen Zeitpunkt. // Fikrini beğenmediğimden değil, kötü bir zamanda geldi. // Nije da mi se ne sviđa tvoja ideja, nego dolazi u loš trenutak.', 'No es que no me guste'),
+      s('Tampoco es que sea un examen imposible.', 'It’s not as if it were an impossible exam. // Es ist ja nicht so, dass die Prüfung unmöglich wäre. // İmkânsız bir sınav da değil ya. // Nije baš da je to nemoguć ispit.', 'Tampoco es que sea', { reg: 'informal' }),
+      s('No se trata de que trabajes más, sino de que trabajes mejor.', 'It’s not about working more but about working better. // Es geht nicht darum, dass du mehr arbeitest, sondern dass du besser arbeitest. // Mesele daha çok çalışman değil, daha iyi çalışman. // Ne radi se o tome da radiš više, nego da radiš bolje.', 'No se trata de que trabajes'),
+      s('Lo dejó no porque le pagaran poco, sino porque no aprendía nada.', 'He left not because they paid him badly but because he wasn’t learning anything. // Er kündigte nicht, weil man ihn schlecht bezahlte, sondern weil er nichts lernte. // Az para verdikleri için değil, hiçbir şey öğrenmediği için bıraktı. // Napustio je posao ne zato što su ga loše plaćali, nego zato što ništa nije učio.', 'no porque le pagaran'),
+    ],
+    g: gn('es-g-no-es-que', 'No es que + subjunctive (rejected reason), es que / sino que + indicative (real reason). In the past: No es que no quisiera, es que no podía. No porque + subj., sino porque + ind. No se trata de que + subj., sino de que + subj. Tampoco es que + subj. softens a criticism. A bare Es que … introduces an excuse in conversation. // Abgelehnter Grund im Subjunktiv, echter Grund im Indikativ. // Reddedilen neden dilek, gerçek neden bildirme kipinde. // Odbačeni razlog u subjunktivu, pravi u indikativu.',
+      [['No es que estuviera enfadado, es que estaba agotado.', 'It wasn’t that he was angry, it was that he was exhausted. // Er war nicht verärgert, er war erschöpft. // Kızgın değildi, bitkindi. // Nije bio ljut, nego iscrpljen.']]),
+    x: [
+      C('tense_selection', 'No es que no ___ (tener) ganas de verte, es que estoy muy liado esta semana.', ['tenga', 'tengo', 'tendría'], 0),
+      I('sentence_transformation', 'Rewrite with “No es que …, es que …”: “No me molesta el ruido; no puedo concentrarme.” // Umschreiben. // Yeniden yazın. // Prepišite.', 'No es que me moleste el ruido, es que no puedo concentrarme.'),
+      Z('multiple_blanks', 'No lo hago porque me ___ (obligar, ellos), sino porque ___ (creer, yo) en el proyecto.', ['obliguen', 'creo'], 'I’m not doing it because they force me to, but because I believe in the project. // Ich tue es nicht, weil man mich zwingt, sondern weil ich an das Projekt glaube. // Beni zorladıkları için değil, projeye inandığım için yapıyorum. // Ne radim to zato što me tjeraju, nego zato što vjerujem u projekat.'),
+      C('appropriate_response', 'A friend: «¿Por qué no vienes nunca a mis cenas? ¿No te caen bien mis amigos?» You want to correct the misunderstanding. // Du willst das Missverständnis korrigieren. // Yanlış anlamayı düzeltmek istiyorsunuz. // Želite ispraviti nesporazum.', ['No es que no me caigan bien, es que los viernes trabajo hasta tarde.', 'No es que no me caen bien, es que trabajo.', 'Sí, son muy aburridos.'], 0),
+    ],
+    xa: 'o0 t2',
+  },
+  5: {
+    i: 'Dialogue: two flatmates clear up a misunderstanding about cleaning and noise. Notice no es que …, es que …, el hecho de que and softening. Words: sentar mal (to upset, offend), echar en cara (to throw something in someone’s face), dolido/a (hurt). // Ein Missverständnis unter Mitbewohnern. // Ev arkadaşları arasında bir yanlış anlama. // Nesporazum među cimerima.',
+    r: 'dolido malentendido reproche convivir echar-en-cara',
+    v: [
+      v('sentar mal', 'expression', 'to upset|to offend (a comment) // übelnehmen|schlecht ankommen // kırmak|ağrına gitmek // pogoditi|zasmetati', { id: 'sentar-mal', ex: ['Me sentó mal que no me invitaran.', 'It upset me that they didn’t invite me. // Es hat mich gekränkt, dass sie mich nicht eingeladen haben. // Beni davet etmemeleri ağrıma gitti. // Zasmetalo mi je što me nisu pozvali.'] }),
+      vb('zanjar', 'zanjo,zanja', 'to settle|to resolve (a matter) // beilegen|klären // halletmek|kapatmak (bir konuyu) // riješiti|okončati (pitanje)', { def: 'Resolver definitivamente un asunto o una discusión.' }),
+    ],
+    s: [
+      s('No quiero echarte nada en cara, pero esto ya ha pasado tres veces.', 'I don’t want to throw anything in your face, but this has happened three times now. // Ich will dir nichts vorwerfen, aber das ist jetzt schon dreimal passiert. // Bir şeyi yüzüne vurmak istemem ama bu üç kez oldu. // Ne želim ti ništa prebacivati, ali ovo se već desilo tri puta.', 'echarte nada en cara'),
+      s('Será mejor que zanjemos este asunto hoy mismo.', 'We’d better settle this matter today. // Wir sollten diese Sache noch heute klären. // Bu konuyu bugün halletsek iyi olur. // Bolje da ovo pitanje riješimo još danas.', 'zanjemos'),
+      s('¿Te sentó mal lo que dije en la reunión?', 'Did what I said in the meeting upset you? // Hast du mir übelgenommen, was ich in der Sitzung gesagt habe? // Toplantıda söylediğim şey seni kırdı mı? // Je li ti zasmetalo ono što sam rekao na sastanku?', 'Te sentó mal'),
+    ],
+    d: dl('It’s not that it bothers me … // Nicht, dass es mich stört … // Beni rahatsız ettiğinden değil … // Nije da mi smeta …', 'Laura and Sergio share a flat in Valencia. Laura has been distant for days. (Fictional characters.) // Laura und Sergio teilen sich eine Wohnung in Valencia. (Fiktive Figuren.) // Laura ve Sergio Valencia’da aynı evi paylaşıyor. (Kurgusal karakterler.) // Laura i Sergio dijele stan u Valenciji. (Izmišljeni likovi.)', [
+      ['Sergio', 'Laura, ¿te pasa algo conmigo? Llevas días sin hablarme.', 'Laura, is something wrong between us? You haven’t spoken to me for days. // Laura, ist etwas mit mir? Du redest seit Tagen nicht mit mir. // Laura, bana bir şey mi var? Günlerdir benimle konuşmuyorsun. // Laura, je li nešto sa mnom? Danima ne razgovaraš sa mnom.'],
+      ['Laura', 'No es que me pase nada contigo, es que estoy agotada. Pero, ya que lo preguntas, me sentó mal lo del sábado.', 'It’s not that there’s anything wrong with you, I’m just exhausted. But since you ask, I was upset about Saturday. // Nicht, dass ich etwas gegen dich hätte, ich bin nur erschöpft. Aber da du fragst: Das mit Samstag hat mich gekränkt. // Seninle bir sorunum yok, sadece bitkinim. Ama madem sordun, cumartesi olanlar ağrıma gitti. // Nije da imam nešto protiv tebe, nego sam iscrpljena. Ali kad već pitaš, zasmetalo mi je ono od subote.'],
+      ['Sergio', '¿Lo de la fiesta? Pensaba que no te importaba.', 'The party? I thought you didn’t mind. // Die Party? Ich dachte, es macht dir nichts aus. // Parti mi? Umursamadığını sanıyordum. // Ona zabava? Mislio sam da ti ne smeta.'],
+      ['Laura', 'El hecho de que no dijera nada no significa que me pareciera bien. Al día siguiente tenía un examen a las ocho.', 'The fact that I didn’t say anything doesn’t mean I was fine with it. I had an exam at eight the next day. // Dass ich nichts gesagt habe, heißt nicht, dass ich einverstanden war. Am nächsten Tag hatte ich um acht eine Prüfung. // Bir şey dememem bunu onayladığım anlamına gelmez. Ertesi gün saat sekizde sınavım vardı. // To što nisam ništa rekla ne znači da mi je bilo u redu. Sutradan sam imala ispit u osam.'],
+      ['Sergio', 'Vaya, no lo sabía. No es que quiera justificarme, pero nadie me avisó de lo del examen.', 'Oh, I didn’t know. It’s not that I want to justify myself, but nobody told me about the exam. // Oh, das wusste ich nicht. Ich will mich nicht rechtfertigen, aber niemand hat mir von der Prüfung erzählt. // Vay, bilmiyordum. Kendimi haklı çıkarmak istediğimden değil ama kimse bana sınavdan bahsetmedi. // Joj, nisam znao. Ne želim se pravdati, ali niko mi nije rekao za ispit.'],
+      ['Laura', 'Tienes razón, tampoco es que te lo explicara. Supongo que esperaba que lo adivinaras.', 'You’re right, it’s not as if I explained it to you. I suppose I expected you to guess. // Du hast recht, ich habe es dir ja auch nicht erklärt. Ich habe wohl erwartet, dass du es errätst. // Haklısın, sana açıklamış da değilim. Sanırım tahmin etmeni bekliyordum. // U pravu si, nisam ti ni objasnila. Valjda sam očekivala da pogodiš.'],
+      ['Sergio', 'Pues hagamos una cosa: cada lunes miramos juntos el calendario de la semana. Así nadie se lleva sorpresas.', 'Well, let’s do this: every Monday we look at the week’s calendar together. That way nobody gets any surprises. // Machen wir es so: Jeden Montag schauen wir gemeinsam in den Wochenkalender. So erlebt niemand Überraschungen. // O zaman şöyle yapalım: her pazartesi haftanın takvimine birlikte bakalım. Böylece kimse sürprizle karşılaşmaz. // Hajde ovako: svakog ponedjeljka zajedno pogledamo kalendar za sedmicu. Tako niko neće imati iznenađenja.'],
+      ['Laura', 'Me parece bien. Y perdona por estar tan seca estos días.', 'Sounds good. And sorry for being so curt these days. // Einverstanden. Und entschuldige, dass ich in den letzten Tagen so kurz angebunden war. // Bana uyar. Bu günlerde bu kadar soğuk davrandığım için de özür dilerim. // Može. I izvini što sam ovih dana bila tako hladna.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Qué le molestó a Laura?', ['La fiesta del sábado, porque al día siguiente tenía un examen.', 'Que Sergio no limpiara la cocina.', 'Que Sergio no le hablara.'], 0),
+      C('dialogue_comprehension', '¿Qué propone Sergio?', ['Mirar juntos el calendario cada lunes.', 'Mudarse a otro piso.', 'No hacer más fiestas nunca.'], 0),
+      C('dialogue_comprehension', '¿Qué reconoce Laura al final?', ['Que tampoco explicó lo del examen.', 'Que la fiesta fue divertida.', 'Que no tenía examen.'], 0),
+      C('speaker_intention', 'Cuando Laura dice «El hecho de que no dijera nada no significa que me pareciera bien», quiere …', ['aclarar que su silencio no era aprobación', 'pedir perdón', 'cambiar de tema'], 0),
+    ],
+    xa: 'd0 r1',
+  },
+  6: {
+    i: 'Verbs with two meanings and two moods: decir / insistir / escribir (information → indicative, request → subjunctive), sentir (perception / regret), suponer (assume / imply), comprender / entender (realise / accept). Fixed formulas: que yo sepa, que yo recuerde. // Verben mit zwei Bedeutungen. // İki anlamlı fiiller. // Glagoli s dva značenja.',
+    r: 'suponer deducir',
+    v: [
+      v('que yo sepa', 'expression', 'as far as I know // soweit ich weiß // bildiğim kadarıyla // koliko ja znam', { id: 'que-yo-sepa' }),
+      v('que yo recuerde', 'expression', 'as far as I remember // soweit ich mich erinnere // hatırladığım kadarıyla // koliko se ja sjećam', { id: 'que-yo-recuerde' }),
+    ],
+    s: [
+      s('Que yo sepa, el plazo no se ha ampliado.', 'As far as I know, the deadline hasn’t been extended. // Soweit ich weiß, wurde die Frist nicht verlängert. // Bildiğim kadarıyla süre uzatılmadı. // Koliko ja znam, rok nije produžen.', 'Que yo sepa'),
+      s('Que yo recuerde, nunca hemos tenido este problema.', 'As far as I remember, we’ve never had this problem. // Soweit ich mich erinnere, hatten wir dieses Problem noch nie. // Hatırladığım kadarıyla hiç böyle bir sorunumuz olmadı. // Koliko se sjećam, nikad nismo imali ovaj problem.', 'Que yo recuerde'),
+      s('Siento que te hayas enterado así.', 'I’m sorry you found out like this. // Es tut mir leid, dass du es so erfahren hast. // Bunu böyle öğrendiğin için üzgünüm. // Žao mi je što si za to saznao na ovaj način.', 'Siento que te hayas enterado'),
+      s('Siento que algo ha cambiado entre nosotros.', 'I feel that something has changed between us. // Ich spüre, dass sich zwischen uns etwas verändert hat. // Aramızda bir şeylerin değiştiğini hissediyorum. // Osjećam da se nešto promijenilo među nama.', 'Siento que algo ha cambiado'),
+      s('El nuevo horario supone que tengamos que entrar a las siete.', 'The new timetable means we have to start at seven. // Der neue Plan bedeutet, dass wir um sieben anfangen müssen. // Yeni program saat yedide başlamamız gerektiği anlamına geliyor. // Novi raspored znači da moramo dolaziti u sedam.', 'supone que tengamos'),
+    ],
+    g: gn('es-g-mood-shifts-c1', 'Information → indicative, influence or evaluation → subjunctive. Decir: Dice que llueve / Dice que lleves paraguas. Sentir: Siento que hace frío / Siento que no puedas venir. Suponer: Supongo que vendrá / Eso supone que tengamos que pagar. Comprender: Comprendo que estás ocupado (I realise) / Comprendo que estés ocupado (it is understandable). Negative questions keep the indicative: ¿No crees que es tarde? Que yo sepa, que yo recuerde are fixed subjunctive formulas. // Information → Ind.; Einfluss/Bewertung → Subj. // Bilgi → bildirme; etki/değerlendirme → dilek. // Informacija → ind.; uticaj/vrednovanje → subj.',
+      [['Insiste en que es inocente.', 'He insists that he is innocent. // Er beteuert, dass er unschuldig ist. // Masum olduğunda ısrar ediyor. // Insistira da je nevin.'], ['Insiste en que lo acompañemos.', 'He insists that we go with him. // Er besteht darauf, dass wir ihn begleiten. // Ona eşlik etmemizde ısrar ediyor. // Insistira da idemo s njim.']]),
+    x: [
+      M('word_matching', [['Me escribe que está bien.', 'information // Information // bilgi // informacija'], ['Me escribe que la llame.', 'request // Bitte // rica // molba'], ['Supongo que tienes razón.', 'assumption // Annahme // varsayım // pretpostavka'], ['Eso supone que paguemos más.', 'consequence // Folge // sonuç // posljedica']], { i: MT }),
+      C('tense_selection', 'La profesora insistió en que ___ (entregar, nosotros) el trabajo el viernes.', ['entregáramos', 'entregamos', 'entregaremos'], 0),
+      C('tense_selection', 'Comprendo que ___ (estar, tú) nervioso: es normal antes de una entrevista.', ['estés', 'estás', 'estuviste'], 0),
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Que yo sepa, nadie ha llamado.', 'Que yo sé, nadie ha llamado.', 'Que yo supiera, nadie ha llamado hoy.'], 0),
+    ],
+    xa: 'o0 t2 d3',
+  },
+  7: {
+    i: 'Listen to a public lecture by a (fictional) linguist about why Spanish has a subjunctive. Notice the key idea: the indicative declares, the subjunctive does not declare. Words: el modo verbal (mood), la aserción (assertion), declarativo/a, el oyente (listener). // Ein Vortrag über den Subjunktiv. // Dilek kipi üzerine bir ders. // Predavanje o subjunktivu.',
+    r: 'hablante el-hecho-de-que presuponer que-yo-sepa oyente ponente',
+    v: [
+      v('modo verbal', 'noun', 'grammatical mood // der Modus // fiil kipi // glagolski način', { id: 'modo-verbal', g: 'm', pl: 'modos verbales' }),
+      n('aserción', 'f', 'aserciones', 'assertion // die Behauptung|Assertion // önerme|iddia // tvrdnja|asercija', { id: 'asercion', reg: 'technical' }),
+    ],
+    s: [
+      s('El español tiene tres modos verbales: indicativo, subjuntivo e imperativo.', 'Spanish has three moods: indicative, subjunctive and imperative. // Das Spanische hat drei Modi: Indikativ, Subjunktiv und Imperativ. // İspanyolcanın üç fiil kipi vardır: bildirme, dilek ve emir. // Španski ima tri glagolska načina: indikativ, subjunktiv i imperativ.', 'modos verbales'),
+      s('Una aserción es una afirmación que el hablante presenta como verdadera.', 'An assertion is a statement the speaker presents as true. // Eine Assertion ist eine Aussage, die der Sprecher als wahr darstellt. // Önerme, konuşanın doğru olarak sunduğu bir ifadedir. // Asercija je tvrdnja koju govornik predstavlja kao istinitu.', 'aserción', { reg: 'technical' }),
+      s('El oyente ya conoce esa información.', 'The listener already knows that information. // Der Zuhörer kennt diese Information schon. // Dinleyici bu bilgiyi zaten biliyor. // Slušalac već zna tu informaciju.', 'oyente'),
+    ],
+    x: [
+      C('extended_listening', 'Según la ponente, ¿cuál es la idea central?', ['El indicativo declara y el subjuntivo no declara.', 'El subjuntivo es un adorno del español culto.', 'El subjuntivo solo sirve para expresar deseos.'], 0, { a: A7 }),
+      C('extended_listening', '¿Por qué se usa el subjuntivo en «El hecho de que haya llegado tarde me molesta»?', ['Porque se valora un dato que ya se conoce.', 'Porque no sabemos si ha llegado.', 'Porque es una orden.'], 0, { a: A7 }),
+      C('extended_listening', '¿Qué diferencia explica con «aunque»?', ['Con indicativo informa; con subjuntivo da el dato por sabido o lo plantea como hipótesis.', 'No hay ninguna diferencia.', 'Con subjuntivo es más informal.'], 0, { a: A7 }),
+      C('extended_listening', '¿Qué consejo da al final?', ['Preguntarse siempre si se está afirmando algo o no.', 'Memorizar listas de verbos.', 'Evitar el subjuntivo cuando se pueda.'], 0, { a: A7 }),
+      C('speaker_intention', 'Cuando dice «Ahora bien, no todo se explica con una sola regla», la ponente …', ['matiza su propia afirmación', 'cambia de tema', 'contradice a un colega'], 0, { a: A7 }),
+      Z('listen_complete', 'El indicativo ___, el subjuntivo no ___.', ['declara', 'declara'], 'The indicative declares, the subjunctive does not declare. // Der Indikativ erklärt, der Subjunktiv erklärt nicht. // Bildirme kipi bildirir, dilek kipi bildirmez. // Indikativ izjavljuje, subjunktiv ne izjavljuje.', { a: 'El indicativo declara, el subjuntivo no declara.' }),
+    ],
+    xa: 'l0 d2',
+  },
+  8: {
+    i: 'How grammarians in Spain and the Americas have described the subjunctive: from Andrés Bello’s grammar for Americans (1847) to the Nueva gramática of the RAE and ASALE (2009). Words: la gramática descriptiva / normativa, la Academia, el uso. // Wie Grammatiker den Modus beschreiben. // Dilbilgiciler kipi nasıl açıklar. // Kako gramatičari opisuju način.',
+    r: 'norma hablante modo-verbal',
+    v: [
+      aj('normativo', 'normativa', 'prescriptive|normative // normativ // kuralcı|normatif // normativni', { id: 'normativo' }),
+      aj('descriptivo', 'descriptiva', 'descriptive // deskriptiv|beschreibend // betimleyici // deskriptivni|opisni', { id: 'descriptivo' }),
+    ],
+    s: [
+      s('Una gramática normativa dice cómo se debe hablar; una descriptiva, cómo se habla.', 'A prescriptive grammar says how one should speak; a descriptive one, how people speak. // Eine normative Grammatik sagt, wie man sprechen soll, eine deskriptive, wie man spricht. // Kuralcı bir dilbilgisi nasıl konuşulması gerektiğini, betimleyici olan nasıl konuşulduğunu söyler. // Normativna gramatika kaže kako treba govoriti, a deskriptivna kako se govori.', 'normativa'),
+      s('El enfoque descriptivo observa el uso real de los hablantes.', 'The descriptive approach observes how speakers actually use the language. // Der deskriptive Ansatz beobachtet den tatsächlichen Sprachgebrauch. // Betimleyici yaklaşım konuşanların gerçek kullanımını gözlemler. // Deskriptivni pristup posmatra stvarnu upotrebu jezika.', 'descriptivo'),
+    ],
+    rd: rd('Describing mood: two landmarks // Den Modus beschreiben: zwei Meilensteine // Kipi tanımlamak: iki dönüm noktası // Opisivanje načina: dvije prekretnice', 'culture',
+      'DECLARAR O NO DECLARAR\n\nEn 1847, el venezolano Andrés Bello publicó en Santiago de Chile su Gramática de la lengua castellana destinada al uso de los americanos. Bello no quería imponer el modelo de Madrid, sino describir un idioma compartido por muchos países y dar a los americanos una gramática propia. Su obra fue muy influyente y todavía hoy se cita en los estudios sobre el modo verbal.\n\nMás de siglo y medio después, en 2009, la Real Academia Española y la Asociación de Academias de la Lengua Española publicaron la Nueva gramática de la lengua española. Fue la primera gramática académica elaborada en colaboración por todas las academias, y presta atención a las variedades de España y de América.\n\nEntre ambas obras ha cambiado mucho la manera de explicar el subjuntivo. Las gramáticas antiguas lo asociaban sobre todo con el deseo y la duda. Hoy muchos lingüistas proponen una idea más general: el indicativo sirve para afirmar, mientras que el subjuntivo aparece cuando no se afirma el contenido, porque se desea, se niega, se valora o se presenta como conocido. Esta idea no resuelve todos los casos, pero ayuda a entender por qué decimos «el hecho de que sea así».',
+      null,
+      [
+        q('specific_information', '¿Para quién escribió Bello su gramática?', ['Para los hablantes de América.', 'Para los estudiantes de Madrid.', 'Para los traductores del latín.'], 0),
+        q('true_false', 'La Nueva gramática de 2009 fue elaborada solo por la Real Academia Española.', TF, 1),
+        q('main_idea', '¿Qué idea general sobre el subjuntivo proponen hoy muchos lingüistas?', ['Aparece cuando el hablante no afirma el contenido.', 'Solo expresa deseos.', 'Es un tiempo del pasado.'], 0),
+      ]),
+    x: [
+      C('mc_comprehension', '¿Por qué es importante la obra de Bello para el español de América?', ['Porque describió el idioma pensando en los americanos y no solo en el modelo de Madrid.', 'Porque prohibió el voseo.', 'Porque fue la primera gramática del latín.'], 0),
+      C('vocabulary_in_context', 'Un diccionario que solo registra cómo hablan las personas, sin juzgar, tiene un enfoque ___.', ['descriptivo', 'normativo', 'subjetivo'], 0),
+    ],
+    xa: 'o0 t1',
+  },
+  9: {
+    i: 'Writing: an essay paragraph with nuance. Take a position on a debate (for example, compulsory in-person attendance at university) and use el hecho de que, no es que … sino que, que at the start of a sentence and verbs with two meanings correctly. // Ein differenzierter Essayabsatz. // Nüanslı bir paragraf. // Nijansiran pasus.',
+    r: 'presencialidad el-hecho-de-que no-se-trata-de-que constatar cuestionable',
+    s: [
+      s('No se trata de elegir entre la clase y la pantalla, sino de combinarlas bien.', 'It’s not about choosing between the classroom and the screen but about combining them well. // Es geht nicht darum, zwischen Hörsaal und Bildschirm zu wählen, sondern beides gut zu verbinden. // Mesele sınıf ile ekran arasında seçim yapmak değil, ikisini iyi birleştirmek. // Ne radi se o izboru između učionice i ekrana, nego o tome da ih dobro kombinujemo.', 'No se trata de elegir'),
+    ],
+    x: [
+      W('essay', 'Write one well-structured argumentative paragraph (150–180 words) on the question “¿Debe ser obligatoria la asistencia a clase en la universidad?”. Include: a clear thesis, one fact (indicative) and one evaluation (subjunctive after el hecho de que or que at the start), one “No es que …, sino que …” and one verb with two meanings (decir, suponer, comprender …). // Schreibe einen argumentativen Absatz. // Tartışmacı bir paragraf yazın. // Napišite argumentativni pasus.', 150, 180, 'A mi juicio, la asistencia a clase no debería ser obligatoria, aunque sí muy recomendable. Constatamos cada año que los estudiantes que asisten con regularidad obtienen, en general, mejores resultados. Sin embargo, el hecho de que la asistencia ayude no implica que deba imponerse. Muchos estudiantes trabajan o cuidan de familiares, y que la universidad no tenga en cuenta su situación me parece injusto. No es que las clases sean innecesarias, sino que la obligación castiga precisamente a quienes tienen menos tiempo. Comprendo que algunos profesores teman quedarse con el aula vacía; sin embargo, una clase que aporta algo que no está en los apuntes atrae por sí misma. Por eso propongo que la asistencia sea voluntaria y que se ofrezcan tutorías y materiales en línea para quien no pueda acudir. Supongo que no todos estarán de acuerdo, pero creo que esta solución combina exigencia y justicia.', ['clear thesis // klare These // net tez // jasna teza', 'el hecho de que + subjunctive // el hecho de que + Subjunktiv // el hecho de que + dilek // el hecho de que + subjunktiv', 'no es que … sino que … // no es que … sino que … // no es que … sino que … // no es que … sino que …', 'a verb with two meanings used correctly // ein Verb mit zwei Bedeutungen // iki anlamlı bir fiil // glagol s dva značenja'], { rubric: ['grammar', 'coherence', 'structure', 'task'] }),
+      W('text_correction', 'Correct the four mood mistakes in this paragraph. // Korrigiere die vier Modusfehler. // Dört kip hatasını düzeltin. // Ispravite četiri greške u načinu.', 30, 90, 'El hecho de que la biblioteca abra hasta medianoche es una buena noticia. No es que antes no hubiera sitio, es que los horarios no coincidían con los de muchos estudiantes. La directora insiste en que se respete el silencio y comprendo que algunos lectores estén preocupados por el ruido.', ['el hecho de que + abra // el hecho de que + abra // el hecho de que + abra // el hecho de que + abra', 'no es que + hubiera // no es que + hubiera // no es que + hubiera // no es que + hubiera', 'insiste en que (request) + se respete // Bitte → Subj. // rica → dilek // molba → subj.', 'comprendo que (accept) + estén // akzeptieren → Subj. // kabul → dilek // prihvatanje → subj.'], { src: 'El hecho de que la biblioteca abre hasta medianoche es una buena noticia. No es que antes no había sitio, es que los horarios no coincidían con los de muchos estudiantes. La directora insiste en que se respeta el silencio y comprendo que algunos lectores están preocupados por el ruido.', rubric: ['grammar', 'spelling'] }),
+    ],
+    xa: 'o0',
+  },
+  10: {
+    i: 'Review: facts and evaluations; el hecho de que; no es que …, es que …; verbs with two meanings; que yo sepa. // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('No es que dude de ti, es que necesito comprobarlo yo misma.', 'It’s not that I doubt you, it’s that I need to check it myself. // Nicht, dass ich an dir zweifle, ich muss es nur selbst überprüfen. // Senden şüphe ettiğimden değil, kendim kontrol etmem gerekiyor. // Nije da sumnjam u tebe, nego moram to sama provjeriti.', 'No es que dude'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      C('tense_selection', 'El hecho de que nadie ___ (responder) al correo me hizo sospechar.', ['respondiera', 'respondió', 'responderá'], 0),
+      C('tense_selection', 'Mi jefe me dijo que ___ (tomarse, yo) el día libre, que lo necesitaba.', ['me tomara', 'me tomé', 'me tomo'], 0),
+      M('definition_matching', [['juicio de valor', 'opinión sobre si algo es bueno o malo'], ['aserción', 'afirmación que se presenta como verdadera'], ['que yo sepa', 'según lo que yo conozco'], ['tampoco es que', 'no es exactamente que (suaviza)']], { i: MT }),
+      I('translate_sentence', 'Translate: “It’s not that I don’t want to help, it’s that I don’t know how.” // Übersetze. // Çevirin. // Prevedite.', 'No es que no quiera ayudar, es que no sé cómo.|No es que no quiera ayudarte, es que no sé cómo.|No es que no quiera ayudar, sino que no sé cómo.'),
+    ],
+    xa: 'd0 o0 l0',
+  },
+};

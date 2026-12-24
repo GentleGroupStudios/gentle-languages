@@ -1,0 +1,257 @@
+{
+  "id": "es-b2-c07-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to three voice messages left for Clara (fictional). Then report them to someone else: Héctor dijo que …, Ramón quería que …, Su madre le pidió que … Words: el audio (voice note, colloquial), devolver la llamada. Revise: el mensaje de voz.",
+    "de": "Hör drei Sprachnachrichten und gib sie wieder.",
+    "tr": "Üç sesli mesajı dinleyip aktarın.",
+    "bs": "Slušajte tri glasovne poruke i prenesite ih."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-llamada-perdida",
+      "t": "llamada perdida",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "llamadas perdidas",
+      "translations": {
+        "en": [
+          "missed call"
+        ],
+        "de": [
+          "der verpasste Anruf",
+          "verpasste Anruf"
+        ],
+        "tr": [
+          "cevapsız arama"
+        ],
+        "bs": [
+          "propušteni poziv"
+        ]
+      }
+    },
+    {
+      "id": "es-v-audio",
+      "t": "audio",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los audios",
+      "translations": {
+        "en": [
+          "voice note",
+          "audio message"
+        ],
+        "de": [
+          "die Sprachnachricht",
+          "Sprachnachricht"
+        ],
+        "tr": [
+          "sesli mesaj"
+        ],
+        "bs": [
+          "glasovna poruka"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Colloquial: mandar un audio.",
+        "de": "Umgangssprachlich.",
+        "tr": "Konuşma dili.",
+        "bs": "Razgovorno."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-mensaje-de-voz",
+    "es-v-buzon-de-voz",
+    "es-v-devolver-la-llamada",
+    "es-v-dejar-un-recado"
+  ],
+  "sentences": [
+    {
+      "t": "Te he mandado un audio porque no podía escribir.",
+      "translations": {
+        "en": [
+          "I’ve sent you a voice note because I couldn’t type.",
+          "I've sent you a voice note because I couldn't type."
+        ],
+        "de": [
+          "Ich habe dir eine Sprachnachricht geschickt, weil ich nicht schreiben konnte."
+        ],
+        "tr": [
+          "Yazamadığım için sana sesli mesaj gönderdim."
+        ],
+        "bs": [
+          "Poslao sam ti glasovnu poruku jer nisam mogao pisati."
+        ]
+      },
+      "focus": "audio",
+      "register": "informal"
+    },
+    {
+      "t": "Al salir de la reunión vi cinco llamadas perdidas del cliente.",
+      "translations": {
+        "en": [
+          "When I came out of the meeting I saw five missed calls from the client."
+        ],
+        "de": [
+          "Als ich aus der Sitzung kam, sah ich fünf verpasste Anrufe des Kunden."
+        ],
+        "tr": [
+          "Toplantıdan çıkınca müşteriden beş cevapsız arama gördüm."
+        ],
+        "bs": [
+          "Kad sam izašao sa sastanka, vidio sam pet propuštenih poziva od klijenta."
+        ]
+      },
+      "focus": "llamadas perdidas"
+    },
+    {
+      "t": "Dígale, por favor, que me devuelva la llamada.",
+      "translations": {
+        "en": [
+          "Please tell him to call me back."
+        ],
+        "de": [
+          "Sagen Sie ihm bitte, dass er mich zurückrufen soll."
+        ],
+        "tr": [
+          "Lütfen ona beni geri aramasını söyleyin."
+        ],
+        "bs": [
+          "Recite mu, molim Vas, da me nazove."
+        ]
+      },
+      "focus": "devuelva la llamada",
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "¿Por qué no puede ir Héctor a la reunión?",
+      "options": [
+        "Porque tiene que llevar a su madre al médico.",
+        "Porque está enfermo.",
+        "Porque está de vacaciones."
+      ],
+      "correct": 0,
+      "audioText": "Mensaje uno. ¡Hola, Clara! Soy Héctor. Oye, que mañana no puedo ir a la reunión de las diez porque tengo que llevar a mi madre al médico. ¿Puedes decirle a Ramón que le mandaré el informe esta tarde? Gracias, ¡te debo una!"
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "¿Qué quiere el cliente, según Ramón?",
+      "options": [
+        "Que retrasen la entrega una semana.",
+        "Que bajen el presupuesto.",
+        "Que cancelen el proyecto."
+      ],
+      "correct": 0,
+      "audioText": "Mensaje dos. Clara, soy Ramón. He hablado con el cliente y ha aceptado el presupuesto, pero quiere que retrasemos la entrega una semana. No le he dicho nada todavía al equipo. Mañana lo hablamos en la reunión. Ah, y no te olvides de traer el portátil."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": "¿Qué le pide su madre a Clara?",
+      "options": [
+        "Que la llame cuando salga del trabajo.",
+        "Que vaya a Valencia.",
+        "Que llame a su primo."
+      ],
+      "correct": 0,
+      "audioText": "Mensaje tres. Hola, cariño, soy mamá. Que ya he llegado a Valencia y que hace un calor tremendo. Tu tía te manda besos. Llámame cuando salgas del trabajo, que te tengo que contar una cosa de tu primo. Nada grave, ¿eh? Un beso."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Report Héctor’s message: Héctor dijo que al día siguiente no …",
+        "de": "Gib Héctors Nachricht wieder.",
+        "tr": "Héctor’un mesajını aktarın.",
+        "bs": "Prenesite Héctorovu poruku."
+      },
+      "answers": [
+        "Héctor dijo que al día siguiente no podía ir a la reunión.",
+        "no podía ir a la reunión",
+        "Héctor dijo que al día siguiente no podría ir a la reunión.",
+        "no podría ir a la reunión"
+      ],
+      "audioText": "Mensaje uno. ¡Hola, Clara! Soy Héctor. Oye, que mañana no puedo ir a la reunión de las diez porque tengo que llevar a mi madre al médico. ¿Puedes decirle a Ramón que le mandaré el informe esta tarde? Gracias, ¡te debo una!"
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Clara is at the meeting. Write the three messages as a short note in reported speech (60–90 words): Héctor dijo que … / Ramón me contó que … y me pidió que … / Mi madre me dijo que …",
+        "de": "Fasse die Nachrichten in indirekter Rede zusammen.",
+        "tr": "Mesajları dolaylı anlatımla özetleyin.",
+        "bs": "Sažmite poruke u indirektnom govoru."
+      },
+      "minWords": 60,
+      "maxWords": 90,
+      "rubric": [
+        "task",
+        "grammar",
+        "clarity"
+      ],
+      "modelAnswer": "Héctor dijo que hoy no podía venir a la reunión porque tenía que llevar a su madre al médico, y pidió que le dijera a Ramón que le mandaría el informe por la tarde. Ramón me contó que había hablado con el cliente, que había aceptado el presupuesto, pero que quería que retrasáramos la entrega una semana. Me pidió que trajera el portátil. Mi madre me dijo que ya había llegado a Valencia y que la llamara al salir del trabajo.",
+      "checklist": [
+        {
+          "en": "three messages",
+          "de": "drei Nachrichten",
+          "tr": "üç mesaj",
+          "bs": "tri poruke"
+        },
+        {
+          "en": "tense changes",
+          "de": "Zeitverschiebung",
+          "tr": "zaman değişimi",
+          "bs": "promjena vremena"
+        }
+      ]
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "Te he mandado un audio porque no podía escribir."
+      ],
+      "audioText": "Te he mandado un audio porque no podía escribir."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Al salir de la reunión vi cinco llamadas perdidas del cliente."
+      ],
+      "audioText": "Al salir de la reunión vi cinco llamadas perdidas del cliente."
+    }
+  ]
+}

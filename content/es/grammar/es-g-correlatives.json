@@ -1,0 +1,159 @@
+{
+  "id": "es-g-correlatives",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "connectors",
+  "title": {
+    "en": "Correlative structures",
+    "de": "Korrelative Strukturen",
+    "tr": "Bağlantılı yapılar",
+    "bs": "Korelativne strukture"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Correlatives link two parts of a sentence with paired words. Proportion: cuanto más / menos …, (tanto) más / menos …: Cuanto más leo, más dudo; Cuanto mayor es la demanda, más suben los precios. With nouns, cuanto agrees: Cuantas más personas vengan, mejor. With a future meaning, the first part takes the subjunctive: Cuanto antes lo hagas, mejor. Progression: a medida que / conforme + verb: A medida que avanzaba, el camino se estrechaba. Addition: no solo … sino (que) también …: No solo es caro, sino que también es lento (sino que before a verb). Equality: tanto … como …: Tanto los alumnos como los profesores… (plural verb). Alternatives: bien … bien … / ya … ya … (formal), ora … ora … (literary), ni … ni … Consequence: tan / tanto … que …: Hablaba tan rápido que nadie lo entendía.",
+    "de": "Proportion: cuanto más …, más … (Subj. bei Zukunft); a medida que; no solo … sino (que) también; tanto … como (Plural); bien … bien; ni … ni; tan … que.",
+    "tr": "Orantı: cuanto más…, más… (gelecekte dilek); a medida que; no solo… sino (que) también; tanto… como (çoğul); bien… bien; ni… ni; tan… que.",
+    "bs": "Proporcija: cuanto más…, más… (subj. za budućnost); a medida que; no solo… sino (que) también; tanto… como (množina); bien… bien; ni… ni; tan… que."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "The more …, the more …",
+        "de": "Je mehr …, desto …",
+        "tr": "Ne kadar …, o kadar …",
+        "bs": "Što više …, to više …"
+      },
+      "body": {
+        "en": "Cuanto más practicas, mejor hablas. Cuantas más horas, más cansancio.",
+        "de": "Proportion.",
+        "tr": "Orantı.",
+        "bs": "Proporcija."
+      },
+      "examples": [
+        {
+          "t": "Cuanto antes empecemos, antes terminaremos.",
+          "translations": {
+            "en": "The sooner we start, the sooner we’ll finish.",
+            "de": "Je früher wir anfangen, desto früher sind wir fertig.",
+            "tr": "Ne kadar erken başlarsak o kadar erken biteririz.",
+            "bs": "Što prije počnemo, prije ćemo završiti."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Not only … but also …",
+        "de": "Nicht nur …, sondern auch …",
+        "tr": "Sadece … değil, … da",
+        "bs": "Ne samo …, nego i …"
+      },
+      "body": {
+        "en": "No solo + X + sino también + Y; before a verb: sino que también.",
+        "de": "Vor Verb sino que.",
+        "tr": "Fiilden önce sino que.",
+        "bs": "Ispred glagola sino que."
+      },
+      "examples": [
+        {
+          "t": "No solo redujo el ruido, sino que también mejoró la convivencia.",
+          "translations": {
+            "en": "It not only reduced noise but also improved relations between neighbours.",
+            "de": "Es verringerte nicht nur den Lärm, sondern verbesserte auch das Zusammenleben.",
+            "tr": "Sadece gürültüyü azaltmakla kalmadı, birlikte yaşamı da iyileştirdi.",
+            "bs": "Ne samo da je smanjilo buku, nego je i poboljšalo suživot."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Cuanto más estudias, lo más aprendes.",
+      "right": "Cuanto más estudias, más aprendes.",
+      "explanation": {
+        "en": "No article in the second part.",
+        "de": "Kein Artikel.",
+        "tr": "Tanımlık yok.",
+        "bs": "Bez člana."
+      }
+    },
+    {
+      "wrong": "No solo es caro, sino también es lento.",
+      "right": "No solo es caro, sino que también es lento.",
+      "explanation": {
+        "en": "Before a conjugated verb: sino que.",
+        "de": "Vor Verb: sino que.",
+        "tr": "Fiilden önce: sino que.",
+        "bs": "Ispred glagola: sino que."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ más lo pienso, ___ claro lo veo.",
+      "translation": {
+        "en": "The more I think about it, the more clearly I see it.",
+        "de": "Je mehr ich darüber nachdenke, desto klarer sehe ich es.",
+        "tr": "Ne kadar düşünürsem o kadar net görüyorum.",
+        "bs": "Što više razmišljam, to jasnije vidim."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "Cuanto"
+          ],
+          "options": [
+            "Cuanto",
+            "Tanto",
+            "Mientras"
+          ]
+        },
+        {
+          "answers": [
+            "más"
+          ],
+          "options": [
+            "más",
+            "lo más",
+            "mucho"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Cuanto más ___ (practicar, tú) el próximo mes, más seguro te sentirás en el examen.",
+      "options": [
+        "practiques",
+        "practicas",
+        "practicarás"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with “no solo … sino que también”: “El plan ahorra dinero. Además, reduce emisiones.” → …",
+        "de": "Verbinden.",
+        "tr": "Birleştirin.",
+        "bs": "Spojite."
+      },
+      "answers": [
+        "El plan no solo ahorra dinero, sino que también reduce emisiones.",
+        "No solo ahorra dinero el plan, sino que también reduce emisiones."
+      ]
+    }
+  ],
+  "related": [
+    "es-g-comparatives",
+    "es-g-comparisons-b1",
+    "es-g-consecutive-clauses",
+    "es-g-rhetorical-devices"
+  ]
+}

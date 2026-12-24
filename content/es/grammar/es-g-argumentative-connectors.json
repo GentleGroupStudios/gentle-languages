@@ -1,0 +1,184 @@
+{
+  "id": "es-g-argumentative-connectors",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "connectors",
+  "title": {
+    "en": "Argumentative connectors",
+    "de": "Argumentative Konnektoren",
+    "tr": "Tartışma bağlaçları",
+    "bs": "Argumentativni veznici"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Connectors guide the reader through an argument. Ordering: en primer lugar, en segundo lugar, por un lado… por otro, por último. Adding: además, asimismo (formal), es más (what is more), incluso. Contrasting: sin embargo, no obstante (formal), ahora bien (introduces an important objection), en cambio, por el contrario. Conceding: es cierto que… pero, si bien, aun así, con todo. Giving opinion: a mi juicio, desde mi punto de vista, a mi modo de ver. Concluding: en definitiva, en conclusión, en suma, por todo ello. Agreement with nuance: estoy de acuerdo hasta cierto punto; no estoy de acuerdo en que + subjunctive. Vary connectors and match them to the register.",
+    "de": "Ordnen, Hinzufügen, Gegensatz, Zugeständnis, Meinung, Schluss; Register beachten.",
+    "tr": "Sıralama, ekleme, karşıtlık, kabul, görüş, sonuç; üsluba dikkat.",
+    "bs": "Redoslijed, dodavanje, suprotnost, dopuštanje, mišljenje, zaključak; paziti na registar."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Ahora bien",
+        "de": "Ahora bien",
+        "tr": "Ahora bien",
+        "bs": "Ahora bien"
+      },
+      "body": {
+        "en": "Accepts what was said and introduces a strong objection: La idea es buena. Ahora bien, ¿quién la paga?",
+        "de": "Starker Einwand.",
+        "tr": "Güçlü itiraz.",
+        "bs": "Snažan prigovor."
+      },
+      "examples": [
+        {
+          "t": "El plan parece razonable. Ahora bien, no tiene financiación.",
+          "translations": {
+            "en": "The plan seems reasonable. Mind you, it has no funding.",
+            "de": "Der Plan scheint vernünftig. Allerdings fehlt die Finanzierung.",
+            "tr": "Plan makul görünüyor. Ancak finansmanı yok.",
+            "bs": "Plan djeluje razumno. Međutim, nema finansiranja."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Es más",
+        "de": "Es más",
+        "tr": "Es más",
+        "bs": "Es más"
+      },
+      "body": {
+        "en": "Adds a stronger argument: No me parece caro. Es más, creo que es barato.",
+        "de": "Steigerung.",
+        "tr": "Güçlendirme.",
+        "bs": "Pojačanje."
+      },
+      "examples": [
+        {
+          "t": "No estoy cansado. Es más, podría seguir toda la noche.",
+          "translations": {
+            "en": "I’m not tired. In fact, I could go on all night.",
+            "de": "Ich bin nicht müde. Ich könnte sogar die ganze Nacht weitermachen.",
+            "tr": "Yorgun değilim. Hatta bütün gece devam edebilirim.",
+            "bs": "Nisam umoran. Štaviše, mogao bih nastaviti cijelu noć."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "En conclusión, por un lado…",
+      "right": "Por un lado…; por otro… En conclusión, …",
+      "explanation": {
+        "en": "Conclusion markers go at the end.",
+        "de": "Schlussmarker ans Ende.",
+        "tr": "Sonuç bağlaçları sonda.",
+        "bs": "Zaključni markeri na kraju."
+      }
+    },
+    {
+      "wrong": "No estoy de acuerdo en que es obligatorio.",
+      "right": "No estoy de acuerdo en que sea obligatorio.",
+      "explanation": {
+        "en": "Rejecting → subjunctive.",
+        "de": "Ablehnung → Subjunktiv.",
+        "tr": "Reddetme → dilek kipi.",
+        "bs": "Odbijanje → subjunktiv."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "adding",
+            "de": "hinzufügen",
+            "tr": "ekleme",
+            "bs": "dodavanje"
+          },
+          "items": [
+            "además",
+            "asimismo",
+            "es más"
+          ]
+        },
+        {
+          "label": {
+            "en": "contrast",
+            "de": "Gegensatz",
+            "tr": "karşıtlık",
+            "bs": "suprotnost"
+          },
+          "items": [
+            "sin embargo",
+            "ahora bien",
+            "en cambio"
+          ]
+        },
+        {
+          "label": {
+            "en": "conclusion",
+            "de": "Schluss",
+            "tr": "sonuç",
+            "bs": "zaključak"
+          },
+          "items": [
+            "en definitiva",
+            "en suma",
+            "por todo ello"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Order the paragraph.",
+        "de": "Ordne den Absatz.",
+        "tr": "Paragrafı sıralayın.",
+        "bs": "Poredajte pasus."
+      },
+      "items": [
+        "En primer lugar, la medida reduce el tráfico.",
+        "Además, mejora la calidad del aire.",
+        "Ahora bien, perjudica a algunos comercios.",
+        "En definitiva, sus ventajas parecen mayores que sus inconvenientes."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Which connector introduces a strong objection?",
+        "de": "Welcher Konnektor leitet einen starken Einwand ein?",
+        "tr": "Hangisi güçlü bir itiraz getirir?",
+        "bs": "Koji veznik uvodi snažan prigovor?"
+      },
+      "options": [
+        "ahora bien",
+        "asimismo",
+        "en primer lugar"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-connectors-contrast",
+    "es-g-concessive-other",
+    "es-g-discourse-markers"
+  ]
+}

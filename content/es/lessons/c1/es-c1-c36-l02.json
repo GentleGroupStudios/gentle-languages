@@ -1,0 +1,409 @@
+{
+  "id": "es-c1-c36-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Reference and ellipsis (referencia y elipsis): avoid repeating nouns with pronouns, demonstratives (este/aquel: this one/the former), este último (the latter), dicho/dicha (the said, formal), el citado/el mencionado (the aforementioned), ambos (both), sendos (one each), synonyms and hypernyms, and ellipsis (omitting what is understood). Words: el antecedente, la elipsis. Revise: dicho, este último, susodicho, la anáfora, omitir.",
+    "de": "Verweis und Ellipse.",
+    "tr": "Gönderim ve eksilti.",
+    "bs": "Referenca i elipsa."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-citado",
+      "t": "citado",
+      "pos": "adjective",
+      "forms": {
+        "f": "citada"
+      },
+      "translations": {
+        "en": [
+          "aforementioned",
+          "cited"
+        ],
+        "de": [
+          "genannt",
+          "zitiert"
+        ],
+        "tr": [
+          "adı geçen"
+        ],
+        "bs": [
+          "navedeni"
+        ]
+      }
+    },
+    {
+      "id": "es-v-mencionado",
+      "t": "mencionado",
+      "pos": "adjective",
+      "forms": {
+        "f": "mencionada"
+      },
+      "translations": {
+        "en": [
+          "mentioned",
+          "aforementioned"
+        ],
+        "de": [
+          "erwähnt"
+        ],
+        "tr": [
+          "söz konusu",
+          "anılan"
+        ],
+        "bs": [
+          "spomenuti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ambos",
+      "t": "ambos",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "both"
+        ],
+        "de": [
+          "beide"
+        ],
+        "tr": [
+          "her ikisi"
+        ],
+        "bs": [
+          "oba"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sendos",
+      "t": "sendos",
+      "pos": "adjective",
+      "forms": {
+        "f": "sendas"
+      },
+      "translations": {
+        "en": [
+          "one each (formal)"
+        ],
+        "de": [
+          "je ein"
+        ],
+        "tr": [
+          "birer"
+        ],
+        "bs": [
+          "po jedan"
+        ]
+      }
+    },
+    {
+      "id": "es-v-antecedente",
+      "t": "antecedente",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los antecedentes",
+      "translations": {
+        "en": [
+          "antecedent (grammar)",
+          "precedent"
+        ],
+        "de": [
+          "das Bezugswort",
+          "Bezugswort",
+          "der Präzedenzfall",
+          "Präzedenzfall"
+        ],
+        "tr": [
+          "öncül (dilbilgisi)",
+          "emsal"
+        ],
+        "bs": [
+          "antecedent",
+          "presedan"
+        ]
+      }
+    },
+    {
+      "id": "es-v-elipsis",
+      "t": "elipsis",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las elipsis",
+      "translations": {
+        "en": [
+          "ellipsis (grammar)"
+        ],
+        "de": [
+          "die Ellipse",
+          "Ellipse"
+        ],
+        "tr": [
+          "eksilti"
+        ],
+        "bs": [
+          "elipsa"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-dicho-adj",
+    "es-v-este-ultimo",
+    "es-v-susodicho",
+    "es-v-anafora",
+    "es-v-omitir"
+  ],
+  "sentences": [
+    {
+      "t": "El citado informe no incluye datos de este año.",
+      "translations": {
+        "en": [
+          "The aforementioned report does not include data for this year.",
+          "The aforementioned report doesn't include data for this year."
+        ],
+        "de": [
+          "Der genannte Bericht enthält keine Daten aus diesem Jahr."
+        ],
+        "tr": [
+          "Adı geçen rapor bu yılın verilerini içermiyor."
+        ],
+        "bs": [
+          "Navedeni izvještaj ne sadrži podatke za ovu godinu."
+        ]
+      },
+      "focus": "citado"
+    },
+    {
+      "t": "La mencionada ley entrará en vigor el próximo mes.",
+      "translations": {
+        "en": [
+          "The aforementioned law will come into force next month."
+        ],
+        "de": [
+          "Das erwähnte Gesetz tritt nächsten Monat in Kraft."
+        ],
+        "tr": [
+          "Söz konusu yasa gelecek ay yürürlüğe girecek."
+        ],
+        "bs": [
+          "Spomenuti zakon stupa na snagu sljedećeg mjeseca."
+        ]
+      },
+      "focus": "mencionada"
+    },
+    {
+      "t": "Hablé con Pilar y con Tomás; ambos estaban de acuerdo.",
+      "translations": {
+        "en": [
+          "I spoke with Pilar and Tomás; both agreed."
+        ],
+        "de": [
+          "Ich sprach mit Pilar und Tomás; beide waren einverstanden."
+        ],
+        "tr": [
+          "Pilar ve Tomás’la konuştum; ikisi de hemfikirdi.",
+          "Pilar ve Tomás'la konuştum; ikisi de hemfikirdi."
+        ],
+        "bs": [
+          "Razgovarao sam s Pilar i Tomásom; oboje su se složili."
+        ]
+      },
+      "focus": "ambos"
+    },
+    {
+      "t": "Los dos ministros pronunciaron sendos discursos.",
+      "translations": {
+        "en": [
+          "The two ministers each gave a speech."
+        ],
+        "de": [
+          "Die beiden Minister hielten je eine Rede."
+        ],
+        "tr": [
+          "İki bakan birer konuşma yaptı."
+        ],
+        "bs": [
+          "Dva ministra održala su po jedan govor."
+        ]
+      },
+      "focus": "sendos"
+    },
+    {
+      "t": "El pronombre debe tener un antecedente claro.",
+      "translations": {
+        "en": [
+          "The pronoun must have a clear antecedent."
+        ],
+        "de": [
+          "Das Pronomen braucht ein klares Bezugswort."
+        ],
+        "tr": [
+          "Zamirin açık bir öncülü olmalı."
+        ],
+        "bs": [
+          "Zamjenica mora imati jasan antecedent."
+        ]
+      },
+      "focus": "antecedente"
+    },
+    {
+      "t": "En «Yo pedí pescado y ella, carne», hay una elipsis del verbo.",
+      "translations": {
+        "en": [
+          "In “I ordered fish and she, meat” there is an ellipsis of the verb.",
+          "In “I ordered fish and she, meat” there's an ellipsis of the verb."
+        ],
+        "de": [
+          "In „Ich bestellte Fisch und sie Fleisch“ ist das Verb ausgelassen."
+        ],
+        "tr": [
+          "«Ben balık ısmarladım, o da et» cümlesinde fiil eksiltisi var."
+        ],
+        "bs": [
+          "U «Ja sam naručio ribu, a ona meso» izostavljen je glagol."
+        ]
+      },
+      "focus": "elipsis"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-ellipsis-cohesion",
+    "summary": {
+      "en": "Cohesion devices: (1) Pronouns and clitics (lo, la, le, se lo) with a clear antecedent; avoid ambiguity (Ana habló con Marta cuando llegó → ¿quién llegó?). (2) Demonstratives: este (the last mentioned, the latter) / aquel (the first mentioned, the former): Visité Lisboa y Oporto; esta me pareció más tranquila. Formal alternatives: este último, el primero. (3) Formal anaphoric adjectives: dicho/a (dicha propuesta), el citado, el mencionado, el referido, el susodicho (humorous or old-fashioned). (4) Lexical cohesion: synonyms (la vivienda → el inmueble), hypernyms (el perro → el animal), nominalisations (Los precios subieron. Esta subida…). (5) Ellipsis: omitting repeated verbs or nouns: Unos prefieren el campo; otros, la playa (comma marks the missing verb). Lo + adjective/verb as pro-form: Parece fácil, pero no lo es. (6) Ambos/ambas (both) and sendos/sendas (one each, formal). Overusing dicho and el mismo/la misma as a pronoun (*Se presentó el informe y se aprobó el mismo) is considered poor style; prefer a pronoun or a full noun.",
+      "de": "Kohäsionsmittel.",
+      "tr": "Bağdaşıklık araçları.",
+      "bs": "Sredstva kohezije."
+    },
+    "examples": [
+      {
+        "t": "Unos votaron a favor; otros, en contra.",
+        "translations": {
+          "en": "Some voted in favour; others, against.",
+          "de": "Einige stimmten dafür, andere dagegen.",
+          "tr": "Kimileri lehte oy verdi, kimileri aleyhte.",
+          "bs": "Jedni su glasali za, drugi protiv."
+        }
+      },
+      {
+        "t": "Parece una decisión sencilla, pero no lo es.",
+        "translations": {
+          "en": "It seems a simple decision, but it isn’t.",
+          "de": "Es scheint eine einfache Entscheidung, ist es aber nicht.",
+          "tr": "Basit bir karar gibi görünüyor ama değil.",
+          "bs": "Izgleda kao jednostavna odluka, ali nije."
+        }
+      },
+      {
+        "t": "Los precios subieron un mes tras otro. Esta subida afectó sobre todo a los alquileres.",
+        "translations": {
+          "en": "Prices went up month after month. This rise affected rents above all.",
+          "de": "Die Preise stiegen Monat für Monat. Dieser Anstieg betraf vor allem die Mieten.",
+          "tr": "Fiyatlar ay be ay arttı. Bu artış özellikle kiraları etkiledi.",
+          "bs": "Cijene su rasle iz mjeseca u mjesec. Ovaj rast je najviše pogodio kirije."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "«Visité Toledo y Segovia; aquella me pareció más grande». ¿A qué ciudad se refiere «aquella»?",
+      "options": [
+        "A Toledo, la primera mencionada.",
+        "A Segovia, la última mencionada.",
+        "A ninguna."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Avoid repetition with ellipsis: “Mi hermano estudia Medicina y mi hermana estudia Derecho.”",
+        "de": "Wiederholung vermeiden.",
+        "tr": "Tekrardan kaçının.",
+        "bs": "Izbjegnite ponavljanje."
+      },
+      "answers": [
+        "Mi hermano estudia Medicina y mi hermana, Derecho."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence has the best style?",
+        "de": "Welcher Satz hat den besten Stil?",
+        "tr": "Hangisinin üslubu en iyi?",
+        "bs": "Koja rečenica ima najbolji stil?"
+      },
+      "options": [
+        "Se presentó el informe y se aprobó por unanimidad.",
+        "Se presentó el informe y se aprobó el mismo por unanimidad.",
+        "Se presentó el informe y se aprobó dicho informe mismo por unanimidad."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Los dos equipos presentaron ___ propuestas, una cada uno.",
+      "translation": {
+        "en": "The two teams each presented a proposal.",
+        "de": "Die beiden Teams legten je einen Vorschlag vor.",
+        "tr": "İki ekip birer öneri sundu.",
+        "bs": "Dva tima su predstavila po jedan prijedlog."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "sendas"
+          ],
+          "options": [
+            "sendas",
+            "ambas",
+            "dichas"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The aforementioned report does not include data for this year.”",
+        "de": "Ordne: „Der genannte Bericht enthält keine Daten aus diesem Jahr.“",
+        "tr": "Sıralayın: “Adı geçen rapor bu yılın verilerini içermiyor.”",
+        "bs": "Poredajte: „Navedeni izvještaj ne sadrži podatke za ovu godinu.“"
+      },
+      "items": [
+        "El",
+        "citado",
+        "informe",
+        "no",
+        "incluye",
+        "datos",
+        "de",
+        "este",
+        "año."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “I spoke with Pilar and Tomás; both agreed.”",
+        "de": "Übersetze ins Spanische: „Ich sprach mit Pilar und Tomás; beide waren einverstanden.“",
+        "tr": "İspanyolcaya çevirin: “Pilar ve Tomás’la konuştum; ikisi de hemfikirdi.”",
+        "bs": "Prevedite na španski: „Razgovarao sam s Pilar i Tomásom; oboje su se složili.“"
+      },
+      "answers": [
+        "Hablé con Pilar y con Tomás; ambos estaban de acuerdo."
+      ]
+    }
+  ]
+}

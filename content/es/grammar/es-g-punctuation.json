@@ -1,0 +1,145 @@
+{
+  "id": "es-g-punctuation",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "communication",
+  "title": {
+    "en": "Punctuation in formal texts",
+    "de": "Zeichensetzung in formellen Texten",
+    "tr": "Resmî metinlerde noktalama",
+    "bs": "Interpunkcija u formalnim tekstovima"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Spanish punctuation has a few rules that differ from English or German. Questions and exclamations open and close: ¿…? ¡…! Never put a comma between subject and verb (*Los alumnos que llegaron tarde, no pudieron entrar). Connectors such as sin embargo, no obstante, es decir, por tanto are set off by commas (…; sin embargo, …). The colon introduces greetings in letters (Estimada señora:), lists, quotations and explanations. Quotation marks: Spanish prefers « » in careful texts, then “ ”. Numbers: in Spain the decimal separator is the comma (3,5) and thousands are written with a space or no separator (10 000), although usage varies in America.",
+    "de": "Fragen und Ausrufe mit ¿ ¡ am Anfang; kein Komma zwischen Subjekt und Verb; Konnektoren in Kommas; Doppelpunkt nach der Anrede; Anführungszeichen « »; Dezimalkomma in Spanien.",
+    "tr": "Soru ve ünlemler ¿ ¡ ile açılır; özne ile fiil arasına virgül konmaz; bağlaçlar virgülle ayrılır; hitaptan sonra iki nokta; « » tırnak; İspanya’da ondalık virgül.",
+    "bs": "Pitanja i uzvici počinju sa ¿ ¡; nema zareza između subjekta i glagola; veznici se odvajaju zarezima; dvotačka poslije oslovljavanja; navodnici « »; decimalni zarez u Španiji."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Commas with connectors",
+        "de": "Kommas bei Konnektoren",
+        "tr": "Bağlaçlarda virgül",
+        "bs": "Zarezi uz veznike"
+      },
+      "body": {
+        "en": "Sin embargo, no obstante, es decir, por consiguiente… go between commas, or after a semicolon.",
+        "de": "Konnektoren in Kommas.",
+        "tr": "Bağlaçlar virgüller arasında.",
+        "bs": "Veznici između zareza."
+      },
+      "examples": [
+        {
+          "t": "El plan es bueno; sin embargo, es caro.",
+          "translations": {
+            "en": "The plan is good; however, it is expensive.",
+            "de": "Der Plan ist gut; er ist jedoch teuer.",
+            "tr": "Plan iyi; ancak pahalı.",
+            "bs": "Plan je dobar; međutim, skup je."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No comma between subject and verb",
+        "de": "Kein Komma zwischen Subjekt und Verb",
+        "tr": "Özne ile fiil arasında virgül yok",
+        "bs": "Bez zareza između subjekta i glagola"
+      },
+      "body": {
+        "en": "Even with a long subject: Los estudiantes que no hayan entregado el trabajo deberán hablar con el profesor.",
+        "de": "Auch bei langem Subjekt.",
+        "tr": "Uzun öznede bile.",
+        "bs": "Čak i kod dugog subjekta."
+      },
+      "examples": [
+        {
+          "t": "Las personas interesadas en el curso deben inscribirse antes del lunes.",
+          "translations": {
+            "en": "People interested in the course must register before Monday.",
+            "de": "Interessierte müssen sich vor Montag anmelden.",
+            "tr": "Kursla ilgilenenler pazartesiden önce kaydolmalı.",
+            "bs": "Zainteresovani za kurs moraju se prijaviti prije ponedjeljka."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Los vecinos del tercero, se quejaron del ruido.",
+      "right": "Los vecinos del tercero se quejaron del ruido.",
+      "explanation": {
+        "en": "No comma between subject and verb.",
+        "de": "Kein Komma zwischen Subjekt und Verb.",
+        "tr": "Özne ile fiil arasında virgül olmaz.",
+        "bs": "Nema zareza između subjekta i glagola."
+      }
+    },
+    {
+      "wrong": "Como estás?",
+      "right": "¿Cómo estás?",
+      "explanation": {
+        "en": "Questions need the opening mark ¿ (and the accent on cómo).",
+        "de": "Fragen brauchen ¿.",
+        "tr": "Sorular ¿ ile açılır.",
+        "bs": "Pitanja trebaju ¿."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correctly punctuated?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Koja je ispravna?"
+      },
+      "options": [
+        "El informe es largo; no obstante, se lee bien.",
+        "El informe es largo no obstante, se lee bien.",
+        "El informe, es largo; no obstante se lee bien."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the punctuation: “Estimado señor López, le escribo porque necesito información.”",
+        "de": "Korrigiere.",
+        "tr": "Düzeltin.",
+        "bs": "Ispravite."
+      },
+      "answers": [
+        "Estimado señor López: Le escribo porque necesito información.",
+        "Estimado señor López: le escribo porque necesito información."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Welcher ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Koji je tačan?"
+      },
+      "options": [
+        "¿Vienes mañana?",
+        "Vienes mañana?",
+        "¿Vienes mañana"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-formal-writing",
+    "es-g-discourse-markers"
+  ]
+}

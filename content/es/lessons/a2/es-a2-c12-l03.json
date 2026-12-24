@@ -1,0 +1,413 @@
+{
+  "id": "es-a2-c12-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Time expressions: hace + time = ago (Llegué hace dos años); desde hace + time = for (Vivo aquí desde hace dos años); desde + date = since (desde 2020); llevar + time = to have been (Llevo dos años aquí). ¿Cuánto tiempo hace que …?",
+    "de": "Zeitangaben: hace + Zeit = vor; desde hace + Zeit = seit; desde + Datum = seit; llevar + Zeit. ¿Cuánto tiempo hace que …?",
+    "tr": "Zaman ifadeleri: hace + süre = önce; desde hace + süre = -den beri (süre); desde + tarih = -den beri; llevar + süre. ¿Cuánto tiempo hace que …?",
+    "bs": "Vremenski izrazi: hace + vrijeme = prije; desde hace + vrijeme = već (koliko dugo); desde + datum = od; llevar + vrijeme. ¿Cuánto tiempo hace que …?"
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-hace-ago",
+      "t": "hace (+ tiempo)",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "ago"
+        ],
+        "de": [
+          "vor (zeitlich)"
+        ],
+        "tr": [
+          "önce"
+        ],
+        "bs": [
+          "prije"
+        ]
+      },
+      "example": {
+        "t": "hace tres días",
+        "translations": {
+          "en": "three days ago",
+          "de": "vor drei Tagen",
+          "tr": "üç gün önce",
+          "bs": "prije tri dana"
+        }
+      }
+    },
+    {
+      "id": "es-v-desde-hace",
+      "t": "desde hace",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "for (a period up to now)"
+        ],
+        "de": [
+          "seit (Zeitraum)"
+        ],
+        "tr": [
+          "-den beri (süre)"
+        ],
+        "bs": [
+          "već (otkad)"
+        ]
+      },
+      "example": {
+        "t": "desde hace un mes",
+        "translations": {
+          "en": "for a month (until now)",
+          "de": "seit einem Monat",
+          "tr": "bir aydır",
+          "bs": "već mjesec dana"
+        }
+      }
+    },
+    {
+      "id": "es-v-llevar-tiempo",
+      "t": "llevar (+ tiempo)",
+      "pos": "verb",
+      "forms": {
+        "1sg": "llevo",
+        "3sg": "lleva"
+      },
+      "translations": {
+        "en": [
+          "to have been (for a time)"
+        ],
+        "de": [
+          "(Zeit) verbringen",
+          "seit … sein"
+        ],
+        "tr": [
+          "(süre)dir … olmak"
+        ],
+        "bs": [
+          "biti (neko vrijeme)"
+        ]
+      },
+      "example": {
+        "t": "Llevo un año en Madrid.",
+        "translations": {
+          "en": "I have been in Madrid for a year.",
+          "de": "Ich bin seit einem Jahr in Madrid.",
+          "tr": "Bir yıldır Madrid’deyim.",
+          "bs": "U Madridu sam već godinu dana."
+        }
+      }
+    },
+    {
+      "id": "es-v-hace-tiempo",
+      "t": "hace tiempo",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "a long time ago",
+          "for a long time"
+        ],
+        "de": [
+          "vor langer Zeit",
+          "seit Langem"
+        ],
+        "tr": [
+          "uzun zaman önce",
+          "uzun zamandır"
+        ],
+        "bs": [
+          "odavno",
+          "davno"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-desde",
+    "es-v-desde-cuando",
+    "es-v-ano",
+    "es-v-mes",
+    "es-v-semana"
+  ],
+  "sentences": [
+    {
+      "t": "Llegué a Sevilla hace dos años.",
+      "translations": {
+        "en": [
+          "I arrived in Seville two years ago."
+        ],
+        "de": [
+          "Ich bin vor zwei Jahren in Sevilla angekommen."
+        ],
+        "tr": [
+          "İki yıl önce Sevilla’ya geldim.",
+          "İki yıl önce Sevilla'ya geldim."
+        ],
+        "bs": [
+          "Stigao sam u Sevillu prije dvije godine."
+        ]
+      },
+      "focus": "hace dos años"
+    },
+    {
+      "t": "Vivo en Sevilla desde hace dos años.",
+      "translations": {
+        "en": [
+          "I have been living in Seville for two years.",
+          "I've been living in Seville for two years."
+        ],
+        "de": [
+          "Ich wohne seit zwei Jahren in Sevilla."
+        ],
+        "tr": [
+          "İki yıldır Sevilla’da yaşıyorum.",
+          "İki yıldır Sevilla'da yaşıyorum."
+        ],
+        "bs": [
+          "U Sevilli živim već dvije godine."
+        ]
+      },
+      "focus": "desde hace"
+    },
+    {
+      "t": "Llevo dos años en esta empresa.",
+      "translations": {
+        "en": [
+          "I’ve been at this company for two years.",
+          "I've been at this company for two years."
+        ],
+        "de": [
+          "Ich bin seit zwei Jahren in dieser Firma."
+        ],
+        "tr": [
+          "İki yıldır bu şirketteyim."
+        ],
+        "bs": [
+          "Već dvije godine sam u ovoj firmi."
+        ]
+      },
+      "focus": "Llevo"
+    },
+    {
+      "t": "Hace tiempo que no veo a mis primos.",
+      "translations": {
+        "en": [
+          "I haven’t seen my cousins for a long time.",
+          "I haven't seen my cousins for a long time."
+        ],
+        "de": [
+          "Ich habe meine Cousins schon lange nicht gesehen."
+        ],
+        "tr": [
+          "Kuzenlerimi uzun zamandır görmüyorum."
+        ],
+        "bs": [
+          "Odavno nisam vidio rođake."
+        ]
+      },
+      "focus": "Hace tiempo"
+    },
+    {
+      "t": "¿Cuánto tiempo hace que estudias español?",
+      "translations": {
+        "en": [
+          "How long have you been studying Spanish?"
+        ],
+        "de": [
+          "Wie lange lernst du schon Spanisch?"
+        ],
+        "tr": [
+          "Ne zamandır İspanyolca öğreniyorsun?"
+        ],
+        "bs": [
+          "Koliko dugo učiš španski?"
+        ]
+      },
+      "focus": "Cuánto tiempo hace",
+      "register": "informal"
+    },
+    {
+      "t": "No viajo en avión desde la pandemia.",
+      "translations": {
+        "en": [
+          "I haven’t travelled by plane since the pandemic.",
+          "I haven't travelled by plane since the pandemic."
+        ],
+        "de": [
+          "Ich bin seit der Pandemie nicht mehr geflogen."
+        ],
+        "tr": [
+          "Pandemiden beri uçakla seyahat etmiyorum."
+        ],
+        "bs": [
+          "Ne putujem avionom od pandemije."
+        ]
+      },
+      "focus": "desde la pandemia"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-hace-desde-hace",
+    "summary": {
+      "en": "hace + time + past (indefinido) = ago: Terminé la carrera hace cinco años. desde hace + time + present = for (still true now): Trabajo aquí desde hace cinco años (not *por cinco años, not perfect tense as in English). desde + point in time = since: desde 2020, desde el lunes, desde que llegué. Hace + time + que + present = it has been … since: Hace cinco años que trabajo aquí. llevar + time (+ gerund / place) = to have been: Llevo cinco años trabajando aquí. Questions: ¿Cuánto tiempo hace que …? ¿Desde cuándo …? ¿Cuánto tiempo llevas …?",
+      "de": "hace + Zeit + indefinido = vor. desde hace + Zeit + Präsens = seit (gilt noch). desde + Zeitpunkt = seit. Hace + Zeit + que + Präsens. llevar + Zeit (+ Gerundium). Fragen: ¿Cuánto tiempo hace que …? ¿Desde cuándo …? ¿Cuánto tiempo llevas …?",
+      "tr": "hace + süre + indefinido = önce. desde hace + süre + şimdiki zaman = -dir (hâlâ geçerli). desde + zaman noktası = -den beri. Hace + süre + que + şimdiki zaman. llevar + süre (+ ulaç). Sorular: ¿Cuánto tiempo hace que …? ¿Desde cuándo …? ¿Cuánto tiempo llevas …?",
+      "bs": "hace + vrijeme + indefinido = prije. desde hace + vrijeme + prezent = već (i dalje traje). desde + trenutak = od. Hace + vrijeme + que + prezent. llevar + vrijeme (+ gerund). Pitanja: ¿Cuánto tiempo hace que …? ¿Desde cuándo …? ¿Cuánto tiempo llevas …?"
+    },
+    "examples": [
+      {
+        "t": "Hace un mes que no llueve.",
+        "translations": {
+          "en": "It hasn’t rained for a month.",
+          "de": "Es hat seit einem Monat nicht geregnet.",
+          "tr": "Bir aydır yağmur yağmıyor.",
+          "bs": "Mjesec dana nije padala kiša."
+        }
+      },
+      {
+        "t": "¿Cuánto tiempo llevas esperando? —Llevo diez minutos.",
+        "translations": {
+          "en": "How long have you been waiting? —Ten minutes.",
+          "de": "Wie lange wartest du schon? —Zehn Minuten.",
+          "tr": "Ne zamandır bekliyorsun? —On dakikadır.",
+          "bs": "Koliko dugo čekaš? —Deset minuta."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Conocí a Laura ___ diez años. Somos amigas ___ entonces.",
+      "translation": {
+        "en": "I met Laura ten years ago. We’ve been friends since then.",
+        "de": "Ich habe Laura vor zehn Jahren kennengelernt. Seitdem sind wir befreundet.",
+        "tr": "Laura’yla on yıl önce tanıştım. O zamandan beri arkadaşız.",
+        "bs": "Lauru sam upoznala prije deset godina. Od tada smo prijateljice."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hace"
+          ],
+          "options": [
+            "hace",
+            "desde",
+            "desde hace"
+          ]
+        },
+        {
+          "answers": [
+            "desde"
+          ],
+          "options": [
+            "desde",
+            "hace",
+            "desde hace"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Estudio francés ___ tres meses.",
+      "translation": {
+        "en": "I’ve been studying French for three months.",
+        "de": "Ich lerne seit drei Monaten Französisch.",
+        "tr": "Üç aydır Fransızca öğreniyorum.",
+        "bs": "Učim francuski već tri mjeseca."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "desde hace"
+          ],
+          "options": [
+            "desde hace",
+            "hace",
+            "desde"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with “llevar”: “Vivo en Mostar desde hace seis años.”",
+        "de": "Schreib mit „llevar“ um.",
+        "tr": "“llevar” ile yeniden yazın.",
+        "bs": "Prepišite s „llevar“."
+      },
+      "answers": [
+        "Llevo seis años en Mostar.",
+        "Llevo seis años viviendo en Mostar."
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “I have been working here for a year.” (use desde hace)",
+        "de": "Übersetze: „Ich arbeite seit einem Jahr hier.“",
+        "tr": "Çevirin: “Bir yıldır burada çalışıyorum.”",
+        "bs": "Prevedite: „Radim ovdje već godinu dana.“"
+      },
+      "answers": [
+        "Trabajo aquí desde hace un año.",
+        "Trabajo aquí desde hace un año"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Estoy casado desde hace cinco años.",
+        "He estado casado por cinco años y sigo.",
+        "Estoy casado hace cinco años que."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I have been living in Seville for two years.”",
+        "de": "Ordne: „Ich wohne seit zwei Jahren in Sevilla.“",
+        "tr": "Sıralayın: “İki yıldır Sevilla’da yaşıyorum.”",
+        "bs": "Poredajte: „U Sevilli živim već dvije godine.“"
+      },
+      "items": [
+        "Vivo",
+        "en",
+        "Sevilla",
+        "desde",
+        "hace",
+        "dos",
+        "años."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “I’ve been at this company for two years.”",
+        "de": "Übersetze ins Spanische: „Ich bin seit zwei Jahren in dieser Firma.“",
+        "tr": "İspanyolcaya çevirin: “İki yıldır bu şirketteyim.”",
+        "bs": "Prevedite na španski: „Već dvije godine sam u ovoj firmi.“"
+      },
+      "answers": [
+        "Llevo dos años en esta empresa."
+      ]
+    }
+  ]
+}

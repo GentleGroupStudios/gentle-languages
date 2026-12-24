@@ -1,0 +1,181 @@
+{
+  "id": "es-g-impersonal-forms",
+  "targetLanguage": "es",
+  "level": "B1",
+  "category": "sentence-structure",
+  "title": {
+    "en": "Impersonal forms: dicen que, se dice, uno, la gente, generic tú",
+    "de": "Unpersönliche Formen: dicen que, se dice, uno, la gente, generisches tú",
+    "tr": "Kişisiz yapılar: dicen que, se dice, uno, la gente, genel tú",
+    "bs": "Bezlične forme: dicen que, se dice, uno, la gente, generičko tú"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Spanish has several ways to talk about people in general or an unknown subject. (1) 3rd person plural without a subject: Dicen que va a nevar. Llaman a la puerta. (2) se + 3rd person singular: Aquí se vive bien. Se dice que … (3) uno / una + verb, especially with reflexive verbs, where se is impossible: Uno se acostumbra a todo. (4) generic tú, very common in conversation: Cuando vives fuera, valoras más tu país. (5) la gente + singular verb: La gente piensa que … In formal writing prefer se or uno; generic tú is informal.",
+    "de": "3. Pl., se, uno, generisches tú, la gente + Singular.",
+    "tr": "3. çoğul, se, uno, genel tú, la gente + tekil.",
+    "bs": "3. l. mn., se, uno, generičko tú, la gente + jednina."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Dicen que / se dice",
+        "de": "Dicen que / se dice",
+        "tr": "Dicen que / se dice",
+        "bs": "Dicen que / se dice"
+      },
+      "body": {
+        "en": "unknown source.",
+        "de": "unbekannte Quelle.",
+        "tr": "bilinmeyen kaynak.",
+        "bs": "nepoznat izvor."
+      },
+      "examples": [
+        {
+          "t": "Dicen que el nuevo restaurante es buenísimo.",
+          "translations": {
+            "en": "They say the new restaurant is excellent.",
+            "de": "Man sagt, das neue Restaurant sei hervorragend.",
+            "tr": "Yeni restoranın çok iyi olduğunu söylüyorlar.",
+            "bs": "Kažu da je novi restoran odličan."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "uno / una",
+        "de": "uno / una",
+        "tr": "uno / una",
+        "bs": "uno / una"
+      },
+      "body": {
+        "en": "with reflexive verbs.",
+        "de": "bei reflexiven Verben.",
+        "tr": "dönüşlü fiillerde.",
+        "bs": "kod povratnih glagola."
+      },
+      "examples": [
+        {
+          "t": "Uno se cansa de esperar.",
+          "translations": {
+            "en": "You get tired of waiting.",
+            "de": "Man wird des Wartens müde.",
+            "tr": "İnsan beklemekten yoruluyor.",
+            "bs": "Čovjek se umori od čekanja."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Generic tú",
+        "de": "Generisches tú",
+        "tr": "Genel tú",
+        "bs": "Generičko tú"
+      },
+      "body": {
+        "en": "informal, speech.",
+        "de": "umgangssprachlich.",
+        "tr": "gündelik.",
+        "bs": "neformalno."
+      },
+      "examples": [
+        {
+          "t": "Si llegas tarde, no te dejan entrar.",
+          "translations": {
+            "en": "If you arrive late, they don’t let you in.",
+            "de": "Wenn man zu spät kommt, wird man nicht reingelassen.",
+            "tr": "Geç kalırsan içeri almıyorlar.",
+            "bs": "Ako zakasniš, ne puste te unutra."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "La gente dicen que es caro.",
+      "right": "La gente dice que es caro.",
+      "explanation": {
+        "en": "la gente + singular.",
+        "de": "Singular.",
+        "tr": "Tekil.",
+        "bs": "Jednina."
+      }
+    },
+    {
+      "wrong": "Se se levanta pronto en el campo.",
+      "right": "Uno se levanta pronto en el campo. / En el campo la gente se levanta pronto.",
+      "explanation": {
+        "en": "Reflexive verb → uno.",
+        "de": "reflexiv → uno.",
+        "tr": "dönüşlü → uno.",
+        "bs": "povratni → uno."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Cuando uno se jubila, tiene más tiempo libre.",
+        "Cuando se se jubila, se tiene más tiempo libre.",
+        "Cuando uno se jubilan, tienen más tiempo libre."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with “la gente”: “Todos piensan que el barrio es seguro.”",
+        "de": "Mit la gente.",
+        "tr": "la gente ile.",
+        "bs": "S la gente."
+      },
+      "answers": [
+        "La gente piensa que el barrio es seguro."
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "impersonal",
+          "items": [
+            "Llaman a la puerta.",
+            "Aquí se come bien.",
+            "Uno nunca sabe."
+          ]
+        },
+        {
+          "label": "personal",
+          "items": [
+            "Mis tíos llaman a la puerta.",
+            "Aquí comemos bien.",
+            "Yo nunca lo sé."
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    }
+  ],
+  "related": [
+    "es-g-se-impersonal",
+    "es-g-passive-se"
+  ]
+}

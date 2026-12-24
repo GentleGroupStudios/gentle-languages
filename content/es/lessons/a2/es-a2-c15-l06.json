@@ -1,0 +1,516 @@
+{
+  "id": "es-a2-c15-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a patient in the emergency department (urgencias) after an accident while running.",
+    "de": "Hör einen Patienten in der Notaufnahme nach einem Unfall beim Joggen.",
+    "tr": "Koşarken kaza geçiren bir hastayı acil serviste dinleyin.",
+    "bs": "Poslušajte pacijenta na hitnoj nakon nezgode tokom trčanja."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-urgencias",
+      "t": "urgencias",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "emergency department",
+          "A&E"
+        ],
+        "de": [
+          "die Notaufnahme",
+          "Notaufnahme"
+        ],
+        "tr": [
+          "acil servis"
+        ],
+        "bs": [
+          "hitna pomoć (odjeljenje)"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ambulancia",
+      "t": "ambulancia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las ambulancias",
+      "translations": {
+        "en": [
+          "ambulance"
+        ],
+        "de": [
+          "der Krankenwagen",
+          "Krankenwagen"
+        ],
+        "tr": [
+          "ambulans"
+        ],
+        "bs": [
+          "kola hitne pomoći"
+        ]
+      }
+    },
+    {
+      "id": "es-v-torcerse",
+      "t": "torcerse",
+      "pos": "verb",
+      "forms": {
+        "1sg": "me tuerzo",
+        "3sg": "se tuerce"
+      },
+      "translations": {
+        "en": [
+          "to twist",
+          "to sprain"
+        ],
+        "de": [
+          "sich verstauchen",
+          "umknicken"
+        ],
+        "tr": [
+          "burkmak"
+        ],
+        "bs": [
+          "uganuti",
+          "iščašiti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-tobillo",
+      "t": "tobillo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los tobillos",
+      "translations": {
+        "en": [
+          "ankle"
+        ],
+        "de": [
+          "der Knöchel",
+          "Knöchel"
+        ],
+        "tr": [
+          "ayak bileği"
+        ],
+        "bs": [
+          "gležanj"
+        ]
+      }
+    },
+    {
+      "id": "es-v-rodilla",
+      "t": "rodilla",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las rodillas",
+      "translations": {
+        "en": [
+          "knee"
+        ],
+        "de": [
+          "das Knie",
+          "Knie"
+        ],
+        "tr": [
+          "diz"
+        ],
+        "bs": [
+          "koljeno"
+        ]
+      }
+    },
+    {
+      "id": "es-v-radiografia",
+      "t": "radiografía",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las radiografías",
+      "translations": {
+        "en": [
+          "X-ray"
+        ],
+        "de": [
+          "die Röntgenaufnahme",
+          "Röntgenaufnahme"
+        ],
+        "tr": [
+          "röntgen"
+        ],
+        "bs": [
+          "rendgenski snimak"
+        ]
+      }
+    },
+    {
+      "id": "es-v-escayola",
+      "t": "escayola",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las escayolas",
+      "translations": {
+        "en": [
+          "plaster cast"
+        ],
+        "de": [
+          "der Gips(verband)",
+          "Gips(verband)"
+        ],
+        "tr": [
+          "alçı"
+        ],
+        "bs": [
+          "gips"
+        ]
+      },
+      "notes": {
+        "en": "In Latin America: yeso.",
+        "de": "In Lateinamerika: yeso.",
+        "tr": "Latin Amerika’da: yeso.",
+        "bs": "U Latinskoj Americi: yeso."
+      }
+    },
+    {
+      "id": "es-v-esguince",
+      "t": "esguince",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los esguinces",
+      "translations": {
+        "en": [
+          "sprain"
+        ],
+        "de": [
+          "die Verstauchung",
+          "Verstauchung"
+        ],
+        "tr": [
+          "burkulma"
+        ],
+        "bs": [
+          "uganuće",
+          "istegnuće"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-hospital",
+    "es-v-dolor",
+    "es-v-hinchado",
+    "es-v-roto",
+    "es-v-enfermero"
+  ],
+  "sentences": [
+    {
+      "t": "Anoche fuimos a urgencias con mi abuelo.",
+      "translations": {
+        "en": [
+          "Last night we went to A&E with my grandfather."
+        ],
+        "de": [
+          "Gestern Abend waren wir mit meinem Opa in der Notaufnahme."
+        ],
+        "tr": [
+          "Dün gece dedemle acile gittik."
+        ],
+        "bs": [
+          "Sinoć smo s djedom bili na hitnoj."
+        ]
+      },
+      "focus": "urgencias"
+    },
+    {
+      "t": "La ambulancia llegó en diez minutos.",
+      "translations": {
+        "en": [
+          "The ambulance arrived in ten minutes."
+        ],
+        "de": [
+          "Der Krankenwagen kam in zehn Minuten."
+        ],
+        "tr": [
+          "Ambulans on dakikada geldi."
+        ],
+        "bs": [
+          "Kola hitne pomoći stigla su za deset minuta."
+        ]
+      },
+      "focus": "ambulancia"
+    },
+    {
+      "t": "Me torcí el tobillo jugando al baloncesto.",
+      "translations": {
+        "en": [
+          "I twisted my ankle playing basketball."
+        ],
+        "de": [
+          "Ich habe mir beim Basketball den Knöchel verstaucht."
+        ],
+        "tr": [
+          "Basketbol oynarken ayak bileğimi burktum."
+        ],
+        "bs": [
+          "Uganuo sam gležanj igrajući košarku."
+        ]
+      },
+      "focus": "torcí"
+    },
+    {
+      "t": "Le van a hacer una radiografía de la rodilla.",
+      "translations": {
+        "en": [
+          "They’re going to X-ray his knee.",
+          "They're going to X-ray his knee."
+        ],
+        "de": [
+          "Sie werden sein Knie röntgen."
+        ],
+        "tr": [
+          "Dizinin röntgenini çekecekler."
+        ],
+        "bs": [
+          "Snimit će mu koljeno rendgenom."
+        ]
+      },
+      "focus": "radiografía"
+    },
+    {
+      "t": "Mi hermano lleva una escayola en el brazo.",
+      "translations": {
+        "en": [
+          "My brother has his arm in plaster."
+        ],
+        "de": [
+          "Mein Bruder hat einen Gips am Arm."
+        ],
+        "tr": [
+          "Kardeşimin kolu alçıda."
+        ],
+        "bs": [
+          "Moj brat ima gips na ruci."
+        ]
+      },
+      "focus": "escayola"
+    },
+    {
+      "t": "No está roto: es solo un esguince.",
+      "translations": {
+        "en": [
+          "It’s not broken: it’s just a sprain.",
+          "It's not broken: it's just a sprain."
+        ],
+        "de": [
+          "Es ist nicht gebrochen: nur eine Verstauchung."
+        ],
+        "tr": [
+          "Kırık değil: sadece burkulma."
+        ],
+        "bs": [
+          "Nije slomljeno: samo je uganuće."
+        ]
+      },
+      "focus": "esguince"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "How did the patient get injured?",
+        "de": "Wie hat sich der Patient verletzt?",
+        "tr": "Hasta nasıl yaralandı?",
+        "bs": "Kako se pacijent povrijedio?"
+      },
+      "options": [
+        {
+          "en": "running in the park",
+          "de": "beim Joggen im Park",
+          "tr": "parkta koşarken",
+          "bs": "trčeći u parku"
+        },
+        {
+          "en": "playing football",
+          "de": "beim Fußballspielen",
+          "tr": "futbol oynarken",
+          "bs": "igrajući fudbal"
+        },
+        {
+          "en": "falling down the stairs",
+          "de": "die Treppe hinunterfallen",
+          "tr": "merdivenden düşerek",
+          "bs": "padajući niz stepenice"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Urgencias de un hospital (situación de ejemplo; las personas son ficticias). —Buenas tardes, ¿qué le ha pasado? —Estaba corriendo en el parque y me he torcido el tobillo. Me duele muchísimo y está muy hinchado. —¿Puede mover el pie? —Un poco, pero no puedo andar. —Vamos a hacerle una radiografía. Siéntese aquí y no se levante, por favor. … —Bueno, tengo buenas noticias: no está roto. Es un esguince. No necesita escayola, pero tiene que llevar una venda una semana. Ponga hielo tres veces al día y no camine mucho. Si el dolor no mejora, vuelva a su centro de salud."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the diagnosis?",
+        "de": "Was ist die Diagnose?",
+        "tr": "Teşhis ne?",
+        "bs": "Kakva je dijagnoza?"
+      },
+      "options": [
+        {
+          "en": "a sprain",
+          "de": "eine Verstauchung",
+          "tr": "burkulma",
+          "bs": "uganuće"
+        },
+        {
+          "en": "a broken ankle",
+          "de": "ein gebrochener Knöchel",
+          "tr": "kırık ayak bileği",
+          "bs": "slomljen gležanj"
+        },
+        {
+          "en": "an infection",
+          "de": "eine Infektion",
+          "tr": "enfeksiyon",
+          "bs": "infekcija"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Urgencias de un hospital (situación de ejemplo; las personas son ficticias). —Buenas tardes, ¿qué le ha pasado? —Estaba corriendo en el parque y me he torcido el tobillo. Me duele muchísimo y está muy hinchado. —¿Puede mover el pie? —Un poco, pero no puedo andar. —Vamos a hacerle una radiografía. Siéntese aquí y no se levante, por favor. … —Bueno, tengo buenas noticias: no está roto. Es un esguince. No necesita escayola, pero tiene que llevar una venda una semana. Ponga hielo tres veces al día y no camine mucho. Si el dolor no mejora, vuelva a su centro de salud."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Ponga ___ tres veces al día y no ___ mucho.",
+      "translation": {
+        "en": "Put ice on it three times a day and don’t walk much.",
+        "de": "Kühlen Sie dreimal täglich mit Eis und gehen Sie nicht viel.",
+        "tr": "Günde üç kez buz koyun ve fazla yürümeyin.",
+        "bs": "Stavljajte led tri puta dnevno i nemojte mnogo hodati."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hielo"
+          ]
+        },
+        {
+          "answers": [
+            "camine"
+          ]
+        }
+      ],
+      "audioText": "Ponga hielo tres veces al día y no camine mucho."
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "What does the patient NOT need?",
+        "de": "Was braucht der Patient NICHT?",
+        "tr": "Hastanın neye İHTİYACI YOK?",
+        "bs": "Šta pacijentu NE treba?"
+      },
+      "options": [
+        {
+          "en": "a plaster cast",
+          "de": "einen Gips",
+          "tr": "alçı",
+          "bs": "gips"
+        },
+        {
+          "en": "a bandage",
+          "de": "einen Verband",
+          "tr": "bandaj",
+          "bs": "zavoj"
+        },
+        {
+          "en": "ice",
+          "de": "Eis",
+          "tr": "buz",
+          "bs": "led"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Urgencias de un hospital (situación de ejemplo; las personas son ficticias). —Buenas tardes, ¿qué le ha pasado? —Estaba corriendo en el parque y me he torcido el tobillo. Me duele muchísimo y está muy hinchado. —¿Puede mover el pie? —Un poco, pero no puedo andar. —Vamos a hacerle una radiografía. Siéntese aquí y no se levante, por favor. … —Bueno, tengo buenas noticias: no está roto. Es un esguince. No necesita escayola, pero tiene que llevar una venda una semana. Ponga hielo tres veces al día y no camine mucho. Si el dolor no mejora, vuelva a su centro de salud."
+    },
+    {
+      "archetype": "choice",
+      "type": "identify_spoken_word",
+      "question": {
+        "en": "Which word do you hear?",
+        "de": "Welches Wort hörst du?",
+        "tr": "Hangi kelimeyi duyuyorsunuz?",
+        "bs": "Koju riječ čujete?"
+      },
+      "options": [
+        "tobillo",
+        "tomillo",
+        "bolsillo"
+      ],
+      "correct": 0,
+      "audioText": "Me he torcido el tobillo."
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The patient must go back to the health centre if the pain doesn’t improve.",
+        "de": "Der Patient soll wieder zum Gesundheitszentrum, wenn der Schmerz nicht besser wird.",
+        "tr": "Ağrı geçmezse hasta sağlık merkezine dönmeli.",
+        "bs": "Pacijent se treba vratiti u dom zdravlja ako bol ne prođe."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Urgencias de un hospital (situación de ejemplo; las personas son ficticias). —Buenas tardes, ¿qué le ha pasado? —Estaba corriendo en el parque y me he torcido el tobillo. Me duele muchísimo y está muy hinchado. —¿Puede mover el pie? —Un poco, pero no puedo andar. —Vamos a hacerle una radiografía. Siéntese aquí y no se levante, por favor. … —Bueno, tengo buenas noticias: no está roto. Es un esguince. No necesita escayola, pero tiene que llevar una venda una semana. Ponga hielo tres veces al día y no camine mucho. Si el dolor no mejora, vuelva a su centro de salud."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Me torcí el tobillo jugando al baloncesto."
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "No está roto: es solo un esguince."
+      ],
+      "audioText": "No está roto: es solo un esguince."
+    }
+  ]
+}

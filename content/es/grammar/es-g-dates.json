@@ -1,0 +1,113 @@
+{
+  "id": "es-g-dates",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "time",
+  "title": {
+    "en": "Days, months and dates",
+    "de": "Tage, Monate und Datum",
+    "tr": "Günler, aylar ve tarihler",
+    "bs": "Dani, mjeseci i datumi"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Days and months are written with a small letter and days are masculine: el lunes, el sábado. No preposition with days: el lunes (on Monday), los lunes (on Mondays). Months take en: en julio. Dates: el + number + de + month (+ de + year): el 5 de mayo de 2026. The first day can be el uno or el primero. Questions: ¿Qué día es hoy? — Hoy es martes. ¿Qué fecha es hoy? / ¿A qué fecha estamos? — Estamos a 3 de abril. Spain writes dates as day/month/year.",
+    "de": "Tage und Monate klein; Tage maskulin: el lunes. Ohne Präposition: el lunes (am Montag), los lunes (montags). Monate mit en: en julio. Datum: el + Zahl + de + Monat (+ de + Jahr): el 5 de mayo de 2026. Der Erste: el uno / el primero. Fragen: ¿Qué día es hoy? ¿A qué fecha estamos? Spanien: Tag/Monat/Jahr.",
+    "tr": "Günler ve aylar küçük harfle yazılır; günler erildir: el lunes. Günlerle edat yok: el lunes (pazartesi günü), los lunes (pazartesileri). Aylar en ile: en julio. Tarih: el + sayı + de + ay (+ de + yıl): el 5 de mayo de 2026. Ayın biri: el uno / el primero. Sorular: ¿Qué día es hoy? ¿A qué fecha estamos? İspanya: gün/ay/yıl.",
+    "bs": "Dani i mjeseci se pišu malim slovom; dani su muškog roda: el lunes. Bez prijedloga: el lunes (u ponedjeljak), los lunes (ponedjeljkom). Mjeseci s en: en julio. Datum: el + broj + de + mjesec (+ de + godina): el 5 de mayo de 2026. Prvi: el uno / el primero. Pitanja: ¿Qué día es hoy? ¿A qué fecha estamos? Španija: dan/mjesec/godina."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Years",
+        "de": "Jahre",
+        "tr": "Yıllar",
+        "bs": "Godine"
+      },
+      "body": {
+        "en": "Years are read as normal numbers: 1995 = mil novecientos noventa y cinco; 2026 = dos mil veintiséis.",
+        "de": "Jahre wie normale Zahlen: 1995 = mil novecientos noventa y cinco.",
+        "tr": "Yıllar normal sayı gibi okunur.",
+        "bs": "Godine se čitaju kao obični brojevi."
+      },
+      "examples": [
+        {
+          "t": "Nací en dos mil uno.",
+          "translations": {
+            "en": "I was born in 2001.",
+            "de": "Ich bin 2001 geboren.",
+            "tr": "2001’de doğdum.",
+            "bs": "Rođen/a sam 2001."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "el Lunes",
+      "right": "el lunes",
+      "explanation": {
+        "en": "Small letter for days.",
+        "de": "Wochentage klein.",
+        "tr": "Günler küçük harfle.",
+        "bs": "Dani malim slovom."
+      }
+    },
+    {
+      "wrong": "en lunes",
+      "right": "el lunes",
+      "explanation": {
+        "en": "No preposition with days.",
+        "de": "Keine Präposition.",
+        "tr": "Günlerle edat yok.",
+        "bs": "Bez prijedloga uz dane."
+      }
+    },
+    {
+      "wrong": "el mayo cinco",
+      "right": "el cinco de mayo",
+      "explanation": {
+        "en": "Day + de + month.",
+        "de": "Tag + de + Monat.",
+        "tr": "Gün + de + ay.",
+        "bs": "Dan + de + mjesec."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “On Fridays I work at home.”",
+        "de": "Übersetze: „Freitags arbeite ich zu Hause.“",
+        "tr": "Çevirin: “Cumaları evde çalışırım.”",
+        "bs": "Prevedite: „Petkom radim kod kuće.“"
+      },
+      "answers": [
+        "Los viernes trabajo en casa."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "How do you say 1/1?",
+        "de": "Wie sagt man 1/1?",
+        "tr": "1/1 nasıl söylenir?",
+        "bs": "Kako se kaže 1/1?"
+      },
+      "options": [
+        "el uno de enero",
+        "el enero uno",
+        "en uno enero"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-numbers",
+    "es-g-telling-time"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "es-g-ir-contractions",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "verbs",
+  "title": {
+    "en": "ir (to go) and the contractions al / del",
+    "de": "ir (gehen) und die Kontraktionen al / del",
+    "tr": "ir (gitmek) ve al / del kaynaşmaları",
+    "bs": "ir (ići) i stapanja al / del"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "ir is irregular: voy, vas, va, vamos, vais, van. Destination: ir a + place: Voy a Sevilla, a casa, a la playa. a + el = al (Voy al cine), de + el = del (Vengo del trabajo). No contraction with la/los/las or with names containing El (Voy a El Salvador). Transport: en autobús, en tren, en coche, en avión, en bici — but a pie. ¿Adónde vas? asks for the destination.",
+    "de": "ir ist unregelmäßig: voy, vas, va, vamos, vais, van. Ziel: ir a + Ort: Voy a Sevilla, a casa, a la playa. a + el = al, de + el = del. Keine Kontraktion mit la/los/las oder Namen mit El (Voy a El Salvador). Verkehrsmittel: en autobús, en tren … aber a pie. ¿Adónde vas? = Wohin gehst du?",
+    "tr": "ir düzensizdir: voy, vas, va, vamos, vais, van. Hedef: ir a + yer: Voy a Sevilla, a casa, a la playa. a + el = al, de + el = del. la/los/las ile ve El içeren adlarla kaynaşma olmaz (Voy a El Salvador). Ulaşım: en autobús, en tren … ama a pie. ¿Adónde vas? = Nereye gidiyorsun?",
+    "bs": "ir je nepravilan: voy, vas, va, vamos, vais, van. Odredište: ir a + mjesto: Voy a Sevilla, a casa, a la playa. a + el = al, de + el = del. Nema stapanja s la/los/las ni s imenima koja sadrže El (Voy a El Salvador). Prevoz: en autobús, en tren … ali a pie. ¿Adónde vas? = Kuda ideš?"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "ir a + infinitive",
+        "de": "ir a + Infinitiv",
+        "tr": "ir a + mastar",
+        "bs": "ir a + infinitiv"
+      },
+      "body": {
+        "en": "The same verb is used for plans: Voy a estudiar (see ir a + infinitive).",
+        "de": "Dasselbe Verb für Pläne: Voy a estudiar.",
+        "tr": "Aynı fiil planlar için de: Voy a estudiar.",
+        "bs": "Isti glagol za planove: Voy a estudiar."
+      },
+      "examples": [
+        {
+          "t": "Vamos al parque y luego vamos a comer.",
+          "translations": {
+            "en": "We’re going to the park and then we’re going to eat.",
+            "de": "Wir gehen in den Park und dann essen.",
+            "tr": "Parka gidiyoruz, sonra yemek yiyeceğiz.",
+            "bs": "Idemo u park, a onda ćemo jesti."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Voy a el banco.",
+      "right": "Voy al banco.",
+      "explanation": {
+        "en": "a + el = al.",
+        "de": "a + el = al.",
+        "tr": "a + el = al.",
+        "bs": "a + el = al."
+      }
+    },
+    {
+      "wrong": "Voy en pie.",
+      "right": "Voy a pie.",
+      "explanation": {
+        "en": "On foot = a pie.",
+        "de": "Zu Fuß = a pie.",
+        "tr": "Yürüyerek = a pie.",
+        "bs": "Pješke = a pie."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "¿Adónde ___ (ir) vosotros? — ___ (ir) a la estación.",
+      "translation": {
+        "en": "Where are you going? — We’re going to the station.",
+        "de": "Wohin geht ihr? — Zum Bahnhof.",
+        "tr": "Nereye gidiyorsunuz? — İstasyona.",
+        "bs": "Kuda idete? — Na stanicu."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "vais"
+          ]
+        },
+        {
+          "answers": [
+            "Vamos"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Salgo ___ supermercado a las ocho.",
+      "options": [
+        "del",
+        "de el",
+        "al"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-ir-a-infinitive",
+    "es-g-prepositions-place"
+  ]
+}

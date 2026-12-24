@@ -60,12 +60,17 @@ const KIND_OBJ = {
 };
 const KMAP = { v: 'vocabulary', g: 'grammar', d: 'dialogue', r: 'reading', l: 'listening', w: 'writing', s: 'speaking', c: 'culture' };
 const MIN = { A1: 10, A2: 12, B1: 14, B2: 15, C1: 16 };
+// Lessons per chapter (2 units each, the last lesson is the review): A1/A2 8 (4 + 4), B1/B2 10 (5 + 5), as in the other languages.
+const PER_CHAPTER = { A1: 8, A2: 8, B1: 10, B2: 10, C1: 10 };
 const lessonKinds = new Map();
 
 function chapterOut(level, idx, c) {
   const lv = level.toLowerCase();
   const cid = `es-${lv}-c${pad(idx + 1)}`;
-  if (c.l.length !== 8) throw new Error(cid + ' needs 8 lessons');
+  const need = PER_CHAPTER[level];
+  if (!need) throw new Error('no lesson count defined for level ' + level);
+  if (c.l.length !== need) throw new Error(cid + ' needs ' + need + ' lessons');
+  if (c.l[need - 1] !== 'x') throw new Error(cid + ': the last lesson must be the review (x)');
   const per = c.l.length / 2;
   const ct = L(c.t);
   const lessons = c.l.map((l, i) => {
@@ -249,6 +254,10 @@ for (const d of ['curriculum', 'lessons', 'grammar']) {
 }
 genCurriculum();
 genLevel('a1', HERE);
+genLevel('a2', path.join(HERE, 'a2'));
+genLevel('b1', path.join(HERE, 'b1'));
+genLevel('b2', path.join(HERE, 'b2'));
+genLevel('c1', path.join(HERE, 'c1'));
 if (unknownReview.length) throw new Error('unknown review vocabulary: ' + unknownReview.join(', '));
 genGrammar();
 const missing = [...lessonKinds.keys()].filter((id) => !fs.existsSync(path.join(ROOT, 'lessons', id.split('-')[1], id + '.json')));

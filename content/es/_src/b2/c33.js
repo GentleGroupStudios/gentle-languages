@@ -1,0 +1,253 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const A5 = 'Consultorio jurídico de una radio ficticia. La abogada es un personaje ficticio y sus respuestas son orientativas: no sustituyen el asesoramiento de un profesional. — Primera llamada. Oyente: Buenas tardes. Compré una lavadora por internet y llegó rota. La tienda dice que no puede hacer nada. — Abogada: Buenas tardes. En la Unión Europea, el consumidor tiene derecho a una garantía legal cuando el producto no es conforme, es decir, cuando llega defectuoso. Salvo que el daño lo haya causado usted, la tienda debe reparar o sustituir la lavadora. Le aconsejo que presente una reclamación por escrito y que guarde fotos y el justificante de compra. Si no le responden, puede acudir a una oficina de consumo. — Segunda llamada. Oyente: Hola. Mi casero quiere entrar en el piso cuando no estoy, porque dice que es suyo. — Abogada: Mientras el contrato esté vigente, la vivienda es su domicilio, y el propietario no puede entrar sin su permiso, a no ser que una autoridad judicial lo autorice. Ahora bien, siempre y cuando se lo avise con tiempo, lo razonable es que usted le permita entrar para hacer reparaciones necesarias. Lo mejor es acordarlo por escrito. — Tercera llamada. Oyente: Me han puesto una multa de aparcamiento, pero la señal no se veía. — Abogada: En ese caso puede presentar alegaciones dentro del plazo que indica la notificación. Aporte pruebas, como fotos de la señal, y explique los hechos con claridad. En caso de que se desestimen, la propia resolución le indicará qué recursos puede presentar.';
+
+module.exports = {
+  1: {
+    i: 'Everyday law: la denuncia (police report, complaint), el juicio (trial), el juez / la jueza, la sentencia (judgement), el tribunal, el juzgado (court), demandar (to sue), el acusado / la acusada, el incumplimiento (breach). Revise: el contrato, denunciar, la multa, la sanción, el abogado, el testigo, la infracción. // Recht im Alltag. // Günlük hayatta hukuk. // Pravo u svakodnevnom životu.',
+    r: 'contrato denunciar multa sancion abogado testigo infraccion',
+    v: [
+      n('denuncia', 'f', 'denuncias', 'police report|complaint // die Anzeige // şikâyet|suç duyurusu // prijava (policiji)'),
+      n('juicio', 'm', 'juicios', 'trial; judgement (opinion) // der Prozess; das Urteil(svermögen) // dava|duruşma; muhakeme // suđenje; sud (mišljenje)', { id: 'juicio-legal' }),
+      n('juez', 'm', 'jueces', 'judge // der Richter // hâkim // sudija', { f: { feminine: 'jueza' } }),
+      n('sentencia', 'f', 'sentencias', 'judgement|ruling // das Urteil // karar|hüküm // presuda'),
+      n('tribunal', 'm', 'tribunales', 'court|tribunal // das Gericht // mahkeme // sud'),
+      n('juzgado', 'm', 'juzgados', 'court (building, local court) // das Amtsgericht // adliye|mahkeme // općinski sud'),
+      vb('demandar', 'demando,demanda', 'to sue // verklagen // dava açmak // tužiti'),
+      n('acusado', 'm', 'acusados', 'defendant|accused // der Angeklagte // sanık // optuženi', { f: { feminine: 'acusada' } }),
+      n('incumplimiento', 'm', 'incumplimientos', 'breach|non-compliance // die Nichterfüllung|der Verstoß // ihlal|yerine getirmeme // kršenje|neispunjavanje'),
+    ],
+    s: [
+      s('Fue a la comisaría a poner una denuncia.', 'She went to the police station to file a report. // Sie ging zur Polizei, um Anzeige zu erstatten. // Şikâyette bulunmak için karakola gitti. // Otišla je u policiju da podnese prijavu.', 'denuncia'),
+      s('El juicio se celebrará el próximo mes.', 'The trial will be held next month. // Der Prozess findet nächsten Monat statt. // Duruşma gelecek ay yapılacak. // Suđenje će se održati sljedećeg mjeseca.', 'juicio'),
+      s('La jueza escuchó a las dos partes.', 'The judge heard both parties. // Die Richterin hörte beide Parteien an. // Hâkim iki tarafı da dinledi. // Sutkinja je saslušala obje strane.', 'jueza'),
+      s('La sentencia se puede recurrir.', 'The ruling can be appealed. // Gegen das Urteil kann man Berufung einlegen. // Karara itiraz edilebilir. // Na presudu se može uložiti žalba.', 'sentencia'),
+      s('El caso llegó al tribunal supremo.', 'The case reached the supreme court. // Der Fall kam vor das oberste Gericht. // Dava yüksek mahkemeye kadar gitti. // Slučaj je stigao do vrhovnog suda.', 'tribunal'),
+      s('Tuve que ir al juzgado como testigo.', 'I had to go to court as a witness. // Ich musste als Zeuge zum Gericht. // Tanık olarak adliyeye gitmem gerekti. // Morao sam ići na sud kao svjedok.', 'juzgado'),
+      s('Los vecinos demandaron a la constructora.', 'The residents sued the construction company. // Die Anwohner verklagten die Baufirma. // Sakinler inşaat şirketine dava açtı. // Stanari su tužili građevinsku firmu.', 'demandaron'),
+      s('El acusado tiene derecho a un abogado.', 'The defendant has the right to a lawyer. // Der Angeklagte hat das Recht auf einen Anwalt. // Sanığın avukat hakkı vardır. // Optuženi ima pravo na advokata.', 'acusado'),
+      s('El incumplimiento del contrato puede tener consecuencias.', 'Breach of contract can have consequences. // Vertragsbruch kann Folgen haben. // Sözleşmenin ihlali sonuçlar doğurabilir. // Kršenje ugovora može imati posljedice.', 'incumplimiento'),
+    ],
+    x: [
+      M('definition_matching', [['denuncia', 'comunicación a la policía o al juzgado de un posible delito'], ['sentencia', 'decisión de un juez al final de un juicio'], ['demandar', 'iniciar un proceso judicial contra alguien'], ['incumplimiento', 'hecho de no cumplir una obligación']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      K('word_categorization', [['people // Personen // kişiler // osobe', ['el juez', 'el acusado', 'el testigo']], ['places // Orte // yerler // mjesta', ['el juzgado', 'el tribunal', 'la comisaría']], ['documents // Dokumente // belgeler // dokumenti', ['la denuncia', 'la sentencia', 'el contrato']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+      C('vocabulary_in_context', 'Si no estás de acuerdo con la sentencia, puedes presentar un ___.', ['recurso', 'testigo', 'juzgado'], 0),
+    ],
+    xa: 'o0 t2 d4 a8',
+  },
+  2: {
+    i: 'Read an informative guide on tenants’ rights and duties in Spain (general information, not legal advice; rules change, so check current law). Notice participle clauses (Firmado el contrato, …) and conditional connectors. Words: el arrendatario (tenant, legal), el contrato de alquiler, la prórroga (extension), la vigencia, vigente (revise). // Rechte und Pflichten von Mietern. // Kiracının hakları ve görevleri. // Prava i obaveze stanara.',
+    r: 'inquilino casero propietario fianza arrendador clausula plazo vigente desahucio',
+    v: [
+      n('arrendatario', 'm', 'arrendatarios', 'tenant (legal) // der Mieter (juristisch) // kiracı (hukuki) // zakupac', { f: { feminine: 'arrendataria' }, reg: 'formal' }),
+      v('contrato de alquiler', 'noun', 'rental agreement|lease // der Mietvertrag // kira sözleşmesi // ugovor o najmu', { id: 'contrato-de-alquiler', g: 'm', pl: 'contratos de alquiler' }),
+      n('prórroga', 'f', 'prórrogas', 'extension // die Verlängerung // uzatma // produženje', { id: 'prorroga' }),
+      n('vigencia', 'f', '-', 'validity|period in force // die Gültigkeit|die Laufzeit // geçerlilik süresi // važenje|rok važenja'),
+    ],
+    s: [
+      s('El arrendatario debe pagar la renta en el plazo pactado.', 'The tenant must pay the rent within the agreed period. // Der Mieter muss die Miete fristgerecht zahlen. // Kiracı kirayı kararlaştırılan sürede ödemelidir. // Zakupac mora platiti najamninu u dogovorenom roku.', 'arrendatario', { reg: 'formal' }),
+      s('Lee bien el contrato de alquiler antes de firmarlo.', 'Read the rental agreement carefully before signing it. // Lies den Mietvertrag genau, bevor du unterschreibst. // Kira sözleşmesini imzalamadan önce iyice oku. // Pažljivo pročitaj ugovor o najmu prije potpisivanja.', 'contrato de alquiler'),
+      s('Pedimos una prórroga del contrato de un año.', 'We asked for a one-year extension of the contract. // Wir baten um eine Vertragsverlängerung um ein Jahr. // Sözleşmenin bir yıl uzatılmasını istedik. // Tražili smo produženje ugovora za godinu dana.', 'prórroga'),
+      s('Durante la vigencia del contrato, el precio no puede cambiar sin acuerdo.', 'While the contract is in force, the price cannot change without agreement. // Während der Laufzeit des Vertrags darf sich der Preis nicht ohne Vereinbarung ändern. // Sözleşme geçerliyken fiyat anlaşma olmadan değişemez. // Dok ugovor važi, cijena se ne može mijenjati bez dogovora.', 'vigencia'),
+    ],
+    rd: rd('Your rights as a tenant // Ihre Rechte als Mieter // Kiracı olarak haklarınız // Vaša prava kao stanara', 'professional',
+      'DERECHOS Y DEBERES DEL INQUILINO: GUÍA BÁSICA\nTexto informativo general elaborado por una asociación ficticia de consumidores. No sustituye el asesoramiento profesional; la normativa puede cambiar, por lo que conviene consultar la ley vigente.\n\n1. Antes de firmar\nLea todas las cláusulas, incluida la letra pequeña. Compruebe quién es el propietario, cuánto dura el contrato y qué gastos corresponden a cada parte. Firmado el contrato, conserve una copia y el justificante de la fianza.\n\n2. La fianza\nEn el alquiler de vivienda, la ley española exige una fianza en metálico equivalente a una mensualidad de renta. Al terminar el contrato, el propietario debe devolverla, salvo que haya daños en la vivienda o deudas pendientes. Por eso es recomendable hacer fotos del estado del piso el día de la entrada.\n\n3. Durante el contrato\nEl inquilino debe pagar la renta en el plazo acordado, cuidar la vivienda y permitir las reparaciones necesarias. El propietario, por su parte, debe mantener la vivienda en condiciones de habitabilidad y hacer las reparaciones que no se deban al mal uso. Mientras dure el contrato, la vivienda es el domicilio del inquilino: el propietario no puede entrar sin su consentimiento.\n\n4. La duración y la prórroga\nLa ley establece una duración mínima del contrato que el inquilino puede alcanzar mediante prórrogas, siempre y cuando cumpla sus obligaciones. Las condiciones concretas dependen de la fecha del contrato y de las reformas legales; en caso de duda, consulte a un profesional o a una oficina pública de vivienda.\n\n5. Si surge un conflicto\nIntente primero llegar a un acuerdo por escrito. Si no es posible, puede acudir a servicios de mediación o, en último caso, a los tribunales. Quienes no tengan recursos suficientes pueden solicitar la asistencia jurídica gratuita.',
+      null,
+      [
+        q('main_idea', '¿Qué tipo de texto es?', ['Una guía informativa general sobre derechos y deberes del inquilino.', 'Un contrato de alquiler.', 'Una sentencia judicial.'], 0),
+        q('specific_information', '¿Cuánto es la fianza obligatoria para una vivienda, según la guía?', ['Una mensualidad de renta.', 'Tres mensualidades.', 'No hay fianza.'], 0),
+        q('true_false', 'Según la guía, el propietario puede entrar en la vivienda alquilada cuando quiera.', TF, 1),
+        q('mc_comprehension', '¿Por qué recomienda la guía hacer fotos el día de la entrada?', ['Para demostrar el estado del piso y recuperar la fianza.', 'Para publicarlas en internet.', 'Para enseñárselas a los vecinos.'], 0),
+        q('contextual_vocabulary', '«Habitabilidad» se refiere a …', ['las condiciones necesarias para poder vivir en un lugar', 'el número de habitaciones', 'el precio de la vivienda'], 0),
+      ], [['la cláusula', 'clause // die Klausel // madde // klauzula'], ['en metálico', 'in cash // in bar // nakit // u gotovini'], ['el consentimiento', 'consent // die Zustimmung // rıza // pristanak']]),
+    x: [
+      C('mc_comprehension', '«Firmado el contrato, conserve una copia» significa …', ['Una vez firmado el contrato, conserve una copia.', 'Antes de firmar, conserve una copia.', 'Si no firma, conserve una copia.'], 0),
+      K('word_categorization', [['tenant’s duties // Pflichten des Mieters // kiracının görevleri // obaveze stanara', ['pagar la renta', 'cuidar la vivienda', 'permitir las reparaciones necesarias']], ['owner’s duties // Pflichten des Vermieters // ev sahibinin görevleri // obaveze vlasnika', ['devolver la fianza', 'mantener la habitabilidad', 'no entrar sin permiso']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+    ],
+    xa: 'o0 t1',
+  },
+  3: {
+    i: 'Legal and administrative style: Queda prohibido + infinitive; a efectos de (for the purposes of); el abajo firmante (the undersigned); por la presente (hereby); se procederá a (… will be carried out); participle clauses (Recibida la solicitud, …); nominalisation and passive se. Revise: a efectos de, por la presente, la normativa. // Juristischer und administrativer Stil. // Hukuki ve idari üslup. // Pravni i administrativni stil.',
+    r: 'a-efectos-de por-la-presente normativa reglamento',
+    v: [
+      v('queda prohibido', 'expression', 'it is prohibited // es ist verboten // yasaktır // zabranjeno je', { id: 'queda-prohibido', reg: 'formal' }),
+      v('el abajo firmante', 'expression', 'the undersigned // der Unterzeichnende // aşağıda imzası bulunan // dolje potpisani', { id: 'el-abajo-firmante', reg: 'formal' }),
+      vb('proceder', 'procedo,procede', 'to proceed (to do sth); to be appropriate // vorgehen|übergehen zu; angebracht sein // geçmek; uygun olmak // pristupiti; biti prikladno', { reg: 'formal' }),
+      n('ordenanza', 'f', 'ordenanzas', 'by-law|regulation (local) // die Verordnung|die Satzung // yönetmelik (yerel) // odluka|pravilnik (lokalni)'),
+    ],
+    s: [
+      s('Queda prohibido fumar en todo el recinto.', 'Smoking is prohibited throughout the premises. // Das Rauchen ist auf dem gesamten Gelände verboten. // Tüm alanda sigara içmek yasaktır. // Pušenje je zabranjeno u cijelom prostoru.', 'Queda prohibido', { reg: 'formal' }),
+      s('El abajo firmante declara que los datos son ciertos.', 'The undersigned declares that the information is true. // Der Unterzeichnende erklärt, dass die Angaben wahr sind. // Aşağıda imzası bulunan, bilgilerin doğru olduğunu beyan eder. // Dolje potpisani izjavljuje da su podaci tačni.', 'El abajo firmante', { reg: 'formal' }),
+      s('Se procederá a la devolución del importe en un plazo de diez días.', 'The amount will be refunded within ten days. // Der Betrag wird innerhalb von zehn Tagen erstattet. // Tutar on gün içinde iade edilecektir. // Iznos će biti vraćen u roku od deset dana.', 'Se procederá', { reg: 'formal' }),
+      s('La ordenanza municipal regula el ruido en terrazas.', 'The municipal by-law regulates noise on terraces. // Die städtische Verordnung regelt den Lärm auf Terrassen. // Belediye yönetmeliği teraslardaki gürültüyü düzenliyor. // Općinska odluka uređuje buku na terasama.', 'ordenanza'),
+    ],
+    g: gn('es-g-formal-writing', 'Legal-administrative style. Typical formulas: Queda prohibido / Se prohíbe + infinitive; Por la presente, solicito…; El abajo firmante declara…; A efectos de notificaciones…; Se procederá a + infinitive/noun; Sin perjuicio de (without prejudice to); En virtud de (by virtue of). Participle clauses for sequence: Recibida la solicitud, se notificará al interesado (= once the application has been received). Future of obligation: El interesado deberá aportar… Archaic future subjunctive survives only in fixed legal phrases (el que infringiere…); do not use it actively. // Juristischer Stil. // Hukuki üslup. // Pravni stil.',
+      [['Recibida la documentación, se procederá a su estudio.', 'Once the documents have been received, they will be examined. // Nach Eingang der Unterlagen werden diese geprüft. // Belgeler alındıktan sonra incelenecektir. // Po prijemu dokumentacije, pristupit će se njenom razmatranju.'], ['Queda prohibida la entrada a personas ajenas a la obra.', 'Entry is prohibited to unauthorised persons. // Unbefugten ist der Zutritt zur Baustelle verboten. // İnşaatla ilgisi olmayanların girmesi yasaktır. // Zabranjen je ulaz osobama koje nisu zaposlene na gradilištu.']]),
+    x: [
+      I('sentence_transformation', 'Rewrite in administrative style with a participle clause: “Cuando se reciba el pago, enviaremos la factura.” → Recibido … // Umformen. // Dönüştürün. // Preoblikujte.', 'Recibido el pago, se enviará la factura.|Recibido el pago, enviaremos la factura.'),
+      C('correct_sentence_selection', 'Which sentence is in legal-administrative style? // Welcher Satz ist im Verwaltungsstil? // Hangisi idari üslupta? // Koja je u administrativnom stilu?', ['Queda prohibido aparcar en la zona de carga y descarga.', 'Oye, no aparques aquí, ¿vale?', 'Aquí no se aparca, que lo sepas.'], 0),
+      M('word_matching', [['por la presente', 'hereby // hiermit // işbu yazıyla // ovim putem'], ['a efectos de', 'for the purposes of // zum Zweck von // … amacıyla // u svrhu'], ['el abajo firmante', 'the undersigned // der Unterzeichnende // aşağıda imzası bulunan // dolje potpisani'], ['se procederá a', '… will be carried out // es wird … vorgenommen // … yapılacaktır // pristupit će se']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      C('vocabulary_in_context', 'Las terrazas deben cerrar a medianoche, según la nueva ___ municipal.', ['ordenanza', 'sentencia', 'denuncia'], 0),
+    ],
+    xa: 'o0 t1',
+  },
+  4: {
+    i: 'Dialogue: reporting a theft at a police station. Use accidental se (se me cayó, me robaron, se me perdió) and precise descriptions. Words: el hurto (theft without violence), el atraco (robbery, hold-up), el/la carterista (pickpocket). Revise: el robo, la comisaría, denunciar. // Einen Diebstahl anzeigen. // Hırsızlığı bildirmek. // Prijaviti krađu.',
+    r: 'robo comisaria denunciar denuncia cartera',
+    v: [
+      n('hurto', 'm', 'hurtos', 'theft (without violence) // der Diebstahl // hırsızlık (şiddetsiz) // krađa (bez nasilja)'),
+      n('atraco', 'm', 'atracos', 'robbery|hold-up // der Raubüberfall // soygun // pljačka'),
+      n('carterista', 'm', 'carteristas', 'pickpocket // der Taschendieb // yankesici // džeparoš', { f: { feminine: 'carterista' } }),
+    ],
+    s: [
+      s('Legalmente, un hurto no es lo mismo que un robo con violencia.', 'Legally, a theft is not the same as a robbery with violence. // Rechtlich ist ein Diebstahl nicht dasselbe wie ein Raub. // Hukuken hırsızlık, şiddet içeren soygunla aynı değildir. // Pravno, krađa nije isto što i pljačka s nasiljem.', 'hurto'),
+      s('Hubo un atraco en el banco de la esquina.', 'There was a hold-up at the bank on the corner. // In der Bank an der Ecke gab es einen Überfall. // Köşedeki bankada soygun oldu. // Bila je pljačka u banci na uglu.', 'atraco'),
+      s('Cuidado con los carteristas en el metro.', 'Watch out for pickpockets on the metro. // Vorsicht vor Taschendieben in der U-Bahn. // Metroda yankesicilere dikkat. // Pazite na džeparoše u metrou.', 'carteristas'),
+    ],
+    d: dl('Reporting a theft // Einen Diebstahl anzeigen // Hırsızlığı bildirmek // Prijava krađe', 'A tourist reports the theft of her bag at a police station in Seville. (Fictional characters.) // Eine Touristin zeigt einen Diebstahl an. (Fiktiv.) // Bir turist hırsızlığı bildiriyor. (Kurgusal.) // Turistkinja prijavljuje krađu. (Izmišljeni likovi.)', [
+      ['Agente', 'Buenas tardes. ¿Qué le ha ocurrido?', 'Good afternoon. What has happened to you? // Guten Tag. Was ist passiert? // İyi günler. Başınıza ne geldi? // Dobar dan. Šta Vam se desilo?'],
+      ['Lejla', 'Vengo a poner una denuncia. Me han robado el bolso en una terraza, en la plaza de la Alfalfa.', 'I’ve come to report a theft. My bag was stolen at a terrace café in Plaza de la Alfalfa. // Ich möchte Anzeige erstatten. Man hat mir auf einer Terrasse an der Plaza de la Alfalfa die Tasche gestohlen. // Şikâyette bulunmaya geldim. Alfalfa Meydanı’nda bir terasta çantam çalındı. // Došla sam podnijeti prijavu. Ukrali su mi torbu na terasi na trgu Alfalfa.'],
+      ['Agente', '¿Vio a la persona? ¿Hubo violencia o amenazas?', 'Did you see the person? Was there violence or were there threats? // Haben Sie die Person gesehen? Gab es Gewalt oder Drohungen? // Kişiyi gördünüz mü? Şiddet ya da tehdit oldu mu? // Jeste li vidjeli osobu? Je li bilo nasilja ili prijetnji?'],
+      ['Lejla', 'No. Lo había dejado colgado en la silla y, cuando fui a pagar, ya no estaba. No me di cuenta de nada.', 'No. I’d hung it on the chair and when I went to pay, it was gone. I didn’t notice anything. // Nein. Ich hatte sie über den Stuhl gehängt, und als ich zahlen wollte, war sie weg. Ich habe nichts gemerkt. // Hayır. Sandalyeye asmıştım, ödemeye gittiğimde yoktu. Hiçbir şey fark etmedim. // Ne. Okačila sam je na stolicu, a kad sam htjela platiti, nije je bilo. Ništa nisam primijetila.'],
+      ['Agente', 'Entonces, en principio, se trataría de un hurto. ¿Qué llevaba dentro?', 'So, in principle, it would be a theft without violence. What was inside? // Dann wäre es grundsätzlich ein einfacher Diebstahl. Was war darin? // O zaman, ilke olarak, şiddetsiz bir hırsızlık olur. İçinde ne vardı? // Onda bi se u principu radilo o krađi. Šta ste imali unutra?'],
+      ['Lejla', 'La cartera con el pasaporte, dos tarjetas y unos cuarenta euros. Y las gafas de sol.', 'My wallet with my passport, two cards and about forty euros. And my sunglasses. // Den Geldbeutel mit dem Pass, zwei Karten und etwa vierzig Euro. Und die Sonnenbrille. // Pasaportlu cüzdanım, iki kart ve kırk avro kadar. Bir de güneş gözlüğüm. // Novčanik s pasošem, dvije kartice i četrdesetak eura. I sunčane naočale.'],
+      ['Agente', '¿Ha bloqueado ya las tarjetas? Hágalo cuanto antes, si no lo ha hecho. Le daré una copia de la denuncia; la necesitará para tramitar un documento de viaje en su consulado.', 'Have you already blocked the cards? Do it as soon as possible if you haven’t. I’ll give you a copy of the report; you’ll need it to get a travel document at your consulate. // Haben Sie die Karten schon gesperrt? Tun Sie es so schnell wie möglich. Ich gebe Ihnen eine Kopie der Anzeige; Sie brauchen sie für ein Reisedokument beim Konsulat. // Kartları bloke ettirdiniz mi? Yapmadıysanız hemen yapın. Size şikâyetin bir kopyasını vereceğim; konsoloslukta seyahat belgesi almak için gerekecek. // Jeste li već blokirali kartice? Ako niste, uradite to što prije. Dat ću Vam kopiju prijave; trebat će Vam za putni dokument u konzulatu.'],
+      ['Lejla', 'Sí, ya llamé al banco. Muchas gracias por su ayuda.', 'Yes, I’ve already called the bank. Thank you very much for your help. // Ja, ich habe die Bank schon angerufen. Vielen Dank für Ihre Hilfe. // Evet, bankayı aradım bile. Yardımınız için çok teşekkürler. // Da, već sam zvala banku. Hvala Vam puno na pomoći.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Por qué el agente habla de «hurto» y no de «atraco»?', ['Porque no hubo violencia ni amenazas.', 'Porque el bolso era barato.', 'Porque ocurrió de noche.'], 0),
+      C('dialogue_comprehension', '¿Para qué necesitará Lejla la copia de la denuncia?', ['Para tramitar un documento de viaje en su consulado.', 'Para volver a la terraza.', 'Para cobrar un seguro de coche.'], 0),
+      R('roleplay', 'Report the loss or theft of your phone at a police station. Say where, when and how it happened, describe the phone and say what you have already done. // Melde den Verlust deines Handys. // Telefonunuzun kaybını bildirin. // Prijavite gubitak mobitela.', [
+        ['Agente', 'Buenos días. Cuénteme qué ha pasado.', 'Good morning. Tell me what happened. // Guten Morgen. Erzählen Sie. // Günaydın. Ne olduğunu anlatın. // Dobro jutro. Recite šta se desilo.'],
+        ['Tú', 'Buenos días. Ayer por la tarde, en el autobús, …', true],
+        ['Agente', '¿Puede describir el teléfono? ¿Lo ha bloqueado?', 'Can you describe the phone? Have you blocked it? // Können Sie das Handy beschreiben? Haben Sie es gesperrt? // Telefonu tarif edebilir misiniz? Bloke ettiniz mi? // Možete li opisati telefon? Jeste li ga blokirali?'],
+        ['Tú', 'Es un … Sí, ya …', true],
+      ]),
+    ],
+    xa: 'd0 r1',
+  },
+  5: {
+    i: 'Listen to a (fictional) radio legal advice slot: a defective washing machine, a landlord who wants to enter the flat, a parking fine. The answers are general guidance only. Notice conditional connectors: salvo que, a no ser que, siempre y cuando, en caso de que + subjunctive; mientras + subjunctive. // Rechtsberatung im Radio. // Radyoda hukuki danışma. // Pravno savjetovalište na radiju.',
+    r: 'consumidor reclamar garantia multa vigente alegacion',
+    v: [
+      v('asesoría jurídica', 'noun', 'legal advice (service) // die Rechtsberatung // hukuki danışmanlık // pravno savjetovanje', { id: 'asesoria-juridica', g: 'f', pl: 'asesorías jurídicas' }),
+      vb('desestimar', 'desestimo,desestima', 'to reject|to dismiss (a claim) // abweisen // reddetmek // odbiti (zahtjev)', { reg: 'formal' }),
+    ],
+    s: [
+      s('Muchos ayuntamientos ofrecen asesoría jurídica gratuita.', 'Many councils offer free legal advice. // Viele Gemeinden bieten kostenlose Rechtsberatung an. // Birçok belediye ücretsiz hukuki danışmanlık sunuyor. // Mnoge općine nude besplatno pravno savjetovanje.', 'asesoría jurídica'),
+      s('El tribunal desestimó la demanda.', 'The court dismissed the lawsuit. // Das Gericht wies die Klage ab. // Mahkeme davayı reddetti. // Sud je odbio tužbu.', 'desestimó', { reg: 'formal' }),
+    ],
+    x: [
+      C('extended_listening', '¿Qué debe hacer la tienda con la lavadora defectuosa, según la abogada?', ['Repararla o sustituirla, salvo que el daño lo haya causado el cliente.', 'Nada, porque se compró por internet.', 'Devolver el doble del precio.'], 0, { a: A5 }),
+      C('extended_listening', '¿Puede el casero entrar en el piso sin permiso?', ['No, a no ser que una autoridad judicial lo autorice.', 'Sí, porque es el propietario.', 'Sí, si avisa por teléfono.'], 0, { a: A5 }),
+      C('extended_listening', '¿Qué aconseja la abogada sobre la multa?', ['Presentar alegaciones en el plazo indicado, con pruebas.', 'No pagar nunca.', 'Ir directamente al tribunal supremo.'], 0, { a: A5 }),
+      C('speaker_intention', '¿Por qué dice el programa que las respuestas son «orientativas»?', ['Para dejar claro que no sustituyen el consejo de un profesional.', 'Para hacer publicidad.', 'Para criticar a los abogados.'], 0, { a: A5 }),
+      Z('listen_complete', '___ el contrato esté vigente, la vivienda es su domicilio.', ['Mientras'], 'As long as the contract is in force, the home is your residence. // Solange der Vertrag gilt, ist die Wohnung Ihr Wohnsitz. // Sözleşme geçerli olduğu sürece konut sizin ikametgâhınızdır. // Dok ugovor važi, stan je Vaše prebivalište.', { a: 'Mientras el contrato esté vigente, la vivienda es su domicilio.' }),
+    ],
+    xa: 'l0 d1',
+  },
+  6: {
+    i: 'Unless, as long as (legal texts): salvo que / a no ser que / excepto que + subjunctive (unless); siempre y cuando / siempre que / con tal de que + subjunctive (as long as, provided that); en caso de que + subjunctive (in the event that); a condición de que (on condition that, formal). Salvo + noun: salvo error. Revise: siempre y cuando, a no ser que, en caso de que. // Bedingungen in Rechtstexten. // Hukuki metinlerde koşullar. // Uslovi u pravnim tekstovima.',
+    r: 'siempre-y-cuando a-no-ser-que en-caso-de-que a-condicion-de-que',
+    v: [
+      v('salvo que', 'conjunction', 'unless // es sei denn|sofern nicht // -medikçe // osim ako', { id: 'salvo-que', reg: 'formal' }),
+    ],
+    s: [
+      s('El contrato se renovará automáticamente, salvo que una de las partes lo comunique por escrito.', 'The contract will renew automatically unless one of the parties gives notice in writing. // Der Vertrag verlängert sich automatisch, sofern nicht eine Partei schriftlich kündigt. // Taraflardan biri yazılı bildirimde bulunmadıkça sözleşme otomatik yenilenir. // Ugovor će se automatski obnoviti, osim ako jedna strana to pismeno ne javi.', 'salvo que', { reg: 'formal' }),
+      s('Le prestaron el local a condición de que lo dejaran limpio.', 'They lent them the premises on condition that they left it clean. // Man lieh ihnen den Raum unter der Bedingung, dass sie ihn sauber hinterließen. // Yeri temiz bırakmaları şartıyla ödünç verdiler. // Posudili su im prostor pod uslovom da ga ostave čistim.', 'a condición de que'),
+    ],
+    g: gn('es-g-conditional-connectors', 'Conditional connectors in legal and formal texts (all + subjunctive): salvo que / excepto que / a no ser que (unless): No se devolverá la fianza salvo que el inmueble esté en buen estado. Siempre y cuando / siempre que (as long as, provided that): Podrá prorrogarse siempre y cuando el inquilino esté al corriente de pago. En caso de que (in the event that): En caso de que se produzca un daño, se comunicará al propietario. A condición de que / con la condición de que (on condition that). In the past: Le dejaron entrar siempre que no hiciera ruido. Mientras + subjunctive also means “as long as”. // Bedingungskonnektoren. // Koşul bağlaçları. // Uslovni veznici.',
+      [['Podrá usar la plaza de garaje siempre y cuando pague la cuota.', 'You may use the parking space as long as you pay the fee. // Sie dürfen den Stellplatz nutzen, sofern Sie die Gebühr zahlen. // Ücreti ödediğiniz sürece otopark yerini kullanabilirsiniz. // Možete koristiti garažno mjesto pod uslovom da plaćate naknadu.'], ['En caso de que no pueda asistir, avise con antelación.', 'If you cannot attend, please give advance notice. // Falls Sie nicht kommen können, melden Sie sich vorher. // Katılamazsanız önceden haber verin. // U slučaju da ne možete doći, javite unaprijed.']]),
+    x: [
+      C('tense_selection', 'Se devolverá la fianza, salvo que ___ (haber) daños en la vivienda.', ['haya', 'hay', 'habrá'], 0),
+      C('tense_selection', 'Le dejaron entrar siempre que no ___ (hacer) ruido.', ['hiciera', 'haga', 'hacía'], 0),
+      Z('multiple_blanks', 'Podrá prorrogar el contrato ___ cumpla sus obligaciones. ___ de que se produzca una avería, avise al propietario.', ['siempre y cuando :: siempre y cuando,salvo que,aunque', 'En caso :: En caso,Salvo,A no ser'], 'You may extend the contract as long as you fulfil your obligations. In the event of a breakdown, inform the owner. // Sie können den Vertrag verlängern, sofern Sie Ihre Pflichten erfüllen. Im Falle eines Defekts informieren Sie den Eigentümer. // Yükümlülüklerinizi yerine getirdiğiniz sürece sözleşmeyi uzatabilirsiniz. Bir arıza olursa ev sahibine haber verin. // Ugovor možete produžiti pod uslovom da ispunjavate obaveze. U slučaju kvara, obavijestite vlasnika.'),
+      I('sentence_transformation', 'Rewrite with “a no ser que”: “Si no llueve, la ceremonia se celebrará al aire libre.” // Mit „a no ser que“. // “a no ser que” ile. // S „a no ser que“.', 'La ceremonia se celebrará al aire libre, a no ser que llueva.|A no ser que llueva, la ceremonia se celebrará al aire libre.'),
+    ],
+    xa: 'o0 t1',
+  },
+  7: {
+    i: 'Courts and procedures: el recurso (appeal), el abogado de oficio (court-appointed lawyer), la justicia gratuita (legal aid), prescribir (to expire, become time-barred), el demandado / la demandada (defendant in a civil case), absolver / condenar. Revise: recurrir, la demanda, la sentencia, el juicio. // Gerichte und Verfahren. // Mahkemeler ve süreçler. // Sudovi i postupci.',
+    r: 'recurrir demanda sentencia juicio-legal tribunal',
+    v: [
+      n('recurso', 'm', 'recursos', 'appeal (legal) // das Rechtsmittel|die Berufung // itiraz|temyiz // žalba (pravna)', { id: 'recurso-legal' }),
+      v('abogado de oficio', 'noun', 'court-appointed lawyer // der Pflichtverteidiger // baro tarafından atanan avukat // advokat po službenoj dužnosti', { id: 'abogado-de-oficio', g: 'm', pl: 'abogados de oficio' }),
+      v('justicia gratuita', 'noun', 'legal aid // die Prozesskostenhilfe // adli yardım // besplatna pravna pomoć', { id: 'justicia-gratuita', g: 'f', pl: '-' }),
+      vb('prescribir', 'prescribo,prescribe', 'to become time-barred; to prescribe // verjähren; verschreiben // zaman aşımına uğramak; reçete etmek // zastarjeti; propisati'),
+      n('demandado', 'm', 'demandados', 'defendant (civil case) // der Beklagte // davalı // tuženi', { f: { feminine: 'demandada' } }),
+      vb('absolver', 'absuelvo,absuelve', 'to acquit // freisprechen // beraat ettirmek // osloboditi (optužbe)'),
+      vb('condenar', 'condeno,condena', 'to sentence|to convict; to condemn // verurteilen // mahkûm etmek; kınamak // osuditi'),
+    ],
+    s: [
+      s('Presentaron un recurso contra la sentencia.', 'They lodged an appeal against the ruling. // Sie legten gegen das Urteil Berufung ein. // Karara itiraz ettiler. // Uložili su žalbu na presudu.', 'recurso'),
+      s('Si no puedes pagar un abogado, te asignan un abogado de oficio.', 'If you can’t pay for a lawyer, you’re assigned a court-appointed one. // Wenn du dir keinen Anwalt leisten kannst, bekommst du einen Pflichtverteidiger. // Avukat tutamıyorsan sana bir avukat atanır. // Ako ne možeš platiti advokata, dodijele ti advokata po službenoj dužnosti.', 'abogado de oficio'),
+      s('Puede solicitar la justicia gratuita si sus ingresos son bajos.', 'You can apply for legal aid if your income is low. // Bei geringem Einkommen können Sie Prozesskostenhilfe beantragen. // Geliriniz düşükse adli yardım talep edebilirsiniz. // Možete tražiti besplatnu pravnu pomoć ako su Vam primanja niska.', 'justicia gratuita'),
+      s('Algunas multas prescriben si la administración no actúa a tiempo.', 'Some fines become time-barred if the administration doesn’t act in time. // Manche Bußgelder verjähren, wenn die Verwaltung nicht rechtzeitig handelt. // Bazı cezalar idare zamanında harekete geçmezse zaman aşımına uğrar. // Neke kazne zastarijevaju ako uprava ne djeluje na vrijeme.', 'prescriben'),
+      s('El demandado no se presentó al juicio.', 'The defendant did not appear at the trial. // Der Beklagte erschien nicht zum Prozess. // Davalı duruşmaya gelmedi. // Tuženi se nije pojavio na suđenju.', 'demandado'),
+      s('Por falta de pruebas, la jueza lo absolvió.', 'For lack of evidence, the judge acquitted him. // Mangels Beweisen sprach ihn die Richterin frei. // Delil yetersizliğinden hâkim onu beraat ettirdi. // Zbog nedostatka dokaza, sutkinja ga je oslobodila.', 'absolvió'),
+      s('Lo condenaron a pagar una indemnización.', 'He was ordered to pay compensation. // Er wurde zur Zahlung einer Entschädigung verurteilt. // Tazminat ödemeye mahkûm edildi. // Osuđen je da plati odštetu.', 'condenaron'),
+    ],
+    x: [
+      M('definition_matching', [['absolver', 'declarar inocente'], ['condenar', 'imponer una pena'], ['prescribir', 'perder validez por el paso del tiempo'], ['recurso', 'petición para que se revise una decisión']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      C('antonym_selection', '¿Cuál es el antónimo de «condenar» (en un juicio)?', ['absolver', 'demandar', 'recurrir'], 0),
+      O('sentence_ordering', 'Order the steps of a civil case. // Ordne die Schritte. // Adımları sıralayın. // Poredajte korake.', ['Se presenta la demanda.', 'Se celebra el juicio.', 'La jueza dicta sentencia.', 'Una de las partes presenta un recurso.']),
+    ],
+    xa: 'o0 t1 d3 a6',
+  },
+  8: {
+    i: 'Culture: the ombudsman. In Spain, the Defensor del Pueblo, created by the 1978 Constitution and elected by Parliament, investigates citizens’ complaints about the public administration; several autonomous communities have their own equivalent (e.g. the Síndic de Greuges in Catalonia and Valencia, the Ararteko in the Basque Country). Many Latin American countries also have a Defensoría del Pueblo or a human-rights commission. The institution has its origin in Sweden (1809). // Der Ombudsmann. // Kamu denetçisi. // Ombudsman.',
+    r: 'queja reclamar imparcial',
+    v: [
+      v('Defensor del Pueblo', 'noun', 'ombudsman (Spain) // der Bürgerbeauftragte // kamu denetçisi // ombudsman (Španija)', { id: 'defensor-del-pueblo', g: 'm', pl: '-' }),
+      v('mala praxis', 'noun', 'malpractice|bad practice // das Fehlverhalten // kötü uygulama // loša praksa|nesavjestan rad', { id: 'mala-praxis', g: 'f', pl: '-' }),
+    ],
+    s: [
+      s('Presenté una queja ante el Defensor del Pueblo.', 'I filed a complaint with the ombudsman. // Ich habe mich beim Bürgerbeauftragten beschwert. // Kamu denetçisine şikâyette bulundum. // Podnio sam pritužbu ombudsmanu.', 'Defensor del Pueblo'),
+      s('La institución debe ser imparcial e independiente.', 'The institution must be impartial and independent. // Die Institution muss unparteiisch und unabhängig sein. // Kurum tarafsız ve bağımsız olmalı. // Institucija mora biti nepristrasna i nezavisna.', 'imparcial'),
+      s('El informe señala casos de mala praxis administrativa.', 'The report points out cases of administrative malpractice. // Der Bericht nennt Fälle von Verwaltungsfehlern. // Rapor idari kötü uygulama vakalarına dikkat çekiyor. // Izvještaj ukazuje na slučajeve loše administrativne prakse.', 'mala praxis'),
+    ],
+    rd: rd('The ombudsman // Der Bürgerbeauftragte // Kamu denetçisi // Ombudsman', 'culture',
+      'EL DEFENSOR DEL PUEBLO\n\n¿Qué puede hacer un ciudadano si considera que una administración pública no le ha tratado correctamente, por ejemplo, porque no responde a una solicitud o porque un servicio público funciona mal? Además de los recursos administrativos y judiciales, en España existe una figura especial: el Defensor del Pueblo.\n\nLa institución está prevista en la Constitución de 1978. Su titular es elegido por las Cortes Generales para un mandato de cinco años y actúa con independencia. Su función es defender los derechos fundamentales de los ciudadanos frente a la administración: recibe quejas, investiga y formula recomendaciones. No puede anular decisiones ni imponer sanciones, pero sus informes, que se presentan cada año al Parlamento, tienen peso público. Presentar una queja es gratuito y no hace falta abogado. Eso sí, no interviene en asuntos que estén pendientes de resolución judicial.\n\nVarias comunidades autónomas tienen una institución parecida, con nombres que reflejan su historia o su lengua: el Síndic de Greuges en Cataluña y en la Comunidad Valenciana, el Ararteko en el País Vasco o el Valedor do Pobo en Galicia, entre otros.\n\nLa idea no es española. Suele situarse su origen moderno en Suecia, que creó en 1809 la figura del ombudsman, palabra que se ha extendido a muchas lenguas. En América Latina, muchos países cuentan con una Defensoría del Pueblo —es el caso de Perú, Colombia o Bolivia, entre otros— o con comisiones de derechos humanos, como la Comisión Nacional de los Derechos Humanos en México.\n\nSu eficacia depende en gran medida de su independencia y de la atención que los gobiernos presten a sus recomendaciones, un aspecto sobre el que hay valoraciones diversas según el país y el momento.',
+      null,
+      [
+        q('main_idea', '¿Cuál es el tema del texto?', ['La figura del Defensor del Pueblo y otras instituciones parecidas.', 'Cómo ser abogado en España.', 'La historia de Suecia.'], 0),
+        q('specific_information', '¿Quién elige al Defensor del Pueblo en España?', ['Las Cortes Generales.', 'El rey.', 'Los jueces.'], 0),
+        q('true_false', 'Según el texto, el Defensor del Pueblo puede imponer sanciones a la administración.', TF, 1),
+        q('mc_comprehension', '¿En qué casos no interviene el Defensor del Pueblo?', ['En asuntos pendientes de resolución judicial.', 'En quejas sobre servicios públicos.', 'En quejas presentadas sin abogado.'], 0),
+        q('contextual_vocabulary', '«Tienen peso público» significa que sus informes …', ['tienen influencia en la opinión pública', 'son muy largos', 'son secretos'], 0),
+      ], [['el titular', 'holder (of a post) // der Amtsinhaber // görev sahibi // nosilac funkcije'], ['formular', 'to formulate, make // formulieren // dile getirmek // formulisati'], ['pendiente', 'pending // anhängig // bekleyen // u toku']]),
+    x: [
+      M('word_matching', [['Cataluña, Comunidad Valenciana', 'Síndic de Greuges'], ['País Vasco', 'Ararteko'], ['Galicia', 'Valedor do Pobo'], ['México', 'Comisión Nacional de los Derechos Humanos']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+    ],
+    xa: 'o0 t1',
+  },
+  9: {
+    i: 'Writing: a formal written objection to a fine (escrito de alegaciones). Structure: header (to whom, file number), identification of the person, facts (numbered), arguments and evidence, request (solicita), place, date and signature. Use legal-administrative formulas, passive and impersonal se, and conditional connectors. Revise: las alegaciones, el expediente, la notificación. // Einspruch gegen ein Bußgeld. // Para cezasına itiraz. // Žalba na kaznu.',
+    r: 'alegacion expediente notificacion multa el-abajo-firmante por-la-presente',
+    v: [
+      v('escrito de alegaciones', 'noun', 'written objection|statement of defence // die schriftliche Stellungnahme|der Einspruch // itiraz dilekçesi // pisani prigovor', { id: 'escrito-de-alegaciones', g: 'm', pl: 'escritos de alegaciones', reg: 'formal' }),
+    ],
+    s: [
+      s('Presenté un escrito de alegaciones dentro del plazo.', 'I submitted a written objection within the deadline. // Ich habe fristgerecht Einspruch eingelegt. // Süresi içinde itiraz dilekçesi verdim. // Podnio sam pisani prigovor u roku.', 'escrito de alegaciones', { reg: 'formal' }),
+    ],
+    x: [
+      W('formal_email', 'Write a formal objection (escrito de alegaciones) against a parking fine (160–190 words). Invent the details (fictional names, town and file number). Include: addressee, file number, your identification, numbered facts (the sign was hidden by a tree; you have photos), arguments, a clear request (que se anule la sanción / que se archive el expediente), place, date and signature. Use at least two legal formulas and one conditional connector. // Schreibe einen Einspruch gegen ein Bußgeld. // Park cezasına itiraz yazın. // Napišite prigovor na kaznu za parkiranje.', 160, 190, 'AL AYUNTAMIENTO DE VILLAVERDE DEL RÍO (localidad ficticia)\nÁrea de Tráfico\nExpediente n.º 0000/00 (datos ficticios)\n\nD. Marcos Peña Ruiz (persona ficticia), con domicilio a efectos de notificaciones en la calle Mayor, 1, de esta localidad, ante el órgano competente comparece y, por la presente, formula las siguientes\n\nALEGACIONES\n\nPrimera. El pasado 3 de mayo se me notificó una sanción por estacionar en zona prohibida en la calle del Río.\n\nSegunda. La señal de prohibición se encontraba completamente tapada por las ramas de un árbol, por lo que no era visible desde la calzada, como demuestran las fotografías que se adjuntan.\n\nTercera. Una señal que no es visible no puede ser cumplida por los conductores, salvo que existan otras indicaciones en la zona, lo cual no sucede en este caso.\n\nPor todo lo expuesto,\n\nSOLICITA que se tengan por presentadas estas alegaciones, se anule la sanción y se proceda al archivo del expediente.\n\nEn Villaverde del Río, a 10 de mayo.\n\nFdo.: Marcos Peña Ruiz', ['header + file number // Kopf + Aktenzeichen // başlık + dosya no // zaglavlje + broj predmeta', 'numbered facts + evidence // nummerierte Fakten + Beweise // numaralı olgular + kanıt // numerisane činjenice + dokazi', 'clear request (solicita) // klarer Antrag // net talep // jasan zahtjev'], { rubric: ['task', 'formality', 'structure', 'grammar'] }),
+      C('scenario_decision', 'Which sentence is appropriate in an escrito de alegaciones? // Welcher Satz passt? // Hangisi uygun? // Koja rečenica odgovara?', ['Se adjuntan fotografías que acreditan los hechos.', '¡Esta multa es una vergüenza!', 'Seguro que el policía no miró bien.'], 0),
+    ],
+    xa: 'o0',
+  },
+  10: {
+    i: 'Review: everyday law vocabulary; legal-administrative style; conditional connectors in legal texts (salvo que, siempre y cuando, en caso de que, a condición de que). // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('Podrá recurrir la sentencia, salvo que haya vencido el plazo.', 'You may appeal the ruling, unless the deadline has passed. // Sie können Berufung einlegen, es sei denn, die Frist ist abgelaufen. // Süre dolmadıkça karara itiraz edebilirsiniz. // Možete uložiti žalbu na presudu, osim ako je rok istekao.', 'salvo que haya vencido'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      C('tense_selection', 'En caso de que no ___ (estar) de acuerdo, podrá presentar un recurso.', ['esté', 'está', 'estará'], 0),
+      M('definition_matching', [['hurto', 'robo sin violencia'], ['juzgado', 'lugar donde se celebran juicios'], ['prórroga', 'ampliación de un plazo'], ['justicia gratuita', 'asistencia legal sin coste para quien no puede pagarla']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      I('sentence_transformation', 'Rewrite in legal style: “No se puede fumar en el edificio.” → Queda … // Im juristischen Stil. // Hukuki üslupla. // U pravnom stilu.', 'Queda prohibido fumar en el edificio.'),
+    ],
+    xa: 'd0 o0 l0',
+  },
+};

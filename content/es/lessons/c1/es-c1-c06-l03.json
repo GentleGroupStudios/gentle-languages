@@ -1,0 +1,414 @@
+{
+  "id": "es-c1-c06-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a (fictional) evaluation report on a bike-sharing scheme. Notice the impersonal, nominal style, the cautious interpretation and the recommendations. Words: el abonado (subscriber), el anclaje (docking point), el cuello de botella (bottleneck), implementar, la viabilidad.",
+    "de": "Ein Bericht über Leihräder.",
+    "tr": "Paylaşımlı bisiklet raporu.",
+    "bs": "Izvještaj o dijeljenim biciklima."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-abonado",
+      "t": "abonado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los abonados",
+      "forms": {
+        "feminine": "abonada"
+      },
+      "translations": {
+        "en": [
+          "subscriber",
+          "season-ticket holder"
+        ],
+        "de": [
+          "der Abonnent",
+          "Abonnent"
+        ],
+        "tr": [
+          "abone"
+        ],
+        "bs": [
+          "pretplatnik"
+        ]
+      }
+    },
+    {
+      "id": "es-v-anclaje",
+      "t": "anclaje",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los anclajes",
+      "translations": {
+        "en": [
+          "docking point",
+          "anchorage"
+        ],
+        "de": [
+          "die Andockstation",
+          "Andockstation",
+          "Verankerung"
+        ],
+        "tr": [
+          "bağlantı noktası",
+          "yuva"
+        ],
+        "bs": [
+          "priključno mjesto",
+          "sidrište"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cuello-de-botella",
+      "t": "cuello de botella",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "cuellos de botella",
+      "translations": {
+        "en": [
+          "bottleneck"
+        ],
+        "de": [
+          "der Engpass",
+          "Engpass"
+        ],
+        "tr": [
+          "darboğaz"
+        ],
+        "bs": [
+          "usko grlo"
+        ]
+      }
+    },
+    {
+      "id": "es-v-implementar",
+      "t": "implementar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "implemento",
+        "3sg": "implementa"
+      },
+      "translations": {
+        "en": [
+          "to implement"
+        ],
+        "de": [
+          "umsetzen",
+          "implementieren"
+        ],
+        "tr": [
+          "uygulamak"
+        ],
+        "bs": [
+          "implementirati",
+          "provesti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-viabilidad",
+      "t": "viabilidad",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "feasibility",
+          "viability"
+        ],
+        "de": [
+          "die Machbarkeit",
+          "Machbarkeit"
+        ],
+        "tr": [
+          "fizibilite",
+          "yapılabilirlik"
+        ],
+        "bs": [
+          "izvodljivost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-usuario",
+    "es-v-estacion",
+    "es-v-carril-bici",
+    "es-v-trayecto",
+    "es-v-incidencia",
+    "es-v-indicador",
+    "es-v-desglose",
+    "es-v-sostenibilidad"
+  ],
+  "sentences": [
+    {
+      "t": "Los abonados pueden usar la bici sin coste los primeros treinta minutos.",
+      "translations": {
+        "en": [
+          "Subscribers can use the bike free of charge for the first thirty minutes."
+        ],
+        "de": [
+          "Abonnenten können das Rad die ersten dreißig Minuten kostenlos nutzen."
+        ],
+        "tr": [
+          "Aboneler bisikleti ilk otuz dakika ücretsiz kullanabilir."
+        ],
+        "bs": [
+          "Pretplatnici mogu koristiti bicikl besplatno prvih trideset minuta."
+        ]
+      },
+      "focus": "abonados"
+    },
+    {
+      "t": "Cuando todos los anclajes están ocupados, no puedes dejar la bici.",
+      "translations": {
+        "en": [
+          "When all the docking points are occupied, you can’t leave the bike.",
+          "When all the docking points are occupied, you can't leave the bike."
+        ],
+        "de": [
+          "Wenn alle Andockstellen belegt sind, kannst du das Rad nicht abstellen."
+        ],
+        "tr": [
+          "Tüm yuvalar doluyken bisikleti bırakamazsın."
+        ],
+        "bs": [
+          "Kad su sva priključna mjesta zauzeta, ne možeš ostaviti bicikl."
+        ]
+      },
+      "focus": "anclajes"
+    },
+    {
+      "t": "La falta de personal es el principal cuello de botella del proyecto.",
+      "translations": {
+        "en": [
+          "Lack of staff is the project’s main bottleneck.",
+          "Lack of staff is the project's main bottleneck."
+        ],
+        "de": [
+          "Der Personalmangel ist der größte Engpass des Projekts."
+        ],
+        "tr": [
+          "Personel eksikliği projenin ana darboğazı."
+        ],
+        "bs": [
+          "Nedostatak osoblja glavno je usko grlo projekta."
+        ]
+      },
+      "focus": "cuello de botella"
+    },
+    {
+      "t": "La empresa tardó dos años en implementar el nuevo sistema.",
+      "translations": {
+        "en": [
+          "The company took two years to implement the new system."
+        ],
+        "de": [
+          "Das Unternehmen brauchte zwei Jahre, um das neue System umzusetzen."
+        ],
+        "tr": [
+          "Şirketin yeni sistemi uygulaması iki yıl sürdü."
+        ],
+        "bs": [
+          "Kompaniji je trebalo dvije godine da implementira novi sistem."
+        ]
+      },
+      "focus": "implementar"
+    },
+    {
+      "t": "Antes de invertir, hay que estudiar la viabilidad económica.",
+      "translations": {
+        "en": [
+          "Before investing, the economic feasibility must be studied."
+        ],
+        "de": [
+          "Vor einer Investition muss die wirtschaftliche Machbarkeit geprüft werden."
+        ],
+        "tr": [
+          "Yatırım yapmadan önce ekonomik fizibilite incelenmeli."
+        ],
+        "bs": [
+          "Prije ulaganja treba proučiti ekonomsku izvodljivost."
+        ]
+      },
+      "focus": "viabilidad"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "A report on a cycling scheme",
+      "de": "Ein Bericht über ein Fahrradprojekt",
+      "tr": "Bir bisiklet projesi raporu",
+      "bs": "Izvještaj o biciklističkom projektu"
+    },
+    "genre": "professional",
+    "text": "INFORME DE EVALUACIÓN: SERVICIO DE BICICLETA COMPARTIDA DE VILLACLARA\n(Documento ficticio con fines didácticos. La ciudad, el servicio y todos los datos son ficticios.)\n\n1. Resumen ejecutivo\nEl presente informe evalúa el primer año de funcionamiento del servicio de bicicleta compartida. Los resultados indican una buena acogida por parte de la ciudadanía y un uso creciente, aunque desigual según los barrios. Se identifican dos problemas principales —el desequilibrio de bicicletas entre estaciones y la percepción de inseguridad— y se formulan tres recomendaciones.\n\n2. Alcance y metodología\nLa evaluación abarca las veinte estaciones del servicio. Se han combinado datos cuantitativos procedentes del sistema de gestión (número de abonados, trayectos, ocupación de anclajes) con una encuesta a 600 personas, abonadas y no abonadas, y cuatro grupos de discusión. Cabe señalar que la encuesta se realizó en otoño, por lo que no recoge la experiencia estival.\n\n3. Resultados\n3.1. Uso. El número de abonados ha experimentado un crecimiento sostenido a lo largo del año, con un repunte en primavera y un ligero descenso en agosto. La duración media de los trayectos se ha mantenido estable.\n3.2. Distribución territorial. El uso se concentra en el centro y en los barrios llanos. En las zonas altas, el número de trayectos es sensiblemente inferior, lo que sugiere que la pendiente constituye una barrera.\n3.3. Funcionamiento. El principal cuello de botella es el desequilibrio horario: por la mañana, las estaciones periféricas se vacían y las céntricas se saturan; por la tarde se produce el fenómeno inverso.\n3.4. Percepción. Entre las personas no abonadas, el motivo más citado para no usar el servicio es la falta de seguridad en la calzada, por encima del precio.\n\n4. Conclusiones\nEl servicio cumple razonablemente su objetivo, si bien su alcance es todavía limitado fuera del centro. Los datos no permiten afirmar que haya reducido el uso del coche, ya que no se dispone de información comparable anterior a su puesta en marcha.\n\n5. Recomendaciones\nSe recomienda, en primer término, reforzar el reequilibrio de bicicletas en las horas punta. En segundo lugar, sería conveniente que se estudiara la viabilidad de incorporar bicicletas eléctricas en las zonas con más pendiente. Por último, se aconseja priorizar la ampliación de la red de carriles bici frente a la instalación de nuevas estaciones.\n\nAnexo I: cuestionario. Anexo II: desglose de datos por estación.",
+    "glossary": [
+      {
+        "t": "acogida",
+        "translations": {
+          "en": "reception|welcome",
+          "de": "Aufnahme|Resonanz",
+          "tr": "karşılanma",
+          "bs": "prijem"
+        }
+      },
+      {
+        "t": "estival",
+        "translations": {
+          "en": "summer (adj.)",
+          "de": "sommerlich",
+          "tr": "yaz (sıfat)",
+          "bs": "ljetni"
+        }
+      },
+      {
+        "t": "calzada",
+        "translations": {
+          "en": "roadway",
+          "de": "Fahrbahn",
+          "tr": "taşıt yolu",
+          "bs": "kolovoz"
+        }
+      },
+      {
+        "t": "reequilibrio",
+        "translations": {
+          "en": "rebalancing",
+          "de": "Umverteilung",
+          "tr": "yeniden dengeleme",
+          "bs": "ponovno uravnoteženje"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": "¿Cuál es la valoración general del servicio?",
+        "options": [
+          "Cumple razonablemente su objetivo, pero su alcance fuera del centro es limitado.",
+          "Es un fracaso y debe cerrarse.",
+          "Ha eliminado el uso del coche."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": "¿Qué limitación metodológica se señala?",
+        "options": [
+          "La encuesta se hizo en otoño y no recoge la experiencia del verano.",
+          "No se hicieron grupos de discusión.",
+          "Solo se analizaron dos estaciones."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": "El informe afirma que el servicio ha reducido el uso del coche.",
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": "Para los no abonados, ¿cuál es el principal motivo para no usar el servicio?",
+        "options": [
+          "La falta de seguridad en la calzada.",
+          "El precio.",
+          "La falta de estaciones."
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": "«Sensiblemente inferior» significa …",
+        "options": [
+          "claramente menor",
+          "un poco mayor",
+          "igual"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "match_headings",
+      "pairs": [
+        {
+          "left": "Resumen ejecutivo",
+          "right": "Síntesis de resultados y propuestas"
+        },
+        {
+          "left": "Alcance y metodología",
+          "right": "Qué se estudió y cómo"
+        },
+        {
+          "left": "Conclusiones",
+          "right": "Valoración de lo obtenido"
+        },
+        {
+          "left": "Recomendaciones",
+          "right": "Medidas propuestas"
+        }
+      ],
+      "instruction": {
+        "en": "Match each section with its function.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "¿Por qué el informe no puede afirmar que el servicio haya reducido el uso del coche?",
+      "options": [
+        "Porque no hay datos comparables anteriores al servicio.",
+        "Porque la encuesta fue en verano.",
+        "Porque no hay carriles bici."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Subscribers can use the bike free of charge for the first thirty minutes.”",
+        "de": "Ordne: „Abonnenten können das Rad die ersten dreißig Minuten kostenlos nutzen.“",
+        "tr": "Sıralayın: “Aboneler bisikleti ilk otuz dakika ücretsiz kullanabilir.”",
+        "bs": "Poredajte: „Pretplatnici mogu koristiti bicikl besplatno prvih trideset minuta.“"
+      },
+      "items": [
+        "Los",
+        "abonados",
+        "pueden",
+        "usar",
+        "la",
+        "bici",
+        "sin",
+        "coste",
+        "los",
+        "primeros",
+        "treinta",
+        "minutos."
+      ],
+      "unit": "word"
+    }
+  ]
+}

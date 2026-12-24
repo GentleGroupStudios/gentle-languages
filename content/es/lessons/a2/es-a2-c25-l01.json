@@ -1,0 +1,639 @@
+{
+  "id": "es-a2-c25-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the bank: abrir una cuenta (to open an account), la cuenta corriente, ingresar (to pay in), la transferencia, la comisión (fee), el préstamo (loan), la hipoteca (mortgage), los ahorros, la sucursal (branch), la tarjeta de crédito, el PIN.",
+    "de": "Bei der Bank.",
+    "tr": "Bankada.",
+    "bs": "U banci."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-abrir-una-cuenta",
+      "t": "abrir una cuenta",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to open an account"
+        ],
+        "de": [
+          "ein Konto eröffnen"
+        ],
+        "tr": [
+          "hesap açmak"
+        ],
+        "bs": [
+          "otvoriti račun"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cuenta-corriente",
+      "t": "cuenta corriente",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las cuentas corrientes",
+      "translations": {
+        "en": [
+          "current account"
+        ],
+        "de": [
+          "das Girokonto",
+          "Girokonto"
+        ],
+        "tr": [
+          "vadesiz hesap",
+          "cari hesap"
+        ],
+        "bs": [
+          "tekući račun"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ingresar",
+      "t": "ingresar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "ingreso",
+        "3sg": "ingresa"
+      },
+      "translations": {
+        "en": [
+          "to pay in",
+          "to deposit"
+        ],
+        "de": [
+          "einzahlen"
+        ],
+        "tr": [
+          "yatırmak (para)"
+        ],
+        "bs": [
+          "uplatiti",
+          "položiti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-transferencia",
+      "t": "transferencia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las transferencias",
+      "translations": {
+        "en": [
+          "bank transfer"
+        ],
+        "de": [
+          "die Überweisung",
+          "Überweisung"
+        ],
+        "tr": [
+          "havale"
+        ],
+        "bs": [
+          "transfer",
+          "virman"
+        ]
+      }
+    },
+    {
+      "id": "es-v-comision",
+      "t": "comisión",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las comisiones",
+      "translations": {
+        "en": [
+          "fee",
+          "commission"
+        ],
+        "de": [
+          "die Gebühr",
+          "Gebühr"
+        ],
+        "tr": [
+          "komisyon",
+          "masraf"
+        ],
+        "bs": [
+          "provizija",
+          "naknada"
+        ]
+      }
+    },
+    {
+      "id": "es-v-prestamo",
+      "t": "préstamo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los préstamos",
+      "translations": {
+        "en": [
+          "loan"
+        ],
+        "de": [
+          "der Kredit",
+          "Kredit",
+          "das Darlehen",
+          "Darlehen"
+        ],
+        "tr": [
+          "kredi",
+          "borç"
+        ],
+        "bs": [
+          "kredit",
+          "zajam"
+        ]
+      }
+    },
+    {
+      "id": "es-v-hipoteca",
+      "t": "hipoteca",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las hipotecas",
+      "translations": {
+        "en": [
+          "mortgage"
+        ],
+        "de": [
+          "die Hypothek",
+          "Hypothek"
+        ],
+        "tr": [
+          "konut kredisi",
+          "ipotek"
+        ],
+        "bs": [
+          "hipoteka",
+          "stambeni kredit"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ahorros",
+      "t": "ahorros",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los ahorros",
+      "translations": {
+        "en": [
+          "savings"
+        ],
+        "de": [
+          "die Ersparnisse",
+          "Ersparnisse"
+        ],
+        "tr": [
+          "birikim"
+        ],
+        "bs": [
+          "ušteđevina"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sucursal",
+      "t": "sucursal",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las sucursales",
+      "translations": {
+        "en": [
+          "branch (of a bank or company)"
+        ],
+        "de": [
+          "die Filiale",
+          "Filiale"
+        ],
+        "tr": [
+          "şube"
+        ],
+        "bs": [
+          "filijala",
+          "poslovnica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-tarjeta-de-credito",
+      "t": "tarjeta de crédito",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las tarjetas de crédito",
+      "translations": {
+        "en": [
+          "credit card"
+        ],
+        "de": [
+          "die Kreditkarte",
+          "Kreditkarte"
+        ],
+        "tr": [
+          "kredi kartı"
+        ],
+        "bs": [
+          "kreditna kartica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pin",
+      "t": "PIN",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "PIN (number)"
+        ],
+        "de": [
+          "die PIN",
+          "PIN"
+        ],
+        "tr": [
+          "PIN (şifre)"
+        ],
+        "bs": [
+          "PIN"
+        ]
+      },
+      "notes": {
+        "en": "Also el número secreto.",
+        "de": "Auch el número secreto.",
+        "tr": "el número secreto da denir.",
+        "bs": "Također el número secreto."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-banco",
+    "es-v-cuenta",
+    "es-v-tarjeta",
+    "es-v-cajero",
+    "es-v-sacar-dinero",
+    "es-v-firmar"
+  ],
+  "sentences": [
+    {
+      "t": "Quería abrir una cuenta, por favor.",
+      "translations": {
+        "en": [
+          "I’d like to open an account, please.",
+          "I'd like to open an account, please."
+        ],
+        "de": [
+          "Ich möchte bitte ein Konto eröffnen."
+        ],
+        "tr": [
+          "Bir hesap açmak istiyordum, lütfen."
+        ],
+        "bs": [
+          "Htio bih otvoriti račun, molim."
+        ]
+      },
+      "focus": "abrir una cuenta",
+      "register": "formal"
+    },
+    {
+      "t": "Necesito una cuenta corriente para cobrar el sueldo.",
+      "translations": {
+        "en": [
+          "I need a current account to receive my salary."
+        ],
+        "de": [
+          "Ich brauche ein Girokonto für mein Gehalt."
+        ],
+        "tr": [
+          "Maaşımı almak için vadesiz bir hesaba ihtiyacım var."
+        ],
+        "bs": [
+          "Treba mi tekući račun da primam platu."
+        ]
+      },
+      "focus": "cuenta corriente"
+    },
+    {
+      "t": "He ingresado el dinero en el cajero.",
+      "translations": {
+        "en": [
+          "I’ve paid the money in at the cash machine.",
+          "I've paid the money in at the cash machine."
+        ],
+        "de": [
+          "Ich habe das Geld am Automaten eingezahlt."
+        ],
+        "tr": [
+          "Parayı ATM’ye yatırdım.",
+          "Parayı ATM'ye yatırdım."
+        ],
+        "bs": [
+          "Uplatio sam novac na bankomatu."
+        ]
+      },
+      "focus": "ingresado"
+    },
+    {
+      "t": "Te hago una transferencia esta tarde.",
+      "translations": {
+        "en": [
+          "I’ll make you a transfer this afternoon.",
+          "I'll make you a transfer this afternoon."
+        ],
+        "de": [
+          "Ich überweise dir das heute Nachmittag."
+        ],
+        "tr": [
+          "Bu öğleden sonra sana havale yapıyorum."
+        ],
+        "bs": [
+          "Poslat ću ti uplatu danas popodne."
+        ]
+      },
+      "focus": "transferencia",
+      "register": "informal"
+    },
+    {
+      "t": "¿Esta cuenta tiene alguna comisión?",
+      "translations": {
+        "en": [
+          "Does this account have any fees?"
+        ],
+        "de": [
+          "Hat dieses Konto Gebühren?"
+        ],
+        "tr": [
+          "Bu hesabın herhangi bir masrafı var mı?"
+        ],
+        "bs": [
+          "Ima li ovaj račun neku naknadu?"
+        ]
+      },
+      "focus": "comisión"
+    },
+    {
+      "t": "Pidieron un préstamo para comprar el coche.",
+      "translations": {
+        "en": [
+          "They asked for a loan to buy the car."
+        ],
+        "de": [
+          "Sie haben einen Kredit für das Auto aufgenommen."
+        ],
+        "tr": [
+          "Araba almak için kredi çektiler."
+        ],
+        "bs": [
+          "Uzeli su kredit da kupe auto."
+        ]
+      },
+      "focus": "préstamo"
+    },
+    {
+      "t": "Todavía estamos pagando la hipoteca del piso.",
+      "translations": {
+        "en": [
+          "We’re still paying the mortgage on the flat.",
+          "We're still paying the mortgage on the flat."
+        ],
+        "de": [
+          "Wir zahlen noch die Hypothek für die Wohnung ab."
+        ],
+        "tr": [
+          "Dairenin konut kredisini hâlâ ödüyoruz."
+        ],
+        "bs": [
+          "Još otplaćujemo kredit za stan."
+        ]
+      },
+      "focus": "hipoteca"
+    },
+    {
+      "t": "Con mis ahorros me compré un portátil nuevo.",
+      "translations": {
+        "en": [
+          "With my savings I bought myself a new laptop."
+        ],
+        "de": [
+          "Mit meinen Ersparnissen habe ich mir einen neuen Laptop gekauft."
+        ],
+        "tr": [
+          "Birikimimle kendime yeni bir dizüstü bilgisayar aldım."
+        ],
+        "bs": [
+          "Od ušteđevine sam kupio novi laptop."
+        ]
+      },
+      "focus": "ahorros"
+    },
+    {
+      "t": "La sucursal más cercana está en la plaza.",
+      "translations": {
+        "en": [
+          "The nearest branch is in the square."
+        ],
+        "de": [
+          "Die nächste Filiale ist am Platz."
+        ],
+        "tr": [
+          "En yakın şube meydanda."
+        ],
+        "bs": [
+          "Najbliža poslovnica je na trgu."
+        ]
+      },
+      "focus": "sucursal"
+    },
+    {
+      "t": "¿Puedo pagar con tarjeta de crédito?",
+      "translations": {
+        "en": [
+          "Can I pay by credit card?"
+        ],
+        "de": [
+          "Kann ich mit Kreditkarte bezahlen?"
+        ],
+        "tr": [
+          "Kredi kartıyla ödeyebilir miyim?"
+        ],
+        "bs": [
+          "Mogu li platiti kreditnom karticom?"
+        ]
+      },
+      "focus": "tarjeta de crédito"
+    },
+    {
+      "t": "Nunca le digas tu PIN a nadie.",
+      "translations": {
+        "en": [
+          "Never tell anyone your PIN."
+        ],
+        "de": [
+          "Sag niemandem deine PIN."
+        ],
+        "tr": [
+          "PIN’ini asla kimseye söyleme.",
+          "PIN'ini asla kimseye söyleme."
+        ],
+        "bs": [
+          "Nikad nikome ne govori svoj PIN."
+        ]
+      },
+      "focus": "PIN",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "hipoteca",
+          "right": "préstamo para comprar una casa"
+        },
+        {
+          "left": "sucursal",
+          "right": "oficina de un banco"
+        },
+        {
+          "left": "ahorros",
+          "right": "dinero que guardas para el futuro"
+        },
+        {
+          "left": "comisión",
+          "right": "dinero que cobra el banco por un servicio"
+        }
+      ],
+      "instruction": {
+        "en": "Match the word and the definition.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Para pagar el alquiler, le hago una ___ al casero todos los meses.",
+      "options": [
+        "transferencia",
+        "hipoteca",
+        "sucursal"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": "💳 → ?",
+      "options": [
+        "la tarjeta de crédito",
+        "la hipoteca",
+        "el préstamo"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Make a sentence.",
+        "de": "Bilde einen Satz.",
+        "tr": "Cümle kurun.",
+        "bs": "Napravite rečenicu."
+      },
+      "items": [
+        "Quería",
+        "||",
+        "abrir",
+        "||",
+        "una",
+        "cuenta",
+        "||",
+        "corriente,",
+        "||",
+        "por",
+        "favor."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I need a current account to receive my salary.”",
+        "de": "Ordne: „Ich brauche ein Girokonto für mein Gehalt.“",
+        "tr": "Sıralayın: “Maaşımı almak için vadesiz bir hesaba ihtiyacım var.”",
+        "bs": "Poredajte: „Treba mi tekući račun da primam platu.“"
+      },
+      "items": [
+        "Necesito",
+        "una",
+        "cuenta",
+        "corriente",
+        "para",
+        "cobrar",
+        "el",
+        "sueldo."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “They asked for a loan to buy the car.”",
+        "de": "Übersetze ins Spanische: „Sie haben einen Kredit für das Auto aufgenommen.“",
+        "tr": "İspanyolcaya çevirin: “Araba almak için kredi çektiler.”",
+        "bs": "Prevedite na španski: „Uzeli su kredit da kupe auto.“"
+      },
+      "answers": [
+        "Pidieron un préstamo para comprar el coche."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Nunca le digas tu PIN a nadie."
+      ],
+      "audioText": "Nunca le digas tu PIN a nadie."
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "La sucursal más cercana está en la plaza."
+      ],
+      "audioText": "La sucursal más cercana está en la plaza."
+    }
+  ]
+}

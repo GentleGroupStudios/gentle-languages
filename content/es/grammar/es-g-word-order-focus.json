@@ -1,0 +1,162 @@
+{
+  "id": "es-g-word-order-focus",
+  "targetLanguage": "es",
+  "level": "C1",
+  "category": "sentence-structure",
+  "title": {
+    "en": "Word order, topic and focus",
+    "de": "Wortstellung, Thema und Fokus",
+    "tr": "Sözcük sırası, konu ve odak",
+    "bs": "Red riječi, tema i fokus"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Spanish word order is flexible and follows information structure: known information (topic) first, new or important information (focus) last. Neutral: Juan compró el pan. Topicalisation with clitic doubling: a direct or indirect object moved to the front is repeated with a pronoun: El pan lo compró Juan (as for the bread, Juan bought it); A mi hermana le encanta el cine; Esa película no la he visto. Without the pronoun, a fronted object is contrastive focus, often stressed: EL PAN compró Juan (not the milk). Subject after the verb: with verbs like gustar, llegar, faltar and with new subjects: Ha llegado un paquete; Me falta tiempo. Fronting adverbials sets the frame: En cuanto a la economía, … ; De eso ya hablaremos. In literary and poetic style, hyperbaton (unusual order) creates emphasis or rhythm: Del salón en el ángulo oscuro… (Bécquer).",
+    "de": "Bekanntes zuerst, Neues zuletzt; Topikalisierung mit Klitikverdopplung (el pan lo compró Juan; esa película no la he visto); ohne Pronomen kontrastiver Fokus; nachgestelltes Subjekt (ha llegado un paquete); Hyperbaton in Literatur.",
+    "tr": "Bilinen önce, yeni sonra; klitik ikilemesiyle konulaştırma (el pan lo compró Juan; esa película no la he visto); zamirsiz karşıtlık odağı; sonda özne (ha llegado un paquete); edebiyatta devrik yapı.",
+    "bs": "Poznato prvo, novo na kraju; topikalizacija s udvajanjem klitika (el pan lo compró Juan; esa película no la he visto); bez zamjenice kontrastni fokus; subjekt iza glagola (ha llegado un paquete); hiperbaton u književnosti."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Topic with a pronoun",
+        "de": "Thema mit Pronomen",
+        "tr": "Zamirle konu",
+        "bs": "Tema sa zamjenicom"
+      },
+      "body": {
+        "en": "Fronted object + pronoun: Las llaves las tengo yo.",
+        "de": "Objekt vorne + Pronomen.",
+        "tr": "Öndeki nesne + zamir.",
+        "bs": "Objekt naprijed + zamjenica."
+      },
+      "examples": [
+        {
+          "t": "Ese libro lo leí en el instituto.",
+          "translations": {
+            "en": "That book, I read it at secondary school.",
+            "de": "Dieses Buch habe ich im Gymnasium gelesen.",
+            "tr": "O kitabı lisede okudum.",
+            "bs": "Tu knjigu sam pročitao u srednjoj školi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "New subject at the end",
+        "de": "Neues Subjekt am Ende",
+        "tr": "Sonda yeni özne",
+        "bs": "Novi subjekt na kraju"
+      },
+      "body": {
+        "en": "Han llamado tus padres. Me falta un documento.",
+        "de": "Neues zuletzt.",
+        "tr": "Yeni olan sonda.",
+        "bs": "Novo na kraju."
+      },
+      "examples": [
+        {
+          "t": "Ayer llegó al pueblo una familia de Ecuador.",
+          "translations": {
+            "en": "Yesterday a family from Ecuador arrived in the village.",
+            "de": "Gestern kam eine Familie aus Ecuador ins Dorf.",
+            "tr": "Dün köye Ekvador’dan bir aile geldi.",
+            "bs": "Jučer je u selo stigla porodica iz Ekvadora."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Esa película no he visto.",
+      "right": "Esa película no la he visto.",
+      "explanation": {
+        "en": "A fronted direct object needs the pronoun.",
+        "de": "Pronomen nötig.",
+        "tr": "Zamir gerekli.",
+        "bs": "Potrebna zamjenica."
+      }
+    },
+    {
+      "wrong": "A mi madre encanta el teatro.",
+      "right": "A mi madre le encanta el teatro.",
+      "explanation": {
+        "en": "Indirect object pronoun is obligatory.",
+        "de": "Pflicht.",
+        "tr": "Zorunlu.",
+        "bs": "Obavezno."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Put the object first: “Ya he leído el informe.” → El informe …",
+        "de": "Objekt nach vorne.",
+        "tr": "Nesneyi başa alın.",
+        "bs": "Stavite objekt naprijed."
+      },
+      "answers": [
+        "El informe ya lo he leído.",
+        "El informe lo he leído ya."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "Las entradas las compró mi hermano.",
+        "Las entradas compró las mi hermano.",
+        "Las entradas les compró mi hermano."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": {
+        "en": "«Ha llamado una periodista.» Why is the subject at the end?",
+        "de": "Warum steht das Subjekt am Ende?",
+        "tr": "Özne neden sonda?",
+        "bs": "Zašto je subjekt na kraju?"
+      },
+      "options": [
+        {
+          "en": "It is new information.",
+          "de": "Es ist neue Information.",
+          "tr": "Yeni bilgidir.",
+          "bs": "To je nova informacija."
+        },
+        {
+          "en": "It is a mistake.",
+          "de": "Es ist ein Fehler.",
+          "tr": "Bir hatadır.",
+          "bs": "To je greška."
+        },
+        {
+          "en": "It is a question.",
+          "de": "Es ist eine Frage.",
+          "tr": "Bir sorudur.",
+          "bs": "To je pitanje."
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-cleft-sentences",
+    "es-g-direct-object-pronouns",
+    "es-g-indirect-object-pronouns",
+    "es-g-rhetorical-devices"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "es-g-comparatives",
+  "targetLanguage": "es",
+  "level": "A2",
+  "category": "comparison",
+  "title": {
+    "en": "Comparatives (más … que, menos … que, tan … como)",
+    "de": "Komparativ",
+    "tr": "Karşılaştırma",
+    "bs": "Komparacija"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Superiority: más + adjective / adverb / noun + que (Madrid es más grande que Toledo). Inferiority: menos … que (Este piso es menos caro que el otro). Equality: tan + adjective / adverb + como (Ana es tan alta como su madre); tanto/a/os/as + noun + como (Tengo tantos libros como tú); verb + tanto como (Trabajo tanto como tú). Irregular: bueno / bien → mejor, malo / mal → peor, grande (age) → mayor, pequeño (age) → menor. With numbers use más de / menos de: Hay más de cien personas. Igual de + adjective + que is also common in speech: Es igual de caro que el otro.",
+    "de": "Mehr: más … que; weniger: menos … que; gleich: tan + Adjektiv + como, tanto/a/os/as + Nomen + como, Verb + tanto como. Unregelmäßig: mejor, peor, mayor, menor. Mit Zahlen: más de / menos de. Umgangssprachlich auch igual de … que.",
+    "tr": "Üstünlük: más … que; azlık: menos … que; eşitlik: tan + sıfat + como, tanto/a/os/as + isim + como, fiil + tanto como. Düzensiz: mejor, peor, mayor, menor. Sayılarla: más de / menos de. Konuşmada igual de … que da yaygındır.",
+    "bs": "Više: más … que; manje: menos … que; jednako: tan + pridjev + como, tanto/a/os/as + imenica + como, glagol + tanto como. Nepravilno: mejor, peor, mayor, menor. S brojevima: más de / menos de. U govoru i igual de … que."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "tan vs. tanto",
+        "de": "tan vs. tanto",
+        "tr": "tan vs. tanto",
+        "bs": "tan vs. tanto"
+      },
+      "body": {
+        "en": "tan + adjective / adverb; tanto (agrees) + noun.",
+        "de": "tan + Adjektiv; tanto + Nomen (angeglichen).",
+        "tr": "tan + sıfat; tanto + isim (uyumlu).",
+        "bs": "tan + pridjev; tanto + imenica (slaže se)."
+      },
+      "examples": [
+        {
+          "t": "Mi barrio no es tan tranquilo como el tuyo y no tiene tantas zonas verdes.",
+          "translations": {
+            "en": "My neighbourhood isn’t as quiet as yours and doesn’t have as many green spaces.",
+            "de": "Mein Viertel ist nicht so ruhig wie deins und hat nicht so viele Grünflächen.",
+            "tr": "Mahallem seninki kadar sakin değil ve o kadar yeşil alanı yok.",
+            "bs": "Moje naselje nije tako mirno kao tvoje i nema toliko zelenih površina."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Irregular comparatives",
+        "de": "Unregelmäßige Formen",
+        "tr": "Düzensiz biçimler",
+        "bs": "Nepravilni oblici"
+      },
+      "body": {
+        "en": "mejor, peor, mayor, menor (no más).",
+        "de": "mejor, peor, mayor, menor.",
+        "tr": "mejor, peor, mayor, menor.",
+        "bs": "mejor, peor, mayor, menor."
+      },
+      "examples": [
+        {
+          "t": "Este café es mejor que el de la oficina.",
+          "translations": {
+            "en": "This coffee is better than the one at the office.",
+            "de": "Dieser Kaffee ist besser als der im Büro.",
+            "tr": "Bu kahve ofistekinden daha iyi.",
+            "bs": "Ova kafa je bolja od one u kancelariji."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Es más bueno que el otro.",
+      "right": "Es mejor que el otro.",
+      "explanation": {
+        "en": "Use mejor (más bueno is only for moral goodness).",
+        "de": "mejor verwenden.",
+        "tr": "mejor kullanın.",
+        "bs": "Koristite mejor."
+      }
+    },
+    {
+      "wrong": "Tengo tan libros como tú.",
+      "right": "Tengo tantos libros como tú.",
+      "explanation": {
+        "en": "Before a noun: tanto/a/os/as.",
+        "de": "Vor Nomen: tanto.",
+        "tr": "İsimden önce tanto.",
+        "bs": "Ispred imenice tanto."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "El tren es ___ rápido ___ el autobús, pero no es ___ barato ___ el autobús.",
+      "translation": {
+        "en": "The train is faster than the bus, but it isn’t as cheap as the bus.",
+        "de": "Der Zug ist schneller als der Bus, aber nicht so billig wie der Bus.",
+        "tr": "Tren otobüsten daha hızlı ama otobüs kadar ucuz değil.",
+        "bs": "Voz je brži od autobusa, ali nije tako jeftin kao autobus."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "más"
+          ]
+        },
+        {
+          "answers": [
+            "que"
+          ]
+        },
+        {
+          "answers": [
+            "tan"
+          ]
+        },
+        {
+          "answers": [
+            "como"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?"
+      },
+      "options": [
+        "En la fiesta había más de cincuenta personas.",
+        "En la fiesta había más que cincuenta personas.",
+        "En la fiesta había tanto cincuenta personas."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-superlatives",
+    "es-g-adjective-agreement",
+    "es-g-muy-mucho"
+  ]
+}

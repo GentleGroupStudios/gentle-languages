@@ -1,0 +1,147 @@
+{
+  "id": "es-g-participle-clauses",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "clauses",
+  "title": {
+    "en": "Participle clauses (absolute constructions)",
+    "de": "Partizipialkonstruktionen",
+    "tr": "Ortaç yapıları",
+    "bs": "Participske konstrukcije"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "A participle clause expresses an action completed before the main one, mostly in formal and written Spanish: Terminada la reunión, todos se fueron (= Cuando terminó la reunión…). The participle goes first and agrees with its noun: Firmados los contratos…; Aprobada la ley… It can be introduced by una vez, nada más or apenas: Una vez recibido el pago, se enviará el pedido. It can also express condition or cause in legal texts: Vistos los hechos, se resuelve… Spoken Spanish prefers a full clause (Cuando terminamos…, Después de firmar…).",
+    "de": "Abgeschlossene Handlung vor dem Hauptsatz, formell: Terminada la reunión, … Partizip vorne und kongruent; mit una vez / nada más.",
+    "tr": "Ana eylemden önce tamamlanan eylem, resmî: Terminada la reunión, … Ortaç başta ve uyumlu; una vez / nada más ile.",
+    "bs": "Radnja završena prije glavne, formalno: Terminada la reunión, … Particip na početku i slaže se; s una vez / nada más."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Agreement",
+        "de": "Kongruenz",
+        "tr": "Uyum",
+        "bs": "Slaganje"
+      },
+      "body": {
+        "en": "Terminadas las obras, se abrió la calle. Resuelto el problema, seguimos.",
+        "de": "Partizip kongruiert.",
+        "tr": "Ortaç uyum gösterir.",
+        "bs": "Particip se slaže."
+      },
+      "examples": [
+        {
+          "t": "Terminadas las clases, los alumnos salieron al patio.",
+          "translations": {
+            "en": "Once classes were over, the pupils went out to the playground.",
+            "de": "Nach dem Unterricht gingen die Schüler auf den Hof.",
+            "tr": "Dersler bitince öğrenciler bahçeye çıktı.",
+            "bs": "Nakon nastave učenici su izašli u dvorište."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Una vez / nada más",
+        "de": "Una vez / nada más",
+        "tr": "Una vez / nada más",
+        "bs": "Una vez / nada más"
+      },
+      "body": {
+        "en": "Una vez revisados los datos, se publicará el informe.",
+        "de": "Einleitung mit una vez.",
+        "tr": "una vez ile giriş.",
+        "bs": "Uvod s una vez."
+      },
+      "examples": [
+        {
+          "t": "Una vez aprobado el plan, empezaremos.",
+          "translations": {
+            "en": "Once the plan is approved, we will start.",
+            "de": "Sobald der Plan genehmigt ist, fangen wir an.",
+            "tr": "Plan onaylanır onaylanmaz başlayacağız.",
+            "bs": "Čim plan bude odobren, počet ćemo."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Terminado la reunión, …",
+      "right": "Terminada la reunión, …",
+      "explanation": {
+        "en": "The participle agrees with the noun.",
+        "de": "Partizip kongruiert.",
+        "tr": "Ortaç isimle uyum gösterir.",
+        "bs": "Particip se slaže s imenicom."
+      }
+    },
+    {
+      "wrong": "La reunión terminada, todos se fueron.",
+      "right": "Terminada la reunión, todos se fueron.",
+      "explanation": {
+        "en": "The participle comes first.",
+        "de": "Partizip zuerst.",
+        "tr": "Ortaç önce gelir.",
+        "bs": "Particip ide prvi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with a participle clause: “Cuando se firmó el acuerdo, empezaron las obras.” → Firmado …",
+        "de": "Umformen.",
+        "tr": "Dönüştürün.",
+        "bs": "Preoblikujte."
+      },
+      "answers": [
+        "Firmado el acuerdo, empezaron las obras."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Koja je tačna?"
+      },
+      "options": [
+        "Revisadas las cuentas, se aprobó el presupuesto.",
+        "Revisado las cuentas, se aprobó el presupuesto.",
+        "Las cuentas revisando, se aprobó el presupuesto."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Una vez ___ (recibir) la documentación, le llamaremos.",
+      "translation": {
+        "en": "Once the documents have been received, we will call you.",
+        "de": "Sobald die Unterlagen eingegangen sind, rufen wir Sie an.",
+        "tr": "Belgeler alınır alınmaz sizi arayacağız.",
+        "bs": "Čim primimo dokumentaciju, nazvat ćemo Vas."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "recibida"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-time-clauses-b2",
+    "es-g-formal-writing",
+    "es-g-gerund-b2"
+  ]
+}

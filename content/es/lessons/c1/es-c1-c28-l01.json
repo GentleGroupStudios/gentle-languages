@@ -1,0 +1,661 @@
+{
+  "id": "es-c1-c28-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Clinical research: el doble ciego, aleatorizado, el estudio observacional, la cohorte, el metaanálisis, la revisión sistemática, el comité ético, la mortalidad, la prevalencia, el diagnóstico, el cribado (screening), la contraindicación. Revise: el ensayo clínico, el placebo, el grupo de control, la eficacia, el efecto secundario, el consentimiento informado.",
+    "de": "Klinische Forschung.",
+    "tr": "Klinik araştırma.",
+    "bs": "Kliničko istraživanje."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-doble-ciego",
+      "t": "doble ciego",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "double-blind"
+        ],
+        "de": [
+          "die Doppelblindstudie",
+          "Doppelblindstudie"
+        ],
+        "tr": [
+          "çift kör"
+        ],
+        "bs": [
+          "dvostruko slijepo"
+        ]
+      }
+    },
+    {
+      "id": "es-v-aleatorizado",
+      "t": "aleatorizado",
+      "pos": "adjective",
+      "forms": {
+        "f": "aleatorizada"
+      },
+      "translations": {
+        "en": [
+          "randomised"
+        ],
+        "de": [
+          "randomisiert"
+        ],
+        "tr": [
+          "rastgele seçilmiş"
+        ],
+        "bs": [
+          "randomizovan"
+        ]
+      }
+    },
+    {
+      "id": "es-v-estudio-observacional",
+      "t": "estudio observacional",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "estudios observacionales",
+      "translations": {
+        "en": [
+          "observational study"
+        ],
+        "de": [
+          "die Beobachtungsstudie",
+          "Beobachtungsstudie"
+        ],
+        "tr": [
+          "gözlemsel çalışma"
+        ],
+        "bs": [
+          "opservaciona studija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cohorte",
+      "t": "cohorte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las cohortes",
+      "translations": {
+        "en": [
+          "cohort"
+        ],
+        "de": [
+          "die Kohorte",
+          "Kohorte"
+        ],
+        "tr": [
+          "kohort"
+        ],
+        "bs": [
+          "kohorta"
+        ]
+      }
+    },
+    {
+      "id": "es-v-metaanalisis",
+      "t": "metaanálisis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los metaanálisis",
+      "translations": {
+        "en": [
+          "meta-analysis"
+        ],
+        "de": [
+          "die Metaanalyse",
+          "Metaanalyse"
+        ],
+        "tr": [
+          "meta-analiz"
+        ],
+        "bs": [
+          "metaanaliza"
+        ]
+      }
+    },
+    {
+      "id": "es-v-revision-sistematica",
+      "t": "revisión sistemática",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "revisiones sistemáticas",
+      "translations": {
+        "en": [
+          "systematic review"
+        ],
+        "de": [
+          "die systematische Übersichtsarbeit",
+          "systematische Übersichtsarbeit"
+        ],
+        "tr": [
+          "sistematik derleme"
+        ],
+        "bs": [
+          "sistematski pregled"
+        ]
+      }
+    },
+    {
+      "id": "es-v-comite-etico",
+      "t": "comité ético",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "comités éticos",
+      "translations": {
+        "en": [
+          "ethics committee"
+        ],
+        "de": [
+          "die Ethikkommission",
+          "Ethikkommission"
+        ],
+        "tr": [
+          "etik kurul"
+        ],
+        "bs": [
+          "etički odbor"
+        ]
+      }
+    },
+    {
+      "id": "es-v-mortalidad",
+      "t": "mortalidad",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "mortality"
+        ],
+        "de": [
+          "die Sterblichkeit",
+          "Sterblichkeit"
+        ],
+        "tr": [
+          "ölüm oranı"
+        ],
+        "bs": [
+          "smrtnost"
+        ]
+      }
+    },
+    {
+      "id": "es-v-prevalencia",
+      "t": "prevalencia",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "prevalence"
+        ],
+        "de": [
+          "die Prävalenz",
+          "Prävalenz"
+        ],
+        "tr": [
+          "yaygınlık"
+        ],
+        "bs": [
+          "prevalencija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-diagnostico",
+      "t": "diagnóstico",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los diagnósticos",
+      "translations": {
+        "en": [
+          "diagnosis"
+        ],
+        "de": [
+          "die Diagnose",
+          "Diagnose"
+        ],
+        "tr": [
+          "teşhis"
+        ],
+        "bs": [
+          "dijagnoza"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cribado",
+      "t": "cribado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los cribados",
+      "translations": {
+        "en": [
+          "screening"
+        ],
+        "de": [
+          "das Screening",
+          "Screening",
+          "die Vorsorgeuntersuchung",
+          "Vorsorgeuntersuchung"
+        ],
+        "tr": [
+          "tarama"
+        ],
+        "bs": [
+          "skrining"
+        ]
+      }
+    },
+    {
+      "id": "es-v-contraindicacion",
+      "t": "contraindicación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las contraindicaciones",
+      "translations": {
+        "en": [
+          "contraindication"
+        ],
+        "de": [
+          "die Gegenanzeige",
+          "Gegenanzeige"
+        ],
+        "tr": [
+          "kontrendikasyon"
+        ],
+        "bs": [
+          "kontraindikacija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-ensayo-clinico",
+    "es-v-placebo",
+    "es-v-grupo-de-control",
+    "es-v-eficacia",
+    "es-v-efecto-secundario",
+    "es-v-consentimiento-informado",
+    "es-v-farmaco",
+    "es-v-dosis",
+    "es-v-incidencia"
+  ],
+  "sentences": [
+    {
+      "t": "En un estudio a doble ciego, ni el paciente ni el médico saben qué recibe cada uno.",
+      "translations": {
+        "en": [
+          "In a double-blind study, neither patient nor doctor knows who receives what."
+        ],
+        "de": [
+          "In einer Doppelblindstudie wissen weder Patient noch Arzt, wer was erhält."
+        ],
+        "tr": [
+          "Çift kör bir çalışmada ne hasta ne de doktor kimin ne aldığını bilir."
+        ],
+        "bs": [
+          "U dvostruko slijepoj studiji ni pacijent ni ljekar ne znaju ko šta prima."
+        ]
+      },
+      "focus": "doble ciego"
+    },
+    {
+      "t": "Se trata de un ensayo aleatorizado con dos grupos.",
+      "translations": {
+        "en": [
+          "It is a randomised trial with two groups.",
+          "It's a randomised trial with two groups."
+        ],
+        "de": [
+          "Es handelt sich um eine randomisierte Studie mit zwei Gruppen."
+        ],
+        "tr": [
+          "İki gruplu rastgele bir deneydir."
+        ],
+        "bs": [
+          "Riječ je o randomizovanom ispitivanju s dvije grupe."
+        ]
+      },
+      "focus": "aleatorizado"
+    },
+    {
+      "t": "Un estudio observacional no puede demostrar causalidad por sí solo.",
+      "translations": {
+        "en": [
+          "An observational study cannot prove causation by itself.",
+          "An observational study can't prove causation by itself."
+        ],
+        "de": [
+          "Eine Beobachtungsstudie allein kann keine Kausalität beweisen."
+        ],
+        "tr": [
+          "Gözlemsel bir çalışma tek başına nedenselliği kanıtlayamaz."
+        ],
+        "bs": [
+          "Opservaciona studija sama po sebi ne može dokazati uzročnost."
+        ]
+      },
+      "focus": "estudio observacional"
+    },
+    {
+      "t": "Siguieron a una cohorte de enfermeras durante años.",
+      "translations": {
+        "en": [
+          "They followed a cohort of nurses for years."
+        ],
+        "de": [
+          "Sie begleiteten eine Kohorte von Krankenschwestern jahrelang."
+        ],
+        "tr": [
+          "Bir hemşire kohortunu yıllarca takip ettiler."
+        ],
+        "bs": [
+          "Godinama su pratili kohortu medicinskih sestara."
+        ]
+      },
+      "focus": "cohorte"
+    },
+    {
+      "t": "El metaanálisis reúne los datos de muchos estudios.",
+      "translations": {
+        "en": [
+          "The meta-analysis brings together data from many studies."
+        ],
+        "de": [
+          "Die Metaanalyse fasst die Daten vieler Studien zusammen."
+        ],
+        "tr": [
+          "Meta-analiz birçok çalışmanın verilerini bir araya getirir."
+        ],
+        "bs": [
+          "Metaanaliza objedinjuje podatke iz mnogih studija."
+        ]
+      },
+      "focus": "metaanálisis"
+    },
+    {
+      "t": "Una revisión sistemática busca toda la evidencia disponible sobre una pregunta.",
+      "translations": {
+        "en": [
+          "A systematic review looks for all the available evidence on a question."
+        ],
+        "de": [
+          "Eine systematische Übersichtsarbeit sucht alle verfügbaren Belege zu einer Frage."
+        ],
+        "tr": [
+          "Sistematik derleme bir soru hakkındaki tüm kanıtları arar."
+        ],
+        "bs": [
+          "Sistematski pregled traži sve dostupne dokaze o jednom pitanju."
+        ]
+      },
+      "focus": "revisión sistemática"
+    },
+    {
+      "t": "El comité ético debe aprobar el estudio antes de empezar.",
+      "translations": {
+        "en": [
+          "The ethics committee must approve the study before it starts."
+        ],
+        "de": [
+          "Die Ethikkommission muss die Studie vor Beginn genehmigen."
+        ],
+        "tr": [
+          "Etik kurul çalışmayı başlamadan önce onaylamalı."
+        ],
+        "bs": [
+          "Etički odbor mora odobriti studiju prije početka."
+        ]
+      },
+      "focus": "comité ético"
+    },
+    {
+      "t": "La mortalidad infantil ha bajado mucho en el último siglo.",
+      "translations": {
+        "en": [
+          "Infant mortality has fallen greatly in the last century."
+        ],
+        "de": [
+          "Die Kindersterblichkeit ist im letzten Jahrhundert stark gesunken."
+        ],
+        "tr": [
+          "Bebek ölüm oranı son yüzyılda çok düştü."
+        ],
+        "bs": [
+          "Smrtnost novorođenčadi mnogo je opala u posljednjem vijeku."
+        ]
+      },
+      "focus": "mortalidad"
+    },
+    {
+      "t": "La prevalencia de la alergia varía según la región.",
+      "translations": {
+        "en": [
+          "The prevalence of the allergy varies by region."
+        ],
+        "de": [
+          "Die Prävalenz der Allergie ist regional unterschiedlich."
+        ],
+        "tr": [
+          "Alerjinin yaygınlığı bölgeye göre değişir."
+        ],
+        "bs": [
+          "Prevalencija alergije razlikuje se po regijama."
+        ]
+      },
+      "focus": "prevalencia"
+    },
+    {
+      "t": "Un diagnóstico precoz mejora el pronóstico.",
+      "translations": {
+        "en": [
+          "An early diagnosis improves the prognosis."
+        ],
+        "de": [
+          "Eine frühe Diagnose verbessert die Prognose."
+        ],
+        "tr": [
+          "Erken teşhis gidişatı iyileştirir."
+        ],
+        "bs": [
+          "Rana dijagnoza poboljšava prognozu."
+        ]
+      },
+      "focus": "diagnóstico"
+    },
+    {
+      "t": "El programa de cribado se ofrece a partir de cierta edad.",
+      "translations": {
+        "en": [
+          "The screening programme is offered from a certain age."
+        ],
+        "de": [
+          "Das Screeningprogramm wird ab einem bestimmten Alter angeboten."
+        ],
+        "tr": [
+          "Tarama programı belli bir yaştan itibaren sunuluyor."
+        ],
+        "bs": [
+          "Program skrininga nudi se od određene dobi."
+        ]
+      },
+      "focus": "cribado"
+    },
+    {
+      "t": "Lea las contraindicaciones antes de tomar el medicamento.",
+      "translations": {
+        "en": [
+          "Read the contraindications before taking the medicine."
+        ],
+        "de": [
+          "Lesen Sie die Gegenanzeigen, bevor Sie das Medikament einnehmen."
+        ],
+        "tr": [
+          "İlacı almadan önce kontrendikasyonları okuyun."
+        ],
+        "bs": [
+          "Pročitajte kontraindikacije prije uzimanja lijeka."
+        ]
+      },
+      "focus": "contraindicaciones"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "doble ciego",
+          "right": "ni pacientes ni investigadores saben quién recibe el tratamiento"
+        },
+        {
+          "left": "metaanálisis",
+          "right": "análisis estadístico que combina varios estudios"
+        },
+        {
+          "left": "cribado",
+          "right": "prueba a personas sanas para detectar una enfermedad pronto"
+        },
+        {
+          "left": "prevalencia",
+          "right": "proporción de personas que tienen una enfermedad en un momento dado"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "experimental",
+            "de": "experimentell",
+            "tr": "deneysel",
+            "bs": "eksperimentalno"
+          },
+          "items": [
+            "el ensayo aleatorizado",
+            "el doble ciego",
+            "el grupo de control"
+          ]
+        },
+        {
+          "label": {
+            "en": "observational or summary",
+            "de": "Beobachtung oder Übersicht",
+            "tr": "gözlem ya da derleme",
+            "bs": "opservaciono ili pregled"
+          },
+          "items": [
+            "la cohorte",
+            "el estudio observacional",
+            "el metaanálisis"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Antes de empezar, el estudio tuvo que ser aprobado por el ___.",
+      "options": [
+        "comité ético",
+        "cribado",
+        "diagnóstico"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In a double-blind study, neither patient nor doctor knows who receives what.”",
+        "de": "Ordne: „In einer Doppelblindstudie wissen weder Patient noch Arzt, wer was erhält.“",
+        "tr": "Sıralayın: “Çift kör bir çalışmada ne hasta ne de doktor kimin ne aldığını bilir.”",
+        "bs": "Poredajte: „U dvostruko slijepoj studiji ni pacijent ni ljekar ne znaju ko šta prima.“"
+      },
+      "items": [
+        "En",
+        "un",
+        "estudio",
+        "a",
+        "doble",
+        "ciego,",
+        "ni",
+        "el",
+        "paciente",
+        "ni",
+        "el",
+        "médico",
+        "saben",
+        "qué",
+        "recibe",
+        "cada",
+        "uno."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “An observational study cannot prove causation by itself.”",
+        "de": "Übersetze ins Spanische: „Eine Beobachtungsstudie allein kann keine Kausalität beweisen.“",
+        "tr": "İspanyolcaya çevirin: “Gözlemsel bir çalışma tek başına nedenselliği kanıtlayamaz.”",
+        "bs": "Prevedite na španski: „Opservaciona studija sama po sebi ne može dokazati uzročnost.“"
+      },
+      "answers": [
+        "Un estudio observacional no puede demostrar causalidad por sí solo."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Un diagnóstico precoz mejora el pronóstico."
+      ],
+      "audioText": "Un diagnóstico precoz mejora el pronóstico."
+    },
+    {
+      "type": "read_aloud",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Read aloud.",
+        "de": "Lies laut vor.",
+        "tr": "Sesli okuyun.",
+        "bs": "Pročitajte naglas."
+      },
+      "text": "Lea las contraindicaciones antes de tomar el medicamento."
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "id": "es-b2-c13-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A phone call to a supplier about a late delivery. Telephone formulas: Le llamo en relación con …; ¿Me pone con …? / ¿Me pasa con …? (revise); Un momento, no se retire; Le paso; ¿De parte de quién? Words: el proveedor (supplier), el albarán (delivery note), la demora (revise).",
+    "de": "Telefonat mit einem Lieferanten.",
+    "tr": "Bir tedarikçiyle telefon görüşmesi.",
+    "bs": "Telefonski razgovor s dobavljačem."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-proveedor",
+      "t": "proveedor",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los proveedores",
+      "forms": {
+        "feminine": "proveedora"
+      },
+      "translations": {
+        "en": [
+          "supplier"
+        ],
+        "de": [
+          "der Lieferant",
+          "Lieferant"
+        ],
+        "tr": [
+          "tedarikçi"
+        ],
+        "bs": [
+          "dobavljač"
+        ]
+      }
+    },
+    {
+      "id": "es-v-albaran",
+      "t": "albarán",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los albaranes",
+      "translations": {
+        "en": [
+          "delivery note"
+        ],
+        "de": [
+          "der Lieferschein",
+          "Lieferschein"
+        ],
+        "tr": [
+          "irsaliye"
+        ],
+        "bs": [
+          "otpremnica"
+        ]
+      },
+      "region": "Spain"
+    },
+    {
+      "id": "es-v-no-se-retire",
+      "t": "no se retire",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "please hold (on the phone)"
+        ],
+        "de": [
+          "bleiben Sie dran"
+        ],
+        "tr": [
+          "hatta kalın"
+        ],
+        "bs": [
+          "ostanite na vezi"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-pasar-con",
+    "es-v-centralita",
+    "es-v-extension",
+    "es-v-pedido",
+    "es-v-retraso",
+    "es-v-demora"
+  ],
+  "sentences": [
+    {
+      "t": "Hemos cambiado de proveedor porque el anterior siempre se retrasaba.",
+      "translations": {
+        "en": [
+          "We’ve changed supplier because the previous one was always late.",
+          "We've changed supplier because the previous one was always late."
+        ],
+        "de": [
+          "Wir haben den Lieferanten gewechselt, weil der vorherige immer zu spät war."
+        ],
+        "tr": [
+          "Tedarikçi değiştirdik çünkü öncekisi hep gecikiyordu."
+        ],
+        "bs": [
+          "Promijenili smo dobavljača jer je prethodni uvijek kasnio."
+        ]
+      },
+      "focus": "proveedor"
+    },
+    {
+      "t": "Firme el albarán, por favor, y quédese con una copia.",
+      "translations": {
+        "en": [
+          "Please sign the delivery note and keep a copy."
+        ],
+        "de": [
+          "Bitte unterschreiben Sie den Lieferschein und behalten Sie eine Kopie."
+        ],
+        "tr": [
+          "Lütfen irsaliyeyi imzalayın ve bir kopyasını alın."
+        ],
+        "bs": [
+          "Molim Vas, potpišite otpremnicu i zadržite kopiju."
+        ]
+      },
+      "focus": "albarán",
+      "register": "formal"
+    },
+    {
+      "t": "Un momento, no se retire, que le paso con el departamento.",
+      "translations": {
+        "en": [
+          "One moment, please hold, I’ll put you through to the department.",
+          "One moment, please hold, I'll put you through to the department."
+        ],
+        "de": [
+          "Einen Moment, bleiben Sie dran, ich verbinde Sie mit der Abteilung."
+        ],
+        "tr": [
+          "Bir dakika, hatta kalın, sizi departmana bağlıyorum."
+        ],
+        "bs": [
+          "Trenutak, ostanite na vezi, spojit ću Vas s odjelom."
+        ]
+      },
+      "focus": "no se retire",
+      "register": "formal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "On the phone with a supplier",
+      "de": "Am Telefon mit einem Lieferanten",
+      "tr": "Tedarikçiyle telefonda",
+      "bs": "Telefonom s dobavljačem"
+    },
+    "context": {
+      "en": "Marina, from a hotel in Santander, calls the supplier Lencería Cantábrica about a late delivery of towels. (Fictional companies and characters.)",
+      "de": "Marina ruft wegen einer verspäteten Lieferung an. (Fiktive Firmen und Personen.)",
+      "tr": "Marina geciken bir teslimat için arıyor. (Kurgusal şirketler ve kişiler.)",
+      "bs": "Marina zove zbog zakašnjele isporuke. (Izmišljene firme i likovi.)"
+    },
+    "lines": [
+      {
+        "speaker": "Recepcionista",
+        "t": "Lencería Cantábrica, buenos días. Le atiende Óscar.",
+        "translations": {
+          "en": "Lencería Cantábrica, good morning. Óscar speaking.",
+          "de": "Lencería Cantábrica, guten Morgen. Sie sprechen mit Óscar.",
+          "tr": "Lencería Cantábrica, günaydın. Ben Óscar.",
+          "bs": "Lencería Cantábrica, dobro jutro. Javlja se Óscar."
+        }
+      },
+      {
+        "speaker": "Marina",
+        "t": "Buenos días. Le llamo del hotel Miramar en relación con un pedido de toallas. ¿Me pasa con el departamento de envíos, por favor?",
+        "translations": {
+          "en": "Good morning. I’m calling from the Hotel Miramar about an order of towels. Could you put me through to the shipping department, please?",
+          "de": "Guten Morgen. Ich rufe vom Hotel Miramar wegen einer Handtuchbestellung an. Können Sie mich bitte mit dem Versand verbinden?",
+          "tr": "Günaydın. Miramar Oteli’nden bir havlu siparişiyle ilgili arıyorum. Beni sevkiyat departmanına bağlar mısınız lütfen?",
+          "bs": "Dobro jutro. Zovem iz hotela Miramar u vezi s narudžbom peškira. Možete li me spojiti s odjelom za otpremu, molim Vas?"
+        }
+      },
+      {
+        "speaker": "Recepcionista",
+        "t": "¿De parte de quién?",
+        "translations": {
+          "en": "Who’s calling?",
+          "de": "Wer ist am Apparat?",
+          "tr": "Kim arıyor?",
+          "bs": "Ko zove?"
+        }
+      },
+      {
+        "speaker": "Marina",
+        "t": "De Marina Cuesta, responsable de compras.",
+        "translations": {
+          "en": "Marina Cuesta, purchasing manager.",
+          "de": "Marina Cuesta, Einkaufsleiterin.",
+          "tr": "Satın alma sorumlusu Marina Cuesta.",
+          "bs": "Marina Cuesta, odgovorna za nabavku."
+        }
+      },
+      {
+        "speaker": "Recepcionista",
+        "t": "Un momento, no se retire. … Señora Cuesta, le paso con Begoña, de envíos.",
+        "translations": {
+          "en": "One moment, please hold. … Mrs Cuesta, I’m putting you through to Begoña, in shipping.",
+          "de": "Einen Moment, bleiben Sie dran. … Frau Cuesta, ich verbinde Sie mit Begoña vom Versand.",
+          "tr": "Bir dakika, hatta kalın. … Bayan Cuesta, sizi sevkiyattan Begoña’ya bağlıyorum.",
+          "bs": "Trenutak, ostanite na vezi. … Gospođo Cuesta, spajam Vas s Begoñom iz otpreme."
+        }
+      },
+      {
+        "speaker": "Begoña",
+        "t": "Dígame, señora Cuesta.",
+        "translations": {
+          "en": "Go ahead, Mrs Cuesta.",
+          "de": "Ja bitte, Frau Cuesta.",
+          "tr": "Buyurun, Bayan Cuesta.",
+          "bs": "Izvolite, gospođo Cuesta."
+        }
+      },
+      {
+        "speaker": "Marina",
+        "t": "Verá, hicimos un pedido de doscientas toallas el día 3 y nos confirmaron la entrega para el día 10. Hoy es 14 y todavía no ha llegado. Tenemos el hotel lleno el fin de semana.",
+        "translations": {
+          "en": "You see, we placed an order for two hundred towels on the 3rd and you confirmed delivery for the 10th. Today is the 14th and it still hasn’t arrived. The hotel is full at the weekend.",
+          "de": "Wir haben am 3. zweihundert Handtücher bestellt, die Lieferung wurde für den 10. bestätigt. Heute ist der 14. und sie ist noch nicht da. Am Wochenende ist das Hotel voll.",
+          "tr": "Ayın 3’ünde iki yüz havlu sipariş ettik ve teslimat 10’u için onaylandı. Bugün 14’ü ve hâlâ gelmedi. Hafta sonu otel dolu.",
+          "bs": "Naručili smo dvjesto peškira 3. u mjesecu i potvrđena nam je isporuka za 10. Danas je 14. i još nije stiglo. Hotel je pun za vikend."
+        }
+      },
+      {
+        "speaker": "Begoña",
+        "t": "Lamento mucho la demora. Déjeme consultar el expediente… Sí, ya lo veo: hubo un problema con el transporte. Le aseguro que el pedido saldrá hoy mismo y lo tendrán mañana antes de las doce.",
+        "translations": {
+          "en": "I’m very sorry for the delay. Let me check the file… Yes, I can see it: there was a problem with the transport. I assure you that the order will go out today and you’ll have it tomorrow before twelve.",
+          "de": "Die Verzögerung tut mir sehr leid. Lassen Sie mich nachsehen … Ja, ich sehe es: Es gab ein Transportproblem. Ich versichere Ihnen, dass die Bestellung heute noch rausgeht und Sie sie morgen vor zwölf haben.",
+          "tr": "Gecikme için çok üzgünüm. Dosyaya bakayım… Evet, görüyorum: taşımada bir sorun olmuş. Siparişin bugün çıkacağına ve yarın on ikiden önce elinizde olacağına sizi temin ederim.",
+          "bs": "Jako mi je žao zbog kašnjenja. Da pogledam spis… Da, vidim: bio je problem s prevozom. Uvjeravam Vas da će narudžba krenuti još danas i da ćete je imati sutra prije dvanaest."
+        }
+      },
+      {
+        "speaker": "Marina",
+        "t": "De acuerdo. Le agradecería que me lo confirmara por correo y que me enviara el albarán.",
+        "translations": {
+          "en": "All right. I’d be grateful if you could confirm it by email and send me the delivery note.",
+          "de": "Einverstanden. Ich wäre Ihnen dankbar, wenn Sie es per E-Mail bestätigen und mir den Lieferschein schicken würden.",
+          "tr": "Tamam. Bunu e-postayla onaylayıp irsaliyeyi gönderirseniz minnettar olurum.",
+          "bs": "U redu. Bila bih Vam zahvalna kad biste mi to potvrdili mejlom i poslali otpremnicu."
+        }
+      },
+      {
+        "speaker": "Begoña",
+        "t": "Por supuesto. Y, para compensar las molestias, le aplicaremos un descuento del cinco por ciento en la factura.",
+        "translations": {
+          "en": "Of course. And to make up for the inconvenience, we’ll apply a five per cent discount to the invoice.",
+          "de": "Selbstverständlich. Und als Entschädigung gewähren wir Ihnen fünf Prozent Rabatt auf die Rechnung.",
+          "tr": "Elbette. Rahatsızlığı telafi etmek için faturaya yüzde beş indirim uygulayacağız.",
+          "bs": "Naravno. A kao kompenzaciju za neugodnost, odobrit ćemo Vam popust od pet posto na račun."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Por qué llama Marina?",
+      "options": [
+        "Porque un pedido de toallas no ha llegado en la fecha prevista.",
+        "Porque quiere hacer un pedido nuevo.",
+        "Porque las toallas son de mala calidad."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué ofrece Begoña para compensar el retraso?",
+      "options": [
+        "Un descuento del cinco por ciento.",
+        "Doscientas toallas gratis.",
+        "Una noche de hotel."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "¿De parte de quién?",
+          "right": {
+            "en": "asking who is calling",
+            "de": "nach dem Anrufer fragen",
+            "tr": "arayanı sormak",
+            "bs": "pitati ko zove"
+          }
+        },
+        {
+          "left": "No se retire.",
+          "right": {
+            "en": "asking to hold",
+            "de": "bitten, dranzubleiben",
+            "tr": "hatta kalmasını istemek",
+            "bs": "zamoliti da ostane na vezi"
+          }
+        },
+        {
+          "left": "Le paso con …",
+          "right": {
+            "en": "transferring a call",
+            "de": "verbinden",
+            "tr": "aktarmak",
+            "bs": "prespojiti"
+          }
+        },
+        {
+          "left": "Le llamo en relación con …",
+          "right": {
+            "en": "stating the reason",
+            "de": "den Grund nennen",
+            "tr": "nedeni belirtmek",
+            "bs": "navesti razlog"
+          }
+        }
+      ],
+      "instruction": {
+        "en": "Match each telephone phrase and its function.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You call a supplier because your order arrived incomplete. Use the formulas from the dialogue.",
+        "de": "Ruf einen Lieferanten an.",
+        "tr": "Bir tedarikçiyi arayın.",
+        "bs": "Nazovite dobavljača."
+      },
+      "turns": [
+        {
+          "speaker": "Recepcionista",
+          "t": "Suministros Delta, buenos días. ¿En qué puedo ayudarle?",
+          "translations": {
+            "en": "Suministros Delta, good morning. How can I help you?",
+            "de": "Suministros Delta, guten Morgen. Wie kann ich helfen?",
+            "tr": "Suministros Delta, günaydın. Nasıl yardımcı olabilirim?",
+            "bs": "Suministros Delta, dobro jutro. Kako Vam mogu pomoći?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Buenos días. Le llamo en relación con … ¿Me pasa con …?",
+          "learner": true
+        },
+        {
+          "speaker": "Recepcionista",
+          "t": "¿De parte de quién?",
+          "translations": {
+            "en": "Who’s calling?",
+            "de": "Wer ist am Apparat?",
+            "tr": "Kim arıyor?",
+            "bs": "Ko zove?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "De … , de la empresa …",
+          "learner": true
+        },
+        {
+          "speaker": "Encargado",
+          "t": "Dígame. ¿Cuál es el problema?",
+          "translations": {
+            "en": "Go ahead. What’s the problem?",
+            "de": "Bitte. Was ist das Problem?",
+            "tr": "Buyurun. Sorun nedir?",
+            "bs": "Izvolite. U čemu je problem?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Verá, … Le agradecería que …",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Hemos cambiado de proveedor porque el anterior siempre se retrasaba."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Firme el albarán, por favor, y quédese con una copia."
+      ],
+      "audioText": "Firme el albarán, por favor, y quédese con una copia."
+    }
+  ]
+}

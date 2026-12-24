@@ -1,0 +1,145 @@
+{
+  "id": "es-g-ser-present",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "verbs",
+  "title": {
+    "en": "ser (to be) in the present",
+    "de": "ser (sein) im Präsens",
+    "tr": "ser (olmak) şimdiki zaman",
+    "bs": "ser (biti) u prezentu"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "ser is irregular: soy, eres, es, somos, sois, son. Use it for identity and origin (Soy Amir. Soy de Mostar.), nationality and profession (Es médica.), characteristics (Es alto y simpático), time (Son las dos) and with de for material or possession. For location and temporary states use estar (see ser vs estar).",
+    "de": "ser ist unregelmäßig: soy, eres, es, somos, sois, son. Für Identität und Herkunft (Soy Amir. Soy de Mostar.), Nationalität und Beruf (Es médica.), Eigenschaften, Uhrzeit (Son las dos). Für Ort und vorübergehende Zustände estar.",
+    "tr": "ser düzensizdir: soy, eres, es, somos, sois, son. Kimlik ve köken (Soy Amir. Soy de Mostar.), milliyet ve meslek (Es médica.), özellikler, saat (Son las dos) için kullanılır. Yer ve geçici durumlar için estar.",
+    "bs": "ser je nepravilan: soy, eres, es, somos, sois, son. Koristi se za identitet i porijeklo (Soy Amir. Soy de Mostar.), nacionalnost i zanimanje (Es médica.), osobine, vrijeme (Son las dos). Za mjesto i privremena stanja estar."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Forms",
+        "de": "Formen",
+        "tr": "Biçimler",
+        "bs": "Oblici"
+      },
+      "body": {
+        "en": "yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ustedes son.",
+        "de": "yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ustedes son.",
+        "tr": "yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ustedes son.",
+        "bs": "yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ustedes son."
+      },
+      "examples": [
+        {
+          "t": "Somos estudiantes.",
+          "translations": {
+            "en": "We are students.",
+            "de": "Wir sind Studenten.",
+            "tr": "Biz öğrenciyiz.",
+            "bs": "Mi smo studenti."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "No article with professions",
+        "de": "Kein Artikel bei Berufen",
+        "tr": "Meslekte artikel yok",
+        "bs": "Bez člana uz zanimanja"
+      },
+      "body": {
+        "en": "Soy profesor (not *Soy un profesor). With an adjective the article returns: Es un profesor muy bueno.",
+        "de": "Soy profesor (nicht *un profesor). Mit Adjektiv: Es un profesor muy bueno.",
+        "tr": "Soy profesor (*un profesor değil). Sıfatla: Es un profesor muy bueno.",
+        "bs": "Soy profesor (ne *un profesor). S pridjevom: Es un profesor muy bueno."
+      },
+      "examples": [
+        {
+          "t": "Mi madre es enfermera.",
+          "translations": {
+            "en": "My mother is a nurse.",
+            "de": "Meine Mutter ist Krankenschwester.",
+            "tr": "Annem hemşire.",
+            "bs": "Moja majka je medicinska sestra."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Yo es de Tuzla.",
+      "right": "Yo soy de Tuzla.",
+      "explanation": {
+        "en": "First person: soy.",
+        "de": "1. Person: soy.",
+        "tr": "1. şahıs: soy.",
+        "bs": "Prvo lice: soy."
+      }
+    },
+    {
+      "wrong": "Soy una ingeniera.",
+      "right": "Soy ingeniera.",
+      "explanation": {
+        "en": "No article before a profession.",
+        "de": "Kein Artikel vor dem Beruf.",
+        "tr": "Meslekten önce artikel yok.",
+        "bs": "Bez člana ispred zanimanja."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Nosotros ___ de Bosnia y vosotros ___ de España.",
+      "translation": {
+        "en": "We are from Bosnia and you are from Spain.",
+        "de": "Wir sind aus Bosnien und ihr aus Spanien.",
+        "tr": "Biz Bosnalıyız, siz İspanyalısınız.",
+        "bs": "Mi smo iz Bosne, a vi iz Španije."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "somos"
+          ]
+        },
+        {
+          "answers": [
+            "sois"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "¿De dónde ___ tú?",
+      "translation": {
+        "en": "Where are you from?",
+        "de": "Woher kommst du?",
+        "tr": "Nerelisin?",
+        "bs": "Odakle si?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "eres"
+          ],
+          "options": [
+            "eres",
+            "es",
+            "soy"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-subject-pronouns",
+    "es-g-ser-estar"
+  ]
+}

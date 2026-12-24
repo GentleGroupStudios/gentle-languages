@@ -1,0 +1,123 @@
+{
+  "id": "es-g-weather-expressions",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "expressions",
+  "title": {
+    "en": "Talking about the weather",
+    "de": "Über das Wetter sprechen",
+    "tr": "Hava durumundan bahsetmek",
+    "bs": "Govoriti o vremenu"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "¿Qué tiempo hace? hace + noun: hace sol, hace calor, hace frío, hace viento, hace buen/mal tiempo — with mucho: hace mucho frío. hay + noun: hay niebla, hay tormenta, hay nubes. está + adjective: está nublado, está despejado. Verbs alone: llueve (llover, o → ue), nieva (nevar, e → ie); now: está lloviendo. Temperature: Estamos a 25 grados / Hace 25 grados. Remember that the seasons are reversed in the southern hemisphere (e.g. Argentina, Chile).",
+    "de": "¿Qué tiempo hace? hace + Nomen: hace sol, calor, frío, viento, buen/mal tiempo — mit mucho: hace mucho frío. hay + Nomen: hay niebla, tormenta. está + Adjektiv: está nublado, despejado. Allein: llueve, nieva; gerade: está lloviendo. Temperatur: Estamos a 25 grados. Auf der Südhalbkugel sind die Jahreszeiten umgekehrt.",
+    "tr": "¿Qué tiempo hace? hace + isim: hace sol, calor, frío, viento, buen/mal tiempo — mucho ile: hace mucho frío. hay + isim: hay niebla, tormenta. está + sıfat: está nublado, despejado. Tek başına: llueve, nieva; şu an: está lloviendo. Sıcaklık: Estamos a 25 grados. Güney yarımkürede mevsimler terstir.",
+    "bs": "¿Qué tiempo hace? hace + imenica: hace sol, calor, frío, viento, buen/mal tiempo — s mucho: hace mucho frío. hay + imenica: hay niebla, tormenta. está + pridjev: está nublado, despejado. Samostalno: llueve, nieva; upravo: está lloviendo. Temperatura: Estamos a 25 grados. Na južnoj hemisferi godišnja doba su obrnuta."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "People vs weather",
+        "de": "Personen vs. Wetter",
+        "tr": "Kişi ve hava",
+        "bs": "Osobe i vrijeme"
+      },
+      "body": {
+        "en": "Hace frío (the weather is cold) – Tengo frío (I feel cold) – La sopa está fría (the soup is cold).",
+        "de": "Hace frío (Wetter) – Tengo frío (mir ist kalt) – La sopa está fría.",
+        "tr": "Hace frío (hava soğuk) – Tengo frío (üşüyorum) – La sopa está fría (çorba soğuk).",
+        "bs": "Hace frío (vrijeme) – Tengo frío (hladno mi je) – La sopa está fría (supa je hladna)."
+      },
+      "examples": [
+        {
+          "t": "Hace calor, pero no tengo calor.",
+          "translations": {
+            "en": "It’s hot, but I don’t feel hot.",
+            "de": "Es ist heiß, aber mir ist nicht heiß.",
+            "tr": "Hava sıcak ama ben sıcaklamıyorum.",
+            "bs": "Vruće je, ali meni nije vruće."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Hace muy calor.",
+      "right": "Hace mucho calor.",
+      "explanation": {
+        "en": "calor is a noun → mucho.",
+        "de": "calor ist ein Nomen → mucho.",
+        "tr": "calor isimdir → mucho.",
+        "bs": "calor je imenica → mucho."
+      }
+    },
+    {
+      "wrong": "Es lloviendo.",
+      "right": "Está lloviendo.",
+      "explanation": {
+        "en": "Progressive uses estar.",
+        "de": "Verlaufsform mit estar.",
+        "tr": "Süreklilik estar ile.",
+        "bs": "Trajni oblik sa estar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "En invierno ___ frío y a veces ___ niebla.",
+      "translation": {
+        "en": "In winter it is cold and sometimes foggy.",
+        "de": "Im Winter ist es kalt und manchmal neblig.",
+        "tr": "Kışın hava soğuk ve bazen sisli.",
+        "bs": "Zimi je hladno i ponekad maglovito."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hace"
+          ],
+          "options": [
+            "hace",
+            "hay",
+            "está"
+          ]
+        },
+        {
+          "answers": [
+            "hay"
+          ],
+          "options": [
+            "hace",
+            "hay",
+            "está"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?"
+      },
+      "options": [
+        "El cielo está nublado.",
+        "El cielo hace nublado.",
+        "El cielo hay nublado."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-present-progressive",
+    "es-g-tener"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "es-g-nominalisation",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "nouns",
+  "title": {
+    "en": "Nominalisation",
+    "de": "Nominalisierung",
+    "tr": "Adlaştırma",
+    "bs": "Nominalizacija"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Nominalisation turns a verb or a clause into a noun phrase: Cuando llegó el tren → A la llegada del tren; Porque subieron los precios → Debido a la subida de los precios; Se aprobó la ley → La aprobación de la ley. It is typical of headlines, reports, academic and administrative texts, because it is compact and impersonal. Common suffixes: -ción/-sión (aprobación, decisión), -miento (crecimiento), -da/-do (llegada, resultado), -e/-o/-a (cierre, cambio, reforma), -anza/-encia (confianza, permanencia). The agent appears with de or por parte de: la decisión del tribunal / por parte del tribunal. Overusing it makes a text heavy: combine it with verbs.",
+    "de": "Verben oder Sätze werden zu Nominalgruppen: typisch für Schlagzeilen, Berichte, Verwaltung. Suffixe -ción, -miento, -da, -e/-o/-a. Agens mit de / por parte de. Nicht übertreiben.",
+    "tr": "Fiil veya yan cümle isim öbeğine dönüşür: manşet, rapor, idari dil. Ekler -ción, -miento, -da, -e/-o/-a. Eyleyen de / por parte de ile. Aşırıya kaçmayın.",
+    "bs": "Glagol ili rečenica postaje imenska fraza: naslovi, izvještaji, administracija. Sufiksi -ción, -miento, -da, -e/-o/-a. Vršilac s de / por parte de. Ne pretjerivati."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "From clause to noun phrase",
+        "de": "Vom Satz zur Nominalgruppe",
+        "tr": "Cümleden isim öbeğine",
+        "bs": "Od rečenice do imenske fraze"
+      },
+      "body": {
+        "en": "Después de que se aprobara el presupuesto → Tras la aprobación del presupuesto.",
+        "de": "Nominalgruppe nach Präposition.",
+        "tr": "Edattan sonra isim öbeği.",
+        "bs": "Imenska fraza poslije prijedloga."
+      },
+      "examples": [
+        {
+          "t": "Tras la firma del acuerdo, comenzaron las obras.",
+          "translations": {
+            "en": "After the agreement was signed, the works began.",
+            "de": "Nach der Unterzeichnung des Abkommens begannen die Arbeiten.",
+            "tr": "Anlaşmanın imzalanmasından sonra çalışmalar başladı.",
+            "bs": "Nakon potpisivanja sporazuma počeli su radovi."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Headlines",
+        "de": "Schlagzeilen",
+        "tr": "Manşetler",
+        "bs": "Naslovi"
+      },
+      "body": {
+        "en": "Headlines often have no verb: Subida del precio de la luz; Cierre temporal del museo.",
+        "de": "Schlagzeilen ohne Verb.",
+        "tr": "Fiilsiz manşetler.",
+        "bs": "Naslovi bez glagola."
+      },
+      "examples": [
+        {
+          "t": "Reapertura del teatro tras dos años de obras",
+          "translations": {
+            "en": "Theatre reopens after two years of works",
+            "de": "Wiedereröffnung des Theaters nach zwei Jahren Bauzeit",
+            "tr": "İki yıllık çalışmadan sonra tiyatro yeniden açıldı",
+            "bs": "Ponovno otvaranje pozorišta nakon dvije godine radova"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Tras aprobar de la ley, …",
+      "right": "Tras la aprobación de la ley, …",
+      "explanation": {
+        "en": "Use the noun, not the infinitive, with de + complement.",
+        "de": "Nomen statt Infinitiv.",
+        "tr": "Mastar değil isim.",
+        "bs": "Imenica, ne infinitiv."
+      }
+    },
+    {
+      "wrong": "El crecer de la economía",
+      "right": "El crecimiento de la economía",
+      "explanation": {
+        "en": "Use the established noun form.",
+        "de": "Übliche Nominalform verwenden.",
+        "tr": "Yerleşik isim biçimi.",
+        "bs": "Ustaljeni oblik imenice."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "cerrar",
+          "right": "el cierre"
+        },
+        {
+          "left": "llegar",
+          "right": "la llegada"
+        },
+        {
+          "left": "crecer",
+          "right": "el crecimiento"
+        },
+        {
+          "left": "confiar",
+          "right": "la confianza"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Nominalise: “Porque subieron los precios, …” → Debido a …",
+        "de": "Nominalisiere.",
+        "tr": "Adlaştırın.",
+        "bs": "Nominalizirajte."
+      },
+      "answers": [
+        "Debido a la subida de los precios",
+        "Debido a la subida de los precios, …"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which headline is a nominalisation of “Han cerrado la estación por obras”?",
+        "de": "Welche Schlagzeile?",
+        "tr": "Hangi başlık?",
+        "bs": "Koji naslov?"
+      },
+      "options": [
+        "Cierre de la estación por obras",
+        "Cerrar estación obras",
+        "La estación cerrando por obras"
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-passive-advanced",
+    "es-g-formal-writing",
+    "es-g-word-formation"
+  ]
+}

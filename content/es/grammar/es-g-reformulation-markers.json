@@ -1,0 +1,194 @@
+{
+  "id": "es-g-reformulation-markers",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "connectors",
+  "title": {
+    "en": "Reformulation and example markers",
+    "de": "Reformulierungs- und Beispielmarker",
+    "tr": "Yeniden ifade ve örnek belirleyicileri",
+    "bs": "Markeri preformulacije i primjera"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "To explain, correct or summarise what has been said: es decir, o sea (informal), esto es, mejor dicho (correction), dicho de otro modo, en otras palabras. To give examples: por ejemplo, como, tal como, así, en concreto, sin ir más lejos (to take a close example). To summarise: en resumen, en pocas palabras, resumiendo. To specify: en particular, sobre todo, especialmente. Mejor dicho corrects a previous expression: Llegaremos el lunes, mejor dicho, el martes. Sin ir más lejos introduces a nearby, obvious example: Muchos jóvenes viven con sus padres; sin ir más lejos, mi hermano.",
+    "de": "Erklären/korrigieren: es decir, o sea, mejor dicho, dicho de otro modo; Beispiele: por ejemplo, en concreto, sin ir más lejos; Zusammenfassen: en resumen.",
+    "tr": "Açıklama/düzeltme: es decir, o sea, mejor dicho, dicho de otro modo; örnek: por ejemplo, en concreto, sin ir más lejos; özet: en resumen.",
+    "bs": "Objašnjenje/ispravka: es decir, o sea, mejor dicho, dicho de otro modo; primjeri: por ejemplo, en concreto, sin ir más lejos; sažetak: en resumen."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Mejor dicho",
+        "de": "Mejor dicho",
+        "tr": "Mejor dicho",
+        "bs": "Mejor dicho"
+      },
+      "body": {
+        "en": "Corrects or makes more precise.",
+        "de": "Korrektur.",
+        "tr": "Düzeltme.",
+        "bs": "Ispravka."
+      },
+      "examples": [
+        {
+          "t": "Son cien personas, mejor dicho, unas noventa.",
+          "translations": {
+            "en": "There are a hundred people, or rather, about ninety.",
+            "de": "Es sind hundert Leute, besser gesagt etwa neunzig.",
+            "tr": "Yüz kişi, daha doğrusu doksan kadar.",
+            "bs": "Ima stotinu ljudi, bolje rečeno, devedesetak."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Sin ir más lejos",
+        "de": "Sin ir más lejos",
+        "tr": "Sin ir más lejos",
+        "bs": "Sin ir más lejos"
+      },
+      "body": {
+        "en": "A close, obvious example.",
+        "de": "Naheliegendes Beispiel.",
+        "tr": "Yakın, açık bir örnek.",
+        "bs": "Blizak, očit primjer."
+      },
+      "examples": [
+        {
+          "t": "Hay gente que trabaja desde casa; sin ir más lejos, mi vecina.",
+          "translations": {
+            "en": "Some people work from home; my neighbour, for one.",
+            "de": "Manche arbeiten von zu Hause; zum Beispiel meine Nachbarin.",
+            "tr": "Evden çalışanlar var; uzağa gitmeye gerek yok, komşum.",
+            "bs": "Ima ljudi koji rade od kuće; ne treba ići daleko, moja komšinica."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Por ejemplo, en resumen, …",
+      "right": "En resumen, …",
+      "explanation": {
+        "en": "Choose one function per marker.",
+        "de": "Eine Funktion pro Marker.",
+        "tr": "Her belirleyici bir işlev.",
+        "bs": "Jedna funkcija po markeru."
+      }
+    },
+    {
+      "wrong": "O sea (in an academic essay)",
+      "right": "Es decir / esto es",
+      "explanation": {
+        "en": "O sea is informal.",
+        "de": "o sea ist umgangssprachlich.",
+        "tr": "o sea gayri resmî.",
+        "bs": "o sea je neformalno."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "reformulate",
+            "de": "umformulieren",
+            "tr": "yeniden ifade",
+            "bs": "preformulirati"
+          },
+          "items": [
+            "es decir",
+            "dicho de otro modo",
+            "mejor dicho"
+          ]
+        },
+        {
+          "label": {
+            "en": "example",
+            "de": "Beispiel",
+            "tr": "örnek",
+            "bs": "primjer"
+          },
+          "items": [
+            "por ejemplo",
+            "en concreto",
+            "sin ir más lejos"
+          ]
+        },
+        {
+          "label": {
+            "en": "summarise",
+            "de": "zusammenfassen",
+            "tr": "özetleme",
+            "bs": "sažeti"
+          },
+          "items": [
+            "en resumen",
+            "en pocas palabras"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "La reunión es el jueves, ___, el viernes: me acabo de equivocar.",
+      "options": [
+        "mejor dicho",
+        "sin ir más lejos",
+        "por ejemplo"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "El texto es muy largo; ___ ___, hay que resumirlo.",
+      "translation": {
+        "en": "The text is very long; in short, it needs to be summarised.",
+        "de": "Der Text ist sehr lang; kurz gesagt, man muss ihn zusammenfassen.",
+        "tr": "Metin çok uzun; kısacası özetlenmeli.",
+        "bs": "Tekst je vrlo dug; ukratko, treba ga sažeti."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "en"
+          ],
+          "options": [
+            "en",
+            "es",
+            "por"
+          ]
+        },
+        {
+          "answers": [
+            "resumen"
+          ],
+          "options": [
+            "resumen",
+            "decir",
+            "cierto"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-discourse-markers",
+    "es-g-argumentative-connectors",
+    "es-g-formal-writing"
+  ]
+}

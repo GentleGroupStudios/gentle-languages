@@ -1,0 +1,147 @@
+{
+  "id": "es-g-past-time-markers",
+  "targetLanguage": "es",
+  "level": "A2",
+  "category": "time",
+  "title": {
+    "en": "Time markers for the past",
+    "de": "Zeitangaben für die Vergangenheit",
+    "tr": "Geçmiş zaman belirteçleri",
+    "bs": "Vremenske odrednice za prošlost"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Finished time (→ indefinido): ayer, anteayer, anoche, el lunes pasado, la semana pasada, el mes / año pasado, en 2020, en mayo, hace dos días / un año, aquel día, el otro día. Unfinished time or experience (→ perfecto, in Spain): hoy, esta mañana, esta semana, este mes / año, últimamente, alguna vez, nunca, ya, todavía no. Sequence words: primero, luego, después, más tarde, al final. Hace + time = ago: Llegué hace tres días.",
+    "de": "Abgeschlossene Zeit (→ indefinido): ayer, anoche, la semana pasada, en 2020, hace dos días. Nicht abgeschlossene Zeit oder Erfahrung (→ perfecto, Spanien): hoy, esta semana, este año, alguna vez, nunca, ya. Reihenfolge: primero, luego, después, al final. Hace + Zeit = vor.",
+    "tr": "Bitmiş zaman (→ indefinido): ayer, anoche, la semana pasada, en 2020, hace dos días. Bitmemiş zaman ya da deneyim (→ perfecto, İspanya): hoy, esta semana, este año, alguna vez, nunca, ya. Sıra: primero, luego, después, al final. Hace + süre = önce.",
+    "bs": "Završeno vrijeme (→ indefinido): ayer, anoche, la semana pasada, en 2020, hace dos días. Nezavršeno vrijeme ili iskustvo (→ perfecto, Španija): hoy, esta semana, este año, alguna vez, nunca, ya. Redoslijed: primero, luego, después, al final. Hace + vrijeme = prije."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "hace + time = ago",
+        "de": "hace + Zeit = vor",
+        "tr": "hace + süre = önce",
+        "bs": "hace + vrijeme = prije"
+      },
+      "body": {
+        "en": "hace comes before the time expression: hace dos semanas, hace mucho tiempo.",
+        "de": "hace steht vor der Zeitangabe.",
+        "tr": "hace süre ifadesinden önce gelir.",
+        "bs": "hace ide ispred vremenskog izraza."
+      },
+      "examples": [
+        {
+          "t": "Nos conocimos hace diez años.",
+          "translations": {
+            "en": "We met ten years ago.",
+            "de": "Wir haben uns vor zehn Jahren kennengelernt.",
+            "tr": "On yıl önce tanıştık.",
+            "bs": "Upoznali smo se prije deset godina."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Sequence",
+        "de": "Reihenfolge",
+        "tr": "Sıra",
+        "bs": "Redoslijed"
+      },
+      "body": {
+        "en": "primero → luego / después → más tarde → al final / por último.",
+        "de": "primero → luego / después → al final.",
+        "tr": "primero → luego / después → al final.",
+        "bs": "primero → luego / después → al final."
+      },
+      "examples": [
+        {
+          "t": "Primero desayuné, luego fui al gimnasio y al final llegué tarde.",
+          "translations": {
+            "en": "First I had breakfast, then I went to the gym and in the end I arrived late.",
+            "de": "Zuerst frühstückte ich, dann ging ich ins Fitnessstudio und am Ende kam ich zu spät.",
+            "tr": "Önce kahvaltı yaptım, sonra spor salonuna gittim ve sonunda geç kaldım.",
+            "bs": "Prvo sam doručkovao, onda otišao u teretanu i na kraju zakasnio."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Llegué tres días hace.",
+      "right": "Llegué hace tres días.",
+      "explanation": {
+        "en": "hace goes before the time.",
+        "de": "hace steht vor der Zeit.",
+        "tr": "hace süreden önce gelir.",
+        "bs": "hace ide ispred vremena."
+      }
+    },
+    {
+      "wrong": "La semana pasada he ido al cine.",
+      "right": "La semana pasada fui al cine.",
+      "explanation": {
+        "en": "la semana pasada = finished time → indefinido.",
+        "de": "abgeschlossene Zeit → indefinido.",
+        "tr": "bitmiş zaman → indefinido.",
+        "bs": "završeno vrijeme → indefinido."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "indefinido",
+          "items": [
+            "ayer",
+            "el año pasado",
+            "hace dos días",
+            "en 2018"
+          ]
+        },
+        {
+          "label": "perfecto",
+          "items": [
+            "hoy",
+            "este año",
+            "alguna vez",
+            "todavía no"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "word_ordering",
+      "question": {
+        "en": "Make a sentence.",
+        "de": "Bilde einen Satz.",
+        "tr": "Cümle kurun.",
+        "bs": "Napravite rečenicu."
+      },
+      "items": [
+        "Me",
+        "mudé",
+        "||",
+        "a",
+        "Sevilla",
+        "||",
+        "hace",
+        "||",
+        "cinco",
+        "años."
+      ],
+      "unit": "word"
+    }
+  ],
+  "related": [
+    "es-g-indefinido-regular",
+    "es-g-perfecto-indefinido",
+    "es-g-hace-desde-hace"
+  ]
+}

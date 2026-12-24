@@ -1,0 +1,173 @@
+{
+  "id": "es-g-subj-relative",
+  "targetLanguage": "es",
+  "level": "B1",
+  "category": "moods",
+  "title": {
+    "en": "Relative clauses with the subjunctive: Busco un piso que tenga …",
+    "de": "Relativsätze mit Subjunktiv: Busco un piso que tenga …",
+    "tr": "Dilek kipli ilgi cümleleri: Busco un piso que tenga …",
+    "bs": "Relativne rečenice sa subjunktivom: Busco un piso que tenga …"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "A relative clause takes the indicative when it describes something known and real (Tengo un piso que tiene terraza) and the subjunctive when it describes something you are looking for, something hypothetical or something that does not exist (Busco un piso que tenga terraza; No hay nadie que lo sepa; ¿Hay algún bar que esté abierto?). Typical triggers: buscar, necesitar, querer, ¿hay …?, no hay nadie / nada / ningún …, cualquier persona que …",
+    "de": "Bekannt → Indikativ; gesucht, hypothetisch oder nicht existent → Subjunktiv.",
+    "tr": "Bilinen → bildirme; aranan, varsayımsal ya da olmayan → dilek kipi.",
+    "bs": "Poznato → indikativ; traženo, hipotetično ili nepostojeće → subjunktiv."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Known → indicative",
+        "de": "Bekannt → Indikativ",
+        "tr": "Bilinen → bildirme",
+        "bs": "Poznato → indikativ"
+      },
+      "body": {
+        "en": "Tengo / Conozco / Hay un … que + indicative.",
+        "de": "+ Indikativ.",
+        "tr": "+ bildirme.",
+        "bs": "+ indikativ."
+      },
+      "examples": [
+        {
+          "t": "Conozco un restaurante que abre los lunes.",
+          "translations": {
+            "en": "I know a restaurant that opens on Mondays.",
+            "de": "Ich kenne ein Restaurant, das montags geöffnet hat.",
+            "tr": "Pazartesi açık olan bir restoran biliyorum.",
+            "bs": "Znam restoran koji radi ponedjeljkom."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Unknown or wanted → subjunctive",
+        "de": "Unbekannt → Subjunktiv",
+        "tr": "Bilinmeyen → dilek",
+        "bs": "Nepoznato → subjunktiv"
+      },
+      "body": {
+        "en": "Busco / Necesito / ¿Hay algún … que + subjunctive?",
+        "de": "+ Subjunktiv.",
+        "tr": "+ dilek kipi.",
+        "bs": "+ subjunktiv."
+      },
+      "examples": [
+        {
+          "t": "¿Hay algún restaurante que abra los lunes?",
+          "translations": {
+            "en": "Is there any restaurant that opens on Mondays?",
+            "de": "Gibt es ein Restaurant, das montags geöffnet hat?",
+            "tr": "Pazartesi açık olan bir restoran var mı?",
+            "bs": "Ima li neki restoran koji radi ponedjeljkom?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Non-existent → subjunctive",
+        "de": "Nicht existent → Subjunktiv",
+        "tr": "Var olmayan → dilek",
+        "bs": "Nepostojeće → subjunktiv"
+      },
+      "body": {
+        "en": "No hay nadie / nada / ningún … que + subjunctive.",
+        "de": "+ Subjunktiv.",
+        "tr": "+ dilek kipi.",
+        "bs": "+ subjunktiv."
+      },
+      "examples": [
+        {
+          "t": "No hay nada que me guste en esta tienda.",
+          "translations": {
+            "en": "There’s nothing I like in this shop.",
+            "de": "In diesem Laden gibt es nichts, was mir gefällt.",
+            "tr": "Bu dükkânda hoşuma giden hiçbir şey yok.",
+            "bs": "U ovoj radnji nema ništa što mi se sviđa."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Busco a alguien que sabe cocinar.",
+      "right": "Busco a alguien que sepa cocinar.",
+      "explanation": {
+        "en": "Unknown person → subjunctive.",
+        "de": "Unbekannte Person → Subjunktiv.",
+        "tr": "Bilinmeyen kişi → dilek kipi.",
+        "bs": "Nepoznata osoba → subjunktiv."
+      }
+    },
+    {
+      "wrong": "Vivo en una casa que tenga jardín.",
+      "right": "Vivo en una casa que tiene jardín.",
+      "explanation": {
+        "en": "Real, known house → indicative.",
+        "de": "Reales Haus → Indikativ.",
+        "tr": "Gerçek ev → bildirme kipi.",
+        "bs": "Stvarna kuća → indikativ."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Necesito un móvil que ___ buena cámara.",
+      "options": [
+        "tenga",
+        "tiene",
+        "tendría"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Tengo un compañero que ___ (hablar) cinco idiomas, pero no hay nadie en la oficina que ___ (saber) japonés.",
+      "translation": {
+        "en": "I have a colleague who speaks five languages, but there’s nobody in the office who knows Japanese.",
+        "de": "Ich habe einen Kollegen, der fünf Sprachen spricht, aber niemand im Büro kann Japanisch.",
+        "tr": "Beş dil konuşan bir iş arkadaşım var ama ofiste Japonca bilen kimse yok.",
+        "bs": "Imam kolegu koji govori pet jezika, ali u kancelariji nema nikoga ko zna japanski."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "habla"
+          ]
+        },
+        {
+          "answers": [
+            "sepa"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “¿Conoces a alguien que vende bicicletas usadas?”",
+        "de": "Korrigiere.",
+        "tr": "Düzeltin.",
+        "bs": "Ispravite."
+      },
+      "answers": [
+        "¿Conoces a alguien que venda bicicletas usadas?"
+      ]
+    }
+  ],
+  "related": [
+    "es-g-relative-que",
+    "es-g-relative-pronouns",
+    "es-g-subj-vs-indicative",
+    "es-g-indefinite-pronouns"
+  ]
+}

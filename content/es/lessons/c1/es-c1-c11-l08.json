@@ -1,0 +1,154 @@
+{
+  "id": "es-c1-c11-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: answer difficult questions after a talk. Buy time (Es una pregunta muy pertinente; Me alegra que lo pregunte), reformulate (Si he entendido bien, lo que plantea es…), answer briefly, admit what you do not know (No tengo ese dato aquí, pero se lo puedo enviar) and return to your message (Lo que sí quiero subrayar es…).",
+    "de": "Schwierige Fragen beantworten.",
+    "tr": "Zor soruları yanıtlamak.",
+    "bs": "Odgovaranje na teška pitanja."
+  },
+  "vocabulary": [],
+  "reviewVocabulary": [
+    "es-v-pertinente",
+    "es-v-turno-de-preguntas",
+    "es-v-reformular"
+  ],
+  "sentences": [
+    {
+      "t": "Me alegra que lo pregunte, porque es un punto clave.",
+      "translations": {
+        "en": [
+          "I’m glad you ask, because it’s a key point.",
+          "I'm glad you ask, because it's a key point."
+        ],
+        "de": [
+          "Schön, dass Sie das fragen, denn es ist ein zentraler Punkt."
+        ],
+        "tr": [
+          "Bunu sormanıza sevindim, çünkü önemli bir nokta."
+        ],
+        "bs": [
+          "Drago mi je da to pitate, jer je to ključna tačka."
+        ]
+      },
+      "focus": "Me alegra que lo pregunte"
+    },
+    {
+      "t": "No tengo ese dato aquí, pero se lo puedo enviar mañana.",
+      "translations": {
+        "en": [
+          "I don’t have that figure here, but I can send it to you tomorrow.",
+          "I don't have that figure here, but I can send it to you tomorrow."
+        ],
+        "de": [
+          "Diese Zahl habe ich nicht hier, aber ich kann sie Ihnen morgen schicken."
+        ],
+        "tr": [
+          "O veri yanımda yok ama yarın size gönderebilirim."
+        ],
+        "bs": [
+          "Nemam taj podatak ovdje, ali mogu Vam ga poslati sutra."
+        ]
+      },
+      "focus": "No tengo ese dato aquí"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You have just presented a (fictional) project to reduce paper use at your university. Answer the audience’s questions.",
+        "de": "Beantworte Fragen aus dem Publikum.",
+        "tr": "Seyircinin sorularını yanıtlayın.",
+        "bs": "Odgovorite na pitanja publike."
+      },
+      "turns": [
+        {
+          "speaker": "Asistente 1",
+          "t": "¿Cuánto dinero se ahorraría exactamente?",
+          "translations": {
+            "en": "How much money exactly would be saved?",
+            "de": "Wie viel Geld würde genau gespart?",
+            "tr": "Tam olarak ne kadar tasarruf edilir?",
+            "bs": "Koliko bi se tačno novca uštedjelo?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Es una pregunta muy pertinente. No tengo…",
+          "learner": true
+        },
+        {
+          "speaker": "Asistente 2",
+          "t": "¿No cree que muchos profesores mayores se van a resistir?",
+          "translations": {
+            "en": "Don’t you think many older lecturers will resist?",
+            "de": "Glauben Sie nicht, dass sich viele ältere Dozenten wehren werden?",
+            "tr": "Pek çok yaşlı öğretim üyesinin direneceğini düşünmüyor musunuz?",
+            "bs": "Zar ne mislite da će se mnogi stariji profesori opirati?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Si he entendido bien, lo que plantea es…",
+          "learner": true
+        },
+        {
+          "speaker": "Asistente 3",
+          "t": "Para terminar, ¿cuál es para usted la idea más importante?",
+          "translations": {
+            "en": "To finish, what is for you the most important idea?",
+            "de": "Zum Schluss: Was ist für Sie die wichtigste Idee?",
+            "tr": "Son olarak, sizce en önemli fikir nedir?",
+            "bs": "Za kraj, koja je za Vas najvažnija ideja?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Lo que sí quiero subrayar es…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "Someone asks a question you cannot answer. What is the best reaction?",
+        "de": "Was ist die beste Reaktion?",
+        "tr": "En iyi tepki hangisi?",
+        "bs": "Koja je najbolja reakcija?"
+      },
+      "options": [
+        "Reconocer que no tienes el dato y ofrecer enviarlo después.",
+        "Inventar una cifra aproximada.",
+        "Cambiar de tema sin responder."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Me alegra que lo pregunte, porque es un punto clave."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "No tengo ese dato aquí, pero se lo puedo enviar mañana."
+    }
+  ]
+}

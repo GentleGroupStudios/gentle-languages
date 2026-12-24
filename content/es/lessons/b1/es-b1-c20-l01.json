@@ -1,0 +1,566 @@
+{
+  "id": "es-b1-c20-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Shopping habits: el pedido (order), el envío (delivery, shipping), los gastos de envío (shipping costs), la tienda online / la tienda física, la oferta (special offer), la marca (brand), el capricho (treat, whim). Revise: las rebajas, el descuento, el paquete, devolver.",
+    "de": "Einkaufsgewohnheiten.",
+    "tr": "Alışveriş alışkanlıkları.",
+    "bs": "Navike kupovine."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-pedido",
+      "t": "pedido",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los pedidos",
+      "translations": {
+        "en": [
+          "order"
+        ],
+        "de": [
+          "die Bestellung",
+          "Bestellung"
+        ],
+        "tr": [
+          "sipariş"
+        ],
+        "bs": [
+          "narudžba"
+        ]
+      },
+      "example": {
+        "t": "hacer un pedido",
+        "translations": {
+          "en": "to place an order",
+          "de": "eine Bestellung aufgeben",
+          "tr": "sipariş vermek",
+          "bs": "napraviti narudžbu"
+        }
+      }
+    },
+    {
+      "id": "es-v-envio",
+      "t": "envío",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los envíos",
+      "translations": {
+        "en": [
+          "delivery",
+          "shipping"
+        ],
+        "de": [
+          "der Versand",
+          "Versand",
+          "die Lieferung",
+          "Lieferung"
+        ],
+        "tr": [
+          "gönderim",
+          "kargo"
+        ],
+        "bs": [
+          "dostava",
+          "slanje"
+        ]
+      }
+    },
+    {
+      "id": "es-v-gastos-de-envio",
+      "t": "gastos de envío",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los gastos de envío",
+      "translations": {
+        "en": [
+          "shipping costs"
+        ],
+        "de": [
+          "die Versandkosten",
+          "Versandkosten"
+        ],
+        "tr": [
+          "kargo ücreti"
+        ],
+        "bs": [
+          "troškovi dostave"
+        ]
+      },
+      "notes": {
+        "en": "Always plural.",
+        "de": "Immer Plural.",
+        "tr": "Hep çoğul.",
+        "bs": "Uvijek množina."
+      }
+    },
+    {
+      "id": "es-v-tienda-online",
+      "t": "tienda online",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las tiendas online",
+      "translations": {
+        "en": [
+          "online shop"
+        ],
+        "de": [
+          "der Onlineshop",
+          "Onlineshop"
+        ],
+        "tr": [
+          "internet mağazası"
+        ],
+        "bs": [
+          "online trgovina"
+        ]
+      },
+      "notes": {
+        "en": "Also tienda en línea.",
+        "de": "Auch tienda en línea.",
+        "tr": "tienda en línea da denir.",
+        "bs": "Također tienda en línea."
+      }
+    },
+    {
+      "id": "es-v-tienda-fisica",
+      "t": "tienda física",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las tiendas físicas",
+      "translations": {
+        "en": [
+          "physical shop",
+          "bricks-and-mortar shop"
+        ],
+        "de": [
+          "das Ladengeschäft",
+          "Ladengeschäft"
+        ],
+        "tr": [
+          "fiziksel mağaza"
+        ],
+        "bs": [
+          "fizička trgovina"
+        ]
+      }
+    },
+    {
+      "id": "es-v-oferta",
+      "t": "oferta",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las ofertas",
+      "translations": {
+        "en": [
+          "special offer",
+          "offer"
+        ],
+        "de": [
+          "das Angebot",
+          "Angebot"
+        ],
+        "tr": [
+          "indirim",
+          "kampanya"
+        ],
+        "bs": [
+          "ponuda",
+          "akcija"
+        ]
+      },
+      "example": {
+        "t": "estar de oferta",
+        "translations": {
+          "en": "to be on offer",
+          "de": "im Angebot sein",
+          "tr": "indirimde olmak",
+          "bs": "biti na akciji"
+        }
+      }
+    },
+    {
+      "id": "es-v-marca",
+      "t": "marca",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las marcas",
+      "translations": {
+        "en": [
+          "brand"
+        ],
+        "de": [
+          "die Marke",
+          "Marke"
+        ],
+        "tr": [
+          "marka"
+        ],
+        "bs": [
+          "marka",
+          "brend"
+        ]
+      }
+    },
+    {
+      "id": "es-v-capricho",
+      "t": "capricho",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los caprichos",
+      "translations": {
+        "en": [
+          "treat",
+          "whim"
+        ],
+        "de": [
+          "die Laune",
+          "Laune",
+          "kleine Belohnung"
+        ],
+        "tr": [
+          "keyif için alınan şey",
+          "heves"
+        ],
+        "bs": [
+          "hir",
+          "mala nagrada"
+        ]
+      },
+      "example": {
+        "t": "darse un capricho",
+        "translations": {
+          "en": "to treat oneself",
+          "de": "sich etwas gönnen",
+          "tr": "kendini şımartmak",
+          "bs": "počastiti se"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-rebajas",
+    "es-v-descuento",
+    "es-v-paquete",
+    "es-v-devolver",
+    "es-v-precio",
+    "es-v-caro",
+    "es-v-barato"
+  ],
+  "sentences": [
+    {
+      "t": "Hice el pedido el lunes y todavía no ha llegado.",
+      "translations": {
+        "en": [
+          "I placed the order on Monday and it still hasn’t arrived.",
+          "I placed the order on Monday and it still hasn't arrived."
+        ],
+        "de": [
+          "Ich habe am Montag bestellt, und es ist noch nicht angekommen."
+        ],
+        "tr": [
+          "Siparişi pazartesi verdim ve hâlâ gelmedi."
+        ],
+        "bs": [
+          "Narudžbu sam napravio u ponedjeljak i još nije stigla."
+        ]
+      },
+      "focus": "pedido"
+    },
+    {
+      "t": "El envío tarda entre tres y cinco días laborables.",
+      "translations": {
+        "en": [
+          "Delivery takes between three and five working days."
+        ],
+        "de": [
+          "Der Versand dauert drei bis fünf Werktage."
+        ],
+        "tr": [
+          "Gönderim üç ile beş iş günü sürüyor."
+        ],
+        "bs": [
+          "Dostava traje između tri i pet radnih dana."
+        ]
+      },
+      "focus": "envío"
+    },
+    {
+      "t": "Si gastas más de cincuenta euros, no pagas gastos de envío.",
+      "translations": {
+        "en": [
+          "If you spend more than fifty euros, you don’t pay shipping costs.",
+          "If you spend more than fifty euros, you don't pay shipping costs."
+        ],
+        "de": [
+          "Wenn du mehr als fünfzig Euro ausgibst, zahlst du keine Versandkosten."
+        ],
+        "tr": [
+          "Elli eurodan fazla harcarsan kargo ücreti ödemezsin."
+        ],
+        "bs": [
+          "Ako potrošiš više od pedeset eura, ne plaćaš troškove dostave."
+        ]
+      },
+      "focus": "gastos de envío"
+    },
+    {
+      "t": "Compro casi todo en tiendas online porque no tengo tiempo.",
+      "translations": {
+        "en": [
+          "I buy almost everything in online shops because I have no time.",
+          "I buy almost everything in online shops because I've no time."
+        ],
+        "de": [
+          "Ich kaufe fast alles in Onlineshops, weil ich keine Zeit habe."
+        ],
+        "tr": [
+          "Vaktim olmadığı için neredeyse her şeyi internet mağazalarından alıyorum."
+        ],
+        "bs": [
+          "Skoro sve kupujem u online trgovinama jer nemam vremena."
+        ]
+      },
+      "focus": "tiendas online"
+    },
+    {
+      "t": "Prefiero probarme la ropa en una tienda física.",
+      "translations": {
+        "en": [
+          "I prefer to try clothes on in a physical shop."
+        ],
+        "de": [
+          "Ich probiere Kleidung lieber im Laden an."
+        ],
+        "tr": [
+          "Kıyafetleri fiziksel mağazada denemeyi tercih ederim."
+        ],
+        "bs": [
+          "Više volim probati odjeću u fizičkoj trgovini."
+        ]
+      },
+      "focus": "tienda física"
+    },
+    {
+      "t": "Estas zapatillas están de oferta esta semana.",
+      "translations": {
+        "en": [
+          "These trainers are on offer this week."
+        ],
+        "de": [
+          "Diese Turnschuhe sind diese Woche im Angebot."
+        ],
+        "tr": [
+          "Bu spor ayakkabılar bu hafta indirimde."
+        ],
+        "bs": [
+          "Ove patike su ove sedmice na akciji."
+        ]
+      },
+      "focus": "oferta"
+    },
+    {
+      "t": "No me importa la marca; me importa la calidad.",
+      "translations": {
+        "en": [
+          "I don’t care about the brand; I care about quality.",
+          "I don't care about the brand; I care about quality."
+        ],
+        "de": [
+          "Die Marke ist mir egal; mir ist die Qualität wichtig."
+        ],
+        "tr": [
+          "Marka umurumda değil; kalite önemli."
+        ],
+        "bs": [
+          "Nije mi bitna marka; bitan mi je kvalitet."
+        ]
+      },
+      "focus": "marca"
+    },
+    {
+      "t": "Después del examen me di un capricho: un libro nuevo.",
+      "translations": {
+        "en": [
+          "After the exam I treated myself: a new book."
+        ],
+        "de": [
+          "Nach der Prüfung gönnte ich mir etwas: ein neues Buch."
+        ],
+        "tr": [
+          "Sınavdan sonra kendimi şımarttım: yeni bir kitap."
+        ],
+        "bs": [
+          "Poslije ispita sam se počastio: nova knjiga."
+        ]
+      },
+      "focus": "capricho"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "el pedido",
+          "right": "order"
+        },
+        {
+          "left": "los gastos de envío",
+          "right": "shipping costs"
+        },
+        {
+          "left": "la marca",
+          "right": "brand"
+        },
+        {
+          "left": "darse un capricho",
+          "right": "to treat oneself"
+        },
+        {
+          "left": "estar de oferta",
+          "right": "to be on offer"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "online",
+          "items": [
+            "el envío",
+            "los gastos de envío",
+            "hacer un pedido"
+          ]
+        },
+        {
+          "label": {
+            "en": "in a physical shop",
+            "de": "im Laden",
+            "tr": "mağazada",
+            "bs": "u trgovini"
+          },
+          "items": [
+            "el probador",
+            "la cola de la caja",
+            "el escaparate"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "No necesito este reloj, pero me lo voy a comprar: es un ___ .",
+      "options": [
+        "capricho",
+        "envío",
+        "pedido"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "open_question",
+      "task": {
+        "en": "Do you prefer online shops or physical shops? Why? (3–5 sentences)",
+        "de": "Onlineshop oder Laden?",
+        "tr": "İnternet mi mağaza mı?",
+        "bs": "Online ili fizička trgovina?"
+      },
+      "minWords": 30,
+      "maxWords": 80,
+      "rubric": [
+        "task",
+        "coherence"
+      ],
+      "modelAnswer": "Para la ropa prefiero las tiendas físicas, ya que me gusta probármela. En cambio, los libros y la electrónica los compro en tiendas online, porque hay más ofertas. Lo malo son los gastos de envío, así que intento hacer un solo pedido grande.",
+      "checklist": [
+        {
+          "en": "preference and reasons",
+          "de": "Vorliebe und Gründe",
+          "tr": "tercih ve nedenler",
+          "bs": "preferencija i razlozi"
+        },
+        {
+          "en": "a connector",
+          "de": "ein Konnektor",
+          "tr": "bir bağlaç",
+          "bs": "veznik"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I placed the order on Monday and it still hasn’t arrived.”",
+        "de": "Ordne: „Ich habe am Montag bestellt, und es ist noch nicht angekommen.“",
+        "tr": "Sıralayın: “Siparişi pazartesi verdim ve hâlâ gelmedi.”",
+        "bs": "Poredajte: „Narudžbu sam napravio u ponedjeljak i još nije stigla.“"
+      },
+      "items": [
+        "Hice",
+        "el",
+        "pedido",
+        "el",
+        "lunes",
+        "y",
+        "todavía",
+        "no",
+        "ha",
+        "llegado."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “If you spend more than fifty euros, you don’t pay shipping costs.”",
+        "de": "Übersetze ins Spanische: „Wenn du mehr als fünfzig Euro ausgibst, zahlst du keine Versandkosten.“",
+        "tr": "İspanyolcaya çevirin: “Elli eurodan fazla harcarsan kargo ücreti ödemezsin.”",
+        "bs": "Prevedite na španski: „Ako potrošiš više od pedeset eura, ne plaćaš troškove dostave.“"
+      },
+      "answers": [
+        "Si gastas más de cincuenta euros, no pagas gastos de envío."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Estas zapatillas están de oferta esta semana."
+      ],
+      "audioText": "Estas zapatillas están de oferta esta semana."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "es-g-time-clauses-b2",
+  "targetLanguage": "es",
+  "level": "B2",
+  "category": "clauses",
+  "title": {
+    "en": "Time clauses (B2)",
+    "de": "Temporalsätze (B2)",
+    "tr": "Zaman cümleleri (B2)",
+    "bs": "Vremenske rečenice (B2)"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "Time connectors take the indicative for habitual or past facts and the subjunctive for future actions: Cuando llego, ceno / Cuando llegué, cené / Cuando llegue, cenaré. In a past frame, a future-in-the-past needs the imperfect subjunctive: Me dijo que me llamaría cuando llegara. B2 connectors: en cuanto / tan pronto como (as soon as), apenas (as soon as, formal), hasta que, mientras (while; + subj. = as long as), una vez que, a medida que (as, gradually), desde que, cada vez que. Antes de que always takes the subjunctive; después de que follows the general rule in careful style. Same subject → infinitive: antes de salir, después de comer, al llegar.",
+    "de": "Indikativ für Gewohnheit/Vergangenheit, Subjunktiv für Zukunft (in der Vergangenheit Subj. Imperfekt). en cuanto, tan pronto como, hasta que, a medida que, una vez que; antes de que + Subj.; gleiches Subjekt → Infinitiv.",
+    "tr": "Alışkanlık/geçmiş bildirme kipi, gelecek dilek kipi (geçmişte dilek geçmişi). en cuanto, tan pronto como, hasta que, a medida que; antes de que + dilek; aynı özne → mastar.",
+    "bs": "Navika/prošlost indikativ, budućnost subjunktiv (u prošlosti imperfekt subj.). en cuanto, tan pronto como, hasta que, a medida que; antes de que + subj.; isti subjekt → infinitiv."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Future in a past frame",
+        "de": "Zukunft in der Vergangenheit",
+        "tr": "Geçmişte gelecek",
+        "bs": "Budućnost u prošlosti"
+      },
+      "body": {
+        "en": "Prometió que vendría en cuanto pudiera.",
+        "de": "Subj. Imperfekt.",
+        "tr": "Dilek geçmişi.",
+        "bs": "Imperfekt subjunktiva."
+      },
+      "examples": [
+        {
+          "t": "Le pedí que me avisara tan pronto como supiera algo.",
+          "translations": {
+            "en": "I asked him to let me know as soon as he knew anything.",
+            "de": "Ich bat ihn, mir Bescheid zu geben, sobald er etwas wüsste.",
+            "tr": "Bir şey öğrenir öğrenmez bana haber vermesini istedim.",
+            "bs": "Zamolio sam ga da mi javi čim nešto sazna."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "A medida que",
+        "de": "A medida que",
+        "tr": "A medida que",
+        "bs": "A medida que"
+      },
+      "body": {
+        "en": "Gradual parallel change: A medida que pasan los años, lo entiendo mejor.",
+        "de": "Allmählich parallel.",
+        "tr": "Paralel kademeli değişim.",
+        "bs": "Postepena paralelna promjena."
+      },
+      "examples": [
+        {
+          "t": "A medida que avanzaba el curso, me sentía más seguro.",
+          "translations": {
+            "en": "As the course went on, I felt more confident.",
+            "de": "Im Laufe des Kurses fühlte ich mich sicherer.",
+            "tr": "Kurs ilerledikçe kendimi daha güvende hissettim.",
+            "bs": "Kako je kurs napredovao, osjećao sam se sigurnije."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Cuando llegaré, te llamo.",
+      "right": "Cuando llegue, te llamo.",
+      "explanation": {
+        "en": "No future after cuando: use the present subjunctive.",
+        "de": "Kein Futur nach cuando.",
+        "tr": "cuando’dan sonra gelecek zaman yok.",
+        "bs": "Nema futura poslije cuando."
+      }
+    },
+    {
+      "wrong": "Antes de que llegas, …",
+      "right": "Antes de que llegues, …",
+      "explanation": {
+        "en": "Antes de que always takes the subjunctive.",
+        "de": "Immer Subjunktiv.",
+        "tr": "Her zaman dilek kipi.",
+        "bs": "Uvijek subjunktiv."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Dijo que nos llamaría en cuanto ___ (aterrizar).",
+      "options": [
+        "aterrizara",
+        "aterrice",
+        "aterrizó"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Cada vez que ___ (ir) a Madrid, visito el Prado.",
+      "options": [
+        "voy",
+        "vaya",
+        "iré"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Esperaremos hasta que ___ (dejar) de llover. Lo vi cuando ___ (salir) del cine.",
+      "translation": {
+        "en": "We’ll wait until it stops raining. I saw him when I was leaving the cinema.",
+        "de": "Wir warten, bis es aufhört zu regnen. Ich sah ihn, als ich aus dem Kino kam.",
+        "tr": "Yağmur durana kadar bekleyeceğiz. Sinemadan çıkarken onu gördüm.",
+        "bs": "Čekat ćemo dok ne prestane kiša. Vidio sam ga kad sam izlazio iz kina."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "deje"
+          ],
+          "options": [
+            "deje",
+            "deja",
+            "dejará"
+          ]
+        },
+        {
+          "answers": [
+            "salía"
+          ],
+          "options": [
+            "salía",
+            "saliera",
+            "salga"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "es-g-subj-time-clauses",
+    "es-g-sequence-of-tenses",
+    "es-g-participle-clauses"
+  ]
+}

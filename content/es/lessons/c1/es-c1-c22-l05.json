@@ -1,0 +1,227 @@
+{
+  "id": "es-c1-c22-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Interpreting data cautiously: Los datos apuntan a que… (indicative), No está claro que… / No puede afirmarse que… (subjunctive), Todo indica que…, Habría que contrastarlo con…, A falta de datos más recientes…, con la debida cautela, en principio. Scale claims to evidence: a single survey ≠ a law.",
+    "de": "Daten vorsichtig deuten.",
+    "tr": "Verileri temkinle yorumlamak.",
+    "bs": "Oprezno tumačiti podatke."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-a-falta-de",
+      "t": "a falta de",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "in the absence of"
+        ],
+        "de": [
+          "mangels"
+        ],
+        "tr": [
+          "… olmadığından"
+        ],
+        "bs": [
+          "u nedostatku"
+        ]
+      }
+    },
+    {
+      "id": "es-v-con-la-debida-cautela",
+      "t": "con la debida cautela",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "with due caution"
+        ],
+        "de": [
+          "mit der gebotenen Vorsicht"
+        ],
+        "tr": [
+          "gereken dikkatle"
+        ],
+        "bs": [
+          "s dužnim oprezom"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-apuntar-a",
+    "es-v-no-se-puede-descartar",
+    "es-v-margen-de-error",
+    "es-v-representativo",
+    "es-v-extrapolar"
+  ],
+  "sentences": [
+    {
+      "t": "A falta de datos más recientes, usamos los del último informe.",
+      "translations": {
+        "en": [
+          "In the absence of more recent data, we use those from the last report."
+        ],
+        "de": [
+          "Mangels neuerer Daten verwenden wir die des letzten Berichts."
+        ],
+        "tr": [
+          "Daha güncel veri olmadığından son raporunkileri kullanıyoruz."
+        ],
+        "bs": [
+          "U nedostatku novijih podataka, koristimo one iz posljednjeg izvještaja."
+        ]
+      },
+      "focus": "A falta de"
+    },
+    {
+      "t": "Estos resultados deben interpretarse con la debida cautela.",
+      "translations": {
+        "en": [
+          "These results must be interpreted with due caution."
+        ],
+        "de": [
+          "Diese Ergebnisse sind mit der gebotenen Vorsicht zu deuten."
+        ],
+        "tr": [
+          "Bu sonuçlar gereken dikkatle yorumlanmalı."
+        ],
+        "bs": [
+          "Ove rezultate treba tumačiti s dužnim oprezom."
+        ]
+      },
+      "focus": "con la debida cautela"
+    },
+    {
+      "t": "No puede afirmarse que la medida haya funcionado.",
+      "translations": {
+        "en": [
+          "It cannot be claimed that the measure has worked.",
+          "It can't be claimed that the measure has worked."
+        ],
+        "de": [
+          "Man kann nicht behaupten, dass die Maßnahme gewirkt hat."
+        ],
+        "tr": [
+          "Önlemin işe yaradığı söylenemez."
+        ],
+        "bs": [
+          "Ne može se tvrditi da je mjera uspjela."
+        ]
+      },
+      "focus": "No puede afirmarse que"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "es-g-hedging",
+    "summary": {
+      "en": "Cautious interpretation: positive evidence verbs take the indicative (Los datos apuntan a que / indican que / Todo indica que la tendencia continúa), but negated or doubtful framing takes the subjunctive (No está claro / No puede afirmarse / Es prematuro afirmar que la tendencia continúe). Limit the scope: con los datos disponibles, en la muestra analizada, al menos en este periodo. Signal the margin of error and representativeness: Con un margen de error de…, la muestra no es representativa de…",
+      "de": "Vorsichtig interpretieren.",
+      "tr": "Temkinli yorum.",
+      "bs": "Oprezno tumačenje."
+    },
+    "examples": [
+      {
+        "t": "Es prematuro afirmar que la caída se deba a la nueva ley.",
+        "translations": {
+          "en": "It is premature to claim that the fall is due to the new law.",
+          "de": "Es ist verfrüht zu behaupten, der Rückgang sei auf das neue Gesetz zurückzuführen.",
+          "tr": "Düşüşün yeni yasadan kaynaklandığını söylemek için erken.",
+          "bs": "Prerano je tvrditi da je pad posljedica novog zakona."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "No está claro que la campaña ___ (tener) efecto.",
+      "options": [
+        "haya tenido",
+        "ha tenido",
+        "tuvo"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Todo indica que la tendencia ___ (continuar).",
+      "options": [
+        "continuará",
+        "continúe",
+        "continuara"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Rewrite with due caution (one or two sentences): “La encuesta a 50 vecinos demuestra que toda la ciudad quiere el tranvía.”",
+        "de": "Vorsichtiger.",
+        "tr": "Daha temkinli.",
+        "bs": "Opreznije."
+      },
+      "minWords": 10,
+      "maxWords": 50,
+      "rubric": [
+        "clarity",
+        "task"
+      ],
+      "modelAnswer": "La encuesta, realizada a cincuenta vecinos, apunta a que existe interés por el tranvía, aunque la muestra es pequeña y no puede extrapolarse a toda la ciudad.",
+      "checklist": [
+        {
+          "en": "cautious verb",
+          "de": "vorsichtiges Verb",
+          "tr": "temkinli fiil",
+          "bs": "oprezan glagol"
+        },
+        {
+          "en": "sample limitation",
+          "de": "Grenze der Stichprobe",
+          "tr": "örneklem sınırı",
+          "bs": "ograničenje uzorka"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In the absence of more recent data, we use those from the last report.”",
+        "de": "Ordne: „Mangels neuerer Daten verwenden wir die des letzten Berichts.“",
+        "tr": "Sıralayın: “Daha güncel veri olmadığından son raporunkileri kullanıyoruz.”",
+        "bs": "Poredajte: „U nedostatku novijih podataka, koristimo one iz posljednjeg izvještaja.“"
+      },
+      "items": [
+        "A",
+        "falta",
+        "de",
+        "datos",
+        "más",
+        "recientes,",
+        "usamos",
+        "los",
+        "del",
+        "último",
+        "informe."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “It cannot be claimed that the measure has worked.”",
+        "de": "Übersetze ins Spanische: „Man kann nicht behaupten, dass die Maßnahme gewirkt hat.“",
+        "tr": "İspanyolcaya çevirin: “Önlemin işe yaradığı söylenemez.”",
+        "bs": "Prevedite na španski: „Ne može se tvrditi da je mjera uspjela.“"
+      },
+      "answers": [
+        "No puede afirmarse que la medida haya funcionado."
+      ]
+    }
+  ]
+}

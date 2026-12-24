@@ -1,0 +1,295 @@
+{
+  "id": "es-b2-c30-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: a (fictional) university debate club prepares for a competition. They discuss how to structure arguments, anticipate counter-arguments and respect speaking time. Words: la tesis, la premisa, el turno, el cronómetro, la refutación.",
+    "de": "Der Debattierclub.",
+    "tr": "Münazara kulübü.",
+    "bs": "Debatni klub."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-premisa",
+      "t": "premisa",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las premisas",
+      "translations": {
+        "en": [
+          "premise"
+        ],
+        "de": [
+          "die Prämisse",
+          "Prämisse"
+        ],
+        "tr": [
+          "öncül"
+        ],
+        "bs": [
+          "premisa"
+        ]
+      }
+    },
+    {
+      "id": "es-v-cronometro",
+      "t": "cronómetro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los cronómetros",
+      "translations": {
+        "en": [
+          "stopwatch"
+        ],
+        "de": [
+          "die Stoppuhr",
+          "Stoppuhr"
+        ],
+        "tr": [
+          "kronometre"
+        ],
+        "bs": [
+          "štoperica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-refutacion",
+      "t": "refutación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las refutaciones",
+      "translations": {
+        "en": [
+          "refutation",
+          "rebuttal"
+        ],
+        "de": [
+          "die Widerlegung",
+          "Widerlegung"
+        ],
+        "tr": [
+          "çürütme"
+        ],
+        "bs": [
+          "pobijanje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-argumento",
+    "es-v-contraargumento",
+    "es-v-turno-de-palabra",
+    "es-v-rebatir"
+  ],
+  "sentences": [
+    {
+      "t": "Si la premisa es falsa, la conclusión no vale.",
+      "translations": {
+        "en": [
+          "If the premise is false, the conclusion isn’t valid.",
+          "If the premise is false, the conclusion isn't valid."
+        ],
+        "de": [
+          "Wenn die Prämisse falsch ist, gilt die Schlussfolgerung nicht."
+        ],
+        "tr": [
+          "Öncül yanlışsa sonuç geçersizdir."
+        ],
+        "bs": [
+          "Ako je premisa netačna, zaključak ne vrijedi."
+        ]
+      },
+      "focus": "premisa"
+    },
+    {
+      "t": "El juez controla el tiempo con un cronómetro.",
+      "translations": {
+        "en": [
+          "The judge keeps time with a stopwatch."
+        ],
+        "de": [
+          "Der Juror misst die Zeit mit einer Stoppuhr."
+        ],
+        "tr": [
+          "Hakem süreyi kronometreyle tutuyor."
+        ],
+        "bs": [
+          "Sudija mjeri vrijeme štopericom."
+        ]
+      },
+      "focus": "cronómetro"
+    },
+    {
+      "t": "Su refutación fue rápida y muy clara.",
+      "translations": {
+        "en": [
+          "Her rebuttal was quick and very clear."
+        ],
+        "de": [
+          "Ihre Widerlegung war schnell und sehr klar."
+        ],
+        "tr": [
+          "Çürütmesi hızlı ve çok netti."
+        ],
+        "bs": [
+          "Njeno pobijanje bilo je brzo i vrlo jasno."
+        ]
+      },
+      "focus": "refutación"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The debate club",
+      "de": "Der Debattierclub",
+      "tr": "Münazara kulübü",
+      "bs": "Debatni klub"
+    },
+    "context": {
+      "en": "The coach and two students of a fictional university debate club prepare a round. (Fictional characters.)",
+      "de": "Ein Trainer und zwei Studierende bereiten eine Runde vor. (Fiktiv.)",
+      "tr": "Antrenör ve iki öğrenci bir turu hazırlıyor. (Kurgusal.)",
+      "bs": "Trener i dvoje studenata pripremaju rundu. (Izmišljeni likovi.)"
+    },
+    "lines": [
+      {
+        "speaker": "Entrenadora",
+        "t": "Bien, el tema es «¿Debería ser obligatorio el voto?». A vosotros os toca defender la postura a favor. ¿Cuál es vuestra tesis?",
+        "translations": {
+          "en": "Right, the motion is “Should voting be compulsory?”. You have to defend the side in favour. What’s your thesis?",
+          "de": "Gut, das Thema ist „Sollte Wählen Pflicht sein?“. Ihr seid dafür. Was ist eure These?",
+          "tr": "Pekâlâ, konu “Oy vermek zorunlu olmalı mı?”. Siz lehte savunacaksınız. Teziniz ne?",
+          "bs": "Dobro, tema je „Treba li glasanje biti obavezno?“. Vi branite stav za. Koja je vaša teza?"
+        }
+      },
+      {
+        "speaker": "Iván",
+        "t": "Que el voto obligatorio aumenta la participación y hace que el resultado represente mejor a toda la sociedad.",
+        "translations": {
+          "en": "That compulsory voting increases turnout and makes the result better represent the whole of society.",
+          "de": "Dass die Wahlpflicht die Beteiligung erhöht und das Ergebnis die Gesellschaft besser abbildet.",
+          "tr": "Zorunlu oyun katılımı artırdığı ve sonucun tüm toplumu daha iyi temsil etmesini sağladığı.",
+          "bs": "Da obavezno glasanje povećava izlaznost i da rezultat bolje predstavlja cijelo društvo."
+        }
+      },
+      {
+        "speaker": "Entrenadora",
+        "t": "Bien. Pero cuidado con la premisa: ¿más participación significa siempre mejor representación? Os lo van a preguntar.",
+        "translations": {
+          "en": "Good. But careful with the premise: does more turnout always mean better representation? They’ll ask you.",
+          "de": "Gut. Aber Vorsicht mit der Prämisse: Bedeutet mehr Beteiligung immer bessere Vertretung? Das wird man euch fragen.",
+          "tr": "İyi. Ama öncüle dikkat: daha fazla katılım her zaman daha iyi temsil mi demek? Bunu soracaklar.",
+          "bs": "Dobro. Ali pazite na premisu: znači li veća izlaznost uvijek bolje predstavljanje? To će vas pitati."
+        }
+      },
+      {
+        "speaker": "Sara",
+        "t": "Ya lo hemos pensado. Si nos lo preguntan, diremos que, aunque no lo garantice, al menos reduce el peso de los grupos más movilizados.",
+        "translations": {
+          "en": "We’ve already thought about it. If they ask us, we’ll say that, even if it doesn’t guarantee it, at least it reduces the weight of the most mobilised groups.",
+          "de": "Haben wir schon bedacht. Wir sagen dann, dass es das zwar nicht garantiert, aber zumindest das Gewicht der mobilisiertesten Gruppen verringert.",
+          "tr": "Düşündük bile. Sorarlarsa, garanti etmese de en azından en çok harekete geçen grupların ağırlığını azalttığını söyleyeceğiz.",
+          "bs": "Već smo razmislili. Ako nas pitaju, reći ćemo da, iako to ne garantuje, barem smanjuje težinu najmobilisanijih grupa."
+        }
+      },
+      {
+        "speaker": "Entrenadora",
+        "t": "Muy bien. Y en la refutación, no ataquéis a la persona, sino al argumento. Los jueces penalizan los ataques personales.",
+        "translations": {
+          "en": "Very good. And in the rebuttal, don’t attack the person, attack the argument. Judges penalise personal attacks.",
+          "de": "Sehr gut. Und in der Widerlegung greift nicht die Person an, sondern das Argument. Die Jury bestraft persönliche Angriffe.",
+          "tr": "Çok iyi. Çürütmede kişiye değil argümana saldırın. Hakemler kişisel saldırıları cezalandırır.",
+          "bs": "Vrlo dobro. I u pobijanju ne napadajte osobu, nego argument. Sudije kažnjavaju lične napade."
+        }
+      },
+      {
+        "speaker": "Iván",
+        "t": "¿Y cuánto tiempo tenemos?",
+        "translations": {
+          "en": "And how much time do we have?",
+          "de": "Und wie viel Zeit haben wir?",
+          "tr": "Ne kadar süremiz var?",
+          "bs": "A koliko vremena imamo?"
+        }
+      },
+      {
+        "speaker": "Entrenadora",
+        "t": "Cuatro minutos cada uno. Os pondré el cronómetro: cuando queden treinta segundos, levantaré la mano. Venga, ¡empezamos!",
+        "translations": {
+          "en": "Four minutes each. I’ll set the stopwatch: when there are thirty seconds left, I’ll raise my hand. Come on, let’s start!",
+          "de": "Vier Minuten jeder. Ich stelle die Stoppuhr: Bei dreißig Sekunden hebe ich die Hand. Los geht’s!",
+          "tr": "Her birinize dört dakika. Kronometreyi kuracağım: otuz saniye kalınca elimi kaldıracağım. Hadi başlayalım!",
+          "bs": "Po četiri minute. Uključit ću štopericu: kad ostane trideset sekundi, podići ću ruku. Hajde, počinjemo!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué postura defienden Iván y Sara?",
+      "options": [
+        "A favor del voto obligatorio.",
+        "En contra del voto obligatorio.",
+        "Ninguna."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué les advierte la entrenadora sobre la refutación?",
+      "options": [
+        "Que ataquen el argumento, no a la persona.",
+        "Que hablen muy rápido.",
+        "Que no respondan a las preguntas."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué hará la entrenadora cuando queden treinta segundos?",
+      "options": [
+        "Levantar la mano.",
+        "Parar el debate.",
+        "Hacer una pregunta."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Si la premisa es falsa, la conclusión no vale."
+      ],
+      "audioText": "Si la premisa es falsa, la conclusión no vale."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "El juez controla el tiempo con un cronómetro."
+    }
+  ]
+}

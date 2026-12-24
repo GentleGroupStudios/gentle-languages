@@ -1,0 +1,253 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const A6 = '«Cuando yo era joven», un espacio ficticio de radio en el que los oyentes comparten recuerdos. Hoy nos llama Encarna, de un pueblo de Jaén. Encarna, ¿cómo era su vida cuando tenía veinte años? — Uy, muy distinta. Nada más terminar la escuela, con catorce años, me puse a trabajar en la recogida de la aceituna. Cada vez que llegaba el invierno, nos íbamos toda la familia al campo. — ¿Y cómo se divertían? — Pues los domingos, en cuanto acabábamos de comer, las chicas paseábamos por la plaza y los chicos nos miraban. Así conocí a mi marido. No teníamos teléfono en casa, así que, antes de que él se fuera a la mili, me escribía cartas. Todavía las guardo. — ¿Qué piensa de los jóvenes de ahora? — Que tienen muchas más oportunidades, y me alegro. Mi nieta ha estudiado en la universidad, cosa que en mis tiempos era casi imposible para una chica de pueblo. Eso sí, a medida que pasan los años, noto que la gente se ve menos en persona. Antes la vida se hacía en la calle. — Muchas gracias, Encarna. Ha sido un placer.';
+
+module.exports = {
+  1: {
+    i: 'Generations: generacional, intergeneracional, el antepasado, el bisabuelo / el tatarabuelo, la adolescencia, el adulto, el anciano (use with care; las personas mayores is more neutral), la tercera edad, el nativo digital, en mis tiempos, antaño (formerly, literary). Revise: la generación, la brecha generacional, la juventud, la vejez, la madurez, la infancia. // Generationen. // Kuşaklar. // Generacije.',
+    r: 'generacion brecha-generacional juventud vejez madurez infancia nieto abuelo',
+    v: [
+      aj('generacional', 'generacional', 'generational // Generationen- // kuşaksal // generacijski'),
+      aj('intergeneracional', 'intergeneracional', 'intergenerational // generationenübergreifend // kuşaklararası // međugeneracijski'),
+      n('antepasado', 'm', 'antepasados', 'ancestor // der Vorfahr // ata // predak', { f: { feminine: 'antepasada' } }),
+      n('bisabuelo', 'm', 'bisabuelos', 'great-grandfather // der Urgroßvater // büyük dede // pradjed', { f: { feminine: 'bisabuela' } }),
+      n('tatarabuelo', 'm', 'tatarabuelos', 'great-great-grandfather // der Ururgroßvater // dedenin dedesi // šukundjed|čukundjed', { f: { feminine: 'tatarabuela' } }),
+      n('adolescencia', 'f', '-', 'adolescence // die Jugend|die Pubertät // ergenlik // adolescencija|pubertet'),
+      n('adulto', 'm', 'adultos', 'adult // der Erwachsene // yetişkin // odrasla osoba', { f: { feminine: 'adulta' } }),
+      n('anciano', 'm', 'ancianos', 'elderly person // der alte Mensch // yaşlı // starac|starija osoba', { f: { feminine: 'anciana' }, n: 'Can sound distant; “las personas mayores” is more neutral. // „Personas mayores“ ist neutraler. // «Personas mayores» daha tarafsız. // «Personas mayores» je neutralnije.' }),
+      v('tercera edad', 'noun', 'old age|senior citizens // das Seniorenalter // üçüncü yaş // treće doba', { id: 'tercera-edad', g: 'f', pl: '-' }),
+      v('nativo digital', 'noun', 'digital native // der Digital Native // dijital yerli // digitalni urođenik', { id: 'nativo-digital', g: 'm', pl: 'nativos digitales' }),
+      v('en mis tiempos', 'expression', 'in my day // zu meiner Zeit // benim zamanımda // u moje vrijeme', { id: 'en-mis-tiempos', reg: 'informal' }),
+      v('antaño', 'adverb', 'formerly|in days gone by // einst|früher // eskiden // nekad|nekoć', { id: 'antano', reg: 'formal' }),
+    ],
+    s: [
+      s('El conflicto generacional no es algo nuevo.', 'Generational conflict is nothing new. // Der Generationenkonflikt ist nichts Neues. // Kuşak çatışması yeni bir şey değil. // Generacijski sukob nije ništa novo.', 'generacional'),
+      s('El centro organiza actividades intergeneracionales con niños y mayores.', 'The centre organises intergenerational activities with children and older people. // Das Zentrum organisiert generationenübergreifende Aktivitäten. // Merkez çocuklar ve yaşlılarla kuşaklararası etkinlikler düzenliyor. // Centar organizuje međugeneracijske aktivnosti s djecom i starijima.', 'intergeneracionales'),
+      s('Mis antepasados eran pescadores.', 'My ancestors were fishermen. // Meine Vorfahren waren Fischer. // Atalarım balıkçıydı. // Moji preci su bili ribari.', 'antepasados'),
+      s('Mi bisabuela vivió hasta los noventa y ocho años.', 'My great-grandmother lived to the age of ninety-eight. // Meine Urgroßmutter wurde achtundneunzig. // Büyük ninem doksan sekiz yaşına kadar yaşadı. // Moja prabaka je živjela do devedeset osme godine.', 'bisabuela'),
+      s('La adolescencia es una etapa de muchos cambios.', 'Adolescence is a stage of many changes. // Die Pubertät ist eine Phase vieler Veränderungen. // Ergenlik birçok değişikliğin yaşandığı bir dönemdir. // Adolescencija je faza mnogih promjena.', 'adolescencia'),
+      s('Los nativos digitales han crecido con internet.', 'Digital natives have grown up with the internet. // Digital Natives sind mit dem Internet aufgewachsen. // Dijital yerliler internetle büyüdü. // Digitalni urođenici su odrasli s internetom.', 'nativos digitales'),
+      s('En mis tiempos no había móviles y nos entendíamos igual.', 'In my day there were no mobiles and we understood each other just the same. // Zu meiner Zeit gab es keine Handys, und wir verstanden uns trotzdem. // Benim zamanımda cep telefonu yoktu ama yine de anlaşırdık. // U moje vrijeme nije bilo mobitela, pa smo se ipak razumjeli.', 'En mis tiempos', { reg: 'informal' }),
+      s('Antaño, las familias vivían todas en la misma casa.', 'In days gone by, families all lived in the same house. // Früher lebten Familien alle im selben Haus. // Eskiden aileler hep aynı evde yaşardı. // Nekad su porodice živjele u istoj kući.', 'Antaño', { reg: 'formal' }),
+    ],
+    x: [
+      O('sentence_ordering', 'Order from oldest to youngest generation. // Ordne von der ältesten zur jüngsten Generation. // En yaşlıdan en gence sıralayın. // Poredajte od najstarije do najmlađe generacije.', ['el tatarabuelo', 'el bisabuelo', 'el abuelo', 'el padre', 'el nieto']),
+      M('definition_matching', [['antepasado', 'persona de la familia que vivió hace mucho tiempo'], ['adolescencia', 'etapa entre la infancia y la edad adulta'], ['nativo digital', 'persona que ha crecido con la tecnología digital'], ['tercera edad', 'etapa de la vida de las personas mayores']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      C('scenario_decision', 'You are writing a formal report. Which expression is the most neutral? // Welcher Ausdruck ist am neutralsten? // Hangisi en tarafsız? // Koji izraz je najneutralniji?', ['las personas mayores', 'los viejos', 'los abuelitos'], 0),
+    ],
+    xa: 'o0 t2 d4 a5',
+  },
+  2: {
+    i: 'Time clauses (1): antes de que + subjunctive ALWAYS (Llámame antes de que salgas). After después de que, en cuanto, tan pronto como, una vez que, hasta que, cuando: subjunctive for the future, indicative for habits and the past (En cuanto llegue, te aviso / En cuanto llegó, me avisó). Same subject → infinitive: antes de salir, después de comer. // Temporalsätze. // Zaman cümleleri. // Vremenske rečenice.',
+    r: 'antes-de-que despues-de-que en-cuanto una-vez-que hasta-que tan-pronto-como',
+    v: [
+      v('no bien', 'conjunction', 'as soon as (literary, Latin America) // sobald // … olur olmaz // čim', { id: 'no-bien', region: 'Latin America', reg: 'formal' }),
+    ],
+    s: [
+      s('No bien llegó a casa, se puso a llorar.', 'As soon as she got home, she started to cry. // Kaum war sie zu Hause, fing sie an zu weinen. // Eve gelir gelmez ağlamaya başladı. // Čim je stigla kući, počela je plakati.', 'No bien', { reg: 'formal' }),
+      s('Quiero hablar con mi abuelo antes de que se vaya al pueblo.', 'I want to talk to my grandfather before he leaves for the village. // Ich will mit meinem Großvater reden, bevor er ins Dorf fährt. // Dedem köye gitmeden önce onunla konuşmak istiyorum. // Želim razgovarati s djedom prije nego što ode na selo.', 'antes de que se vaya'),
+      s('Una vez que termines el informe, puedes irte.', 'Once you finish the report, you can go. // Sobald du den Bericht fertig hast, kannst du gehen. // Raporu bitirdikten sonra gidebilirsin. // Kad završiš izvještaj, možeš ići.', 'Una vez que termines'),
+      s('Tan pronto como lo supo, llamó a su madre.', 'As soon as he found out, he called his mother. // Sobald er es erfuhr, rief er seine Mutter an. // Öğrenir öğrenmez annesini aradı. // Čim je saznao, nazvao je majku.', 'Tan pronto como lo supo'),
+    ],
+    g: gn('es-g-time-clauses-b2', 'Time clauses: antes de que always + subjunctive. Cuando, en cuanto, tan pronto como, una vez que, después de que, hasta que, mientras: + subjunctive when the action is future from the speaker’s viewpoint (Cuando seas mayor …; Avísame en cuanto llegues), + indicative for habits and past facts (Siempre me llama en cuanto llega; En cuanto llegó, me llamó). In reported past futures, imperfect subjunctive: Dijo que vendría en cuanto pudiera. Same subject → preposition + infinitive (antes de / después de / hasta + inf.). // Temporalsätze. // Zaman cümleleri. // Vremenske rečenice.',
+      [['Te lo explicaré cuando vengas.', 'I’ll explain it to you when you come. // Ich erkläre es dir, wenn du kommst. // Geldiğinde sana açıklarım. // Objasnit ću ti kad dođeš.'], ['Me prometió que me escribiría en cuanto llegara.', 'He promised he would write to me as soon as he arrived. // Er versprach, mir zu schreiben, sobald er ankäme. // Varır varmaz bana yazacağına söz verdi. // Obećao je da će mi pisati čim stigne.']]),
+    x: [
+      C('tense_selection', 'Llámame en cuanto ___ (tú, llegar) al hotel.', ['llegues', 'llegas', 'llegaste'], 0),
+      C('tense_selection', 'Siempre me llama en cuanto ___ (ella, llegar) a casa.', ['llega', 'llegue', 'llegara'], 0),
+      C('tense_selection', 'Nos fuimos antes de que ___ (empezar) a llover.', ['empezara', 'empezó', 'empiece'], 0),
+      Z('multiple_blanks', 'Mi abuela dijo que nos visitaría en cuanto ___ (poder). Yo, después de ___ (comer), la llamé.', ['pudiera|pudiese :: pudiera,podía,pueda', 'comer :: comer,que comiera,coma'], 'My grandmother said she would visit us as soon as she could. After eating, I called her. // Meine Großmutter sagte, sie würde uns besuchen, sobald sie könnte. Nach dem Essen rief ich sie an. // Büyükannem elinden geldiğince çabuk bizi ziyaret edeceğini söyledi. Yemekten sonra onu aradım. // Baka je rekla da će nas posjetiti čim bude mogla. Nakon jela sam je nazvala.'),
+    ],
+    xa: 'o1 t2 d3',
+  },
+  3: {
+    i: 'Read an article about grandparents who look after their grandchildren. Notice time clauses and different points of view. Words: el canguro (babysitter, Spain), el cuidador / la cuidadora, conciliar (revise), la crianza (revise). // Lies über Großeltern als Betreuer. // Torunlarına bakan büyükanne ve büyükbabalar üzerine okuyun. // Pročitajte o bakama i djedovima koji čuvaju unuke.',
+    r: 'conciliar conciliacion crianza cuidar jubilado',
+    v: [
+      n('canguro', 'm', 'canguros', 'babysitter (Spain); kangaroo // der Babysitter; das Känguru // bebek bakıcısı; kanguru // bebisiterka; klokan', { id: 'canguro-ninos', region: 'Spain', reg: 'informal', f: { feminine: 'canguro' } }),
+      n('cuidador', 'm', 'cuidadores', 'carer|caregiver // der Betreuer|die Pflegekraft // bakıcı // njegovatelj', { f: { feminine: 'cuidadora' } }),
+    ],
+    s: [
+      s('Los martes hago de canguro de mis sobrinos.', 'On Tuesdays I babysit my nephews. // Dienstags passe ich auf meine Neffen auf. // Salıları yeğenlerime bakıyorum. // Utorkom čuvam sestrinu djecu.', 'canguro', { reg: 'informal' }),
+      s('Muchos cuidadores de personas mayores son familiares.', 'Many carers of older people are relatives. // Viele Betreuer älterer Menschen sind Familienangehörige. // Yaşlılara bakanların çoğu aile üyeleri. // Mnogi njegovatelji starijih osoba su članovi porodice.', 'cuidadores'),
+    ],
+    rd: rd('Grandparents and grandchildren // Großeltern und Enkel // Büyükanneler ve torunlar // Bake, djedovi i unuci', 'article',
+      'ABUELOS A JORNADA COMPLETA\n\nSon las cinco de la tarde y, a la puerta de cualquier colegio español, se repite la misma escena: entre padres y madres, muchos abuelos esperan a que suene el timbre. En cuanto salen los niños, les dan la merienda, los llevan al parque o a la clase de natación y, a veces, se quedan con ellos hasta que sus hijos vuelven del trabajo.\n\nPara muchas familias, esta ayuda es imprescindible. Los horarios laborales, a menudo largos y poco flexibles, dificultan la conciliación, y las alternativas, como las guarderías privadas o una canguro, no siempre están al alcance de todos los bolsillos. Una vez que los abuelos se jubilan, muchos se convierten así en una pieza clave de la organización familiar.\n\n¿Es esto bueno para todos? Las opiniones varían. Hay abuelos que lo viven como un regalo: «Con mis hijos no tuve tiempo; con mis nietos estoy disfrutando de lo que me perdí», cuenta Ramón, un jubilado ficticio de 70 años. Otros, en cambio, reconocen que a veces se sienten agotados y que les cuesta decir que no. Algunos especialistas en familia advierten de que, cuando la ayuda se convierte en una obligación diaria, puede generar tensiones y cansancio; otros destacan los beneficios del vínculo entre generaciones para niños y mayores.\n\nLo que casi todos recomiendan es hablarlo claramente antes de que surjan los problemas: cuántos días, qué normas, qué ocurre si los abuelos necesitan descansar. Porque los abuelos, aunque estén dispuestos a ayudar, también tienen derecho a su propia vida.',
+      null,
+      [
+        q('main_idea', '¿Cuál es el tema principal del texto?', ['El papel de los abuelos en el cuidado de los nietos y sus ventajas e inconvenientes.', 'La falta de colegios en España.', 'Las actividades extraescolares de los niños.'], 0),
+        q('specific_information', '¿Por qué es imprescindible la ayuda de los abuelos para muchas familias?', ['Por los horarios laborales y el coste de otras alternativas.', 'Porque los padres no quieren cuidar a sus hijos.', 'Porque los colegios cierran a mediodía.'], 0),
+        q('true_false', 'Todos los abuelos viven el cuidado de los nietos como un regalo.', TF, 1),
+        q('mc_comprehension', '¿Qué recomiendan casi todos?', ['Hablarlo claramente antes de que surjan problemas.', 'Contratar siempre una canguro.', 'Que los abuelos no ayuden nunca.'], 0),
+        q('contextual_vocabulary', '«No siempre están al alcance de todos los bolsillos» significa que …', ['no todo el mundo puede pagarlas', 'están lejos', 'son gratuitas'], 0),
+      ], [['el timbre', 'bell // die Klingel // zil // zvono'], ['la merienda', 'afternoon snack // der Nachmittagsimbiss // ikindi kahvaltısı // užina'], ['la guardería', 'nursery|day care // die Kita // kreş // vrtić|jaslice']]),
+    x: [
+      C('long_reading', 'Según el texto, ¿qué puede ocurrir cuando la ayuda se convierte en una obligación diaria?', ['Puede generar tensiones y cansancio.', 'Los nietos aprenden más.', 'Los padres trabajan menos.'], 0),
+      W('open_question', 'In your opinion, should grandparents look after their grandchildren every day? (70–100 words, use at least two time clauses) // Deine Meinung? // Sizce? // Vaše mišljenje?', 70, 100, 'Creo que la ayuda de los abuelos es muy valiosa, pero no debería ser una obligación diaria. Cuando yo era pequeña, mi abuela me recogía del colegio dos días por semana y guardo recuerdos preciosos. Sin embargo, una vez que los abuelos se jubilan, también tienen derecho a viajar y descansar. Antes de que la situación se complique, las familias deberían hablar y buscar un equilibrio.', ['opinion + reasons // Meinung + Gründe // görüş + gerekçe // mišljenje + razlozi', 'two time clauses // zwei Temporalsätze // iki zaman cümlesi // dvije vremenske rečenice'], { rubric: ['task', 'grammar', 'coherence'] }),
+    ],
+    xa: 'o0 t1',
+  },
+  4: {
+    i: 'Sunday lunch: three generations of a family talk about how things have changed. Notice time clauses and expressions like en mis tiempos, ¡quién te ha visto y quién te ve!, a mi edad. Words: nostálgico, la costumbre (revise). // Sonntagsessen mit der Familie. // Ailece pazar yemeği. // Nedjeljni ručak s porodicom.',
+    r: 'costumbre en-mis-tiempos echar-de-menos',
+    v: [
+      aj('nostálgico', 'nostálgica', 'nostalgic // nostalgisch // nostaljik // nostalgičan', { id: 'nostalgico' }),
+      v('quién te ha visto y quién te ve', 'expression', 'look how much you’ve changed! // wie hast du dich verändert! // seni gören bir daha görsün! // ko te je vidio, a ko te vidi', { id: 'quien-te-ha-visto-y-quien-te-ve', reg: 'informal' }),
+    ],
+    s: [
+      s('Cuando mira las fotos antiguas, se pone nostálgico.', 'When he looks at old photos, he gets nostalgic. // Wenn er alte Fotos ansieht, wird er nostalgisch. // Eski fotoğraflara bakınca nostaljik oluyor. // Kad gleda stare fotografije, postane nostalgičan.', 'nostálgico'),
+      s('¡Quién te ha visto y quién te ve! Antes no cocinabas nunca.', 'Look how much you’ve changed! You never used to cook. // Wie hast du dich verändert! Früher hast du nie gekocht. // Seni gören bir daha görsün! Eskiden hiç yemek yapmazdın. // Ko te je vidio, a ko te vidi! Prije nikad nisi kuhao.', 'Quién te ha visto y quién te ve', { reg: 'informal' }),
+    ],
+    d: dl('Sunday lunch with the family // Sonntagsessen mit der Familie // Ailece pazar yemeği // Nedjeljni ručak s porodicom', 'Grandfather Andrés, his daughter Lucía and his grandson Hugo (16) are having lunch in Burgos. (Fictional characters.) // Großvater, Tochter und Enkel beim Mittagessen. (Fiktive Personen.) // Dede, kızı ve torunu öğle yemeğinde. (Kurgusal kişiler.) // Djed, kćerka i unuk za ručkom. (Izmišljeni likovi.)', [
+      ['Andrés', 'Hugo, ¿puedes dejar el móvil mientras comemos? En mis tiempos, la comida del domingo era sagrada.', 'Hugo, can you put your phone down while we eat? In my day, Sunday lunch was sacred. // Hugo, kannst du beim Essen das Handy weglegen? Zu meiner Zeit war das Sonntagsessen heilig. // Hugo, yemek yerken telefonu bırakır mısın? Benim zamanımda pazar yemeği kutsaldı. // Hugo, možeš li ostaviti mobitel dok jedemo? U moje vrijeme nedjeljni ručak je bio svetinja.'],
+      ['Hugo', 'Vale, abuelo. Es que estaba contestando a un amigo. Ya está.', 'OK, grandpa. I was just answering a friend. Done. // Okay, Opa. Ich habe nur einem Freund geantwortet. Fertig. // Tamam dede. Bir arkadaşıma cevap veriyordum. Tamam. // Dobro, djede. Samo sam odgovarao prijatelju. Gotovo.'],
+      ['Lucía', 'Papá, tampoco exageres. Cuando yo tenía su edad, me pasaba horas hablando por el teléfono fijo y tú te enfadabas igual.', 'Dad, don’t exaggerate either. When I was his age, I spent hours on the landline and you got just as angry. // Papa, übertreib nicht. Als ich in seinem Alter war, telefonierte ich stundenlang, und du hast dich genauso aufgeregt. // Baba, abartma. Ben onun yaşındayken saatlerce sabit telefonda konuşurdum ve sen yine kızardın. // Tata, ne pretjeruj. Kad sam ja bila njegovih godina, satima sam pričala na fiksni telefon, a ti si se isto ljutio.'],
+      ['Andrés', 'Eso es verdad. Y antes de que tuviéramos teléfono, tu abuela y yo nos escribíamos cartas. Tardaban una semana en llegar.', 'That’s true. And before we had a phone, your grandmother and I wrote letters to each other. They took a week to arrive. // Das stimmt. Und bevor wir Telefon hatten, schrieben deine Großmutter und ich uns Briefe. // Doğru. Telefonumuz olmadan önce büyükannenle mektuplaşırdık. Bir haftada gelirdi. // To je istina. A prije nego što smo imali telefon, tvoja baka i ja smo se dopisivali. Pisma su putovala sedmicu dana.'],
+      ['Hugo', '¿Una semana? Yo no aguantaría ni un día sin saber nada de mis amigos.', 'A week? I couldn’t last a single day without hearing from my friends. // Eine Woche? Ich würde keinen Tag ohne Nachricht von meinen Freunden aushalten. // Bir hafta mı? Ben arkadaşlarımdan haber almadan bir gün bile dayanamam. // Sedmicu? Ja ne bih izdržao ni dan bez vijesti od prijatelja.'],
+      ['Andrés', 'Pues cada vez que llegaba una carta, era una fiesta. Esperar también tenía su gracia.', 'Well, every time a letter arrived, it was a celebration. Waiting had its charm too. // Jedes Mal, wenn ein Brief kam, war das ein Fest. Warten hatte auch seinen Reiz. // Her mektup geldiğinde bayram gibiydi. Beklemenin de bir tadı vardı. // Svaki put kad bi stiglo pismo, bilo je slavlje. I čekanje je imalo svoju čar.'],
+      ['Lucía', 'Te estás poniendo nostálgico, papá.', 'You’re getting nostalgic, Dad. // Du wirst nostalgisch, Papa. // Nostaljik oluyorsun baba. // Postaješ nostalgičan, tata.'],
+      ['Andrés', 'A mi edad, es lo normal. Pero oye, Hugo, cuando acabes de comer, enséñame a hacer esas videollamadas, que quiero ver a tu prima en Londres.', 'At my age, that’s normal. But listen, Hugo, when you finish eating, show me how to do those video calls, I want to see your cousin in London. // In meinem Alter ist das normal. Aber, Hugo, wenn du fertig gegessen hast, zeig mir diese Videoanrufe; ich will deine Cousine in London sehen. // Benim yaşımda bu normal. Ama Hugo, yemeğini bitirince bana şu görüntülü aramaları göster, Londra’daki kuzenini görmek istiyorum. // U mojim godinama to je normalno. Ali slušaj, Hugo, kad završiš s jelom, pokaži mi te video-pozive, hoću da vidim tvoju sestričnu u Londonu.'],
+      ['Hugo', '¡Quién te ha visto y quién te ve, abuelo! Claro que sí.', 'Look how you’ve changed, grandpa! Of course. // Wie hast du dich verändert, Opa! Na klar. // Seni gören bir daha görsün dede! Tabii ki. // Ko te je vidio, a ko te vidi, djede! Naravno.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Qué le pide el abuelo a Hugo al principio?', ['Que deje el móvil mientras comen.', 'Que le escriba una carta.', 'Que llame a su prima.'], 0),
+      C('dialogue_comprehension', '¿Qué hacían el abuelo y la abuela antes de tener teléfono?', ['Se escribían cartas.', 'Se veían todos los días.', 'Se mandaban telegramas.'], 0),
+      C('speaker_intention', 'Why does Lucía mention the landline? // Warum erwähnt Lucía das Festnetztelefon? // Lucía neden sabit telefondan söz ediyor? // Zašto Lucía spominje fiksni telefon?', ['To show that young people have always been criticised for similar things // um zu zeigen, dass Jugendliche schon immer kritisiert wurden // gençlerin hep benzer şeyler için eleştirildiğini göstermek için // da pokaže da su mladi uvijek kritikovani zbog sličnih stvari', 'To ask for a new phone // um ein neues Telefon zu bitten // yeni telefon istemek için // da traži novi telefon', 'To criticise Hugo // um Hugo zu kritisieren // Hugo’yu eleştirmek için // da kritikuje Huga'], 0, { a: 'Papá, tampoco exageres. Cuando yo tenía su edad, me pasaba horas hablando por el teléfono fijo y tú te enfadabas igual.' }),
+      Z('fill_blank', 'Cuando ___ (tú, acabar) de comer, enséñame a hacer videollamadas.', ['acabes'], 'When you finish eating, show me how to do video calls. // Wenn du fertig gegessen hast, zeig mir Videoanrufe. // Yemeğini bitirince bana görüntülü aramayı göster. // Kad završiš s jelom, pokaži mi video-pozive.'),
+    ],
+    xa: 'r0 d1',
+  },
+  5: {
+    i: 'Time clauses (2): cada vez que / siempre que (every time), a medida que / conforme (as, gradually), mientras (while; + subjunctive for the future), desde que (since), nada más + infinitive (as soon as, just after), al + infinitive (when, on doing). // Temporalsätze (2). // Zaman cümleleri (2). // Vremenske rečenice (2).',
+    r: 'cada-vez-que siempre-que desde-que mientras-tanto',
+    v: [
+      v('a medida que', 'conjunction', 'as (gradually) // in dem Maße, wie|je mehr // … dikçe // kako (postepeno)', { id: 'a-medida-que' }),
+      v('conforme', 'conjunction', 'as (gradually)|as soon as // sobald|in dem Maße, wie // … dikçe // kako|čim', { id: 'conforme-tiempo' }),
+      v('nada más', 'conjunction', 'as soon as|just after (+ infinitive) // gleich nach // … ar … maz // čim|odmah nakon', { id: 'nada-mas-infinitivo', n: 'nada más + infinitive: Nada más llegar, me llamó. // + Infinitiv. // + mastar. // + infinitiv.' }),
+    ],
+    s: [
+      s('A medida que envejecemos, valoramos más el tiempo.', 'As we get older, we value time more. // Je älter wir werden, desto mehr schätzen wir die Zeit. // Yaşlandıkça zamana daha çok değer veririz. // Kako starimo, više cijenimo vrijeme.', 'A medida que'),
+      s('Conforme vayan llegando los invitados, pasadlos al salón.', 'As the guests arrive, show them into the living room. // Sobald die Gäste eintreffen, bringt sie ins Wohnzimmer. // Misafirler geldikçe salona alın. // Kako gosti budu stizali, uvedite ih u dnevnu sobu.', 'Conforme vayan llegando'),
+      s('Nada más llegar a casa, me quité los zapatos.', 'As soon as I got home, I took off my shoes. // Gleich nach der Ankunft zu Hause zog ich die Schuhe aus. // Eve gelir gelmez ayakkabılarımı çıkardım. // Čim sam stigao kući, izuo sam cipele.', 'Nada más llegar'),
+      s('Al salir del cine, nos encontramos con mis abuelos.', 'On leaving the cinema, we ran into my grandparents. // Beim Verlassen des Kinos trafen wir meine Großeltern. // Sinemadan çıkarken büyükannemle büyükbabama rastladık. // Na izlasku iz kina sreli smo baku i djeda.', 'Al salir'),
+    ],
+    g: gn('es-g-time-clauses-b2', 'More time connectors: cada vez que / siempre que (every time) – indicative for habits, subjunctive for the future (Cada vez que vengas, …). A medida que / conforme (as, progressively): A medida que pasan los años … / Conforme vayas practicando … Mientras + subjunctive (future: Mientras estés aquí, …). Desde que + indicative (since). Nada más + infinitive (as soon as, immediately after) and al + infinitive (when, on): Nada más llegar …; Al entrar … // Weitere Zeitkonnektoren. // Diğer zaman bağlaçları. // Ostali vremenski veznici.',
+      [['A medida que vayas practicando, te resultará más fácil.', 'As you practise, it will get easier. // Je mehr du übst, desto leichter wird es. // Pratik yaptıkça daha kolay gelecek. // Kako budeš vježbao, bit će ti lakše.']]),
+    x: [
+      C('tense_selection', 'A medida que ___ (tú, conocer) la ciudad, te gustará más.', ['conozcas', 'conoces', 'conociste'], 0),
+      I('sentence_transformation', 'Rewrite with “nada más”: “En cuanto se levantó, encendió la radio.” → … // Mit „nada más“. // «nada más» ile. // Sa «nada más».', 'Nada más levantarse, encendió la radio.'),
+      Z('multiple_blanks', '___ salir de clase, fui a ver a mi abuela. ___ vez que la visito, me cuenta historias.', ['Al|Nada más :: Al,Cuando,Nada más', 'Cada :: Cada,Siempre,Mientras'], 'On leaving class, I went to see my grandmother. Every time I visit her, she tells me stories. // Nach dem Unterricht besuchte ich meine Großmutter. Jedes Mal erzählt sie mir Geschichten. // Dersten çıkınca büyükannemi görmeye gittim. Onu her ziyaret ettiğimde bana hikâyeler anlatır. // Po izlasku s časa otišao sam kod bake. Svaki put kad je posjetim, priča mi priče.'),
+      M('word_matching', [['a medida que', 'gradual progress // allmählicher Verlauf // yavaş yavaş // postepeno'], ['nada más + inf.', 'immediately after // unmittelbar danach // hemen sonra // odmah nakon'], ['cada vez que', 'repetition // Wiederholung // tekrar // ponavljanje'], ['desde que', 'starting point // Anfangspunkt // başlangıç // početna tačka']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+    ],
+    xa: 'o0 t1 d2 a3',
+  },
+  6: {
+    i: 'Listen to an older woman sharing memories on a (fictional) radio programme. Notice time clauses in the past (nada más terminar, cada vez que llegaba, antes de que se fuera). Words: la mili (military service, informal), la aceituna. // Hör Erinnerungen im Radio. // Radyoda anıları dinleyin. // Slušajte sjećanja na radiju.',
+    r: 'en-mis-tiempos nada-mas-infinitivo a-medida-que',
+    v: [
+      n('mili', 'f', '-', 'military service (informal) // der Wehrdienst // askerlik // vojni rok', { reg: 'informal', n: 'Compulsory military service ended in Spain in 2001. // Die Wehrpflicht endete in Spanien 2001. // İspanya’da zorunlu askerlik 2001’de sona erdi. // Obavezni vojni rok u Španiji ukinut je 2001.' }),
+    ],
+    s: [
+      s('Mi abuelo hizo la mili en Melilla.', 'My grandfather did his military service in Melilla. // Mein Großvater leistete seinen Wehrdienst in Melilla. // Dedem askerliğini Melilla’da yaptı. // Moj djed je služio vojsku u Melilji.', 'mili', { reg: 'informal' }),
+    ],
+    x: [
+      C('extended_listening', '¿A qué edad empezó a trabajar Encarna?', ['A los catorce años.', 'A los veinte años.', 'A los dieciocho años.'], 0, { a: A6 }),
+      C('extended_listening', '¿Cómo se comunicaba con su novio cuando él estaba en la mili?', ['Por cartas.', 'Por teléfono.', 'No se comunicaban.'], 0, { a: A6 }),
+      C('extended_listening', '¿Qué opina Encarna de los jóvenes de ahora?', ['Que tienen más oportunidades, aunque se ven menos en persona.', 'Que no trabajan nada.', 'Que no tienen oportunidades.'], 0, { a: A6 }),
+      Z('listen_complete', 'Nada más ___ la escuela, me puse a trabajar. Cada vez que ___ el invierno, nos íbamos al campo.', ['terminar', 'llegaba'], 'As soon as I finished school, I started working. Every time winter came, we went to the fields. // Gleich nach der Schule fing ich an zu arbeiten. Jedes Mal, wenn der Winter kam, gingen wir aufs Feld. // Okulu bitirir bitirmez çalışmaya başladım. Her kış gelince tarlaya giderdik. // Čim sam završila školu, počela sam raditi. Svaki put kad bi došla zima, išli smo u polje.', { a: 'Nada más terminar la escuela, me puse a trabajar. Cada vez que llegaba el invierno, nos íbamos al campo.' }),
+      C('speaker_intention', 'When Encarna says “Antes la vida se hacía en la calle”, she … // Encarna will … // Encarna … // Encarna …', ['regrets that people now meet less in person // bedauert, dass man sich weniger trifft // insanların artık daha az görüşmesine üzülüyor // žali što se ljudi manje viđaju', 'complains about the traffic // beschwert sich über den Verkehr // trafikten şikâyet ediyor // žali se na saobraćaj', 'says houses were small // sagt, die Häuser waren klein // evlerin küçük olduğunu söylüyor // kaže da su kuće bile male'], 0, { a: 'A medida que pasan los años, noto que la gente se ve menos en persona. Antes la vida se hacía en la calle.' }),
+    ],
+    xa: 'l0',
+  },
+  7: {
+    i: 'Ageing and life stages: la esperanza de vida (life expectancy), envejecer, la longevidad, centenario, la pensión (de jubilación), el/la pensionista, la residencia de mayores, el centro de día, el testamento. Revise: la jubilación, jubilarse, el envejecimiento, la dependencia, la herencia, heredar. // Altern und Lebensphasen. // Yaşlanma ve yaşam evreleri. // Starenje i životne faze.',
+    r: 'jubilacion jubilarse envejecimiento dependencia herencia heredar',
+    v: [
+      v('esperanza de vida', 'noun', 'life expectancy // die Lebenserwartung // ortalama yaşam süresi // očekivani životni vijek', { id: 'esperanza-de-vida', g: 'f', pl: '-' }),
+      vb('envejecer', 'envejezco,envejece', 'to age|to grow old // altern // yaşlanmak // stariti'),
+      n('longevidad', 'f', '-', 'longevity // die Langlebigkeit // uzun ömürlülük // dugovječnost'),
+      n('centenario', 'm', 'centenarios', 'centenarian|centenary // der Hundertjährige|das Jahrhundertjubiläum // yüz yaşında kişi|yüzüncü yıl // stogodišnjak|stogodišnjica', { f: { feminine: 'centenaria' } }),
+      n('pensión', 'f', 'pensiones', 'pension // die Rente // emekli maaşı // penzija', { id: 'pension-jubilacion' }),
+      n('pensionista', 'm', 'pensionistas', 'pensioner // der Rentner // emekli // penzioner', { f: { feminine: 'pensionista' } }),
+      v('residencia de mayores', 'noun', 'care home|retirement home // das Seniorenheim // huzurevi // dom za starije', { id: 'residencia-de-mayores', g: 'f', pl: 'residencias de mayores' }),
+      v('centro de día', 'noun', 'day centre // die Tagespflege // gündüz bakım merkezi // dnevni centar', { id: 'centro-de-dia', g: 'm', pl: 'centros de día' }),
+      n('testamento', 'm', 'testamentos', 'will (legal document) // das Testament // vasiyetname // oporuka|testament'),
+    ],
+    s: [
+      s('España suele estar entre los países con mayor esperanza de vida del mundo.', 'Spain is usually among the countries with the highest life expectancy in the world. // Spanien gehört meist zu den Ländern mit der höchsten Lebenserwartung. // İspanya genellikle dünyada ortalama yaşam süresi en yüksek ülkeler arasında yer alır. // Španija je obično među zemljama s najvećim očekivanim životnim vijekom na svijetu.', 'esperanza de vida'),
+      s('Todos envejecemos, pero no todos de la misma manera.', 'We all grow old, but not all in the same way. // Wir altern alle, aber nicht alle gleich. // Hepimiz yaşlanırız ama aynı şekilde değil. // Svi starimo, ali ne svi na isti način.', 'envejecemos'),
+      s('Los científicos estudian la longevidad de algunas poblaciones.', 'Scientists study the longevity of some populations. // Wissenschaftler erforschen die Langlebigkeit mancher Bevölkerungen. // Bilim insanları bazı toplulukların uzun ömürlülüğünü inceliyor. // Naučnici proučavaju dugovječnost nekih populacija.', 'longevidad'),
+      s('El pueblo celebró el cumpleaños de su vecina centenaria.', 'The village celebrated the birthday of its hundred-year-old resident. // Das Dorf feierte den Geburtstag seiner hundertjährigen Nachbarin. // Köy yüz yaşındaki komşusunun doğum gününü kutladı. // Selo je proslavilo rođendan svoje stogodišnje komšinice.', 'centenaria'),
+      s('Con la pensión apenas le llega para pagar el alquiler.', 'With her pension she barely has enough to pay the rent. // Mit der Rente reicht es kaum für die Miete. // Emekli maaşı kirayı ödemeye ancak yetiyor. // S penzijom jedva plati kiriju.', 'pensión'),
+      s('Los pensionistas tienen descuento en el transporte público.', 'Pensioners get a discount on public transport. // Rentner bekommen Ermäßigung im Nahverkehr. // Emekliler toplu taşımada indirim alıyor. // Penzioneri imaju popust u javnom prevozu.', 'pensionistas'),
+      s('Mi tía va al centro de día por las mañanas y por la tarde vuelve a casa.', 'My aunt goes to the day centre in the mornings and comes home in the afternoon. // Meine Tante geht morgens in die Tagespflege und kommt nachmittags nach Hause. // Teyzem sabahları gündüz bakım merkezine gidiyor, öğleden sonra eve dönüyor. // Moja tetka ide u dnevni centar ujutro, a popodne se vraća kući.', 'centro de día'),
+      s('Hizo testamento antes de la operación.', 'He made a will before the operation. // Er machte vor der Operation ein Testament. // Ameliyattan önce vasiyetname yazdı. // Napravio je oporuku prije operacije.', 'testamento'),
+    ],
+    x: [
+      M('definition_matching', [['esperanza de vida', 'años que se espera que viva una persona'], ['pensionista', 'persona que recibe una pensión'], ['testamento', 'documento que dice quién hereda los bienes'], ['centro de día', 'lugar donde las personas mayores pasan el día con actividades y cuidados']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      C('vocabulary_in_context', 'Mi abuelo ha cumplido cien años: es ___.', ['centenario', 'pensionista', 'nostálgico'], 0),
+      K('word_categorization', [['people // Personen // kişiler // osobe', ['el pensionista', 'el centenario', 'el cuidador']], ['places // Orte // yerler // mjesta', ['la residencia de mayores', 'el centro de día']], ['concepts // Begriffe // kavramlar // pojmovi', ['la longevidad', 'la esperanza de vida', 'el envejecimiento']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+    ],
+    xa: 'o0 t3 d5 a6',
+  },
+  8: {
+    i: 'Culture: living together across generations. Intergenerational housing programmes, older people who share their home with students, and family traditions. // Kultur: Zusammenleben der Generationen. // Kültür: kuşaklararası birlikte yaşam. // Kultura: suživot generacija.',
+    r: 'intergeneracional soledad-no-deseada convivir',
+    v: [
+      v('hacer compañía', 'expression', 'to keep (someone) company // Gesellschaft leisten // eşlik etmek|yalnız bırakmamak // praviti društvo', { id: 'hacer-compania' }),
+    ],
+    s: [
+      s('La estudiante le hace compañía por las noches.', 'The student keeps her company in the evenings. // Die Studentin leistet ihr abends Gesellschaft. // Öğrenci akşamları ona eşlik ediyor. // Studentica joj pravi društvo uveče.', 'hace compañía'),
+    ],
+    rd: rd('Living together across generations // Zusammenleben der Generationen // Kuşaklararası birlikte yaşam // Suživot generacija', 'culture',
+      'Tradicionalmente, en España y en América Latina, varias generaciones de una misma familia compartían casa: abuelos, padres y nietos vivían bajo el mismo techo, y los mayores ayudaban con la crianza mientras los jóvenes cuidaban de ellos cuando envejecían. Con la urbanización, los pisos más pequeños y la movilidad laboral, este modelo se ha vuelto menos frecuente, aunque sigue siendo habitual en muchos lugares.\n\nEn las últimas décadas han surgido nuevas formas de convivencia. En varias ciudades españolas existen programas que ponen en contacto a estudiantes universitarios que buscan alojamiento con personas mayores que viven solas y tienen una habitación libre. El estudiante no paga alquiler, o paga muy poco, y a cambio se compromete a hacer compañía a la persona mayor, por ejemplo, cenando con ella o pasando algunas tardes en casa. Los participantes suelen destacar que se aprende mucho de la otra generación, aunque también reconocen que, como en toda convivencia, hay que ponerse de acuerdo en las normas.\n\nOtras iniciativas son los edificios intergeneracionales, en los que conviven pisos para jóvenes y para mayores con espacios comunes, o los proyectos en los que niños de un colegio visitan regularmente una residencia de mayores.\n\nEn muchas familias latinoamericanas, la figura de la abuela sigue siendo central: no es raro que la casa de los abuelos sea el lugar donde toda la familia se reúne el domingo. Sea cual sea el modelo, la pregunta de fondo es la misma: cómo cuidarnos unos a otros a medida que la sociedad cambia.',
+      null,
+      [
+        q('main_idea', '¿Qué describe el texto?', ['Formas tradicionales y nuevas de convivencia entre generaciones.', 'Los problemas de los estudiantes universitarios.', 'La historia de las residencias de mayores.'], 0),
+        q('specific_information', '¿Qué hace el estudiante a cambio del alojamiento en los programas descritos?', ['Hace compañía a la persona mayor.', 'Paga un alquiler alto.', 'Limpia toda la casa.'], 0),
+        q('true_false', 'Según el texto, el modelo de varias generaciones en una casa ha desaparecido por completo.', TF, 1),
+        q('mc_comprehension', '¿Qué reconocen los participantes de estos programas?', ['Que hay que ponerse de acuerdo en las normas.', 'Que no aprenden nada.', 'Que es muy caro.'], 0),
+      ], [['bajo el mismo techo', 'under the same roof // unter einem Dach // aynı çatı altında // pod istim krovom'], ['comprometerse a', 'to commit to // sich verpflichten // taahhüt etmek // obavezati se'], ['la pregunta de fondo', 'the underlying question // die grundlegende Frage // temel soru // suštinsko pitanje']]),
+    x: [
+      C('mc_comprehension', 'Según el texto, ¿por qué es menos frecuente hoy que varias generaciones vivan juntas?', ['Por la urbanización, los pisos pequeños y la movilidad laboral.', 'Porque está prohibido.', 'Porque los jóvenes se van a vivir al campo.'], 0),
+      R('free_conversation', 'Would you share your home with an older person (or a student)? Discuss advantages and disadvantages. // Würdest du deine Wohnung teilen? // Evinizi paylaşır mıydınız? // Biste li dijelili dom?', [
+        ['Compañero', 'Yo creo que vivir con una persona mayor sería muy enriquecedor.', 'I think living with an older person would be very enriching. // Ich finde, mit einem älteren Menschen zu leben wäre sehr bereichernd. // Bence yaşlı biriyle yaşamak çok zenginleştirici olurdu. // Mislim da bi život sa starijom osobom bio vrlo obogaćujući.'],
+        ['Tú', 'Es posible, aunque …', true],
+        ['Compañero', '¿Qué normas pondrías antes de empezar?', 'What rules would you set before starting? // Welche Regeln würdest du vorher festlegen? // Başlamadan önce hangi kuralları koyardın? // Koja pravila bi postavio prije početka?'],
+        ['Tú', 'Antes de que … , hablaríamos de …', true],
+      ]),
+    ],
+    xa: 'o0',
+  },
+  9: {
+    i: 'Writing: a letter to a grandparent (or another older relative). Informal but affectionate register: Querida abuela:, Un abrazo muy fuerte, Te quiere, … Talk about your life, remember shared moments and make plans, using time clauses (cuando vaya, en cuanto pueda, antes de que acabe el verano). // Brief an die Großmutter. // Büyükanneye mektup. // Pismo baki.',
+    r: 'abuelo nieto echar-de-menos en-cuanto antes-de-que',
+    v: [
+      v('te quiere', 'expression', 'love (closing a letter) // in Liebe|dein(e) // seni seven // voli te', { id: 'te-quiere-despedida', reg: 'informal' }),
+    ],
+    s: [
+      s('Un abrazo muy fuerte. Te quiere, tu nieta Sara.', 'A big hug. Love, your granddaughter Sara. // Eine feste Umarmung. Deine Enkelin Sara. // Kocaman sarılırım. Seni seven torunun Sara. // Veliki zagrljaj. Voli te tvoja unuka Sara.', 'Te quiere', { reg: 'informal' }),
+    ],
+    x: [
+      W('informal_email', 'Write a letter (130–160 words) to your grandmother or grandfather. Tell them about your life now, remember something you did together and make a plan for your next visit. Use at least four time clauses (cuando, en cuanto, antes de que, nada más, cada vez que …). // Schreib einen Brief an deine Großmutter. // Büyükannenize mektup yazın. // Napišite pismo baki ili djedu.', 130, 160, 'Querida abuela:\n\n¿Qué tal estás? Te escribo desde Madrid, donde llevo ya tres meses estudiando. Al principio me costó adaptarme, pero ahora estoy muy contenta: tengo buenas amigas y me encantan las clases.\n\nCada vez que paso por delante de una panadería, me acuerdo de los domingos en tu casa, cuando hacíamos juntas el pan de pasas. Nada más entrar en la cocina, nos poníamos el delantal y tú me contabas historias de cuando eras joven. ¡Echo mucho de menos esas tardes!\n\nEn cuanto termine los exámenes, en junio, iré a verte. Antes de que acabe el verano, me gustaría que me enseñaras la receta de tu tarta de manzana, que nunca me sale igual. Cuando vaya, también te ayudaré con el huerto.\n\nCuídate mucho y dale un beso al abuelo.\n\nUn abrazo muy fuerte. Te quiere,\n\nSara', ['affectionate greeting and closing // herzliche Anrede und Schluss // sıcak hitap ve kapanış // srdačan pozdrav i završetak', 'a shared memory // eine gemeinsame Erinnerung // ortak bir anı // zajedničko sjećanje', 'four time clauses with correct mood // vier Temporalsätze // dört zaman cümlesi // četiri vremenske rečenice'], { rubric: ['task', 'grammar', 'structure', 'vocabulary'] }),
+      C('scenario_decision', 'Which closing is appropriate for a letter to your grandmother? // Welcher Schluss passt? // Hangi kapanış uygun? // Koji završetak odgovara?', ['Un abrazo muy fuerte. Te quiere, Sara.', 'Atentamente, Sara García.', 'Sin otro particular, le saluda Sara.'], 0),
+    ],
+    xa: 'o0',
+  },
+  10: {
+    i: 'Review: generations and ageing vocabulary; time clauses with indicative, subjunctive and infinitive. // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('A medida que aumenta la esperanza de vida, cambian las familias.', 'As life expectancy rises, families change. // Mit steigender Lebenserwartung verändern sich die Familien. // Ortalama yaşam süresi arttıkça aileler değişiyor. // Kako raste očekivani životni vijek, mijenjaju se porodice.', 'A medida que'),
+      s('Antes de que te vayas, dale un beso a tu bisabuela.', 'Before you go, give your great-grandmother a kiss. // Bevor du gehst, gib deiner Urgroßmutter einen Kuss. // Gitmeden önce büyük ninene bir öpücük ver. // Prije nego što odeš, poljubi prabaku.', 'Antes de que te vayas', { reg: 'informal' }),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      C('tense_selection', 'Te llamaré en cuanto ___ (yo, saber) algo.', ['sepa', 'sé', 'supiera'], 0),
+      C('tense_selection', 'Mi abuelo siempre se dormía en cuanto ___ (empezar) la película.', ['empezaba', 'empiece', 'empezara'], 0),
+      I('sentence_transformation', 'Rewrite with “al” + infinitive: “Cuando entré en casa, olí el café.” → … // Mit „al“ + Infinitiv. // «al» + mastar ile. // Sa «al» + infinitiv.', 'Al entrar en casa, olí el café.'),
+      M('definition_matching', [['tatarabuelo', 'abuelo del abuelo'], ['canguro', 'persona que cuida niños por horas'], ['antaño', 'en tiempos pasados'], ['nostálgico', 'que siente nostalgia']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      Z('fill_blank', 'Dijo que me escribiría en cuanto ___ (llegar) y que no se iría antes de que yo ___ (volver).', ['llegara|llegase', 'volviera|volviese'], 'He said he would write to me as soon as he arrived and that he wouldn’t leave before I came back. // Er sagte, er würde schreiben, sobald er ankäme, und nicht gehen, bevor ich zurück wäre. // Varır varmaz yazacağını ve ben dönmeden gitmeyeceğini söyledi. // Rekao je da će mi pisati čim stigne i da neće otići prije nego što se ja vratim.'),
+    ],
+    xa: 'd0 o1 l1',
+  },
+};

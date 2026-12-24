@@ -1,0 +1,473 @@
+{
+  "id": "es-b1-c13-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A phone call to an office: the boss is out, so the caller leaves a message with the receptionist. Words: la centralita (switchboard), la extensión, ausente (away, absent), no cuelgue (hold the line). Revise: ponerse al teléfono, de parte de, en este momento.",
+    "de": "Ein Anruf im Büro.",
+    "tr": "Bir ofise telefon.",
+    "bs": "Poziv u kancelariju."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-centralita",
+      "t": "centralita",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las centralitas",
+      "translations": {
+        "en": [
+          "switchboard"
+        ],
+        "de": [
+          "die Telefonzentrale",
+          "Telefonzentrale"
+        ],
+        "tr": [
+          "santral"
+        ],
+        "bs": [
+          "centrala"
+        ]
+      }
+    },
+    {
+      "id": "es-v-extension",
+      "t": "extensión",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las extensiones",
+      "translations": {
+        "en": [
+          "extension (phone)",
+          "extent"
+        ],
+        "de": [
+          "die Durchwahl",
+          "Durchwahl"
+        ],
+        "tr": [
+          "dahili hat"
+        ],
+        "bs": [
+          "lokal",
+          "interni broj"
+        ]
+      }
+    },
+    {
+      "id": "es-v-ausente",
+      "t": "ausente",
+      "pos": "adjective",
+      "forms": {},
+      "translations": {
+        "en": [
+          "absent",
+          "away"
+        ],
+        "de": [
+          "abwesend"
+        ],
+        "tr": [
+          "yok",
+          "bulunmayan"
+        ],
+        "bs": [
+          "odsutan"
+        ]
+      }
+    },
+    {
+      "id": "es-v-no-cuelgue",
+      "t": "no cuelgue",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "hold the line",
+          "don’t hang up",
+          "don't hang up"
+        ],
+        "de": [
+          "bleiben Sie dran"
+        ],
+        "tr": [
+          "telefonu kapatmayın"
+        ],
+        "bs": [
+          "ne prekidajte",
+          "ostanite na vezi"
+        ]
+      },
+      "register": "formal"
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-ponerse-al-telefono",
+    "es-v-de-parte-de",
+    "es-v-en-este-momento",
+    "es-v-dejar-un-recado",
+    "es-v-apuntar"
+  ],
+  "sentences": [
+    {
+      "t": "Llame a la centralita y pregunte por el departamento de ventas.",
+      "translations": {
+        "en": [
+          "Call the switchboard and ask for the sales department."
+        ],
+        "de": [
+          "Rufen Sie die Zentrale an und fragen Sie nach dem Vertrieb."
+        ],
+        "tr": [
+          "Santrali arayın ve satış departmanını isteyin."
+        ],
+        "bs": [
+          "Nazovite centralu i pitajte za odjel prodaje."
+        ]
+      },
+      "focus": "centralita"
+    },
+    {
+      "t": "Mi extensión es la 214.",
+      "translations": {
+        "en": [
+          "My extension is 214."
+        ],
+        "de": [
+          "Meine Durchwahl ist die 214."
+        ],
+        "tr": [
+          "Dahili numaram 214."
+        ],
+        "bs": [
+          "Moj lokal je 214."
+        ]
+      },
+      "focus": "extensión"
+    },
+    {
+      "t": "La señora García está ausente hasta el lunes.",
+      "translations": {
+        "en": [
+          "Ms García is away until Monday."
+        ],
+        "de": [
+          "Frau García ist bis Montag abwesend."
+        ],
+        "tr": [
+          "García Hanım pazartesiye kadar yok."
+        ],
+        "bs": [
+          "Gospođa García je odsutna do ponedjeljka."
+        ]
+      },
+      "focus": "ausente"
+    },
+    {
+      "t": "No cuelgue, por favor, ahora le paso.",
+      "translations": {
+        "en": [
+          "Please hold the line, I’ll put you through now.",
+          "Please hold the line, I'll put you through now."
+        ],
+        "de": [
+          "Bleiben Sie bitte dran, ich verbinde Sie."
+        ],
+        "tr": [
+          "Lütfen kapatmayın, şimdi bağlıyorum."
+        ],
+        "bs": [
+          "Ne prekidajte, molim Vas, sad Vas spajam."
+        ]
+      },
+      "focus": "No cuelgue"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Can I take a message?",
+      "de": "Kann ich etwas ausrichten?",
+      "tr": "Mesaj bırakmak ister misiniz?",
+      "bs": "Mogu li prenijeti poruku?"
+    },
+    "context": {
+      "en": "A phone call to Construcciones Duero, Valladolid (fictional company and people).",
+      "de": "Ein Anruf bei einer Baufirma (fiktiv).",
+      "tr": "Bir inşaat şirketine telefon (kurgusal).",
+      "bs": "Poziv građevinskoj firmi (izmišljeno)."
+    },
+    "lines": [
+      {
+        "speaker": "Recepcionista",
+        "t": "Construcciones Duero, buenos días, le atiende Marisa.",
+        "translations": {
+          "en": "Construcciones Duero, good morning, Marisa speaking.",
+          "de": "Construcciones Duero, guten Morgen, Sie sprechen mit Marisa.",
+          "tr": "Construcciones Duero, günaydın, ben Marisa.",
+          "bs": "Construcciones Duero, dobro jutro, Marisa na vezi."
+        }
+      },
+      {
+        "speaker": "Sr. Vidal",
+        "t": "Buenos días. ¿Podría ponerme con el señor Navarro, por favor?",
+        "translations": {
+          "en": "Good morning. Could you put me through to Mr Navarro, please?",
+          "de": "Guten Morgen. Könnten Sie mich bitte mit Herrn Navarro verbinden?",
+          "tr": "Günaydın. Beni Bay Navarro’ya bağlayabilir misiniz lütfen?",
+          "bs": "Dobro jutro. Možete li me spojiti s gospodinom Navarrom, molim Vas?"
+        }
+      },
+      {
+        "speaker": "Recepcionista",
+        "t": "¿De parte de quién?",
+        "translations": {
+          "en": "Who’s calling?",
+          "de": "Wer ist am Apparat?",
+          "tr": "Kim arıyor?",
+          "bs": "Ko ga treba?"
+        }
+      },
+      {
+        "speaker": "Sr. Vidal",
+        "t": "De Antonio Vidal, de Cristales Vidal.",
+        "translations": {
+          "en": "Antonio Vidal, from Cristales Vidal.",
+          "de": "Antonio Vidal, von Cristales Vidal.",
+          "tr": "Cristales Vidal’dan Antonio Vidal.",
+          "bs": "Antonio Vidal, iz firme Cristales Vidal."
+        }
+      },
+      {
+        "speaker": "Recepcionista",
+        "t": "No cuelgue, un momento… Lo siento, señor Vidal, el señor Navarro está en una obra y no volverá hasta la tarde. ¿Quiere dejarle algún recado?",
+        "translations": {
+          "en": "Hold the line, one moment… I’m sorry, Mr Vidal, Mr Navarro is at a building site and won’t be back until the afternoon. Would you like to leave a message?",
+          "de": "Bleiben Sie dran … Es tut mir leid, Herr Vidal, Herr Navarro ist auf einer Baustelle und kommt erst am Nachmittag zurück. Möchten Sie etwas ausrichten?",
+          "tr": "Kapatmayın, bir dakika… Üzgünüm Bay Vidal, Bay Navarro şantiyede ve öğleden sonraya kadar dönmeyecek. Mesaj bırakmak ister misiniz?",
+          "bs": "Ostanite na vezi… Žao mi je, gospodine Vidal, gospodin Navarro je na gradilištu i vratit će se tek popodne. Želite li ostaviti poruku?"
+        }
+      },
+      {
+        "speaker": "Sr. Vidal",
+        "t": "Sí, por favor. Dígale que los cristales para el colegio no llegarán el martes, sino el jueves, y que me llame si eso es un problema.",
+        "translations": {
+          "en": "Yes, please. Tell him that the glass for the school won’t arrive on Tuesday but on Thursday, and that he should call me if that’s a problem.",
+          "de": "Ja, bitte. Sagen Sie ihm, dass die Glasscheiben für die Schule nicht am Dienstag, sondern am Donnerstag kommen, und er soll mich anrufen, wenn das ein Problem ist.",
+          "tr": "Evet, lütfen. Okul için camların salı değil perşembe geleceğini ve sorun olursa beni aramasını söyleyin.",
+          "bs": "Da, molim Vas. Recite mu da stakla za školu neće stići u utorak, nego u četvrtak, i da me nazove ako je to problem."
+        }
+      },
+      {
+        "speaker": "Recepcionista",
+        "t": "Muy bien, lo apunto. ¿Me da su número?",
+        "translations": {
+          "en": "Very well, I’ll write it down. Could you give me your number?",
+          "de": "Sehr gut, ich notiere es. Geben Sie mir Ihre Nummer?",
+          "tr": "Çok iyi, not alıyorum. Numaranızı alabilir miyim?",
+          "bs": "U redu, zapisujem. Možete li mi dati svoj broj?"
+        }
+      },
+      {
+        "speaker": "Sr. Vidal",
+        "t": "Lo tiene, pero por si acaso: 600 123 456. Y pregúntele también si necesitan más ventanas para el segundo piso.",
+        "translations": {
+          "en": "He has it, but just in case: 600 123 456. And ask him as well if they need more windows for the second floor.",
+          "de": "Er hat sie, aber sicherheitshalber: 600 123 456. Und fragen Sie ihn auch, ob sie mehr Fenster für den zweiten Stock brauchen.",
+          "tr": "Onda var ama ne olur ne olmaz: 600 123 456. Bir de ikinci kat için daha fazla pencereye ihtiyaçları olup olmadığını sorun.",
+          "bs": "Ima ga, ali za svaki slučaj: 600 123 456. I pitajte ga trebaju li još prozora za drugi sprat."
+        }
+      },
+      {
+        "speaker": "Recepcionista",
+        "t": "De acuerdo. Le transmitiré el mensaje en cuanto vuelva.",
+        "translations": {
+          "en": "All right. I’ll pass on the message as soon as he’s back.",
+          "de": "In Ordnung. Ich gebe die Nachricht weiter, sobald er zurück ist.",
+          "tr": "Tamam. Döner dönmez mesajı ileteceğim.",
+          "bs": "U redu. Prenijet ću poruku čim se vrati."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why can’t Mr Navarro speak to Mr Vidal?",
+        "de": "Warum kann Herr Navarro nicht sprechen?",
+        "tr": "Bay Navarro neden konuşamıyor?",
+        "bs": "Zašto gospodin Navarro ne može razgovarati?"
+      },
+      "options": [
+        {
+          "en": "He is at a building site.",
+          "de": "Er ist auf einer Baustelle.",
+          "tr": "Şantiyede.",
+          "bs": "Na gradilištu je."
+        },
+        {
+          "en": "He is ill.",
+          "de": "Er ist krank.",
+          "tr": "Hasta.",
+          "bs": "Bolestan je."
+        },
+        {
+          "en": "He is in a meeting.",
+          "de": "Er ist in einer Sitzung.",
+          "tr": "Toplantıda.",
+          "bs": "Na sastanku je."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When will the glass arrive?",
+        "de": "Wann kommt das Glas?",
+        "tr": "Camlar ne zaman gelecek?",
+        "bs": "Kad će stići stakla?"
+      },
+      "options": [
+        {
+          "en": "on Thursday",
+          "de": "am Donnerstag",
+          "tr": "perşembe",
+          "bs": "u četvrtak"
+        },
+        {
+          "en": "on Tuesday",
+          "de": "am Dienstag",
+          "tr": "salı",
+          "bs": "u utorak"
+        },
+        {
+          "en": "in the afternoon",
+          "de": "am Nachmittag",
+          "tr": "öğleden sonra",
+          "bs": "popodne"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "You are Marisa. Write the note for Mr Navarro (25–45 words). Report the message and the question.",
+        "de": "Schreib als Marisa die Notiz für Herrn Navarro.",
+        "tr": "Marisa olarak Bay Navarro için not yazın.",
+        "bs": "Kao Marisa napišite bilješku za gospodina Navarra."
+      },
+      "minWords": 25,
+      "maxWords": 45,
+      "rubric": [
+        "task",
+        "grammar",
+        "clarity"
+      ],
+      "modelAnswer": "Sr. Navarro: Ha llamado Antonio Vidal, de Cristales Vidal. Dice que los cristales para el colegio no llegarán el martes, sino el jueves, y que lo llame si es un problema. Pregunta si necesitan más ventanas para el segundo piso. Marisa",
+      "checklist": [
+        {
+          "en": "I said who called",
+          "de": "gesagt, wer anrief",
+          "tr": "kimin aradığını yazdım",
+          "bs": "napisao/la sam ko je zvao"
+        },
+        {
+          "en": "I reported the message and the question",
+          "de": "Nachricht und Frage wiedergegeben",
+          "tr": "mesajı ve soruyu aktardım",
+          "bs": "prenio/la sam poruku i pitanje"
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You work at a reception. Answer the phone and take a message.",
+        "de": "Du arbeitest am Empfang.",
+        "tr": "Resepsiyonda çalışıyorsunuz.",
+        "bs": "Radite na recepciji."
+      },
+      "turns": [
+        {
+          "speaker": "Llamante",
+          "t": "Buenas tardes, ¿está la señora Ruiz?",
+          "translations": {
+            "en": "Good afternoon, is Mrs Ruiz there?",
+            "de": "Guten Tag, ist Frau Ruiz da?",
+            "tr": "İyi günler, Ruiz Hanım orada mı?",
+            "bs": "Dobar dan, je li tu gospođa Ruiz?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Lo siento, está ausente. ¿Quiere dejarle algún recado?",
+          "learner": true,
+          "options": [
+            "Lo siento, está ausente. ¿Quiere dejarle algún recado?",
+            "No está. Adiós.",
+            "Lo siento, está ausente. ¿Quiere colgarle algún recado?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Llamante",
+          "t": "Sí, dígale que la reunión del viernes se ha cancelado.",
+          "translations": {
+            "en": "Yes, tell her that Friday’s meeting has been cancelled.",
+            "de": "Ja, sagen Sie ihr, dass die Sitzung am Freitag abgesagt ist.",
+            "tr": "Evet, cuma toplantısının iptal edildiğini söyleyin.",
+            "bs": "Da, recite joj da je sastanak u petak otkazan."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "De acuerdo, se lo diré en cuanto vuelva. ¿De parte de quién?",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Call the switchboard and ask for the sales department.”",
+        "de": "Ordne: „Rufen Sie die Zentrale an und fragen Sie nach dem Vertrieb.“",
+        "tr": "Sıralayın: “Santrali arayın ve satış departmanını isteyin.”",
+        "bs": "Poredajte: „Nazovite centralu i pitajte za odjel prodaje.“"
+      },
+      "items": [
+        "Llame",
+        "a",
+        "la",
+        "centralita",
+        "y",
+        "pregunte",
+        "por",
+        "el",
+        "departamento",
+        "de",
+        "ventas."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “Please hold the line, I’ll put you through now.”",
+        "de": "Übersetze ins Spanische: „Bleiben Sie bitte dran, ich verbinde Sie.“",
+        "tr": "İspanyolcaya çevirin: “Lütfen kapatmayın, şimdi bağlıyorum.”",
+        "bs": "Prevedite na španski: „Ne prekidajte, molim Vas, sad Vas spajam.“"
+      },
+      "answers": [
+        "No cuelgue, por favor, ahora le paso."
+      ]
+    }
+  ]
+}

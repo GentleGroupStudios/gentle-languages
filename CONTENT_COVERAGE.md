@@ -1,6 +1,6 @@
 # Content coverage
 
-Generated 2026-12-23 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
+Generated 2026-12-24 by `scripts/content/coverage-report.ts` from `content/dist`. All counts are real file counts.
 
 **Review status:** all content is AI-assisted and has the status `draft` unless shown otherwise. Nothing has been professionally reviewed yet. Planning targets are the project targets per target language, not CEFR requirements.
 
@@ -12,9 +12,9 @@ Generated 2026-12-23 by `scripts/content/coverage-report.ts` from `content/dist`
 | German (Deutsch) | 150 / 150 | 1410 / 1410 / 1,410 | 4478 (7,800) | 20751 | 170 | 20 | 15 | 100% |
 | Turkish (Türkçe) | 150 / 150 | 1410 / 1410 / 1,410 | 5795 (7,800) | 26954 | 154 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 1410 / 1410 / 1,410 | 5132 (7,800) | 24680 | 175 | 0 | 0 | 100% |
-| Spanish (Español) | 0 / 150 | 0 / 0 / 1,410 | 0 (7,800) | 0 | 0 | 0 | 0 | — |
+| Spanish (Español) | 150 / 150 | 1410 / 1410 / 1,410 | 5513 (7,800) | 27766 | 203 | 0 | 0 | 100% |
 
-**Totals:** 5640 of 5640 planned lesson slots authored (project target 7,050); 20621 vocabulary entries (target 39,000); 97409 exercises; 627 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 7050 of 7050 planned lesson slots authored (project target 7,050); 26134 vocabulary entries (target 39,000); 125175 exercises; 830 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 20 directed combinations are served from these 5 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
 
@@ -22,13 +22,13 @@ Course pairs: all 20 directed combinations are served from these 5 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 57549 |
-| grammar | 13742 |
-| listening | 9400 |
-| reading | 5428 |
-| speaking | 4681 |
-| writing | 4195 |
-| communication | 2414 |
+| vocabulary | 71976 |
+| grammar | 18695 |
+| listening | 12772 |
+| reading | 6739 |
+| speaking | 6241 |
+| writing | 5947 |
+| communication | 2805 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -720,10 +720,167 @@ Optional `es` translations: 0 of 58074 present (0%); missing ones fall back to E
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| A1 | 0 (20) | 0 / 0 (160) | 0 (800) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| A2 | 0 (25) | 0 / 0 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| B1 | 0 (30) | 0 / 0 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| B2 | 0 (35) | 0 / 0 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| A1 | 20 (20) | 160 / 160 (160) | 832 (800) | 3162 | 2017 | 528 | 84 | 88 | 296 | 85 | 64 | 36 | 0 | 0 | draft: 160 |
+| A2 | 25 (25) | 200 / 200 (200) | 1004 (1000) | 4198 | 2505 | 633 | 140 | 205 | 462 | 180 | 73 | 36 | 0 | 0 | draft: 200 |
+| B1 | 30 (30) | 300 / 300 (300) | 1202 (1500) | 6358 | 3210 | 1141 | 298 | 495 | 822 | 322 | 70 | 46 | 0 | 0 | draft: 300 |
+| B2 | 35 (35) | 350 / 350 (350) | 1232 (2000) | 6872 | 3366 | 1267 | 364 | 476 | 858 | 455 | 86 | 44 | 0 | 0 | draft: 350 |
+| C1 | 40 (40) | 400 / 400 (400) | 1243 (2500) | 7176 | 3329 | 1384 | 425 | 488 | 934 | 518 | 98 | 41 | 0 | 0 | draft: 400 |
 
-Translation completeness: 0 of 0 multilingual text fields have all required instruction languages (—).
+Translation completeness: 59893 of 59893 multilingual text fields have all required instruction languages (100%).
+
+<details><summary>Per chapter</summary>
+
+| Chapter | Topic | Lessons authored / planned | Exercises |
+|---|---|---:|---:|
+| es-a1-c01 | greetings | 8 / 8 | 161 |
+| es-a1-c02 | introductions | 8 / 8 | 159 |
+| es-a1-c03 | countries-languages | 8 / 8 | 156 |
+| es-a1-c04 | objects | 8 / 8 | 158 |
+| es-a1-c05 | numbers | 8 / 8 | 156 |
+| es-a1-c06 | work | 8 / 8 | 159 |
+| es-a1-c07 | family | 8 / 8 | 151 |
+| es-a1-c08 | descriptions | 8 / 8 | 153 |
+| es-a1-c09 | food | 8 / 8 | 161 |
+| es-a1-c10 | shopping | 8 / 8 | 154 |
+| es-a1-c11 | calendar | 8 / 8 | 173 |
+| es-a1-c12 | time | 8 / 8 | 150 |
+| es-a1-c13 | daily-routine | 8 / 8 | 155 |
+| es-a1-c14 | home | 8 / 8 | 174 |
+| es-a1-c15 | town | 8 / 8 | 164 |
+| es-a1-c16 | transport | 8 / 8 | 157 |
+| es-a1-c17 | weather | 8 / 8 | 156 |
+| es-a1-c18 | health | 8 / 8 | 157 |
+| es-a1-c19 | free-time | 8 / 8 | 154 |
+| es-a1-c20 | plans | 8 / 8 | 154 |
+| es-a2-c01 | recent-past | 8 / 8 | 170 |
+| es-a2-c02 | past-events | 8 / 8 | 161 |
+| es-a2-c03 | travel-past | 8 / 8 | 169 |
+| es-a2-c04 | childhood | 8 / 8 | 163 |
+| es-a2-c05 | stories | 8 / 8 | 164 |
+| es-a2-c06 | restaurant | 8 / 8 | 166 |
+| es-a2-c07 | clothes-gifts | 8 / 8 | 163 |
+| es-a2-c08 | comparing | 8 / 8 | 164 |
+| es-a2-c09 | cooking | 8 / 8 | 180 |
+| es-a2-c10 | housing | 8 / 8 | 171 |
+| es-a2-c11 | public-transport | 8 / 8 | 176 |
+| es-a2-c12 | holidays | 8 / 8 | 165 |
+| es-a2-c13 | hotel | 8 / 8 | 165 |
+| es-a2-c14 | phone | 8 / 8 | 166 |
+| es-a2-c15 | doctor | 8 / 8 | 174 |
+| es-a2-c16 | wellbeing | 8 / 8 | 162 |
+| es-a2-c17 | education | 8 / 8 | 164 |
+| es-a2-c18 | work | 8 / 8 | 163 |
+| es-a2-c19 | future | 8 / 8 | 164 |
+| es-a2-c20 | invitations | 8 / 8 | 165 |
+| es-a2-c21 | celebrations | 8 / 8 | 168 |
+| es-a2-c22 | media | 8 / 8 | 174 |
+| es-a2-c23 | environment | 8 / 8 | 173 |
+| es-a2-c24 | relationships | 8 / 8 | 171 |
+| es-a2-c25 | services | 8 / 8 | 177 |
+| es-b1-c01 | experiences | 10 / 10 | 211 |
+| es-b1-c02 | biographies | 10 / 10 | 217 |
+| es-b1-c03 | anecdotes | 10 / 10 | 213 |
+| es-b1-c04 | wishes | 10 / 10 | 210 |
+| es-b1-c05 | emotions | 10 / 10 | 229 |
+| es-b1-c06 | advice | 10 / 10 | 216 |
+| es-b1-c07 | opinion | 10 / 10 | 216 |
+| es-b1-c08 | plans | 10 / 10 | 217 |
+| es-b1-c09 | hypotheses | 10 / 10 | 220 |
+| es-b1-c10 | conditions | 10 / 10 | 214 |
+| es-b1-c11 | dreams | 10 / 10 | 213 |
+| es-b1-c12 | reported-speech | 10 / 10 | 218 |
+| es-b1-c13 | messages | 10 / 10 | 217 |
+| es-b1-c14 | housing | 10 / 10 | 215 |
+| es-b1-c15 | city-country | 10 / 10 | 209 |
+| es-b1-c16 | job-search | 10 / 10 | 217 |
+| es-b1-c17 | job-interview | 10 / 10 | 205 |
+| es-b1-c18 | work | 10 / 10 | 205 |
+| es-b1-c19 | education | 10 / 10 | 210 |
+| es-b1-c20 | consumers | 10 / 10 | 216 |
+| es-b1-c21 | travel-problems | 10 / 10 | 211 |
+| es-b1-c22 | health | 10 / 10 | 210 |
+| es-b1-c23 | leisure | 10 / 10 | 211 |
+| es-b1-c24 | arts | 10 / 10 | 207 |
+| es-b1-c25 | media | 10 / 10 | 211 |
+| es-b1-c26 | society | 10 / 10 | 204 |
+| es-b1-c27 | history | 10 / 10 | 224 |
+| es-b1-c28 | environment | 10 / 10 | 216 |
+| es-b1-c29 | technology | 10 / 10 | 213 |
+| es-b1-c30 | review-b1 | 10 / 10 | 163 |
+| es-b2-c01 | past-expectations | 10 / 10 | 213 |
+| es-b2-c02 | requests | 10 / 10 | 199 |
+| es-b2-c03 | past-hypotheses | 10 / 10 | 182 |
+| es-b2-c04 | wishes-b2 | 10 / 10 | 202 |
+| es-b2-c05 | agreements | 10 / 10 | 209 |
+| es-b2-c06 | obstacles | 10 / 10 | 212 |
+| es-b2-c07 | reported-speech | 10 / 10 | 209 |
+| es-b2-c08 | news | 10 / 10 | 207 |
+| es-b2-c09 | places-people | 10 / 10 | 207 |
+| es-b2-c10 | work-b2 | 10 / 10 | 209 |
+| es-b2-c11 | negotiation | 10 / 10 | 197 |
+| es-b2-c12 | presentations | 10 / 10 | 209 |
+| es-b2-c13 | correspondence | 10 / 10 | 196 |
+| es-b2-c14 | economy | 10 / 10 | 198 |
+| es-b2-c15 | advertising | 10 / 10 | 207 |
+| es-b2-c16 | society-b2 | 10 / 10 | 206 |
+| es-b2-c17 | migration | 10 / 10 | 195 |
+| es-b2-c18 | generations | 10 / 10 | 188 |
+| es-b2-c19 | science | 10 / 10 | 196 |
+| es-b2-c20 | ai | 10 / 10 | 200 |
+| es-b2-c21 | climate | 10 / 10 | 199 |
+| es-b2-c22 | city-future | 10 / 10 | 191 |
+| es-b2-c23 | education-b2 | 10 / 10 | 191 |
+| es-b2-c24 | mishaps | 10 / 10 | 189 |
+| es-b2-c25 | health-system | 10 / 10 | 195 |
+| es-b2-c26 | media-literacy | 10 / 10 | 202 |
+| es-b2-c27 | citizenship | 10 / 10 | 199 |
+| es-b2-c28 | art-literature | 10 / 10 | 197 |
+| es-b2-c29 | language-varieties | 10 / 10 | 197 |
+| es-b2-c30 | debate | 10 / 10 | 177 |
+| es-b2-c31 | idioms | 10 / 10 | 205 |
+| es-b2-c32 | change | 10 / 10 | 193 |
+| es-b2-c33 | law | 10 / 10 | 190 |
+| es-b2-c34 | conflicts | 10 / 10 | 176 |
+| es-b2-c35 | review-b2 | 10 / 10 | 130 |
+| es-c1-c01 | mood-c1 | 10 / 10 | 198 |
+| es-c1-c02 | concession-c1 | 10 / 10 | 174 |
+| es-c1-c03 | academic-writing | 10 / 10 | 195 |
+| es-c1-c04 | citation | 10 / 10 | 182 |
+| es-c1-c05 | summary | 10 / 10 | 192 |
+| es-c1-c06 | reports | 10 / 10 | 184 |
+| es-c1-c07 | professional-communication | 10 / 10 | 171 |
+| es-c1-c08 | leadership | 10 / 10 | 191 |
+| es-c1-c09 | negotiation-c1 | 10 / 10 | 174 |
+| es-c1-c10 | mediation | 10 / 10 | 175 |
+| es-c1-c11 | public-speaking | 10 / 10 | 169 |
+| es-c1-c12 | rhetoric | 10 / 10 | 180 |
+| es-c1-c13 | prose | 10 / 10 | 180 |
+| es-c1-c14 | poetry-drama | 10 / 10 | 182 |
+| es-c1-c15 | news | 10 / 10 | 179 |
+| es-c1-c16 | features | 10 / 10 | 178 |
+| es-c1-c17 | philosophy | 10 / 10 | 174 |
+| es-c1-c18 | thought-experiments | 10 / 10 | 176 |
+| es-c1-c19 | perception | 10 / 10 | 172 |
+| es-c1-c20 | behaviour | 10 / 10 | 154 |
+| es-c1-c21 | markets | 10 / 10 | 175 |
+| es-c1-c22 | data-analysis | 10 / 10 | 169 |
+| es-c1-c23 | legal-language | 10 / 10 | 191 |
+| es-c1-c24 | law-society | 10 / 10 | 170 |
+| es-c1-c25 | culture-analysis | 10 / 10 | 185 |
+| es-c1-c26 | cinema | 10 / 10 | 172 |
+| es-c1-c27 | science-communication | 10 / 10 | 189 |
+| es-c1-c28 | health-communication | 10 / 10 | 178 |
+| es-c1-c29 | idioms-c1 | 10 / 10 | 178 |
+| es-c1-c30 | proverbs | 10 / 10 | 202 |
+| es-c1-c31 | meaning | 10 / 10 | 186 |
+| es-c1-c32 | humour | 10 / 10 | 188 |
+| es-c1-c33 | argumentation-1 | 10 / 10 | 166 |
+| es-c1-c34 | argumentation-2 | 10 / 10 | 168 |
+| es-c1-c35 | colloquial | 10 / 10 | 192 |
+| es-c1-c36 | precision | 10 / 10 | 183 |
+| es-c1-c37 | variation-spain | 10 / 10 | 190 |
+| es-c1-c38 | variation-latam | 10 / 10 | 185 |
+| es-c1-c39 | critical-thinking | 10 / 10 | 191 |
+| es-c1-c40 | review-c1 | 10 / 10 | 138 |
+
+</details>

@@ -1,0 +1,194 @@
+{
+  "id": "es-b2-c07-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: retell a conversation. Tell someone what another person said, asked and asked you to do, using precise reporting verbs (me contó que, me preguntó si, me pidió que, insistió en que, me advirtió que, reconoció que). Words: dar a entender (to imply). Revise: por lo visto (apparently), total, que (so, in the end – colloquial).",
+    "de": "Gib ein Gespräch wieder.",
+    "tr": "Bir konuşmayı aktarın.",
+    "bs": "Prepričajte razgovor."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-dar-a-entender",
+      "t": "dar a entender",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to imply",
+          "to give to understand"
+        ],
+        "de": [
+          "zu verstehen geben"
+        ],
+        "tr": [
+          "ima etmek",
+          "sezdirmek"
+        ],
+        "bs": [
+          "dati do znanja"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-contar",
+    "es-v-reconocer",
+    "es-v-advertir",
+    "es-v-por-lo-visto",
+    "es-v-total-que"
+  ],
+  "sentences": [
+    {
+      "t": "Me dio a entender que no estaba contento con el resultado.",
+      "translations": {
+        "en": [
+          "He gave me to understand that he wasn’t happy with the result.",
+          "He gave me to understand that he wasn't happy with the result."
+        ],
+        "de": [
+          "Er gab mir zu verstehen, dass er mit dem Ergebnis nicht zufrieden war."
+        ],
+        "tr": [
+          "Sonuçtan memnun olmadığını sezdirdi."
+        ],
+        "bs": [
+          "Dao mi je do znanja da nije zadovoljan rezultatom."
+        ]
+      },
+      "focus": "dio a entender"
+    },
+    {
+      "t": "Por lo visto, el jefe estaba de muy mal humor.",
+      "translations": {
+        "en": [
+          "Apparently, the boss was in a very bad mood."
+        ],
+        "de": [
+          "Anscheinend war der Chef sehr schlecht gelaunt."
+        ],
+        "tr": [
+          "Görünüşe göre patronun keyfi hiç yoktu."
+        ],
+        "bs": [
+          "Izgleda da je šef bio jako loše volje."
+        ]
+      },
+      "focus": "Por lo visto"
+    },
+    {
+      "t": "Me preguntó si había visto su cartera y me pidió que la buscara.",
+      "translations": {
+        "en": [
+          "He asked me if I had seen his wallet and asked me to look for it."
+        ],
+        "de": [
+          "Er fragte mich, ob ich seinen Geldbeutel gesehen hätte, und bat mich, ihn zu suchen."
+        ],
+        "tr": [
+          "Cüzdanını görüp görmediğimi sordu ve aramamı istedi."
+        ],
+        "bs": [
+          "Pitao me je jesam li vidio njegov novčanik i zamolio me da ga potražim."
+        ]
+      },
+      "focus": "si había visto"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A friend wants to know what happened at a dinner where your cousin announced big news. Tell them what was said, asked and promised.",
+        "de": "Erzähl, was beim Abendessen gesagt wurde.",
+        "tr": "Akşam yemeğinde ne konuşulduğunu anlatın.",
+        "bs": "Ispričajte šta je rečeno na večeri."
+      },
+      "turns": [
+        {
+          "speaker": "Amiga",
+          "t": "¿Y qué pasó en la cena? ¿Qué os dijo tu prima?",
+          "translations": {
+            "en": "So what happened at the dinner? What did your cousin tell you?",
+            "de": "Und was ist beim Essen passiert? Was hat deine Cousine gesagt?",
+            "tr": "Yemekte ne oldu? Kuzenin size ne söyledi?",
+            "bs": "I šta je bilo na večeri? Šta vam je rekla rođaka?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Pues nos contó que …",
+          "learner": true
+        },
+        {
+          "speaker": "Amiga",
+          "t": "¡No me digas! ¿Y tus tíos qué dijeron?",
+          "translations": {
+            "en": "No way! And what did your aunt and uncle say?",
+            "de": "Was du nicht sagst! Und was sagten deine Tante und dein Onkel?",
+            "tr": "Yok artık! Teyzenle enişten ne dedi?",
+            "bs": "Ma nemoj! A šta su rekli tetka i tetak?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Mi tío le preguntó si … y mi tía insistió en que …",
+          "learner": true
+        },
+        {
+          "speaker": "Amiga",
+          "t": "¿Y a ti te pidió algo?",
+          "translations": {
+            "en": "And did she ask you for anything?",
+            "de": "Und hat sie dich um etwas gebeten?",
+            "tr": "Senden bir şey istedi mi?",
+            "bs": "A je li tebe nešto zamolila?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Sí, me pidió que … y me hizo prometer que …",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": "Tu compañero de piso estaba fuera cuando llamó el casero. Cuéntale lo que dijo: que subirá el alquiler en septiembre, que quiere revisar la calefacción el jueves y que le pide que deje la llave al portero.",
+      "modelAnswer": "Oye, ha llamado el casero. Me ha dicho que en septiembre nos va a subir el alquiler, aunque no ha dicho cuánto. También ha comentado que quiere revisar la calefacción el jueves y me ha pedido que le digas que dejes la llave al portero, porque tú estás en casa por la mañana."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Me dio a entender que no estaba contento con el resultado."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Por lo visto, el jefe estaba de muy mal humor."
+      ],
+      "audioText": "Por lo visto, el jefe estaba de muy mal humor."
+    }
+  ]
+}

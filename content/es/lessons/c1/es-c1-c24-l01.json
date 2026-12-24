@@ -1,0 +1,662 @@
+{
+  "id": "es-c1-c24-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Justice vocabulary: el fiscal / la fiscal (prosecutor), la acusación, la defensa, el delito, la pena, la condena, la absolución, el veredicto, el magistrado, la presunción de inocencia, el pleito / el litigio, dictar sentencia. Absolute constructions in legal reports: Dictada la sentencia, … / Concluido el juicio, … Revise: el juzgado, la sentencia, recurrir, el juez, el acusado, absolver, condenar.",
+    "de": "Justizwortschatz.",
+    "tr": "Adalet sözcükleri.",
+    "bs": "Pravosudni rječnik."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-fiscal-persona",
+      "t": "fiscal",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los fiscales",
+      "forms": {
+        "feminine": "fiscal"
+      },
+      "translations": {
+        "en": [
+          "public prosecutor"
+        ],
+        "de": [
+          "der Staatsanwalt",
+          "Staatsanwalt"
+        ],
+        "tr": [
+          "savcı"
+        ],
+        "bs": [
+          "tužilac"
+        ]
+      }
+    },
+    {
+      "id": "es-v-acusacion",
+      "t": "acusación",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las acusaciones",
+      "translations": {
+        "en": [
+          "prosecution",
+          "accusation"
+        ],
+        "de": [
+          "die Anklage",
+          "Anklage"
+        ],
+        "tr": [
+          "iddia makamı",
+          "suçlama"
+        ],
+        "bs": [
+          "optužba"
+        ]
+      }
+    },
+    {
+      "id": "es-v-defensa-juicio",
+      "t": "defensa",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las defensas",
+      "translations": {
+        "en": [
+          "defence (in court)"
+        ],
+        "de": [
+          "die Verteidigung",
+          "Verteidigung"
+        ],
+        "tr": [
+          "savunma"
+        ],
+        "bs": [
+          "odbrana"
+        ]
+      }
+    },
+    {
+      "id": "es-v-delito",
+      "t": "delito",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los delitos",
+      "translations": {
+        "en": [
+          "crime",
+          "offence"
+        ],
+        "de": [
+          "die Straftat",
+          "Straftat"
+        ],
+        "tr": [
+          "suç"
+        ],
+        "bs": [
+          "krivično djelo"
+        ]
+      }
+    },
+    {
+      "id": "es-v-pena-judicial",
+      "t": "pena",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las penas",
+      "translations": {
+        "en": [
+          "sentence",
+          "penalty"
+        ],
+        "de": [
+          "die Strafe",
+          "Strafe"
+        ],
+        "tr": [
+          "ceza"
+        ],
+        "bs": [
+          "kazna"
+        ]
+      }
+    },
+    {
+      "id": "es-v-condena",
+      "t": "condena",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las condenas",
+      "translations": {
+        "en": [
+          "conviction",
+          "sentence"
+        ],
+        "de": [
+          "die Verurteilung",
+          "Verurteilung"
+        ],
+        "tr": [
+          "mahkûmiyet"
+        ],
+        "bs": [
+          "osuđujuća presuda"
+        ]
+      }
+    },
+    {
+      "id": "es-v-absolucion",
+      "t": "absolución",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las absoluciones",
+      "translations": {
+        "en": [
+          "acquittal"
+        ],
+        "de": [
+          "der Freispruch",
+          "Freispruch"
+        ],
+        "tr": [
+          "beraat"
+        ],
+        "bs": [
+          "oslobađajuća presuda"
+        ]
+      }
+    },
+    {
+      "id": "es-v-veredicto",
+      "t": "veredicto",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los veredictos",
+      "translations": {
+        "en": [
+          "verdict"
+        ],
+        "de": [
+          "das Urteil (der Geschworenen)",
+          "Urteil (der Geschworenen)"
+        ],
+        "tr": [
+          "jüri kararı"
+        ],
+        "bs": [
+          "presuda porote"
+        ]
+      }
+    },
+    {
+      "id": "es-v-magistrado",
+      "t": "magistrado",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los magistrados",
+      "forms": {
+        "feminine": "magistrada"
+      },
+      "translations": {
+        "en": [
+          "judge (of a higher court)",
+          "magistrate"
+        ],
+        "de": [
+          "der Richter",
+          "Richter"
+        ],
+        "tr": [
+          "yargıç"
+        ],
+        "bs": [
+          "sudija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-presuncion-de-inocencia",
+      "t": "presunción de inocencia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "presumption of innocence"
+        ],
+        "de": [
+          "die Unschuldsvermutung",
+          "Unschuldsvermutung"
+        ],
+        "tr": [
+          "masumiyet karinesi"
+        ],
+        "bs": [
+          "pretpostavka nevinosti"
+        ]
+      }
+    },
+    {
+      "id": "es-v-litigio",
+      "t": "litigio",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los litigios",
+      "translations": {
+        "en": [
+          "litigation",
+          "lawsuit"
+        ],
+        "de": [
+          "der Rechtsstreit",
+          "Rechtsstreit"
+        ],
+        "tr": [
+          "dava",
+          "uyuşmazlık"
+        ],
+        "bs": [
+          "spor",
+          "parnica"
+        ]
+      }
+    },
+    {
+      "id": "es-v-dictar-sentencia",
+      "t": "dictar sentencia",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to pass judgment"
+        ],
+        "de": [
+          "ein Urteil fällen"
+        ],
+        "tr": [
+          "karar vermek (mahkeme)"
+        ],
+        "bs": [
+          "donijeti presudu"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-juzgado",
+    "es-v-sentencia",
+    "es-v-recurrir",
+    "es-v-juez",
+    "es-v-acusado",
+    "es-v-absolver",
+    "es-v-condenar",
+    "es-v-tribunal",
+    "es-v-juicio-legal"
+  ],
+  "sentences": [
+    {
+      "t": "La fiscal pidió tres años de prisión.",
+      "translations": {
+        "en": [
+          "The prosecutor asked for three years in prison."
+        ],
+        "de": [
+          "Die Staatsanwältin forderte drei Jahre Haft."
+        ],
+        "tr": [
+          "Savcı üç yıl hapis istedi."
+        ],
+        "bs": [
+          "Tužiteljica je tražila tri godine zatvora."
+        ]
+      },
+      "focus": "fiscal"
+    },
+    {
+      "t": "La acusación no presentó pruebas suficientes.",
+      "translations": {
+        "en": [
+          "The prosecution did not present enough evidence.",
+          "The prosecution didn't present enough evidence."
+        ],
+        "de": [
+          "Die Anklage legte nicht genügend Beweise vor."
+        ],
+        "tr": [
+          "İddia makamı yeterli delil sunmadı."
+        ],
+        "bs": [
+          "Optužba nije predočila dovoljno dokaza."
+        ]
+      },
+      "focus": "acusación"
+    },
+    {
+      "t": "La defensa alegó que su cliente estaba en otra ciudad.",
+      "translations": {
+        "en": [
+          "The defence argued that its client was in another city."
+        ],
+        "de": [
+          "Die Verteidigung brachte vor, ihr Mandant sei in einer anderen Stadt gewesen."
+        ],
+        "tr": [
+          "Savunma müvekkilinin başka bir şehirde olduğunu ileri sürdü."
+        ],
+        "bs": [
+          "Odbrana je tvrdila da je njen klijent bio u drugom gradu."
+        ]
+      },
+      "focus": "defensa"
+    },
+    {
+      "t": "Conducir sin carné puede ser delito.",
+      "translations": {
+        "en": [
+          "Driving without a licence can be a criminal offence."
+        ],
+        "de": [
+          "Fahren ohne Führerschein kann eine Straftat sein."
+        ],
+        "tr": [
+          "Ehliyetsiz araç kullanmak suç olabilir."
+        ],
+        "bs": [
+          "Vožnja bez dozvole može biti krivično djelo."
+        ]
+      },
+      "focus": "delito"
+    },
+    {
+      "t": "La pena se redujo por buena conducta.",
+      "translations": {
+        "en": [
+          "The sentence was reduced for good behaviour."
+        ],
+        "de": [
+          "Die Strafe wurde wegen guter Führung verkürzt."
+        ],
+        "tr": [
+          "Ceza iyi hal nedeniyle indirildi."
+        ],
+        "bs": [
+          "Kazna je smanjena zbog dobrog vladanja."
+        ]
+      },
+      "focus": "pena"
+    },
+    {
+      "t": "La condena fue recurrida ante el tribunal superior.",
+      "translations": {
+        "en": [
+          "The conviction was appealed before the higher court."
+        ],
+        "de": [
+          "Gegen die Verurteilung wurde beim höheren Gericht Berufung eingelegt."
+        ],
+        "tr": [
+          "Mahkûmiyet üst mahkemeye taşındı."
+        ],
+        "bs": [
+          "Na osuđujuću presudu uložena je žalba višem sudu."
+        ]
+      },
+      "focus": "condena"
+    },
+    {
+      "t": "El juicio terminó con la absolución de los dos acusados.",
+      "translations": {
+        "en": [
+          "The trial ended with the acquittal of both defendants."
+        ],
+        "de": [
+          "Der Prozess endete mit dem Freispruch beider Angeklagten."
+        ],
+        "tr": [
+          "Dava iki sanığın beraatıyla sonuçlandı."
+        ],
+        "bs": [
+          "Suđenje je završilo oslobađajućom presudom za oba optužena."
+        ]
+      },
+      "focus": "absolución"
+    },
+    {
+      "t": "El jurado tardó dos días en emitir su veredicto.",
+      "translations": {
+        "en": [
+          "The jury took two days to deliver its verdict."
+        ],
+        "de": [
+          "Die Geschworenen brauchten zwei Tage für ihr Urteil."
+        ],
+        "tr": [
+          "Jüri kararını açıklamak için iki gün harcadı."
+        ],
+        "bs": [
+          "Poroti su trebala dva dana da donese odluku."
+        ]
+      },
+      "focus": "veredicto"
+    },
+    {
+      "t": "La magistrada redactó una sentencia muy detallada.",
+      "translations": {
+        "en": [
+          "The judge wrote a very detailed judgment."
+        ],
+        "de": [
+          "Die Richterin verfasste ein sehr ausführliches Urteil."
+        ],
+        "tr": [
+          "Yargıç çok ayrıntılı bir karar yazdı."
+        ],
+        "bs": [
+          "Sutkinja je napisala vrlo detaljnu presudu."
+        ]
+      },
+      "focus": "magistrada"
+    },
+    {
+      "t": "La presunción de inocencia es un principio fundamental.",
+      "translations": {
+        "en": [
+          "The presumption of innocence is a fundamental principle."
+        ],
+        "de": [
+          "Die Unschuldsvermutung ist ein Grundprinzip."
+        ],
+        "tr": [
+          "Masumiyet karinesi temel bir ilkedir."
+        ],
+        "bs": [
+          "Pretpostavka nevinosti je temeljno načelo."
+        ]
+      },
+      "focus": "presunción de inocencia"
+    },
+    {
+      "t": "El litigio entre las dos empresas duró años.",
+      "translations": {
+        "en": [
+          "The lawsuit between the two companies lasted years."
+        ],
+        "de": [
+          "Der Rechtsstreit zwischen den beiden Firmen dauerte Jahre."
+        ],
+        "tr": [
+          "İki şirket arasındaki dava yıllarca sürdü."
+        ],
+        "bs": [
+          "Spor između dvije firme trajao je godinama."
+        ]
+      },
+      "focus": "litigio"
+    },
+    {
+      "t": "Dictada la sentencia, los abogados anunciaron que recurrirían.",
+      "translations": {
+        "en": [
+          "Once judgment had been passed, the lawyers announced they would appeal."
+        ],
+        "de": [
+          "Nach der Urteilsverkündung kündigten die Anwälte Berufung an."
+        ],
+        "tr": [
+          "Karar açıklandıktan sonra avukatlar itiraz edeceklerini duyurdu."
+        ],
+        "bs": [
+          "Nakon izricanja presude, advokati su najavili žalbu."
+        ]
+      },
+      "focus": "Dictada la sentencia"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "fiscal",
+          "right": "quien acusa en nombre del Estado"
+        },
+        {
+          "left": "absolución",
+          "right": "declaración de que el acusado no es culpable"
+        },
+        {
+          "left": "presunción de inocencia",
+          "right": "todos son inocentes mientras no se demuestre lo contrario"
+        },
+        {
+          "left": "veredicto",
+          "right": "decisión del jurado"
+        }
+      ],
+      "instruction": {
+        "en": "Match.",
+        "de": "Ordne zu.",
+        "tr": "Eşleştirin.",
+        "bs": "Povežite."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Antónimo de «condena»:",
+      "options": [
+        "absolución",
+        "acusación",
+        "pena"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "people",
+            "de": "Personen",
+            "tr": "kişiler",
+            "bs": "osobe"
+          },
+          "items": [
+            "el fiscal",
+            "la magistrada",
+            "el acusado"
+          ]
+        },
+        {
+          "label": {
+            "en": "decisions",
+            "de": "Entscheidungen",
+            "tr": "kararlar",
+            "bs": "odluke"
+          },
+          "items": [
+            "la sentencia",
+            "el veredicto",
+            "la absolución"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort.",
+        "de": "Ordne.",
+        "tr": "Sınıflandırın.",
+        "bs": "Razvrstajte."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The prosecutor asked for three years in prison.”",
+        "de": "Ordne: „Die Staatsanwältin forderte drei Jahre Haft.“",
+        "tr": "Sıralayın: “Savcı üç yıl hapis istedi.”",
+        "bs": "Poredajte: „Tužiteljica je tražila tri godine zatvora.“"
+      },
+      "items": [
+        "La",
+        "fiscal",
+        "pidió",
+        "tres",
+        "años",
+        "de",
+        "prisión."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “Driving without a licence can be a criminal offence.”",
+        "de": "Übersetze ins Spanische: „Fahren ohne Führerschein kann eine Straftat sein.“",
+        "tr": "İspanyolcaya çevirin: “Ehliyetsiz araç kullanmak suç olabilir.”",
+        "bs": "Prevedite na španski: „Vožnja bez dozvole može biti krivično djelo.“"
+      },
+      "answers": [
+        "Conducir sin carné puede ser delito."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "El jurado tardó dos días en emitir su veredicto."
+      ],
+      "audioText": "El jurado tardó dos días en emitir su veredicto."
+    },
+    {
+      "type": "read_aloud",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Read aloud.",
+        "de": "Lies laut vor.",
+        "tr": "Sesli okuyun.",
+        "bs": "Pročitajte naglas."
+      },
+      "text": "Dictada la sentencia, los abogados anunciaron que recurrirían."
+    }
+  ]
+}

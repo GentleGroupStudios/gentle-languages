@@ -1,0 +1,340 @@
+{
+  "id": "es-b2-c33-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: reporting a theft at a police station. Use accidental se (se me cayó, me robaron, se me perdió) and precise descriptions. Words: el hurto (theft without violence), el atraco (robbery, hold-up), el/la carterista (pickpocket). Revise: el robo, la comisaría, denunciar.",
+    "de": "Einen Diebstahl anzeigen.",
+    "tr": "Hırsızlığı bildirmek.",
+    "bs": "Prijaviti krađu."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-hurto",
+      "t": "hurto",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los hurtos",
+      "translations": {
+        "en": [
+          "theft (without violence)"
+        ],
+        "de": [
+          "der Diebstahl",
+          "Diebstahl"
+        ],
+        "tr": [
+          "hırsızlık (şiddetsiz)"
+        ],
+        "bs": [
+          "krađa (bez nasilja)"
+        ]
+      }
+    },
+    {
+      "id": "es-v-atraco",
+      "t": "atraco",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los atracos",
+      "translations": {
+        "en": [
+          "robbery",
+          "hold-up"
+        ],
+        "de": [
+          "der Raubüberfall",
+          "Raubüberfall"
+        ],
+        "tr": [
+          "soygun"
+        ],
+        "bs": [
+          "pljačka"
+        ]
+      }
+    },
+    {
+      "id": "es-v-carterista",
+      "t": "carterista",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los carteristas",
+      "forms": {
+        "feminine": "carterista"
+      },
+      "translations": {
+        "en": [
+          "pickpocket"
+        ],
+        "de": [
+          "der Taschendieb",
+          "Taschendieb"
+        ],
+        "tr": [
+          "yankesici"
+        ],
+        "bs": [
+          "džeparoš"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-robo",
+    "es-v-comisaria",
+    "es-v-denunciar",
+    "es-v-denuncia",
+    "es-v-cartera"
+  ],
+  "sentences": [
+    {
+      "t": "Legalmente, un hurto no es lo mismo que un robo con violencia.",
+      "translations": {
+        "en": [
+          "Legally, a theft is not the same as a robbery with violence.",
+          "Legally, a theft isn't the same as a robbery with violence."
+        ],
+        "de": [
+          "Rechtlich ist ein Diebstahl nicht dasselbe wie ein Raub."
+        ],
+        "tr": [
+          "Hukuken hırsızlık, şiddet içeren soygunla aynı değildir."
+        ],
+        "bs": [
+          "Pravno, krađa nije isto što i pljačka s nasiljem."
+        ]
+      },
+      "focus": "hurto"
+    },
+    {
+      "t": "Hubo un atraco en el banco de la esquina.",
+      "translations": {
+        "en": [
+          "There was a hold-up at the bank on the corner."
+        ],
+        "de": [
+          "In der Bank an der Ecke gab es einen Überfall."
+        ],
+        "tr": [
+          "Köşedeki bankada soygun oldu."
+        ],
+        "bs": [
+          "Bila je pljačka u banci na uglu."
+        ]
+      },
+      "focus": "atraco"
+    },
+    {
+      "t": "Cuidado con los carteristas en el metro.",
+      "translations": {
+        "en": [
+          "Watch out for pickpockets on the metro."
+        ],
+        "de": [
+          "Vorsicht vor Taschendieben in der U-Bahn."
+        ],
+        "tr": [
+          "Metroda yankesicilere dikkat."
+        ],
+        "bs": [
+          "Pazite na džeparoše u metrou."
+        ]
+      },
+      "focus": "carteristas"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Reporting a theft",
+      "de": "Einen Diebstahl anzeigen",
+      "tr": "Hırsızlığı bildirmek",
+      "bs": "Prijava krađe"
+    },
+    "context": {
+      "en": "A tourist reports the theft of her bag at a police station in Seville. (Fictional characters.)",
+      "de": "Eine Touristin zeigt einen Diebstahl an. (Fiktiv.)",
+      "tr": "Bir turist hırsızlığı bildiriyor. (Kurgusal.)",
+      "bs": "Turistkinja prijavljuje krađu. (Izmišljeni likovi.)"
+    },
+    "lines": [
+      {
+        "speaker": "Agente",
+        "t": "Buenas tardes. ¿Qué le ha ocurrido?",
+        "translations": {
+          "en": "Good afternoon. What has happened to you?",
+          "de": "Guten Tag. Was ist passiert?",
+          "tr": "İyi günler. Başınıza ne geldi?",
+          "bs": "Dobar dan. Šta Vam se desilo?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Vengo a poner una denuncia. Me han robado el bolso en una terraza, en la plaza de la Alfalfa.",
+        "translations": {
+          "en": "I’ve come to report a theft. My bag was stolen at a terrace café in Plaza de la Alfalfa.",
+          "de": "Ich möchte Anzeige erstatten. Man hat mir auf einer Terrasse an der Plaza de la Alfalfa die Tasche gestohlen.",
+          "tr": "Şikâyette bulunmaya geldim. Alfalfa Meydanı’nda bir terasta çantam çalındı.",
+          "bs": "Došla sam podnijeti prijavu. Ukrali su mi torbu na terasi na trgu Alfalfa."
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "¿Vio a la persona? ¿Hubo violencia o amenazas?",
+        "translations": {
+          "en": "Did you see the person? Was there violence or were there threats?",
+          "de": "Haben Sie die Person gesehen? Gab es Gewalt oder Drohungen?",
+          "tr": "Kişiyi gördünüz mü? Şiddet ya da tehdit oldu mu?",
+          "bs": "Jeste li vidjeli osobu? Je li bilo nasilja ili prijetnji?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "No. Lo había dejado colgado en la silla y, cuando fui a pagar, ya no estaba. No me di cuenta de nada.",
+        "translations": {
+          "en": "No. I’d hung it on the chair and when I went to pay, it was gone. I didn’t notice anything.",
+          "de": "Nein. Ich hatte sie über den Stuhl gehängt, und als ich zahlen wollte, war sie weg. Ich habe nichts gemerkt.",
+          "tr": "Hayır. Sandalyeye asmıştım, ödemeye gittiğimde yoktu. Hiçbir şey fark etmedim.",
+          "bs": "Ne. Okačila sam je na stolicu, a kad sam htjela platiti, nije je bilo. Ništa nisam primijetila."
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "Entonces, en principio, se trataría de un hurto. ¿Qué llevaba dentro?",
+        "translations": {
+          "en": "So, in principle, it would be a theft without violence. What was inside?",
+          "de": "Dann wäre es grundsätzlich ein einfacher Diebstahl. Was war darin?",
+          "tr": "O zaman, ilke olarak, şiddetsiz bir hırsızlık olur. İçinde ne vardı?",
+          "bs": "Onda bi se u principu radilo o krađi. Šta ste imali unutra?"
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "La cartera con el pasaporte, dos tarjetas y unos cuarenta euros. Y las gafas de sol.",
+        "translations": {
+          "en": "My wallet with my passport, two cards and about forty euros. And my sunglasses.",
+          "de": "Den Geldbeutel mit dem Pass, zwei Karten und etwa vierzig Euro. Und die Sonnenbrille.",
+          "tr": "Pasaportlu cüzdanım, iki kart ve kırk avro kadar. Bir de güneş gözlüğüm.",
+          "bs": "Novčanik s pasošem, dvije kartice i četrdesetak eura. I sunčane naočale."
+        }
+      },
+      {
+        "speaker": "Agente",
+        "t": "¿Ha bloqueado ya las tarjetas? Hágalo cuanto antes, si no lo ha hecho. Le daré una copia de la denuncia; la necesitará para tramitar un documento de viaje en su consulado.",
+        "translations": {
+          "en": "Have you already blocked the cards? Do it as soon as possible if you haven’t. I’ll give you a copy of the report; you’ll need it to get a travel document at your consulate.",
+          "de": "Haben Sie die Karten schon gesperrt? Tun Sie es so schnell wie möglich. Ich gebe Ihnen eine Kopie der Anzeige; Sie brauchen sie für ein Reisedokument beim Konsulat.",
+          "tr": "Kartları bloke ettirdiniz mi? Yapmadıysanız hemen yapın. Size şikâyetin bir kopyasını vereceğim; konsoloslukta seyahat belgesi almak için gerekecek.",
+          "bs": "Jeste li već blokirali kartice? Ako niste, uradite to što prije. Dat ću Vam kopiju prijave; trebat će Vam za putni dokument u konzulatu."
+        }
+      },
+      {
+        "speaker": "Lejla",
+        "t": "Sí, ya llamé al banco. Muchas gracias por su ayuda.",
+        "translations": {
+          "en": "Yes, I’ve already called the bank. Thank you very much for your help.",
+          "de": "Ja, ich habe die Bank schon angerufen. Vielen Dank für Ihre Hilfe.",
+          "tr": "Evet, bankayı aradım bile. Yardımınız için çok teşekkürler.",
+          "bs": "Da, već sam zvala banku. Hvala Vam puno na pomoći."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Por qué el agente habla de «hurto» y no de «atraco»?",
+      "options": [
+        "Porque no hubo violencia ni amenazas.",
+        "Porque el bolso era barato.",
+        "Porque ocurrió de noche."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Para qué necesitará Lejla la copia de la denuncia?",
+      "options": [
+        "Para tramitar un documento de viaje en su consulado.",
+        "Para volver a la terraza.",
+        "Para cobrar un seguro de coche."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Report the loss or theft of your phone at a police station. Say where, when and how it happened, describe the phone and say what you have already done.",
+        "de": "Melde den Verlust deines Handys.",
+        "tr": "Telefonunuzun kaybını bildirin.",
+        "bs": "Prijavite gubitak mobitela."
+      },
+      "turns": [
+        {
+          "speaker": "Agente",
+          "t": "Buenos días. Cuénteme qué ha pasado.",
+          "translations": {
+            "en": "Good morning. Tell me what happened.",
+            "de": "Guten Morgen. Erzählen Sie.",
+            "tr": "Günaydın. Ne olduğunu anlatın.",
+            "bs": "Dobro jutro. Recite šta se desilo."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Buenos días. Ayer por la tarde, en el autobús, …",
+          "learner": true
+        },
+        {
+          "speaker": "Agente",
+          "t": "¿Puede describir el teléfono? ¿Lo ha bloqueado?",
+          "translations": {
+            "en": "Can you describe the phone? Have you blocked it?",
+            "de": "Können Sie das Handy beschreiben? Haben Sie es gesperrt?",
+            "tr": "Telefonu tarif edebilir misiniz? Bloke ettiniz mi?",
+            "bs": "Možete li opisati telefon? Jeste li ga blokirali?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Es un … Sí, ya …",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Legalmente, un hurto no es lo mismo que un robo con violencia."
+      ],
+      "audioText": "Legalmente, un hurto no es lo mismo que un robo con violencia."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Hubo un atraco en el banco de la esquina."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "es-c1-c18-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dialogue: two engineers at a (fictional) start-up discuss how a self-driving car should decide in an unavoidable accident. Words: el algoritmo, programar, el criterio, atropellar, priorizar, la máquina.",
+    "de": "Wie soll ein autonomes Auto entscheiden?",
+    "tr": "Sürücüsüz araba nasıl karar vermeli?",
+    "bs": "Kako treba odlučiti autonomni automobil?"
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-maquina",
+      "t": "máquina",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las máquinas",
+      "translations": {
+        "en": [
+          "machine"
+        ],
+        "de": [
+          "die Maschine",
+          "Maschine"
+        ],
+        "tr": [
+          "makine"
+        ],
+        "bs": [
+          "mašina"
+        ]
+      }
+    },
+    {
+      "id": "es-v-atropellar",
+      "t": "atropellar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "atropello",
+        "3sg": "atropella"
+      },
+      "translations": {
+        "en": [
+          "to run over",
+          "to knock down"
+        ],
+        "de": [
+          "überfahren"
+        ],
+        "tr": [
+          "(araçla) çarpmak",
+          "ezmek"
+        ],
+        "bs": [
+          "pregaziti",
+          "udariti (vozilom)"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-algoritmo",
+    "es-v-coche-autonomo",
+    "es-v-dilema",
+    "es-v-utilitarista",
+    "es-v-priorizar"
+  ],
+  "sentences": [
+    {
+      "t": "Las máquinas no tienen intenciones; las tienen quienes las programan.",
+      "translations": {
+        "en": [
+          "Machines have no intentions; those who program them do."
+        ],
+        "de": [
+          "Maschinen haben keine Absichten; die haben die, die sie programmieren."
+        ],
+        "tr": [
+          "Makinelerin niyeti yoktur; onları programlayanların vardır."
+        ],
+        "bs": [
+          "Mašine nemaju namjere; imaju ih oni koji ih programiraju."
+        ]
+      },
+      "focus": "máquinas"
+    },
+    {
+      "t": "Un coche estuvo a punto de atropellar a un ciclista.",
+      "translations": {
+        "en": [
+          "A car nearly ran over a cyclist."
+        ],
+        "de": [
+          "Ein Auto hätte fast einen Radfahrer überfahren."
+        ],
+        "tr": [
+          "Bir araba neredeyse bir bisikletliye çarpıyordu."
+        ],
+        "bs": [
+          "Automobil je zamalo udario biciklistu."
+        ]
+      },
+      "focus": "atropellar"
+    },
+    {
+      "t": "Hay que priorizar la seguridad de los peatones.",
+      "translations": {
+        "en": [
+          "Pedestrian safety must be prioritised."
+        ],
+        "de": [
+          "Die Sicherheit der Fußgänger muss Vorrang haben."
+        ],
+        "tr": [
+          "Yayaların güvenliğine öncelik verilmeli."
+        ],
+        "bs": [
+          "Treba dati prioritet sigurnosti pješaka."
+        ]
+      },
+      "focus": "priorizar"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "What if the car had to choose?",
+      "de": "Und wenn das Auto wählen müsste?",
+      "tr": "Ya araba seçmek zorunda kalsaydı?",
+      "bs": "A ako bi auto morao birati?"
+    },
+    "context": {
+      "en": "Iker and Valeria, engineers at Movilia (fictional company), discuss a design question. (Fictional characters.)",
+      "de": "Iker und Valeria, Ingenieure bei Movilia (fiktiv).",
+      "tr": "Iker ve Valeria, Movilia’da (kurgusal) mühendis.",
+      "bs": "Iker i Valeria, inženjeri u Moviliji (izmišljeno)."
+    },
+    "lines": [
+      {
+        "speaker": "Iker",
+        "t": "El comité de ética nos pide un criterio: si el coche no pudiera evitar el choque, ¿qué debería priorizar?",
+        "translations": {
+          "en": "The ethics committee wants a criterion: if the car couldn’t avoid the crash, what should it prioritise?",
+          "de": "Die Ethikkommission will ein Kriterium: Wenn das Auto den Zusammenstoß nicht vermeiden könnte, was sollte es priorisieren?",
+          "tr": "Etik kurul bir ölçüt istiyor: araba çarpışmayı önleyemeseydi neye öncelik vermeli?",
+          "bs": "Etički odbor traži kriterij: ako auto ne bi mogao izbjeći sudar, čemu bi trebao dati prioritet?"
+        }
+      },
+      {
+        "speaker": "Valeria",
+        "t": "Para empezar, no me gusta la pregunta. Plantea el problema como si el coche eligiera entre víctimas, cuando lo que tenemos que hacer es que frene antes.",
+        "translations": {
+          "en": "To start with, I don’t like the question. It frames the problem as if the car chose between victims, when what we have to do is make it brake earlier.",
+          "de": "Zunächst mag ich die Frage nicht. Sie stellt es so dar, als wählte das Auto zwischen Opfern, dabei müssen wir es früher bremsen lassen.",
+          "tr": "Öncelikle soruyu sevmiyorum. Sorunu arabanın kurbanlar arasında seçim yapıyormuş gibi sunuyor; oysa yapmamız gereken onu daha erken frenletmek.",
+          "bs": "Za početak, ne sviđa mi se pitanje. Postavlja problem kao da auto bira između žrtava, a mi treba da ga natjeramo da prije zakoči."
+        }
+      },
+      {
+        "speaker": "Iker",
+        "t": "De acuerdo, pero supongamos que, aun frenando, tuviera que desviarse: o atropella a un peatón o choca contra un muro.",
+        "translations": {
+          "en": "Agreed, but suppose that, even braking, it had to swerve: either it hits a pedestrian or it crashes into a wall.",
+          "de": "Einverstanden, aber angenommen, es müsste trotz Bremsens ausweichen: Entweder überfährt es einen Fußgänger oder es prallt gegen eine Mauer.",
+          "tr": "Tamam ama diyelim ki fren yapsa bile yön değiştirmesi gerekti: ya bir yayaya çarpacak ya da duvara.",
+          "bs": "Dobro, ali pretpostavimo da bi, i uz kočenje, morao skrenuti: ili udari pješaka ili se zabije u zid."
+        }
+      },
+      {
+        "speaker": "Valeria",
+        "t": "Si me lo hubieras preguntado hace un año, te habría dicho que proteger siempre a quien va fuera del coche. Ahora no lo tengo tan claro.",
+        "translations": {
+          "en": "If you had asked me a year ago, I’d have said always protect whoever is outside the car. Now I’m not so sure.",
+          "de": "Hättest du mich vor einem Jahr gefragt, hätte ich gesagt: immer die schützen, die außerhalb des Autos sind. Jetzt bin ich mir nicht so sicher.",
+          "tr": "Bir yıl önce sorsaydın, her zaman arabanın dışındakini korumak derdim. Şimdi o kadar emin değilim.",
+          "bs": "Da si me pitao prije godinu dana, rekla bih uvijek štititi onoga ko je izvan auta. Sada nisam tako sigurna."
+        }
+      },
+      {
+        "speaker": "Iker",
+        "t": "¿Por qué?",
+        "translations": {
+          "en": "Why?",
+          "de": "Warum?",
+          "tr": "Neden?",
+          "bs": "Zašto?"
+        }
+      },
+      {
+        "speaker": "Valeria",
+        "t": "Porque, de ser así, ¿quién compraría un coche que, en caso de duda, sacrifica a sus pasajeros? Es una paradoja: lo más ético podría hacer que menos gente usara coches más seguros.",
+        "translations": {
+          "en": "Because, if that were the case, who would buy a car that, when in doubt, sacrifices its passengers? It’s a paradox: the most ethical option might make fewer people use safer cars.",
+          "de": "Denn wenn das so wäre, wer würde ein Auto kaufen, das im Zweifel seine Insassen opfert? Es ist ein Paradox: Das Ethischste könnte dazu führen, dass weniger Menschen sicherere Autos nutzen.",
+          "tr": "Çünkü öyle olsaydı, şüphe durumunda yolcularını feda eden bir arabayı kim alırdı? Bu bir paradoks: en etik olan, daha az insanın daha güvenli arabalar kullanmasına yol açabilir.",
+          "bs": "Jer, kad bi bilo tako, ko bi kupio auto koji u slučaju sumnje žrtvuje putnike? To je paradoks: najetičnije bi moglo dovesti do toga da manje ljudi koristi sigurnije automobile."
+        }
+      },
+      {
+        "speaker": "Iker",
+        "t": "Entonces, propongamos al comité que el criterio sea público y que no dependa del precio del coche. Eso, al menos, sería coherente.",
+        "translations": {
+          "en": "Then let’s propose to the committee that the criterion be public and not depend on the car’s price. That, at least, would be consistent.",
+          "de": "Dann schlagen wir der Kommission vor, dass das Kriterium öffentlich ist und nicht vom Preis des Autos abhängt. Das wäre wenigstens stimmig.",
+          "tr": "O zaman kurula ölçütün kamuya açık olmasını ve arabanın fiyatına bağlı olmamasını önerelim. Bu en azından tutarlı olur.",
+          "bs": "Onda predložimo odboru da kriterij bude javan i da ne zavisi od cijene auta. To bi barem bilo dosljedno."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Por qué no le gusta a Valeria la pregunta del comité?",
+      "options": [
+        "Porque presenta el problema como una elección entre víctimas en vez de evitar el choque.",
+        "Porque no entiende de coches.",
+        "Porque el comité no existe."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué paradoja menciona Valeria?",
+      "options": [
+        "Un coche que sacrifica a sus pasajeros podría venderse menos, aunque fuera más seguro.",
+        "Que los coches autónomos son más baratos.",
+        "Que los peatones conducen mal."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": "¿Qué proponen al final?",
+      "options": [
+        "Un criterio público que no dependa del precio del coche.",
+        "No fabricar coches autónomos.",
+        "Dejar que cada cliente elija."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "mc_comprehension",
+      "question": "«Si me lo hubieras preguntado hace un año, te habría dicho…» expresa…",
+      "options": [
+        "una situación pasada no real.",
+        "una condición posible en el futuro.",
+        "una orden."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Las máquinas no tienen intenciones; las tienen quienes las programan."
+      ],
+      "audioText": "Las máquinas no tienen intenciones; las tienen quienes las programan."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Un coche estuvo a punto de atropellar a un ciclista."
+    }
+  ]
+}

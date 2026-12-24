@@ -1,0 +1,184 @@
+{
+  "id": "es-g-connectors-contrast",
+  "targetLanguage": "es",
+  "level": "B1",
+  "category": "connectors",
+  "title": {
+    "en": "Contrast: aunque, sin embargo, a pesar de, en cambio, mientras que",
+    "de": "Gegensatz: aunque, sin embargo, a pesar de, en cambio, mientras que",
+    "tr": "Karşıtlık: aunque, sin embargo, a pesar de, en cambio, mientras que",
+    "bs": "Suprotnost: aunque, sin embargo, a pesar de, en cambio, mientras que"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "To contrast ideas: pero (but) joins two clauses; sin embargo / no obstante (however) start a new sentence or follow a semicolon; aunque (although) + indicative for a known fact (Aunque llueve, salgo) and + subjunctive for a possibility or for something not important to the speaker (Aunque llueva, saldré = even if it rains); a pesar de + noun / infinitive (A pesar del frío / de estar cansado); a pesar de que + clause; en cambio and mientras que compare two different situations (Yo trabajo de día; mi hermano, en cambio, trabaja de noche). sino (que) corrects a negative: No es médico, sino enfermero.",
+    "de": "pero, sin embargo, aunque (+ Indikativ/Subjunktiv), a pesar de, en cambio, mientras que, sino.",
+    "tr": "pero, sin embargo, aunque (+ bildirme/dilek), a pesar de, en cambio, mientras que, sino.",
+    "bs": "pero, sin embargo, aunque (+ indikativ/subjunktiv), a pesar de, en cambio, mientras que, sino."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "aunque + indicative / subjunctive",
+        "de": "aunque + Indikativ / Subjunktiv",
+        "tr": "aunque + bildirme / dilek",
+        "bs": "aunque + indikativ / subjunktiv"
+      },
+      "body": {
+        "en": "fact → indicative; possibility → subjunctive.",
+        "de": "Tatsache / Möglichkeit.",
+        "tr": "olgu / olasılık.",
+        "bs": "činjenica / mogućnost."
+      },
+      "examples": [
+        {
+          "t": "Aunque es caro, lo compro. / Aunque sea caro, lo compraré.",
+          "translations": {
+            "en": "Although it’s expensive, I’ll buy it. / Even if it’s expensive, I’ll buy it.",
+            "de": "Obwohl es teuer ist … / Auch wenn es teuer sein sollte …",
+            "tr": "Pahalı olmasına rağmen alıyorum. / Pahalı olsa bile alacağım.",
+            "bs": "Iako je skupo, kupujem. / Čak i ako bude skupo, kupit ću."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "a pesar de",
+        "de": "a pesar de",
+        "tr": "a pesar de",
+        "bs": "a pesar de"
+      },
+      "body": {
+        "en": "+ noun / infinitive; a pesar de que + clause.",
+        "de": "+ Nomen/Infinitiv; + Satz.",
+        "tr": "+ isim/mastar; + cümle.",
+        "bs": "+ imenica/infinitiv; + rečenica."
+      },
+      "examples": [
+        {
+          "t": "A pesar de la lluvia, el concierto fue un éxito.",
+          "translations": {
+            "en": "Despite the rain, the concert was a success.",
+            "de": "Trotz des Regens war das Konzert ein Erfolg.",
+            "tr": "Yağmura rağmen konser başarılı oldu.",
+            "bs": "Uprkos kiši, koncert je bio uspjeh."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "en cambio, sin embargo, sino",
+        "de": "en cambio, sin embargo, sino",
+        "tr": "en cambio, sin embargo, sino",
+        "bs": "en cambio, sin embargo, sino"
+      },
+      "body": {
+        "en": "compare, contrast, correct.",
+        "de": "vergleichen, entgegensetzen, korrigieren.",
+        "tr": "karşılaştırmak, karşıtlık, düzeltme.",
+        "bs": "poređenje, suprotnost, ispravka."
+      },
+      "examples": [
+        {
+          "t": "No vive en Lima, sino en Cuzco; su hermana, en cambio, vive en la capital.",
+          "translations": {
+            "en": "She doesn’t live in Lima but in Cuzco; her sister, on the other hand, lives in the capital.",
+            "de": "Sie wohnt nicht in Lima, sondern in Cuzco; ihre Schwester dagegen in der Hauptstadt.",
+            "tr": "Lima’da değil Cuzco’da yaşıyor; kız kardeşi ise başkentte.",
+            "bs": "Ne živi u Limi, nego u Cuzcu; njena sestra, s druge strane, živi u glavnom gradu."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "A pesar de que el frío, salimos.",
+      "right": "A pesar del frío, salimos.",
+      "explanation": {
+        "en": "a pesar de + noun (de + el = del).",
+        "de": "+ Nomen.",
+        "tr": "+ isim.",
+        "bs": "+ imenica."
+      }
+    },
+    {
+      "wrong": "No es caro, pero barato.",
+      "right": "No es caro, sino barato.",
+      "explanation": {
+        "en": "After a negative, correct with sino.",
+        "de": "Nach Verneinung sino.",
+        "tr": "Olumsuzdan sonra sino.",
+        "bs": "Poslije negacije sino."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "tense_selection",
+      "question": "Aunque mañana ___ , iremos a la playa. (we don’t know the weather yet)",
+      "options": [
+        "llueva",
+        "llueve",
+        "llovía"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Mi hermana es muy ordenada; yo, ___ , soy un desastre. ___ eso, nos llevamos muy bien.",
+      "translation": {
+        "en": "My sister is very tidy; I, on the other hand, am a disaster. Despite that, we get on very well.",
+        "de": "Meine Schwester ist sehr ordentlich; ich dagegen bin eine Katastrophe. Trotzdem verstehen wir uns gut.",
+        "tr": "Kız kardeşim çok düzenli; ben ise felaketim. Buna rağmen çok iyi anlaşıyoruz.",
+        "bs": "Sestra je vrlo uredna; ja sam, s druge strane, katastrofa. Uprkos tome, odlično se slažemo."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "en cambio"
+          ],
+          "options": [
+            "en cambio",
+            "sino",
+            "aunque"
+          ]
+        },
+        {
+          "answers": [
+            "A pesar de"
+          ],
+          "options": [
+            "A pesar de",
+            "Aunque",
+            "Sin embargo"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Join with “a pesar de”: “Estaba cansado. Fue a trabajar.”",
+        "de": "Verbinde mit a pesar de.",
+        "tr": "a pesar de ile birleştirin.",
+        "bs": "Spojite s a pesar de."
+      },
+      "answers": [
+        "A pesar de estar cansado, fue a trabajar.",
+        "A pesar de que estaba cansado, fue a trabajar."
+      ]
+    }
+  ],
+  "related": [
+    "es-g-narrative-connectors",
+    "es-g-connectors-cause",
+    "es-g-connectors-consequence",
+    "es-g-subj-vs-indicative"
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "id": "es-b1-c21-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to announcements at a train station (fictional station and trains). Formal phrases: efectuar su salida / su entrada, con destino a (bound for), procedente de (coming from), rogamos disculpen las molestias. Words: la megafonía (PA system), efectuar (to carry out, formal), el viajero / la viajera (traveller), el desvío (diversion, detour).",
+    "de": "Hör Bahnhofsdurchsagen.",
+    "tr": "İstasyon anonslarını dinleyin.",
+    "bs": "Poslušajte obavještenja na stanici."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-megafonia",
+      "t": "megafonía",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "public address system"
+        ],
+        "de": [
+          "die Lautsprecheranlage",
+          "Lautsprecheranlage"
+        ],
+        "tr": [
+          "anons sistemi"
+        ],
+        "bs": [
+          "razglas"
+        ]
+      },
+      "example": {
+        "t": "por megafonía",
+        "translations": {
+          "en": "over the loudspeakers",
+          "de": "per Lautsprecher",
+          "tr": "anonsla",
+          "bs": "preko razglasa"
+        }
+      }
+    },
+    {
+      "id": "es-v-procedente-de",
+      "t": "procedente de",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "coming from",
+          "arriving from"
+        ],
+        "de": [
+          "aus … kommend"
+        ],
+        "tr": [
+          "… -den gelen"
+        ],
+        "bs": [
+          "koji dolazi iz"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "es-v-con-destino-a",
+      "t": "con destino a",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "bound for",
+          "to"
+        ],
+        "de": [
+          "nach",
+          "mit Ziel"
+        ],
+        "tr": [
+          "… istikametine"
+        ],
+        "bs": [
+          "za",
+          "s odredištem"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "es-v-efectuar",
+      "t": "efectuar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "efectúo",
+        "3sg": "efectúa"
+      },
+      "translations": {
+        "en": [
+          "to carry out",
+          "to make (formal)"
+        ],
+        "de": [
+          "durchführen"
+        ],
+        "tr": [
+          "gerçekleştirmek"
+        ],
+        "bs": [
+          "izvršiti",
+          "obaviti"
+        ]
+      },
+      "register": "formal"
+    },
+    {
+      "id": "es-v-viajero",
+      "t": "viajero",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los viajeros",
+      "forms": {
+        "feminine": "viajera"
+      },
+      "translations": {
+        "en": [
+          "traveller",
+          "passenger"
+        ],
+        "de": [
+          "der Reisende",
+          "Reisende"
+        ],
+        "tr": [
+          "yolcu"
+        ],
+        "bs": [
+          "putnik"
+        ]
+      }
+    },
+    {
+      "id": "es-v-desvio",
+      "t": "desvío",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los desvíos",
+      "translations": {
+        "en": [
+          "diversion",
+          "detour"
+        ],
+        "de": [
+          "die Umleitung",
+          "Umleitung"
+        ],
+        "tr": [
+          "sapak",
+          "yol değişikliği"
+        ],
+        "bs": [
+          "obilaznica",
+          "skretanje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-anden",
+    "es-v-via",
+    "es-v-aviso",
+    "es-v-transbordo",
+    "es-v-retraso",
+    "es-v-molestia"
+  ],
+  "sentences": [
+    {
+      "t": "Anunciaron el cambio de vía por megafonía.",
+      "translations": {
+        "en": [
+          "They announced the platform change over the loudspeakers."
+        ],
+        "de": [
+          "Der Gleiswechsel wurde per Lautsprecher angekündigt."
+        ],
+        "tr": [
+          "Peron değişikliğini anonsla duyurdular."
+        ],
+        "bs": [
+          "Promjenu kolosijeka najavili su preko razglasa."
+        ]
+      },
+      "focus": "megafonía"
+    },
+    {
+      "t": "El tren procedente de Sevilla llega con retraso.",
+      "translations": {
+        "en": [
+          "The train from Seville is arriving late."
+        ],
+        "de": [
+          "Der Zug aus Sevilla hat Verspätung."
+        ],
+        "tr": [
+          "Sevilla’dan gelen tren rötarlı.",
+          "Sevilla'dan gelen tren rötarlı."
+        ],
+        "bs": [
+          "Voz iz Seville kasni."
+        ]
+      },
+      "focus": "procedente de"
+    },
+    {
+      "t": "El autobús con destino a Toledo sale del andén cuatro.",
+      "translations": {
+        "en": [
+          "The bus to Toledo leaves from bay four."
+        ],
+        "de": [
+          "Der Bus nach Toledo fährt von Steig vier."
+        ],
+        "tr": [
+          "Toledo otobüsü dört numaralı perondan kalkıyor."
+        ],
+        "bs": [
+          "Autobus za Toledo polazi s perona četiri."
+        ]
+      },
+      "focus": "con destino a"
+    },
+    {
+      "t": "El tren efectuará su salida dentro de diez minutos.",
+      "translations": {
+        "en": [
+          "The train will depart in ten minutes."
+        ],
+        "de": [
+          "Der Zug fährt in zehn Minuten ab."
+        ],
+        "tr": [
+          "Tren on dakika içinde hareket edecek."
+        ],
+        "bs": [
+          "Voz polazi za deset minuta."
+        ]
+      },
+      "focus": "efectuará"
+    },
+    {
+      "t": "Se ruega a los viajeros que no dejen su equipaje solo.",
+      "translations": {
+        "en": [
+          "Travellers are requested not to leave their luggage unattended."
+        ],
+        "de": [
+          "Reisende werden gebeten, ihr Gepäck nicht unbeaufsichtigt zu lassen."
+        ],
+        "tr": [
+          "Yolcuların bagajlarını yalnız bırakmamaları rica olunur."
+        ],
+        "bs": [
+          "Putnici se mole da ne ostavljaju prtljag bez nadzora."
+        ]
+      },
+      "focus": "viajeros"
+    },
+    {
+      "t": "Por las obras hay un desvío en la autovía.",
+      "translations": {
+        "en": [
+          "Because of the roadworks there’s a diversion on the motorway.",
+          "Because of the roadworks there's a diversion on the motorway."
+        ],
+        "de": [
+          "Wegen der Bauarbeiten gibt es eine Umleitung auf der Autobahn."
+        ],
+        "tr": [
+          "Yol çalışması yüzünden otoyolda sapak var."
+        ],
+        "bs": [
+          "Zbog radova postoji obilaznica na autoputu."
+        ]
+      },
+      "focus": "desvío"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "How late is the train to Gijón?",
+        "de": "Wie viel Verspätung hat der Zug nach Gijón?",
+        "tr": "Gijón treni ne kadar gecikmeli?",
+        "bs": "Koliko kasni voz za Gijón?"
+      },
+      "options": [
+        {
+          "en": "about twenty minutes",
+          "de": "etwa zwanzig Minuten",
+          "tr": "yaklaşık yirmi dakika",
+          "bs": "oko dvadeset minuta"
+        },
+        {
+          "en": "ten minutes",
+          "de": "zehn Minuten",
+          "tr": "on dakika",
+          "bs": "deset minuta"
+        },
+        {
+          "en": "one hour",
+          "de": "eine Stunde",
+          "tr": "bir saat",
+          "bs": "sat vremena"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Avisos por megafonía en una estación de tren (estación y trenes ficticios). Primer aviso: Atención, por favor. El tren Alvia con destino a Gijón, que tenía su salida prevista a las diez y cuarto, efectuará su salida con un retraso aproximado de veinte minutos. Rogamos disculpen las molestias. Segundo aviso: El tren procedente de Valencia efectuará su entrada por la vía tres, en lugar de la vía cinco. Repetimos: por la vía tres. Tercer aviso: Debido a unas obras entre Ávila y Medina del Campo, los viajeros con destino a Salamanca deberán hacer transbordo en Ávila a un autobús. El personal de la estación les indicará dónde está. Último aviso: Se recuerda a los señores viajeros que no deben dejar su equipaje sin vigilancia. Cualquier objeto abandonado podrá ser retirado."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Which platform does the train from Valencia arrive at?",
+        "de": "Auf welchem Gleis kommt der Zug aus Valencia?",
+        "tr": "Valensiya treni hangi perona geliyor?",
+        "bs": "Na koji kolosijek stiže voz iz Valencije?"
+      },
+      "options": [
+        {
+          "en": "track three",
+          "de": "Gleis drei",
+          "tr": "üç numaralı hat",
+          "bs": "kolosijek tri"
+        },
+        {
+          "en": "track five",
+          "de": "Gleis fünf",
+          "tr": "beş numaralı hat",
+          "bs": "kolosijek pet"
+        },
+        {
+          "en": "track one",
+          "de": "Gleis eins",
+          "tr": "bir numaralı hat",
+          "bs": "kolosijek jedan"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Avisos por megafonía en una estación de tren (estación y trenes ficticios). Primer aviso: Atención, por favor. El tren Alvia con destino a Gijón, que tenía su salida prevista a las diez y cuarto, efectuará su salida con un retraso aproximado de veinte minutos. Rogamos disculpen las molestias. Segundo aviso: El tren procedente de Valencia efectuará su entrada por la vía tres, en lugar de la vía cinco. Repetimos: por la vía tres. Tercer aviso: Debido a unas obras entre Ávila y Medina del Campo, los viajeros con destino a Salamanca deberán hacer transbordo en Ávila a un autobús. El personal de la estación les indicará dónde está. Último aviso: Se recuerda a los señores viajeros que no deben dejar su equipaje sin vigilancia. Cualquier objeto abandonado podrá ser retirado."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What must passengers to Salamanca do?",
+        "de": "Was müssen Reisende nach Salamanca tun?",
+        "tr": "Salamanca yolcuları ne yapmalı?",
+        "bs": "Šta moraju putnici za Salamancu?"
+      },
+      "options": [
+        {
+          "en": "change to a bus in Ávila",
+          "de": "in Ávila in einen Bus umsteigen",
+          "tr": "Ávila’da otobüse aktarma yapmak",
+          "bs": "u Ávili preći u autobus"
+        },
+        {
+          "en": "wait until tomorrow",
+          "de": "bis morgen warten",
+          "tr": "yarına kadar beklemek",
+          "bs": "čekati do sutra"
+        },
+        {
+          "en": "go back to Madrid",
+          "de": "nach Madrid zurück",
+          "tr": "Madrid’e dönmek",
+          "bs": "vratiti se u Madrid"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Avisos por megafonía en una estación de tren (estación y trenes ficticios). Primer aviso: Atención, por favor. El tren Alvia con destino a Gijón, que tenía su salida prevista a las diez y cuarto, efectuará su salida con un retraso aproximado de veinte minutos. Rogamos disculpen las molestias. Segundo aviso: El tren procedente de Valencia efectuará su entrada por la vía tres, en lugar de la vía cinco. Repetimos: por la vía tres. Tercer aviso: Debido a unas obras entre Ávila y Medina del Campo, los viajeros con destino a Salamanca deberán hacer transbordo en Ávila a un autobús. El personal de la estación les indicará dónde está. Último aviso: Se recuerda a los señores viajeros que no deben dejar su equipaje sin vigilancia. Cualquier objeto abandonado podrá ser retirado."
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "“Rogamos disculpen las molestias.” What is the purpose?",
+        "de": "Was ist der Zweck?",
+        "tr": "Amaç ne?",
+        "bs": "Koja je svrha?"
+      },
+      "options": [
+        {
+          "en": "to apologise formally",
+          "de": "sich förmlich entschuldigen",
+          "tr": "resmî olarak özür dilemek",
+          "bs": "formalno se izviniti"
+        },
+        {
+          "en": "to give directions",
+          "de": "den Weg zeigen",
+          "tr": "yol tarif etmek",
+          "bs": "dati upute"
+        },
+        {
+          "en": "to sell tickets",
+          "de": "Fahrkarten verkaufen",
+          "tr": "bilet satmak",
+          "bs": "prodavati karte"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Rogamos disculpen las molestias."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "El tren ___ de Valencia efectuará su ___ por la vía tres.",
+      "translation": {
+        "en": "The train from Valencia will arrive at track three.",
+        "de": "Der Zug aus Valencia fährt auf Gleis drei ein.",
+        "tr": "Valensiya’dan gelen tren üç numaralı hatta girecek.",
+        "bs": "Voz iz Valencije stiže na kolosijek tri."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "procedente"
+          ]
+        },
+        {
+          "answers": [
+            "entrada"
+          ]
+        }
+      ],
+      "audioText": "El tren procedente de Valencia efectuará su entrada por la vía tres."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Anunciaron el cambio de vía por megafonía."
+      ],
+      "audioText": "Anunciaron el cambio de vía por megafonía."
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "El tren procedente de Sevilla llega con retraso."
+      ],
+      "audioText": "El tren procedente de Sevilla llega con retraso."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "es-b1-c17-l09",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: answer typical interview questions formally. Use llevar + gerund, periphrases (dejé de, volví a, sigo + gerund), qualities and examples. Word: la sinceridad (honesty, sincerity).",
+    "de": "Sprechen: Fragen im Vorstellungsgespräch beantworten.",
+    "tr": "Konuşma: mülakat sorularını cevaplamak.",
+    "bs": "Govor: odgovaranje na pitanja na razgovoru."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-sinceridad",
+      "t": "sinceridad",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "sincerity",
+          "honesty"
+        ],
+        "de": [
+          "die Aufrichtigkeit",
+          "Aufrichtigkeit",
+          "die Ehrlichkeit",
+          "Ehrlichkeit"
+        ],
+        "tr": [
+          "samimiyet",
+          "içtenlik"
+        ],
+        "bs": [
+          "iskrenost"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-punto-fuerte",
+    "es-v-punto-debil",
+    "es-v-logro",
+    "es-v-bajo-presion",
+    "es-v-aspiraciones-salariales"
+  ],
+  "sentences": [
+    {
+      "t": "Le respondo con toda sinceridad: no tengo experiencia, pero aprendo rápido.",
+      "translations": {
+        "en": [
+          "I’ll answer you quite honestly: I don’t have experience, but I learn fast.",
+          "I'll answer you quite honestly: I don't have experience, but I learn fast."
+        ],
+        "de": [
+          "Ich antworte Ihnen ganz ehrlich: Ich habe keine Erfahrung, aber ich lerne schnell."
+        ],
+        "tr": [
+          "Size tüm içtenliğimle cevap veriyorum: deneyimim yok ama çabuk öğrenirim."
+        ],
+        "bs": [
+          "Odgovaram Vam sasvim iskreno: nemam iskustva, ali brzo učim."
+        ]
+      },
+      "focus": "sinceridad"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "¿Por qué quiere este puesto?",
+      "modelAnswer": "Porque llevo varios años trabajando en el sector y me gustaría asumir más responsabilidad. Conozco su empresa y valoro mucho la formación que ofrecen a sus empleados. Creo que mi experiencia y mi capacidad de trabajo en equipo encajan muy bien con lo que buscan."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Hábleme de una situación difícil en el trabajo y de cómo la resolvió.",
+      "modelAnswer": "En mi último trabajo, un cliente importante se quejó porque un pedido había llegado tarde. Me puse a investigar qué había pasado, llamé al cliente, le pedí disculpas y le ofrecí un descuento en el siguiente pedido. Al final, siguió trabajando con nosotros y volvió a hacer pedidos."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "¿Dónde se ve dentro de cinco años?",
+      "modelAnswer": "Me veo trabajando en esta empresa, con más responsabilidad, quizás coordinando un pequeño equipo. También me gustaría seguir formándome y terminar un máster."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A full mini-interview. Answer formally.",
+        "de": "Ein kurzes Vorstellungsgespräch.",
+        "tr": "Kısa bir mülakat.",
+        "bs": "Kratak razgovor za posao."
+      },
+      "turns": [
+        {
+          "speaker": "Entrevistador",
+          "t": "Buenos días. Hábleme brevemente de su trayectoria.",
+          "translations": {
+            "en": "Good morning. Tell me briefly about your career.",
+            "de": "Guten Morgen. Erzählen Sie kurz von Ihrem Werdegang.",
+            "tr": "Günaydın. Bana kısaca kariyerinizden bahsedin.",
+            "bs": "Dobro jutro. Ukratko mi recite nešto o svojoj karijeri."
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Estudié … y llevo … años trabajando como …",
+          "learner": true
+        },
+        {
+          "speaker": "Entrevistador",
+          "t": "¿Cuáles son sus puntos fuertes?",
+          "translations": {
+            "en": "What are your strengths?",
+            "de": "Was sind Ihre Stärken?",
+            "tr": "Güçlü yanlarınız neler?",
+            "bs": "Koje su Vaše jake strane?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Soy una persona … Por ejemplo, …",
+          "learner": true
+        },
+        {
+          "speaker": "Entrevistador",
+          "t": "¿Tiene alguna pregunta para nosotros?",
+          "translations": {
+            "en": "Do you have any questions for us?",
+            "de": "Haben Sie Fragen an uns?",
+            "tr": "Bize sormak istediğiniz bir şey var mı?",
+            "bs": "Imate li pitanja za nas?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Sí, me gustaría saber …",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Le respondo con toda sinceridad: no tengo experiencia, pero aprendo rápido."
+    }
+  ]
+}

@@ -53,8 +53,13 @@ function v(t, pos, tr, o = {}) {
   const item = { id: 'es-v-' + (o.id || slug(t)), t, pos };
   if (o.g) item.gender = o.g;
   if (o.pl) item.plural = o.pl;
+  if (o.f !== undefined && (typeof o.f !== 'object' || o.f === null || Array.isArray(o.f))) throw new Error('v(' + t + '): forms (f) must be an object, e.g. { f: \'...\' }');
   if (o.f) item.forms = o.f;
   item.translations = tl(tr, { noun: pos === 'noun' });
+  // B1+: monolingual Spanish definition, synonyms and antonyms (optional; not used by A1/A2 sources)
+  if (o.def) item.definition = o.def;
+  if (o.syn) item.synonyms = o.syn;
+  if (o.ant) item.antonyms = o.ant;
   if (o.ex) item.example = { t: o.ex[0], translations: L(o.ex[1]) };
   if (o.reg) item.register = o.reg;
   if (o.region) item.region = o.region;
@@ -70,6 +75,10 @@ function n(t, g, pl, tr, o = {}) {
 }
 // verb: vb('hablar', 'hablo,habla[,he hablado]', tr, o) -> forms 1sg, 3sg (+ perfect)
 function vb(t, forms, tr, o = {}) {
+  if (typeof forms !== 'string') throw new Error('vb(' + t + '): forms must be a string like "hablo,habla[,he hablado]"');
+  if (o.f !== undefined && (typeof o.f !== 'object' || o.f === null || Array.isArray(o.f))) {
+    throw new Error('vb(' + t + '): option f must be an object such as { preterite: "habló" }, got ' + JSON.stringify(o.f));
+  }
   const [p1, p3, pf] = forms.split(',').map((x) => x.trim());
   const f = { '1sg': p1, '3sg': p3 };
   if (pf) f.perfect = pf;
@@ -181,12 +190,16 @@ function R(type, setup, turns, o = {}) {
   });
 }
 // reading question
+const QTYPES = ['true_false', 'mc_comprehension', 'main_idea', 'specific_information', 'contextual_vocabulary'];
 function q(type, question, options, correct, expl) {
+  if (!QTYPES.includes(type)) throw new Error('reading question type not allowed by the schema: ' + type);
   const r = { type, question: T(question), options: options.map(T), correct };
   if (expl) r.explanation = L(expl);
   return r;
 }
+const GENRES = ['story', 'conversation', 'article', 'message', 'email', 'news', 'culture', 'professional', 'academic', 'essay'];
 function rd(title, genre, text, translation, questions, glossary) {
+  if (!GENRES.includes(genre)) throw new Error('reading genre not allowed by the schema: ' + genre);
   const r = { title: T(title), genre, text };
   if (translation) r.translation = L(translation);
   if (glossary) r.glossary = glossary.map(([t, tr]) => ({ t, translations: L(tr) }));

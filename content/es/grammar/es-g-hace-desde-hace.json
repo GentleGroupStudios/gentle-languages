@@ -1,0 +1,156 @@
+{
+  "id": "es-g-hace-desde-hace",
+  "targetLanguage": "es",
+  "level": "A2",
+  "category": "time",
+  "title": {
+    "en": "hace, desde, desde hace, llevar + time",
+    "de": "hace, desde, desde hace, llevar + Zeit",
+    "tr": "hace, desde, desde hace, llevar + süre",
+    "bs": "hace, desde, desde hace, llevar + vrijeme"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "hace + time + indefinido = ago: Llegué hace un año. desde + point in time = since: Vivo aquí desde 2020 / desde enero. desde hace + period = for (an action that continues now), with the present: Vivo aquí desde hace un año. Hace + period + que + present means the same: Hace un año que vivo aquí. llevar + period + gerund also expresses duration up to now: Llevo un año viviendo aquí. Questions: ¿Desde cuándo …? ¿Cuánto tiempo hace que …? ¿Cuánto tiempo llevas …?",
+    "de": "hace + Zeit + indefinido = vor; desde + Zeitpunkt = seit; desde hace + Zeitraum = seit (andauernd, mit Präsens). Gleichbedeutend: Hace un año que vivo aquí; Llevo un año viviendo aquí. Fragen: ¿Desde cuándo …? ¿Cuánto tiempo hace que …?",
+    "tr": "hace + süre + indefinido = önce; desde + zaman noktası = -den beri; desde hace + süre = … -dir (devam eden, şimdiki zamanla). Aynı anlam: Hace un año que vivo aquí; Llevo un año viviendo aquí. Sorular: ¿Desde cuándo …? ¿Cuánto tiempo hace que …?",
+    "bs": "hace + vrijeme + indefinido = prije; desde + trenutak = od; desde hace + period = već (traje do sada, s prezentom). Isto značenje: Hace un año que vivo aquí; Llevo un año viviendo aquí. Pitanja: ¿Desde cuándo …? ¿Cuánto tiempo hace que …?"
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "desde vs. desde hace",
+        "de": "desde vs. desde hace",
+        "tr": "desde vs. desde hace",
+        "bs": "desde vs. desde hace"
+      },
+      "body": {
+        "en": "desde + date / moment; desde hace + amount of time.",
+        "de": "desde + Zeitpunkt; desde hace + Zeitraum.",
+        "tr": "desde + zaman noktası; desde hace + süre.",
+        "bs": "desde + trenutak; desde hace + trajanje."
+      },
+      "examples": [
+        {
+          "t": "Estudio español desde septiembre, es decir, desde hace cuatro meses.",
+          "translations": {
+            "en": "I’ve been studying Spanish since September, that is, for four months.",
+            "de": "Ich lerne seit September Spanisch, also seit vier Monaten.",
+            "tr": "Eylülden beri, yani dört aydır İspanyolca öğreniyorum.",
+            "bs": "Učim španski od septembra, to jest već četiri mjeseca."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "llevar + time + gerund",
+        "de": "llevar + Zeit + Gerundium",
+        "tr": "llevar + süre + ulaç",
+        "bs": "llevar + vrijeme + gerund"
+      },
+      "body": {
+        "en": "Llevo dos horas esperando = I’ve been waiting for two hours.",
+        "de": "Ich warte seit zwei Stunden.",
+        "tr": "İki saattir bekliyorum.",
+        "bs": "Čekam već dva sata."
+      },
+      "examples": [
+        {
+          "t": "¿Cuánto tiempo llevas trabajando aquí?",
+          "translations": {
+            "en": "How long have you been working here?",
+            "de": "Wie lange arbeitest du schon hier?",
+            "tr": "Ne zamandır burada çalışıyorsun?",
+            "bs": "Koliko dugo već radiš ovdje?"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Vivo en Madrid desde dos años.",
+      "right": "Vivo en Madrid desde hace dos años.",
+      "explanation": {
+        "en": "With an amount of time use desde hace.",
+        "de": "Bei Zeitraum desde hace.",
+        "tr": "Süreyle desde hace.",
+        "bs": "S trajanjem desde hace."
+      }
+    },
+    {
+      "wrong": "Llegué desde hace una semana.",
+      "right": "Llegué hace una semana.",
+      "explanation": {
+        "en": "A finished action → hace (ago).",
+        "de": "Abgeschlossen → hace.",
+        "tr": "Bitmiş eylem → hace.",
+        "bs": "Završena radnja → hace."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "Me mudé a Valencia ___ tres años. Trabajo en este hotel ___ 2023, es decir, ___ dos años.",
+      "translation": {
+        "en": "I moved to Valencia three years ago. I’ve worked at this hotel since 2023, that is, for two years.",
+        "de": "Ich bin vor drei Jahren nach Valencia gezogen. Ich arbeite seit 2023 in diesem Hotel, also seit zwei Jahren.",
+        "tr": "Üç yıl önce Valencia’ya taşındım. 2023’ten beri, yani iki yıldır bu otelde çalışıyorum.",
+        "bs": "Preselio sam se u Valenciju prije tri godine. U ovom hotelu radim od 2023, to jest već dvije godine."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "hace"
+          ],
+          "options": [
+            "hace",
+            "desde",
+            "desde hace"
+          ]
+        },
+        {
+          "answers": [
+            "desde"
+          ],
+          "options": [
+            "desde",
+            "hace",
+            "desde hace"
+          ]
+        },
+        {
+          "answers": [
+            "desde hace"
+          ],
+          "options": [
+            "desde hace",
+            "desde",
+            "hace"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Rewrite with llevar: “Estudio piano desde hace cinco años.”",
+        "de": "Schreib mit llevar um.",
+        "tr": "llevar ile yeniden yazın.",
+        "bs": "Prepišite s llevar."
+      },
+      "answers": [
+        "Llevo cinco años estudiando piano."
+      ]
+    }
+  ],
+  "related": [
+    "es-g-past-time-markers",
+    "es-g-verbal-periphrases",
+    "es-g-present-progressive"
+  ]
+}

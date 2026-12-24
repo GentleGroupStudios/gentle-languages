@@ -1,0 +1,242 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+
+const MT = 'Match. // Ordne zu. // Eşleştirin. // Povežite.';
+const A4 = 'Club de lectura de la biblioteca municipal de Sotoalto (biblioteca y personas ficticias). Comentan una novela ficticia, «El año de la niebla», de una autora también ficticia. — Moderadora: Bueno, ¿qué os ha parecido? Empieza tú, Jaime. — Jaime: A mí me costó entrar. Las primeras cincuenta páginas son lentísimas: mucha descripción, mucha atmósfera, y no pasa casi nada. Pero, una vez que aparece el personaje del médico, ya no pude soltarla. — Nuria: Yo creo que esa lentitud es intencionada. La novela trata de un pueblo donde nunca pasa nada, y el ritmo te lo hace sentir. Para mí, lo mejor es la ambientación. — Moderadora: ¿Y la protagonista? — Nuria: Me parece muy verosímil. No es ni buena ni mala; se equivoca, se arrepiente, vuelve a equivocarse. Lo que más me gustó es el estilo indirecto libre: estás dentro de su cabeza sin que la autora te lo diga. — Jaime: Lo que no me convenció fue el desenlace. Después de cuatrocientas páginas, todo se resuelve en tres. Me pareció precipitado. — Rafael: Pues a mí el final me encantó precisamente porque es abierto. No te lo da todo hecho. Me dejó un poso amargo, pero de esos que te hacen pensar durante días. — Moderadora: O sea, que hay división de opiniones. ¿La recomendaríais? — Jaime: Sí, pero avisando de que hay que tener paciencia. — Rafael: Sin duda. Es de esos libros que crecen cuando los terminas.';
+
+module.exports = {
+  1: {
+    i: 'Talking about narrative: el planteamiento, el nudo y el desenlace (beginning, middle, end), el clímax, el giro argumental (plot twist), la retrospectiva (flashback), el narrador omnisciente, el personaje secundario, el antagonista, la ambientación (setting), la atmósfera, la verosimilitud. Revise: el narrador, la trama, el protagonista, verosímil, el punto de vista. // Über Erzählungen sprechen. // Anlatı hakkında konuşmak. // Govoriti o naraciji.',
+    r: 'narrador trama desenlace protagonista punto-de-vista verosimil relato novela personaje',
+    v: [
+      n('planteamiento', 'm', 'planteamientos', 'set-up|beginning (of a plot) // die Exposition|Einleitung // giriş|serim // uvod|ekspozicija', { id: 'planteamiento-narrativo' }),
+      n('nudo', 'm', 'nudos', 'middle|complication (of a plot) // der Hauptteil|Knoten // düğüm // zaplet', { id: 'nudo-narrativo' }),
+      n('clímax', 'm', 'los clímax', 'climax // der Höhepunkt // doruk noktası // vrhunac', { id: 'climax' }),
+      v('giro argumental', 'noun', 'plot twist // die Wendung // olay örgüsünde ani değişim // preokret radnje', { id: 'giro-argumental', g: 'm', pl: 'giros argumentales' }),
+      n('retrospectiva', 'f', 'retrospectivas', 'flashback // die Rückblende // geriye dönüş // retrospektiva|flešbek'),
+      aj('omnisciente', 'omnisciente', 'omniscient // allwissend // her şeyi bilen // sveznajući'),
+      v('personaje secundario', 'noun', 'secondary character // die Nebenfigur // yan karakter // sporedni lik', { id: 'personaje-secundario', g: 'm', pl: 'personajes secundarios' }),
+      n('antagonista', 'm', 'antagonistas', 'antagonist // der Gegenspieler // karşıt karakter // antagonista', { f: { feminine: 'antagonista' } }),
+      n('ambientación', 'f', 'ambientaciones', 'setting|atmosphere (of a story) // das Setting|die Ausstattung // ortam|atmosfer // ambijent', { id: 'ambientacion' }),
+      n('atmósfera', 'f', 'atmósferas', 'atmosphere // die Atmosphäre // atmosfer // atmosfera', { id: 'atmosfera' }),
+      n('verosimilitud', 'f', '-', 'plausibility|verisimilitude // die Glaubwürdigkeit // inandırıcılık // vjerodostojnost'),
+    ],
+    s: [
+      s('En el planteamiento conocemos a la familia y el pueblo.', 'In the set-up we meet the family and the village. // In der Exposition lernen wir die Familie und das Dorf kennen. // Girişte aileyi ve köyü tanıyoruz. // U uvodu upoznajemo porodicu i selo.', 'planteamiento'),
+      s('El nudo de la novela es el conflicto entre los dos hermanos.', 'The main complication of the novel is the conflict between the two brothers. // Der Kern der Handlung ist der Konflikt zwischen den beiden Brüdern. // Romanın düğümü iki kardeş arasındaki çatışma. // Zaplet romana je sukob između dva brata.', 'nudo'),
+      s('El clímax llega en el capítulo veinte, durante la tormenta.', 'The climax comes in chapter twenty, during the storm. // Der Höhepunkt kommt in Kapitel zwanzig, während des Sturms. // Doruk noktası yirminci bölümde, fırtına sırasında geliyor. // Vrhunac dolazi u dvadesetom poglavlju, tokom oluje.', 'clímax'),
+      s('Nadie esperaba ese giro argumental en el último capítulo.', 'Nobody expected that plot twist in the last chapter. // Niemand erwartete diese Wendung im letzten Kapitel. // Son bölümdeki o ani değişimi kimse beklemiyordu. // Niko nije očekivao taj preokret u posljednjem poglavlju.', 'giro argumental'),
+      s('Gran parte de la historia se cuenta en una larga retrospectiva.', 'Much of the story is told in a long flashback. // Ein Großteil der Geschichte wird in einer langen Rückblende erzählt. // Hikâyenin büyük kısmı uzun bir geriye dönüşle anlatılıyor. // Veliki dio priče ispričan je u dugoj retrospektivi.', 'retrospectiva'),
+      s('El narrador omnisciente conoce los pensamientos de todos los personajes.', 'The omniscient narrator knows the thoughts of all the characters. // Der allwissende Erzähler kennt die Gedanken aller Figuren. // Her şeyi bilen anlatıcı tüm karakterlerin düşüncelerini bilir. // Sveznajući pripovjedač zna misli svih likova.', 'omnisciente'),
+      s('A veces, un personaje secundario se roba la novela.', 'Sometimes a secondary character steals the novel. // Manchmal stiehlt eine Nebenfigur dem Roman die Show. // Bazen bir yan karakter romanın önüne geçer. // Ponekad sporedni lik ukrade cijeli roman.', 'personaje secundario'),
+      s('El antagonista no es malo: simplemente quiere lo mismo que la protagonista.', 'The antagonist is not evil: he simply wants the same as the protagonist. // Der Gegenspieler ist nicht böse: Er will einfach dasselbe wie die Heldin. // Karşıt karakter kötü değil: sadece kahramanla aynı şeyi istiyor. // Antagonista nije zao: jednostavno želi isto što i protagonistica.', 'antagonista'),
+      s('La ambientación en el Madrid de posguerra está muy cuidada.', 'The setting in post-war Madrid is very carefully done. // Das Setting im Madrid der Nachkriegszeit ist sehr sorgfältig. // Savaş sonrası Madrid ortamı çok özenli. // Ambijent poslijeratnog Madrida je vrlo brižljivo dočaran.', 'ambientación'),
+      s('El autor crea una atmósfera opresiva con muy pocas palabras.', 'The author creates an oppressive atmosphere with very few words. // Der Autor schafft mit wenigen Worten eine bedrückende Atmosphäre. // Yazar çok az sözcükle bunaltıcı bir atmosfer yaratıyor. // Autor stvara mučnu atmosferu s vrlo malo riječi.', 'atmósfera'),
+      s('Los diálogos aportan mucha verosimilitud a la historia.', 'The dialogues lend the story a lot of plausibility. // Die Dialoge verleihen der Geschichte viel Glaubwürdigkeit. // Diyaloglar hikâyeye çok inandırıcılık katıyor. // Dijalozi daju priči mnogo vjerodostojnosti.', 'verosimilitud'),
+    ],
+    x: [
+      O('sentence_ordering', 'Order the parts of a classic plot. // Ordne die Teile einer klassischen Handlung. // Klasik olay örgüsünün bölümlerini sıralayın. // Poredajte dijelove klasične radnje.', 'planteamiento || nudo || clímax || desenlace'),
+      M('definition_matching', [['retrospectiva', 'salto al pasado en la narración'], ['antagonista', 'personaje que se opone al protagonista'], ['giro argumental', 'cambio inesperado en la historia'], ['omnisciente', 'que lo sabe todo']], { i: MT }),
+      C('vocabulary_in_context', 'La novela tiene una ___ tan conseguida que casi sientes el frío del pueblo.', ['atmósfera', 'retrospectiva', 'antagonista'], 0),
+    ],
+    xa: 'o0 t3 d5 a9',
+  },
+  2: {
+    i: 'Read an original short story written for this course. Notice how the narrative tenses work: imperfect for background, preterite for events, pluperfect for earlier events. Words: parado (stopped), el péndulo, el desván (attic), el tictac, heredar. // Eine Kurzgeschichte. // Kısa bir öykü. // Kratka priča.',
+    r: 'desvan heredar atmosfera planteamiento-narrativo desenlace narrador relato',
+    v: [
+      n('péndulo', 'm', 'péndulos', 'pendulum // das Pendel // sarkaç // klatno', { id: 'pendulo' }),
+      n('tictac', 'm', '-', 'tick-tock // das Ticken // tik tak // tik-tak'),
+    ],
+    s: [
+      s('El péndulo del reloj se había detenido a las tres y diez.', 'The clock’s pendulum had stopped at ten past three. // Das Pendel der Uhr war um zehn nach drei stehen geblieben. // Saatin sarkacı üçü on geçe durmuştu. // Klatno sata stalo je u tri i deset.', 'péndulo'),
+      s('En el desván encontraron cartas que nadie había leído.', 'In the attic they found letters that nobody had read. // Auf dem Dachboden fanden sie Briefe, die niemand gelesen hatte. // Tavan arasında kimsenin okumadığı mektuplar buldular. // Na tavanu su našli pisma koja niko nije pročitao.', 'desván'),
+      s('En el silencio de la casa solo se oía el tictac.', 'In the silence of the house only the ticking could be heard. // In der Stille des Hauses hörte man nur das Ticken. // Evin sessizliğinde yalnızca tik tak duyuluyordu. // U tišini kuće čuo se samo tik-tak.', 'tictac'),
+      s('Heredó de su abuela una casa y muchas preguntas.', 'She inherited a house and many questions from her grandmother. // Sie erbte von ihrer Großmutter ein Haus und viele Fragen. // Büyükannesinden bir ev ve birçok soru miras aldı. // Od bake je naslijedila kuću i mnogo pitanja.', 'Heredó'),
+    ],
+    rd: rd('The house of the stopped clocks // Das Haus der stehengebliebenen Uhren // Durmuş saatlerin evi // Kuća zaustavljenih satova', 'story',
+      'LA CASA DE LOS RELOJES PARADOS\nRelato original escrito para este curso. Personajes y lugares ficticios.\n\nCuando Inés heredó la casa de su abuela, en un pueblo de la sierra cuyo nombre nunca supo pronunciar del todo bien, lo primero que notó fue el silencio. No era el silencio de una casa vacía, sino otro más denso, como si alguien hubiera apagado el aire.\n\nTardó una tarde entera en comprender de dónde venía. En el salón había un reloj de pie; en la cocina, uno de pared con forma de sol; en cada dormitorio, un despertador de cuerda. Todos estaban parados. Y todos, sin excepción, marcaban las tres y diez.\n\nAl principio pensó que se trataba de una coincidencia, o de una de esas manías que tienen las personas mayores. Su abuela había sido una mujer de costumbres fijas: desayunaba a las siete, regaba los geranios a las ocho y, según le había contado su madre, no había faltado ni un domingo a misa en cuarenta años. Pero parar todos los relojes de una casa a la misma hora no era una costumbre. Era una decisión.\n\nLa respuesta, como casi siempre en las casas antiguas, estaba en el desván. Dentro de un baúl, envueltas en un pañuelo, Inés encontró una docena de cartas atadas con una cinta. Las había escrito un hombre cuyo nombre no aparecía en ninguna foto de la familia. La última estaba fechada un día de otoño y terminaba con una frase breve: «Te espero en la estación, a las tres y diez. Si no vienes, lo entenderé».\n\nInés se sentó en el suelo, con la carta en las manos, mientras la luz de la tarde se iba apagando. Pensó en su abuela, en la mujer de costumbres fijas, en los domingos de misa, en los geranios. Pensó en una estación de tren que quizá ya no existía. Y comprendió que su abuela no había parado los relojes para recordar aquella hora, sino para que no siguiera pasando.\n\nAquella noche, antes de acostarse, Inés dio cuerda al reloj del salón. Durante un momento dudó. Después empujó el péndulo con un dedo, y el tictac volvió a llenar la casa, tímido al principio, como quien pide permiso.',
+      null,
+      [
+        q('main_idea', '¿Qué descubre Inés sobre los relojes?', ['Que su abuela los paró a la hora de una cita a la que quizá no fue.', 'Que estaban estropeados por la humedad.', 'Que eran muy valiosos.'], 0),
+        q('specific_information', '¿Dónde encuentra Inés las cartas?', ['En un baúl del desván.', 'En la cocina.', 'En la estación.'], 0),
+        q('true_false', 'El texto dice explícitamente que la abuela no fue a la estación.', TF, 1),
+        q('mc_comprehension', '¿Qué significa el gesto final de Inés?', ['Que decide dejar que el tiempo vuelva a correr en la casa.', 'Que quiere vender la casa.', 'Que va a buscar al hombre de las cartas.'], 0),
+        q('contextual_vocabulary', '«Dar cuerda a un reloj» significa …', ['tensar su mecanismo para que funcione', 'romperlo', 'cambiarle la hora'], 0),
+      ], [['manía', 'quirk|habit // Marotte // takıntı // manija|navika'], ['baúl', 'trunk|chest // Truhe // sandık // kovčeg|škrinja'], ['atar', 'to tie // binden // bağlamak // vezati']]),
+    x: [
+      K('word_categorization', [['imperfect: background // Imperfekt: Hintergrund // hikâye geçmiş: arka plan // imperfekt: pozadina', ['desayunaba a las siete', 'todos estaban parados', 'no era una costumbre']], ['preterite: events // Indefinido: Ereignisse // di’li geçmiş: olaylar // perfekt: događaji', ['encontró una docena de cartas', 'dio cuerda al reloj', 'comprendió']], ['pluperfect: earlier // Plusquamperfekt: früher // miş’li geçmiş: daha önce // pluskvamperfekt: ranije', ['había sido una mujer de costumbres fijas', 'no había faltado ni un domingo']]], { i: 'Sort by tense use. // Ordne nach Zeitgebrauch. // Zaman kullanımına göre sınıflandırın. // Razvrstajte po upotrebi vremena.' }),
+      W('open_question', 'Why do you think the grandmother stopped the clocks? Did she go to the station or not? Give your interpretation in 60–80 words, quoting the text. // Deine Interpretation. // Yorumunuz. // Vaše tumačenje.', 60, 80, 'Creo que la abuela no fue a la estación. El texto la presenta como una mujer «de costumbres fijas», que nunca faltaba a misa: alguien que eligió la seguridad. Al parar los relojes a las tres y diez, convirtió esa renuncia en algo permanente, como si el tiempo se hubiera detenido en el momento de decidir. Sin embargo, el relato no lo dice explícitamente, y esa ambigüedad es lo que lo hace interesante.', ['clear interpretation // klare Interpretation // net yorum // jasno tumačenje', 'quotation from the text // Zitat aus dem Text // metinden alıntı // citat iz teksta'], { rubric: ['coherence', 'task', 'grammar'] }),
+    ],
+    xa: 'o0 t2',
+  },
+  3: {
+    i: 'Absolute participle constructions: Terminada la cena, salieron al jardín (Once dinner was over…). The participle agrees with the noun and comes first; it expresses an action completed before the main one. Also: Una vez + participle (Una vez firmado el contrato…), and gerund constructions (Estando todos presentes, empezó). // Absolute Partizipialkonstruktionen. // Bağımsız ortaç yapıları. // Apsolutne participske konstrukcije.',
+    r: 'una-vez-que',
+    s: [
+      s('Terminada la cena, salieron a pasear por el pueblo.', 'Once dinner was over, they went out for a walk around the village. // Nach dem Abendessen gingen sie im Dorf spazieren. // Yemek bitince köyde yürüyüşe çıktılar. // Nakon večere, izašli su u šetnju selom.', 'Terminada la cena'),
+      s('Una vez firmado el contrato, no hay vuelta atrás.', 'Once the contract is signed, there’s no going back. // Ist der Vertrag einmal unterschrieben, gibt es kein Zurück. // Sözleşme imzalandıktan sonra geri dönüş yok. // Kad se ugovor potpiše, nema povratka.', 'Una vez firmado'),
+      s('Dicho esto, pasemos al siguiente punto.', 'Having said that, let’s move on to the next point. // Nachdem das gesagt ist, kommen wir zum nächsten Punkt. // Bunu söyledikten sonra bir sonraki maddeye geçelim. // Kad smo to rekli, pređimo na sljedeću tačku.', 'Dicho esto'),
+    ],
+    g: gn('es-g-absolute-constructions', 'Participle + noun (agreement in gender and number) = a completed action before the main clause: Acabadas las clases, … ; Resuelto el problema, … ; Dicho esto, … Una vez + participle is clearer and frequent: Una vez aprobada la ley, … The construction is formal and literary; in speech, use cuando / después de que. Gerund absolute (Estando presentes todos, …) expresses simultaneity or cause. // Absolute Konstruktionen. // Bağımsız yapılar. // Apsolutne konstrukcije.',
+      [['Leídas las cartas, Inés comprendió la decisión de su abuela.', 'Having read the letters, Inés understood her grandmother’s decision. // Nachdem sie die Briefe gelesen hatte, verstand Inés die Entscheidung ihrer Großmutter. // Mektupları okuduktan sonra Inés büyükannesinin kararını anladı. // Pročitavši pisma, Inés je shvatila bakinu odluku.']]),
+    x: [
+      I('sentence_transformation', 'Absolute construction: “Cuando terminaron las obras, abrieron la calle.” → Terminadas … // Absolute Konstruktion. // Bağımsız yapı. // Apsolutna konstrukcija.', 'Terminadas las obras, abrieron la calle.'),
+      C('correct_sentence_selection', 'Which sentence is correct? // Welcher Satz ist richtig? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Resueltos los problemas, el proyecto avanzó.', 'Resuelto los problemas, el proyecto avanzó.', 'Resueltas los problemas, el proyecto avanzó.'], 0),
+      Z('fill_blank', 'Una vez ___ (aprobar) los presupuestos, empezarán las obras.', ['aprobados :: aprobados,aprobado,aprobadas'], 'Once the budget has been approved, the works will begin. // Sobald der Haushalt genehmigt ist, beginnen die Arbeiten. // Bütçe onaylanınca çalışmalar başlayacak. // Kad se budžet usvoji, počet će radovi.'),
+    ],
+    xa: 'o0 t1',
+  },
+  4: {
+    i: 'Listen to a (fictional) library reading club discussing a (fictional) novel. Words: el club de lectura, costar entrar (to be hard to get into), soltar (to put down), el final abierto, el poso (lingering feeling, aftertaste), precipitado. // Ein Lesekreis. // Bir okuma kulübü. // Čitalački klub.',
+    r: 'ambientacion atmosfera verosimil desenlace engancharse protagonista',
+    v: [
+      v('club de lectura', 'noun', 'reading club|book club // der Lesekreis // okuma kulübü // čitalački klub', { id: 'club-de-lectura', g: 'm', pl: 'clubes de lectura' }),
+      v('final abierto', 'noun', 'open ending // das offene Ende // açık son // otvoren kraj', { id: 'final-abierto', g: 'm', pl: 'finales abiertos' }),
+      n('poso', 'm', 'posos', 'lingering feeling|aftertaste|sediment // der Nachgeschmack|Bodensatz // tortu|bıraktığı iz // talog|trag'),
+      v('estilo indirecto libre', 'noun', 'free indirect style // die erlebte Rede // serbest dolaylı anlatım // slobodni neupravni govor', { id: 'estilo-indirecto-libre', g: 'm', pl: '-' }),
+    ],
+    s: [
+      s('Nuestro club de lectura se reúne el primer jueves de cada mes.', 'Our reading club meets on the first Thursday of each month. // Unser Lesekreis trifft sich jeden ersten Donnerstag im Monat. // Okuma kulübümüz her ayın ilk perşembesi toplanıyor. // Naš čitalački klub sastaje se prvog četvrtka u mjesecu.', 'club de lectura'),
+      s('No me gustan los finales abiertos: quiero saber qué pasa.', 'I don’t like open endings: I want to know what happens. // Ich mag keine offenen Enden: Ich will wissen, was passiert. // Açık sonları sevmem: ne olduğunu bilmek isterim. // Ne volim otvorene krajeve: želim znati šta se desi.', 'finales abiertos'),
+      s('La película me dejó un poso de tristeza.', 'The film left me with a lingering sadness. // Der Film hinterließ bei mir eine Spur von Traurigkeit. // Film içimde bir hüzün bıraktı. // Film mi je ostavio trag tuge.', 'poso'),
+      s('El estilo indirecto libre nos acerca a los pensamientos del personaje.', 'Free indirect style brings us close to the character’s thoughts. // Die erlebte Rede bringt uns den Gedanken der Figur nahe. // Serbest dolaylı anlatım bizi karakterin düşüncelerine yaklaştırır. // Slobodni neupravni govor približava nas mislima lika.', 'estilo indirecto libre'),
+    ],
+    x: [
+      C('extended_listening', '¿Qué le pareció a Jaime el principio de la novela?', ['Muy lento, aunque luego le enganchó.', 'Emocionante desde la primera página.', 'Aburrido de principio a fin.'], 0, { a: A4 }),
+      C('extended_listening', '¿Qué valora más Nuria?', ['La ambientación y el estilo indirecto libre.', 'El final.', 'Los diálogos humorísticos.'], 0, { a: A4 }),
+      C('extended_listening', '¿Por qué no le convenció el desenlace a Jaime?', ['Porque le pareció precipitado.', 'Porque era demasiado largo.', 'Porque era muy previsible.'], 0, { a: A4 }),
+      C('extended_listening', '¿Qué opina Rafael del final?', ['Le encantó porque es abierto y hace pensar.', 'Le pareció ridículo.', 'No lo leyó.'], 0, { a: A4 }),
+      M('listen_match', [['Jaime', 'el desenlace es precipitado'], ['Nuria', 'la lentitud es intencionada'], ['Rafael', 'libros que crecen al terminarlos']], { a: A4, i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+    ],
+    xa: 'l0 d2',
+  },
+  5: {
+    i: 'Culture: traditions of the novel in Spanish, from the picaresque to magical realism. Words: la picaresca, el pícaro (rogue), el costumbrismo, el realismo, el boom latinoamericano, la novela negra (crime fiction), la novela histórica. // Romantraditionen. // Roman gelenekleri. // Tradicije romana.',
+    r: 'realismo-magico novela novelista obra-maestra',
+    v: [
+      n('picaresca', 'f', '-', 'picaresque (genre) // der Schelmenroman // pikaresk // pikarski roman'),
+      n('pícaro', 'm', 'pícaros', 'rogue|picaro // der Schelm // dolandırıcı kahraman|pikaro // lupež|pikaro', { id: 'picaro', f: { feminine: 'pícara' } }),
+      n('costumbrismo', 'm', '-', 'costumbrismo (depiction of local customs) // der Kostumbrismus // gelenek görenek edebiyatı // kostumbrizam'),
+      n('realismo', 'm', '-', 'realism // der Realismus // gerçekçilik // realizam'),
+      n('boom', 'm', '-', 'boom (Latin American literary boom, 1960s–70s) // der Boom // patlama (Latin Amerika edebiyatı) // bum', { id: 'boom-latinoamericano' }),
+      v('novela negra', 'noun', 'crime fiction // der Kriminalroman // polisiye roman // krimi roman', { id: 'novela-negra', g: 'f', pl: 'novelas negras' }),
+      v('novela histórica', 'noun', 'historical novel // der historische Roman // tarihî roman // historijski roman', { id: 'novela-historica', g: 'f', pl: 'novelas históricas' }),
+    ],
+    s: [
+      s('La picaresca retrata la sociedad desde abajo.', 'The picaresque portrays society from below. // Der Schelmenroman zeigt die Gesellschaft von unten. // Pikaresk toplumu aşağıdan resmeder. // Pikarski roman prikazuje društvo odozdo.', 'picaresca'),
+      s('El pícaro sobrevive gracias a su ingenio.', 'The rogue survives thanks to his wits. // Der Schelm überlebt dank seines Einfallsreichtums. // Pikaro zekâsı sayesinde hayatta kalır. // Pikaro preživljava zahvaljujući domišljatosti.', 'pícaro'),
+      s('El costumbrismo describe las tradiciones de una región.', 'Costumbrismo describes the traditions of a region. // Der Kostumbrismus beschreibt die Traditionen einer Region. // Kostumbrizm bir bölgenin geleneklerini anlatır. // Kostumbrizam opisuje tradicije jednog kraja.', 'costumbrismo'),
+      s('El realismo del siglo XIX quería retratar la sociedad tal como era.', 'Nineteenth-century realism aimed to portray society as it was. // Der Realismus des 19. Jahrhunderts wollte die Gesellschaft so zeigen, wie sie war. // 19. yüzyıl gerçekçiliği toplumu olduğu gibi resmetmek istiyordu. // Realizam 19. vijeka želio je prikazati društvo kakvo jeste.', 'realismo'),
+      s('El boom dio a conocer la novela latinoamericana en todo el mundo.', 'The boom made the Latin American novel known all over the world. // Der Boom machte den lateinamerikanischen Roman weltweit bekannt. // Boom, Latin Amerika romanını tüm dünyaya tanıttı. // Bum je latinoamerički roman učinio poznatim u cijelom svijetu.', 'boom'),
+      s('La novela negra está muy de moda en España.', 'Crime fiction is very popular in Spain. // Kriminalromane sind in Spanien sehr beliebt. // Polisiye roman İspanya’da çok moda. // Krimi romani su vrlo popularni u Španiji.', 'novela negra'),
+      s('Prefiero la novela histórica bien documentada.', 'I prefer well-researched historical novels. // Ich bevorzuge gut recherchierte historische Romane. // İyi araştırılmış tarihî romanları tercih ederim. // Više volim dobro dokumentovane historijske romane.', 'novela histórica'),
+    ],
+    c: 'Some milestones of the novel in Spanish (simplified; dates are approximate where indicated). In the mid-16th century, the anonymous Lazarillo de Tormes started the picaresque tradition: a poor boy, the pícaro, tells his own life as he serves several masters, and through his eyes we see a society full of hypocrisy. In 1605 and 1615 Miguel de Cervantes published the two parts of Don Quijote, often considered the first modern novel, which plays with reality, fiction and the act of reading itself. In the 19th century, realism, with authors such as Benito Pérez Galdós in Spain, portrayed the middle classes of the cities. In the 1960s and 1970s, the so-called boom made Latin American writers such as Gabriel García Márquez (Colombia), Julio Cortázar (Argentina) and Mario Vargas Llosa (Peru) known worldwide; García Márquez’s Cien años de soledad (1967) became the best-known example of what critics call realismo mágico, where extraordinary events are narrated as everyday reality. Today, genres such as crime fiction (novela negra) and historical novels are very popular on both sides of the Atlantic. // Meilensteine: Lazarillo (Mitte 16. Jh.), Don Quijote (1605/1615), Realismus (19. Jh.), Boom (1960er–70er), magischer Realismus. // Kilometre taşları: Lazarillo (16. yy ortası), Don Kişot (1605/1615), gerçekçilik (19. yy), Boom (1960–70’ler), büyülü gerçekçilik. // Prekretnice: Lazarillo (sredina 16. v.), Don Kihot (1605/1615), realizam (19. v.), bum (1960-ih–70-ih), magijski realizam.',
+    x: [
+      O('sentence_ordering', 'Order chronologically. // Ordne chronologisch. // Kronolojik sıralayın. // Poredajte hronološki.', 'Lazarillo de Tormes || Don Quijote || el realismo de Galdós || el boom latinoamericano'),
+      C('mc_comprehension', '¿Qué caracteriza al realismo mágico, según el texto?', ['Narrar hechos extraordinarios como si fueran cotidianos.', 'Contar crímenes reales.', 'Describir solo la vida de los reyes.'], 0),
+      C('mc_comprehension', '¿Quién narra en la picaresca?', ['El propio pícaro, en primera persona.', 'Un narrador omnisciente noble.', 'Un coro de personajes.'], 0),
+    ],
+    xa: 'o0 t3',
+  },
+  6: {
+    i: 'Tenses in narrative: narrative imperfect (Dos días después, moría en el hospital — a preterite event told as imperfect for dramatic effect, typical of literature and journalism), historical present (En 1605 Cervantes publica la primera parte…), and the present of vividness in oral storytelling (Y entonces llega y me dice…). // Erzählzeiten. // Anlatı zamanları. // Narativna vremena.',
+    s: [
+      s('Dos días después, el barco llegaba a puerto.', 'Two days later, the ship reached port. // Zwei Tage später lief das Schiff in den Hafen ein. // İki gün sonra gemi limana ulaşıyordu. // Dva dana kasnije, brod je pristajao u luku.', 'llegaba'),
+      s('En 1605 Cervantes publica la primera parte del Quijote.', 'In 1605 Cervantes publishes the first part of Don Quixote. // 1605 veröffentlicht Cervantes den ersten Teil des Quijote. // 1605’te Cervantes Don Kişot’un ilk bölümünü yayımlar. // Cervantes 1605. objavljuje prvi dio Don Kihota.', 'publica'),
+      s('Y entonces llega mi jefe y me dice que me vaya a casa.', 'And then my boss comes along and tells me to go home. // Und dann kommt mein Chef und sagt mir, ich soll nach Hause gehen. // Sonra patronum geliyor ve eve gitmemi söylüyor. // I onda dođe moj šef i kaže mi da idem kući.', 'llega'),
+    ],
+    g: gn('es-g-tense-nuances-c1', 'Narrative imperfect: a completed event narrated in the imperfect, often with a time expression (Al día siguiente, el presidente dimitía), creating suspense or a “slow motion” effect; common in literature and news. Historical present: past events told in the present (En 1492 Colón llega a América) in biographies, timelines and lectures. Conversational present: vivid storytelling (Voy por la calle y de repente veo…). Mixing them requires consistency. // Erzählendes Imperfekt, historisches Präsens. // Anlatı hikâye geçmişi, tarihî şimdiki zaman. // Narativni imperfekt, historijski prezent.',
+      [['Minutos más tarde, la policía detenía al sospechoso.', 'Minutes later, the police arrested the suspect. // Minuten später nahm die Polizei den Verdächtigen fest. // Dakikalar sonra polis şüpheliyi gözaltına alıyordu. // Nekoliko minuta kasnije, policija je hapsila osumnjičenog.']]),
+    x: [
+      C('mc_comprehension', '«Al día siguiente, la autora recibía el premio.» ¿Qué tipo de imperfecto es?', ['Imperfecto narrativo.', 'Imperfecto de cortesía.', 'Imperfecto habitual.'], 0),
+      K('word_categorization', [['historical present // historisches Präsens // tarihî şimdiki zaman // historijski prezent', ['En 1967 se publica Cien años de soledad.', 'En 1605 aparece el Quijote.']], ['conversational present // Erzählpräsens // konuşma şimdiki zamanı // razgovorni prezent', ['Y entonces va y me dice que no.', 'Estoy en el metro y de repente se para.']]], { i: 'Sort. // Ordne. // Sınıflandırın. // Razvrstajte.' }),
+      I('sentence_transformation', 'Rewrite in the historical present: “En 1982 García Márquez recibió el Premio Nobel.” // Ins historische Präsens. // Tarihî şimdiki zamanla. // U historijskom prezentu.', 'En 1982 García Márquez recibe el Premio Nobel.'),
+    ],
+    xa: 'o0 t1',
+  },
+  7: {
+    i: 'Read a passage in free indirect style: the narrator reports a character’s thoughts without “pensó que” and without quotation marks, mixing the narrator’s third person with the character’s questions, exclamations and words. Words: desasosiego (unease), asomarse (to lean out, to appear), la duda. // Erlebte Rede. // Serbest dolaylı anlatım. // Slobodni neupravni govor.',
+    r: 'estilo-indirecto-libre narrador punto-de-vista',
+    v: [
+      n('desasosiego', 'm', '-', 'unease|restlessness // die Unruhe // huzursuzluk // nemir'),
+      vb('asomarse', 'me asomo,se asoma', 'to lean out|to look out // sich hinauslehnen|hinausschauen // dışarı bakmak|sarkmak // proviriti|nagnuti se'),
+    ],
+    s: [
+      s('Sintió un desasosiego que no sabía explicar.', 'She felt an unease she could not explain. // Sie verspürte eine Unruhe, die sie nicht erklären konnte. // Açıklayamadığı bir huzursuzluk hissetti. // Osjetila je nemir koji nije znala objasniti.', 'desasosiego'),
+      s('Se asomó a la ventana para ver si llegaba el autobús.', 'He looked out of the window to see if the bus was coming. // Er schaute aus dem Fenster, um zu sehen, ob der Bus kam. // Otobüs geliyor mu diye pencereden dışarı baktı. // Provirio je kroz prozor da vidi dolazi li autobus.', 'Se asomó'),
+    ],
+    rd: rd('What if he never came back? // Und wenn er nie zurückkäme? // Ya hiç dönmezse? // A ako se nikad ne vrati?', 'story',
+      '¿Y SI NO VOLVÍA NUNCA?\nFragmento de un relato original escrito para este curso. Personajes ficticios.\n\nMarta se asomó otra vez a la ventana. La calle seguía vacía, mojada, con ese brillo naranja que dejan las farolas en las noches de lluvia. Las once y media. Había dicho que llegaría a las nueve.\n\nNo era la primera vez que se retrasaba, eso era verdad. Su hermano siempre había vivido con dos horas de diferencia respecto al resto del mundo. Pero esta vez no había llamado, y el móvil daba apagado desde las ocho. ¿Se habría quedado sin batería? Seguramente. Era tan despistado. Aunque… ¿y si había tenido un accidente en la carretera de la sierra, con esa curva en la que siempre decía que algún día iban a poner un guardarraíl decente?\n\nSe apartó de la ventana. Basta. Tenía cuarenta años, no quince. Puso agua a calentar, sacó dos tazas, guardó una. Volvió a sacarla. Qué tontería. Si llegaba, tomarían una infusión juntos y se reirían de ella, de su manía de imaginar siempre lo peor. Y si no llegaba… No, no iba a pensar en eso.\n\nEl agua empezó a hervir. En ese momento, abajo, se oyó el motor de un coche viejo, un portazo, unos pasos que subían la escalera de dos en dos. Marta cerró los ojos. Claro que era él. ¿Quién, si no, subía así las escaleras a medianoche?',
+      null,
+      [
+        q('main_idea', '¿Qué narra el fragmento?', ['La espera angustiada de Marta, que teme que a su hermano le haya pasado algo.', 'Un accidente en la sierra.', 'Una discusión entre hermanos.'], 0),
+        q('specific_information', '¿Por qué está preocupada Marta?', ['Porque su hermano no ha llamado y tiene el móvil apagado.', 'Porque ha perdido las llaves.', 'Porque llueve mucho.'], 0),
+        q('mc_comprehension', '¿Qué frase es un ejemplo de estilo indirecto libre?', ['«¿Se habría quedado sin batería? Seguramente. Era tan despistado.»', '«Marta se asomó otra vez a la ventana.»', '«El agua empezó a hervir.»'], 0),
+        q('true_false', 'Al final, el texto confirma explícitamente con un diálogo que es el hermano.', TF, 1),
+        q('contextual_vocabulary', '«Subir la escalera de dos en dos» significa …', ['subir saltando escalones, con prisa', 'subir con otra persona', 'subir muy despacio'], 0),
+      ], [['farola', 'street lamp // Straßenlaterne // sokak lambası // ulična svjetiljka'], ['despistado', 'absent-minded // zerstreut // dalgın // rasijan'], ['guardarraíl', 'crash barrier // Leitplanke // bariyer // zaštitna ograda'], ['portazo', 'slam of a door // Türknallen // kapı çarpması // tresak vrata']]),
+    x: [
+      I('sentence_transformation', 'Rewrite in free indirect style (no “pensó que”): “Pensó: ‘¿Dónde estará? Siempre llega tarde.’” // In erlebter Rede. // Serbest dolaylı anlatımla. // U slobodnom neupravnom govoru.', '¿Dónde estaría? Siempre llegaba tarde.|¿Dónde estaría? Siempre llegaba tarde...'),
+      C('mc_comprehension', '¿Qué tiempos verbales predominan en el estilo indirecto libre de un relato en pasado?', ['Imperfecto, pluscuamperfecto y condicional.', 'Presente y futuro.', 'Imperativo.'], 0),
+    ],
+    xa: 'o0 t1',
+  },
+  8: {
+    i: 'Dialogue: two friends talk about a novel one of them has just finished. Words: dejar un poso, enganchar, flojo (weak), redondo (perfect, well-rounded), sobrar (to be unnecessary), quedarse con (to remember, to keep). // Über ein Buch sprechen. // Bir kitap hakkında konuşmak. // Razgovor o knjizi.',
+    r: 'poso final-abierto engancharse giro-argumental personaje-secundario',
+    v: [
+      aj('flojo', 'floja', 'weak|poor (quality) // schwach // zayıf // slab', { id: 'flojo-calidad' }),
+      aj('redondo', 'redonda', 'perfect|well-rounded // rund|gelungen // kusursuz // savršen|zaokružen', { id: 'redondo-perfecto' }),
+    ],
+    s: [
+      s('La segunda parte es más floja que la primera.', 'The second part is weaker than the first. // Der zweite Teil ist schwächer als der erste. // İkinci bölüm birinciden zayıf. // Drugi dio je slabiji od prvog.', 'floja'),
+      s('Fue una noche redonda: buena cena y mejor conversación.', 'It was a perfect evening: good dinner and even better conversation. // Es war ein perfekter Abend: gutes Essen und noch bessere Unterhaltung. // Kusursuz bir geceydi: güzel yemek, daha güzel sohbet. // Bila je to savršena večer: dobra večera i još bolji razgovor.', 'redonda'),
+    ],
+    d: dl('It left a bitter aftertaste // Es hinterließ einen bitteren Nachgeschmack // Acı bir tat bıraktı // Ostavilo mi je gorak trag', 'Clara and Teo talk in a café about a (fictional) novel. (Fictional characters.) // Clara und Teo sprechen im Café über einen Roman. (Fiktiv.) // Clara ve Teo kafede bir roman hakkında konuşuyor. (Kurgusal.) // Clara i Teo u kafiću razgovaraju o romanu. (Izmišljeno.)', [
+      ['Teo', '¿Terminaste por fin la novela que te presté?', 'Did you finally finish the novel I lent you? // Hast du den Roman, den ich dir geliehen habe, endlich fertig? // Sana ödünç verdiğim romanı sonunda bitirdin mi? // Jesi li konačno završila roman koji sam ti posudio?'],
+      ['Clara', 'Anoche. Me la leí de un tirón las últimas cien páginas. Me dejó un poso amargo, la verdad.', 'Last night. I read the last hundred pages in one go. It left me with a bitter aftertaste, to be honest. // Gestern Abend. Die letzten hundert Seiten habe ich in einem Rutsch gelesen. Ehrlich gesagt hat er mir einen bitteren Nachgeschmack hinterlassen. // Dün gece. Son yüz sayfayı bir solukta okudum. Açıkçası içimde acı bir tat bıraktı. // Sinoć. Zadnjih sto stranica pročitala sam u jednom dahu. Iskreno, ostavio mi je gorak trag.'],
+      ['Teo', '¿Amargo en el buen sentido o en el malo?', 'Bitter in a good way or a bad way? // Bitter im guten oder im schlechten Sinn? // İyi anlamda mı acı, kötü anlamda mı? // Gorak u dobrom ili lošem smislu?'],
+      ['Clara', 'En el bueno. Es de esos finales que no te esperas y que, pensándolo bien, no podían ser de otra manera.', 'In a good way. It’s one of those endings you don’t expect and that, thinking about it, couldn’t have been any other way. // Im guten. Es ist eines dieser Enden, die man nicht erwartet und die, wenn man darüber nachdenkt, nicht anders sein konnten. // İyi anlamda. Beklemediğin ama düşününce başka türlü olamayacak sonlardan biri. // U dobrom. To je jedan od onih krajeva koje ne očekuješ, a koji, kad bolje razmisliš, nisu mogli biti drugačiji.'],
+      ['Teo', 'A mí lo que más me enganchó fue el personaje de la tía. Para ser secundario, tiene una fuerza tremenda.', 'What hooked me most was the aunt. For a secondary character, she has tremendous strength. // Mich hat am meisten die Tante gepackt. Für eine Nebenfigur hat sie eine enorme Kraft. // Beni en çok halanın karakteri sardı. Yan karakter olmasına rağmen müthiş bir gücü var. // Mene je najviše privukao lik tetke. Za sporedni lik, ima ogromnu snagu.'],
+      ['Clara', 'Totalmente. Lo único que me sobró fue la parte de Buenos Aires. Me pareció más floja, como de relleno.', 'Totally. The only thing I found unnecessary was the Buenos Aires part. It seemed weaker to me, like filler. // Absolut. Das Einzige, was mir zu viel war, war der Teil in Buenos Aires. Der kam mir schwächer vor, wie Füllmaterial. // Kesinlikle. Fazla bulduğum tek şey Buenos Aires kısmıydı. Daha zayıf geldi, dolgu gibi. // Potpuno. Jedino mi je višak bio dio u Buenos Airesu. Činio mi se slabijim, kao popuna.'],
+      ['Teo', 'Puede ser. Para mí no es una novela redonda, pero sí de las que se quedan contigo.', 'Maybe. For me it’s not a perfect novel, but it’s one of those that stay with you. // Kann sein. Für mich ist es kein perfekter Roman, aber einer von denen, die einem bleiben. // Olabilir. Bence kusursuz bir roman değil ama insanın aklında kalanlardan. // Moguće. Za mene to nije savršen roman, ali jeste od onih koji ostaju s tobom.'],
+      ['Clara', 'Exacto. Leída la última página, me quedé un rato mirando el techo.', 'Exactly. Once I’d read the last page, I stayed staring at the ceiling for a while. // Genau. Nachdem ich die letzte Seite gelesen hatte, starrte ich eine Weile an die Decke. // Aynen. Son sayfayı okuduktan sonra bir süre tavana baktım. // Tačno. Pročitavši posljednju stranu, neko vrijeme sam gledala u plafon.'],
+    ]),
+    x: [
+      C('dialogue_comprehension', '¿Qué le pareció el final a Clara?', ['Inesperado pero coherente; le dejó un poso amargo en el buen sentido.', 'Previsible y aburrido.', 'Demasiado feliz.'], 0),
+      C('dialogue_comprehension', '¿Qué parte le sobró a Clara?', ['La parte de Buenos Aires.', 'El final.', 'El personaje de la tía.'], 0),
+      C('dialogue_comprehension', '¿Qué construcción absoluta usa Clara al final?', ['«Leída la última página».', '«Me la leí de un tirón».', '«Lo único que me sobró».'], 0),
+    ],
+    xa: 'd0 r1',
+  },
+  9: {
+    i: 'Writing: a micro-story (microrrelato), a very short fictional text (often under 150 words) with a strong ending. Use narrative tenses, at least one absolute construction, and leave something for the reader to infer. // Eine Mikroerzählung. // Bir mikro öykü. // Mikropriča.',
+    r: 'relato final-abierto giro-argumental atmosfera',
+    v: [
+      n('microrrelato', 'm', 'microrrelatos', 'micro-story|flash fiction // die Kürzestgeschichte // mikro öykü // mikropriča'),
+    ],
+    s: [
+      s('Un buen microrrelato cabe en una servilleta.', 'A good micro-story fits on a napkin. // Eine gute Kürzestgeschichte passt auf eine Serviette. // İyi bir mikro öykü bir peçeteye sığar. // Dobra mikropriča stane na salvetu.', 'microrrelato'),
+    ],
+    x: [
+      W('story', 'Write a micro-story (80–120 words) with the title “La llave”. Use the imperfect and preterite correctly, one absolute construction, and an ending with a twist or an open question. // Schreibe eine Kürzestgeschichte. // Bir mikro öykü yazın. // Napišite mikropriču.', 80, 120, 'LA LLAVE\n\nDurante veinte años, Elena guardó la llave en el cajón de la mesilla. Era pequeña, dorada, y no abría nada que ella conociera. La había encontrado el día que su padre se marchó, sobre la almohada, sin nota. A veces la probaba en cerraduras ajenas: maletas de hotel, buzones, puertas de amigos. Nunca encajaba.\n\nVendida la casa familiar, el notario le entregó una caja de madera que nadie había reclamado. Elena la miró un buen rato antes de sacar la llave del bolso. Giró sin esfuerzo.\n\nDentro había otra llave, idéntica, y una nota con la letra de su padre: «Ahora te toca a ti esconderla».', ['narrative tenses // Erzählzeiten // anlatı zamanları // narativna vremena', 'absolute construction // absolute Konstruktion // bağımsız yapı // apsolutna konstrukcija', 'twist or open ending // Wendung oder offenes Ende // sürpriz ya da açık son // preokret ili otvoren kraj'], { rubric: ['grammar', 'coherence', 'vocabulary', 'task'] }),
+      I('grammar_correction', 'Correct the agreement: “Terminado las vacaciones, volvimos a la ciudad.” // Korrigiere. // Düzeltin. // Ispravite.', 'Terminadas las vacaciones, volvimos a la ciudad.'),
+    ],
+    xa: 'o0',
+  },
+  10: {
+    i: 'Review: narrative vocabulary, literary traditions, absolute constructions, narrative tenses and free indirect style. // Wiederholung. // Tekrar. // Ponavljanje.',
+    r: '*',
+    s: [
+      s('Leída la novela, entendí por qué el final era abierto.', 'Having read the novel, I understood why the ending was open. // Nachdem ich den Roman gelesen hatte, verstand ich, warum das Ende offen war. // Romanı okuduktan sonra sonun neden açık olduğunu anladım. // Pročitavši roman, shvatio sam zašto je kraj otvoren.', 'Leída la novela'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      I('sentence_transformation', 'Absolute construction: “Cuando se publicó el libro, la autora se hizo famosa.” → Publicado … // Absolute Konstruktion. // Bağımsız yapı. // Apsolutna konstrukcija.', 'Publicado el libro, la autora se hizo famosa.'),
+      C('vocabulary_in_context', 'La novela empieza por el final y luego, en una larga ___, cuenta cómo se llegó a él.', ['retrospectiva', 'picaresca', 'antagonista'], 0),
+      M('definition_matching', [['pícaro', 'personaje astuto de origen humilde'], ['novela negra', 'novela de crímenes e investigación'], ['desván', 'parte más alta de una casa, bajo el tejado'], ['desasosiego', 'falta de tranquilidad']], { i: MT }),
+    ],
+    xa: 'd0 o0 l0',
+  },
+};

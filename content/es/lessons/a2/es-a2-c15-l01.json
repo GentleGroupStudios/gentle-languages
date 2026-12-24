@@ -1,0 +1,642 @@
+{
+  "id": "es-a2-c15-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Symptoms and illnesses: estar mareado (dizzy), tener náuseas, vomitar, toser, estornudar, la alergia, la herida, la infección, hinchado.",
+    "de": "Symptome und Krankheiten: schwindlig sein, Übelkeit, sich übergeben, husten, niesen, Allergie, Wunde, Infektion, geschwollen.",
+    "tr": "Belirtiler ve hastalıklar: başı dönmek, mide bulantısı, kusmak, öksürmek, hapşırmak, alerji, yara, enfeksiyon, şişmiş.",
+    "bs": "Simptomi i bolesti: vrtoglavica, mučnina, povraćati, kašljati, kihati, alergija, rana, infekcija, otečen."
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-mareado",
+      "t": "mareado",
+      "pos": "adjective",
+      "forms": {
+        "f": "mareada"
+      },
+      "translations": {
+        "en": [
+          "dizzy",
+          "seasick"
+        ],
+        "de": [
+          "schwindlig",
+          "seekrank"
+        ],
+        "tr": [
+          "başı dönen",
+          "midesi bulanan"
+        ],
+        "bs": [
+          "ošamućen",
+          "kome se vrti u glavi"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sintoma",
+      "t": "síntoma",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "los síntomas",
+      "translations": {
+        "en": [
+          "symptom"
+        ],
+        "de": [
+          "das Symptom",
+          "Symptom"
+        ],
+        "tr": [
+          "belirti"
+        ],
+        "bs": [
+          "simptom"
+        ]
+      },
+      "notes": {
+        "en": "Masculine although it ends in -a: el síntoma.",
+        "de": "Maskulin: el síntoma.",
+        "tr": "Eril: el síntoma.",
+        "bs": "Muški rod: el síntoma."
+      }
+    },
+    {
+      "id": "es-v-vomitar",
+      "t": "vomitar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "vomito",
+        "3sg": "vomita"
+      },
+      "translations": {
+        "en": [
+          "to vomit",
+          "to be sick"
+        ],
+        "de": [
+          "sich übergeben"
+        ],
+        "tr": [
+          "kusmak"
+        ],
+        "bs": [
+          "povraćati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-nauseas",
+      "t": "náuseas",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las náuseas",
+      "translations": {
+        "en": [
+          "nausea",
+          "sickness"
+        ],
+        "de": [
+          "die Übelkeit",
+          "Übelkeit"
+        ],
+        "tr": [
+          "mide bulantısı"
+        ],
+        "bs": [
+          "mučnina"
+        ]
+      },
+      "example": {
+        "t": "Tengo náuseas.",
+        "translations": {
+          "en": "I feel sick.",
+          "de": "Mir ist übel.",
+          "tr": "Midem bulanıyor.",
+          "bs": "Muka mi je."
+        }
+      }
+    },
+    {
+      "id": "es-v-alergia",
+      "t": "alergia",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las alergias",
+      "translations": {
+        "en": [
+          "allergy"
+        ],
+        "de": [
+          "die Allergie",
+          "Allergie"
+        ],
+        "tr": [
+          "alerji"
+        ],
+        "bs": [
+          "alergija"
+        ]
+      }
+    },
+    {
+      "id": "es-v-alergico",
+      "t": "alérgico",
+      "pos": "adjective",
+      "forms": {
+        "f": "alérgica"
+      },
+      "translations": {
+        "en": [
+          "allergic"
+        ],
+        "de": [
+          "allergisch"
+        ],
+        "tr": [
+          "alerjik"
+        ],
+        "bs": [
+          "alergičan"
+        ]
+      },
+      "example": {
+        "t": "Soy alérgico a la penicilina.",
+        "translations": {
+          "en": "I’m allergic to penicillin.",
+          "de": "Ich bin allergisch gegen Penicillin.",
+          "tr": "Penisiline alerjim var.",
+          "bs": "Alergičan sam na penicilin."
+        }
+      }
+    },
+    {
+      "id": "es-v-herida",
+      "t": "herida",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las heridas",
+      "translations": {
+        "en": [
+          "wound",
+          "injury"
+        ],
+        "de": [
+          "die Wunde",
+          "Wunde",
+          "die Verletzung",
+          "Verletzung"
+        ],
+        "tr": [
+          "yara"
+        ],
+        "bs": [
+          "rana"
+        ]
+      }
+    },
+    {
+      "id": "es-v-sangre",
+      "t": "sangre",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "blood"
+        ],
+        "de": [
+          "das Blut",
+          "Blut"
+        ],
+        "tr": [
+          "kan"
+        ],
+        "bs": [
+          "krv"
+        ]
+      }
+    },
+    {
+      "id": "es-v-hinchado",
+      "t": "hinchado",
+      "pos": "adjective",
+      "forms": {
+        "f": "hinchada"
+      },
+      "translations": {
+        "en": [
+          "swollen"
+        ],
+        "de": [
+          "geschwollen"
+        ],
+        "tr": [
+          "şişmiş"
+        ],
+        "bs": [
+          "otečen"
+        ]
+      }
+    },
+    {
+      "id": "es-v-estornudar",
+      "t": "estornudar",
+      "pos": "verb",
+      "forms": {
+        "1sg": "estornudo",
+        "3sg": "estornuda"
+      },
+      "translations": {
+        "en": [
+          "to sneeze"
+        ],
+        "de": [
+          "niesen"
+        ],
+        "tr": [
+          "hapşırmak"
+        ],
+        "bs": [
+          "kihati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-toser",
+      "t": "toser",
+      "pos": "verb",
+      "forms": {
+        "1sg": "toso",
+        "3sg": "tose"
+      },
+      "translations": {
+        "en": [
+          "to cough"
+        ],
+        "de": [
+          "husten"
+        ],
+        "tr": [
+          "öksürmek"
+        ],
+        "bs": [
+          "kašljati"
+        ]
+      }
+    },
+    {
+      "id": "es-v-infeccion",
+      "t": "infección",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "las infecciones",
+      "translations": {
+        "en": [
+          "infection"
+        ],
+        "de": [
+          "die Infektion",
+          "Infektion",
+          "die Entzündung",
+          "Entzündung"
+        ],
+        "tr": [
+          "enfeksiyon"
+        ],
+        "bs": [
+          "infekcija"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-enfermo",
+    "es-v-fiebre",
+    "es-v-tos",
+    "es-v-gripe",
+    "es-v-resfriado",
+    "es-v-dolor"
+  ],
+  "sentences": [
+    {
+      "t": "Me he levantado muy mareada.",
+      "translations": {
+        "en": [
+          "I got up feeling very dizzy."
+        ],
+        "de": [
+          "Mir war beim Aufstehen sehr schwindlig."
+        ],
+        "tr": [
+          "Başım çok dönerek kalktım."
+        ],
+        "bs": [
+          "Ustala sam s jakom vrtoglavicom."
+        ]
+      },
+      "focus": "mareada"
+    },
+    {
+      "t": "¿Qué síntomas tiene?",
+      "translations": {
+        "en": [
+          "What symptoms do you have?"
+        ],
+        "de": [
+          "Welche Symptome haben Sie?"
+        ],
+        "tr": [
+          "Hangi belirtileriniz var?"
+        ],
+        "bs": [
+          "Koje simptome imate?"
+        ]
+      },
+      "focus": "síntomas",
+      "register": "formal"
+    },
+    {
+      "t": "El niño ha vomitado dos veces esta noche.",
+      "translations": {
+        "en": [
+          "The child was sick twice last night."
+        ],
+        "de": [
+          "Das Kind hat sich heute Nacht zweimal übergeben."
+        ],
+        "tr": [
+          "Çocuk bu gece iki kez kustu."
+        ],
+        "bs": [
+          "Dijete je noćas dvaput povraćalo."
+        ]
+      },
+      "focus": "vomitado"
+    },
+    {
+      "t": "En primavera tengo alergia al polen.",
+      "translations": {
+        "en": [
+          "In spring I have a pollen allergy.",
+          "In spring I've a pollen allergy."
+        ],
+        "de": [
+          "Im Frühling habe ich eine Pollenallergie."
+        ],
+        "tr": [
+          "İlkbaharda polen alerjim oluyor."
+        ],
+        "bs": [
+          "U proljeće imam alergiju na polen."
+        ]
+      },
+      "focus": "alergia"
+    },
+    {
+      "t": "Lávate bien la herida con agua y jabón.",
+      "translations": {
+        "en": [
+          "Wash the wound well with soap and water."
+        ],
+        "de": [
+          "Wasch die Wunde gut mit Wasser und Seife."
+        ],
+        "tr": [
+          "Yarayı su ve sabunla iyice yıka."
+        ],
+        "bs": [
+          "Dobro operi ranu vodom i sapunom."
+        ]
+      },
+      "focus": "herida",
+      "register": "informal"
+    },
+    {
+      "t": "Tengo la rodilla hinchada desde el partido.",
+      "translations": {
+        "en": [
+          "My knee has been swollen since the match."
+        ],
+        "de": [
+          "Mein Knie ist seit dem Spiel geschwollen."
+        ],
+        "tr": [
+          "Maçtan beri dizim şiş."
+        ],
+        "bs": [
+          "Koljeno mi je otečeno od utakmice."
+        ]
+      },
+      "focus": "hinchada"
+    },
+    {
+      "t": "No paro de toser y de estornudar.",
+      "translations": {
+        "en": [
+          "I can’t stop coughing and sneezing.",
+          "I can't stop coughing and sneezing."
+        ],
+        "de": [
+          "Ich muss ständig husten und niesen."
+        ],
+        "tr": [
+          "Öksürmeyi ve hapşırmayı durduramıyorum."
+        ],
+        "bs": [
+          "Ne prestajem kašljati i kihati."
+        ]
+      },
+      "focus": "toser"
+    },
+    {
+      "t": "Tiene una infección de oído.",
+      "translations": {
+        "en": [
+          "He has an ear infection."
+        ],
+        "de": [
+          "Er hat eine Ohrenentzündung."
+        ],
+        "tr": [
+          "Kulak enfeksiyonu var."
+        ],
+        "bs": [
+          "Ima infekciju uha."
+        ]
+      },
+      "focus": "infección"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ síntoma",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član."
+      },
+      "explanation": {
+        "en": "síntoma (symptom) is masculine.",
+        "de": "síntoma (das Symptom) ist maskulin.",
+        "tr": "síntoma (belirti) eril bir isimdir.",
+        "bs": "síntoma (simptom) je muškog roda."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "cold / flu",
+            "de": "Erkältung / Grippe",
+            "tr": "soğuk algınlığı / grip",
+            "bs": "prehlada / gripa"
+          },
+          "items": [
+            "toser",
+            "estornudar",
+            "fiebre"
+          ]
+        },
+        {
+          "label": {
+            "en": "stomach",
+            "de": "Magen",
+            "tr": "mide",
+            "bs": "stomak"
+          },
+          "items": [
+            "vomitar",
+            "náuseas",
+            "mareado"
+          ]
+        },
+        {
+          "label": {
+            "en": "accident",
+            "de": "Unfall",
+            "tr": "kaza",
+            "bs": "nezgoda"
+          },
+          "items": [
+            "herida",
+            "sangre",
+            "hinchado"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": "🤧 → ?",
+      "options": [
+        "estornudar",
+        "vomitar",
+        "sangre"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "No puede comer marisco: es ___ al marisco.",
+      "options": [
+        "alérgico",
+        "mareado",
+        "hinchado"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "síntoma",
+          "right": "señal de una enfermedad"
+        },
+        {
+          "left": "herida",
+          "right": "corte en la piel"
+        },
+        {
+          "left": "alergia",
+          "right": "reacción del cuerpo a algo, por ejemplo al polen"
+        },
+        {
+          "left": "náuseas",
+          "right": "ganas de vomitar"
+        }
+      ],
+      "instruction": {
+        "en": "Match the word and the definition.",
+        "de": "Ordne Wort und Definition zu.",
+        "tr": "Kelimeyi tanımla eşleştirin.",
+        "bs": "Povežite riječ i definiciju."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I got up feeling very dizzy.”",
+        "de": "Ordne: „Mir war beim Aufstehen sehr schwindlig.“",
+        "tr": "Sıralayın: “Başım çok dönerek kalktım.”",
+        "bs": "Poredajte: „Ustala sam s jakom vrtoglavicom.“"
+      },
+      "items": [
+        "Me",
+        "he",
+        "levantado",
+        "muy",
+        "mareada."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into Spanish: “In spring I have a pollen allergy.”",
+        "de": "Übersetze ins Spanische: „Im Frühling habe ich eine Pollenallergie.“",
+        "tr": "İspanyolcaya çevirin: “İlkbaharda polen alerjim oluyor.”",
+        "bs": "Prevedite na španski: „U proljeće imam alergiju na polen.“"
+      },
+      "answers": [
+        "En primavera tengo alergia al polen."
+      ]
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?"
+      },
+      "answers": [
+        "Tengo la rodilla hinchada desde el partido."
+      ],
+      "audioText": "Tengo la rodilla hinchada desde el partido."
+    }
+  ]
+}

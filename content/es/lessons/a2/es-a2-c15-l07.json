@@ -1,0 +1,283 @@
+{
+  "id": "es-a2-c15-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describe how you feel: Me encuentro mal (I feel unwell), estoy débil, tienes mala cara (you look unwell), me duele …, desde hace …",
+    "de": "Beschreib, wie es dir geht: Ich fühle mich schlecht, ich bin schwach, du siehst schlecht aus …",
+    "tr": "Nasıl hissettiğinizi anlatın: kendimi kötü hissediyorum, halsizim, kötü görünüyorsun …",
+    "bs": "Opišite kako se osjećate: loše mi je, slab sam, loše izgledaš …"
+  },
+  "vocabulary": [
+    {
+      "id": "es-v-encontrarse-mal",
+      "t": "encontrarse mal",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to feel unwell"
+        ],
+        "de": [
+          "sich schlecht fühlen"
+        ],
+        "tr": [
+          "kendini kötü hissetmek"
+        ],
+        "bs": [
+          "osjećati se loše"
+        ]
+      },
+      "example": {
+        "t": "Me encuentro mal.",
+        "translations": {
+          "en": "I feel unwell.",
+          "de": "Mir geht es schlecht.",
+          "tr": "Kendimi kötü hissediyorum.",
+          "bs": "Loše mi je."
+        }
+      }
+    },
+    {
+      "id": "es-v-debil",
+      "t": "débil",
+      "pos": "adjective",
+      "forms": {},
+      "translations": {
+        "en": [
+          "weak"
+        ],
+        "de": [
+          "schwach"
+        ],
+        "tr": [
+          "halsiz",
+          "zayıf"
+        ],
+        "bs": [
+          "slab"
+        ]
+      }
+    },
+    {
+      "id": "es-v-mala-cara",
+      "t": "tener mala cara",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to look unwell"
+        ],
+        "de": [
+          "schlecht aussehen"
+        ],
+        "tr": [
+          "kötü görünmek",
+          "yüzü solgun olmak"
+        ],
+        "bs": [
+          "loše izgledati"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "es-v-doler",
+    "es-v-sentirse",
+    "es-v-agotado",
+    "es-v-que-te-mejores",
+    "es-v-sintoma"
+  ],
+  "sentences": [
+    {
+      "t": "Me encuentro mal desde esta mañana.",
+      "translations": {
+        "en": [
+          "I’ve been feeling unwell since this morning.",
+          "I've been feeling unwell since this morning."
+        ],
+        "de": [
+          "Mir geht es seit heute Morgen schlecht."
+        ],
+        "tr": [
+          "Bu sabahtan beri kendimi kötü hissediyorum."
+        ],
+        "bs": [
+          "Loše mi je od jutros."
+        ]
+      },
+      "focus": "encuentro mal"
+    },
+    {
+      "t": "Después de la gripe todavía estoy un poco débil.",
+      "translations": {
+        "en": [
+          "After the flu I’m still a bit weak.",
+          "After the flu I'm still a bit weak."
+        ],
+        "de": [
+          "Nach der Grippe bin ich noch etwas schwach."
+        ],
+        "tr": [
+          "Gripten sonra hâlâ biraz halsizim."
+        ],
+        "bs": [
+          "Nakon gripe još sam malo slab."
+        ]
+      },
+      "focus": "débil"
+    },
+    {
+      "t": "Tienes mala cara. ¿Estás bien?",
+      "translations": {
+        "en": [
+          "You look unwell. Are you OK?"
+        ],
+        "de": [
+          "Du siehst schlecht aus. Geht es dir gut?"
+        ],
+        "tr": [
+          "Kötü görünüyorsun. İyi misin?"
+        ],
+        "bs": [
+          "Loše izgledaš. Jesi li dobro?"
+        ]
+      },
+      "focus": "mala cara",
+      "register": "informal"
+    },
+    {
+      "t": "Me duele la espalda cuando me agacho.",
+      "translations": {
+        "en": [
+          "My back hurts when I bend down."
+        ],
+        "de": [
+          "Mir tut der Rücken weh, wenn ich mich bücke."
+        ],
+        "tr": [
+          "Eğildiğimde sırtım ağrıyor."
+        ],
+        "bs": [
+          "Boli me leđa kad se sagnem."
+        ]
+      },
+      "focus": "Me duele"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "en": "🤒🛌🌡️ — Describe how this person feels and give him two pieces of advice (one affirmative, one negative).",
+        "de": "Beschreibe, wie es dieser Person geht, und gib zwei Ratschläge.",
+        "tr": "Bu kişinin nasıl hissettiğini anlatın ve iki tavsiye verin.",
+        "bs": "Opišite kako se ova osoba osjeća i dajte dva savjeta."
+      },
+      "modelAnswer": "Este chico se encuentra mal. Tiene fiebre y está en la cama. Tiene mala cara y está muy débil. Bebe mucha agua y no vayas a trabajar mañana."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "A friend phones you. You are ill. Explain your symptoms and since when.",
+        "de": "Ein Freund ruft an. Du bist krank. Erkläre deine Symptome und seit wann.",
+        "tr": "Bir arkadaşınız arıyor. Hastasınız. Belirtilerinizi ve ne zamandan beri olduğunu anlatın.",
+        "bs": "Prijatelj vas zove. Bolesni ste. Objasnite simptome i od kada."
+      },
+      "turns": [
+        {
+          "speaker": "Amiga",
+          "t": "¡Hola! ¿Vienes al cine esta tarde?",
+          "translations": {
+            "en": "Hi! Are you coming to the cinema this afternoon?",
+            "de": "Hallo! Kommst du heute Nachmittag mit ins Kino?",
+            "tr": "Merhaba! Bu öğleden sonra sinemaya geliyor musun?",
+            "bs": "Zdravo! Dolaziš li u kino popodne?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Lo siento, no puedo. Me encuentro fatal.",
+          "learner": true
+        },
+        {
+          "speaker": "Amiga",
+          "t": "¡Vaya! ¿Qué te pasa?",
+          "translations": {
+            "en": "Oh no! What’s wrong?",
+            "de": "Oh je! Was hast du?",
+            "tr": "Eyvah! Neyin var?",
+            "bs": "Joj! Šta ti je?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Tengo fiebre y me duele mucho la garganta desde ayer.",
+          "learner": true
+        },
+        {
+          "speaker": "Amiga",
+          "t": "¿Has ido al médico?",
+          "translations": {
+            "en": "Have you been to the doctor?",
+            "de": "Warst du beim Arzt?",
+            "tr": "Doktora gittin mi?",
+            "bs": "Jesi li bio kod doktora?"
+          }
+        },
+        {
+          "speaker": "Tú",
+          "t": "Sí, esta mañana. Me ha dicho que haga reposo y que beba mucha agua.",
+          "learner": true
+        },
+        {
+          "speaker": "Amiga",
+          "t": "Pues cuídate. ¡Que te mejores!",
+          "translations": {
+            "en": "Well, look after yourself. Get well soon!",
+            "de": "Dann pass auf dich auf. Gute Besserung!",
+            "tr": "O zaman kendine iyi bak. Geçmiş olsun!",
+            "bs": "Onda se čuvaj. Brzo ozdravi!"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "¿Qué haces normalmente cuando tienes un resfriado? ¿Qué no haces nunca?",
+      "modelAnswer": "Cuando tengo un resfriado, bebo mucho té con miel y me acuesto pronto. No voy al gimnasio y no tomo antibióticos sin receta."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite."
+      },
+      "text": "Tienes mala cara. ¿Estás bien?"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete."
+      },
+      "answers": [
+        "Me encuentro mal desde esta mañana."
+      ],
+      "audioText": "Me encuentro mal desde esta mañana."
+    }
+  ]
+}

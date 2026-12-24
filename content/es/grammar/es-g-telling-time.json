@@ -1,0 +1,107 @@
+{
+  "id": "es-g-telling-time",
+  "targetLanguage": "es",
+  "level": "A1",
+  "category": "time",
+  "title": {
+    "en": "Telling the time",
+    "de": "Die Uhrzeit",
+    "tr": "Saati söylemek",
+    "bs": "Kazivanje vremena"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "¿Qué hora es? — Es la una (1:00). Son las dos / las tres … (plural from 2). Minutes after the hour: y (las cuatro y diez); quarter past: y cuarto; half past: y media. From :31 on, Spain usually uses menos: las cinco menos veinte (4:40), menos cuarto (4:45). ¿A qué hora …? — A las ocho. Parts of the day: de la mañana, de la tarde, de la noche; en punto = o’clock exactly. Timetables use the 24-hour clock: las 18:30 (dieciocho treinta). Note for German speakers: las dos y media = 2:30 (halb drei).",
+    "de": "¿Qué hora es? — Es la una. Son las dos … (Plural ab 2). Nach der Stunde: y; Viertel nach: y cuarto; halb: y media (las dos y media = halb drei!). Ab :31 in Spanien meist menos: las cinco menos veinte (4:40), menos cuarto (4:45). ¿A qué hora …? — A las ocho. Tageszeiten: de la mañana/tarde/noche; en punto = genau. Fahrpläne im 24-Stunden-Format.",
+    "tr": "¿Qué hora es? — Es la una (1:00). Son las dos … (2’den itibaren çoğul). Saatten sonra: y; çeyrek geçe: y cuarto; buçuk: y media. :31’den sonra İspanya’da genellikle menos: las cinco menos veinte (4:40), menos cuarto (4:45). ¿A qué hora …? — A las ocho. Günün bölümleri: de la mañana/tarde/noche; en punto = tam. Tarifelerde 24 saat.",
+    "bs": "¿Qué hora es? — Es la una (1:00). Son las dos … (množina od 2). Poslije punog sata: y; i petnaest: y cuarto; i trideset: y media (las dos y media = pola tri). Od :31 u Španiji obično menos: las cinco menos veinte (4:40), menos cuarto (4:45). ¿A qué hora …? — A las ocho. Dijelovi dana: de la mañana/tarde/noche; en punto = tačno. Redovi vožnje: 24 sata."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Two questions",
+        "de": "Zwei Fragen",
+        "tr": "İki soru",
+        "bs": "Dva pitanja"
+      },
+      "body": {
+        "en": "¿Qué hora es? (What time is it?) → Son las tres. ¿A qué hora …? (At what time …?) → A las tres.",
+        "de": "¿Qué hora es? → Son las tres. ¿A qué hora …? → A las tres.",
+        "tr": "¿Qué hora es? (saat kaç?) → Son las tres. ¿A qué hora …? (saat kaçta?) → A las tres.",
+        "bs": "¿Qué hora es? (koliko je sati?) → Son las tres. ¿A qué hora …? (u koliko sati?) → A las tres."
+      },
+      "examples": [
+        {
+          "t": "¿A qué hora cenáis? — A las nueve y media.",
+          "translations": {
+            "en": "What time do you have dinner? — At half past nine.",
+            "de": "Um wie viel Uhr esst ihr zu Abend? — Um halb zehn.",
+            "tr": "Saat kaçta akşam yemeği yiyorsunuz? — Dokuz buçukta.",
+            "bs": "U koliko sati večerate? — U devet i trideset."
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Son la una.",
+      "right": "Es la una.",
+      "explanation": {
+        "en": "One o’clock is singular.",
+        "de": "Ein Uhr: Singular.",
+        "tr": "Saat bir tekildir.",
+        "bs": "Jedan sat je jednina."
+      }
+    },
+    {
+      "wrong": "Es las tres.",
+      "right": "Son las tres.",
+      "explanation": {
+        "en": "From two on: son las …",
+        "de": "Ab zwei: son las …",
+        "tr": "İkiden itibaren: son las …",
+        "bs": "Od dva: son las …"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "las seis y cuarto",
+          "right": "6:15"
+        },
+        {
+          "left": "las seis y media",
+          "right": "6:30"
+        },
+        {
+          "left": "las siete menos cuarto",
+          "right": "6:45"
+        },
+        {
+          "left": "las siete menos diez",
+          "right": "6:50"
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "¿A qué hora abre el banco?",
+      "options": [
+        "A las ocho y media.",
+        "Son las ocho y media.",
+        "Es la ocho."
+      ],
+      "correct": 0
+    }
+  ],
+  "related": [
+    "es-g-dates",
+    "es-g-numbers"
+  ]
+}
