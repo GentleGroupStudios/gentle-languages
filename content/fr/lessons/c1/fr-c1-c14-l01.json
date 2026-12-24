@@ -1,0 +1,686 @@
+{
+  "id": "fr-c1-c14-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Food and its debates: l’aliment ultratransformé, l’additif, le maraîcher, la maraîchère, l’exploitation agricole, l’élevage, le rendement, la traçabilité, le terroir, la grande distribution, l’intermédiaire, de saison, bio, nutritionnel. Reused: le circuit court, le producteur, le gaspillage, l’empreinte carbone.",
+    "de": "Ernährung und ihre Debatten: l’aliment ultratransformé, l’additif, le maraîcher, l’exploitation agricole, l’élevage, le rendement, la traçabilité, le terroir, la grande distribution, l’intermédiaire, de saison, bio, nutritionnel.",
+    "tr": "Beslenme ve tartışmaları: l’aliment ultratransformé, l’additif, le maraîcher, l’exploitation agricole, l’élevage, le rendement, la traçabilité, le terroir, la grande distribution, l’intermédiaire, de saison, bio, nutritionnel.",
+    "bs": "Ishrana i rasprave o njoj: l’aliment ultratransformé, l’additif, le maraîcher, l’exploitation agricole, l’élevage, le rendement, la traçabilité, le terroir, la grande distribution, l’intermédiaire, de saison, bio, nutritionnel.",
+    "es": "La alimentación y sus debates: l’aliment ultratransformé, l’additif, le maraîcher, l’exploitation agricole, l’élevage, le rendement, la traçabilité, le terroir, la grande distribution, l’intermédiaire, de saison, bio, nutritionnel."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-ultratransforme",
+      "t": "ultratransformé",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "ultra-processed"
+        ],
+        "de": [
+          "hochverarbeitet"
+        ],
+        "tr": [
+          "ultra işlenmiş"
+        ],
+        "bs": [
+          "ultraprerađen"
+        ],
+        "es": [
+          "ultraprocesado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-additif",
+      "t": "additif",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les additifs",
+      "translations": {
+        "en": [
+          "additive"
+        ],
+        "de": [
+          "der Zusatzstoff",
+          "Zusatzstoff"
+        ],
+        "tr": [
+          "katkı maddesi"
+        ],
+        "bs": [
+          "aditiv"
+        ],
+        "es": [
+          "el aditivo",
+          "aditivo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-maraicher",
+      "t": "maraîcher",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les maraîchers",
+      "translations": {
+        "en": [
+          "market gardener"
+        ],
+        "de": [
+          "der Gemüsebauer",
+          "Gemüsebauer"
+        ],
+        "tr": [
+          "bostancı",
+          "sebze üreticisi"
+        ],
+        "bs": [
+          "povrtlar"
+        ],
+        "es": [
+          "el horticultor",
+          "horticultor",
+          "el hortelano",
+          "hortelano"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-exploitation-agricole",
+      "t": "exploitation agricole",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les exploitations agricoles",
+      "translations": {
+        "en": [
+          "farm"
+        ],
+        "de": [
+          "der landwirtschaftliche Betrieb",
+          "landwirtschaftliche Betrieb"
+        ],
+        "tr": [
+          "tarım işletmesi",
+          "çiftlik"
+        ],
+        "bs": [
+          "poljoprivredno gazdinstvo"
+        ],
+        "es": [
+          "la explotación agrícola",
+          "explotación agrícola"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-elevage",
+      "t": "élevage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les élevages",
+      "translations": {
+        "en": [
+          "livestock farming",
+          "breeding"
+        ],
+        "de": [
+          "die Viehzucht",
+          "Viehzucht"
+        ],
+        "tr": [
+          "hayvancılık"
+        ],
+        "bs": [
+          "stočarstvo",
+          "uzgoj"
+        ],
+        "es": [
+          "la ganadería",
+          "ganadería",
+          "la cría",
+          "cría"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rendement",
+      "t": "rendement",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les rendements",
+      "translations": {
+        "en": [
+          "yield",
+          "output"
+        ],
+        "de": [
+          "der Ertrag",
+          "Ertrag"
+        ],
+        "tr": [
+          "verim"
+        ],
+        "bs": [
+          "prinos"
+        ],
+        "es": [
+          "el rendimiento",
+          "rendimiento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tracabilite",
+      "t": "traçabilité",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les traçabilités",
+      "translations": {
+        "en": [
+          "traceability"
+        ],
+        "de": [
+          "die Rückverfolgbarkeit",
+          "Rückverfolgbarkeit"
+        ],
+        "tr": [
+          "izlenebilirlik"
+        ],
+        "bs": [
+          "sljedivost"
+        ],
+        "es": [
+          "la trazabilidad",
+          "trazabilidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-terroir",
+      "t": "terroir",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les terroirs",
+      "translations": {
+        "en": [
+          "local area and its produce",
+          "terroir"
+        ],
+        "de": [
+          "das Terroir",
+          "Terroir",
+          "die regionale Herkunft",
+          "regionale Herkunft"
+        ],
+        "tr": [
+          "yöre",
+          "toprak ve iklim özelliği"
+        ],
+        "bs": [
+          "kraj i njegovi proizvodi",
+          "terroir"
+        ],
+        "es": [
+          "el terruño",
+          "terruño"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-grande-distribution",
+      "t": "grande distribution",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "large-scale retail",
+          "supermarket chains"
+        ],
+        "de": [
+          "der Einzelhandel der großen Ketten",
+          "Einzelhandel der großen Ketten"
+        ],
+        "tr": [
+          "büyük perakende zincirleri"
+        ],
+        "bs": [
+          "veliki trgovinski lanci"
+        ],
+        "es": [
+          "la gran distribución",
+          "gran distribución"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-intermediaire",
+      "t": "intermédiaire",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les intermédiaires",
+      "translations": {
+        "en": [
+          "middleman",
+          "intermediary"
+        ],
+        "de": [
+          "der Zwischenhändler",
+          "Zwischenhändler"
+        ],
+        "tr": [
+          "aracı"
+        ],
+        "bs": [
+          "posrednik"
+        ],
+        "es": [
+          "el intermediario",
+          "intermediario"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-de-saison",
+      "t": "de saison",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "in season",
+          "seasonal"
+        ],
+        "de": [
+          "saisonal"
+        ],
+        "tr": [
+          "mevsiminde"
+        ],
+        "bs": [
+          "sezonski"
+        ],
+        "es": [
+          "de temporada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bio",
+      "t": "bio",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "organic"
+        ],
+        "de": [
+          "bio",
+          "Bio-"
+        ],
+        "tr": [
+          "organik"
+        ],
+        "bs": [
+          "organski",
+          "bio"
+        ],
+        "es": [
+          "ecológico",
+          "bio"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nutritionnel",
+      "t": "nutritionnel",
+      "pos": "adjective",
+      "forms": {
+        "f": "nutritionnelle"
+      },
+      "translations": {
+        "en": [
+          "nutritional"
+        ],
+        "de": [
+          "ernährungsbezogen",
+          "Nährwert-"
+        ],
+        "tr": [
+          "beslenmeyle ilgili"
+        ],
+        "bs": [
+          "nutritivni"
+        ],
+        "es": [
+          "nutricional"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-alimentation",
+    "fr-v-circuit-court",
+    "fr-v-producteur",
+    "fr-v-gaspillage",
+    "fr-v-empreinte-carbone",
+    "fr-v-label"
+  ],
+  "sentences": [
+    {
+      "t": "Les aliments ultratransformés contiennent souvent de nombreux additifs.",
+      "translations": {
+        "en": [
+          "Ultra-processed foods often contain many additives."
+        ],
+        "de": [
+          "Hochverarbeitete Lebensmittel enthalten oft viele Zusatzstoffe."
+        ],
+        "tr": [
+          "Ultra işlenmiş gıdalar çoğu zaman pek çok katkı maddesi içerir."
+        ],
+        "bs": [
+          "Ultraprerađena hrana često sadrži mnogo aditiva."
+        ],
+        "es": [
+          "Los alimentos ultraprocesados suelen contener muchos aditivos."
+        ]
+      },
+      "focus": "ultratransformés"
+    },
+    {
+      "t": "Le maraîcher vend ses légumes au marché deux fois par semaine.",
+      "translations": {
+        "en": [
+          "The market gardener sells his vegetables at the market twice a week."
+        ],
+        "de": [
+          "Der Gemüsebauer verkauft sein Gemüse zweimal pro Woche auf dem Markt."
+        ],
+        "tr": [
+          "Bostancı sebzelerini haftada iki kez pazarda satıyor."
+        ],
+        "bs": [
+          "Povrtlar prodaje povrće na pijaci dvaput sedmično."
+        ],
+        "es": [
+          "El horticultor vende sus verduras en el mercado dos veces por semana."
+        ]
+      },
+      "focus": "maraîcher"
+    },
+    {
+      "t": "Le nombre d’exploitations agricoles a fortement diminué en un demi-siècle.",
+      "translations": {
+        "en": [
+          "The number of farms has fallen sharply in half a century."
+        ],
+        "de": [
+          "Die Zahl der landwirtschaftlichen Betriebe ist in einem halben Jahrhundert stark gesunken."
+        ],
+        "tr": [
+          "Tarım işletmelerinin sayısı yarım yüzyılda büyük ölçüde azaldı."
+        ],
+        "bs": [
+          "Broj poljoprivrednih gazdinstava znatno je opao za pola stoljeća."
+        ],
+        "es": [
+          "El número de explotaciones agrícolas ha disminuido mucho en medio siglo."
+        ]
+      },
+      "focus": "exploitations agricoles"
+    },
+    {
+      "t": "Cette année, la sécheresse a fait chuter les rendements.",
+      "translations": {
+        "en": [
+          "This year, the drought caused yields to fall."
+        ],
+        "de": [
+          "Dieses Jahr ließ die Dürre die Erträge sinken."
+        ],
+        "tr": [
+          "Bu yıl kuraklık verimleri düşürdü."
+        ],
+        "bs": [
+          "Ove godine je suša oborila prinose."
+        ],
+        "es": [
+          "Este año, la sequía hizo caer los rendimientos."
+        ]
+      },
+      "focus": "rendements"
+    },
+    {
+      "t": "La traçabilité permet de savoir d’où vient chaque produit.",
+      "translations": {
+        "en": [
+          "Traceability makes it possible to know where each product comes from."
+        ],
+        "de": [
+          "Rückverfolgbarkeit ermöglicht es zu wissen, woher jedes Produkt kommt."
+        ],
+        "tr": [
+          "İzlenebilirlik her ürünün nereden geldiğini bilmeyi sağlar."
+        ],
+        "bs": [
+          "Sljedivost omogućava da se zna odakle dolazi svaki proizvod."
+        ],
+        "es": [
+          "La trazabilidad permite saber de dónde viene cada producto."
+        ]
+      },
+      "focus": "traçabilité"
+    },
+    {
+      "t": "Ce fromage est un produit typique du terroir jurassien.",
+      "translations": {
+        "en": [
+          "This cheese is a typical product of the Jura area."
+        ],
+        "de": [
+          "Dieser Käse ist ein typisches Produkt aus dem Jura."
+        ],
+        "tr": [
+          "Bu peynir Jura yöresinin tipik bir ürünüdür."
+        ],
+        "bs": [
+          "Ovaj sir je tipičan proizvod iz kraja Jura."
+        ],
+        "es": [
+          "Este queso es un producto típico del terruño del Jura."
+        ]
+      },
+      "focus": "terroir"
+    },
+    {
+      "t": "Les producteurs se plaignent des prix imposés par la grande distribution.",
+      "translations": {
+        "en": [
+          "Producers complain about the prices imposed by the supermarket chains."
+        ],
+        "de": [
+          "Die Erzeuger beklagen sich über die von den großen Ketten diktierten Preise."
+        ],
+        "tr": [
+          "Üreticiler büyük zincirlerin dayattığı fiyatlardan şikâyet ediyor."
+        ],
+        "bs": [
+          "Proizvođači se žale na cijene koje nameću veliki trgovinski lanci."
+        ],
+        "es": [
+          "Los productores se quejan de los precios impuestos por la gran distribución."
+        ]
+      },
+      "focus": "grande distribution"
+    },
+    {
+      "t": "En hiver, je préfère acheter des fruits de saison, comme les pommes.",
+      "translations": {
+        "en": [
+          "In winter, I prefer to buy seasonal fruit, like apples."
+        ],
+        "de": [
+          "Im Winter kaufe ich lieber Obst der Saison, zum Beispiel Äpfel."
+        ],
+        "tr": [
+          "Kışın elma gibi mevsim meyveleri almayı tercih ederim."
+        ],
+        "bs": [
+          "Zimi radije kupujem sezonsko voće, poput jabuka."
+        ],
+        "es": [
+          "En invierno prefiero comprar fruta de temporada, como manzanas."
+        ]
+      },
+      "focus": "de saison"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "la traçabilité",
+          "right": "la possibilité de suivre un produit de sa production à sa vente"
+        },
+        {
+          "left": "l’intermédiaire",
+          "right": "celui qui se place entre le producteur et le consommateur"
+        },
+        {
+          "left": "le rendement",
+          "right": "la quantité produite sur une surface donnée"
+        },
+        {
+          "left": "le terroir",
+          "right": "une région considérée pour ses productions agricoles"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "production",
+            "de": "Produktion",
+            "tr": "üretim",
+            "bs": "proizvodnja",
+            "es": "producción"
+          },
+          "items": [
+            "l’exploitation agricole",
+            "l’élevage",
+            "le rendement"
+          ]
+        },
+        {
+          "label": {
+            "en": "vente et consommation",
+            "de": "Verkauf und Konsum",
+            "tr": "satış ve tüketim",
+            "bs": "prodaja i potrošnja",
+            "es": "venta y consumo"
+          },
+          "items": [
+            "la grande distribution",
+            "l’intermédiaire",
+            "l’étiquette"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Une tomate en décembre n’est pas un produit ___.",
+      "options": [
+        "de saison",
+        "de terroir",
+        "nutritionnel"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Ultra-processed foods often contain many additives.”",
+        "de": "Ordne: „Hochverarbeitete Lebensmittel enthalten oft viele Zusatzstoffe.“",
+        "tr": "Sıralayın: “Ultra işlenmiş gıdalar çoğu zaman pek çok katkı maddesi içerir.”",
+        "bs": "Poredajte: „Ultraprerađena hrana često sadrži mnogo aditiva.“",
+        "es": "Ordena: «Los alimentos ultraprocesados suelen contener muchos aditivos.»"
+      },
+      "items": [
+        "Les",
+        "aliments",
+        "ultratransformés",
+        "contiennent",
+        "souvent",
+        "de",
+        "nombreux",
+        "additifs."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “This year, the drought caused yields to fall.”",
+        "de": "Übersetze ins Französische: „Dieses Jahr ließ die Dürre die Erträge sinken.“",
+        "tr": "Fransızcaya çevirin: “Bu yıl kuraklık verimleri düşürdü.”",
+        "bs": "Prevedite na francuski: „Ove godine je suša oborila prinose.“",
+        "es": "Traduce al francés: «Este año, la sequía hizo caer los rendimientos.»"
+      },
+      "answers": [
+        "Cette année, la sécheresse a fait chuter les rendements."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Les producteurs se plaignent des prix imposés par la grande distribution."
+      ],
+      "audioText": "Les producteurs se plaignent des prix imposés par la grande distribution."
+    }
+  ]
+}

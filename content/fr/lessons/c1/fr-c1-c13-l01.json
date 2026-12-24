@@ -1,0 +1,782 @@
+{
+  "id": "fr-c1-c13-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Quoting and referencing: la note de bas de page, la bibliographie, les guillemets, la référence, l’extrait, le passage, les crochets, les points de suspension, sic, la paraphrase, paraphraser, plagier, tronquer, la recension, l’essayiste. Reused: la citation, citer, la source, le plagiat.",
+    "de": "Zitieren und belegen: la note de bas de page, la bibliographie, les guillemets, la référence, l’extrait, le passage, les crochets, les points de suspension, sic, la paraphrase, paraphraser, plagier, tronquer, la recension, l’essayiste.",
+    "tr": "Alıntı ve kaynak gösterme: la note de bas de page, la bibliographie, les guillemets, la référence, l’extrait, le passage, les crochets, les points de suspension, sic, la paraphrase, paraphraser, plagier, tronquer, la recension, l’essayiste.",
+    "bs": "Citiranje i navođenje izvora: la note de bas de page, la bibliographie, les guillemets, la référence, l’extrait, le passage, les crochets, les points de suspension, sic, la paraphrase, paraphraser, plagier, tronquer, la recension, l’essayiste.",
+    "es": "Citar y referenciar: la note de bas de page, la bibliographie, les guillemets, la référence, l’extrait, le passage, les crochets, les points de suspension, sic, la paraphrase, paraphraser, plagier, tronquer, la recension, l’essayiste."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-note-de-bas-de-page",
+      "t": "note de bas de page",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les notes de bas de page",
+      "translations": {
+        "en": [
+          "footnote"
+        ],
+        "de": [
+          "die Fußnote",
+          "Fußnote"
+        ],
+        "tr": [
+          "dipnot"
+        ],
+        "bs": [
+          "fusnota"
+        ],
+        "es": [
+          "la nota a pie de página",
+          "nota a pie de página"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bibliographie",
+      "t": "bibliographie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les bibliographies",
+      "translations": {
+        "en": [
+          "bibliography"
+        ],
+        "de": [
+          "das Literaturverzeichnis",
+          "Literaturverzeichnis"
+        ],
+        "tr": [
+          "kaynakça"
+        ],
+        "bs": [
+          "bibliografija"
+        ],
+        "es": [
+          "la bibliografía",
+          "bibliografía"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-guillemets",
+      "t": "guillemets",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "quotation marks"
+        ],
+        "de": [
+          "die Anführungszeichen",
+          "Anführungszeichen"
+        ],
+        "tr": [
+          "tırnak işareti"
+        ],
+        "bs": [
+          "navodnici"
+        ],
+        "es": [
+          "las comillas",
+          "comillas"
+        ]
+      },
+      "example": {
+        "t": "entre guillemets",
+        "translations": {
+          "en": "in quotation marks",
+          "de": "in Anführungszeichen",
+          "tr": "tırnak içinde",
+          "bs": "pod navodnicima",
+          "es": "entre comillas"
+        }
+      }
+    },
+    {
+      "id": "fr-v-reference",
+      "t": "référence",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les références",
+      "translations": {
+        "en": [
+          "reference"
+        ],
+        "de": [
+          "die Quellenangabe",
+          "Quellenangabe",
+          "der Verweis",
+          "Verweis"
+        ],
+        "tr": [
+          "kaynak",
+          "atıf"
+        ],
+        "bs": [
+          "referenca"
+        ],
+        "es": [
+          "la referencia",
+          "referencia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-extrait",
+      "t": "extrait",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les extraits",
+      "translations": {
+        "en": [
+          "extract",
+          "excerpt"
+        ],
+        "de": [
+          "der Auszug",
+          "Auszug"
+        ],
+        "tr": [
+          "alıntı",
+          "bölüm"
+        ],
+        "bs": [
+          "odlomak",
+          "izvadak"
+        ],
+        "es": [
+          "el extracto",
+          "extracto",
+          "el fragmento",
+          "fragmento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-passage-texte",
+      "t": "passage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les passages",
+      "translations": {
+        "en": [
+          "passage (of a text)"
+        ],
+        "de": [
+          "die Textstelle",
+          "Textstelle"
+        ],
+        "tr": [
+          "pasaj"
+        ],
+        "bs": [
+          "odlomak",
+          "pasus"
+        ],
+        "es": [
+          "el pasaje",
+          "pasaje"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-crochets",
+      "t": "crochets",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "square brackets"
+        ],
+        "de": [
+          "die eckigen Klammern",
+          "eckigen Klammern"
+        ],
+        "tr": [
+          "köşeli ayraç"
+        ],
+        "bs": [
+          "uglaste zagrade"
+        ],
+        "es": [
+          "los corchetes",
+          "corchetes"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-points-de-suspension",
+      "t": "points de suspension",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les points de suspension",
+      "translations": {
+        "en": [
+          "ellipsis (…)"
+        ],
+        "de": [
+          "die Auslassungspunkte",
+          "Auslassungspunkte"
+        ],
+        "tr": [
+          "üç nokta"
+        ],
+        "bs": [
+          "tri tačke"
+        ],
+        "es": [
+          "los puntos suspensivos",
+          "puntos suspensivos"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-sic",
+      "t": "sic",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "sic (error is in the original)"
+        ],
+        "de": [
+          "sic (so im Original)"
+        ],
+        "tr": [
+          "sic (yanlış özgün metindedir)"
+        ],
+        "bs": [
+          "sic (greška je u originalu)"
+        ],
+        "es": [
+          "sic (así en el original)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-paraphrase",
+      "t": "paraphrase",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les paraphrases",
+      "translations": {
+        "en": [
+          "paraphrase"
+        ],
+        "de": [
+          "die Paraphrase",
+          "Paraphrase",
+          "die Umschreibung",
+          "Umschreibung"
+        ],
+        "tr": [
+          "açımlama",
+          "başka sözcüklerle anlatma"
+        ],
+        "bs": [
+          "parafraza"
+        ],
+        "es": [
+          "la paráfrasis",
+          "paráfrasis"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-paraphraser",
+      "t": "paraphraser",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je paraphrase",
+        "3sg": "il paraphrase",
+        "perfect": "il a paraphrasé"
+      },
+      "translations": {
+        "en": [
+          "to paraphrase"
+        ],
+        "de": [
+          "paraphrasieren",
+          "umschreiben"
+        ],
+        "tr": [
+          "açımlamak"
+        ],
+        "bs": [
+          "parafrazirati"
+        ],
+        "es": [
+          "parafrasear"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-plagier",
+      "t": "plagier",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je plagie",
+        "3sg": "il plagie",
+        "perfect": "il a plagié"
+      },
+      "translations": {
+        "en": [
+          "to plagiarise"
+        ],
+        "de": [
+          "plagiieren"
+        ],
+        "tr": [
+          "intihal yapmak"
+        ],
+        "bs": [
+          "plagirati"
+        ],
+        "es": [
+          "plagiar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tronquer",
+      "t": "tronquer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je tronque",
+        "3sg": "il tronque",
+        "perfect": "il a tronqué"
+      },
+      "translations": {
+        "en": [
+          "to truncate",
+          "to cut (a quotation)"
+        ],
+        "de": [
+          "kürzen",
+          "verstümmeln"
+        ],
+        "tr": [
+          "kırpmak",
+          "eksiltmek"
+        ],
+        "bs": [
+          "skratiti",
+          "osakatiti (citat)"
+        ],
+        "es": [
+          "truncar",
+          "recortar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-recension",
+      "t": "recension",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les recensions",
+      "translations": {
+        "en": [
+          "review (of a book, in a journal)"
+        ],
+        "de": [
+          "die Rezension",
+          "Rezension"
+        ],
+        "tr": [
+          "kitap tanıtımı",
+          "eleştirisi"
+        ],
+        "bs": [
+          "prikaz knjige",
+          "recenzija"
+        ],
+        "es": [
+          "la reseña",
+          "reseña"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-essayiste",
+      "t": "essayiste",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les essayistes",
+      "translations": {
+        "en": [
+          "essayist"
+        ],
+        "de": [
+          "der Essayist",
+          "Essayist"
+        ],
+        "tr": [
+          "deneme yazarı"
+        ],
+        "bs": [
+          "esejista"
+        ],
+        "es": [
+          "el ensayista",
+          "ensayista"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-citation",
+    "fr-v-citer",
+    "fr-v-source",
+    "fr-v-plagiat",
+    "fr-v-ouvrage",
+    "fr-v-auteur"
+  ],
+  "sentences": [
+    {
+      "t": "Les références complètes figurent en note de bas de page.",
+      "translations": {
+        "en": [
+          "Full references are given in footnotes."
+        ],
+        "de": [
+          "Die vollständigen Quellenangaben stehen in den Fußnoten."
+        ],
+        "tr": [
+          "Tam kaynaklar dipnotlarda yer alıyor."
+        ],
+        "bs": [
+          "Potpune reference nalaze se u fusnotama."
+        ],
+        "es": [
+          "Las referencias completas figuran en nota a pie de página."
+        ]
+      },
+      "focus": "note de bas de page"
+    },
+    {
+      "t": "La bibliographie est classée par ordre alphabétique d’auteurs.",
+      "translations": {
+        "en": [
+          "The bibliography is arranged in alphabetical order of authors."
+        ],
+        "de": [
+          "Das Literaturverzeichnis ist alphabetisch nach Autoren geordnet."
+        ],
+        "tr": [
+          "Kaynakça yazarların alfabetik sırasına göre düzenlenmiş."
+        ],
+        "bs": [
+          "Bibliografija je poredana abecednim redom autora."
+        ],
+        "es": [
+          "La bibliografía está ordenada alfabéticamente por autores."
+        ]
+      },
+      "focus": "bibliographie"
+    },
+    {
+      "t": "En français, on utilise les guillemets « … » avec une espace à l’intérieur.",
+      "translations": {
+        "en": [
+          "In French, « … » quotation marks are used with a space inside."
+        ],
+        "de": [
+          "Im Französischen verwendet man « … » mit Leerzeichen innen."
+        ],
+        "tr": [
+          "Fransızcada « … » tırnakları içte boşlukla kullanılır."
+        ],
+        "bs": [
+          "U francuskom se koriste navodnici « … » s razmakom unutra."
+        ],
+        "es": [
+          "En francés se usan las comillas « … » con un espacio interior."
+        ]
+      },
+      "focus": "guillemets"
+    },
+    {
+      "t": "J’ai choisi un court extrait du deuxième chapitre.",
+      "translations": {
+        "en": [
+          "I chose a short extract from the second chapter."
+        ],
+        "de": [
+          "Ich habe einen kurzen Auszug aus dem zweiten Kapitel gewählt."
+        ],
+        "tr": [
+          "İkinci bölümden kısa bir alıntı seçtim."
+        ],
+        "bs": [
+          "Odabrao sam kratak odlomak iz drugog poglavlja."
+        ],
+        "es": [
+          "Elegí un breve fragmento del segundo capítulo."
+        ]
+      },
+      "focus": "extrait"
+    },
+    {
+      "t": "Ce passage est souvent cité, mais rarement compris.",
+      "translations": {
+        "en": [
+          "This passage is often quoted but rarely understood."
+        ],
+        "de": [
+          "Diese Textstelle wird oft zitiert, aber selten verstanden."
+        ],
+        "tr": [
+          "Bu pasaj sık alıntılanır ama nadiren anlaşılır."
+        ],
+        "bs": [
+          "Ovaj odlomak se često citira, ali rijetko razumije."
+        ],
+        "es": [
+          "Este pasaje se cita a menudo, pero rara vez se comprende."
+        ]
+      },
+      "focus": "passage"
+    },
+    {
+      "t": "Les mots ajoutés dans une citation se mettent entre crochets.",
+      "translations": {
+        "en": [
+          "Words added to a quotation go in square brackets."
+        ],
+        "de": [
+          "Wörter, die in ein Zitat eingefügt werden, kommen in eckige Klammern."
+        ],
+        "tr": [
+          "Bir alıntıya eklenen sözcükler köşeli ayraç içine alınır."
+        ],
+        "bs": [
+          "Riječi dodane u citat stavljaju se u uglaste zagrade."
+        ],
+        "es": [
+          "Las palabras añadidas en una cita van entre corchetes."
+        ]
+      },
+      "focus": "crochets"
+    },
+    {
+      "t": "Une paraphrase sans référence reste du plagiat.",
+      "translations": {
+        "en": [
+          "A paraphrase without a reference is still plagiarism."
+        ],
+        "de": [
+          "Eine Paraphrase ohne Quellenangabe bleibt Plagiat."
+        ],
+        "tr": [
+          "Kaynaksız bir açımlama yine de intihaldir."
+        ],
+        "bs": [
+          "Parafraza bez reference i dalje je plagijat."
+        ],
+        "es": [
+          "Una paráfrasis sin referencia sigue siendo plagio."
+        ]
+      },
+      "focus": "paraphrase"
+    },
+    {
+      "t": "En tronquant la phrase, le journaliste lui a fait dire l’inverse.",
+      "translations": {
+        "en": [
+          "By cutting the sentence, the journalist made it say the opposite."
+        ],
+        "de": [
+          "Indem er den Satz kürzte, ließ der Journalist ihn das Gegenteil sagen."
+        ],
+        "tr": [
+          "Gazeteci cümleyi kırparak ona tam tersini söyletti."
+        ],
+        "bs": [
+          "Skraćujući rečenicu, novinar ju je natjerao da kaže suprotno."
+        ],
+        "es": [
+          "Al truncar la frase, el periodista le hizo decir lo contrario."
+        ]
+      },
+      "focus": "tronquant"
+    },
+    {
+      "t": "La revue a publié une recension très élogieuse de son livre.",
+      "translations": {
+        "en": [
+          "The journal published a very favourable review of her book."
+        ],
+        "de": [
+          "Die Zeitschrift veröffentlichte eine sehr lobende Rezension ihres Buches."
+        ],
+        "tr": [
+          "Dergi kitabı hakkında çok övgü dolu bir tanıtım yazısı yayımladı."
+        ],
+        "bs": [
+          "Časopis je objavio vrlo pohvalan prikaz njene knjige."
+        ],
+        "es": [
+          "La revista publicó una reseña muy elogiosa de su libro."
+        ]
+      },
+      "focus": "recension"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "la paraphrase",
+          "right": "redire une idée avec d’autres mots"
+        },
+        {
+          "left": "tronquer",
+          "right": "couper une partie d’une citation"
+        },
+        {
+          "left": "sic",
+          "right": "signale qu’une erreur figure dans l’original"
+        },
+        {
+          "left": "la recension",
+          "right": "le compte rendu critique d’un livre"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Pour signaler qu’on a supprimé une partie de la citation, on utilise des ___ entre crochets.",
+      "options": [
+        "points de suspension",
+        "guillemets",
+        "notes de bas de page"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "signes typographiques",
+            "de": "typografische Zeichen",
+            "tr": "tipografik işaretler",
+            "bs": "tipografski znakovi",
+            "es": "signos tipográficos"
+          },
+          "items": [
+            "les guillemets",
+            "les crochets",
+            "les points de suspension"
+          ]
+        },
+        {
+          "label": {
+            "en": "types de textes",
+            "de": "Textsorten",
+            "tr": "metin türleri",
+            "bs": "vrste tekstova",
+            "es": "tipos de textos"
+          },
+          "items": [
+            "la recension",
+            "l’extrait",
+            "la bibliographie"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In French, « … » quotation marks are used with a space inside.”",
+        "de": "Ordne: „Im Französischen verwendet man « … » mit Leerzeichen innen.“",
+        "tr": "Sıralayın: “Fransızcada « … » tırnakları içte boşlukla kullanılır.”",
+        "bs": "Poredajte: „U francuskom se koriste navodnici « … » s razmakom unutra.“",
+        "es": "Ordena: «En francés se usan las comillas « … » con un espacio interior.»"
+      },
+      "items": [
+        "En",
+        "français,",
+        "on",
+        "utilise",
+        "les",
+        "guillemets",
+        "« … »",
+        "avec",
+        "une",
+        "espace",
+        "à",
+        "l’intérieur."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “A paraphrase without a reference is still plagiarism.”",
+        "de": "Übersetze ins Französische: „Eine Paraphrase ohne Quellenangabe bleibt Plagiat.“",
+        "tr": "Fransızcaya çevirin: “Kaynaksız bir açımlama yine de intihaldir.”",
+        "bs": "Prevedite na francuski: „Parafraza bez reference i dalje je plagijat.“",
+        "es": "Traduce al francés: «Una paráfrasis sin referencia sigue siendo plagio.»"
+      },
+      "answers": [
+        "Une paraphrase sans référence reste du plagiat."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "La revue a publié une recension très élogieuse de son livre."
+      ],
+      "audioText": "La revue a publié une recension très élogieuse de son livre."
+    }
+  ]
+}

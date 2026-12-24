@@ -1,0 +1,738 @@
+{
+  "id": "fr-c1-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Institutions (presented neutrally): la Constitution, le pouvoir législatif / exécutif, l’autorité judiciaire, la séparation des pouvoirs, le mandat, le suffrage universel, la collectivité territoriale, le département, le préfet, la décentralisation, l’État de droit, le contre-pouvoir. Reused: le Parlement, le Sénat, le député, le scrutin.",
+    "de": "Institutionen (neutral dargestellt): la Constitution, le pouvoir législatif / exécutif, l’autorité judiciaire, la séparation des pouvoirs, le mandat, le suffrage universel, la collectivité territoriale, le département, le préfet, la décentralisation, l’État de droit, le contre-pouvoir.",
+    "tr": "Kurumlar (tarafsız biçimde): la Constitution, le pouvoir législatif / exécutif, l’autorité judiciaire, la séparation des pouvoirs, le mandat, le suffrage universel, la collectivité territoriale, le département, le préfet, la décentralisation, l’État de droit, le contre-pouvoir.",
+    "bs": "Institucije (neutralno predstavljene): la Constitution, le pouvoir législatif / exécutif, l’autorité judiciaire, la séparation des pouvoirs, le mandat, le suffrage universel, la collectivité territoriale, le département, le préfet, la décentralisation, l’État de droit, le contre-pouvoir.",
+    "es": "Instituciones (presentadas de forma neutral): la Constitution, le pouvoir législatif / exécutif, l’autorité judiciaire, la séparation des pouvoirs, le mandat, le suffrage universel, la collectivité territoriale, le département, le préfet, la décentralisation, l’État de droit, le contre-pouvoir."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-constitution",
+      "t": "constitution",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les constitutions",
+      "translations": {
+        "en": [
+          "constitution"
+        ],
+        "de": [
+          "die Verfassung",
+          "Verfassung"
+        ],
+        "tr": [
+          "anayasa"
+        ],
+        "bs": [
+          "ustav"
+        ],
+        "es": [
+          "la constitución",
+          "constitución"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-legislatif",
+      "t": "législatif",
+      "pos": "adjective",
+      "forms": {
+        "f": "législative"
+      },
+      "translations": {
+        "en": [
+          "legislative"
+        ],
+        "de": [
+          "gesetzgebend",
+          "legislativ"
+        ],
+        "tr": [
+          "yasama ile ilgili"
+        ],
+        "bs": [
+          "zakonodavni"
+        ],
+        "es": [
+          "legislativo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-executif",
+      "t": "exécutif",
+      "pos": "adjective",
+      "forms": {
+        "f": "exécutive"
+      },
+      "translations": {
+        "en": [
+          "executive"
+        ],
+        "de": [
+          "ausführend",
+          "exekutiv"
+        ],
+        "tr": [
+          "yürütme ile ilgili"
+        ],
+        "bs": [
+          "izvršni"
+        ],
+        "es": [
+          "ejecutivo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-judiciaire",
+      "t": "judiciaire",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "judicial"
+        ],
+        "de": [
+          "gerichtlich",
+          "richterlich"
+        ],
+        "tr": [
+          "yargısal"
+        ],
+        "bs": [
+          "sudski"
+        ],
+        "es": [
+          "judicial"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-separation-des-pouvoirs",
+      "t": "séparation des pouvoirs",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "separation of powers"
+        ],
+        "de": [
+          "die Gewaltenteilung",
+          "Gewaltenteilung"
+        ],
+        "tr": [
+          "kuvvetler ayrılığı"
+        ],
+        "bs": [
+          "podjela vlasti"
+        ],
+        "es": [
+          "la separación de poderes",
+          "separación de poderes"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mandat",
+      "t": "mandat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les mandats",
+      "translations": {
+        "en": [
+          "term of office",
+          "mandate"
+        ],
+        "de": [
+          "das Mandat",
+          "Mandat",
+          "die Amtszeit",
+          "Amtszeit"
+        ],
+        "tr": [
+          "görev süresi",
+          "vekâlet"
+        ],
+        "bs": [
+          "mandat"
+        ],
+        "es": [
+          "el mandato",
+          "mandato"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-suffrage-universel",
+      "t": "suffrage universel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "universal suffrage"
+        ],
+        "de": [
+          "das allgemeine Wahlrecht",
+          "allgemeine Wahlrecht"
+        ],
+        "tr": [
+          "genel oy"
+        ],
+        "bs": [
+          "opće pravo glasa"
+        ],
+        "es": [
+          "el sufragio universal",
+          "sufragio universal"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-collectivite-territoriale",
+      "t": "collectivité territoriale",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les collectivités territoriales",
+      "translations": {
+        "en": [
+          "local authority"
+        ],
+        "de": [
+          "die Gebietskörperschaft",
+          "Gebietskörperschaft"
+        ],
+        "tr": [
+          "yerel yönetim birimi"
+        ],
+        "bs": [
+          "lokalna samouprava",
+          "teritorijalna jedinica"
+        ],
+        "es": [
+          "la entidad territorial",
+          "entidad territorial"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-departement-admin",
+      "t": "département",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les départements",
+      "translations": {
+        "en": [
+          "département (French administrative area)"
+        ],
+        "de": [
+          "das Département",
+          "Département"
+        ],
+        "tr": [
+          "département (Fransız idari bölgesi)"
+        ],
+        "bs": [
+          "departman (francuska upravna jedinica)"
+        ],
+        "es": [
+          "el departamento",
+          "departamento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-prefet",
+      "t": "préfet",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les préfets",
+      "translations": {
+        "en": [
+          "prefect (State representative in a département)"
+        ],
+        "de": [
+          "der Präfekt",
+          "Präfekt"
+        ],
+        "tr": [
+          "vali"
+        ],
+        "bs": [
+          "prefekt"
+        ],
+        "es": [
+          "el prefecto",
+          "prefecto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-decentralisation",
+      "t": "décentralisation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les décentralisations",
+      "translations": {
+        "en": [
+          "decentralisation"
+        ],
+        "de": [
+          "die Dezentralisierung",
+          "Dezentralisierung"
+        ],
+        "tr": [
+          "yerinden yönetim"
+        ],
+        "bs": [
+          "decentralizacija"
+        ],
+        "es": [
+          "la descentralización",
+          "descentralización"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-etat-de-droit",
+      "t": "État de droit",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "rule of law"
+        ],
+        "de": [
+          "der Rechtsstaat",
+          "Rechtsstaat"
+        ],
+        "tr": [
+          "hukuk devleti"
+        ],
+        "bs": [
+          "pravna država"
+        ],
+        "es": [
+          "el Estado de derecho",
+          "Estado de derecho"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-contre-pouvoir",
+      "t": "contre-pouvoir",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les contre-pouvoirs",
+      "translations": {
+        "en": [
+          "counterbalance",
+          "check on power"
+        ],
+        "de": [
+          "die Gegenmacht",
+          "Gegenmacht"
+        ],
+        "tr": [
+          "denge unsuru",
+          "karşı güç"
+        ],
+        "bs": [
+          "protuteža vlasti"
+        ],
+        "es": [
+          "el contrapoder",
+          "contrapoder"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-parlement",
+    "fr-v-senat",
+    "fr-v-depute",
+    "fr-v-scrutin",
+    "fr-v-elu",
+    "fr-v-commune"
+  ],
+  "sentences": [
+    {
+      "t": "La Constitution de la Ve République date de 1958.",
+      "translations": {
+        "en": [
+          "The Constitution of the Fifth Republic dates from 1958."
+        ],
+        "de": [
+          "Die Verfassung der Fünften Republik stammt von 1958."
+        ],
+        "tr": [
+          "Beşinci Cumhuriyet Anayasası 1958 tarihlidir."
+        ],
+        "bs": [
+          "Ustav Pete republike datira iz 1958."
+        ],
+        "es": [
+          "La Constitución de la V República data de 1958."
+        ]
+      },
+      "focus": "Constitution"
+    },
+    {
+      "t": "Le pouvoir législatif vote la loi ; le pouvoir exécutif l’applique.",
+      "translations": {
+        "en": [
+          "The legislative power votes the law; the executive applies it."
+        ],
+        "de": [
+          "Die Legislative beschließt das Gesetz, die Exekutive wendet es an."
+        ],
+        "tr": [
+          "Yasama gücü yasayı oylar; yürütme gücü uygular."
+        ],
+        "bs": [
+          "Zakonodavna vlast izglasava zakon; izvršna ga provodi."
+        ],
+        "es": [
+          "El poder legislativo vota la ley; el ejecutivo la aplica."
+        ]
+      },
+      "focus": "législatif"
+    },
+    {
+      "t": "L’autorité judiciaire veille au respect des libertés individuelles.",
+      "translations": {
+        "en": [
+          "The judicial authority safeguards individual freedoms."
+        ],
+        "de": [
+          "Die Justiz wacht über die Achtung der individuellen Freiheiten."
+        ],
+        "tr": [
+          "Yargı makamı bireysel özgürlüklere saygıyı gözetir."
+        ],
+        "bs": [
+          "Sudska vlast brine o poštovanju individualnih sloboda."
+        ],
+        "es": [
+          "La autoridad judicial vela por el respeto de las libertades individuales."
+        ]
+      },
+      "focus": "judiciaire"
+    },
+    {
+      "t": "Le président de la République est élu au suffrage universel direct.",
+      "translations": {
+        "en": [
+          "The President of the Republic is elected by direct universal suffrage."
+        ],
+        "de": [
+          "Der Präsident der Republik wird in allgemeiner direkter Wahl gewählt."
+        ],
+        "tr": [
+          "Cumhurbaşkanı doğrudan genel oyla seçilir."
+        ],
+        "bs": [
+          "Predsjednik Republike bira se neposrednim općim pravom glasa."
+        ],
+        "es": [
+          "El presidente de la República es elegido por sufragio universal directo."
+        ]
+      },
+      "focus": "suffrage universel"
+    },
+    {
+      "t": "Le mandat des députés est de cinq ans.",
+      "translations": {
+        "en": [
+          "Members of the National Assembly serve a five-year term."
+        ],
+        "de": [
+          "Die Amtszeit der Abgeordneten beträgt fünf Jahre."
+        ],
+        "tr": [
+          "Milletvekillerinin görev süresi beş yıldır."
+        ],
+        "bs": [
+          "Mandat poslanika traje pet godina."
+        ],
+        "es": [
+          "El mandato de los diputados es de cinco años."
+        ]
+      },
+      "focus": "mandat"
+    },
+    {
+      "t": "Les communes, les départements et les régions sont des collectivités territoriales.",
+      "translations": {
+        "en": [
+          "Communes, départements and regions are local authorities."
+        ],
+        "de": [
+          "Gemeinden, Departements und Regionen sind Gebietskörperschaften."
+        ],
+        "tr": [
+          "Komünler, départementlar ve bölgeler yerel yönetim birimleridir."
+        ],
+        "bs": [
+          "Općine, departmani i regije su teritorijalne jedinice."
+        ],
+        "es": [
+          "Los municipios, departamentos y regiones son entidades territoriales."
+        ]
+      },
+      "focus": "collectivités territoriales"
+    },
+    {
+      "t": "Le préfet représente l’État dans le département.",
+      "translations": {
+        "en": [
+          "The prefect represents the State in the département."
+        ],
+        "de": [
+          "Der Präfekt vertritt den Staat im Departement."
+        ],
+        "tr": [
+          "Vali département’ta devleti temsil eder.",
+          "Vali département'ta devleti temsil eder."
+        ],
+        "bs": [
+          "Prefekt predstavlja državu u departmanu."
+        ],
+        "es": [
+          "El prefecto representa al Estado en el departamento."
+        ]
+      },
+      "focus": "préfet"
+    },
+    {
+      "t": "La décentralisation a transféré des compétences aux régions.",
+      "translations": {
+        "en": [
+          "Decentralisation transferred powers to the regions."
+        ],
+        "de": [
+          "Die Dezentralisierung übertrug Zuständigkeiten an die Regionen."
+        ],
+        "tr": [
+          "Yerinden yönetim bölgelere yetki aktardı."
+        ],
+        "bs": [
+          "Decentralizacija je prenijela nadležnosti na regije."
+        ],
+        "es": [
+          "La descentralización transfirió competencias a las regiones."
+        ]
+      },
+      "focus": "décentralisation"
+    },
+    {
+      "t": "Dans un État de droit, nul n’est au-dessus des lois.",
+      "translations": {
+        "en": [
+          "Under the rule of law, no one is above the law."
+        ],
+        "de": [
+          "In einem Rechtsstaat steht niemand über dem Gesetz."
+        ],
+        "tr": [
+          "Hukuk devletinde kimse yasaların üstünde değildir."
+        ],
+        "bs": [
+          "U pravnoj državi niko nije iznad zakona."
+        ],
+        "es": [
+          "En un Estado de derecho, nadie está por encima de la ley."
+        ]
+      },
+      "focus": "État de droit"
+    },
+    {
+      "t": "Une presse libre est souvent décrite comme un contre-pouvoir.",
+      "translations": {
+        "en": [
+          "A free press is often described as a check on power."
+        ],
+        "de": [
+          "Eine freie Presse wird oft als Gegenmacht beschrieben."
+        ],
+        "tr": [
+          "Özgür basın çoğu zaman bir denge unsuru olarak tanımlanır."
+        ],
+        "bs": [
+          "Slobodna štampa se često opisuje kao protuteža vlasti."
+        ],
+        "es": [
+          "Una prensa libre se describe a menudo como un contrapoder."
+        ]
+      },
+      "focus": "contre-pouvoir"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "pouvoir législatif",
+            "de": "Legislative",
+            "tr": "yasama",
+            "bs": "zakonodavna vlast",
+            "es": "poder legislativo"
+          },
+          "items": [
+            "le Parlement",
+            "le Sénat",
+            "le député"
+          ]
+        },
+        {
+          "label": {
+            "en": "pouvoir exécutif",
+            "de": "Exekutive",
+            "tr": "yürütme",
+            "bs": "izvršna vlast",
+            "es": "poder ejecutivo"
+          },
+          "items": [
+            "le gouvernement",
+            "le préfet",
+            "le Premier ministre"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le mandat",
+          "right": "la durée d’une fonction élective"
+        },
+        {
+          "left": "la décentralisation",
+          "right": "le transfert de compétences vers les collectivités"
+        },
+        {
+          "left": "l’État de droit",
+          "right": "un État où chacun est soumis au droit"
+        },
+        {
+          "left": "le contre-pouvoir",
+          "right": "ce qui limite un pouvoir"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "En France, le ___ est nommé par le gouvernement pour représenter l’État dans chaque département.",
+      "options": [
+        "préfet",
+        "maire",
+        "député"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The Constitution of the Fifth Republic dates from 1958.”",
+        "de": "Ordne: „Die Verfassung der Fünften Republik stammt von 1958.“",
+        "tr": "Sıralayın: “Beşinci Cumhuriyet Anayasası 1958 tarihlidir.”",
+        "bs": "Poredajte: „Ustav Pete republike datira iz 1958.“",
+        "es": "Ordena: «La Constitución de la V República data de 1958.»"
+      },
+      "items": [
+        "La",
+        "Constitution",
+        "de",
+        "la",
+        "Ve",
+        "République",
+        "date",
+        "de",
+        "1958."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The President of the Republic is elected by direct universal suffrage.”",
+        "de": "Übersetze ins Französische: „Der Präsident der Republik wird in allgemeiner direkter Wahl gewählt.“",
+        "tr": "Fransızcaya çevirin: “Cumhurbaşkanı doğrudan genel oyla seçilir.”",
+        "bs": "Prevedite na francuski: „Predsjednik Republike bira se neposrednim općim pravom glasa.“",
+        "es": "Traduce al francés: «El presidente de la República es elegido por sufragio universal directo.»"
+      },
+      "answers": [
+        "Le président de la République est élu au suffrage universel direct."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Le préfet représente l’État dans le département."
+      ],
+      "audioText": "Le préfet représente l’État dans le département."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Dans un État de droit, nul n’est au-dessus des lois."
+    }
+  ]
+}

@@ -222,3 +222,57 @@ All labelled "(fictif)/(fictive)" in French (and "fictional / fiktiv / kurgusal 
 - gen.js: B2 level added; new guard rejecting placeholder-only translations (`…`, `.`, empty). h.js: roleplay turns must have non-empty text. Neither changes A1–B1 output.
 - Final B2 figures: 350 lessons (35 chapters × 10), 1,332 new vocabulary ids, 51 B2 grammar topics (fr-g-*.json, level B2), 50 exercise types used in B2 (69 across A1–B2). A1–B1 output verified byte-identical against a pre-B2 md5 snapshot.
 - Open points: TTS audio for B2 listening texts should be listened to (long monologues in c05 of several chapters, DELF-style listening in c35); native-speaker check of regional idioms (c29, c31) and of legal simplifications (c33).
+
+# C1
+
+Status: all C1 lessons and grammar topics are `draft`. Sources: `_src/outline-c1.js` (`outline-c1a.js` + `outline-c1b.js`), `_src/c1/c01–c40.js`, shared instructions `_src/c1/_k.js`, grammar `_src/g/g33.js`–`g39.js`. Reading texts, essays, editorials, stories and model answers were all written for the course; there are no quotations from copyrighted works (maxims in c03 are pastiches written in the style of the moralistes and say so).
+
+## 1. Cultural and factual points to verify
+- c01 Platon (allegory of the cave, summarised, not quoted). c03 the moralistes (La Rochefoucauld, La Bruyère) described generally; course maxims are pastiches. c05/c30 Lumière screening of 28 December 1895 at the Grand Café (Paris).
+- c06 Sécurité sociale created in 1945; Belgian social security at the end of WWII; Swiss AVS 1948; Québec RAMQ — general facts only, no figures.
+- c10 Déclaration des droits de l’homme et du citoyen (1789) and general description of French justice. c12 Durkheim / Weber named as founders of sociology (no quotations). c15 Ricardo (comparative advantage) explained generally; globalisation presented with arguments on both sides. c17 Montesquieu (separation of powers), Ve République (1958), law-making procedure (simplified).
+- c18 Conférence du stage (Paris bar eloquence contest), the documentary « À voix haute » (2017), one short line of Corneille (17th c., public domain).
+- c20 OIF: ACCT founded in Niamey in 1970; 20 March = Journée internationale de la Francophonie; no speaker figures. c21 informal French: only mild words (see section 2).
+- c23 Maurice Halbwachs and « mémoire collective »; Eiffel Tower built for the 1889 Exposition universelle; Marie Curie Nobel prizes 1903 (physics, shared) and 1911 (chemistry). c24 « ville du quart d’heure » attributed to Carlos Moreno.
+- c25 GIEC/IPCC created 1988; about +1.1 °C (2011–2020 vs 1850–1900, AR6); Paris Agreement 2015; African Union Great Green Wall launched 2007; Québec’s large hydroelectric share (no figure); Mer de Glace retreat (no figure).
+- c26 official French terms (courriel, mot-dièse, infox, divulgâcher, baladodiffusion, clavardage, infonuagique) — check current FranceTerme/OQLF status.
+- c27 bioethics: loi Leonetti (2005), loi Claeys-Leonetti (2016), Belgian euthanasia law (2002), French PMA law (2021), presumed consent to organ donation — general wording; the ethics committee and its « avis n°14 » are fictional.
+- c28 Molière, Daumier, Le Canard enchaîné (founded 1915), Raymond Devos, festival Juste pour rire (Montréal, 1983). c29 Prix Goncourt; loi Lang on the single book price (1981). c30 CNC (1946), avance sur recettes (1959), Cannes festival (first edition 1946), César (1976), « exception culturelle » (early 1990s), Avignon festival (1947, Jean Vilar).
+- c33 French typography (non-breaking spaces before ; : ! ?, « » with spaces; Québec practice described as often omitting the space before ; ! ?); spelling culture: Mérimée dictation anecdote explicitly called uncertain; Bernard Pivot’s championships from 1985, later « Dicos d’or », ended 2005; 1990 rectifications (recommended, not compulsory).
+- c34 idiom origins hedged (« on explique souvent… », « l’origine est incertaine »): ménager la chèvre et le chou (river-crossing puzzle), noyer le poisson (fishing), brûler les étapes (coaching stages), jeter l’éponge (boxing).
+- c36 Académie française founded 1635 under Richelieu, 40 members, first dictionary edition 1694, recommendations without legal force; terminology commissions and Journal officiel; OQLF created 1961 (as Office de la langue française), Charte de la langue française 1977; 1835 Academy dictionary adopting -ais for -ois; feminine job titles: Québec recommendations from 1979, French circulars 1986 and 1998, Académie report 2019 (« no obstacle in principle »), 2017 circular asking official texts not to use the middle dot while recommending feminine titles.
+- c38 false friends for each learner language (English, German, Turkish « abiye / habillé », « pardösü / pardessus », Bosnian « ordinacija / ordination », « frizura / frisure », Spanish embarazada, carpeta, salir) — please have each checked by a native speaker.
+- c39 right to disconnect in the French Code du travail since 2017 (wording general: companies of a certain size negotiate it); sleep and memory consolidation presented with hedging (« il semblerait », « tant s’en faut »).
+- c40 Luxembourg made national public transport free in 2020 (cited in a fictional op-ed); all other documents, people and the town are fictional.
+
+## 2. Sensitive topics (please check neutrality)
+- c06 economy and social protection, c15 globalisation, c16 work and management: arguments on both sides, no invented statistics.
+- c10 justice and c17 institutions: neutral, descriptive; no party politics. c18 media and rhetoric: fictional speeches and debates; propaganda/sophisms analysed on fictional examples.
+- c20 francophone world: colonisation is not discussed in detail; French described alongside local languages without hierarchy. c21 informal French and verlan: only mild, non-crude words (e.g. galérer, kiffer, se marrer, vachement, relou, chelou, ouf, zarbi, faire gaffe); please double-check each item is acceptable for all audiences.
+- c23 history and memory: fictional village « Les Aubiers »; memory debates presented generally; no war narrative beyond a grammar example (« la guerre allait éclater »).
+- c25 climate and c26 technology: scientific consensus stated with sources named (IPCC), debates fictional and balanced.
+- c27 bioethics and end of life: legal facts only, several viewpoints in the fictional ethics committee; no recommendation given.
+- c28 humour and irony: no humour targeting groups; satire examples are fictional.
+- c36 feminisation and inclusive writing: presented « from several points of view »; the course teaches standard agreement, feminine job titles, and explains that the middle dot is debated; it asks learners to respect each person’s choice of title.
+- c37 migration and belonging: all characters fictional (Lucía, a nurse from Chile in Montréal; Kemal, an engineer from Izmir in Brussels; Ana, Yuki, Paul in Lyon); no figures, no political positions; asylum mentioned once in a neutral legal sentence; a speaking item stresses consent before retelling someone’s story.
+- No laïcité, Algeria or religion content beyond a distractor in c27 (French motto items) and neutral mentions.
+
+## 3. Fictional names, places and figures
+Recurring fictional town Valmont (médiathèque Simone-Veil, Radio Valmont, quartier des Tilleuls, twinning with Saint-Albéric in Québec) and Bellerive; c23 Les Aubiers; c29 novel « Les Heures claires » by Lucie Ardent; c30 production of « L’Avare »; c31 Fondation Arts et Territoires, Hôtel du Lac (Annecy), centre Horizon; c32 Musée (Nadia, Karim, Léa), consultancy report on teleworking, association des Tilleuls; c33 proofreader Agathe Vernier; c34 linguist Margaux Delaunay, Romane and M. Garnier; c35 programme « Le Grand Plateau » (Paul Leclerc, Samia Ouali), association Parole citoyenne, Radio Valmont round table; c36 lecture at the université populaire de Valmont; c37 « Le premier hiver », Kemal, Mathilde; c38 quiz « Le mot juste »; c39 editorial on disconnection and science column; c40 sociologist Claire Moreau, op-ed by an elected official and a mobility specialist, Nadia Ferhat. All figures in fictional texts are marked « (chiffre fictif) » or the text is labelled fictional.
+
+## 4. Grammar choices to confirm
+- il semble que + subjunctive / il me semble que + indicative; le fait que mostly with subjunctive; après que with the indicative (careful usage).
+- tout… que + indicative (tout brillant qu’il est) vs si/quelque… que + subjunctive; quand bien même + conditional in both clauses.
+- Subjonctif imparfait/plus-que-parfait and passé antérieur taught for recognition; learners produce present/past subjunctive.
+- Feminine titles: autrice (auteure accepted), professeure, ingénieure, docteure, la maire (mairesse in Québec). Agreement with « Madame le Directeur » described as hesitant.
+- s’avérer: C1 (c38/g39) advises s’avérer exact / se révéler faux and lists « s’avérer vrai » as a pleonasm, while B2 (c32) accepted « s’avérer faux » as disliked by purists — consistent in spirit, but please confirm the wording.
+- Pleonasms: « monter en haut » allowed as common speech in g39 (« Montez là-haut ! ») but corrected in writing.
+
+## 5. Accepted answers
+- Transformation items list natural alternatives (e.g. « Il convient de / Il est recommandé de recruter… », « Par conséquent / donc / si bien que »). Free writing and speaking tasks have model answers only.
+
+## 6. Generator changes and open points
+- gen.js: C1 level added (outline-c1, `_src/c1`, grammar g33–g39); same guards as B2. A1–B2 output verified byte-identical against the pre-C1 md5 snapshot (1,301 files).
+- Final C1 figures: 400 lessons (40 × 10), 1,260 new vocabulary ids, 43 C1 grammar topics, 45 exercise types used in C1 (69 across A1–C1).
+- c40 (DALF C1-style practice): every lesson intro carries, in all five languages, the note that it is course practice only and not an official exam, with no scores, time limits or pass marks.
+- Open points: TTS for long C1 listening texts (lectures, debates, radio features in lesson 5 of most chapters and c40); native review of the Québec familiar line in c37 (« Ma fille les a jamais mises. Elle les trouvait laites. »), of the false friends in c38 and of regional typography in c33.

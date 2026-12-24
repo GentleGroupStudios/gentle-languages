@@ -72,7 +72,7 @@ allowed reading question types/genres), `levels.js`, `outline-a1.js` (20 chapter
 with a normal space in sources; `fx()` turns it into a no-break space (word tiles keep the sign on the word).
 Dialogue contexts get "(Fictional characters.)" in all five languages automatically (`dl()`).
 
-Chapters written (update after each): c01–c20 ✔ (160 lessons, 889 vocab, 630 sentences). A1 done.
+Chapters written (update after each): c01–c21 ✔ (160 lessons, 889 vocab, 630 sentences). A1 done.
 Grammar sources: g1 ✔ (16 topics) g2 ✔ (9 topics) g3 ✔ (7 topics) g4 ✔ (5 topics) = 37 · REVIEW_NOTES.md (A1 section) ✔.
 Checks (last run): node gen.js ok · scripts validate.ts 0 errors (only the 2 old tr warnings) · build.ts fr 160 lessons · no Cyrillic in content/fr.
 
@@ -90,7 +90,7 @@ possessive-pronouns negation-advanced indefinite-words depuis-il-y-a-pendant con
 advice-devrais relative-qui-que relative-ou verbs-prepositions-infinitive futur-simple futur-irregular stressed-pronouns
 si-present-futur tout adverbs-ment impersonal-expressions reciprocal-verbs opinion-expressions past-tenses-review.
 
-A2 chapters written (update after each): c01–c25 ✔ (200 lessons) (gen.js: CRUDE_ALLOW added for "pique-nique" false positive).
+A2 chapters written (update after each): c01–c30 ✔ (200 lessons) (gen.js: CRUDE_ALLOW added for "pique-nique" false positive).
 A2 grammar written: g5.js ✔ (8 topics, c01–c04), g6.js ✔ (imparfait-passe-compose, indirect-object-pronouns, pronoun-en, direct-object-pronouns, demonstrative-pronouns), g7.js ✔ (comparatives, superlatives, quantity-expressions, imperative-pronouns), g8.js ✔ (pronoun-y, possessive-pronouns, negation-advanced, indefinite-words, depuis-il-y-a-pendant, conditional-politeness). g9.js ✔ (etre-en-train-de, il-faut, advice-devrais, relative-qui-que, relative-ou, verbs-prepositions-infinitive). g10.js ✔ (futur-simple, futur-irregular, stressed-pronouns, si-present-futur, tout, adverbs-ment, impersonal-expressions, reciprocal-verbs, opinion-expressions, past-tenses-review). **A2 done**: gen ok, validate 0 errors / 0 fr warnings, build fr 360 lessons, A1 md5 unchanged.
 gen.js also checks now that each exercise type uses the archetype required by packages/shared-types/src/exercise-types.ts (same rule as validate.ts; A1 output unchanged).
 
@@ -137,7 +137,7 @@ Sensitive/fact items go into REVIEW_NOTES.md (B2 section) as they are written.
 B2 COMPLETE: chapters c01–c35 ✔ (350 lessons, 1,332 new words, 51 B2 grammar topics, 50 exercise types in B2). Final checks passed: gen OK; validate 0 errors, no fr warnings; build fr 1,010 lessons; no Cyrillic; A1–B1 output byte-identical (md5).
 B2 grammar written: g21.js ✔ (c01–c03: 6 topics), g22.js ✔ (c04–c06: 6 topics), g23.js ✔ (c07–c09: 5 topics), g24.js ✔ (c11–c13: 3 topics), g25.js ✔ (c10, c14, c15: 6 topics), g26.js ✔ (c16–c18: 4 topics), g27.js ✔ (c19–c22: participiales, consequence-b2, futur-anterieur-b2, adjectif-verbal), g28.js ✔ (c23–c25: subjonctif-ou-indicatif, se-faire-se-voir, tournures-impersonnelles); g29.js ✔ (c26–c28: modalisation, negation-b2, ne-expletif, inversion-sujet); g30.js ✔ (c29–c30: registres-langue, connecteurs-argumentatifs, refutation); g31.js ✔ (c31–c33: collocations, expressions-idiomatiques, verbes-changement, prefixes-suffixes, locutions-prepositionnelles); g32.js ✔ (c34–c35: faire-laisser-b2, revision-b2)
 
-## C1 authoring status (in progress)
+## C1 authoring status (complete: 400 lessons, 1,260 new vocabulary ids, 43 C1 grammar topics, 45 exercise types in C1; validate 0 errors, no fr warnings; build fr 1,410 lessons)
 
 Sources: `levels.js` (C1 entry), `outline-c1.js` (= `outline-c1a.js` c01–c20 + `outline-c1b.js` c21–c40; 40 chapters x 10 lessons,
 lesson 10 = review; done), `c1/c01.js` … `c1/c40.js` (same compact format as B2, `require('../h')`), shared five-language
@@ -156,5 +156,7 @@ c23 temps-recit · c24 infinitif-c1 · c25 negation-c1 · c26 neologismes-emprun
 c30 temporelles-c1 · c31 correspondance-c1 · c32 rapport-compte-rendu · c33 ponctuation-typographie · c34 collocations-c1 expressions-figees-c1 ·
 c35 interaction-orale · c36 feminisation-noms · c37 style-indirect-libre · c38 paronymes · c39–c40 revision-c1.
 
-C1 chapters written (update after each): c01 c02 c03 c04 c05 ✔
-C1 grammar written: g33 (c01–c05 topics) ✔
+C1 chapters written (update after each): c01–c40 ✔ (all 400 lessons) (rubric values: only task, coherence, vocabulary, grammar, structure, clarity, formality, spelling — never "register")
+C1 grammar written: g33 (c01–c05 topics), g34 (c06–c10 topics), g35 (c11–c16), g36 (c17–c22), g37 (c23–c28), g38 (c29–c34) ✔ , g39 (c35–c40) ✔
+C1 writing W() types allowed: summarization, open_question, short_message, informal_email, formal_email, description, story, essay, argument, text_correction (no "report"); listening comprehension type = extended_listening (no lecture_comprehension).
+speaker_intention needs audio (a:) or a lesson dialogue; otherwise use scenario_decision.

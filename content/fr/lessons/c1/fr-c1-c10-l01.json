@@ -1,0 +1,842 @@
+{
+  "id": "fr-c1-c10-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the criminal court: le prévenu, l’accusé, le plaignant, l’audience, le verdict, la plaidoirie, le procureur, le ministère public, la partie civile, le délit, le crime, l’infraction, la peine, le sursis, acquitter, condamner, la relaxe. Reused: le tribunal, le juge, l’avocat, le témoin, la preuve.",
+    "de": "Vor dem Strafgericht: le prévenu, l’accusé, le plaignant, l’audience, le verdict, la plaidoirie, le procureur, le ministère public, la partie civile, le délit, le crime, l’infraction, la peine, le sursis, acquitter, condamner, la relaxe.",
+    "tr": "Ceza mahkemesinde: le prévenu, l’accusé, le plaignant, l’audience, le verdict, la plaidoirie, le procureur, le ministère public, la partie civile, le délit, le crime, l’infraction, la peine, le sursis, acquitter, condamner, la relaxe.",
+    "bs": "Na krivičnom sudu: le prévenu, l’accusé, le plaignant, l’audience, le verdict, la plaidoirie, le procureur, le ministère public, la partie civile, le délit, le crime, l’infraction, la peine, le sursis, acquitter, condamner, la relaxe.",
+    "es": "En el tribunal penal: le prévenu, l’accusé, le plaignant, l’audience, le verdict, la plaidoirie, le procureur, le ministère public, la partie civile, le délit, le crime, l’infraction, la peine, le sursis, acquitter, condamner, la relaxe."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-prevenu",
+      "t": "prévenu",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les prévenus",
+      "translations": {
+        "en": [
+          "defendant (for a délit)"
+        ],
+        "de": [
+          "der Angeklagte (Vergehen)",
+          "Angeklagte (Vergehen)"
+        ],
+        "tr": [
+          "sanık (suç/kabahat)"
+        ],
+        "bs": [
+          "okrivljeni"
+        ],
+        "es": [
+          "el acusado",
+          "acusado",
+          "el procesado",
+          "procesado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-accuse",
+      "t": "accusé",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les accusés",
+      "translations": {
+        "en": [
+          "accused (for a crime, before a cour d’assises)",
+          "accused (for a crime, before a cour d'assises)"
+        ],
+        "de": [
+          "der Angeklagte (Verbrechen)",
+          "Angeklagte (Verbrechen)"
+        ],
+        "tr": [
+          "sanık (ağır ceza)"
+        ],
+        "bs": [
+          "optuženi"
+        ],
+        "es": [
+          "el acusado",
+          "acusado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-plaignant",
+      "t": "plaignant",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les plaignants",
+      "translations": {
+        "en": [
+          "plaintiff",
+          "complainant"
+        ],
+        "de": [
+          "der Kläger",
+          "Kläger"
+        ],
+        "tr": [
+          "davacı",
+          "şikâyetçi"
+        ],
+        "bs": [
+          "tužilac (privatni)",
+          "podnosilac prijave"
+        ],
+        "es": [
+          "el demandante",
+          "demandante",
+          "el denunciante",
+          "denunciante"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-audience",
+      "t": "audience",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les audiences",
+      "translations": {
+        "en": [
+          "hearing (in court)"
+        ],
+        "de": [
+          "die Verhandlung",
+          "Verhandlung"
+        ],
+        "tr": [
+          "duruşma"
+        ],
+        "bs": [
+          "ročište",
+          "pretres"
+        ],
+        "es": [
+          "la audiencia",
+          "audiencia",
+          "la vista",
+          "vista"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-verdict",
+      "t": "verdict",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les verdicts",
+      "translations": {
+        "en": [
+          "verdict"
+        ],
+        "de": [
+          "das Urteil",
+          "Urteil",
+          "der Urteilsspruch",
+          "Urteilsspruch"
+        ],
+        "tr": [
+          "karar",
+          "hüküm"
+        ],
+        "bs": [
+          "presuda",
+          "verdikt"
+        ],
+        "es": [
+          "el veredicto",
+          "veredicto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-plaidoirie",
+      "t": "plaidoirie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les plaidoiries",
+      "translations": {
+        "en": [
+          "speech for the defence",
+          "pleading"
+        ],
+        "de": [
+          "das Plädoyer",
+          "Plädoyer"
+        ],
+        "tr": [
+          "savunma konuşması"
+        ],
+        "bs": [
+          "završna riječ odbrane"
+        ],
+        "es": [
+          "el alegato",
+          "alegato",
+          "la defensa",
+          "defensa"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-procureur",
+      "t": "procureur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les procureurs",
+      "translations": {
+        "en": [
+          "public prosecutor"
+        ],
+        "de": [
+          "der Staatsanwalt",
+          "Staatsanwalt"
+        ],
+        "tr": [
+          "savcı"
+        ],
+        "bs": [
+          "tužilac"
+        ],
+        "es": [
+          "el fiscal",
+          "fiscal"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ministere-public",
+      "t": "ministère public",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les ministères publics",
+      "translations": {
+        "en": [
+          "public prosecution"
+        ],
+        "de": [
+          "die Staatsanwaltschaft",
+          "Staatsanwaltschaft"
+        ],
+        "tr": [
+          "iddia makamı"
+        ],
+        "bs": [
+          "tužilaštvo"
+        ],
+        "es": [
+          "el ministerio fiscal",
+          "ministerio fiscal"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-partie-civile",
+      "t": "partie civile",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les parties civiles",
+      "translations": {
+        "en": [
+          "civil party (victim claiming damages)"
+        ],
+        "de": [
+          "der Nebenkläger",
+          "Nebenkläger"
+        ],
+        "tr": [
+          "müdahil (zarar gören taraf)"
+        ],
+        "bs": [
+          "oštećeni (stranka)"
+        ],
+        "es": [
+          "la parte civil",
+          "parte civil",
+          "la acusación particular",
+          "acusación particular"
+        ]
+      },
+      "example": {
+        "t": "se constituer partie civile",
+        "translations": {
+          "en": "to join the proceedings as a civil party",
+          "de": "als Nebenkläger auftreten",
+          "tr": "davaya müdahil olmak",
+          "bs": "pridružiti se postupku kao oštećeni",
+          "es": "personarse como acusación particular"
+        }
+      }
+    },
+    {
+      "id": "fr-v-delit",
+      "t": "délit",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les délits",
+      "translations": {
+        "en": [
+          "offence",
+          "misdemeanour"
+        ],
+        "de": [
+          "das Vergehen",
+          "Vergehen"
+        ],
+        "tr": [
+          "suç (orta ağırlıkta)"
+        ],
+        "bs": [
+          "prekršaj",
+          "krivično djelo"
+        ],
+        "es": [
+          "el delito",
+          "delito"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-crime",
+      "t": "crime",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les crimes",
+      "translations": {
+        "en": [
+          "crime (serious offence)"
+        ],
+        "de": [
+          "das Verbrechen",
+          "Verbrechen"
+        ],
+        "tr": [
+          "ağır suç"
+        ],
+        "bs": [
+          "zločin"
+        ],
+        "es": [
+          "el crimen",
+          "crimen"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-infraction",
+      "t": "infraction",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les infractions",
+      "translations": {
+        "en": [
+          "offence",
+          "infringement"
+        ],
+        "de": [
+          "der Verstoß",
+          "Verstoß",
+          "die Straftat",
+          "Straftat"
+        ],
+        "tr": [
+          "ihlal",
+          "suç"
+        ],
+        "bs": [
+          "prekršaj"
+        ],
+        "es": [
+          "la infracción",
+          "infracción"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-peine",
+      "t": "peine",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les peines",
+      "translations": {
+        "en": [
+          "sentence",
+          "penalty"
+        ],
+        "de": [
+          "die Strafe",
+          "Strafe"
+        ],
+        "tr": [
+          "ceza"
+        ],
+        "bs": [
+          "kazna"
+        ],
+        "es": [
+          "la pena",
+          "pena"
+        ]
+      },
+      "example": {
+        "t": "une peine de prison",
+        "translations": {
+          "en": "a prison sentence",
+          "de": "eine Haftstrafe",
+          "tr": "hapis cezası",
+          "bs": "zatvorska kazna",
+          "es": "una pena de prisión"
+        }
+      }
+    },
+    {
+      "id": "fr-v-sursis",
+      "t": "sursis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les sursis",
+      "translations": {
+        "en": [
+          "suspended sentence",
+          "reprieve"
+        ],
+        "de": [
+          "die Bewährung",
+          "Bewährung"
+        ],
+        "tr": [
+          "ertelenmiş ceza"
+        ],
+        "bs": [
+          "uslovna kazna"
+        ],
+        "es": [
+          "la suspensión de la pena",
+          "suspensión de la pena",
+          "la condicional",
+          "condicional"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-acquitter",
+      "t": "acquitter",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’acquitte",
+        "3sg": "il acquitte",
+        "perfect": "il a acquitté"
+      },
+      "translations": {
+        "en": [
+          "to acquit"
+        ],
+        "de": [
+          "freisprechen"
+        ],
+        "tr": [
+          "beraat ettirmek"
+        ],
+        "bs": [
+          "osloboditi (optužbe)"
+        ],
+        "es": [
+          "absolver"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-condamner",
+      "t": "condamner",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je condamne",
+        "3sg": "il condamne",
+        "perfect": "il a condamné"
+      },
+      "translations": {
+        "en": [
+          "to sentence",
+          "to convict; to condemn"
+        ],
+        "de": [
+          "verurteilen"
+        ],
+        "tr": [
+          "mahkûm etmek"
+        ],
+        "bs": [
+          "osuditi"
+        ],
+        "es": [
+          "condenar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-relaxe",
+      "t": "relaxe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les relaxes",
+      "translations": {
+        "en": [
+          "discharge",
+          "acquittal (for a délit)"
+        ],
+        "de": [
+          "der Freispruch (Vergehen)",
+          "Freispruch (Vergehen)"
+        ],
+        "tr": [
+          "beraat"
+        ],
+        "bs": [
+          "oslobađajuća presuda"
+        ],
+        "es": [
+          "la absolución",
+          "absolución"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-tribunal",
+    "fr-v-juge",
+    "fr-v-avocat",
+    "fr-v-temoin",
+    "fr-v-preuve",
+    "fr-v-plaider"
+  ],
+  "sentences": [
+    {
+      "t": "Le prévenu a reconnu les faits dès le début de l’audience.",
+      "translations": {
+        "en": [
+          "The defendant admitted the facts from the start of the hearing."
+        ],
+        "de": [
+          "Der Angeklagte gab die Tat gleich zu Beginn der Verhandlung zu."
+        ],
+        "tr": [
+          "Sanık duruşmanın başından itibaren olayları kabul etti."
+        ],
+        "bs": [
+          "Okrivljeni je priznao djelo od početka ročišta."
+        ],
+        "es": [
+          "El acusado reconoció los hechos desde el inicio de la vista."
+        ]
+      },
+      "focus": "prévenu"
+    },
+    {
+      "t": "En France, l’accusé est jugé par une cour d’assises lorsqu’il s’agit d’un crime.",
+      "translations": {
+        "en": [
+          "In France, the accused is tried by a cour d’assises when the offence is a crime.",
+          "In France, the accused is tried by a cour d'assises when the offence is a crime."
+        ],
+        "de": [
+          "In Frankreich wird der Angeklagte bei einem Verbrechen vor einem Schwurgericht verhandelt."
+        ],
+        "tr": [
+          "Fransa’da ağır suçlarda sanık bir ağır ceza mahkemesinde (cour d’assises) yargılanır.",
+          "Fransa'da ağır suçlarda sanık bir ağır ceza mahkemesinde (cour d'assises) yargılanır."
+        ],
+        "bs": [
+          "U Francuskoj optuženog za zločin sudi porotni sud (cour d’assises).",
+          "U Francuskoj optuženog za zločin sudi porotni sud (cour d'assises)."
+        ],
+        "es": [
+          "En Francia, el acusado es juzgado por un tribunal de jurado cuando se trata de un crimen."
+        ]
+      },
+      "focus": "accusé"
+    },
+    {
+      "t": "Le verdict sera rendu après plusieurs heures de délibération.",
+      "translations": {
+        "en": [
+          "The verdict will be delivered after several hours of deliberation."
+        ],
+        "de": [
+          "Das Urteil wird nach mehrstündiger Beratung verkündet."
+        ],
+        "tr": [
+          "Karar birkaç saatlik müzakereden sonra açıklanacak."
+        ],
+        "bs": [
+          "Presuda će biti izrečena nakon nekoliko sati vijećanja."
+        ],
+        "es": [
+          "El veredicto se dictará tras varias horas de deliberación."
+        ]
+      },
+      "focus": "verdict"
+    },
+    {
+      "t": "Sa plaidoirie, sobre et précise, a impressionné le tribunal.",
+      "translations": {
+        "en": [
+          "Her speech for the defence, sober and precise, impressed the court."
+        ],
+        "de": [
+          "Ihr nüchternes, präzises Plädoyer beeindruckte das Gericht."
+        ],
+        "tr": [
+          "Sade ve net savunması mahkemeyi etkiledi."
+        ],
+        "bs": [
+          "Njena trezvena i precizna završna riječ impresionirala je sud."
+        ],
+        "es": [
+          "Su alegato, sobrio y preciso, impresionó al tribunal."
+        ]
+      },
+      "focus": "plaidoirie"
+    },
+    {
+      "t": "Le procureur a requis une peine de six mois avec sursis. (affaire fictive)",
+      "translations": {
+        "en": [
+          "The prosecutor called for a six-month suspended sentence. (fictional case)"
+        ],
+        "de": [
+          "Der Staatsanwalt beantragte sechs Monate auf Bewährung. (fiktiver Fall)"
+        ],
+        "tr": [
+          "Savcı altı ay ertelenmiş ceza talep etti. (kurgusal dava)"
+        ],
+        "bs": [
+          "Tužilac je zatražio uslovnu kaznu od šest mjeseci. (izmišljeni slučaj)"
+        ],
+        "es": [
+          "El fiscal pidió una pena de seis meses con suspensión. (caso ficticio)"
+        ]
+      },
+      "focus": "sursis"
+    },
+    {
+      "t": "La victime s’est constituée partie civile pour obtenir réparation.",
+      "translations": {
+        "en": [
+          "The victim joined the proceedings as a civil party to obtain redress."
+        ],
+        "de": [
+          "Das Opfer trat als Nebenkläger auf, um Wiedergutmachung zu erhalten."
+        ],
+        "tr": [
+          "Mağdur, tazminat almak için davaya müdahil oldu."
+        ],
+        "bs": [
+          "Žrtva se pridružila postupku kao oštećena stranka kako bi dobila naknadu."
+        ],
+        "es": [
+          "La víctima se personó como acusación particular para obtener reparación."
+        ]
+      },
+      "focus": "partie civile"
+    },
+    {
+      "t": "Le droit français distingue la contravention, le délit et le crime.",
+      "translations": {
+        "en": [
+          "French law distinguishes between petty offences, misdemeanours and crimes."
+        ],
+        "de": [
+          "Das französische Recht unterscheidet Ordnungswidrigkeit, Vergehen und Verbrechen."
+        ],
+        "tr": [
+          "Fransız hukuku kabahat, suç ve ağır suçu birbirinden ayırır."
+        ],
+        "bs": [
+          "Francusko pravo razlikuje prekršaj, krivično djelo i zločin."
+        ],
+        "es": [
+          "El derecho francés distingue la falta, el delito y el crimen."
+        ]
+      },
+      "focus": "délit"
+    },
+    {
+      "t": "Faute de preuves, le tribunal a prononcé la relaxe.",
+      "translations": {
+        "en": [
+          "For lack of evidence, the court discharged the defendant."
+        ],
+        "de": [
+          "Mangels Beweisen sprach das Gericht den Angeklagten frei."
+        ],
+        "tr": [
+          "Delil yetersizliğinden mahkeme beraat kararı verdi."
+        ],
+        "bs": [
+          "Zbog nedostatka dokaza, sud je izrekao oslobađajuću presudu."
+        ],
+        "es": [
+          "Por falta de pruebas, el tribunal dictó la absolución."
+        ]
+      },
+      "focus": "relaxe"
+    },
+    {
+      "t": "Il a été acquitté en appel, après deux ans de procédure.",
+      "translations": {
+        "en": [
+          "He was acquitted on appeal, after two years of proceedings."
+        ],
+        "de": [
+          "Er wurde nach zwei Jahren Verfahren in der Berufung freigesprochen."
+        ],
+        "tr": [
+          "İki yıllık yargılamanın ardından istinafta beraat etti."
+        ],
+        "bs": [
+          "Oslobođen je u žalbenom postupku, nakon dvije godine procesa."
+        ],
+        "es": [
+          "Fue absuelto en apelación, tras dos años de procedimiento."
+        ]
+      },
+      "focus": "acquitté"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le prévenu",
+          "right": "la personne jugée pour un délit"
+        },
+        {
+          "left": "le procureur",
+          "right": "le magistrat qui représente la société et accuse"
+        },
+        {
+          "left": "le sursis",
+          "right": "une peine qui n’est pas exécutée si l’on ne récidive pas"
+        },
+        {
+          "left": "la plaidoirie",
+          "right": "le discours de l’avocat devant le tribunal"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Quel est le contraire de « acquitter » ?",
+      "options": [
+        "condamner",
+        "plaider",
+        "délibérer"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the opposite.",
+        "de": "Wähle das Gegenteil.",
+        "tr": "Karşıt anlamlısını seçin.",
+        "bs": "Izaberite suprotno.",
+        "es": "Elige el contrario."
+      }
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": "Remettez les étapes d’un procès pénal dans l’ordre (schéma simplifié).",
+      "items": [
+        "L’audience est ouverte.",
+        "Les témoins sont entendus.",
+        "Le procureur prononce son réquisitoire.",
+        "L’avocat de la défense plaide.",
+        "Le tribunal délibère et rend son verdict."
+      ],
+      "unit": "sentence",
+      "instruction": {
+        "en": "Put the parts in a logical order.",
+        "de": "Bring die Teile in eine logische Reihenfolge.",
+        "tr": "Bölümleri mantıklı bir sıraya koyun.",
+        "bs": "Poredajte dijelove logičnim redom.",
+        "es": "Ordena las partes de forma lógica."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The defendant admitted the facts from the start of the hearing.”",
+        "de": "Ordne: „Der Angeklagte gab die Tat gleich zu Beginn der Verhandlung zu.“",
+        "tr": "Sıralayın: “Sanık duruşmanın başından itibaren olayları kabul etti.”",
+        "bs": "Poredajte: „Okrivljeni je priznao djelo od početka ročišta.“",
+        "es": "Ordena: «El acusado reconoció los hechos desde el inicio de la vista.»"
+      },
+      "items": [
+        "Le",
+        "prévenu",
+        "a",
+        "reconnu",
+        "les",
+        "faits",
+        "dès",
+        "le",
+        "début",
+        "de",
+        "l’audience."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Her speech for the defence, sober and precise, impressed the court.”",
+        "de": "Übersetze ins Französische: „Ihr nüchternes, präzises Plädoyer beeindruckte das Gericht.“",
+        "tr": "Fransızcaya çevirin: “Sade ve net savunması mahkemeyi etkiledi.”",
+        "bs": "Prevedite na francuski: „Njena trezvena i precizna završna riječ impresionirala je sud.“",
+        "es": "Traduce al francés: «Su alegato, sobrio y preciso, impresionó al tribunal.»"
+      },
+      "answers": [
+        "Sa plaidoirie, sobre et précise, a impressionné le tribunal."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "La victime s’est constituée partie civile pour obtenir réparation."
+      ],
+      "audioText": "La victime s’est constituée partie civile pour obtenir réparation."
+    }
+  ]
+}

@@ -1,0 +1,826 @@
+{
+  "id": "fr-c1-c27-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Medicine and care: soignant, soins palliatifs, diagnostic, thérapie, consentement éclairé, secret médical, télémédecine, placebo, rémission, rechute, guérison, maladie chronique, pathologie, second avis. Reused: traitement, pronostic, dépistage, posologie.",
+    "de": "Medizin und Pflege.",
+    "tr": "Tıp ve bakım.",
+    "bs": "Medicina i njega.",
+    "es": "Medicina y cuidados."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-soignant",
+      "t": "soignant",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les soignants",
+      "translations": {
+        "en": [
+          "caregiver",
+          "health worker"
+        ],
+        "de": [
+          "die Pflegekraft",
+          "Pflegekraft"
+        ],
+        "tr": [
+          "sağlık çalışanı"
+        ],
+        "bs": [
+          "zdravstveni radnik"
+        ],
+        "es": [
+          "el personal sanitario",
+          "personal sanitario",
+          "el cuidador",
+          "cuidador"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-soins-palliatifs",
+      "t": "soins palliatifs",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "palliative care"
+        ],
+        "de": [
+          "die Palliativpflege",
+          "Palliativpflege"
+        ],
+        "tr": [
+          "palyatif bakım"
+        ],
+        "bs": [
+          "palijativna njega"
+        ],
+        "es": [
+          "los cuidados paliativos",
+          "cuidados paliativos"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-diagnostic",
+      "t": "diagnostic",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les diagnostics",
+      "translations": {
+        "en": [
+          "diagnosis"
+        ],
+        "de": [
+          "die Diagnose",
+          "Diagnose"
+        ],
+        "tr": [
+          "tanı"
+        ],
+        "bs": [
+          "dijagnoza"
+        ],
+        "es": [
+          "el diagnóstico",
+          "diagnóstico"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-therapie",
+      "t": "thérapie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les thérapies",
+      "translations": {
+        "en": [
+          "therapy"
+        ],
+        "de": [
+          "die Therapie",
+          "Therapie"
+        ],
+        "tr": [
+          "terapi"
+        ],
+        "bs": [
+          "terapija"
+        ],
+        "es": [
+          "la terapia",
+          "terapia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-consentement-eclaire",
+      "t": "consentement éclairé",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "informed consent"
+        ],
+        "de": [
+          "die informierte Einwilligung",
+          "informierte Einwilligung"
+        ],
+        "tr": [
+          "bilgilendirilmiş onam"
+        ],
+        "bs": [
+          "informirani pristanak"
+        ],
+        "es": [
+          "el consentimiento informado",
+          "consentimiento informado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-secret-medical",
+      "t": "secret médical",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "medical confidentiality"
+        ],
+        "de": [
+          "die ärztliche Schweigepflicht",
+          "ärztliche Schweigepflicht"
+        ],
+        "tr": [
+          "hekimlik gizliliği"
+        ],
+        "bs": [
+          "ljekarska tajna"
+        ],
+        "es": [
+          "el secreto médico",
+          "secreto médico"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-telemedecine",
+      "t": "télémédecine",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "telemedicine"
+        ],
+        "de": [
+          "die Telemedizin",
+          "Telemedizin"
+        ],
+        "tr": [
+          "uzaktan tıp"
+        ],
+        "bs": [
+          "telemedicina"
+        ],
+        "es": [
+          "la telemedicina",
+          "telemedicina"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-placebo",
+      "t": "placebo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les placebos",
+      "translations": {
+        "en": [
+          "placebo"
+        ],
+        "de": [
+          "das Placebo",
+          "Placebo"
+        ],
+        "tr": [
+          "plasebo"
+        ],
+        "bs": [
+          "placebo"
+        ],
+        "es": [
+          "el placebo",
+          "placebo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-remission",
+      "t": "rémission",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les rémissions",
+      "translations": {
+        "en": [
+          "remission"
+        ],
+        "de": [
+          "die Remission",
+          "Remission"
+        ],
+        "tr": [
+          "hastalığın gerilemesi"
+        ],
+        "bs": [
+          "remisija"
+        ],
+        "es": [
+          "la remisión",
+          "remisión"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rechute",
+      "t": "rechute",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les rechutes",
+      "translations": {
+        "en": [
+          "relapse"
+        ],
+        "de": [
+          "der Rückfall",
+          "Rückfall"
+        ],
+        "tr": [
+          "nüks"
+        ],
+        "bs": [
+          "recidiv"
+        ],
+        "es": [
+          "la recaída",
+          "recaída"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-guerison",
+      "t": "guérison",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les guérisons",
+      "translations": {
+        "en": [
+          "recovery",
+          "cure"
+        ],
+        "de": [
+          "die Heilung",
+          "Heilung"
+        ],
+        "tr": [
+          "iyileşme"
+        ],
+        "bs": [
+          "ozdravljenje"
+        ],
+        "es": [
+          "la curación",
+          "curación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pathologie",
+      "t": "pathologie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pathologies",
+      "translations": {
+        "en": [
+          "pathology",
+          "disease"
+        ],
+        "de": [
+          "die Erkrankung",
+          "Erkrankung"
+        ],
+        "tr": [
+          "hastalık",
+          "patoloji"
+        ],
+        "bs": [
+          "patologija",
+          "oboljenje"
+        ],
+        "es": [
+          "la patología",
+          "patología"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-second-avis",
+      "t": "second avis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "-",
+      "translations": {
+        "en": [
+          "second opinion"
+        ],
+        "de": [
+          "die Zweitmeinung",
+          "Zweitmeinung"
+        ],
+        "tr": [
+          "ikinci görüş"
+        ],
+        "bs": [
+          "drugo mišljenje"
+        ],
+        "es": [
+          "la segunda opinión",
+          "segunda opinión"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-traitement",
+    "fr-v-pronostic",
+    "fr-v-depistage",
+    "fr-v-posologie",
+    "fr-v-medecin-traitant",
+    "fr-v-hospitaliser",
+    "fr-v-maladie-chronique"
+  ],
+  "sentences": [
+    {
+      "t": "Les soignants ont été remerciés pour leur dévouement.",
+      "translations": {
+        "en": [
+          "The health workers were thanked for their dedication."
+        ],
+        "de": [
+          "Den Pflegekräften wurde für ihren Einsatz gedankt."
+        ],
+        "tr": [
+          "Sağlık çalışanlarına özverileri için teşekkür edildi."
+        ],
+        "bs": [
+          "Zdravstvenim radnicima zahvaljeno je na predanosti."
+        ],
+        "es": [
+          "Se agradeció al personal sanitario su dedicación."
+        ]
+      },
+      "focus": "soignants"
+    },
+    {
+      "t": "Les soins palliatifs visent à soulager la douleur et à accompagner le patient.",
+      "translations": {
+        "en": [
+          "Palliative care aims to relieve pain and support the patient."
+        ],
+        "de": [
+          "Palliativpflege will Schmerzen lindern und den Patienten begleiten."
+        ],
+        "tr": [
+          "Palyatif bakım ağrıyı dindirmeyi ve hastaya eşlik etmeyi amaçlar."
+        ],
+        "bs": [
+          "Palijativna njega ima cilj ublažiti bol i pratiti pacijenta."
+        ],
+        "es": [
+          "Los cuidados paliativos buscan aliviar el dolor y acompañar al paciente."
+        ]
+      },
+      "focus": "soins palliatifs"
+    },
+    {
+      "t": "Le diagnostic a été posé après plusieurs examens.",
+      "translations": {
+        "en": [
+          "The diagnosis was made after several tests."
+        ],
+        "de": [
+          "Die Diagnose wurde nach mehreren Untersuchungen gestellt."
+        ],
+        "tr": [
+          "Tanı birkaç tetkikten sonra konuldu."
+        ],
+        "bs": [
+          "Dijagnoza je postavljena nakon nekoliko pretraga."
+        ],
+        "es": [
+          "El diagnóstico se estableció tras varias pruebas."
+        ]
+      },
+      "focus": "diagnostic"
+    },
+    {
+      "t": "Cette thérapie a donné de bons résultats chez certains patients.",
+      "translations": {
+        "en": [
+          "This therapy has given good results in some patients."
+        ],
+        "de": [
+          "Diese Therapie hat bei einigen Patienten gute Ergebnisse gezeigt."
+        ],
+        "tr": [
+          "Bu terapi bazı hastalarda iyi sonuç verdi."
+        ],
+        "bs": [
+          "Ova terapija dala je dobre rezultate kod nekih pacijenata."
+        ],
+        "es": [
+          "Esta terapia ha dado buenos resultados en algunos pacientes."
+        ]
+      },
+      "focus": "thérapie"
+    },
+    {
+      "t": "Aucun acte médical ne peut être pratiqué sans le consentement éclairé du patient.",
+      "translations": {
+        "en": [
+          "No medical procedure may be carried out without the patient’s informed consent.",
+          "No medical procedure may be carried out without the patient's informed consent."
+        ],
+        "de": [
+          "Kein medizinischer Eingriff darf ohne informierte Einwilligung des Patienten erfolgen."
+        ],
+        "tr": [
+          "Hastanın bilgilendirilmiş onamı olmadan hiçbir tıbbi işlem yapılamaz."
+        ],
+        "bs": [
+          "Nijedan medicinski zahvat ne smije se obaviti bez informiranog pristanka pacijenta."
+        ],
+        "es": [
+          "Ningún acto médico puede realizarse sin el consentimiento informado del paciente."
+        ]
+      },
+      "focus": "consentement éclairé"
+    },
+    {
+      "t": "Le secret médical protège la vie privée des patients.",
+      "translations": {
+        "en": [
+          "Medical confidentiality protects patients’ privacy.",
+          "Medical confidentiality protects patients' privacy."
+        ],
+        "de": [
+          "Die ärztliche Schweigepflicht schützt die Privatsphäre der Patienten."
+        ],
+        "tr": [
+          "Hekimlik gizliliği hastaların özel hayatını korur."
+        ],
+        "bs": [
+          "Ljekarska tajna štiti privatnost pacijenata."
+        ],
+        "es": [
+          "El secreto médico protege la intimidad de los pacientes."
+        ]
+      },
+      "focus": "secret médical"
+    },
+    {
+      "t": "La télémédecine peut aider dans les déserts médicaux.",
+      "translations": {
+        "en": [
+          "Telemedicine can help in areas with too few doctors."
+        ],
+        "de": [
+          "Telemedizin kann in ärztlich unterversorgten Gebieten helfen."
+        ],
+        "tr": [
+          "Uzaktan tıp doktor sıkıntısı çeken bölgelerde yardımcı olabilir."
+        ],
+        "bs": [
+          "Telemedicina može pomoći u područjima bez dovoljno ljekara."
+        ],
+        "es": [
+          "La telemedicina puede ayudar en los desiertos médicos."
+        ]
+      },
+      "focus": "télémédecine"
+    },
+    {
+      "t": "Dans l’essai, la moitié des patients a reçu un placebo.",
+      "translations": {
+        "en": [
+          "In the trial, half the patients received a placebo."
+        ],
+        "de": [
+          "In der Studie erhielt die Hälfte der Patienten ein Placebo."
+        ],
+        "tr": [
+          "Denemede hastaların yarısına plasebo verildi."
+        ],
+        "bs": [
+          "U ispitivanju je polovina pacijenata dobila placebo."
+        ],
+        "es": [
+          "En el ensayo, la mitad de los pacientes recibió un placebo."
+        ]
+      },
+      "focus": "placebo"
+    },
+    {
+      "t": "Après le traitement, elle est entrée en rémission.",
+      "translations": {
+        "en": [
+          "After treatment, she went into remission."
+        ],
+        "de": [
+          "Nach der Behandlung trat bei ihr eine Remission ein."
+        ],
+        "tr": [
+          "Tedaviden sonra hastalığı geriledi."
+        ],
+        "bs": [
+          "Nakon liječenja ušla je u remisiju."
+        ],
+        "es": [
+          "Tras el tratamiento, entró en remisión."
+        ]
+      },
+      "focus": "rémission"
+    },
+    {
+      "t": "Une rechute reste possible, d’où le suivi régulier.",
+      "translations": {
+        "en": [
+          "A relapse remains possible, hence the regular follow-up."
+        ],
+        "de": [
+          "Ein Rückfall ist möglich, daher die regelmäßige Nachsorge."
+        ],
+        "tr": [
+          "Nüks olasılığı var, bu yüzden düzenli takip gerekiyor."
+        ],
+        "bs": [
+          "Recidiv je moguć, otuda redovne kontrole."
+        ],
+        "es": [
+          "Una recaída sigue siendo posible, de ahí el seguimiento regular."
+        ]
+      },
+      "focus": "rechute"
+    },
+    {
+      "t": "Sa guérison a surpris l’équipe médicale.",
+      "translations": {
+        "en": [
+          "His recovery surprised the medical team."
+        ],
+        "de": [
+          "Seine Heilung überraschte das Ärzteteam."
+        ],
+        "tr": [
+          "İyileşmesi sağlık ekibini şaşırttı."
+        ],
+        "bs": [
+          "Njegovo ozdravljenje iznenadilo je medicinski tim."
+        ],
+        "es": [
+          "Su curación sorprendió al equipo médico."
+        ]
+      },
+      "focus": "guérison"
+    },
+    {
+      "t": "Le diabète est une maladie chronique.",
+      "translations": {
+        "en": [
+          "Diabetes is a chronic illness."
+        ],
+        "de": [
+          "Diabetes ist eine chronische Krankheit."
+        ],
+        "tr": [
+          "Diyabet kronik bir hastalıktır."
+        ],
+        "bs": [
+          "Dijabetes je hronična bolest."
+        ],
+        "es": [
+          "La diabetes es una enfermedad crónica."
+        ]
+      },
+      "focus": "maladie chronique"
+    },
+    {
+      "t": "Cette pathologie touche surtout les personnes âgées.",
+      "translations": {
+        "en": [
+          "This condition mainly affects older people."
+        ],
+        "de": [
+          "Diese Erkrankung betrifft vor allem ältere Menschen."
+        ],
+        "tr": [
+          "Bu hastalık özellikle yaşlıları etkiliyor."
+        ],
+        "bs": [
+          "Ova bolest pogađa uglavnom starije osobe."
+        ],
+        "es": [
+          "Esta patología afecta sobre todo a las personas mayores."
+        ]
+      },
+      "focus": "pathologie"
+    },
+    {
+      "t": "Avant l’opération, il a demandé un second avis.",
+      "translations": {
+        "en": [
+          "Before the operation, he asked for a second opinion."
+        ],
+        "de": [
+          "Vor der Operation holte er eine Zweitmeinung ein."
+        ],
+        "tr": [
+          "Ameliyattan önce ikinci bir görüş istedi."
+        ],
+        "bs": [
+          "Prije operacije zatražio je drugo mišljenje."
+        ],
+        "es": [
+          "Antes de la operación pidió una segunda opinión."
+        ]
+      },
+      "focus": "second avis"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le consentement éclairé",
+          "right": "l’accord donné après une information complète"
+        },
+        {
+          "left": "la rémission",
+          "right": "la diminution ou disparition des symptômes"
+        },
+        {
+          "left": "la rechute",
+          "right": "le retour de la maladie"
+        },
+        {
+          "left": "un placebo",
+          "right": "une substance sans effet propre"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "étapes de la maladie",
+            "de": "Krankheitsphasen",
+            "tr": "hastalık evreleri",
+            "bs": "faze bolesti",
+            "es": "fases de la enfermedad"
+          },
+          "items": [
+            "le diagnostic",
+            "la rémission",
+            "la rechute",
+            "la guérison"
+          ]
+        },
+        {
+          "label": {
+            "en": "principes et droits",
+            "de": "Prinzipien und Rechte",
+            "tr": "ilkeler ve haklar",
+            "bs": "načela i prava",
+            "es": "principios y derechos"
+          },
+          "items": [
+            "le consentement éclairé",
+            "le secret médical",
+            "le second avis"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Le médecin ne peut rien révéler à l’employeur : il est tenu au ___.",
+      "options": [
+        "secret médical",
+        "placebo",
+        "diagnostic"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The health workers were thanked for their dedication.”",
+        "de": "Ordne: „Den Pflegekräften wurde für ihren Einsatz gedankt.“",
+        "tr": "Sıralayın: “Sağlık çalışanlarına özverileri için teşekkür edildi.”",
+        "bs": "Poredajte: „Zdravstvenim radnicima zahvaljeno je na predanosti.“",
+        "es": "Ordena: «Se agradeció al personal sanitario su dedicación.»"
+      },
+      "items": [
+        "Les",
+        "soignants",
+        "ont",
+        "été",
+        "remerciés",
+        "pour",
+        "leur",
+        "dévouement."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The diagnosis was made after several tests.”",
+        "de": "Übersetze ins Französische: „Die Diagnose wurde nach mehreren Untersuchungen gestellt.“",
+        "tr": "Fransızcaya çevirin: “Tanı birkaç tetkikten sonra konuldu.”",
+        "bs": "Prevedite na francuski: „Dijagnoza je postavljena nakon nekoliko pretraga.“",
+        "es": "Traduce al francés: «El diagnóstico se estableció tras varias pruebas.»"
+      },
+      "answers": [
+        "Le diagnostic a été posé après plusieurs examens."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "La télémédecine peut aider dans les déserts médicaux."
+      ],
+      "audioText": "La télémédecine peut aider dans les déserts médicaux."
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Cette pathologie touche surtout les personnes âgées."
+    }
+  ]
+}

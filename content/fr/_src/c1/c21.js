@@ -1,0 +1,232 @@
+const { v, n, vb, aj, s, dl, C, Z, I, O, M, K, W, P, R, q, rd, gn, TF } = require('../h');
+const X = require('./_k');
+
+const A5 = 'Micro-trottoir (fictif) réalisé dans une rue de Lyon. Question : « Comment parlez-vous avec vos amis, et avec votre patron ? » — Première passante, une étudiante : « Avec mes potes, je parle super vite, je dis “t’inquiète”, “c’est ouf”, des trucs comme ça. Avec mes profs, je fais gaffe, je dis “je ne sais pas” avec le “ne”. Ça se fait tout seul, en fait. » — Deuxième passant, un retraité : « Moi, je n’ai jamais parlé en verlan, mais mes petits-enfants, si ! Au début, je ne pigeais rien. Maintenant, je sais que “relou”, c’est “lourd”. Ça m’amuse. » — Troisième passante, une cheffe d’entreprise : « Au bureau, on se tutoie, on dit “on fait un point”, c’est assez détendu. Mais devant un client, je reste dans un registre courant, voire soutenu. Ce n’est pas de l’hypocrisie : c’est une question de respect. » — Un dernier mot ? — « Le plus important, c’est de savoir changer de registre. Parler familier tout le temps, ce n’est pas bien ; parler soutenu tout le temps, c’est un peu bizarre aussi ! »';
+
+module.exports = {
+  1: {
+    i: 'Informal words (mild, non-offensive): galérer, kiffer, râler, zapper, se marrer, tchatcher, marrant, dingue, chouette, fastoche, nickel, vachement, la flemme, ça caille, kif-kif. Reused: un truc, un pote, bosser, le boulot, avoir la flemme. // Umgangssprachliche Wörter (mild): galérer, kiffer, râler, zapper, se marrer, tchatcher, marrant, dingue, chouette, fastoche, nickel, vachement, la flemme, ça caille, kif-kif. // Gündelik sözcükler (hafif): galérer, kiffer, râler, zapper, se marrer, tchatcher, marrant, dingue, chouette, fastoche, nickel, vachement, la flemme, ça caille, kif-kif. // Kolokvijalne riječi (blage): galérer, kiffer, râler, zapper, se marrer, tchatcher, marrant, dingue, chouette, fastoche, nickel, vachement, la flemme, ça caille, kif-kif. // Palabras coloquiales (suaves): galérer, kiffer, râler, zapper, se marrer, tchatcher, marrant, dingue, chouette, fastoche, nickel, vachement, la flemme, ça caille, kif-kif.',
+    r: 'truc pote bosser boulot avoir-la-flemme familier',
+    v: [
+      vb('galérer', 'je galère,il galère,il a galéré', 'to struggle|to have a hard time (informal) // sich abmühen (ugs.) // zorlanmak|sürünmek (gündelik) // mučiti se (kolokvijalno) // pasarlas canutas|sufrir (coloquial)', { id: 'galerer', reg: 'informal' }),
+      vb('kiffer', 'je kiffe,il kiffe,il a kiffé', 'to love|to really like (informal) // total mögen (ugs.) // bayılmak (gündelik) // obožavati (kolokvijalno) // flipar|encantar (coloquial)', { reg: 'informal' }),
+      vb('râler', 'je râle,il râle,il a râlé', 'to grumble|to moan // meckern // söylenmek|homurdanmak // gunđati // refunfuñar|quejarse', { id: 'raler', reg: 'informal' }),
+      vb('zapper', 'je zappe,il zappe,il a zappé', 'to forget; to channel-hop (informal) // vergessen; zappen (ugs.) // unutmak; kanal değiştirmek (gündelik) // zaboraviti; mijenjati kanale (kolokvijalno) // olvidar; hacer zapping (coloquial)', { reg: 'informal' }),
+      vb('se marrer', 'je me marre,il se marre,il s’est marré', 'to have a laugh (informal) // sich kaputtlachen|Spaß haben (ugs.) // gülmek|eğlenmek (gündelik) // smijati se|zabavljati se (kolokvijalno) // partirse de risa (coloquial)', { id: 'se-marrer', reg: 'informal' }),
+      vb('tchatcher', 'je tchatche,il tchatche,il a tchatché', 'to chat away (informal) // quatschen (ugs.) // gevezelik etmek (gündelik) // ćaskati (kolokvijalno) // charlar (coloquial)', { reg: 'informal' }),
+      aj('marrant', 'marrante', 'funny (informal) // lustig (ugs.) // komik (gündelik) // smiješan (kolokvijalno) // gracioso (coloquial)', { reg: 'informal' }),
+      aj('dingue', '', 'crazy|amazing (informal) // verrückt|irre (ugs.) // çılgın (gündelik) // lud|nevjerovatan (kolokvijalno) // alucinante|loco (coloquial)', { reg: 'informal' }),
+      aj('chouette', '', 'great|nice (informal) // toll|nett (ugs.) // harika|hoş (gündelik) // super|lijep (kolokvijalno) // genial|majo (coloquial)', { id: 'chouette-adj', reg: 'informal' }),
+      aj('fastoche', '', 'dead easy (informal) // kinderleicht (ugs.) // çocuk oyuncağı (gündelik) // lako kao pasulj (kolokvijalno) // facilísimo|chupado (coloquial)', { reg: 'informal' }),
+      aj('nickel', '', 'spotless|perfect (informal) // tipptopp (ugs.) // tertemiz|kusursuz (gündelik) // besprijekoran (kolokvijalno) // impecable (coloquial)', { id: 'nickel-familier', reg: 'informal' }),
+      v('vachement', 'adverb', 'really|very (informal) // echt|total (ugs.) // çok|müthiş (gündelik) // baš|jako (kolokvijalno) // muy|un montón (coloquial)', { reg: 'informal' }),
+      v('ça caille', 'expression', 'it’s freezing (informal) // es ist saukalt (ugs.) // buz gibi (gündelik) // ledeno je (kolokvijalno) // hace un frío que pela (coloquial)', { id: 'ca-caille', reg: 'informal' }),
+      v('kif-kif', 'expression', 'the same|six of one, half a dozen of the other (informal) // gehupft wie gesprungen (ugs.) // aynı tas aynı hamam (gündelik) // isto (kolokvijalno) // lo mismo (coloquial)', { reg: 'informal' }),
+    ],
+    s: [
+      s('J’ai galéré trois heures pour trouver une place de parking.', 'I struggled for three hours to find a parking space. // Ich habe mich drei Stunden abgemüht, einen Parkplatz zu finden. // Park yeri bulmak için üç saat süründüm. // Mučio sam se tri sata da nađem parking. // Me costó tres horas encontrar aparcamiento.', 'galéré'),
+      s('Je kiffe trop ce groupe, j’ai tous leurs albums.', 'I really love this band, I’ve got all their albums. // Ich mag diese Band total, ich habe alle Alben. // Bu gruba bayılıyorum, bütün albümleri bende. // Obožavam ovaj bend, imam sve albume. // Me flipa este grupo, tengo todos sus discos.', 'kiffe'),
+      s('Il râle tout le temps, mais il est gentil au fond.', 'He moans all the time, but he’s kind deep down. // Er meckert ständig, ist aber im Grunde nett. // Sürekli söyleniyor ama aslında iyi biri. // Stalno gunđa, ali u suštini je dobar. // Se queja todo el rato, pero en el fondo es buena persona.', 'râle'),
+      s('Désolé, j’ai complètement zappé notre rendez-vous.', 'Sorry, I completely forgot our appointment. // Sorry, ich habe unser Treffen völlig vergessen. // Kusura bakma, buluşmamızı tamamen unuttum. // Izvini, potpuno sam zaboravio naš sastanak. // Perdona, se me olvidó por completo nuestra cita.', 'zappé'),
+      s('On s’est bien marrés hier soir.', 'We had a good laugh last night. // Wir hatten gestern Abend viel Spaß. // Dün akşam çok güldük. // Sinoć smo se dobro nasmijali. // Ayer por la noche nos lo pasamos genial.', 'marrés'),
+      s('Ton frère est vraiment marrant.', 'Your brother is really funny. // Dein Bruder ist echt lustig. // Kardeşin gerçekten komik. // Tvoj brat je stvarno smiješan. // Tu hermano es muy gracioso.', 'marrant'),
+      s('C’est dingue, ce que la ville a changé !', 'It’s crazy how much the town has changed! // Irre, wie sehr sich die Stadt verändert hat! // Şehrin bu kadar değişmesi çılgınca! // Ludo je koliko se grad promijenio! // ¡Es alucinante lo que ha cambiado la ciudad!', 'dingue'),
+      s('Quelle chouette idée !', 'What a great idea! // Was für eine tolle Idee! // Ne harika bir fikir! // Kakva super ideja! // ¡Qué idea tan genial!', 'chouette'),
+      s('L’exercice était fastoche.', 'The exercise was dead easy. // Die Übung war kinderleicht. // Alıştırma çocuk oyuncağıydı. // Vježba je bila laka kao pasulj. // El ejercicio estaba chupado.', 'fastoche'),
+      s('L’appartement est nickel, on peut rendre les clés.', 'The flat is spotless, we can hand back the keys. // Die Wohnung ist tipptopp, wir können die Schlüssel abgeben. // Daire tertemiz, anahtarları teslim edebiliriz. // Stan je besprijekoran, možemo vratiti ključeve. // El piso está impecable, podemos devolver las llaves.', 'nickel'),
+      s('Il fait vachement froid ce matin : ça caille !', 'It’s really cold this morning: it’s freezing! // Heute Morgen ist es echt kalt: saukalt! // Bu sabah çok soğuk: buz gibi! // Jutros je baš hladno: ledeno je! // ¡Hace muchísimo frío esta mañana: hace un frío que pela!', 'vachement'),
+      s('Le train ou le bus, c’est kif-kif : ça prend une heure.', 'Train or bus, it’s all the same: it takes an hour. // Zug oder Bus, gehupft wie gesprungen: eine Stunde. // Tren ya da otobüs, aynı tas aynı hamam: bir saat sürüyor. // Voz ili autobus, isto je: traje sat vremena. // Tren o autobús, da lo mismo: se tarda una hora.', 'kif-kif'),
+    ],
+    x: [
+      M('word_matching', [['galérer', 'avoir beaucoup de difficultés'], ['zapper', 'oublier'], ['fastoche', 'très facile'], ['ça caille', 'il fait très froid']], { i: X.MATCH }),
+      C('synonym_selection', '« Il râle tout le temps » :', ['Il se plaint tout le temps.', 'Il rit tout le temps.', 'Il dort tout le temps.'], 0, { i: X.SYN }),
+      C('scenario_decision', 'Dans quel contexte pouvez-vous dire « C’est dingue ! » ?', ['Avec des amis qui vous racontent une anecdote.', 'Dans une lettre de motivation.', 'Dans un rapport officiel.'], 0, { i: X.SCEN }),
+    ],
+    xa: 'o0 t3 d6 r10',
+  },
+  2: {
+    i: 'Features of spoken grammar: dropping ne, on for nous, ça, intonation questions, dislocation, t’ for tu, reduced forms (y a, chais pas), discourse markers (genre, du coup, en mode, quoi, bon, ben). // Merkmale der gesprochenen Grammatik. // Konuşma dilbilgisinin özellikleri. // Osobine govorne gramatike. // Rasgos de la gramática oral.',
+    r: 'du-coup oralite',
+    v: [
+      v('genre', 'adverb', 'like (filler, informal) // so (Füllwort, ugs.) // yani|gibi (dolgu, gündelik) // kao (poštapalica, kolokvijalno) // en plan (coloquial)', { id: 'genre-familier', reg: 'informal' }),
+      v('en mode', 'expression', 'in … mode|like (informal) // im … Modus (ugs.) // … modunda (gündelik) // u fazonu (kolokvijalno) // en modo|en plan (coloquial)', { id: 'en-mode', reg: 'informal' }),
+      v('t’inquiète', 'expression', 'don’t worry (informal, from « ne t’inquiète pas ») // keine Sorge (ugs.) // merak etme (gündelik) // ne brini (kolokvijalno) // tranqui|no te preocupes (coloquial)', { id: 't-inquiete', reg: 'informal' }),
+    ],
+    s: [
+      s('Il m’a regardé, genre, sans rien dire.', 'He looked at me, like, without saying anything. // Er hat mich angeschaut, so, ohne was zu sagen. // Bana baktı, yani, hiçbir şey söylemeden. // Pogledao me, kao, bez riječi. // Me miró, en plan, sin decir nada.', 'genre'),
+      s('Ce week-end, je suis en mode repos total.', 'This weekend I’m in total rest mode. // Dieses Wochenende bin ich im totalen Ruhemodus. // Bu hafta sonu tam dinlenme modundayım. // Ovog vikenda sam u fazonu potpunog odmora. // Este finde estoy en modo descanso total.', 'en mode'),
+      s('T’inquiète, j’ai tout prévu.', 'Don’t worry, I’ve planned everything. // Keine Sorge, ich hab alles geplant. // Merak etme, her şeyi ayarladım. // Ne brini, sve sam isplanirao. // Tranqui, lo tengo todo previsto.', 'T’inquiète'),
+    ],
+    g: gn('fr-g-francais-familier', 'Spoken informal grammar. 1) Negation without ne: Je sais pas, C’est pas grave. 2) On instead of nous: On y va ? 3) Ça instead of cela or il: Ça marche, Ça m’énerve. 4) Questions by intonation, question word at the end: Tu viens ? Tu vas où ? 5) Dislocation (topic first, pronoun after): Moi, le café, je l’aime sans sucre. 6) Reduced forms: t’as (tu as), y a (il y a), chais pas (je ne sais pas), p’tit. 7) Discourse markers: bon, ben, bah, genre, du coup, en fait, quoi (at the end), en mode. These are not errors: they are normal in conversation. The problem is using them in a formal context. // Gesprochene Umgangsgrammatik. 1) Verneinung ohne ne. 2) on statt nous. 3) ça statt cela/il. 4) Intonationsfrage, Fragewort am Ende. 5) Dislokation. 6) Verkürzte Formen: t’as, y a, chais pas. 7) Diskursmarker: bon, ben, genre, du coup, en fait, quoi, en mode. Keine Fehler, aber nicht im formellen Kontext. // Gündelik konuşma dilbilgisi. 1) ne’siz olumsuzluk. 2) nous yerine on. 3) cela/il yerine ça. 4) Tonlamayla soru, soru sözcüğü sonda. 5) Öne alma. 6) Kısalmış biçimler: t’as, y a, chais pas. 7) Söylem belirteçleri: bon, ben, genre, du coup, en fait, quoi, en mode. Hata değil, ama resmî bağlamda kullanılmaz. // Neformalna govorna gramatika. 1) Negacija bez ne. 2) on umjesto nous. 3) ça umjesto cela/il. 4) Pitanje intonacijom, upitna riječ na kraju. 5) Dislokacija. 6) Skraćeni oblici: t’as, y a, chais pas. 7) Diskursni markeri: bon, ben, genre, du coup, en fait, quoi, en mode. Nisu greške, ali ne u formalnom kontekstu. // Gramática oral coloquial. 1) Negación sin ne. 2) on en lugar de nous. 3) ça en lugar de cela/il. 4) Pregunta por entonación, interrogativo al final. 5) Dislocación. 6) Formas reducidas: t’as, y a, chais pas. 7) Marcadores: bon, ben, genre, du coup, en fait, quoi, en mode. No son errores, pero no en un contexto formal.',
+      [['Bon, ben, on y va, quoi.', 'Right, well, let’s go then. // Also, na ja, dann gehen wir halt. // Peki, hadi, gidelim artık. // Dobro, ajde, idemo onda. // Bueno, pues, vámonos ya.']]),
+    x: [
+      K('word_categorization', [['oral familier // gesprochen, ugs. // gündelik konuşma // kolokvijalni govor // oral coloquial', ['T’as vu ?', 'Y a personne.', 'On y va ?']], ['écrit standard // geschriebener Standard // standart yazı // standardno pisanje // escrito estándar', ['As-tu vu ?', 'Il n’y a personne.', 'Allons-y ?']]], { i: X.SORT }),
+      I('sentence_transformation', 'Écrivez en français standard : Chais pas où il est, le dossier.', 'Je ne sais pas où est le dossier.|Je ne sais pas où se trouve le dossier.', { i: X.TRF }),
+      C('mc_comprehension', 'Dans « Il était fatigué, quoi. », le mot « quoi » sert à…', ['conclure et insister, à l’oral', 'poser une question', 'exprimer la surprise'], 0, { i: X.MEAN }),
+    ],
+    xa: 'o0 t2',
+  },
+  3: {
+    i: 'Friends chatting (fictional characters): two friends plan a weekend. Notice spoken grammar and mild slang. // Freunde plaudern (fiktive Personen). // Arkadaşlar sohbet ediyor (kurgusal kişiler). // Prijatelji ćaskaju (izmišljeni likovi). // Amigos charlando (personajes ficticios).',
+    r: 'galerer kiffer zapper t-inquiete genre-familier du-coup',
+    v: [
+      v('à plus', 'expression', 'see you (informal) // bis später (ugs.) // görüşürüz (gündelik) // vidimo se (kolokvijalno) // hasta luego (coloquial)', { id: 'a-plus', reg: 'informal' }),
+      v('ça roule', 'expression', 'OK|fine (informal) // geht klar (ugs.) // tamamdır (gündelik) // može|važi (kolokvijalno) // vale|guay (coloquial)', { id: 'ca-roule', reg: 'informal' }),
+    ],
+    s: [
+      s('Ça roule, à plus !', 'OK, see you! // Geht klar, bis später! // Tamamdır, görüşürüz! // Važi, vidimo se! // ¡Vale, hasta luego!', 'Ça roule'),
+    ],
+    d: dl('Making plans // Pläne schmieden // Plan yapmak // Pravljenje planova // Haciendo planes', 'Lina and Hugo (fictional), students in Lille, on the phone. // Lina und Hugo (fiktiv), Studierende in Lille, am Telefon. // Lina ve Hugo (kurgusal), Lille’de öğrenciler, telefonda. // Lina i Hugo (izmišljeni), studenti u Lilleu, na telefonu. // Lina y Hugo (ficticios), estudiantes en Lille, al teléfono.', [
+      ['Lina', 'Salut ! Dis, t’as zappé ou quoi ? On devait se voir hier.', 'Hi! Say, did you forget or what? We were supposed to meet yesterday. // Hi! Sag mal, hast du’s vergessen oder was? Wir wollten uns gestern sehen. // Selam! Unuttun mu yoksa? Dün görüşecektik. // Ćao! Reci, jesi li zaboravio ili šta? Trebali smo se vidjeti jučer. // ¡Hola! Oye, ¿se te ha olvidado o qué? Íbamos a vernos ayer.'],
+      ['Hugo', 'Oh non, désolé ! J’ai galéré toute la journée avec mon mémoire, j’ai complètement oublié.', 'Oh no, sorry! I struggled all day with my dissertation, I completely forgot. // Oh nein, sorry! Ich hab mich den ganzen Tag mit meiner Abschlussarbeit abgemüht und es völlig vergessen. // Ah hayır, kusura bakma! Bütün gün tezimle uğraştım, tamamen unuttum. // Ma ne, izvini! Cijeli dan sam se mučio s diplomskim, potpuno sam zaboravio. // ¡Ay, no, perdona! Me pasé el día peleándome con el TFM, se me olvidó por completo.'],
+      ['Lina', 'T’inquiète. Du coup, ce week-end, ça te dit d’aller à la mer ? Y a un festival, ça a l’air chouette.', 'Don’t worry. So, this weekend, fancy going to the seaside? There’s a festival, it looks great. // Keine Sorge. Also, hast du Lust, dieses Wochenende ans Meer zu fahren? Da ist ein Festival, sieht toll aus. // Merak etme. O zaman bu hafta sonu denize gitmeye ne dersin? Bir festival var, harika görünüyor. // Ne brini. Onda, ovog vikenda, ide li ti se na more? Ima festival, izgleda super. // Tranqui. Entonces, ¿te apetece ir a la playa este finde? Hay un festival, tiene buena pinta.'],
+      ['Hugo', 'Grave ! Enfin… si j’ai fini mon chapitre. Sinon, je vais être en mode panique toute la semaine.', 'Definitely! Well… if I’ve finished my chapter. Otherwise I’ll be in panic mode all week. // Auf jeden Fall! Na ja … wenn ich mein Kapitel fertig habe. Sonst bin ich die ganze Woche im Panikmodus. // Kesinlikle! Yani… bölümümü bitirirsem. Yoksa bütün hafta panik modunda olacağım. // Svakako! Mislim… ako završim poglavlje. Inače ću cijelu sedmicu biti u fazonu panike. // ¡Total! Bueno… si termino mi capítulo. Si no, voy a estar en modo pánico toda la semana.'],
+      ['Lina', 'Bon, je te connais : tu vas râler, puis tu vas venir, et tu vas kiffer. On part samedi matin ?', 'Well, I know you: you’ll grumble, then you’ll come, and you’ll love it. Shall we leave Saturday morning? // Also, ich kenn dich: Du meckerst, dann kommst du mit und findest es super. Fahren wir Samstagmorgen? // Peki, seni tanıyorum: söylenirsin, sonra gelirsin ve bayılırsın. Cumartesi sabahı mı çıkalım? // Dobro, znam te: gunđat ćeš, pa ćeš doći i obožavat ćeš. Krećemo u subotu ujutro? // Bueno, te conozco: refunfuñarás, luego vendrás y te encantará. ¿Salimos el sábado por la mañana?'],
+      ['Hugo', 'Ça roule. Je t’envoie un texto vendredi. À plus !', 'OK. I’ll text you on Friday. See you! // Geht klar. Ich schreib dir Freitag. Bis später! // Tamamdır. Cuma sana mesaj atarım. Görüşürüz! // Važi. Poslat ću ti poruku u petak. Vidimo se! // Vale. Te escribo el viernes. ¡Hasta luego!'],
+    ]),
+    x: [
+      C('dialogue_comprehension', 'Pourquoi Hugo n’est-il pas venu hier ?', ['Il a travaillé toute la journée sur son mémoire et a oublié.', 'Il était malade.', 'Il était à la mer.'], 0, { i: X.LIS }),
+      C('dialogue_comprehension', 'Quelle est la condition d’Hugo pour partir ?', ['Avoir fini son chapitre.', 'Qu’il fasse beau.', 'Que Lina paie le train.'], 0, { i: X.LIS }),
+      C('speaker_intention', 'Quand Hugo répond « Grave ! », il veut dire…', ['oui, avec enthousiasme', 'c’est très sérieux', 'non, pas du tout'], 0, { i: X.INT }),
+      M('word_matching', [['T’as zappé ?', 'As-tu oublié ?'], ['Ça te dit ?', 'Cela te plairait-il ?'], ['Ça roule.', 'D’accord.'], ['À plus !', 'À bientôt !']], { i: X.MATCH }),
+    ],
+    xa: 'o0',
+  },
+  4: {
+    i: 'Read an article (written for the course) on verlan: how it works, where it comes from, and how some words entered everyday French. // Lies einen Artikel (für den Kurs geschrieben) über Verlan. // Verlan üzerine bir makale okuyun (ders için yazıldı). // Pročitajte članak (napisan za kurs) o verlanu. // Lee un artículo (escrito para el curso) sobre el verlan.',
+    r: 'argot familier',
+    v: [
+      n('verlan', 'm', '-', 'verlan (French back slang, syllables reversed) // das Verlan (Silbenumkehrung) // verlan (hecelerin yer değiştirdiği argo) // verlan (obrnuti slogovi) // el verlan (argot de sílabas invertidas)'),
+      aj('relou', '', 'annoying|tiresome (verlan of « lourd », informal) // nervig (ugs.) // bıktırıcı (gündelik) // dosadan|naporan (kolokvijalno) // pesado (coloquial)', { reg: 'informal' }),
+      aj('chelou', '', 'weird|dodgy (verlan of « louche », informal) // komisch|seltsam (ugs.) // tuhaf|şüpheli (gündelik) // čudan|sumnjiv (kolokvijalno) // raro|sospechoso (coloquial)', { reg: 'informal' }),
+      aj('ouf', '', 'crazy|amazing (verlan of « fou », informal) // irre (ugs.) // çılgın (gündelik) // ludo (kolokvijalno) // flipante (coloquial)', { reg: 'informal' }),
+      n('troncation', 'f', 's', 'clipping (shortening a word) // die Kürzung // kısaltma // skraćivanje // el acortamiento|la truncación'),
+    ],
+    s: [
+      s('Le verlan consiste à inverser les syllabes d’un mot.', 'Verlan consists in reversing the syllables of a word. // Verlan besteht darin, die Silben eines Wortes umzukehren. // Verlan bir sözcüğün hecelerini ters çevirmektir. // Verlan se sastoji u obrtanju slogova riječi. // El verlan consiste en invertir las sílabas de una palabra.', 'verlan'),
+      s('Cette réunion de trois heures, c’était relou.', 'That three-hour meeting was tiresome. // Diese dreistündige Besprechung war nervig. // Bu üç saatlik toplantı bıktırıcıydı. // Taj trosatni sastanak bio je naporan. // Esa reunión de tres horas fue un rollo.', 'relou'),
+      s('Il a un comportement un peu chelou.', 'He behaves a bit strangely. // Er benimmt sich etwas komisch. // Davranışları biraz tuhaf. // Ponaša se malo čudno. // Tiene un comportamiento un poco raro.', 'chelou'),
+      s('Le concert était ouf !', 'The concert was amazing! // Das Konzert war irre! // Konser çılgıncaydı! // Koncert je bio ludilo! // ¡El concierto fue flipante!', 'ouf'),
+      s('« Prof » et « resto » sont des troncations.', '“Prof” and “resto” are clipped forms. // „Prof“ und „resto“ sind Kürzungen. // «Prof» ve «resto» kısaltmalardır. // „Prof“ i „resto“ su skraćenice. // «Prof» y «resto» son acortamientos.', 'troncations'),
+    ],
+    rd: rd('Verlan, a language upside down // Verlan, eine umgedrehte Sprache // Verlan, ters dönmüş bir dil // Verlan, jezik naopako // El verlan, una lengua al revés', 'article',
+      'Le verlan, une langue à l’envers (article écrit pour le cours)\n\nLe mot lui-même donne la clé : « verlan », c’est « l’envers » dont on a inversé les syllabes. Ce procédé, qui consiste à retourner les mots, est ancien : on en trouve des traces dès le dix-neuvième siècle, et certains termes circulaient déjà au milieu du vingtième. Mais c’est à partir des années 1970 et 1980 qu’il se développe fortement, notamment dans les quartiers populaires des grandes villes, avant d’être popularisé par la chanson, le cinéma et, plus tard, le rap.\n\nLe principe est simple en apparence. Pour un mot de deux syllabes, on les inverse : « louche » devient « chelou », « lourd » devient « relou ». Pour un mot d’une syllabe, on ajoute souvent un son avant d’inverser : « fou » devient « ouf ». Certains mots sont même passés deux fois à l’envers, ce qui brouille encore les pistes.\n\nÀ l’origine, le verlan servait en partie de code : parler pour ne pas être compris des adultes ou des étrangers au groupe. C’est aussi un marqueur d’appartenance, une manière de jouer avec la langue et d’affirmer une identité. Or, un code connu de tous cesse d’être un code. C’est ce qui est arrivé à plusieurs mots, désormais employés par des personnes de tous âges et de tous milieux, et parfois enregistrés dans les dictionnaires.\n\nLes jeunes locuteurs réagissent d’ailleurs en inventant sans cesse de nouvelles formes, ou en abandonnant celles qui sont devenues trop courantes. Le verlan est donc moins un vocabulaire figé qu’un procédé vivant.\n\nFaut-il s’en inquiéter ? Les linguistes rappellent que le français a toujours connu des argots, et que l’argot d’hier fournit souvent le vocabulaire familier d’aujourd’hui. Comme tout registre familier, le verlan a sa place dans la conversation entre proches ; il n’a pas la sienne dans une lettre de motivation. Savoir passer de l’un à l’autre, c’est précisément cela, maîtriser une langue.',
+      null,
+      [
+        q('main_idea', 'Quelle est l’idée principale de l’article ?', ['Le verlan est un procédé vivant, qui a sa place dans certains registres et pas dans d’autres.', 'Le verlan menace la langue française.', 'Le verlan a été inventé par le rap.'], 0),
+        q('specific_information', 'Comment se forme « ouf » ?', ['À partir de « fou », mot d’une syllabe, en ajoutant un son puis en inversant.', 'À partir de « off ».', 'En inversant « fou » directement.'], 0),
+        q('mc_comprehension', 'Pourquoi certains mots de verlan perdent-ils leur fonction de code ?', ['Parce qu’ils sont devenus connus de tous.', 'Parce qu’ils sont interdits.', 'Parce qu’ils sont trop longs.'], 0),
+        q('true_false', 'Selon l’article, le verlan est apparu seulement dans les années 2000.', TF, 1),
+        q('contextual_vocabulary', '« brouiller les pistes » signifie…', ['rendre les choses plus difficiles à comprendre', 'faire du sport', 'perdre son chemin en forêt'], 0),
+      ],
+      [['un marqueur d’appartenance', 'a sign of belonging // ein Zugehörigkeitsmerkmal // aidiyet göstergesi // znak pripadnosti // un marcador de pertenencia'], ['figé', 'fixed|frozen // erstarrt|festgelegt // donmuş|kalıplaşmış // ukočen|ustaljen // fijo|congelado']]),
+    x: [
+      M('word_matching', [['chelou', 'louche'], ['relou', 'lourd'], ['ouf', 'fou'], ['verlan', 'l’envers']], { i: X.MATCH }),
+    ],
+    xa: 'o0 t2',
+  },
+  5: {
+    i: 'Listen to a street interview (fictional) in Lyon: how do people talk with friends and at work? // Hör eine Straßenumfrage (fiktiv) in Lyon. // Lyon’da (kurgusal) bir sokak röportajını dinleyin. // Slušajte (izmišljenu) anketu na ulici u Lyonu. // Escucha una encuesta callejera (ficticia) en Lyon.',
+    r: 'pote piger relou t-inquiete',
+    v: [
+      v('faire gaffe', 'expression', 'to be careful|to watch out (informal) // aufpassen (ugs.) // dikkat etmek (gündelik) // paziti (kolokvijalno) // tener cuidado (coloquial)', { id: 'faire-gaffe', reg: 'informal' }),
+    ],
+    s: [
+      s('Fais gaffe, le sol est glissant.', 'Watch out, the floor is slippery. // Pass auf, der Boden ist rutschig. // Dikkat et, yer kaygan. // Pazi, pod je klizav. // Cuidado, el suelo resbala.', 'Fais gaffe'),
+    ],
+    x: [
+      C('extended_listening', 'Que fait l’étudiante quand elle parle à ses professeurs ?', ['Elle fait attention et garde le « ne » de la négation.', 'Elle parle en verlan.', 'Elle ne leur parle jamais.'], 0, { s: 'listening', i: X.LIS, a: A5 }),
+      C('extended_listening', 'Comment le retraité réagit-il au verlan de ses petits-enfants ?', ['Ça l’amuse, maintenant qu’il le comprend.', 'Il est très en colère.', 'Il le parle depuis toujours.'], 0, { s: 'listening', i: X.LIS, a: A5 }),
+      C('extended_listening', 'Selon la cheffe d’entreprise, pourquoi change-t-elle de registre devant un client ?', ['Par respect.', 'Par hypocrisie.', 'Parce qu’elle ne connaît pas le registre familier.'], 0, { s: 'listening', i: X.LIS, a: A5 }),
+      Z('listen_complete', 'Le plus important, c’est de savoir changer de ___.', ['registre'], 'The most important thing is knowing how to change register. // Das Wichtigste ist, das Register wechseln zu können. // En önemlisi üslup değiştirmeyi bilmek. // Najvažnije je znati promijeniti registar. // Lo más importante es saber cambiar de registro.', { s: 'listening', i: X.LISC, a: 'Le plus important, c’est de savoir changer de registre.' }),
+    ],
+    xa: 'r0',
+  },
+  6: {
+    i: 'Short forms and mild verlan: le resto, l’appart, d’acc, l’apéro, le dico, le petit-déj, la clim, la récré, le perso; verlan words in common use (chelou, relou, ouf, zarbi). // Kurzformen und milder Verlan. // Kısaltmalar ve hafif verlan. // Kratki oblici i blagi verlan. // Formas cortas y verlan suave.',
+    r: 'troncation verlan chelou relou ouf fac',
+    v: [
+      n('resto', 'm', 's', 'restaurant (informal) // das Restaurant (ugs.) // restoran (gündelik) // restoran (kolokvijalno) // el restaurante (coloquial)', { reg: 'informal' }),
+      n('appart', 'm', 's', 'flat|apartment (informal) // die Wohnung (ugs.) // daire (gündelik) // stan (kolokvijalno) // el piso (coloquial)', { reg: 'informal' }),
+      v('d’acc', 'expression', 'OK (informal, short for « d’accord ») // okay (ugs.) // tamam (gündelik) // ok (kolokvijalno) // vale (coloquial)', { id: 'd-acc', reg: 'informal' }),
+      n('dico', 'm', 's', 'dictionary (informal) // das Wörterbuch (ugs.) // sözlük (gündelik) // rječnik (kolokvijalno) // el diccionario (coloquial)', { reg: 'informal' }),
+      n('clim', 'f', 's', 'air conditioning (informal) // die Klimaanlage (ugs.) // klima (gündelik) // klima (kolokvijalno) // el aire acondicionado (coloquial)', { reg: 'informal' }),
+      n('récré', 'f', 's', 'break|playtime at school (informal) // die Pause (ugs.) // teneffüs (gündelik) // odmor u školi (kolokvijalno) // el recreo (coloquial)', { id: 'recre', reg: 'informal' }),
+      aj('zarbi', '', 'weird (verlan of « bizarre », informal) // komisch (ugs.) // garip (gündelik) // čudan (kolokvijalno) // raro (coloquial)', { reg: 'informal' }),
+      n('apocope', 'f', 's', 'apocope (cutting the end of a word) // die Apokope // sondan kesme // apokopa // la apócope'),
+    ],
+    s: [
+      s('On se retrouve au resto à huit heures ?', 'Shall we meet at the restaurant at eight? // Treffen wir uns um acht im Restaurant? // Sekizde restoranda buluşalım mı? // Nađemo se u restoranu u osam? // ¿Quedamos en el restaurante a las ocho?', 'resto'),
+      s('Leur appart est petit, mais très lumineux.', 'Their flat is small, but very bright. // Ihre Wohnung ist klein, aber sehr hell. // Daireleri küçük ama çok aydınlık. // Njihov stan je mali, ali vrlo svijetao. // Su piso es pequeño, pero muy luminoso.', 'appart'),
+      s('D’acc, je t’attends devant la gare.', 'OK, I’ll wait for you in front of the station. // Okay, ich warte vor dem Bahnhof auf dich. // Tamam, seni garın önünde bekliyorum. // Ok, čekam te ispred stanice. // Vale, te espero delante de la estación.', 'D’acc'),
+      s('Regarde dans le dico si ce mot existe.', 'Look in the dictionary to see if this word exists. // Schau im Wörterbuch nach, ob es das Wort gibt. // Bu sözcük var mı diye sözlüğe bak. // Pogledaj u rječniku postoji li ta riječ. // Mira en el diccionario si existe esta palabra.', 'dico'),
+      s('Il fait trente degrés et la clim est en panne.', 'It’s thirty degrees and the air conditioning has broken down. // Es ist dreißig Grad und die Klimaanlage ist kaputt. // Hava otuz derece ve klima bozuk. // Trideset je stepeni, a klima ne radi. // Hace treinta grados y el aire acondicionado no funciona.', 'clim'),
+      s('Les enfants jouent dans la cour pendant la récré.', 'The children play in the yard during break. // Die Kinder spielen in der Pause auf dem Hof. // Çocuklar teneffüste bahçede oynuyor. // Djeca se igraju u dvorištu za vrijeme odmora. // Los niños juegan en el patio durante el recreo.', 'récré'),
+      s('Ce bruit est zarbi, tu ne trouves pas ?', 'That noise is weird, don’t you think? // Dieses Geräusch ist komisch, findest du nicht? // Bu ses garip, sence de öyle değil mi? // Ovaj zvuk je čudan, zar ne? // Este ruido es raro, ¿no te parece?', 'zarbi'),
+      s('« Ciné » est une apocope de « cinéma ».', '“Ciné” is an apocope of “cinéma”. // „Ciné“ ist eine Apokope von „cinéma“. // «Ciné», «cinéma»nın sondan kesilmiş biçimidir. // „Ciné“ je apokopa od „cinéma“. // «Ciné» es una apócope de «cinéma».', 'apocope'),
+    ],
+    x: [
+      M('word_matching', [['le resto', 'le restaurant'], ['l’appart', 'l’appartement'], ['la récré', 'la récréation'], ['zarbi', 'bizarre']], { i: X.MATCH }),
+      K('word_categorization', [['troncation // Kürzung // kısaltma // skraćivanje // acortamiento', ['le dico', 'la clim', 'le resto']], ['verlan', ['zarbi', 'chelou', 'relou']]], { i: X.SORT }),
+    ],
+    xa: 'o0 t2 d4',
+  },
+  7: {
+    i: 'From familiar to standard: transpose informal sentences into standard French (restore ne, nous, inversion or est-ce que, neutral words, full forms). // Von umgangssprachlich zu Standard: Sätze übertragen. // Gündelikten standarda: cümleleri aktarmak. // Od kolokvijalnog do standardnog: preoblikovanje rečenica. // De lo coloquial a lo estándar: transponer frases.',
+    r: 'galerer bosser zapper vachement d-acc appart',
+    s: [
+      s('Je n’ai pas eu le temps de travailler ce week-end.', 'I didn’t have time to work this weekend. // Ich hatte dieses Wochenende keine Zeit zu arbeiten. // Bu hafta sonu çalışmaya vaktim olmadı. // Nisam imao vremena raditi ovog vikenda. // No tuve tiempo de trabajar este fin de semana.', 'Je n’ai pas eu le temps'),
+    ],
+    g: gn('fr-g-francais-familier', 'Transposing familiar → standard. 1) Restore the negation: J’sais pas → Je ne sais pas. 2) On → nous when it means « we »: On arrive → Nous arrivons. 3) Questions: Tu viens quand ? → Quand viens-tu ? / Quand est-ce que tu viens ? 4) Replace familiar words: bosser → travailler, galérer → avoir des difficultés, kiffer → beaucoup aimer, un truc → une chose / un objet, vachement → très. 5) Full forms: l’appart → l’appartement, d’acc → d’accord. 6) Remove fillers (genre, du coup, quoi) or replace them with connectors (donc, par conséquent). 7) Rebuild dislocated sentences if the context is formal: Moi, ce projet, je le trouve bien → Je trouve ce projet intéressant. // Übertragung umgangssprachlich → Standard. 1) Verneinung ergänzen. 2) on → nous. 3) Fragen mit Inversion oder est-ce que. 4) Wörter ersetzen: bosser → travailler, galérer → avoir des difficultés, kiffer → beaucoup aimer, vachement → très. 5) Vollformen. 6) Füllwörter streichen oder durch Konnektoren ersetzen. 7) Dislokation auflösen. // Gündelikten standarda aktarma. 1) Olumsuzluğu tamamlayın. 2) on → nous. 3) Devrik yapı ya da est-ce que ile soru. 4) Sözcükleri değiştirin: bosser → travailler, galérer → avoir des difficultés, kiffer → beaucoup aimer, vachement → très. 5) Tam biçimler. 6) Dolgu sözcüklerini atın ya da bağlaçlarla değiştirin. 7) Öne almayı kaldırın. // Prenošenje kolokvijalno → standardno. 1) Vratite negaciju. 2) on → nous. 3) Pitanja s inverzijom ili est-ce que. 4) Zamijenite riječi: bosser → travailler, galérer → avoir des difficultés, kiffer → beaucoup aimer, vachement → très. 5) Puni oblici. 6) Uklonite poštapalice ili ih zamijenite veznicima. 7) Razložite dislokaciju. // Transponer coloquial → estándar. 1) Restituye la negación. 2) on → nous. 3) Preguntas con inversión o est-ce que. 4) Sustituye palabras: bosser → travailler, galérer → avoir des difficultés, kiffer → beaucoup aimer, vachement → très. 5) Formas completas. 6) Elimina muletillas o cámbialas por conectores. 7) Deshaz la dislocación.',
+      [['J’ai vachement galéré avec ce truc → J’ai eu beaucoup de difficultés avec ce dossier.', 'I really struggled with this thing → I had great difficulty with this file. // Ich habe mich mit dem Ding total abgemüht → Ich hatte große Schwierigkeiten mit dieser Akte. // Bu şeyle çok uğraştım → Bu dosyada büyük zorluk yaşadım. // Baš sam se mučio s tom stvari → Imao sam velikih poteškoća s ovim predmetom. // Me costó un montón esta cosa → Tuve muchas dificultades con este expediente.']]),
+    x: [
+      I('sentence_transformation', 'Transposez en français standard : On a vachement bossé, du coup on est crevés.', 'Nous avons beaucoup travaillé, nous sommes donc épuisés.|Nous avons énormément travaillé ; par conséquent, nous sommes très fatigués.|Nous avons beaucoup travaillé, c’est pourquoi nous sommes très fatigués.', { i: X.TRF }),
+      I('sentence_transformation', 'Transposez en français standard : Tu kiffes le nouveau resto ?', 'Aimes-tu le nouveau restaurant ?|Est-ce que tu aimes le nouveau restaurant ?|Le nouveau restaurant te plaît-il ?', { i: X.TRF }),
+      I('sentence_transformation', 'Transposez en français standard : J’ai zappé le rendez-vous, c’est pas grave ?', 'J’ai oublié le rendez-vous ; ce n’est pas grave ?|J’ai oublié le rendez-vous, est-ce grave ?|J’ai oublié le rendez-vous ; cela pose-t-il problème ?', { i: X.TRF }),
+      C('correct_sentence_selection', 'Quelle phrase est en français standard ?', ['Nous ne savons pas encore si nous viendrons.', 'On sait pas encore si on vient.', 'Chais pas si on vient, quoi.'], 0, { i: X.CS }),
+    ],
+    xa: 'o0',
+  },
+  8: {
+    i: 'Speaking: adapt your register. Say the same message to a friend, to a colleague and to a director. // Sprechen: Register anpassen. // Konuşma: üslubunuzu uyarlayın. // Govor: prilagodite registar. // Expresión oral: adapta tu registro.',
+    r: 't-inquiete d-acc familier',
+    s: [
+      s('Je suis au regret de vous informer que je ne pourrai pas être présent.', 'I regret to inform you that I will not be able to attend. // Ich bedauere, Ihnen mitteilen zu müssen, dass ich nicht anwesend sein kann. // Katılamayacağımı size bildirmekten üzüntü duyuyorum. // Sa žaljenjem vas obavještavam da neću moći prisustvovati. // Lamento informarle de que no podré asistir.', 'Je suis au regret'),
+    ],
+    x: [
+      P('answer_spoken_question', { q: 'Vous devez annuler un rendez-vous de demain à cause d’un empêchement. Dites-le trois fois : à un ami (familier), à un collègue (courant), à une directrice que vous connaissez peu (soutenu).', m: 'À un ami : « Désolé, demain je peux pas, j’ai un truc qui m’est tombé dessus. On remet ça la semaine prochaine ? » À un collègue : « Je suis désolé, je ne pourrai pas venir à la réunion demain, j’ai un empêchement. Est-ce qu’on peut la reporter à la semaine prochaine ? » À la directrice : « Madame, je suis au regret de vous informer qu’un empêchement de dernière minute ne me permettra pas d’honorer notre rendez-vous de demain. Je vous prie de bien vouloir m’en excuser et me tiens à votre disposition pour convenir d’une autre date. »' }, { s: 'speaking', i: X.SPK }),
+      C('appropriate_response', 'Lors d’un entretien d’embauche, le recruteur vous demande si vous connaissez Excel. Quelle réponse est adaptée ?', ['Oui, je l’utilise quotidiennement depuis trois ans.', 'Grave, je gère à fond.', 'Ouais, c’est fastoche.'], 0, { i: X.RESP }),
+    ],
+    xa: 'r0',
+  },
+  9: {
+    i: 'Writing: transpose an informal text message into a standard email (and the opposite), keeping the information and adapting the tone. // Schreiben: eine umgangssprachliche Nachricht in eine Standard-E-Mail übertragen. // Yazma: gündelik bir mesajı standart bir e-postaya aktarın. // Pisanje: prenesite neformalnu poruku u standardni mejl. // Expresión escrita: transpón un mensaje informal a un correo estándar.',
+    r: 'appart galerer d-acc a-plus',
+    s: [
+      s('Je me permets de vous écrire au sujet de l’appartement.', 'I am writing to you about the flat. // Ich erlaube mir, Ihnen wegen der Wohnung zu schreiben. // Daire hakkında size yazma cüretinde bulunuyorum. // Slobodan sam vam pisati u vezi sa stanom. // Me permito escribirle acerca del piso.', 'Je me permets'),
+    ],
+    x: [
+      W('text_correction', 'Rewrite this text message as a polite email to the landlord (80–120 words): « Salut ! Bon, l’appart, c’est la galère : y a plus d’eau chaude depuis lundi et la clim fait un bruit zarbi. On peut voir ça vite fait ? Je bosse jusqu’à 18 h mais après d’acc. Merci, à plus ! » // Formuliere diese SMS als höfliche E-Mail an den Vermieter um (80–120 Wörter). // Bu mesajı ev sahibine kibar bir e-posta olarak yeniden yazın (80–120 sözcük). // Preoblikujte ovu poruku u uljudan mejl stanodavcu (80–120 riječi). // Reescribe este mensaje como un correo cortés al casero (80–120 palabras).', 80, 120,
+        'Objet : problèmes dans l’appartement\n\nMadame, Monsieur,\n\nJe me permets de vous écrire au sujet de deux problèmes survenus dans l’appartement que je loue. Depuis lundi, il n’y a plus d’eau chaude. Par ailleurs, la climatisation émet un bruit inhabituel.\n\nSerait-il possible d’envoyer rapidement un technicien ? Je travaille jusqu’à 18 heures, mais je suis disponible après cet horaire, ainsi que le week-end si cela vous convient mieux.\n\nJe vous remercie par avance de votre aide et reste à votre disposition pour toute information complémentaire.\n\nBien cordialement,\nCamille Lefort',
+        ['All information kept. // Alle Informationen erhalten. // Bütün bilgiler korunmuş. // Sve informacije zadržane. // Toda la información conservada.', 'No informal words. // Keine umgangssprachlichen Wörter. // Gündelik sözcük yok. // Bez kolokvijalnih riječi. // Sin palabras coloquiales.', 'Email layout and polite formulas. // E-Mail-Aufbau und Höflichkeitsformeln. // E-posta düzeni ve nezaket kalıpları. // Oblik mejla i formule uljudnosti. // Formato de correo y fórmulas de cortesía.'], { s: 'writing', rubric: ['task', 'formality', 'grammar', 'vocabulary'] }),
+    ],
+    xa: 'a0',
+  },
+  10: {
+    i: 'Review: mild informal vocabulary, spoken grammar, verlan and clipped forms, transposition from familiar to standard. // Wiederholung: milder umgangssprachlicher Wortschatz, gesprochene Grammatik, Verlan, Kurzformen, Übertragung in den Standard. // Tekrar: hafif gündelik sözcükler, konuşma dilbilgisi, verlan, kısaltmalar, standarda aktarma. // Ponavljanje: blagi kolokvijalni rječnik, govorna gramatika, verlan, skraćenice, prenošenje u standard. // Repaso: léxico coloquial suave, gramática oral, verlan, acortamientos, transposición al estándar.',
+    r: '*',
+    s: [
+      s('Avec ses potes il parle verlan ; au boulot, il fait gaffe.', 'With his friends he speaks verlan; at work, he’s careful. // Mit seinen Kumpels spricht er Verlan, bei der Arbeit passt er auf. // Arkadaşlarıyla verlan konuşuyor, işte dikkat ediyor. // S drugovima govori verlan, na poslu pazi. // Con sus colegas habla en verlan; en el curro, tiene cuidado.', 'fait gaffe'),
+      s('Le resto était nickel et les serveurs vachement sympas.', 'The restaurant was spotless and the waiters really nice. // Das Restaurant war tipptopp und die Kellner echt nett. // Restoran tertemizdi, garsonlar da çok cana yakındı. // Restoran je bio besprijekoran, a konobari baš ljubazni. // El restaurante estaba impecable y los camareros eran muy majos.', 'nickel'),
+    ],
+    xm: 6, xmAll: true,
+    x: [
+      M('word_matching', [['kiffer', 'beaucoup aimer'], ['se marrer', 'bien rire'], ['tchatcher', 'bavarder'], ['faire gaffe', 'faire attention']], { i: X.MATCH }),
+      C('scenario_decision', 'Vous écrivez à votre future directrice de stage. Quelle formule choisissez-vous ?', ['Je vous remercie par avance de votre réponse.', 'Merci d’avance, à plus !', 'Thx, bisous.'], 0, { i: X.SCEN }),
+      I('sentence_transformation', 'Transposez en français standard : Y a personne au bureau, c’est chelou.', 'Il n’y a personne au bureau, c’est étrange.|Il n’y a personne au bureau, c’est bizarre.|Il n’y a personne au bureau ; c’est curieux.', { i: X.TRF }),
+      C('mc_comprehension', '« Le train ou le bus, c’est kif-kif » signifie…', ['c’est pareil', 'le train est mieux', 'le bus est en retard'], 0, { i: X.MEAN }),
+      P('answer_spoken_question', { q: 'Dans votre langue, parlez-vous différemment avec vos amis et au travail ? Donnez des exemples.', m: 'Oui, très différemment. Avec mes amis, j’utilise beaucoup de mots familiers et quelques expressions anglaises, je coupe les mots et je parle vite. Au travail, je fais plus attention : je fais des phrases complètes et j’évite l’argot, surtout avec les clients. Ce n’est pas que je joue un rôle ; c’est simplement que chaque situation a ses codes. En français, c’est la même chose : je comprends de mieux en mieux le registre familier, mais je ne l’utilise qu’avec des personnes que je connais bien.' }, { s: 'speaking', i: X.SPK }),
+    ],
+    xa: 'o0 d1',
+  },
+};

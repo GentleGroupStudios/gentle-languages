@@ -13,9 +13,9 @@ Generated 2026-12-24 by `scripts/content/coverage-report.ts` from `content/dist`
 | Turkish (Türkçe) | 150 / 150 | 1410 / 1410 / 1,410 | 5795 (7,800) | 26954 | 154 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 1410 / 1410 / 1,410 | 5132 (7,800) | 24680 | 175 | 0 | 0 | 100% |
 | Spanish (Español) | 150 / 150 | 1410 / 1410 / 1,410 | 5513 (7,800) | 27766 | 203 | 0 | 0 | 100% |
-| French (Français) | 110 / 150 | 1010 / 1010 / 1,410 | 4489 (7,800) | 21310 | 177 | 0 | 0 | 100% |
+| French (Français) | 150 / 150 | 1410 / 1410 / 1,410 | 5749 (7,800) | 27908 | 220 | 0 | 0 | 100% |
 
-**Totals:** 8060 of 8060 planned lesson slots authored (project target 8,460); 30623 vocabulary entries (target 46,800); 146485 exercises; 1007 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 8460 of 8460 planned lesson slots authored (project target 8,460); 31883 vocabulary entries (target 46,800); 153083 exercises; 1050 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 30 directed combinations are served from these 6 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es, fr are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
 
@@ -23,13 +23,13 @@ Course pairs: all 30 directed combinations are served from these 6 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 83449 |
-| grammar | 22468 |
-| listening | 15153 |
-| writing | 7671 |
-| reading | 7368 |
-| speaking | 7269 |
-| communication | 3107 |
+| vocabulary | 86647 |
+| grammar | 23719 |
+| listening | 15823 |
+| writing | 8156 |
+| speaking | 7902 |
+| reading | 7637 |
+| communication | 3199 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -899,10 +899,10 @@ Optional `fr` translations: 0 of 59893 present (0%); missing ones fall back to E
 | A2 | 25 (25) | 200 / 200 (200) | 1054 (1000) | 4367 | 2504 | 722 | 132 | 279 | 480 | 178 | 72 | 39 | 0 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1214 (1500) | 6236 | 3227 | 1124 | 182 | 550 | 716 | 339 | 98 | 50 | 0 | 0 | draft: 300 |
 | B2 | 35 (35) | 350 / 350 (350) | 1332 (2000) | 7178 | 3640 | 1306 | 239 | 742 | 807 | 369 | 75 | 51 | 0 | 0 | draft: 350 |
-| C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| C1 | 40 (40) | 400 / 400 (400) | 1260 (2500) | 6598 | 3198 | 1251 | 269 | 485 | 670 | 633 | 92 | 43 | 0 | 0 | draft: 400 |
 
-Translation completeness: 49069 of 49069 multilingual text fields have all required instruction languages (100%).
-Optional `es` translations: 49069 of 49069 present (100%); missing ones fall back to English.
+Translation completeness: 61696 of 61696 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 61696 of 61696 present (100%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -1018,5 +1018,45 @@ Optional `es` translations: 49069 of 49069 present (100%); missing ones fall bac
 | fr-b2-c33 | law | 10 / 10 | 206 |
 | fr-b2-c34 | conflicts | 10 / 10 | 206 |
 | fr-b2-c35 | exam-practice | 10 / 10 | 188 |
+| fr-c1-c01 | philosophy | 10 / 10 | 188 |
+| fr-c1-c02 | literature-narrative | 10 / 10 | 174 |
+| fr-c1-c03 | literary-heritage | 10 / 10 | 167 |
+| fr-c1-c04 | science-research | 10 / 10 | 172 |
+| fr-c1-c05 | art-criticism | 10 / 10 | 168 |
+| fr-c1-c06 | economy-inequality | 10 / 10 | 194 |
+| fr-c1-c07 | prospective | 10 / 10 | 185 |
+| fr-c1-c08 | press-editorials | 10 / 10 | 175 |
+| fr-c1-c09 | literary-politeness | 10 / 10 | 184 |
+| fr-c1-c10 | law-justice | 10 / 10 | 182 |
+| fr-c1-c11 | administration | 10 / 10 | 181 |
+| fr-c1-c12 | academic-writing | 10 / 10 | 169 |
+| fr-c1-c13 | citation | 10 / 10 | 165 |
+| fr-c1-c14 | synthesis-method | 10 / 10 | 170 |
+| fr-c1-c15 | globalisation | 10 / 10 | 174 |
+| fr-c1-c16 | work-management | 10 / 10 | 160 |
+| fr-c1-c17 | institutions | 10 / 10 | 171 |
+| fr-c1-c18 | rhetoric | 10 / 10 | 172 |
+| fr-c1-c19 | essay-method | 10 / 10 | 153 |
+| fr-c1-c20 | francophonie | 10 / 10 | 151 |
+| fr-c1-c21 | colloquial-french | 10 / 10 | 156 |
+| fr-c1-c22 | formal-register | 10 / 10 | 162 |
+| fr-c1-c23 | history-memory | 10 / 10 | 172 |
+| fr-c1-c24 | urban-environment | 10 / 10 | 176 |
+| fr-c1-c25 | climate | 10 / 10 | 160 |
+| fr-c1-c26 | technology-society | 10 / 10 | 179 |
+| fr-c1-c27 | bioethics | 10 / 10 | 170 |
+| fr-c1-c28 | humour | 10 / 10 | 171 |
+| fr-c1-c29 | literary-criticism | 10 / 10 | 170 |
+| fr-c1-c30 | theatre-cinema | 10 / 10 | 166 |
+| fr-c1-c31 | formal-correspondence-c1 | 10 / 10 | 152 |
+| fr-c1-c32 | reports | 10 / 10 | 151 |
+| fr-c1-c33 | publishing | 10 / 10 | 150 |
+| fr-c1-c34 | collocations-idioms | 10 / 10 | 154 |
+| fr-c1-c35 | public-debate | 10 / 10 | 137 |
+| fr-c1-c36 | language-change | 10 / 10 | 153 |
+| fr-c1-c37 | free-indirect-speech | 10 / 10 | 141 |
+| fr-c1-c38 | precision | 10 / 10 | 162 |
+| fr-c1-c39 | review-c1 | 10 / 10 | 135 |
+| fr-c1-c40 | exam-practice | 10 / 10 | 126 |
 
 </details>
