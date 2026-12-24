@@ -1,0 +1,613 @@
+{
+  "id": "fr-a2-c13-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Checking in: J’ai une réservation au nom de… Vous pouvez confirmer ? Remplissez cette fiche, signez ici, une pièce d’identité.",
+    "de": "Einchecken: J’ai une réservation au nom de … Remplissez cette fiche, signez ici, une pièce d’identité.",
+    "tr": "Giriş yapmak: J’ai une réservation au nom de… Remplissez cette fiche, signez ici, une pièce d’identité.",
+    "bs": "Prijava u hotel: J’ai une réservation au nom de… Remplissez cette fiche, signez ici, une pièce d’identité.",
+    "es": "Registrarse: J’ai une réservation au nom de… Remplissez cette fiche, signez ici, une pièce d’identité."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-reservation",
+      "t": "réservation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les réservations",
+      "translations": {
+        "en": [
+          "booking",
+          "reservation"
+        ],
+        "de": [
+          "die Reservierung",
+          "Reservierung",
+          "die Buchung",
+          "Buchung"
+        ],
+        "tr": [
+          "rezervasyon"
+        ],
+        "bs": [
+          "rezervacija"
+        ],
+        "es": [
+          "la reserva",
+          "reserva"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-confirmer",
+      "t": "confirmer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je confirme",
+        "3sg": "il confirme",
+        "perfect": "il a confirmé"
+      },
+      "translations": {
+        "en": [
+          "to confirm"
+        ],
+        "de": [
+          "bestätigen"
+        ],
+        "tr": [
+          "onaylamak"
+        ],
+        "bs": [
+          "potvrditi"
+        ],
+        "es": [
+          "confirmar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-confirmation",
+      "t": "confirmation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les confirmations",
+      "translations": {
+        "en": [
+          "confirmation"
+        ],
+        "de": [
+          "die Bestätigung",
+          "Bestätigung"
+        ],
+        "tr": [
+          "onay"
+        ],
+        "bs": [
+          "potvrda"
+        ],
+        "es": [
+          "la confirmación",
+          "confirmación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-piece-d-identite",
+      "t": "pièce d’identité",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pièces d’identité",
+      "translations": {
+        "en": [
+          "ID (document)"
+        ],
+        "de": [
+          "der Ausweis",
+          "Ausweis"
+        ],
+        "tr": [
+          "kimlik belgesi"
+        ],
+        "bs": [
+          "lični dokument"
+        ],
+        "es": [
+          "el documento de identidad",
+          "documento de identidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-signer",
+      "t": "signer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je signe",
+        "3sg": "il signe",
+        "perfect": "il a signé"
+      },
+      "translations": {
+        "en": [
+          "to sign"
+        ],
+        "de": [
+          "unterschreiben"
+        ],
+        "tr": [
+          "imzalamak"
+        ],
+        "bs": [
+          "potpisati"
+        ],
+        "es": [
+          "firmar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fiche",
+      "t": "fiche",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les fiches",
+      "translations": {
+        "en": [
+          "form",
+          "card (to fill in)"
+        ],
+        "de": [
+          "das Formular",
+          "Formular",
+          "der Meldeschein",
+          "Meldeschein"
+        ],
+        "tr": [
+          "form",
+          "kart"
+        ],
+        "bs": [
+          "obrazac",
+          "listić"
+        ],
+        "es": [
+          "la ficha",
+          "ficha"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-reserver",
+    "fr-v-a-quel-nom",
+    "fr-v-arrivee",
+    "fr-v-remplir",
+    "fr-v-formulaire"
+  ],
+  "sentences": [
+    {
+      "t": "Bonsoir, j’ai une réservation au nom de Hadžić.",
+      "translations": {
+        "en": [
+          "Good evening, I have a booking in the name of Hadžić.",
+          "Good evening, I've a booking in the name of Hadžić."
+        ],
+        "de": [
+          "Guten Abend, ich habe eine Reservierung auf den Namen Hadžić."
+        ],
+        "tr": [
+          "İyi akşamlar, Hadžić adına rezervasyonum var."
+        ],
+        "bs": [
+          "Dobro veče, imam rezervaciju na ime Hadžić."
+        ],
+        "es": [
+          "Buenas noches, tengo una reserva a nombre de Hadžić."
+        ]
+      },
+      "focus": "réservation"
+    },
+    {
+      "t": "Vous avez reçu un e-mail de confirmation ?",
+      "translations": {
+        "en": [
+          "Did you receive a confirmation email?"
+        ],
+        "de": [
+          "Haben Sie eine Bestätigungs-E-Mail bekommen?"
+        ],
+        "tr": [
+          "Onay e-postası aldınız mı?"
+        ],
+        "bs": [
+          "Jeste li dobili e-mail s potvrdom?"
+        ],
+        "es": [
+          "¿Ha recibido un correo de confirmación?"
+        ]
+      },
+      "focus": "confirmation"
+    },
+    {
+      "t": "Je vous confirme : deux nuits, du 3 au 5 juin.",
+      "translations": {
+        "en": [
+          "I confirm: two nights, from 3 to 5 June."
+        ],
+        "de": [
+          "Ich bestätige: zwei Nächte, vom 3. bis 5. Juni."
+        ],
+        "tr": [
+          "Onaylıyorum: iki gece, 3–5 Haziran."
+        ],
+        "bs": [
+          "Potvrđujem: dvije noći, od 3. do 5. juna."
+        ],
+        "es": [
+          "Le confirmo: dos noches, del 3 al 5 de junio."
+        ]
+      },
+      "focus": "confirme"
+    },
+    {
+      "t": "Vous avez une pièce d’identité, s’il vous plaît ?",
+      "translations": {
+        "en": [
+          "Do you have some ID, please?"
+        ],
+        "de": [
+          "Haben Sie bitte einen Ausweis?"
+        ],
+        "tr": [
+          "Kimliğiniz var mı lütfen?"
+        ],
+        "bs": [
+          "Imate li lični dokument, molim?"
+        ],
+        "es": [
+          "¿Tiene un documento de identidad, por favor?"
+        ]
+      },
+      "focus": "pièce d’identité"
+    },
+    {
+      "t": "Remplissez cette fiche et signez en bas.",
+      "translations": {
+        "en": [
+          "Fill in this form and sign at the bottom."
+        ],
+        "de": [
+          "Füllen Sie diesen Meldeschein aus und unterschreiben Sie unten."
+        ],
+        "tr": [
+          "Bu formu doldurun ve alta imza atın."
+        ],
+        "bs": [
+          "Popunite ovaj obrazac i potpišite se dolje."
+        ],
+        "es": [
+          "Rellene esta ficha y firme abajo."
+        ]
+      },
+      "focus": "signez"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "I have a booking",
+      "de": "Ich habe eine Reservierung",
+      "tr": "Rezervasyonum var",
+      "bs": "Imam rezervaciju",
+      "es": "Tengo una reserva"
+    },
+    "context": {
+      "en": "Mr and Mrs Hadžić arrive at the Hôtel du Port (fictional) in La Rochelle. (Fictional characters.)",
+      "de": "Herr und Frau Hadžić kommen im Hôtel du Port (fiktiv) in La Rochelle an. (Fiktive Personen.)",
+      "tr": "Bay ve Bayan Hadžić La Rochelle’deki Hôtel du Port’a (kurgusal) varıyor. (Kurgusal kişiler.)",
+      "bs": "Gospodin i gospođa Hadžić stižu u Hôtel du Port (izmišljen) u La Rochelleu. (Izmišljeni likovi.)",
+      "es": "El señor y la señora Hadžić llegan al Hôtel du Port (ficticio) de La Rochelle. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Réceptionniste",
+        "t": "Bonsoir, bienvenue à l’Hôtel du Port !",
+        "translations": {
+          "en": "Good evening, welcome to the Hôtel du Port!",
+          "de": "Guten Abend, willkommen im Hôtel du Port!",
+          "tr": "İyi akşamlar, Hôtel du Port’a hoş geldiniz!",
+          "bs": "Dobro veče, dobro došli u Hôtel du Port!",
+          "es": "¡Buenas noches, bienvenidos al Hôtel du Port!"
+        }
+      },
+      {
+        "speaker": "M. Hadžić",
+        "t": "Bonsoir. Nous avons une réservation au nom de Hadžić, pour trois nuits.",
+        "translations": {
+          "en": "Good evening. We have a booking in the name of Hadžić, for three nights.",
+          "de": "Guten Abend. Wir haben eine Reservierung auf den Namen Hadžić, für drei Nächte.",
+          "tr": "İyi akşamlar. Hadžić adına üç gecelik rezervasyonumuz var.",
+          "bs": "Dobro veče. Imamo rezervaciju na ime Hadžić, za tri noći.",
+          "es": "Buenas noches. Tenemos una reserva a nombre de Hadžić, para tres noches."
+        }
+      },
+      {
+        "speaker": "Réceptionniste",
+        "t": "Un instant… Oui, une chambre double avec vue sur le port, en demi-pension. C’est bien ça ?",
+        "translations": {
+          "en": "One moment… Yes, a double room with a view of the harbour, half board. Is that right?",
+          "de": "Einen Moment … Ja, ein Doppelzimmer mit Blick auf den Hafen, Halbpension. Stimmt das?",
+          "tr": "Bir dakika… Evet, liman manzaralı çift kişilik oda, yarım pansiyon. Doğru mu?",
+          "bs": "Trenutak… Da, dvokrevetna soba s pogledom na luku, polupansion. Je li tako?",
+          "es": "Un momento… Sí, una habitación doble con vistas al puerto, en media pensión. ¿Es correcto?"
+        }
+      },
+      {
+        "speaker": "Mme Hadžić",
+        "t": "Oui, c’est ça. Le petit-déjeuner est servi à quelle heure ?",
+        "translations": {
+          "en": "Yes, that’s right. What time is breakfast served?",
+          "de": "Ja, genau. Um wie viel Uhr gibt es Frühstück?",
+          "tr": "Evet, doğru. Kahvaltı saat kaçta veriliyor?",
+          "bs": "Da, tako je. U koliko sati se služi doručak?",
+          "es": "Sí, eso es. ¿A qué hora se sirve el desayuno?"
+        }
+      },
+      {
+        "speaker": "Réceptionniste",
+        "t": "De sept heures à dix heures, au rez-de-chaussée. Vous avez une pièce d’identité ?",
+        "translations": {
+          "en": "From seven to ten, on the ground floor. Do you have some ID?",
+          "de": "Von sieben bis zehn Uhr im Erdgeschoss. Haben Sie einen Ausweis?",
+          "tr": "Yedi ile on arası, zemin katta. Kimliğiniz var mı?",
+          "bs": "Od sedam do deset, u prizemlju. Imate li lični dokument?",
+          "es": "De siete a diez, en la planta baja. ¿Tiene un documento de identidad?"
+        }
+      },
+      {
+        "speaker": "M. Hadžić",
+        "t": "Voilà mon passeport.",
+        "translations": {
+          "en": "Here’s my passport.",
+          "de": "Hier ist mein Pass.",
+          "tr": "İşte pasaportum.",
+          "bs": "Izvolite moj pasoš.",
+          "es": "Aquí tiene mi pasaporte."
+        }
+      },
+      {
+        "speaker": "Réceptionniste",
+        "t": "Merci. Remplissez cette fiche et signez ici, s’il vous plaît. Voici vos cartes magnétiques : chambre 305, au troisième étage. L’ascenseur est à droite.",
+        "translations": {
+          "en": "Thank you. Please fill in this form and sign here. Here are your key cards: room 305, on the third floor. The lift is on the right.",
+          "de": "Danke. Füllen Sie bitte diesen Schein aus und unterschreiben Sie hier. Hier sind Ihre Schlüsselkarten: Zimmer 305, dritter Stock. Der Aufzug ist rechts.",
+          "tr": "Teşekkürler. Lütfen bu formu doldurup buraya imza atın. İşte kartlarınız: 305 numaralı oda, üçüncü katta. Asansör sağda.",
+          "bs": "Hvala. Popunite ovaj obrazac i potpišite se ovdje. Izvolite kartice: soba 305, treći sprat. Lift je desno.",
+          "es": "Gracias. Rellene esta ficha y firme aquí, por favor. Aquí tiene sus tarjetas: habitación 305, en la tercera planta. El ascensor está a la derecha."
+        }
+      },
+      {
+        "speaker": "Mme Hadžić",
+        "t": "Merci beaucoup. Bonne soirée !",
+        "translations": {
+          "en": "Thank you very much. Have a nice evening!",
+          "de": "Vielen Dank. Einen schönen Abend!",
+          "tr": "Çok teşekkürler. İyi akşamlar!",
+          "bs": "Puno hvala. Ugodno veče!",
+          "es": "Muchas gracias. ¡Buenas noches!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How many nights are they staying?",
+        "de": "Wie viele Nächte bleiben sie?",
+        "tr": "Kaç gece kalıyorlar?",
+        "bs": "Koliko noći ostaju?",
+        "es": "¿Cuántas noches se quedan?"
+      },
+      "options": [
+        "3",
+        "2",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is special about the room?",
+        "de": "Was ist besonders am Zimmer?",
+        "tr": "Odanın özelliği ne?",
+        "bs": "Šta je posebno u sobi?",
+        "es": "¿Qué tiene de especial la habitación?"
+      },
+      "options": [
+        {
+          "en": "It has a view of the harbour.",
+          "de": "Sie hat Blick auf den Hafen.",
+          "tr": "Liman manzaralı.",
+          "bs": "Ima pogled na luku.",
+          "es": "Tiene vistas al puerto."
+        },
+        {
+          "en": "It has a kitchen.",
+          "de": "Sie hat eine Küche.",
+          "tr": "Mutfağı var.",
+          "bs": "Ima kuhinju.",
+          "es": "Tiene cocina."
+        },
+        {
+          "en": "It’s on the ground floor.",
+          "de": "Es liegt im Erdgeschoss.",
+          "tr": "Zemin katta.",
+          "bs": "U prizemlju je.",
+          "es": "Está en la planta baja."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where is breakfast?",
+        "de": "Wo gibt es Frühstück?",
+        "tr": "Kahvaltı nerede?",
+        "bs": "Gdje je doručak?",
+        "es": "¿Dónde es el desayuno?"
+      },
+      "options": [
+        {
+          "en": "on the ground floor",
+          "de": "im Erdgeschoss",
+          "tr": "zemin katta",
+          "bs": "u prizemlju",
+          "es": "en la planta baja"
+        },
+        {
+          "en": "in the room",
+          "de": "im Zimmer",
+          "tr": "odada",
+          "bs": "u sobi",
+          "es": "en la habitación"
+        },
+        {
+          "en": "on the third floor",
+          "de": "im dritten Stock",
+          "tr": "üçüncü katta",
+          "bs": "na trećem spratu",
+          "es": "en la tercera planta"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the check-in in order.",
+        "de": "Bring den Check-in in die richtige Reihenfolge.",
+        "tr": "Girişi sıraya koyun.",
+        "bs": "Poredajte prijavu.",
+        "es": "Ordena el registro."
+      },
+      "items": [
+        "Bonjour, j’ai une réservation.",
+        "C’est à quel nom ?",
+        "Au nom de Martin.",
+        "Vous avez une pièce d’identité ?",
+        "Oui, voilà.",
+        "Signez ici, s’il vous plaît."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Check in at a hotel. You have a booking for two nights.",
+        "de": "Checke in einem Hotel ein. Du hast für zwei Nächte reserviert.",
+        "tr": "Bir otele giriş yapın. İki gecelik rezervasyonunuz var.",
+        "bs": "Prijavite se u hotel. Imate rezervaciju za dvije noći.",
+        "es": "Regístrate en un hotel. Tienes una reserva para dos noches."
+      },
+      "turns": [
+        {
+          "speaker": "Réceptionniste",
+          "t": "Bonjour, madame, monsieur. Je peux vous aider ?",
+          "translations": {
+            "en": "Hello. Can I help you?",
+            "de": "Guten Tag. Kann ich Ihnen helfen?",
+            "tr": "Merhaba. Yardımcı olabilir miyim?",
+            "bs": "Dobar dan. Mogu li vam pomoći?",
+            "es": "Buenos días. ¿Le puedo ayudar?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Bonjour, j’ai une réservation pour deux nuits au nom de …",
+          "learner": true
+        },
+        {
+          "speaker": "Réceptionniste",
+          "t": "Oui, je la vois. Vous avez une pièce d’identité ?",
+          "translations": {
+            "en": "Yes, I can see it. Do you have ID?",
+            "de": "Ja, ich sehe sie. Haben Sie einen Ausweis?",
+            "tr": "Evet, görüyorum. Kimliğiniz var mı?",
+            "bs": "Da, vidim je. Imate li lični dokument?",
+            "es": "Sí, la veo. ¿Tiene un documento de identidad?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Oui, voici ma carte d’identité.",
+          "learner": true,
+          "options": [
+            "Oui, voici ma carte d’identité.",
+            "Oui, voici ma carte postale.",
+            "Non, je n’ai pas de chambre."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Réceptionniste",
+          "t": "Merci. Signez ici, s’il vous plaît.",
+          "translations": {
+            "en": "Thank you. Please sign here.",
+            "de": "Danke. Unterschreiben Sie bitte hier.",
+            "tr": "Teşekkürler. Lütfen buraya imza atın.",
+            "bs": "Hvala. Potpišite se ovdje, molim.",
+            "es": "Gracias. Firme aquí, por favor."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Voilà. Le petit-déjeuner est servi à quelle heure ?",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I confirm: two nights, from 3 to 5 June.”",
+        "de": "Ordne: „Ich bestätige: zwei Nächte, vom 3. bis 5. Juni.“",
+        "tr": "Sıralayın: “Onaylıyorum: iki gece, 3–5 Haziran.”",
+        "bs": "Poredajte: „Potvrđujem: dvije noći, od 3. do 5. juna.“",
+        "es": "Ordena: «Le confirmo: dos noches, del 3 al 5 de junio.»"
+      },
+      "items": [
+        "Je",
+        "vous",
+        "confirme :",
+        "deux",
+        "nuits,",
+        "du",
+        "3",
+        "au",
+        "5",
+        "juin."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Remplissez cette fiche et signez en bas."
+    }
+  ]
+}

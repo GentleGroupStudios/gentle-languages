@@ -1,0 +1,665 @@
+{
+  "id": "fr-a2-c08-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read an article where two people compare life in a big city and in a village: transport, noise, prices, nature, shops.",
+    "de": "Lies einen Artikel, in dem zwei Personen das Leben in der Großstadt und im Dorf vergleichen.",
+    "tr": "İki kişinin büyük şehir ve köy hayatını karşılaştırdığı bir yazı okuyun.",
+    "bs": "Pročitajte članak u kojem dvije osobe porede život u velikom gradu i na selu.",
+    "es": "Lee un artículo en el que dos personas comparan la vida en una gran ciudad y en un pueblo."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-embouteillage",
+      "t": "embouteillage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les embouteillages",
+      "translations": {
+        "en": [
+          "traffic jam"
+        ],
+        "de": [
+          "der Stau",
+          "Stau"
+        ],
+        "tr": [
+          "trafik sıkışıklığı"
+        ],
+        "bs": [
+          "gužva u saobraćaju"
+        ],
+        "es": [
+          "el atasco",
+          "atasco"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pollution",
+      "t": "pollution",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "pollution"
+        ],
+        "de": [
+          "die Verschmutzung",
+          "Verschmutzung"
+        ],
+        "tr": [
+          "kirlilik"
+        ],
+        "bs": [
+          "zagađenje"
+        ],
+        "es": [
+          "la contaminación",
+          "contaminación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-espace-vert",
+      "t": "espace vert",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les espaces verts",
+      "translations": {
+        "en": [
+          "green space",
+          "park"
+        ],
+        "de": [
+          "die Grünfläche",
+          "Grünfläche"
+        ],
+        "tr": [
+          "yeşil alan"
+        ],
+        "bs": [
+          "zelena površina"
+        ],
+        "es": [
+          "la zona verde",
+          "zona verde"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-commerce",
+      "t": "commerce",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les commerces",
+      "translations": {
+        "en": [
+          "shop",
+          "business"
+        ],
+        "de": [
+          "das Geschäft",
+          "Geschäft"
+        ],
+        "tr": [
+          "dükkân",
+          "işyeri"
+        ],
+        "bs": [
+          "prodavnica",
+          "radnja"
+        ],
+        "es": [
+          "el comercio",
+          "comercio",
+          "la tienda",
+          "tienda"
+        ]
+      },
+      "example": {
+        "t": "les commerces du quartier",
+        "translations": {
+          "en": "the local shops",
+          "de": "die Geschäfte im Viertel",
+          "tr": "mahalledeki dükkânlar",
+          "bs": "radnje u naselju",
+          "es": "los comercios del barrio"
+        }
+      }
+    },
+    {
+      "id": "fr-v-anime",
+      "t": "animé",
+      "pos": "adjective",
+      "forms": {
+        "f": "animée"
+      },
+      "translations": {
+        "en": [
+          "lively"
+        ],
+        "de": [
+          "belebt",
+          "lebhaft"
+        ],
+        "tr": [
+          "hareketli",
+          "canlı"
+        ],
+        "bs": [
+          "živ",
+          "živahan"
+        ],
+        "es": [
+          "animado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-isole",
+      "t": "isolé",
+      "pos": "adjective",
+      "forms": {
+        "f": "isolée"
+      },
+      "translations": {
+        "en": [
+          "isolated",
+          "remote"
+        ],
+        "de": [
+          "abgelegen"
+        ],
+        "tr": [
+          "izole",
+          "ıssız"
+        ],
+        "bs": [
+          "izolovan",
+          "zabačen"
+        ],
+        "es": [
+          "aislado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cout-de-la-vie",
+      "t": "coût de la vie",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "cost of living"
+        ],
+        "de": [
+          "die Lebenshaltungskosten",
+          "Lebenshaltungskosten"
+        ],
+        "tr": [
+          "hayat pahalılığı"
+        ],
+        "bs": [
+          "troškovi života"
+        ],
+        "es": [
+          "el coste de la vida",
+          "coste de la vida"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-transports-en-commun",
+      "t": "transports en commun",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les transports en commun",
+      "translations": {
+        "en": [
+          "public transport"
+        ],
+        "de": [
+          "die öffentlichen Verkehrsmittel",
+          "öffentlichen Verkehrsmittel"
+        ],
+        "tr": [
+          "toplu taşıma"
+        ],
+        "bs": [
+          "javni prevoz"
+        ],
+        "es": [
+          "el transporte público",
+          "transporte público"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-ville",
+    "fr-v-campagne",
+    "fr-v-loyer",
+    "fr-v-habitant",
+    "fr-v-tranquille"
+  ],
+  "sentences": [
+    {
+      "t": "En ville, il y a des embouteillages tous les matins.",
+      "translations": {
+        "en": [
+          "In town there are traffic jams every morning."
+        ],
+        "de": [
+          "In der Stadt gibt es jeden Morgen Staus."
+        ],
+        "tr": [
+          "Şehirde her sabah trafik sıkışıklığı var."
+        ],
+        "bs": [
+          "U gradu su gužve svako jutro."
+        ],
+        "es": [
+          "En la ciudad hay atascos todas las mañanas."
+        ]
+      },
+      "focus": "embouteillages"
+    },
+    {
+      "t": "Le coût de la vie est moins élevé à la campagne.",
+      "translations": {
+        "en": [
+          "The cost of living is lower in the countryside."
+        ],
+        "de": [
+          "Die Lebenshaltungskosten sind auf dem Land niedriger."
+        ],
+        "tr": [
+          "Kırsalda hayat daha ucuz."
+        ],
+        "bs": [
+          "Troškovi života su niži na selu."
+        ],
+        "es": [
+          "El coste de la vida es más bajo en el campo."
+        ]
+      },
+      "focus": "coût de la vie"
+    },
+    {
+      "t": "Mon quartier est très animé le soir.",
+      "translations": {
+        "en": [
+          "My neighbourhood is very lively in the evening."
+        ],
+        "de": [
+          "Mein Viertel ist abends sehr belebt."
+        ],
+        "tr": [
+          "Mahallem akşamları çok hareketli."
+        ],
+        "bs": [
+          "Moje naselje je navečer vrlo živo."
+        ],
+        "es": [
+          "Mi barrio está muy animado por la noche."
+        ]
+      },
+      "focus": "animé"
+    },
+    {
+      "t": "Le village est un peu isolé : il n’y a pas de transports en commun.",
+      "translations": {
+        "en": [
+          "The village is a bit remote: there’s no public transport.",
+          "The village is a bit remote: there's no public transport."
+        ],
+        "de": [
+          "Das Dorf ist etwas abgelegen: Es gibt keine öffentlichen Verkehrsmittel."
+        ],
+        "tr": [
+          "Köy biraz ıssız: toplu taşıma yok."
+        ],
+        "bs": [
+          "Selo je malo zabačeno: nema javnog prevoza."
+        ],
+        "es": [
+          "El pueblo está un poco aislado: no hay transporte público."
+        ]
+      },
+      "focus": "isolé"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "Town or village?",
+      "de": "Stadt oder Dorf?",
+      "tr": "Şehir mi, köy mü?",
+      "bs": "Grad ili selo?",
+      "es": "¿Ciudad o pueblo?"
+    },
+    "genre": "article",
+    "text": "Ville ou village ? Deux lecteurs nous répondent (témoignages fictifs)\n\nMaxime, 34 ans, habite à Lyon. « J’adore la ville ! Tout est plus rapide : il y a des transports en commun partout, beaucoup de commerces, des cinémas, des concerts. Le soir, mon quartier est très animé. Bien sûr, il y a des inconvénients : les embouteillages, la pollution, le bruit… Et le coût de la vie est plus élevé : mon loyer est deux fois plus cher que celui de mes parents à la campagne. Mais pour moi, c’est la vie la plus intéressante. »\n\nPauline, 41 ans, a quitté Paris il y a cinq ans pour un petit village en Bourgogne. « Ici, la vie est plus calme et moins chère. Ma maison est plus grande que mon ancien appartement et j’ai un jardin. Mes enfants jouent dehors, l’air est meilleur. Le seul inconvénient, c’est que le village est un peu isolé : il n’y a pas de bus et le premier supermarché est à quinze kilomètres. Sans voiture, c’est difficile ! Mais je ne regrette rien : je dors mieux qu’à Paris. »",
+    "translation": {
+      "en": "Town or village? Two readers answer (fictional testimonies)\n\nMaxime, 34, lives in Lyon. “I love the city! Everything is faster: there’s public transport everywhere, lots of shops, cinemas, concerts. In the evening my neighbourhood is very lively. Of course there are drawbacks: traffic jams, pollution, noise… And the cost of living is higher: my rent is twice as expensive as my parents’ in the countryside. But for me it’s the most interesting life.”\n\nPauline, 41, left Paris five years ago for a small village in Burgundy. “Here life is calmer and cheaper. My house is bigger than my old flat and I have a garden. My children play outside, the air is better. The only drawback is that the village is a bit remote: there’s no bus and the nearest supermarket is fifteen kilometres away. Without a car it’s difficult! But I don’t regret anything: I sleep better than in Paris.”",
+      "de": "Stadt oder Dorf? Zwei Leser antworten (fiktive Berichte)\n\nMaxime, 34, wohnt in Lyon. „Ich liebe die Stadt! Alles ist schneller: Überall gibt es öffentliche Verkehrsmittel, viele Geschäfte, Kinos, Konzerte. Abends ist mein Viertel sehr belebt. Natürlich gibt es Nachteile: Staus, Verschmutzung, Lärm … Und die Lebenshaltungskosten sind höher: Meine Miete ist doppelt so hoch wie die meiner Eltern auf dem Land. Aber für mich ist es das interessanteste Leben.“\n\nPauline, 41, hat Paris vor fünf Jahren für ein kleines Dorf in Burgund verlassen. „Hier ist das Leben ruhiger und billiger. Mein Haus ist größer als meine alte Wohnung, und ich habe einen Garten. Meine Kinder spielen draußen, die Luft ist besser. Der einzige Nachteil: Das Dorf ist etwas abgelegen. Es gibt keinen Bus, und der nächste Supermarkt ist fünfzehn Kilometer entfernt. Ohne Auto ist es schwierig! Aber ich bereue nichts: Ich schlafe besser als in Paris.“",
+      "tr": "Şehir mi, köy mü? İki okur cevap veriyor (kurgusal tanıklıklar)\n\nMaxime, 34 yaşında, Lyon’da yaşıyor. “Şehri çok seviyorum! Her şey daha hızlı: her yerde toplu taşıma, bir sürü dükkân, sinema, konser var. Akşamları mahallem çok hareketli. Elbette dezavantajları da var: trafik sıkışıklığı, kirlilik, gürültü… Hayat da daha pahalı: kiram, ailemin kırsaldaki kirasının iki katı. Ama bence en ilginç hayat bu.”\n\nPauline, 41 yaşında, beş yıl önce Paris’ten ayrılıp Burgonya’da küçük bir köye taşındı. “Burada hayat daha sakin ve daha ucuz. Evim eski dairemden daha büyük ve bir bahçem var. Çocuklarım dışarıda oynuyor, hava daha iyi. Tek dezavantajı köyün biraz ıssız olması: otobüs yok ve en yakın süpermarket on beş kilometre uzakta. Arabasız zor! Ama hiç pişman değilim: Paris’tekinden daha iyi uyuyorum.”",
+      "bs": "Grad ili selo? Dva čitaoca odgovaraju (izmišljena svjedočanstva)\n\nMaxime, 34 godine, živi u Lyonu. „Obožavam grad! Sve je brže: svuda ima javnog prevoza, mnogo radnji, kina, koncerata. Navečer je moje naselje vrlo živo. Naravno, ima i nedostataka: gužve, zagađenje, buka… A troškovi života su veći: moja kirija je duplo skuplja od kirije mojih roditelja na selu. Ali za mene je to najzanimljiviji život.“\n\nPauline, 41 godina, prije pet godina je napustila Pariz i preselila se u malo selo u Burgundiji. „Ovdje je život mirniji i jeftiniji. Moja kuća je veća od mog starog stana i imam baštu. Djeca se igraju napolju, zrak je bolji. Jedini nedostatak je što je selo malo zabačeno: nema autobusa, a najbliži supermarket je petnaest kilometara daleko. Bez auta je teško! Ali ni za čim ne žalim: spavam bolje nego u Parizu.“",
+      "es": "¿Ciudad o pueblo? Dos lectores nos responden (testimonios ficticios)\n\nMaxime, 34 años, vive en Lyon. «¡Me encanta la ciudad! Todo es más rápido: hay transporte público por todas partes, muchas tiendas, cines, conciertos. Por la noche mi barrio está muy animado. Claro que hay inconvenientes: los atascos, la contaminación, el ruido… Y el coste de la vida es más alto: mi alquiler es el doble que el de mis padres en el campo. Pero para mí es la vida más interesante.»\n\nPauline, 41 años, dejó París hace cinco años por un pueblecito de Borgoña. «Aquí la vida es más tranquila y más barata. Mi casa es más grande que mi antiguo piso y tengo jardín. Mis hijos juegan fuera, el aire es mejor. El único inconveniente es que el pueblo está un poco aislado: no hay autobús y el supermercado más cercano está a quince kilómetros. ¡Sin coche es difícil! Pero no me arrepiento de nada: duermo mejor que en París.»"
+    },
+    "glossary": [
+      {
+        "t": "deux fois plus cher",
+        "translations": {
+          "en": "twice as expensive",
+          "de": "doppelt so teuer",
+          "tr": "iki kat pahalı",
+          "bs": "duplo skuplje",
+          "es": "el doble de caro"
+        }
+      },
+      {
+        "t": "quitter",
+        "translations": {
+          "en": "to leave",
+          "de": "verlassen",
+          "tr": "terk etmek|ayrılmak",
+          "bs": "napustiti",
+          "es": "dejar"
+        }
+      },
+      {
+        "t": "regretter",
+        "translations": {
+          "en": "to regret",
+          "de": "bereuen",
+          "tr": "pişman olmak",
+          "bs": "žaliti",
+          "es": "arrepentirse"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Maxime pays more rent than his parents.",
+          "de": "Maxime zahlt mehr Miete als seine Eltern.",
+          "tr": "Maxime ailesinden daha çok kira ödüyor.",
+          "bs": "Maxime plaća veću kiriju od svojih roditelja.",
+          "es": "Maxime paga más alquiler que sus padres."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Why is life difficult without a car in Pauline’s village?",
+          "de": "Warum ist das Leben in Paulines Dorf ohne Auto schwierig?",
+          "tr": "Pauline’in köyünde arabasız hayat neden zor?",
+          "bs": "Zašto je u Paulinom selu teško bez auta?",
+          "es": "¿Por qué es difícil vivir sin coche en el pueblo de Pauline?"
+        },
+        "options": [
+          {
+            "en": "There is no bus and the supermarket is far away.",
+            "de": "Es gibt keinen Bus und der Supermarkt ist weit weg.",
+            "tr": "Otobüs yok ve süpermarket uzak.",
+            "bs": "Nema autobusa, a supermarket je daleko.",
+            "es": "No hay autobús y el supermercado está lejos."
+          },
+          {
+            "en": "The roads are too narrow.",
+            "de": "Die Straßen sind zu eng.",
+            "tr": "Yollar çok dar.",
+            "bs": "Putevi su preuski.",
+            "es": "Las carreteras son demasiado estrechas."
+          },
+          {
+            "en": "There are traffic jams.",
+            "de": "Es gibt Staus.",
+            "tr": "Trafik sıkışıklığı var.",
+            "bs": "Ima gužvi.",
+            "es": "Hay atascos."
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What does Pauline say about her house?",
+          "de": "Was sagt Pauline über ihr Haus?",
+          "tr": "Pauline evi hakkında ne diyor?",
+          "bs": "Šta Pauline kaže o svojoj kući?",
+          "es": "¿Qué dice Pauline de su casa?"
+        },
+        "options": [
+          {
+            "en": "It is bigger than her old flat.",
+            "de": "Es ist größer als ihre alte Wohnung.",
+            "tr": "Eski dairesinden daha büyük.",
+            "bs": "Veća je od njenog starog stana.",
+            "es": "Es más grande que su antiguo piso."
+          },
+          {
+            "en": "It is more expensive than in Paris.",
+            "de": "Es ist teurer als in Paris.",
+            "tr": "Paris’tekinden daha pahalı.",
+            "bs": "Skuplja je nego u Parizu.",
+            "es": "Es más cara que en París."
+          },
+          {
+            "en": "It is noisier.",
+            "de": "Es ist lauter.",
+            "tr": "Daha gürültülü.",
+            "bs": "Bučnija je.",
+            "es": "Es más ruidosa."
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What is the main idea of the article?",
+          "de": "Was ist die Hauptidee des Artikels?",
+          "tr": "Yazının ana fikri ne?",
+          "bs": "Koja je glavna ideja članka?",
+          "es": "¿Cuál es la idea principal del artículo?"
+        },
+        "options": [
+          {
+            "en": "Town and village both have advantages and disadvantages.",
+            "de": "Stadt und Dorf haben beide Vor- und Nachteile.",
+            "tr": "Şehrin de köyün de avantajları ve dezavantajları var.",
+            "bs": "I grad i selo imaju prednosti i nedostatke.",
+            "es": "La ciudad y el pueblo tienen ventajas e inconvenientes."
+          },
+          {
+            "en": "Everybody should live in Paris.",
+            "de": "Alle sollten in Paris wohnen.",
+            "tr": "Herkes Paris’te yaşamalı.",
+            "bs": "Svi bi trebali živjeti u Parizu.",
+            "es": "Todo el mundo debería vivir en París."
+          },
+          {
+            "en": "Villages have no shops.",
+            "de": "Dörfer haben keine Geschäfte.",
+            "tr": "Köylerde dükkân yok.",
+            "bs": "Sela nemaju radnji.",
+            "es": "Los pueblos no tienen tiendas."
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“je ne regrette rien” means …",
+          "de": "„je ne regrette rien“ bedeutet …",
+          "tr": "“je ne regrette rien” … demek",
+          "bs": "„je ne regrette rien“ znači …",
+          "es": "«je ne regrette rien» significa …"
+        },
+        "options": [
+          {
+            "en": "I don’t regret anything.",
+            "de": "Ich bereue nichts.",
+            "tr": "Hiçbir şeyden pişman değilim.",
+            "bs": "Ni za čim ne žalim.",
+            "es": "No me arrepiento de nada."
+          },
+          {
+            "en": "I don’t remember anything.",
+            "de": "Ich erinnere mich an nichts.",
+            "tr": "Hiçbir şey hatırlamıyorum.",
+            "bs": "Ničega se ne sjećam.",
+            "es": "No recuerdo nada."
+          },
+          {
+            "en": "I don’t see anything.",
+            "de": "Ich sehe nichts.",
+            "tr": "Hiçbir şey görmüyorum.",
+            "bs": "Ništa ne vidim.",
+            "es": "No veo nada."
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "Maxime (la ville)",
+          "items": [
+            "les concerts",
+            "les embouteillages",
+            "un loyer cher"
+          ]
+        },
+        {
+          "label": "Pauline (le village)",
+          "items": [
+            "un jardin",
+            "pas de bus",
+            "l’air pur"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Who mentions what?",
+        "de": "Wer erwähnt was?",
+        "tr": "Kim neyden bahsediyor?",
+        "bs": "Ko spominje šta?",
+        "es": "¿Quién menciona qué?"
+      }
+    },
+    {
+      "archetype": "open",
+      "type": "open_question",
+      "task": {
+        "en": "Would you prefer to live in a town or in a village? Give two reasons with comparisons (40–70 words).",
+        "de": "Würdest du lieber in der Stadt oder im Dorf wohnen? Zwei Gründe mit Vergleichen.",
+        "tr": "Şehirde mi köyde mi yaşamayı tercih edersiniz? Karşılaştırmalı iki neden verin.",
+        "bs": "Biste li radije živjeli u gradu ili na selu? Dva razloga s poređenjem.",
+        "es": "¿Preferirías vivir en una ciudad o en un pueblo? Da dos razones con comparaciones."
+      },
+      "minWords": 40,
+      "maxWords": 70,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Je préfère la ville. D’abord, les transports en commun sont plus pratiques que la voiture et je n’aime pas conduire. Ensuite, il y a plus de choix pour les sorties : cinémas, concerts, restaurants. Mais la campagne est plus calme et l’air est meilleur. Peut-être plus tard !",
+      "checklist": [
+        {
+          "en": "At least two comparisons",
+          "de": "Mindestens zwei Vergleiche",
+          "tr": "En az iki karşılaştırma",
+          "bs": "Barem dva poređenja",
+          "es": "Al menos dos comparaciones"
+        },
+        {
+          "en": "A clear choice",
+          "de": "Eine klare Entscheidung",
+          "tr": "Net bir seçim",
+          "bs": "Jasan izbor",
+          "es": "Una elección clara"
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The village is a bit remote: there’s no public transport.”",
+        "de": "Ordne: „Das Dorf ist etwas abgelegen: Es gibt keine öffentlichen Verkehrsmittel.“",
+        "tr": "Sıralayın: “Köy biraz ıssız: toplu taşıma yok.”",
+        "bs": "Poredajte: „Selo je malo zabačeno: nema javnog prevoza.“",
+        "es": "Ordena: «El pueblo está un poco aislado: no hay transporte público.»"
+      },
+      "items": [
+        "Le",
+        "village",
+        "est",
+        "un",
+        "peu",
+        "isolé :",
+        "il",
+        "n’y",
+        "a",
+        "pas",
+        "de",
+        "transports",
+        "en",
+        "commun."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Le coût de la vie est moins élevé à la campagne."
+      ],
+      "audioText": "Le coût de la vie est moins élevé à la campagne."
+    }
+  ]
+}

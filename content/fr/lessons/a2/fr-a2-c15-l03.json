@@ -1,0 +1,751 @@
+{
+  "id": "fr-a2-c15-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the doctor’s surgery: la salle d’attente, la consultation, examiner, prescrire un traitement, un antibiotique, une prise de sang, une radio, un arrêt maladie, la mutuelle (top-up health insurance in France).",
+    "de": "In der Arztpraxis: la salle d’attente, la consultation, examiner, prescrire un traitement, un antibiotique, une prise de sang, une radio, un arrêt maladie, la mutuelle (Zusatzversicherung in Frankreich).",
+    "tr": "Muayenehanede: la salle d’attente, la consultation, examiner, prescrire un traitement, un antibiotique, une prise de sang, une radio, un arrêt maladie, la mutuelle (Fransa’da tamamlayıcı sağlık sigortası).",
+    "bs": "U ordinaciji: la salle d’attente, la consultation, examiner, prescrire un traitement, un antibiotique, une prise de sang, une radio, un arrêt maladie, la mutuelle (dopunsko zdravstveno osiguranje u Francuskoj).",
+    "es": "En la consulta: la salle d’attente, la consultation, examiner, prescrire un traitement, un antibiotique, une prise de sang, une radio, un arrêt maladie, la mutuelle (seguro médico complementario en Francia)."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-salle-d-attente",
+      "t": "salle d’attente",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les salles d’attente",
+      "translations": {
+        "en": [
+          "waiting room"
+        ],
+        "de": [
+          "das Wartezimmer",
+          "Wartezimmer"
+        ],
+        "tr": [
+          "bekleme salonu"
+        ],
+        "bs": [
+          "čekaonica"
+        ],
+        "es": [
+          "la sala de espera",
+          "sala de espera"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-consultation",
+      "t": "consultation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les consultations",
+      "translations": {
+        "en": [
+          "consultation",
+          "appointment"
+        ],
+        "de": [
+          "die Sprechstunde",
+          "Sprechstunde",
+          "die Untersuchung",
+          "Untersuchung"
+        ],
+        "tr": [
+          "muayene"
+        ],
+        "bs": [
+          "pregled"
+        ],
+        "es": [
+          "la consulta",
+          "consulta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-examiner",
+      "t": "examiner",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’examine",
+        "3sg": "il examine",
+        "perfect": "il a examiné"
+      },
+      "translations": {
+        "en": [
+          "to examine"
+        ],
+        "de": [
+          "untersuchen"
+        ],
+        "tr": [
+          "muayene etmek"
+        ],
+        "bs": [
+          "pregledati"
+        ],
+        "es": [
+          "examinar",
+          "reconocer"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-prescrire",
+      "t": "prescrire",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je prescris",
+        "3sg": "il prescrit",
+        "perfect": "il a prescrit"
+      },
+      "translations": {
+        "en": [
+          "to prescribe"
+        ],
+        "de": [
+          "verschreiben"
+        ],
+        "tr": [
+          "reçete etmek"
+        ],
+        "bs": [
+          "propisati"
+        ],
+        "es": [
+          "recetar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-traitement",
+      "t": "traitement",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les traitements",
+      "translations": {
+        "en": [
+          "treatment"
+        ],
+        "de": [
+          "die Behandlung",
+          "Behandlung"
+        ],
+        "tr": [
+          "tedavi"
+        ],
+        "bs": [
+          "terapija",
+          "liječenje"
+        ],
+        "es": [
+          "el tratamiento",
+          "tratamiento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-antibiotique",
+      "t": "antibiotique",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les antibiotiques",
+      "translations": {
+        "en": [
+          "antibiotic"
+        ],
+        "de": [
+          "das Antibiotikum",
+          "Antibiotikum"
+        ],
+        "tr": [
+          "antibiyotik"
+        ],
+        "bs": [
+          "antibiotik"
+        ],
+        "es": [
+          "el antibiótico",
+          "antibiótico"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-prise-de-sang",
+      "t": "prise de sang",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les prises de sang",
+      "translations": {
+        "en": [
+          "blood test"
+        ],
+        "de": [
+          "die Blutabnahme",
+          "Blutabnahme"
+        ],
+        "tr": [
+          "kan tahlili"
+        ],
+        "bs": [
+          "vađenje krvi"
+        ],
+        "es": [
+          "el análisis de sangre",
+          "análisis de sangre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-radio",
+      "t": "radio",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les radios",
+      "translations": {
+        "en": [
+          "X-ray"
+        ],
+        "de": [
+          "das Röntgenbild",
+          "Röntgenbild"
+        ],
+        "tr": [
+          "röntgen"
+        ],
+        "bs": [
+          "rendgen"
+        ],
+        "es": [
+          "la radiografía",
+          "radiografía"
+        ]
+      },
+      "notes": {
+        "en": "Short for radiographie; also means “radio”.",
+        "de": "Kurz für radiographie; heißt auch „Radio“.",
+        "tr": "radiographie’nin kısaltması; “radyo” da demektir.",
+        "bs": "Skraćeno od radiographie; znači i „radio“.",
+        "es": "Abreviatura de radiographie; también significa «radio»."
+      }
+    },
+    {
+      "id": "fr-v-arret-maladie",
+      "t": "arrêt maladie",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les arrêts maladie",
+      "translations": {
+        "en": [
+          "sick leave",
+          "sick note"
+        ],
+        "de": [
+          "die Krankschreibung",
+          "Krankschreibung"
+        ],
+        "tr": [
+          "hastalık izni",
+          "rapor"
+        ],
+        "bs": [
+          "bolovanje"
+        ],
+        "es": [
+          "la baja médica",
+          "baja médica"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mutuelle",
+      "t": "mutuelle",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les mutuelles",
+      "translations": {
+        "en": [
+          "top-up health insurance"
+        ],
+        "de": [
+          "die Zusatzkrankenversicherung",
+          "Zusatzkrankenversicherung"
+        ],
+        "tr": [
+          "tamamlayıcı sağlık sigortası"
+        ],
+        "bs": [
+          "dopunsko osiguranje"
+        ],
+        "es": [
+          "la mutua",
+          "mutua",
+          "el seguro complementario",
+          "seguro complementario"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-grave",
+      "t": "grave",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "serious"
+        ],
+        "de": [
+          "schlimm",
+          "ernst"
+        ],
+        "tr": [
+          "ciddi",
+          "ağır"
+        ],
+        "bs": [
+          "ozbiljan"
+        ],
+        "es": [
+          "grave"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-medecin",
+    "fr-v-ausculter",
+    "fr-v-ordonnance",
+    "fr-v-carte-vitale",
+    "fr-v-tousser"
+  ],
+  "sentences": [
+    {
+      "t": "Asseyez-vous dans la salle d’attente, le docteur arrive.",
+      "translations": {
+        "en": [
+          "Take a seat in the waiting room, the doctor is coming."
+        ],
+        "de": [
+          "Setzen Sie sich ins Wartezimmer, die Ärztin kommt gleich."
+        ],
+        "tr": [
+          "Bekleme salonunda oturun, doktor geliyor."
+        ],
+        "bs": [
+          "Sjednite u čekaonicu, doktor dolazi."
+        ],
+        "es": [
+          "Siéntese en la sala de espera, el médico ya viene."
+        ]
+      },
+      "focus": "salle d’attente"
+    },
+    {
+      "t": "Le médecin m’a examiné et il m’a prescrit des antibiotiques.",
+      "translations": {
+        "en": [
+          "The doctor examined me and prescribed antibiotics."
+        ],
+        "de": [
+          "Der Arzt hat mich untersucht und mir Antibiotika verschrieben."
+        ],
+        "tr": [
+          "Doktor beni muayene etti ve antibiyotik yazdı."
+        ],
+        "bs": [
+          "Doktor me pregledao i propisao mi antibiotike."
+        ],
+        "es": [
+          "El médico me examinó y me recetó antibióticos."
+        ]
+      },
+      "focus": "prescrit"
+    },
+    {
+      "t": "Il faut suivre le traitement pendant une semaine.",
+      "translations": {
+        "en": [
+          "You have to follow the treatment for a week."
+        ],
+        "de": [
+          "Man muss die Behandlung eine Woche lang machen."
+        ],
+        "tr": [
+          "Tedaviyi bir hafta boyunca sürdürmek gerekir."
+        ],
+        "bs": [
+          "Terapiju treba uzimati sedmicu dana."
+        ],
+        "es": [
+          "Hay que seguir el tratamiento durante una semana."
+        ]
+      },
+      "focus": "traitement"
+    },
+    {
+      "t": "Je dois faire une prise de sang et une radio.",
+      "translations": {
+        "en": [
+          "I have to have a blood test and an X-ray.",
+          "I've to have a blood test and an X-ray."
+        ],
+        "de": [
+          "Ich muss eine Blutabnahme und ein Röntgenbild machen lassen."
+        ],
+        "tr": [
+          "Kan tahlili ve röntgen yaptırmam gerekiyor."
+        ],
+        "bs": [
+          "Moram izvaditi krv i uraditi rendgen."
+        ],
+        "es": [
+          "Tengo que hacerme un análisis de sangre y una radiografía."
+        ]
+      },
+      "focus": "prise de sang"
+    },
+    {
+      "t": "Je vous fais un arrêt maladie de trois jours.",
+      "translations": {
+        "en": [
+          "I’ll give you three days’ sick leave.",
+          "I'll give you three days' sick leave."
+        ],
+        "de": [
+          "Ich schreibe Sie drei Tage krank."
+        ],
+        "tr": [
+          "Size üç günlük rapor veriyorum."
+        ],
+        "bs": [
+          "Dajem vam tri dana bolovanja."
+        ],
+        "es": [
+          "Le doy tres días de baja."
+        ]
+      },
+      "focus": "arrêt maladie"
+    },
+    {
+      "t": "Ce n’est pas grave, c’est un gros rhume.",
+      "translations": {
+        "en": [
+          "It’s not serious, it’s a bad cold.",
+          "It's not serious, it's a bad cold."
+        ],
+        "de": [
+          "Es ist nicht schlimm, es ist eine starke Erkältung."
+        ],
+        "tr": [
+          "Ciddi değil, ağır bir soğuk algınlığı."
+        ],
+        "bs": [
+          "Nije ozbiljno, jaka je prehlada."
+        ],
+        "es": [
+          "No es grave, es un resfriado fuerte."
+        ]
+      },
+      "focus": "grave"
+    },
+    {
+      "t": "La consultation est remboursée par la Sécurité sociale et la mutuelle.",
+      "translations": {
+        "en": [
+          "The consultation is reimbursed by the national health insurance and the top-up insurance."
+        ],
+        "de": [
+          "Die Untersuchung wird von der Krankenkasse und der Zusatzversicherung erstattet."
+        ],
+        "tr": [
+          "Muayene ücreti Sosyal Güvenlik ve tamamlayıcı sigorta tarafından geri ödenir."
+        ],
+        "bs": [
+          "Pregled pokrivaju socijalno i dopunsko osiguranje."
+        ],
+        "es": [
+          "La consulta la reembolsan la Seguridad Social y la mutua."
+        ]
+      },
+      "focus": "mutuelle"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the doctor’s surgery",
+      "de": "In der Arztpraxis",
+      "tr": "Muayenehanede",
+      "bs": "U ordinaciji",
+      "es": "En la consulta"
+    },
+    "context": {
+      "en": "Sara sees Dr Martin (fictional) for a cough. (Fictional characters.)",
+      "de": "Sara geht wegen Husten zu Dr. Martin (fiktiv). (Fiktive Personen.)",
+      "tr": "Sara öksürük için Dr. Martin’e (kurgusal) gidiyor. (Kurgusal kişiler.)",
+      "bs": "Sara je kod dr. Martin (izmišljena) zbog kašlja. (Izmišljeni likovi.)",
+      "es": "Sara va a ver a la doctora Martin (ficticia) por una tos. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Dr Martin",
+        "t": "Bonjour, entrez. Alors, qu’est-ce qui ne va pas ?",
+        "translations": {
+          "en": "Hello, come in. So, what’s wrong?",
+          "de": "Guten Tag, kommen Sie herein. Also, was fehlt Ihnen?",
+          "tr": "Merhaba, girin. Evet, neyiniz var?",
+          "bs": "Dobar dan, uđite. Dakle, šta nije u redu?",
+          "es": "Buenos días, pase. A ver, ¿qué le pasa?"
+        }
+      },
+      {
+        "speaker": "Sara",
+        "t": "Je tousse depuis une semaine et j’ai mal à la gorge. Hier soir, j’avais de la fièvre.",
+        "translations": {
+          "en": "I’ve been coughing for a week and I have a sore throat. Last night I had a fever.",
+          "de": "Ich huste seit einer Woche und habe Halsschmerzen. Gestern Abend hatte ich Fieber.",
+          "tr": "Bir haftadır öksürüyorum ve boğazım ağrıyor. Dün akşam ateşim vardı.",
+          "bs": "Kašljem već sedmicu i boli me grlo. Sinoć sam imala temperaturu.",
+          "es": "Toso desde hace una semana y me duele la garganta. Anoche tenía fiebre."
+        }
+      },
+      {
+        "speaker": "Dr Martin",
+        "t": "Vous avez d’autres symptômes ? Des vertiges, mal au cœur ?",
+        "translations": {
+          "en": "Do you have other symptoms? Dizziness, nausea?",
+          "de": "Haben Sie andere Symptome? Schwindel, Übelkeit?",
+          "tr": "Başka belirtiniz var mı? Baş dönmesi, mide bulantısı?",
+          "bs": "Imate li druge simptome? Vrtoglavicu, mučninu?",
+          "es": "¿Tiene otros síntomas? ¿Mareos, náuseas?"
+        }
+      },
+      {
+        "speaker": "Sara",
+        "t": "Non, mais je suis très fatiguée.",
+        "translations": {
+          "en": "No, but I’m very tired.",
+          "de": "Nein, aber ich bin sehr müde.",
+          "tr": "Hayır ama çok yorgunum.",
+          "bs": "Ne, ali jako sam umorna.",
+          "es": "No, pero estoy muy cansada."
+        }
+      },
+      {
+        "speaker": "Dr Martin",
+        "t": "Je vais vous examiner. Respirez fort… Toussez… Bon, ce n’est pas grave, c’est une bronchite.",
+        "translations": {
+          "en": "I’m going to examine you. Breathe deeply… Cough… Right, it’s not serious, it’s bronchitis.",
+          "de": "Ich untersuche Sie. Tief atmen … Husten … Gut, es ist nicht schlimm, es ist eine Bronchitis.",
+          "tr": "Sizi muayene edeceğim. Derin nefes alın… Öksürün… Tamam, ciddi değil, bronşit.",
+          "bs": "Pregledat ću vas. Dišite duboko… Zakašljite… Dobro, nije ozbiljno, bronhitis je.",
+          "es": "Voy a examinarla. Respire hondo… Tosa… Bueno, no es grave, es una bronquitis."
+        }
+      },
+      {
+        "speaker": "Sara",
+        "t": "Il faut prendre des antibiotiques ?",
+        "translations": {
+          "en": "Do I need to take antibiotics?",
+          "de": "Muss ich Antibiotika nehmen?",
+          "tr": "Antibiyotik almak gerekiyor mu?",
+          "bs": "Treba li uzimati antibiotike?",
+          "es": "¿Hay que tomar antibióticos?"
+        }
+      },
+      {
+        "speaker": "Dr Martin",
+        "t": "Non, pas besoin. Je vous prescris un sirop. Il faut boire beaucoup et il ne faut pas sortir pendant deux ou trois jours. Je vous fais un arrêt maladie.",
+        "translations": {
+          "en": "No, no need. I’ll prescribe a syrup. You have to drink a lot and you mustn’t go out for two or three days. I’ll give you a sick note.",
+          "de": "Nein, nicht nötig. Ich verschreibe Ihnen einen Sirup. Sie müssen viel trinken und dürfen zwei, drei Tage nicht rausgehen. Ich schreibe Sie krank.",
+          "tr": "Hayır, gerek yok. Size şurup yazıyorum. Çok sıvı almalısınız ve iki üç gün dışarı çıkmamalısınız. Size rapor veriyorum.",
+          "bs": "Ne, nema potrebe. Propisat ću vam sirup. Treba piti mnogo tečnosti i ne smijete izlaziti dva-tri dana. Dajem vam bolovanje.",
+          "es": "No, no hace falta. Le receto un jarabe. Hay que beber mucho y no hay que salir durante dos o tres días. Le doy la baja."
+        }
+      },
+      {
+        "speaker": "Sara",
+        "t": "D’accord. Et si ça ne va pas mieux ?",
+        "translations": {
+          "en": "OK. And if it doesn’t get better?",
+          "de": "Gut. Und wenn es nicht besser wird?",
+          "tr": "Tamam. Ya iyileşmezse?",
+          "bs": "U redu. A ako ne bude bolje?",
+          "es": "De acuerdo. ¿Y si no mejora?"
+        }
+      },
+      {
+        "speaker": "Dr Martin",
+        "t": "Revenez me voir la semaine prochaine. Voici votre ordonnance.",
+        "translations": {
+          "en": "Come back and see me next week. Here is your prescription.",
+          "de": "Kommen Sie nächste Woche wieder. Hier ist Ihr Rezept.",
+          "tr": "Gelecek hafta tekrar gelin. Reçeteniz burada.",
+          "bs": "Dođite ponovo sljedeće sedmice. Izvolite recept.",
+          "es": "Vuelva a verme la semana que viene. Aquí tiene su receta."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Sara have?",
+        "de": "Was hat Sara?",
+        "tr": "Sara’nın neyi var?",
+        "bs": "Šta Sara ima?",
+        "es": "¿Qué tiene Sara?"
+      },
+      "options": [
+        {
+          "en": "bronchitis",
+          "de": "eine Bronchitis",
+          "tr": "bronşit",
+          "bs": "bronhitis",
+          "es": "una bronquitis"
+        },
+        {
+          "en": "an allergy",
+          "de": "eine Allergie",
+          "tr": "alerji",
+          "bs": "alergiju",
+          "es": "una alergia"
+        },
+        {
+          "en": "a sprained ankle",
+          "de": "einen verstauchten Knöchel",
+          "tr": "burkulmuş ayak bileği",
+          "bs": "uganut gležanj",
+          "es": "un esguince"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "The doctor prescribes antibiotics.",
+        "de": "Die Ärztin verschreibt Antibiotika.",
+        "tr": "Doktor antibiyotik yazıyor.",
+        "bs": "Doktorica propisuje antibiotike.",
+        "es": "La doctora receta antibióticos."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno",
+          "es": "verdadero"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno",
+          "es": "falso"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What mustn’t Sara do?",
+        "de": "Was darf Sara nicht tun?",
+        "tr": "Sara ne yapmamalı?",
+        "bs": "Šta Sara ne smije raditi?",
+        "es": "¿Qué no debe hacer Sara?"
+      },
+      "options": [
+        {
+          "en": "go out for two or three days",
+          "de": "zwei, drei Tage rausgehen",
+          "tr": "iki üç gün dışarı çıkmak",
+          "bs": "izlaziti dva-tri dana",
+          "es": "salir durante dos o tres días"
+        },
+        {
+          "en": "drink a lot",
+          "de": "viel trinken",
+          "tr": "çok içmek",
+          "bs": "piti mnogo",
+          "es": "beber mucho"
+        },
+        {
+          "en": "take the syrup",
+          "de": "den Sirup nehmen",
+          "tr": "şurubu içmek",
+          "bs": "piti sirup",
+          "es": "tomar el jarabe"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Docteur : Qu’est-ce qui ne va pas ? — Patient : …",
+      "options": [
+        "J’ai mal au dos depuis trois jours.",
+        "Il ne faut pas tousser.",
+        "Je vous prescris un sirop."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Take a seat in the waiting room, the doctor is coming.”",
+        "de": "Ordne: „Setzen Sie sich ins Wartezimmer, die Ärztin kommt gleich.“",
+        "tr": "Sıralayın: “Bekleme salonunda oturun, doktor geliyor.”",
+        "bs": "Poredajte: „Sjednite u čekaonicu, doktor dolazi.“",
+        "es": "Ordena: «Siéntese en la sala de espera, el médico ya viene.»"
+      },
+      "items": [
+        "Asseyez-vous",
+        "dans",
+        "la",
+        "salle",
+        "d’attente,",
+        "le",
+        "docteur",
+        "arrive."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The doctor examined me and prescribed antibiotics.”",
+        "de": "Übersetze ins Französische: „Der Arzt hat mich untersucht und mir Antibiotika verschrieben.“",
+        "tr": "Fransızcaya çevirin: “Doktor beni muayene etti ve antibiyotik yazdı.”",
+        "bs": "Prevedite na francuski: „Doktor me pregledao i propisao mi antibiotike.“",
+        "es": "Traduce al francés: «El médico me examinó y me recetó antibióticos.»"
+      },
+      "answers": [
+        "Le médecin m’a examiné et il m’a prescrit des antibiotiques."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Je dois faire une prise de sang et une radio."
+    }
+  ]
+}

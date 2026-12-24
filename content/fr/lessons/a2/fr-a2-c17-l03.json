@@ -1,0 +1,654 @@
+{
+  "id": "fr-a2-c17-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "University and courses: la fac (= la faculté, informal for university), une licence (3-year bachelor’s degree), un master (2 more years), l’inscription, les frais d’inscription, une bourse (grant), un amphi (lecture hall), un semestre, une formation (course/training).",
+    "de": "Universität und Kurse: la fac (ugs. Uni), une licence (3-jähriger Bachelor), un master (2 weitere Jahre), l’inscription, les frais d’inscription, une bourse (Stipendium), un amphi (Hörsaal), un semestre, une formation (Ausbildung, Kurs).",
+    "tr": "Üniversite ve kurslar: la fac (üniversite, gündelik), une licence (3 yıllık lisans), un master (2 yıl daha), l’inscription, les frais d’inscription, une bourse (burs), un amphi (amfi), un semestre, une formation (kurs, eğitim).",
+    "bs": "Fakultet i kursevi: la fac (faks), une licence (trogodišnji bachelor), un master (još 2 godine), l’inscription, les frais d’inscription, une bourse (stipendija), un amphi (amfiteatar), un semestre, une formation (obuka, kurs).",
+    "es": "Universidad y cursos: la fac (la uni), une licence (grado de 3 años), un master (2 años más), l’inscription, les frais d’inscription, une bourse (beca), un amphi (anfiteatro), un semestre, une formation (formación, curso)."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-fac",
+      "t": "fac",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les facs",
+      "translations": {
+        "en": [
+          "uni",
+          "university"
+        ],
+        "de": [
+          "die Uni",
+          "Uni"
+        ],
+        "tr": [
+          "üniversite (gündelik)"
+        ],
+        "bs": [
+          "faks"
+        ],
+        "es": [
+          "la uni",
+          "uni",
+          "la facultad",
+          "facultad"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Short for la faculté.",
+        "de": "Kurz für la faculté.",
+        "tr": "la faculté’nin kısaltması.",
+        "bs": "Skraćeno od la faculté.",
+        "es": "Abreviatura de la faculté."
+      }
+    },
+    {
+      "id": "fr-v-licence",
+      "t": "licence",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les licences",
+      "translations": {
+        "en": [
+          "bachelor’s degree",
+          "bachelor's degree"
+        ],
+        "de": [
+          "der Bachelor",
+          "Bachelor"
+        ],
+        "tr": [
+          "lisans diploması"
+        ],
+        "bs": [
+          "bachelor (diploma)"
+        ],
+        "es": [
+          "el grado",
+          "grado",
+          "la licenciatura",
+          "licenciatura"
+        ]
+      },
+      "notes": {
+        "en": "False friend: not a driving licence (= le permis).",
+        "de": "Falscher Freund: kein Führerschein (= le permis).",
+        "tr": "Yanıltıcı: ehliyet değil (= le permis).",
+        "bs": "Lažni prijatelj: nije vozačka (= le permis).",
+        "es": "Falso amigo: no es el carné de conducir (= le permis)."
+      }
+    },
+    {
+      "id": "fr-v-master",
+      "t": "master",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les masters",
+      "translations": {
+        "en": [
+          "master’s degree",
+          "master's degree"
+        ],
+        "de": [
+          "der Master",
+          "Master"
+        ],
+        "tr": [
+          "yüksek lisans"
+        ],
+        "bs": [
+          "master"
+        ],
+        "es": [
+          "el máster",
+          "máster"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-inscription",
+      "t": "inscription",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les inscriptions",
+      "translations": {
+        "en": [
+          "enrolment",
+          "registration"
+        ],
+        "de": [
+          "die Einschreibung",
+          "Einschreibung",
+          "die Anmeldung",
+          "Anmeldung"
+        ],
+        "tr": [
+          "kayıt"
+        ],
+        "bs": [
+          "upis",
+          "prijava"
+        ],
+        "es": [
+          "la matrícula",
+          "matrícula",
+          "la inscripción",
+          "inscripción"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-frais-d-inscription",
+      "t": "frais d’inscription",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les frais d’inscription",
+      "translations": {
+        "en": [
+          "tuition",
+          "registration fees"
+        ],
+        "de": [
+          "die Studiengebühren",
+          "Studiengebühren",
+          "die Anmeldegebühr",
+          "Anmeldegebühr"
+        ],
+        "tr": [
+          "kayıt ücreti"
+        ],
+        "bs": [
+          "upisnina"
+        ],
+        "es": [
+          "las tasas de matrícula",
+          "tasas de matrícula"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bourse",
+      "t": "bourse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les bourses",
+      "translations": {
+        "en": [
+          "grant",
+          "scholarship"
+        ],
+        "de": [
+          "das Stipendium",
+          "Stipendium"
+        ],
+        "tr": [
+          "burs"
+        ],
+        "bs": [
+          "stipendija"
+        ],
+        "es": [
+          "la beca",
+          "beca"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-amphi",
+      "t": "amphi",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les amphis",
+      "translations": {
+        "en": [
+          "lecture hall"
+        ],
+        "de": [
+          "der Hörsaal",
+          "Hörsaal"
+        ],
+        "tr": [
+          "amfi"
+        ],
+        "bs": [
+          "amfiteatar"
+        ],
+        "es": [
+          "el aula magna",
+          "aula magna",
+          "el anfiteatro",
+          "anfiteatro"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Short for amphithéâtre.",
+        "de": "Kurz für amphithéâtre.",
+        "tr": "amphithéâtre’ın kısaltması.",
+        "bs": "Skraćeno od amphithéâtre.",
+        "es": "Abreviatura de amphithéâtre."
+      }
+    },
+    {
+      "id": "fr-v-semestre",
+      "t": "semestre",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les semestres",
+      "translations": {
+        "en": [
+          "semester"
+        ],
+        "de": [
+          "das Semester",
+          "Semester"
+        ],
+        "tr": [
+          "dönem",
+          "yarıyıl"
+        ],
+        "bs": [
+          "semestar"
+        ],
+        "es": [
+          "el semestre",
+          "semestre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-formation",
+      "t": "formation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les formations",
+      "translations": {
+        "en": [
+          "training",
+          "course",
+          "education"
+        ],
+        "de": [
+          "die Ausbildung",
+          "Ausbildung",
+          "die Weiterbildung",
+          "Weiterbildung"
+        ],
+        "tr": [
+          "eğitim",
+          "kurs"
+        ],
+        "bs": [
+          "obuka",
+          "obrazovanje"
+        ],
+        "es": [
+          "la formación",
+          "formación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-faire-des-etudes",
+      "t": "faire des études",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to study (at university)"
+        ],
+        "de": [
+          "studieren"
+        ],
+        "tr": [
+          "üniversitede okumak"
+        ],
+        "bs": [
+          "studirati"
+        ],
+        "es": [
+          "estudiar (una carrera)"
+        ]
+      },
+      "example": {
+        "t": "Elle fait des études de droit.",
+        "translations": {
+          "en": "She’s studying law.",
+          "de": "Sie studiert Jura.",
+          "tr": "Hukuk okuyor.",
+          "bs": "Studira pravo.",
+          "es": "Estudia Derecho."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-universite",
+    "fr-v-s-inscrire",
+    "fr-v-cours",
+    "fr-v-etudier",
+    "fr-v-frais"
+  ],
+  "sentences": [
+    {
+      "t": "Mon frère est en deuxième année de fac.",
+      "translations": {
+        "en": [
+          "My brother is in his second year at uni."
+        ],
+        "de": [
+          "Mein Bruder ist im zweiten Studienjahr."
+        ],
+        "tr": [
+          "Erkek kardeşim üniversitede ikinci sınıfta."
+        ],
+        "bs": [
+          "Moj brat je na drugoj godini faksa."
+        ],
+        "es": [
+          "Mi hermano está en segundo de carrera."
+        ]
+      },
+      "focus": "fac",
+      "register": "informal"
+    },
+    {
+      "t": "Après la licence, je voudrais faire un master de biologie.",
+      "translations": {
+        "en": [
+          "After my bachelor’s, I’d like to do a master’s in biology.",
+          "After my bachelor's, I'd like to do a master's in biology."
+        ],
+        "de": [
+          "Nach dem Bachelor möchte ich einen Master in Biologie machen."
+        ],
+        "tr": [
+          "Lisanstan sonra biyolojide yüksek lisans yapmak istiyorum."
+        ],
+        "bs": [
+          "Nakon bachelora, htio bih upisati master iz biologije."
+        ],
+        "es": [
+          "Después del grado, me gustaría hacer un máster de biología."
+        ]
+      },
+      "focus": "licence"
+    },
+    {
+      "t": "Les inscriptions sont ouvertes jusqu’à la fin du mois.",
+      "translations": {
+        "en": [
+          "Enrolment is open until the end of the month."
+        ],
+        "de": [
+          "Die Einschreibung ist bis Monatsende möglich."
+        ],
+        "tr": [
+          "Kayıtlar ay sonuna kadar açık."
+        ],
+        "bs": [
+          "Upis je otvoren do kraja mjeseca."
+        ],
+        "es": [
+          "La matrícula está abierta hasta final de mes."
+        ]
+      },
+      "focus": "inscriptions"
+    },
+    {
+      "t": "Je n’ai pas assez d’argent pour payer les frais d’inscription, je vais demander une bourse.",
+      "translations": {
+        "en": [
+          "I don’t have enough money to pay the fees, I’m going to apply for a grant.",
+          "I don't have enough money to pay the fees, I'm going to apply for a grant."
+        ],
+        "de": [
+          "Ich habe nicht genug Geld für die Gebühren, ich beantrage ein Stipendium."
+        ],
+        "tr": [
+          "Kayıt ücretini ödemeye param yetmiyor, burs isteyeceğim."
+        ],
+        "bs": [
+          "Nemam dovoljno novca za upisninu, tražit ću stipendiju."
+        ],
+        "es": [
+          "No tengo suficiente dinero para pagar la matrícula, voy a pedir una beca."
+        ]
+      },
+      "focus": "bourse"
+    },
+    {
+      "t": "Le cours de philosophie a lieu dans le grand amphi.",
+      "translations": {
+        "en": [
+          "The philosophy lecture takes place in the big lecture hall."
+        ],
+        "de": [
+          "Die Philosophievorlesung findet im großen Hörsaal statt."
+        ],
+        "tr": [
+          "Felsefe dersi büyük amfide yapılıyor."
+        ],
+        "bs": [
+          "Predavanje iz filozofije je u velikom amfiteatru."
+        ],
+        "es": [
+          "La clase de filosofía es en el aula magna."
+        ]
+      },
+      "focus": "amphi",
+      "register": "informal"
+    },
+    {
+      "t": "Elle fait des études de chimie et elle part un semestre à l’étranger.",
+      "translations": {
+        "en": [
+          "She’s studying chemistry and going abroad for a semester.",
+          "She's studying chemistry and going abroad for a semester."
+        ],
+        "de": [
+          "Sie studiert Chemie und geht ein Semester ins Ausland."
+        ],
+        "tr": [
+          "Kimya okuyor ve bir dönem yurt dışına gidiyor."
+        ],
+        "bs": [
+          "Studira hemiju i ide semestar u inostranstvo."
+        ],
+        "es": [
+          "Estudia química y se va un semestre al extranjero."
+        ]
+      },
+      "focus": "semestre"
+    },
+    {
+      "t": "Cette formation dure six mois.",
+      "translations": {
+        "en": [
+          "This training course lasts six months."
+        ],
+        "de": [
+          "Diese Weiterbildung dauert sechs Monate."
+        ],
+        "tr": [
+          "Bu eğitim altı ay sürüyor."
+        ],
+        "bs": [
+          "Ova obuka traje šest mjeseci."
+        ],
+        "es": [
+          "Esta formación dura seis meses."
+        ]
+      },
+      "focus": "formation"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "une bourse",
+          "right": {
+            "en": "a grant",
+            "de": "ein Stipendium",
+            "tr": "burs",
+            "bs": "stipendija",
+            "es": "una beca"
+          }
+        },
+        {
+          "left": "une licence",
+          "right": {
+            "en": "a bachelor’s degree",
+            "de": "ein Bachelor",
+            "tr": "lisans",
+            "bs": "bachelor",
+            "es": "un grado"
+          }
+        },
+        {
+          "left": "un amphi",
+          "right": {
+            "en": "a lecture hall",
+            "de": "ein Hörsaal",
+            "tr": "amfi",
+            "bs": "amfiteatar",
+            "es": "un anfiteatro"
+          }
+        },
+        {
+          "left": "l’inscription",
+          "right": {
+            "en": "enrolment",
+            "de": "die Einschreibung",
+            "tr": "kayıt",
+            "bs": "upis",
+            "es": "la matrícula"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": "Je passe mon permis de conduire.",
+      "options": [
+        {
+          "en": "I’m taking my driving test.",
+          "de": "Ich mache meinen Führerschein.",
+          "tr": "Ehliyet sınavına giriyorum.",
+          "bs": "Polažem vozački.",
+          "es": "Me examino del carné de conducir."
+        },
+        {
+          "en": "I’m doing a bachelor’s degree.",
+          "de": "Ich mache meinen Bachelor.",
+          "tr": "Lisans yapıyorum.",
+          "bs": "Radim bachelor.",
+          "es": "Estoy haciendo un grado."
+        },
+        {
+          "en": "I passed my exam.",
+          "de": "Ich habe meine Prüfung bestanden.",
+          "tr": "Sınavı geçtim.",
+          "bs": "Položio sam ispit.",
+          "es": "He aprobado el examen."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Il fait ___ de médecine à Lille.",
+      "options": [
+        "des études",
+        "une note",
+        "un bulletin"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the student’s path in order.",
+        "de": "Bring den Studienweg in die richtige Reihenfolge.",
+        "tr": "Öğrencinin yolunu sıraya koyun.",
+        "bs": "Poredajte put studenta.",
+        "es": "Ordena el recorrido del estudiante."
+      },
+      "items": [
+        "Je passe le bac au lycée.",
+        "Je m’inscris à la fac.",
+        "Je fais une licence en trois ans.",
+        "Je continue avec un master."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “My brother is in his second year at uni.”",
+        "de": "Ordne: „Mein Bruder ist im zweiten Studienjahr.“",
+        "tr": "Sıralayın: “Erkek kardeşim üniversitede ikinci sınıfta.”",
+        "bs": "Poredajte: „Moj brat je na drugoj godini faksa.“",
+        "es": "Ordena: «Mi hermano está en segundo de carrera.»"
+      },
+      "items": [
+        "Mon",
+        "frère",
+        "est",
+        "en",
+        "deuxième",
+        "année",
+        "de",
+        "fac."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “After my bachelor’s, I’d like to do a master’s in biology.”",
+        "de": "Übersetze ins Französische: „Nach dem Bachelor möchte ich einen Master in Biologie machen.“",
+        "tr": "Fransızcaya çevirin: “Lisanstan sonra biyolojide yüksek lisans yapmak istiyorum.”",
+        "bs": "Prevedite na francuski: „Nakon bachelora, htio bih upisati master iz biologije.“",
+        "es": "Traduce al francés: «Después del grado, me gustaría hacer un máster de biología.»"
+      },
+      "answers": [
+        "Après la licence, je voudrais faire un master de biologie."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Je n’ai pas assez d’argent pour payer les frais d’inscription, je vais demander une bourse."
+      ],
+      "audioText": "Je n’ai pas assez d’argent pour payer les frais d’inscription, je vais demander une bourse."
+    }
+  ]
+}

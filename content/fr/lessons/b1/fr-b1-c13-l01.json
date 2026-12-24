@@ -1,0 +1,584 @@
+{
+  "id": "fr-b1-c13-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "City life: citadin, urbain, l’agitation, l’anonymat, le trottoir, périurbain, la qualité de vie, le cadre de vie, se déplacer. Reused: un embouteillage, le bruit, la pollution, les transports en commun, l’heure de pointe.",
+    "de": "Stadtleben: citadin, urbain, l’agitation, l’anonymat, le trottoir, périurbain, la qualité de vie, le cadre de vie, se déplacer. Wiederholt: un embouteillage, le bruit, la pollution, les transports en commun, l’heure de pointe.",
+    "tr": "Şehir hayatı: citadin, urbain, l’agitation, l’anonymat, le trottoir, périurbain, la qualité de vie, le cadre de vie, se déplacer. Tekrar: un embouteillage, le bruit, la pollution, les transports en commun, l’heure de pointe.",
+    "bs": "Gradski život: citadin, urbain, l’agitation, l’anonymat, le trottoir, périurbain, la qualité de vie, le cadre de vie, se déplacer. Ponavljanje: un embouteillage, le bruit, la pollution, les transports en commun, l’heure de pointe.",
+    "es": "La vida en la ciudad: citadin, urbain, l’agitation, l’anonymat, le trottoir, périurbain, la qualité de vie, le cadre de vie, se déplacer. Repaso: un embouteillage, le bruit, la pollution, les transports en commun, l’heure de pointe."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-citadin",
+      "t": "citadin",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les citadins",
+      "forms": {
+        "f": "citadine"
+      },
+      "translations": {
+        "en": [
+          "city dweller"
+        ],
+        "de": [
+          "der Städter",
+          "Städter"
+        ],
+        "tr": [
+          "şehirli"
+        ],
+        "bs": [
+          "stanovnik grada"
+        ],
+        "es": [
+          "el habitante de ciudad",
+          "habitante de ciudad",
+          "el urbanita",
+          "urbanita"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-urbain",
+      "t": "urbain",
+      "pos": "adjective",
+      "forms": {
+        "f": "urbaine"
+      },
+      "translations": {
+        "en": [
+          "urban"
+        ],
+        "de": [
+          "städtisch",
+          "urban"
+        ],
+        "tr": [
+          "kentsel"
+        ],
+        "bs": [
+          "urbani",
+          "gradski"
+        ],
+        "es": [
+          "urbano"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-agitation",
+      "t": "agitation",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "bustle",
+          "agitation"
+        ],
+        "de": [
+          "die Hektik",
+          "Hektik",
+          "das Getriebe",
+          "Getriebe"
+        ],
+        "tr": [
+          "koşuşturma",
+          "hareketlilik"
+        ],
+        "bs": [
+          "užurbanost",
+          "gužva"
+        ],
+        "es": [
+          "el ajetreo",
+          "ajetreo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-anonymat",
+      "t": "anonymat",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "anonymity"
+        ],
+        "de": [
+          "die Anonymität",
+          "Anonymität"
+        ],
+        "tr": [
+          "anonimlik",
+          "isimsizlik"
+        ],
+        "bs": [
+          "anonimnost"
+        ],
+        "es": [
+          "el anonimato",
+          "anonimato"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-trottoir",
+      "t": "trottoir",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les trottoirs",
+      "translations": {
+        "en": [
+          "pavement",
+          "sidewalk"
+        ],
+        "de": [
+          "der Bürgersteig",
+          "Bürgersteig"
+        ],
+        "tr": [
+          "kaldırım"
+        ],
+        "bs": [
+          "trotoar"
+        ],
+        "es": [
+          "la acera",
+          "acera"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-periurbain",
+      "t": "périurbain",
+      "pos": "adjective",
+      "forms": {
+        "f": "périurbaine"
+      },
+      "translations": {
+        "en": [
+          "on the outskirts",
+          "suburban"
+        ],
+        "de": [
+          "stadtnah",
+          "im Speckgürtel"
+        ],
+        "tr": [
+          "kent çeperindeki"
+        ],
+        "bs": [
+          "prigradski"
+        ],
+        "es": [
+          "periurbano"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-qualite-de-vie",
+      "t": "qualité de vie",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "quality of life"
+        ],
+        "de": [
+          "die Lebensqualität",
+          "Lebensqualität"
+        ],
+        "tr": [
+          "yaşam kalitesi"
+        ],
+        "bs": [
+          "kvalitet života"
+        ],
+        "es": [
+          "la calidad de vida",
+          "calidad de vida"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cadre-de-vie",
+      "t": "cadre de vie",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "living environment",
+          "surroundings"
+        ],
+        "de": [
+          "das Lebensumfeld",
+          "Lebensumfeld"
+        ],
+        "tr": [
+          "yaşam çevresi"
+        ],
+        "bs": [
+          "životna sredina"
+        ],
+        "es": [
+          "el entorno de vida",
+          "entorno de vida"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-se-deplacer",
+      "t": "se déplacer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je me déplace",
+        "3sg": "il se déplace",
+        "perfect": "il s’est déplacé"
+      },
+      "translations": {
+        "en": [
+          "to get around",
+          "to travel"
+        ],
+        "de": [
+          "sich fortbewegen",
+          "unterwegs sein"
+        ],
+        "tr": [
+          "gidip gelmek",
+          "ulaşım sağlamak"
+        ],
+        "bs": [
+          "kretati se",
+          "putovati"
+        ],
+        "es": [
+          "desplazarse"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-embouteillage",
+    "fr-v-bruit",
+    "fr-v-pollution",
+    "fr-v-transports-en-commun",
+    "fr-v-heure-de-pointe"
+  ],
+  "sentences": [
+    {
+      "t": "Les citadins passent beaucoup de temps dans les transports.",
+      "translations": {
+        "en": [
+          "City dwellers spend a lot of time commuting."
+        ],
+        "de": [
+          "Städter verbringen viel Zeit in Verkehrsmitteln."
+        ],
+        "tr": [
+          "Şehirliler ulaşımda çok zaman geçiriyor."
+        ],
+        "bs": [
+          "Stanovnici grada provode mnogo vremena u prevozu."
+        ],
+        "es": [
+          "Los urbanitas pasan mucho tiempo en el transporte."
+        ]
+      },
+      "focus": "citadins"
+    },
+    {
+      "t": "J’aime l’agitation de la ville, mais pas le bruit la nuit.",
+      "translations": {
+        "en": [
+          "I like the bustle of the city, but not the noise at night."
+        ],
+        "de": [
+          "Ich mag die Hektik der Stadt, aber nicht den Lärm nachts."
+        ],
+        "tr": [
+          "Şehrin hareketliliğini severim ama gece gürültüsünü sevmem."
+        ],
+        "bs": [
+          "Volim užurbanost grada, ali ne i buku noću."
+        ],
+        "es": [
+          "Me gusta el ajetreo de la ciudad, pero no el ruido de noche."
+        ]
+      },
+      "focus": "agitation"
+    },
+    {
+      "t": "En ville, on peut vivre dans l’anonymat.",
+      "translations": {
+        "en": [
+          "In the city, you can live anonymously."
+        ],
+        "de": [
+          "In der Stadt kann man in der Anonymität leben."
+        ],
+        "tr": [
+          "Şehirde isimsiz yaşanabilir."
+        ],
+        "bs": [
+          "U gradu se može živjeti anonimno."
+        ],
+        "es": [
+          "En la ciudad se puede vivir en el anonimato."
+        ]
+      },
+      "focus": "anonymat"
+    },
+    {
+      "t": "Les trottoirs sont trop étroits pour les poussettes.",
+      "translations": {
+        "en": [
+          "The pavements are too narrow for pushchairs."
+        ],
+        "de": [
+          "Die Bürgersteige sind zu schmal für Kinderwagen."
+        ],
+        "tr": [
+          "Kaldırımlar bebek arabaları için çok dar."
+        ],
+        "bs": [
+          "Trotoari su preuski za kolica."
+        ],
+        "es": [
+          "Las aceras son demasiado estrechas para los carritos."
+        ]
+      },
+      "focus": "trottoirs"
+    },
+    {
+      "t": "Beaucoup de familles quittent le centre pour améliorer leur qualité de vie.",
+      "translations": {
+        "en": [
+          "Many families leave the centre to improve their quality of life."
+        ],
+        "de": [
+          "Viele Familien verlassen das Zentrum, um ihre Lebensqualität zu verbessern."
+        ],
+        "tr": [
+          "Birçok aile yaşam kalitesini artırmak için merkezden ayrılıyor."
+        ],
+        "bs": [
+          "Mnoge porodice napuštaju centar da poboljšaju kvalitet života."
+        ],
+        "es": [
+          "Muchas familias dejan el centro para mejorar su calidad de vida."
+        ]
+      },
+      "focus": "qualité de vie"
+    },
+    {
+      "t": "À Strasbourg, je me déplace surtout à vélo.",
+      "translations": {
+        "en": [
+          "In Strasbourg, I mostly get around by bike."
+        ],
+        "de": [
+          "In Straßburg bin ich meist mit dem Rad unterwegs."
+        ],
+        "tr": [
+          "Strazburg’da çoğunlukla bisikletle gidip geliyorum.",
+          "Strazburg'da çoğunlukla bisikletle gidip geliyorum."
+        ],
+        "bs": [
+          "U Strasbourgu se uglavnom krećem biciklom."
+        ],
+        "es": [
+          "En Estrasburgo me desplazo sobre todo en bici."
+        ]
+      },
+      "focus": "me déplace"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le trottoir",
+          "right": {
+            "en": "pavement",
+            "de": "Bürgersteig",
+            "tr": "kaldırım",
+            "bs": "trotoar",
+            "es": "acera"
+          }
+        },
+        {
+          "left": "l’anonymat",
+          "right": {
+            "en": "anonymity",
+            "de": "Anonymität",
+            "tr": "anonimlik",
+            "bs": "anonimnost",
+            "es": "anonimato"
+          }
+        },
+        {
+          "left": "l’agitation",
+          "right": {
+            "en": "bustle",
+            "de": "Hektik",
+            "tr": "koşuşturma",
+            "bs": "užurbanost",
+            "es": "ajetreo"
+          }
+        },
+        {
+          "left": "le cadre de vie",
+          "right": {
+            "en": "living environment",
+            "de": "Lebensumfeld",
+            "tr": "yaşam çevresi",
+            "bs": "životna sredina",
+            "es": "entorno de vida"
+          }
+        },
+        {
+          "left": "se déplacer",
+          "right": {
+            "en": "to get around",
+            "de": "sich fortbewegen",
+            "tr": "gidip gelmek",
+            "bs": "kretati se",
+            "es": "desplazarse"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of “urbain”:",
+        "de": "Gegenteil von „urbain“:",
+        "tr": "“urbain”in zıttı:",
+        "bs": "Suprotno od „urbain“:",
+        "es": "Lo contrario de «urbain»:"
+      },
+      "options": [
+        "rural",
+        "citadin",
+        "périurbain"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "advantages of the city",
+            "de": "Vorteile der Stadt",
+            "tr": "şehrin avantajları",
+            "bs": "prednosti grada",
+            "es": "ventajas de la ciudad"
+          },
+          "items": [
+            "les transports en commun",
+            "les cinémas",
+            "l’offre culturelle"
+          ]
+        },
+        {
+          "label": {
+            "en": "disadvantages of the city",
+            "de": "Nachteile der Stadt",
+            "tr": "şehrin dezavantajları",
+            "bs": "nedostaci grada",
+            "es": "desventajas de la ciudad"
+          },
+          "items": [
+            "les embouteillages",
+            "la pollution",
+            "le bruit"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "A person who lives in a city: un c…",
+        "de": "Jemand, der in der Stadt lebt: un c…",
+        "tr": "Şehirde yaşayan kişi: un c…",
+        "bs": "Osoba koja živi u gradu: un c…",
+        "es": "Persona que vive en la ciudad: un c…"
+      },
+      "answers": [
+        "citadin"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I like the bustle of the city, but not the noise at night.”",
+        "de": "Ordne: „Ich mag die Hektik der Stadt, aber nicht den Lärm nachts.“",
+        "tr": "Sıralayın: “Şehrin hareketliliğini severim ama gece gürültüsünü sevmem.”",
+        "bs": "Poredajte: „Volim užurbanost grada, ali ne i buku noću.“",
+        "es": "Ordena: «Me gusta el ajetreo de la ciudad, pero no el ruido de noche.»"
+      },
+      "items": [
+        "J’aime",
+        "l’agitation",
+        "de",
+        "la",
+        "ville,",
+        "mais",
+        "pas",
+        "le",
+        "bruit",
+        "la",
+        "nuit."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “In the city, you can live anonymously.”",
+        "de": "Übersetze ins Französische: „In der Stadt kann man in der Anonymität leben.“",
+        "tr": "Fransızcaya çevirin: “Şehirde isimsiz yaşanabilir.”",
+        "bs": "Prevedite na francuski: „U gradu se može živjeti anonimno.“",
+        "es": "Traduce al francés: «En la ciudad se puede vivir en el anonimato.»"
+      },
+      "answers": [
+        "En ville, on peut vivre dans l’anonymat."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "À Strasbourg, je me déplace surtout à vélo."
+      ],
+      "audioText": "À Strasbourg, je me déplace surtout à vélo."
+    }
+  ]
+}

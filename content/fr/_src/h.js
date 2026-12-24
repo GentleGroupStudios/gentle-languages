@@ -196,6 +196,7 @@ function R(type, setup, turns, o = {}) {
   return ex(o, {
     archetype: 'roleplay', type, setup: L(setup),
     turns: turns.map(([speaker, t, x]) => {
+      if (typeof t !== 'string' || !t) throw new Error('roleplay turn text must be a non-empty string (speaker ' + speaker + ')');
       if (x === true) return { speaker, t: fx(t), learner: true };
       if (x && typeof x === 'object') return { speaker, t: fx(t), learner: true, options: x.o.map(fx), correct: x.c };
       const r = { speaker, t: fx(t) }; if (x) r.translations = L(x); return r;

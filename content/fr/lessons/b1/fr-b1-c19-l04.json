@@ -1,0 +1,609 @@
+{
+  "id": "fr-b1-c19-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read passenger information about rail disruption (fictional regional network). Words: le trafic, la panne de signalisation, l’autocar, la navette, échangeable, le tableau d’affichage.",
+    "de": "Lies Fahrgastinformationen über Bahnstörungen (fiktives Regionalnetz). Wörter: le trafic, la panne de signalisation, l’autocar, la navette, échangeable, le tableau d’affichage.",
+    "tr": "Demiryolu aksaklıklarıyla ilgili yolcu bilgilerini okuyun (kurgusal bölgesel ağ). Sözcükler: le trafic, la panne de signalisation, l’autocar, la navette, échangeable, le tableau d’affichage.",
+    "bs": "Pročitajte informacije za putnike o poremećajima na željeznici (izmišljena regionalna mreža). Riječi: le trafic, la panne de signalisation, l’autocar, la navette, échangeable, le tableau d’affichage.",
+    "es": "Lee información para viajeros sobre incidencias ferroviarias (red regional ficticia). Palabras: le trafic, la panne de signalisation, l’autocar, la navette, échangeable, le tableau d’affichage."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-trafic",
+      "t": "trafic",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "traffic (trains, roads)"
+        ],
+        "de": [
+          "der Verkehr",
+          "Verkehr"
+        ],
+        "tr": [
+          "trafik",
+          "seferler"
+        ],
+        "bs": [
+          "saobraćaj"
+        ],
+        "es": [
+          "el tráfico",
+          "tráfico",
+          "la circulación",
+          "circulación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-panne-de-signalisation",
+      "t": "panne de signalisation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pannes de signalisation",
+      "translations": {
+        "en": [
+          "signal failure"
+        ],
+        "de": [
+          "die Signalstörung",
+          "Signalstörung"
+        ],
+        "tr": [
+          "sinyalizasyon arızası"
+        ],
+        "bs": [
+          "kvar signalizacije"
+        ],
+        "es": [
+          "la avería de señalización",
+          "avería de señalización"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-autocar",
+      "t": "autocar",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les autocars",
+      "translations": {
+        "en": [
+          "coach"
+        ],
+        "de": [
+          "der Reisebus",
+          "Reisebus"
+        ],
+        "tr": [
+          "otobüs (şehirlerarası)"
+        ],
+        "bs": [
+          "autobus (međugradski)"
+        ],
+        "es": [
+          "el autocar",
+          "autocar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-navette",
+      "t": "navette",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les navettes",
+      "translations": {
+        "en": [
+          "shuttle"
+        ],
+        "de": [
+          "der Shuttle",
+          "Shuttle",
+          "der Pendelbus",
+          "Pendelbus"
+        ],
+        "tr": [
+          "servis aracı"
+        ],
+        "bs": [
+          "šatl",
+          "prevoz"
+        ],
+        "es": [
+          "el lanzadera",
+          "lanzadera",
+          "el autobús lanzadera",
+          "autobús lanzadera"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-billet-echangeable",
+      "t": "échangeable",
+      "pos": "adjective",
+      "forms": {
+        "f": "échangeable"
+      },
+      "translations": {
+        "en": [
+          "exchangeable"
+        ],
+        "de": [
+          "umtauschbar"
+        ],
+        "tr": [
+          "değiştirilebilir"
+        ],
+        "bs": [
+          "zamjenjiv"
+        ],
+        "es": [
+          "canjeable"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tableau-d-affichage",
+      "t": "tableau d’affichage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les tableaux d’affichage",
+      "translations": {
+        "en": [
+          "departures board"
+        ],
+        "de": [
+          "die Anzeigetafel",
+          "Anzeigetafel"
+        ],
+        "tr": [
+          "bilgi panosu"
+        ],
+        "bs": [
+          "tabla s polascima"
+        ],
+        "es": [
+          "el panel de información",
+          "panel de información"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-greve",
+    "fr-v-perturbe",
+    "fr-v-quai",
+    "fr-v-voie",
+    "fr-v-voyageur",
+    "fr-v-controleur"
+  ],
+  "sentences": [
+    {
+      "t": "Le trafic est interrompu entre Lyon et Grenoble.",
+      "translations": {
+        "en": [
+          "Traffic is suspended between Lyon and Grenoble."
+        ],
+        "de": [
+          "Der Verkehr zwischen Lyon und Grenoble ist unterbrochen."
+        ],
+        "tr": [
+          "Lyon ile Grenoble arasında seferler durduruldu."
+        ],
+        "bs": [
+          "Saobraćaj između Lyona i Grenoblea je prekinut."
+        ],
+        "es": [
+          "La circulación está interrumpida entre Lyon y Grenoble."
+        ]
+      },
+      "focus": "trafic"
+    },
+    {
+      "t": "Une panne de signalisation provoque des retards importants.",
+      "translations": {
+        "en": [
+          "A signal failure is causing significant delays."
+        ],
+        "de": [
+          "Eine Signalstörung verursacht erhebliche Verspätungen."
+        ],
+        "tr": [
+          "Bir sinyalizasyon arızası ciddi gecikmelere yol açıyor."
+        ],
+        "bs": [
+          "Kvar signalizacije uzrokuje velika kašnjenja."
+        ],
+        "es": [
+          "Una avería de señalización provoca retrasos importantes."
+        ]
+      },
+      "focus": "panne de signalisation"
+    },
+    {
+      "t": "Des autocars remplacent les trains jusqu’à vendredi.",
+      "translations": {
+        "en": [
+          "Coaches are replacing trains until Friday."
+        ],
+        "de": [
+          "Bis Freitag ersetzen Reisebusse die Züge."
+        ],
+        "tr": [
+          "Cumaya kadar trenlerin yerine otobüsler çalışıyor."
+        ],
+        "bs": [
+          "Do petka autobusi zamjenjuju vozove."
+        ],
+        "es": [
+          "Hasta el viernes, autocares sustituyen a los trenes."
+        ]
+      },
+      "focus": "autocars"
+    },
+    {
+      "t": "Une navette gratuite relie la gare à l’aéroport.",
+      "translations": {
+        "en": [
+          "A free shuttle links the station to the airport."
+        ],
+        "de": [
+          "Ein kostenloser Shuttle verbindet den Bahnhof mit dem Flughafen."
+        ],
+        "tr": [
+          "Ücretsiz bir servis istasyonu havalimanına bağlıyor."
+        ],
+        "bs": [
+          "Besplatan prevoz povezuje stanicu s aerodromom."
+        ],
+        "es": [
+          "Una lanzadera gratuita une la estación con el aeropuerto."
+        ]
+      },
+      "focus": "navette"
+    },
+    {
+      "t": "Regarde le tableau d’affichage : notre train a vingt minutes de retard.",
+      "translations": {
+        "en": [
+          "Look at the departures board: our train is twenty minutes late."
+        ],
+        "de": [
+          "Schau auf die Anzeigetafel: Unser Zug hat zwanzig Minuten Verspätung."
+        ],
+        "tr": [
+          "Panoya bak: trenimiz yirmi dakika rötarlı."
+        ],
+        "bs": [
+          "Pogledaj tablu: naš voz kasni dvadeset minuta."
+        ],
+        "es": [
+          "Mira el panel: nuestro tren lleva veinte minutos de retraso."
+        ]
+      },
+      "focus": "tableau d’affichage"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "Passenger information",
+      "de": "Fahrgastinformation",
+      "tr": "Yolcu bilgilendirmesi",
+      "bs": "Informacije za putnike",
+      "es": "Información para viajeros"
+    },
+    "genre": "news",
+    "text": "INFORMATIONS VOYAGEURS – Réseau Express Alpes-Rhône (réseau fictif)\n\nTravaux et perturbations du 3 au 14 novembre\n\nEn raison de travaux de modernisation des voies, le trafic sera fortement perturbé sur la ligne Lyon – Chambéry. Les trains seront remplacés par des autocars entre Ambérieu et Culoz du lundi au vendredi, de 9 h à 16 h. Le temps de trajet sera donc allongé d’environ quarante minutes.\n\nComme les places dans les autocars sont limitées, nous vous conseillons de voyager tôt le matin ou en fin d’après-midi. Les vélos non pliés ne sont pas acceptés dans les autocars.\n\nVotre billet est échangeable et remboursable sans frais pendant toute la durée des travaux. Puisque certains horaires changent, vérifiez toujours le tableau d’affichage ou l’application avant de partir.\n\nPar ailleurs, une panne de signalisation survenue ce matin près de Chambéry a provoqué des retards de trente à soixante minutes. Grâce à l’intervention rapide de nos équipes, la situation est revenue à la normale vers 11 h.\n\nNous vous prions de nous excuser pour la gêne occasionnée.",
+    "translation": {
+      "en": "PASSENGER INFORMATION – Réseau Express Alpes-Rhône (fictional network)\n\nWorks and disruption from 3 to 14 November\n\nDue to track modernisation work, traffic will be heavily disrupted on the Lyon – Chambéry line. Trains will be replaced by coaches between Ambérieu and Culoz from Monday to Friday, 9 a.m. to 4 p.m. The journey will therefore take about forty minutes longer.\n\nAs seats on the coaches are limited, we advise you to travel early in the morning or late in the afternoon. Non-folding bikes are not accepted on the coaches.\n\nYour ticket can be exchanged and refunded free of charge for the whole duration of the works. Since some times are changing, always check the departures board or the app before leaving.\n\nIn addition, a signal failure this morning near Chambéry caused delays of thirty to sixty minutes. Thanks to the quick intervention of our teams, the situation returned to normal at around 11 a.m.\n\nWe apologise for the inconvenience caused.",
+      "de": "FAHRGASTINFORMATION – Réseau Express Alpes-Rhône (fiktives Netz)\n\nBauarbeiten und Störungen vom 3. bis 14. November\n\nWegen Modernisierungsarbeiten an den Gleisen ist der Verkehr auf der Strecke Lyon – Chambéry stark beeinträchtigt. Zwischen Ambérieu und Culoz werden die Züge montags bis freitags von 9 bis 16 Uhr durch Busse ersetzt. Die Fahrzeit verlängert sich daher um etwa vierzig Minuten.\n\nDa die Plätze in den Bussen begrenzt sind, empfehlen wir, früh morgens oder am späten Nachmittag zu reisen. Nicht faltbare Fahrräder werden in den Bussen nicht mitgenommen.\n\nIhr Ticket ist während der gesamten Bauzeit kostenlos umtauschbar und erstattungsfähig. Da sich manche Fahrzeiten ändern, prüfen Sie vor der Abfahrt immer die Anzeigetafel oder die App.\n\nAußerdem hat heute Morgen eine Signalstörung bei Chambéry Verspätungen von dreißig bis sechzig Minuten verursacht. Dank des schnellen Eingreifens unserer Teams normalisierte sich die Lage gegen 11 Uhr.\n\nWir bitten die entstandenen Unannehmlichkeiten zu entschuldigen.",
+      "tr": "YOLCU BİLGİLENDİRMESİ – Réseau Express Alpes-Rhône (kurgusal ağ)\n\n3–14 Kasım arası çalışmalar ve aksaklıklar\n\nRaylardaki modernizasyon çalışmaları nedeniyle Lyon – Chambéry hattında seferler ciddi şekilde aksayacak. Pazartesiden cumaya 9.00–16.00 arası Ambérieu ile Culoz arasında trenlerin yerine otobüsler çalışacak. Bu nedenle yolculuk yaklaşık kırk dakika uzayacak.\n\nOtobüslerde yer sınırlı olduğundan sabah erken ya da öğleden sonra geç saatlerde yolculuk etmenizi öneriyoruz. Katlanmayan bisikletler otobüslere alınmıyor.\n\nBiletiniz çalışmalar süresince ücretsiz değiştirilebilir ve iade edilebilir. Bazı saatler değiştiği için yola çıkmadan önce her zaman panoyu ya da uygulamayı kontrol edin.\n\nAyrıca bu sabah Chambéry yakınında meydana gelen bir sinyalizasyon arızası otuz ila altmış dakikalık gecikmelere yol açtı. Ekiplerimizin hızlı müdahalesi sayesinde durum saat 11 civarında normale döndü.\n\nYaşanan aksaklıktan dolayı özür dileriz.",
+      "bs": "INFORMACIJE ZA PUTNIKE – Réseau Express Alpes-Rhône (izmišljena mreža)\n\nRadovi i poremećaji od 3. do 14. novembra\n\nZbog radova na modernizaciji pruge, saobraćaj na liniji Lyon – Chambéry bit će znatno poremećen. Između Ambérieua i Culoza vozove će od ponedjeljka do petka, od 9 do 16 h, zamijeniti autobusi. Putovanje će stoga trajati četrdesetak minuta duže.\n\nPošto je broj mjesta u autobusima ograničen, savjetujemo da putujete rano ujutro ili kasno poslijepodne. Nesklopivi bicikli nisu dozvoljeni u autobusima.\n\nVaša karta se može besplatno zamijeniti i refundirati tokom cijelog trajanja radova. Pošto se neki redovi vožnje mijenjaju, prije polaska uvijek provjerite tablu ili aplikaciju.\n\nOsim toga, jutros je kvar signalizacije kod Chambéryja izazvao kašnjenja od trideset do šezdeset minuta. Zahvaljujući brzoj intervenciji naših ekipa, situacija se normalizovala oko 11 h.\n\nIzvinjavamo se zbog nastalih neugodnosti.",
+      "es": "INFORMACIÓN PARA VIAJEROS – Réseau Express Alpes-Rhône (red ficticia)\n\nObras e incidencias del 3 al 14 de noviembre\n\nDebido a obras de modernización de las vías, la circulación estará muy alterada en la línea Lyon – Chambéry. Los trenes serán sustituidos por autocares entre Ambérieu y Culoz de lunes a viernes, de 9 h a 16 h. Por tanto, el trayecto durará unos cuarenta minutos más.\n\nComo las plazas en los autocares son limitadas, le aconsejamos viajar temprano por la mañana o a última hora de la tarde. Las bicicletas no plegables no se admiten en los autocares.\n\nSu billete se puede cambiar y reembolsar sin gastos durante todo el periodo de obras. Ya que algunos horarios cambian, consulte siempre el panel de información o la aplicación antes de salir.\n\nAdemás, una avería de señalización ocurrida esta mañana cerca de Chambéry ha provocado retrasos de treinta a sesenta minutos. Gracias a la rápida intervención de nuestros equipos, la situación volvió a la normalidad hacia las 11 h.\n\nRogamos disculpen las molestias ocasionadas."
+    },
+    "glossary": [
+      {
+        "t": "allongé",
+        "translations": {
+          "en": "lengthened",
+          "de": "verlängert",
+          "tr": "uzamış",
+          "bs": "produžen",
+          "es": "alargado"
+        }
+      },
+      {
+        "t": "plié",
+        "translations": {
+          "en": "folded",
+          "de": "gefaltet",
+          "tr": "katlanmış",
+          "bs": "sklopljen",
+          "es": "plegado"
+        }
+      },
+      {
+        "t": "survenir",
+        "translations": {
+          "en": "to occur",
+          "de": "eintreten|passieren",
+          "tr": "meydana gelmek",
+          "bs": "desiti se",
+          "es": "ocurrir"
+        }
+      },
+      {
+        "t": "la gêne",
+        "translations": {
+          "en": "inconvenience",
+          "de": "die Unannehmlichkeit",
+          "tr": "rahatsızlık",
+          "bs": "neugodnost",
+          "es": "la molestia"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What is the main purpose of this notice?",
+          "de": "Was ist der Hauptzweck dieser Mitteilung?",
+          "tr": "Bu duyurunun asıl amacı ne?",
+          "bs": "Koja je glavna svrha obavještenja?",
+          "es": "¿Cuál es el objetivo principal del aviso?"
+        },
+        "options": [
+          {
+            "en": "to inform passengers about works and disruption",
+            "de": "Fahrgäste über Bauarbeiten und Störungen informieren",
+            "tr": "yolcuları çalışmalar ve aksaklıklar hakkında bilgilendirmek",
+            "bs": "obavijestiti putnike o radovima i poremećajima",
+            "es": "informar a los viajeros de obras e incidencias"
+          },
+          {
+            "en": "to sell new tickets",
+            "de": "neue Tickets verkaufen",
+            "tr": "yeni bilet satmak",
+            "bs": "prodati nove karte",
+            "es": "vender billetes nuevos"
+          },
+          {
+            "en": "to recruit staff",
+            "de": "Personal einstellen",
+            "tr": "personel almak",
+            "bs": "zaposliti osoblje",
+            "es": "contratar personal"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "When are trains replaced by coaches?",
+          "de": "Wann werden Züge durch Busse ersetzt?",
+          "tr": "Trenlerin yerine ne zaman otobüs çalışıyor?",
+          "bs": "Kada autobusi zamjenjuju vozove?",
+          "es": "¿Cuándo sustituyen los autocares a los trenes?"
+        },
+        "options": [
+          {
+            "en": "Monday to Friday, 9 a.m.–4 p.m.",
+            "de": "Montag bis Freitag, 9–16 Uhr",
+            "tr": "pazartesiden cumaya, 9.00–16.00",
+            "bs": "od ponedjeljka do petka, 9–16 h",
+            "es": "de lunes a viernes, de 9 a 16 h"
+          },
+          {
+            "en": "at weekends",
+            "de": "am Wochenende",
+            "tr": "hafta sonları",
+            "bs": "vikendom",
+            "es": "los fines de semana"
+          },
+          {
+            "en": "every night",
+            "de": "jede Nacht",
+            "tr": "her gece",
+            "bs": "svake noći",
+            "es": "todas las noches"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "You can take any bike on the coaches.",
+          "de": "Man kann jedes Fahrrad in den Bus mitnehmen.",
+          "tr": "Otobüslere her bisiklet alınabilir.",
+          "bs": "U autobus se može unijeti svaki bicikl.",
+          "es": "Se puede llevar cualquier bici en los autocares."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Tickets can be exchanged free of charge.",
+          "de": "Tickets können kostenlos umgetauscht werden.",
+          "tr": "Biletler ücretsiz değiştirilebilir.",
+          "bs": "Karte se mogu besplatno zamijeniti.",
+          "es": "Los billetes se pueden cambiar gratis."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What happened this morning?",
+          "de": "Was ist heute Morgen passiert?",
+          "tr": "Bu sabah ne oldu?",
+          "bs": "Šta se desilo jutros?",
+          "es": "¿Qué pasó esta mañana?"
+        },
+        "options": [
+          {
+            "en": "A signal failure caused delays.",
+            "de": "Eine Signalstörung verursachte Verspätungen.",
+            "tr": "Bir sinyalizasyon arızası gecikmeye yol açtı.",
+            "bs": "Kvar signalizacije izazvao je kašnjenja.",
+            "es": "Una avería de señalización causó retrasos."
+          },
+          {
+            "en": "A strike stopped all trains.",
+            "de": "Ein Streik stoppte alle Züge.",
+            "tr": "Bir grev tüm trenleri durdurdu.",
+            "bs": "Štrajk je zaustavio sve vozove.",
+            "es": "Una huelga paró todos los trenes."
+          },
+          {
+            "en": "Snow blocked the line.",
+            "de": "Schnee blockierte die Strecke.",
+            "tr": "Kar hattı kapattı.",
+            "bs": "Snijeg je blokirao prugu.",
+            "es": "La nieve bloqueó la línea."
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“La gêne occasionnée” means …",
+          "de": "„La gêne occasionnée“ bedeutet …",
+          "tr": "“La gêne occasionnée” … demek",
+          "bs": "„La gêne occasionnée“ znači …",
+          "es": "«La gêne occasionnée» significa …"
+        },
+        "options": [
+          {
+            "en": "the inconvenience caused",
+            "de": "die entstandenen Unannehmlichkeiten",
+            "tr": "yaşanan rahatsızlık",
+            "bs": "nastala neugodnost",
+            "es": "las molestias ocasionadas"
+          },
+          {
+            "en": "the occasional trip",
+            "de": "die gelegentliche Reise",
+            "tr": "ara sıra yapılan yolculuk",
+            "bs": "povremeno putovanje",
+            "es": "el viaje ocasional"
+          },
+          {
+            "en": "the extra cost",
+            "de": "die Zusatzkosten",
+            "tr": "ek masraf",
+            "bs": "dodatni trošak",
+            "es": "el coste adicional"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Les trains sont remplacés par des ___ entre les deux villes.",
+      "options": [
+        "autocars",
+        "tableaux",
+        "escales"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “Because of a signal failure, the train is late.”",
+        "de": "Übersetze: „Wegen einer Signalstörung hat der Zug Verspätung.“",
+        "tr": "Çevirin: “Sinyalizasyon arızası yüzünden tren rötarlı.”",
+        "bs": "Prevedite: „Zbog kvara signalizacije voz kasni.“",
+        "es": "Traduce: «Por una avería de señalización, el tren va con retraso»."
+      },
+      "answers": [
+        "À cause d’une panne de signalisation, le train est en retard.",
+        "Le train est en retard à cause d’une panne de signalisation.",
+        "En raison d’une panne de signalisation, le train est en retard.",
+        "Le train a du retard à cause d’une panne de signalisation."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “A signal failure is causing significant delays.”",
+        "de": "Ordne: „Eine Signalstörung verursacht erhebliche Verspätungen.“",
+        "tr": "Sıralayın: “Bir sinyalizasyon arızası ciddi gecikmelere yol açıyor.”",
+        "bs": "Poredajte: „Kvar signalizacije uzrokuje velika kašnjenja.“",
+        "es": "Ordena: «Una avería de señalización provoca retrasos importantes.»"
+      },
+      "items": [
+        "Une",
+        "panne",
+        "de",
+        "signalisation",
+        "provoque",
+        "des",
+        "retards",
+        "importants."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Look at the departures board: our train is twenty minutes late.”",
+        "de": "Übersetze ins Französische: „Schau auf die Anzeigetafel: Unser Zug hat zwanzig Minuten Verspätung.“",
+        "tr": "Fransızcaya çevirin: “Panoya bak: trenimiz yirmi dakika rötarlı.”",
+        "bs": "Prevedite na francuski: „Pogledaj tablu: naš voz kasni dvadeset minuta.“",
+        "es": "Traduce al francés: «Mira el panel: nuestro tren lleva veinte minutos de retraso.»"
+      },
+      "answers": [
+        "Regarde le tableau d’affichage : notre train a vingt minutes de retard."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "id": "fr-b1-c23-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Social networks and false news: l’infox (official term for fake news), la désinformation, l’algorithme, l’influenceur, la publication, le buzz, la polémique, le complotisme. Reused: les réseaux sociaux, partager, le commentaire, fiable.",
+    "de": "Soziale Netzwerke und Falschnachrichten: l’infox (offizieller Begriff für Fake News), la désinformation, l’algorithme, l’influenceur, la publication, le buzz, la polémique, le complotisme. Wiederholt: les réseaux sociaux, partager, le commentaire, fiable.",
+    "tr": "Sosyal ağlar ve sahte haberler: l’infox (fake news için resmî terim), la désinformation, l’algorithme, l’influenceur, la publication, le buzz, la polémique, le complotisme. Tekrar: les réseaux sociaux, partager, le commentaire, fiable.",
+    "bs": "Društvene mreže i lažne vijesti: l’infox (službeni izraz za fake news), la désinformation, l’algorithme, l’influenceur, la publication, le buzz, la polémique, le complotisme. Ponavljanje: les réseaux sociaux, partager, le commentaire, fiable.",
+    "es": "Redes sociales y noticias falsas: l’infox (término oficial para fake news), la désinformation, l’algorithme, l’influenceur, la publication, le buzz, la polémique, le complotisme. Repaso: les réseaux sociaux, partager, le commentaire, fiable."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-infox",
+      "t": "infox",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les infox",
+      "translations": {
+        "en": [
+          "fake news"
+        ],
+        "de": [
+          "die Falschmeldung",
+          "Falschmeldung"
+        ],
+        "tr": [
+          "sahte haber"
+        ],
+        "bs": [
+          "lažna vijest"
+        ],
+        "es": [
+          "el bulo",
+          "bulo",
+          "la noticia falsa",
+          "noticia falsa"
+        ]
+      },
+      "notes": {
+        "en": "Official French term; in everyday speech people often say les fake news.",
+        "de": "Offizieller französischer Begriff; im Alltag sagt man oft les fake news.",
+        "tr": "Resmî Fransızca terim; günlük dilde çoğu zaman les fake news denir.",
+        "bs": "Službeni francuski izraz; u svakodnevnom govoru često les fake news.",
+        "es": "Término oficial francés; en el habla cotidiana se dice a menudo les fake news."
+      }
+    },
+    {
+      "id": "fr-v-desinformation",
+      "t": "désinformation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les désinformations",
+      "translations": {
+        "en": [
+          "disinformation"
+        ],
+        "de": [
+          "die Desinformation",
+          "Desinformation"
+        ],
+        "tr": [
+          "dezenformasyon"
+        ],
+        "bs": [
+          "dezinformacija"
+        ],
+        "es": [
+          "la desinformación",
+          "desinformación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-algorithme",
+      "t": "algorithme",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les algorithmes",
+      "translations": {
+        "en": [
+          "algorithm"
+        ],
+        "de": [
+          "der Algorithmus",
+          "Algorithmus"
+        ],
+        "tr": [
+          "algoritma"
+        ],
+        "bs": [
+          "algoritam"
+        ],
+        "es": [
+          "el algoritmo",
+          "algoritmo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-influenceur",
+      "t": "influenceur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les influenceurs",
+      "forms": {
+        "f": "influenceuse"
+      },
+      "translations": {
+        "en": [
+          "influencer"
+        ],
+        "de": [
+          "der Influencer",
+          "Influencer"
+        ],
+        "tr": [
+          "fenomen",
+          "influencer"
+        ],
+        "bs": [
+          "influenser"
+        ],
+        "es": [
+          "el influencer",
+          "influencer"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-publication",
+      "t": "publication",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les publications",
+      "translations": {
+        "en": [
+          "post (on social media)",
+          "publication"
+        ],
+        "de": [
+          "der Beitrag",
+          "Beitrag",
+          "die Veröffentlichung",
+          "Veröffentlichung"
+        ],
+        "tr": [
+          "paylaşım",
+          "yayın"
+        ],
+        "bs": [
+          "objava"
+        ],
+        "es": [
+          "la publicación",
+          "publicación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-buzz",
+      "t": "buzz",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "buzz",
+          "viral hit"
+        ],
+        "de": [
+          "der Hype",
+          "Hype"
+        ],
+        "tr": [
+          "çok konuşulan şey"
+        ],
+        "bs": [
+          "senzacija",
+          "viralno"
+        ],
+        "es": [
+          "el revuelo",
+          "revuelo",
+          "el bombazo",
+          "bombazo"
+        ]
+      },
+      "example": {
+        "t": "faire le buzz",
+        "translations": {
+          "en": "to go viral",
+          "de": "viral gehen",
+          "tr": "viral olmak",
+          "bs": "postati viralan",
+          "es": "hacerse viral"
+        }
+      },
+      "register": "informal"
+    },
+    {
+      "id": "fr-v-polemique",
+      "t": "polémique",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les polémiques",
+      "translations": {
+        "en": [
+          "controversy"
+        ],
+        "de": [
+          "die Kontroverse",
+          "Kontroverse"
+        ],
+        "tr": [
+          "tartışma",
+          "polemik"
+        ],
+        "bs": [
+          "polemika"
+        ],
+        "es": [
+          "la polémica",
+          "polémica"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-complotisme",
+      "t": "complotisme",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "conspiracy thinking"
+        ],
+        "de": [
+          "das Verschwörungsdenken",
+          "Verschwörungsdenken"
+        ],
+        "tr": [
+          "komplo teorisyenliği"
+        ],
+        "bs": [
+          "vjerovanje u teorije zavjere"
+        ],
+        "es": [
+          "la conspiranoia",
+          "conspiranoia"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-reseaux-sociaux",
+    "fr-v-partager",
+    "fr-v-commentaire",
+    "fr-v-fiable",
+    "fr-v-source"
+  ],
+  "sentences": [
+    {
+      "t": "Cette infox a été partagée des milliers de fois en une journée.",
+      "translations": {
+        "en": [
+          "This fake news was shared thousands of times in one day."
+        ],
+        "de": [
+          "Diese Falschmeldung wurde an einem Tag tausendfach geteilt."
+        ],
+        "tr": [
+          "Bu sahte haber bir günde binlerce kez paylaşıldı."
+        ],
+        "bs": [
+          "Ova lažna vijest podijeljena je hiljadama puta za jedan dan."
+        ],
+        "es": [
+          "Este bulo se compartió miles de veces en un día."
+        ]
+      },
+      "focus": "infox"
+    },
+    {
+      "t": "L’école organise des ateliers contre la désinformation.",
+      "translations": {
+        "en": [
+          "The school organises workshops against disinformation."
+        ],
+        "de": [
+          "Die Schule organisiert Workshops gegen Desinformation."
+        ],
+        "tr": [
+          "Okul dezenformasyona karşı atölyeler düzenliyor."
+        ],
+        "bs": [
+          "Škola organizuje radionice protiv dezinformacija."
+        ],
+        "es": [
+          "El colegio organiza talleres contra la desinformación."
+        ]
+      },
+      "focus": "désinformation"
+    },
+    {
+      "t": "L’algorithme nous montre surtout ce qui nous plaît déjà.",
+      "translations": {
+        "en": [
+          "The algorithm mostly shows us what we already like."
+        ],
+        "de": [
+          "Der Algorithmus zeigt uns vor allem, was uns schon gefällt."
+        ],
+        "tr": [
+          "Algoritma bize çoğunlukla zaten sevdiğimiz şeyleri gösteriyor."
+        ],
+        "bs": [
+          "Algoritam nam uglavnom pokazuje ono što nam se već sviđa."
+        ],
+        "es": [
+          "El algoritmo nos muestra sobre todo lo que ya nos gusta."
+        ]
+      },
+      "focus": "algorithme"
+    },
+    {
+      "t": "Cette influenceuse parle de cuisine anti-gaspillage.",
+      "translations": {
+        "en": [
+          "This influencer talks about anti-waste cooking."
+        ],
+        "de": [
+          "Diese Influencerin spricht über Kochen gegen Verschwendung."
+        ],
+        "tr": [
+          "Bu fenomen israf karşıtı yemek pişirmeden söz ediyor."
+        ],
+        "bs": [
+          "Ova influenserka govori o kuhanju bez bacanja hrane."
+        ],
+        "es": [
+          "Esta influencer habla de cocina de aprovechamiento."
+        ]
+      },
+      "focus": "influenceuse"
+    },
+    {
+      "t": "Sa publication a fait le buzz, mais elle a aussi créé une polémique.",
+      "translations": {
+        "en": [
+          "Her post went viral, but it also caused a controversy."
+        ],
+        "de": [
+          "Ihr Beitrag ging viral, löste aber auch eine Kontroverse aus."
+        ],
+        "tr": [
+          "Paylaşımı viral oldu ama bir tartışma da yarattı."
+        ],
+        "bs": [
+          "Njena objava je postala viralna, ali je izazvala i polemiku."
+        ],
+        "es": [
+          "Su publicación se hizo viral, pero también creó polémica."
+        ]
+      },
+      "focus": "polémique"
+    },
+    {
+      "t": "Le complotisme se développe facilement sur les réseaux sociaux.",
+      "translations": {
+        "en": [
+          "Conspiracy thinking spreads easily on social media."
+        ],
+        "de": [
+          "Verschwörungsdenken verbreitet sich leicht in sozialen Netzwerken."
+        ],
+        "tr": [
+          "Komplo teorileri sosyal ağlarda kolayca yayılıyor."
+        ],
+        "bs": [
+          "Teorije zavjere se lako šire na društvenim mrežama."
+        ],
+        "es": [
+          "La conspiranoia se extiende fácilmente en las redes sociales."
+        ]
+      },
+      "focus": "complotisme"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "l’infox",
+          "right": {
+            "en": "fake news",
+            "de": "Falschmeldung",
+            "tr": "sahte haber",
+            "bs": "lažna vijest",
+            "es": "bulo"
+          }
+        },
+        {
+          "left": "la publication",
+          "right": {
+            "en": "post",
+            "de": "Beitrag",
+            "tr": "paylaşım",
+            "bs": "objava",
+            "es": "publicación"
+          }
+        },
+        {
+          "left": "la polémique",
+          "right": {
+            "en": "controversy",
+            "de": "Kontroverse",
+            "tr": "tartışma",
+            "bs": "polemika",
+            "es": "polémica"
+          }
+        },
+        {
+          "left": "l’algorithme",
+          "right": {
+            "en": "algorithm",
+            "de": "Algorithmus",
+            "tr": "algoritma",
+            "bs": "algoritam",
+            "es": "algoritmo"
+          }
+        },
+        {
+          "left": "faire le buzz",
+          "right": {
+            "en": "to go viral",
+            "de": "viral gehen",
+            "tr": "viral olmak",
+            "bs": "postati viralan",
+            "es": "hacerse viral"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You see a shocking post with no source. What should you do?",
+        "de": "Sie sehen einen schockierenden Beitrag ohne Quelle. Was tun?",
+        "tr": "Kaynaksız şok edici bir paylaşım görüyorsunuz. Ne yapmalısınız?",
+        "bs": "Vidite šokantnu objavu bez izvora. Šta treba uraditi?",
+        "es": "Ve una publicación impactante sin fuente. ¿Qué debe hacer?"
+      },
+      "options": [
+        {
+          "en": "Check reliable media before believing or sharing it.",
+          "de": "Erst zuverlässige Medien prüfen.",
+          "tr": "İnanmadan ya da paylaşmadan önce güvenilir medyayı kontrol etmek.",
+          "bs": "Provjeriti pouzdane medije prije vjerovanja ili dijeljenja.",
+          "es": "Comprobar en medios fiables antes de creerla o compartirla."
+        },
+        {
+          "en": "Share it quickly with all your friends.",
+          "de": "Schnell mit allen Freunden teilen.",
+          "tr": "Hemen bütün arkadaşlarla paylaşmak.",
+          "bs": "Brzo podijeliti sa svim prijateljima.",
+          "es": "Compartirla rápido con todos tus amigos."
+        },
+        {
+          "en": "Write an angry comment.",
+          "de": "Einen wütenden Kommentar schreiben.",
+          "tr": "Öfkeli bir yorum yazmak.",
+          "bs": "Napisati ljutit komentar.",
+          "es": "Escribir un comentario enfadado."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Une information fausse diffusée volontairement, c’est de la ___ .",
+      "options": [
+        "désinformation",
+        "publication",
+        "rédaction"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “This video went viral.”",
+        "de": "Übersetze: „Dieses Video ging viral.“",
+        "tr": "Çevirin: “Bu video viral oldu.”",
+        "bs": "Prevedite: „Ovaj video je postao viralan.“",
+        "es": "Traduce: «Este vídeo se hizo viral»."
+      },
+      "answers": [
+        "Cette vidéo a fait le buzz."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “This fake news was shared thousands of times in one day.”",
+        "de": "Ordne: „Diese Falschmeldung wurde an einem Tag tausendfach geteilt.“",
+        "tr": "Sıralayın: “Bu sahte haber bir günde binlerce kez paylaşıldı.”",
+        "bs": "Poredajte: „Ova lažna vijest podijeljena je hiljadama puta za jedan dan.“",
+        "es": "Ordena: «Este bulo se compartió miles de veces en un día.»"
+      },
+      "items": [
+        "Cette",
+        "infox",
+        "a",
+        "été",
+        "partagée",
+        "des",
+        "milliers",
+        "de",
+        "fois",
+        "en",
+        "une",
+        "journée."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The algorithm mostly shows us what we already like.”",
+        "de": "Übersetze ins Französische: „Der Algorithmus zeigt uns vor allem, was uns schon gefällt.“",
+        "tr": "Fransızcaya çevirin: “Algoritma bize çoğunlukla zaten sevdiğimiz şeyleri gösteriyor.”",
+        "bs": "Prevedite na francuski: „Algoritam nam uglavnom pokazuje ono što nam se već sviđa.“",
+        "es": "Traduce al francés: «El algoritmo nos muestra sobre todo lo que ya nos gusta.»"
+      },
+      "answers": [
+        "L’algorithme nous montre surtout ce qui nous plaît déjà."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Sa publication a fait le buzz, mais elle a aussi créé une polémique."
+      ],
+      "audioText": "Sa publication a fait le buzz, mais elle a aussi créé une polémique."
+    }
+  ]
+}

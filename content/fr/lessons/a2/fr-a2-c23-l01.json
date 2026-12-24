@@ -1,0 +1,629 @@
+{
+  "id": "fr-a2-c23-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Landscapes and animals: la forêt, la rivière (flows into a river or lake) vs le fleuve (flows into the sea), la colline, la vallée, le champ, la cascade, un oiseau, un insecte, une abeille, un loup, sauvage.",
+    "de": "Landschaften und Tiere: la forêt, la rivière (mündet in einen Fluss) vs le fleuve (mündet ins Meer), la colline, la vallée, le champ, la cascade, un oiseau, un insecte, une abeille, un loup, sauvage.",
+    "tr": "Manzaralar ve hayvanlar: la forêt, la rivière (başka bir ırmağa dökülür) ve le fleuve (denize dökülür), la colline, la vallée, le champ, la cascade, un oiseau, un insecte, une abeille, un loup, sauvage.",
+    "bs": "Pejzaži i životinje: la forêt, la rivière (uliva se u rijeku) i le fleuve (uliva se u more), la colline, la vallée, le champ, la cascade, un oiseau, un insecte, une abeille, un loup, sauvage.",
+    "es": "Paisajes y animales: la forêt, la rivière (desemboca en otro río) frente a le fleuve (desemboca en el mar), la colline, la vallée, le champ, la cascade, un oiseau, un insecte, une abeille, un loup, sauvage."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-foret",
+      "t": "forêt",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les forêts",
+      "translations": {
+        "en": [
+          "forest"
+        ],
+        "de": [
+          "der Wald",
+          "Wald"
+        ],
+        "tr": [
+          "orman"
+        ],
+        "bs": [
+          "šuma"
+        ],
+        "es": [
+          "el bosque",
+          "bosque"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-riviere",
+      "t": "rivière",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les rivières",
+      "translations": {
+        "en": [
+          "river"
+        ],
+        "de": [
+          "der Fluss",
+          "Fluss"
+        ],
+        "tr": [
+          "ırmak",
+          "nehir"
+        ],
+        "bs": [
+          "rijeka"
+        ],
+        "es": [
+          "el río",
+          "río"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-colline",
+      "t": "colline",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les collines",
+      "translations": {
+        "en": [
+          "hill"
+        ],
+        "de": [
+          "der Hügel",
+          "Hügel"
+        ],
+        "tr": [
+          "tepe"
+        ],
+        "bs": [
+          "brdo"
+        ],
+        "es": [
+          "la colina",
+          "colina"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-vallee",
+      "t": "vallée",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les vallées",
+      "translations": {
+        "en": [
+          "valley"
+        ],
+        "de": [
+          "das Tal",
+          "Tal"
+        ],
+        "tr": [
+          "vadi"
+        ],
+        "bs": [
+          "dolina"
+        ],
+        "es": [
+          "el valle",
+          "valle"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-champ",
+      "t": "champ",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les champs",
+      "translations": {
+        "en": [
+          "field"
+        ],
+        "de": [
+          "das Feld",
+          "Feld"
+        ],
+        "tr": [
+          "tarla"
+        ],
+        "bs": [
+          "polje",
+          "njiva"
+        ],
+        "es": [
+          "el campo",
+          "campo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cascade",
+      "t": "cascade",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les cascades",
+      "translations": {
+        "en": [
+          "waterfall"
+        ],
+        "de": [
+          "der Wasserfall",
+          "Wasserfall"
+        ],
+        "tr": [
+          "şelale"
+        ],
+        "bs": [
+          "vodopad",
+          "slap"
+        ],
+        "es": [
+          "la cascada",
+          "cascada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-oiseau",
+      "t": "oiseau",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les oiseaux",
+      "translations": {
+        "en": [
+          "bird"
+        ],
+        "de": [
+          "der Vogel",
+          "Vogel"
+        ],
+        "tr": [
+          "kuş"
+        ],
+        "bs": [
+          "ptica"
+        ],
+        "es": [
+          "el pájaro",
+          "pájaro"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-insecte",
+      "t": "insecte",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les insectes",
+      "translations": {
+        "en": [
+          "insect"
+        ],
+        "de": [
+          "das Insekt",
+          "Insekt"
+        ],
+        "tr": [
+          "böcek"
+        ],
+        "bs": [
+          "insekt"
+        ],
+        "es": [
+          "el insecto",
+          "insecto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-abeille",
+      "t": "abeille",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les abeilles",
+      "translations": {
+        "en": [
+          "bee"
+        ],
+        "de": [
+          "die Biene",
+          "Biene"
+        ],
+        "tr": [
+          "arı"
+        ],
+        "bs": [
+          "pčela"
+        ],
+        "es": [
+          "la abeja",
+          "abeja"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-loup",
+      "t": "loup",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les loups",
+      "translations": {
+        "en": [
+          "wolf"
+        ],
+        "de": [
+          "der Wolf",
+          "Wolf"
+        ],
+        "tr": [
+          "kurt"
+        ],
+        "bs": [
+          "vuk"
+        ],
+        "es": [
+          "el lobo",
+          "lobo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-sauvage",
+      "t": "sauvage",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "wild"
+        ],
+        "de": [
+          "wild"
+        ],
+        "tr": [
+          "yabani"
+        ],
+        "bs": [
+          "divlji"
+        ],
+        "es": [
+          "salvaje"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-fleuve",
+    "fr-v-lac",
+    "fr-v-montagne",
+    "fr-v-arbre",
+    "fr-v-animal",
+    "fr-v-nature"
+  ],
+  "sentences": [
+    {
+      "t": "Nous nous sommes promenés dans la forêt.",
+      "translations": {
+        "en": [
+          "We went for a walk in the forest."
+        ],
+        "de": [
+          "Wir sind im Wald spazieren gegangen."
+        ],
+        "tr": [
+          "Ormanda yürüyüş yaptık."
+        ],
+        "bs": [
+          "Šetali smo šumom."
+        ],
+        "es": [
+          "Dimos un paseo por el bosque."
+        ]
+      },
+      "focus": "forêt"
+    },
+    {
+      "t": "La rivière traverse la vallée.",
+      "translations": {
+        "en": [
+          "The river crosses the valley."
+        ],
+        "de": [
+          "Der Fluss fließt durch das Tal."
+        ],
+        "tr": [
+          "Irmak vadiden geçiyor."
+        ],
+        "bs": [
+          "Rijeka teče kroz dolinu."
+        ],
+        "es": [
+          "El río atraviesa el valle."
+        ]
+      },
+      "focus": "vallée"
+    },
+    {
+      "t": "Du haut de la colline, on voit les champs et le village.",
+      "translations": {
+        "en": [
+          "From the top of the hill you can see the fields and the village."
+        ],
+        "de": [
+          "Vom Hügel aus sieht man die Felder und das Dorf."
+        ],
+        "tr": [
+          "Tepenin üstünden tarlalar ve köy görünüyor."
+        ],
+        "bs": [
+          "S vrha brda vide se polja i selo."
+        ],
+        "es": [
+          "Desde lo alto de la colina se ven los campos y el pueblo."
+        ]
+      },
+      "focus": "colline"
+    },
+    {
+      "t": "Après une heure de marche, nous sommes arrivés à la cascade.",
+      "translations": {
+        "en": [
+          "After an hour’s walk we reached the waterfall.",
+          "After an hour's walk we reached the waterfall."
+        ],
+        "de": [
+          "Nach einer Stunde Fußmarsch kamen wir zum Wasserfall."
+        ],
+        "tr": [
+          "Bir saatlik yürüyüşten sonra şelaleye vardık."
+        ],
+        "bs": [
+          "Nakon sat hoda stigli smo do vodopada."
+        ],
+        "es": [
+          "Después de una hora de camino llegamos a la cascada."
+        ]
+      },
+      "focus": "cascade"
+    },
+    {
+      "t": "Le matin, on entend les oiseaux chanter.",
+      "translations": {
+        "en": [
+          "In the morning you can hear the birds singing."
+        ],
+        "de": [
+          "Morgens hört man die Vögel singen."
+        ],
+        "tr": [
+          "Sabahları kuşların ötüşü duyuluyor."
+        ],
+        "bs": [
+          "Ujutro se čuju ptice kako pjevaju."
+        ],
+        "es": [
+          "Por la mañana se oye cantar a los pájaros."
+        ]
+      },
+      "focus": "oiseaux"
+    },
+    {
+      "t": "Les abeilles sont des insectes très importants pour la nature.",
+      "translations": {
+        "en": [
+          "Bees are very important insects for nature."
+        ],
+        "de": [
+          "Bienen sind sehr wichtige Insekten für die Natur."
+        ],
+        "tr": [
+          "Arılar doğa için çok önemli böceklerdir."
+        ],
+        "bs": [
+          "Pčele su vrlo važni insekti za prirodu."
+        ],
+        "es": [
+          "Las abejas son insectos muy importantes para la naturaleza."
+        ]
+      },
+      "focus": "abeilles"
+    },
+    {
+      "t": "Il y a des loups dans certaines montagnes françaises.",
+      "translations": {
+        "en": [
+          "There are wolves in some French mountains."
+        ],
+        "de": [
+          "In manchen französischen Gebirgen gibt es Wölfe."
+        ],
+        "tr": [
+          "Bazı Fransız dağlarında kurtlar var."
+        ],
+        "bs": [
+          "U nekim francuskim planinama ima vukova."
+        ],
+        "es": [
+          "Hay lobos en algunas montañas francesas."
+        ]
+      },
+      "focus": "loups"
+    },
+    {
+      "t": "C’est un animal sauvage : il ne faut pas le toucher.",
+      "translations": {
+        "en": [
+          "It’s a wild animal: you mustn’t touch it.",
+          "It's a wild animal: you mustn't touch it."
+        ],
+        "de": [
+          "Das ist ein Wildtier: Man darf es nicht anfassen."
+        ],
+        "tr": [
+          "Bu yabani bir hayvan: ona dokunmamak gerekir."
+        ],
+        "bs": [
+          "To je divlja životinja: ne smije se dirati."
+        ],
+        "es": [
+          "Es un animal salvaje: no hay que tocarlo."
+        ]
+      },
+      "focus": "sauvage"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la forêt",
+          "right": {
+            "en": "forest",
+            "de": "Wald",
+            "tr": "orman",
+            "bs": "šuma",
+            "es": "bosque"
+          }
+        },
+        {
+          "left": "la colline",
+          "right": {
+            "en": "hill",
+            "de": "Hügel",
+            "tr": "tepe",
+            "bs": "brdo",
+            "es": "colina"
+          }
+        },
+        {
+          "left": "la cascade",
+          "right": {
+            "en": "waterfall",
+            "de": "Wasserfall",
+            "tr": "şelale",
+            "bs": "vodopad",
+            "es": "cascada"
+          }
+        },
+        {
+          "left": "l’abeille",
+          "right": {
+            "en": "bee",
+            "de": "Biene",
+            "tr": "arı",
+            "bs": "pčela",
+            "es": "abeja"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "landscape",
+            "de": "Landschaft",
+            "tr": "manzara",
+            "bs": "pejzaž",
+            "es": "paisaje"
+          },
+          "items": [
+            "la vallée",
+            "le champ",
+            "la rivière"
+          ]
+        },
+        {
+          "label": {
+            "en": "animals",
+            "de": "Tiere",
+            "tr": "hayvanlar",
+            "bs": "životinje",
+            "es": "animales"
+          },
+          "items": [
+            "l’oiseau",
+            "le loup",
+            "l’abeille"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "La Loire est un ___ : elle se jette dans l’océan Atlantique.",
+      "options": [
+        "fleuve",
+        "champ",
+        "colline"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “We went for a walk in the forest.”",
+        "de": "Ordne: „Wir sind im Wald spazieren gegangen.“",
+        "tr": "Sıralayın: “Ormanda yürüyüş yaptık.”",
+        "bs": "Poredajte: „Šetali smo šumom.“",
+        "es": "Ordena: «Dimos un paseo por el bosque.»"
+      },
+      "items": [
+        "Nous",
+        "nous",
+        "sommes",
+        "promenés",
+        "dans",
+        "la",
+        "forêt."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The river crosses the valley.”",
+        "de": "Übersetze ins Französische: „Der Fluss fließt durch das Tal.“",
+        "tr": "Fransızcaya çevirin: “Irmak vadiden geçiyor.”",
+        "bs": "Prevedite na francuski: „Rijeka teče kroz dolinu.“",
+        "es": "Traduce al francés: «El río atraviesa el valle.»"
+      },
+      "answers": [
+        "La rivière traverse la vallée."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "C’est un animal sauvage : il ne faut pas le toucher."
+      ],
+      "audioText": "C’est un animal sauvage : il ne faut pas le toucher."
+    }
+  ]
+}

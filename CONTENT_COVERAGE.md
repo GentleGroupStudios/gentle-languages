@@ -13,9 +13,9 @@ Generated 2026-12-24 by `scripts/content/coverage-report.ts` from `content/dist`
 | Turkish (Türkçe) | 150 / 150 | 1410 / 1410 / 1,410 | 5795 (7,800) | 26954 | 154 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 1410 / 1410 / 1,410 | 5132 (7,800) | 24680 | 175 | 0 | 0 | 100% |
 | Spanish (Español) | 150 / 150 | 1410 / 1410 / 1,410 | 5513 (7,800) | 27766 | 203 | 0 | 0 | 100% |
-| French (Français) | 20 / 150 | 160 / 160 / 1,410 | 889 (7,800) | 3529 | 37 | 0 | 0 | 100% |
+| French (Français) | 75 / 150 | 660 / 660 / 1,410 | 3157 (7,800) | 14132 | 126 | 0 | 0 | 100% |
 
-**Totals:** 7210 of 7210 planned lesson slots authored (project target 8,460); 27023 vocabulary entries (target 46,800); 128704 exercises; 867 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 7710 of 7710 planned lesson slots authored (project target 8,460); 29291 vocabulary entries (target 46,800); 139307 exercises; 956 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 30 directed combinations are served from these 6 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es, fr are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
 
@@ -23,13 +23,13 @@ Course pairs: all 30 directed combinations are served from these 6 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 74078 |
-| grammar | 19316 |
-| listening | 13150 |
-| reading | 6815 |
-| speaking | 6383 |
-| writing | 6100 |
-| communication | 2862 |
+| vocabulary | 79809 |
+| grammar | 21162 |
+| listening | 14346 |
+| reading | 7129 |
+| writing | 6929 |
+| speaking | 6900 |
+| communication | 3032 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -896,13 +896,13 @@ Optional `fr` translations: 0 of 59893 present (0%); missing ones fall back to E
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | A1 | 20 (20) | 160 / 160 (160) | 889 (800) | 3529 | 2102 | 621 | 76 | 153 | 378 | 142 | 57 | 37 | 0 | 0 | draft: 160 |
-| A2 | 0 (25) | 0 / 0 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| B1 | 0 (30) | 0 / 0 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| A2 | 25 (25) | 200 / 200 (200) | 1054 (1000) | 4367 | 2504 | 722 | 132 | 279 | 480 | 178 | 72 | 39 | 0 | 0 | draft: 200 |
+| B1 | 30 (30) | 300 / 300 (300) | 1214 (1500) | 6236 | 3227 | 1124 | 182 | 550 | 716 | 339 | 98 | 50 | 0 | 0 | draft: 300 |
 | B2 | 0 (35) | 0 / 0 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 8410 of 8410 multilingual text fields have all required instruction languages (100%).
-Optional `es` translations: 8410 of 8410 present (100%); missing ones fall back to English.
+Translation completeness: 32878 of 32878 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 32878 of 32878 present (100%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -928,5 +928,60 @@ Optional `es` translations: 8410 of 8410 present (100%); missing ones fall back 
 | fr-a1-c18 | health | 8 / 8 | 190 |
 | fr-a1-c19 | free-time | 8 / 8 | 188 |
 | fr-a1-c20 | plans | 8 / 8 | 175 |
+| fr-a2-c01 | recent-past | 8 / 8 | 184 |
+| fr-a2-c02 | past-events | 8 / 8 | 175 |
+| fr-a2-c03 | daily-past | 8 / 8 | 174 |
+| fr-a2-c04 | childhood | 8 / 8 | 176 |
+| fr-a2-c05 | stories | 8 / 8 | 172 |
+| fr-a2-c06 | restaurant | 8 / 8 | 177 |
+| fr-a2-c07 | clothes-gifts | 8 / 8 | 183 |
+| fr-a2-c08 | comparing | 8 / 8 | 181 |
+| fr-a2-c09 | cooking | 8 / 8 | 187 |
+| fr-a2-c10 | housing | 8 / 8 | 181 |
+| fr-a2-c11 | public-transport | 8 / 8 | 180 |
+| fr-a2-c12 | holidays | 8 / 8 | 171 |
+| fr-a2-c13 | hotel | 8 / 8 | 170 |
+| fr-a2-c14 | phone | 8 / 8 | 168 |
+| fr-a2-c15 | doctor | 8 / 8 | 184 |
+| fr-a2-c16 | wellbeing | 8 / 8 | 174 |
+| fr-a2-c17 | education | 8 / 8 | 172 |
+| fr-a2-c18 | work | 8 / 8 | 172 |
+| fr-a2-c19 | future | 8 / 8 | 166 |
+| fr-a2-c20 | invitations | 8 / 8 | 167 |
+| fr-a2-c21 | celebrations | 8 / 8 | 170 |
+| fr-a2-c22 | media | 8 / 8 | 167 |
+| fr-a2-c23 | environment | 8 / 8 | 171 |
+| fr-a2-c24 | relationships | 8 / 8 | 172 |
+| fr-a2-c25 | services | 8 / 8 | 173 |
+| fr-b1-c01 | life-paths | 10 / 10 | 216 |
+| fr-b1-c02 | memories | 10 / 10 | 212 |
+| fr-b1-c03 | plans | 10 / 10 | 209 |
+| fr-b1-c04 | wishes | 10 / 10 | 210 |
+| fr-b1-c05 | rules-advice | 10 / 10 | 212 |
+| fr-b1-c06 | feelings | 10 / 10 | 217 |
+| fr-b1-c07 | opinions | 10 / 10 | 217 |
+| fr-b1-c08 | hypotheses | 10 / 10 | 211 |
+| fr-b1-c09 | regrets | 10 / 10 | 214 |
+| fr-b1-c10 | reported-speech | 10 / 10 | 205 |
+| fr-b1-c11 | reported-speech-past | 10 / 10 | 216 |
+| fr-b1-c12 | housing | 10 / 10 | 213 |
+| fr-b1-c13 | city-country | 10 / 10 | 213 |
+| fr-b1-c14 | job-search | 10 / 10 | 214 |
+| fr-b1-c15 | job-interview | 10 / 10 | 209 |
+| fr-b1-c16 | work | 10 / 10 | 213 |
+| fr-b1-c17 | education | 10 / 10 | 208 |
+| fr-b1-c18 | consumption | 10 / 10 | 213 |
+| fr-b1-c19 | travel-problems | 10 / 10 | 202 |
+| fr-b1-c20 | health | 10 / 10 | 214 |
+| fr-b1-c21 | culture-leisure | 10 / 10 | 212 |
+| fr-b1-c22 | arts | 10 / 10 | 209 |
+| fr-b1-c23 | media | 10 / 10 | 211 |
+| fr-b1-c24 | society | 10 / 10 | 208 |
+| fr-b1-c25 | francophonie | 10 / 10 | 210 |
+| fr-b1-c26 | history | 10 / 10 | 209 |
+| fr-b1-c27 | environment | 10 / 10 | 203 |
+| fr-b1-c28 | technology | 10 / 10 | 205 |
+| fr-b1-c29 | debate | 10 / 10 | 204 |
+| fr-b1-c30 | exam-practice | 10 / 10 | 127 |
 
 </details>

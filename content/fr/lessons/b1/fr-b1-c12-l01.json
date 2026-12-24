@@ -1,0 +1,562 @@
+{
+  "id": "fr-b1-c12-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The rental market: le bail, l’agence immobilière, l’état des lieux, le garant, le préavis, la fiche de paie, la quittance de loyer, les frais d’agence, charges comprises. Reused: le loyer, les charges, la caution, le propriétaire, le locataire.",
+    "de": "Der Mietmarkt: le bail, l’agence immobilière, l’état des lieux, le garant, le préavis, la fiche de paie, la quittance de loyer, les frais d’agence, charges comprises. Wiederholt: le loyer, les charges, la caution, le propriétaire, le locataire.",
+    "tr": "Kira piyasası: le bail, l’agence immobilière, l’état des lieux, le garant, le préavis, la fiche de paie, la quittance de loyer, les frais d’agence, charges comprises. Tekrar: le loyer, les charges, la caution, le propriétaire, le locataire.",
+    "bs": "Tržište najma: le bail, l’agence immobilière, l’état des lieux, le garant, le préavis, la fiche de paie, la quittance de loyer, les frais d’agence, charges comprises. Ponavljanje: le loyer, les charges, la caution, le propriétaire, le locataire.",
+    "es": "El mercado del alquiler: le bail, l’agence immobilière, l’état des lieux, le garant, le préavis, la fiche de paie, la quittance de loyer, les frais d’agence, charges comprises. Repaso: le loyer, les charges, la caution, le propriétaire, le locataire."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-bail",
+      "t": "bail",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les baux",
+      "translations": {
+        "en": [
+          "lease",
+          "rental contract"
+        ],
+        "de": [
+          "der Mietvertrag",
+          "Mietvertrag"
+        ],
+        "tr": [
+          "kira sözleşmesi"
+        ],
+        "bs": [
+          "ugovor o najmu"
+        ],
+        "es": [
+          "el contrato de alquiler",
+          "contrato de alquiler"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-agence-immobiliere",
+      "t": "agence immobilière",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les agences immobilières",
+      "translations": {
+        "en": [
+          "estate agency"
+        ],
+        "de": [
+          "die Immobilienagentur",
+          "Immobilienagentur",
+          "der Makler",
+          "Makler"
+        ],
+        "tr": [
+          "emlak ofisi"
+        ],
+        "bs": [
+          "agencija za nekretnine"
+        ],
+        "es": [
+          "la inmobiliaria",
+          "inmobiliaria"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-etat-des-lieux",
+      "t": "état des lieux",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les états des lieux",
+      "translations": {
+        "en": [
+          "inventory and condition report (move-in / move-out)"
+        ],
+        "de": [
+          "das Übergabeprotokoll",
+          "Übergabeprotokoll"
+        ],
+        "tr": [
+          "ev teslim tutanağı"
+        ],
+        "bs": [
+          "zapisnik o stanju stana"
+        ],
+        "es": [
+          "el inventario del estado de la vivienda",
+          "inventario del estado de la vivienda"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-garant",
+      "t": "garant",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les garants",
+      "forms": {
+        "f": "garante"
+      },
+      "translations": {
+        "en": [
+          "guarantor"
+        ],
+        "de": [
+          "der Bürge",
+          "Bürge"
+        ],
+        "tr": [
+          "kefil"
+        ],
+        "bs": [
+          "jamac"
+        ],
+        "es": [
+          "el avalista",
+          "avalista",
+          "el garante",
+          "garante"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-preavis",
+      "t": "préavis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les préavis",
+      "translations": {
+        "en": [
+          "notice period"
+        ],
+        "de": [
+          "die Kündigungsfrist",
+          "Kündigungsfrist"
+        ],
+        "tr": [
+          "ihbar süresi"
+        ],
+        "bs": [
+          "otkazni rok"
+        ],
+        "es": [
+          "el preaviso",
+          "preaviso"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fiche-de-paie",
+      "t": "fiche de paie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les fiches de paie",
+      "translations": {
+        "en": [
+          "payslip"
+        ],
+        "de": [
+          "die Gehaltsabrechnung",
+          "Gehaltsabrechnung"
+        ],
+        "tr": [
+          "maaş bordrosu"
+        ],
+        "bs": [
+          "platna lista"
+        ],
+        "es": [
+          "la nómina",
+          "nómina"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-quittance",
+      "t": "quittance",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les quittances",
+      "translations": {
+        "en": [
+          "rent receipt"
+        ],
+        "de": [
+          "die Mietquittung",
+          "Mietquittung"
+        ],
+        "tr": [
+          "kira makbuzu"
+        ],
+        "bs": [
+          "potvrda o plaćenoj kiriji"
+        ],
+        "es": [
+          "el recibo del alquiler",
+          "recibo del alquiler"
+        ]
+      },
+      "example": {
+        "t": "une quittance de loyer",
+        "translations": {
+          "en": "a rent receipt",
+          "de": "eine Mietquittung",
+          "tr": "kira makbuzu",
+          "bs": "potvrda o plaćenoj kiriji",
+          "es": "un recibo de alquiler"
+        }
+      }
+    },
+    {
+      "id": "fr-v-frais-d-agence",
+      "t": "frais d’agence",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les frais d’agence",
+      "translations": {
+        "en": [
+          "agency fees"
+        ],
+        "de": [
+          "die Maklergebühr",
+          "Maklergebühr"
+        ],
+        "tr": [
+          "emlakçı komisyonu"
+        ],
+        "bs": [
+          "agencijska provizija"
+        ],
+        "es": [
+          "los gastos de agencia",
+          "gastos de agencia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-charges-comprises",
+      "t": "charges comprises",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "bills included"
+        ],
+        "de": [
+          "inklusive Nebenkosten"
+        ],
+        "tr": [
+          "aidat dahil"
+        ],
+        "bs": [
+          "režije uključene"
+        ],
+        "es": [
+          "gastos incluidos"
+        ]
+      },
+      "notes": {
+        "en": "Opposite: hors charges (HC).",
+        "de": "Gegenteil: hors charges (HC).",
+        "tr": "Zıttı: hors charges (HC).",
+        "bs": "Suprotno: hors charges (HC).",
+        "es": "Lo contrario: hors charges (HC)."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-loyer",
+    "fr-v-charges",
+    "fr-v-caution",
+    "fr-v-proprietaire",
+    "fr-v-locataire",
+    "fr-v-logement"
+  ],
+  "sentences": [
+    {
+      "t": "Nous avons signé un bail de trois ans.",
+      "translations": {
+        "en": [
+          "We signed a three-year lease."
+        ],
+        "de": [
+          "Wir haben einen Mietvertrag über drei Jahre unterschrieben."
+        ],
+        "tr": [
+          "Üç yıllık bir kira sözleşmesi imzaladık."
+        ],
+        "bs": [
+          "Potpisali smo ugovor o najmu na tri godine."
+        ],
+        "es": [
+          "Firmamos un contrato de alquiler de tres años."
+        ]
+      },
+      "focus": "bail"
+    },
+    {
+      "t": "L’agence immobilière demande trois fiches de paie et un garant.",
+      "translations": {
+        "en": [
+          "The estate agency asks for three payslips and a guarantor."
+        ],
+        "de": [
+          "Die Agentur verlangt drei Gehaltsabrechnungen und einen Bürgen."
+        ],
+        "tr": [
+          "Emlak ofisi üç maaş bordrosu ve bir kefil istiyor."
+        ],
+        "bs": [
+          "Agencija traži tri platne liste i jamca."
+        ],
+        "es": [
+          "La inmobiliaria pide tres nóminas y un avalista."
+        ]
+      },
+      "focus": "fiches de paie"
+    },
+    {
+      "t": "L’état des lieux se fait à l’entrée et à la sortie du logement.",
+      "translations": {
+        "en": [
+          "The inventory is done when you move in and when you move out."
+        ],
+        "de": [
+          "Das Übergabeprotokoll wird beim Einzug und beim Auszug gemacht."
+        ],
+        "tr": [
+          "Teslim tutanağı eve girişte ve çıkışta yapılır."
+        ],
+        "bs": [
+          "Zapisnik se pravi pri useljenju i iseljenju."
+        ],
+        "es": [
+          "El inventario se hace al entrar y al salir de la vivienda."
+        ]
+      },
+      "focus": "état des lieux"
+    },
+    {
+      "t": "Le loyer est de 650 euros charges comprises.",
+      "translations": {
+        "en": [
+          "The rent is 650 euros, bills included."
+        ],
+        "de": [
+          "Die Miete beträgt 650 Euro inklusive Nebenkosten."
+        ],
+        "tr": [
+          "Kira aidat dahil 650 avro."
+        ],
+        "bs": [
+          "Kirija je 650 eura s režijama."
+        ],
+        "es": [
+          "El alquiler es de 650 euros con gastos incluidos."
+        ]
+      },
+      "focus": "charges comprises"
+    },
+    {
+      "t": "Je dois donner mon préavis un mois avant de partir.",
+      "translations": {
+        "en": [
+          "I have to give notice one month before leaving.",
+          "I've to give notice one month before leaving."
+        ],
+        "de": [
+          "Ich muss einen Monat vor dem Auszug kündigen."
+        ],
+        "tr": [
+          "Ayrılmadan bir ay önce ihbarda bulunmam gerekiyor."
+        ],
+        "bs": [
+          "Moram dati otkaz mjesec dana prije odlaska."
+        ],
+        "es": [
+          "Tengo que dar el preaviso un mes antes de irme."
+        ]
+      },
+      "focus": "préavis"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le bail",
+          "right": {
+            "en": "lease",
+            "de": "Mietvertrag",
+            "tr": "kira sözleşmesi",
+            "bs": "ugovor o najmu",
+            "es": "contrato de alquiler"
+          }
+        },
+        {
+          "left": "le garant",
+          "right": {
+            "en": "guarantor",
+            "de": "Bürge",
+            "tr": "kefil",
+            "bs": "jamac",
+            "es": "avalista"
+          }
+        },
+        {
+          "left": "le préavis",
+          "right": {
+            "en": "notice period",
+            "de": "Kündigungsfrist",
+            "tr": "ihbar süresi",
+            "bs": "otkazni rok",
+            "es": "preaviso"
+          }
+        },
+        {
+          "left": "la quittance",
+          "right": {
+            "en": "rent receipt",
+            "de": "Mietquittung",
+            "tr": "kira makbuzu",
+            "bs": "potvrda o plaćanju",
+            "es": "recibo"
+          }
+        },
+        {
+          "left": "la fiche de paie",
+          "right": {
+            "en": "payslip",
+            "de": "Gehaltsabrechnung",
+            "tr": "maaş bordrosu",
+            "bs": "platna lista",
+            "es": "nómina"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Avant d’entrer dans l’appartement, on fait l’___ avec le propriétaire.",
+      "options": [
+        "état des lieux",
+        "préavis",
+        "garant"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "Tenant’s documents",
+            "de": "Mieterunterlagen",
+            "tr": "Kiracı belgeleri",
+            "bs": "Dokumenti stanara",
+            "es": "Documentos del inquilino"
+          },
+          "items": [
+            "la fiche de paie",
+            "la pièce d’identité",
+            "l’avis d’imposition"
+          ]
+        },
+        {
+          "label": {
+            "en": "Money to pay",
+            "de": "Zu zahlendes Geld",
+            "tr": "Ödenecek para",
+            "bs": "Novac za plaćanje",
+            "es": "Dinero que pagar"
+          },
+          "items": [
+            "le loyer",
+            "la caution",
+            "les frais d’agence"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "A person who pays if the tenant can’t: le g…",
+        "de": "Person, die zahlt, wenn der Mieter nicht kann: le g…",
+        "tr": "Kiracı ödeyemezse ödeyen kişi: le g…",
+        "bs": "Osoba koja plaća ako stanar ne može: le g…",
+        "es": "Persona que paga si el inquilino no puede: le g…"
+      },
+      "answers": [
+        "garant"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The estate agency asks for three payslips and a guarantor.”",
+        "de": "Ordne: „Die Agentur verlangt drei Gehaltsabrechnungen und einen Bürgen.“",
+        "tr": "Sıralayın: “Emlak ofisi üç maaş bordrosu ve bir kefil istiyor.”",
+        "bs": "Poredajte: „Agencija traži tri platne liste i jamca.“",
+        "es": "Ordena: «La inmobiliaria pide tres nóminas y un avalista.»"
+      },
+      "items": [
+        "L’agence",
+        "immobilière",
+        "demande",
+        "trois",
+        "fiches",
+        "de",
+        "paie",
+        "et",
+        "un",
+        "garant."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The rent is 650 euros, bills included.”",
+        "de": "Übersetze ins Französische: „Die Miete beträgt 650 Euro inklusive Nebenkosten.“",
+        "tr": "Fransızcaya çevirin: “Kira aidat dahil 650 avro.”",
+        "bs": "Prevedite na francuski: „Kirija je 650 eura s režijama.“",
+        "es": "Traduce al francés: «El alquiler es de 650 euros con gastos incluidos.»"
+      },
+      "answers": [
+        "Le loyer est de 650 euros charges comprises."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Nous avons signé un bail de trois ans."
+      ],
+      "audioText": "Nous avons signé un bail de trois ans."
+    }
+  ]
+}

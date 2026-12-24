@@ -1,13 +1,24 @@
 // node gen.js  -> writes content/fr/** (curriculum, lessons, grammar) from the compact sources in this folder.
 // Plain Node: fs/path only (no network, no child processes, no environment variables).
 // Guards: Cyrillic, status other than "draft", duplicate ids/sentences, crude words, 5-part L10n strings (in h.js),
-// focus substring, unknown review ids, allowed reading question types and genres (in h.js).
+// focus substring, unknown review ids, allowed reading question types and genres (in h.js),
+// exercise type known and used with the archetype that packages/shared-types/src/exercise-types.ts requires,
+// no placeholder translations ("…" / "..." alone) in any language.
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const { L, slug, LANGS } = require('./h');
 const ROOT = path.join(__dirname, '..');
 const HERE = __dirname;
+// type -> archetype map, read as text from the shared types (same rule as scripts/content/validate.ts)
+const ARCH = {};
+for (const m of fs.readFileSync(path.join(ROOT, '..', '..', 'packages', 'shared-types', 'src', 'exercise-types.ts'), 'utf8').matchAll(/^\s*([a-z_]+): \{ archetype: '([a-z]+)'/gm)) ARCH[m[1]] = m[2];
+function checkArch(exs, where) {
+  exs.forEach((e, i) => {
+    if (!ARCH[e.type]) throw new Error(`unknown exercise type ${e.type} (${where} exercises[${i}])`);
+    if (ARCH[e.type] !== e.archetype) throw new Error(`type ${e.type} requires archetype ${ARCH[e.type]}, got ${e.archetype} (${where} exercises[${i}])`);
+  });
+}
 const CYR = /[\u0400-\u04FF\u0500-\u052F]/;
 // Owner rule: no vulgar or crude words in any language (French, English, German, Turkish, Bosnian, Spanish).
 const CRUDE = ['merde', 'putain', 'connard', 'connasse', 'salope', 'salaud', 'enculé', 'encule', 'bordel', 'chiant', 'chiante', 'emmerder', 'foutu',
@@ -23,8 +34,11 @@ const CRUDE_FR_RE = mkRe([...CRUDE, ...CRUDE_FR_ONLY]);
 const CRUDE_RE = mkRe(CRUDE);
 // 'puta' / 'puto' are ordinary Bosnian word forms (genitive/dative of put = road), so they are only banned outside bs strings.
 const CRUDE_BS_RE = mkRe(CRUDE.filter((w) => w !== 'puta' && w !== 'puto'));
+// Harmless words that contain a listed form after a hyphen (false positives), removed before the check.
+const CRUDE_ALLOW = /pique-niqu/giu;
 function checkCrude(node, rel, lang) {
   if (typeof node === 'string') {
+    node = node.replace(CRUDE_ALLOW, '');
     const re = lang === 'bs' ? CRUDE_BS_RE : lang === 'fr' ? CRUDE_FR_RE : CRUDE_RE;
     const m = node.match(re); if (m) throw new Error('crude word "' + m[1] + '" in ' + rel + ': ' + node); return;
   }
@@ -39,6 +53,8 @@ function checkL10n(node, rel, p = '') {
   if (keys.length && keys.every((k) => [...LANGS, 'fr'].includes(k))) {
     const miss = LANGS.filter((l) => !(l in node));
     if (miss.length) throw new Error(`L10n map without ${miss.join(',')} at ${rel} ${p}`);
+    // placeholder guard: a translation must not be only "…" / "..." (or empty)
+    for (const [k, val] of Object.entries(node)) for (const x of [].concat(val)) if (typeof x === 'string' && /^[\s.…]*$/.test(x)) throw new Error(`placeholder translation "${x}" (${k}) at ${rel} ${p}`);
     return;
   }
   for (const [k, v] of Object.entries(node)) if (k !== 'forms') checkL10n(v, rel, p + '.' + k);
@@ -187,6 +203,7 @@ function genLevel(lv, dir) {
         sentenceSeen.set(key, id);
       }
       if (out.exercises.length < 2) throw new Error('fewer than 2 exercises in ' + id);
+      checkArch(out.exercises, id);
       for (const e of out.exercises) typeCount[e.type] = (typeCount[e.type] || 0) + 1;
       if (out.reading) for (const qq of out.reading.questions) typeCount['(reading) ' + qq.type] = (typeCount['(reading) ' + qq.type] || 0) + 1;
       write(`lessons/${lv}/${id}.json`, out);
@@ -275,6 +292,7 @@ function genGrammar() {
         exercises: g.x || [],
         related: g.rel || [],
       };
+      checkArch(out.exercises, g.id);
       for (const r of out.related) grammarRefs.add(r + ' (related in ' + g.id + ')');
       write(`grammar/${g.id}.json`, out);
     }
@@ -291,6 +309,8 @@ for (const d of ['curriculum', 'lessons', 'grammar']) {
 genCurriculum();
 genLevel('a1', HERE);
 genLevel('a2', path.join(HERE, 'a2'));
+genLevel('b1', path.join(HERE, 'b1'));
+genLevel('b2', path.join(HERE, 'b2'));
 if (unknownReview.length) throw new Error('unknown review vocabulary: ' + unknownReview.join(', '));
 genGrammar();
 // every grammar topic referenced by the outline, lesson notes or related links must exist (once all topics are written)

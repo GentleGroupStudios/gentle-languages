@@ -1,0 +1,641 @@
+{
+  "id": "fr-a2-c25-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the bank: ouvrir un compte, l’argent, retirer de l’argent au distributeur, faire un virement, dépenser, le solde, un relevé de compte, un justificatif de domicile. To open an account in France you usually need an ID and proof of address; the bank gives you a RIB (your bank details).",
+    "de": "Bei der Bank: ouvrir un compte, l’argent, retirer de l’argent au distributeur, faire un virement, dépenser, le solde, un relevé de compte, un justificatif de domicile. Für ein Konto braucht man meist einen Ausweis und einen Wohnsitznachweis; die Bank gibt einem einen RIB (Bankverbindung).",
+    "tr": "Bankada: ouvrir un compte, l’argent, retirer de l’argent au distributeur, faire un virement, dépenser, le solde, un relevé de compte, un justificatif de domicile. Fransa’da hesap açmak için genellikle kimlik ve ikamet belgesi gerekir; banka size bir RIB (banka bilgileri) verir.",
+    "bs": "U banci: ouvrir un compte, l’argent, retirer de l’argent au distributeur, faire un virement, dépenser, le solde, un relevé de compte, un justificatif de domicile. Za otvaranje računa u Francuskoj obično treba lična karta i dokaz o adresi; banka vam daje RIB (bankovne podatke).",
+    "es": "En el banco: ouvrir un compte, l’argent, retirer de l’argent au distributeur, faire un virement, dépenser, le solde, un relevé de compte, un justificatif de domicile. Para abrir una cuenta en Francia suele hacer falta un documento de identidad y un justificante de domicilio; el banco te da un RIB (tus datos bancarios)."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-compte",
+      "t": "compte",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les comptes",
+      "translations": {
+        "en": [
+          "account"
+        ],
+        "de": [
+          "das Konto",
+          "Konto"
+        ],
+        "tr": [
+          "hesap"
+        ],
+        "bs": [
+          "račun"
+        ],
+        "es": [
+          "la cuenta",
+          "cuenta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-argent",
+      "t": "argent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les argents",
+      "translations": {
+        "en": [
+          "money"
+        ],
+        "de": [
+          "das Geld",
+          "Geld"
+        ],
+        "tr": [
+          "para"
+        ],
+        "bs": [
+          "novac"
+        ],
+        "es": [
+          "el dinero",
+          "dinero"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-retirer",
+      "t": "retirer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je retire",
+        "3sg": "il retire",
+        "perfect": "il a retiré"
+      },
+      "translations": {
+        "en": [
+          "to withdraw"
+        ],
+        "de": [
+          "abheben"
+        ],
+        "tr": [
+          "(para) çekmek"
+        ],
+        "bs": [
+          "podići (novac)"
+        ],
+        "es": [
+          "sacar (dinero)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-distributeur",
+      "t": "distributeur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les distributeurs",
+      "translations": {
+        "en": [
+          "cash machine",
+          "ATM"
+        ],
+        "de": [
+          "der Geldautomat",
+          "Geldautomat"
+        ],
+        "tr": [
+          "bankamatik",
+          "ATM"
+        ],
+        "bs": [
+          "bankomat"
+        ],
+        "es": [
+          "el cajero automático",
+          "cajero automático"
+        ]
+      },
+      "example": {
+        "t": "Il y a un distributeur à côté de la boulangerie.",
+        "translations": {
+          "en": "There’s a cash machine next to the bakery.",
+          "de": "Neben der Bäckerei gibt es einen Geldautomaten.",
+          "tr": "Fırının yanında bir bankamatik var.",
+          "bs": "Pored pekare ima bankomat.",
+          "es": "Hay un cajero al lado de la panadería."
+        }
+      }
+    },
+    {
+      "id": "fr-v-virement",
+      "t": "virement",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les virements",
+      "translations": {
+        "en": [
+          "bank transfer"
+        ],
+        "de": [
+          "die Überweisung",
+          "Überweisung"
+        ],
+        "tr": [
+          "havale"
+        ],
+        "bs": [
+          "bankovni transfer",
+          "virman"
+        ],
+        "es": [
+          "la transferencia",
+          "transferencia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-depenser",
+      "t": "dépenser",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je dépense",
+        "3sg": "il dépense",
+        "perfect": "il a dépensé"
+      },
+      "translations": {
+        "en": [
+          "to spend (money)"
+        ],
+        "de": [
+          "ausgeben"
+        ],
+        "tr": [
+          "harcamak"
+        ],
+        "bs": [
+          "trošiti"
+        ],
+        "es": [
+          "gastar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-solde",
+      "t": "solde",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les soldes",
+      "translations": {
+        "en": [
+          "balance (of an account)"
+        ],
+        "de": [
+          "der Kontostand",
+          "Kontostand"
+        ],
+        "tr": [
+          "bakiye"
+        ],
+        "bs": [
+          "stanje (računa)"
+        ],
+        "es": [
+          "el saldo",
+          "saldo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-releve-de-compte",
+      "t": "relevé de compte",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les relevés de compte",
+      "translations": {
+        "en": [
+          "bank statement"
+        ],
+        "de": [
+          "der Kontoauszug",
+          "Kontoauszug"
+        ],
+        "tr": [
+          "hesap dökümü"
+        ],
+        "bs": [
+          "izvod (računa)"
+        ],
+        "es": [
+          "el extracto bancario",
+          "extracto bancario"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-justificatif-de-domicile",
+      "t": "justificatif de domicile",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les justificatifs de domicile",
+      "translations": {
+        "en": [
+          "proof of address"
+        ],
+        "de": [
+          "der Wohnsitznachweis",
+          "Wohnsitznachweis"
+        ],
+        "tr": [
+          "ikamet belgesi"
+        ],
+        "bs": [
+          "dokaz o adresi stanovanja"
+        ],
+        "es": [
+          "el justificante de domicilio",
+          "justificante de domicilio"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bloquer",
+      "t": "bloquer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je bloque",
+        "3sg": "il bloque",
+        "perfect": "il a bloqué"
+      },
+      "translations": {
+        "en": [
+          "to block",
+          "to cancel (a card)"
+        ],
+        "de": [
+          "sperren"
+        ],
+        "tr": [
+          "bloke etmek"
+        ],
+        "bs": [
+          "blokirati"
+        ],
+        "es": [
+          "bloquear"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-banque",
+    "fr-v-carte-bancaire",
+    "fr-v-conseiller",
+    "fr-v-piece-d-identite",
+    "fr-v-signer",
+    "fr-v-formulaire"
+  ],
+  "sentences": [
+    {
+      "t": "Je voudrais ouvrir un compte, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "I’d like to open an account, please.",
+          "I'd like to open an account, please."
+        ],
+        "de": [
+          "Ich möchte bitte ein Konto eröffnen."
+        ],
+        "tr": [
+          "Bir hesap açmak istiyorum, lütfen."
+        ],
+        "bs": [
+          "Želio bih otvoriti račun, molim."
+        ],
+        "es": [
+          "Quisiera abrir una cuenta, por favor."
+        ]
+      },
+      "focus": "ouvrir un compte"
+    },
+    {
+      "t": "Je n’ai plus d’argent sur moi.",
+      "translations": {
+        "en": [
+          "I haven’t got any money on me any more.",
+          "I haven't got any money on me any more."
+        ],
+        "de": [
+          "Ich habe kein Geld mehr dabei."
+        ],
+        "tr": [
+          "Üzerimde hiç para kalmadı."
+        ],
+        "bs": [
+          "Nemam više novca kod sebe."
+        ],
+        "es": [
+          "Ya no llevo dinero encima."
+        ]
+      },
+      "focus": "argent"
+    },
+    {
+      "t": "Je dois retirer de l’argent au distributeur.",
+      "translations": {
+        "en": [
+          "I need to withdraw money from the cash machine."
+        ],
+        "de": [
+          "Ich muss Geld am Automaten abheben."
+        ],
+        "tr": [
+          "Bankamatikten para çekmem lazım."
+        ],
+        "bs": [
+          "Moram podići novac na bankomatu."
+        ],
+        "es": [
+          "Tengo que sacar dinero del cajero."
+        ]
+      },
+      "focus": "retirer"
+    },
+    {
+      "t": "J’ai fait un virement à mon propriétaire pour le loyer.",
+      "translations": {
+        "en": [
+          "I made a transfer to my landlord for the rent."
+        ],
+        "de": [
+          "Ich habe meinem Vermieter die Miete überwiesen."
+        ],
+        "tr": [
+          "Ev sahibime kira için havale yaptım."
+        ],
+        "bs": [
+          "Uplatio sam stanodavcu kiriju."
+        ],
+        "es": [
+          "He hecho una transferencia a mi casero para el alquiler."
+        ]
+      },
+      "focus": "virement"
+    },
+    {
+      "t": "Ce mois-ci, j’ai trop dépensé.",
+      "translations": {
+        "en": [
+          "This month I’ve spent too much.",
+          "This month I've spent too much."
+        ],
+        "de": [
+          "Diesen Monat habe ich zu viel ausgegeben."
+        ],
+        "tr": [
+          "Bu ay çok fazla harcadım."
+        ],
+        "bs": [
+          "Ovaj mjesec sam previše potrošio."
+        ],
+        "es": [
+          "Este mes he gastado demasiado."
+        ]
+      },
+      "focus": "dépensé"
+    },
+    {
+      "t": "Je peux vérifier mon solde sur l’application.",
+      "translations": {
+        "en": [
+          "I can check my balance on the app."
+        ],
+        "de": [
+          "Ich kann meinen Kontostand in der App prüfen."
+        ],
+        "tr": [
+          "Bakiyemi uygulamadan kontrol edebilirim."
+        ],
+        "bs": [
+          "Stanje mogu provjeriti u aplikaciji."
+        ],
+        "es": [
+          "Puedo consultar mi saldo en la aplicación."
+        ]
+      },
+      "focus": "solde"
+    },
+    {
+      "t": "Pour ouvrir un compte, il faut une pièce d’identité et un justificatif de domicile.",
+      "translations": {
+        "en": [
+          "To open an account, you need an ID and proof of address."
+        ],
+        "de": [
+          "Für ein Konto braucht man einen Ausweis und einen Wohnsitznachweis."
+        ],
+        "tr": [
+          "Hesap açmak için kimlik ve ikamet belgesi gerekir."
+        ],
+        "bs": [
+          "Za otvaranje računa treba lična karta i dokaz o adresi."
+        ],
+        "es": [
+          "Para abrir una cuenta hace falta un documento de identidad y un justificante de domicilio."
+        ]
+      },
+      "focus": "justificatif de domicile"
+    },
+    {
+      "t": "J’ai perdu ma carte : il faut la bloquer tout de suite !",
+      "translations": {
+        "en": [
+          "I’ve lost my card: it has to be blocked right away!",
+          "I've lost my card: it has to be blocked right away!"
+        ],
+        "de": [
+          "Ich habe meine Karte verloren: Sie muss sofort gesperrt werden!"
+        ],
+        "tr": [
+          "Kartımı kaybettim: hemen bloke ettirmek lazım!"
+        ],
+        "bs": [
+          "Izgubio sam karticu: treba je odmah blokirati!"
+        ],
+        "es": [
+          "He perdido la tarjeta: ¡hay que bloquearla enseguida!"
+        ]
+      },
+      "focus": "bloquer"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le distributeur",
+          "right": {
+            "en": "cash machine",
+            "de": "Geldautomat",
+            "tr": "bankamatik",
+            "bs": "bankomat",
+            "es": "cajero"
+          }
+        },
+        {
+          "left": "le virement",
+          "right": {
+            "en": "transfer",
+            "de": "Überweisung",
+            "tr": "havale",
+            "bs": "transfer",
+            "es": "transferencia"
+          }
+        },
+        {
+          "left": "le solde",
+          "right": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "bs": "stanje",
+            "es": "saldo"
+          }
+        },
+        {
+          "left": "dépenser",
+          "right": {
+            "en": "to spend",
+            "de": "ausgeben",
+            "tr": "harcamak",
+            "bs": "trošiti",
+            "es": "gastar"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Pour payer le loyer, je fais un ___ chaque mois.",
+      "options": [
+        "virement",
+        "distributeur",
+        "solde"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "Someone has stolen your bank card. What do you do first?",
+        "de": "Jemand hat deine Bankkarte gestohlen. Was machst du zuerst?",
+        "tr": "Banka kartınız çalındı. Önce ne yaparsınız?",
+        "bs": "Neko vam je ukrao bankovnu karticu. Šta prvo radite?",
+        "es": "Te han robado la tarjeta. ¿Qué haces primero?"
+      },
+      "options": [
+        "J’appelle la banque pour bloquer ma carte.",
+        "Je retire de l’argent au distributeur.",
+        "Je fais un virement à un ami."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "documents",
+            "de": "Dokumente",
+            "tr": "belgeler",
+            "bs": "dokumenti",
+            "es": "documentos"
+          },
+          "items": [
+            "la pièce d’identité",
+            "le justificatif de domicile",
+            "le relevé de compte"
+          ]
+        },
+        {
+          "label": {
+            "en": "actions",
+            "de": "Handlungen",
+            "tr": "eylemler",
+            "bs": "radnje",
+            "es": "acciones"
+          },
+          "items": [
+            "retirer",
+            "dépenser",
+            "bloquer"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I’d like to open an account, please.”",
+        "de": "Ordne: „Ich möchte bitte ein Konto eröffnen.“",
+        "tr": "Sıralayın: “Bir hesap açmak istiyorum, lütfen.”",
+        "bs": "Poredajte: „Želio bih otvoriti račun, molim.“",
+        "es": "Ordena: «Quisiera abrir una cuenta, por favor.»"
+      },
+      "items": [
+        "Je",
+        "voudrais",
+        "ouvrir",
+        "un",
+        "compte,",
+        "s’il",
+        "vous",
+        "plaît."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “I need to withdraw money from the cash machine.”",
+        "de": "Übersetze ins Französische: „Ich muss Geld am Automaten abheben.“",
+        "tr": "Fransızcaya çevirin: “Bankamatikten para çekmem lazım.”",
+        "bs": "Prevedite na francuski: „Moram podići novac na bankomatu.“",
+        "es": "Traduce al francés: «Tengo que sacar dinero del cajero.»"
+      },
+      "answers": [
+        "Je dois retirer de l’argent au distributeur."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Ce mois-ci, j’ai trop dépensé."
+      ],
+      "audioText": "Ce mois-ci, j’ai trop dépensé."
+    }
+  ]
+}

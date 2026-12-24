@@ -1,0 +1,652 @@
+{
+  "id": "fr-a2-c18-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A word with the boss: Vous avez une minute ? Je voulais vous parler de… asking for leave, a raise, a contract. Le salaire, une augmentation, une promotion, un contrat, un CDI (permanent contract), un CDD (fixed-term contract).",
+    "de": "Ein Wort mit der Chefin: Vous avez une minute ? Je voulais vous parler de … Urlaub, Gehaltserhöhung, Vertrag. Le salaire, une augmentation, une promotion, un contrat, un CDI (unbefristet), un CDD (befristet).",
+    "tr": "Yöneticiyle konuşmak: Vous avez une minute ? Je voulais vous parler de… izin, zam, sözleşme. Le salaire, une augmentation, une promotion, un contrat, un CDI (süresiz sözleşme), un CDD (süreli sözleşme).",
+    "bs": "Riječ sa šeficom: Vous avez une minute ? Je voulais vous parler de… odmor, povišica, ugovor. Le salaire, une augmentation, une promotion, un contrat, un CDI (ugovor na neodređeno), un CDD (na određeno).",
+    "es": "Unas palabras con la jefa: Vous avez une minute ? Je voulais vous parler de… vacaciones, aumento, contrato. Le salaire, une augmentation, une promotion, un contrat, un CDI (indefinido), un CDD (temporal)."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-salaire",
+      "t": "salaire",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les salaires",
+      "translations": {
+        "en": [
+          "salary",
+          "pay"
+        ],
+        "de": [
+          "das Gehalt",
+          "Gehalt",
+          "der Lohn",
+          "Lohn"
+        ],
+        "tr": [
+          "maaş"
+        ],
+        "bs": [
+          "plata"
+        ],
+        "es": [
+          "el sueldo",
+          "sueldo",
+          "el salario",
+          "salario"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-augmentation",
+      "t": "augmentation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les augmentations",
+      "translations": {
+        "en": [
+          "pay rise",
+          "increase"
+        ],
+        "de": [
+          "die Gehaltserhöhung",
+          "Gehaltserhöhung",
+          "die Erhöhung",
+          "Erhöhung"
+        ],
+        "tr": [
+          "zam",
+          "artış"
+        ],
+        "bs": [
+          "povišica",
+          "povećanje"
+        ],
+        "es": [
+          "el aumento (de sueldo)",
+          "aumento (de sueldo)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-promotion",
+      "t": "promotion",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les promotions",
+      "translations": {
+        "en": [
+          "promotion"
+        ],
+        "de": [
+          "die Beförderung",
+          "Beförderung"
+        ],
+        "tr": [
+          "terfi"
+        ],
+        "bs": [
+          "unapređenje"
+        ],
+        "es": [
+          "el ascenso",
+          "ascenso"
+        ]
+      },
+      "notes": {
+        "en": "Also: special offer in a shop.",
+        "de": "Auch: Sonderangebot.",
+        "tr": "Ayrıca: indirimli ürün.",
+        "bs": "Također: akcija u trgovini.",
+        "es": "También: oferta en una tienda."
+      }
+    },
+    {
+      "id": "fr-v-contrat",
+      "t": "contrat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les contrats",
+      "translations": {
+        "en": [
+          "contract"
+        ],
+        "de": [
+          "der Vertrag",
+          "Vertrag"
+        ],
+        "tr": [
+          "sözleşme"
+        ],
+        "bs": [
+          "ugovor"
+        ],
+        "es": [
+          "el contrato",
+          "contrato"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cdi",
+      "t": "CDI",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les CDI",
+      "translations": {
+        "en": [
+          "permanent contract"
+        ],
+        "de": [
+          "unbefristeter Vertrag"
+        ],
+        "tr": [
+          "süresiz iş sözleşmesi"
+        ],
+        "bs": [
+          "ugovor na neodređeno"
+        ],
+        "es": [
+          "el contrato indefinido",
+          "contrato indefinido"
+        ]
+      },
+      "notes": {
+        "en": "contrat à durée indéterminée",
+        "de": "contrat à durée indéterminée",
+        "tr": "contrat à durée indéterminée",
+        "bs": "contrat à durée indéterminée",
+        "es": "contrat à durée indéterminée"
+      }
+    },
+    {
+      "id": "fr-v-cdd",
+      "t": "CDD",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les CDD",
+      "translations": {
+        "en": [
+          "fixed-term contract"
+        ],
+        "de": [
+          "befristeter Vertrag"
+        ],
+        "tr": [
+          "süreli iş sözleşmesi"
+        ],
+        "bs": [
+          "ugovor na određeno"
+        ],
+        "es": [
+          "el contrato temporal",
+          "contrato temporal"
+        ]
+      },
+      "notes": {
+        "en": "contrat à durée déterminée",
+        "de": "contrat à durée déterminée",
+        "tr": "contrat à durée déterminée",
+        "bs": "contrat à durée déterminée",
+        "es": "contrat à durée déterminée"
+      }
+    },
+    {
+      "id": "fr-v-employe",
+      "t": "employé",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les employés",
+      "forms": {
+        "f": "employée"
+      },
+      "translations": {
+        "en": [
+          "employee"
+        ],
+        "de": [
+          "der Angestellte",
+          "Angestellte"
+        ],
+        "tr": [
+          "çalışan"
+        ],
+        "bs": [
+          "zaposlenik"
+        ],
+        "es": [
+          "el empleado",
+          "empleado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-employeur",
+      "t": "employeur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les employeurs",
+      "translations": {
+        "en": [
+          "employer"
+        ],
+        "de": [
+          "der Arbeitgeber",
+          "Arbeitgeber"
+        ],
+        "tr": [
+          "işveren"
+        ],
+        "bs": [
+          "poslodavac"
+        ],
+        "es": [
+          "el empleador",
+          "empleador",
+          "la empresa",
+          "empresa"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-chef",
+    "fr-v-conge",
+    "fr-v-proposer",
+    "fr-v-projet"
+  ],
+  "sentences": [
+    {
+      "t": "Vous avez une minute ? Je voulais vous parler de mon contrat.",
+      "translations": {
+        "en": [
+          "Do you have a minute? I wanted to talk to you about my contract."
+        ],
+        "de": [
+          "Haben Sie eine Minute? Ich wollte mit Ihnen über meinen Vertrag sprechen."
+        ],
+        "tr": [
+          "Bir dakikanız var mı? Sizinle sözleşmem hakkında konuşmak istiyordum."
+        ],
+        "bs": [
+          "Imate li minutu? Htio sam razgovarati s vama o ugovoru."
+        ],
+        "es": [
+          "¿Tiene un minuto? Quería hablarle de mi contrato."
+        ]
+      },
+      "focus": "contrat"
+    },
+    {
+      "t": "Mon CDD se termine en juin. J’aimerais avoir un CDI.",
+      "translations": {
+        "en": [
+          "My fixed-term contract ends in June. I’d like a permanent contract.",
+          "My fixed-term contract ends in June. I'd like a permanent contract."
+        ],
+        "de": [
+          "Mein befristeter Vertrag endet im Juni. Ich hätte gern einen unbefristeten."
+        ],
+        "tr": [
+          "Süreli sözleşmem haziranda bitiyor. Süresiz bir sözleşme istiyorum."
+        ],
+        "bs": [
+          "Moj ugovor na određeno ističe u junu. Volio bih ugovor na neodređeno."
+        ],
+        "es": [
+          "Mi contrato temporal termina en junio. Me gustaría tener un indefinido."
+        ]
+      },
+      "focus": "CDI"
+    },
+    {
+      "t": "Il a demandé une augmentation de salaire.",
+      "translations": {
+        "en": [
+          "He asked for a pay rise."
+        ],
+        "de": [
+          "Er hat um eine Gehaltserhöhung gebeten."
+        ],
+        "tr": [
+          "Maaş zammı istedi."
+        ],
+        "bs": [
+          "Tražio je povišicu plate."
+        ],
+        "es": [
+          "Pidió un aumento de sueldo."
+        ]
+      },
+      "focus": "augmentation"
+    },
+    {
+      "t": "Félicitations pour ta promotion !",
+      "translations": {
+        "en": [
+          "Congratulations on your promotion!"
+        ],
+        "de": [
+          "Glückwunsch zur Beförderung!"
+        ],
+        "tr": [
+          "Terfin için tebrikler!"
+        ],
+        "bs": [
+          "Čestitam na unapređenju!"
+        ],
+        "es": [
+          "¡Enhorabuena por el ascenso!"
+        ]
+      },
+      "focus": "promotion",
+      "register": "informal"
+    },
+    {
+      "t": "L’entreprise a deux cents employés.",
+      "translations": {
+        "en": [
+          "The company has two hundred employees."
+        ],
+        "de": [
+          "Die Firma hat zweihundert Angestellte."
+        ],
+        "tr": [
+          "Şirketin iki yüz çalışanı var."
+        ],
+        "bs": [
+          "Firma ima dvjesto zaposlenih."
+        ],
+        "es": [
+          "La empresa tiene doscientos empleados."
+        ]
+      },
+      "focus": "employés"
+    },
+    {
+      "t": "Mon employeur accepte le télétravail le vendredi.",
+      "translations": {
+        "en": [
+          "My employer allows working from home on Fridays."
+        ],
+        "de": [
+          "Mein Arbeitgeber erlaubt Homeoffice am Freitag."
+        ],
+        "tr": [
+          "İşverenim cuma günleri uzaktan çalışmayı kabul ediyor."
+        ],
+        "bs": [
+          "Moj poslodavac prihvata rad od kuće petkom."
+        ],
+        "es": [
+          "Mi empresa acepta el teletrabajo los viernes."
+        ]
+      },
+      "focus": "employeur"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Do you have a minute?",
+      "de": "Haben Sie eine Minute?",
+      "tr": "Bir dakikanız var mı?",
+      "bs": "Imate li minutu?",
+      "es": "¿Tiene un minuto?"
+    },
+    "context": {
+      "en": "Karim works in a small company. He knocks on the door of his manager, Mme Garnier. (Fictional characters.)",
+      "de": "Karim arbeitet in einer kleinen Firma. Er klopft bei seiner Chefin, Frau Garnier. (Fiktive Personen.)",
+      "tr": "Karim küçük bir şirkette çalışıyor. Yöneticisi Bayan Garnier’in kapısını çalıyor. (Kurgusal kişiler.)",
+      "bs": "Karim radi u maloj firmi. Kuca na vrata šefice, gospođe Garnier. (Izmišljeni likovi.)",
+      "es": "Karim trabaja en una pequeña empresa. Llama a la puerta de su jefa, la señora Garnier. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Karim",
+        "t": "Excusez-moi, vous avez une minute ?",
+        "translations": {
+          "en": "Excuse me, do you have a minute?",
+          "de": "Entschuldigung, haben Sie eine Minute?",
+          "tr": "Affedersiniz, bir dakikanız var mı?",
+          "bs": "Izvinite, imate li minutu?",
+          "es": "Perdone, ¿tiene un minuto?"
+        }
+      },
+      {
+        "speaker": "Mme Garnier",
+        "t": "Oui, entrez, Karim. Asseyez-vous. Qu’est-ce qui se passe ?",
+        "translations": {
+          "en": "Yes, come in, Karim. Sit down. What’s going on?",
+          "de": "Ja, kommen Sie herein, Karim. Setzen Sie sich. Was gibt’s?",
+          "tr": "Evet, girin Karim. Oturun. Ne oldu?",
+          "bs": "Da, uđite, Karime. Sjednite. Šta se dešava?",
+          "es": "Sí, pase, Karim. Siéntese. ¿Qué pasa?"
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Voilà : mon CDD se termine dans deux mois. J’aime beaucoup mon travail ici et j’aimerais continuer à travailler avec l’équipe.",
+        "translations": {
+          "en": "Well: my fixed-term contract ends in two months. I really like my job here and I’d like to keep working with the team.",
+          "de": "Also: Mein befristeter Vertrag endet in zwei Monaten. Mir gefällt meine Arbeit hier sehr und ich würde gern weiter mit dem Team arbeiten.",
+          "tr": "Şöyle: süreli sözleşmem iki ay sonra bitiyor. Buradaki işimi çok seviyorum ve ekiple çalışmaya devam etmek istiyorum.",
+          "bs": "Evo: moj ugovor na određeno ističe za dva mjeseca. Jako volim svoj posao ovdje i volio bih nastaviti raditi s timom.",
+          "es": "Verá: mi contrato temporal termina dentro de dos meses. Me gusta mucho mi trabajo aquí y me gustaría seguir trabajando con el equipo."
+        }
+      },
+      {
+        "speaker": "Mme Garnier",
+        "t": "Je suis contente de l’entendre. Vous faites du bon travail. Nous avons justement décidé de vous proposer un CDI.",
+        "translations": {
+          "en": "I’m glad to hear that. You do good work. In fact, we’ve decided to offer you a permanent contract.",
+          "de": "Das freut mich. Sie machen gute Arbeit. Wir haben gerade beschlossen, Ihnen einen unbefristeten Vertrag anzubieten.",
+          "tr": "Bunu duyduğuma sevindim. İyi iş çıkarıyorsunuz. Tam da size süresiz sözleşme önermeye karar verdik.",
+          "bs": "Drago mi je to čuti. Dobro radite. Upravo smo odlučili da vam ponudimo ugovor na neodređeno.",
+          "es": "Me alegra oírlo. Hace usted un buen trabajo. Precisamente hemos decidido ofrecerle un contrato indefinido."
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "C’est vrai ? Merci beaucoup ! Et… est-ce qu’on pourrait aussi parler du salaire ?",
+        "translations": {
+          "en": "Really? Thank you very much! And… could we also talk about the salary?",
+          "de": "Wirklich? Vielen Dank! Und … könnten wir auch über das Gehalt sprechen?",
+          "tr": "Gerçekten mi? Çok teşekkürler! Peki… maaş hakkında da konuşabilir miyiz?",
+          "bs": "Stvarno? Hvala vam puno! I… možemo li razgovarati i o plati?",
+          "es": "¿De verdad? ¡Muchas gracias! Y… ¿podríamos hablar también del sueldo?"
+        }
+      },
+      {
+        "speaker": "Mme Garnier",
+        "t": "Bien sûr. Il y aura une petite augmentation. Je vais demander aux ressources humaines de préparer le contrat.",
+        "translations": {
+          "en": "Of course. There will be a small rise. I’ll ask human resources to prepare the contract.",
+          "de": "Natürlich. Es wird eine kleine Erhöhung geben. Ich bitte die Personalabteilung, den Vertrag vorzubereiten.",
+          "tr": "Tabii. Küçük bir zam olacak. İnsan kaynaklarından sözleşmeyi hazırlamalarını isteyeceğim.",
+          "bs": "Naravno. Bit će mala povišica. Zamolit ću ljudske resurse da pripreme ugovor.",
+          "es": "Por supuesto. Habrá un pequeño aumento. Voy a pedir a recursos humanos que preparen el contrato."
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Parfait. Une dernière chose : je voudrais prendre une semaine de congé en août. C’est possible ?",
+        "translations": {
+          "en": "Perfect. One last thing: I’d like to take a week off in August. Is that possible?",
+          "de": "Perfekt. Noch etwas: Ich würde gern im August eine Woche Urlaub nehmen. Geht das?",
+          "tr": "Mükemmel. Son bir şey: ağustosta bir hafta izin almak istiyorum. Mümkün mü?",
+          "bs": "Savršeno. Još nešto: htio bih uzeti sedmicu odmora u augustu. Je li moguće?",
+          "es": "Perfecto. Una última cosa: me gustaría coger una semana de vacaciones en agosto. ¿Es posible?"
+        }
+      },
+      {
+        "speaker": "Mme Garnier",
+        "t": "Oui, mais n’oubliez pas de remplir la demande avant la fin du mois.",
+        "translations": {
+          "en": "Yes, but don’t forget to fill in the request before the end of the month.",
+          "de": "Ja, aber vergessen Sie nicht, den Antrag vor Monatsende auszufüllen.",
+          "tr": "Evet ama ay sonundan önce talep formunu doldurmayı unutmayın.",
+          "bs": "Da, ali ne zaboravite popuniti zahtjev prije kraja mjeseca.",
+          "es": "Sí, pero no olvide rellenar la solicitud antes de final de mes."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the company offer Karim?",
+        "de": "Was bietet die Firma Karim an?",
+        "tr": "Şirket Karim’e ne öneriyor?",
+        "bs": "Šta firma nudi Karimu?",
+        "es": "¿Qué le ofrece la empresa a Karim?"
+      },
+      "options": [
+        {
+          "en": "a permanent contract",
+          "de": "einen unbefristeten Vertrag",
+          "tr": "süresiz sözleşme",
+          "bs": "ugovor na neodređeno",
+          "es": "un contrato indefinido"
+        },
+        {
+          "en": "a promotion to manager",
+          "de": "eine Beförderung zum Chef",
+          "tr": "müdürlüğe terfi",
+          "bs": "unapređenje u šefa",
+          "es": "un ascenso a jefe"
+        },
+        {
+          "en": "a week of holiday",
+          "de": "eine Woche Urlaub",
+          "tr": "bir hafta tatil",
+          "bs": "sedmicu odmora",
+          "es": "una semana de vacaciones"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What must Karim not forget?",
+        "de": "Was darf Karim nicht vergessen?",
+        "tr": "Karim neyi unutmamalı?",
+        "bs": "Šta Karim ne smije zaboraviti?",
+        "es": "¿Qué no debe olvidar Karim?"
+      },
+      "options": [
+        {
+          "en": "to fill in the leave request",
+          "de": "den Urlaubsantrag auszufüllen",
+          "tr": "izin talebini doldurmayı",
+          "bs": "popuniti zahtjev za odmor",
+          "es": "rellenar la solicitud de vacaciones"
+        },
+        {
+          "en": "to sign the contract today",
+          "de": "den Vertrag heute zu unterschreiben",
+          "tr": "sözleşmeyi bugün imzalamayı",
+          "bs": "potpisati ugovor danas",
+          "es": "firmar el contrato hoy"
+        },
+        {
+          "en": "to call human resources",
+          "de": "die Personalabteilung anzurufen",
+          "tr": "insan kaynaklarını aramayı",
+          "bs": "nazvati ljudske resurse",
+          "es": "llamar a recursos humanos"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Karim’s salary will stay the same.",
+        "de": "Karims Gehalt bleibt gleich.",
+        "tr": "Karim’in maaşı aynı kalacak.",
+        "bs": "Karimova plata ostaje ista.",
+        "es": "El sueldo de Karim seguirá igual."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno",
+          "es": "verdadero"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno",
+          "es": "falso"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": {
+        "en": "You want to talk to your boss. What do you say first?",
+        "de": "Du willst mit der Chefin sprechen. Was sagst du zuerst?",
+        "tr": "Patronunuzla konuşmak istiyorsunuz. Önce ne dersiniz?",
+        "bs": "Želite razgovarati sa šefom. Šta prvo kažete?",
+        "es": "Quieres hablar con tu jefe. ¿Qué dices primero?"
+      },
+      "options": [
+        "Excusez-moi, vous avez une minute ?",
+        "Donnez-moi une augmentation !",
+        "Arrêtez de travailler."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Do you have a minute? I wanted to talk to you about my contract.”",
+        "de": "Ordne: „Haben Sie eine Minute? Ich wollte mit Ihnen über meinen Vertrag sprechen.“",
+        "tr": "Sıralayın: “Bir dakikanız var mı? Sizinle sözleşmem hakkında konuşmak istiyordum.”",
+        "bs": "Poredajte: „Imate li minutu? Htio sam razgovarati s vama o ugovoru.“",
+        "es": "Ordena: «¿Tiene un minuto? Quería hablarle de mi contrato.»"
+      },
+      "items": [
+        "Vous",
+        "avez",
+        "une",
+        "minute ?",
+        "Je",
+        "voulais",
+        "vous",
+        "parler",
+        "de",
+        "mon",
+        "contrat."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Il a demandé une augmentation de salaire."
+    }
+  ]
+}

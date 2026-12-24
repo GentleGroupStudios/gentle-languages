@@ -1,0 +1,597 @@
+{
+  "id": "fr-b1-c27-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Climate and waste: le tri, le recyclage, le compost, l’effet de serre, l’empreinte carbone, la biodiversité, la canicule, l’inondation. Reused: le réchauffement climatique, les déchets, trier, l’environnement.",
+    "de": "Klima und Abfall: le tri, le recyclage, le compost, l’effet de serre, l’empreinte carbone, la biodiversité, la canicule, l’inondation. Wiederholt: le réchauffement climatique, les déchets, trier, l’environnement.",
+    "tr": "İklim ve atık: le tri, le recyclage, le compost, l’effet de serre, l’empreinte carbone, la biodiversité, la canicule, l’inondation. Tekrar: le réchauffement climatique, les déchets, trier, l’environnement.",
+    "bs": "Klima i otpad: le tri, le recyclage, le compost, l’effet de serre, l’empreinte carbone, la biodiversité, la canicule, l’inondation. Ponavljanje: le réchauffement climatique, les déchets, trier, l’environnement.",
+    "es": "Clima y residuos: le tri, le recyclage, le compost, l’effet de serre, l’empreinte carbone, la biodiversité, la canicule, l’inondation. Repaso: le réchauffement climatique, les déchets, trier, l’environnement."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-tri",
+      "t": "tri",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les tris",
+      "translations": {
+        "en": [
+          "sorting (of waste)"
+        ],
+        "de": [
+          "die Mülltrennung",
+          "Mülltrennung"
+        ],
+        "tr": [
+          "ayrıştırma (atık)"
+        ],
+        "bs": [
+          "razvrstavanje (otpada)"
+        ],
+        "es": [
+          "la separación (de residuos)",
+          "separación (de residuos)"
+        ]
+      },
+      "example": {
+        "t": "le tri sélectif",
+        "translations": {
+          "en": "waste sorting",
+          "de": "die Mülltrennung",
+          "tr": "atık ayrıştırma",
+          "bs": "razvrstavanje otpada",
+          "es": "la recogida selectiva"
+        }
+      }
+    },
+    {
+      "id": "fr-v-recyclage",
+      "t": "recyclage",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "recycling"
+        ],
+        "de": [
+          "das Recycling",
+          "Recycling"
+        ],
+        "tr": [
+          "geri dönüşüm"
+        ],
+        "bs": [
+          "reciklaža"
+        ],
+        "es": [
+          "el reciclaje",
+          "reciclaje"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-compost",
+      "t": "compost",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les composts",
+      "translations": {
+        "en": [
+          "compost"
+        ],
+        "de": [
+          "der Kompost",
+          "Kompost"
+        ],
+        "tr": [
+          "kompost"
+        ],
+        "bs": [
+          "kompost"
+        ],
+        "es": [
+          "el compost",
+          "compost"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-effet-de-serre",
+      "t": "effet de serre",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "greenhouse effect"
+        ],
+        "de": [
+          "der Treibhauseffekt",
+          "Treibhauseffekt"
+        ],
+        "tr": [
+          "sera etkisi"
+        ],
+        "bs": [
+          "efekat staklene bašte"
+        ],
+        "es": [
+          "el efecto invernadero",
+          "efecto invernadero"
+        ]
+      },
+      "example": {
+        "t": "les gaz à effet de serre",
+        "translations": {
+          "en": "greenhouse gases",
+          "de": "Treibhausgase",
+          "tr": "sera gazları",
+          "bs": "gasovi staklene bašte",
+          "es": "los gases de efecto invernadero"
+        }
+      }
+    },
+    {
+      "id": "fr-v-empreinte-carbone",
+      "t": "empreinte carbone",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les empreintes carbone",
+      "translations": {
+        "en": [
+          "carbon footprint"
+        ],
+        "de": [
+          "der CO₂-Fußabdruck",
+          "CO₂-Fußabdruck"
+        ],
+        "tr": [
+          "karbon ayak izi"
+        ],
+        "bs": [
+          "ugljični otisak"
+        ],
+        "es": [
+          "la huella de carbono",
+          "huella de carbono"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-biodiversite",
+      "t": "biodiversité",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "biodiversity"
+        ],
+        "de": [
+          "die Artenvielfalt",
+          "Artenvielfalt"
+        ],
+        "tr": [
+          "biyoçeşitlilik"
+        ],
+        "bs": [
+          "biodiverzitet"
+        ],
+        "es": [
+          "la biodiversidad",
+          "biodiversidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-canicule",
+      "t": "canicule",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les canicules",
+      "translations": {
+        "en": [
+          "heatwave"
+        ],
+        "de": [
+          "die Hitzewelle",
+          "Hitzewelle"
+        ],
+        "tr": [
+          "sıcak hava dalgası"
+        ],
+        "bs": [
+          "toplotni val"
+        ],
+        "es": [
+          "la ola de calor",
+          "ola de calor"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-inondation",
+      "t": "inondation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les inondations",
+      "translations": {
+        "en": [
+          "flood"
+        ],
+        "de": [
+          "die Überschwemmung",
+          "Überschwemmung"
+        ],
+        "tr": [
+          "sel",
+          "su baskını"
+        ],
+        "bs": [
+          "poplava"
+        ],
+        "es": [
+          "la inundación",
+          "inundación"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-rechauffement-climatique",
+    "fr-v-dechets",
+    "fr-v-trier",
+    "fr-v-environnement"
+  ],
+  "sentences": [
+    {
+      "t": "Le tri des déchets commence à la maison.",
+      "translations": {
+        "en": [
+          "Waste sorting starts at home."
+        ],
+        "de": [
+          "Mülltrennung beginnt zu Hause."
+        ],
+        "tr": [
+          "Atık ayrıştırma evde başlar."
+        ],
+        "bs": [
+          "Razvrstavanje otpada počinje kod kuće."
+        ],
+        "es": [
+          "La separación de residuos empieza en casa."
+        ]
+      },
+      "focus": "tri"
+    },
+    {
+      "t": "Le recyclage du verre est très ancien en Europe.",
+      "translations": {
+        "en": [
+          "Glass recycling has a long history in Europe."
+        ],
+        "de": [
+          "Glasrecycling hat in Europa eine lange Tradition."
+        ],
+        "tr": [
+          "Avrupa’da cam geri dönüşümü çok eskidir.",
+          "Avrupa'da cam geri dönüşümü çok eskidir."
+        ],
+        "bs": [
+          "Reciklaža stakla u Evropi je vrlo stara."
+        ],
+        "es": [
+          "El reciclaje de vidrio es muy antiguo en Europa."
+        ]
+      },
+      "focus": "recyclage"
+    },
+    {
+      "t": "Nous mettons les épluchures dans le compost du jardin.",
+      "translations": {
+        "en": [
+          "We put the peelings in the garden compost."
+        ],
+        "de": [
+          "Wir werfen die Schalen auf den Gartenkompost."
+        ],
+        "tr": [
+          "Sebze kabuklarını bahçedeki komposta atıyoruz."
+        ],
+        "bs": [
+          "Kore stavljamo u kompost u bašti."
+        ],
+        "es": [
+          "Echamos las peladuras al compost del jardín."
+        ]
+      },
+      "focus": "compost"
+    },
+    {
+      "t": "Les gaz à effet de serre contribuent au réchauffement climatique.",
+      "translations": {
+        "en": [
+          "Greenhouse gases contribute to global warming."
+        ],
+        "de": [
+          "Treibhausgase tragen zur Erderwärmung bei."
+        ],
+        "tr": [
+          "Sera gazları küresel ısınmaya katkıda bulunur."
+        ],
+        "bs": [
+          "Gasovi staklene bašte doprinose globalnom zagrijavanju."
+        ],
+        "es": [
+          "Los gases de efecto invernadero contribuyen al calentamiento global."
+        ]
+      },
+      "focus": "effet de serre"
+    },
+    {
+      "t": "Prendre l’avion augmente beaucoup notre empreinte carbone.",
+      "translations": {
+        "en": [
+          "Flying increases our carbon footprint a lot."
+        ],
+        "de": [
+          "Fliegen erhöht unseren CO₂-Fußabdruck stark."
+        ],
+        "tr": [
+          "Uçağa binmek karbon ayak izimizi çok artırır."
+        ],
+        "bs": [
+          "Putovanje avionom mnogo povećava naš ugljični otisak."
+        ],
+        "es": [
+          "Coger el avión aumenta mucho nuestra huella de carbono."
+        ]
+      },
+      "focus": "empreinte carbone"
+    },
+    {
+      "t": "Les haies protègent la biodiversité dans les campagnes.",
+      "translations": {
+        "en": [
+          "Hedges protect biodiversity in the countryside."
+        ],
+        "de": [
+          "Hecken schützen die Artenvielfalt auf dem Land."
+        ],
+        "tr": [
+          "Çitler kırsalda biyoçeşitliliği korur."
+        ],
+        "bs": [
+          "Živice štite biodiverzitet na selu."
+        ],
+        "es": [
+          "Los setos protegen la biodiversidad en el campo."
+        ]
+      },
+      "focus": "biodiversité"
+    },
+    {
+      "t": "Pendant la canicule, il faut boire beaucoup d’eau.",
+      "translations": {
+        "en": [
+          "During the heatwave, you must drink a lot of water."
+        ],
+        "de": [
+          "Während der Hitzewelle muss man viel trinken."
+        ],
+        "tr": [
+          "Sıcak hava dalgasında bol su içmek gerekir."
+        ],
+        "bs": [
+          "Tokom toplotnog vala treba piti mnogo vode."
+        ],
+        "es": [
+          "Durante la ola de calor hay que beber mucha agua."
+        ]
+      },
+      "focus": "canicule"
+    },
+    {
+      "t": "Les inondations ont obligé des centaines de familles à quitter leur maison.",
+      "translations": {
+        "en": [
+          "The floods forced hundreds of families to leave their homes."
+        ],
+        "de": [
+          "Die Überschwemmungen zwangen Hunderte Familien, ihr Haus zu verlassen."
+        ],
+        "tr": [
+          "Seller yüzlerce aileyi evlerini terk etmek zorunda bıraktı."
+        ],
+        "bs": [
+          "Poplave su natjerale stotine porodica da napuste domove."
+        ],
+        "es": [
+          "Las inundaciones obligaron a cientos de familias a dejar su casa."
+        ]
+      },
+      "focus": "inondations"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la canicule",
+          "right": {
+            "en": "heatwave",
+            "de": "Hitzewelle",
+            "tr": "sıcak hava dalgası",
+            "bs": "toplotni val",
+            "es": "ola de calor"
+          }
+        },
+        {
+          "left": "l’inondation",
+          "right": {
+            "en": "flood",
+            "de": "Überschwemmung",
+            "tr": "sel",
+            "bs": "poplava",
+            "es": "inundación"
+          }
+        },
+        {
+          "left": "le tri",
+          "right": {
+            "en": "sorting",
+            "de": "Trennung",
+            "tr": "ayrıştırma",
+            "bs": "razvrstavanje",
+            "es": "separación"
+          }
+        },
+        {
+          "left": "la biodiversité",
+          "right": {
+            "en": "biodiversity",
+            "de": "Artenvielfalt",
+            "tr": "biyoçeşitlilik",
+            "bs": "biodiverzitet",
+            "es": "biodiversidad"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "Causes",
+            "de": "Ursachen",
+            "tr": "Nedenler",
+            "bs": "Uzroci",
+            "es": "Causas"
+          },
+          "items": [
+            "les gaz à effet de serre",
+            "la pollution",
+            "le gaspillage"
+          ]
+        },
+        {
+          "label": {
+            "en": "Consequences",
+            "de": "Folgen",
+            "tr": "Sonuçlar",
+            "bs": "Posljedice",
+            "es": "Consecuencias"
+          },
+          "items": [
+            "la canicule",
+            "l’inondation",
+            "la sécheresse"
+          ]
+        },
+        {
+          "label": {
+            "en": "Solutions",
+            "de": "Lösungen",
+            "tr": "Çözümler",
+            "bs": "Rješenja",
+            "es": "Soluciones"
+          },
+          "items": [
+            "le tri",
+            "le recyclage",
+            "le compost"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Une période de très forte chaleur qui dure plusieurs jours, c’est une ___ .",
+      "options": [
+        "canicule",
+        "inondation",
+        "biodiversité"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “I want to reduce my carbon footprint.”",
+        "de": "Übersetze: „Ich will meinen CO₂-Fußabdruck verringern.“",
+        "tr": "Çevirin: “Karbon ayak izimi azaltmak istiyorum.”",
+        "bs": "Prevedite: „Želim smanjiti svoj ugljični otisak.“",
+        "es": "Traduce: «Quiero reducir mi huella de carbono»."
+      },
+      "answers": [
+        "Je veux réduire mon empreinte carbone.",
+        "Je voudrais réduire mon empreinte carbone."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Waste sorting starts at home.”",
+        "de": "Ordne: „Mülltrennung beginnt zu Hause.“",
+        "tr": "Sıralayın: “Atık ayrıştırma evde başlar.”",
+        "bs": "Poredajte: „Razvrstavanje otpada počinje kod kuće.“",
+        "es": "Ordena: «La separación de residuos empieza en casa.»"
+      },
+      "items": [
+        "Le",
+        "tri",
+        "des",
+        "déchets",
+        "commence",
+        "à",
+        "la",
+        "maison."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Flying increases our carbon footprint a lot.”",
+        "de": "Übersetze ins Französische: „Fliegen erhöht unseren CO₂-Fußabdruck stark.“",
+        "tr": "Fransızcaya çevirin: “Uçağa binmek karbon ayak izimizi çok artırır.”",
+        "bs": "Prevedite na francuski: „Putovanje avionom mnogo povećava naš ugljični otisak.“",
+        "es": "Traduce al francés: «Coger el avión aumenta mucho nuestra huella de carbono.»"
+      },
+      "answers": [
+        "Prendre l’avion augmente beaucoup notre empreinte carbone."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Pendant la canicule, il faut boire beaucoup d’eau."
+      ],
+      "audioText": "Pendant la canicule, il faut boire beaucoup d’eau."
+    }
+  ]
+}

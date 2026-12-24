@@ -1,0 +1,551 @@
+{
+  "id": "fr-b1-c18-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Consumption: consommer, le consommateur, la consommation, le gaspillage, la surconsommation, un achat impulsif, un bon plan, une remise. Reused: gaspiller, les soldes, la promotion, la réduction.",
+    "de": "Konsum: consommer, le consommateur, la consommation, le gaspillage, la surconsommation, un achat impulsif, un bon plan, une remise. Wiederholt: gaspiller, les soldes, la promotion, la réduction.",
+    "tr": "Tüketim: consommer, le consommateur, la consommation, le gaspillage, la surconsommation, un achat impulsif, un bon plan, une remise. Tekrar: gaspiller, les soldes, la promotion, la réduction.",
+    "bs": "Potrošnja: consommer, le consommateur, la consommation, le gaspillage, la surconsommation, un achat impulsif, un bon plan, une remise. Ponavljanje: gaspiller, les soldes, la promotion, la réduction.",
+    "es": "El consumo: consommer, le consommateur, la consommation, le gaspillage, la surconsommation, un achat impulsif, un bon plan, une remise. Repaso: gaspiller, les soldes, la promotion, la réduction."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-consommer",
+      "t": "consommer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je consomme",
+        "3sg": "il consomme",
+        "perfect": "il a consommé"
+      },
+      "translations": {
+        "en": [
+          "to consume",
+          "to use"
+        ],
+        "de": [
+          "verbrauchen",
+          "konsumieren"
+        ],
+        "tr": [
+          "tüketmek"
+        ],
+        "bs": [
+          "trošiti",
+          "konzumirati"
+        ],
+        "es": [
+          "consumir"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-consommateur",
+      "t": "consommateur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les consommateurs",
+      "forms": {
+        "f": "consommatrice"
+      },
+      "translations": {
+        "en": [
+          "consumer"
+        ],
+        "de": [
+          "der Verbraucher",
+          "Verbraucher"
+        ],
+        "tr": [
+          "tüketici"
+        ],
+        "bs": [
+          "potrošač"
+        ],
+        "es": [
+          "el consumidor",
+          "consumidor"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-consommation",
+      "t": "consommation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les consommations",
+      "translations": {
+        "en": [
+          "consumption"
+        ],
+        "de": [
+          "der Verbrauch",
+          "Verbrauch",
+          "der Konsum",
+          "Konsum"
+        ],
+        "tr": [
+          "tüketim"
+        ],
+        "bs": [
+          "potrošnja"
+        ],
+        "es": [
+          "el consumo",
+          "consumo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-gaspillage",
+      "t": "gaspillage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les gaspillages",
+      "translations": {
+        "en": [
+          "waste",
+          "wastefulness"
+        ],
+        "de": [
+          "die Verschwendung",
+          "Verschwendung"
+        ],
+        "tr": [
+          "israf"
+        ],
+        "bs": [
+          "rasipanje"
+        ],
+        "es": [
+          "el despilfarro",
+          "despilfarro"
+        ]
+      },
+      "example": {
+        "t": "le gaspillage alimentaire",
+        "translations": {
+          "en": "food waste",
+          "de": "die Lebensmittelverschwendung",
+          "tr": "gıda israfı",
+          "bs": "bacanje hrane",
+          "es": "el desperdicio de alimentos"
+        }
+      }
+    },
+    {
+      "id": "fr-v-surconsommation",
+      "t": "surconsommation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les surconsommations",
+      "translations": {
+        "en": [
+          "overconsumption"
+        ],
+        "de": [
+          "der Überkonsum",
+          "Überkonsum"
+        ],
+        "tr": [
+          "aşırı tüketim"
+        ],
+        "bs": [
+          "prekomjerna potrošnja"
+        ],
+        "es": [
+          "el consumo excesivo",
+          "consumo excesivo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-achat-impulsif",
+      "t": "achat impulsif",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les achats impulsifs",
+      "translations": {
+        "en": [
+          "impulse buy"
+        ],
+        "de": [
+          "der Impulskauf",
+          "Impulskauf"
+        ],
+        "tr": [
+          "dürtüsel alışveriş"
+        ],
+        "bs": [
+          "impulsivna kupovina"
+        ],
+        "es": [
+          "la compra impulsiva",
+          "compra impulsiva"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bon-plan",
+      "t": "bon plan",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les bons plans",
+      "translations": {
+        "en": [
+          "good deal",
+          "tip"
+        ],
+        "de": [
+          "das Schnäppchen",
+          "Schnäppchen",
+          "der Geheimtipp",
+          "Geheimtipp"
+        ],
+        "tr": [
+          "fırsat"
+        ],
+        "bs": [
+          "dobra prilika"
+        ],
+        "es": [
+          "el chollo",
+          "chollo"
+        ]
+      },
+      "register": "informal"
+    },
+    {
+      "id": "fr-v-remise",
+      "t": "remise",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les remises",
+      "translations": {
+        "en": [
+          "discount"
+        ],
+        "de": [
+          "der Rabatt",
+          "Rabatt"
+        ],
+        "tr": [
+          "indirim"
+        ],
+        "bs": [
+          "popust"
+        ],
+        "es": [
+          "el descuento",
+          "descuento"
+        ]
+      },
+      "example": {
+        "t": "une remise de 20 %",
+        "translations": {
+          "en": "a 20% discount",
+          "de": "20 % Rabatt",
+          "tr": "%20 indirim",
+          "bs": "popust od 20 %",
+          "es": "un descuento del 20 %"
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-gaspiller",
+    "fr-v-soldes",
+    "fr-v-promotion",
+    "fr-v-reduction",
+    "fr-v-depenser"
+  ],
+  "sentences": [
+    {
+      "t": "Nous consommons trop d’objets que nous n’utilisons jamais.",
+      "translations": {
+        "en": [
+          "We consume too many objects that we never use."
+        ],
+        "de": [
+          "Wir konsumieren zu viele Gegenstände, die wir nie benutzen."
+        ],
+        "tr": [
+          "Hiç kullanmadığımız çok fazla eşya tüketiyoruz."
+        ],
+        "bs": [
+          "Trošimo previše predmeta koje nikad ne koristimo."
+        ],
+        "es": [
+          "Consumimos demasiados objetos que no usamos nunca."
+        ]
+      },
+      "focus": "consommons"
+    },
+    {
+      "t": "Les associations de consommateurs comparent les prix.",
+      "translations": {
+        "en": [
+          "Consumer associations compare prices."
+        ],
+        "de": [
+          "Verbraucherverbände vergleichen die Preise."
+        ],
+        "tr": [
+          "Tüketici dernekleri fiyatları karşılaştırıyor."
+        ],
+        "bs": [
+          "Udruženja potrošača upoređuju cijene."
+        ],
+        "es": [
+          "Las asociaciones de consumidores comparan los precios."
+        ]
+      },
+      "focus": "consommateurs"
+    },
+    {
+      "t": "Le gaspillage alimentaire est un vrai problème dans les supermarchés.",
+      "translations": {
+        "en": [
+          "Food waste is a real problem in supermarkets."
+        ],
+        "de": [
+          "Lebensmittelverschwendung ist ein echtes Problem in Supermärkten."
+        ],
+        "tr": [
+          "Süpermarketlerde gıda israfı gerçek bir sorun."
+        ],
+        "bs": [
+          "Bacanje hrane je pravi problem u supermarketima."
+        ],
+        "es": [
+          "El desperdicio de alimentos es un verdadero problema en los supermercados."
+        ]
+      },
+      "focus": "gaspillage"
+    },
+    {
+      "t": "Ce pull, c’était un achat impulsif : je ne l’ai jamais mis.",
+      "translations": {
+        "en": [
+          "This jumper was an impulse buy: I’ve never worn it.",
+          "This jumper was an impulse buy: I've never worn it."
+        ],
+        "de": [
+          "Dieser Pulli war ein Impulskauf: Ich habe ihn nie getragen."
+        ],
+        "tr": [
+          "Bu kazak dürtüsel bir alışverişti: hiç giymedim."
+        ],
+        "bs": [
+          "Ovaj džemper je bio impulsivna kupovina: nikad ga nisam obukao."
+        ],
+        "es": [
+          "Este jersey fue una compra impulsiva: no me lo he puesto nunca."
+        ]
+      },
+      "focus": "achat impulsif"
+    },
+    {
+      "t": "Tu connais un bon plan pour acheter un vélo pas cher ?",
+      "translations": {
+        "en": [
+          "Do you know a good way to buy a cheap bike?"
+        ],
+        "de": [
+          "Kennst du einen Tipp, wie man günstig ein Fahrrad kauft?"
+        ],
+        "tr": [
+          "Ucuza bisiklet almak için bir fırsat biliyor musun?"
+        ],
+        "bs": [
+          "Znaš li dobru priliku za jeftin bicikl?"
+        ],
+        "es": [
+          "¿Conoces algún chollo para comprar una bici barata?"
+        ]
+      },
+      "focus": "bon plan",
+      "register": "informal"
+    },
+    {
+      "t": "Avec la carte de fidélité, vous avez une remise de dix pour cent.",
+      "translations": {
+        "en": [
+          "With the loyalty card, you get a ten per cent discount."
+        ],
+        "de": [
+          "Mit der Kundenkarte bekommen Sie zehn Prozent Rabatt."
+        ],
+        "tr": [
+          "Sadakat kartıyla yüzde on indirim alırsınız."
+        ],
+        "bs": [
+          "S karticom lojalnosti dobijate popust od deset posto."
+        ],
+        "es": [
+          "Con la tarjeta de cliente tiene un descuento del diez por ciento."
+        ]
+      },
+      "focus": "remise"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le gaspillage",
+          "right": {
+            "en": "waste",
+            "de": "Verschwendung",
+            "tr": "israf",
+            "bs": "rasipanje",
+            "es": "despilfarro"
+          }
+        },
+        {
+          "left": "la remise",
+          "right": {
+            "en": "discount",
+            "de": "Rabatt",
+            "tr": "indirim",
+            "bs": "popust",
+            "es": "descuento"
+          }
+        },
+        {
+          "left": "le consommateur",
+          "right": {
+            "en": "consumer",
+            "de": "Verbraucher",
+            "tr": "tüketici",
+            "bs": "potrošač",
+            "es": "consumidor"
+          }
+        },
+        {
+          "left": "un bon plan",
+          "right": {
+            "en": "good deal",
+            "de": "Schnäppchen",
+            "tr": "fırsat",
+            "bs": "dobra prilika",
+            "es": "chollo"
+          }
+        },
+        {
+          "left": "la surconsommation",
+          "right": {
+            "en": "overconsumption",
+            "de": "Überkonsum",
+            "tr": "aşırı tüketim",
+            "bs": "prekomjerna potrošnja",
+            "es": "consumo excesivo"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Je n’avais pas prévu de l’acheter : c’était un achat ___ .",
+      "options": [
+        "impulsif",
+        "durable",
+        "fiable"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "synonym_selection",
+      "question": {
+        "en": "Une remise = …",
+        "de": "Une remise = …",
+        "tr": "Une remise = …",
+        "bs": "Une remise = …",
+        "es": "Une remise = …"
+      },
+      "options": [
+        "une réduction",
+        "une dépense",
+        "une étiquette"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Verb from “la consommation”: …",
+        "de": "Verb zu „la consommation“: …",
+        "tr": "“la consommation”dan fiil: …",
+        "bs": "Glagol od „la consommation“: …",
+        "es": "Verbo de «la consommation»: …"
+      },
+      "answers": [
+        "consommer"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “We consume too many objects that we never use.”",
+        "de": "Ordne: „Wir konsumieren zu viele Gegenstände, die wir nie benutzen.“",
+        "tr": "Sıralayın: “Hiç kullanmadığımız çok fazla eşya tüketiyoruz.”",
+        "bs": "Poredajte: „Trošimo previše predmeta koje nikad ne koristimo.“",
+        "es": "Ordena: «Consumimos demasiados objetos que no usamos nunca.»"
+      },
+      "items": [
+        "Nous",
+        "consommons",
+        "trop",
+        "d’objets",
+        "que",
+        "nous",
+        "n’utilisons",
+        "jamais."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Food waste is a real problem in supermarkets.”",
+        "de": "Übersetze ins Französische: „Lebensmittelverschwendung ist ein echtes Problem in Supermärkten.“",
+        "tr": "Fransızcaya çevirin: “Süpermarketlerde gıda israfı gerçek bir sorun.”",
+        "bs": "Prevedite na francuski: „Bacanje hrane je pravi problem u supermarketima.“",
+        "es": "Traduce al francés: «El desperdicio de alimentos es un verdadero problema en los supermercados.»"
+      },
+      "answers": [
+        "Le gaspillage alimentaire est un vrai problème dans les supermarchés."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Tu connais un bon plan pour acheter un vélo pas cher ?"
+      ],
+      "audioText": "Tu connais un bon plan pour acheter un vélo pas cher ?"
+    }
+  ]
+}

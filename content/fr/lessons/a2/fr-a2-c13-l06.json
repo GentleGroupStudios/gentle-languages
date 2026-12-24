@@ -1,0 +1,415 @@
+{
+  "id": "fr-a2-c13-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to hotel information for guests: breakfast times, the safe (le coffre-fort), the gym, check-out (libérer la chambre), what is included.",
+    "de": "Hör Hotelinformationen: Frühstückszeiten, Safe, Fitnessraum, Check-out, was inbegriffen ist.",
+    "tr": "Otel bilgilerini dinleyin: kahvaltı saatleri, kasa, spor salonu, çıkış, neler dahil.",
+    "bs": "Slušajte informacije za goste: vrijeme doručka, sef, teretana, odjava, šta je uključeno.",
+    "es": "Escucha información del hotel: horario del desayuno, la caja fuerte, el gimnasio, la salida, qué está incluido."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-coffre-fort",
+      "t": "coffre-fort",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les coffres-forts",
+      "translations": {
+        "en": [
+          "safe"
+        ],
+        "de": [
+          "der Safe",
+          "Safe",
+          "der Tresor",
+          "Tresor"
+        ],
+        "tr": [
+          "kasa (para)"
+        ],
+        "bs": [
+          "sef"
+        ],
+        "es": [
+          "la caja fuerte",
+          "caja fuerte"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-salle-de-sport",
+      "t": "salle de sport",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les salles de sport",
+      "translations": {
+        "en": [
+          "gym"
+        ],
+        "de": [
+          "der Fitnessraum",
+          "Fitnessraum"
+        ],
+        "tr": [
+          "spor salonu"
+        ],
+        "bs": [
+          "teretana"
+        ],
+        "es": [
+          "el gimnasio",
+          "gimnasio"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-inclus",
+      "t": "inclus",
+      "pos": "adjective",
+      "plural": "inclus",
+      "forms": {
+        "f": "incluse"
+      },
+      "translations": {
+        "en": [
+          "included"
+        ],
+        "de": [
+          "inbegriffen",
+          "inklusive"
+        ],
+        "tr": [
+          "dahil"
+        ],
+        "bs": [
+          "uključen"
+        ],
+        "es": [
+          "incluido"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-liberer-la-chambre",
+      "t": "libérer la chambre",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je libère la chambre",
+        "3sg": "il libère la chambre",
+        "perfect": "il a libéré la chambre"
+      },
+      "translations": {
+        "en": [
+          "to check out",
+          "to vacate the room"
+        ],
+        "de": [
+          "das Zimmer räumen"
+        ],
+        "tr": [
+          "odayı boşaltmak"
+        ],
+        "bs": [
+          "napustiti sobu",
+          "odjaviti se"
+        ],
+        "es": [
+          "dejar la habitación"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-piscine",
+    "fr-v-parking",
+    "fr-v-gratuit",
+    "fr-v-petit-dejeuner",
+    "fr-v-etage"
+  ],
+  "sentences": [
+    {
+      "t": "Vous avez un coffre-fort dans votre chambre pour vos objets de valeur.",
+      "translations": {
+        "en": [
+          "You have a safe in your room for your valuables."
+        ],
+        "de": [
+          "In Ihrem Zimmer gibt es einen Safe für Ihre Wertsachen."
+        ],
+        "tr": [
+          "Değerli eşyalarınız için odanızda bir kasa var."
+        ],
+        "bs": [
+          "U sobi imate sef za vrijedne stvari."
+        ],
+        "es": [
+          "Tiene una caja fuerte en su habitación para sus objetos de valor."
+        ]
+      },
+      "focus": "coffre-fort"
+    },
+    {
+      "t": "La salle de sport est ouverte de six heures à vingt-deux heures.",
+      "translations": {
+        "en": [
+          "The gym is open from 6 am to 10 pm."
+        ],
+        "de": [
+          "Der Fitnessraum ist von sechs bis zweiundzwanzig Uhr geöffnet."
+        ],
+        "tr": [
+          "Spor salonu sabah altıdan akşam ona kadar açık."
+        ],
+        "bs": [
+          "Teretana radi od šest do dvadeset dva sata."
+        ],
+        "es": [
+          "El gimnasio abre de seis a diez de la noche."
+        ]
+      },
+      "focus": "salle de sport"
+    },
+    {
+      "t": "Le petit-déjeuner est inclus dans le prix.",
+      "translations": {
+        "en": [
+          "Breakfast is included in the price."
+        ],
+        "de": [
+          "Das Frühstück ist im Preis inbegriffen."
+        ],
+        "tr": [
+          "Kahvaltı fiyata dahil."
+        ],
+        "bs": [
+          "Doručak je uključen u cijenu."
+        ],
+        "es": [
+          "El desayuno está incluido en el precio."
+        ]
+      },
+      "focus": "inclus"
+    },
+    {
+      "t": "Merci de libérer la chambre avant onze heures.",
+      "translations": {
+        "en": [
+          "Please vacate the room before 11 am."
+        ],
+        "de": [
+          "Bitte räumen Sie das Zimmer vor elf Uhr."
+        ],
+        "tr": [
+          "Lütfen odayı saat on birden önce boşaltın."
+        ],
+        "bs": [
+          "Molimo napustite sobu prije jedanaest sati."
+        ],
+        "es": [
+          "Se ruega dejar la habitación antes de las once."
+        ]
+      },
+      "focus": "libérer la chambre"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Until what time is breakfast served?",
+        "de": "Bis wann gibt es Frühstück?",
+        "tr": "Kahvaltı saat kaça kadar?",
+        "bs": "Do kada se služi doručak?",
+        "es": "¿Hasta qué hora se sirve el desayuno?"
+      },
+      "options": [
+        {
+          "en": "10.30",
+          "de": "10.30 Uhr",
+          "tr": "10.30",
+          "bs": "10.30",
+          "es": "10.30"
+        },
+        {
+          "en": "9.00",
+          "de": "9 Uhr",
+          "tr": "9.00",
+          "bs": "9.00",
+          "es": "9.00"
+        },
+        {
+          "en": "11.00",
+          "de": "11 Uhr",
+          "tr": "11.00",
+          "bs": "11.00",
+          "es": "11.00"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Chers clients, bienvenue à l’Hôtel des Alpes (fictif). Le petit-déjeuner est servi au restaurant, au rez-de-chaussée, de sept heures à dix heures et demie. Il est inclus dans le prix de votre chambre."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What must guests do before 11 am on their last day?",
+        "de": "Was müssen die Gäste am letzten Tag vor 11 Uhr tun?",
+        "tr": "Misafirler son gün saat 11’den önce ne yapmalı?",
+        "bs": "Šta gosti moraju uraditi zadnji dan prije 11 sati?",
+        "es": "¿Qué deben hacer los clientes antes de las 11 el último día?"
+      },
+      "options": [
+        {
+          "en": "leave the room",
+          "de": "das Zimmer räumen",
+          "tr": "odayı boşaltmak",
+          "bs": "napustiti sobu",
+          "es": "dejar la habitación"
+        },
+        {
+          "en": "pay for breakfast",
+          "de": "das Frühstück bezahlen",
+          "tr": "kahvaltıyı ödemek",
+          "bs": "platiti doručak",
+          "es": "pagar el desayuno"
+        },
+        {
+          "en": "go to the gym",
+          "de": "in den Fitnessraum gehen",
+          "tr": "spor salonuna gitmek",
+          "bs": "ići u teretanu",
+          "es": "ir al gimnasio"
+        }
+      ],
+      "correct": 0,
+      "audioText": "La salle de sport, au sous-sol, est ouverte de six heures à vingt-deux heures. Il y a un coffre-fort dans chaque chambre. Le jour de votre départ, merci de libérer la chambre avant onze heures. Vous pouvez laisser vos bagages gratuitement à la réception. Pour toute question, n’hésitez pas à appeler le 9."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Where is the gym?",
+        "de": "Wo ist der Fitnessraum?",
+        "tr": "Spor salonu nerede?",
+        "bs": "Gdje je teretana?",
+        "es": "¿Dónde está el gimnasio?"
+      },
+      "options": [
+        {
+          "en": "in the basement",
+          "de": "im Untergeschoss",
+          "tr": "bodrum katta",
+          "bs": "u podrumu",
+          "es": "en el sótano"
+        },
+        {
+          "en": "on the ground floor",
+          "de": "im Erdgeschoss",
+          "tr": "zemin katta",
+          "bs": "u prizemlju",
+          "es": "en la planta baja"
+        },
+        {
+          "en": "on the roof",
+          "de": "auf dem Dach",
+          "tr": "çatıda",
+          "bs": "na krovu",
+          "es": "en la azotea"
+        }
+      ],
+      "correct": 0,
+      "audioText": "La salle de sport, au sous-sol, est ouverte de six heures à vingt-deux heures."
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "You must pay to leave your luggage at reception.",
+        "de": "Man muss zahlen, um das Gepäck an der Rezeption zu lassen.",
+        "tr": "Bagajları resepsiyonda bırakmak ücretli.",
+        "bs": "Ostavljanje prtljaga na recepciji se plaća.",
+        "es": "Hay que pagar para dejar el equipaje en recepción."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno",
+          "es": "verdadero"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno",
+          "es": "falso"
+        }
+      ],
+      "correct": 1,
+      "audioText": "Vous pouvez laisser vos bagages gratuitement à la réception."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "Il y a un coffre-fort dans chaque chambre."
+      ],
+      "audioText": "Il y a un coffre-fort dans chaque chambre."
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu.",
+        "es": "Escucha y escribe la frase."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?",
+        "es": "¿Qué oyes?"
+      },
+      "answers": [
+        "Le petit-déjeuner est inclus dans le prix."
+      ],
+      "audioText": "Le petit-déjeuner est inclus dans le prix."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Vous avez un coffre-fort dans votre chambre pour vos objets de valeur."
+      ],
+      "audioText": "Vous avez un coffre-fort dans votre chambre pour vos objets de valeur."
+    }
+  ]
+}

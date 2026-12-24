@@ -1,0 +1,414 @@
+{
+  "id": "fr-a2-c06-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a restaurant review: the welcome (l’accueil), the atmosphere (l’ambiance), the food (délicieux, décevant), the service and whether you recommend it.",
+    "de": "Schreib eine Restaurantbewertung: Empfang, Atmosphäre, Essen, Service und ob du es empfiehlst.",
+    "tr": "Bir restoran yorumu yazın: karşılama, ortam, yemekler, servis ve tavsiye eder misiniz.",
+    "bs": "Napišite recenziju restorana: doček, atmosfera, hrana, usluga i preporučujete li ga.",
+    "es": "Escribe una reseña de restaurante: la acogida, el ambiente, la comida, el servicio y si lo recomiendas."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-avis",
+      "t": "avis",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les avis",
+      "translations": {
+        "en": [
+          "opinion",
+          "review"
+        ],
+        "de": [
+          "die Meinung",
+          "Meinung",
+          "die Bewertung",
+          "Bewertung"
+        ],
+        "tr": [
+          "görüş",
+          "yorum"
+        ],
+        "bs": [
+          "mišljenje",
+          "recenzija"
+        ],
+        "es": [
+          "la opinión",
+          "opinión",
+          "la reseña",
+          "reseña"
+        ]
+      },
+      "example": {
+        "t": "à mon avis",
+        "translations": {
+          "en": "in my opinion",
+          "de": "meiner Meinung nach",
+          "tr": "bence",
+          "bs": "po mom mišljenju",
+          "es": "en mi opinión"
+        }
+      }
+    },
+    {
+      "id": "fr-v-delicieux",
+      "t": "délicieux",
+      "pos": "adjective",
+      "forms": {
+        "f": "délicieuse"
+      },
+      "translations": {
+        "en": [
+          "delicious"
+        ],
+        "de": [
+          "köstlich",
+          "lecker"
+        ],
+        "tr": [
+          "çok lezzetli"
+        ],
+        "bs": [
+          "ukusan",
+          "preukusan"
+        ],
+        "es": [
+          "delicioso"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-accueil",
+      "t": "accueil",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "welcome",
+          "reception (how you are received)"
+        ],
+        "de": [
+          "der Empfang",
+          "Empfang"
+        ],
+        "tr": [
+          "karşılama"
+        ],
+        "bs": [
+          "doček"
+        ],
+        "es": [
+          "la acogida",
+          "acogida",
+          "el recibimiento",
+          "recibimiento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-recommander",
+      "t": "recommander",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je recommande",
+        "3sg": "il recommande",
+        "perfect": "il a recommandé"
+      },
+      "translations": {
+        "en": [
+          "to recommend"
+        ],
+        "de": [
+          "empfehlen"
+        ],
+        "tr": [
+          "tavsiye etmek"
+        ],
+        "bs": [
+          "preporučiti"
+        ],
+        "es": [
+          "recomendar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-decevant",
+      "t": "décevant",
+      "pos": "adjective",
+      "forms": {
+        "f": "décevante"
+      },
+      "translations": {
+        "en": [
+          "disappointing"
+        ],
+        "de": [
+          "enttäuschend"
+        ],
+        "tr": [
+          "hayal kırıklığı yaratan"
+        ],
+        "bs": [
+          "razočaravajući"
+        ],
+        "es": [
+          "decepcionante"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ambiance",
+      "t": "ambiance",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les ambiances",
+      "translations": {
+        "en": [
+          "atmosphere"
+        ],
+        "de": [
+          "die Atmosphäre",
+          "Atmosphäre",
+          "die Stimmung",
+          "Stimmung"
+        ],
+        "tr": [
+          "ortam",
+          "atmosfer"
+        ],
+        "bs": [
+          "atmosfera",
+          "ugođaj"
+        ],
+        "es": [
+          "el ambiente",
+          "ambiente"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-restaurant",
+    "fr-v-serveur",
+    "fr-v-plat",
+    "fr-v-prix"
+  ],
+  "sentences": [
+    {
+      "t": "L’accueil était très chaleureux.",
+      "translations": {
+        "en": [
+          "The welcome was very warm."
+        ],
+        "de": [
+          "Der Empfang war sehr herzlich."
+        ],
+        "tr": [
+          "Karşılama çok sıcaktı."
+        ],
+        "bs": [
+          "Doček je bio vrlo topao."
+        ],
+        "es": [
+          "La acogida fue muy cálida."
+        ]
+      },
+      "focus": "accueil"
+    },
+    {
+      "t": "Le dessert était délicieux, mais le plat était décevant.",
+      "translations": {
+        "en": [
+          "The dessert was delicious, but the main course was disappointing."
+        ],
+        "de": [
+          "Der Nachtisch war köstlich, aber das Hauptgericht war enttäuschend."
+        ],
+        "tr": [
+          "Tatlı çok lezzetliydi ama ana yemek hayal kırıklığıydı."
+        ],
+        "bs": [
+          "Desert je bio ukusan, ali glavno jelo razočaravajuće."
+        ],
+        "es": [
+          "El postre estaba delicioso, pero el plato principal fue decepcionante."
+        ]
+      },
+      "focus": "décevant"
+    },
+    {
+      "t": "Je vous recommande ce restaurant !",
+      "translations": {
+        "en": [
+          "I recommend this restaurant to you!"
+        ],
+        "de": [
+          "Ich empfehle Ihnen dieses Restaurant!"
+        ],
+        "tr": [
+          "Bu restoranı size tavsiye ederim!"
+        ],
+        "bs": [
+          "Preporučujem vam ovaj restoran!"
+        ],
+        "es": [
+          "¡Les recomiendo este restaurante!"
+        ]
+      },
+      "focus": "recommande"
+    },
+    {
+      "t": "L’ambiance est calme et agréable.",
+      "translations": {
+        "en": [
+          "The atmosphere is calm and pleasant."
+        ],
+        "de": [
+          "Die Atmosphäre ist ruhig und angenehm."
+        ],
+        "tr": [
+          "Ortam sakin ve hoş."
+        ],
+        "bs": [
+          "Atmosfera je mirna i ugodna."
+        ],
+        "es": [
+          "El ambiente es tranquilo y agradable."
+        ]
+      },
+      "focus": "ambiance"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Write a review (60–100 words) of a restaurant you know (or an imaginary one, labelled fictif): welcome, atmosphere, food, service, price, your opinion. Use at least one pronoun (lui, leur, en).",
+        "de": "Schreib eine Bewertung (60–100 Wörter) eines Restaurants (oder eines erfundenen, mit fictif gekennzeichnet). Benutze mindestens ein Pronomen (lui, leur, en).",
+        "tr": "Bildiğiniz bir restoran (ya da fictif diye belirtilmiş hayalî bir restoran) için yorum yazın (60–100 sözcük). En az bir zamir kullanın (lui, leur, en).",
+        "bs": "Napišite recenziju (60–100 riječi) restorana koji znate (ili izmišljenog, označenog s fictif). Koristite barem jednu zamjenicu (lui, leur, en).",
+        "es": "Escribe una reseña (60–100 palabras) de un restaurante que conozcas (o uno inventado, marcado fictif). Usa al menos un pronombre (lui, leur, en)."
+      },
+      "minWords": 60,
+      "maxWords": 100,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Samedi, je suis allée au restaurant Chez Lulu (fictif) avec mes parents. L’accueil était chaleureux et l’ambiance très agréable. J’ai pris le plat du jour : un poisson avec des légumes, délicieux ! Mes parents ont choisi la formule. Le serveur leur a conseillé une tarte aux pommes : ils en ont mangé deux parts ! Le service était un peu lent, mais les prix sont raisonnables. Je vous recommande ce restaurant !",
+      "checklist": [
+        {
+          "en": "Past tenses (passé composé, imparfait)",
+          "de": "Vergangenheitszeiten",
+          "tr": "Geçmiş zamanlar",
+          "bs": "Prošla vremena",
+          "es": "Tiempos del pasado"
+        },
+        {
+          "en": "At least one pronoun lui / leur / en",
+          "de": "Mindestens ein Pronomen",
+          "tr": "En az bir zamir",
+          "bs": "Barem jedna zamjenica",
+          "es": "Al menos un pronombre"
+        },
+        {
+          "en": "A clear opinion",
+          "de": "Eine klare Meinung",
+          "tr": "Net bir görüş",
+          "bs": "Jasno mišljenje",
+          "es": "Una opinión clara"
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "positive",
+            "de": "positiv",
+            "tr": "olumlu",
+            "bs": "pozitivno",
+            "es": "positivo"
+          },
+          "items": [
+            "délicieux",
+            "chaleureux",
+            "agréable"
+          ]
+        },
+        {
+          "label": {
+            "en": "negative",
+            "de": "negativ",
+            "tr": "olumsuz",
+            "bs": "negativno",
+            "es": "negativo"
+          },
+          "items": [
+            "décevant",
+            "trop cher",
+            "lent"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of “délicieux” is …",
+        "de": "Das Gegenteil von „délicieux“ ist …",
+        "tr": "“délicieux” sözcüğünün zıddı …",
+        "bs": "Suprotno od „délicieux“ je …",
+        "es": "Lo contrario de «délicieux» es …"
+      },
+      "options": [
+        "mauvais",
+        "chaleureux",
+        "complet"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I recommend this restaurant to you!”",
+        "de": "Ordne: „Ich empfehle Ihnen dieses Restaurant!“",
+        "tr": "Sıralayın: “Bu restoranı size tavsiye ederim!”",
+        "bs": "Poredajte: „Preporučujem vam ovaj restoran!“",
+        "es": "Ordena: «¡Les recomiendo este restaurante!»"
+      },
+      "items": [
+        "Je",
+        "vous",
+        "recommande",
+        "ce",
+        "restaurant !"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The atmosphere is calm and pleasant.”",
+        "de": "Übersetze ins Französische: „Die Atmosphäre ist ruhig und angenehm.“",
+        "tr": "Fransızcaya çevirin: “Ortam sakin ve hoş.”",
+        "bs": "Prevedite na francuski: „Atmosfera je mirna i ugodna.“",
+        "es": "Traduce al francés: «El ambiente es tranquilo y agradable.»"
+      },
+      "answers": [
+        "L’ambiance est calme et agréable."
+      ]
+    }
+  ]
+}

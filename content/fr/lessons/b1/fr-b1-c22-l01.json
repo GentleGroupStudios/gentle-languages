@@ -1,0 +1,574 @@
+{
+  "id": "fr-b1-c22-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Films and novels: le scénario, l’intrigue, le réalisateur / la réalisatrice, le tournage, la bande-annonce, les sous-titres, la version originale (VO), l’acteur / l’actrice, le héros / l’héroïne. Reused: le roman, le personnage, le narrateur.",
+    "de": "Filme und Romane: le scénario, l’intrigue, le réalisateur / la réalisatrice, le tournage, la bande-annonce, les sous-titres, la version originale (VO), l’acteur / l’actrice, le héros / l’héroïne. Wiederholt: le roman, le personnage, le narrateur.",
+    "tr": "Filmler ve romanlar: le scénario, l’intrigue, le réalisateur / la réalisatrice, le tournage, la bande-annonce, les sous-titres, la version originale (VO), l’acteur / l’actrice, le héros / l’héroïne. Tekrar: le roman, le personnage, le narrateur.",
+    "bs": "Filmovi i romani: le scénario, l’intrigue, le réalisateur / la réalisatrice, le tournage, la bande-annonce, les sous-titres, la version originale (VO), l’acteur / l’actrice, le héros / l’héroïne. Ponavljanje: le roman, le personnage, le narrateur.",
+    "es": "Películas y novelas: le scénario, l’intrigue, le réalisateur / la réalisatrice, le tournage, la bande-annonce, les sous-titres, la version originale (VO), l’acteur / l’actrice, le héros / l’héroïne. Repaso: le roman, le personnage, le narrateur."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-scenario",
+      "t": "scénario",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les scénarios",
+      "translations": {
+        "en": [
+          "screenplay",
+          "script"
+        ],
+        "de": [
+          "das Drehbuch",
+          "Drehbuch"
+        ],
+        "tr": [
+          "senaryo"
+        ],
+        "bs": [
+          "scenarij"
+        ],
+        "es": [
+          "el guion",
+          "guion"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-intrigue",
+      "t": "intrigue",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les intrigues",
+      "translations": {
+        "en": [
+          "plot"
+        ],
+        "de": [
+          "die Handlung",
+          "Handlung"
+        ],
+        "tr": [
+          "olay örgüsü"
+        ],
+        "bs": [
+          "radnja",
+          "zaplet"
+        ],
+        "es": [
+          "la trama",
+          "trama"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-realisateur",
+      "t": "réalisateur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les réalisateurs",
+      "forms": {
+        "f": "réalisatrice"
+      },
+      "translations": {
+        "en": [
+          "film director"
+        ],
+        "de": [
+          "der Regisseur",
+          "Regisseur"
+        ],
+        "tr": [
+          "film yönetmeni"
+        ],
+        "bs": [
+          "reditelj"
+        ],
+        "es": [
+          "el director (de cine)",
+          "director (de cine)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tournage",
+      "t": "tournage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les tournages",
+      "translations": {
+        "en": [
+          "shooting",
+          "filming"
+        ],
+        "de": [
+          "die Dreharbeiten",
+          "Dreharbeiten"
+        ],
+        "tr": [
+          "çekim"
+        ],
+        "bs": [
+          "snimanje"
+        ],
+        "es": [
+          "el rodaje",
+          "rodaje"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bande-annonce",
+      "t": "bande-annonce",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les bandes-annonces",
+      "translations": {
+        "en": [
+          "trailer"
+        ],
+        "de": [
+          "der Trailer",
+          "Trailer"
+        ],
+        "tr": [
+          "fragman"
+        ],
+        "bs": [
+          "najava (filma)"
+        ],
+        "es": [
+          "el tráiler",
+          "tráiler"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-sous-titre",
+      "t": "sous-titre",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les sous-titres",
+      "translations": {
+        "en": [
+          "subtitle"
+        ],
+        "de": [
+          "der Untertitel",
+          "Untertitel"
+        ],
+        "tr": [
+          "altyazı"
+        ],
+        "bs": [
+          "titl",
+          "podnaslov"
+        ],
+        "es": [
+          "el subtítulo",
+          "subtítulo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-version-originale",
+      "t": "version originale",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les versions originales",
+      "translations": {
+        "en": [
+          "original version (VO)"
+        ],
+        "de": [
+          "die Originalfassung (OV)",
+          "Originalfassung (OV)"
+        ],
+        "tr": [
+          "orijinal dil (VO)"
+        ],
+        "bs": [
+          "originalna verzija"
+        ],
+        "es": [
+          "la versión original (VO)",
+          "versión original (VO)"
+        ]
+      },
+      "example": {
+        "t": "un film en VO sous-titrée",
+        "translations": {
+          "en": "a film in the original language with subtitles",
+          "de": "ein Film in OmU",
+          "tr": "altyazılı orijinal dilde film",
+          "bs": "film u originalu s titlom",
+          "es": "una película en VOS"
+        }
+      }
+    },
+    {
+      "id": "fr-v-acteur",
+      "t": "acteur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les acteurs",
+      "forms": {
+        "f": "actrice"
+      },
+      "translations": {
+        "en": [
+          "actor"
+        ],
+        "de": [
+          "der Schauspieler",
+          "Schauspieler"
+        ],
+        "tr": [
+          "aktör",
+          "oyuncu"
+        ],
+        "bs": [
+          "glumac"
+        ],
+        "es": [
+          "el actor",
+          "actor"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-heros",
+      "t": "héros",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les héros",
+      "forms": {
+        "f": "héroïne"
+      },
+      "translations": {
+        "en": [
+          "hero",
+          "main character"
+        ],
+        "de": [
+          "der Held",
+          "Held"
+        ],
+        "tr": [
+          "kahraman"
+        ],
+        "bs": [
+          "junak",
+          "heroj"
+        ],
+        "es": [
+          "el héroe",
+          "héroe",
+          "el protagonista",
+          "protagonista"
+        ]
+      },
+      "notes": {
+        "en": "No liaison: le héros, les / héros.",
+        "de": "Keine Liaison: les / héros.",
+        "tr": "Bağlama yok: les / héros.",
+        "bs": "Bez povezivanja: les / héros.",
+        "es": "Sin enlace: les / héros."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-roman",
+    "fr-v-personnage",
+    "fr-v-narrateur"
+  ],
+  "sentences": [
+    {
+      "t": "Le scénario est original, mais l’intrigue est un peu compliquée.",
+      "translations": {
+        "en": [
+          "The screenplay is original, but the plot is a bit complicated."
+        ],
+        "de": [
+          "Das Drehbuch ist originell, aber die Handlung ist etwas kompliziert."
+        ],
+        "tr": [
+          "Senaryo özgün ama olay örgüsü biraz karmaşık."
+        ],
+        "bs": [
+          "Scenarij je originalan, ali radnja je malo komplikovana."
+        ],
+        "es": [
+          "El guion es original, pero la trama es un poco complicada."
+        ]
+      },
+      "focus": "intrigue"
+    },
+    {
+      "t": "La réalisatrice a fait le tournage dans un petit village du Jura.",
+      "translations": {
+        "en": [
+          "The director shot the film in a small village in the Jura."
+        ],
+        "de": [
+          "Die Regisseurin hat in einem kleinen Dorf im Jura gedreht."
+        ],
+        "tr": [
+          "Yönetmen çekimi Jura’da küçük bir köyde yaptı.",
+          "Yönetmen çekimi Jura'da küçük bir köyde yaptı."
+        ],
+        "bs": [
+          "Rediteljka je snimala u malom selu u Juri."
+        ],
+        "es": [
+          "La directora rodó en un pueblecito del Jura."
+        ]
+      },
+      "focus": "réalisatrice"
+    },
+    {
+      "t": "J’ai regardé la bande-annonce et j’ai tout de suite eu envie de voir le film.",
+      "translations": {
+        "en": [
+          "I watched the trailer and immediately wanted to see the film."
+        ],
+        "de": [
+          "Ich habe den Trailer gesehen und sofort Lust auf den Film bekommen."
+        ],
+        "tr": [
+          "Fragmanı izledim ve hemen filmi görmek istedim."
+        ],
+        "bs": [
+          "Pogledao sam najavu i odmah poželio gledati film."
+        ],
+        "es": [
+          "Vi el tráiler y enseguida me entraron ganas de ver la película."
+        ]
+      },
+      "focus": "bande-annonce"
+    },
+    {
+      "t": "Je préfère voir les films en version originale avec des sous-titres.",
+      "translations": {
+        "en": [
+          "I prefer to watch films in the original language with subtitles."
+        ],
+        "de": [
+          "Ich sehe Filme lieber in Originalfassung mit Untertiteln."
+        ],
+        "tr": [
+          "Filmleri orijinal dilinde altyazılı izlemeyi tercih ederim."
+        ],
+        "bs": [
+          "Više volim gledati filmove u originalu s titlovima."
+        ],
+        "es": [
+          "Prefiero ver las películas en versión original con subtítulos."
+        ]
+      },
+      "focus": "version originale"
+    },
+    {
+      "t": "L’acteur principal joue un héros fatigué, mais très humain.",
+      "translations": {
+        "en": [
+          "The lead actor plays a tired but very human hero."
+        ],
+        "de": [
+          "Der Hauptdarsteller spielt einen müden, aber sehr menschlichen Helden."
+        ],
+        "tr": [
+          "Başrol oyuncusu yorgun ama çok insani bir kahramanı oynuyor."
+        ],
+        "bs": [
+          "Glavni glumac igra umornog, ali vrlo ljudskog junaka."
+        ],
+        "es": [
+          "El actor principal interpreta a un héroe cansado, pero muy humano."
+        ]
+      },
+      "focus": "héros"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le scénario",
+          "right": {
+            "en": "screenplay",
+            "de": "Drehbuch",
+            "tr": "senaryo",
+            "bs": "scenarij",
+            "es": "guion"
+          }
+        },
+        {
+          "left": "l’intrigue",
+          "right": {
+            "en": "plot",
+            "de": "Handlung",
+            "tr": "olay örgüsü",
+            "bs": "radnja",
+            "es": "trama"
+          }
+        },
+        {
+          "left": "le tournage",
+          "right": {
+            "en": "filming",
+            "de": "Dreharbeiten",
+            "tr": "çekim",
+            "bs": "snimanje",
+            "es": "rodaje"
+          }
+        },
+        {
+          "left": "la bande-annonce",
+          "right": {
+            "en": "trailer",
+            "de": "Trailer",
+            "tr": "fragman",
+            "bs": "najava",
+            "es": "tráiler"
+          }
+        },
+        {
+          "left": "les sous-titres",
+          "right": {
+            "en": "subtitles",
+            "de": "Untertitel",
+            "tr": "altyazı",
+            "bs": "titlovi",
+            "es": "subtítulos"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "Cinema",
+            "de": "Kino",
+            "tr": "Sinema",
+            "bs": "Kino",
+            "es": "Cine"
+          },
+          "items": [
+            "le réalisateur",
+            "le tournage",
+            "la bande-annonce",
+            "les sous-titres"
+          ]
+        },
+        {
+          "label": {
+            "en": "Literature",
+            "de": "Literatur",
+            "tr": "Edebiyat",
+            "bs": "Književnost",
+            "es": "Literatura"
+          },
+          "items": [
+            "le roman",
+            "le narrateur",
+            "le chapitre"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Je ne parle pas coréen, alors je regarde le film avec des ___ .",
+      "options": [
+        "sous-titres",
+        "scénarios",
+        "tournages"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Feminine of “le réalisateur”: la …",
+        "de": "Femininum von „le réalisateur“: la …",
+        "tr": "“le réalisateur”ın dişili: la …",
+        "bs": "Ženski rod od „le réalisateur“: la …",
+        "es": "Femenino de «le réalisateur»: la …"
+      },
+      "answers": [
+        "réalisatrice"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The screenplay is original, but the plot is a bit complicated.”",
+        "de": "Ordne: „Das Drehbuch ist originell, aber die Handlung ist etwas kompliziert.“",
+        "tr": "Sıralayın: “Senaryo özgün ama olay örgüsü biraz karmaşık.”",
+        "bs": "Poredajte: „Scenarij je originalan, ali radnja je malo komplikovana.“",
+        "es": "Ordena: «El guion es original, pero la trama es un poco complicada.»"
+      },
+      "items": [
+        "Le",
+        "scénario",
+        "est",
+        "original,",
+        "mais",
+        "l’intrigue",
+        "est",
+        "un",
+        "peu",
+        "compliquée."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “I prefer to watch films in the original language with subtitles.”",
+        "de": "Übersetze ins Französische: „Ich sehe Filme lieber in Originalfassung mit Untertiteln.“",
+        "tr": "Fransızcaya çevirin: “Filmleri orijinal dilinde altyazılı izlemeyi tercih ederim.”",
+        "bs": "Prevedite na francuski: „Više volim gledati filmove u originalu s titlovima.“",
+        "es": "Traduce al francés: «Prefiero ver las películas en versión original con subtítulos.»"
+      },
+      "answers": [
+        "Je préfère voir les films en version originale avec des sous-titres."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "L’acteur principal joue un héros fatigué, mais très humain."
+      ],
+      "audioText": "L’acteur principal joue un héros fatigué, mais très humain."
+    }
+  ]
+}

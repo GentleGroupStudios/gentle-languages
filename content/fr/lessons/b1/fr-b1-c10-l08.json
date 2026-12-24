@@ -1,0 +1,206 @@
+{
+  "id": "fr-b1-c10-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: report a conversation you had. Useful: citer, mot pour mot, and il m’a dit que, elle m’a demandé si, ils voulaient savoir ce que.",
+    "de": "Sprechen: Gib ein Gespräch wieder, das du geführt hast. Nützlich: citer, mot pour mot, il m’a dit que, elle m’a demandé si, ils voulaient savoir ce que.",
+    "tr": "Konuşma: yaptığınız bir konuşmayı aktarın. Yararlı: citer, mot pour mot, il m’a dit que, elle m’a demandé si, ils voulaient savoir ce que.",
+    "bs": "Govor: prenesite razgovor koji ste vodili. Korisno: citer, mot pour mot, il m’a dit que, elle m’a demandé si, ils voulaient savoir ce que.",
+    "es": "Expresión oral: refiere una conversación que tuviste. Útil: citer, mot pour mot, il m’a dit que, elle m’a demandé si, ils voulaient savoir ce que."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-citer",
+      "t": "citer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je cite",
+        "3sg": "il cite",
+        "perfect": "il a cité"
+      },
+      "translations": {
+        "en": [
+          "to quote",
+          "to mention"
+        ],
+        "de": [
+          "zitieren",
+          "nennen"
+        ],
+        "tr": [
+          "alıntı yapmak",
+          "anmak"
+        ],
+        "bs": [
+          "citirati",
+          "navesti"
+        ],
+        "es": [
+          "citar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mot-pour-mot",
+      "t": "mot pour mot",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "word for word"
+        ],
+        "de": [
+          "Wort für Wort"
+        ],
+        "tr": [
+          "kelimesi kelimesine"
+        ],
+        "bs": [
+          "od riječi do riječi"
+        ],
+        "es": [
+          "palabra por palabra"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-rapporter",
+    "fr-v-propos",
+    "fr-v-raconter"
+  ],
+  "sentences": [
+    {
+      "t": "Je ne peux pas le citer, mais il a dit à peu près ça.",
+      "translations": {
+        "en": [
+          "I can’t quote him, but he said roughly that.",
+          "I can't quote him, but he said roughly that."
+        ],
+        "de": [
+          "Ich kann ihn nicht zitieren, aber er hat ungefähr das gesagt."
+        ],
+        "tr": [
+          "Ondan alıntı yapamam ama aşağı yukarı bunu söyledi."
+        ],
+        "bs": [
+          "Ne mogu ga citirati, ali rekao je otprilike to."
+        ],
+        "es": [
+          "No puedo citarlo, pero dijo más o menos eso."
+        ]
+      },
+      "focus": "citer"
+    },
+    {
+      "t": "Elle m’a répété sa phrase mot pour mot.",
+      "translations": {
+        "en": [
+          "She repeated her sentence to me word for word."
+        ],
+        "de": [
+          "Sie hat mir ihren Satz Wort für Wort wiederholt."
+        ],
+        "tr": [
+          "Cümlesini bana kelimesi kelimesine tekrarladı."
+        ],
+        "bs": [
+          "Ponovila mi je rečenicu od riječi do riječi."
+        ],
+        "es": [
+          "Me repitió su frase palabra por palabra."
+        ]
+      },
+      "focus": "mot pour mot"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Un(e) ami(e) vous a appelé(e) hier pour vous donner des nouvelles. Racontez à une autre personne ce qu’il ou elle a dit et demandé (au moins quatre phrases au discours indirect).",
+      "modelAnswer": "Hier, mon amie Sarah m’a appelée. Elle m’a dit qu’elle avait trouvé un nouveau travail à Lille. Elle m’a expliqué qu’elle commençait le mois prochain. Elle m’a demandé si je pouvais l’aider à déménager et elle voulait savoir ce que je faisais le premier week-end de mai. Je lui ai répondu que j’étais libre !",
+      "skill": "speaking"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "Your flatmate missed a phone call from the landlord. Report what the landlord said and asked.",
+        "de": "Dein Mitbewohner hat einen Anruf des Vermieters verpasst. Gib wieder, was der Vermieter gesagt und gefragt hat.",
+        "tr": "Ev arkadaşınız ev sahibinin aramasını kaçırdı. Ev sahibinin ne dediğini ve sorduğunu aktarın.",
+        "bs": "Cimer je propustio poziv stanodavca. Prenesite šta je stanodavac rekao i pitao.",
+        "es": "Tu compañero de piso no contestó una llamada del casero. Cuéntale lo que dijo y preguntó el casero."
+      },
+      "turns": [
+        {
+          "speaker": "Colocataire",
+          "t": "Le propriétaire a appelé ? Qu’est-ce qu’il voulait ?",
+          "translations": {
+            "en": "Did the landlord call? What did he want?",
+            "de": "Hat der Vermieter angerufen? Was wollte er?",
+            "tr": "Ev sahibi mi aradı? Ne istiyordu?",
+            "bs": "Je li zvao stanodavac? Šta je htio?",
+            "es": "¿Ha llamado el casero? ¿Qué quería?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Oui. Il dit qu’un plombier va passer mardi matin.",
+          "learner": true
+        },
+        {
+          "speaker": "Colocataire",
+          "t": "Mardi ? Mais je travaille ! Il a demandé quelque chose ?",
+          "translations": {
+            "en": "Tuesday? But I’m working! Did he ask anything?",
+            "de": "Dienstag? Aber ich arbeite! Hat er etwas gefragt?",
+            "tr": "Salı mı? Ama çalışıyorum! Bir şey sordu mu?",
+            "bs": "U utorak? Ali ja radim! Je li nešto pitao?",
+            "es": "¿El martes? ¡Pero si trabajo! ¿Preguntó algo?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Il demande si l’un de nous peut être là et il veut savoir à quelle heure on part le matin.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Qu’est-ce que le directeur t’a dit ?",
+      "options": [
+        "Il m’a dit que le projet était accepté.",
+        "Il m’a dit : que le projet est accepté ?",
+        "Il me demande si ce que le projet."
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Je ne peux pas le citer, mais il a dit à peu près ça."
+    },
+    {
+      "type": "read_aloud",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Read aloud.",
+        "de": "Lies laut vor.",
+        "tr": "Sesli okuyun.",
+        "bs": "Pročitajte naglas.",
+        "es": "Lee en voz alta."
+      },
+      "text": "Elle m’a répété sa phrase mot pour mot."
+    }
+  ]
+}

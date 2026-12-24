@@ -1,6 +1,6 @@
 # French (fr) course — progress
 
-Status: **A1 complete as draft** (160 lessons, 889 vocabulary items, 37 grammar topics, 67 exercise types; awaiting native review, see REVIEW_NOTES.md). A2–C1 not started. Target: 1,410 lessons (A1 160 · A2 200 · B1 300 · B2 350 · C1 400), the
+Status: **A1 complete as draft** (160 lessons, 889 vocabulary items, 37 grammar topics, 67 exercise types). **A2 complete as draft** (200 lessons in 25 chapters, 1,054 new vocabulary items, 986 sentences, 39 grammar topics, 28 dialogues, 21 readings, 68 exercise types in total). Both await native review, see REVIEW_NOTES.md. B1–C1 not started. Target: 1,410 lessons (A1 160 · A2 200 · B1 300 · B2 350 · C1 400), the
 same structure as the other five languages.
 
 ## Conventions (binding for all fr content)
@@ -90,5 +90,49 @@ possessive-pronouns negation-advanced indefinite-words depuis-il-y-a-pendant con
 advice-devrais relative-qui-que relative-ou verbs-prepositions-infinitive futur-simple futur-irregular stressed-pronouns
 si-present-futur tout adverbs-ment impersonal-expressions reciprocal-verbs opinion-expressions past-tenses-review.
 
-A2 chapters written (update after each): none yet.
-A2 grammar written: none yet.
+A2 chapters written (update after each): c01–c25 ✔ (200 lessons) (gen.js: CRUDE_ALLOW added for "pique-nique" false positive).
+A2 grammar written: g5.js ✔ (8 topics, c01–c04), g6.js ✔ (imparfait-passe-compose, indirect-object-pronouns, pronoun-en, direct-object-pronouns, demonstrative-pronouns), g7.js ✔ (comparatives, superlatives, quantity-expressions, imperative-pronouns), g8.js ✔ (pronoun-y, possessive-pronouns, negation-advanced, indefinite-words, depuis-il-y-a-pendant, conditional-politeness). g9.js ✔ (etre-en-train-de, il-faut, advice-devrais, relative-qui-que, relative-ou, verbs-prepositions-infinitive). g10.js ✔ (futur-simple, futur-irregular, stressed-pronouns, si-present-futur, tout, adverbs-ment, impersonal-expressions, reciprocal-verbs, opinion-expressions, past-tenses-review). **A2 done**: gen ok, validate 0 errors / 0 fr warnings, build fr 360 lessons, A1 md5 unchanged.
+gen.js also checks now that each exercise type uses the archetype required by packages/shared-types/src/exercise-types.ts (same rule as validate.ts; A1 output unchanged).
+
+## B1 authoring status (done, draft)
+
+Sources: `outline-b1.js` (30 chapters x 10 lessons, 2 units x 5, lesson 10 = review; done), `b1/c01.js` … `b1/c30.js` (same compact
+format as A2, `require('../h')`), B1 grammar in `g/g11.js` … (`level: 'B1'`). `levels.js` has the B1 entry; `gen.js` runs `genLevel('b1', _src/b1)`.
+A1 and A2 output must stay byte-identical (md5 of lessons/a1, lessons/a2, the 76 A1/A2 grammar files and curriculum/A1, A2 checked).
+Target: ~1,200 new words (~40 per chapter), reuse A1/A2 ids via `r:`. Planned B1 grammar ids (49), by chapter:
+c01 plus-que-parfait temporal-connectors · c02 infinitif-passe participle-agreement-avoir · c03 quand-futur futur-anterieur ·
+c04 subjonctif-present subjonctif-wishes · c05 subjonctif-irregular subjonctif-necessity · c06 subjonctif-emotions subjonctif-infinitif ·
+c07 subjonctif-doubt · c08 conditionnel-present si-imparfait-conditionnel · c09 conditionnel-passe-intro conditionnel-uses ·
+c10 reported-speech-present indirect-questions · c11 reported-speech-past · c12 relative-dont ce-qui-ce-que ·
+c13 relative-lequel demonstrative-pronouns-relative · c14 gerondif adjectives-prepositions · c15 double-pronouns participe-present ·
+c16 faire-infinitive indefinites-b1 · c17 purpose-connectors subjonctif-conjunctions · c18 comparison-advanced possessive-pronouns-b1 ·
+c19 cause-connectors consequence-connectors · c20 y-en-verbs ne-que-ni-ni · c21 mise-en-relief adverbs-position ·
+c22 opposition-connectors · c23 passive-voice nominalisation · c24 passive-alternatives · c25 relative-pronouns-review ·
+c26 passe-simple-recognition · c27 condition-connectors · c28 subjonctif-passe-intro · c29 discourse-markers · c30 tenses-review-b1.
+Workflow per chapter: write `b1/cNN.js` → `node gen.js` → every few chapters `cd scripts && npx tsx content/validate.ts`
+(check: number of `___` in cloze text = number of blanks).
+
+B1 chapters written: c01–c30 ✔ (300 lessons, 1214 new words); Z options must include the answer ('a :: a,b,c'); pos 'adverb' not 'adv'. Valid types only (see exercise-types.ts); fill_blank = Z cloze; K labels = 5 parts, no French
+B1 grammar written: g11.js (c01–c03, 6), g12.js (c04–c06, 6), g13.js (c07–c10, 7), g14.js (c11–c13, 5), g15.js (c14–c15, 4), g16.js (c16–c17, 4), g17.js (c18–c20, 6), g18.js (c21–c24, 6), g19.js (c25–c27, 3), g20.js (c28–c30, 3) ✔ — 50 B1 topics. Placeholder "…" rule translations in g8, g12–g15 filled (changes 2 A2 grammar JSON files: indefinite-words, conditional-politeness). Final checks: gen ok, validate 0 errors / no fr warnings, build fr 660 lessons, no Cyrillic, A1/A2 lessons + curriculum md5 unchanged.
+
+## B2 authoring status (in progress)
+
+Sources: `outline-b2.js` (35 chapters x 10 lessons, lesson 10 = review; done), `b2/c01.js` … `b2/c35.js` (same compact format as B1,
+`require('../h')`), B2 grammar in `g/g21.js` … (`level: 'B2'`). `levels.js` has the B2 entry; `gen.js` runs `genLevel('b2', _src/b2)`.
+gen.js has a new guard: no placeholder translation ("…" / "..." alone) in any L10n value (A1–B1 output unchanged).
+A1, A2 and B1 output must stay byte-identical (md5 snapshot of all 864 JSON files before B2 in the scratchpad; re-check with
+`git diff --stat content/fr/lessons content/fr/grammar content/fr/curriculum/A1* content/fr/curriculum/A2* content/fr/curriculum/B1*`).
+Target: ~1,200 new words (~35 per chapter), reuse A1–B1 ids via `r:`. 51 planned B2 grammar ids, by chapter:
+c01 concordance-subjonctif subjonctif-relatives · c02 subjonctif-passe-b2 attenuation · c03 si-plus-que-parfait conditionnel-passe-b2 ·
+c04 hypotheses-mixtes comme-si · c05 subjonctif-condition au-cas-ou · c06 concession-b2 quel-que-soit · c07 discours-indirect-passe verbes-introducteurs ·
+c08 conditionnel-journalistique passif-b2 · c09 passe-simple-narratif · c10 participe-passe-pronominaux participe-passe-cas-speciaux · c11 but-b2 ·
+c12 structurer-expose · c13 correspondance-formelle · c14 nominalisation-b2 evolution-chiffres · c15 mise-en-relief-b2 adjectifs-place-sens ·
+c16 relatifs-composes relatifs-neutres · c17 cause-b2 · c18 temporelles-b2 · c19 participiales · c20 consequence-b2 · c21 futur-anterieur-b2 ·
+c22 adjectif-verbal · c23 subjonctif-ou-indicatif · c24 se-faire-se-voir · c25 tournures-impersonnelles · c26 modalisation · c27 negation-b2 ne-expletif ·
+c28 inversion-sujet · c29 registres-langue · c30 connecteurs-argumentatifs refutation · c31 collocations expressions-idiomatiques ·
+c32 verbes-changement prefixes-suffixes · c33 locutions-prepositionnelles · c34 faire-laisser-b2 (+ conditionnel-passe-b2) · c35 revision-b2.
+Workflow per chapter: write `b2/cNN.js` → `node gen.js` → every few chapters `cd scripts && npx tsx content/validate.ts`.
+Sensitive/fact items go into REVIEW_NOTES.md (B2 section) as they are written.
+
+B2 chapters written: c01–c12 ✔ (REVIEW_NOTES B2 section started: append facts/fictional names per chapter) (check new files with scratchpad pre.js NN: dup vocab ids + repeated sentences before running gen)
+B2 grammar written: g21.js ✔ (c01–c03: 6 topics), g22.js ✔ (c04–c06: 6 topics), g23.js ✔ (c07–c09: 5 topics)

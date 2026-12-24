@@ -1,0 +1,751 @@
+{
+  "id": "fr-a2-c18-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the office: un rapport, l’ordre du jour (agenda), un compte rendu (minutes/report), un délai (deadline), une tâche, une imprimante, une photocopie, le télétravail, les heures supplémentaires, un congé, s’occuper de, le/la responsable.",
+    "de": "Im Büro: un rapport, l’ordre du jour (Tagesordnung), un compte rendu (Protokoll), un délai (Frist), une tâche, une imprimante, une photocopie, le télétravail, les heures supplémentaires, un congé, s’occuper de, le/la responsable.",
+    "tr": "Ofiste: un rapport, l’ordre du jour (gündem), un compte rendu (tutanak), un délai (süre), une tâche, une imprimante, une photocopie, le télétravail, les heures supplémentaires, un congé, s’occuper de, le/la responsable.",
+    "bs": "U kancelariji: un rapport, l’ordre du jour (dnevni red), un compte rendu (zapisnik), un délai (rok), une tâche, une imprimante, une photocopie, le télétravail, les heures supplémentaires, un congé, s’occuper de, le/la responsable.",
+    "es": "En la oficina: un rapport, l’ordre du jour (orden del día), un compte rendu (acta), un délai (plazo), une tâche, une imprimante, une photocopie, le télétravail, les heures supplémentaires, un congé, s’occuper de, le/la responsable."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-rapport",
+      "t": "rapport",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les rapports",
+      "translations": {
+        "en": [
+          "report"
+        ],
+        "de": [
+          "der Bericht",
+          "Bericht"
+        ],
+        "tr": [
+          "rapor"
+        ],
+        "bs": [
+          "izvještaj"
+        ],
+        "es": [
+          "el informe",
+          "informe"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ordre-du-jour",
+      "t": "ordre du jour",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les ordres du jour",
+      "translations": {
+        "en": [
+          "agenda (of a meeting)"
+        ],
+        "de": [
+          "die Tagesordnung",
+          "Tagesordnung"
+        ],
+        "tr": [
+          "gündem"
+        ],
+        "bs": [
+          "dnevni red"
+        ],
+        "es": [
+          "el orden del día",
+          "orden del día"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-compte-rendu",
+      "t": "compte rendu",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les comptes rendus",
+      "translations": {
+        "en": [
+          "minutes",
+          "written report"
+        ],
+        "de": [
+          "das Protokoll",
+          "Protokoll"
+        ],
+        "tr": [
+          "tutanak",
+          "özet rapor"
+        ],
+        "bs": [
+          "zapisnik"
+        ],
+        "es": [
+          "el acta",
+          "acta",
+          "el resumen",
+          "resumen"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-delai",
+      "t": "délai",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les délais",
+      "translations": {
+        "en": [
+          "deadline",
+          "time limit"
+        ],
+        "de": [
+          "die Frist",
+          "Frist"
+        ],
+        "tr": [
+          "süre",
+          "son tarih"
+        ],
+        "bs": [
+          "rok"
+        ],
+        "es": [
+          "el plazo",
+          "plazo"
+        ]
+      },
+      "notes": {
+        "en": "False friend: not a delay (= un retard).",
+        "de": "Falscher Freund: keine Verspätung (= un retard).",
+        "tr": "Yanıltıcı: gecikme değil (= un retard).",
+        "bs": "Lažni prijatelj: nije kašnjenje (= un retard).",
+        "es": "Falso amigo: no es un retraso (= un retard)."
+      }
+    },
+    {
+      "id": "fr-v-tache",
+      "t": "tâche",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les tâches",
+      "translations": {
+        "en": [
+          "task"
+        ],
+        "de": [
+          "die Aufgabe",
+          "Aufgabe"
+        ],
+        "tr": [
+          "görev"
+        ],
+        "bs": [
+          "zadatak"
+        ],
+        "es": [
+          "la tarea",
+          "tarea"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-imprimante",
+      "t": "imprimante",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les imprimantes",
+      "translations": {
+        "en": [
+          "printer"
+        ],
+        "de": [
+          "der Drucker",
+          "Drucker"
+        ],
+        "tr": [
+          "yazıcı"
+        ],
+        "bs": [
+          "štampač"
+        ],
+        "es": [
+          "la impresora",
+          "impresora"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-photocopie",
+      "t": "photocopie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les photocopies",
+      "translations": {
+        "en": [
+          "photocopy"
+        ],
+        "de": [
+          "die Fotokopie",
+          "Fotokopie"
+        ],
+        "tr": [
+          "fotokopi"
+        ],
+        "bs": [
+          "fotokopija"
+        ],
+        "es": [
+          "la fotocopia",
+          "fotocopia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-teletravail",
+      "t": "télétravail",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les télétravails",
+      "translations": {
+        "en": [
+          "remote work",
+          "working from home"
+        ],
+        "de": [
+          "das Homeoffice",
+          "Homeoffice"
+        ],
+        "tr": [
+          "uzaktan çalışma"
+        ],
+        "bs": [
+          "rad od kuće"
+        ],
+        "es": [
+          "el teletrabajo",
+          "teletrabajo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-heures-supplementaires",
+      "t": "heures supplémentaires",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les heures supplémentaires",
+      "translations": {
+        "en": [
+          "overtime"
+        ],
+        "de": [
+          "die Überstunden",
+          "Überstunden"
+        ],
+        "tr": [
+          "fazla mesai"
+        ],
+        "bs": [
+          "prekovremeni sati"
+        ],
+        "es": [
+          "las horas extra",
+          "horas extra"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-conge",
+      "t": "congé",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les congés",
+      "translations": {
+        "en": [
+          "leave",
+          "time off"
+        ],
+        "de": [
+          "der Urlaub",
+          "Urlaub",
+          "freie Tage"
+        ],
+        "tr": [
+          "izin"
+        ],
+        "bs": [
+          "odmor",
+          "slobodni dani"
+        ],
+        "es": [
+          "el permiso",
+          "permiso",
+          "las vacaciones",
+          "vacaciones"
+        ]
+      },
+      "example": {
+        "t": "Je suis en congé la semaine prochaine.",
+        "translations": {
+          "en": "I’m on leave next week.",
+          "de": "Ich habe nächste Woche Urlaub.",
+          "tr": "Gelecek hafta izindeyim.",
+          "bs": "Sljedeće sedmice sam na odmoru.",
+          "es": "La semana que viene estoy de vacaciones."
+        }
+      }
+    },
+    {
+      "id": "fr-v-s-occuper-de",
+      "t": "s’occuper de",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je m’occupe de",
+        "3sg": "il s’occupe de",
+        "perfect": "il s’est occupé de"
+      },
+      "translations": {
+        "en": [
+          "to take care of",
+          "to be in charge of"
+        ],
+        "de": [
+          "sich kümmern um"
+        ],
+        "tr": [
+          "ilgilenmek",
+          "sorumlu olmak"
+        ],
+        "bs": [
+          "brinuti se o",
+          "baviti se"
+        ],
+        "es": [
+          "ocuparse de"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-responsable",
+      "t": "responsable",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les responsables",
+      "translations": {
+        "en": [
+          "manager",
+          "person in charge"
+        ],
+        "de": [
+          "der/die Verantwortliche"
+        ],
+        "tr": [
+          "sorumlu",
+          "müdür"
+        ],
+        "bs": [
+          "odgovorna osoba",
+          "šef"
+        ],
+        "es": [
+          "el/la responsable"
+        ]
+      },
+      "notes": {
+        "en": "Same form for a man or a woman: le / la responsable.",
+        "de": "Gleiche Form: le / la responsable.",
+        "tr": "Kadın ve erkek için aynı: le / la responsable.",
+        "bs": "Isti oblik: le / la responsable.",
+        "es": "Misma forma: le / la responsable."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-reunion",
+    "fr-v-dossier",
+    "fr-v-collegue",
+    "fr-v-chef",
+    "fr-v-equipe",
+    "fr-v-projet"
+  ],
+  "sentences": [
+    {
+      "t": "Je dois finir ce rapport avant vendredi.",
+      "translations": {
+        "en": [
+          "I have to finish this report before Friday.",
+          "I've to finish this report before Friday."
+        ],
+        "de": [
+          "Ich muss diesen Bericht vor Freitag fertig machen."
+        ],
+        "tr": [
+          "Bu raporu cumadan önce bitirmem lazım."
+        ],
+        "bs": [
+          "Moram završiti ovaj izvještaj prije petka."
+        ],
+        "es": [
+          "Tengo que terminar este informe antes del viernes."
+        ]
+      },
+      "focus": "rapport"
+    },
+    {
+      "t": "Quel est l’ordre du jour de la réunion ?",
+      "translations": {
+        "en": [
+          "What’s the agenda for the meeting?",
+          "What's the agenda for the meeting?"
+        ],
+        "de": [
+          "Was steht auf der Tagesordnung der Besprechung?"
+        ],
+        "tr": [
+          "Toplantının gündemi ne?"
+        ],
+        "bs": [
+          "Koji je dnevni red sastanka?"
+        ],
+        "es": [
+          "¿Cuál es el orden del día de la reunión?"
+        ]
+      },
+      "focus": "ordre du jour"
+    },
+    {
+      "t": "Qui écrit le compte rendu aujourd’hui ?",
+      "translations": {
+        "en": [
+          "Who’s writing the minutes today?",
+          "Who's writing the minutes today?"
+        ],
+        "de": [
+          "Wer schreibt heute das Protokoll?"
+        ],
+        "tr": [
+          "Bugün tutanağı kim yazıyor?"
+        ],
+        "bs": [
+          "Ko danas piše zapisnik?"
+        ],
+        "es": [
+          "¿Quién redacta el acta hoy?"
+        ]
+      },
+      "focus": "compte rendu"
+    },
+    {
+      "t": "Le délai est très court : nous avons seulement deux jours.",
+      "translations": {
+        "en": [
+          "The deadline is very tight: we only have two days."
+        ],
+        "de": [
+          "Die Frist ist sehr kurz: Wir haben nur zwei Tage."
+        ],
+        "tr": [
+          "Süre çok kısa: sadece iki günümüz var."
+        ],
+        "bs": [
+          "Rok je vrlo kratak: imamo samo dva dana."
+        ],
+        "es": [
+          "El plazo es muy corto: solo tenemos dos días."
+        ]
+      },
+      "focus": "délai"
+    },
+    {
+      "t": "L’imprimante ne marche pas, je ne peux pas faire de photocopies.",
+      "translations": {
+        "en": [
+          "The printer isn’t working, I can’t make photocopies.",
+          "The printer isn't working, I can't make photocopies."
+        ],
+        "de": [
+          "Der Drucker geht nicht, ich kann keine Kopien machen."
+        ],
+        "tr": [
+          "Yazıcı çalışmıyor, fotokopi çekemiyorum."
+        ],
+        "bs": [
+          "Štampač ne radi, ne mogu kopirati."
+        ],
+        "es": [
+          "La impresora no funciona, no puedo hacer fotocopias."
+        ]
+      },
+      "focus": "imprimante"
+    },
+    {
+      "t": "Je fais du télétravail deux jours par semaine.",
+      "translations": {
+        "en": [
+          "I work from home two days a week."
+        ],
+        "de": [
+          "Ich arbeite zwei Tage pro Woche im Homeoffice."
+        ],
+        "tr": [
+          "Haftada iki gün uzaktan çalışıyorum."
+        ],
+        "bs": [
+          "Dva dana sedmično radim od kuće."
+        ],
+        "es": [
+          "Teletrabajo dos días a la semana."
+        ]
+      },
+      "focus": "télétravail"
+    },
+    {
+      "t": "Cette semaine, j’ai fait beaucoup d’heures supplémentaires.",
+      "translations": {
+        "en": [
+          "This week I did a lot of overtime."
+        ],
+        "de": [
+          "Diese Woche habe ich viele Überstunden gemacht."
+        ],
+        "tr": [
+          "Bu hafta çok fazla mesai yaptım."
+        ],
+        "bs": [
+          "Ove sedmice sam radio mnogo prekovremeno."
+        ],
+        "es": [
+          "Esta semana he hecho muchas horas extra."
+        ]
+      },
+      "focus": "heures supplémentaires"
+    },
+    {
+      "t": "C’est Nadia qui s’occupe des clients, elle est responsable du service.",
+      "translations": {
+        "en": [
+          "It’s Nadia who looks after the clients, she’s head of the department.",
+          "It's Nadia who looks after the clients, she's head of the department."
+        ],
+        "de": [
+          "Nadia kümmert sich um die Kunden, sie leitet die Abteilung."
+        ],
+        "tr": [
+          "Müşterilerle Nadia ilgileniyor, bölümün sorumlusu o."
+        ],
+        "bs": [
+          "Nadia se brine o klijentima, ona je šefica službe."
+        ],
+        "es": [
+          "Nadia se ocupa de los clientes, es la responsable del departamento."
+        ]
+      },
+      "focus": "s’occupe des"
+    },
+    {
+      "t": "J’ai trop de tâches et pas assez de temps !",
+      "translations": {
+        "en": [
+          "I have too many tasks and not enough time!",
+          "I've too many tasks and not enough time!"
+        ],
+        "de": [
+          "Ich habe zu viele Aufgaben und zu wenig Zeit!"
+        ],
+        "tr": [
+          "Çok fazla görevim var ve yeterli zamanım yok!"
+        ],
+        "bs": [
+          "Imam previše zadataka i premalo vremena!"
+        ],
+        "es": [
+          "¡Tengo demasiadas tareas y no tengo tiempo!"
+        ]
+      },
+      "focus": "tâches"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le délai",
+          "right": {
+            "en": "deadline",
+            "de": "die Frist",
+            "tr": "süre",
+            "bs": "rok",
+            "es": "el plazo"
+          }
+        },
+        {
+          "left": "le compte rendu",
+          "right": {
+            "en": "minutes",
+            "de": "das Protokoll",
+            "tr": "tutanak",
+            "bs": "zapisnik",
+            "es": "el acta"
+          }
+        },
+        {
+          "left": "l’ordre du jour",
+          "right": {
+            "en": "agenda",
+            "de": "die Tagesordnung",
+            "tr": "gündem",
+            "bs": "dnevni red",
+            "es": "el orden del día"
+          }
+        },
+        {
+          "left": "le congé",
+          "right": {
+            "en": "leave",
+            "de": "der Urlaub",
+            "tr": "izin",
+            "bs": "odmor",
+            "es": "el permiso"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Je travaille à la maison le lundi : c’est mon jour de ___.",
+      "options": [
+        "télétravail",
+        "photocopie",
+        "compte rendu"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": "un délai",
+      "options": [
+        {
+          "en": "a deadline",
+          "de": "eine Frist",
+          "tr": "süre",
+          "bs": "rok",
+          "es": "un plazo"
+        },
+        {
+          "en": "a delay",
+          "de": "eine Verspätung",
+          "tr": "gecikme",
+          "bs": "kašnjenje",
+          "es": "un retraso"
+        },
+        {
+          "en": "a meeting",
+          "de": "eine Besprechung",
+          "tr": "toplantı",
+          "bs": "sastanak",
+          "es": "una reunión"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "things",
+            "de": "Dinge",
+            "tr": "nesneler",
+            "bs": "stvari",
+            "es": "cosas"
+          },
+          "items": [
+            "l’imprimante",
+            "la photocopie",
+            "le rapport"
+          ]
+        },
+        {
+          "label": {
+            "en": "time",
+            "de": "Zeit",
+            "tr": "zaman",
+            "bs": "vrijeme",
+            "es": "tiempo"
+          },
+          "items": [
+            "le délai",
+            "le congé",
+            "les heures supplémentaires"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I have to finish this report before Friday.”",
+        "de": "Ordne: „Ich muss diesen Bericht vor Freitag fertig machen.“",
+        "tr": "Sıralayın: “Bu raporu cumadan önce bitirmem lazım.”",
+        "bs": "Poredajte: „Moram završiti ovaj izvještaj prije petka.“",
+        "es": "Ordena: «Tengo que terminar este informe antes del viernes.»"
+      },
+      "items": [
+        "Je",
+        "dois",
+        "finir",
+        "ce",
+        "rapport",
+        "avant",
+        "vendredi."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “What’s the agenda for the meeting?”",
+        "de": "Übersetze ins Französische: „Was steht auf der Tagesordnung der Besprechung?“",
+        "tr": "Fransızcaya çevirin: “Toplantının gündemi ne?”",
+        "bs": "Prevedite na francuski: „Koji je dnevni red sastanka?“",
+        "es": "Traduce al francés: «¿Cuál es el orden del día de la reunión?»"
+      },
+      "answers": [
+        "Quel est l’ordre du jour de la réunion ?"
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "L’imprimante ne marche pas, je ne peux pas faire de photocopies."
+      ],
+      "audioText": "L’imprimante ne marche pas, je ne peux pas faire de photocopies."
+    }
+  ]
+}

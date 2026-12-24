@@ -1,0 +1,565 @@
+{
+  "id": "fr-b1-c19-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Travel problems: la compagnie aérienne, le comptoir, le surbooking, l’escale, le vol direct, la carte d’embarquement, la porte d’embarquement, la perturbation, l’incident technique. Reused: le retard, l’annulation, la correspondance, l’embarquement.",
+    "de": "Reiseprobleme: la compagnie aérienne, le comptoir, le surbooking, l’escale, le vol direct, la carte d’embarquement, la porte d’embarquement, la perturbation, l’incident technique. Wiederholt: le retard, l’annulation, la correspondance, l’embarquement.",
+    "tr": "Yolculuk sorunları: la compagnie aérienne, le comptoir, le surbooking, l’escale, le vol direct, la carte d’embarquement, la porte d’embarquement, la perturbation, l’incident technique. Tekrar: le retard, l’annulation, la correspondance, l’embarquement.",
+    "bs": "Problemi na putovanju: la compagnie aérienne, le comptoir, le surbooking, l’escale, le vol direct, la carte d’embarquement, la porte d’embarquement, la perturbation, l’incident technique. Ponavljanje: le retard, l’annulation, la correspondance, l’embarquement.",
+    "es": "Problemas de viaje: la compagnie aérienne, le comptoir, le surbooking, l’escale, le vol direct, la carte d’embarquement, la porte d’embarquement, la perturbation, l’incident technique. Repaso: le retard, l’annulation, la correspondance, l’embarquement."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-compagnie-aerienne",
+      "t": "compagnie aérienne",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les compagnies aériennes",
+      "translations": {
+        "en": [
+          "airline"
+        ],
+        "de": [
+          "die Fluggesellschaft",
+          "Fluggesellschaft"
+        ],
+        "tr": [
+          "havayolu şirketi"
+        ],
+        "bs": [
+          "aviokompanija"
+        ],
+        "es": [
+          "la compañía aérea",
+          "compañía aérea"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-comptoir",
+      "t": "comptoir",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les comptoirs",
+      "translations": {
+        "en": [
+          "desk",
+          "counter"
+        ],
+        "de": [
+          "der Schalter",
+          "Schalter"
+        ],
+        "tr": [
+          "kontuar",
+          "banko"
+        ],
+        "bs": [
+          "šalter"
+        ],
+        "es": [
+          "el mostrador",
+          "mostrador"
+        ]
+      },
+      "example": {
+        "t": "le comptoir d’enregistrement",
+        "translations": {
+          "en": "the check-in desk",
+          "de": "der Check-in-Schalter",
+          "tr": "check-in kontuarı",
+          "bs": "šalter za prijavu",
+          "es": "el mostrador de facturación"
+        }
+      }
+    },
+    {
+      "id": "fr-v-surbooking",
+      "t": "surbooking",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les surbookings",
+      "translations": {
+        "en": [
+          "overbooking"
+        ],
+        "de": [
+          "die Überbuchung",
+          "Überbuchung"
+        ],
+        "tr": [
+          "fazla rezervasyon (overbooking)"
+        ],
+        "bs": [
+          "prebukiranost"
+        ],
+        "es": [
+          "la sobreventa",
+          "sobreventa",
+          "el overbooking",
+          "overbooking"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-escale",
+      "t": "escale",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les escales",
+      "translations": {
+        "en": [
+          "stopover"
+        ],
+        "de": [
+          "die Zwischenlandung",
+          "Zwischenlandung"
+        ],
+        "tr": [
+          "aktarma",
+          "ara iniş"
+        ],
+        "bs": [
+          "presjedanje",
+          "međuslijetanje"
+        ],
+        "es": [
+          "la escala",
+          "escala"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-vol-direct",
+      "t": "vol direct",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les vols directs",
+      "translations": {
+        "en": [
+          "direct flight"
+        ],
+        "de": [
+          "der Direktflug",
+          "Direktflug"
+        ],
+        "tr": [
+          "direkt uçuş"
+        ],
+        "bs": [
+          "direktan let"
+        ],
+        "es": [
+          "el vuelo directo",
+          "vuelo directo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-carte-d-embarquement",
+      "t": "carte d’embarquement",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les cartes d’embarquement",
+      "translations": {
+        "en": [
+          "boarding pass"
+        ],
+        "de": [
+          "die Bordkarte",
+          "Bordkarte"
+        ],
+        "tr": [
+          "biniş kartı"
+        ],
+        "bs": [
+          "ukrcajna karta"
+        ],
+        "es": [
+          "la tarjeta de embarque",
+          "tarjeta de embarque"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-porte-d-embarquement",
+      "t": "porte d’embarquement",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les portes d’embarquement",
+      "translations": {
+        "en": [
+          "boarding gate"
+        ],
+        "de": [
+          "das Gate",
+          "Gate"
+        ],
+        "tr": [
+          "biniş kapısı"
+        ],
+        "bs": [
+          "izlaz za ukrcavanje"
+        ],
+        "es": [
+          "la puerta de embarque",
+          "puerta de embarque"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-perturbation",
+      "t": "perturbation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les perturbations",
+      "translations": {
+        "en": [
+          "disruption"
+        ],
+        "de": [
+          "die Störung",
+          "Störung"
+        ],
+        "tr": [
+          "aksaklık"
+        ],
+        "bs": [
+          "poremećaj (u saobraćaju)"
+        ],
+        "es": [
+          "la alteración",
+          "alteración",
+          "la incidencia",
+          "incidencia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-incident-technique",
+      "t": "incident technique",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les incidents techniques",
+      "translations": {
+        "en": [
+          "technical problem"
+        ],
+        "de": [
+          "die technische Störung",
+          "technische Störung"
+        ],
+        "tr": [
+          "teknik arıza"
+        ],
+        "bs": [
+          "tehnički kvar"
+        ],
+        "es": [
+          "la incidencia técnica",
+          "incidencia técnica"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-retard",
+    "fr-v-annulation",
+    "fr-v-correspondance",
+    "fr-v-embarquement",
+    "fr-v-vol",
+    "fr-v-aeroport"
+  ],
+  "sentences": [
+    {
+      "t": "Cette compagnie aérienne a souvent des retards.",
+      "translations": {
+        "en": [
+          "This airline often has delays."
+        ],
+        "de": [
+          "Diese Fluggesellschaft hat oft Verspätungen."
+        ],
+        "tr": [
+          "Bu havayolu şirketinin sık sık rötarı oluyor."
+        ],
+        "bs": [
+          "Ova aviokompanija često kasni."
+        ],
+        "es": [
+          "Esta compañía aérea tiene retrasos a menudo."
+        ]
+      },
+      "focus": "compagnie aérienne"
+    },
+    {
+      "t": "À cause du surbooking, deux passagers n’ont pas pu embarquer.",
+      "translations": {
+        "en": [
+          "Because of overbooking, two passengers couldn’t board.",
+          "Because of overbooking, two passengers couldn't board."
+        ],
+        "de": [
+          "Wegen Überbuchung konnten zwei Passagiere nicht einsteigen."
+        ],
+        "tr": [
+          "Fazla rezervasyon yüzünden iki yolcu uçağa binemedi."
+        ],
+        "bs": [
+          "Zbog prebukiranosti dva putnika se nisu mogla ukrcati."
+        ],
+        "es": [
+          "Por la sobreventa, dos pasajeros no pudieron embarcar."
+        ]
+      },
+      "focus": "surbooking"
+    },
+    {
+      "t": "Il n’y a pas de vol direct : il faut faire escale à Casablanca.",
+      "translations": {
+        "en": [
+          "There is no direct flight: you have to stop over in Casablanca.",
+          "There's no direct flight: you have to stop over in Casablanca."
+        ],
+        "de": [
+          "Es gibt keinen Direktflug: Man muss in Casablanca zwischenlanden."
+        ],
+        "tr": [
+          "Direkt uçuş yok: Kazablanka’da aktarma yapmak gerekiyor.",
+          "Direkt uçuş yok: Kazablanka'da aktarma yapmak gerekiyor."
+        ],
+        "bs": [
+          "Nema direktnog leta: mora se presjedati u Casablanci."
+        ],
+        "es": [
+          "No hay vuelo directo: hay que hacer escala en Casablanca."
+        ]
+      },
+      "focus": "escale"
+    },
+    {
+      "t": "Votre carte d’embarquement, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "Your boarding pass, please."
+        ],
+        "de": [
+          "Ihre Bordkarte, bitte."
+        ],
+        "tr": [
+          "Biniş kartınız, lütfen."
+        ],
+        "bs": [
+          "Vašu ukrcajnu kartu, molim."
+        ],
+        "es": [
+          "Su tarjeta de embarque, por favor."
+        ]
+      },
+      "focus": "carte d’embarquement"
+    },
+    {
+      "t": "La porte d’embarquement a changé : c’est maintenant la porte 32.",
+      "translations": {
+        "en": [
+          "The boarding gate has changed: it’s now gate 32.",
+          "The boarding gate has changed: it's now gate 32."
+        ],
+        "de": [
+          "Das Gate hat sich geändert: Es ist jetzt Gate 32."
+        ],
+        "tr": [
+          "Biniş kapısı değişti: şimdi 32 numaralı kapı."
+        ],
+        "bs": [
+          "Izlaz se promijenio: sad je izlaz 32."
+        ],
+        "es": [
+          "La puerta de embarque ha cambiado: ahora es la 32."
+        ]
+      },
+      "focus": "porte d’embarquement"
+    },
+    {
+      "t": "Des perturbations sont prévues sur la ligne en raison d’un incident technique.",
+      "translations": {
+        "en": [
+          "Disruption is expected on the line due to a technical problem."
+        ],
+        "de": [
+          "Auf der Strecke sind wegen einer technischen Störung Beeinträchtigungen zu erwarten."
+        ],
+        "tr": [
+          "Teknik bir arıza nedeniyle hatta aksaklıklar bekleniyor."
+        ],
+        "bs": [
+          "Na liniji se očekuju poremećaji zbog tehničkog kvara."
+        ],
+        "es": [
+          "Se prevén incidencias en la línea debido a un problema técnico."
+        ]
+      },
+      "focus": "incident technique"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "l’escale",
+          "right": {
+            "en": "stopover",
+            "de": "Zwischenlandung",
+            "tr": "aktarma",
+            "bs": "presjedanje",
+            "es": "escala"
+          }
+        },
+        {
+          "left": "le comptoir",
+          "right": {
+            "en": "desk",
+            "de": "Schalter",
+            "tr": "kontuar",
+            "bs": "šalter",
+            "es": "mostrador"
+          }
+        },
+        {
+          "left": "le surbooking",
+          "right": {
+            "en": "overbooking",
+            "de": "Überbuchung",
+            "tr": "fazla rezervasyon",
+            "bs": "prebukiranost",
+            "es": "sobreventa"
+          }
+        },
+        {
+          "left": "la carte d’embarquement",
+          "right": {
+            "en": "boarding pass",
+            "de": "Bordkarte",
+            "tr": "biniş kartı",
+            "bs": "ukrcajna karta",
+            "es": "tarjeta de embarque"
+          }
+        },
+        {
+          "left": "la perturbation",
+          "right": {
+            "en": "disruption",
+            "de": "Störung",
+            "tr": "aksaklık",
+            "bs": "poremećaj",
+            "es": "incidencia"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the steps of a flight in order.",
+        "de": "Ordne die Schritte eines Flugs.",
+        "tr": "Uçuş adımlarını sıralayın.",
+        "bs": "Poredajte korake leta.",
+        "es": "Ordena los pasos de un vuelo."
+      },
+      "items": [
+        "Je m’enregistre au comptoir.",
+        "Je passe le contrôle de sécurité.",
+        "J’attends à la porte d’embarquement.",
+        "Je montre ma carte d’embarquement.",
+        "L’avion décolle."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Paris–Montréal sans arrêt, c’est un vol ___ .",
+      "options": [
+        "direct",
+        "technique",
+        "perturbé"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Too many tickets sold for one flight: le s…",
+        "de": "Zu viele Tickets verkauft: le s…",
+        "tr": "Bir uçuş için fazla bilet satılması: le s…",
+        "bs": "Previše prodanih karata: le s…",
+        "es": "Demasiados billetes vendidos: le s…"
+      },
+      "answers": [
+        "surbooking"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “This airline often has delays.”",
+        "de": "Ordne: „Diese Fluggesellschaft hat oft Verspätungen.“",
+        "tr": "Sıralayın: “Bu havayolu şirketinin sık sık rötarı oluyor.”",
+        "bs": "Poredajte: „Ova aviokompanija često kasni.“",
+        "es": "Ordena: «Esta compañía aérea tiene retrasos a menudo.»"
+      },
+      "items": [
+        "Cette",
+        "compagnie",
+        "aérienne",
+        "a",
+        "souvent",
+        "des",
+        "retards."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Because of overbooking, two passengers couldn’t board.”",
+        "de": "Übersetze ins Französische: „Wegen Überbuchung konnten zwei Passagiere nicht einsteigen.“",
+        "tr": "Fransızcaya çevirin: “Fazla rezervasyon yüzünden iki yolcu uçağa binemedi.”",
+        "bs": "Prevedite na francuski: „Zbog prebukiranosti dva putnika se nisu mogla ukrcati.“",
+        "es": "Traduce al francés: «Por la sobreventa, dos pasajeros no pudieron embarcar.»"
+      },
+      "answers": [
+        "À cause du surbooking, deux passagers n’ont pas pu embarquer."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Il n’y a pas de vol direct : il faut faire escale à Casablanca."
+      ],
+      "audioText": "Il n’y a pas de vol direct : il faut faire escale à Casablanca."
+    }
+  ]
+}

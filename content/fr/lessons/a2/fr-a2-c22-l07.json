@@ -1,0 +1,206 @@
+{
+  "id": "fr-a2-c22-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: present your favourite programme, series, podcast or YouTube channel. Say what it is about, when you watch or listen to it and why you like it. Use adverbs: régulièrement, vraiment, facilement…",
+    "de": "Sprechen: Stell deine Lieblingssendung, -serie oder deinen Lieblingspodcast vor: worum, wann, warum. Benutze Adverbien.",
+    "tr": "Konuşma: en sevdiğiniz programı, diziyi ya da podcast’i tanıtın: ne hakkında, ne zaman, neden. Zarf kullanın.",
+    "bs": "Govor: predstavite omiljenu emisiju, seriju ili podcast: o čemu je, kada i zašto. Koristite priloge.",
+    "es": "Expresión oral: presenta tu programa, serie o pódcast favorito: de qué trata, cuándo y por qué. Usa adverbios."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-episode",
+      "t": "épisode",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les épisodes",
+      "translations": {
+        "en": [
+          "episode"
+        ],
+        "de": [
+          "die Folge",
+          "Folge"
+        ],
+        "tr": [
+          "bölüm"
+        ],
+        "bs": [
+          "epizoda"
+        ],
+        "es": [
+          "el episodio",
+          "episodio"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-serie",
+    "fr-v-emission",
+    "fr-v-podcast",
+    "fr-v-chaine",
+    "fr-v-abonne"
+  ],
+  "sentences": [
+    {
+      "t": "Chaque épisode dure environ vingt minutes.",
+      "translations": {
+        "en": [
+          "Each episode lasts about twenty minutes."
+        ],
+        "de": [
+          "Jede Folge dauert etwa zwanzig Minuten."
+        ],
+        "tr": [
+          "Her bölüm yaklaşık yirmi dakika sürüyor."
+        ],
+        "bs": [
+          "Svaka epizoda traje dvadesetak minuta."
+        ],
+        "es": [
+          "Cada episodio dura unos veinte minutos."
+        ]
+      },
+      "focus": "épisode"
+    },
+    {
+      "t": "Cette chaîne a beaucoup d’abonnés.",
+      "translations": {
+        "en": [
+          "This channel has a lot of subscribers."
+        ],
+        "de": [
+          "Dieser Kanal hat viele Abonnenten."
+        ],
+        "tr": [
+          "Bu kanalın çok abonesi var."
+        ],
+        "bs": [
+          "Ovaj kanal ima mnogo pretplatnika."
+        ],
+        "es": [
+          "Este canal tiene muchos suscriptores."
+        ]
+      },
+      "focus": "abonnés"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "spoken_dialogue",
+      "question": {
+        "en": "Present your favourite programme, series or podcast (1 minute): what it’s about, how often you watch or listen to it, why you like it, and who you recommend it to. Use at least four adverbs.",
+        "de": "Stell deine Lieblingssendung vor (1 Minute), mindestens vier Adverbien.",
+        "tr": "En sevdiğiniz programı tanıtın (1 dakika), en az dört zarf.",
+        "bs": "Predstavite omiljenu emisiju (1 minuta), najmanje četiri priloga.",
+        "es": "Presenta tu programa favorito (1 minuto), con al menos cuatro adverbios."
+      },
+      "modelAnswer": "Mon émission préférée, c’est un podcast français sur l’histoire. Chaque épisode raconte la vie d’une personne célèbre. Je l’écoute régulièrement, le matin dans le bus. L’animatrice parle lentement et très clairement, alors je comprends facilement. J’aime vraiment ce podcast parce que j’apprends beaucoup de choses et, en plus, je progresse en français. Je le conseille absolument à tous les étudiants de français !"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A friend asks you about a series you watch.",
+        "de": "Ein Freund fragt dich nach einer Serie.",
+        "tr": "Bir arkadaşınız izlediğiniz bir diziyi soruyor.",
+        "bs": "Prijatelj vas pita o seriji koju gledate.",
+        "es": "Un amigo te pregunta por una serie que ves."
+      },
+      "turns": [
+        {
+          "speaker": "Ami",
+          "t": "Tu regardes quoi en ce moment ?",
+          "translations": {
+            "en": "What are you watching at the moment?",
+            "de": "Was schaust du gerade?",
+            "tr": "Şu sıralar ne izliyorsun?",
+            "bs": "Šta trenutno gledaš?",
+            "es": "¿Qué estás viendo ahora?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Une série policière. Je regarde un épisode tous les soirs.",
+          "learner": true
+        },
+        {
+          "speaker": "Ami",
+          "t": "C’est bien ?",
+          "translations": {
+            "en": "Is it good?",
+            "de": "Ist sie gut?",
+            "tr": "İyi mi?",
+            "bs": "Je li dobra?",
+            "es": "¿Está bien?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Oui, vraiment ! Les acteurs jouent très bien.",
+          "learner": true,
+          "options": [
+            "Oui, vraiment ! Les acteurs jouent très bien.",
+            "Oui, les acteurs jouent très bon.",
+            "Oui, vraiement bon."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Ami",
+          "t": "Elle passe sur quelle chaîne ?",
+          "translations": {
+            "en": "Which channel is it on?",
+            "de": "Auf welchem Sender?",
+            "tr": "Hangi kanalda?",
+            "bs": "Na kojem kanalu?",
+            "es": "¿En qué cadena?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Elle est sur une plateforme. Je te la conseille !",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Each episode lasts about twenty minutes.”",
+        "de": "Ordne: „Jede Folge dauert etwa zwanzig Minuten.“",
+        "tr": "Sıralayın: “Her bölüm yaklaşık yirmi dakika sürüyor.”",
+        "bs": "Poredajte: „Svaka epizoda traje dvadesetak minuta.“",
+        "es": "Ordena: «Cada episodio dura unos veinte minutos.»"
+      },
+      "items": [
+        "Chaque",
+        "épisode",
+        "dure",
+        "environ",
+        "vingt",
+        "minutes."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “This channel has a lot of subscribers.”",
+        "de": "Übersetze ins Französische: „Dieser Kanal hat viele Abonnenten.“",
+        "tr": "Fransızcaya çevirin: “Bu kanalın çok abonesi var.”",
+        "bs": "Prevedite na francuski: „Ovaj kanal ima mnogo pretplatnika.“",
+        "es": "Traduce al francés: «Este canal tiene muchos suscriptores.»"
+      },
+      "answers": [
+        "Cette chaîne a beaucoup d’abonnés."
+      ]
+    }
+  ]
+}

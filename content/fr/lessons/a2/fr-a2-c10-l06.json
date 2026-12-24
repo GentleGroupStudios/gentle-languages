@@ -1,0 +1,648 @@
+{
+  "id": "fr-a2-c10-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read the rules of a block of flats: what is allowed (autorisé) and forbidden (interdit), noise, pets, rubbish, the shared areas.",
+    "de": "Lies die Hausordnung: was erlaubt und verboten ist, Lärm, Haustiere, Müll, Gemeinschaftsflächen.",
+    "tr": "Bir apartmanın kurallarını okuyun: neye izin var, ne yasak, gürültü, evcil hayvanlar, çöp, ortak alanlar.",
+    "bs": "Pročitajte kućni red zgrade: šta je dozvoljeno, šta zabranjeno, buka, kućni ljubimci, smeće, zajednički prostori.",
+    "es": "Lee el reglamento de un edificio: qué está permitido y prohibido, ruido, mascotas, basura, zonas comunes."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-reglement",
+      "t": "règlement",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les règlements",
+      "translations": {
+        "en": [
+          "rules",
+          "regulations"
+        ],
+        "de": [
+          "die Hausordnung",
+          "Hausordnung",
+          "die Vorschriften",
+          "Vorschriften"
+        ],
+        "tr": [
+          "yönetmelik",
+          "kurallar"
+        ],
+        "bs": [
+          "pravilnik",
+          "kućni red"
+        ],
+        "es": [
+          "el reglamento",
+          "reglamento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-interdit",
+      "t": "interdit",
+      "pos": "adjective",
+      "forms": {
+        "f": "interdite"
+      },
+      "translations": {
+        "en": [
+          "forbidden",
+          "not allowed"
+        ],
+        "de": [
+          "verboten"
+        ],
+        "tr": [
+          "yasak"
+        ],
+        "bs": [
+          "zabranjen"
+        ],
+        "es": [
+          "prohibido"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-autorise",
+      "t": "autorisé",
+      "pos": "adjective",
+      "forms": {
+        "f": "autorisée"
+      },
+      "translations": {
+        "en": [
+          "allowed",
+          "permitted"
+        ],
+        "de": [
+          "erlaubt"
+        ],
+        "tr": [
+          "izinli",
+          "serbest"
+        ],
+        "bs": [
+          "dozvoljen"
+        ],
+        "es": [
+          "permitido"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fumer",
+      "t": "fumer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je fume",
+        "3sg": "il fume",
+        "perfect": "il a fumé"
+      },
+      "translations": {
+        "en": [
+          "to smoke"
+        ],
+        "de": [
+          "rauchen"
+        ],
+        "tr": [
+          "sigara içmek"
+        ],
+        "bs": [
+          "pušiti"
+        ],
+        "es": [
+          "fumar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-animal-de-compagnie",
+      "t": "animal de compagnie",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les animaux de compagnie",
+      "translations": {
+        "en": [
+          "pet"
+        ],
+        "de": [
+          "das Haustier",
+          "Haustier"
+        ],
+        "tr": [
+          "evcil hayvan"
+        ],
+        "bs": [
+          "kućni ljubimac"
+        ],
+        "es": [
+          "la mascota",
+          "mascota"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-parties-communes",
+      "t": "parties communes",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les parties communes",
+      "translations": {
+        "en": [
+          "shared areas (of a building)"
+        ],
+        "de": [
+          "die Gemeinschaftsflächen",
+          "Gemeinschaftsflächen"
+        ],
+        "tr": [
+          "ortak alanlar"
+        ],
+        "bs": [
+          "zajednički prostori"
+        ],
+        "es": [
+          "las zonas comunes",
+          "zonas comunes"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-respecter",
+      "t": "respecter",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je respecte",
+        "3sg": "il respecte",
+        "perfect": "il a respecté"
+      },
+      "translations": {
+        "en": [
+          "to respect",
+          "to follow (rules)"
+        ],
+        "de": [
+          "respektieren",
+          "einhalten"
+        ],
+        "tr": [
+          "saygı göstermek",
+          "uymak"
+        ],
+        "bs": [
+          "poštovati"
+        ],
+        "es": [
+          "respetar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-il-est-interdit-de",
+      "t": "il est interdit de",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "it is forbidden to"
+        ],
+        "de": [
+          "es ist verboten zu"
+        ],
+        "tr": [
+          "… yasaktır"
+        ],
+        "bs": [
+          "zabranjeno je"
+        ],
+        "es": [
+          "está prohibido"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-immeuble",
+    "fr-v-voisin",
+    "fr-v-bruit",
+    "fr-v-animal",
+    "fr-v-ascenseur"
+  ],
+  "sentences": [
+    {
+      "t": "Il est interdit de fumer dans les parties communes.",
+      "translations": {
+        "en": [
+          "Smoking is not allowed in the shared areas.",
+          "Smoking isn't allowed in the shared areas."
+        ],
+        "de": [
+          "Das Rauchen ist in den Gemeinschaftsflächen verboten."
+        ],
+        "tr": [
+          "Ortak alanlarda sigara içmek yasaktır."
+        ],
+        "bs": [
+          "Pušenje je zabranjeno u zajedničkim prostorima."
+        ],
+        "es": [
+          "Está prohibido fumar en las zonas comunes."
+        ]
+      },
+      "focus": "Il est interdit de"
+    },
+    {
+      "t": "Les animaux de compagnie sont autorisés.",
+      "translations": {
+        "en": [
+          "Pets are allowed."
+        ],
+        "de": [
+          "Haustiere sind erlaubt."
+        ],
+        "tr": [
+          "Evcil hayvanlara izin var."
+        ],
+        "bs": [
+          "Kućni ljubimci su dozvoljeni."
+        ],
+        "es": [
+          "Se permiten mascotas."
+        ]
+      },
+      "focus": "autorisés"
+    },
+    {
+      "t": "Merci de respecter le règlement de l’immeuble.",
+      "translations": {
+        "en": [
+          "Please follow the building rules."
+        ],
+        "de": [
+          "Bitte halten Sie die Hausordnung ein."
+        ],
+        "tr": [
+          "Lütfen apartman kurallarına uyun."
+        ],
+        "bs": [
+          "Molimo poštujte kućni red."
+        ],
+        "es": [
+          "Se ruega respetar el reglamento del edificio."
+        ]
+      },
+      "focus": "respecter"
+    },
+    {
+      "t": "Les vélos sont interdits dans l’ascenseur.",
+      "translations": {
+        "en": [
+          "Bikes are not allowed in the lift.",
+          "Bikes aren't allowed in the lift."
+        ],
+        "de": [
+          "Fahrräder sind im Aufzug verboten."
+        ],
+        "tr": [
+          "Bisikletlerin asansöre binmesi yasak."
+        ],
+        "bs": [
+          "Bicikli su zabranjeni u liftu."
+        ],
+        "es": [
+          "Las bicis están prohibidas en el ascensor."
+        ]
+      },
+      "focus": "interdits"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "The building rules",
+      "de": "Die Hausordnung",
+      "tr": "Apartman kuralları",
+      "bs": "Kućni red",
+      "es": "El reglamento del edificio"
+    },
+    "genre": "professional",
+    "text": "Résidence Les Tilleuls (fictive) — Règlement intérieur\n\nChers habitants,\nPour bien vivre ensemble, merci de respecter les règles suivantes.\n\n1. Le bruit : entre 22 heures et 7 heures, il faut être silencieux. Si vous organisez une fête, prévenez vos voisins à l’avance.\n2. Les poubelles : triez vos déchets. Les poubelles jaunes sont pour le plastique et le papier, les vertes pour le verre. Sortez-les le lundi soir.\n3. Les parties communes : il est interdit de fumer dans le hall, les couloirs et l’ascenseur. Ne laissez pas vos affaires dans l’escalier.\n4. Les vélos : rangez-les dans le local à vélos, au sous-sol. Ils sont interdits dans l’ascenseur.\n5. Les animaux de compagnie sont autorisés, mais les chiens doivent être tenus en laisse dans la résidence.\n6. Le courrier : le gardien le distribue chaque matin dans les boîtes aux lettres. Pour un colis, allez-y entre 17 et 19 heures.\n\nEn cas de problème (fuite d’eau, panne d’ascenseur…), contactez le gardien.\nMerci de votre compréhension !\nLe syndic",
+    "translation": {
+      "en": "Les Tilleuls residence (fictional) — House rules\n\nDear residents,\nTo live well together, please follow these rules.\n\n1. Noise: between 10 pm and 7 am, you must be quiet. If you have a party, warn your neighbours in advance.\n2. Rubbish: sort your waste. The yellow bins are for plastic and paper, the green ones for glass. Put them out on Monday evening.\n3. Shared areas: smoking is not allowed in the hall, corridors and lift. Don’t leave your things on the stairs.\n4. Bikes: keep them in the bike room in the basement. They are not allowed in the lift.\n5. Pets are allowed, but dogs must be kept on a lead inside the residence.\n6. Post: the caretaker puts it in the letterboxes every morning. For a parcel, go there between 5 and 7 pm.\n\nIf there is a problem (water leak, lift breakdown…), contact the caretaker.\nThank you for your understanding!\nThe management",
+      "de": "Wohnanlage Les Tilleuls (fiktiv) — Hausordnung\n\nLiebe Bewohnerinnen und Bewohner,\nfür ein gutes Zusammenleben halten Sie bitte folgende Regeln ein.\n\n1. Lärm: Zwischen 22 und 7 Uhr ist Ruhe. Wenn Sie ein Fest feiern, informieren Sie Ihre Nachbarn vorher.\n2. Müll: Trennen Sie Ihren Abfall. Die gelben Tonnen sind für Plastik und Papier, die grünen für Glas. Stellen Sie sie montagabends raus.\n3. Gemeinschaftsflächen: Rauchen ist im Eingangsbereich, in den Fluren und im Aufzug verboten. Lassen Sie Ihre Sachen nicht im Treppenhaus stehen.\n4. Fahrräder: Stellen Sie sie in den Fahrradraum im Untergeschoss. Im Aufzug sind sie verboten.\n5. Haustiere sind erlaubt, aber Hunde müssen in der Anlage an der Leine geführt werden.\n6. Post: Der Hausmeister verteilt sie jeden Morgen in die Briefkästen. Für ein Paket gehen Sie zwischen 17 und 19 Uhr zu ihm.\n\nBei Problemen (Wasserschaden, Aufzugsausfall …) wenden Sie sich an den Hausmeister.\nDanke für Ihr Verständnis!\nDie Hausverwaltung",
+      "tr": "Les Tilleuls sitesi (kurgusal) — İç yönetmelik\n\nSevgili sakinler,\nbirlikte iyi yaşamak için lütfen aşağıdaki kurallara uyun.\n\n1. Gürültü: saat 22.00 ile 07.00 arasında sessiz olmak gerekir. Parti verirseniz komşularınızı önceden haberdar edin.\n2. Çöpler: atıklarınızı ayırın. Sarı kutular plastik ve kâğıt, yeşiller cam içindir. Onları pazartesi akşamı çıkarın.\n3. Ortak alanlar: girişte, koridorlarda ve asansörde sigara içmek yasaktır. Eşyalarınızı merdivende bırakmayın.\n4. Bisikletler: onları bodrum kattaki bisiklet odasına koyun. Asansörde yasaktırlar.\n5. Evcil hayvanlara izin vardır ama köpekler site içinde tasmalı olmalıdır.\n6. Posta: kapıcı her sabah posta kutularına dağıtır. Paket için saat 17 ile 19 arasında ona gidin.\n\nBir sorun olursa (su sızıntısı, asansör arızası…) kapıcıyla iletişime geçin.\nAnlayışınız için teşekkürler!\nSite yönetimi",
+      "bs": "Stambeno naselje Les Tilleuls (izmišljeno) — Kućni red\n\nDragi stanari,\nda bismo lijepo živjeli zajedno, molimo poštujte sljedeća pravila.\n\n1. Buka: između 22 i 7 sati treba biti tiho. Ako organizujete zabavu, unaprijed obavijestite susjede.\n2. Smeće: razvrstavajte otpad. Žute kante su za plastiku i papir, zelene za staklo. Iznesite ih u ponedjeljak navečer.\n3. Zajednički prostori: zabranjeno je pušiti u ulazu, hodnicima i liftu. Ne ostavljajte stvari na stepeništu.\n4. Bicikli: ostavljajte ih u prostoriji za bicikle u podrumu. U liftu su zabranjeni.\n5. Kućni ljubimci su dozvoljeni, ali psi u naselju moraju biti na povocu.\n6. Pošta: domar je svako jutro stavlja u poštanska sandučad. Za paket idite kod njega između 17 i 19 sati.\n\nU slučaju problema (curenje vode, kvar lifta…) obratite se domaru.\nHvala na razumijevanju!\nUpravnik zgrade",
+      "es": "Residencia Les Tilleuls (ficticia) — Reglamento interno\n\nQueridos vecinos:\npara convivir bien, respeten por favor las siguientes normas.\n\n1. El ruido: entre las 22 y las 7 horas hay que guardar silencio. Si organizan una fiesta, avisen antes a sus vecinos.\n2. La basura: separen los residuos. Los contenedores amarillos son para plástico y papel; los verdes, para vidrio. Sáquenlos el lunes por la noche.\n3. Zonas comunes: está prohibido fumar en el portal, los pasillos y el ascensor. No dejen sus cosas en la escalera.\n4. Las bicis: guárdenlas en el cuarto de bicis, en el sótano. Están prohibidas en el ascensor.\n5. Se permiten mascotas, pero los perros deben ir con correa dentro de la residencia.\n6. El correo: el portero lo reparte cada mañana en los buzones. Para un paquete, vayan a verlo entre las 17 y las 19 horas.\n\nEn caso de problema (fuga de agua, avería del ascensor…), contacten con el portero.\n¡Gracias por su comprensión!\nLa administración"
+    },
+    "glossary": [
+      {
+        "t": "prévenir",
+        "translations": {
+          "en": "to warn|to let know",
+          "de": "Bescheid geben",
+          "tr": "haber vermek",
+          "bs": "obavijestiti",
+          "es": "avisar"
+        }
+      },
+      {
+        "t": "tenu en laisse",
+        "translations": {
+          "en": "on a lead",
+          "de": "an der Leine",
+          "tr": "tasmalı",
+          "bs": "na povocu",
+          "es": "con correa"
+        }
+      },
+      {
+        "t": "le syndic",
+        "translations": {
+          "en": "building management",
+          "de": "die Hausverwaltung",
+          "tr": "site yönetimi",
+          "bs": "upravnik zgrade",
+          "es": "la administración de fincas"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "true_false",
+        "question": {
+          "en": "You can make noise at midnight if it’s the weekend.",
+          "de": "Am Wochenende darf man um Mitternacht Lärm machen.",
+          "tr": "Hafta sonuysa gece yarısı gürültü yapılabilir.",
+          "bs": "Vikendom se smije praviti buka u ponoć.",
+          "es": "El fin de semana se puede hacer ruido a medianoche."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "Entre 22 heures et 7 heures, il faut être silencieux.",
+          "de": "Entre 22 heures et 7 heures, il faut être silencieux.",
+          "tr": "Entre 22 heures et 7 heures, il faut être silencieux.",
+          "bs": "Entre 22 heures et 7 heures, il faut être silencieux.",
+          "es": "Entre 22 heures et 7 heures, il faut être silencieux."
+        }
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Where should you put your bike?",
+          "de": "Wo soll man sein Fahrrad abstellen?",
+          "tr": "Bisiklet nereye konmalı?",
+          "bs": "Gdje treba ostaviti bicikl?",
+          "es": "¿Dónde hay que dejar la bici?"
+        },
+        "options": [
+          {
+            "en": "in the bike room in the basement",
+            "de": "im Fahrradraum im Untergeschoss",
+            "tr": "bodrumdaki bisiklet odasına",
+            "bs": "u prostoriju za bicikle u podrumu",
+            "es": "en el cuarto de bicis del sótano"
+          },
+          {
+            "en": "in the lift",
+            "de": "im Aufzug",
+            "tr": "asansöre",
+            "bs": "u lift",
+            "es": "en el ascensor"
+          },
+          {
+            "en": "in the corridor",
+            "de": "im Flur",
+            "tr": "koridora",
+            "bs": "u hodnik",
+            "es": "en el pasillo"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What is the rule for dogs?",
+          "de": "Welche Regel gilt für Hunde?",
+          "tr": "Köpekler için kural ne?",
+          "bs": "Koje je pravilo za pse?",
+          "es": "¿Cuál es la norma para los perros?"
+        },
+        "options": [
+          {
+            "en": "They must be on a lead.",
+            "de": "Sie müssen an der Leine sein.",
+            "tr": "Tasmalı olmalılar.",
+            "bs": "Moraju biti na povocu.",
+            "es": "Deben ir con correa."
+          },
+          {
+            "en": "They are forbidden.",
+            "de": "Sie sind verboten.",
+            "tr": "Yasaklar.",
+            "bs": "Zabranjeni su.",
+            "es": "Están prohibidos."
+          },
+          {
+            "en": "They must stay in the garden.",
+            "de": "Sie müssen im Garten bleiben.",
+            "tr": "Bahçede kalmalılar.",
+            "bs": "Moraju ostati u bašti.",
+            "es": "Deben quedarse en el jardín."
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "When do you put out the bins?",
+          "de": "Wann stellt man die Mülltonnen raus?",
+          "tr": "Çöpler ne zaman çıkarılıyor?",
+          "bs": "Kada se iznose kante?",
+          "es": "¿Cuándo se sacan los contenedores?"
+        },
+        "options": [
+          {
+            "en": "on Monday evening",
+            "de": "montagabends",
+            "tr": "pazartesi akşamı",
+            "bs": "u ponedjeljak navečer",
+            "es": "el lunes por la noche"
+          },
+          {
+            "en": "every morning",
+            "de": "jeden Morgen",
+            "tr": "her sabah",
+            "bs": "svako jutro",
+            "es": "cada mañana"
+          },
+          {
+            "en": "on Sunday",
+            "de": "am Sonntag",
+            "tr": "pazar günü",
+            "bs": "u nedjelju",
+            "es": "el domingo"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“une fuite d’eau” is …",
+          "de": "„une fuite d’eau“ ist …",
+          "tr": "“une fuite d’eau” …",
+          "bs": "„une fuite d’eau“ je …",
+          "es": "«une fuite d’eau» es …"
+        },
+        "options": [
+          {
+            "en": "a water leak",
+            "de": "ein Wasserleck",
+            "tr": "su sızıntısı",
+            "bs": "curenje vode",
+            "es": "una fuga de agua"
+          },
+          {
+            "en": "a glass of water",
+            "de": "ein Glas Wasser",
+            "tr": "bir bardak su",
+            "bs": "čaša vode",
+            "es": "un vaso de agua"
+          },
+          {
+            "en": "a shower",
+            "de": "eine Dusche",
+            "tr": "duş",
+            "bs": "tuš",
+            "es": "una ducha"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "autorisé",
+          "items": [
+            "avoir un chat",
+            "faire une fête (en prévenant les voisins)",
+            "mettre son vélo au sous-sol"
+          ]
+        },
+        {
+          "label": "interdit",
+          "items": [
+            "fumer dans l’ascenseur",
+            "faire du bruit à minuit",
+            "laisser ses affaires dans l’escalier"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "main_idea",
+      "question": {
+        "en": "Who is the text for?",
+        "de": "Für wen ist der Text?",
+        "tr": "Metin kimin için?",
+        "bs": "Za koga je tekst?",
+        "es": "¿Para quién es el texto?"
+      },
+      "options": [
+        {
+          "en": "the residents of the building",
+          "de": "die Bewohner des Hauses",
+          "tr": "apartman sakinleri",
+          "bs": "stanare zgrade",
+          "es": "los vecinos del edificio"
+        },
+        {
+          "en": "tourists",
+          "de": "Touristen",
+          "tr": "turistler",
+          "bs": "turiste",
+          "es": "los turistas"
+        },
+        {
+          "en": "the caretaker only",
+          "de": "nur den Hausmeister",
+          "tr": "sadece kapıcı",
+          "bs": "samo domara",
+          "es": "solo el portero"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Please follow the building rules.”",
+        "de": "Ordne: „Bitte halten Sie die Hausordnung ein.“",
+        "tr": "Sıralayın: “Lütfen apartman kurallarına uyun.”",
+        "bs": "Poredajte: „Molimo poštujte kućni red.“",
+        "es": "Ordena: «Se ruega respetar el reglamento del edificio.»"
+      },
+      "items": [
+        "Merci",
+        "de",
+        "respecter",
+        "le",
+        "règlement",
+        "de",
+        "l’immeuble."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Les vélos sont interdits dans l’ascenseur."
+      ],
+      "audioText": "Les vélos sont interdits dans l’ascenseur."
+    }
+  ]
+}
