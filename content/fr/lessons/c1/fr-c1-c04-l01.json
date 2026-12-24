@@ -1,0 +1,659 @@
+{
+  "id": "fr-c1-c04-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The research process: le comité de lecture, l’évaluation par les pairs, la reproductibilité, la corrélation, la causalité, empirique, la variable, le groupe témoin, le postulat, la modélisation, plausible, probant. Reused: l’hypothèse, le protocole, l’échantillon, la revue scientifique, la méthodologie.",
+    "de": "Der Forschungsprozess: le comité de lecture, l’évaluation par les pairs, la reproductibilité, la corrélation, la causalité, empirique, la variable, le groupe témoin, le postulat, la modélisation, plausible, probant. Wiederholt: l’hypothèse, le protocole, l’échantillon.",
+    "tr": "Araştırma süreci: le comité de lecture, l’évaluation par les pairs, la reproductibilité, la corrélation, la causalité, empirique, la variable, le groupe témoin, le postulat, la modélisation, plausible, probant. Tekrar: l’hypothèse, le protocole, l’échantillon.",
+    "bs": "Proces istraživanja: le comité de lecture, l’évaluation par les pairs, la reproductibilité, la corrélation, la causalité, empirique, la variable, le groupe témoin, le postulat, la modélisation, plausible, probant. Ponavljanje: l’hypothèse, le protocole, l’échantillon.",
+    "es": "El proceso de investigación: le comité de lecture, l’évaluation par les pairs, la reproductibilité, la corrélation, la causalité, empirique, la variable, le groupe témoin, le postulat, la modélisation, plausible, probant. Repaso: l’hypothèse, le protocole, l’échantillon."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-comite-de-lecture",
+      "t": "comité de lecture",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les comités de lecture",
+      "translations": {
+        "en": [
+          "editorial board",
+          "review committee"
+        ],
+        "de": [
+          "das Gutachtergremium",
+          "Gutachtergremium"
+        ],
+        "tr": [
+          "hakem kurulu"
+        ],
+        "bs": [
+          "recenzentski odbor"
+        ],
+        "es": [
+          "el comité de lectura",
+          "comité de lectura"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-evaluation-par-les-pairs",
+      "t": "évaluation par les pairs",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "peer review"
+        ],
+        "de": [
+          "die Begutachtung durch Fachkollegen",
+          "Begutachtung durch Fachkollegen",
+          "Peer-Review"
+        ],
+        "tr": [
+          "hakem değerlendirmesi"
+        ],
+        "bs": [
+          "recenzija kolega",
+          "peer review"
+        ],
+        "es": [
+          "la revisión por pares",
+          "revisión por pares"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-reproductibilite",
+      "t": "reproductibilité",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "reproducibility"
+        ],
+        "de": [
+          "die Reproduzierbarkeit",
+          "Reproduzierbarkeit"
+        ],
+        "tr": [
+          "tekrarlanabilirlik"
+        ],
+        "bs": [
+          "ponovljivost"
+        ],
+        "es": [
+          "la reproducibilidad",
+          "reproducibilidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-correlation",
+      "t": "corrélation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les corrélations",
+      "translations": {
+        "en": [
+          "correlation"
+        ],
+        "de": [
+          "die Korrelation",
+          "Korrelation"
+        ],
+        "tr": [
+          "korelasyon",
+          "bağıntı"
+        ],
+        "bs": [
+          "korelacija"
+        ],
+        "es": [
+          "la correlación",
+          "correlación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-causalite",
+      "t": "causalité",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "causality",
+          "causation"
+        ],
+        "de": [
+          "die Kausalität",
+          "Kausalität"
+        ],
+        "tr": [
+          "nedensellik"
+        ],
+        "bs": [
+          "uzročnost"
+        ],
+        "es": [
+          "la causalidad",
+          "causalidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-empirique",
+      "t": "empirique",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "empirical"
+        ],
+        "de": [
+          "empirisch"
+        ],
+        "tr": [
+          "deneysel",
+          "görgül"
+        ],
+        "bs": [
+          "empirijski"
+        ],
+        "es": [
+          "empírico"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-variable",
+      "t": "variable",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les variables",
+      "translations": {
+        "en": [
+          "variable"
+        ],
+        "de": [
+          "die Variable",
+          "Variable"
+        ],
+        "tr": [
+          "değişken"
+        ],
+        "bs": [
+          "varijabla"
+        ],
+        "es": [
+          "la variable",
+          "variable"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-groupe-temoin",
+      "t": "groupe témoin",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les groupes témoins",
+      "translations": {
+        "en": [
+          "control group"
+        ],
+        "de": [
+          "die Kontrollgruppe",
+          "Kontrollgruppe"
+        ],
+        "tr": [
+          "kontrol grubu"
+        ],
+        "bs": [
+          "kontrolna grupa"
+        ],
+        "es": [
+          "el grupo de control",
+          "grupo de control"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-postulat",
+      "t": "postulat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les postulats",
+      "translations": {
+        "en": [
+          "postulate",
+          "premise"
+        ],
+        "de": [
+          "das Postulat",
+          "Postulat"
+        ],
+        "tr": [
+          "önerme",
+          "postülat"
+        ],
+        "bs": [
+          "postulat"
+        ],
+        "es": [
+          "el postulado",
+          "postulado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-modelisation",
+      "t": "modélisation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les modélisations",
+      "translations": {
+        "en": [
+          "modelling"
+        ],
+        "de": [
+          "die Modellierung",
+          "Modellierung"
+        ],
+        "tr": [
+          "modelleme"
+        ],
+        "bs": [
+          "modeliranje"
+        ],
+        "es": [
+          "la modelización",
+          "modelización"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-plausible",
+      "t": "plausible",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "plausible"
+        ],
+        "de": [
+          "plausibel"
+        ],
+        "tr": [
+          "akla yatkın"
+        ],
+        "bs": [
+          "uvjerljiv",
+          "vjerovatan"
+        ],
+        "es": [
+          "plausible"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-probant",
+      "t": "probant",
+      "pos": "adjective",
+      "forms": {
+        "f": "probante"
+      },
+      "translations": {
+        "en": [
+          "convincing",
+          "conclusive"
+        ],
+        "de": [
+          "beweiskräftig",
+          "überzeugend"
+        ],
+        "tr": [
+          "ikna edici",
+          "kanıtlayıcı"
+        ],
+        "bs": [
+          "uvjerljiv",
+          "dokazni"
+        ],
+        "es": [
+          "concluyente",
+          "probatorio"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-hypothese",
+    "fr-v-protocole",
+    "fr-v-echantillon",
+    "fr-v-revue-scientifique",
+    "fr-v-methodologie"
+  ],
+  "sentences": [
+    {
+      "t": "Chaque article est examiné par un comité de lecture avant publication.",
+      "translations": {
+        "en": [
+          "Every article is examined by an editorial board before publication."
+        ],
+        "de": [
+          "Jeder Artikel wird vor der Veröffentlichung von einem Gutachtergremium geprüft."
+        ],
+        "tr": [
+          "Her makale yayımlanmadan önce bir hakem kurulunca incelenir."
+        ],
+        "bs": [
+          "Svaki članak pregleda recenzentski odbor prije objave."
+        ],
+        "es": [
+          "Cada artículo es examinado por un comité de lectura antes de su publicación."
+        ]
+      },
+      "focus": "comité de lecture"
+    },
+    {
+      "t": "L’évaluation par les pairs n’empêche pas toutes les erreurs.",
+      "translations": {
+        "en": [
+          "Peer review does not prevent all errors.",
+          "Peer review doesn't prevent all errors."
+        ],
+        "de": [
+          "Die Begutachtung durch Fachkollegen verhindert nicht alle Fehler."
+        ],
+        "tr": [
+          "Hakem değerlendirmesi bütün hataları önlemez."
+        ],
+        "bs": [
+          "Recenzija kolega ne sprječava sve greške."
+        ],
+        "es": [
+          "La revisión por pares no impide todos los errores."
+        ]
+      },
+      "focus": "évaluation par les pairs"
+    },
+    {
+      "t": "Sans reproductibilité, un résultat reste fragile.",
+      "translations": {
+        "en": [
+          "Without reproducibility, a result remains fragile."
+        ],
+        "de": [
+          "Ohne Reproduzierbarkeit bleibt ein Ergebnis fragil."
+        ],
+        "tr": [
+          "Tekrarlanabilirlik olmadan bir sonuç kırılgan kalır."
+        ],
+        "bs": [
+          "Bez ponovljivosti rezultat ostaje krhak."
+        ],
+        "es": [
+          "Sin reproducibilidad, un resultado sigue siendo frágil."
+        ]
+      },
+      "focus": "reproductibilité"
+    },
+    {
+      "t": "Une corrélation n’est pas une preuve de causalité.",
+      "translations": {
+        "en": [
+          "A correlation is not proof of causation.",
+          "A correlation isn't proof of causation."
+        ],
+        "de": [
+          "Eine Korrelation ist kein Beweis für Kausalität."
+        ],
+        "tr": [
+          "Bir korelasyon nedenselliğin kanıtı değildir."
+        ],
+        "bs": [
+          "Korelacija nije dokaz uzročnosti."
+        ],
+        "es": [
+          "Una correlación no es una prueba de causalidad."
+        ]
+      },
+      "focus": "causalité"
+    },
+    {
+      "t": "Les données empiriques contredisent le modèle théorique.",
+      "translations": {
+        "en": [
+          "The empirical data contradict the theoretical model."
+        ],
+        "de": [
+          "Die empirischen Daten widersprechen dem theoretischen Modell."
+        ],
+        "tr": [
+          "Deneysel veriler kuramsal modelle çelişiyor."
+        ],
+        "bs": [
+          "Empirijski podaci protivrječe teorijskom modelu."
+        ],
+        "es": [
+          "Los datos empíricos contradicen el modelo teórico."
+        ]
+      },
+      "focus": "empiriques"
+    },
+    {
+      "t": "On a comparé les patients traités avec un groupe témoin.",
+      "translations": {
+        "en": [
+          "The treated patients were compared with a control group."
+        ],
+        "de": [
+          "Man verglich die behandelten Patienten mit einer Kontrollgruppe."
+        ],
+        "tr": [
+          "Tedavi edilen hastalar bir kontrol grubuyla karşılaştırıldı."
+        ],
+        "bs": [
+          "Liječeni pacijenti upoređeni su s kontrolnom grupom."
+        ],
+        "es": [
+          "Se comparó a los pacientes tratados con un grupo de control."
+        ]
+      },
+      "focus": "groupe témoin"
+    },
+    {
+      "t": "Cette hypothèse est plausible, mais les résultats ne sont pas encore probants.",
+      "translations": {
+        "en": [
+          "This hypothesis is plausible, but the results are not yet conclusive.",
+          "This hypothesis is plausible, but the results aren't yet conclusive."
+        ],
+        "de": [
+          "Diese Hypothese ist plausibel, aber die Ergebnisse sind noch nicht beweiskräftig."
+        ],
+        "tr": [
+          "Bu hipotez akla yatkın ama sonuçlar henüz ikna edici değil."
+        ],
+        "bs": [
+          "Ova hipoteza je uvjerljiva, ali rezultati još nisu dokazni."
+        ],
+        "es": [
+          "Esta hipótesis es plausible, pero los resultados aún no son concluyentes."
+        ]
+      },
+      "focus": "probants"
+    },
+    {
+      "t": "La modélisation du climat repose sur des milliers de variables.",
+      "translations": {
+        "en": [
+          "Climate modelling relies on thousands of variables."
+        ],
+        "de": [
+          "Die Klimamodellierung beruht auf Tausenden von Variablen."
+        ],
+        "tr": [
+          "İklim modellemesi binlerce değişkene dayanır."
+        ],
+        "bs": [
+          "Modeliranje klime zasniva se na hiljadama varijabli."
+        ],
+        "es": [
+          "La modelización del clima se basa en miles de variables."
+        ]
+      },
+      "focus": "modélisation"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le groupe témoin",
+          "right": "le groupe qui ne reçoit pas le traitement"
+        },
+        {
+          "left": "la reproductibilité",
+          "right": "la possibilité d’obtenir le même résultat en refaisant l’expérience"
+        },
+        {
+          "left": "le postulat",
+          "right": "un principe admis au départ sans démonstration"
+        },
+        {
+          "left": "probant",
+          "right": "qui apporte une preuve convaincante"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Les ventes de glaces et les coups de soleil augmentent ensemble : c’est une ___ , pas un lien de cause à effet.",
+      "options": [
+        "corrélation",
+        "causalité",
+        "modélisation"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "méthode",
+            "de": "Methode",
+            "tr": "yöntem",
+            "bs": "metoda",
+            "es": "método"
+          },
+          "items": [
+            "le protocole",
+            "le groupe témoin",
+            "l’échantillon"
+          ]
+        },
+        {
+          "label": {
+            "en": "validation",
+            "de": "Prüfung",
+            "tr": "doğrulama",
+            "bs": "provjera",
+            "es": "validación"
+          },
+          "items": [
+            "l’évaluation par les pairs",
+            "la reproductibilité",
+            "le comité de lecture"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Every article is examined by an editorial board before publication.”",
+        "de": "Ordne: „Jeder Artikel wird vor der Veröffentlichung von einem Gutachtergremium geprüft.“",
+        "tr": "Sıralayın: “Her makale yayımlanmadan önce bir hakem kurulunca incelenir.”",
+        "bs": "Poredajte: „Svaki članak pregleda recenzentski odbor prije objave.“",
+        "es": "Ordena: «Cada artículo es examinado por un comité de lectura antes de su publicación.»"
+      },
+      "items": [
+        "Chaque",
+        "article",
+        "est",
+        "examiné",
+        "par",
+        "un",
+        "comité",
+        "de",
+        "lecture",
+        "avant",
+        "publication."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “A correlation is not proof of causation.”",
+        "de": "Übersetze ins Französische: „Eine Korrelation ist kein Beweis für Kausalität.“",
+        "tr": "Fransızcaya çevirin: “Bir korelasyon nedenselliğin kanıtı değildir.”",
+        "bs": "Prevedite na francuski: „Korelacija nije dokaz uzročnosti.“",
+        "es": "Traduce al francés: «Una correlación no es una prueba de causalidad.»"
+      },
+      "answers": [
+        "Une corrélation n’est pas une preuve de causalité."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Cette hypothèse est plausible, mais les résultats ne sont pas encore probants."
+      ],
+      "audioText": "Cette hypothèse est plausible, mais les résultats ne sont pas encore probants."
+    }
+  ]
+}

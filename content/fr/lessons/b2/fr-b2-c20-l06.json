@@ -1,0 +1,494 @@
+{
+  "id": "fr-b2-c20-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Personal data and consent: le consentement, le cookie, la géolocalisation, la surveillance, la reconnaissance faciale, le traçage, la fuite de données, le paramètre, le RGPD. Reused: les données personnelles, la vie privée, la confidentialité.",
+    "de": "Persönliche Daten und Einwilligung: le consentement, le cookie, la géolocalisation, la surveillance, la reconnaissance faciale, le traçage, la fuite de données, le paramètre, le RGPD. Wiederholt: les données personnelles, la vie privée, la confidentialité.",
+    "tr": "Kişisel veriler ve rıza: le consentement, le cookie, la géolocalisation, la surveillance, la reconnaissance faciale, le traçage, la fuite de données, le paramètre, le RGPD. Tekrar: les données personnelles, la vie privée, la confidentialité.",
+    "bs": "Lični podaci i pristanak: le consentement, le cookie, la géolocalisation, la surveillance, la reconnaissance faciale, le traçage, la fuite de données, le paramètre, le RGPD. Ponavljanje: les données personnelles, la vie privée, la confidentialité.",
+    "es": "Datos personales y consentimiento: le consentement, le cookie, la géolocalisation, la surveillance, la reconnaissance faciale, le traçage, la fuite de données, le paramètre, le RGPD. Repaso: les données personnelles, la vie privée, la confidentialité."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-cookie",
+      "t": "cookie",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les cookies",
+      "translations": {
+        "en": [
+          "cookie (web)"
+        ],
+        "de": [
+          "das Cookie",
+          "Cookie"
+        ],
+        "tr": [
+          "çerez"
+        ],
+        "bs": [
+          "kolačić (web)"
+        ],
+        "es": [
+          "la cookie",
+          "cookie"
+        ]
+      },
+      "notes": {
+        "en": "Official term « témoin de connexion »; in practice « cookie ».",
+        "de": "Offizieller Begriff « témoin de connexion »; meist « cookie ».",
+        "tr": "Resmî terim « témoin de connexion »; pratikte « cookie ».",
+        "bs": "Službeni termin « témoin de connexion »; u praksi « cookie ».",
+        "es": "Término oficial « témoin de connexion »; en la práctica « cookie »."
+      }
+    },
+    {
+      "id": "fr-v-geolocalisation",
+      "t": "géolocalisation",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "location tracking",
+          "geolocation"
+        ],
+        "de": [
+          "die Ortung",
+          "Ortung"
+        ],
+        "tr": [
+          "konum belirleme"
+        ],
+        "bs": [
+          "geolokacija"
+        ],
+        "es": [
+          "la geolocalización",
+          "geolocalización"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-surveillance",
+      "t": "surveillance",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "surveillance",
+          "monitoring"
+        ],
+        "de": [
+          "die Überwachung",
+          "Überwachung"
+        ],
+        "tr": [
+          "gözetim"
+        ],
+        "bs": [
+          "nadzor"
+        ],
+        "es": [
+          "la vigilancia",
+          "vigilancia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-reconnaissance-faciale",
+      "t": "reconnaissance faciale",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "facial recognition"
+        ],
+        "de": [
+          "die Gesichtserkennung",
+          "Gesichtserkennung"
+        ],
+        "tr": [
+          "yüz tanıma"
+        ],
+        "bs": [
+          "prepoznavanje lica"
+        ],
+        "es": [
+          "el reconocimiento facial",
+          "reconocimiento facial"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tracage",
+      "t": "traçage",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "tracking"
+        ],
+        "de": [
+          "das Tracking",
+          "Tracking",
+          "die Nachverfolgung",
+          "Nachverfolgung"
+        ],
+        "tr": [
+          "izleme",
+          "takip"
+        ],
+        "bs": [
+          "praćenje"
+        ],
+        "es": [
+          "el rastreo",
+          "rastreo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fuite-de-donnees",
+      "t": "fuite de données",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les fuites de données",
+      "translations": {
+        "en": [
+          "data breach",
+          "data leak"
+        ],
+        "de": [
+          "das Datenleck",
+          "Datenleck"
+        ],
+        "tr": [
+          "veri sızıntısı"
+        ],
+        "bs": [
+          "curenje podataka"
+        ],
+        "es": [
+          "la filtración de datos",
+          "filtración de datos"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-parametre",
+      "t": "paramètre",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les paramètres",
+      "translations": {
+        "en": [
+          "setting",
+          "parameter"
+        ],
+        "de": [
+          "die Einstellung",
+          "Einstellung",
+          "der Parameter",
+          "Parameter"
+        ],
+        "tr": [
+          "ayar",
+          "parametre"
+        ],
+        "bs": [
+          "postavka",
+          "parametar"
+        ],
+        "es": [
+          "el ajuste",
+          "ajuste",
+          "el parámetro",
+          "parámetro"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rgpd",
+      "t": "RGPD",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "GDPR"
+        ],
+        "de": [
+          "die DSGVO",
+          "DSGVO"
+        ],
+        "tr": [
+          "GDPR (Genel Veri Koruma Tüzüğü)"
+        ],
+        "bs": [
+          "GDPR (opća uredba o zaštiti podataka)"
+        ],
+        "es": [
+          "el RGPD",
+          "RGPD"
+        ]
+      },
+      "notes": {
+        "en": "Règlement général sur la protection des données (EU, applied since 2018).",
+        "de": "Datenschutz-Grundverordnung der EU, seit 2018 angewandt.",
+        "tr": "AB Genel Veri Koruma Tüzüğü, 2018’den beri uygulanıyor.",
+        "bs": "Opća uredba EU o zaštiti podataka, primjenjuje se od 2018.",
+        "es": "Reglamento general de protección de datos de la UE, aplicado desde 2018."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-donnees-personnelles",
+    "fr-v-vie-privee",
+    "fr-v-confidentialite",
+    "fr-v-consentement"
+  ],
+  "sentences": [
+    {
+      "t": "Depuis le RGPD, les sites doivent obtenir votre consentement avant de déposer certains cookies.",
+      "translations": {
+        "en": [
+          "Since the GDPR, websites must obtain your consent before placing certain cookies."
+        ],
+        "de": [
+          "Seit der DSGVO müssen Websites Ihre Einwilligung einholen, bevor sie bestimmte Cookies setzen."
+        ],
+        "tr": [
+          "GDPR’den beri siteler bazı çerezleri yerleştirmeden önce rızanızı almak zorunda.",
+          "GDPR'den beri siteler bazı çerezleri yerleştirmeden önce rızanızı almak zorunda."
+        ],
+        "bs": [
+          "Od GDPR-a sajtovi moraju dobiti vaš pristanak prije postavljanja određenih kolačića."
+        ],
+        "es": [
+          "Desde el RGPD, las webs deben obtener su consentimiento antes de instalar ciertas cookies."
+        ]
+      },
+      "focus": "consentement"
+    },
+    {
+      "t": "La reconnaissance faciale dans les lieux publics soulève des questions de surveillance.",
+      "translations": {
+        "en": [
+          "Facial recognition in public places raises questions about surveillance."
+        ],
+        "de": [
+          "Gesichtserkennung im öffentlichen Raum wirft Fragen zur Überwachung auf."
+        ],
+        "tr": [
+          "Kamusal alanlarda yüz tanıma gözetim sorularını gündeme getiriyor."
+        ],
+        "bs": [
+          "Prepoznavanje lica na javnim mjestima otvara pitanja nadzora."
+        ],
+        "es": [
+          "El reconocimiento facial en lugares públicos plantea cuestiones de vigilancia."
+        ]
+      },
+      "focus": "reconnaissance faciale"
+    },
+    {
+      "t": "Après la fuite de données, l’entreprise a conseillé à ses clients de changer leur mot de passe. (fictif)",
+      "translations": {
+        "en": [
+          "After the data breach, the company advised its customers to change their password. (fictional)"
+        ],
+        "de": [
+          "Nach dem Datenleck riet das Unternehmen den Kunden, ihr Passwort zu ändern. (fiktiv)"
+        ],
+        "tr": [
+          "Veri sızıntısından sonra şirket müşterilerine şifrelerini değiştirmelerini önerdi. (kurgusal)"
+        ],
+        "bs": [
+          "Nakon curenja podataka, firma je savjetovala klijentima da promijene lozinku. (izmišljeno)"
+        ],
+        "es": [
+          "Tras la filtración de datos, la empresa aconsejó a sus clientes cambiar la contraseña. (ficticio)"
+        ]
+      },
+      "focus": "fuite de données"
+    },
+    {
+      "t": "Dans les paramètres, vous pouvez limiter le traçage publicitaire.",
+      "translations": {
+        "en": [
+          "In the settings you can limit ad tracking."
+        ],
+        "de": [
+          "In den Einstellungen können Sie das Werbetracking einschränken."
+        ],
+        "tr": [
+          "Ayarlardan reklam takibini sınırlayabilirsiniz."
+        ],
+        "bs": [
+          "U postavkama možete ograničiti reklamno praćenje."
+        ],
+        "es": [
+          "En los ajustes puede limitar el rastreo publicitario."
+        ]
+      },
+      "focus": "traçage"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le consentement",
+          "right": "l’accord donné librement par une personne"
+        },
+        {
+          "left": "la fuite de données",
+          "right": "la diffusion non autorisée d’informations stockées"
+        },
+        {
+          "left": "la géolocalisation",
+          "right": "le fait de connaître la position d’un appareil"
+        },
+        {
+          "left": "le traçage",
+          "right": "le suivi des actions d’un utilisateur en ligne"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Une application de randonnée a besoin de la ___ pour afficher votre position.",
+      "options": [
+        "géolocalisation",
+        "reconnaissance faciale",
+        "fuite de données"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "A website asks you to accept all cookies to read an article. What is a sensible reaction?",
+        "de": "Eine Website verlangt, alle Cookies zu akzeptieren. Was ist vernünftig?",
+        "tr": "Bir site makaleyi okumak için tüm çerezleri kabul etmenizi istiyor. Makul tepki nedir?",
+        "bs": "Sajt traži da prihvatite sve kolačiće. Šta je razumno?",
+        "es": "Una web le pide aceptar todas las cookies para leer un artículo. ¿Qué es razonable?"
+      },
+      "options": [
+        {
+          "en": "Look for « Refuser » or the settings and accept only necessary cookies.",
+          "de": "„Ablehnen“ oder Einstellungen suchen, nur notwendige Cookies.",
+          "tr": "“Reddet”i ya da ayarları arayıp yalnızca gerekli çerezleri kabul etmek.",
+          "bs": "Potražiti „Odbij“ ili postavke i prihvatiti samo nužne.",
+          "es": "Buscar «Rechazar» o los ajustes y aceptar solo las necesarias."
+        },
+        {
+          "en": "Give your password to read faster.",
+          "de": "Das Passwort angeben, um schneller zu lesen.",
+          "tr": "Daha hızlı okumak için şifrenizi verin.",
+          "bs": "Dati lozinku da brže čitate.",
+          "es": "Dar la contraseña para leer más rápido."
+        },
+        {
+          "en": "Turn off the computer for a week.",
+          "de": "Den Computer eine Woche ausschalten.",
+          "tr": "Bilgisayarı bir hafta kapatın.",
+          "bs": "Isključiti računar na sedmicu.",
+          "es": "Apagar el ordenador una semana."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "translate_sentence",
+      "question": {
+        "en": "Translate: “I never give my consent without reading.”",
+        "de": "Übersetze: „Ich gebe nie meine Einwilligung, ohne zu lesen.“",
+        "tr": "Çevirin: “Okumadan asla onay vermem.”",
+        "bs": "Prevedite: „Nikad ne dajem pristanak bez čitanja.“",
+        "es": "Traduce: «Nunca doy mi consentimiento sin leer»."
+      },
+      "answers": [
+        "Je ne donne jamais mon consentement sans lire.",
+        "Je ne donne jamais mon accord sans lire.",
+        "Je ne donne jamais mon consentement sans avoir lu."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Since the GDPR, websites must obtain your consent before placing certain cookies.”",
+        "de": "Ordne: „Seit der DSGVO müssen Websites Ihre Einwilligung einholen, bevor sie bestimmte Cookies setzen.“",
+        "tr": "Sıralayın: “GDPR’den beri siteler bazı çerezleri yerleştirmeden önce rızanızı almak zorunda.”",
+        "bs": "Poredajte: „Od GDPR-a sajtovi moraju dobiti vaš pristanak prije postavljanja određenih kolačića.“",
+        "es": "Ordena: «Desde el RGPD, las webs deben obtener su consentimiento antes de instalar ciertas cookies.»"
+      },
+      "items": [
+        "Depuis",
+        "le",
+        "RGPD,",
+        "les",
+        "sites",
+        "doivent",
+        "obtenir",
+        "votre",
+        "consentement",
+        "avant",
+        "de",
+        "déposer",
+        "certains",
+        "cookies."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Facial recognition in public places raises questions about surveillance.”",
+        "de": "Übersetze ins Französische: „Gesichtserkennung im öffentlichen Raum wirft Fragen zur Überwachung auf.“",
+        "tr": "Fransızcaya çevirin: “Kamusal alanlarda yüz tanıma gözetim sorularını gündeme getiriyor.”",
+        "bs": "Prevedite na francuski: „Prepoznavanje lica na javnim mjestima otvara pitanja nadzora.“",
+        "es": "Traduce al francés: «El reconocimiento facial en lugares públicos plantea cuestiones de vigilancia.»"
+      },
+      "answers": [
+        "La reconnaissance faciale dans les lieux publics soulève des questions de surveillance."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Après la fuite de données, l’entreprise a conseillé à ses clients de changer leur mot de passe. (fictif)"
+      ],
+      "audioText": "Après la fuite de données, l’entreprise a conseillé à ses clients de changer leur mot de passe. (fictif)"
+    }
+  ]
+}

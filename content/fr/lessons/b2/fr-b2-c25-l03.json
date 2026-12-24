@@ -1,0 +1,403 @@
+{
+  "id": "fr-b2-c25-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "A health check-up at the GP’s: blood test results, blood pressure, advice and a booster. Words: la prise de tension, la glycémie, le rappel de vaccin, l’hygiène de vie, surveiller. Reused: le médecin traitant, la prise de sang, à jeun, l’ordonnance, la tension.",
+    "de": "Ein Check-up beim Hausarzt: Blutwerte, Blutdruck, Ratschläge, Auffrischimpfung. Wörter: la prise de tension, la glycémie, le rappel de vaccin, l’hygiène de vie, surveiller.",
+    "tr": "Aile hekiminde sağlık kontrolü: kan sonuçları, tansiyon, öneriler ve rapel aşı. Sözcükler: la prise de tension, la glycémie, le rappel de vaccin, l’hygiène de vie, surveiller.",
+    "bs": "Sistematski kod porodičnog ljekara: nalazi krvi, pritisak, savjeti i buster doza. Riječi: la prise de tension, la glycémie, le rappel de vaccin, l’hygiène de vie, surveiller.",
+    "es": "Chequeo en el médico de cabecera: análisis, tensión, consejos y una dosis de recuerdo. Palabras: la prise de tension, la glycémie, le rappel de vaccin, l’hygiène de vie, surveiller."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-glycemie",
+      "t": "glycémie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les glycémies",
+      "translations": {
+        "en": [
+          "blood sugar level"
+        ],
+        "de": [
+          "der Blutzucker(spiegel)",
+          "Blutzucker(spiegel)"
+        ],
+        "tr": [
+          "kan şekeri"
+        ],
+        "bs": [
+          "nivo šećera u krvi"
+        ],
+        "es": [
+          "la glucemia",
+          "glucemia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rappel-de-vaccin",
+      "t": "rappel de vaccin",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les rappels de vaccin",
+      "translations": {
+        "en": [
+          "vaccine booster"
+        ],
+        "de": [
+          "die Auffrischimpfung",
+          "Auffrischimpfung"
+        ],
+        "tr": [
+          "rapel aşı"
+        ],
+        "bs": [
+          "buster doza"
+        ],
+        "es": [
+          "la dosis de recuerdo",
+          "dosis de recuerdo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-surveiller",
+      "t": "surveiller",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je surveille",
+        "3sg": "il surveille",
+        "perfect": "il a surveillé"
+      },
+      "translations": {
+        "en": [
+          "to monitor",
+          "to keep an eye on"
+        ],
+        "de": [
+          "überwachen",
+          "im Auge behalten"
+        ],
+        "tr": [
+          "izlemek",
+          "göz kulak olmak"
+        ],
+        "bs": [
+          "pratiti",
+          "nadzirati"
+        ],
+        "es": [
+          "vigilar",
+          "controlar"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-medecin-traitant",
+    "fr-v-prise-de-sang",
+    "fr-v-a-jeun",
+    "fr-v-ordonnance",
+    "fr-v-tension",
+    "fr-v-hygiene-de-vie"
+  ],
+  "sentences": [
+    {
+      "t": "Votre glycémie est normale, mais il faudra surveiller votre cholestérol.",
+      "translations": {
+        "en": [
+          "Your blood sugar is normal, but your cholesterol will need monitoring."
+        ],
+        "de": [
+          "Ihr Blutzucker ist normal, aber Ihr Cholesterin muss überwacht werden."
+        ],
+        "tr": [
+          "Kan şekeriniz normal ama kolesterolünüzü izlemek gerekecek."
+        ],
+        "bs": [
+          "Šećer vam je normalan, ali treba pratiti holesterol."
+        ],
+        "es": [
+          "Su glucemia es normal, pero habrá que vigilar su colesterol."
+        ]
+      },
+      "focus": "glycémie"
+    },
+    {
+      "t": "Il est temps de faire votre rappel de vaccin contre le tétanos.",
+      "translations": {
+        "en": [
+          "It’s time for your tetanus booster.",
+          "It's time for your tetanus booster."
+        ],
+        "de": [
+          "Es ist Zeit für Ihre Tetanus-Auffrischung."
+        ],
+        "tr": [
+          "Tetanos rapel aşınızın zamanı geldi."
+        ],
+        "bs": [
+          "Vrijeme je za buster dozu protiv tetanusa."
+        ],
+        "es": [
+          "Es hora de ponerse la dosis de recuerdo del tétanos."
+        ]
+      },
+      "focus": "rappel de vaccin"
+    },
+    {
+      "t": "Une bonne hygiène de vie, c’est bien manger, bouger et dormir suffisamment.",
+      "translations": {
+        "en": [
+          "A healthy lifestyle means eating well, moving and sleeping enough."
+        ],
+        "de": [
+          "Eine gesunde Lebensweise heißt: gut essen, sich bewegen und genug schlafen."
+        ],
+        "tr": [
+          "Sağlıklı yaşam tarzı, iyi beslenmek, hareket etmek ve yeterince uyumak demektir."
+        ],
+        "bs": [
+          "Zdrav način života znači dobro jesti, kretati se i dovoljno spavati."
+        ],
+        "es": [
+          "Unos buenos hábitos de vida son comer bien, moverse y dormir lo suficiente."
+        ]
+      },
+      "focus": "hygiène de vie"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The check-up",
+      "de": "Der Check-up",
+      "tr": "Sağlık kontrolü",
+      "bs": "Sistematski pregled",
+      "es": "El chequeo"
+    },
+    "context": {
+      "en": "Patrick Lemoine, 52 (fictional), sees his GP, Dr Rachida Amrani (fictional), to discuss his blood test results. (Fictional characters.)",
+      "de": "Patrick Lemoine, 52 (fiktiv), bespricht mit seiner Hausärztin Dr. Rachida Amrani (fiktiv) seine Blutwerte. (Fiktive Personen.)",
+      "tr": "52 yaşındaki Patrick Lemoine (kurgusal), kan tahlili sonuçlarını aile hekimi Dr. Rachida Amrani (kurgusal) ile konuşuyor. (Kurgusal kişiler.)",
+      "bs": "Patrick Lemoine, 52 (izmišljen), razgovara s porodičnom ljekarkom dr. Rachidom Amrani (izmišljena) o nalazima krvi. (Izmišljeni likovi.)",
+      "es": "Patrick Lemoine, de 52 años (ficticio), comenta con su médica de cabecera, la Dra. Rachida Amrani (ficticia), los resultados de sus análisis. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Dr Amrani",
+        "t": "Bonjour, monsieur Lemoine. J’ai reçu les résultats de votre prise de sang. Dans l’ensemble, c’est plutôt rassurant.",
+        "translations": {
+          "en": "Hello, Mr Lemoine. I’ve received your blood test results. On the whole, they’re rather reassuring.",
+          "de": "Guten Tag, Herr Lemoine. Ich habe Ihre Blutwerte erhalten. Insgesamt eher beruhigend.",
+          "tr": "Merhaba Bay Lemoine. Kan tahlili sonuçlarınız geldi. Genel olarak oldukça içi rahatlatıcı.",
+          "bs": "Dobar dan, gospodine Lemoine. Stigli su vaši nalazi krvi. Uglavnom su prilično umirujući.",
+          "es": "Buenos días, señor Lemoine. He recibido los resultados de sus análisis. En conjunto, son bastante tranquilizadores."
+        }
+      },
+      {
+        "speaker": "Patrick",
+        "t": "Ah, tant mieux ! J’étais un peu inquiet. J’avais fait la prise de sang à jeun, comme vous me l’aviez demandé.",
+        "translations": {
+          "en": "Oh, good! I was a bit worried. I had the blood test on an empty stomach, as you asked.",
+          "de": "Ach, gut! Ich war etwas besorgt. Ich war nüchtern, wie Sie es verlangt hatten.",
+          "tr": "Ah, iyi! Biraz endişeliydim. İstediğiniz gibi aç karnına kan verdim.",
+          "bs": "Ah, dobro! Bio sam malo zabrinut. Krv sam dao natašte, kao što ste tražili.",
+          "es": "¡Ah, menos mal! Estaba un poco preocupado. Me hice el análisis en ayunas, como me pidió."
+        }
+      },
+      {
+        "speaker": "Dr Amrani",
+        "t": "Parfait. Votre glycémie est normale. En revanche, votre cholestérol est un peu élevé. Il ne s’agit pas d’un problème grave, mais il convient de le surveiller.",
+        "translations": {
+          "en": "Perfect. Your blood sugar is normal. Your cholesterol, on the other hand, is a little high. It’s not a serious problem, but it should be monitored.",
+          "de": "Perfekt. Ihr Blutzucker ist normal. Ihr Cholesterin ist dagegen etwas hoch. Es handelt sich nicht um ein ernstes Problem, aber man sollte es im Auge behalten.",
+          "tr": "Mükemmel. Kan şekeriniz normal. Buna karşılık kolesterolünüz biraz yüksek. Ciddi bir sorun değil ama izlenmesi uygun olur.",
+          "bs": "Odlično. Šećer vam je normalan. Međutim, holesterol vam je malo povišen. Nije ozbiljan problem, ali ga treba pratiti.",
+          "es": "Perfecto. Su glucemia es normal. En cambio, su colesterol está un poco alto. No se trata de un problema grave, pero conviene vigilarlo."
+        }
+      },
+      {
+        "speaker": "Patrick",
+        "t": "Est-ce que je dois prendre un traitement ?",
+        "translations": {
+          "en": "Do I need to take medication?",
+          "de": "Muss ich Medikamente nehmen?",
+          "tr": "İlaç almam gerekiyor mu?",
+          "bs": "Moram li uzimati terapiju?",
+          "es": "¿Tengo que tomar algún tratamiento?"
+        }
+      },
+      {
+        "speaker": "Dr Amrani",
+        "t": "Pas pour l’instant. Il suffit souvent de modifier son hygiène de vie : moins de charcuterie et de plats préparés, plus de légumes, et surtout de l’activité physique. Il est recommandé de marcher au moins trente minutes par jour.",
+        "translations": {
+          "en": "Not for the moment. Changing your lifestyle is often enough: less cured meat and ready meals, more vegetables, and above all physical activity. Walking at least thirty minutes a day is recommended.",
+          "de": "Vorerst nicht. Oft reicht es, die Lebensweise zu ändern: weniger Wurst und Fertiggerichte, mehr Gemüse und vor allem Bewegung. Empfohlen wird, mindestens dreißig Minuten am Tag zu gehen.",
+          "tr": "Şimdilik hayır. Çoğu zaman yaşam tarzını değiştirmek yeterli: daha az şarküteri ve hazır yemek, daha çok sebze ve özellikle fiziksel aktivite. Günde en az otuz dakika yürümeniz önerilir.",
+          "bs": "Zasad ne. Često je dovoljno promijeniti način života: manje suhomesnatog i gotove hrane, više povrća i, prije svega, fizička aktivnost. Preporučuje se hodati najmanje trideset minuta dnevno.",
+          "es": "Por ahora no. A menudo basta con cambiar los hábitos de vida: menos embutido y platos preparados, más verdura y, sobre todo, actividad física. Se recomienda caminar al menos treinta minutos al día."
+        }
+      },
+      {
+        "speaker": "Patrick",
+        "t": "Trente minutes… Avec mon travail, il arrive que je n’aie même pas le temps de déjeuner !",
+        "translations": {
+          "en": "Thirty minutes… With my job, sometimes I don’t even have time for lunch!",
+          "de": "Dreißig Minuten … Bei meiner Arbeit kommt es vor, dass ich nicht einmal Zeit zum Mittagessen habe!",
+          "tr": "Otuz dakika… İşim yüzünden bazen öğle yemeğine bile vaktim olmuyor!",
+          "bs": "Trideset minuta… S mojim poslom, desi se da nemam vremena ni za ručak!",
+          "es": "Treinta minutos… ¡Con mi trabajo, a veces ni siquiera tengo tiempo para comer!"
+        }
+      },
+      {
+        "speaker": "Dr Amrani",
+        "t": "Je comprends. Mais il peut s’agir de petites choses : descendre du bus un arrêt plus tôt, prendre l’escalier. Ah, et il reste un point : votre rappel de vaccin contre le tétanos date de plus de vingt ans. On peut le faire aujourd’hui ?",
+        "translations": {
+          "en": "I understand. But it can be small things: getting off the bus a stop early, taking the stairs. Oh, and there’s one more thing: your tetanus booster was more than twenty years ago. Shall we do it today?",
+          "de": "Verstehe. Aber es können Kleinigkeiten sein: eine Haltestelle früher aussteigen, die Treppe nehmen. Ach, und noch etwas: Ihre Tetanus-Auffrischung ist über zwanzig Jahre her. Machen wir sie heute?",
+          "tr": "Anlıyorum. Ama küçük şeyler olabilir: otobüsten bir durak önce inmek, merdiven kullanmak. Ah, bir konu daha kaldı: tetanos rapel aşınız yirmi yıldan eski. Bugün yapalım mı?",
+          "bs": "Razumijem. Ali može se raditi o sitnicama: sići s autobusa stanicu ranije, ići stepenicama. A, ostala je još jedna stvar: buster doza protiv tetanusa vam je starija od dvadeset godina. Možemo li je uraditi danas?",
+          "es": "Lo entiendo. Pero pueden ser cosas pequeñas: bajarse del autobús una parada antes, subir por la escalera. Ah, y queda un punto: su recuerdo del tétanos tiene más de veinte años. ¿Lo hacemos hoy?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is the problem in Patrick’s results?",
+        "de": "Was ist das Problem in Patricks Werten?",
+        "tr": "Patrick’in sonuçlarındaki sorun ne?",
+        "bs": "Šta je problem u Patrickovim nalazima?",
+        "es": "¿Cuál es el problema en los resultados de Patrick?"
+      },
+      "options": [
+        {
+          "en": "slightly high cholesterol",
+          "de": "leicht erhöhtes Cholesterin",
+          "tr": "biraz yüksek kolesterol",
+          "bs": "malo povišen holesterol",
+          "es": "colesterol algo alto"
+        },
+        {
+          "en": "high blood sugar",
+          "de": "hoher Blutzucker",
+          "tr": "yüksek kan şekeri",
+          "bs": "visok šećer",
+          "es": "glucemia alta"
+        },
+        {
+          "en": "a serious infection",
+          "de": "eine schwere Infektion",
+          "tr": "ciddi bir enfeksiyon",
+          "bs": "ozbiljna infekcija",
+          "es": "una infección grave"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the doctor recommend first?",
+        "de": "Was empfiehlt die Ärztin zuerst?",
+        "tr": "Doktor önce ne öneriyor?",
+        "bs": "Šta ljekarka prvo preporučuje?",
+        "es": "¿Qué recomienda primero la médica?"
+      },
+      "options": [
+        {
+          "en": "changing his lifestyle",
+          "de": "die Lebensweise ändern",
+          "tr": "yaşam tarzını değiştirmek",
+          "bs": "promijeniti način života",
+          "es": "cambiar sus hábitos de vida"
+        },
+        {
+          "en": "taking medication immediately",
+          "de": "sofort Medikamente nehmen",
+          "tr": "hemen ilaç almak",
+          "bs": "odmah uzimati lijekove",
+          "es": "tomar medicación enseguida"
+        },
+        {
+          "en": "going to hospital",
+          "de": "ins Krankenhaus gehen",
+          "tr": "hastaneye gitmek",
+          "bs": "otići u bolnicu",
+          "es": "ir al hospital"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Dr Amrani : « Il ne ___ pas d’un problème grave. »",
+      "options": [
+        "s’agit",
+        "agit",
+        "est"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "Il convient de le surveiller."
+      ],
+      "audioText": "Il ne s’agit pas d’un problème grave, mais il convient de le surveiller."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Your blood sugar is normal, but your cholesterol will need monitoring.”",
+        "de": "Ordne: „Ihr Blutzucker ist normal, aber Ihr Cholesterin muss überwacht werden.“",
+        "tr": "Sıralayın: “Kan şekeriniz normal ama kolesterolünüzü izlemek gerekecek.”",
+        "bs": "Poredajte: „Šećer vam je normalan, ali treba pratiti holesterol.“",
+        "es": "Ordena: «Su glucemia es normal, pero habrá que vigilar su colesterol.»"
+      },
+      "items": [
+        "Votre",
+        "glycémie",
+        "est",
+        "normale,",
+        "mais",
+        "il",
+        "faudra",
+        "surveiller",
+        "votre",
+        "cholestérol."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “A healthy lifestyle means eating well, moving and sleeping enough.”",
+        "de": "Übersetze ins Französische: „Eine gesunde Lebensweise heißt: gut essen, sich bewegen und genug schlafen.“",
+        "tr": "Fransızcaya çevirin: “Sağlıklı yaşam tarzı, iyi beslenmek, hareket etmek ve yeterince uyumak demektir.”",
+        "bs": "Prevedite na francuski: „Zdrav način života znači dobro jesti, kretati se i dovoljno spavati.“",
+        "es": "Traduce al francés: «Unos buenos hábitos de vida son comer bien, moverse y dormir lo suficiente.»"
+      },
+      "answers": [
+        "Une bonne hygiène de vie, c’est bien manger, bouger et dormir suffisamment."
+      ]
+    }
+  ]
+}

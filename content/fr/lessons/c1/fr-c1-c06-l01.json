@@ -1,0 +1,731 @@
+{
+  "id": "fr-c1-c06-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Wealth and inequality: la richesse, la pauvreté, le revenu, la redistribution, le seuil de pauvreté, le niveau de vie, la classe moyenne, aisé, nanti, l’écart, l’équité, l’ascenseur social, la méritocratie, la rente. Reused: le patrimoine, la précarité, l’inégalité, creuser.",
+    "de": "Reichtum und Ungleichheit: la richesse, la pauvreté, le revenu, la redistribution, le seuil de pauvreté, le niveau de vie, la classe moyenne, aisé, nanti, l’écart, l’équité, l’ascenseur social, la méritocratie, la rente.",
+    "tr": "Zenginlik ve eşitsizlik: la richesse, la pauvreté, le revenu, la redistribution, le seuil de pauvreté, le niveau de vie, la classe moyenne, aisé, nanti, l’écart, l’équité, l’ascenseur social, la méritocratie, la rente.",
+    "bs": "Bogatstvo i nejednakost: la richesse, la pauvreté, le revenu, la redistribution, le seuil de pauvreté, le niveau de vie, la classe moyenne, aisé, nanti, l’écart, l’équité, l’ascenseur social, la méritocratie, la rente.",
+    "es": "Riqueza y desigualdad: la richesse, la pauvreté, le revenu, la redistribution, le seuil de pauvreté, le niveau de vie, la classe moyenne, aisé, nanti, l’écart, l’équité, l’ascenseur social, la méritocratie, la rente."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-richesse",
+      "t": "richesse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les richesses",
+      "translations": {
+        "en": [
+          "wealth",
+          "richness"
+        ],
+        "de": [
+          "der Reichtum",
+          "Reichtum"
+        ],
+        "tr": [
+          "zenginlik"
+        ],
+        "bs": [
+          "bogatstvo"
+        ],
+        "es": [
+          "la riqueza",
+          "riqueza"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pauvrete",
+      "t": "pauvreté",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "poverty"
+        ],
+        "de": [
+          "die Armut",
+          "Armut"
+        ],
+        "tr": [
+          "yoksulluk"
+        ],
+        "bs": [
+          "siromaštvo"
+        ],
+        "es": [
+          "la pobreza",
+          "pobreza"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-revenu",
+      "t": "revenu",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les revenus",
+      "translations": {
+        "en": [
+          "income"
+        ],
+        "de": [
+          "das Einkommen",
+          "Einkommen"
+        ],
+        "tr": [
+          "gelir"
+        ],
+        "bs": [
+          "prihod"
+        ],
+        "es": [
+          "el ingreso",
+          "ingreso",
+          "la renta",
+          "renta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-redistribution",
+      "t": "redistribution",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les redistributions",
+      "translations": {
+        "en": [
+          "redistribution"
+        ],
+        "de": [
+          "die Umverteilung",
+          "Umverteilung"
+        ],
+        "tr": [
+          "yeniden dağıtım"
+        ],
+        "bs": [
+          "preraspodjela"
+        ],
+        "es": [
+          "la redistribución",
+          "redistribución"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-seuil-de-pauvrete",
+      "t": "seuil de pauvreté",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les seuils de pauvreté",
+      "translations": {
+        "en": [
+          "poverty line"
+        ],
+        "de": [
+          "die Armutsgrenze",
+          "Armutsgrenze"
+        ],
+        "tr": [
+          "yoksulluk sınırı"
+        ],
+        "bs": [
+          "prag siromaštva"
+        ],
+        "es": [
+          "el umbral de pobreza",
+          "umbral de pobreza"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-niveau-de-vie",
+      "t": "niveau de vie",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les niveaux de vie",
+      "translations": {
+        "en": [
+          "standard of living"
+        ],
+        "de": [
+          "der Lebensstandard",
+          "Lebensstandard"
+        ],
+        "tr": [
+          "yaşam düzeyi"
+        ],
+        "bs": [
+          "životni standard"
+        ],
+        "es": [
+          "el nivel de vida",
+          "nivel de vida"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-classe-moyenne",
+      "t": "classe moyenne",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les classes moyennes",
+      "translations": {
+        "en": [
+          "middle class"
+        ],
+        "de": [
+          "die Mittelschicht",
+          "Mittelschicht"
+        ],
+        "tr": [
+          "orta sınıf"
+        ],
+        "bs": [
+          "srednja klasa"
+        ],
+        "es": [
+          "la clase media",
+          "clase media"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-aise",
+      "t": "aisé",
+      "pos": "adjective",
+      "forms": {
+        "f": "aisée"
+      },
+      "translations": {
+        "en": [
+          "well-off",
+          "affluent"
+        ],
+        "de": [
+          "wohlhabend"
+        ],
+        "tr": [
+          "varlıklı"
+        ],
+        "bs": [
+          "imućan",
+          "dobrostojeći"
+        ],
+        "es": [
+          "acomodado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nanti",
+      "t": "nanti",
+      "pos": "adjective",
+      "forms": {
+        "f": "nantie"
+      },
+      "translations": {
+        "en": [
+          "wealthy",
+          "privileged (often critical)"
+        ],
+        "de": [
+          "begütert",
+          "privilegiert"
+        ],
+        "tr": [
+          "varlıklı",
+          "ayrıcalıklı"
+        ],
+        "bs": [
+          "bogat",
+          "privilegovan"
+        ],
+        "es": [
+          "pudiente",
+          "privilegiado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ecart",
+      "t": "écart",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les écarts",
+      "translations": {
+        "en": [
+          "gap",
+          "difference"
+        ],
+        "de": [
+          "der Abstand",
+          "Abstand",
+          "die Kluft",
+          "Kluft"
+        ],
+        "tr": [
+          "fark",
+          "uçurum"
+        ],
+        "bs": [
+          "jaz",
+          "razlika"
+        ],
+        "es": [
+          "la brecha",
+          "brecha",
+          "la diferencia",
+          "diferencia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-equite",
+      "t": "équité",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "fairness",
+          "equity"
+        ],
+        "de": [
+          "die Gerechtigkeit",
+          "Gerechtigkeit",
+          "die Billigkeit",
+          "Billigkeit"
+        ],
+        "tr": [
+          "hakkaniyet"
+        ],
+        "bs": [
+          "pravičnost"
+        ],
+        "es": [
+          "la equidad",
+          "equidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ascenseur-social",
+      "t": "ascenseur social",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les ascenseurs sociaux",
+      "translations": {
+        "en": [
+          "social mobility (lit. social lift)"
+        ],
+        "de": [
+          "der soziale Aufstieg",
+          "soziale Aufstieg"
+        ],
+        "tr": [
+          "toplumsal yükselme"
+        ],
+        "bs": [
+          "društvena pokretljivost"
+        ],
+        "es": [
+          "el ascensor social",
+          "ascensor social"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-meritocratie",
+      "t": "méritocratie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les méritocraties",
+      "translations": {
+        "en": [
+          "meritocracy"
+        ],
+        "de": [
+          "die Meritokratie",
+          "Meritokratie",
+          "die Leistungsgesellschaft",
+          "Leistungsgesellschaft"
+        ],
+        "tr": [
+          "liyakat düzeni"
+        ],
+        "bs": [
+          "meritokratija"
+        ],
+        "es": [
+          "la meritocracia",
+          "meritocracia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rente",
+      "t": "rente",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les rentes",
+      "translations": {
+        "en": [
+          "unearned income",
+          "annuity"
+        ],
+        "de": [
+          "die Rente (aus Kapital)",
+          "Rente (aus Kapital)",
+          "das arbeitslose Einkommen",
+          "arbeitslose Einkommen"
+        ],
+        "tr": [
+          "rant",
+          "irat"
+        ],
+        "bs": [
+          "renta (od kapitala)"
+        ],
+        "es": [
+          "la renta",
+          "renta"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-patrimoine",
+    "fr-v-precarite",
+    "fr-v-inegalite",
+    "fr-v-creuser",
+    "fr-v-demuni"
+  ],
+  "sentences": [
+    {
+      "t": "La richesse d’un pays ne dit rien de la manière dont elle est partagée.",
+      "translations": {
+        "en": [
+          "A country’s wealth says nothing about how it is shared.",
+          "A country’s wealth says nothing about how it's shared.",
+          "A country's wealth says nothing about how it is shared.",
+          "A country's wealth says nothing about how it's shared."
+        ],
+        "de": [
+          "Der Reichtum eines Landes sagt nichts darüber, wie er verteilt ist."
+        ],
+        "tr": [
+          "Bir ülkenin zenginliği nasıl paylaşıldığı hakkında hiçbir şey söylemez."
+        ],
+        "bs": [
+          "Bogatstvo zemlje ne govori ništa o tome kako je raspoređeno."
+        ],
+        "es": [
+          "La riqueza de un país no dice nada de cómo se reparte."
+        ]
+      },
+      "focus": "richesse"
+    },
+    {
+      "t": "Vivre sous le seuil de pauvreté, c’est souvent renoncer à se soigner.",
+      "translations": {
+        "en": [
+          "Living below the poverty line often means giving up on healthcare."
+        ],
+        "de": [
+          "Unter der Armutsgrenze leben heißt oft, auf Behandlung zu verzichten."
+        ],
+        "tr": [
+          "Yoksulluk sınırının altında yaşamak çoğu zaman tedaviden vazgeçmek demektir."
+        ],
+        "bs": [
+          "Živjeti ispod praga siromaštva često znači odreći se liječenja."
+        ],
+        "es": [
+          "Vivir por debajo del umbral de pobreza suele significar renunciar a cuidarse."
+        ]
+      },
+      "focus": "seuil de pauvreté"
+    },
+    {
+      "t": "Son revenu a doublé, mais son niveau de vie n’a guère changé.",
+      "translations": {
+        "en": [
+          "His income has doubled, but his standard of living has hardly changed."
+        ],
+        "de": [
+          "Sein Einkommen hat sich verdoppelt, aber sein Lebensstandard kaum verändert."
+        ],
+        "tr": [
+          "Geliri ikiye katlandı ama yaşam düzeyi pek değişmedi."
+        ],
+        "bs": [
+          "Prihod mu se udvostručio, ali životni standard jedva se promijenio."
+        ],
+        "es": [
+          "Sus ingresos se han duplicado, pero su nivel de vida apenas ha cambiado."
+        ]
+      },
+      "focus": "niveau de vie"
+    },
+    {
+      "t": "La classe moyenne craint de voir ses enfants vivre moins bien qu’elle.",
+      "translations": {
+        "en": [
+          "The middle class fears its children will live less well than it did."
+        ],
+        "de": [
+          "Die Mittelschicht fürchtet, dass ihre Kinder schlechter leben werden."
+        ],
+        "tr": [
+          "Orta sınıf, çocuklarının kendisinden daha kötü yaşamasından korkuyor."
+        ],
+        "bs": [
+          "Srednja klasa se boji da će njena djeca živjeti lošije."
+        ],
+        "es": [
+          "La clase media teme que sus hijos vivan peor que ella."
+        ]
+      },
+      "focus": "classe moyenne"
+    },
+    {
+      "t": "Les quartiers aisés et les quartiers populaires se côtoient sans se parler.",
+      "translations": {
+        "en": [
+          "Well-off and working-class neighbourhoods sit side by side without talking to each other."
+        ],
+        "de": [
+          "Wohlhabende und einfache Viertel liegen nebeneinander, ohne miteinander zu reden."
+        ],
+        "tr": [
+          "Varlıklı mahallelerle halk mahalleleri yan yana ama birbiriyle konuşmuyor."
+        ],
+        "bs": [
+          "Imućne i radničke četvrti žive jedna pored druge, a ne razgovaraju."
+        ],
+        "es": [
+          "Los barrios acomodados y los populares conviven sin hablarse."
+        ]
+      },
+      "focus": "aisés"
+    },
+    {
+      "t": "L’écart entre les salaires les plus hauts et les plus bas fait débat.",
+      "translations": {
+        "en": [
+          "The gap between the highest and the lowest salaries is under debate."
+        ],
+        "de": [
+          "Der Abstand zwischen den höchsten und niedrigsten Gehältern ist umstritten."
+        ],
+        "tr": [
+          "En yüksek ve en düşük maaşlar arasındaki fark tartışılıyor."
+        ],
+        "bs": [
+          "Jaz između najviših i najnižih plata predmet je rasprave."
+        ],
+        "es": [
+          "La brecha entre los salarios más altos y los más bajos genera debate."
+        ]
+      },
+      "focus": "écart"
+    },
+    {
+      "t": "Pour certains, l’ascenseur social est en panne ; pour d’autres, il n’a jamais vraiment fonctionné.",
+      "translations": {
+        "en": [
+          "For some, social mobility has broken down; for others, it never really worked."
+        ],
+        "de": [
+          "Für manche ist der soziale Aufstieg blockiert, für andere hat er nie richtig funktioniert."
+        ],
+        "tr": [
+          "Kimine göre toplumsal yükselme durdu; kimine göre hiç gerçekten işlemedi."
+        ],
+        "bs": [
+          "Za neke je društveni lift u kvaru; za druge nikad nije ni radio."
+        ],
+        "es": [
+          "Para unos, el ascensor social está averiado; para otros, nunca funcionó de verdad."
+        ]
+      },
+      "focus": "ascenseur social"
+    },
+    {
+      "t": "La méritocratie suppose que chacun parte de la même ligne de départ.",
+      "translations": {
+        "en": [
+          "Meritocracy assumes everyone starts from the same line."
+        ],
+        "de": [
+          "Die Meritokratie setzt voraus, dass alle von derselben Startlinie aus loslaufen."
+        ],
+        "tr": [
+          "Liyakat düzeni herkesin aynı başlangıç çizgisinden çıktığını varsayar."
+        ],
+        "bs": [
+          "Meritokratija pretpostavlja da svi kreću s iste startne linije."
+        ],
+        "es": [
+          "La meritocracia supone que todos parten de la misma línea de salida."
+        ]
+      },
+      "focus": "méritocratie"
+    },
+    {
+      "t": "Vivre de ses rentes, c’est vivre des revenus de son patrimoine sans travailler.",
+      "translations": {
+        "en": [
+          "To live off one’s unearned income is to live from one’s assets without working.",
+          "To live off one's unearned income is to live from one's assets without working."
+        ],
+        "de": [
+          "Von seinen Renten leben heißt, ohne Arbeit von den Erträgen seines Vermögens zu leben."
+        ],
+        "tr": [
+          "Rantla yaşamak, çalışmadan varlıklarının geliriyle yaşamaktır."
+        ],
+        "bs": [
+          "Živjeti od rente znači živjeti od prihoda imovine bez rada."
+        ],
+        "es": [
+          "Vivir de las rentas es vivir de los ingresos del patrimonio sin trabajar."
+        ]
+      },
+      "focus": "rentes"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le seuil de pauvreté",
+          "right": "le revenu en dessous duquel on est considéré comme pauvre"
+        },
+        {
+          "left": "la rente",
+          "right": "un revenu tiré d’un capital, sans travail"
+        },
+        {
+          "left": "l’équité",
+          "right": "le fait de traiter chacun de manière juste"
+        },
+        {
+          "left": "la redistribution",
+          "right": "le transfert de ressources des plus aisés vers les plus modestes"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Quel est le contraire de « aisé » ?",
+      "options": [
+        "démuni",
+        "nanti",
+        "moyen"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the opposite.",
+        "de": "Wähle das Gegenteil.",
+        "tr": "Karşıt anlamlısını seçin.",
+        "bs": "Izaberite suprotno.",
+        "es": "Elige el contrario."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Un enfant d’ouvriers devenu médecin illustre le bon fonctionnement de l’___.",
+      "options": [
+        "ascenseur social",
+        "écart",
+        "seuil de pauvreté"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “His income has doubled, but his standard of living has hardly changed.”",
+        "de": "Ordne: „Sein Einkommen hat sich verdoppelt, aber sein Lebensstandard kaum verändert.“",
+        "tr": "Sıralayın: “Geliri ikiye katlandı ama yaşam düzeyi pek değişmedi.”",
+        "bs": "Poredajte: „Prihod mu se udvostručio, ali životni standard jedva se promijenio.“",
+        "es": "Ordena: «Sus ingresos se han duplicado, pero su nivel de vida apenas ha cambiado.»"
+      },
+      "items": [
+        "Son",
+        "revenu",
+        "a",
+        "doublé,",
+        "mais",
+        "son",
+        "niveau",
+        "de",
+        "vie",
+        "n’a",
+        "guère",
+        "changé."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The gap between the highest and the lowest salaries is under debate.”",
+        "de": "Übersetze ins Französische: „Der Abstand zwischen den höchsten und niedrigsten Gehältern ist umstritten.“",
+        "tr": "Fransızcaya çevirin: “En yüksek ve en düşük maaşlar arasındaki fark tartışılıyor.”",
+        "bs": "Prevedite na francuski: „Jaz između najviših i najnižih plata predmet je rasprave.“",
+        "es": "Traduce al francés: «La brecha entre los salarios más altos y los más bajos genera debate.»"
+      },
+      "answers": [
+        "L’écart entre les salaires les plus hauts et les plus bas fait débat."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "La méritocratie suppose que chacun parte de la même ligne de départ."
+      ],
+      "audioText": "La méritocratie suppose que chacun parte de la même ligne de départ."
+    }
+  ]
+}

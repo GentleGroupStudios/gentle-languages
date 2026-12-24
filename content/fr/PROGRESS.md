@@ -134,5 +134,27 @@ c32 verbes-changement prefixes-suffixes · c33 locutions-prepositionnelles · c3
 Workflow per chapter: write `b2/cNN.js` → `node gen.js` → every few chapters `cd scripts && npx tsx content/validate.ts`.
 Sensitive/fact items go into REVIEW_NOTES.md (B2 section) as they are written.
 
-B2 chapters written: c01–c12 ✔ (REVIEW_NOTES B2 section started: append facts/fictional names per chapter) (check new files with scratchpad pre.js NN: dup vocab ids + repeated sentences before running gen)
-B2 grammar written: g21.js ✔ (c01–c03: 6 topics), g22.js ✔ (c04–c06: 6 topics), g23.js ✔ (c07–c09: 5 topics)
+B2 COMPLETE: chapters c01–c35 ✔ (350 lessons, 1,332 new words, 51 B2 grammar topics, 50 exercise types in B2). Final checks passed: gen OK; validate 0 errors, no fr warnings; build fr 1,010 lessons; no Cyrillic; A1–B1 output byte-identical (md5).
+B2 grammar written: g21.js ✔ (c01–c03: 6 topics), g22.js ✔ (c04–c06: 6 topics), g23.js ✔ (c07–c09: 5 topics), g24.js ✔ (c11–c13: 3 topics), g25.js ✔ (c10, c14, c15: 6 topics), g26.js ✔ (c16–c18: 4 topics), g27.js ✔ (c19–c22: participiales, consequence-b2, futur-anterieur-b2, adjectif-verbal), g28.js ✔ (c23–c25: subjonctif-ou-indicatif, se-faire-se-voir, tournures-impersonnelles); g29.js ✔ (c26–c28: modalisation, negation-b2, ne-expletif, inversion-sujet); g30.js ✔ (c29–c30: registres-langue, connecteurs-argumentatifs, refutation); g31.js ✔ (c31–c33: collocations, expressions-idiomatiques, verbes-changement, prefixes-suffixes, locutions-prepositionnelles); g32.js ✔ (c34–c35: faire-laisser-b2, revision-b2)
+
+## C1 authoring status (in progress)
+
+Sources: `levels.js` (C1 entry), `outline-c1.js` (= `outline-c1a.js` c01–c20 + `outline-c1b.js` c21–c40; 40 chapters x 10 lessons,
+lesson 10 = review; done), `c1/c01.js` … `c1/c40.js` (same compact format as B2, `require('../h')`), shared five-language
+instructions in `c1/_k.js` (not a chapter file), C1 grammar in `g/g33.js` … (`level: 'C1'`). `gen.js` runs `genLevel('c1', _src/c1)`.
+At C1, reading texts have no full translation and reading questions/options are in French (as in Spanish C1); instructions,
+intros, vocabulary, sentences, dialogues, glossaries and grammar stay in all five languages.
+A1–B2 output must stay byte-identical: md5 snapshot of all 1,301 JSON files before C1 in the scratchpad (`pre-c1.md5`);
+re-check with `git diff --stat content/fr/lessons content/fr/grammar content/fr/curriculum` (only C1 files may be new).
+Before writing a chapter, check candidate words against existing ids (a vocab id may exist from A1–B2: then use `r:`).
+43 planned C1 grammar ids, by chapter: c01 le-fait-que il-semble-que · c02 passe-simple-c1 (incl. passé antérieur) · c03 subjonctif-imparfait
+(incl. plus-que-parfait, il eût fallu) · c04 prise-de-distance · c05 subjonctif-superlatif que-en-tete · c06 concession-c1 (incl. avoir beau) ·
+c07 hypothese-c1 (incl. quand bien même) · c08 inversion-c1 · c09 ne-litteraire · c10 participe-absolu · c11 style-administratif ·
+c12 anaphore-cohesion connecteurs-c1 · c13 citation-reformulation · c14 synthese-documents · c15 comparaison-c1 · c16 opposition-c1 ·
+c17 pronoms-c1 · c18 figures-de-style · c19 essai-argumente · c20 variation-francophone · c21 francais-familier · c22 registre-soutenu ·
+c23 temps-recit · c24 infinitif-c1 · c25 negation-c1 · c26 neologismes-emprunts · c27 accord-participe-c1 · c28 implicite · c29 dislocation ·
+c30 temporelles-c1 · c31 correspondance-c1 · c32 rapport-compte-rendu · c33 ponctuation-typographie · c34 collocations-c1 expressions-figees-c1 ·
+c35 interaction-orale · c36 feminisation-noms · c37 style-indirect-libre · c38 paronymes · c39–c40 revision-c1.
+
+C1 chapters written (update after each): c01 c02 c03 c04 c05 ✔
+C1 grammar written: g33 (c01–c05 topics) ✔

@@ -1,0 +1,261 @@
+{
+  "id": "fr-b2-c34-l08",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speaking: play the mediator in a dispute between neighbours (noise, a hedge, a parking space). Rephrase, help each side express needs, propose a compromise. Words: l’apaisement, sortir de l’impasse, nuire à. Reused: l’impasse, le consensus.",
+    "de": "Sprechen: Spiele den Mediator in einem Nachbarschaftsstreit.",
+    "tr": "Konuşma: komşular arasındaki bir anlaşmazlıkta arabulucu olun.",
+    "bs": "Govor: budite medijator u sporu između komšija.",
+    "es": "Expresión oral: haz de mediador en un conflicto entre vecinos."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-apaisement",
+      "t": "apaisement",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les apaisements",
+      "translations": {
+        "en": [
+          "calming",
+          "appeasement"
+        ],
+        "de": [
+          "die Beruhigung",
+          "Beruhigung"
+        ],
+        "tr": [
+          "yatışma"
+        ],
+        "bs": [
+          "smirivanje"
+        ],
+        "es": [
+          "el apaciguamiento",
+          "apaciguamiento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-sortir-de-l-impasse",
+      "t": "sortir de l’impasse",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to break the deadlock"
+        ],
+        "de": [
+          "aus der Sackgasse kommen"
+        ],
+        "tr": [
+          "çıkmazdan kurtulmak"
+        ],
+        "bs": [
+          "izaći iz ćorsokaka"
+        ],
+        "es": [
+          "salir del punto muerto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nuire-a",
+      "t": "nuire à",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je nuis",
+        "3sg": "nous nuisons",
+        "perfect": "il a nui"
+      },
+      "translations": {
+        "en": [
+          "to harm",
+          "to be detrimental to"
+        ],
+        "de": [
+          "schaden"
+        ],
+        "tr": [
+          "zarar vermek"
+        ],
+        "bs": [
+          "štetiti"
+        ],
+        "es": [
+          "perjudicar",
+          "dañar"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-impasse",
+    "fr-v-consensus",
+    "fr-v-mediateur"
+  ],
+  "sentences": [
+    {
+      "t": "Ce conflit commence à nuire à l’ambiance de tout l’immeuble.",
+      "translations": {
+        "en": [
+          "This conflict is starting to harm the atmosphere in the whole building."
+        ],
+        "de": [
+          "Dieser Konflikt schadet allmählich der Stimmung im ganzen Haus."
+        ],
+        "tr": [
+          "Bu çatışma tüm binanın havasına zarar vermeye başlıyor."
+        ],
+        "bs": [
+          "Ovaj sukob počinje štetiti atmosferi u cijeloj zgradi."
+        ],
+        "es": [
+          "Este conflicto empieza a perjudicar el ambiente de todo el edificio."
+        ]
+      },
+      "focus": "nuire à"
+    },
+    {
+      "t": "Pour sortir de l’impasse, je vous propose un essai d’un mois.",
+      "translations": {
+        "en": [
+          "To break the deadlock, I suggest a one-month trial."
+        ],
+        "de": [
+          "Um aus der Sackgasse zu kommen, schlage ich einen Probemonat vor."
+        ],
+        "tr": [
+          "Çıkmazdan kurtulmak için bir aylık deneme öneriyorum."
+        ],
+        "bs": [
+          "Da izađemo iz ćorsokaka, predlažem probni period od mjesec dana."
+        ],
+        "es": [
+          "Para salir del punto muerto, les propongo una prueba de un mes."
+        ]
+      },
+      "focus": "sortir de l’impasse"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are a volunteer mediator. M. Lemaire (fictional) complains about the noise of his upstairs neighbour, Mme Diallo (fictional), who works night shifts and comes home late. Lead the conversation.",
+        "de": "Du bist ehrenamtlicher Mediator (fiktive Nachbarn).",
+        "tr": "Gönüllü arabulucusunuz (kurgusal komşular).",
+        "bs": "Vi ste volonter medijator (izmišljeni komšije).",
+        "es": "Eres mediador voluntario (vecinos ficticios)."
+      },
+      "turns": [
+        {
+          "speaker": "M. Lemaire",
+          "t": "Tous les soirs, vers minuit, j’entends des pas et des portes qui claquent. Je n’en peux plus !",
+          "translations": {
+            "en": "Every evening, around midnight, I hear footsteps and doors banging. I can’t take it any more!",
+            "de": "Jeden Abend gegen Mitternacht höre ich Schritte und knallende Türen. Ich halte es nicht mehr aus!",
+            "tr": "Her akşam gece yarısına doğru ayak sesleri ve çarpan kapılar duyuyorum. Artık dayanamıyorum!",
+            "bs": "Svake večeri oko ponoći čujem korake i lupanje vrata. Ne mogu više!",
+            "es": "Todas las noches, hacia medianoche, oigo pasos y portazos. ¡No puedo más!"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Si je comprends bien, vous avez besoin de calme pour dormir, et ce bruit vous empêche de vous reposer.",
+          "learner": true,
+          "options": [
+            "Si je comprends bien, vous avez besoin de calme pour dormir, et ce bruit vous empêche de vous reposer.",
+            "Vous exagérez, ce n’est pas si grave.",
+            "Madame Diallo, vous avez tort, c’est évident."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Mme Diallo",
+          "t": "Je suis désolée, je ne savais pas que ça s’entendait autant. Je travaille de nuit à l’hôpital, je ne peux pas rentrer plus tôt.",
+          "translations": {
+            "en": "I’m sorry, I didn’t know you could hear it so much. I work nights at the hospital, I can’t come home earlier.",
+            "de": "Es tut mir leid, ich wusste nicht, dass man das so hört. Ich arbeite nachts im Krankenhaus und kann nicht früher kommen.",
+            "tr": "Özür dilerim, bu kadar duyulduğunu bilmiyordum. Hastanede gece çalışıyorum, daha erken dönemem.",
+            "bs": "Žao mi je, nisam znala da se toliko čuje. Radim noću u bolnici, ne mogu doći ranije.",
+            "es": "Lo siento, no sabía que se oía tanto. Trabajo de noche en el hospital, no puedo volver antes."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Merci de l’expliquer. Votre horaire ne peut pas changer, mais peut-être que certaines habitudes le peuvent. Qu’est-ce qui serait possible pour chacun de vous ?",
+          "learner": true,
+          "options": [
+            "Merci de l’expliquer. Votre horaire ne peut pas changer, mais peut-être que certaines habitudes le peuvent. Qu’est-ce qui serait possible pour chacun de vous ?",
+            "Alors changez de travail.",
+            "Monsieur Lemaire, achetez des bouchons d’oreilles et c’est réglé."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Mme Diallo",
+          "t": "Je pourrais enlever mes chaussures en entrant et faire attention aux portes. Et mettre un tapis dans le couloir.",
+          "translations": {
+            "en": "I could take off my shoes when I come in and be careful with the doors. And put a rug in the hallway.",
+            "de": "Ich könnte beim Reinkommen die Schuhe ausziehen und auf die Türen achten. Und einen Teppich in den Flur legen.",
+            "tr": "İçeri girerken ayakkabılarımı çıkarabilir ve kapılara dikkat edebilirim. Koridora da bir halı koyabilirim.",
+            "bs": "Mogla bih izuti cipele kad uđem i paziti na vrata. I staviti tepih u hodnik.",
+            "es": "Podría quitarme los zapatos al entrar y tener cuidado con las puertas. Y poner una alfombra en el pasillo."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Monsieur Lemaire, est-ce que cette proposition vous conviendrait ? Nous pourrions faire le point dans un mois.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Avez-vous déjà aidé deux personnes à résoudre un conflit, ou auriez-vous aimé le faire ? Racontez ce qui s’est passé et ce que vous auriez pu faire autrement.",
+      "modelAnswer": "Oui, l’année dernière, deux amies de mon équipe de sport se sont brouillées à cause d’un malentendu sur l’organisation d’un tournoi. Au début, j’ai fait l’erreur de prendre parti pour l’une d’elles, ce qui a jeté de l’huile sur le feu. Rétrospectivement, j’aurais dû rester neutre et les laisser exposer leurs griefs chacune à leur tour. Finalement, nous nous sommes retrouvées toutes les trois autour d’un café, et chacune a pu dire ce qui l’avait froissée. Elles ont fini par enterrer la hache de guerre. Si c’était à refaire, je reformulerais davantage ce que chacune dit, pour qu’elles se sentent écoutées.",
+      "skill": "speaking"
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “This conflict is starting to harm the atmosphere in the whole building.”",
+        "de": "Ordne: „Dieser Konflikt schadet allmählich der Stimmung im ganzen Haus.“",
+        "tr": "Sıralayın: “Bu çatışma tüm binanın havasına zarar vermeye başlıyor.”",
+        "bs": "Poredajte: „Ovaj sukob počinje štetiti atmosferi u cijeloj zgradi.“",
+        "es": "Ordena: «Este conflicto empieza a perjudicar el ambiente de todo el edificio.»"
+      },
+      "items": [
+        "Ce",
+        "conflit",
+        "commence",
+        "à",
+        "nuire",
+        "à",
+        "l’ambiance",
+        "de",
+        "tout",
+        "l’immeuble."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “To break the deadlock, I suggest a one-month trial.”",
+        "de": "Übersetze ins Französische: „Um aus der Sackgasse zu kommen, schlage ich einen Probemonat vor.“",
+        "tr": "Fransızcaya çevirin: “Çıkmazdan kurtulmak için bir aylık deneme öneriyorum.”",
+        "bs": "Prevedite na francuski: „Da izađemo iz ćorsokaka, predlažem probni period od mjesec dana.“",
+        "es": "Traduce al francés: «Para salir del punto muerto, les propongo una prueba de un mes.»"
+      },
+      "answers": [
+        "Pour sortir de l’impasse, je vous propose un essai d’un mois."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "id": "fr-b2-c22-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Energy renovation: a homeowner talks to a tradesman about insulating an old house. Words: la passoire thermique, la pompe à chaleur, isoler, le devis, les combles, le double vitrage, le diagnostic énergétique. Reused: l’artisan, l’isolation, la chaudière, la rénovation.",
+    "de": "Energetische Sanierung: Ein Hausbesitzer spricht mit einem Handwerker über Dämmung. Wörter: la passoire thermique, la pompe à chaleur, isoler, le devis, les combles, le double vitrage, le diagnostic énergétique.",
+    "tr": "Enerji yenilemesi: bir ev sahibi eski bir evin yalıtımı hakkında bir ustayla konuşuyor. Sözcükler: la passoire thermique, la pompe à chaleur, isoler, le devis, les combles, le double vitrage, le diagnostic énergétique.",
+    "bs": "Energetska obnova: vlasnik kuće razgovara s majstorom o izolaciji stare kuće. Riječi: la passoire thermique, la pompe à chaleur, isoler, le devis, les combles, le double vitrage, le diagnostic énergétique.",
+    "es": "Rehabilitación energética: un propietario habla con un profesional sobre aislar una casa antigua. Palabras: la passoire thermique, la pompe à chaleur, isoler, le devis, les combles, le double vitrage, le diagnostic énergétique."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-passoire-thermique",
+      "t": "passoire thermique",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les passoires thermiques",
+      "translations": {
+        "en": [
+          "energy-inefficient home (lit. thermal sieve)"
+        ],
+        "de": [
+          "die schlecht gedämmte Wohnung",
+          "schlecht gedämmte Wohnung"
+        ],
+        "tr": [
+          "ısı kaybı yüksek konut"
+        ],
+        "bs": [
+          "energetski neefikasna kuća"
+        ],
+        "es": [
+          "la vivienda mal aislada",
+          "vivienda mal aislada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pompe-a-chaleur",
+      "t": "pompe à chaleur",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pompes à chaleur",
+      "translations": {
+        "en": [
+          "heat pump"
+        ],
+        "de": [
+          "die Wärmepumpe",
+          "Wärmepumpe"
+        ],
+        "tr": [
+          "ısı pompası"
+        ],
+        "bs": [
+          "toplotna pumpa"
+        ],
+        "es": [
+          "la bomba de calor",
+          "bomba de calor"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-isoler",
+      "t": "isoler",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’isole",
+        "3sg": "il isole",
+        "perfect": "il a isolé"
+      },
+      "translations": {
+        "en": [
+          "to insulate; to isolate"
+        ],
+        "de": [
+          "dämmen; isolieren"
+        ],
+        "tr": [
+          "yalıtmak; yalnız bırakmak"
+        ],
+        "bs": [
+          "izolirati"
+        ],
+        "es": [
+          "aislar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-devis",
+      "t": "devis",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "quote",
+          "estimate"
+        ],
+        "de": [
+          "der Kostenvoranschlag",
+          "Kostenvoranschlag"
+        ],
+        "tr": [
+          "fiyat teklifi"
+        ],
+        "bs": [
+          "predračun",
+          "ponuda"
+        ],
+        "es": [
+          "el presupuesto",
+          "presupuesto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-combles",
+      "t": "combles",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "attic",
+          "loft"
+        ],
+        "de": [
+          "der Dachboden",
+          "Dachboden"
+        ],
+        "tr": [
+          "çatı arası"
+        ],
+        "bs": [
+          "potkrovlje"
+        ],
+        "es": [
+          "el desván",
+          "desván",
+          "la buhardilla",
+          "buhardilla"
+        ]
+      },
+      "notes": {
+        "en": "Usually plural: les combles.",
+        "de": "Meist Plural.",
+        "tr": "Genellikle çoğul.",
+        "bs": "Obično u množini.",
+        "es": "Normalmente en plural."
+      }
+    },
+    {
+      "id": "fr-v-double-vitrage",
+      "t": "double vitrage",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "double glazing"
+        ],
+        "de": [
+          "die Doppelverglasung",
+          "Doppelverglasung"
+        ],
+        "tr": [
+          "çift cam"
+        ],
+        "bs": [
+          "dvostruko staklo"
+        ],
+        "es": [
+          "el doble acristalamiento",
+          "doble acristalamiento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-diagnostic-energetique",
+      "t": "diagnostic énergétique",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les diagnostics énergétiques",
+      "translations": {
+        "en": [
+          "energy performance assessment"
+        ],
+        "de": [
+          "der Energieausweis",
+          "Energieausweis"
+        ],
+        "tr": [
+          "enerji performans değerlendirmesi"
+        ],
+        "bs": [
+          "energetski pregled",
+          "certifikat"
+        ],
+        "es": [
+          "el certificado energético",
+          "certificado energético"
+        ]
+      },
+      "notes": {
+        "en": "In France the official one is the DPE (diagnostic de performance énergétique).",
+        "de": "In Frankreich: DPE.",
+        "tr": "Fransa’da resmî olanı DPE.",
+        "bs": "U Francuskoj službeni je DPE.",
+        "es": "En Francia el oficial es el DPE."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-artisan",
+    "fr-v-isolation",
+    "fr-v-chaudiere",
+    "fr-v-renovation",
+    "fr-v-facture"
+  ],
+  "sentences": [
+    {
+      "t": "Selon le diagnostic, notre maison est une vraie passoire thermique.",
+      "translations": {
+        "en": [
+          "According to the assessment, our house is a real energy sieve."
+        ],
+        "de": [
+          "Laut Energieausweis ist unser Haus eine echte Energieschleuder."
+        ],
+        "tr": [
+          "Değerlendirmeye göre evimiz gerçek bir ısı kaybı kaynağı."
+        ],
+        "bs": [
+          "Prema pregledu, naša kuća je pravo energetsko rešeto."
+        ],
+        "es": [
+          "Según el certificado, nuestra casa pierde calor por todas partes."
+        ]
+      },
+      "focus": "passoire thermique"
+    },
+    {
+      "t": "Avant d’installer une pompe à chaleur, il vaut mieux isoler les combles.",
+      "translations": {
+        "en": [
+          "Before installing a heat pump, it’s better to insulate the attic.",
+          "Before installing a heat pump, it's better to insulate the attic."
+        ],
+        "de": [
+          "Bevor man eine Wärmepumpe einbaut, sollte man den Dachboden dämmen."
+        ],
+        "tr": [
+          "Isı pompası kurmadan önce çatı arasını yalıtmak daha iyi."
+        ],
+        "bs": [
+          "Prije ugradnje toplotne pumpe bolje je izolirati potkrovlje."
+        ],
+        "es": [
+          "Antes de instalar una bomba de calor, más vale aislar el desván."
+        ]
+      },
+      "focus": "pompe à chaleur"
+    },
+    {
+      "t": "Demandez toujours plusieurs devis avant de choisir un artisan.",
+      "translations": {
+        "en": [
+          "Always ask for several quotes before choosing a tradesperson."
+        ],
+        "de": [
+          "Holen Sie immer mehrere Kostenvoranschläge ein, bevor Sie einen Handwerker wählen."
+        ],
+        "tr": [
+          "Bir usta seçmeden önce her zaman birkaç fiyat teklifi isteyin."
+        ],
+        "bs": [
+          "Uvijek tražite nekoliko ponuda prije izbora majstora."
+        ],
+        "es": [
+          "Pida siempre varios presupuestos antes de elegir a un profesional."
+        ]
+      },
+      "focus": "devis"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Energy renovation",
+      "de": "Energetische Sanierung",
+      "tr": "Enerji yenilemesi",
+      "bs": "Energetska obnova",
+      "es": "Rehabilitación energética"
+    },
+    "context": {
+      "en": "Hélène Morin (fictional) has bought an old house near Dijon. Karim, a heating and insulation specialist (fictional), visits it. (Fictional characters.)",
+      "de": "Hélène Morin (fiktiv) hat ein altes Haus bei Dijon gekauft. Karim, Fachmann für Heizung und Dämmung (fiktiv), besichtigt es. (Fiktive Personen.)",
+      "tr": "Hélène Morin (kurgusal) Dijon yakınında eski bir ev aldı. Isıtma ve yalıtım uzmanı Karim (kurgusal) evi geziyor. (Kurgusal kişiler.)",
+      "bs": "Hélène Morin (izmišljena) kupila je staru kuću kod Dijona. Karim, stručnjak za grijanje i izolaciju (izmišljen), dolazi u obilazak. (Izmišljeni likovi.)",
+      "es": "Hélène Morin (ficticia) ha comprado una casa antigua cerca de Dijon. Karim, especialista en calefacción y aislamiento (ficticio), la visita. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Hélène",
+        "t": "Voilà, c’est la maison. L’hiver dernier, la facture de fioul était effrayante, et il faisait quand même froid.",
+        "translations": {
+          "en": "Here’s the house. Last winter the heating-oil bill was frightening, and it was still cold.",
+          "de": "Das ist das Haus. Letzten Winter war die Heizölrechnung erschreckend, und trotzdem war es kalt.",
+          "tr": "İşte ev. Geçen kış yakıt faturası korkutucuydu, yine de soğuktu.",
+          "bs": "Evo kuće. Prošle zime račun za lož-ulje bio je zastrašujući, a ipak je bilo hladno.",
+          "es": "Esta es la casa. El invierno pasado la factura del gasóleo daba miedo, y aun así hacía frío."
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Je vois. Le diagnostic énergétique la classe parmi les passoires thermiques. Mais rassurez-vous, c’est très fréquent dans les maisons de cette époque.",
+        "translations": {
+          "en": "I see. The energy assessment classes it as an energy sieve. But don’t worry, it’s very common in houses of this period.",
+          "de": "Verstehe. Laut Energieausweis ist es ein schlecht gedämmtes Haus. Aber keine Sorge, das ist bei Häusern dieser Zeit sehr häufig.",
+          "tr": "Anlıyorum. Enerji değerlendirmesi onu ısı kaybı yüksek konutlar arasında gösteriyor. Ama merak etmeyin, o döneme ait evlerde çok sık görülür.",
+          "bs": "Vidim. Energetski pregled svrstava je među energetski neefikasne kuće. Ali ne brinite, to je vrlo često kod kuća iz tog perioda.",
+          "es": "Ya veo. El certificado energético la clasifica entre las viviendas mal aisladas. Pero no se preocupe, es muy frecuente en casas de esa época."
+        }
+      },
+      {
+        "speaker": "Hélène",
+        "t": "Un voisin m’a conseillé d’installer tout de suite une pompe à chaleur. Qu’est-ce que vous en pensez ?",
+        "translations": {
+          "en": "A neighbour advised me to install a heat pump straight away. What do you think?",
+          "de": "Ein Nachbar hat mir geraten, sofort eine Wärmepumpe einzubauen. Was meinen Sie?",
+          "tr": "Bir komşum hemen ısı pompası kurmamı önerdi. Ne düşünüyorsunuz?",
+          "bs": "Komšija mi je savjetovao da odmah ugradim toplotnu pumpu. Šta vi mislite?",
+          "es": "Un vecino me aconsejó instalar enseguida una bomba de calor. ¿Qué le parece?"
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "C’est une bonne solution, mais pas en premier. En chauffant une maison mal isolée, on chauffe surtout l’extérieur ! Il faut commencer par isoler les combles, puis changer les fenêtres pour du double vitrage.",
+        "translations": {
+          "en": "It’s a good solution, but not first. When you heat a badly insulated house, you mostly heat the outside! You need to start by insulating the attic, then replace the windows with double glazing.",
+          "de": "Gute Lösung, aber nicht zuerst. Wer ein schlecht gedämmtes Haus heizt, heizt vor allem draußen! Erst den Dachboden dämmen, dann doppelt verglaste Fenster.",
+          "tr": "İyi bir çözüm ama ilk adım değil. Kötü yalıtılmış bir evi ısıtırken asıl dışarıyı ısıtırsınız! Önce çatı arasını yalıtmak, sonra pencereleri çift camla değiştirmek gerek.",
+          "bs": "Dobro rješenje, ali ne kao prvo. Grijući loše izoliranu kuću, uglavnom grijete vanjski prostor! Treba početi izolacijom potkrovlja, zatim zamijeniti prozore dvostrukim staklom.",
+          "es": "Es una buena solución, pero no lo primero. ¡Calentando una casa mal aislada, se calienta sobre todo la calle! Hay que empezar por aislar el desván y luego cambiar las ventanas por doble acristalamiento."
+        }
+      },
+      {
+        "speaker": "Hélène",
+        "t": "Logique. Et pour le budget ? J’ai entendu parler d’aides de l’État.",
+        "translations": {
+          "en": "Makes sense. And the budget? I’ve heard about state grants.",
+          "de": "Logisch. Und das Budget? Ich habe von staatlichen Zuschüssen gehört.",
+          "tr": "Mantıklı. Peki bütçe? Devlet yardımlarını duydum.",
+          "bs": "Logično. A budžet? Čula sam za državne subvencije.",
+          "es": "Lógico. ¿Y el presupuesto? He oído hablar de ayudas del Estado."
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Oui, il existe des aides, qui dépendent de vos revenus et des travaux. Je vous prépare un devis détaillé, et je vous conseille d’en demander deux autres pour comparer.",
+        "translations": {
+          "en": "Yes, there are grants, which depend on your income and the work. I’ll prepare a detailed quote, and I advise you to ask for two others to compare.",
+          "de": "Ja, es gibt Zuschüsse, abhängig von Einkommen und Arbeiten. Ich erstelle Ihnen einen detaillierten Kostenvoranschlag, und ich rate Ihnen, zwei weitere zum Vergleich einzuholen.",
+          "tr": "Evet, gelirinize ve işlere göre değişen yardımlar var. Size ayrıntılı bir teklif hazırlarım, karşılaştırmak için iki teklif daha istemenizi öneririm.",
+          "bs": "Da, postoje subvencije koje zavise od prihoda i radova. Pripremit ću vam detaljnu ponudu, a savjetujem vam da tražite još dvije radi poređenja.",
+          "es": "Sí, hay ayudas, que dependen de sus ingresos y de las obras. Le preparo un presupuesto detallado, y le aconsejo pedir otros dos para comparar."
+        }
+      },
+      {
+        "speaker": "Hélène",
+        "t": "Merci, c’est très honnête de votre part. Votre explication est vraiment convaincante.",
+        "translations": {
+          "en": "Thank you, that’s very honest of you. Your explanation is really convincing.",
+          "de": "Danke, das ist sehr ehrlich von Ihnen. Ihre Erklärung ist wirklich überzeugend.",
+          "tr": "Teşekkürler, çok dürüstsünüz. Açıklamanız gerçekten ikna edici.",
+          "bs": "Hvala, to je vrlo pošteno od vas. Vaše objašnjenje je zaista uvjerljivo.",
+          "es": "Gracias, es muy honesto por su parte. Su explicación es realmente convincente."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Karim recommend doing first?",
+        "de": "Was empfiehlt Karim zuerst?",
+        "tr": "Karim önce ne yapılmasını öneriyor?",
+        "bs": "Šta Karim preporučuje prvo?",
+        "es": "¿Qué recomienda Karim hacer primero?"
+      },
+      "options": [
+        {
+          "en": "insulate the attic",
+          "de": "den Dachboden dämmen",
+          "tr": "çatı arasını yalıtmak",
+          "bs": "izolirati potkrovlje",
+          "es": "aislar el desván"
+        },
+        {
+          "en": "install a heat pump",
+          "de": "eine Wärmepumpe einbauen",
+          "tr": "ısı pompası kurmak",
+          "bs": "ugraditi toplotnu pumpu",
+          "es": "instalar una bomba de calor"
+        },
+        {
+          "en": "sell the house",
+          "de": "das Haus verkaufen",
+          "tr": "evi satmak",
+          "bs": "prodati kuću",
+          "es": "vender la casa"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Why does Hélène find Karim honest?",
+        "de": "Warum findet Hélène Karim ehrlich?",
+        "tr": "Hélène Karim’i neden dürüst buluyor?",
+        "bs": "Zašto Hélène smatra Karima poštenim?",
+        "es": "¿Por qué Hélène considera honesto a Karim?"
+      },
+      "options": [
+        {
+          "en": "He advises her to compare several quotes.",
+          "de": "Er rät ihr, mehrere Angebote zu vergleichen.",
+          "tr": "Birkaç teklifi karşılaştırmasını öneriyor.",
+          "bs": "Savjetuje joj da uporedi više ponuda.",
+          "es": "Le aconseja comparar varios presupuestos."
+        },
+        {
+          "en": "He offers the work for free.",
+          "de": "Er bietet die Arbeit gratis an.",
+          "tr": "İşi bedava teklif ediyor.",
+          "bs": "Nudi besplatan rad.",
+          "es": "Ofrece el trabajo gratis."
+        },
+        {
+          "en": "He refuses to work for her.",
+          "de": "Er weigert sich, für sie zu arbeiten.",
+          "tr": "Onun için çalışmayı reddediyor.",
+          "bs": "Odbija raditi za nju.",
+          "es": "Se niega a trabajar para ella."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Karim : « ___ une maison mal isolée, on chauffe surtout l’extérieur ! »",
+      "options": [
+        "En chauffant",
+        "Chauffante",
+        "Chauffé"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "Il faut commencer par isoler les combles."
+      ],
+      "audioText": "Il faut commencer par isoler les combles."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “According to the assessment, our house is a real energy sieve.”",
+        "de": "Ordne: „Laut Energieausweis ist unser Haus eine echte Energieschleuder.“",
+        "tr": "Sıralayın: “Değerlendirmeye göre evimiz gerçek bir ısı kaybı kaynağı.”",
+        "bs": "Poredajte: „Prema pregledu, naša kuća je pravo energetsko rešeto.“",
+        "es": "Ordena: «Según el certificado, nuestra casa pierde calor por todas partes.»"
+      },
+      "items": [
+        "Selon",
+        "le",
+        "diagnostic,",
+        "notre",
+        "maison",
+        "est",
+        "une",
+        "vraie",
+        "passoire",
+        "thermique."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Always ask for several quotes before choosing a tradesperson.”",
+        "de": "Übersetze ins Französische: „Holen Sie immer mehrere Kostenvoranschläge ein, bevor Sie einen Handwerker wählen.“",
+        "tr": "Fransızcaya çevirin: “Bir usta seçmeden önce her zaman birkaç fiyat teklifi isteyin.”",
+        "bs": "Prevedite na francuski: „Uvijek tražite nekoliko ponuda prije izbora majstora.“",
+        "es": "Traduce al francés: «Pida siempre varios presupuestos antes de elegir a un profesional.»"
+      },
+      "answers": [
+        "Demandez toujours plusieurs devis avant de choisir un artisan."
+      ]
+    }
+  ]
+}

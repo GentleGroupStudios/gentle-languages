@@ -13,9 +13,9 @@ Generated 2026-12-24 by `scripts/content/coverage-report.ts` from `content/dist`
 | Turkish (Türkçe) | 150 / 150 | 1410 / 1410 / 1,410 | 5795 (7,800) | 26954 | 154 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 1410 / 1410 / 1,410 | 5132 (7,800) | 24680 | 175 | 0 | 0 | 100% |
 | Spanish (Español) | 150 / 150 | 1410 / 1410 / 1,410 | 5513 (7,800) | 27766 | 203 | 0 | 0 | 100% |
-| French (Français) | 75 / 150 | 660 / 660 / 1,410 | 3157 (7,800) | 14132 | 126 | 0 | 0 | 100% |
+| French (Français) | 110 / 150 | 1010 / 1010 / 1,410 | 4489 (7,800) | 21310 | 177 | 0 | 0 | 100% |
 
-**Totals:** 7710 of 7710 planned lesson slots authored (project target 8,460); 29291 vocabulary entries (target 46,800); 139307 exercises; 956 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 8060 of 8060 planned lesson slots authored (project target 8,460); 30623 vocabulary entries (target 46,800); 146485 exercises; 1007 grammar topics; 29 readings; 15 library dialogues.
 
 Course pairs: all 30 directed combinations are served from these 6 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es, fr are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
 
@@ -23,13 +23,13 @@ Course pairs: all 30 directed combinations are served from these 6 target-langua
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 79809 |
-| grammar | 21162 |
-| listening | 14346 |
-| reading | 7129 |
-| writing | 6929 |
-| speaking | 6900 |
-| communication | 3032 |
+| vocabulary | 83449 |
+| grammar | 22468 |
+| listening | 15153 |
+| writing | 7671 |
+| reading | 7368 |
+| speaking | 7269 |
+| communication | 3107 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -898,11 +898,11 @@ Optional `fr` translations: 0 of 59893 present (0%); missing ones fall back to E
 | A1 | 20 (20) | 160 / 160 (160) | 889 (800) | 3529 | 2102 | 621 | 76 | 153 | 378 | 142 | 57 | 37 | 0 | 0 | draft: 160 |
 | A2 | 25 (25) | 200 / 200 (200) | 1054 (1000) | 4367 | 2504 | 722 | 132 | 279 | 480 | 178 | 72 | 39 | 0 | 0 | draft: 200 |
 | B1 | 30 (30) | 300 / 300 (300) | 1214 (1500) | 6236 | 3227 | 1124 | 182 | 550 | 716 | 339 | 98 | 50 | 0 | 0 | draft: 300 |
-| B2 | 0 (35) | 0 / 0 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B2 | 35 (35) | 350 / 350 (350) | 1332 (2000) | 7178 | 3640 | 1306 | 239 | 742 | 807 | 369 | 75 | 51 | 0 | 0 | draft: 350 |
 | C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 
-Translation completeness: 32878 of 32878 multilingual text fields have all required instruction languages (100%).
-Optional `es` translations: 32878 of 32878 present (100%); missing ones fall back to English.
+Translation completeness: 49069 of 49069 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 49069 of 49069 present (100%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -983,5 +983,40 @@ Optional `es` translations: 32878 of 32878 present (100%); missing ones fall bac
 | fr-b1-c28 | technology | 10 / 10 | 205 |
 | fr-b1-c29 | debate | 10 / 10 | 204 |
 | fr-b1-c30 | exam-practice | 10 / 10 | 127 |
+| fr-b2-c01 | expectations | 10 / 10 | 207 |
+| fr-b2-c02 | requests-complaints | 10 / 10 | 203 |
+| fr-b2-c03 | regrets | 10 / 10 | 202 |
+| fr-b2-c04 | appearances | 10 / 10 | 204 |
+| fr-b2-c05 | conditions | 10 / 10 | 202 |
+| fr-b2-c06 | achievements | 10 / 10 | 203 |
+| fr-b2-c07 | reported-speech | 10 / 10 | 206 |
+| fr-b2-c08 | news-rumours | 10 / 10 | 210 |
+| fr-b2-c09 | biography | 10 / 10 | 205 |
+| fr-b2-c10 | work | 10 / 10 | 213 |
+| fr-b2-c11 | negotiation | 10 / 10 | 210 |
+| fr-b2-c12 | presentations | 10 / 10 | 200 |
+| fr-b2-c13 | correspondence | 10 / 10 | 191 |
+| fr-b2-c14 | economy | 10 / 10 | 213 |
+| fr-b2-c15 | advertising | 10 / 10 | 207 |
+| fr-b2-c16 | society | 10 / 10 | 211 |
+| fr-b2-c17 | migration | 10 / 10 | 208 |
+| fr-b2-c18 | generations | 10 / 10 | 202 |
+| fr-b2-c19 | science | 10 / 10 | 209 |
+| fr-b2-c20 | technology | 10 / 10 | 206 |
+| fr-b2-c21 | environment | 10 / 10 | 198 |
+| fr-b2-c22 | energy-city | 10 / 10 | 202 |
+| fr-b2-c23 | education | 10 / 10 | 202 |
+| fr-b2-c24 | insurance | 10 / 10 | 202 |
+| fr-b2-c25 | health | 10 / 10 | 208 |
+| fr-b2-c26 | media-literacy | 10 / 10 | 204 |
+| fr-b2-c27 | citizenship | 10 / 10 | 208 |
+| fr-b2-c28 | literature | 10 / 10 | 210 |
+| fr-b2-c29 | varieties | 10 / 10 | 209 |
+| fr-b2-c30 | argumentation | 10 / 10 | 205 |
+| fr-b2-c31 | idioms | 10 / 10 | 211 |
+| fr-b2-c32 | change | 10 / 10 | 207 |
+| fr-b2-c33 | law | 10 / 10 | 206 |
+| fr-b2-c34 | conflicts | 10 / 10 | 206 |
+| fr-b2-c35 | exam-practice | 10 / 10 | 188 |
 
 </details>

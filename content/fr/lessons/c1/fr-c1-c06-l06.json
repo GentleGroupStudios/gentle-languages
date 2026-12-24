@@ -1,0 +1,686 @@
+{
+  "id": "fr-c1-c06-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Public finances: l’impôt, la fiscalité, le contribuable, le prélèvement, la dépense publique, la dette publique, taxer, redistribuer, équilibrer, l’excédent, la protection sociale, l’allocation, le filet de sécurité. Reused: le déficit, la cotisation, la recette, la subvention.",
+    "de": "Öffentliche Finanzen: l’impôt, la fiscalité, le contribuable, le prélèvement, la dépense publique, la dette publique, taxer, redistribuer, équilibrer, l’excédent, la protection sociale, l’allocation, le filet de sécurité.",
+    "tr": "Kamu maliyesi: l’impôt, la fiscalité, le contribuable, le prélèvement, la dépense publique, la dette publique, taxer, redistribuer, équilibrer, l’excédent, la protection sociale, l’allocation, le filet de sécurité.",
+    "bs": "Javne finansije: l’impôt, la fiscalité, le contribuable, le prélèvement, la dépense publique, la dette publique, taxer, redistribuer, équilibrer, l’excédent, la protection sociale, l’allocation, le filet de sécurité.",
+    "es": "Finanzas públicas: l’impôt, la fiscalité, le contribuable, le prélèvement, la dépense publique, la dette publique, taxer, redistribuer, équilibrer, l’excédent, la protection sociale, l’allocation, le filet de sécurité."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-impot",
+      "t": "impôt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les impôts",
+      "translations": {
+        "en": [
+          "tax"
+        ],
+        "de": [
+          "die Steuer",
+          "Steuer"
+        ],
+        "tr": [
+          "vergi"
+        ],
+        "bs": [
+          "porez"
+        ],
+        "es": [
+          "el impuesto",
+          "impuesto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fiscalite",
+      "t": "fiscalité",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les fiscalités",
+      "translations": {
+        "en": [
+          "taxation",
+          "tax system"
+        ],
+        "de": [
+          "das Steuersystem",
+          "Steuersystem",
+          "die Besteuerung",
+          "Besteuerung"
+        ],
+        "tr": [
+          "vergi sistemi"
+        ],
+        "bs": [
+          "porezni sistem"
+        ],
+        "es": [
+          "la fiscalidad",
+          "fiscalidad"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-contribuable",
+      "t": "contribuable",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les contribuables",
+      "translations": {
+        "en": [
+          "taxpayer"
+        ],
+        "de": [
+          "der Steuerzahler",
+          "Steuerzahler"
+        ],
+        "tr": [
+          "vergi mükellefi"
+        ],
+        "bs": [
+          "porezni obveznik"
+        ],
+        "es": [
+          "el contribuyente",
+          "contribuyente"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-prelevement",
+      "t": "prélèvement",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les prélèvements",
+      "translations": {
+        "en": [
+          "levy",
+          "deduction"
+        ],
+        "de": [
+          "die Abgabe",
+          "Abgabe",
+          "der Abzug",
+          "Abzug"
+        ],
+        "tr": [
+          "kesinti"
+        ],
+        "bs": [
+          "odbitak",
+          "nameti"
+        ],
+        "es": [
+          "la retención",
+          "retención",
+          "el gravamen",
+          "gravamen"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-depense-publique",
+      "t": "dépense publique",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les dépenses publiques",
+      "translations": {
+        "en": [
+          "public spending"
+        ],
+        "de": [
+          "die Staatsausgaben",
+          "Staatsausgaben"
+        ],
+        "tr": [
+          "kamu harcaması"
+        ],
+        "bs": [
+          "javna potrošnja"
+        ],
+        "es": [
+          "el gasto público",
+          "gasto público"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-dette-publique",
+      "t": "dette publique",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les dettes publiques",
+      "translations": {
+        "en": [
+          "public debt"
+        ],
+        "de": [
+          "die Staatsverschuldung",
+          "Staatsverschuldung"
+        ],
+        "tr": [
+          "kamu borcu"
+        ],
+        "bs": [
+          "javni dug"
+        ],
+        "es": [
+          "la deuda pública",
+          "deuda pública"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-taxer",
+      "t": "taxer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je taxe",
+        "3sg": "il taxe",
+        "perfect": "il a taxé"
+      },
+      "translations": {
+        "en": [
+          "to tax"
+        ],
+        "de": [
+          "besteuern"
+        ],
+        "tr": [
+          "vergilendirmek"
+        ],
+        "bs": [
+          "oporezovati"
+        ],
+        "es": [
+          "gravar",
+          "imponer un impuesto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-redistribuer",
+      "t": "redistribuer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je redistribue",
+        "3sg": "il redistribue",
+        "perfect": "il a redistribué"
+      },
+      "translations": {
+        "en": [
+          "to redistribute"
+        ],
+        "de": [
+          "umverteilen"
+        ],
+        "tr": [
+          "yeniden dağıtmak"
+        ],
+        "bs": [
+          "preraspodijeliti"
+        ],
+        "es": [
+          "redistribuir"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-equilibrer",
+      "t": "équilibrer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’équilibre",
+        "3sg": "il équilibre",
+        "perfect": "il a équilibré"
+      },
+      "translations": {
+        "en": [
+          "to balance"
+        ],
+        "de": [
+          "ausgleichen"
+        ],
+        "tr": [
+          "dengelemek"
+        ],
+        "bs": [
+          "uravnotežiti"
+        ],
+        "es": [
+          "equilibrar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-excedent",
+      "t": "excédent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les excédents",
+      "translations": {
+        "en": [
+          "surplus"
+        ],
+        "de": [
+          "der Überschuss",
+          "Überschuss"
+        ],
+        "tr": [
+          "fazla",
+          "bütçe fazlası"
+        ],
+        "bs": [
+          "višak",
+          "suficit"
+        ],
+        "es": [
+          "el superávit",
+          "superávit",
+          "el excedente",
+          "excedente"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-protection-sociale",
+      "t": "protection sociale",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les protections sociales",
+      "translations": {
+        "en": [
+          "social protection",
+          "welfare"
+        ],
+        "de": [
+          "der Sozialschutz",
+          "Sozialschutz"
+        ],
+        "tr": [
+          "sosyal koruma"
+        ],
+        "bs": [
+          "socijalna zaštita"
+        ],
+        "es": [
+          "la protección social",
+          "protección social"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-allocation",
+      "t": "allocation",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les allocations",
+      "translations": {
+        "en": [
+          "benefit",
+          "allowance"
+        ],
+        "de": [
+          "die Beihilfe",
+          "Beihilfe",
+          "das Geld (Sozialleistung)",
+          "Geld (Sozialleistung)"
+        ],
+        "tr": [
+          "ödenek",
+          "yardım"
+        ],
+        "bs": [
+          "naknada",
+          "dodatak"
+        ],
+        "es": [
+          "el subsidio",
+          "subsidio",
+          "la prestación",
+          "prestación"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-filet-de-securite",
+      "t": "filet de sécurité",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les filets de sécurité",
+      "translations": {
+        "en": [
+          "safety net"
+        ],
+        "de": [
+          "das Sicherheitsnetz",
+          "Sicherheitsnetz"
+        ],
+        "tr": [
+          "güvenlik ağı"
+        ],
+        "bs": [
+          "sigurnosna mreža"
+        ],
+        "es": [
+          "la red de seguridad",
+          "red de seguridad"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-deficit",
+    "fr-v-cotisation",
+    "fr-v-recette",
+    "fr-v-subvention",
+    "fr-v-budget"
+  ],
+  "sentences": [
+    {
+      "t": "L’impôt sur le revenu est progressif : plus on gagne, plus le taux augmente.",
+      "translations": {
+        "en": [
+          "Income tax is progressive: the more you earn, the higher the rate."
+        ],
+        "de": [
+          "Die Einkommensteuer ist progressiv: Je mehr man verdient, desto höher der Satz."
+        ],
+        "tr": [
+          "Gelir vergisi artan oranlıdır: ne kadar çok kazanırsanız oran o kadar artar."
+        ],
+        "bs": [
+          "Porez na dohodak je progresivan: što više zarađuješ, to je stopa veća."
+        ],
+        "es": [
+          "El impuesto sobre la renta es progresivo: cuanto más se gana, más sube el tipo."
+        ]
+      },
+      "focus": "impôt"
+    },
+    {
+      "t": "Le contribuable veut savoir à quoi sert chaque euro prélevé.",
+      "translations": {
+        "en": [
+          "Taxpayers want to know what every euro collected is used for."
+        ],
+        "de": [
+          "Der Steuerzahler will wissen, wofür jeder Euro verwendet wird."
+        ],
+        "tr": [
+          "Vergi mükellefi kesilen her avronun nereye harcandığını bilmek istiyor."
+        ],
+        "bs": [
+          "Porezni obveznik želi znati čemu služi svaki uzeti euro."
+        ],
+        "es": [
+          "El contribuyente quiere saber para qué sirve cada euro recaudado."
+        ]
+      },
+      "focus": "contribuable"
+    },
+    {
+      "t": "Le gouvernement promet de réduire la dépense publique sans toucher à l’école. (fictif)",
+      "translations": {
+        "en": [
+          "The government promises to cut public spending without touching schools. (fictional)"
+        ],
+        "de": [
+          "Die Regierung verspricht, die Staatsausgaben zu senken, ohne die Schulen anzutasten. (fiktiv)"
+        ],
+        "tr": [
+          "Hükümet okula dokunmadan kamu harcamasını azaltma sözü veriyor. (kurgusal)"
+        ],
+        "bs": [
+          "Vlada obećava smanjiti javnu potrošnju bez diranja u škole. (izmišljeno)"
+        ],
+        "es": [
+          "El gobierno promete reducir el gasto público sin tocar la escuela. (ficticio)"
+        ]
+      },
+      "focus": "dépense publique"
+    },
+    {
+      "t": "La dette publique pèse sur les générations futures, disent certains.",
+      "translations": {
+        "en": [
+          "Public debt weighs on future generations, some say."
+        ],
+        "de": [
+          "Die Staatsverschuldung belastet künftige Generationen, sagen manche."
+        ],
+        "tr": [
+          "Bazılarına göre kamu borcu gelecek kuşaklara yük oluyor."
+        ],
+        "bs": [
+          "Javni dug opterećuje buduće generacije, kažu neki."
+        ],
+        "es": [
+          "La deuda pública pesa sobre las generaciones futuras, dicen algunos."
+        ]
+      },
+      "focus": "dette publique"
+    },
+    {
+      "t": "Faut-il taxer le patrimoine ou plutôt les revenus du travail ?",
+      "translations": {
+        "en": [
+          "Should wealth be taxed, or rather income from work?"
+        ],
+        "de": [
+          "Soll man das Vermögen besteuern oder eher die Arbeitseinkommen?"
+        ],
+        "tr": [
+          "Varlık mı vergilendirilmeli yoksa emek gelirleri mi?"
+        ],
+        "bs": [
+          "Treba li oporezovati imovinu ili radije prihode od rada?"
+        ],
+        "es": [
+          "¿Hay que gravar el patrimonio o más bien las rentas del trabajo?"
+        ]
+      },
+      "focus": "taxer"
+    },
+    {
+      "t": "La commune a enfin réussi à équilibrer son budget, et dégage même un léger excédent. (fictif)",
+      "translations": {
+        "en": [
+          "The town has finally managed to balance its budget and even shows a slight surplus. (fictional)"
+        ],
+        "de": [
+          "Die Gemeinde hat ihren Haushalt endlich ausgeglichen und erzielt sogar einen leichten Überschuss. (fiktiv)"
+        ],
+        "tr": [
+          "Belediye sonunda bütçesini dengelemeyi başardı, hatta hafif bir fazla veriyor. (kurgusal)"
+        ],
+        "bs": [
+          "Općina je konačno uravnotežila budžet i čak ostvaruje mali višak. (izmišljeno)"
+        ],
+        "es": [
+          "El municipio ha logrado por fin equilibrar su presupuesto e incluso obtiene un ligero superávit. (ficticio)"
+        ]
+      },
+      "focus": "excédent"
+    },
+    {
+      "t": "Pour beaucoup de familles, les allocations sont un filet de sécurité indispensable.",
+      "translations": {
+        "en": [
+          "For many families, benefits are an essential safety net."
+        ],
+        "de": [
+          "Für viele Familien sind die Beihilfen ein unverzichtbares Sicherheitsnetz."
+        ],
+        "tr": [
+          "Birçok aile için yardımlar vazgeçilmez bir güvenlik ağı."
+        ],
+        "bs": [
+          "Za mnoge porodice naknade su neophodna sigurnosna mreža."
+        ],
+        "es": [
+          "Para muchas familias, las prestaciones son una red de seguridad indispensable."
+        ]
+      },
+      "focus": "filet de sécurité"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "le contribuable",
+          "right": "la personne qui paie l’impôt"
+        },
+        {
+          "left": "l’excédent",
+          "right": "ce qui reste quand les recettes dépassent les dépenses"
+        },
+        {
+          "left": "la niche fiscale",
+          "right": "un avantage qui permet de payer moins d’impôt"
+        },
+        {
+          "left": "le prélèvement",
+          "right": "une somme retenue par l’État ou un organisme"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": "Quel est le contraire de « excédent » ?",
+      "options": [
+        "déficit",
+        "prélèvement",
+        "impôt"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the opposite.",
+        "de": "Wähle das Gegenteil.",
+        "tr": "Karşıt anlamlısını seçin.",
+        "bs": "Izaberite suprotno.",
+        "es": "Elige el contrario."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "recettes de l’État",
+            "de": "Staatseinnahmen",
+            "tr": "devlet gelirleri",
+            "bs": "prihodi države",
+            "es": "ingresos del Estado"
+          },
+          "items": [
+            "l’impôt",
+            "la cotisation",
+            "le prélèvement"
+          ]
+        },
+        {
+          "label": {
+            "en": "dépenses de l’État",
+            "de": "Staatsausgaben",
+            "tr": "devlet harcamaları",
+            "bs": "rashodi države",
+            "es": "gastos del Estado"
+          },
+          "items": [
+            "l’allocation",
+            "la subvention",
+            "la protection sociale"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Income tax is progressive: the more you earn, the higher the rate.”",
+        "de": "Ordne: „Die Einkommensteuer ist progressiv: Je mehr man verdient, desto höher der Satz.“",
+        "tr": "Sıralayın: “Gelir vergisi artan oranlıdır: ne kadar çok kazanırsanız oran o kadar artar.”",
+        "bs": "Poredajte: „Porez na dohodak je progresivan: što više zarađuješ, to je stopa veća.“",
+        "es": "Ordena: «El impuesto sobre la renta es progresivo: cuanto más se gana, más sube el tipo.»"
+      },
+      "items": [
+        "L’impôt",
+        "sur",
+        "le",
+        "revenu",
+        "est",
+        "progressif :",
+        "plus",
+        "on",
+        "gagne,",
+        "plus",
+        "le",
+        "taux",
+        "augmente."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “Should wealth be taxed, or rather income from work?”",
+        "de": "Übersetze ins Französische: „Soll man das Vermögen besteuern oder eher die Arbeitseinkommen?“",
+        "tr": "Fransızcaya çevirin: “Varlık mı vergilendirilmeli yoksa emek gelirleri mi?”",
+        "bs": "Prevedite na francuski: „Treba li oporezovati imovinu ili radije prihode od rada?“",
+        "es": "Traduce al francés: «¿Hay que gravar el patrimonio o más bien las rentas del trabajo?»"
+      },
+      "answers": [
+        "Faut-il taxer le patrimoine ou plutôt les revenus du travail ?"
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Pour beaucoup de familles, les allocations sont un filet de sécurité indispensable."
+      ],
+      "audioText": "Pour beaucoup de familles, les allocations sont un filet de sécurité indispensable."
+    }
+  ]
+}

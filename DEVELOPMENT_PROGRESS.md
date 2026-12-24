@@ -65,11 +65,11 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
 - **Bosnian content**: A1–C1 complete (1,410 lessons, 5,132 words, 175 grammar topics, 66 C1 exercise types); blueprints A1–C1 exist. Sources are in content/bs/_src (run `node gen.js`); reviewer questions are in content/bs/REVIEW_NOTES.md.
 - **Turkish content**: A1–C1 complete (1,410 lessons, 5,795 words, 143 grammar topics, 60 C1 exercise types); blueprints A1–C1 exist. Sources are in content/tr/_src (run `./run.sh`); reviewer questions are in content/tr/REVIEW_NOTES.md.
 - **Spanish (es)**: added as fifth language in code (backend, mobile with full es UI texts, admin, content tooling, store texts, draft legal texts; 81 backend tests pass). Spanish translations of existing content are optional for now (`REQUIRED_TRANSLATION_LANGS` in scripts/content/schema.ts, `Languages.RequiredTranslations` in Domain/Enums.cs, `REQUIRED_LANGS` in admin ui.tsx; add es to all three once the retrofit is done; until then the app falls back to English). Course content: A1 complete (160 lessons, 832 words, 36 grammar topics, 62 exercise types; sources in content/es/_src, run `node gen.js`; reviewer points in content/es/REVIEW_NOTES.md); A2 complete (200 lessons, 1,004 new words, 36 grammar topics); B1 complete (300 lessons, 1,202 new words, 46 grammar topics, 68 exercise types); B2 complete (350 lessons, 1,232 new words, 44 grammar topics); C1 complete (400 lessons, 1,243 new words, 41 grammar topics). Spanish A1–C1 complete as drafts: 1,410 lessons, 5,513 words, 203 grammar topics, 69 exercise types. All 7,050 of 7,050 target lessons now exist. Open: Spanish translations of the existing en/de/tr/bs content (retrofit).
-- **French (fr)**: added as sixth language in code (backend, mobile with full fr UI texts, admin, content tooling, French answer normalisation for accents, minimal pairs, elision apostrophes, typographic spaces and œ/æ, store texts, draft legal texts; 115 backend tests pass). French translations of existing content are optional, exactly like Spanish (same three switches). Course content: not started (conventions in content/fr/PROGRESS.md; target 1,410 lessons, total target now 8,460). Course content: A1 complete (160 lessons, 889 words, 37 grammar topics, 67 exercise types; all explanations in en/de/tr/bs/es); A2 complete (200 lessons, 1,054 new words, 39 grammar topics); B1 complete (300 lessons, 1,214 new words, 50 grammar topics, 69 exercise types).
+- **French (fr)**: added as sixth language in code (backend, mobile with full fr UI texts, admin, content tooling, French answer normalisation for accents, minimal pairs, elision apostrophes, typographic spaces and œ/æ, store texts, draft legal texts; 115 backend tests pass). French translations of existing content are optional, exactly like Spanish (same three switches). Course content: not started (conventions in content/fr/PROGRESS.md; target 1,410 lessons, total target now 8,460). Course content: A1 complete (160 lessons, 889 words, 37 grammar topics, 67 exercise types; all explanations in en/de/tr/bs/es); A2 complete (200 lessons, 1,054 new words, 39 grammar topics); B1 complete (300 lessons, 1,214 new words, 50 grammar topics, 69 exercise types); B2 complete (350 lessons, 1,332 new words, 51 grammar topics).
 
 ## Remaining
 
-- **Content**: 7,710 of 8,460 target lessons exist as drafts (139,307 exercises, 29,291 words; French A1–B1 done); next is native-speaker review (see CONTENT_COVERAGE.md). Vulgar words were removed from all languages at the owner's request.
+- **Content**: 8,060 of 8,460 target lessons exist as drafts (146,485 exercises, 30,623 words; French A1–B2 done); next is native-speaker review (see CONTENT_COVERAGE.md). Vulgar words were removed from all languages at the owner's request.
 
   | Target language | Status |
   |---|---|
@@ -77,7 +77,7 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
   | English | A1–C1 done (draft) |
   | Turkish | A1–C1 done (draft) |
   | Bosnian | A1–C1 done (draft; A2 readings have no parallel translation yet) |
-  | French | A1–B1 done (draft), B2 in progress |
+  | French | A1–B2 done (draft), C1 in progress |
 
   - 31 of the 70 exercise types are not used in content yet.
   - Paths to scale: run `scripts/content/generate-ai.ts` per language and level (needs an Anthropic API key and cost approval), then native-speaker review. Nothing may be marked `reviewed` without a real review.

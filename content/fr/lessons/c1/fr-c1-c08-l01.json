@@ -1,0 +1,713 @@
+{
+  "id": "fr-c1-c08-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The press (1): l’éditorial, l’éditorialiste, la une, la manchette, le chapeau, la ligne éditoriale, la revue de presse, la conférence de rédaction, le bouclage, le pigiste, l’angle, le papier, la déontologie. Reused: la tribune, la rédaction, le quotidien, la dépêche, le lectorat.",
+    "de": "Die Presse (1): l’éditorial, l’éditorialiste, la une, la manchette, le chapeau, la ligne éditoriale, la revue de presse, la conférence de rédaction, le bouclage, le pigiste, l’angle, le papier, la déontologie.",
+    "tr": "Basın (1): l’éditorial, l’éditorialiste, la une, la manchette, le chapeau, la ligne éditoriale, la revue de presse, la conférence de rédaction, le bouclage, le pigiste, l’angle, le papier, la déontologie.",
+    "bs": "Štampa (1): l’éditorial, l’éditorialiste, la une, la manchette, le chapeau, la ligne éditoriale, la revue de presse, la conférence de rédaction, le bouclage, le pigiste, l’angle, le papier, la déontologie.",
+    "es": "La prensa (1): l’éditorial, l’éditorialiste, la une, la manchette, le chapeau, la ligne éditoriale, la revue de presse, la conférence de rédaction, le bouclage, le pigiste, l’angle, le papier, la déontologie."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-editorial",
+      "t": "éditorial",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les éditoriaux",
+      "translations": {
+        "en": [
+          "editorial",
+          "leader"
+        ],
+        "de": [
+          "der Leitartikel",
+          "Leitartikel"
+        ],
+        "tr": [
+          "başyazı"
+        ],
+        "bs": [
+          "uvodnik"
+        ],
+        "es": [
+          "el editorial",
+          "editorial"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-editorialiste",
+      "t": "éditorialiste",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les éditorialistes",
+      "translations": {
+        "en": [
+          "editorial writer"
+        ],
+        "de": [
+          "der Leitartikler",
+          "Leitartikler"
+        ],
+        "tr": [
+          "başyazar"
+        ],
+        "bs": [
+          "pisac uvodnika"
+        ],
+        "es": [
+          "el editorialista",
+          "editorialista"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-une-presse",
+      "t": "une",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "front page (la une)"
+        ],
+        "de": [
+          "die Titelseite",
+          "Titelseite"
+        ],
+        "tr": [
+          "birinci sayfa",
+          "manşet sayfası"
+        ],
+        "bs": [
+          "naslovna strana"
+        ],
+        "es": [
+          "la portada",
+          "portada"
+        ]
+      },
+      "example": {
+        "t": "être à la une",
+        "translations": {
+          "en": "to be front-page news",
+          "de": "auf der Titelseite stehen",
+          "tr": "manşette olmak",
+          "bs": "biti na naslovnici",
+          "es": "estar en portada"
+        }
+      }
+    },
+    {
+      "id": "fr-v-manchette",
+      "t": "manchette",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les manchettes",
+      "translations": {
+        "en": [
+          "headline (front page)"
+        ],
+        "de": [
+          "die Schlagzeile",
+          "Schlagzeile"
+        ],
+        "tr": [
+          "manşet"
+        ],
+        "bs": [
+          "glavni naslov"
+        ],
+        "es": [
+          "el titular (de portada)",
+          "titular (de portada)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-chapeau-presse",
+      "t": "chapeau",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les chapeaux",
+      "translations": {
+        "en": [
+          "lead",
+          "standfirst (in an article)"
+        ],
+        "de": [
+          "der Vorspann",
+          "Vorspann",
+          "der Lead",
+          "Lead"
+        ],
+        "tr": [
+          "giriş paragrafı",
+          "spot"
+        ],
+        "bs": [
+          "uvodni pasus (lead)"
+        ],
+        "es": [
+          "la entradilla",
+          "entradilla"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ligne-editoriale",
+      "t": "ligne éditoriale",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les lignes éditoriales",
+      "translations": {
+        "en": [
+          "editorial line",
+          "editorial stance"
+        ],
+        "de": [
+          "die redaktionelle Linie",
+          "redaktionelle Linie"
+        ],
+        "tr": [
+          "yayın politikası"
+        ],
+        "bs": [
+          "uređivačka politika"
+        ],
+        "es": [
+          "la línea editorial",
+          "línea editorial"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-revue-de-presse",
+      "t": "revue de presse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les revues de presse",
+      "translations": {
+        "en": [
+          "press review"
+        ],
+        "de": [
+          "die Presseschau",
+          "Presseschau"
+        ],
+        "tr": [
+          "basın özeti"
+        ],
+        "bs": [
+          "pregled štampe"
+        ],
+        "es": [
+          "la revista de prensa",
+          "revista de prensa"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-conference-de-redaction",
+      "t": "conférence de rédaction",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les conférences de rédaction",
+      "translations": {
+        "en": [
+          "editorial meeting"
+        ],
+        "de": [
+          "die Redaktionskonferenz",
+          "Redaktionskonferenz"
+        ],
+        "tr": [
+          "yazı işleri toplantısı"
+        ],
+        "bs": [
+          "redakcijski sastanak"
+        ],
+        "es": [
+          "la reunión de redacción",
+          "reunión de redacción"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bouclage",
+      "t": "bouclage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les bouclages",
+      "translations": {
+        "en": [
+          "press deadline",
+          "closing (of an issue)"
+        ],
+        "de": [
+          "der Redaktionsschluss",
+          "Redaktionsschluss"
+        ],
+        "tr": [
+          "baskıya girme son saati"
+        ],
+        "bs": [
+          "zaključenje broja"
+        ],
+        "es": [
+          "el cierre (de edición)",
+          "cierre (de edición)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pigiste",
+      "t": "pigiste",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les pigistes",
+      "translations": {
+        "en": [
+          "freelance journalist"
+        ],
+        "de": [
+          "der freie Journalist",
+          "freie Journalist"
+        ],
+        "tr": [
+          "serbest gazeteci"
+        ],
+        "bs": [
+          "slobodni novinar"
+        ],
+        "es": [
+          "el periodista autónomo",
+          "periodista autónomo",
+          "el colaborador",
+          "colaborador"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-angle",
+      "t": "angle",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les angles",
+      "translations": {
+        "en": [
+          "angle (of an article)"
+        ],
+        "de": [
+          "der Blickwinkel",
+          "Blickwinkel",
+          "der Aufhänger",
+          "Aufhänger"
+        ],
+        "tr": [
+          "bakış açısı"
+        ],
+        "bs": [
+          "ugao (pristupa)"
+        ],
+        "es": [
+          "el enfoque",
+          "enfoque",
+          "el ángulo",
+          "ángulo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-papier-presse",
+      "t": "papier",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les papiers",
+      "translations": {
+        "en": [
+          "piece",
+          "article (press jargon)"
+        ],
+        "de": [
+          "der Artikel (Jargon)",
+          "Artikel (Jargon)"
+        ],
+        "tr": [
+          "yazı",
+          "haber (gazete argosu)"
+        ],
+        "bs": [
+          "tekst",
+          "članak (žargon)"
+        ],
+        "es": [
+          "la pieza",
+          "pieza",
+          "el artículo (jerga)",
+          "artículo (jerga)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-deontologie",
+      "t": "déontologie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les déontologies",
+      "translations": {
+        "en": [
+          "professional ethics"
+        ],
+        "de": [
+          "die Berufsethik",
+          "Berufsethik"
+        ],
+        "tr": [
+          "meslek etiği"
+        ],
+        "bs": [
+          "profesionalna etika"
+        ],
+        "es": [
+          "la deontología",
+          "deontología"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-tribune",
+    "fr-v-redaction",
+    "fr-v-quotidien",
+    "fr-v-depeche",
+    "fr-v-lectorat",
+    "fr-v-redacteur-en-chef"
+  ],
+  "sentences": [
+    {
+      "t": "L’éditorial engage la position du journal ; la tribune, celle de son auteur.",
+      "translations": {
+        "en": [
+          "The editorial commits the newspaper’s position; an op-ed, its author’s.",
+          "The editorial commits the newspaper's position; an op-ed, its author's."
+        ],
+        "de": [
+          "Der Leitartikel vertritt die Position der Zeitung, der Gastbeitrag die seines Autors."
+        ],
+        "tr": [
+          "Başyazı gazetenin görüşünü yansıtır; konuk yazı ise yazarının."
+        ],
+        "bs": [
+          "Uvodnik izražava stav lista; gostujući tekst stav autora."
+        ],
+        "es": [
+          "El editorial compromete la postura del periódico; la tribuna, la de su autor."
+        ]
+      },
+      "focus": "éditorial"
+    },
+    {
+      "t": "L’affaire a fait la une de tous les quotidiens régionaux. (fictif)",
+      "translations": {
+        "en": [
+          "The affair made the front page of every regional daily. (fictional)"
+        ],
+        "de": [
+          "Die Affäre stand auf der Titelseite aller Regionalzeitungen. (fiktiv)"
+        ],
+        "tr": [
+          "Olay bütün bölgesel gazetelerin birinci sayfasında yer aldı. (kurgusal)"
+        ],
+        "bs": [
+          "Afera je bila na naslovnici svih regionalnih dnevnika. (izmišljeno)"
+        ],
+        "es": [
+          "El caso fue portada en todos los diarios regionales. (ficticio)"
+        ]
+      },
+      "focus": "la une"
+    },
+    {
+      "t": "Le chapeau résume l’article en deux ou trois phrases.",
+      "translations": {
+        "en": [
+          "The standfirst sums up the article in two or three sentences."
+        ],
+        "de": [
+          "Der Vorspann fasst den Artikel in zwei, drei Sätzen zusammen."
+        ],
+        "tr": [
+          "Giriş paragrafı yazıyı iki üç cümlede özetler."
+        ],
+        "bs": [
+          "Uvodni pasus sažima članak u dvije-tri rečenice."
+        ],
+        "es": [
+          "La entradilla resume el artículo en dos o tres frases."
+        ]
+      },
+      "focus": "chapeau"
+    },
+    {
+      "t": "Ce texte ne correspond pas à la ligne éditoriale du magazine.",
+      "translations": {
+        "en": [
+          "This text does not fit the magazine’s editorial line.",
+          "This text doesn't fit the magazine’s editorial line.",
+          "This text does not fit the magazine's editorial line.",
+          "This text doesn't fit the magazine's editorial line."
+        ],
+        "de": [
+          "Dieser Text passt nicht zur redaktionellen Linie des Magazins."
+        ],
+        "tr": [
+          "Bu metin derginin yayın politikasına uymuyor."
+        ],
+        "bs": [
+          "Ovaj tekst ne odgovara uređivačkoj politici magazina."
+        ],
+        "es": [
+          "Este texto no encaja con la línea editorial de la revista."
+        ]
+      },
+      "focus": "ligne éditoriale"
+    },
+    {
+      "t": "À la conférence de rédaction, on choisit les sujets et l’angle de chaque papier.",
+      "translations": {
+        "en": [
+          "At the editorial meeting, the topics and the angle of each piece are chosen."
+        ],
+        "de": [
+          "In der Redaktionskonferenz werden Themen und Blickwinkel jedes Artikels festgelegt."
+        ],
+        "tr": [
+          "Yazı işleri toplantısında konular ve her yazının bakış açısı seçilir."
+        ],
+        "bs": [
+          "Na redakcijskom sastanku biraju se teme i ugao svakog teksta."
+        ],
+        "es": [
+          "En la reunión de redacción se eligen los temas y el enfoque de cada pieza."
+        ]
+      },
+      "focus": "angle"
+    },
+    {
+      "t": "Le bouclage est à vingt-deux heures : après, plus rien ne passe.",
+      "translations": {
+        "en": [
+          "The deadline is at ten p.m.: after that, nothing gets in."
+        ],
+        "de": [
+          "Redaktionsschluss ist um 22 Uhr: Danach geht nichts mehr."
+        ],
+        "tr": [
+          "Baskı son saati 22.00: ondan sonra hiçbir şey giremez."
+        ],
+        "bs": [
+          "Zaključenje je u 22 sata: poslije toga ništa ne prolazi."
+        ],
+        "es": [
+          "El cierre es a las diez de la noche: después, ya no entra nada."
+        ]
+      },
+      "focus": "bouclage"
+    },
+    {
+      "t": "Elle travaille comme pigiste pour plusieurs magazines.",
+      "translations": {
+        "en": [
+          "She works as a freelance journalist for several magazines."
+        ],
+        "de": [
+          "Sie arbeitet als freie Journalistin für mehrere Magazine."
+        ],
+        "tr": [
+          "Birkaç dergi için serbest gazeteci olarak çalışıyor."
+        ],
+        "bs": [
+          "Radi kao slobodna novinarka za nekoliko magazina."
+        ],
+        "es": [
+          "Trabaja como periodista autónoma para varias revistas."
+        ]
+      },
+      "focus": "pigiste"
+    },
+    {
+      "t": "La déontologie interdit au journaliste de payer ses sources.",
+      "translations": {
+        "en": [
+          "Professional ethics forbid journalists to pay their sources."
+        ],
+        "de": [
+          "Die Berufsethik verbietet Journalisten, ihre Quellen zu bezahlen."
+        ],
+        "tr": [
+          "Meslek etiği gazetecinin kaynaklarına para vermesini yasaklar."
+        ],
+        "bs": [
+          "Profesionalna etika zabranjuje novinaru da plaća izvore."
+        ],
+        "es": [
+          "La deontología prohíbe al periodista pagar a sus fuentes."
+        ]
+      },
+      "focus": "déontologie"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "definition_matching",
+      "pairs": [
+        {
+          "left": "la manchette",
+          "right": "le gros titre de la première page"
+        },
+        {
+          "left": "le chapeau",
+          "right": "le court texte qui introduit un article"
+        },
+        {
+          "left": "le bouclage",
+          "right": "le moment où le journal est terminé avant l’impression"
+        },
+        {
+          "left": "le pigiste",
+          "right": "un journaliste payé à l’article"
+        }
+      ],
+      "instruction": {
+        "en": "Match each word with its definition.",
+        "de": "Ordne jedes Wort seiner Definition zu.",
+        "tr": "Her sözcüğü tanımıyla eşleştirin.",
+        "bs": "Povežite svaku riječ s definicijom.",
+        "es": "Relaciona cada palabra con su definición."
+      }
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "personnes",
+            "de": "Personen",
+            "tr": "kişiler",
+            "bs": "osobe",
+            "es": "personas"
+          },
+          "items": [
+            "l’éditorialiste",
+            "le pigiste",
+            "le rédacteur en chef"
+          ]
+        },
+        {
+          "label": {
+            "en": "textes",
+            "de": "Texte",
+            "tr": "metinler",
+            "bs": "tekstovi",
+            "es": "textos"
+          },
+          "items": [
+            "l’éditorial",
+            "la tribune",
+            "le chapeau"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Sort the expressions into the right group.",
+        "de": "Ordne die Ausdrücke der richtigen Gruppe zu.",
+        "tr": "İfadeleri doğru gruba yerleştirin.",
+        "bs": "Razvrstajte izraze u pravu grupu.",
+        "es": "Clasifica las expresiones en el grupo correcto."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Chaque matin, cette radio propose une ___ : un tour d’horizon des journaux du jour.",
+      "options": [
+        "revue de presse",
+        "ligne éditoriale",
+        "manchette"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the best option.",
+        "de": "Wähle die beste Option.",
+        "tr": "En uygun seçeneği seçin.",
+        "bs": "Izaberite najbolju opciju.",
+        "es": "Elige la mejor opción."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “This text does not fit the magazine’s editorial line.”",
+        "de": "Ordne: „Dieser Text passt nicht zur redaktionellen Linie des Magazins.“",
+        "tr": "Sıralayın: “Bu metin derginin yayın politikasına uymuyor.”",
+        "bs": "Poredajte: „Ovaj tekst ne odgovara uređivačkoj politici magazina.“",
+        "es": "Ordena: «Este texto no encaja con la línea editorial de la revista.»"
+      },
+      "items": [
+        "Ce",
+        "texte",
+        "ne",
+        "correspond",
+        "pas",
+        "à",
+        "la",
+        "ligne",
+        "éditoriale",
+        "du",
+        "magazine."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “At the editorial meeting, the topics and the angle of each piece are chosen.”",
+        "de": "Übersetze ins Französische: „In der Redaktionskonferenz werden Themen und Blickwinkel jedes Artikels festgelegt.“",
+        "tr": "Fransızcaya çevirin: “Yazı işleri toplantısında konular ve her yazının bakış açısı seçilir.”",
+        "bs": "Prevedite na francuski: „Na redakcijskom sastanku biraju se teme i ugao svakog teksta.“",
+        "es": "Traduce al francés: «En la reunión de redacción se eligen los temas y el enfoque de cada pieza.»"
+      },
+      "answers": [
+        "À la conférence de rédaction, on choisit les sujets et l’angle de chaque papier."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Le bouclage est à vingt-deux heures : après, plus rien ne passe."
+      ],
+      "audioText": "Le bouclage est à vingt-deux heures : après, plus rien ne passe."
+    }
+  ]
+}

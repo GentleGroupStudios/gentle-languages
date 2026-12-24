@@ -311,6 +311,7 @@ genLevel('a1', HERE);
 genLevel('a2', path.join(HERE, 'a2'));
 genLevel('b1', path.join(HERE, 'b1'));
 genLevel('b2', path.join(HERE, 'b2'));
+genLevel('c1', path.join(HERE, 'c1'));
 if (unknownReview.length) throw new Error('unknown review vocabulary: ' + unknownReview.join(', '));
 genGrammar();
 // every grammar topic referenced by the outline, lesson notes or related links must exist (once all topics are written)
