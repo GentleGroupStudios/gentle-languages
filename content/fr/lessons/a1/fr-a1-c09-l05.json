@@ -1,0 +1,642 @@
+{
+  "id": "fr-a1-c09-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Order politely in a café: Je voudrais … (the polite form of vouloir).",
+    "de": "Höflich im Café bestellen: Je voudrais …",
+    "tr": "Kafede kibarca sipariş verin: Je voudrais …",
+    "bs": "Učtivo naručite u kafiću: Je voudrais …",
+    "es": "Pide con cortesía en un café: Je voudrais …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-vouloir",
+      "t": "vouloir",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je veux",
+        "3sg": "il veut",
+        "perfect": "il a voulu",
+        "1pl": "nous voulons",
+        "3pl": "ils veulent",
+        "cond": "je voudrais"
+      },
+      "translations": {
+        "en": [
+          "to want"
+        ],
+        "de": [
+          "wollen",
+          "möchten"
+        ],
+        "tr": [
+          "istemek"
+        ],
+        "bs": [
+          "htjeti"
+        ],
+        "es": [
+          "querer"
+        ]
+      },
+      "notes": {
+        "en": "je voudrais = I would like (polite).",
+        "de": "je voudrais = ich möchte (höflich).",
+        "tr": "je voudrais = isterdim (kibar).",
+        "bs": "je voudrais = želio bih (učtivo).",
+        "es": "je voudrais = quisiera (cortés)."
+      }
+    },
+    {
+      "id": "fr-v-pouvoir",
+      "t": "pouvoir",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je peux",
+        "3sg": "il peut",
+        "perfect": "il a pu",
+        "1pl": "nous pouvons",
+        "3pl": "ils peuvent"
+      },
+      "translations": {
+        "en": [
+          "can",
+          "to be able to"
+        ],
+        "de": [
+          "können"
+        ],
+        "tr": [
+          "-ebilmek"
+        ],
+        "bs": [
+          "moći"
+        ],
+        "es": [
+          "poder"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-croissant",
+      "t": "croissant",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les croissants",
+      "translations": {
+        "en": [
+          "croissant"
+        ],
+        "de": [
+          "das Croissant",
+          "Croissant",
+          "das Hörnchen",
+          "Hörnchen"
+        ],
+        "tr": [
+          "kruvasan"
+        ],
+        "bs": [
+          "kroasan"
+        ],
+        "es": [
+          "el cruasán",
+          "cruasán"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-addition",
+      "t": "addition",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les additions",
+      "translations": {
+        "en": [
+          "bill",
+          "check (restaurant)"
+        ],
+        "de": [
+          "die Rechnung",
+          "Rechnung"
+        ],
+        "tr": [
+          "hesap"
+        ],
+        "bs": [
+          "račun"
+        ],
+        "es": [
+          "la cuenta",
+          "cuenta"
+        ]
+      },
+      "example": {
+        "t": "L’addition, s’il vous plaît !",
+        "translations": {
+          "en": "The bill, please!",
+          "de": "Die Rechnung, bitte!",
+          "tr": "Hesap lütfen!",
+          "bs": "Račun, molim!",
+          "es": "¡La cuenta, por favor!"
+        }
+      }
+    },
+    {
+      "id": "fr-v-carte",
+      "t": "carte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les cartes",
+      "translations": {
+        "en": [
+          "menu",
+          "card",
+          "map"
+        ],
+        "de": [
+          "die Speisekarte",
+          "Speisekarte",
+          "die Karte",
+          "Karte"
+        ],
+        "tr": [
+          "menü",
+          "kart",
+          "harita"
+        ],
+        "bs": [
+          "jelovnik",
+          "karta"
+        ],
+        "es": [
+          "la carta",
+          "carta",
+          "el mapa",
+          "mapa"
+        ]
+      },
+      "notes": {
+        "en": "la carte = the menu (list of dishes); le menu = a fixed-price set meal.",
+        "de": "la carte = Speisekarte; le menu = festes Menü.",
+        "tr": "la carte = yemek listesi; le menu = sabit fiyatlı menü.",
+        "bs": "la carte = jelovnik; le menu = meni po fiksnoj cijeni.",
+        "es": "la carte = la carta; le menu = el menú del día."
+      }
+    },
+    {
+      "id": "fr-v-sur-place",
+      "t": "sur place",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to eat in",
+          "on site"
+        ],
+        "de": [
+          "zum Hieressen",
+          "vor Ort"
+        ],
+        "tr": [
+          "içeride (yemek için)"
+        ],
+        "bs": [
+          "na licu mjesta",
+          "ovdje"
+        ],
+        "es": [
+          "para tomar aquí"
+        ]
+      },
+      "example": {
+        "t": "Sur place ou à emporter ?",
+        "translations": {
+          "en": "Eat in or take away?",
+          "de": "Zum Hieressen oder zum Mitnehmen?",
+          "tr": "Burada mı, paket mi?",
+          "bs": "Ovdje ili za ponijeti?",
+          "es": "¿Para tomar aquí o para llevar?"
+        }
+      }
+    },
+    {
+      "id": "fr-v-a-emporter",
+      "t": "à emporter",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to take away",
+          "to go"
+        ],
+        "de": [
+          "zum Mitnehmen"
+        ],
+        "tr": [
+          "paket (götürmek için)"
+        ],
+        "bs": [
+          "za ponijeti"
+        ],
+        "es": [
+          "para llevar"
+        ]
+      },
+      "region": "France, Belgium"
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-prendre",
+    "fr-v-cafe",
+    "fr-v-the",
+    "fr-v-croissant"
+  ],
+  "sentences": [
+    {
+      "t": "Je voudrais un croissant, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "I would like a croissant, please.",
+          "I'd like a croissant, please."
+        ],
+        "de": [
+          "Ich möchte ein Croissant, bitte."
+        ],
+        "tr": [
+          "Bir kruvasan istiyorum lütfen."
+        ],
+        "bs": [
+          "Želio bih kroasan, molim."
+        ],
+        "es": [
+          "Quisiera un cruasán, por favor."
+        ]
+      },
+      "focus": "voudrais"
+    },
+    {
+      "t": "On peut avoir la carte ?",
+      "alt": [
+        "Est-ce qu’on peut avoir la carte ?",
+        "Nous pouvons avoir la carte ?"
+      ],
+      "translations": {
+        "en": [
+          "Can we have the menu?",
+          "Can we've the menu?"
+        ],
+        "de": [
+          "Können wir die Karte haben?"
+        ],
+        "tr": [
+          "Menüyü alabilir miyiz?"
+        ],
+        "bs": [
+          "Možemo li dobiti jelovnik?"
+        ],
+        "es": [
+          "¿Nos trae la carta?"
+        ]
+      },
+      "focus": "peut"
+    },
+    {
+      "t": "L’addition, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "The bill, please."
+        ],
+        "de": [
+          "Die Rechnung, bitte."
+        ],
+        "tr": [
+          "Hesap lütfen."
+        ],
+        "bs": [
+          "Račun, molim."
+        ],
+        "es": [
+          "La cuenta, por favor."
+        ]
+      },
+      "focus": "addition"
+    },
+    {
+      "t": "Un café à emporter, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "A coffee to take away, please."
+        ],
+        "de": [
+          "Einen Kaffee zum Mitnehmen, bitte."
+        ],
+        "tr": [
+          "Paket bir kahve lütfen."
+        ],
+        "bs": [
+          "Jednu kafu za ponijeti, molim."
+        ],
+        "es": [
+          "Un café para llevar, por favor."
+        ]
+      },
+      "focus": "à emporter"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "I would like a coffee",
+      "de": "Ich möchte einen Kaffee",
+      "tr": "Bir kahve istiyorum",
+      "bs": "Želio bih kafu",
+      "es": "Quisiera un café"
+    },
+    "context": {
+      "en": "Morning, at a café in Bordeaux. Yasmine orders. (Fictional characters.)",
+      "de": "Morgens in einem Café in Bordeaux. Yasmine bestellt. (Fiktive Personen.)",
+      "tr": "Sabah, Bordeaux’da bir kafe. Yasmine sipariş veriyor. (Kurgusal kişiler.)",
+      "bs": "Jutro, kafić u Bordeauxu. Yasmine naručuje. (Izmišljeni likovi.)",
+      "es": "Por la mañana, en un café de Burdeos. Yasmine pide. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Serveur",
+        "t": "Bonjour, madame. Vous désirez ?",
+        "translations": {
+          "en": "Hello, madam. What would you like?",
+          "de": "Guten Tag. Was darf es sein?",
+          "tr": "Merhaba hanımefendi. Ne arzu edersiniz?",
+          "bs": "Dobar dan, gospođo. Izvolite?",
+          "es": "Buenos días, señora. ¿Qué desea?"
+        }
+      },
+      {
+        "speaker": "Yasmine",
+        "t": "Bonjour. Je voudrais un café crème et un croissant, s’il vous plaît.",
+        "translations": {
+          "en": "Hello. I would like a white coffee and a croissant, please.",
+          "de": "Guten Tag. Ich möchte einen Milchkaffee und ein Croissant, bitte.",
+          "tr": "Merhaba. Sütlü bir kahve ve bir kruvasan istiyorum lütfen.",
+          "bs": "Dobar dan. Želim kafu s mlijekom i kroasan, molim.",
+          "es": "Buenos días. Quisiera un café con leche y un cruasán, por favor."
+        }
+      },
+      {
+        "speaker": "Serveur",
+        "t": "Sur place ou à emporter ?",
+        "translations": {
+          "en": "Eat in or take away?",
+          "de": "Hier oder zum Mitnehmen?",
+          "tr": "Burada mı, paket mi?",
+          "bs": "Ovdje ili za ponijeti?",
+          "es": "¿Para tomar aquí o para llevar?"
+        }
+      },
+      {
+        "speaker": "Yasmine",
+        "t": "Sur place. Et je peux avoir un verre d’eau aussi ?",
+        "translations": {
+          "en": "Eat in. And can I have a glass of water too?",
+          "de": "Hier. Und kann ich auch ein Glas Wasser haben?",
+          "tr": "Burada. Bir bardak su da alabilir miyim?",
+          "bs": "Ovdje. Mogu li dobiti i čašu vode?",
+          "es": "Para tomar aquí. ¿Y me puede poner también un vaso de agua?"
+        }
+      },
+      {
+        "speaker": "Serveur",
+        "t": "Bien sûr. Voilà.",
+        "translations": {
+          "en": "Of course. Here you are.",
+          "de": "Natürlich. Bitte schön.",
+          "tr": "Tabii. Buyurun.",
+          "bs": "Naravno. Izvolite.",
+          "es": "Claro. Aquí tiene."
+        }
+      },
+      {
+        "speaker": "Yasmine",
+        "t": "Merci. L’addition, s’il vous plaît.",
+        "translations": {
+          "en": "Thank you. The bill, please.",
+          "de": "Danke. Die Rechnung, bitte.",
+          "tr": "Teşekkürler. Hesap lütfen.",
+          "bs": "Hvala. Račun, molim.",
+          "es": "Gracias. La cuenta, por favor."
+        }
+      },
+      {
+        "speaker": "Serveur",
+        "t": "Ça fait quatre euros quatre-vingts.",
+        "translations": {
+          "en": "That’s four euros eighty.",
+          "de": "Das macht vier Euro achtzig.",
+          "tr": "Dört avro seksen sent ediyor.",
+          "bs": "To je četiri eura i osamdeset centi.",
+          "es": "Son cuatro euros con ochenta."
+        }
+      }
+    ]
+  },
+  "grammarNote": {
+    "topicId": "fr-g-modal-verbs",
+    "summary": {
+      "en": "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. + infinitive: Je veux manger. Tu peux répéter ? Polite request: Je voudrais … / Vous pouvez … ?",
+      "de": "vouloir: je veux … ils veulent. pouvoir: je peux … ils peuvent. + Infinitiv: Je veux manger. Höfliche Bitte: Je voudrais … / Vous pouvez … ?",
+      "tr": "vouloir: je veux … ils veulent. pouvoir: je peux … ils peuvent. + mastar: Je veux manger. Kibar rica: Je voudrais … / Vous pouvez … ?",
+      "bs": "vouloir: je veux … ils veulent. pouvoir: je peux … ils peuvent. + infinitiv: Je veux manger. Učtiva molba: Je voudrais … / Vous pouvez … ?",
+      "es": "vouloir: je veux … ils veulent. pouvoir: je peux … ils peuvent. + infinitivo: Je veux manger. Petición cortés: Je voudrais … / Vous pouvez … ?"
+    },
+    "examples": [
+      {
+        "t": "Je voudrais un thé. Vous pouvez apporter du lait ?",
+        "translations": {
+          "en": "I would like a tea. Can you bring some milk?",
+          "de": "Ich möchte einen Tee. Können Sie Milch bringen?",
+          "tr": "Bir çay istiyorum. Süt getirebilir misiniz?",
+          "bs": "Želio bih čaj. Možete li donijeti mlijeko?",
+          "es": "Quisiera un té. ¿Puede traer leche?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Yasmine order?",
+        "de": "Was bestellt Yasmine?",
+        "tr": "Yasmine ne sipariş ediyor?",
+        "bs": "Šta naručuje Yasmine?",
+        "es": "¿Qué pide Yasmine?"
+      },
+      "options": [
+        {
+          "en": "a white coffee and a croissant",
+          "de": "einen Milchkaffee und ein Croissant",
+          "tr": "sütlü kahve ve kruvasan",
+          "bs": "kafu s mlijekom i kroasan",
+          "es": "un café con leche y un cruasán"
+        },
+        {
+          "en": "a tea and a cake",
+          "de": "einen Tee und einen Kuchen",
+          "tr": "çay ve pasta",
+          "bs": "čaj i kolač",
+          "es": "un té y un pastel"
+        },
+        {
+          "en": "a hot chocolate",
+          "de": "einen Kakao",
+          "tr": "sıcak çikolata",
+          "bs": "toplu čokoladu",
+          "es": "un chocolate caliente"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How much does she pay?",
+        "de": "Wie viel bezahlt sie?",
+        "tr": "Ne kadar ödüyor?",
+        "bs": "Koliko plaća?",
+        "es": "¿Cuánto paga?"
+      },
+      "options": [
+        "€4.80",
+        "€8.40",
+        "€4.20"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Serveur : Sur place ou à emporter ? — Yasmine : ___",
+      "options": [
+        "Sur place.",
+        "Je voudrais.",
+        "L’addition."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Tu ___ (vouloir) un thé ? — Non, merci. Vous ___ (pouvoir) répéter ?",
+      "translation": {
+        "en": "Do you want a tea? — No, thank you. Can you repeat?",
+        "de": "Willst du einen Tee? — Nein, danke. Können Sie wiederholen?",
+        "tr": "Çay ister misin? — Hayır, teşekkürler. Tekrar eder misiniz?",
+        "bs": "Hoćeš li čaj? — Ne, hvala. Možete li ponoviti?",
+        "es": "¿Quieres un té? — No, gracias. ¿Puede repetir?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "veux"
+          ]
+        },
+        {
+          "answers": [
+            "pouvez"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "In a café, you want to order politely. What do you say?",
+        "de": "Im Café willst du höflich bestellen. Was sagst du?",
+        "tr": "Bir kafede kibarca sipariş vermek istiyorsunuz. Ne dersiniz?",
+        "bs": "U kafiću želite učtivo naručiti. Šta kažete?",
+        "es": "En un café quieres pedir con cortesía. ¿Qué dices?"
+      },
+      "options": [
+        "Je voudrais un thé, s’il vous plaît.",
+        "Je veux un thé !",
+        "Donne-moi un thé."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Order a drink and something to eat in a café, then ask for the bill.",
+        "de": "Bestell im Café ein Getränk und etwas zu essen und frag nach der Rechnung.",
+        "tr": "Bir kafede içecek ve yiyecek bir şey sipariş edin, sonra hesabı isteyin.",
+        "bs": "U kafiću naručite piće i nešto za jelo, pa tražite račun.",
+        "es": "Pide en un café una bebida y algo de comer y luego la cuenta."
+      },
+      "turns": [
+        {
+          "speaker": "Serveuse",
+          "t": "Bonjour ! Vous désirez ?",
+          "translations": {
+            "en": "Hello! What would you like?",
+            "de": "Hallo! Was darf es sein?",
+            "tr": "Merhaba! Ne arzu edersiniz?",
+            "bs": "Dobar dan! Izvolite?",
+            "es": "¡Hola! ¿Qué desea?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Je voudrais …",
+          "learner": true
+        },
+        {
+          "speaker": "Serveuse",
+          "t": "Et avec ça ?",
+          "translations": {
+            "en": "Anything else?",
+            "de": "Sonst noch etwas?",
+            "tr": "Başka bir şey?",
+            "bs": "Još nešto?",
+            "es": "¿Algo más?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Serveuse",
+          "t": "Très bien.",
+          "translations": {
+            "en": "Very good.",
+            "de": "Sehr gut.",
+            "tr": "Peki.",
+            "bs": "Dobro.",
+            "es": "Muy bien."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "L’addition, s’il vous plaît.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Je voudrais un croissant, s’il vous plaît."
+    }
+  ]
+}

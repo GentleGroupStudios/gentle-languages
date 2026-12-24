@@ -1,0 +1,288 @@
+{
+  "id": "fr-a1-c17-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Speak about the weather and what to wear.",
+    "de": "Über das Wetter und passende Kleidung sprechen.",
+    "tr": "Hava ve ne giyileceği hakkında konuşun.",
+    "bs": "Govorite o vremenu i šta obući.",
+    "es": "Habla del tiempo y de qué ponerte."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-echarpe",
+      "t": "écharpe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les écharpes",
+      "translations": {
+        "en": [
+          "scarf"
+        ],
+        "de": [
+          "der Schal",
+          "Schal"
+        ],
+        "tr": [
+          "atkı"
+        ],
+        "bs": [
+          "šal"
+        ],
+        "es": [
+          "la bufanda",
+          "bufanda"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-gant",
+      "t": "gant",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les gants",
+      "translations": {
+        "en": [
+          "glove"
+        ],
+        "de": [
+          "der Handschuh",
+          "Handschuh"
+        ],
+        "tr": [
+          "eldiven"
+        ],
+        "bs": [
+          "rukavica"
+        ],
+        "es": [
+          "el guante",
+          "guante"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-chapeau",
+      "t": "chapeau",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les chapeaux",
+      "translations": {
+        "en": [
+          "hat"
+        ],
+        "de": [
+          "der Hut",
+          "Hut"
+        ],
+        "tr": [
+          "şapka"
+        ],
+        "bs": [
+          "šešir"
+        ],
+        "es": [
+          "el sombrero",
+          "sombrero"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-lunettes-de-soleil",
+      "t": "lunettes de soleil",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "sunglasses"
+        ],
+        "de": [
+          "die Sonnenbrille",
+          "Sonnenbrille"
+        ],
+        "tr": [
+          "güneş gözlüğü"
+        ],
+        "bs": [
+          "sunčane naočale"
+        ],
+        "es": [
+          "las gafas de sol",
+          "gafas de sol"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-chaud",
+    "fr-v-froid",
+    "fr-v-manteau"
+  ],
+  "sentences": [
+    {
+      "t": "Il fait froid : prends ton écharpe et tes gants !",
+      "translations": {
+        "en": [
+          "It’s cold: take your scarf and gloves!",
+          "It's cold: take your scarf and gloves!"
+        ],
+        "de": [
+          "Es ist kalt: Nimm deinen Schal und deine Handschuhe!"
+        ],
+        "tr": [
+          "Hava soğuk: atkını ve eldivenlerini al!"
+        ],
+        "bs": [
+          "Hladno je: uzmi šal i rukavice!"
+        ],
+        "es": [
+          "Hace frío: ¡coge la bufanda y los guantes!"
+        ]
+      },
+      "focus": "écharpe",
+      "register": "informal"
+    },
+    {
+      "t": "Il y a du soleil, je mets un chapeau.",
+      "translations": {
+        "en": [
+          "It’s sunny, I’m putting on a hat.",
+          "It's sunny, I'm putting on a hat."
+        ],
+        "de": [
+          "Die Sonne scheint, ich setze einen Hut auf."
+        ],
+        "tr": [
+          "Güneş var, şapka takıyorum."
+        ],
+        "bs": [
+          "Sunčano je, stavljam šešir."
+        ],
+        "es": [
+          "Hace sol, me pongo un sombrero."
+        ]
+      },
+      "focus": "chapeau"
+    },
+    {
+      "t": "N’oublie pas tes lunettes de soleil !",
+      "translations": {
+        "en": [
+          "Don’t forget your sunglasses!",
+          "Don't forget your sunglasses!"
+        ],
+        "de": [
+          "Vergiss deine Sonnenbrille nicht!"
+        ],
+        "tr": [
+          "Güneş gözlüğünü unutma!"
+        ],
+        "bs": [
+          "Ne zaboravi sunčane naočale!"
+        ],
+        "es": [
+          "¡No olvides las gafas de sol!"
+        ]
+      },
+      "focus": "lunettes de soleil",
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "Il fait froid.",
+            "de": "Il fait froid.",
+            "tr": "Il fait froid.",
+            "bs": "Il fait froid.",
+            "es": "Il fait froid."
+          },
+          "items": [
+            "une écharpe",
+            "des gants",
+            "un manteau"
+          ]
+        },
+        {
+          "label": {
+            "en": "Il fait chaud.",
+            "de": "Il fait chaud.",
+            "tr": "Il fait chaud.",
+            "bs": "Il fait chaud.",
+            "es": "Il fait chaud."
+          },
+          "items": [
+            "un chapeau",
+            "des lunettes de soleil",
+            "un t-shirt"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "speak",
+      "type": "repeat_sentence",
+      "text": "Aujourd’hui, il fait beau et il fait vingt degrés."
+    },
+    {
+      "archetype": "speak",
+      "type": "describe_image",
+      "question": {
+        "en": "Describe the weather in the picture and say what you wear: ☀️🏖️",
+        "de": "Beschreib das Wetter im Bild und sag, was du anziehst: ☀️🏖️",
+        "tr": "Resimdeki havayı anlatın ve ne giydiğinizi söyleyin: ☀️🏖️",
+        "bs": "Opišite vrijeme na slici i recite šta nosite: ☀️🏖️",
+        "es": "Describe el tiempo de la imagen y di qué te pones: ☀️🏖️"
+      },
+      "modelAnswer": "Il fait beau et très chaud. Il y a du soleil et on est à la plage. Je porte un t-shirt, un chapeau et des lunettes de soleil."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Quel temps fait-il aujourd’hui chez vous ? Et quelle est votre saison préférée ?",
+      "modelAnswer": "Aujourd’hui, il fait gris et il pleut un peu. Ma saison préférée, c’est l’automne, parce qu’il fait doux."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “It’s cold: take your scarf and gloves!”",
+        "de": "Ordne: „Es ist kalt: Nimm deinen Schal und deine Handschuhe!“",
+        "tr": "Sıralayın: “Hava soğuk: atkını ve eldivenlerini al!”",
+        "bs": "Poredajte: „Hladno je: uzmi šal i rukavice!“",
+        "es": "Ordena: «Hace frío: ¡coge la bufanda y los guantes!»"
+      },
+      "items": [
+        "Il",
+        "fait",
+        "froid :",
+        "prends",
+        "ton",
+        "écharpe",
+        "et",
+        "tes",
+        "gants !"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “It’s sunny, I’m putting on a hat.”",
+        "de": "Übersetze ins Französische: „Die Sonne scheint, ich setze einen Hut auf.“",
+        "tr": "Fransızcaya çevirin: “Güneş var, şapka takıyorum.”",
+        "bs": "Prevedite na francuski: „Sunčano je, stavljam šešir.“",
+        "es": "Traduce al francés: «Hace sol, me pongo un sombrero.»"
+      },
+      "answers": [
+        "Il y a du soleil, je mets un chapeau."
+      ]
+    }
+  ]
+}

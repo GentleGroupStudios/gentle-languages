@@ -1,0 +1,661 @@
+{
+  "id": "fr-a1-c01-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The subject pronouns and the verb être (to be): je suis, tu es, il est …",
+    "de": "Die Subjektpronomen und das Verb être (sein): je suis, tu es, il est …",
+    "tr": "Özne zamirleri ve être (olmak) fiili: je suis, tu es, il est …",
+    "bs": "Lične zamjenice i glagol être (biti): je suis, tu es, il est …",
+    "es": "Los pronombres personales y el verbo être (ser/estar): je suis, tu es, il est …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-je",
+      "t": "je",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "I"
+        ],
+        "de": [
+          "ich"
+        ],
+        "tr": [
+          "ben"
+        ],
+        "bs": [
+          "ja"
+        ],
+        "es": [
+          "yo"
+        ]
+      },
+      "notes": {
+        "en": "Before a vowel or a silent h, je becomes j’: j’habite.",
+        "de": "Vor Vokal oder stummem h wird je zu j’: j’habite.",
+        "tr": "Ünlü ya da okunmayan h’den önce je, j’ olur: j’habite.",
+        "bs": "Ispred samoglasnika ili nijemog h je postaje j’: j’habite.",
+        "es": "Delante de vocal o h muda, je se convierte en j’: j’habite."
+      }
+    },
+    {
+      "id": "fr-v-tu",
+      "t": "tu",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "you"
+        ],
+        "de": [
+          "du"
+        ],
+        "tr": [
+          "sen"
+        ],
+        "bs": [
+          "ti"
+        ],
+        "es": [
+          "tú"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Informal “you” for one person (friends, family, children).",
+        "de": "Informelles „du“ (Freunde, Familie, Kinder).",
+        "tr": "Tek kişiye samimi “sen” (arkadaşlar, aile, çocuklar).",
+        "bs": "Neformalno „ti“ (prijatelji, porodica, djeca).",
+        "es": "«Tú» informal para una persona (amigos, familia, niños)."
+      }
+    },
+    {
+      "id": "fr-v-il",
+      "t": "il",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "he",
+          "it"
+        ],
+        "de": [
+          "er",
+          "es"
+        ],
+        "tr": [
+          "o (erkek)"
+        ],
+        "bs": [
+          "on"
+        ],
+        "es": [
+          "él"
+        ]
+      },
+      "notes": {
+        "en": "il = he, and also “it” for a masculine thing.",
+        "de": "il = er, auch für maskuline Dinge.",
+        "tr": "il = o (erkek); eril nesneler için de kullanılır.",
+        "bs": "il = on; i za stvari muškog roda.",
+        "es": "il = él; también para cosas masculinas."
+      }
+    },
+    {
+      "id": "fr-v-elle",
+      "t": "elle",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "she",
+          "it"
+        ],
+        "de": [
+          "sie",
+          "es"
+        ],
+        "tr": [
+          "o (kadın)"
+        ],
+        "bs": [
+          "ona"
+        ],
+        "es": [
+          "ella"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nous",
+      "t": "nous",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "we"
+        ],
+        "de": [
+          "wir"
+        ],
+        "tr": [
+          "biz"
+        ],
+        "bs": [
+          "mi"
+        ],
+        "es": [
+          "nosotros",
+          "nosotras"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-vous",
+      "t": "vous",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "you"
+        ],
+        "de": [
+          "ihr",
+          "Sie"
+        ],
+        "tr": [
+          "siz"
+        ],
+        "bs": [
+          "vi",
+          "Vi"
+        ],
+        "es": [
+          "vosotros",
+          "usted",
+          "ustedes"
+        ]
+      },
+      "notes": {
+        "en": "vous = several people (plural you) and also polite “you” for one person.",
+        "de": "vous = ihr (mehrere Personen) und höfliches Sie.",
+        "tr": "vous = siz (birden çok kişi) ve tek kişiye kibar “siz”.",
+        "bs": "vous = vi (više osoba) i učtivo Vi.",
+        "es": "vous = vosotros/ustedes y también usted."
+      }
+    },
+    {
+      "id": "fr-v-ils",
+      "t": "ils",
+      "pos": "pronoun",
+      "forms": {
+        "f": "elles"
+      },
+      "translations": {
+        "en": [
+          "they"
+        ],
+        "de": [
+          "sie (Plural)"
+        ],
+        "tr": [
+          "onlar"
+        ],
+        "bs": [
+          "oni"
+        ],
+        "es": [
+          "ellos"
+        ]
+      },
+      "notes": {
+        "en": "elles for women only; ils for men or mixed groups.",
+        "de": "elles nur für Frauen; ils für Männer oder gemischte Gruppen.",
+        "tr": "elles yalnızca kadınlar için; ils erkekler ya da karışık gruplar için.",
+        "bs": "elles samo za žene; ils za muškarce ili mješovite grupe.",
+        "es": "elles solo para mujeres; ils para hombres o grupos mixtos."
+      }
+    },
+    {
+      "id": "fr-v-etre",
+      "t": "être",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je suis",
+        "3sg": "il est",
+        "perfect": "il a été",
+        "2sg": "tu es",
+        "1pl": "nous sommes",
+        "2pl": "vous êtes",
+        "3pl": "ils sont"
+      },
+      "translations": {
+        "en": [
+          "to be"
+        ],
+        "de": [
+          "sein"
+        ],
+        "tr": [
+          "olmak"
+        ],
+        "bs": [
+          "biti"
+        ],
+        "es": [
+          "ser",
+          "estar"
+        ]
+      },
+      "notes": {
+        "en": "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Unlike in Spanish or Turkish, the pronoun is never left out.",
+        "de": "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Das Pronomen steht immer.",
+        "tr": "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Türkçedeki gibi zamir düşürülmez; her zaman söylenir.",
+        "bs": "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Za razliku od bosanskog, zamjenica se nikad ne izostavlja.",
+        "es": "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. A diferencia del español, el pronombre nunca se omite."
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Je suis Anna.",
+      "translations": {
+        "en": [
+          "I am Anna.",
+          "I'm Anna."
+        ],
+        "de": [
+          "Ich bin Anna."
+        ],
+        "tr": [
+          "Ben Anna’yım.",
+          "Ben Anna'yım."
+        ],
+        "bs": [
+          "Ja sam Anna."
+        ],
+        "es": [
+          "Soy Anna.",
+          "Yo soy Anna."
+        ]
+      },
+      "focus": "suis"
+    },
+    {
+      "t": "Tu es Lucas ?",
+      "alt": [
+        "Est-ce que tu es Lucas ?",
+        "Es-tu Lucas ?"
+      ],
+      "translations": {
+        "en": [
+          "Are you Lucas?"
+        ],
+        "de": [
+          "Bist du Lucas?"
+        ],
+        "tr": [
+          "Sen Lucas mısın?"
+        ],
+        "bs": [
+          "Jesi li ti Lucas?"
+        ],
+        "es": [
+          "¿Eres Lucas?"
+        ]
+      },
+      "focus": "es",
+      "register": "informal"
+    },
+    {
+      "t": "Elle est Camille.",
+      "translations": {
+        "en": [
+          "She is Camille.",
+          "That is Camille.",
+          "She's Camille.",
+          "That's Camille."
+        ],
+        "de": [
+          "Sie ist Camille.",
+          "Das ist Camille."
+        ],
+        "tr": [
+          "O Camille."
+        ],
+        "bs": [
+          "Ona je Camille."
+        ],
+        "es": [
+          "Ella es Camille.",
+          "Es Camille."
+        ]
+      },
+      "focus": "est"
+    },
+    {
+      "t": "Nous sommes Tom et Elif.",
+      "translations": {
+        "en": [
+          "We are Tom and Elif.",
+          "We're Tom and Elif."
+        ],
+        "de": [
+          "Wir sind Tom und Elif."
+        ],
+        "tr": [
+          "Biz Tom ve Elif’iz.",
+          "Biz Tom ve Elif'iz."
+        ],
+        "bs": [
+          "Mi smo Tom i Elif."
+        ],
+        "es": [
+          "Somos Tom y Elif."
+        ]
+      },
+      "focus": "sommes"
+    },
+    {
+      "t": "Vous êtes madame Petit ?",
+      "alt": [
+        "Est-ce que vous êtes madame Petit ?",
+        "Êtes-vous madame Petit ?"
+      ],
+      "translations": {
+        "en": [
+          "Are you Mrs Petit?"
+        ],
+        "de": [
+          "Sind Sie Frau Petit?"
+        ],
+        "tr": [
+          "Petit Hanım siz misiniz?"
+        ],
+        "bs": [
+          "Jeste li Vi gospođa Petit?"
+        ],
+        "es": [
+          "¿Es usted la señora Petit?"
+        ]
+      },
+      "focus": "êtes",
+      "register": "formal"
+    },
+    {
+      "t": "Ils sont à Paris.",
+      "translations": {
+        "en": [
+          "They are in Paris.",
+          "They're in Paris."
+        ],
+        "de": [
+          "Sie sind in Paris."
+        ],
+        "tr": [
+          "Onlar Paris’te.",
+          "Onlar Paris'te."
+        ],
+        "bs": [
+          "Oni su u Parizu."
+        ],
+        "es": [
+          "Están en París."
+        ]
+      },
+      "focus": "sont"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "fr-g-etre-present",
+    "summary": {
+      "en": "Être (to be): je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. The subject pronoun is always needed, because several forms sound alike (es, est).",
+      "de": "Être (sein): je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Das Subjektpronomen ist immer nötig, weil mehrere Formen gleich klingen (es, est).",
+      "tr": "Être (olmak): je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Özne zamiri her zaman gereklidir, çünkü bazı biçimler aynı okunur (es, est).",
+      "bs": "Être (biti): je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Lična zamjenica je uvijek potrebna jer neki oblici zvuče isto (es, est).",
+      "es": "Être (ser/estar): je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. El pronombre sujeto es siempre necesario, porque varias formas suenan igual (es, est)."
+    },
+    "examples": [
+      {
+        "t": "Je suis Tom. Je suis anglais.",
+        "translations": {
+          "en": "I am Tom. I am English.",
+          "de": "Ich bin Tom. Ich bin Engländer.",
+          "tr": "Ben Tom. İngilizim.",
+          "bs": "Ja sam Tom. Ja sam Englez.",
+          "es": "Soy Tom. Soy inglés."
+        }
+      },
+      {
+        "t": "Vous êtes frères ?",
+        "translations": {
+          "en": "Are you brothers?",
+          "de": "Seid ihr Brüder?",
+          "tr": "Kardeş misiniz?",
+          "bs": "Jeste li braća?",
+          "es": "¿Sois hermanos?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "word_matching",
+      "archetype": "match",
+      "instruction": {
+        "en": "Match the French words with their meanings.",
+        "de": "Ordne die französischen Wörter ihrer Bedeutung zu.",
+        "tr": "Fransızca kelimeleri anlamlarıyla eşleştirin.",
+        "bs": "Povežite francuske riječi s njihovim značenjem.",
+        "es": "Relaciona las palabras francesas con su significado."
+      },
+      "pairs": [
+        {
+          "left": "je",
+          "right": {
+            "en": "I",
+            "de": "ich",
+            "tr": "ben",
+            "bs": "ja",
+            "es": "yo"
+          }
+        },
+        {
+          "left": "tu",
+          "right": {
+            "en": "you",
+            "de": "du",
+            "tr": "sen",
+            "bs": "ti",
+            "es": "tú"
+          }
+        },
+        {
+          "left": "il",
+          "right": {
+            "en": "he",
+            "de": "er",
+            "tr": "o (erkek)",
+            "bs": "on",
+            "es": "él"
+          }
+        },
+        {
+          "left": "nous",
+          "right": {
+            "en": "we",
+            "de": "wir",
+            "tr": "biz",
+            "bs": "mi",
+            "es": "nosotros"
+          }
+        },
+        {
+          "left": "vous",
+          "right": {
+            "en": "you",
+            "de": "ihr",
+            "tr": "siz",
+            "bs": "vi",
+            "es": "vosotros"
+          }
+        },
+        {
+          "left": "ils",
+          "right": {
+            "en": "they",
+            "de": "sie (Plural)",
+            "tr": "onlar",
+            "bs": "oni",
+            "es": "ellos"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Je ___ Anna. Tu ___ Lucas. Elle ___ Camille.",
+      "translation": {
+        "en": "I am Anna. You are Lucas. She is Camille.",
+        "de": "Ich bin Anna. Du bist Lucas. Sie ist Camille.",
+        "tr": "Ben Anna’yım. Sen Lucas’sın. O Camille.",
+        "bs": "Ja sam Anna. Ti si Lucas. Ona je Camille.",
+        "es": "Soy Anna. Eres Lucas. Ella es Camille."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "suis"
+          ]
+        },
+        {
+          "answers": [
+            "es"
+          ]
+        },
+        {
+          "answers": [
+            "est"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "je",
+          "right": "suis"
+        },
+        {
+          "left": "tu",
+          "right": "es"
+        },
+        {
+          "left": "elle",
+          "right": "est"
+        },
+        {
+          "left": "nous",
+          "right": "sommes"
+        },
+        {
+          "left": "vous",
+          "right": "êtes"
+        },
+        {
+          "left": "ils",
+          "right": "sont"
+        }
+      ],
+      "instruction": {
+        "en": "Match the pronoun with the form of être.",
+        "de": "Verbinde das Pronomen mit der Form von être.",
+        "tr": "Zamiri être fiilinin biçimiyle eşleştirin.",
+        "bs": "Povežite zamjenicu s oblikom glagola être.",
+        "es": "Une el pronombre con la forma de être."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct?",
+        "de": "Welcher Satz ist richtig?",
+        "tr": "Hangi cümle doğru?",
+        "bs": "Koja rečenica je tačna?",
+        "es": "¿Qué frase es correcta?"
+      },
+      "options": [
+        "Nous sommes à Lyon.",
+        "Sommes à Lyon.",
+        "Nous est à Lyon."
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "nous → sommes, and the pronoun cannot be dropped.",
+        "de": "nous → sommes, und das Pronomen darf nicht fehlen.",
+        "tr": "nous → sommes; zamir atlanamaz.",
+        "bs": "nous → sommes; zamjenica se ne smije izostaviti.",
+        "es": "nous → sommes, y el pronombre no se puede omitir."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "case_selection",
+      "question": "Elif et Emir ___ à Genève.",
+      "options": [
+        "sont",
+        "sommes",
+        "est"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the correct form.",
+        "de": "Wähle die richtige Form.",
+        "tr": "Doğru biçimi seçin.",
+        "bs": "Izaberite tačan oblik.",
+        "es": "Elige la forma correcta."
+      },
+      "explanation": {
+        "en": "Two people (they) → ils sont.",
+        "de": "Zwei Personen (sie) → ils sont.",
+        "tr": "İki kişi (onlar) → ils sont.",
+        "bs": "Dvije osobe (oni) → ils sont.",
+        "es": "Dos personas (ellos) → ils sont."
+      }
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “We are Tom and Elif.”",
+        "de": "Ordne: „Wir sind Tom und Elif.“",
+        "tr": "Sıralayın: “Biz Tom ve Elif’iz.”",
+        "bs": "Poredajte: „Mi smo Tom i Elif.“",
+        "es": "Ordena: «Somos Tom y Elif.»"
+      },
+      "items": [
+        "Nous",
+        "sommes",
+        "Tom",
+        "et",
+        "Elif."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “I am Anna.”",
+        "de": "Übersetze ins Französische: „Ich bin Anna.“",
+        "tr": "Fransızcaya çevirin: “Ben Anna’yım.”",
+        "bs": "Prevedite na francuski: „Ja sam Anna.“",
+        "es": "Traduce al francés: «Soy Anna.»"
+      },
+      "answers": [
+        "Je suis Anna."
+      ]
+    }
+  ]
+}

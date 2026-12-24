@@ -182,7 +182,7 @@ function summarize(text: string): [string, string][] {
       if (Array.isArray(v)) rows.push([k, `${v.length}`]);
       else if (v && typeof v === 'object' && LANGS.some((l) => l in v)) {
         const langs = LANGS.filter((l) => typeof (v as Record<string, unknown>)[l] === 'string' && (v as Record<string, string>)[l]);
-        // The target language itself may be absent; es is optional until the Spanish retrofit is done.
+        // The target language itself may be absent; es and fr are optional until their retrofit of existing content is done.
         const complete = REQUIRED_LANGS.filter((l) => !langs.includes(l)).length <= 1;
         rows.push([k, `${complete ? '✓' : '⚠'} ${langs.join(' ') || '—'}`]);
       } else if (typeof v === 'string' || typeof v === 'number') rows.push([k, String(v).slice(0, 60)]);

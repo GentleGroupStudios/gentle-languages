@@ -1,0 +1,139 @@
+{
+  "id": "fr-g-noun-gender",
+  "targetLanguage": "fr",
+  "level": "A1",
+  "category": "nouns",
+  "title": {
+    "en": "The gender of nouns",
+    "de": "Das Genus der Nomen",
+    "tr": "İsimlerin cinsiyeti",
+    "bs": "Rod imenica",
+    "es": "El género de los sustantivos"
+  },
+  "status": "draft",
+  "explanation": {
+    "en": "French has two genders: **masculine** and **feminine** (no neuter). For people, gender usually follows sex: un étudiant / une étudiante, un acteur / une actrice, un boulanger / une boulangère; some words have one form for both (un/une collègue, un/une élève). For things, gender must be learned: le livre, la table, le soleil, la lune. Endings help: usually feminine **-tion, -sion, -té, -ure, -ette, -ence**; usually masculine **-ment, -age, -eau, -isme, -oir**. Exceptions exist: la plage, l’eau (f), le lycée. Gender often differs from Spanish, German or Bosnian: le lait (la leche), la mer (das Meer), le soleil (die Sonne).",
+    "de": "Französisch hat zwei Genera: **maskulin** und **feminin** (kein Neutrum). Bei Personen folgt das Genus meist dem Geschlecht: un étudiant / une étudiante, un acteur / une actrice. Bei Dingen lernen: le livre, la table. Endungen helfen: meist feminin -tion, -sion, -té, -ure, -ette, -ence; meist maskulin -ment, -age, -eau, -isme, -oir. Ausnahmen: la plage, l’eau (f). Oft anders als im Deutschen: la mer (das Meer), le soleil (die Sonne).",
+    "tr": "Fransızcada iki cins vardır: **eril** ve **dişil**. Kişilerde cins genellikle cinsiyete uyar: un étudiant / une étudiante. Eşyalarda ezberlenmelidir: le livre, la table. Ekler yardımcı olur: genelde dişil -tion, -sion, -té, -ure, -ette, -ence; genelde eril -ment, -age, -eau, -isme, -oir. İstisnalar: la plage, l’eau (d).",
+    "bs": "Francuski ima dva roda: **muški** i **ženski** (nema srednjeg). Kod osoba rod obično prati spol: un étudiant / une étudiante. Kod stvari treba učiti: le livre, la table. Nastavci pomažu: obično ženski -tion, -sion, -té, -ure, -ette, -ence; obično muški -ment, -age, -eau, -isme, -oir. Izuzeci: la plage, l’eau (ž). Rod se često razlikuje od bosanskog: la mer (more), le soleil (sunce).",
+    "es": "El francés tiene dos géneros: **masculino** y **femenino**. En las personas, el género suele seguir al sexo: un étudiant / une étudiante. En las cosas hay que aprenderlo: le livre, la table. Las terminaciones ayudan: suelen ser femeninas -tion, -sion, -té, -ure, -ette, -ence; masculinas -ment, -age, -eau, -isme, -oir. Excepciones: la plage, l’eau (f). Ojo, a menudo no coincide con el español: le lait (la leche), la mer (el mar), le sel (la sal)."
+  },
+  "rules": [
+    {
+      "title": {
+        "en": "Masculine and feminine for people",
+        "de": "Maskulin und feminin bei Personen",
+        "tr": "Kişilerde eril ve dişil",
+        "bs": "Muški i ženski rod kod osoba",
+        "es": "Masculino y femenino en personas"
+      },
+      "body": {
+        "en": "+ -e (ami → amie), -ien → -ienne, -eur → -euse (vendeur → vendeuse), -teur → -trice (acteur → actrice), -er → -ère (boulanger → boulangère).",
+        "de": "+ -e, -ien → -ienne, -eur → -euse, -teur → -trice, -er → -ère.",
+        "tr": "+ -e, -ien → -ienne, -eur → -euse, -teur → -trice, -er → -ère.",
+        "bs": "+ -e, -ien → -ienne, -eur → -euse, -teur → -trice, -er → -ère.",
+        "es": "+ -e, -ien → -ienne, -eur → -euse, -teur → -trice, -er → -ère."
+      },
+      "examples": [
+        {
+          "t": "un serveur, une serveuse",
+          "translations": {
+            "en": "a waiter, a waitress",
+            "de": "ein Kellner, eine Kellnerin",
+            "tr": "erkek garson, kadın garson",
+            "bs": "konobar, konobarica",
+            "es": "un camarero, una camarera"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "la lait",
+      "right": "le lait",
+      "explanation": {
+        "en": "lait is masculine in French.",
+        "de": "lait ist maskulin.",
+        "tr": "lait erildir.",
+        "bs": "lait je muškog roda.",
+        "es": "lait es masculino en francés."
+      }
+    },
+    {
+      "wrong": "le plage",
+      "right": "la plage",
+      "explanation": {
+        "en": "An exception: -age but feminine.",
+        "de": "Ausnahme: -age, aber feminin.",
+        "tr": "İstisna: -age ama dişil.",
+        "bs": "Izuzetak: -age, ali ženski rod.",
+        "es": "Excepción: -age pero femenino."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "masculine",
+            "de": "maskulin",
+            "tr": "eril",
+            "bs": "muški rod",
+            "es": "masculino"
+          },
+          "items": [
+            "le fromage",
+            "le moment",
+            "le bureau"
+          ]
+        },
+        {
+          "label": {
+            "en": "feminine",
+            "de": "feminin",
+            "tr": "dişil",
+            "bs": "ženski rod",
+            "es": "femenino"
+          },
+          "items": [
+            "la nation",
+            "la liberté",
+            "la voiture"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "un vendeur → une vend___, un acteur → une act___",
+      "translation": {
+        "en": "a salesman → a saleswoman, an actor → an actress",
+        "de": "ein Verkäufer → eine Verkäuferin, ein Schauspieler → eine Schauspielerin",
+        "tr": "satıcı (e) → satıcı (k), aktör → aktris",
+        "bs": "prodavač → prodavačica, glumac → glumica",
+        "es": "un vendedor → una vendedora, un actor → una actriz"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "euse"
+          ]
+        },
+        {
+          "answers": [
+            "rice"
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "fr-g-articles",
+    "fr-g-adjective-agreement"
+  ]
+}

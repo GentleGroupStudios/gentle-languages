@@ -2,13 +2,14 @@ namespace GentleLanguages.Domain;
 
 public static class Languages
 {
-    public static readonly string[] All = ["en", "de", "tr", "bs", "es"];
+    public static readonly string[] All = ["en", "de", "tr", "bs", "es", "fr"];
 
     /// <summary>
     /// Instruction languages every localized content map must contain (minus the course's own target language).
-    /// Mirrors REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts. Spanish ("es") is deliberately not listed yet:
-    /// existing en/de/tr/bs content has no Spanish translations so far and falls back to English at runtime
-    /// (see L10n.Pick). Add "es" here (and in schema.ts) once the Spanish retrofit of existing content is complete.
+    /// Mirrors REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts. Spanish ("es") and French ("fr") are deliberately
+    /// not listed yet: existing content has no Spanish/French translations so far and falls back to English at runtime
+    /// (see L10n.Pick). Add a language here (and in schema.ts and the admin REQUIRED_LANGS) once its retrofit of
+    /// existing content is complete.
     /// </summary>
     public static readonly string[] RequiredTranslations = ["en", "de", "tr", "bs"];
 

@@ -33,7 +33,8 @@ Store requirements change. Re-check the current Apple App Store Review Guideline
 ## 4. Apple App Store
 - ☐ App icon 1024×1024 PNG, no transparency (generated from `apps/mobile/assets`, see store-assets/README).
 - ☐ iPhone screenshots: 6.9" (1320×2868 or 1290×2796) required set, up to 10 per locale. 13" iPad screenshots (2064×2752) only if iPad support stays enabled.
-- ☐ Name (≤ 30), subtitle (≤ 30), promotional text (≤ 170), description (≤ 4000), keywords (≤ 100 bytes), what's new: drafts in `store-assets/ios/{en,de,tr,bs,es}/`.
+- ☐ Name (≤ 30), subtitle (≤ 30), promotional text (≤ 170), description (≤ 4000), keywords (≤ 100 bytes), what's new: drafts in `store-assets/ios/{en,de,tr,bs,es,fr}/`.
+- ☐ **French (`fr`) listing:** do not publish it before French translations of the existing course content exist (until then French-speaking users get English explanations, see `REQUIRED_TRANSLATION_LANGS`) and before `docs/legal/*.fr.md` have been legally reviewed. Only claim French as a learnable language once the French course itself is published.
 - ☐ Support URL, marketing URL (optional), privacy policy URL.
 - ☐ Age rating questionnaire (expected 4+; AI chat is filtered and educational — answer the "unrestricted web access / user-generated content" questions truthfully).
 - ☐ App Privacy ("nutrition label"): use the data inventory in section 6.
@@ -45,7 +46,8 @@ Store requirements change. Re-check the current Apple App Store Review Guideline
 ## 5. Google Play
 - ☐ App icon 512×512 PNG, feature graphic 1024×500.
 - ☐ Phone screenshots (16:9 or 9:16, min 320 px, max 3840 px; 2–8 per locale), 7" and 10" tablet screenshots if tablets are supported.
-- ☐ Short description (≤ 80), full description (≤ 4000): drafts in `store-assets/android/{en,de,tr,bs,es}/`.
+- ☐ Short description (≤ 80), full description (≤ 4000): drafts in `store-assets/android/{en,de,tr,bs,es,fr}/`.
+- ☐ **French (`fr`) listing:** do not publish it before French translations of the existing course content exist (until then French-speaking users get English explanations, see `REQUIRED_TRANSLATION_LANGS`) and before `docs/legal/*.fr.md` have been legally reviewed. Only claim French as a learnable language once the French course itself is published.
 - ☐ Data safety form (section 6), content rating questionnaire (IARC), target audience (not designed for children unless decided otherwise), ads declaration: **no ads**.
 - ☐ Account deletion URL (web page explaining in-app deletion and a request route) — required by Play.
 - ☐ Closed testing track with at least 12 testers for 14 days if the developer account is a new personal account (current Play requirement for personal accounts).
@@ -57,7 +59,7 @@ Collected and linked to the user: email address (registered accounts), display n
 ## 7. Screenshots and marketing (from the real app)
 - ☐ Seed a demo account with realistic progress in a staging environment (complete lessons through the app, not by editing the DB).
 - ☐ Capture with the web build at device sizes or on simulators: `apps/mobile` → `npx expo start --web`, then the capture script in `store-assets/README.md`.
-- ☐ Planned sequence and captions (localized en/de/tr/bs/es): 1 Learn every day · 2 A1–C1 path · 3 Smart vocabulary repetition · 4 Grammar · 5 Real-life conversations · 6 Listening & pronunciation · 7 AI tutor · 8 Progress & achievements. Only show features that work in the build being submitted (e.g., omit the AI tutor screenshot if AI is not enabled at launch).
+- ☐ Planned sequence and captions (localized en/de/tr/bs/es/fr): 1 Learn every day · 2 A1–C1 path · 3 Smart vocabulary repetition · 4 Grammar · 5 Real-life conversations · 6 Listening & pronunciation · 7 AI tutor · 8 Progress & achievements. Only show features that work in the build being submitted (e.g., omit the AI tutor screenshot if AI is not enabled at launch).
 - ☐ No mock-ups that misrepresent features; no national flags as the only language indicator.
 
 ## 8. Final checks before submission

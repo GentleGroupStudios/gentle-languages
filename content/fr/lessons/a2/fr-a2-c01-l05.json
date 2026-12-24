@@ -1,0 +1,464 @@
+{
+  "id": "fr-a2-c01-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to a voice message from Julie. She tells Marc what she has done today.",
+    "de": "Hör eine Sprachnachricht von Julie. Sie erzählt Marc, was sie heute gemacht hat.",
+    "tr": "Julie’nin sesli mesajını dinleyin. Marc’a bugün ne yaptığını anlatıyor.",
+    "bs": "Poslušajte glasovnu poruku od Julie. Priča Marcu šta je danas radila.",
+    "es": "Escucha un mensaje de voz de Julie. Le cuenta a Marc lo que ha hecho hoy."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-message-vocal",
+      "t": "message vocal",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les messages vocaux",
+      "translations": {
+        "en": [
+          "voice message"
+        ],
+        "de": [
+          "die Sprachnachricht",
+          "Sprachnachricht"
+        ],
+        "tr": [
+          "sesli mesaj"
+        ],
+        "bs": [
+          "glasovna poruka"
+        ],
+        "es": [
+          "el mensaje de voz",
+          "mensaje de voz"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-laisser",
+      "t": "laisser",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je laisse",
+        "3sg": "il laisse",
+        "perfect": "il a laissé"
+      },
+      "translations": {
+        "en": [
+          "to leave (something)",
+          "to let"
+        ],
+        "de": [
+          "lassen",
+          "hinterlassen"
+        ],
+        "tr": [
+          "bırakmak"
+        ],
+        "bs": [
+          "ostaviti",
+          "pustiti"
+        ],
+        "es": [
+          "dejar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-appel",
+      "t": "appel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les appels",
+      "translations": {
+        "en": [
+          "call (phone call)"
+        ],
+        "de": [
+          "der Anruf",
+          "Anruf"
+        ],
+        "tr": [
+          "arama",
+          "telefon"
+        ],
+        "bs": [
+          "poziv"
+        ],
+        "es": [
+          "la llamada",
+          "llamada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tout-a-l-heure",
+      "t": "tout à l’heure",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "a little while ago",
+          "in a little while"
+        ],
+        "de": [
+          "vorhin",
+          "gleich"
+        ],
+        "tr": [
+          "biraz önce",
+          "birazdan"
+        ],
+        "bs": [
+          "maloprije",
+          "malo kasnije"
+        ],
+        "es": [
+          "hace un rato",
+          "dentro de un rato"
+        ]
+      },
+      "notes": {
+        "en": "It can refer to the recent past or the near future: Je l’ai vu tout à l’heure. / À tout à l’heure !",
+        "de": "Kann sich auf die nahe Vergangenheit oder Zukunft beziehen.",
+        "tr": "Yakın geçmiş ya da yakın gelecek için kullanılabilir.",
+        "bs": "Može značiti blisku prošlost ili blisku budućnost.",
+        "es": "Puede referirse al pasado reciente o al futuro próximo."
+      }
+    },
+    {
+      "id": "fr-v-temps-duree",
+      "t": "temps",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les temps",
+      "translations": {
+        "en": [
+          "time"
+        ],
+        "de": [
+          "die Zeit",
+          "Zeit"
+        ],
+        "tr": [
+          "zaman",
+          "vakit"
+        ],
+        "bs": [
+          "vrijeme"
+        ],
+        "es": [
+          "el tiempo",
+          "tiempo"
+        ]
+      },
+      "example": {
+        "t": "Je n’ai pas eu le temps.",
+        "translations": {
+          "en": "I didn’t have time.",
+          "de": "Ich hatte keine Zeit.",
+          "tr": "Vaktim olmadı.",
+          "bs": "Nisam imao vremena.",
+          "es": "No he tenido tiempo."
+        }
+      },
+      "notes": {
+        "en": "le temps = time and also weather (see A1).",
+        "de": "le temps = Zeit und auch Wetter.",
+        "tr": "le temps = zaman ve hava durumu.",
+        "bs": "le temps = vrijeme (trajanje) i vrijeme (prilike).",
+        "es": "le temps = el tiempo (duración y meteorología)."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-message",
+    "fr-v-rappeler",
+    "fr-v-billet",
+    "fr-v-concert"
+  ],
+  "sentences": [
+    {
+      "t": "Je n’ai pas eu le temps de répondre.",
+      "translations": {
+        "en": [
+          "I didn’t have time to reply.",
+          "I didn't have time to reply."
+        ],
+        "de": [
+          "Ich hatte keine Zeit zu antworten."
+        ],
+        "tr": [
+          "Cevap vermeye vaktim olmadı."
+        ],
+        "bs": [
+          "Nisam imao vremena odgovoriti."
+        ],
+        "es": [
+          "No he tenido tiempo de responder."
+        ]
+      },
+      "focus": "n’ai pas eu le temps"
+    },
+    {
+      "t": "Laissez un message après le bip.",
+      "translations": {
+        "en": [
+          "Leave a message after the beep."
+        ],
+        "de": [
+          "Hinterlassen Sie eine Nachricht nach dem Piepton."
+        ],
+        "tr": [
+          "Sinyal sesinden sonra mesaj bırakın."
+        ],
+        "bs": [
+          "Ostavite poruku nakon signala."
+        ],
+        "es": [
+          "Deje un mensaje después de la señal."
+        ]
+      },
+      "focus": "Laissez"
+    },
+    {
+      "t": "Je t’ai appelé tout à l’heure.",
+      "translations": {
+        "en": [
+          "I called you a little while ago."
+        ],
+        "de": [
+          "Ich habe dich vorhin angerufen."
+        ],
+        "tr": [
+          "Seni biraz önce aradım."
+        ],
+        "bs": [
+          "Zvao sam te maloprije."
+        ],
+        "es": [
+          "Te he llamado hace un rato."
+        ]
+      },
+      "focus": "tout à l’heure",
+      "register": "informal"
+    },
+    {
+      "t": "J’ai eu trois appels de ma mère !",
+      "translations": {
+        "en": [
+          "I had three calls from my mother!"
+        ],
+        "de": [
+          "Ich hatte drei Anrufe von meiner Mutter!"
+        ],
+        "tr": [
+          "Annemden üç arama geldi!"
+        ],
+        "bs": [
+          "Imao sam tri poziva od mame!"
+        ],
+        "es": [
+          "¡He tenido tres llamadas de mi madre!"
+        ]
+      },
+      "focus": "appels"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Why is Julie calling?",
+        "de": "Warum ruft Julie an?",
+        "tr": "Julie neden arıyor?",
+        "bs": "Zašto Julie zove?",
+        "es": "¿Por qué llama Julie?"
+      },
+      "options": [
+        {
+          "en": "She has bought concert tickets.",
+          "de": "Sie hat Konzertkarten gekauft.",
+          "tr": "Konser bileti aldı.",
+          "bs": "Kupila je karte za koncert.",
+          "es": "Ha comprado entradas para un concierto."
+        },
+        {
+          "en": "She has missed her train.",
+          "de": "Sie hat ihren Zug verpasst.",
+          "tr": "Trenini kaçırdı.",
+          "bs": "Propustila je voz.",
+          "es": "Ha perdido el tren."
+        },
+        {
+          "en": "She is ill.",
+          "de": "Sie ist krank.",
+          "tr": "Hasta.",
+          "bs": "Bolesna je.",
+          "es": "Está enferma."
+        }
+      ],
+      "correct": 0,
+      "audioText": "Salut Marc, c’est Julie ! Il est dix-huit heures. J’ai vu ton message ce matin, mais je n’ai pas eu le temps de répondre : j’ai eu trois réunions ! Bon, j’ai une bonne nouvelle : j’ai pris deux billets pour le concert de samedi. Tu as pensé à inviter Sophie ? Rappelle-moi ce soir. Bisous !"
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "Julie answered Marc’s message this morning.",
+        "de": "Julie hat heute Morgen auf Marcs Nachricht geantwortet.",
+        "tr": "Julie bu sabah Marc’ın mesajına cevap verdi.",
+        "bs": "Julie je jutros odgovorila na Marcovu poruku.",
+        "es": "Julie respondió esta mañana al mensaje de Marc."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno",
+          "es": "verdadero"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno",
+          "es": "falso"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "She saw it but had no time to answer.",
+        "de": "Sie hat sie gesehen, hatte aber keine Zeit.",
+        "tr": "Gördü ama cevap vermeye vakti olmadı.",
+        "bs": "Vidjela ju je, ali nije imala vremena.",
+        "es": "Lo vio, pero no tuvo tiempo de responder."
+      },
+      "audioText": "J’ai vu ton message ce matin, mais je n’ai pas eu le temps de répondre : j’ai eu trois réunions !"
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "How many meetings did Julie have?",
+        "de": "Wie viele Besprechungen hatte Julie?",
+        "tr": "Julie’nin kaç toplantısı oldu?",
+        "bs": "Koliko je sastanaka Julie imala?",
+        "es": "¿Cuántas reuniones tuvo Julie?"
+      },
+      "options": [
+        "3",
+        "2",
+        "13"
+      ],
+      "correct": 0,
+      "audioText": "J’ai eu trois réunions !"
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "J’ai ___ deux billets. Tu as ___ à inviter Sophie ?",
+      "translation": {
+        "en": "I’ve got two tickets. Did you think of inviting Sophie?",
+        "de": "Ich habe zwei Karten genommen. Hast du daran gedacht, Sophie einzuladen?",
+        "tr": "İki bilet aldım. Sophie’yi davet etmeyi düşündün mü?",
+        "bs": "Uzela sam dvije karte. Jesi li se sjetio pozvati Sophie?",
+        "es": "He cogido dos entradas. ¿Has pensado en invitar a Sophie?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "pris"
+          ]
+        },
+        {
+          "answers": [
+            "pensé"
+          ]
+        }
+      ],
+      "audioText": "J’ai pris deux billets. Tu as pensé à inviter Sophie ?"
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "J’ai vu ton message ce matin."
+      ],
+      "audioText": "J’ai vu ton message ce matin."
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Answer Julie with a short voice message in writing: thank her, say if you are free on Saturday and what you have done today.",
+        "de": "Antworte Julie: Bedanke dich, sag, ob du Samstag Zeit hast und was du heute gemacht hast.",
+        "tr": "Julie’ye cevap verin: teşekkür edin, cumartesi müsait olup olmadığınızı ve bugün ne yaptığınızı söyleyin.",
+        "bs": "Odgovorite Julie: zahvalite, recite jeste li slobodni u subotu i šta ste danas radili.",
+        "es": "Responde a Julie: dale las gracias, di si estás libre el sábado y qué has hecho hoy."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Salut Julie ! Merci pour les billets, c’est super ! Oui, je suis libre samedi. Aujourd’hui, j’ai travaillé toute la journée et j’ai fait les courses. J’ai envoyé un message à Sophie. À plus tard !"
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu.",
+        "es": "Escucha y escribe la frase."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?",
+        "es": "¿Qué oyes?"
+      },
+      "answers": [
+        "Je n’ai pas eu le temps de répondre."
+      ],
+      "audioText": "Je n’ai pas eu le temps de répondre."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Je t’ai appelé tout à l’heure."
+      ],
+      "audioText": "Je t’ai appelé tout à l’heure."
+    }
+  ]
+}

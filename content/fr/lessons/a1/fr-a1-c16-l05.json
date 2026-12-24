@@ -1,0 +1,447 @@
+{
+  "id": "fr-a1-c16-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Buy a train ticket at the counter.",
+    "de": "Am Schalter eine Fahrkarte kaufen.",
+    "tr": "Gişeden tren bileti alın.",
+    "bs": "Kupite kartu za voz na šalteru.",
+    "es": "Compra un billete de tren en la taquilla."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-guichet",
+      "t": "guichet",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les guichets",
+      "translations": {
+        "en": [
+          "ticket office",
+          "counter"
+        ],
+        "de": [
+          "der Schalter",
+          "Schalter"
+        ],
+        "tr": [
+          "gişe"
+        ],
+        "bs": [
+          "šalter"
+        ],
+        "es": [
+          "la taquilla",
+          "taquilla",
+          "la ventanilla",
+          "ventanilla"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-correspondance",
+      "t": "correspondance",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les correspondances",
+      "translations": {
+        "en": [
+          "connection (train, metro)"
+        ],
+        "de": [
+          "der Anschluss",
+          "Anschluss",
+          "das Umsteigen",
+          "Umsteigen"
+        ],
+        "tr": [
+          "aktarma"
+        ],
+        "bs": [
+          "presjedanje",
+          "veza"
+        ],
+        "es": [
+          "el transbordo",
+          "transbordo",
+          "la conexión",
+          "conexión"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-direct",
+      "t": "direct",
+      "pos": "adjective",
+      "forms": {
+        "f": "directe"
+      },
+      "translations": {
+        "en": [
+          "direct"
+        ],
+        "de": [
+          "direkt"
+        ],
+        "tr": [
+          "direkt",
+          "aktarmasız"
+        ],
+        "bs": [
+          "direktan"
+        ],
+        "es": [
+          "directo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-voyageur",
+      "t": "voyageur",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les voyageurs",
+      "forms": {
+        "f": "voyageuse"
+      },
+      "translations": {
+        "en": [
+          "traveller",
+          "passenger"
+        ],
+        "de": [
+          "der Reisende",
+          "Reisende",
+          "der Fahrgast",
+          "Fahrgast"
+        ],
+        "tr": [
+          "yolcu"
+        ],
+        "bs": [
+          "putnik"
+        ],
+        "es": [
+          "el viajero",
+          "viajero"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-billet",
+    "fr-v-aller-retour",
+    "fr-v-reserver"
+  ],
+  "sentences": [
+    {
+      "t": "C’est un train direct ?",
+      "alt": [
+        "Est-ce que c’est un train direct ?"
+      ],
+      "translations": {
+        "en": [
+          "Is it a direct train?"
+        ],
+        "de": [
+          "Ist das ein direkter Zug?"
+        ],
+        "tr": [
+          "Aktarmasız bir tren mi?"
+        ],
+        "bs": [
+          "Je li to direktan voz?"
+        ],
+        "es": [
+          "¿Es un tren directo?"
+        ]
+      },
+      "focus": "direct"
+    },
+    {
+      "t": "Vous avez une correspondance à Lyon.",
+      "translations": {
+        "en": [
+          "You have a connection in Lyon."
+        ],
+        "de": [
+          "Sie haben einen Anschluss in Lyon."
+        ],
+        "tr": [
+          "Lyon’da aktarmanız var.",
+          "Lyon'da aktarmanız var."
+        ],
+        "bs": [
+          "Imate presjedanje u Lyonu."
+        ],
+        "es": [
+          "Tiene transbordo en Lyon."
+        ]
+      },
+      "focus": "correspondance",
+      "register": "formal"
+    },
+    {
+      "t": "Les voyageurs attendent sur le quai.",
+      "translations": {
+        "en": [
+          "The passengers are waiting on the platform."
+        ],
+        "de": [
+          "Die Reisenden warten auf dem Bahnsteig."
+        ],
+        "tr": [
+          "Yolcular peronda bekliyor."
+        ],
+        "bs": [
+          "Putnici čekaju na peronu."
+        ],
+        "es": [
+          "Los viajeros esperan en el andén."
+        ]
+      },
+      "focus": "voyageurs"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the ticket office",
+      "de": "Am Schalter",
+      "tr": "Gişede",
+      "bs": "Na šalteru",
+      "es": "En la taquilla"
+    },
+    "context": {
+      "en": "Karim buys a ticket at the station in Paris (Gare de Lyon). (Fictional characters.)",
+      "de": "Karim kauft am Pariser Gare de Lyon eine Fahrkarte. (Fiktive Personen.)",
+      "tr": "Karim Paris’te (Gare de Lyon) bilet alıyor. (Kurgusal kişiler.)",
+      "bs": "Karim kupuje kartu na stanici u Parizu (Gare de Lyon). (Izmišljeni likovi.)",
+      "es": "Karim compra un billete en la estación de París (Gare de Lyon). (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Guichetière",
+        "t": "Bonjour, monsieur. Je vous écoute.",
+        "translations": {
+          "en": "Hello, sir. How can I help you?",
+          "de": "Guten Tag. Was kann ich für Sie tun?",
+          "tr": "Merhaba efendim. Buyurun.",
+          "bs": "Dobar dan, gospodine. Izvolite.",
+          "es": "Buenos días, señor. Dígame."
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Bonjour. Je voudrais un billet pour Marseille, demain matin, s’il vous plaît.",
+        "translations": {
+          "en": "Hello. I would like a ticket to Marseille, tomorrow morning, please.",
+          "de": "Guten Tag. Ich möchte eine Fahrkarte nach Marseille, morgen früh, bitte.",
+          "tr": "Merhaba. Yarın sabah için Marsilya’ya bir bilet istiyorum lütfen.",
+          "bs": "Dobar dan. Želio bih kartu za Marseille, sutra ujutro, molim.",
+          "es": "Buenos días. Quisiera un billete a Marsella, para mañana por la mañana, por favor."
+        }
+      },
+      {
+        "speaker": "Guichetière",
+        "t": "Un aller simple ou un aller-retour ?",
+        "translations": {
+          "en": "One way or return?",
+          "de": "Einfach oder hin und zurück?",
+          "tr": "Tek yön mü gidiş-dönüş mü?",
+          "bs": "U jednom smjeru ili povratnu?",
+          "es": "¿Ida o ida y vuelta?"
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Un aller-retour. Je reviens dimanche soir.",
+        "translations": {
+          "en": "Return. I’m coming back on Sunday evening.",
+          "de": "Hin und zurück. Ich komme Sonntagabend zurück.",
+          "tr": "Gidiş-dönüş. Pazar akşamı dönüyorum.",
+          "bs": "Povratnu. Vraćam se u nedjelju uveče.",
+          "es": "Ida y vuelta. Vuelvo el domingo por la tarde."
+        }
+      },
+      {
+        "speaker": "Guichetière",
+        "t": "Il y a un train direct à huit heures dix. Il arrive à onze heures vingt.",
+        "translations": {
+          "en": "There is a direct train at 8.10. It arrives at 11.20.",
+          "de": "Es gibt einen direkten Zug um 8.10 Uhr. Er kommt um 11.20 Uhr an.",
+          "tr": "Saat 8.10’da aktarmasız bir tren var. 11.20’de varıyor.",
+          "bs": "Ima direktan voz u 8.10. Stiže u 11.20.",
+          "es": "Hay un tren directo a las 8.10. Llega a las 11.20."
+        }
+      },
+      {
+        "speaker": "Karim",
+        "t": "Parfait. Ça fait combien ?",
+        "translations": {
+          "en": "Perfect. How much is it?",
+          "de": "Perfekt. Wie viel kostet das?",
+          "tr": "Mükemmel. Ne kadar?",
+          "bs": "Savršeno. Koliko košta?",
+          "es": "Perfecto. ¿Cuánto es?"
+        }
+      },
+      {
+        "speaker": "Guichetière",
+        "t": "Cent vingt-huit euros. Le train part de la voie indiquée sur l’écran.",
+        "translations": {
+          "en": "€128. The train leaves from the platform shown on the screen.",
+          "de": "128 Euro. Der Zug fährt von dem Gleis, das auf der Anzeige steht.",
+          "tr": "128 avro. Tren ekranda gösterilen yoldan kalkacak.",
+          "bs": "128 eura. Voz polazi s kolosijeka prikazanog na ekranu.",
+          "es": "128 euros. El tren sale de la vía que indica la pantalla."
+        }
+      }
+    ]
+  },
+  "culturalNote": {
+    "en": "In France, the national railway company is the SNCF. High-speed trains are called TGV (train à grande vitesse). Tickets are often bought online or at machines; prices can change with the day and the time.",
+    "de": "In Frankreich ist die SNCF die nationale Bahngesellschaft. Hochgeschwindigkeitszüge heißen TGV. Fahrkarten kauft man oft online oder am Automaten; die Preise hängen von Tag und Uhrzeit ab.",
+    "tr": "Fransa’da ulusal demiryolu şirketi SNCF’dir. Hızlı trenlere TGV denir. Biletler çoğu zaman internetten ya da makinelerden alınır; fiyat gün ve saate göre değişebilir.",
+    "bs": "U Francuskoj je nacionalna željeznička kompanija SNCF. Brzi vozovi se zovu TGV. Karte se često kupuju preko interneta ili na automatima; cijene zavise od dana i sata.",
+    "es": "En Francia, la compañía ferroviaria nacional es la SNCF. Los trenes de alta velocidad se llaman TGV. Los billetes se compran a menudo por internet o en máquinas; el precio puede cambiar según el día y la hora."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What kind of ticket does Karim buy?",
+        "de": "Welche Fahrkarte kauft Karim?",
+        "tr": "Karim ne tür bilet alıyor?",
+        "bs": "Koju kartu kupuje Karim?",
+        "es": "¿Qué billete compra Karim?"
+      },
+      "options": [
+        {
+          "en": "a return ticket to Marseille",
+          "de": "eine Hin- und Rückfahrt nach Marseille",
+          "tr": "Marsilya’ya gidiş-dönüş",
+          "bs": "povratnu kartu za Marseille",
+          "es": "ida y vuelta a Marsella"
+        },
+        {
+          "en": "a single ticket to Marseille",
+          "de": "eine einfache Fahrt nach Marseille",
+          "tr": "Marsilya’ya tek yön",
+          "bs": "jednosmjernu kartu za Marseille",
+          "es": "solo ida a Marsella"
+        },
+        {
+          "en": "a ticket to Lyon",
+          "de": "eine Fahrkarte nach Lyon",
+          "tr": "Lyon’a bir bilet",
+          "bs": "kartu za Lyon",
+          "es": "un billete a Lyon"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "When does the train arrive?",
+        "de": "Wann kommt der Zug an?",
+        "tr": "Tren ne zaman varıyor?",
+        "bs": "Kada voz stiže?",
+        "es": "¿Cuándo llega el tren?"
+      },
+      "options": [
+        "11.20",
+        "8.10",
+        "10.20"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Guichetière : Un aller simple ou un aller-retour ? — Voyageur : ___",
+      "options": [
+        "Un aller simple, je ne reviens pas.",
+        "Un quai, s’il vous plaît.",
+        "Je viens de Paris."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "Buy a train ticket: destination, day, one way or return, price.",
+        "de": "Kauf eine Fahrkarte: Ziel, Tag, einfach oder hin und zurück, Preis.",
+        "tr": "Tren bileti alın: varış yeri, gün, tek yön ya da gidiş-dönüş, fiyat.",
+        "bs": "Kupite kartu za voz: odredište, dan, u jednom smjeru ili povratna, cijena.",
+        "es": "Compra un billete: destino, día, ida o ida y vuelta, precio."
+      },
+      "turns": [
+        {
+          "speaker": "Guichetier",
+          "t": "Bonjour ! Je vous écoute.",
+          "translations": {
+            "en": "Hello! How can I help?",
+            "de": "Guten Tag! Bitte schön?",
+            "tr": "Merhaba! Buyurun.",
+            "bs": "Dobar dan! Izvolite.",
+            "es": "¡Buenos días! Dígame."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Je voudrais un billet pour …",
+          "learner": true
+        },
+        {
+          "speaker": "Guichetier",
+          "t": "Pour quel jour ? Aller simple ou aller-retour ?",
+          "translations": {
+            "en": "For which day? One way or return?",
+            "de": "Für welchen Tag? Einfach oder hin und zurück?",
+            "tr": "Hangi gün için? Tek yön mü gidiş-dönüş mü?",
+            "bs": "Za koji dan? U jednom smjeru ili povratnu?",
+            "es": "¿Para qué día? ¿Ida o ida y vuelta?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "…",
+          "learner": true
+        },
+        {
+          "speaker": "Guichetier",
+          "t": "Ça fait quarante-cinq euros.",
+          "translations": {
+            "en": "That’s €45.",
+            "de": "Das macht 45 Euro.",
+            "tr": "45 avro ediyor.",
+            "bs": "To je 45 eura.",
+            "es": "Son 45 euros."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "…",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Vous avez une correspondance à Lyon."
+    }
+  ]
+}

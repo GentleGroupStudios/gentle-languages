@@ -1,0 +1,577 @@
+{
+  "id": "fr-a1-c15-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Places in town: la poste, la banque, la pharmacie …",
+    "de": "Orte in der Stadt: la poste, la banque, la pharmacie …",
+    "tr": "Şehirdeki yerler: la poste, la banque, la pharmacie …",
+    "bs": "Mjesta u gradu: la poste, la banque, la pharmacie …",
+    "es": "Lugares de la ciudad: la poste, la banque, la pharmacie …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-poste",
+      "t": "poste",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les postes",
+      "translations": {
+        "en": [
+          "post office"
+        ],
+        "de": [
+          "die Post",
+          "Post"
+        ],
+        "tr": [
+          "postane"
+        ],
+        "bs": [
+          "pošta"
+        ],
+        "es": [
+          "la oficina de correos",
+          "oficina de correos",
+          "correos"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-banque",
+      "t": "banque",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les banques",
+      "translations": {
+        "en": [
+          "bank"
+        ],
+        "de": [
+          "die Bank",
+          "Bank"
+        ],
+        "tr": [
+          "banka"
+        ],
+        "bs": [
+          "banka"
+        ],
+        "es": [
+          "el banco",
+          "banco"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pharmacie",
+      "t": "pharmacie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pharmacies",
+      "translations": {
+        "en": [
+          "pharmacy",
+          "chemist’s",
+          "chemist's"
+        ],
+        "de": [
+          "die Apotheke",
+          "Apotheke"
+        ],
+        "tr": [
+          "eczane"
+        ],
+        "bs": [
+          "apoteka"
+        ],
+        "es": [
+          "la farmacia",
+          "farmacia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mairie",
+      "t": "mairie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les mairies",
+      "translations": {
+        "en": [
+          "town hall"
+        ],
+        "de": [
+          "das Rathaus",
+          "Rathaus"
+        ],
+        "tr": [
+          "belediye binası"
+        ],
+        "bs": [
+          "općina",
+          "gradska vijećnica"
+        ],
+        "es": [
+          "el ayuntamiento",
+          "ayuntamiento"
+        ]
+      },
+      "notes": {
+        "en": "In Belgium: la maison communale; in Switzerland often la commune.",
+        "de": "In Belgien: la maison communale.",
+        "tr": "Belçika’da: la maison communale.",
+        "bs": "U Belgiji: la maison communale.",
+        "es": "En Bélgica: la maison communale."
+      }
+    },
+    {
+      "id": "fr-v-hotel",
+      "t": "hôtel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les hôtels",
+      "translations": {
+        "en": [
+          "hotel"
+        ],
+        "de": [
+          "das Hotel",
+          "Hotel"
+        ],
+        "tr": [
+          "otel"
+        ],
+        "bs": [
+          "hotel"
+        ],
+        "es": [
+          "el hotel",
+          "hotel"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-eglise",
+      "t": "église",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les églises",
+      "translations": {
+        "en": [
+          "church"
+        ],
+        "de": [
+          "die Kirche",
+          "Kirche"
+        ],
+        "tr": [
+          "kilise"
+        ],
+        "bs": [
+          "crkva"
+        ],
+        "es": [
+          "la iglesia",
+          "iglesia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mosquee",
+      "t": "mosquée",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les mosquées",
+      "translations": {
+        "en": [
+          "mosque"
+        ],
+        "de": [
+          "die Moschee",
+          "Moschee"
+        ],
+        "tr": [
+          "cami"
+        ],
+        "bs": [
+          "džamija"
+        ],
+        "es": [
+          "la mezquita",
+          "mezquita"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-centre-ville",
+      "t": "centre-ville",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les centres-villes",
+      "translations": {
+        "en": [
+          "town centre",
+          "downtown"
+        ],
+        "de": [
+          "das Stadtzentrum",
+          "Stadtzentrum"
+        ],
+        "tr": [
+          "şehir merkezi"
+        ],
+        "bs": [
+          "centar grada"
+        ],
+        "es": [
+          "el centro (de la ciudad)",
+          "centro (de la ciudad)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-quartier",
+      "t": "quartier",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les quartiers",
+      "translations": {
+        "en": [
+          "neighbourhood",
+          "district"
+        ],
+        "de": [
+          "das Viertel",
+          "Viertel"
+        ],
+        "tr": [
+          "mahalle",
+          "semt"
+        ],
+        "bs": [
+          "kvart",
+          "naselje"
+        ],
+        "es": [
+          "el barrio",
+          "barrio"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-ville",
+    "fr-v-gare",
+    "fr-v-musee"
+  ],
+  "sentences": [
+    {
+      "t": "La poste est dans le centre-ville.",
+      "translations": {
+        "en": [
+          "The post office is in the town centre."
+        ],
+        "de": [
+          "Die Post ist im Stadtzentrum."
+        ],
+        "tr": [
+          "Postane şehir merkezinde."
+        ],
+        "bs": [
+          "Pošta je u centru grada."
+        ],
+        "es": [
+          "Correos está en el centro."
+        ]
+      },
+      "focus": "poste"
+    },
+    {
+      "t": "Il y a une pharmacie dans mon quartier.",
+      "translations": {
+        "en": [
+          "There is a pharmacy in my neighbourhood.",
+          "There's a pharmacy in my neighbourhood."
+        ],
+        "de": [
+          "In meinem Viertel gibt es eine Apotheke."
+        ],
+        "tr": [
+          "Mahallemde bir eczane var."
+        ],
+        "bs": [
+          "U mom kvartu ima apoteka."
+        ],
+        "es": [
+          "Hay una farmacia en mi barrio."
+        ]
+      },
+      "focus": "quartier"
+    },
+    {
+      "t": "La banque est fermée le samedi après-midi.",
+      "translations": {
+        "en": [
+          "The bank is closed on Saturday afternoons."
+        ],
+        "de": [
+          "Die Bank ist samstagnachmittags geschlossen."
+        ],
+        "tr": [
+          "Banka cumartesi öğleden sonra kapalı."
+        ],
+        "bs": [
+          "Banka je subotom popodne zatvorena."
+        ],
+        "es": [
+          "El banco cierra los sábados por la tarde."
+        ]
+      },
+      "focus": "banque"
+    },
+    {
+      "t": "L’hôtel est en face de la mairie.",
+      "translations": {
+        "en": [
+          "The hotel is opposite the town hall."
+        ],
+        "de": [
+          "Das Hotel ist gegenüber dem Rathaus."
+        ],
+        "tr": [
+          "Otel belediyenin karşısında."
+        ],
+        "bs": [
+          "Hotel je preko puta općine."
+        ],
+        "es": [
+          "El hotel está enfrente del ayuntamiento."
+        ]
+      },
+      "focus": "mairie"
+    }
+  ],
+  "culturalNote": {
+    "en": "In France, the civil wedding takes place at the town hall (la mairie); it is the legally valid one. A green cross shows a pharmacy.",
+    "de": "In Frankreich findet die standesamtliche Trauung im Rathaus (la mairie) statt. Ein grünes Kreuz zeigt eine Apotheke an.",
+    "tr": "Fransa’da resmî nikâh belediyede (la mairie) kıyılır. Yeşil haç eczaneyi gösterir.",
+    "bs": "U Francuskoj se građansko vjenčanje održava u općini (la mairie). Zeleni krst označava apoteku.",
+    "es": "En Francia, la boda civil se celebra en el ayuntamiento (la mairie). Una cruz verde indica una farmacia."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ poste",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "poste (post office) is feminine.",
+        "de": "poste (die Post) ist feminin.",
+        "tr": "poste (postane) dişil bir isimdir.",
+        "bs": "poste (pošta) je ženskog roda.",
+        "es": "poste (la oficina de correos) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ banque",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "banque (bank) is feminine.",
+        "de": "banque (die Bank) ist feminin.",
+        "tr": "banque (banka) dişil bir isimdir.",
+        "bs": "banque (banka) je ženskog roda.",
+        "es": "banque (el banco) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ pharmacie",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "pharmacie (pharmacy) is feminine.",
+        "de": "pharmacie (die Apotheke) ist feminin.",
+        "tr": "pharmacie (eczane) dişil bir isimdir.",
+        "bs": "pharmacie (apoteka) je ženskog roda.",
+        "es": "pharmacie (la farmacia) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ mairie",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "mairie (town hall) is feminine.",
+        "de": "mairie (das Rathaus) ist feminin.",
+        "tr": "mairie (belediye binası) dişil bir isimdir.",
+        "bs": "mairie (općina) je ženskog roda.",
+        "es": "mairie (el ayuntamiento) es femenino."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la pharmacie",
+          "right": "acheter des médicaments"
+        },
+        {
+          "left": "la poste",
+          "right": "envoyer une lettre"
+        },
+        {
+          "left": "la banque",
+          "right": "retirer de l’argent"
+        },
+        {
+          "left": "la boulangerie",
+          "right": "acheter du pain"
+        }
+      ],
+      "instruction": {
+        "en": "What do you do there?",
+        "de": "Was macht man dort?",
+        "tr": "Orada ne yaparsınız?",
+        "bs": "Šta se tamo radi?",
+        "es": "¿Qué haces allí?"
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🏦",
+        "de": "🏦",
+        "tr": "🏦",
+        "bs": "🏦",
+        "es": "🏦"
+      },
+      "options": [
+        "la banque",
+        "la poste",
+        "la mairie"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🏨",
+        "de": "🏨",
+        "tr": "🏨",
+        "bs": "🏨",
+        "es": "🏨"
+      },
+      "options": [
+        "l’hôtel",
+        "l’hôpital",
+        "l’église"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Pour un mariage civil en France, on va à la ___ .",
+      "options": [
+        "mairie",
+        "poste",
+        "pharmacie"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The bank is closed on Saturday afternoons.”",
+        "de": "Ordne: „Die Bank ist samstagnachmittags geschlossen.“",
+        "tr": "Sıralayın: “Banka cumartesi öğleden sonra kapalı.”",
+        "bs": "Poredajte: „Banka je subotom popodne zatvorena.“",
+        "es": "Ordena: «El banco cierra los sábados por la tarde.»"
+      },
+      "items": [
+        "La",
+        "banque",
+        "est",
+        "fermée",
+        "le",
+        "samedi",
+        "après-midi."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "La poste est dans le centre-ville."
+      ],
+      "audioText": "La poste est dans le centre-ville."
+    }
+  ]
+}

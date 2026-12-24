@@ -51,8 +51,8 @@ export function ErrorText({ error }: { error: unknown }) {
 }
 
 export const fmtDate = (s: string | null | undefined) => (s ? new Date(s).toLocaleString() : '—');
-export const LANGS = ['en', 'de', 'tr', 'bs', 'es'] as const;
-/** Translations every localized field must have (mirrors REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts); "es" is optional for now. */
+export const LANGS = ['en', 'de', 'tr', 'bs', 'es', 'fr'] as const;
+/** Translations every localized field must have (mirrors REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts); "es" and "fr" are optional for now. */
 export const REQUIRED_LANGS = ['en', 'de', 'tr', 'bs'] as const;
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 export const STATUSES = ['draft', 'reviewed', 'approved', 'published'] as const;

@@ -1,0 +1,398 @@
+{
+  "id": "fr-a1-c12-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to opening hours and timetables.",
+    "de": "Hör Öffnungszeiten und Fahrpläne.",
+    "tr": "Açılış saatlerini ve tarifeleri dinleyin.",
+    "bs": "Slušajte radno vrijeme i redove vožnje.",
+    "es": "Escucha horarios de apertura y de transporte."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-horaire",
+      "t": "horaire",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les horaires",
+      "translations": {
+        "en": [
+          "timetable",
+          "opening hours",
+          "schedule"
+        ],
+        "de": [
+          "der Fahrplan",
+          "Fahrplan",
+          "die Öffnungszeiten",
+          "Öffnungszeiten"
+        ],
+        "tr": [
+          "tarife",
+          "çalışma saatleri"
+        ],
+        "bs": [
+          "red vožnje",
+          "radno vrijeme"
+        ],
+        "es": [
+          "el horario",
+          "horario"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ouvert",
+      "t": "ouvert",
+      "pos": "adjective",
+      "forms": {
+        "f": "ouverte"
+      },
+      "translations": {
+        "en": [
+          "open"
+        ],
+        "de": [
+          "geöffnet",
+          "offen"
+        ],
+        "tr": [
+          "açık"
+        ],
+        "bs": [
+          "otvoren"
+        ],
+        "es": [
+          "abierto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ferme",
+      "t": "fermé",
+      "pos": "adjective",
+      "forms": {
+        "f": "fermée"
+      },
+      "translations": {
+        "en": [
+          "closed"
+        ],
+        "de": [
+          "geschlossen"
+        ],
+        "tr": [
+          "kapalı"
+        ],
+        "bs": [
+          "zatvoren"
+        ],
+        "es": [
+          "cerrado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ouvrir",
+      "t": "ouvrir",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’ouvre",
+        "3sg": "il ouvre",
+        "perfect": "il a ouvert"
+      },
+      "translations": {
+        "en": [
+          "to open"
+        ],
+        "de": [
+          "öffnen"
+        ],
+        "tr": [
+          "açmak",
+          "açılmak"
+        ],
+        "bs": [
+          "otvoriti"
+        ],
+        "es": [
+          "abrir"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fermer",
+      "t": "fermer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je ferme",
+        "3sg": "il ferme",
+        "perfect": "il a fermé"
+      },
+      "translations": {
+        "en": [
+          "to close"
+        ],
+        "de": [
+          "schließen"
+        ],
+        "tr": [
+          "kapatmak",
+          "kapanmak"
+        ],
+        "bs": [
+          "zatvoriti"
+        ],
+        "es": [
+          "cerrar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-jusqu-a",
+      "t": "jusqu’à",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "until",
+          "up to"
+        ],
+        "de": [
+          "bis"
+        ],
+        "tr": [
+          "-e kadar"
+        ],
+        "bs": [
+          "do"
+        ],
+        "es": [
+          "hasta"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-heure",
+    "fr-v-musee",
+    "fr-v-piscine"
+  ],
+  "sentences": [
+    {
+      "t": "Le musée est ouvert de dix heures à dix-huit heures.",
+      "translations": {
+        "en": [
+          "The museum is open from 10 a.m. to 6 p.m."
+        ],
+        "de": [
+          "Das Museum ist von 10 bis 18 Uhr geöffnet."
+        ],
+        "tr": [
+          "Müze 10.00’dan 18.00’e kadar açık.",
+          "Müze 10.00'dan 18.00'e kadar açık."
+        ],
+        "bs": [
+          "Muzej je otvoren od 10 do 18 sati."
+        ],
+        "es": [
+          "El museo abre de 10 a 18 h."
+        ]
+      },
+      "focus": "ouvert"
+    },
+    {
+      "t": "La bibliothèque ferme à dix-neuf heures.",
+      "translations": {
+        "en": [
+          "The library closes at 7 p.m."
+        ],
+        "de": [
+          "Die Bibliothek schließt um 19 Uhr."
+        ],
+        "tr": [
+          "Kütüphane 19.00’da kapanıyor.",
+          "Kütüphane 19.00'da kapanıyor."
+        ],
+        "bs": [
+          "Biblioteka se zatvara u 19 sati."
+        ],
+        "es": [
+          "La biblioteca cierra a las 19 h."
+        ]
+      },
+      "focus": "ferme"
+    },
+    {
+      "t": "La piscine est fermée le lundi.",
+      "translations": {
+        "en": [
+          "The pool is closed on Mondays."
+        ],
+        "de": [
+          "Das Schwimmbad ist montags geschlossen."
+        ],
+        "tr": [
+          "Havuz pazartesileri kapalı."
+        ],
+        "bs": [
+          "Bazen je ponedjeljkom zatvoren."
+        ],
+        "es": [
+          "La piscina cierra los lunes."
+        ]
+      },
+      "focus": "fermée"
+    },
+    {
+      "t": "Le magasin est ouvert jusqu’à vingt heures.",
+      "translations": {
+        "en": [
+          "The shop is open until 8 p.m."
+        ],
+        "de": [
+          "Das Geschäft hat bis 20 Uhr geöffnet."
+        ],
+        "tr": [
+          "Mağaza 20.00’ye kadar açık.",
+          "Mağaza 20.00'ye kadar açık."
+        ],
+        "bs": [
+          "Prodavnica radi do 20 sati."
+        ],
+        "es": [
+          "La tienda abre hasta las 20 h."
+        ]
+      },
+      "focus": "jusqu’à"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "When is the museum closed?",
+        "de": "Wann ist das Museum geschlossen?",
+        "tr": "Müze ne zaman kapalı?",
+        "bs": "Kada je muzej zatvoren?",
+        "es": "¿Cuándo cierra el museo?"
+      },
+      "options": [
+        {
+          "en": "on Tuesdays",
+          "de": "dienstags",
+          "tr": "salıları",
+          "bs": "utorkom",
+          "es": "los martes"
+        },
+        {
+          "en": "on Mondays",
+          "de": "montags",
+          "tr": "pazartesileri",
+          "bs": "ponedjeljkom",
+          "es": "los lunes"
+        },
+        {
+          "en": "on Sundays",
+          "de": "sonntags",
+          "tr": "pazarları",
+          "bs": "nedjeljom",
+          "es": "los domingos"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Bonjour, vous êtes bien au musée de la Ville (fictif). Le musée est ouvert tous les jours de dix heures à dix-huit heures, sauf le mardi. Le jeudi, nous fermons à vingt et une heures."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Until what time is it open on Thursdays?",
+        "de": "Bis wann ist donnerstags geöffnet?",
+        "tr": "Perşembeleri saat kaça kadar açık?",
+        "bs": "Do koliko radi četvrtkom?",
+        "es": "¿Hasta qué hora abre los jueves?"
+      },
+      "options": [
+        "21 h",
+        "18 h",
+        "20 h"
+      ],
+      "correct": 0,
+      "audioText": "Bonjour, vous êtes bien au musée de la Ville (fictif). Le musée est ouvert tous les jours de dix heures à dix-huit heures, sauf le mardi. Le jeudi, nous fermons à vingt et une heures."
+    },
+    {
+      "archetype": "input",
+      "type": "listen_type",
+      "question": {
+        "en": "Write the departure time in figures.",
+        "de": "Schreib die Abfahrtszeit in Ziffern.",
+        "tr": "Kalkış saatini rakamla yazın.",
+        "bs": "Napišite vrijeme polaska brojevima.",
+        "es": "Escribe la hora de salida en cifras."
+      },
+      "answers": [
+        "14 h 52",
+        "14h52",
+        "14:52",
+        "14.52"
+      ],
+      "audioText": "Le train pour Nantes part à quatorze heures cinquante-deux."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "La pharmacie est ouverte jusqu’à minuit."
+      ],
+      "audioText": "La pharmacie est ouverte jusqu’à minuit."
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of “ouvert” is …",
+        "de": "Das Gegenteil von „ouvert“ ist …",
+        "tr": "“ouvert” kelimesinin zıddı …",
+        "bs": "Suprotno od „ouvert“ je …",
+        "es": "Lo contrario de «ouvert» es …"
+      },
+      "options": [
+        "fermé",
+        "libre",
+        "tard"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "La piscine est fermée le lundi."
+      ],
+      "audioText": "La piscine est fermée le lundi."
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "id": "fr-a1-c09-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Food: le pain, le fromage, la viande …",
+    "de": "Essen: le pain, le fromage, la viande …",
+    "tr": "Yiyecekler: le pain, le fromage, la viande …",
+    "bs": "Hrana: le pain, le fromage, la viande …",
+    "es": "La comida: le pain, le fromage, la viande …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-fromage",
+      "t": "fromage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les fromages",
+      "translations": {
+        "en": [
+          "cheese"
+        ],
+        "de": [
+          "der Käse",
+          "Käse"
+        ],
+        "tr": [
+          "peynir"
+        ],
+        "bs": [
+          "sir"
+        ],
+        "es": [
+          "el queso",
+          "queso"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-viande",
+      "t": "viande",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les viandes",
+      "translations": {
+        "en": [
+          "meat"
+        ],
+        "de": [
+          "das Fleisch",
+          "Fleisch"
+        ],
+        "tr": [
+          "et"
+        ],
+        "bs": [
+          "meso"
+        ],
+        "es": [
+          "la carne",
+          "carne"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-poisson",
+      "t": "poisson",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les poissons",
+      "translations": {
+        "en": [
+          "fish"
+        ],
+        "de": [
+          "der Fisch",
+          "Fisch"
+        ],
+        "tr": [
+          "balık"
+        ],
+        "bs": [
+          "riba"
+        ],
+        "es": [
+          "el pescado",
+          "pescado",
+          "el pez",
+          "pez"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-poulet",
+      "t": "poulet",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les poulets",
+      "translations": {
+        "en": [
+          "chicken"
+        ],
+        "de": [
+          "das Hähnchen",
+          "Hähnchen",
+          "das Huhn",
+          "Huhn"
+        ],
+        "tr": [
+          "tavuk"
+        ],
+        "bs": [
+          "piletina",
+          "pile"
+        ],
+        "es": [
+          "el pollo",
+          "pollo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-oeuf",
+      "t": "œuf",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les œufs",
+      "translations": {
+        "en": [
+          "egg"
+        ],
+        "de": [
+          "das Ei",
+          "Ei"
+        ],
+        "tr": [
+          "yumurta"
+        ],
+        "bs": [
+          "jaje"
+        ],
+        "es": [
+          "el huevo",
+          "huevo"
+        ]
+      },
+      "notes": {
+        "en": "un œuf (f pronounced), des œufs (f silent: “dé-zeu”).",
+        "de": "un œuf (f gesprochen), des œufs (f stumm).",
+        "tr": "un œuf (f okunur), des œufs (f okunmaz).",
+        "bs": "un œuf (f se izgovara), des œufs (f se ne izgovara).",
+        "es": "un œuf (se pronuncia la f), des œufs (f muda)."
+      }
+    },
+    {
+      "id": "fr-v-riz",
+      "t": "riz",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "rice"
+        ],
+        "de": [
+          "der Reis",
+          "Reis"
+        ],
+        "tr": [
+          "pirinç",
+          "pilav"
+        ],
+        "bs": [
+          "riža"
+        ],
+        "es": [
+          "el arroz",
+          "arroz"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pates",
+      "t": "pâtes",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "pasta"
+        ],
+        "de": [
+          "die Nudeln",
+          "Nudeln",
+          "die Pasta",
+          "Pasta"
+        ],
+        "tr": [
+          "makarna"
+        ],
+        "bs": [
+          "tjestenina"
+        ],
+        "es": [
+          "la pasta",
+          "pasta"
+        ]
+      },
+      "notes": {
+        "en": "Plural: des pâtes.",
+        "de": "Plural: des pâtes.",
+        "tr": "Çoğul: des pâtes.",
+        "bs": "Množina: des pâtes.",
+        "es": "Plural: des pâtes."
+      }
+    },
+    {
+      "id": "fr-v-beurre",
+      "t": "beurre",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "butter"
+        ],
+        "de": [
+          "die Butter",
+          "Butter"
+        ],
+        "tr": [
+          "tereyağı"
+        ],
+        "bs": [
+          "puter",
+          "maslac"
+        ],
+        "es": [
+          "la mantequilla",
+          "mantequilla"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-confiture",
+      "t": "confiture",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les confitures",
+      "translations": {
+        "en": [
+          "jam"
+        ],
+        "de": [
+          "die Marmelade",
+          "Marmelade",
+          "die Konfitüre",
+          "Konfitüre"
+        ],
+        "tr": [
+          "reçel"
+        ],
+        "bs": [
+          "džem",
+          "pekmez"
+        ],
+        "es": [
+          "la mermelada",
+          "mermelada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-gateau",
+      "t": "gâteau",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les gâteaux",
+      "translations": {
+        "en": [
+          "cake"
+        ],
+        "de": [
+          "der Kuchen",
+          "Kuchen"
+        ],
+        "tr": [
+          "pasta",
+          "kek"
+        ],
+        "bs": [
+          "kolač",
+          "torta"
+        ],
+        "es": [
+          "el pastel",
+          "pastel",
+          "la tarta",
+          "tarta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-soupe",
+      "t": "soupe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les soupes",
+      "translations": {
+        "en": [
+          "soup"
+        ],
+        "de": [
+          "die Suppe",
+          "Suppe"
+        ],
+        "tr": [
+          "çorba"
+        ],
+        "bs": [
+          "supa",
+          "čorba"
+        ],
+        "es": [
+          "la sopa",
+          "sopa"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-pain"
+  ],
+  "sentences": [
+    {
+      "t": "J’aime le fromage et le poisson.",
+      "translations": {
+        "en": [
+          "I like cheese and fish."
+        ],
+        "de": [
+          "Ich mag Käse und Fisch."
+        ],
+        "tr": [
+          "Peyniri ve balığı severim."
+        ],
+        "bs": [
+          "Volim sir i ribu."
+        ],
+        "es": [
+          "Me gustan el queso y el pescado."
+        ]
+      },
+      "focus": "fromage"
+    },
+    {
+      "t": "Le poulet avec du riz, c’est bon !",
+      "translations": {
+        "en": [
+          "Chicken with rice is good!"
+        ],
+        "de": [
+          "Hähnchen mit Reis ist lecker!"
+        ],
+        "tr": [
+          "Pilavlı tavuk çok güzel!"
+        ],
+        "bs": [
+          "Piletina s rižom je ukusna!"
+        ],
+        "es": [
+          "¡El pollo con arroz está bueno!"
+        ]
+      },
+      "focus": "riz"
+    },
+    {
+      "t": "Les enfants adorent les pâtes.",
+      "translations": {
+        "en": [
+          "Children love pasta."
+        ],
+        "de": [
+          "Kinder lieben Nudeln."
+        ],
+        "tr": [
+          "Çocuklar makarnaya bayılır."
+        ],
+        "bs": [
+          "Djeca obožavaju tjesteninu."
+        ],
+        "es": [
+          "A los niños les encanta la pasta."
+        ]
+      },
+      "focus": "pâtes"
+    },
+    {
+      "t": "C’est un gâteau au chocolat.",
+      "translations": {
+        "en": [
+          "It’s a chocolate cake.",
+          "It's a chocolate cake."
+        ],
+        "de": [
+          "Das ist ein Schokoladenkuchen."
+        ],
+        "tr": [
+          "Çikolatalı bir pasta."
+        ],
+        "bs": [
+          "To je čokoladni kolač."
+        ],
+        "es": [
+          "Es un pastel de chocolate."
+        ]
+      },
+      "focus": "gâteau"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ fromage",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "fromage (cheese) is masculine.",
+        "de": "fromage (der Käse) ist maskulin.",
+        "tr": "fromage (peynir) eril bir isimdir.",
+        "bs": "fromage (sir) je muškog roda.",
+        "es": "fromage (el queso) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ viande",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "viande (meat) is feminine.",
+        "de": "viande (das Fleisch) ist feminin.",
+        "tr": "viande (et) dişil bir isimdir.",
+        "bs": "viande (meso) je ženskog roda.",
+        "es": "viande (la carne) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ poisson",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "poisson (fish) is masculine.",
+        "de": "poisson (der Fisch) ist maskulin.",
+        "tr": "poisson (balık) eril bir isimdir.",
+        "bs": "poisson (riba) je muškog roda.",
+        "es": "poisson (el pescado) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ poulet",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "poulet (chicken) is masculine.",
+        "de": "poulet (das Hähnchen) ist maskulin.",
+        "tr": "poulet (tavuk) eril bir isimdir.",
+        "bs": "poulet (piletina) je muškog roda.",
+        "es": "poulet (el pollo) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🧀",
+        "de": "🧀",
+        "tr": "🧀",
+        "bs": "🧀",
+        "es": "🧀"
+      },
+      "options": [
+        "le fromage",
+        "le beurre",
+        "le pain"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🐟",
+        "de": "🐟",
+        "tr": "🐟",
+        "bs": "🐟",
+        "es": "🐟"
+      },
+      "options": [
+        "le poisson",
+        "le poulet",
+        "la viande"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "un œuf",
+      "options": [
+        "🥚",
+        "🍚",
+        "🍰"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "sweet",
+            "de": "süß",
+            "tr": "tatlı",
+            "bs": "slatko",
+            "es": "dulce"
+          },
+          "items": [
+            "la confiture",
+            "le gâteau"
+          ]
+        },
+        {
+          "label": {
+            "en": "salty",
+            "de": "salzig",
+            "tr": "tuzlu",
+            "bs": "slano",
+            "es": "salado"
+          },
+          "items": [
+            "le fromage",
+            "la soupe",
+            "le poulet"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Le matin, je mange du pain avec du ___ et de la confiture.",
+      "options": [
+        "beurre",
+        "poisson",
+        "riz"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Chicken with rice is good!”",
+        "de": "Ordne: „Hähnchen mit Reis ist lecker!“",
+        "tr": "Sıralayın: “Pilavlı tavuk çok güzel!”",
+        "bs": "Poredajte: „Piletina s rižom je ukusna!“",
+        "es": "Ordena: «¡El pollo con arroz está bueno!»"
+      },
+      "items": [
+        "Le",
+        "poulet",
+        "avec",
+        "du",
+        "riz,",
+        "c’est",
+        "bon !"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "C’est un gâteau au chocolat."
+      ],
+      "audioText": "C’est un gâteau au chocolat."
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "fr-a1-c17-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to the weather on the radio.",
+    "de": "Hör den Wetterbericht im Radio.",
+    "tr": "Radyoda hava durumunu dinleyin.",
+    "bs": "Slušajte vremensku prognozu na radiju.",
+    "es": "Escucha el tiempo en la radio."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-averse",
+      "t": "averse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les averses",
+      "translations": {
+        "en": [
+          "shower (rain)"
+        ],
+        "de": [
+          "der Regenschauer",
+          "Regenschauer"
+        ],
+        "tr": [
+          "sağanak"
+        ],
+        "bs": [
+          "pljusak"
+        ],
+        "es": [
+          "el chubasco",
+          "chubasco"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-eclaircie",
+      "t": "éclaircie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les éclaircies",
+      "translations": {
+        "en": [
+          "sunny spell"
+        ],
+        "de": [
+          "die Aufheiterung",
+          "Aufheiterung"
+        ],
+        "tr": [
+          "açıklık (bulutlar arasında)"
+        ],
+        "bs": [
+          "razvedravanje"
+        ],
+        "es": [
+          "el claro",
+          "claro"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-brouillard",
+      "t": "brouillard",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les brouillards",
+      "translations": {
+        "en": [
+          "fog"
+        ],
+        "de": [
+          "der Nebel",
+          "Nebel"
+        ],
+        "tr": [
+          "sis"
+        ],
+        "bs": [
+          "magla"
+        ],
+        "es": [
+          "la niebla",
+          "niebla"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-meteo",
+    "fr-v-nord",
+    "fr-v-sud"
+  ],
+  "sentences": [
+    {
+      "t": "Le matin, il y a du brouillard.",
+      "translations": {
+        "en": [
+          "In the morning it’s foggy.",
+          "In the morning it's foggy."
+        ],
+        "de": [
+          "Morgens ist es neblig."
+        ],
+        "tr": [
+          "Sabah sis var."
+        ],
+        "bs": [
+          "Ujutro je magla."
+        ],
+        "es": [
+          "Por la mañana hay niebla."
+        ]
+      },
+      "focus": "brouillard"
+    },
+    {
+      "t": "L’après-midi, des averses et quelques éclaircies.",
+      "translations": {
+        "en": [
+          "In the afternoon, showers and some sunny spells."
+        ],
+        "de": [
+          "Nachmittags Schauer und einige Aufheiterungen."
+        ],
+        "tr": [
+          "Öğleden sonra sağanaklar ve yer yer açıklıklar."
+        ],
+        "bs": [
+          "Popodne pljuskovi i ponegdje razvedravanje."
+        ],
+        "es": [
+          "Por la tarde, chubascos y algunos claros."
+        ]
+      },
+      "focus": "averses"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the weather like in the morning?",
+        "de": "Wie ist das Wetter am Morgen?",
+        "tr": "Sabah hava nasıl?",
+        "bs": "Kakvo je vrijeme ujutro?",
+        "es": "¿Qué tiempo hace por la mañana?"
+      },
+      "options": [
+        {
+          "en": "foggy",
+          "de": "neblig",
+          "tr": "sisli",
+          "bs": "maglovito",
+          "es": "hay niebla"
+        },
+        {
+          "en": "sunny",
+          "de": "sonnig",
+          "tr": "güneşli",
+          "bs": "sunčano",
+          "es": "hace sol"
+        },
+        {
+          "en": "snowy",
+          "de": "Schnee",
+          "tr": "karlı",
+          "bs": "snijeg",
+          "es": "nieva"
+        }
+      ],
+      "correct": 0,
+      "audioText": "Bonjour à tous ! Voici la météo pour aujourd’hui. Le matin, il y a du brouillard dans toute la région. L’après-midi, des averses et quelques éclaircies. Il fait frais : douze degrés. Ce soir, il y a du vent."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the temperature?",
+        "de": "Wie hoch ist die Temperatur?",
+        "tr": "Sıcaklık kaç?",
+        "bs": "Kolika je temperatura?",
+        "es": "¿Qué temperatura hace?"
+      },
+      "options": [
+        "12 °C",
+        "2 °C",
+        "20 °C"
+      ],
+      "correct": 0,
+      "audioText": "Bonjour à tous ! Voici la météo pour aujourd’hui. Le matin, il y a du brouillard dans toute la région. L’après-midi, des averses et quelques éclaircies. Il fait frais : douze degrés. Ce soir, il y a du vent."
+    },
+    {
+      "archetype": "choice",
+      "type": "identify_spoken_word",
+      "question": {
+        "en": "Which word do you hear?",
+        "de": "Welches Wort hörst du?",
+        "tr": "Hangi sözcüğü duyuyorsunuz?",
+        "bs": "Koju riječ čujete?",
+        "es": "¿Qué palabra oyes?"
+      },
+      "options": [
+        "averses",
+        "avenues",
+        "adresses"
+      ],
+      "correct": 0,
+      "audioText": "L’après-midi, des averses."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "Ce soir, il y a du vent."
+      ],
+      "audioText": "Ce soir, il y a du vent."
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Il fait ___ : douze ___ .",
+      "translation": {
+        "en": "It’s cool: twelve degrees.",
+        "de": "Es ist kühl: zwölf Grad.",
+        "tr": "Hava serin: on iki derece.",
+        "bs": "Svježe je: dvanaest stepeni.",
+        "es": "Hace fresco: doce grados."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "frais"
+          ]
+        },
+        {
+          "answers": [
+            "degrés"
+          ]
+        }
+      ],
+      "audioText": "Il fait frais : douze degrés."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In the morning it’s foggy.”",
+        "de": "Ordne: „Morgens ist es neblig.“",
+        "tr": "Sıralayın: “Sabah sis var.”",
+        "bs": "Poredajte: „Ujutro je magla.“",
+        "es": "Ordena: «Por la mañana hay niebla.»"
+      },
+      "items": [
+        "Le",
+        "matin,",
+        "il",
+        "y",
+        "a",
+        "du",
+        "brouillard."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "L’après-midi, des averses et quelques éclaircies."
+      ],
+      "audioText": "L’après-midi, des averses et quelques éclaircies."
+    }
+  ]
+}

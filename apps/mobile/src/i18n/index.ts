@@ -7,11 +7,12 @@ import bs from './locales/bs.json';
 import de from './locales/de.json';
 import en from './locales/en.json';
 import es from './locales/es.json';
+import fr from './locales/fr.json';
 import tr from './locales/tr.json';
 
-export const resources = { en: { translation: en }, de: { translation: de }, tr: { translation: tr }, bs: { translation: bs }, es: { translation: es } } as const;
+export const resources = { en: { translation: en }, de: { translation: de }, tr: { translation: tr }, bs: { translation: bs }, es: { translation: es }, fr: { translation: fr } } as const;
 
-/** Any UI string missing in the selected language (e.g. a key not yet translated to Spanish) falls back to English. */
+/** Any UI string missing in the selected language (e.g. a key not yet translated to Spanish or French) falls back to English. */
 export const FALLBACK_LANGUAGE = 'en';
 
 let initialized = false;

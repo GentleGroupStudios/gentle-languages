@@ -42,8 +42,16 @@ public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
         "tr" => $"{target} öğrenin – açıklamalar {instruction} dilinde",
         "bs" => $"Učite {target} – objašnjenja na jeziku: {instruction}",
         "es" => $"Aprende {target.ToLowerInvariant()}: explicaciones en {instruction.ToLowerInvariant()}", // Spanish writes language names in lower case
+        "fr" => $"Apprenez {FrenchArticle(target)} : explications en {instruction.ToLowerInvariant()}", // French: lower-case language names, article l’/le
         _ => $"Learn {target} — explained in {instruction}",
     };
+
+    /// <summary>"anglais" → "l’anglais", "turc" → "le turc" (French needs the definite article before a language name).</summary>
+    private static string FrenchArticle(string name)
+    {
+        var n = name.ToLowerInvariant();
+        return n.Length > 0 && "aeiouéèêâîô".Contains(n[0]) ? $"l’{n}" : $"le {n}";
+    }
 
     public async Task<List<CourseDto>> CoursesAsync(Guid? userId, string ui, CancellationToken ct)
     {

@@ -1,0 +1,415 @@
+{
+  "id": "fr-a1-c11-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Dates: le 14 juillet, le premier mai. Use le + number + month.",
+    "de": "Datum: le 14 juillet, le premier mai. le + Zahl + Monat.",
+    "tr": "Tarihler: le 14 juillet, le premier mai. le + sayı + ay.",
+    "bs": "Datumi: le 14 juillet, le premier mai. le + broj + mjesec.",
+    "es": "Fechas: le 14 juillet, le premier mai. le + número + mes."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-date",
+      "t": "date",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les dates",
+      "translations": {
+        "en": [
+          "date"
+        ],
+        "de": [
+          "das Datum",
+          "Datum"
+        ],
+        "tr": [
+          "tarih"
+        ],
+        "bs": [
+          "datum"
+        ],
+        "es": [
+          "la fecha",
+          "fecha"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-premier",
+      "t": "premier",
+      "pos": "adjective",
+      "forms": {
+        "f": "première"
+      },
+      "translations": {
+        "en": [
+          "first"
+        ],
+        "de": [
+          "erster",
+          "erste"
+        ],
+        "tr": [
+          "birinci",
+          "ilk"
+        ],
+        "bs": [
+          "prvi"
+        ],
+        "es": [
+          "primero"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-anniversaire",
+      "t": "anniversaire",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les anniversaires",
+      "translations": {
+        "en": [
+          "birthday",
+          "anniversary"
+        ],
+        "de": [
+          "der Geburtstag",
+          "Geburtstag",
+          "der Jahrestag",
+          "Jahrestag"
+        ],
+        "tr": [
+          "doğum günü",
+          "yıl dönümü"
+        ],
+        "bs": [
+          "rođendan",
+          "godišnjica"
+        ],
+        "es": [
+          "el cumpleaños",
+          "cumpleaños",
+          "el aniversario",
+          "aniversario"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-annee",
+      "t": "année",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les années",
+      "translations": {
+        "en": [
+          "year"
+        ],
+        "de": [
+          "das Jahr",
+          "Jahr"
+        ],
+        "tr": [
+          "yıl"
+        ],
+        "bs": [
+          "godina"
+        ],
+        "es": [
+          "el año",
+          "año"
+        ]
+      },
+      "notes": {
+        "en": "un an (counting: deux ans) / une année (the whole year: une bonne année).",
+        "de": "un an (zählen) / une année (das ganze Jahr).",
+        "tr": "un an (sayarken) / une année (yılın tamamı).",
+        "bs": "un an (brojanje) / une année (cijela godina).",
+        "es": "un an (contar) / une année (el año entero)."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-mois",
+    "fr-v-juillet",
+    "fr-v-mai"
+  ],
+  "sentences": [
+    {
+      "t": "Nous sommes le combien aujourd’hui ?",
+      "alt": [
+        "On est le combien aujourd’hui ?",
+        "Quelle est la date aujourd’hui ?",
+        "Quelle date sommes-nous ?"
+      ],
+      "translations": {
+        "en": [
+          "What’s the date today?",
+          "What's the date today?"
+        ],
+        "de": [
+          "Der Wievielte ist heute?"
+        ],
+        "tr": [
+          "Bugün ayın kaçı?"
+        ],
+        "bs": [
+          "Koji je datum danas?"
+        ],
+        "es": [
+          "¿A qué estamos hoy?"
+        ]
+      },
+      "focus": "combien"
+    },
+    {
+      "t": "Aujourd’hui, c’est le premier mars.",
+      "alt": [
+        "Aujourd’hui, nous sommes le premier mars.",
+        "Aujourd’hui, on est le premier mars."
+      ],
+      "translations": {
+        "en": [
+          "Today is the first of March."
+        ],
+        "de": [
+          "Heute ist der erste März."
+        ],
+        "tr": [
+          "Bugün bir mart."
+        ],
+        "bs": [
+          "Danas je prvi mart."
+        ],
+        "es": [
+          "Hoy es uno de marzo."
+        ]
+      },
+      "focus": "premier"
+    },
+    {
+      "t": "Mon anniversaire, c’est le 21 juin.",
+      "translations": {
+        "en": [
+          "My birthday is on 21 June."
+        ],
+        "de": [
+          "Mein Geburtstag ist am 21. Juni."
+        ],
+        "tr": [
+          "Doğum günüm 21 haziran."
+        ],
+        "bs": [
+          "Moj rođendan je 21. juna."
+        ],
+        "es": [
+          "Mi cumpleaños es el 21 de junio."
+        ]
+      },
+      "focus": "le 21 juin"
+    },
+    {
+      "t": "Je suis né le 3 octobre 1990.",
+      "translations": {
+        "en": [
+          "I was born on 3 October 1990."
+        ],
+        "de": [
+          "Ich bin am 3. Oktober 1990 geboren."
+        ],
+        "tr": [
+          "3 ekim 1990’da doğdum.",
+          "3 ekim 1990'da doğdum."
+        ],
+        "bs": [
+          "Rođen sam 3. oktobra 1990."
+        ],
+        "es": [
+          "Nací el 3 de octubre de 1990."
+        ]
+      },
+      "focus": "le 3 octobre"
+    },
+    {
+      "t": "Bonne année !",
+      "translations": {
+        "en": [
+          "Happy New Year!"
+        ],
+        "de": [
+          "Frohes neues Jahr!"
+        ],
+        "tr": [
+          "Mutlu yıllar! (yeni yıl)"
+        ],
+        "bs": [
+          "Sretna Nova godina!"
+        ],
+        "es": [
+          "¡Feliz año nuevo!"
+        ]
+      },
+      "focus": "année"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "fr-g-dates",
+    "summary": {
+      "en": "le + cardinal number + month (+ year): le 14 juillet 1789, le 25 décembre. Only the 1st is ordinal: le premier janvier (le 1er janvier). Year: 2026 = deux mille vingt-six. Days with a date: le lundi 3 mai.",
+      "de": "le + Grundzahl + Monat: le 14 juillet. Nur der 1. ist Ordinalzahl: le premier janvier. 2026 = deux mille vingt-six.",
+      "tr": "le + sayı + ay: le 14 juillet. Sadece ayın biri sıra sayısıdır: le premier janvier. 2026 = deux mille vingt-six.",
+      "bs": "le + osnovni broj + mjesec: le 14 juillet. Samo prvi je redni broj: le premier janvier. 2026 = deux mille vingt-six.",
+      "es": "le + número cardinal + mes: le 14 juillet. Solo el día 1 es ordinal: le premier janvier. 2026 = deux mille vingt-six."
+    },
+    "examples": [
+      {
+        "t": "le mardi 2 avril 2024",
+        "translations": {
+          "en": "Tuesday 2 April 2024",
+          "de": "Dienstag, 2. April 2024",
+          "tr": "2 Nisan 2024 Salı",
+          "bs": "utorak, 2. april 2024.",
+          "es": "el martes 2 de abril de 2024"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "How do you say 1 May?",
+        "de": "Wie sagt man 1. Mai?",
+        "tr": "1 Mayıs nasıl söylenir?",
+        "bs": "Kako se kaže 1. maj?",
+        "es": "¿Cómo se dice 1 de mayo?"
+      },
+      "options": [
+        "le premier mai",
+        "le un mai",
+        "le une mai"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "How do you say 2 May?",
+        "de": "Wie sagt man 2. Mai?",
+        "tr": "2 Mayıs nasıl söylenir?",
+        "bs": "Kako se kaže 2. maj?",
+        "es": "¿Cómo se dice 2 de mayo?"
+      },
+      "options": [
+        "le deux mai",
+        "le deuxième mai",
+        "la deux mai"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write in words: 25/12",
+        "de": "Schreib in Worten: 25.12.",
+        "tr": "Yazıyla yazın: 25/12",
+        "bs": "Napišite riječima: 25. 12.",
+        "es": "Escribe en letras: 25/12"
+      },
+      "answers": [
+        "le vingt-cinq décembre",
+        "vingt-cinq décembre"
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Which date do you hear?",
+        "de": "Welches Datum hörst du?",
+        "tr": "Hangi tarihi duyuyorsunuz?",
+        "bs": "Koji datum čujete?",
+        "es": "¿Qué fecha oyes?"
+      },
+      "options": [
+        "14/07",
+        "04/07",
+        "14/06"
+      ],
+      "correct": 0,
+      "audioText": "le quatorze juillet"
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Nous sommes ___ 8 mars. Mon cousin est né ___ 2005.",
+      "translation": {
+        "en": "Today is 8 March. My cousin was born in 2005.",
+        "de": "Heute ist der 8. März. Mein Cousin ist 2005 geboren.",
+        "tr": "Bugün 8 mart. Kuzenim 2005’te doğdu.",
+        "bs": "Danas je 8. mart. Moj rođak je rođen 2005.",
+        "es": "Hoy es 8 de marzo. Mi primo nació en 2005."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "le"
+          ]
+        },
+        {
+          "answers": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “My birthday is on 21 June.”",
+        "de": "Ordne: „Mein Geburtstag ist am 21. Juni.“",
+        "tr": "Sıralayın: “Doğum günüm 21 haziran.”",
+        "bs": "Poredajte: „Moj rođendan je 21. juna.“",
+        "es": "Ordena: «Mi cumpleaños es el 21 de junio.»"
+      },
+      "items": [
+        "Mon",
+        "anniversaire,",
+        "c’est",
+        "le",
+        "21",
+        "juin."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu.",
+        "es": "Escucha y escribe la frase."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?",
+        "es": "¿Qué oyes?"
+      },
+      "answers": [
+        "Aujourd’hui, c’est le premier mars.",
+        "Aujourd’hui, nous sommes le premier mars.",
+        "Aujourd’hui, on est le premier mars."
+      ],
+      "audioText": "Aujourd’hui, c’est le premier mars."
+    }
+  ]
+}

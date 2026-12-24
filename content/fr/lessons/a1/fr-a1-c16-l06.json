@@ -1,0 +1,405 @@
+{
+  "id": "fr-a1-c16-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Listen to announcements at the station.",
+    "de": "Hör Durchsagen am Bahnhof.",
+    "tr": "Gardaki anonsları dinleyin.",
+    "bs": "Slušajte obavještenja na stanici.",
+    "es": "Escucha los avisos de la estación."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-depart",
+      "t": "départ",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les départs",
+      "translations": {
+        "en": [
+          "departure"
+        ],
+        "de": [
+          "die Abfahrt",
+          "Abfahrt"
+        ],
+        "tr": [
+          "kalkış"
+        ],
+        "bs": [
+          "polazak"
+        ],
+        "es": [
+          "la salida",
+          "salida"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-arrivee",
+      "t": "arrivée",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les arrivées",
+      "translations": {
+        "en": [
+          "arrival"
+        ],
+        "de": [
+          "die Ankunft",
+          "Ankunft"
+        ],
+        "tr": [
+          "varış"
+        ],
+        "bs": [
+          "dolazak"
+        ],
+        "es": [
+          "la llegada",
+          "llegada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-annule",
+      "t": "annulé",
+      "pos": "adjective",
+      "forms": {
+        "f": "annulée"
+      },
+      "translations": {
+        "en": [
+          "cancelled"
+        ],
+        "de": [
+          "gestrichen",
+          "annulliert"
+        ],
+        "tr": [
+          "iptal edilmiş"
+        ],
+        "bs": [
+          "otkazan"
+        ],
+        "es": [
+          "cancelado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-retard",
+      "t": "retard",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les retards",
+      "translations": {
+        "en": [
+          "delay"
+        ],
+        "de": [
+          "die Verspätung",
+          "Verspätung"
+        ],
+        "tr": [
+          "gecikme",
+          "rötar"
+        ],
+        "bs": [
+          "kašnjenje"
+        ],
+        "es": [
+          "el retraso",
+          "retraso"
+        ]
+      },
+      "example": {
+        "t": "Le train a dix minutes de retard.",
+        "translations": {
+          "en": "The train is ten minutes late.",
+          "de": "Der Zug hat zehn Minuten Verspätung.",
+          "tr": "Tren on dakika rötarlı.",
+          "bs": "Voz kasni deset minuta.",
+          "es": "El tren lleva diez minutos de retraso."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-quai",
+    "fr-v-voie",
+    "fr-v-train"
+  ],
+  "sentences": [
+    {
+      "t": "Le départ est à quinze heures.",
+      "translations": {
+        "en": [
+          "Departure is at 3 p.m."
+        ],
+        "de": [
+          "Die Abfahrt ist um 15 Uhr."
+        ],
+        "tr": [
+          "Kalkış saat 15.00’te.",
+          "Kalkış saat 15.00'te."
+        ],
+        "bs": [
+          "Polazak je u 15 sati."
+        ],
+        "es": [
+          "La salida es a las 15 h."
+        ]
+      },
+      "focus": "départ"
+    },
+    {
+      "t": "Le train pour Lille est annulé.",
+      "translations": {
+        "en": [
+          "The train to Lille is cancelled."
+        ],
+        "de": [
+          "Der Zug nach Lille fällt aus."
+        ],
+        "tr": [
+          "Lille treni iptal edildi."
+        ],
+        "bs": [
+          "Voz za Lille je otkazan."
+        ],
+        "es": [
+          "El tren a Lille está cancelado."
+        ]
+      },
+      "focus": "annulé"
+    },
+    {
+      "t": "L’arrivée est prévue à dix-huit heures.",
+      "translations": {
+        "en": [
+          "Arrival is scheduled for 6 p.m."
+        ],
+        "de": [
+          "Die Ankunft ist für 18 Uhr geplant."
+        ],
+        "tr": [
+          "Varış saat 18.00’de bekleniyor.",
+          "Varış saat 18.00'de bekleniyor."
+        ],
+        "bs": [
+          "Dolazak je predviđen u 18 sati."
+        ],
+        "es": [
+          "La llegada está prevista a las 18 h."
+        ]
+      },
+      "focus": "arrivée"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Announcements at the station",
+      "de": "Durchsagen am Bahnhof",
+      "tr": "Gardaki anonslar",
+      "bs": "Obavještenja na stanici",
+      "es": "Avisos en la estación"
+    },
+    "context": {
+      "en": "Three announcements at a train station (fictional times). (Fictional characters.)",
+      "de": "Drei Durchsagen an einem Bahnhof (fiktive Zeiten). (Fiktive Personen.)",
+      "tr": "Bir garda üç anons (kurgusal saatler). (Kurgusal kişiler.)",
+      "bs": "Tri obavještenja na stanici (izmišljena vremena). (Izmišljeni likovi.)",
+      "es": "Tres avisos en una estación (horarios ficticios). (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Annonce",
+        "t": "Le train à destination de Nantes, départ prévu à dix heures quinze, partira voie 4.",
+        "translations": {
+          "en": "The train to Nantes, scheduled departure 10.15, will leave from platform 4.",
+          "de": "Der Zug nach Nantes, planmäßige Abfahrt 10.15 Uhr, fährt auf Gleis 4.",
+          "tr": "10.15’te kalkması planlanan Nantes treni 4. yoldan kalkacak.",
+          "bs": "Voz za Nantes, planirani polazak u 10.15, polazi s kolosijeka 4.",
+          "es": "El tren con destino a Nantes, salida prevista a las 10.15, saldrá por la vía 4."
+        }
+      },
+      {
+        "speaker": "Annonce",
+        "t": "Attention : le train en provenance de Lyon a environ vingt minutes de retard.",
+        "translations": {
+          "en": "Attention: the train from Lyon is about twenty minutes late.",
+          "de": "Achtung: Der Zug aus Lyon hat etwa zwanzig Minuten Verspätung.",
+          "tr": "Dikkat: Lyon’dan gelen tren yaklaşık yirmi dakika rötarlı.",
+          "bs": "Pažnja: voz iz Lyona kasni oko dvadeset minuta.",
+          "es": "Atención: el tren procedente de Lyon lleva unos veinte minutos de retraso."
+        }
+      },
+      {
+        "speaker": "Annonce",
+        "t": "Le train de onze heures pour Bordeaux est annulé. Nous vous prions de nous excuser.",
+        "translations": {
+          "en": "The 11 o’clock train to Bordeaux is cancelled. We apologise.",
+          "de": "Der Elf-Uhr-Zug nach Bordeaux fällt aus. Wir bitten um Entschuldigung.",
+          "tr": "Saat 11.00 Bordeaux treni iptal edildi. Özür dileriz.",
+          "bs": "Voz u 11 sati za Bordeaux je otkazan. Molimo za izvinjenje.",
+          "es": "El tren de las once a Burdeos está cancelado. Rogamos disculpen las molestias."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "Which platform for the train to Nantes?",
+        "de": "Welches Gleis für den Zug nach Nantes?",
+        "tr": "Nantes treni hangi yoldan?",
+        "bs": "Koji kolosijek za voz za Nantes?",
+        "es": "¿Qué vía para el tren a Nantes?"
+      },
+      "options": [
+        "4",
+        "14",
+        "10"
+      ],
+      "correct": 0,
+      "audioText": "Le train à destination de Nantes, départ prévu à dix heures quinze, partira voie 4."
+    },
+    {
+      "archetype": "choice",
+      "type": "extended_listening",
+      "question": {
+        "en": "What is the problem with the train from Lyon?",
+        "de": "Was ist mit dem Zug aus Lyon?",
+        "tr": "Lyon treniyle ilgili sorun ne?",
+        "bs": "Šta je problem s vozom iz Lyona?",
+        "es": "¿Qué pasa con el tren de Lyon?"
+      },
+      "options": [
+        {
+          "en": "It is about 20 minutes late.",
+          "de": "Er hat etwa 20 Minuten Verspätung.",
+          "tr": "Yaklaşık 20 dakika rötarlı.",
+          "bs": "Kasni oko 20 minuta.",
+          "es": "Lleva unos 20 minutos de retraso."
+        },
+        {
+          "en": "It is cancelled.",
+          "de": "Er fällt aus.",
+          "tr": "İptal edildi.",
+          "bs": "Otkazan je.",
+          "es": "Está cancelado."
+        },
+        {
+          "en": "It leaves from platform 4.",
+          "de": "Er fährt auf Gleis 4.",
+          "tr": "4. yoldan kalkıyor.",
+          "bs": "Polazi s kolosijeka 4.",
+          "es": "Sale por la vía 4."
+        }
+      ],
+      "correct": 0,
+      "audioText": "Attention : le train en provenance de Lyon a environ vingt minutes de retard."
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "“Nous vous prions de nous excuser.” The speaker …",
+        "de": "Der Sprecher …",
+        "tr": "Konuşan kişi …",
+        "bs": "Govornik …",
+        "es": "El hablante …"
+      },
+      "options": [
+        {
+          "en": "apologises",
+          "de": "entschuldigt sich",
+          "tr": "özür diliyor",
+          "bs": "izvinjava se",
+          "es": "pide disculpas"
+        },
+        {
+          "en": "asks for tickets",
+          "de": "fragt nach Fahrkarten",
+          "tr": "bilet istiyor",
+          "bs": "traži karte",
+          "es": "pide los billetes"
+        },
+        {
+          "en": "says goodbye",
+          "de": "verabschiedet sich",
+          "tr": "vedalaşıyor",
+          "bs": "pozdravlja se",
+          "es": "se despide"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "listen_complete",
+      "text": "Le train de ___ heures pour Bordeaux est ___ .",
+      "translation": {
+        "en": "The 11 o’clock train to Bordeaux is cancelled.",
+        "de": "Der Elf-Uhr-Zug nach Bordeaux fällt aus.",
+        "tr": "Saat on bir Bordeaux treni iptal edildi.",
+        "bs": "Voz u jedanaest za Bordeaux je otkazan.",
+        "es": "El tren de las once a Burdeos está cancelado."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "onze"
+          ]
+        },
+        {
+          "answers": [
+            "annulé"
+          ]
+        }
+      ],
+      "audioText": "Le train de onze heures pour Bordeaux est annulé."
+    },
+    {
+      "archetype": "input",
+      "type": "dictation",
+      "question": {
+        "en": "Write what you hear.",
+        "de": "Schreib, was du hörst.",
+        "tr": "Duyduğunuzu yazın.",
+        "bs": "Napišite šta čujete.",
+        "es": "Escribe lo que oyes."
+      },
+      "answers": [
+        "Le train a dix minutes de retard."
+      ],
+      "audioText": "Le train a dix minutes de retard."
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Le départ est à quinze heures."
+      ],
+      "audioText": "Le départ est à quinze heures."
+    }
+  ]
+}

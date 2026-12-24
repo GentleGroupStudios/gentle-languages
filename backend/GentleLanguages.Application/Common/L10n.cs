@@ -15,7 +15,7 @@ public static class L10n
 
     /// <summary>
     /// Picks the value for <paramref name="lang"/>, falling back to English, then any value. A missing, null or
-    /// blank entry counts as absent (e.g. Spanish strings not yet added to older content fall back to English).
+    /// blank entry counts as absent (e.g. Spanish or French strings not yet added to older content fall back to English).
     /// </summary>
     public static JsonNode? Pick(JsonObject o, string lang)
     {
@@ -75,7 +75,7 @@ public static class L10n
     public static string Serialize(object? value) => JsonSerializer.Serialize(value, Json);
     public static JsonNode? Parse(string? json) => string.IsNullOrWhiteSpace(json) ? null : JsonNode.Parse(json);
 
-    /// <summary>Returns required instruction languages missing from a localized map (optional languages such as "es" are not reported; see Languages.RequiredTranslations).</summary>
+    /// <summary>Returns required instruction languages missing from a localized map (optional languages such as "es" and "fr" are not reported; see Languages.RequiredTranslations).</summary>
     public static IEnumerable<string> Missing(JsonObject o, string targetLanguage) =>
         Languages.RequiredTranslations.Where(l => l != targetLanguage && !o.ContainsKey(l));
 }

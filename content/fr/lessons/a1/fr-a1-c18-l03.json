@@ -1,0 +1,703 @@
+{
+  "id": "fr-a1-c18-l03",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the pharmacy: le médicament, la fièvre, le rhume, l’ordonnance.",
+    "de": "In der Apotheke: le médicament, la fièvre, le rhume, l’ordonnance.",
+    "tr": "Eczanede: le médicament, la fièvre, le rhume, l’ordonnance.",
+    "bs": "U apoteci: le médicament, la fièvre, le rhume, l’ordonnance.",
+    "es": "En la farmacia: le médicament, la fièvre, le rhume, l’ordonnance."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-sante",
+      "t": "santé",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "health"
+        ],
+        "de": [
+          "die Gesundheit",
+          "Gesundheit"
+        ],
+        "tr": [
+          "sağlık"
+        ],
+        "bs": [
+          "zdravlje"
+        ],
+        "es": [
+          "la salud",
+          "salud"
+        ]
+      },
+      "notes": {
+        "en": "Santé ! = Cheers! (when drinking). À vos souhaits ! = Bless you! (after a sneeze).",
+        "de": "Santé ! = Prost! À vos souhaits ! = Gesundheit!",
+        "tr": "Santé ! = Şerefe! À vos souhaits ! = Çok yaşa!",
+        "bs": "Santé ! = Živjeli! À vos souhaits ! = Nazdravlje! (nakon kihanja)",
+        "es": "Santé ! = ¡Salud! (al brindar). À vos souhaits ! = ¡Salud! (al estornudar)."
+      }
+    },
+    {
+      "id": "fr-v-malade",
+      "t": "malade",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "ill",
+          "sick"
+        ],
+        "de": [
+          "krank"
+        ],
+        "tr": [
+          "hasta"
+        ],
+        "bs": [
+          "bolestan"
+        ],
+        "es": [
+          "enfermo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fievre",
+      "t": "fièvre",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les fièvres",
+      "translations": {
+        "en": [
+          "fever",
+          "temperature"
+        ],
+        "de": [
+          "das Fieber",
+          "Fieber"
+        ],
+        "tr": [
+          "ateş"
+        ],
+        "bs": [
+          "temperatura",
+          "groznica"
+        ],
+        "es": [
+          "la fiebre",
+          "fiebre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rhume",
+      "t": "rhume",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les rhumes",
+      "translations": {
+        "en": [
+          "cold (illness)"
+        ],
+        "de": [
+          "die Erkältung",
+          "Erkältung",
+          "der Schnupfen",
+          "Schnupfen"
+        ],
+        "tr": [
+          "nezle"
+        ],
+        "bs": [
+          "prehlada"
+        ],
+        "es": [
+          "el resfriado",
+          "resfriado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-grippe",
+      "t": "grippe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les grippes",
+      "translations": {
+        "en": [
+          "flu"
+        ],
+        "de": [
+          "die Grippe",
+          "Grippe"
+        ],
+        "tr": [
+          "grip"
+        ],
+        "bs": [
+          "gripa"
+        ],
+        "es": [
+          "la gripe",
+          "gripe"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-toux",
+      "t": "toux",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les toux",
+      "translations": {
+        "en": [
+          "cough"
+        ],
+        "de": [
+          "der Husten",
+          "Husten"
+        ],
+        "tr": [
+          "öksürük"
+        ],
+        "bs": [
+          "kašalj"
+        ],
+        "es": [
+          "la tos",
+          "tos"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-gorge",
+      "t": "gorge",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les gorges",
+      "translations": {
+        "en": [
+          "throat"
+        ],
+        "de": [
+          "der Hals",
+          "Hals",
+          "die Kehle",
+          "Kehle"
+        ],
+        "tr": [
+          "boğaz"
+        ],
+        "bs": [
+          "grlo"
+        ],
+        "es": [
+          "la garganta",
+          "garganta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-medicament",
+      "t": "médicament",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les médicaments",
+      "translations": {
+        "en": [
+          "medicine",
+          "medication"
+        ],
+        "de": [
+          "das Medikament",
+          "Medikament"
+        ],
+        "tr": [
+          "ilaç"
+        ],
+        "bs": [
+          "lijek"
+        ],
+        "es": [
+          "el medicamento",
+          "medicamento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-comprime",
+      "t": "comprimé",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les comprimés",
+      "translations": {
+        "en": [
+          "tablet",
+          "pill"
+        ],
+        "de": [
+          "die Tablette",
+          "Tablette"
+        ],
+        "tr": [
+          "tablet",
+          "hap"
+        ],
+        "bs": [
+          "tableta"
+        ],
+        "es": [
+          "el comprimido",
+          "comprimido",
+          "la pastilla",
+          "pastilla"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-sirop",
+      "t": "sirop",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les sirops",
+      "translations": {
+        "en": [
+          "syrup"
+        ],
+        "de": [
+          "der Sirup",
+          "Sirup",
+          "der Hustensaft",
+          "Hustensaft"
+        ],
+        "tr": [
+          "şurup"
+        ],
+        "bs": [
+          "sirup"
+        ],
+        "es": [
+          "el jarabe",
+          "jarabe"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ordonnance",
+      "t": "ordonnance",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les ordonnances",
+      "translations": {
+        "en": [
+          "prescription"
+        ],
+        "de": [
+          "das Rezept",
+          "Rezept"
+        ],
+        "tr": [
+          "reçete"
+        ],
+        "bs": [
+          "recept"
+        ],
+        "es": [
+          "la receta (médica)",
+          "receta (médica)"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pharmacien",
+      "t": "pharmacien",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les pharmaciens",
+      "forms": {
+        "f": "pharmacienne"
+      },
+      "translations": {
+        "en": [
+          "pharmacist"
+        ],
+        "de": [
+          "der Apotheker",
+          "Apotheker"
+        ],
+        "tr": [
+          "eczacı"
+        ],
+        "bs": [
+          "apotekar"
+        ],
+        "es": [
+          "el farmacéutico",
+          "farmacéutico"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-pharmacie",
+    "fr-v-medecin",
+    "fr-v-avoir-mal"
+  ],
+  "sentences": [
+    {
+      "t": "Je suis malade, j’ai de la fièvre.",
+      "translations": {
+        "en": [
+          "I’m ill, I have a temperature.",
+          "I’m ill, I've a temperature.",
+          "I'm ill, I have a temperature.",
+          "I'm ill, I've a temperature."
+        ],
+        "de": [
+          "Ich bin krank, ich habe Fieber."
+        ],
+        "tr": [
+          "Hastayım, ateşim var."
+        ],
+        "bs": [
+          "Bolestan sam, imam temperaturu."
+        ],
+        "es": [
+          "Estoy enfermo, tengo fiebre."
+        ]
+      },
+      "focus": "fièvre"
+    },
+    {
+      "t": "Vous avez quelque chose contre la toux ?",
+      "translations": {
+        "en": [
+          "Do you have something for a cough?"
+        ],
+        "de": [
+          "Haben Sie etwas gegen Husten?"
+        ],
+        "tr": [
+          "Öksürük için bir şeyiniz var mı?"
+        ],
+        "bs": [
+          "Imate li nešto protiv kašlja?"
+        ],
+        "es": [
+          "¿Tiene algo para la tos?"
+        ]
+      },
+      "focus": "toux"
+    },
+    {
+      "t": "Prenez un comprimé trois fois par jour.",
+      "translations": {
+        "en": [
+          "Take one tablet three times a day."
+        ],
+        "de": [
+          "Nehmen Sie dreimal täglich eine Tablette."
+        ],
+        "tr": [
+          "Günde üç kez bir tablet alın."
+        ],
+        "bs": [
+          "Uzimajte jednu tabletu tri puta dnevno."
+        ],
+        "es": [
+          "Tome un comprimido tres veces al día."
+        ]
+      },
+      "focus": "comprimé"
+    },
+    {
+      "t": "Pour ce médicament, il faut une ordonnance.",
+      "translations": {
+        "en": [
+          "You need a prescription for this medicine."
+        ],
+        "de": [
+          "Für dieses Medikament braucht man ein Rezept."
+        ],
+        "tr": [
+          "Bu ilaç için reçete gerekiyor."
+        ],
+        "bs": [
+          "Za ovaj lijek treba recept."
+        ],
+        "es": [
+          "Para este medicamento hace falta receta."
+        ]
+      },
+      "focus": "ordonnance"
+    },
+    {
+      "t": "J’ai un rhume et mal à la gorge.",
+      "translations": {
+        "en": [
+          "I have a cold and a sore throat.",
+          "I've a cold and a sore throat."
+        ],
+        "de": [
+          "Ich habe eine Erkältung und Halsschmerzen."
+        ],
+        "tr": [
+          "Nezleyim ve boğazım ağrıyor."
+        ],
+        "bs": [
+          "Prehlađen sam i boli me grlo."
+        ],
+        "es": [
+          "Tengo un resfriado y me duele la garganta."
+        ]
+      },
+      "focus": "rhume"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ fièvre",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "fièvre (fever) is feminine.",
+        "de": "fièvre (das Fieber) ist feminin.",
+        "tr": "fièvre (ateş) dişil bir isimdir.",
+        "bs": "fièvre (temperatura) je ženskog roda.",
+        "es": "fièvre (la fiebre) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ rhume",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "rhume (cold (illness)) is masculine.",
+        "de": "rhume (die Erkältung) ist maskulin.",
+        "tr": "rhume (nezle) eril bir isimdir.",
+        "bs": "rhume (prehlada) je muškog roda.",
+        "es": "rhume (el resfriado) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ grippe",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "grippe (flu) is feminine.",
+        "de": "grippe (die Grippe) ist feminin.",
+        "tr": "grippe (grip) dişil bir isimdir.",
+        "bs": "grippe (gripa) je ženskog roda.",
+        "es": "grippe (la gripe) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ toux",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "toux (cough) is feminine.",
+        "de": "toux (der Husten) ist feminin.",
+        "tr": "toux (öksürük) dişil bir isimdir.",
+        "bs": "toux (kašalj) je ženskog roda.",
+        "es": "toux (la tos) es femenino."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la fièvre",
+          "right": {
+            "en": "fever",
+            "de": "Fieber",
+            "tr": "ateş",
+            "bs": "temperatura",
+            "es": "fiebre"
+          }
+        },
+        {
+          "left": "la toux",
+          "right": {
+            "en": "cough",
+            "de": "Husten",
+            "tr": "öksürük",
+            "bs": "kašalj",
+            "es": "tos"
+          }
+        },
+        {
+          "left": "le comprimé",
+          "right": {
+            "en": "tablet",
+            "de": "Tablette",
+            "tr": "tablet",
+            "bs": "tableta",
+            "es": "comprimido"
+          }
+        },
+        {
+          "left": "l’ordonnance",
+          "right": {
+            "en": "prescription",
+            "de": "Rezept",
+            "tr": "reçete",
+            "bs": "recept",
+            "es": "receta"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Pour la toux, le pharmacien donne du ___ .",
+      "options": [
+        "sirop",
+        "pain",
+        "fromage"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "multiple_choice_translation",
+      "question": "la grippe",
+      "options": [
+        {
+          "en": "flu",
+          "de": "Grippe",
+          "tr": "grip",
+          "bs": "gripa",
+          "es": "gripe"
+        },
+        {
+          "en": "cold",
+          "de": "Erkältung",
+          "tr": "nezle",
+          "bs": "prehlada",
+          "es": "resfriado"
+        },
+        {
+          "en": "fever",
+          "de": "Fieber",
+          "tr": "ateş",
+          "bs": "temperatura",
+          "es": "fiebre"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "vocabulary_recall",
+      "question": {
+        "en": "French for “medicine” (with article)",
+        "de": "Französisch für „Medikament“ (mit Artikel)",
+        "tr": "“ilaç” Fransızca (artikelle)",
+        "bs": "Francuski za „lijek“ (s članom)",
+        "es": "«medicamento» en francés (con artículo)"
+      },
+      "answers": [
+        "le médicament",
+        "un médicament"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Do you have something for a cough?”",
+        "de": "Ordne: „Haben Sie etwas gegen Husten?“",
+        "tr": "Sıralayın: “Öksürük için bir şeyiniz var mı?”",
+        "bs": "Poredajte: „Imate li nešto protiv kašlja?“",
+        "es": "Ordena: «¿Tiene algo para la tos?»"
+      },
+      "items": [
+        "Vous",
+        "avez",
+        "quelque",
+        "chose",
+        "contre",
+        "la",
+        "toux ?"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Pour ce médicament, il faut une ordonnance."
+      ],
+      "audioText": "Pour ce médicament, il faut une ordonnance."
+    }
+  ]
+}

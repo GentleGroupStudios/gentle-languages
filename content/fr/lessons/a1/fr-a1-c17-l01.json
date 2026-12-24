@@ -1,0 +1,557 @@
+{
+  "id": "fr-a1-c17-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Weather words: le soleil, la pluie, la neige, le vent …",
+    "de": "Wetterwörter: le soleil, la pluie, la neige, le vent …",
+    "tr": "Hava durumu sözcükleri: le soleil, la pluie, la neige, le vent …",
+    "bs": "Riječi o vremenu: le soleil, la pluie, la neige, le vent …",
+    "es": "Palabras del tiempo: le soleil, la pluie, la neige, le vent …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-temps",
+      "t": "temps",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les temps",
+      "translations": {
+        "en": [
+          "weather",
+          "time"
+        ],
+        "de": [
+          "das Wetter",
+          "Wetter",
+          "die Zeit",
+          "Zeit"
+        ],
+        "tr": [
+          "hava",
+          "zaman"
+        ],
+        "bs": [
+          "vrijeme"
+        ],
+        "es": [
+          "el tiempo",
+          "tiempo"
+        ]
+      },
+      "example": {
+        "t": "Quel temps fait-il ?",
+        "translations": {
+          "en": "What’s the weather like?",
+          "de": "Wie ist das Wetter?",
+          "tr": "Hava nasıl?",
+          "bs": "Kakvo je vrijeme?",
+          "es": "¿Qué tiempo hace?"
+        }
+      }
+    },
+    {
+      "id": "fr-v-soleil",
+      "t": "soleil",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les soleils",
+      "translations": {
+        "en": [
+          "sun"
+        ],
+        "de": [
+          "die Sonne",
+          "Sonne"
+        ],
+        "tr": [
+          "güneş"
+        ],
+        "bs": [
+          "sunce"
+        ],
+        "es": [
+          "el sol",
+          "sol"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pluie",
+      "t": "pluie",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pluies",
+      "translations": {
+        "en": [
+          "rain"
+        ],
+        "de": [
+          "der Regen",
+          "Regen"
+        ],
+        "tr": [
+          "yağmur"
+        ],
+        "bs": [
+          "kiša"
+        ],
+        "es": [
+          "la lluvia",
+          "lluvia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-neige",
+      "t": "neige",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les neiges",
+      "translations": {
+        "en": [
+          "snow"
+        ],
+        "de": [
+          "der Schnee",
+          "Schnee"
+        ],
+        "tr": [
+          "kar"
+        ],
+        "bs": [
+          "snijeg"
+        ],
+        "es": [
+          "la nieve",
+          "nieve"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nuage",
+      "t": "nuage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les nuages",
+      "translations": {
+        "en": [
+          "cloud"
+        ],
+        "de": [
+          "die Wolke",
+          "Wolke"
+        ],
+        "tr": [
+          "bulut"
+        ],
+        "bs": [
+          "oblak"
+        ],
+        "es": [
+          "la nube",
+          "nube"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-vent",
+      "t": "vent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les vents",
+      "translations": {
+        "en": [
+          "wind"
+        ],
+        "de": [
+          "der Wind",
+          "Wind"
+        ],
+        "tr": [
+          "rüzgâr"
+        ],
+        "bs": [
+          "vjetar"
+        ],
+        "es": [
+          "el viento",
+          "viento"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-orage",
+      "t": "orage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les orages",
+      "translations": {
+        "en": [
+          "thunderstorm"
+        ],
+        "de": [
+          "das Gewitter",
+          "Gewitter"
+        ],
+        "tr": [
+          "fırtına",
+          "gök gürültülü sağanak"
+        ],
+        "bs": [
+          "oluja (s grmljavinom)"
+        ],
+        "es": [
+          "la tormenta",
+          "tormenta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ciel",
+      "t": "ciel",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les cieux",
+      "translations": {
+        "en": [
+          "sky"
+        ],
+        "de": [
+          "der Himmel",
+          "Himmel"
+        ],
+        "tr": [
+          "gökyüzü"
+        ],
+        "bs": [
+          "nebo"
+        ],
+        "es": [
+          "el cielo",
+          "cielo"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-saison",
+    "fr-v-hiver",
+    "fr-v-ete"
+  ],
+  "sentences": [
+    {
+      "t": "Le soleil brille.",
+      "translations": {
+        "en": [
+          "The sun is shining."
+        ],
+        "de": [
+          "Die Sonne scheint."
+        ],
+        "tr": [
+          "Güneş parlıyor."
+        ],
+        "bs": [
+          "Sunce sija."
+        ],
+        "es": [
+          "Brilla el sol."
+        ]
+      },
+      "focus": "soleil"
+    },
+    {
+      "t": "J’aime marcher sous la pluie.",
+      "translations": {
+        "en": [
+          "I like walking in the rain."
+        ],
+        "de": [
+          "Ich gehe gern im Regen spazieren."
+        ],
+        "tr": [
+          "Yağmurda yürümeyi severim."
+        ],
+        "bs": [
+          "Volim hodati po kiši."
+        ],
+        "es": [
+          "Me gusta caminar bajo la lluvia."
+        ]
+      },
+      "focus": "pluie"
+    },
+    {
+      "t": "Il y a beaucoup de neige à la montagne.",
+      "translations": {
+        "en": [
+          "There is a lot of snow in the mountains.",
+          "There's a lot of snow in the mountains."
+        ],
+        "de": [
+          "In den Bergen liegt viel Schnee."
+        ],
+        "tr": [
+          "Dağda çok kar var."
+        ],
+        "bs": [
+          "Na planini ima mnogo snijega."
+        ],
+        "es": [
+          "Hay mucha nieve en la montaña."
+        ]
+      },
+      "focus": "neige"
+    },
+    {
+      "t": "Le ciel est gris, il y a des nuages.",
+      "translations": {
+        "en": [
+          "The sky is grey, there are clouds."
+        ],
+        "de": [
+          "Der Himmel ist grau, es gibt Wolken."
+        ],
+        "tr": [
+          "Gökyüzü gri, bulutlar var."
+        ],
+        "bs": [
+          "Nebo je sivo, ima oblaka."
+        ],
+        "es": [
+          "El cielo está gris, hay nubes."
+        ]
+      },
+      "focus": "nuages"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ temps",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "temps (weather) is masculine.",
+        "de": "temps (das Wetter) ist maskulin.",
+        "tr": "temps (hava) eril bir isimdir.",
+        "bs": "temps (vrijeme) je muškog roda.",
+        "es": "temps (el tiempo) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ soleil",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "soleil (sun) is masculine.",
+        "de": "soleil (die Sonne) ist maskulin.",
+        "tr": "soleil (güneş) eril bir isimdir.",
+        "bs": "soleil (sunce) je muškog roda.",
+        "es": "soleil (el sol) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ pluie",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "pluie (rain) is feminine.",
+        "de": "pluie (der Regen) ist feminin.",
+        "tr": "pluie (yağmur) dişil bir isimdir.",
+        "bs": "pluie (kiša) je ženskog roda.",
+        "es": "pluie (la lluvia) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ neige",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "neige (snow) is feminine.",
+        "de": "neige (der Schnee) ist feminin.",
+        "tr": "neige (kar) dişil bir isimdir.",
+        "bs": "neige (snijeg) je ženskog roda.",
+        "es": "neige (la nieve) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "☀️",
+        "de": "☀️",
+        "tr": "☀️",
+        "bs": "☀️",
+        "es": "☀️"
+      },
+      "options": [
+        "le soleil",
+        "la pluie",
+        "la neige"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "⛈️",
+        "de": "⛈️",
+        "tr": "⛈️",
+        "bs": "⛈️",
+        "es": "⛈️"
+      },
+      "options": [
+        "l’orage",
+        "le vent",
+        "le soleil"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "la neige",
+      "options": [
+        "❄️",
+        "🌧️",
+        "🌤️"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le soleil",
+          "right": {
+            "en": "sun",
+            "de": "Sonne",
+            "tr": "güneş",
+            "bs": "sunce",
+            "es": "sol"
+          }
+        },
+        {
+          "left": "la pluie",
+          "right": {
+            "en": "rain",
+            "de": "Regen",
+            "tr": "yağmur",
+            "bs": "kiša",
+            "es": "lluvia"
+          }
+        },
+        {
+          "left": "le nuage",
+          "right": {
+            "en": "cloud",
+            "de": "Wolke",
+            "tr": "bulut",
+            "bs": "oblak",
+            "es": "nube"
+          }
+        },
+        {
+          "left": "le vent",
+          "right": {
+            "en": "wind",
+            "de": "Wind",
+            "tr": "rüzgâr",
+            "bs": "vjetar",
+            "es": "viento"
+          }
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The sun is shining.”",
+        "de": "Ordne: „Die Sonne scheint.“",
+        "tr": "Sıralayın: “Güneş parlıyor.”",
+        "bs": "Poredajte: „Sunce sija.“",
+        "es": "Ordena: «Brilla el sol.»"
+      },
+      "items": [
+        "Le",
+        "soleil",
+        "brille."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Il y a beaucoup de neige à la montagne."
+      ],
+      "audioText": "Il y a beaucoup de neige à la montagne."
+    }
+  ]
+}

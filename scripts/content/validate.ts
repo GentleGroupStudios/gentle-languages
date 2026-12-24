@@ -19,7 +19,7 @@ function isL10nLike(v: unknown): v is Record<string, unknown> {
 
 /**
  * Optional-translation tally per target language: how many localized maps carry each optional language
- * (OPTIONAL_TRANSLATION_LANGS, currently "es"). Reported as one summary line per course, never per field.
+ * (OPTIONAL_TRANSLATION_LANGS, currently "es" and "fr"). Reported as one summary line per course, never per field.
  */
 export type OptionalTally = Record<string, { maps: number; present: Record<string, number> }>;
 let optionalTally: OptionalTally = {};

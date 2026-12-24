@@ -1,0 +1,466 @@
+{
+  "id": "fr-a1-c17-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a weather forecast for France.",
+    "de": "Lies einen Wetterbericht für Frankreich.",
+    "tr": "Fransa için bir hava durumu raporu okuyun.",
+    "bs": "Pročitajte vremensku prognozu za Francusku.",
+    "es": "Lee el parte meteorológico de Francia."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-meteo",
+      "t": "météo",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les météos",
+      "translations": {
+        "en": [
+          "weather forecast",
+          "weather"
+        ],
+        "de": [
+          "der Wetterbericht",
+          "Wetterbericht",
+          "das Wetter",
+          "Wetter"
+        ],
+        "tr": [
+          "hava durumu"
+        ],
+        "bs": [
+          "vremenska prognoza"
+        ],
+        "es": [
+          "el tiempo",
+          "tiempo",
+          "la previsión",
+          "previsión"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nord",
+      "t": "nord",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "north"
+        ],
+        "de": [
+          "der Norden",
+          "Norden"
+        ],
+        "tr": [
+          "kuzey"
+        ],
+        "bs": [
+          "sjever"
+        ],
+        "es": [
+          "el norte",
+          "norte"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-sud",
+      "t": "sud",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "south"
+        ],
+        "de": [
+          "der Süden",
+          "Süden"
+        ],
+        "tr": [
+          "güney"
+        ],
+        "bs": [
+          "jug"
+        ],
+        "es": [
+          "el sur",
+          "sur"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-est-point",
+      "t": "est",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "east"
+        ],
+        "de": [
+          "der Osten",
+          "Osten"
+        ],
+        "tr": [
+          "doğu"
+        ],
+        "bs": [
+          "istok"
+        ],
+        "es": [
+          "el este",
+          "este"
+        ]
+      },
+      "notes": {
+        "en": "Pronounced with s and t: “est”.",
+        "de": "Gesprochen mit s und t.",
+        "tr": "s ve t okunur.",
+        "bs": "Izgovara se s i t.",
+        "es": "Se pronuncian la s y la t."
+      }
+    },
+    {
+      "id": "fr-v-ouest",
+      "t": "ouest",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "west"
+        ],
+        "de": [
+          "der Westen",
+          "Westen"
+        ],
+        "tr": [
+          "batı"
+        ],
+        "bs": [
+          "zapad"
+        ],
+        "es": [
+          "el oeste",
+          "oeste"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-nuageux",
+    "fr-v-ensoleille",
+    "fr-v-degre"
+  ],
+  "sentences": [
+    {
+      "t": "Dans le nord, il pleut.",
+      "translations": {
+        "en": [
+          "In the north it’s raining.",
+          "In the north it's raining."
+        ],
+        "de": [
+          "Im Norden regnet es."
+        ],
+        "tr": [
+          "Kuzeyde yağmur yağıyor."
+        ],
+        "bs": [
+          "Na sjeveru pada kiša."
+        ],
+        "es": [
+          "En el norte llueve."
+        ]
+      },
+      "focus": "nord"
+    },
+    {
+      "t": "Dans le sud, il fait beau.",
+      "translations": {
+        "en": [
+          "In the south the weather is nice."
+        ],
+        "de": [
+          "Im Süden ist es schön."
+        ],
+        "tr": [
+          "Güneyde hava güzel."
+        ],
+        "bs": [
+          "Na jugu je lijepo."
+        ],
+        "es": [
+          "En el sur hace bueno."
+        ]
+      },
+      "focus": "sud"
+    },
+    {
+      "t": "Je regarde la météo à la télé.",
+      "translations": {
+        "en": [
+          "I watch the weather forecast on TV."
+        ],
+        "de": [
+          "Ich schaue den Wetterbericht im Fernsehen."
+        ],
+        "tr": [
+          "Televizyonda hava durumunu izliyorum."
+        ],
+        "bs": [
+          "Gledam vremensku prognozu na televiziji."
+        ],
+        "es": [
+          "Veo el tiempo en la tele."
+        ]
+      },
+      "focus": "météo"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "The weather forecast",
+      "de": "Der Wetterbericht",
+      "tr": "Hava durumu",
+      "bs": "Vremenska prognoza",
+      "es": "El parte meteorológico"
+    },
+    "genre": "news",
+    "text": "La météo de demain (texte d’exemple)\n\nDemain, dans le nord de la France, le temps est gris et nuageux. Il pleut à Lille et à Paris le matin. Températures : de 8 à 12 degrés.\n\nDans l’ouest, en Bretagne, il y a beaucoup de vent sur la côte. L’après-midi, le soleil revient.\n\nDans l’est, à Strasbourg, il fait froid : 3 degrés le matin. Il neige dans les Alpes et dans les Vosges.\n\nDans le sud, il fait beau et ensoleillé. À Marseille et à Nice, il fait doux : 18 degrés. Attention, le soir, il y a des orages près de Toulouse.",
+    "translation": {
+      "en": "Tomorrow’s weather (sample text)\n\nTomorrow, in the north of France, the weather is grey and cloudy. It rains in Lille and Paris in the morning. Temperatures: 8 to 12 degrees.\n\nIn the west, in Brittany, it is very windy on the coast. In the afternoon the sun comes back.\n\nIn the east, in Strasbourg, it is cold: 3 degrees in the morning. It snows in the Alps and the Vosges.\n\nIn the south, it is nice and sunny. In Marseille and Nice it is mild: 18 degrees. Careful: in the evening there are thunderstorms near Toulouse.",
+      "de": "Das Wetter morgen (Beispieltext)\n\nMorgen ist es im Norden Frankreichs grau und bewölkt. In Lille und Paris regnet es am Vormittag. Temperaturen: 8 bis 12 Grad.\n\nIm Westen, in der Bretagne, ist es an der Küste sehr windig. Am Nachmittag kommt die Sonne zurück.\n\nIm Osten, in Straßburg, ist es kalt: morgens 3 Grad. In den Alpen und den Vogesen schneit es.\n\nIm Süden ist es schön und sonnig. In Marseille und Nizza ist es mild: 18 Grad. Achtung: Abends gibt es Gewitter bei Toulouse.",
+      "tr": "Yarının hava durumu (örnek metin)\n\nYarın Fransa’nın kuzeyinde hava gri ve bulutlu. Sabah Lille ve Paris’te yağmur yağacak. Sıcaklık: 8 ile 12 derece.\n\nBatıda, Bretanya’da kıyıda çok rüzgâr var. Öğleden sonra güneş geri geliyor.\n\nDoğuda, Strazburg’da hava soğuk: sabah 3 derece. Alpler’de ve Vogezler’de kar yağıyor.\n\nGüneyde hava güzel ve güneşli. Marsilya ve Nice’te hava ılık: 18 derece. Dikkat, akşam Toulouse yakınlarında fırtına var.",
+      "bs": "Sutrašnja prognoza (primjer teksta)\n\nSutra je na sjeveru Francuske sivo i oblačno. Ujutro pada kiša u Lilleu i Parizu. Temperature: od 8 do 12 stepeni.\n\nNa zapadu, u Bretanji, na obali puše jak vjetar. Popodne se vraća sunce.\n\nNa istoku, u Strasbourgu, hladno je: ujutro 3 stepena. U Alpima i Vogezima pada snijeg.\n\nNa jugu je lijepo i sunčano. U Marseilleu i Nici je blago: 18 stepeni. Pažnja: uveče su moguće oluje kod Toulousea.",
+      "es": "El tiempo de mañana (texto de ejemplo)\n\nMañana, en el norte de Francia, el tiempo está gris y nublado. Llueve en Lille y en París por la mañana. Temperaturas: de 8 a 12 grados.\n\nEn el oeste, en Bretaña, hace mucho viento en la costa. Por la tarde vuelve el sol.\n\nEn el este, en Estrasburgo, hace frío: 3 grados por la mañana. Nieva en los Alpes y en los Vosgos.\n\nEn el sur hace bueno y sol. En Marsella y en Niza hace un tiempo suave: 18 grados. Atención: por la noche hay tormentas cerca de Toulouse."
+    },
+    "glossary": [
+      {
+        "t": "la côte",
+        "translations": {
+          "en": "the coast",
+          "de": "die Küste",
+          "tr": "kıyı",
+          "bs": "obala",
+          "es": "la costa"
+        }
+      },
+      {
+        "t": "attention",
+        "translations": {
+          "en": "careful|watch out",
+          "de": "Achtung",
+          "tr": "dikkat",
+          "bs": "pažnja",
+          "es": "atención"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Where does it snow?",
+          "de": "Wo schneit es?",
+          "tr": "Nerede kar yağıyor?",
+          "bs": "Gdje pada snijeg?",
+          "es": "¿Dónde nieva?"
+        },
+        "options": [
+          {
+            "en": "in the Alps and the Vosges",
+            "de": "in den Alpen und den Vogesen",
+            "tr": "Alpler’de ve Vogezler’de",
+            "bs": "u Alpima i Vogezima",
+            "es": "en los Alpes y los Vosgos"
+          },
+          {
+            "en": "in Paris",
+            "de": "in Paris",
+            "tr": "Paris’te",
+            "bs": "u Parizu",
+            "es": "en París"
+          },
+          {
+            "en": "in Nice",
+            "de": "in Nizza",
+            "tr": "Nice’te",
+            "bs": "u Nici",
+            "es": "en Niza"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "It is cold in Marseille.",
+          "de": "In Marseille ist es kalt.",
+          "tr": "Marsilya’da hava soğuk.",
+          "bs": "U Marseilleu je hladno.",
+          "es": "En Marsella hace frío."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "It is mild: 18 degrees.",
+          "de": "Es ist mild: 18 Grad.",
+          "tr": "Ilık: 18 derece.",
+          "bs": "Blago je: 18 stepeni.",
+          "es": "Hace un tiempo suave: 18 grados."
+        }
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What is the weather like in Brittany?",
+          "de": "Wie ist das Wetter in der Bretagne?",
+          "tr": "Bretanya’da hava nasıl?",
+          "bs": "Kakvo je vrijeme u Bretanji?",
+          "es": "¿Qué tiempo hace en Bretaña?"
+        },
+        "options": [
+          {
+            "en": "windy, then sunny",
+            "de": "windig, dann sonnig",
+            "tr": "rüzgârlı, sonra güneşli",
+            "bs": "vjetrovito, pa sunčano",
+            "es": "viento y luego sol"
+          },
+          {
+            "en": "snow all day",
+            "de": "den ganzen Tag Schnee",
+            "tr": "bütün gün kar",
+            "bs": "snijeg cijeli dan",
+            "es": "nieve todo el día"
+          },
+          {
+            "en": "thunderstorms in the morning",
+            "de": "morgens Gewitter",
+            "tr": "sabah fırtına",
+            "bs": "ujutro oluje",
+            "es": "tormentas por la mañana"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“le soleil revient” means …",
+          "de": "„le soleil revient“ bedeutet …",
+          "tr": "“le soleil revient” … demektir",
+          "bs": "„le soleil revient“ znači …",
+          "es": "«le soleil revient» significa …"
+        },
+        "options": [
+          {
+            "en": "the sun comes back",
+            "de": "die Sonne kommt zurück",
+            "tr": "güneş geri geliyor",
+            "bs": "sunce se vraća",
+            "es": "vuelve el sol"
+          },
+          {
+            "en": "the sun goes down",
+            "de": "die Sonne geht unter",
+            "tr": "güneş batıyor",
+            "bs": "sunce zalazi",
+            "es": "se pone el sol"
+          },
+          {
+            "en": "it is too hot",
+            "de": "es ist zu heiß",
+            "tr": "hava çok sıcak",
+            "bs": "prevruće je",
+            "es": "hace demasiado calor"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "match_headings",
+      "pairs": [
+        {
+          "left": "le nord",
+          "right": "Gris et pluvieux"
+        },
+        {
+          "left": "l’est",
+          "right": "Froid et neige en montagne"
+        },
+        {
+          "left": "le sud",
+          "right": "Beau et doux"
+        }
+      ],
+      "instruction": {
+        "en": "Match each region with a heading.",
+        "de": "Ordne jeder Region eine Überschrift zu.",
+        "tr": "Her bölgeyi bir başlıkla eşleştirin.",
+        "bs": "Povežite svaku regiju s naslovom.",
+        "es": "Une cada región con un título."
+      }
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Summarise tomorrow’s weather in France in 3 sentences.",
+        "de": "Fasse das Wetter von morgen in Frankreich in 3 Sätzen zusammen.",
+        "tr": "Yarın Fransa’daki havayı 3 cümlede özetleyin.",
+        "bs": "Sažmite sutrašnje vrijeme u Francuskoj u 3 rečenice.",
+        "es": "Resume el tiempo de mañana en Francia en 3 frases."
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Dans le nord, il pleut et il fait gris. Dans l’est, il fait froid et il neige en montagne. Dans le sud, il fait beau et doux."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In the north it’s raining.”",
+        "de": "Ordne: „Im Norden regnet es.“",
+        "tr": "Sıralayın: “Kuzeyde yağmur yağıyor.”",
+        "bs": "Poredajte: „Na sjeveru pada kiša.“",
+        "es": "Ordena: «En el norte llueve.»"
+      },
+      "items": [
+        "Dans",
+        "le",
+        "nord,",
+        "il",
+        "pleut."
+      ],
+      "unit": "word"
+    }
+  ]
+}

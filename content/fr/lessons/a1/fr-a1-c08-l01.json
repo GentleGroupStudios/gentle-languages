@@ -1,0 +1,591 @@
+{
+  "id": "fr-a1-c08-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Colours are adjectives: they come after the noun and agree with it (une voiture verte).",
+    "de": "Farben sind Adjektive: Sie stehen nach dem Nomen und werden angeglichen (une voiture verte).",
+    "tr": "Renkler sıfattır: ismin ardından gelir ve ona uyar (une voiture verte).",
+    "bs": "Boje su pridjevi: dolaze iza imenice i slažu se s njom (une voiture verte).",
+    "es": "Los colores son adjetivos: van detrás del sustantivo y concuerdan con él (une voiture verte)."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-couleur",
+      "t": "couleur",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les couleurs",
+      "translations": {
+        "en": [
+          "colour"
+        ],
+        "de": [
+          "die Farbe",
+          "Farbe"
+        ],
+        "tr": [
+          "renk"
+        ],
+        "bs": [
+          "boja"
+        ],
+        "es": [
+          "el color",
+          "color"
+        ]
+      },
+      "example": {
+        "t": "Tu aimes quelle couleur ?",
+        "translations": {
+          "en": "Which colour do you like?",
+          "de": "Welche Farbe magst du?",
+          "tr": "Hangi rengi seversin?",
+          "bs": "Koju boju voliš?",
+          "es": "¿Qué color te gusta?"
+        }
+      }
+    },
+    {
+      "id": "fr-v-rouge",
+      "t": "rouge",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "red"
+        ],
+        "de": [
+          "rot"
+        ],
+        "tr": [
+          "kırmızı"
+        ],
+        "bs": [
+          "crven"
+        ],
+        "es": [
+          "rojo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bleu",
+      "t": "bleu",
+      "pos": "adjective",
+      "forms": {
+        "f": "bleue"
+      },
+      "translations": {
+        "en": [
+          "blue"
+        ],
+        "de": [
+          "blau"
+        ],
+        "tr": [
+          "mavi"
+        ],
+        "bs": [
+          "plav"
+        ],
+        "es": [
+          "azul"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-vert",
+      "t": "vert",
+      "pos": "adjective",
+      "forms": {
+        "f": "verte"
+      },
+      "translations": {
+        "en": [
+          "green"
+        ],
+        "de": [
+          "grün"
+        ],
+        "tr": [
+          "yeşil"
+        ],
+        "bs": [
+          "zelen"
+        ],
+        "es": [
+          "verde"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-jaune",
+      "t": "jaune",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "yellow"
+        ],
+        "de": [
+          "gelb"
+        ],
+        "tr": [
+          "sarı"
+        ],
+        "bs": [
+          "žut"
+        ],
+        "es": [
+          "amarillo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-noir",
+      "t": "noir",
+      "pos": "adjective",
+      "forms": {
+        "f": "noire"
+      },
+      "translations": {
+        "en": [
+          "black"
+        ],
+        "de": [
+          "schwarz"
+        ],
+        "tr": [
+          "siyah"
+        ],
+        "bs": [
+          "crn"
+        ],
+        "es": [
+          "negro"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-blanc",
+      "t": "blanc",
+      "pos": "adjective",
+      "forms": {
+        "f": "blanche"
+      },
+      "translations": {
+        "en": [
+          "white"
+        ],
+        "de": [
+          "weiß"
+        ],
+        "tr": [
+          "beyaz"
+        ],
+        "bs": [
+          "bijel"
+        ],
+        "es": [
+          "blanco"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-gris",
+      "t": "gris",
+      "pos": "adjective",
+      "forms": {
+        "f": "grise"
+      },
+      "translations": {
+        "en": [
+          "grey"
+        ],
+        "de": [
+          "grau"
+        ],
+        "tr": [
+          "gri"
+        ],
+        "bs": [
+          "siv"
+        ],
+        "es": [
+          "gris"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rose",
+      "t": "rose",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "pink"
+        ],
+        "de": [
+          "rosa"
+        ],
+        "tr": [
+          "pembe"
+        ],
+        "bs": [
+          "roze"
+        ],
+        "es": [
+          "rosa"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-violet",
+      "t": "violet",
+      "pos": "adjective",
+      "forms": {
+        "f": "violette"
+      },
+      "translations": {
+        "en": [
+          "purple"
+        ],
+        "de": [
+          "lila",
+          "violett"
+        ],
+        "tr": [
+          "mor"
+        ],
+        "bs": [
+          "ljubičast"
+        ],
+        "es": [
+          "morado",
+          "violeta"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-orange",
+      "t": "orange",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "orange"
+        ],
+        "de": [
+          "orange"
+        ],
+        "tr": [
+          "turuncu"
+        ],
+        "bs": [
+          "narandžast"
+        ],
+        "es": [
+          "naranja"
+        ]
+      },
+      "notes": {
+        "en": "Invariable: des chaussures orange (no -s).",
+        "de": "Unveränderlich: des chaussures orange (kein -s).",
+        "tr": "Değişmez: des chaussures orange (-s yok).",
+        "bs": "Nepromjenljiv: des chaussures orange (bez -s).",
+        "es": "Invariable: des chaussures orange (sin -s)."
+      }
+    },
+    {
+      "id": "fr-v-marron",
+      "t": "marron",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "brown"
+        ],
+        "de": [
+          "braun"
+        ],
+        "tr": [
+          "kahverengi"
+        ],
+        "bs": [
+          "smeđ"
+        ],
+        "es": [
+          "marrón"
+        ]
+      },
+      "notes": {
+        "en": "Invariable: des yeux marron.",
+        "de": "Unveränderlich: des yeux marron.",
+        "tr": "Değişmez: des yeux marron.",
+        "bs": "Nepromjenljiv: des yeux marron.",
+        "es": "Invariable: des yeux marron."
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Ma voiture est grise.",
+      "translations": {
+        "en": [
+          "My car is grey."
+        ],
+        "de": [
+          "Mein Auto ist grau."
+        ],
+        "tr": [
+          "Arabam gri."
+        ],
+        "bs": [
+          "Moj auto je siv."
+        ],
+        "es": [
+          "Mi coche es gris."
+        ]
+      },
+      "focus": "grise"
+    },
+    {
+      "t": "Le drapeau français est bleu, blanc, rouge.",
+      "translations": {
+        "en": [
+          "The French flag is blue, white and red."
+        ],
+        "de": [
+          "Die französische Flagge ist blau, weiß, rot."
+        ],
+        "tr": [
+          "Fransız bayrağı mavi, beyaz, kırmızı."
+        ],
+        "bs": [
+          "Francuska zastava je plava, bijela i crvena."
+        ],
+        "es": [
+          "La bandera francesa es azul, blanca y roja."
+        ]
+      },
+      "focus": "bleu"
+    },
+    {
+      "t": "J’ai un sac noir et une valise verte.",
+      "translations": {
+        "en": [
+          "I have a black bag and a green suitcase.",
+          "I've a black bag and a green suitcase."
+        ],
+        "de": [
+          "Ich habe eine schwarze Tasche und einen grünen Koffer."
+        ],
+        "tr": [
+          "Siyah bir çantam ve yeşil bir valizim var."
+        ],
+        "bs": [
+          "Imam crnu torbu i zeleni kofer."
+        ],
+        "es": [
+          "Tengo un bolso negro y una maleta verde."
+        ]
+      },
+      "focus": "verte"
+    },
+    {
+      "t": "Les chaises sont blanches.",
+      "translations": {
+        "en": [
+          "The chairs are white."
+        ],
+        "de": [
+          "Die Stühle sind weiß."
+        ],
+        "tr": [
+          "Sandalyeler beyaz."
+        ],
+        "bs": [
+          "Stolice su bijele."
+        ],
+        "es": [
+          "Las sillas son blancas."
+        ]
+      },
+      "focus": "blanches"
+    }
+  ],
+  "culturalNote": {
+    "en": "The French flag is “le drapeau tricolore” (blue, white, red); the Belgian flag is black, yellow and red.",
+    "de": "Die französische Flagge heißt „le drapeau tricolore“ (blau, weiß, rot); die belgische ist schwarz, gelb, rot.",
+    "tr": "Fransız bayrağına “le drapeau tricolore” denir (mavi, beyaz, kırmızı); Belçika bayrağı siyah, sarı, kırmızıdır.",
+    "bs": "Francuska zastava je „le drapeau tricolore“ (plava, bijela, crvena); belgijska je crna, žuta i crvena.",
+    "es": "La bandera francesa es «le drapeau tricolore» (azul, blanco, rojo); la belga es negra, amarilla y roja."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🟢",
+        "de": "🟢",
+        "tr": "🟢",
+        "bs": "🟢",
+        "es": "🟢"
+      },
+      "options": [
+        "vert",
+        "rouge",
+        "jaune"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🟣",
+        "de": "🟣",
+        "tr": "🟣",
+        "bs": "🟣",
+        "es": "🟣"
+      },
+      "options": [
+        "violet",
+        "rose",
+        "marron"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "jaune",
+      "options": [
+        "🟡",
+        "🔵",
+        "⚫"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "blanc",
+          "right": "blanche"
+        },
+        {
+          "left": "vert",
+          "right": "verte"
+        },
+        {
+          "left": "violet",
+          "right": "violette"
+        },
+        {
+          "left": "gris",
+          "right": "grise"
+        },
+        {
+          "left": "rouge",
+          "right": "rouge"
+        }
+      ],
+      "instruction": {
+        "en": "Masculine and feminine.",
+        "de": "Maskulin und feminin.",
+        "tr": "Eril ve dişil.",
+        "bs": "Muški i ženski rod.",
+        "es": "Masculino y femenino."
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "affix_exercise",
+      "text": "une jupe noir___ , des pulls bleu___ , une chemise blanc___",
+      "translation": {
+        "en": "a black skirt, blue jumpers, a white shirt",
+        "de": "ein schwarzer Rock, blaue Pullover, ein weißes Hemd",
+        "tr": "siyah bir etek, mavi kazaklar, beyaz bir gömlek",
+        "bs": "crna suknja, plavi džemperi, bijela košulja",
+        "es": "una falda negra, jerséis azules, una camisa blanca"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "e"
+          ]
+        },
+        {
+          "answers": [
+            "s"
+          ]
+        },
+        {
+          "answers": [
+            "he"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which is correct?",
+        "de": "Was ist richtig?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?",
+        "es": "¿Qué es correcto?"
+      },
+      "options": [
+        "des yeux marron",
+        "des yeux marrons",
+        "des marron yeux"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I have a black bag and a green suitcase.”",
+        "de": "Ordne: „Ich habe eine schwarze Tasche und einen grünen Koffer.“",
+        "tr": "Sıralayın: “Siyah bir çantam ve yeşil bir valizim var.”",
+        "bs": "Poredajte: „Imam crnu torbu i zeleni kofer.“",
+        "es": "Ordena: «Tengo un bolso negro y una maleta verde.»"
+      },
+      "items": [
+        "J’ai",
+        "un",
+        "sac",
+        "noir",
+        "et",
+        "une",
+        "valise",
+        "verte."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Ma voiture est grise."
+      ],
+      "audioText": "Ma voiture est grise."
+    }
+  ]
+}

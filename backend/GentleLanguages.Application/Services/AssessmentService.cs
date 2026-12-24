@@ -52,7 +52,7 @@ public class AssessmentService(IAppDbContext db, CatalogService catalog, LessonS
             var pool = await Pool(course.TargetLanguage, lessonRows.Where(l => l.Level == level).Select(l => l.Id), ct);
             chosen.AddRange(Balanced(pool, 6, rnd));
         }
-        var title = e.InstructionLanguage switch { "de" => "Einstufungstest", "tr" => "Seviye belirleme sınavı", "bs" => "Test za određivanje nivoa", "es" => "Prueba de nivel", _ => "Placement test" };
+        var title = e.InstructionLanguage switch { "de" => "Einstufungstest", "tr" => "Seviye belirleme sınavı", "bs" => "Test za određivanje nivoa", "es" => "Prueba de nivel", "fr" => "Test de niveau", _ => "Placement test" };
         return await Create(userId, "placement", e, null, null, title, 20, 0.6, chosen, ct);
     }
 
@@ -174,6 +174,7 @@ internal static class AssessmentText
         "tr" => $"Şu alanda daha fazla pratik yapın: {skill}",
         "bs" => $"Više vježbajte oblast: {skill}",
         "es" => $"Practica más: {skill}",
+        "fr" => $"Entraînez-vous davantage : {skill}",
         _ => $"Practise more: {skill}",
     };
     public static string Retry(string lang) => lang switch
@@ -182,6 +183,7 @@ internal static class AssessmentText
         "tr" => "Bu bölümün derslerini tekrar edin ve yeniden deneyin – testi istediğiniz zaman tekrarlayabilirsiniz.",
         "bs" => "Ponovite lekcije ovog dijela i pokušajte ponovo – test možete ponoviti bilo kada.",
         "es" => "Repasa las lecciones de esta sección y vuelve a intentarlo: puedes repetir la prueba cuando quieras.",
+        "fr" => "Révisez les leçons de cette section et réessayez : vous pouvez repasser le test à tout moment.",
         _ => "Review this section's lessons and try again — you can retake the test at any time.",
     };
 }

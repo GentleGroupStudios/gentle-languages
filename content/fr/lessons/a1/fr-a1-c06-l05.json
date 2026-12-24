@@ -1,0 +1,663 @@
+{
+  "id": "fr-a1-c06-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Ask about someone’s job with faire: Qu’est-ce que tu fais dans la vie ?",
+    "de": "Mit faire nach dem Beruf fragen: Qu’est-ce que tu fais dans la vie ?",
+    "tr": "faire ile birinin işini sorun: Qu’est-ce que tu fais dans la vie ?",
+    "bs": "Pitajte za posao s faire: Qu’est-ce que tu fais dans la vie ?",
+    "es": "Pregunta por el trabajo con faire: Qu’est-ce que tu fais dans la vie ?"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-faire",
+      "t": "faire",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je fais",
+        "3sg": "il fait",
+        "perfect": "il a fait",
+        "2sg": "tu fais",
+        "1pl": "nous faisons",
+        "2pl": "vous faites",
+        "3pl": "ils font"
+      },
+      "translations": {
+        "en": [
+          "to do",
+          "to make"
+        ],
+        "de": [
+          "machen",
+          "tun"
+        ],
+        "tr": [
+          "yapmak"
+        ],
+        "bs": [
+          "raditi",
+          "praviti"
+        ],
+        "es": [
+          "hacer"
+        ]
+      },
+      "example": {
+        "t": "Qu’est-ce que tu fais ?",
+        "translations": {
+          "en": "What are you doing?",
+          "de": "Was machst du?",
+          "tr": "Ne yapıyorsun?",
+          "bs": "Šta radiš?",
+          "es": "¿Qué haces?"
+        }
+      },
+      "notes": {
+        "en": "Irregular: je fais, tu fais, il fait, nous faisons (“fe-zon”), vous faites, ils font.",
+        "de": "Unregelmäßig: … nous faisons („fö-son“), vous faites, ils font.",
+        "tr": "Düzensiz: … nous faisons (“fö-zon”), vous faites, ils font.",
+        "bs": "Nepravilan: … nous faisons („fe-zon“), vous faites, ils font.",
+        "es": "Irregular: … nous faisons («fe-són»), vous faites, ils font."
+      }
+    },
+    {
+      "id": "fr-v-travail",
+      "t": "travail",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les travaux",
+      "translations": {
+        "en": [
+          "work",
+          "job"
+        ],
+        "de": [
+          "die Arbeit",
+          "Arbeit"
+        ],
+        "tr": [
+          "iş"
+        ],
+        "bs": [
+          "posao",
+          "rad"
+        ],
+        "es": [
+          "el trabajo",
+          "trabajo"
+        ]
+      },
+      "example": {
+        "t": "J’aime mon travail.",
+        "translations": {
+          "en": "I like my job.",
+          "de": "Ich mag meine Arbeit.",
+          "tr": "İşimi seviyorum.",
+          "bs": "Volim svoj posao.",
+          "es": "Me gusta mi trabajo."
+        }
+      },
+      "notes": {
+        "en": "Plural travaux = works (roadworks, building work).",
+        "de": "Plural travaux = Bauarbeiten.",
+        "tr": "Çoğul travaux = (yol, inşaat) çalışmaları.",
+        "bs": "Množina travaux = radovi (građevinski).",
+        "es": "Plural travaux = obras."
+      }
+    },
+    {
+      "id": "fr-v-chef",
+      "t": "chef",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les chefs",
+      "forms": {
+        "f": "cheffe"
+      },
+      "translations": {
+        "en": [
+          "boss",
+          "head",
+          "chef"
+        ],
+        "de": [
+          "der Chef",
+          "Chef",
+          "die Chefin",
+          "Chefin",
+          "der Küchenchef",
+          "Küchenchef"
+        ],
+        "tr": [
+          "şef",
+          "patron"
+        ],
+        "bs": [
+          "šef"
+        ],
+        "es": [
+          "el jefe",
+          "jefe",
+          "la jefa",
+          "jefa"
+        ]
+      },
+      "notes": {
+        "en": "Feminine: la chef or la cheffe (both used).",
+        "de": "Feminin: la chef oder la cheffe.",
+        "tr": "Dişil: la chef ya da la cheffe.",
+        "bs": "Ženski rod: la chef ili la cheffe.",
+        "es": "Femenino: la chef o la cheffe."
+      }
+    },
+    {
+      "id": "fr-v-interessant",
+      "t": "intéressant",
+      "pos": "adjective",
+      "forms": {
+        "f": "intéressante"
+      },
+      "translations": {
+        "en": [
+          "interesting"
+        ],
+        "de": [
+          "interessant"
+        ],
+        "tr": [
+          "ilginç"
+        ],
+        "bs": [
+          "zanimljiv"
+        ],
+        "es": [
+          "interesante"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fatigant",
+      "t": "fatigant",
+      "pos": "adjective",
+      "forms": {
+        "f": "fatigante"
+      },
+      "translations": {
+        "en": [
+          "tiring"
+        ],
+        "de": [
+          "anstrengend",
+          "ermüdend"
+        ],
+        "tr": [
+          "yorucu"
+        ],
+        "bs": [
+          "naporan",
+          "zamoran"
+        ],
+        "es": [
+          "cansado (que cansa)",
+          "agotador"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-stage",
+      "t": "stage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les stages",
+      "translations": {
+        "en": [
+          "internship",
+          "work placement"
+        ],
+        "de": [
+          "das Praktikum",
+          "Praktikum"
+        ],
+        "tr": [
+          "staj"
+        ],
+        "bs": [
+          "praksa"
+        ],
+        "es": [
+          "las prácticas",
+          "prácticas"
+        ]
+      },
+      "example": {
+        "t": "Je fais un stage dans une entreprise.",
+        "translations": {
+          "en": "I am doing an internship in a company.",
+          "de": "Ich mache ein Praktikum in einer Firma.",
+          "tr": "Bir şirkette staj yapıyorum.",
+          "bs": "Radim praksu u jednoj firmi.",
+          "es": "Hago prácticas en una empresa."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-travailler",
+    "fr-v-entreprise",
+    "fr-v-metier"
+  ],
+  "sentences": [
+    {
+      "t": "Qu’est-ce que tu fais dans la vie ?",
+      "alt": [
+        "Tu fais quoi dans la vie ?"
+      ],
+      "translations": {
+        "en": [
+          "What do you do (for a living)?"
+        ],
+        "de": [
+          "Was machst du beruflich?"
+        ],
+        "tr": [
+          "Ne iş yapıyorsun?"
+        ],
+        "bs": [
+          "Čime se baviš?"
+        ],
+        "es": [
+          "¿A qué te dedicas?"
+        ]
+      },
+      "focus": "fais",
+      "register": "informal"
+    },
+    {
+      "t": "Qu’est-ce que vous faites dans la vie ?",
+      "alt": [
+        "Que faites-vous dans la vie ?",
+        "Vous faites quoi dans la vie ?"
+      ],
+      "translations": {
+        "en": [
+          "What do you do (for a living)?"
+        ],
+        "de": [
+          "Was machen Sie beruflich?"
+        ],
+        "tr": [
+          "Ne iş yapıyorsunuz?"
+        ],
+        "bs": [
+          "Čime se bavite?"
+        ],
+        "es": [
+          "¿A qué se dedica usted?"
+        ]
+      },
+      "focus": "faites",
+      "register": "formal"
+    },
+    {
+      "t": "Je fais un stage à l’hôpital.",
+      "translations": {
+        "en": [
+          "I am doing an internship at the hospital.",
+          "I'm doing an internship at the hospital."
+        ],
+        "de": [
+          "Ich mache ein Praktikum im Krankenhaus."
+        ],
+        "tr": [
+          "Hastanede staj yapıyorum."
+        ],
+        "bs": [
+          "Radim praksu u bolnici."
+        ],
+        "es": [
+          "Hago prácticas en el hospital."
+        ]
+      },
+      "focus": "stage"
+    },
+    {
+      "t": "Mon travail est intéressant, mais fatigant.",
+      "translations": {
+        "en": [
+          "My job is interesting but tiring."
+        ],
+        "de": [
+          "Meine Arbeit ist interessant, aber anstrengend."
+        ],
+        "tr": [
+          "İşim ilginç ama yorucu."
+        ],
+        "bs": [
+          "Moj posao je zanimljiv, ali naporan."
+        ],
+        "es": [
+          "Mi trabajo es interesante, pero agotador."
+        ]
+      },
+      "focus": "fatigant"
+    },
+    {
+      "t": "Ils font des études de médecine.",
+      "translations": {
+        "en": [
+          "They are studying medicine.",
+          "They're studying medicine."
+        ],
+        "de": [
+          "Sie studieren Medizin."
+        ],
+        "tr": [
+          "Tıp okuyorlar."
+        ],
+        "bs": [
+          "Studiraju medicinu."
+        ],
+        "es": [
+          "Estudian Medicina."
+        ]
+      },
+      "focus": "font"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "What do you do?",
+      "de": "Was machst du beruflich?",
+      "tr": "Ne iş yapıyorsun?",
+      "bs": "Čime se baviš?",
+      "es": "¿A qué te dedicas?"
+    },
+    "context": {
+      "en": "At a birthday party in Marseille, Nadia talks to Julien. (Fictional characters.)",
+      "de": "Auf einer Geburtstagsfeier in Marseille spricht Nadia mit Julien. (Fiktive Personen.)",
+      "tr": "Marsilya’da bir doğum günü partisinde Nadia, Julien ile konuşuyor. (Kurgusal kişiler.)",
+      "bs": "Na rođendanu u Marseilleu Nadia razgovara s Julienom. (Izmišljeni likovi.)",
+      "es": "En una fiesta de cumpleaños en Marsella, Nadia habla con Julien. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Nadia",
+        "t": "Et toi, Julien, qu’est-ce que tu fais dans la vie ?",
+        "translations": {
+          "en": "And you, Julien, what do you do?",
+          "de": "Und du, Julien, was machst du beruflich?",
+          "tr": "Peki sen Julien, ne iş yapıyorsun?",
+          "bs": "A ti, Julien, čime se baviš?",
+          "es": "¿Y tú, Julien, a qué te dedicas?"
+        }
+      },
+      {
+        "speaker": "Julien",
+        "t": "Je suis cuisinier. Je travaille dans un restaurant au port.",
+        "translations": {
+          "en": "I am a cook. I work in a restaurant at the harbour.",
+          "de": "Ich bin Koch. Ich arbeite in einem Restaurant am Hafen.",
+          "tr": "Aşçıyım. Limandaki bir restoranda çalışıyorum.",
+          "bs": "Kuhar sam. Radim u restoranu u luci.",
+          "es": "Soy cocinero. Trabajo en un restaurante del puerto."
+        }
+      },
+      {
+        "speaker": "Nadia",
+        "t": "C’est intéressant ?",
+        "translations": {
+          "en": "Is it interesting?",
+          "de": "Ist das interessant?",
+          "tr": "İlginç mi?",
+          "bs": "Je li zanimljivo?",
+          "es": "¿Es interesante?"
+        }
+      },
+      {
+        "speaker": "Julien",
+        "t": "Oui, mais c’est fatigant. Je finis souvent à minuit. Et toi ?",
+        "translations": {
+          "en": "Yes, but it’s tiring. I often finish at midnight. And you?",
+          "de": "Ja, aber anstrengend. Ich höre oft um Mitternacht auf. Und du?",
+          "tr": "Evet ama yorucu. Çoğu zaman gece yarısı bitiriyorum. Ya sen?",
+          "bs": "Da, ali je naporno. Često završavam u ponoć. A ti?",
+          "es": "Sí, pero es agotador. A menudo termino a medianoche. ¿Y tú?"
+        }
+      },
+      {
+        "speaker": "Nadia",
+        "t": "Moi, je suis étudiante en informatique. Je fais un stage dans une entreprise.",
+        "translations": {
+          "en": "I am a computer science student. I am doing an internship in a company.",
+          "de": "Ich studiere Informatik. Ich mache ein Praktikum in einer Firma.",
+          "tr": "Bilgisayar bilimleri öğrencisiyim. Bir şirkette staj yapıyorum.",
+          "bs": "Studentica sam informatike. Radim praksu u jednoj firmi.",
+          "es": "Estudio Informática. Hago prácticas en una empresa."
+        }
+      },
+      {
+        "speaker": "Julien",
+        "t": "Et ton chef est sympa ?",
+        "translations": {
+          "en": "And is your boss nice?",
+          "de": "Und ist dein Chef nett?",
+          "tr": "Patronun iyi biri mi?",
+          "bs": "A je li ti šef drag?",
+          "es": "¿Y tu jefe es simpático?"
+        }
+      },
+      {
+        "speaker": "Nadia",
+        "t": "Ma cheffe ? Oui, très !",
+        "translations": {
+          "en": "My boss? Yes, very!",
+          "de": "Meine Chefin? Ja, sehr!",
+          "tr": "Şefim mi? Evet, çok!",
+          "bs": "Moja šefica? Da, jako!",
+          "es": "¿Mi jefa? ¡Sí, mucho!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Where does Julien work?",
+        "de": "Wo arbeitet Julien?",
+        "tr": "Julien nerede çalışıyor?",
+        "bs": "Gdje radi Julien?",
+        "es": "¿Dónde trabaja Julien?"
+      },
+      "options": [
+        {
+          "en": "in a restaurant",
+          "de": "in einem Restaurant",
+          "tr": "bir restoranda",
+          "bs": "u restoranu",
+          "es": "en un restaurante"
+        },
+        {
+          "en": "in a company",
+          "de": "in einer Firma",
+          "tr": "bir şirkette",
+          "bs": "u firmi",
+          "es": "en una empresa"
+        },
+        {
+          "en": "in a hospital",
+          "de": "in einem Krankenhaus",
+          "tr": "bir hastanede",
+          "bs": "u bolnici",
+          "es": "en un hospital"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does Nadia do?",
+        "de": "Was macht Nadia?",
+        "tr": "Nadia ne yapıyor?",
+        "bs": "Šta radi Nadia?",
+        "es": "¿Qué hace Nadia?"
+      },
+      "options": [
+        {
+          "en": "She studies and does an internship.",
+          "de": "Sie studiert und macht ein Praktikum.",
+          "tr": "Okuyor ve staj yapıyor.",
+          "bs": "Studira i radi praksu.",
+          "es": "Estudia y hace prácticas."
+        },
+        {
+          "en": "She is a cook.",
+          "de": "Sie ist Köchin.",
+          "tr": "Aşçı.",
+          "bs": "Kuharica je.",
+          "es": "Es cocinera."
+        },
+        {
+          "en": "She is unemployed.",
+          "de": "Sie ist arbeitslos.",
+          "tr": "İşsiz.",
+          "bs": "Nezaposlena je.",
+          "es": "Está en paro."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Julien says “c’est fatigant”. What does he mean?",
+        "de": "Julien sagt „c’est fatigant“. Was meint er?",
+        "tr": "Julien “c’est fatigant” diyor. Ne demek istiyor?",
+        "bs": "Julien kaže „c’est fatigant“. Šta misli?",
+        "es": "Julien dice «c’est fatigant». ¿Qué quiere decir?"
+      },
+      "options": [
+        {
+          "en": "His job makes him tired.",
+          "de": "Seine Arbeit macht ihn müde.",
+          "tr": "İşi onu yoruyor.",
+          "bs": "Posao ga umara.",
+          "es": "Su trabajo le cansa."
+        },
+        {
+          "en": "He is bored.",
+          "de": "Er langweilt sich.",
+          "tr": "Sıkılıyor.",
+          "bs": "Dosadno mu je.",
+          "es": "Se aburre."
+        },
+        {
+          "en": "He wants a new boss.",
+          "de": "Er möchte einen neuen Chef.",
+          "tr": "Yeni bir patron istiyor.",
+          "bs": "Želi novog šefa.",
+          "es": "Quiere un jefe nuevo."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "verb_conjugation",
+      "text": "Qu’est-ce que vous ___ ? — Nous ___ un stage.",
+      "translation": {
+        "en": "What are you doing? — We are doing an internship.",
+        "de": "Was macht ihr? — Wir machen ein Praktikum.",
+        "tr": "Ne yapıyorsunuz? — Staj yapıyoruz.",
+        "bs": "Šta radite? — Radimo praksu.",
+        "es": "¿Qué hacéis? — Hacemos prácticas."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "faites"
+          ]
+        },
+        {
+          "answers": [
+            "faisons"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "roleplay",
+      "type": "interactive_conversation",
+      "setup": {
+        "en": "At a work event in Brussels, a woman asks about your job.",
+        "de": "Bei einer Veranstaltung in Brüssel fragt dich eine Frau nach deinem Beruf.",
+        "tr": "Brüksel’de bir iş etkinliğinde bir kadın mesleğinizi soruyor.",
+        "bs": "Na poslovnom događaju u Briselu jedna žena vas pita za posao.",
+        "es": "En un evento de trabajo en Bruselas, una mujer te pregunta por tu trabajo."
+      },
+      "turns": [
+        {
+          "speaker": "Mme Claes",
+          "t": "Bonsoir. Qu’est-ce que vous faites dans la vie ?",
+          "translations": {
+            "en": "Good evening. What do you do for a living?",
+            "de": "Guten Abend. Was machen Sie beruflich?",
+            "tr": "İyi akşamlar. Ne iş yapıyorsunuz?",
+            "bs": "Dobro veče. Čime se bavite?",
+            "es": "Buenas noches. ¿A qué se dedica?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Je suis ingénieur. Je travaille dans une entreprise.",
+            "Je suis un ingénieur dans un entreprise.",
+            "Je fais ingénieur."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Mme Claes",
+          "t": "C’est intéressant ?",
+          "translations": {
+            "en": "Is it interesting?",
+            "de": "Ist das interessant?",
+            "tr": "İlginç mi?",
+            "bs": "Je li zanimljivo?",
+            "es": "¿Es interesante?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Oui, très, mais c’est un peu fatigant.",
+            "Oui, je suis fatigant.",
+            "Non, je fais intéressant."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Qu’est-ce que tu fais dans la vie ?"
+    }
+  ]
+}

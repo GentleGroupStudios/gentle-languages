@@ -1,0 +1,626 @@
+{
+  "id": "fr-a1-c07-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The family: le père, la mère, le frère, la sœur …",
+    "de": "Die Familie: le père, la mère, le frère, la sœur …",
+    "tr": "Aile: le père, la mère, le frère, la sœur …",
+    "bs": "Porodica: le père, la mère, le frère, la sœur …",
+    "es": "La familia: le père, la mère, le frère, la sœur …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-famille",
+      "t": "famille",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les familles",
+      "translations": {
+        "en": [
+          "family"
+        ],
+        "de": [
+          "die Familie",
+          "Familie"
+        ],
+        "tr": [
+          "aile"
+        ],
+        "bs": [
+          "porodica"
+        ],
+        "es": [
+          "la familia",
+          "familia"
+        ]
+      },
+      "example": {
+        "t": "Ma famille habite à Nantes.",
+        "translations": {
+          "en": "My family lives in Nantes.",
+          "de": "Meine Familie wohnt in Nantes.",
+          "tr": "Ailem Nantes’ta oturuyor.",
+          "bs": "Moja porodica živi u Nantesu.",
+          "es": "Mi familia vive en Nantes."
+        }
+      }
+    },
+    {
+      "id": "fr-v-pere",
+      "t": "père",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les pères",
+      "translations": {
+        "en": [
+          "father"
+        ],
+        "de": [
+          "der Vater",
+          "Vater"
+        ],
+        "tr": [
+          "baba"
+        ],
+        "bs": [
+          "otac"
+        ],
+        "es": [
+          "el padre",
+          "padre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mere",
+      "t": "mère",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les mères",
+      "translations": {
+        "en": [
+          "mother"
+        ],
+        "de": [
+          "die Mutter",
+          "Mutter"
+        ],
+        "tr": [
+          "anne"
+        ],
+        "bs": [
+          "majka"
+        ],
+        "es": [
+          "la madre",
+          "madre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-parent",
+      "t": "parent",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les parents",
+      "translations": {
+        "en": [
+          "parent"
+        ],
+        "de": [
+          "der Elternteil",
+          "Elternteil"
+        ],
+        "tr": [
+          "ebeveyn"
+        ],
+        "bs": [
+          "roditelj"
+        ],
+        "es": [
+          "el padre",
+          "padre",
+          "la madre",
+          "madre"
+        ]
+      },
+      "notes": {
+        "en": "Plural les parents = parents, but also relatives.",
+        "de": "Plural les parents = Eltern, aber auch Verwandte.",
+        "tr": "Çoğul les parents = anne baba, ama akrabalar da.",
+        "bs": "Množina les parents = roditelji, ali i rođaci.",
+        "es": "Plural les parents = los padres, pero también los parientes."
+      }
+    },
+    {
+      "id": "fr-v-frere",
+      "t": "frère",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les frères",
+      "translations": {
+        "en": [
+          "brother"
+        ],
+        "de": [
+          "der Bruder",
+          "Bruder"
+        ],
+        "tr": [
+          "erkek kardeş"
+        ],
+        "bs": [
+          "brat"
+        ],
+        "es": [
+          "el hermano",
+          "hermano"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-soeur",
+      "t": "sœur",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les sœurs",
+      "translations": {
+        "en": [
+          "sister"
+        ],
+        "de": [
+          "die Schwester",
+          "Schwester"
+        ],
+        "tr": [
+          "kız kardeş"
+        ],
+        "bs": [
+          "sestra"
+        ],
+        "es": [
+          "la hermana",
+          "hermana"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-fille",
+      "t": "fille",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les filles",
+      "translations": {
+        "en": [
+          "daughter",
+          "girl"
+        ],
+        "de": [
+          "die Tochter",
+          "Tochter",
+          "das Mädchen",
+          "Mädchen"
+        ],
+        "tr": [
+          "kız evlat",
+          "kız"
+        ],
+        "bs": [
+          "kćerka",
+          "djevojčica"
+        ],
+        "es": [
+          "la hija",
+          "hija",
+          "la chica",
+          "chica"
+        ]
+      },
+      "notes": {
+        "en": "une fille = a girl; ma fille = my daughter.",
+        "de": "une fille = ein Mädchen; ma fille = meine Tochter.",
+        "tr": "une fille = bir kız; ma fille = kızım.",
+        "bs": "une fille = djevojčica; ma fille = moja kćerka.",
+        "es": "une fille = una chica; ma fille = mi hija."
+      }
+    },
+    {
+      "id": "fr-v-grand-pere",
+      "t": "grand-père",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les grands-pères",
+      "translations": {
+        "en": [
+          "grandfather"
+        ],
+        "de": [
+          "der Großvater",
+          "Großvater"
+        ],
+        "tr": [
+          "dede",
+          "büyükbaba"
+        ],
+        "bs": [
+          "djed"
+        ],
+        "es": [
+          "el abuelo",
+          "abuelo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-grand-mere",
+      "t": "grand-mère",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les grands-mères",
+      "translations": {
+        "en": [
+          "grandmother"
+        ],
+        "de": [
+          "die Großmutter",
+          "Großmutter"
+        ],
+        "tr": [
+          "nine",
+          "büyükanne"
+        ],
+        "bs": [
+          "nana",
+          "baka"
+        ],
+        "es": [
+          "la abuela",
+          "abuela"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mari",
+      "t": "mari",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les maris",
+      "translations": {
+        "en": [
+          "husband"
+        ],
+        "de": [
+          "der Ehemann",
+          "Ehemann",
+          "der Mann",
+          "Mann"
+        ],
+        "tr": [
+          "koca",
+          "eş"
+        ],
+        "bs": [
+          "muž"
+        ],
+        "es": [
+          "el marido",
+          "marido"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [],
+  "sentences": [
+    {
+      "t": "Voici mon père et ma mère.",
+      "translations": {
+        "en": [
+          "This is my father and my mother."
+        ],
+        "de": [
+          "Das sind mein Vater und meine Mutter."
+        ],
+        "tr": [
+          "Bu babam ve annem."
+        ],
+        "bs": [
+          "Ovo su moj otac i moja majka."
+        ],
+        "es": [
+          "Este es mi padre y esta es mi madre."
+        ]
+      },
+      "focus": "père"
+    },
+    {
+      "t": "J’ai un frère et deux sœurs.",
+      "translations": {
+        "en": [
+          "I have a brother and two sisters.",
+          "I've a brother and two sisters."
+        ],
+        "de": [
+          "Ich habe einen Bruder und zwei Schwestern."
+        ],
+        "tr": [
+          "Bir erkek kardeşim ve iki kız kardeşim var."
+        ],
+        "bs": [
+          "Imam brata i dvije sestre."
+        ],
+        "es": [
+          "Tengo un hermano y dos hermanas."
+        ]
+      },
+      "focus": "sœurs"
+    },
+    {
+      "t": "Ma grand-mère habite avec mon grand-père à Lyon.",
+      "translations": {
+        "en": [
+          "My grandmother lives with my grandfather in Lyon."
+        ],
+        "de": [
+          "Meine Großmutter wohnt mit meinem Großvater in Lyon."
+        ],
+        "tr": [
+          "Ninem dedemle Lyon’da oturuyor.",
+          "Ninem dedemle Lyon'da oturuyor."
+        ],
+        "bs": [
+          "Moja nana živi s mojim djedom u Lyonu."
+        ],
+        "es": [
+          "Mi abuela vive con mi abuelo en Lyon."
+        ]
+      },
+      "focus": "grand-mère"
+    },
+    {
+      "t": "Sophie a un mari et une fille.",
+      "translations": {
+        "en": [
+          "Sophie has a husband and a daughter."
+        ],
+        "de": [
+          "Sophie hat einen Mann und eine Tochter."
+        ],
+        "tr": [
+          "Sophie’nin bir kocası ve bir kızı var.",
+          "Sophie'nin bir kocası ve bir kızı var."
+        ],
+        "bs": [
+          "Sophie ima muža i kćerku."
+        ],
+        "es": [
+          "Sophie tiene un marido y una hija."
+        ]
+      },
+      "focus": "mari"
+    }
+  ],
+  "culturalNote": {
+    "en": "Plurals with hyphens: les grands-parents, les grands-pères, but les grands-mères or (older spelling) les grand-mères.",
+    "de": "Plural mit Bindestrich: les grands-parents, les grands-pères, aber les grands-mères (ältere Schreibung: grand-mères).",
+    "tr": "Tireli çoğullar: les grands-parents, les grands-pères, ama les grands-mères (eski yazım: grand-mères).",
+    "bs": "Množina sa crticom: les grands-parents, les grands-pères, ali les grands-mères (stariji pravopis: grand-mères).",
+    "es": "Plurales con guion: les grands-parents, les grands-pères, pero les grands-mères (grafía antigua: grand-mères)."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ famille",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "famille (family) is feminine.",
+        "de": "famille (die Familie) ist feminin.",
+        "tr": "famille (aile) dişil bir isimdir.",
+        "bs": "famille (porodica) je ženskog roda.",
+        "es": "famille (la familia) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ père",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "père (father) is masculine.",
+        "de": "père (der Vater) ist maskulin.",
+        "tr": "père (baba) eril bir isimdir.",
+        "bs": "père (otac) je muškog roda.",
+        "es": "père (el padre) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ mère",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "mère (mother) is feminine.",
+        "de": "mère (die Mutter) ist feminin.",
+        "tr": "mère (anne) dişil bir isimdir.",
+        "bs": "mère (majka) je ženskog roda.",
+        "es": "mère (la madre) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ parent",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "parent (parent) is masculine.",
+        "de": "parent (der Elternteil) ist maskulin.",
+        "tr": "parent (ebeveyn) eril bir isimdir.",
+        "bs": "parent (roditelj) je muškog roda.",
+        "es": "parent (el padre) es masculino."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le père",
+          "right": "la mère"
+        },
+        {
+          "left": "le frère",
+          "right": "la sœur"
+        },
+        {
+          "left": "le grand-père",
+          "right": "la grand-mère"
+        },
+        {
+          "left": "le fils",
+          "right": "la fille"
+        },
+        {
+          "left": "le mari",
+          "right": "la femme"
+        }
+      ],
+      "instruction": {
+        "en": "Match the pairs.",
+        "de": "Verbinde die Paare.",
+        "tr": "Çiftleri eşleştirin.",
+        "bs": "Povežite parove.",
+        "es": "Une las parejas."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "👵",
+        "de": "👵",
+        "tr": "👵",
+        "bs": "👵",
+        "es": "👵"
+      },
+      "options": [
+        "la grand-mère",
+        "la sœur",
+        "la fille"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Le père de mon père, c’est mon ___ .",
+      "options": [
+        "grand-père",
+        "frère",
+        "fils"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write in French: sister (with the article)",
+        "de": "Schreib auf Französisch: Schwester (mit Artikel)",
+        "tr": "Fransızca yazın: kız kardeş (artikelle)",
+        "bs": "Napišite na francuskom: sestra (s članom)",
+        "es": "Escribe en francés: hermana (con artículo)"
+      },
+      "answers": [
+        "la sœur",
+        "une sœur"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I have a brother and two sisters.”",
+        "de": "Ordne: „Ich habe einen Bruder und zwei Schwestern.“",
+        "tr": "Sıralayın: “Bir erkek kardeşim ve iki kız kardeşim var.”",
+        "bs": "Poredajte: „Imam brata i dvije sestre.“",
+        "es": "Ordena: «Tengo un hermano y dos hermanas.»"
+      },
+      "items": [
+        "J’ai",
+        "un",
+        "frère",
+        "et",
+        "deux",
+        "sœurs."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Ma grand-mère habite avec mon grand-père à Lyon."
+      ],
+      "audioText": "Ma grand-mère habite avec mon grand-père à Lyon."
+    }
+  ]
+}

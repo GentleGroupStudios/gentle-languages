@@ -28,12 +28,13 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
     }
 
     [Fact]
-    public async Task All_twenty_directed_courses_exist()
+    public async Task All_thirty_directed_courses_exist()
     {
         var courses = await factory.CreateClient().GetFromJsonAsync<JsonArray>("/api/v1/courses?ui=en");
         var ids = courses!.Select(c => c!["id"]!.GetValue<string>()).ToList();
-        ids.Should().HaveCount(20); // 5 languages × 4 instruction languages
+        ids.Should().HaveCount(30); // 6 languages × 5 instruction languages
         ids.Should().Contain(["es-en", "es-de", "es-tr", "es-bs", "en-es", "de-es", "tr-es", "bs-es"]);
+        ids.Should().Contain(["fr-en", "fr-de", "fr-tr", "fr-bs", "fr-es", "en-fr", "de-fr", "tr-fr", "bs-fr", "es-fr"]);
         ids.Should().OnlyHaveUniqueItems();
         ids.Should().NotContain(id => id.Split('-')[0] == id.Split('-')[1]);
     }
@@ -194,7 +195,7 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
     public async Task Legal_documents_are_served_in_every_language()
     {
         var client = factory.CreateClient();
-        foreach (var lang in new[] { "en", "de", "tr", "bs", "es" })
+        foreach (var lang in new[] { "en", "de", "tr", "bs", "es", "fr" })
         foreach (var key in new[] { "privacy", "terms" })
         {
             var doc = await client.GetFromJsonAsync<JsonObject>($"/api/v1/legal/{key}?lang={lang}");
@@ -213,5 +214,19 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
         var courses = await client.GetFromJsonAsync<JsonArray>("/api/v1/courses?ui=es");
         var deEs = courses!.Single(c => c!["id"]!.GetValue<string>() == "de-es")!;
         deEs["description"]!.GetValue<string>().Should().StartWith("Aprende ");
+    }
+
+    [Fact]
+    public async Task French_is_a_supported_interface_language()
+    {
+        var client = factory.CreateClient();
+        var res = await client.PostAsJsonAsync("/api/v1/auth/guest", new { interfaceLanguage = "fr" });
+        res.EnsureSuccessStatusCode();
+
+        var courses = await client.GetFromJsonAsync<JsonArray>("/api/v1/courses?ui=fr");
+        var deFr = courses!.Single(c => c!["id"]!.GetValue<string>() == "de-fr")!;
+        deFr["description"]!.GetValue<string>().Should().Be("Apprenez l’allemand : explications en français");
+        var trFr = courses!.Single(c => c!["id"]!.GetValue<string>() == "tr-fr")!;
+        trFr["description"]!.GetValue<string>().Should().StartWith("Apprenez le turc");
     }
 }

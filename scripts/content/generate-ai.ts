@@ -68,6 +68,7 @@ const system = [
   `Target language: ${lang}. Instruction languages (every learner-facing L10n field needs all of them): ${instruction.join(', ')}.`,
   'Write natural, idiomatic, correct language appropriate to the level; never copy material from other courses or apps.',
   ...(lang === 'es' ? ['Spanish standard: European Spanish (Castilian, es-ES), including vosotros; mention Latin American variants only in notes where useful.'] : []),
+  ...(lang === 'fr' ? ['French standard: standard French of France (fr-FR); mention Belgian, Swiss or Canadian variants (e.g. septante/nonante, déjeuner/dîner, courriel) only in notes where useful. Always write accents, ç, œ and the typographic apostrophe correctly; label invented people, companies and places "(fictif)"/"(fictive)".'] : []),
   'Accepted answers must include every common correct variant, and must never accept answers that change the meaning.',
   'Output exactly one JSON object (a LessonSource), no prose and no code fences. Set "status": "draft".',
   '', '# Content guidelines', read('CONTENT_GUIDELINES.md'),

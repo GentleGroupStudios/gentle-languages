@@ -62,6 +62,7 @@ public static class LanguageNames
         "tr" => "Turkish",
         "bs" => "Bosnian",
         "es" => "Spanish",
+        "fr" => "French",
         _ => code,
     };
 }

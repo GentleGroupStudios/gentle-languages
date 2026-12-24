@@ -1,0 +1,290 @@
+{
+  "id": "fr-a1-c18-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write a message: you are ill and cannot come.",
+    "de": "Schreib eine Nachricht: Du bist krank und kannst nicht kommen.",
+    "tr": "Bir mesaj yazın: hastasınız ve gelemiyorsunuz.",
+    "bs": "Napišite poruku: bolesni ste i ne možete doći.",
+    "es": "Escribe un mensaje: estás enfermo y no puedes ir."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-excuser",
+      "t": "excuser",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to excuse"
+        ],
+        "de": [
+          "entschuldigen"
+        ],
+        "tr": [
+          "mazur görmek"
+        ],
+        "bs": [
+          "izviniti"
+        ],
+        "es": [
+          "disculpar"
+        ]
+      },
+      "example": {
+        "t": "Excusez-moi pour mon absence.",
+        "translations": {
+          "en": "Please excuse my absence.",
+          "de": "Entschuldigen Sie mein Fehlen.",
+          "tr": "Yokluğumu mazur görün.",
+          "bs": "Izvinite zbog mog izostanka.",
+          "es": "Disculpe mi ausencia."
+        }
+      }
+    },
+    {
+      "id": "fr-v-absence",
+      "t": "absence",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les absences",
+      "translations": {
+        "en": [
+          "absence"
+        ],
+        "de": [
+          "die Abwesenheit",
+          "Abwesenheit",
+          "das Fehlen",
+          "Fehlen"
+        ],
+        "tr": [
+          "yokluk",
+          "devamsızlık"
+        ],
+        "bs": [
+          "odsustvo"
+        ],
+        "es": [
+          "la ausencia",
+          "ausencia"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rester-au-lit",
+      "t": "rester au lit",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "to stay in bed"
+        ],
+        "de": [
+          "im Bett bleiben"
+        ],
+        "tr": [
+          "yatakta kalmak"
+        ],
+        "bs": [
+          "ostati u krevetu"
+        ],
+        "es": [
+          "quedarse en cama"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-desole",
+      "t": "désolé",
+      "pos": "adjective",
+      "forms": {
+        "f": "désolée"
+      },
+      "translations": {
+        "en": [
+          "sorry"
+        ],
+        "de": [
+          "es tut mir leid"
+        ],
+        "tr": [
+          "üzgünüm"
+        ],
+        "bs": [
+          "žao mi je"
+        ],
+        "es": [
+          "lo siento"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-malade",
+    "fr-v-avoir-mal",
+    "fr-v-devoir"
+  ],
+  "sentences": [
+    {
+      "t": "Je suis désolée, je ne peux pas venir au cours demain.",
+      "translations": {
+        "en": [
+          "I’m sorry, I can’t come to class tomorrow.",
+          "I'm sorry, I can't come to class tomorrow."
+        ],
+        "de": [
+          "Es tut mir leid, ich kann morgen nicht zum Kurs kommen."
+        ],
+        "tr": [
+          "Üzgünüm, yarın derse gelemiyorum."
+        ],
+        "bs": [
+          "Žao mi je, sutra ne mogu doći na čas."
+        ],
+        "es": [
+          "Lo siento, mañana no puedo ir a clase."
+        ]
+      },
+      "focus": "désolée"
+    },
+    {
+      "t": "Le médecin dit que je dois rester au lit.",
+      "translations": {
+        "en": [
+          "The doctor says I must stay in bed."
+        ],
+        "de": [
+          "Der Arzt sagt, ich muss im Bett bleiben."
+        ],
+        "tr": [
+          "Doktor yatakta kalmam gerektiğini söylüyor."
+        ],
+        "bs": [
+          "Doktor kaže da moram ostati u krevetu."
+        ],
+        "es": [
+          "El médico dice que tengo que quedarme en cama."
+        ]
+      },
+      "focus": "rester au lit"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a message to your French teacher: you are ill (say what hurts), you cannot come to class, and the doctor’s advice.",
+        "de": "Schreib deiner Französischlehrerin: Du bist krank (was tut weh?), kannst nicht zum Kurs kommen, und was der Arzt sagt.",
+        "tr": "Fransızca öğretmeninize yazın: hastasınız (neresi ağrıyor), derse gelemiyorsunuz ve doktorun öğüdü.",
+        "bs": "Napišite nastavnici francuskog: bolesni ste (šta vas boli), ne možete doći na čas i šta je savjetovao doktor.",
+        "es": "Escribe a tu profesora de francés: estás enfermo (di qué te duele), no puedes ir a clase y el consejo del médico."
+      },
+      "minWords": 25,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Bonjour madame Petit, je suis désolé, je ne peux pas venir au cours demain. Je suis malade : j’ai de la fièvre et mal à la gorge. Le médecin dit que je dois rester au lit deux jours. Bonne journée, Karim",
+      "checklist": [
+        {
+          "en": "Greeting and name",
+          "de": "Anrede und Name",
+          "tr": "Selamlama ve ad",
+          "bs": "Pozdrav i ime",
+          "es": "Saludo y nombre"
+        },
+        {
+          "en": "What hurts (avoir mal à …)",
+          "de": "Was tut weh (avoir mal à …)",
+          "tr": "Neresi ağrıyor (avoir mal à …)",
+          "bs": "Šta boli (avoir mal à …)",
+          "es": "Qué te duele (avoir mal à …)"
+        },
+        {
+          "en": "Doctor’s advice (devoir / il faut)",
+          "de": "Rat des Arztes (devoir / il faut)",
+          "tr": "Doktorun öğüdü (devoir / il faut)",
+          "bs": "Savjet doktora (devoir / il faut)",
+          "es": "Consejo del médico (devoir / il faut)"
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct the 3 mistakes in the message.",
+        "de": "Korrigiere die 3 Fehler in der Nachricht.",
+        "tr": "Mesajdaki 3 hatayı düzeltin.",
+        "bs": "Ispravite 3 greške u poruci.",
+        "es": "Corrige los 3 errores del mensaje."
+      },
+      "minWords": 5,
+      "maxWords": 40,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Salut Tom ! Je suis malade, j’ai mal à la tête et j’ai froid. Je ne peux pas venir ce soir. Bises, Inès",
+      "sourceText": "Salut Tom ! Je suis malade, je suis mal à le tête et je suis froid. Je ne peux pas venir ce soir. Bises, Inès"
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence fits a message to your boss?",
+        "de": "Welcher Satz passt in eine Nachricht an deine Chefin?",
+        "tr": "Patronunuza mesajda hangi cümle uygun?",
+        "bs": "Koja rečenica odgovara poruci šefici?",
+        "es": "¿Qué frase va en un mensaje a tu jefa?"
+      },
+      "options": [
+        "Je suis désolé, je suis malade et je ne peux pas venir aujourd’hui.",
+        "Salut, je viens pas, ciao !",
+        "Bon appétit, à demain !"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The doctor says I must stay in bed.”",
+        "de": "Ordne: „Der Arzt sagt, ich muss im Bett bleiben.“",
+        "tr": "Sıralayın: “Doktor yatakta kalmam gerektiğini söylüyor.”",
+        "bs": "Poredajte: „Doktor kaže da moram ostati u krevetu.“",
+        "es": "Ordena: «El médico dice que tengo que quedarme en cama.»"
+      },
+      "items": [
+        "Le",
+        "médecin",
+        "dit",
+        "que",
+        "je",
+        "dois",
+        "rester",
+        "au",
+        "lit."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “I’m sorry, I can’t come to class tomorrow.”",
+        "de": "Übersetze ins Französische: „Es tut mir leid, ich kann morgen nicht zum Kurs kommen.“",
+        "tr": "Fransızcaya çevirin: “Üzgünüm, yarın derse gelemiyorum.”",
+        "bs": "Prevedite na francuski: „Žao mi je, sutra ne mogu doći na čas.“",
+        "es": "Traduce al francés: «Lo siento, mañana no puedo ir a clase.»"
+      },
+      "answers": [
+        "Je suis désolée, je ne peux pas venir au cours demain."
+      ]
+    }
+  ]
+}

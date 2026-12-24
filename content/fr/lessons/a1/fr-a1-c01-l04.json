@@ -1,0 +1,698 @@
+{
+  "id": "fr-a1-c01-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Ask how someone is and answer.",
+    "de": "Frag, wie es jemandem geht, und antworte.",
+    "tr": "Birinin hâlini sorun ve cevap verin.",
+    "bs": "Pitajte nekoga kako je i odgovorite.",
+    "es": "Pregunta a alguien cómo está y responde."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-ca-va",
+      "t": "ça va",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "how are you",
+          "how’s it going",
+          "I’m fine",
+          "how's it going",
+          "I'm fine"
+        ],
+        "de": [
+          "wie geht’s",
+          "es geht mir gut",
+          "wie geht's"
+        ],
+        "tr": [
+          "nasılsın",
+          "iyiyim"
+        ],
+        "bs": [
+          "kako si",
+          "dobro sam"
+        ],
+        "es": [
+          "qué tal",
+          "bien"
+        ]
+      },
+      "example": {
+        "t": "Salut ! Ça va ? — Ça va, merci.",
+        "translations": {
+          "en": "Hi! How are you? — I’m fine, thanks.",
+          "de": "Hallo! Wie geht’s? — Gut, danke.",
+          "tr": "Selam! Nasılsın? — İyiyim, teşekkürler.",
+          "bs": "Ćao! Kako si? — Dobro, hvala.",
+          "es": "¡Hola! ¿Qué tal? — Bien, gracias."
+        }
+      },
+      "register": "informal",
+      "notes": {
+        "en": "As a question with rising intonation (Ça va ?), as an answer with falling intonation (Ça va.).",
+        "de": "Als Frage mit steigender Intonation (Ça va ?), als Antwort mit fallender (Ça va.).",
+        "tr": "Soru olarak yükselen tonla (Ça va ?), cevap olarak alçalan tonla (Ça va.).",
+        "bs": "Kao pitanje s rastućom intonacijom (Ça va ?), kao odgovor s padajućom (Ça va.).",
+        "es": "Como pregunta con entonación ascendente (Ça va ?), como respuesta con entonación descendente (Ça va.)."
+      }
+    },
+    {
+      "id": "fr-v-comment-allez-vous",
+      "t": "comment allez-vous",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "how are you"
+        ],
+        "de": [
+          "wie geht es Ihnen"
+        ],
+        "tr": [
+          "nasılsınız"
+        ],
+        "bs": [
+          "kako ste"
+        ],
+        "es": [
+          "cómo está usted",
+          "cómo están"
+        ]
+      },
+      "example": {
+        "t": "Bonjour, madame. Comment allez-vous ?",
+        "translations": {
+          "en": "Good morning, madam. How are you?",
+          "de": "Guten Tag. Wie geht es Ihnen?",
+          "tr": "Günaydın hanımefendi. Nasılsınız?",
+          "bs": "Dobar dan, gospođo. Kako ste?",
+          "es": "Buenos días, señora. ¿Cómo está usted?"
+        }
+      },
+      "register": "formal"
+    },
+    {
+      "id": "fr-v-bien",
+      "t": "bien",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "well",
+          "fine",
+          "good"
+        ],
+        "de": [
+          "gut"
+        ],
+        "tr": [
+          "iyi"
+        ],
+        "bs": [
+          "dobro"
+        ],
+        "es": [
+          "bien"
+        ]
+      },
+      "example": {
+        "t": "Je vais bien, merci.",
+        "translations": {
+          "en": "I am fine, thank you.",
+          "de": "Mir geht es gut, danke.",
+          "tr": "İyiyim, teşekkürler.",
+          "bs": "Dobro sam, hvala.",
+          "es": "Estoy bien, gracias."
+        }
+      }
+    },
+    {
+      "id": "fr-v-tres",
+      "t": "très",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "very"
+        ],
+        "de": [
+          "sehr"
+        ],
+        "tr": [
+          "çok"
+        ],
+        "bs": [
+          "vrlo",
+          "jako"
+        ],
+        "es": [
+          "muy"
+        ]
+      },
+      "example": {
+        "t": "Très bien !",
+        "translations": {
+          "en": "Very well!",
+          "de": "Sehr gut!",
+          "tr": "Çok iyi!",
+          "bs": "Vrlo dobro!",
+          "es": "¡Muy bien!"
+        }
+      }
+    },
+    {
+      "id": "fr-v-mal",
+      "t": "mal",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "badly",
+          "bad",
+          "not well"
+        ],
+        "de": [
+          "schlecht"
+        ],
+        "tr": [
+          "kötü"
+        ],
+        "bs": [
+          "loše"
+        ],
+        "es": [
+          "mal"
+        ]
+      },
+      "example": {
+        "t": "Ça va mal aujourd’hui.",
+        "translations": {
+          "en": "Things are bad today.",
+          "de": "Heute geht es schlecht.",
+          "tr": "Bugün kötü.",
+          "bs": "Danas ide loše.",
+          "es": "Hoy va mal."
+        }
+      }
+    },
+    {
+      "id": "fr-v-comme-ci-comme-ca",
+      "t": "comme ci, comme ça",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "so-so"
+        ],
+        "de": [
+          "so lala"
+        ],
+        "tr": [
+          "şöyle böyle",
+          "idare eder"
+        ],
+        "bs": [
+          "tako-tako",
+          "onako"
+        ],
+        "es": [
+          "así así",
+          "más o menos"
+        ]
+      },
+      "register": "informal"
+    },
+    {
+      "id": "fr-v-et",
+      "t": "et",
+      "pos": "conjunction",
+      "translations": {
+        "en": [
+          "and"
+        ],
+        "de": [
+          "und"
+        ],
+        "tr": [
+          "ve"
+        ],
+        "bs": [
+          "i"
+        ],
+        "es": [
+          "y"
+        ]
+      },
+      "example": {
+        "t": "Et toi ?",
+        "translations": {
+          "en": "And you?",
+          "de": "Und du?",
+          "tr": "Ya sen?",
+          "bs": "A ti?",
+          "es": "¿Y tú?"
+        }
+      },
+      "notes": {
+        "en": "The t is never pronounced and there is never a liaison after et.",
+        "de": "Das t wird nie gesprochen, nach et gibt es keine Liaison.",
+        "tr": "t hiç okunmaz ve et’den sonra liaison yapılmaz.",
+        "bs": "T se nikad ne izgovara i poslije et nema povezivanja (liaison).",
+        "es": "La t nunca se pronuncia y después de et no hay liaison."
+      }
+    },
+    {
+      "id": "fr-v-toi",
+      "t": "toi",
+      "pos": "pronoun",
+      "translations": {
+        "en": [
+          "you"
+        ],
+        "de": [
+          "du",
+          "dir",
+          "dich"
+        ],
+        "tr": [
+          "sen"
+        ],
+        "bs": [
+          "ti"
+        ],
+        "es": [
+          "tú",
+          "ti"
+        ]
+      },
+      "register": "informal",
+      "notes": {
+        "en": "Stressed form of tu: Et toi ? (And you?)",
+        "de": "Betonte Form von tu: Et toi ? (Und du?)",
+        "tr": "tu’nun vurgulu biçimi: Et toi ? (Ya sen?)",
+        "bs": "Naglašeni oblik od tu: Et toi ? (A ti?)",
+        "es": "Forma tónica de tu: Et toi ? (¿Y tú?)"
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-salut",
+    "fr-v-merci",
+    "fr-v-tu"
+  ],
+  "sentences": [
+    {
+      "t": "Salut, Léa, ça va ?",
+      "translations": {
+        "en": [
+          "Hi, Léa, how are you?",
+          "Hi, Léa, how’s it going?",
+          "Hi, Léa, how's it going?"
+        ],
+        "de": [
+          "Hallo, Léa, wie geht’s?",
+          "Hallo, Léa, wie geht's?"
+        ],
+        "tr": [
+          "Selam Léa, nasılsın?"
+        ],
+        "bs": [
+          "Ćao, Léa, kako si?"
+        ],
+        "es": [
+          "Hola, Léa, ¿qué tal?"
+        ]
+      },
+      "focus": "ça va",
+      "register": "informal"
+    },
+    {
+      "t": "Très bien, merci. Et toi ?",
+      "translations": {
+        "en": [
+          "Very well, thank you. And you?",
+          "Very well, thanks. And you?"
+        ],
+        "de": [
+          "Sehr gut, danke. Und dir?"
+        ],
+        "tr": [
+          "Çok iyiyim, teşekkürler. Ya sen?"
+        ],
+        "bs": [
+          "Vrlo dobro, hvala. A ti?"
+        ],
+        "es": [
+          "Muy bien, gracias. ¿Y tú?"
+        ]
+      },
+      "focus": "Très bien"
+    },
+    {
+      "t": "Comme ci, comme ça.",
+      "translations": {
+        "en": [
+          "So-so."
+        ],
+        "de": [
+          "So lala."
+        ],
+        "tr": [
+          "Şöyle böyle.",
+          "İdare eder."
+        ],
+        "bs": [
+          "Tako-tako."
+        ],
+        "es": [
+          "Así así.",
+          "Más o menos."
+        ]
+      },
+      "focus": "Comme ci"
+    },
+    {
+      "t": "Comment allez-vous, monsieur ?",
+      "translations": {
+        "en": [
+          "How are you, sir?"
+        ],
+        "de": [
+          "Wie geht es Ihnen?"
+        ],
+        "tr": [
+          "Nasılsınız beyefendi?"
+        ],
+        "bs": [
+          "Kako ste, gospodine?"
+        ],
+        "es": [
+          "¿Cómo está usted, señor?"
+        ]
+      },
+      "focus": "allez-vous",
+      "register": "formal"
+    },
+    {
+      "t": "Je vais bien, et vous ?",
+      "translations": {
+        "en": [
+          "I am fine, and you?",
+          "I am well, and you?",
+          "I'm fine, and you?",
+          "I'm well, and you?"
+        ],
+        "de": [
+          "Mir geht es gut, und Ihnen?"
+        ],
+        "tr": [
+          "İyiyim, ya siz?"
+        ],
+        "bs": [
+          "Dobro sam, a Vi?"
+        ],
+        "es": [
+          "Estoy bien, ¿y usted?"
+        ]
+      },
+      "focus": "vais bien",
+      "register": "formal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "How are you?",
+      "de": "Wie geht’s?",
+      "tr": "Nasılsın?",
+      "bs": "Kako si?",
+      "es": "¿Qué tal?"
+    },
+    "context": {
+      "en": "Léa meets her friend Hugo in a café in Bordeaux, then greets an older neighbour, Mr Durand. (Fictional characters.)",
+      "de": "Léa trifft ihren Freund Hugo in einem Café in Bordeaux und grüßt dann einen älteren Nachbarn, Herrn Durand. (Fiktive Personen.)",
+      "tr": "Léa, Bordeaux’da bir kafede arkadaşı Hugo ile karşılaşır, sonra yaşlı komşusu Durand Bey’i selamlar. (Kurgusal kişiler.)",
+      "bs": "Léa sreće prijatelja Huga u kafiću u Bordeauxu, a zatim pozdravlja starijeg komšiju, gospodina Duranda. (Izmišljeni likovi.)",
+      "es": "Léa se encuentra con su amigo Hugo en un café de Burdeos y luego saluda a un vecino mayor, el señor Durand. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Léa",
+        "t": "Salut, Hugo ! Ça va ?",
+        "translations": {
+          "en": "Hi, Hugo! How are you?",
+          "de": "Hallo, Hugo! Wie geht’s?",
+          "tr": "Selam Hugo! Nasılsın?",
+          "bs": "Ćao, Hugo! Kako si?",
+          "es": "¡Hola, Hugo! ¿Qué tal?"
+        }
+      },
+      {
+        "speaker": "Hugo",
+        "t": "Très bien, merci. Et toi ?",
+        "translations": {
+          "en": "Very well, thanks. And you?",
+          "de": "Sehr gut, danke. Und dir?",
+          "tr": "Çok iyiyim, teşekkürler. Ya sen?",
+          "bs": "Vrlo dobro, hvala. A ti?",
+          "es": "Muy bien, gracias. ¿Y tú?"
+        }
+      },
+      {
+        "speaker": "Léa",
+        "t": "Comme ci, comme ça. Je suis fatiguée.",
+        "translations": {
+          "en": "So-so. I’m tired.",
+          "de": "So lala. Ich bin müde.",
+          "tr": "Şöyle böyle. Yorgunum.",
+          "bs": "Tako-tako. Umorna sam.",
+          "es": "Así así. Estoy cansada."
+        }
+      },
+      {
+        "speaker": "Hugo",
+        "t": "Alors, un café !",
+        "translations": {
+          "en": "A coffee, then!",
+          "de": "Dann einen Kaffee!",
+          "tr": "O zaman bir kahve!",
+          "bs": "Onda jedna kafa!",
+          "es": "¡Entonces, un café!"
+        }
+      },
+      {
+        "speaker": "Léa",
+        "t": "Bonjour, monsieur Durand. Comment allez-vous ?",
+        "translations": {
+          "en": "Good morning, Mr Durand. How are you?",
+          "de": "Guten Tag, Herr Durand. Wie geht es Ihnen?",
+          "tr": "Günaydın Durand Bey. Nasılsınız?",
+          "bs": "Dobar dan, gospodine Durand. Kako ste?",
+          "es": "Buenos días, señor Durand. ¿Cómo está usted?"
+        }
+      },
+      {
+        "speaker": "M. Durand",
+        "t": "Bien, merci, Léa. Et vous ?",
+        "translations": {
+          "en": "Fine, thank you, Léa. And you?",
+          "de": "Gut, danke, Léa. Und Ihnen?",
+          "tr": "İyiyim, teşekkürler Léa. Ya siz?",
+          "bs": "Dobro, hvala, Léa. A Vi?",
+          "es": "Bien, gracias, Léa. ¿Y usted?"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How is Léa?",
+        "de": "Wie geht es Léa?",
+        "tr": "Léa nasıl?",
+        "bs": "Kako je Léa?",
+        "es": "¿Cómo está Léa?"
+      },
+      "options": [
+        {
+          "en": "So-so, she is tired.",
+          "de": "So lala, sie ist müde.",
+          "tr": "Şöyle böyle, yorgun.",
+          "bs": "Tako-tako, umorna je.",
+          "es": "Así así, está cansada."
+        },
+        {
+          "en": "Very well.",
+          "de": "Sehr gut.",
+          "tr": "Çok iyi.",
+          "bs": "Vrlo dobro.",
+          "es": "Muy bien."
+        },
+        {
+          "en": "Very bad.",
+          "de": "Sehr schlecht.",
+          "tr": "Çok kötü.",
+          "bs": "Vrlo loše.",
+          "es": "Muy mal."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Why does Léa say “Comment allez-vous ?” to Mr Durand but “Ça va ?” to Hugo?",
+        "de": "Warum sagt Léa zu Herrn Durand „Comment allez-vous ?“, aber zu Hugo „Ça va ?“?",
+        "tr": "Léa neden Durand Bey’e “Comment allez-vous ?”, Hugo’ya ise “Ça va ?” diyor?",
+        "bs": "Zašto Léa gospodinu Durandu kaže „Comment allez-vous ?“, a Hugu „Ça va ?“?",
+        "es": "¿Por qué Léa le dice «Comment allez-vous ?» al señor Durand pero «Ça va ?» a Hugo?"
+      },
+      "options": [
+        {
+          "en": "She is polite to an older neighbour (vous) and informal with a friend (tu).",
+          "de": "Sie ist höflich zum älteren Nachbarn (vous) und informell zum Freund (tu).",
+          "tr": "Yaşlı komşuya kibar (vous), arkadaşına samimi (tu) davranıyor.",
+          "bs": "Učtiva je prema starijem komšiji (vous), a neformalna s prijateljem (tu).",
+          "es": "Es educada con un vecino mayor (vous) e informal con un amigo (tu)."
+        },
+        {
+          "en": "Mr Durand is two people.",
+          "de": "Herr Durand sind zwei Personen.",
+          "tr": "Durand Bey iki kişidir.",
+          "bs": "Gospodin Durand su dvije osobe.",
+          "es": "El señor Durand son dos personas."
+        },
+        {
+          "en": "There is no difference.",
+          "de": "Es gibt keinen Unterschied.",
+          "tr": "Hiçbir fark yok.",
+          "bs": "Nema razlike.",
+          "es": "No hay diferencia."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "appropriate_response",
+      "question": "Ça va ?",
+      "options": [
+        "Ça va bien, merci. Et toi ?",
+        "De rien.",
+        "Bonne nuit."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Très bien, merci. Et ___ ?",
+      "translation": {
+        "en": "Very well, thanks. And you?",
+        "de": "Sehr gut, danke. Und dir?",
+        "tr": "Çok iyiyim, teşekkürler. Ya sen?",
+        "bs": "Vrlo dobro, hvala. A ti?",
+        "es": "Muy bien, gracias. ¿Y tú?"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "toi",
+            "vous"
+          ],
+          "options": [
+            "toi",
+            "tu",
+            "je"
+          ]
+        }
+      ],
+      "explanation": {
+        "en": "After et use the stressed pronoun toi, not tu.",
+        "de": "Nach et steht die betonte Form toi, nicht tu.",
+        "tr": "et’den sonra vurgulu toi kullanılır, tu değil.",
+        "bs": "Poslije et ide naglašeni oblik toi, ne tu.",
+        "es": "Después de et va la forma tónica toi, no tu."
+      }
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You meet your French friend Chloé in the street.",
+        "de": "Du triffst deine französische Freundin Chloé auf der Straße.",
+        "tr": "Sokakta Fransız arkadaşın Chloé ile karşılaşıyorsun.",
+        "bs": "Na ulici srećete prijateljicu Chloé.",
+        "es": "Te encuentras con tu amiga francesa Chloé en la calle."
+      },
+      "turns": [
+        {
+          "speaker": "Chloé",
+          "t": "Salut ! Ça va ?",
+          "translations": {
+            "en": "Hi! How are you?",
+            "de": "Hallo! Wie geht’s?",
+            "tr": "Selam! Nasılsın?",
+            "bs": "Ćao! Kako si?",
+            "es": "¡Hola! ¿Qué tal?"
+          }
+        },
+        {
+          "speaker": "Toi",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Ça va bien, merci. Et toi ?",
+            "Bonsoir, madame.",
+            "De rien."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Chloé",
+          "t": "Très bien ! À bientôt !",
+          "translations": {
+            "en": "Very well! See you soon!",
+            "de": "Sehr gut! Bis bald!",
+            "tr": "Çok iyi! Yakında görüşürüz!",
+            "bs": "Vrlo dobro! Vidimo se uskoro!",
+            "es": "¡Muy bien! ¡Hasta pronto!"
+          }
+        },
+        {
+          "speaker": "Toi",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Salut, à bientôt !",
+            "Bonjour !",
+            "Merci beaucoup, madame."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu.",
+        "es": "Escucha y escribe la frase."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?",
+        "es": "¿Qué oyes?"
+      },
+      "answers": [
+        "Très bien, merci. Et toi ?"
+      ],
+      "audioText": "Très bien, merci. Et toi ?"
+    }
+  ]
+}

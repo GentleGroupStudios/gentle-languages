@@ -1,0 +1,787 @@
+{
+  "id": "fr-a1-c18-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Parts of the body: la tête, le bras, la jambe, le ventre …",
+    "de": "Körperteile: la tête, le bras, la jambe, le ventre …",
+    "tr": "Vücudun bölümleri: la tête, le bras, la jambe, le ventre …",
+    "bs": "Dijelovi tijela: la tête, le bras, la jambe, le ventre …",
+    "es": "Partes del cuerpo: la tête, le bras, la jambe, le ventre …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-corps",
+      "t": "corps",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les corps",
+      "translations": {
+        "en": [
+          "body"
+        ],
+        "de": [
+          "der Körper",
+          "Körper"
+        ],
+        "tr": [
+          "vücut"
+        ],
+        "bs": [
+          "tijelo"
+        ],
+        "es": [
+          "el cuerpo",
+          "cuerpo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tete",
+      "t": "tête",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les têtes",
+      "translations": {
+        "en": [
+          "head"
+        ],
+        "de": [
+          "der Kopf",
+          "Kopf"
+        ],
+        "tr": [
+          "baş",
+          "kafa"
+        ],
+        "bs": [
+          "glava"
+        ],
+        "es": [
+          "la cabeza",
+          "cabeza"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-visage",
+      "t": "visage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les visages",
+      "translations": {
+        "en": [
+          "face"
+        ],
+        "de": [
+          "das Gesicht",
+          "Gesicht"
+        ],
+        "tr": [
+          "yüz"
+        ],
+        "bs": [
+          "lice"
+        ],
+        "es": [
+          "la cara",
+          "cara"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-nez",
+      "t": "nez",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les nez",
+      "translations": {
+        "en": [
+          "nose"
+        ],
+        "de": [
+          "die Nase",
+          "Nase"
+        ],
+        "tr": [
+          "burun"
+        ],
+        "bs": [
+          "nos"
+        ],
+        "es": [
+          "la nariz",
+          "nariz"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bouche",
+      "t": "bouche",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les bouches",
+      "translations": {
+        "en": [
+          "mouth"
+        ],
+        "de": [
+          "der Mund",
+          "Mund"
+        ],
+        "tr": [
+          "ağız"
+        ],
+        "bs": [
+          "usta"
+        ],
+        "es": [
+          "la boca",
+          "boca"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-oreille",
+      "t": "oreille",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les oreilles",
+      "translations": {
+        "en": [
+          "ear"
+        ],
+        "de": [
+          "das Ohr",
+          "Ohr"
+        ],
+        "tr": [
+          "kulak"
+        ],
+        "bs": [
+          "uho"
+        ],
+        "es": [
+          "la oreja",
+          "oreja"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-dent",
+      "t": "dent",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les dents",
+      "translations": {
+        "en": [
+          "tooth"
+        ],
+        "de": [
+          "der Zahn",
+          "Zahn"
+        ],
+        "tr": [
+          "diş"
+        ],
+        "bs": [
+          "zub"
+        ],
+        "es": [
+          "el diente",
+          "diente"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cou",
+      "t": "cou",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les cous",
+      "translations": {
+        "en": [
+          "neck"
+        ],
+        "de": [
+          "der Hals",
+          "Hals"
+        ],
+        "tr": [
+          "boyun"
+        ],
+        "bs": [
+          "vrat"
+        ],
+        "es": [
+          "el cuello",
+          "cuello"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-bras",
+      "t": "bras",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les bras",
+      "translations": {
+        "en": [
+          "arm"
+        ],
+        "de": [
+          "der Arm",
+          "Arm"
+        ],
+        "tr": [
+          "kol"
+        ],
+        "bs": [
+          "ruka (nadlaktica)"
+        ],
+        "es": [
+          "el brazo",
+          "brazo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-doigt",
+      "t": "doigt",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les doigts",
+      "translations": {
+        "en": [
+          "finger"
+        ],
+        "de": [
+          "der Finger",
+          "Finger"
+        ],
+        "tr": [
+          "parmak"
+        ],
+        "bs": [
+          "prst"
+        ],
+        "es": [
+          "el dedo",
+          "dedo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-dos",
+      "t": "dos",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les dos",
+      "translations": {
+        "en": [
+          "back"
+        ],
+        "de": [
+          "der Rücken",
+          "Rücken"
+        ],
+        "tr": [
+          "sırt"
+        ],
+        "bs": [
+          "leđa"
+        ],
+        "es": [
+          "la espalda",
+          "espalda"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ventre",
+      "t": "ventre",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les ventres",
+      "translations": {
+        "en": [
+          "stomach",
+          "belly"
+        ],
+        "de": [
+          "der Bauch",
+          "Bauch"
+        ],
+        "tr": [
+          "karın"
+        ],
+        "bs": [
+          "stomak",
+          "trbuh"
+        ],
+        "es": [
+          "el vientre",
+          "vientre",
+          "la barriga",
+          "barriga"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-jambe",
+      "t": "jambe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les jambes",
+      "translations": {
+        "en": [
+          "leg"
+        ],
+        "de": [
+          "das Bein",
+          "Bein"
+        ],
+        "tr": [
+          "bacak"
+        ],
+        "bs": [
+          "noga"
+        ],
+        "es": [
+          "la pierna",
+          "pierna"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-genou",
+      "t": "genou",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les genoux",
+      "translations": {
+        "en": [
+          "knee"
+        ],
+        "de": [
+          "das Knie",
+          "Knie"
+        ],
+        "tr": [
+          "diz"
+        ],
+        "bs": [
+          "koljeno"
+        ],
+        "es": [
+          "la rodilla",
+          "rodilla"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pied",
+      "t": "pied",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les pieds",
+      "translations": {
+        "en": [
+          "foot"
+        ],
+        "de": [
+          "der Fuß",
+          "Fuß"
+        ],
+        "tr": [
+          "ayak"
+        ],
+        "bs": [
+          "stopalo"
+        ],
+        "es": [
+          "el pie",
+          "pie"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-main",
+    "fr-v-oeil",
+    "fr-v-cheveux"
+  ],
+  "sentences": [
+    {
+      "t": "J’ai deux bras et deux jambes.",
+      "translations": {
+        "en": [
+          "I have two arms and two legs.",
+          "I've two arms and two legs."
+        ],
+        "de": [
+          "Ich habe zwei Arme und zwei Beine."
+        ],
+        "tr": [
+          "İki kolum ve iki bacağım var."
+        ],
+        "bs": [
+          "Imam dvije ruke i dvije noge."
+        ],
+        "es": [
+          "Tengo dos brazos y dos piernas."
+        ]
+      },
+      "focus": "bras"
+    },
+    {
+      "t": "Le bébé a un petit nez et de grands yeux.",
+      "translations": {
+        "en": [
+          "The baby has a small nose and big eyes."
+        ],
+        "de": [
+          "Das Baby hat eine kleine Nase und große Augen."
+        ],
+        "tr": [
+          "Bebeğin küçük bir burnu ve büyük gözleri var."
+        ],
+        "bs": [
+          "Beba ima mali nos i velike oči."
+        ],
+        "es": [
+          "El bebé tiene una nariz pequeña y ojos grandes."
+        ]
+      },
+      "focus": "nez"
+    },
+    {
+      "t": "On a dix doigts et trente-deux dents.",
+      "translations": {
+        "en": [
+          "We have ten fingers and thirty-two teeth.",
+          "We've ten fingers and thirty-two teeth."
+        ],
+        "de": [
+          "Man hat zehn Finger und zweiunddreißig Zähne."
+        ],
+        "tr": [
+          "On parmağımız ve otuz iki dişimiz var."
+        ],
+        "bs": [
+          "Imamo deset prstiju i trideset dva zuba."
+        ],
+        "es": [
+          "Tenemos diez dedos y treinta y dos dientes."
+        ]
+      },
+      "focus": "doigts"
+    }
+  ],
+  "culturalNote": {
+    "en": "Plurals to learn: un œil → des yeux; un genou → des genoux. Words ending in -s, -x, -z do not change: le bras → les bras, le nez → les nez.",
+    "de": "Pluralformen: un œil → des yeux; un genou → des genoux. Wörter auf -s, -x, -z bleiben gleich: le bras → les bras.",
+    "tr": "Öğrenilmesi gereken çoğullar: un œil → des yeux; un genou → des genoux. -s, -x, -z ile biten sözcükler değişmez: le bras → les bras.",
+    "bs": "Množine za učenje: un œil → des yeux; un genou → des genoux. Riječi na -s, -x, -z se ne mijenjaju: le bras → les bras.",
+    "es": "Plurales que hay que aprender: un œil → des yeux; un genou → des genoux. Las palabras en -s, -x, -z no cambian: le bras → les bras."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ corps",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "corps (body) is masculine.",
+        "de": "corps (der Körper) ist maskulin.",
+        "tr": "corps (vücut) eril bir isimdir.",
+        "bs": "corps (tijelo) je muškog roda.",
+        "es": "corps (el cuerpo) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ tête",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "tête (head) is feminine.",
+        "de": "tête (der Kopf) ist feminin.",
+        "tr": "tête (baş) dişil bir isimdir.",
+        "bs": "tête (glava) je ženskog roda.",
+        "es": "tête (la cabeza) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ visage",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "visage (face) is masculine.",
+        "de": "visage (das Gesicht) ist maskulin.",
+        "tr": "visage (yüz) eril bir isimdir.",
+        "bs": "visage (lice) je muškog roda.",
+        "es": "visage (la cara) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ nez",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "nez (nose) is masculine.",
+        "de": "nez (die Nase) ist maskulin.",
+        "tr": "nez (burun) eril bir isimdir.",
+        "bs": "nez (nos) je muškog roda.",
+        "es": "nez (la nariz) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ bouche",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "bouche (mouth) is feminine.",
+        "de": "bouche (der Mund) ist feminin.",
+        "tr": "bouche (ağız) dişil bir isimdir.",
+        "bs": "bouche (usta) je ženskog roda.",
+        "es": "bouche (la boca) es femenino."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la tête",
+          "right": {
+            "en": "head",
+            "de": "Kopf",
+            "tr": "baş",
+            "bs": "glava",
+            "es": "cabeza"
+          }
+        },
+        {
+          "left": "le dos",
+          "right": {
+            "en": "back",
+            "de": "Rücken",
+            "tr": "sırt",
+            "bs": "leđa",
+            "es": "espalda"
+          }
+        },
+        {
+          "left": "la jambe",
+          "right": {
+            "en": "leg",
+            "de": "Bein",
+            "tr": "bacak",
+            "bs": "noga",
+            "es": "pierna"
+          }
+        },
+        {
+          "left": "le pied",
+          "right": {
+            "en": "foot",
+            "de": "Fuß",
+            "tr": "ayak",
+            "bs": "stopalo",
+            "es": "pie"
+          }
+        },
+        {
+          "left": "la bouche",
+          "right": {
+            "en": "mouth",
+            "de": "Mund",
+            "tr": "ağız",
+            "bs": "usta",
+            "es": "boca"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": {
+            "en": "la tête",
+            "de": "der Kopf",
+            "tr": "baş",
+            "bs": "glava",
+            "es": "la cabeza"
+          },
+          "items": [
+            "le nez",
+            "la bouche",
+            "l’oreille",
+            "les dents"
+          ]
+        },
+        {
+          "label": {
+            "en": "le reste du corps",
+            "de": "der Rest des Körpers",
+            "tr": "vücudun geri kalanı",
+            "bs": "ostatak tijela",
+            "es": "el resto del cuerpo"
+          },
+          "items": [
+            "le bras",
+            "la jambe",
+            "le genou",
+            "le pied"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "👂",
+        "de": "👂",
+        "tr": "👂",
+        "bs": "👂",
+        "es": "👂"
+      },
+      "options": [
+        "l’oreille",
+        "le nez",
+        "la bouche"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "word_to_image",
+      "question": "le pied",
+      "options": [
+        "🦶",
+        "✋",
+        "👃"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Plural of “un genou”: des …",
+        "de": "Plural von „un genou“: des …",
+        "tr": "“un genou” çoğulu: des …",
+        "bs": "Množina od „un genou“: des …",
+        "es": "Plural de «un genou»: des …"
+      },
+      "answers": [
+        "genoux",
+        "des genoux"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I have two arms and two legs.”",
+        "de": "Ordne: „Ich habe zwei Arme und zwei Beine.“",
+        "tr": "Sıralayın: “İki kolum ve iki bacağım var.”",
+        "bs": "Poredajte: „Imam dvije ruke i dvije noge.“",
+        "es": "Ordena: «Tengo dos brazos y dos piernas.»"
+      },
+      "items": [
+        "J’ai",
+        "deux",
+        "bras",
+        "et",
+        "deux",
+        "jambes."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Le bébé a un petit nez et de grands yeux."
+      ],
+      "audioText": "Le bébé a un petit nez et de grands yeux."
+    }
+  ]
+}

@@ -3,7 +3,7 @@ namespace GentleLanguages.Domain;
 /*
  * Content entities use stable string ids that match the version-controlled content source
  * (content/{lang}/...). Multilingual text (titles, objectives, explanations) is stored as JSON maps
- * {"en": "...", "de": "...", "tr": "...", "bs": "...", "es": "..."} in *Json columns (one row per item instead of one
+ * {"en": "...", "de": "...", "tr": "...", "bs": "...", "es": "...", "fr": "..."} in *Json columns (one row per item instead of one
  * row per item × language), which keeps imports idempotent and lets a target-language lesson serve all
  * instruction languages. Data that must be searched (vocabulary translations) is fully normalized.
  */

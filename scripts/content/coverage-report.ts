@@ -10,7 +10,7 @@ import { EXERCISE_TYPE_KEYS } from '../../packages/shared-types/src/exercise-typ
 import { LANGS, OPTIONAL_TRANSLATION_LANGS, REQUIRED_TRANSLATION_LANGS } from './schema';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
-const NAMES: Record<string, string> = { en: 'English', de: 'German (Deutsch)', tr: 'Turkish (Türkçe)', bs: 'Bosnian (Bosanski)', es: 'Spanish (Español)' };
+const NAMES: Record<string, string> = { en: 'English', de: 'German (Deutsch)', tr: 'Turkish (Türkçe)', bs: 'Bosnian (Bosanski)', es: 'Spanish (Español)', fr: 'French (Français)' };
 /** Per-target-language project targets; the totals below scale with the number of languages. */
 const LESSONS_PER_LANGUAGE = 1410;
 const WORDS_PER_LANGUAGE = 7800;
@@ -31,7 +31,7 @@ function load(lang: string): Any | null {
 
 /**
  * Required instruction languages = REQUIRED_TRANSLATION_LANGS except the target. Counts L10n maps missing one of them,
- * and separately how many maps carry each optional language (currently "es", which falls back to English when absent).
+ * and separately how many maps carry each optional language (currently "es" and "fr", which fall back to English when absent).
  */
 function missingTranslations(node: unknown, instruction: string[], optional: string[], acc = { maps: 0, missing: 0, optional: {} as Record<string, number> }) {
   if (Array.isArray(node)) node.forEach((n) => missingTranslations(n, instruction, optional, acc));

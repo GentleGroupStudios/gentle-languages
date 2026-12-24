@@ -1,0 +1,546 @@
+{
+  "id": "fr-a1-c05-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Phone numbers, email addresses and street addresses.",
+    "de": "Telefonnummern, E-Mail-Adressen und Postadressen.",
+    "tr": "Telefon numaraları, e-posta adresleri ve adresler.",
+    "bs": "Brojevi telefona, e-mail adrese i adrese stanovanja.",
+    "es": "Números de teléfono, direcciones de correo y direcciones postales."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-telephone",
+      "t": "téléphone",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les téléphones",
+      "translations": {
+        "en": [
+          "telephone",
+          "phone"
+        ],
+        "de": [
+          "das Telefon",
+          "Telefon"
+        ],
+        "tr": [
+          "telefon"
+        ],
+        "bs": [
+          "telefon"
+        ],
+        "es": [
+          "el teléfono",
+          "teléfono"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-portable",
+      "t": "portable",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les portables",
+      "translations": {
+        "en": [
+          "mobile phone",
+          "cell phone"
+        ],
+        "de": [
+          "das Handy",
+          "Handy"
+        ],
+        "tr": [
+          "cep telefonu"
+        ],
+        "bs": [
+          "mobitel"
+        ],
+        "es": [
+          "el móvil",
+          "móvil",
+          "el celular",
+          "celular"
+        ]
+      },
+      "notes": {
+        "en": "In Belgium also le GSM; in Québec le cellulaire (le cell).",
+        "de": "In Belgien auch le GSM, in Québec le cellulaire.",
+        "tr": "Belçika’da le GSM, Québec’te le cellulaire da denir.",
+        "bs": "U Belgiji i le GSM, u Québecu le cellulaire.",
+        "es": "En Bélgica también le GSM; en Quebec le cellulaire."
+      }
+    },
+    {
+      "id": "fr-v-numero",
+      "t": "numéro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les numéros",
+      "translations": {
+        "en": [
+          "number"
+        ],
+        "de": [
+          "die Nummer",
+          "Nummer"
+        ],
+        "tr": [
+          "numara"
+        ],
+        "bs": [
+          "broj"
+        ],
+        "es": [
+          "el número",
+          "número"
+        ]
+      },
+      "example": {
+        "t": "Quel est ton numéro de portable ?",
+        "translations": {
+          "en": "What is your mobile number?",
+          "de": "Wie ist deine Handynummer?",
+          "tr": "Cep numaran ne?",
+          "bs": "Koji je tvoj broj mobitela?",
+          "es": "¿Cuál es tu número de móvil?"
+        }
+      }
+    },
+    {
+      "id": "fr-v-adresse",
+      "t": "adresse",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les adresses",
+      "translations": {
+        "en": [
+          "address"
+        ],
+        "de": [
+          "die Adresse",
+          "Adresse"
+        ],
+        "tr": [
+          "adres"
+        ],
+        "bs": [
+          "adresa"
+        ],
+        "es": [
+          "la dirección",
+          "dirección"
+        ]
+      },
+      "example": {
+        "t": "Votre adresse e-mail, s’il vous plaît ?",
+        "translations": {
+          "en": "Your email address, please?",
+          "de": "Ihre E-Mail-Adresse, bitte?",
+          "tr": "E-posta adresiniz lütfen?",
+          "bs": "Vaša e-mail adresa, molim?",
+          "es": "Su dirección de correo, por favor."
+        }
+      }
+    },
+    {
+      "id": "fr-v-e-mail",
+      "t": "e-mail",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les e-mails",
+      "translations": {
+        "en": [
+          "email"
+        ],
+        "de": [
+          "die E-Mail",
+          "E-Mail"
+        ],
+        "tr": [
+          "e-posta"
+        ],
+        "bs": [
+          "e-mail"
+        ],
+        "es": [
+          "el correo electrónico",
+          "correo electrónico",
+          "el email",
+          "email"
+        ]
+      },
+      "notes": {
+        "en": "Official French: le courriel (very common in Québec). Also le mail. @ = arobase, . = point.",
+        "de": "Offiziell: le courriel (in Québec sehr häufig). Auch le mail. @ = arobase, . = point.",
+        "tr": "Resmî Fransızca: le courriel (Québec’te çok yaygın). @ = arobase, . = point.",
+        "bs": "Službeno: le courriel (vrlo često u Québecu). @ = arobase, . = point.",
+        "es": "Francés oficial: le courriel (muy habitual en Quebec). @ = arobase, . = point."
+      }
+    },
+    {
+      "id": "fr-v-rue",
+      "t": "rue",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les rues",
+      "translations": {
+        "en": [
+          "street"
+        ],
+        "de": [
+          "die Straße",
+          "Straße"
+        ],
+        "tr": [
+          "sokak",
+          "cadde"
+        ],
+        "bs": [
+          "ulica"
+        ],
+        "es": [
+          "la calle",
+          "calle"
+        ]
+      },
+      "example": {
+        "t": "J’habite 12, rue des Lilas.",
+        "translations": {
+          "en": "I live at 12 rue des Lilas.",
+          "de": "Ich wohne in der Rue des Lilas 12.",
+          "tr": "Rue des Lilas 12 numarada oturuyorum.",
+          "bs": "Živim u ulici Rue des Lilas 12.",
+          "es": "Vivo en la calle des Lilas, número 12."
+        }
+      },
+      "notes": {
+        "en": "In French addresses the number comes first: 12, rue des Lilas.",
+        "de": "In französischen Adressen steht die Hausnummer vorn.",
+        "tr": "Fransız adreslerinde numara önce gelir.",
+        "bs": "U francuskim adresama broj ide prije ulice.",
+        "es": "En las direcciones francesas el número va delante."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-deux",
+    "fr-v-avoir"
+  ],
+  "sentences": [
+    {
+      "t": "Mon numéro, c’est le 06 12 45 78 90.",
+      "translations": {
+        "en": [
+          "My number is 06 12 45 78 90."
+        ],
+        "de": [
+          "Meine Nummer ist 06 12 45 78 90."
+        ],
+        "tr": [
+          "Numaram 06 12 45 78 90."
+        ],
+        "bs": [
+          "Moj broj je 06 12 45 78 90."
+        ],
+        "es": [
+          "Mi número es el 06 12 45 78 90."
+        ]
+      },
+      "focus": "numéro",
+      "noOrder": true
+    },
+    {
+      "t": "Mon adresse e-mail, c’est lea.roux@example.com.",
+      "translations": {
+        "en": [
+          "My email address is lea.roux@example.com."
+        ],
+        "de": [
+          "Meine E-Mail-Adresse ist lea.roux@example.com."
+        ],
+        "tr": [
+          "E-posta adresim lea.roux@example.com."
+        ],
+        "bs": [
+          "Moja e-mail adresa je lea.roux@example.com."
+        ],
+        "es": [
+          "Mi correo es lea.roux@example.com."
+        ]
+      },
+      "focus": "adresse",
+      "noOrder": true
+    },
+    {
+      "t": "Tu as un portable ?",
+      "alt": [
+        "Est-ce que tu as un portable ?",
+        "As-tu un portable ?"
+      ],
+      "translations": {
+        "en": [
+          "Do you have a mobile phone?"
+        ],
+        "de": [
+          "Hast du ein Handy?"
+        ],
+        "tr": [
+          "Cep telefonun var mı?"
+        ],
+        "bs": [
+          "Imaš li mobitel?"
+        ],
+        "es": [
+          "¿Tienes móvil?"
+        ]
+      },
+      "focus": "portable",
+      "register": "informal"
+    },
+    {
+      "t": "J’habite au 5, rue Victor-Hugo.",
+      "translations": {
+        "en": [
+          "I live at 5 rue Victor-Hugo."
+        ],
+        "de": [
+          "Ich wohne in der Rue Victor-Hugo 5."
+        ],
+        "tr": [
+          "Rue Victor-Hugo 5 numarada oturuyorum."
+        ],
+        "bs": [
+          "Živim u ulici Victor-Hugo 5."
+        ],
+        "es": [
+          "Vivo en la calle Victor-Hugo, 5."
+        ]
+      },
+      "focus": "rue",
+      "noOrder": true
+    }
+  ],
+  "culturalNote": {
+    "en": "French phone numbers have ten digits and are read in pairs: 06 12 45 78 90 = zéro six, douze, quarante-cinq, soixante-dix-huit, quatre-vingt-dix. Mobile numbers start with 06 or 07. (All numbers and addresses in this course are fictional.)",
+    "de": "Französische Telefonnummern haben zehn Ziffern und werden in Zweiergruppen gelesen: 06 12 45 78 90 = zéro six, douze, quarante-cinq … Handynummern beginnen mit 06 oder 07. (Alle Nummern und Adressen im Kurs sind fiktiv.)",
+    "tr": "Fransız telefon numaraları on hanelidir ve ikişer ikişer okunur: 06 12 45 78 90 = zéro six, douze, quarante-cinq … Cep numaraları 06 ya da 07 ile başlar. (Kurstaki tüm numaralar ve adresler kurgusaldır.)",
+    "bs": "Francuski brojevi telefona imaju deset cifara i čitaju se u parovima: 06 12 45 78 90 = zéro six, douze, quarante-cinq … Brojevi mobitela počinju s 06 ili 07. (Svi brojevi i adrese u kursu su izmišljeni.)",
+    "es": "Los números de teléfono franceses tienen diez cifras y se leen de dos en dos: 06 12 45 78 90 = zéro six, douze, quarante-cinq … Los móviles empiezan por 06 o 07. (Todos los números y direcciones del curso son ficticios.)"
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ téléphone",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "téléphone (telephone) is masculine.",
+        "de": "téléphone (das Telefon) ist maskulin.",
+        "tr": "téléphone (telefon) eril bir isimdir.",
+        "bs": "téléphone (telefon) je muškog roda.",
+        "es": "téléphone (el teléfono) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ portable",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "portable (mobile phone) is masculine.",
+        "de": "portable (das Handy) ist maskulin.",
+        "tr": "portable (cep telefonu) eril bir isimdir.",
+        "bs": "portable (mobitel) je muškog roda.",
+        "es": "portable (el móvil) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ numéro",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "numéro (number) is masculine.",
+        "de": "numéro (die Nummer) ist maskulin.",
+        "tr": "numéro (numara) eril bir isimdir.",
+        "bs": "numéro (broj) je muškog roda.",
+        "es": "numéro (el número) es masculino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ adresse",
+      "options": [
+        "un",
+        "une"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the indefinite article (l’ hides the gender here).",
+        "de": "Wähle den unbestimmten Artikel (l’ verdeckt hier das Genus).",
+        "tr": "Belirsiz artikeli seçin (burada l’ cinsiyeti göstermez).",
+        "bs": "Izaberite neodređeni član (ovdje l’ ne pokazuje rod).",
+        "es": "Elige el artículo indefinido (aquí l’ no muestra el género)."
+      },
+      "explanation": {
+        "en": "adresse (address) is feminine.",
+        "de": "adresse (die Adresse) ist feminin.",
+        "tr": "adresse (adres) dişil bir isimdir.",
+        "bs": "adresse (adresa) je ženskog roda.",
+        "es": "adresse (la dirección) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "listen_select",
+      "question": {
+        "en": "Which number do you hear?",
+        "de": "Welche Nummer hörst du?",
+        "tr": "Hangi numarayı duyuyorsunuz?",
+        "bs": "Koji broj čujete?",
+        "es": "¿Qué número oyes?"
+      },
+      "options": [
+        "07 15 32 60 84",
+        "07 50 32 16 84",
+        "06 15 23 60 48"
+      ],
+      "correct": 0,
+      "audioText": "zéro sept, quinze, trente-deux, soixante, quatre-vingt-quatre"
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "Pour un e-mail, @ se dit « ___ ».",
+      "options": [
+        "arobase",
+        "point",
+        "tiret"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "le portable",
+          "right": {
+            "en": "mobile phone",
+            "de": "Handy",
+            "tr": "cep telefonu",
+            "bs": "mobitel",
+            "es": "móvil"
+          }
+        },
+        {
+          "left": "l’adresse",
+          "right": {
+            "en": "address",
+            "de": "Adresse",
+            "tr": "adres",
+            "bs": "adresa",
+            "es": "dirección"
+          }
+        },
+        {
+          "left": "la rue",
+          "right": {
+            "en": "street",
+            "de": "Straße",
+            "tr": "sokak",
+            "bs": "ulica",
+            "es": "calle"
+          }
+        },
+        {
+          "left": "le numéro",
+          "right": {
+            "en": "number",
+            "de": "Nummer",
+            "tr": "numara",
+            "bs": "broj",
+            "es": "número"
+          }
+        }
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "true_false",
+      "question": {
+        "en": "True or false? In a French address the house number comes before the street.",
+        "de": "Richtig oder falsch? In einer französischen Adresse steht die Hausnummer vor der Straße.",
+        "tr": "Doğru mu yanlış mı? Fransız adresinde kapı numarası sokaktan önce gelir.",
+        "bs": "Tačno ili netačno? U francuskoj adresi kućni broj stoji prije ulice.",
+        "es": "¿Verdadero o falso? En una dirección francesa el número va antes de la calle."
+      },
+      "options": [
+        {
+          "en": "true",
+          "de": "richtig",
+          "tr": "doğru",
+          "bs": "tačno",
+          "es": "verdadero"
+        },
+        {
+          "en": "false",
+          "de": "falsch",
+          "tr": "yanlış",
+          "bs": "netačno",
+          "es": "falso"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Tu as un portable ?"
+    }
+  ]
+}

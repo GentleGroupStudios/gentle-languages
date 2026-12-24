@@ -18,6 +18,7 @@ internal static class AzureLocales
         "tr" => "tr-TR",
         "bs" => "bs-BA",
         "es" => "es-ES",
+        "fr" => "fr-FR",
         _ => throw AppException.Validation("lang", "Unsupported language."),
     };
 
@@ -28,6 +29,7 @@ internal static class AzureLocales
         "tr" => "tr-TR-EmelNeural",
         "bs" => "bs-BA-VesnaNeural",
         "es" => "es-ES-ElviraNeural",
+        "fr" => "fr-FR-DeniseNeural",
         _ => throw AppException.Validation("lang", "Unsupported language."),
     };
 }

@@ -208,16 +208,19 @@ public class AiTutorService(
         ("chat", "tr") => "Serbest sohbet",
         ("chat", "bs") => "Slobodan razgovor",
         ("chat", "es") => "Conversación libre",
+        ("chat", "fr") => "Conversation libre",
         ("chat", _) => "Free conversation",
         ("grammar", "de") => "Grammatikhilfe",
         ("grammar", "tr") => "Dilbilgisi yardımı",
         ("grammar", "bs") => "Pomoć s gramatikom",
         ("grammar", "es") => "Ayuda con la gramática",
+        ("grammar", "fr") => "Aide en grammaire",
         ("grammar", _) => "Grammar help",
         ("correction", "de") => "Textkorrektur",
         ("correction", "tr") => "Metin düzeltme",
         ("correction", "bs") => "Ispravka teksta",
         ("correction", "es") => "Corrección de textos",
+        ("correction", "fr") => "Correction de textes",
         _ => "Writing correction",
     };
 
@@ -386,6 +389,7 @@ public class AiTutorService(
         var varietyGuide = enrollment.TargetLanguage switch
         {
             "es" => " Use European Spanish (Castilian, es-ES) as the standard, including vosotros; mention Latin American usage only when it helps.",
+            "fr" => " Use standard French of France (fr-FR) as the standard; mention Belgian, Swiss or Canadian usage only when it helps. Always write accents, ç and œ correctly.",
             _ => "",
         };
 
@@ -448,6 +452,7 @@ public class AiTutorService(
         "tr" => "Bu konuda yanıt veremiyorum. Başka bir konuyla pratik yapmaya devam edelim.",
         "bs" => "Na to ne mogu odgovoriti. Nastavimo vježbati s drugom temom.",
         "es" => "No puedo ayudarte con eso. Sigamos practicando con otro tema.",
+        "fr" => "Je ne peux pas vous aider sur ce point. Continuons à pratiquer avec un autre sujet.",
         _ => "I can't help with that. Let's keep practising with another topic.",
     };
 

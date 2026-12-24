@@ -1,0 +1,574 @@
+{
+  "id": "fr-a1-c06-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read three short portraits: people talk about their jobs.",
+    "de": "Lies drei kurze Porträts: Menschen erzählen von ihrer Arbeit.",
+    "tr": "Üç kısa portre okuyun: insanlar işlerini anlatıyor.",
+    "bs": "Pročitajte tri kratka portreta: ljudi pričaju o svom poslu.",
+    "es": "Lee tres retratos breves: unas personas hablan de su trabajo."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-client",
+      "t": "client",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les clients",
+      "forms": {
+        "f": "cliente"
+      },
+      "translations": {
+        "en": [
+          "customer",
+          "client"
+        ],
+        "de": [
+          "der Kunde",
+          "Kunde"
+        ],
+        "tr": [
+          "müşteri"
+        ],
+        "bs": [
+          "klijent",
+          "kupac",
+          "mušterija"
+        ],
+        "es": [
+          "el cliente",
+          "cliente"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-aider",
+      "t": "aider",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’aide",
+        "3sg": "il aide",
+        "perfect": "il a aidé"
+      },
+      "translations": {
+        "en": [
+          "to help"
+        ],
+        "de": [
+          "helfen"
+        ],
+        "tr": [
+          "yardım etmek"
+        ],
+        "bs": [
+          "pomoći",
+          "pomagati"
+        ],
+        "es": [
+          "ayudar"
+        ]
+      },
+      "example": {
+        "t": "J’aide les clients.",
+        "translations": {
+          "en": "I help the customers.",
+          "de": "Ich helfe den Kunden.",
+          "tr": "Müşterilere yardım ediyorum.",
+          "bs": "Pomažem mušterijama.",
+          "es": "Ayudo a los clientes."
+        }
+      },
+      "notes": {
+        "en": "aider + direct object: aider quelqu’un (German: jemandem helfen).",
+        "de": "aider + direktes Objekt: aider quelqu’un (jemandem helfen).",
+        "tr": "aider + doğrudan nesne: aider quelqu’un (birine yardım etmek).",
+        "bs": "aider + direktni objekat: aider quelqu’un (pomoći nekome).",
+        "es": "aider + complemento directo: aider quelqu’un (ayudar a alguien)."
+      }
+    },
+    {
+      "id": "fr-v-equipe",
+      "t": "équipe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les équipes",
+      "translations": {
+        "en": [
+          "team"
+        ],
+        "de": [
+          "das Team",
+          "Team",
+          "die Mannschaft",
+          "Mannschaft"
+        ],
+        "tr": [
+          "ekip",
+          "takım"
+        ],
+        "bs": [
+          "tim",
+          "ekipa"
+        ],
+        "es": [
+          "el equipo",
+          "equipo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-aimer",
+      "t": "aimer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "j’aime",
+        "3sg": "il aime",
+        "perfect": "il a aimé"
+      },
+      "translations": {
+        "en": [
+          "to like",
+          "to love"
+        ],
+        "de": [
+          "mögen",
+          "lieben",
+          "gern haben"
+        ],
+        "tr": [
+          "sevmek",
+          "hoşlanmak"
+        ],
+        "bs": [
+          "voljeti",
+          "sviđati se"
+        ],
+        "es": [
+          "gustar",
+          "querer",
+          "amar"
+        ]
+      },
+      "example": {
+        "t": "J’aime mon travail.",
+        "translations": {
+          "en": "I like my job.",
+          "de": "Ich mag meine Arbeit.",
+          "tr": "İşimi seviyorum.",
+          "bs": "Volim svoj posao.",
+          "es": "Me gusta mi trabajo."
+        }
+      },
+      "notes": {
+        "en": "With people aimer = to love; aimer bien = to like. With things and activities aimer = to like.",
+        "de": "Bei Personen aimer = lieben, aimer bien = mögen. Bei Dingen aimer = mögen.",
+        "tr": "Kişiler için aimer = sevmek (aşk), aimer bien = hoşlanmak. Şeyler için aimer = sevmek.",
+        "bs": "Za osobe aimer = voljeti, aimer bien = sviđati se. Za stvari aimer = voljeti.",
+        "es": "Con personas aimer = querer, amar; aimer bien = caer bien. Con cosas aimer = gustar."
+      }
+    },
+    {
+      "id": "fr-v-animal",
+      "t": "animal",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les animaux",
+      "translations": {
+        "en": [
+          "animal"
+        ],
+        "de": [
+          "das Tier",
+          "Tier"
+        ],
+        "tr": [
+          "hayvan"
+        ],
+        "bs": [
+          "životinja"
+        ],
+        "es": [
+          "el animal",
+          "animal"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-veterinaire",
+      "t": "vétérinaire",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les vétérinaires",
+      "forms": {
+        "f": "vétérinaire"
+      },
+      "translations": {
+        "en": [
+          "vet",
+          "veterinarian"
+        ],
+        "de": [
+          "der Tierarzt",
+          "Tierarzt",
+          "die Tierärztin",
+          "Tierärztin"
+        ],
+        "tr": [
+          "veteriner"
+        ],
+        "bs": [
+          "veterinar"
+        ],
+        "es": [
+          "el veterinario",
+          "veterinario",
+          "la veterinaria",
+          "veterinaria"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-travailler",
+    "fr-v-hopital",
+    "fr-v-magasin"
+  ],
+  "sentences": [
+    {
+      "t": "J’aime travailler en équipe.",
+      "translations": {
+        "en": [
+          "I like working in a team."
+        ],
+        "de": [
+          "Ich arbeite gern im Team."
+        ],
+        "tr": [
+          "Ekip içinde çalışmayı severim."
+        ],
+        "bs": [
+          "Volim raditi u timu."
+        ],
+        "es": [
+          "Me gusta trabajar en equipo."
+        ]
+      },
+      "focus": "équipe"
+    },
+    {
+      "t": "La vétérinaire aide les animaux.",
+      "translations": {
+        "en": [
+          "The vet helps the animals."
+        ],
+        "de": [
+          "Die Tierärztin hilft den Tieren."
+        ],
+        "tr": [
+          "Veteriner hayvanlara yardım ediyor."
+        ],
+        "bs": [
+          "Veterinarka pomaže životinjama."
+        ],
+        "es": [
+          "La veterinaria ayuda a los animales."
+        ]
+      },
+      "focus": "vétérinaire"
+    },
+    {
+      "t": "Les clients sont très sympas.",
+      "translations": {
+        "en": [
+          "The customers are very nice."
+        ],
+        "de": [
+          "Die Kunden sind sehr nett."
+        ],
+        "tr": [
+          "Müşteriler çok iyi."
+        ],
+        "bs": [
+          "Mušterije su vrlo ljubazne."
+        ],
+        "es": [
+          "Los clientes son muy majos."
+        ]
+      },
+      "focus": "clients"
+    },
+    {
+      "t": "Je n’aime pas travailler le dimanche.",
+      "translations": {
+        "en": [
+          "I don’t like working on Sundays.",
+          "I don't like working on Sundays."
+        ],
+        "de": [
+          "Ich arbeite nicht gern sonntags."
+        ],
+        "tr": [
+          "Pazar günleri çalışmayı sevmem."
+        ],
+        "bs": [
+          "Ne volim raditi nedjeljom."
+        ],
+        "es": [
+          "No me gusta trabajar los domingos."
+        ]
+      },
+      "focus": "aime"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "People and their jobs",
+      "de": "Menschen und ihre Berufe",
+      "tr": "İnsanlar ve meslekleri",
+      "bs": "Ljudi i njihova zanimanja",
+      "es": "La gente y su trabajo"
+    },
+    "genre": "article",
+    "text": "Trois portraits (personnes fictives)\n\nSarah, 34 ans, Rennes\nJe suis vétérinaire. Je travaille dans une petite clinique. J’aime les animaux, mais le travail est fatigant : je finis souvent tard.\n\nKarim, 27 ans, Lille\nJe suis vendeur dans un magasin de vélos. J’aide les clients et je répare aussi les vélos. Mon équipe est super.\n\nMonique, 66 ans, Annecy\nJe suis retraitée. Avant, j’étais infirmière à l’hôpital. Maintenant, j’aide les enfants de mon quartier avec leurs devoirs.",
+    "translation": {
+      "en": "Three portraits (fictional people)\n\nSarah, 34, Rennes\nI am a vet. I work in a small clinic. I love animals, but the work is tiring: I often finish late.\n\nKarim, 27, Lille\nI am a salesman in a bike shop. I help the customers and I also repair the bikes. My team is great.\n\nMonique, 66, Annecy\nI am retired. Before, I was a nurse at the hospital. Now I help the children in my neighbourhood with their homework.",
+      "de": "Drei Porträts (fiktive Personen)\n\nSarah, 34, Rennes\nIch bin Tierärztin. Ich arbeite in einer kleinen Klinik. Ich liebe Tiere, aber die Arbeit ist anstrengend: Ich höre oft spät auf.\n\nKarim, 27, Lille\nIch bin Verkäufer in einem Fahrradgeschäft. Ich helfe den Kunden und repariere auch die Fahrräder. Mein Team ist super.\n\nMonique, 66, Annecy\nIch bin in Rente. Früher war ich Krankenpflegerin im Krankenhaus. Jetzt helfe ich den Kindern in meinem Viertel bei den Hausaufgaben.",
+      "tr": "Üç portre (kurgusal kişiler)\n\nSarah, 34 yaşında, Rennes\nVeterinerim. Küçük bir klinikte çalışıyorum. Hayvanları seviyorum ama iş yorucu: çoğu zaman geç bitiriyorum.\n\nKarim, 27 yaşında, Lille\nBir bisiklet dükkânında satıcıyım. Müşterilere yardım ediyorum, bisikletleri de tamir ediyorum. Ekibim harika.\n\nMonique, 66 yaşında, Annecy\nEmekliyim. Eskiden hastanede hemşireydim. Şimdi mahallemdeki çocuklara ödevlerinde yardım ediyorum.",
+      "bs": "Tri portreta (izmišljene osobe)\n\nSarah, 34 godine, Rennes\nJa sam veterinarka. Radim u maloj klinici. Volim životinje, ali posao je naporan: često završavam kasno.\n\nKarim, 27 godina, Lille\nProdavač sam u prodavnici bicikala. Pomažem mušterijama i popravljam bicikle. Moj tim je super.\n\nMonique, 66 godina, Annecy\nPenzionerka sam. Prije sam bila medicinska sestra u bolnici. Sada pomažem djeci iz kvarta oko zadaće.",
+      "es": "Tres retratos (personas ficticias)\n\nSarah, 34 años, Rennes\nSoy veterinaria. Trabajo en una clínica pequeña. Me encantan los animales, pero el trabajo es agotador: a menudo termino tarde.\n\nKarim, 27 años, Lille\nSoy dependiente en una tienda de bicis. Ayudo a los clientes y también reparo las bicis. Mi equipo es genial.\n\nMonique, 66 años, Annecy\nEstoy jubilada. Antes era enfermera en el hospital. Ahora ayudo a los niños de mi barrio con los deberes."
+    },
+    "glossary": [
+      {
+        "t": "avant, j’étais",
+        "translations": {
+          "en": "before, I was",
+          "de": "früher war ich",
+          "tr": "eskiden … idim",
+          "bs": "prije sam bila",
+          "es": "antes era"
+        }
+      },
+      {
+        "t": "les devoirs",
+        "translations": {
+          "en": "homework",
+          "de": "die Hausaufgaben",
+          "tr": "ödevler",
+          "bs": "zadaća",
+          "es": "los deberes"
+        }
+      },
+      {
+        "t": "réparer",
+        "translations": {
+          "en": "to repair",
+          "de": "reparieren",
+          "tr": "tamir etmek",
+          "bs": "popraviti",
+          "es": "reparar"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "main_idea",
+        "question": {
+          "en": "What is the text about?",
+          "de": "Worum geht es im Text?",
+          "tr": "Metin ne hakkında?",
+          "bs": "O čemu je tekst?",
+          "es": "¿De qué trata el texto?"
+        },
+        "options": [
+          {
+            "en": "three people and their work",
+            "de": "drei Personen und ihre Arbeit",
+            "tr": "üç kişi ve işleri",
+            "bs": "tri osobe i njihov posao",
+            "es": "tres personas y su trabajo"
+          },
+          {
+            "en": "a bike shop",
+            "de": "ein Fahrradgeschäft",
+            "tr": "bir bisiklet dükkânı",
+            "bs": "prodavnica bicikala",
+            "es": "una tienda de bicis"
+          },
+          {
+            "en": "a hospital in Annecy",
+            "de": "ein Krankenhaus in Annecy",
+            "tr": "Annecy’de bir hastane",
+            "bs": "bolnica u Annecyju",
+            "es": "un hospital en Annecy"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "Who repairs bikes?",
+          "de": "Wer repariert Fahrräder?",
+          "tr": "Bisikletleri kim tamir ediyor?",
+          "bs": "Ko popravlja bicikle?",
+          "es": "¿Quién repara bicis?"
+        },
+        "options": [
+          "Karim",
+          "Sarah",
+          "Monique"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Monique still works at the hospital.",
+          "de": "Monique arbeitet noch im Krankenhaus.",
+          "tr": "Monique hâlâ hastanede çalışıyor.",
+          "bs": "Monique još radi u bolnici.",
+          "es": "Monique todavía trabaja en el hospital."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "en": "She is retired (retraitée).",
+          "de": "Sie ist in Rente (retraitée).",
+          "tr": "Emekli (retraitée).",
+          "bs": "Penzionerka je (retraitée).",
+          "es": "Está jubilada (retraitée)."
+        }
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“Je finis souvent tard”: tard means …",
+          "de": "„Je finis souvent tard“: tard bedeutet …",
+          "tr": "“Je finis souvent tard”: tard … demek",
+          "bs": "„Je finis souvent tard“: tard znači …",
+          "es": "«Je finis souvent tard»: tard significa …"
+        },
+        "options": [
+          {
+            "en": "late",
+            "de": "spät",
+            "tr": "geç",
+            "bs": "kasno",
+            "es": "tarde"
+          },
+          {
+            "en": "early",
+            "de": "früh",
+            "tr": "erken",
+            "bs": "rano",
+            "es": "temprano"
+          },
+          {
+            "en": "never",
+            "de": "nie",
+            "tr": "asla",
+            "bs": "nikad",
+            "es": "nunca"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "match",
+      "type": "match_headings",
+      "pairs": [
+        {
+          "left": "Sarah",
+          "right": "Une passion pour les animaux"
+        },
+        {
+          "left": "Karim",
+          "right": "Des vélos et des clients"
+        },
+        {
+          "left": "Monique",
+          "right": "Une retraite active"
+        }
+      ],
+      "instruction": {
+        "en": "Match each person with a heading.",
+        "de": "Ordne jeder Person eine Überschrift zu.",
+        "tr": "Her kişiyi bir başlıkla eşleştirin.",
+        "bs": "Povežite svaku osobu s naslovom.",
+        "es": "Une a cada persona con un título."
+      }
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "Write a short portrait (3–4 sentences) of yourself or of someone you know: job, place of work, what you like.",
+        "de": "Schreib ein kurzes Porträt (3–4 Sätze) über dich oder eine bekannte Person: Beruf, Arbeitsort, was dir gefällt.",
+        "tr": "Kendinizin ya da tanıdığınız birinin kısa bir portresini yazın (3–4 cümle): meslek, iş yeri, sevdikleriniz.",
+        "bs": "Napišite kratak portret (3–4 rečenice) o sebi ili nekome koga poznajete: zanimanje, mjesto rada, šta voli.",
+        "es": "Escribe un retrato breve (3–4 frases) sobre ti o alguien que conozcas: profesión, lugar de trabajo, qué le gusta."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Je m’appelle Lejla. Je suis infirmière. Je travaille à l’hôpital de Sarajevo. J’aime aider les gens, mais le travail est fatigant.",
+      "checklist": [
+        {
+          "en": "I use être + profession without an article.",
+          "de": "Ich benutze être + Beruf ohne Artikel.",
+          "tr": "être + meslek’i artikelsiz kullanıyorum.",
+          "bs": "Koristim être + zanimanje bez člana.",
+          "es": "Uso être + profesión sin artículo."
+        },
+        {
+          "en": "I use dans un / une or à l’ / au for the workplace.",
+          "de": "Ich benutze dans un / une oder à l’ / au für den Arbeitsort.",
+          "tr": "İş yeri için dans un / une ya da à l’ / au kullanıyorum.",
+          "bs": "Za radno mjesto koristim dans un / une ili à l’ / au.",
+          "es": "Uso dans un / une o à l’ / au para el lugar de trabajo."
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I like working in a team.”",
+        "de": "Ordne: „Ich arbeite gern im Team.“",
+        "tr": "Sıralayın: “Ekip içinde çalışmayı severim.”",
+        "bs": "Poredajte: „Volim raditi u timu.“",
+        "es": "Ordena: «Me gusta trabajar en equipo.»"
+      },
+      "items": [
+        "J’aime",
+        "travailler",
+        "en",
+        "équipe."
+      ],
+      "unit": "word"
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "id": "fr-a1-c11-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a diary page and talk about appointments.",
+    "de": "Lies eine Kalenderseite und sprich über Termine.",
+    "tr": "Bir ajanda sayfası okuyun ve randevulardan bahsedin.",
+    "bs": "Pročitajte stranicu iz rokovnika i govorite o obavezama.",
+    "es": "Lee una página de agenda y habla de citas."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-agenda",
+      "t": "agenda",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les agendas",
+      "translations": {
+        "en": [
+          "diary",
+          "planner"
+        ],
+        "de": [
+          "der Terminkalender",
+          "Terminkalender"
+        ],
+        "tr": [
+          "ajanda"
+        ],
+        "bs": [
+          "rokovnik",
+          "planer"
+        ],
+        "es": [
+          "la agenda",
+          "agenda"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-rendez-vous",
+      "t": "rendez-vous",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les rendez-vous",
+      "translations": {
+        "en": [
+          "appointment",
+          "meeting",
+          "date"
+        ],
+        "de": [
+          "der Termin",
+          "Termin",
+          "das Treffen",
+          "Treffen"
+        ],
+        "tr": [
+          "randevu"
+        ],
+        "bs": [
+          "sastanak",
+          "termin"
+        ],
+        "es": [
+          "la cita",
+          "cita"
+        ]
+      },
+      "notes": {
+        "en": "Short: un rdv (in writing).",
+        "de": "Kurz: un rdv.",
+        "tr": "Kısaltma: un rdv.",
+        "bs": "Skraćeno: un rdv.",
+        "es": "Abreviado: un rdv."
+      }
+    },
+    {
+      "id": "fr-v-reunion",
+      "t": "réunion",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les réunions",
+      "translations": {
+        "en": [
+          "meeting (work)"
+        ],
+        "de": [
+          "die Besprechung",
+          "Besprechung",
+          "die Sitzung",
+          "Sitzung"
+        ],
+        "tr": [
+          "toplantı"
+        ],
+        "bs": [
+          "sastanak"
+        ],
+        "es": [
+          "la reunión",
+          "reunión"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-libre",
+      "t": "libre",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "free (not busy)"
+        ],
+        "de": [
+          "frei"
+        ],
+        "tr": [
+          "boş",
+          "serbest"
+        ],
+        "bs": [
+          "slobodan"
+        ],
+        "es": [
+          "libre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-occupe",
+      "t": "occupé",
+      "pos": "adjective",
+      "forms": {
+        "f": "occupée"
+      },
+      "translations": {
+        "en": [
+          "busy"
+        ],
+        "de": [
+          "beschäftigt",
+          "besetzt"
+        ],
+        "tr": [
+          "meşgul"
+        ],
+        "bs": [
+          "zauzet"
+        ],
+        "es": [
+          "ocupado"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-lundi",
+    "fr-v-mardi",
+    "fr-v-semaine"
+  ],
+  "sentences": [
+    {
+      "t": "Tu es libre jeudi soir ?",
+      "alt": [
+        "Est-ce que tu es libre jeudi soir ?"
+      ],
+      "translations": {
+        "en": [
+          "Are you free on Thursday evening?"
+        ],
+        "de": [
+          "Hast du Donnerstagabend Zeit?"
+        ],
+        "tr": [
+          "Perşembe akşamı boş musun?"
+        ],
+        "bs": [
+          "Jesi li slobodan u četvrtak uveče?"
+        ],
+        "es": [
+          "¿Estás libre el jueves por la noche?"
+        ]
+      },
+      "focus": "libre",
+      "register": "informal"
+    },
+    {
+      "t": "Désolé, je suis occupé mardi.",
+      "translations": {
+        "en": [
+          "Sorry, I’m busy on Tuesday.",
+          "Sorry, I'm busy on Tuesday."
+        ],
+        "de": [
+          "Tut mir leid, am Dienstag habe ich keine Zeit."
+        ],
+        "tr": [
+          "Üzgünüm, salı günü meşgulüm."
+        ],
+        "bs": [
+          "Izvini, zauzet sam u utorak."
+        ],
+        "es": [
+          "Lo siento, el martes estoy ocupado."
+        ]
+      },
+      "focus": "occupé"
+    },
+    {
+      "t": "J’ai rendez-vous chez le dentiste le 3 mai.",
+      "translations": {
+        "en": [
+          "I have a dentist appointment on 3 May.",
+          "I've a dentist appointment on 3 May."
+        ],
+        "de": [
+          "Ich habe am 3. Mai einen Termin beim Zahnarzt."
+        ],
+        "tr": [
+          "3 Mayıs’ta dişçi randevum var.",
+          "3 Mayıs'ta dişçi randevum var."
+        ],
+        "bs": [
+          "Imam termin kod zubara 3. maja."
+        ],
+        "es": [
+          "Tengo cita con el dentista el 3 de mayo."
+        ]
+      },
+      "focus": "rendez-vous"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "My diary",
+      "de": "Mein Terminkalender",
+      "tr": "Ajandam",
+      "bs": "Moj rokovnik",
+      "es": "Mi agenda"
+    },
+    "genre": "message",
+    "text": "Semaine du 12 au 18 mai – agenda de Léa (fictive)\n\nLundi 12 : 9 h, réunion au bureau.\nMardi 13 : 18 h 30, cours de danse.\nMercredi 14 : libre !\nJeudi 15 : 12 h, déjeuner avec maman. 17 h, rendez-vous chez le dentiste.\nVendredi 16 : anniversaire de Hugo ! Acheter un cadeau. Fête chez lui à 20 h.\nSamedi 17 : marché le matin. L’après-midi : ciné avec Inès.\nDimanche 18 : dormir !!!",
+    "translation": {
+      "en": "Week of 12 to 18 May – Léa’s diary (fictional)\n\nMonday 12: 9 a.m., meeting at the office.\nTuesday 13: 6.30 p.m., dance class.\nWednesday 14: free!\nThursday 15: 12 noon, lunch with Mum. 5 p.m., dentist appointment.\nFriday 16: Hugo’s birthday! Buy a present. Party at his place at 8 p.m.\nSaturday 17: market in the morning. Afternoon: cinema with Inès.\nSunday 18: sleep!!!",
+      "de": "Woche vom 12. bis 18. Mai – Léas Terminkalender (fiktiv)\n\nMontag, 12.: 9 Uhr, Besprechung im Büro.\nDienstag, 13.: 18.30 Uhr, Tanzkurs.\nMittwoch, 14.: frei!\nDonnerstag, 15.: 12 Uhr, Mittagessen mit Mama. 17 Uhr, Zahnarzttermin.\nFreitag, 16.: Hugos Geburtstag! Geschenk kaufen. Party bei ihm um 20 Uhr.\nSamstag, 17.: morgens Markt. Nachmittags: Kino mit Inès.\nSonntag, 18.: schlafen!!!",
+      "tr": "12–18 Mayıs haftası – Léa’nın ajandası (kurgusal)\n\nPazartesi 12: 9.00, büroda toplantı.\nSalı 13: 18.30, dans dersi.\nÇarşamba 14: boş!\nPerşembe 15: 12.00, annemle öğle yemeği. 17.00, dişçi randevusu.\nCuma 16: Hugo’nun doğum günü! Hediye al. Saat 20.00’de onun evinde parti.\nCumartesi 17: sabah pazar. Öğleden sonra: Inès ile sinema.\nPazar 18: uyu!!!",
+      "bs": "Sedmica od 12. do 18. maja – Léin rokovnik (izmišljeno)\n\nPonedjeljak 12: 9 h, sastanak u kancelariji.\nUtorak 13: 18.30, čas plesa.\nSrijeda 14: slobodno!\nČetvrtak 15: 12 h, ručak s mamom. 17 h, zubar.\nPetak 16: Hugov rođendan! Kupiti poklon. Zabava kod njega u 20 h.\nSubota 17: ujutro pijaca. Popodne: kino s Inès.\nNedjelja 18: spavati!!!",
+      "es": "Semana del 12 al 18 de mayo – agenda de Léa (ficticia)\n\nLunes 12: 9 h, reunión en la oficina.\nMartes 13: 18.30, clase de baile.\nMiércoles 14: ¡libre!\nJueves 15: 12 h, comida con mamá. 17 h, cita con el dentista.\nViernes 16: ¡cumpleaños de Hugo! Comprar un regalo. Fiesta en su casa a las 20 h.\nSábado 17: mercado por la mañana. Por la tarde: cine con Inès.\nDomingo 18: ¡¡¡dormir!!!"
+    },
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "When is Léa free?",
+          "de": "Wann hat Léa frei?",
+          "tr": "Léa ne zaman boş?",
+          "bs": "Kada je Léa slobodna?",
+          "es": "¿Cuándo está libre Léa?"
+        },
+        "options": [
+          {
+            "en": "Wednesday",
+            "de": "Mittwoch",
+            "tr": "çarşamba",
+            "bs": "srijeda",
+            "es": "el miércoles"
+          },
+          {
+            "en": "Tuesday",
+            "de": "Dienstag",
+            "tr": "salı",
+            "bs": "utorak",
+            "es": "el martes"
+          },
+          {
+            "en": "Friday",
+            "de": "Freitag",
+            "tr": "cuma",
+            "bs": "petak",
+            "es": "el viernes"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "Léa goes to the dentist on Thursday afternoon.",
+          "de": "Léa geht am Donnerstagnachmittag zum Zahnarzt.",
+          "tr": "Léa perşembe öğleden sonra dişçiye gidiyor.",
+          "bs": "Léa ide kod zubara u četvrtak popodne.",
+          "es": "Léa va al dentista el jueves por la tarde."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "What must Léa do before Friday evening?",
+          "de": "Was muss Léa vor Freitagabend tun?",
+          "tr": "Léa cuma akşamından önce ne yapmalı?",
+          "bs": "Šta Léa mora uraditi prije petka uveče?",
+          "es": "¿Qué tiene que hacer Léa antes del viernes por la noche?"
+        },
+        "options": [
+          {
+            "en": "buy a present",
+            "de": "ein Geschenk kaufen",
+            "tr": "hediye almak",
+            "bs": "kupiti poklon",
+            "es": "comprar un regalo"
+          },
+          {
+            "en": "go to the market",
+            "de": "auf den Markt gehen",
+            "tr": "pazara gitmek",
+            "bs": "ići na pijacu",
+            "es": "ir al mercado"
+          },
+          {
+            "en": "call her mother",
+            "de": "ihre Mutter anrufen",
+            "tr": "annesini aramak",
+            "bs": "nazvati majku",
+            "es": "llamar a su madre"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "In “ciné avec Inès”, ciné is short for …",
+          "de": "In „ciné avec Inès“ ist ciné die Kurzform von …",
+          "tr": "“ciné avec Inès”te ciné … kısaltmasıdır",
+          "bs": "U „ciné avec Inès“ ciné je skraćeno od …",
+          "es": "En «ciné avec Inès», ciné es la abreviatura de …"
+        },
+        "options": [
+          "cinéma",
+          "cuisine",
+          "cinquième"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "long_reading",
+      "question": {
+        "en": "Which day is the busiest for Léa?",
+        "de": "Welcher Tag ist für Léa am vollsten?",
+        "tr": "Léa için en yoğun gün hangisi?",
+        "bs": "Koji dan je Léi najzauzetiji?",
+        "es": "¿Qué día tiene Léa más ocupado?"
+      },
+      "options": [
+        {
+          "en": "Thursday or Friday",
+          "de": "Donnerstag oder Freitag",
+          "tr": "perşembe ya da cuma",
+          "bs": "četvrtak ili petak",
+          "es": "el jueves o el viernes"
+        },
+        {
+          "en": "Wednesday",
+          "de": "Mittwoch",
+          "tr": "çarşamba",
+          "bs": "srijeda",
+          "es": "el miércoles"
+        },
+        {
+          "en": "Sunday",
+          "de": "Sonntag",
+          "tr": "pazar",
+          "bs": "nedjelja",
+          "es": "el domingo"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "summarization",
+      "task": {
+        "en": "Summarise Léa’s week in 3–4 sentences using “elle” (Lundi, elle a une réunion …).",
+        "de": "Fasse Léas Woche in 3–4 Sätzen mit „elle“ zusammen.",
+        "tr": "Léa’nın haftasını “elle” ile 3–4 cümlede özetleyin.",
+        "bs": "Sažmite Léinu sedmicu u 3–4 rečenice koristeći „elle“.",
+        "es": "Resume la semana de Léa en 3–4 frases con «elle»."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Lundi, elle a une réunion. Mardi, elle a un cours de danse. Jeudi, elle déjeune avec sa mère et elle a rendez-vous chez le dentiste. Vendredi, elle va à la fête de Hugo."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "A friend wants to meet you this week. Look at Léa’s diary and answer as Léa.",
+        "de": "Ein Freund will dich diese Woche treffen. Antworte als Léa.",
+        "tr": "Bir arkadaş sizinle bu hafta buluşmak istiyor. Léa olarak cevap verin.",
+        "bs": "Prijatelj se želi naći ove sedmice. Odgovorite kao Léa.",
+        "es": "Un amigo quiere quedar esta semana. Responde como Léa."
+      },
+      "turns": [
+        {
+          "speaker": "Ami",
+          "t": "Tu es libre mardi soir ?",
+          "translations": {
+            "en": "Are you free on Tuesday evening?",
+            "de": "Hast du Dienstagabend Zeit?",
+            "tr": "Salı akşamı boş musun?",
+            "bs": "Jesi li slobodna u utorak uveče?",
+            "es": "¿Estás libre el martes por la noche?"
+          }
+        },
+        {
+          "speaker": "Léa",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Non, désolée, j’ai un cours de danse.",
+            "Oui, je suis libre.",
+            "Non, j’ai rendez-vous chez le dentiste."
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Ami",
+          "t": "Et mercredi ?",
+          "translations": {
+            "en": "And Wednesday?",
+            "de": "Und Mittwoch?",
+            "tr": "Ya çarşamba?",
+            "bs": "A srijeda?",
+            "es": "¿Y el miércoles?"
+          }
+        },
+        {
+          "speaker": "Léa",
+          "t": "…",
+          "learner": true,
+          "options": [
+            "Mercredi, oui, je suis libre !",
+            "Mercredi, j’ai une réunion.",
+            "Mercredi, c’est l’anniversaire de Hugo."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Are you free on Thursday evening?”",
+        "de": "Ordne: „Hast du Donnerstagabend Zeit?“",
+        "tr": "Sıralayın: “Perşembe akşamı boş musun?”",
+        "bs": "Poredajte: „Jesi li slobodan u četvrtak uveče?“",
+        "es": "Ordena: «¿Estás libre el jueves por la noche?»"
+      },
+      "items": [
+        "Tu",
+        "es",
+        "libre",
+        "jeudi",
+        "soir ?"
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Désolé, je suis occupé mardi."
+      ],
+      "audioText": "Désolé, je suis occupé mardi."
+    }
+  ]
+}

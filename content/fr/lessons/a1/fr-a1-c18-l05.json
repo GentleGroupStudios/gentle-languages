@@ -1,0 +1,514 @@
+{
+  "id": "fr-a1-c18-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "At the doctor’s: describe symptoms and understand advice.",
+    "de": "Beim Arzt: Symptome beschreiben und Ratschläge verstehen.",
+    "tr": "Doktorda: belirtileri anlatın ve öğütleri anlayın.",
+    "bs": "Kod doktora: opišite simptome i razumite savjete.",
+    "es": "En el médico: describe los síntomas y entiende los consejos."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-qu-est-ce-qui-ne-va-pas",
+      "t": "qu’est-ce qui ne va pas ?",
+      "pos": "expression",
+      "translations": {
+        "en": [
+          "what’s wrong?",
+          "what's wrong?"
+        ],
+        "de": [
+          "was fehlt Ihnen?"
+        ],
+        "tr": [
+          "neyiniz var?"
+        ],
+        "bs": [
+          "šta nije u redu?"
+        ],
+        "es": [
+          "¿qué le pasa?"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-depuis",
+      "t": "depuis",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "since",
+          "for (time)"
+        ],
+        "de": [
+          "seit"
+        ],
+        "tr": [
+          "-den beri"
+        ],
+        "bs": [
+          "od",
+          "već"
+        ],
+        "es": [
+          "desde",
+          "desde hace"
+        ]
+      },
+      "example": {
+        "t": "J’ai mal depuis trois jours.",
+        "translations": {
+          "en": "It has hurt for three days.",
+          "de": "Es tut seit drei Tagen weh.",
+          "tr": "Üç gündür ağrıyor.",
+          "bs": "Boli me već tri dana.",
+          "es": "Me duele desde hace tres días."
+        }
+      }
+    },
+    {
+      "id": "fr-v-se-sentir",
+      "t": "se sentir",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je me sens",
+        "3sg": "il se sent",
+        "perfect": "il s’est senti"
+      },
+      "translations": {
+        "en": [
+          "to feel"
+        ],
+        "de": [
+          "sich fühlen"
+        ],
+        "tr": [
+          "kendini hissetmek"
+        ],
+        "bs": [
+          "osjećati se"
+        ],
+        "es": [
+          "sentirse"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ausculter",
+      "t": "ausculter",
+      "pos": "verb",
+      "translations": {
+        "en": [
+          "to examine (with a stethoscope)"
+        ],
+        "de": [
+          "abhören"
+        ],
+        "tr": [
+          "(steteskopla) dinlemek"
+        ],
+        "bs": [
+          "preslušati (stetoskopom)"
+        ],
+        "es": [
+          "auscultar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-arret-de-travail",
+      "t": "arrêt de travail",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les arrêts de travail",
+      "translations": {
+        "en": [
+          "sick note"
+        ],
+        "de": [
+          "die Krankschreibung",
+          "Krankschreibung"
+        ],
+        "tr": [
+          "iş göremez raporu"
+        ],
+        "bs": [
+          "bolovanje (potvrda)"
+        ],
+        "es": [
+          "la baja médica",
+          "baja médica"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-medecin",
+    "fr-v-fievre",
+    "fr-v-avoir-mal"
+  ],
+  "sentences": [
+    {
+      "t": "Bonjour, docteur. Je ne me sens pas bien.",
+      "translations": {
+        "en": [
+          "Hello, doctor. I don’t feel well.",
+          "Hello, doctor. I don't feel well."
+        ],
+        "de": [
+          "Guten Tag, Herr Doktor. Ich fühle mich nicht gut."
+        ],
+        "tr": [
+          "Merhaba doktor bey. Kendimi iyi hissetmiyorum."
+        ],
+        "bs": [
+          "Dobar dan, doktore. Ne osjećam se dobro."
+        ],
+        "es": [
+          "Buenos días, doctor. No me encuentro bien."
+        ]
+      },
+      "focus": "me sens"
+    },
+    {
+      "t": "J’ai de la fièvre depuis hier soir.",
+      "translations": {
+        "en": [
+          "I’ve had a temperature since last night.",
+          "I've had a temperature since last night."
+        ],
+        "de": [
+          "Ich habe seit gestern Abend Fieber."
+        ],
+        "tr": [
+          "Dün akşamdan beri ateşim var."
+        ],
+        "bs": [
+          "Imam temperaturu od sinoć."
+        ],
+        "es": [
+          "Tengo fiebre desde anoche."
+        ]
+      },
+      "focus": "depuis"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the doctor’s",
+      "de": "Beim Arzt",
+      "tr": "Doktorda",
+      "bs": "Kod doktora",
+      "es": "En el médico"
+    },
+    "context": {
+      "en": "Mr Nguyen sees Dr Lefèvre, a general practitioner. (Fictional characters.)",
+      "de": "Herr Nguyen ist bei Dr. Lefèvre, einer Hausärztin. (Fiktive Personen.)",
+      "tr": "Bay Nguyen, pratisyen hekim Dr. Lefèvre’e gidiyor. (Kurgusal kişiler.)",
+      "bs": "Gospodin Nguyen je kod dr. Lefèvre, doktorice opće prakse. (Izmišljeni likovi.)",
+      "es": "El señor Nguyen va a ver a la doctora Lefèvre, médica de cabecera. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Dr Lefèvre",
+        "t": "Bonjour, monsieur Nguyen. Asseyez-vous. Qu’est-ce qui ne va pas ?",
+        "translations": {
+          "en": "Hello, Mr Nguyen. Have a seat. What’s wrong?",
+          "de": "Guten Tag, Herr Nguyen. Setzen Sie sich. Was fehlt Ihnen?",
+          "tr": "Merhaba Bay Nguyen. Oturun. Neyiniz var?",
+          "bs": "Dobar dan, gospodine Nguyen. Sjednite. Šta nije u redu?",
+          "es": "Buenos días, señor Nguyen. Siéntese. ¿Qué le pasa?"
+        }
+      },
+      {
+        "speaker": "M. Nguyen",
+        "t": "Je ne me sens pas bien. J’ai mal à la tête et à la gorge.",
+        "translations": {
+          "en": "I don’t feel well. I have a headache and a sore throat.",
+          "de": "Ich fühle mich nicht gut. Ich habe Kopf- und Halsschmerzen.",
+          "tr": "Kendimi iyi hissetmiyorum. Başım ve boğazım ağrıyor.",
+          "bs": "Ne osjećam se dobro. Boli me glava i grlo.",
+          "es": "No me encuentro bien. Me duele la cabeza y la garganta."
+        }
+      },
+      {
+        "speaker": "Dr Lefèvre",
+        "t": "Depuis quand ?",
+        "translations": {
+          "en": "Since when?",
+          "de": "Seit wann?",
+          "tr": "Ne zamandan beri?",
+          "bs": "Od kada?",
+          "es": "¿Desde cuándo?"
+        }
+      },
+      {
+        "speaker": "M. Nguyen",
+        "t": "Depuis deux jours. Et j’ai de la fièvre : trente-huit cinq.",
+        "translations": {
+          "en": "For two days. And I have a temperature: thirty-eight point five.",
+          "de": "Seit zwei Tagen. Und ich habe Fieber: achtunddreißig fünf.",
+          "tr": "İki gündür. Bir de ateşim var: otuz sekiz buçuk.",
+          "bs": "Već dva dana. I imam temperaturu: trideset osam i po.",
+          "es": "Desde hace dos días. Y tengo fiebre: treinta y ocho y medio."
+        }
+      },
+      {
+        "speaker": "Dr Lefèvre",
+        "t": "Bon, je vais vous ausculter… C’est la grippe. Vous devez rester au lit trois jours.",
+        "translations": {
+          "en": "Right, I’m going to examine you… It’s the flu. You must stay in bed for three days.",
+          "de": "Gut, ich höre Sie ab … Es ist die Grippe. Sie müssen drei Tage im Bett bleiben.",
+          "tr": "Peki, sizi dinleyeyim… Grip. Üç gün yatakta kalmalısınız.",
+          "bs": "Dobro, da vas preslušam… Gripa je. Morate ostati u krevetu tri dana.",
+          "es": "Bien, voy a auscultarle… Es la gripe. Tiene que quedarse en cama tres días."
+        }
+      },
+      {
+        "speaker": "M. Nguyen",
+        "t": "Trois jours ? Et mon travail ?",
+        "translations": {
+          "en": "Three days? And my job?",
+          "de": "Drei Tage? Und meine Arbeit?",
+          "tr": "Üç gün mü? Ya işim?",
+          "bs": "Tri dana? A moj posao?",
+          "es": "¿Tres días? ¿Y mi trabajo?"
+        }
+      },
+      {
+        "speaker": "Dr Lefèvre",
+        "t": "Voici un arrêt de travail et une ordonnance. Il faut boire beaucoup d’eau. Bon rétablissement !",
+        "translations": {
+          "en": "Here is a sick note and a prescription. You need to drink a lot of water. Get well soon!",
+          "de": "Hier sind eine Krankschreibung und ein Rezept. Sie müssen viel Wasser trinken. Gute Besserung!",
+          "tr": "İşte rapor ve reçeteniz. Bol su içmeniz gerekiyor. Geçmiş olsun!",
+          "bs": "Evo potvrde o bolovanju i recepta. Treba piti mnogo vode. Brz oporavak!",
+          "es": "Aquí tiene la baja y una receta. Hay que beber mucha agua. ¡Que se mejore!"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What hurts?",
+        "de": "Was tut weh?",
+        "tr": "Neresi ağrıyor?",
+        "bs": "Šta boli?",
+        "es": "¿Qué le duele?"
+      },
+      "options": [
+        {
+          "en": "head and throat",
+          "de": "Kopf und Hals",
+          "tr": "baş ve boğaz",
+          "bs": "glava i grlo",
+          "es": "la cabeza y la garganta"
+        },
+        {
+          "en": "back and legs",
+          "de": "Rücken und Beine",
+          "tr": "sırt ve bacaklar",
+          "bs": "leđa i noge",
+          "es": "la espalda y las piernas"
+        },
+        {
+          "en": "stomach",
+          "de": "Bauch",
+          "tr": "karın",
+          "bs": "stomak",
+          "es": "el vientre"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What does the doctor say?",
+        "de": "Was sagt die Ärztin?",
+        "tr": "Doktor ne diyor?",
+        "bs": "Šta kaže doktorica?",
+        "es": "¿Qué dice la médica?"
+      },
+      "options": [
+        {
+          "en": "It’s the flu; stay in bed for three days.",
+          "de": "Grippe; drei Tage im Bett bleiben.",
+          "tr": "Grip; üç gün yatakta kalmalı.",
+          "bs": "Gripa; tri dana u krevetu.",
+          "es": "Gripe; tres días en cama."
+        },
+        {
+          "en": "It’s nothing; go to work.",
+          "de": "Nichts Schlimmes; zur Arbeit gehen.",
+          "tr": "Bir şey yok; işe gidebilir.",
+          "bs": "Ništa strašno; idite na posao.",
+          "es": "No es nada; vaya a trabajar."
+        },
+        {
+          "en": "Go to the hospital.",
+          "de": "Ins Krankenhaus gehen.",
+          "tr": "Hastaneye gitmeli.",
+          "bs": "Idite u bolnicu.",
+          "es": "Vaya al hospital."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "“Depuis quand ?” — the doctor wants to …",
+        "de": "„Depuis quand ?“ — die Ärztin will …",
+        "tr": "“Depuis quand ?” — doktor … istiyor",
+        "bs": "„Depuis quand ?“ — doktorica želi …",
+        "es": "«Depuis quand ?» — la médica quiere …"
+      },
+      "options": [
+        {
+          "en": "know how long the problem has lasted",
+          "de": "wissen, wie lange das Problem schon dauert",
+          "tr": "sorunun ne kadardır sürdüğünü öğrenmek",
+          "bs": "znati koliko dugo traje problem",
+          "es": "saber cuánto tiempo dura el problema"
+        },
+        {
+          "en": "know the time",
+          "de": "die Uhrzeit wissen",
+          "tr": "saati öğrenmek",
+          "bs": "znati koliko je sati",
+          "es": "saber la hora"
+        },
+        {
+          "en": "make an appointment",
+          "de": "einen Termin machen",
+          "tr": "randevu vermek",
+          "bs": "zakazati termin",
+          "es": "dar una cita"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "order",
+      "type": "sentence_ordering",
+      "question": {
+        "en": "Put the consultation in order.",
+        "de": "Bring das Gespräch in die richtige Reihenfolge.",
+        "tr": "Muayeneyi sıraya koyun.",
+        "bs": "Poredajte razgovor.",
+        "es": "Ordena la consulta."
+      },
+      "items": [
+        "Qu’est-ce qui ne va pas ?",
+        "J’ai mal à la tête.",
+        "Depuis quand ?",
+        "Depuis deux jours.",
+        "Voici une ordonnance."
+      ],
+      "unit": "sentence"
+    },
+    {
+      "archetype": "roleplay",
+      "type": "roleplay",
+      "setup": {
+        "en": "You are at the doctor’s. You have a cold and a sore throat since yesterday.",
+        "de": "Du bist beim Arzt. Du hast seit gestern eine Erkältung und Halsschmerzen.",
+        "tr": "Doktordasınız. Dünden beri nezlesiniz ve boğazınız ağrıyor.",
+        "bs": "Kod doktora ste. Od jučer ste prehlađeni i boli vas grlo.",
+        "es": "Estás en el médico. Tienes un resfriado y te duele la garganta desde ayer."
+      },
+      "turns": [
+        {
+          "speaker": "Médecin",
+          "t": "Bonjour ! Qu’est-ce qui ne va pas ?",
+          "translations": {
+            "en": "Hello! What’s wrong?",
+            "de": "Guten Tag! Was fehlt Ihnen?",
+            "tr": "Merhaba! Neyiniz var?",
+            "bs": "Dobar dan! Šta nije u redu?",
+            "es": "¡Buenos días! ¿Qué le pasa?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "J’ai un rhume et j’ai mal à la gorge.",
+          "learner": true
+        },
+        {
+          "speaker": "Médecin",
+          "t": "Depuis quand ?",
+          "translations": {
+            "en": "Since when?",
+            "de": "Seit wann?",
+            "tr": "Ne zamandan beri?",
+            "bs": "Od kada?",
+            "es": "¿Desde cuándo?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Depuis hier.",
+          "learner": true
+        },
+        {
+          "speaker": "Médecin",
+          "t": "Vous avez de la fièvre ?",
+          "translations": {
+            "en": "Do you have a temperature?",
+            "de": "Haben Sie Fieber?",
+            "tr": "Ateşiniz var mı?",
+            "bs": "Imate li temperaturu?",
+            "es": "¿Tiene fiebre?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Non, je n’ai pas de fièvre.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Hello, doctor. I don’t feel well.”",
+        "de": "Ordne: „Guten Tag, Herr Doktor. Ich fühle mich nicht gut.“",
+        "tr": "Sıralayın: “Merhaba doktor bey. Kendimi iyi hissetmiyorum.”",
+        "bs": "Poredajte: „Dobar dan, doktore. Ne osjećam se dobro.“",
+        "es": "Ordena: «Buenos días, doctor. No me encuentro bien.»"
+      },
+      "items": [
+        "Bonjour,",
+        "docteur.",
+        "Je",
+        "ne",
+        "me",
+        "sens",
+        "pas",
+        "bien."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "J’ai de la fièvre depuis hier soir."
+    }
+  ]
+}

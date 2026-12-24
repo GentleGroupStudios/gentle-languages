@@ -1,0 +1,568 @@
+{
+  "id": "fr-a1-c08-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Describe how someone looks: Il est grand. Elle a les cheveux bruns.",
+    "de": "Beschreib das Aussehen: Il est grand. Elle a les cheveux bruns.",
+    "tr": "Birinin görünüşünü anlatın: Il est grand. Elle a les cheveux bruns.",
+    "bs": "Opišite izgled: Il est grand. Elle a les cheveux bruns.",
+    "es": "Describe el aspecto: Il est grand. Elle a les cheveux bruns."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-grand",
+      "t": "grand",
+      "pos": "adjective",
+      "forms": {
+        "f": "grande"
+      },
+      "translations": {
+        "en": [
+          "tall",
+          "big"
+        ],
+        "de": [
+          "groß"
+        ],
+        "tr": [
+          "uzun boylu",
+          "büyük"
+        ],
+        "bs": [
+          "visok",
+          "velik"
+        ],
+        "es": [
+          "alto",
+          "grande"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-petit",
+      "t": "petit",
+      "pos": "adjective",
+      "forms": {
+        "f": "petite"
+      },
+      "translations": {
+        "en": [
+          "short",
+          "small"
+        ],
+        "de": [
+          "klein"
+        ],
+        "tr": [
+          "kısa boylu",
+          "küçük"
+        ],
+        "bs": [
+          "nizak",
+          "mali"
+        ],
+        "es": [
+          "bajo",
+          "pequeño"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-mince",
+      "t": "mince",
+      "pos": "adjective",
+      "translations": {
+        "en": [
+          "slim"
+        ],
+        "de": [
+          "schlank"
+        ],
+        "tr": [
+          "ince",
+          "zayıf"
+        ],
+        "bs": [
+          "vitak"
+        ],
+        "es": [
+          "delgado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cheveux",
+      "t": "cheveux",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "hair"
+        ],
+        "de": [
+          "die Haare",
+          "Haare"
+        ],
+        "tr": [
+          "saç"
+        ],
+        "bs": [
+          "kosa"
+        ],
+        "es": [
+          "el pelo",
+          "pelo",
+          "el cabello",
+          "cabello"
+        ]
+      },
+      "notes": {
+        "en": "Plural in French: les cheveux (un cheveu = one hair).",
+        "de": "Im Französischen Plural: les cheveux.",
+        "tr": "Fransızcada çoğul: les cheveux.",
+        "bs": "Na francuskom množina: les cheveux.",
+        "es": "En francés es plural: les cheveux."
+      }
+    },
+    {
+      "id": "fr-v-oeil",
+      "t": "œil",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les yeux",
+      "translations": {
+        "en": [
+          "eye"
+        ],
+        "de": [
+          "das Auge",
+          "Auge"
+        ],
+        "tr": [
+          "göz"
+        ],
+        "bs": [
+          "oko"
+        ],
+        "es": [
+          "el ojo",
+          "ojo"
+        ]
+      },
+      "notes": {
+        "en": "Irregular plural: un œil, des yeux.",
+        "de": "Unregelmäßiger Plural: un œil, des yeux.",
+        "tr": "Düzensiz çoğul: un œil, des yeux.",
+        "bs": "Nepravilna množina: un œil, des yeux.",
+        "es": "Plural irregular: un œil, des yeux."
+      }
+    },
+    {
+      "id": "fr-v-long",
+      "t": "long",
+      "pos": "adjective",
+      "forms": {
+        "f": "longue"
+      },
+      "translations": {
+        "en": [
+          "long"
+        ],
+        "de": [
+          "lang"
+        ],
+        "tr": [
+          "uzun"
+        ],
+        "bs": [
+          "dug"
+        ],
+        "es": [
+          "largo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-court",
+      "t": "court",
+      "pos": "adjective",
+      "forms": {
+        "f": "courte"
+      },
+      "translations": {
+        "en": [
+          "short"
+        ],
+        "de": [
+          "kurz"
+        ],
+        "tr": [
+          "kısa"
+        ],
+        "bs": [
+          "kratak"
+        ],
+        "es": [
+          "corto"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-brun",
+      "t": "brun",
+      "pos": "adjective",
+      "forms": {
+        "f": "brune"
+      },
+      "translations": {
+        "en": [
+          "dark-haired",
+          "brown"
+        ],
+        "de": [
+          "dunkelhaarig",
+          "braun"
+        ],
+        "tr": [
+          "esmer",
+          "kahverengi saçlı"
+        ],
+        "bs": [
+          "tamnokos",
+          "smeđ"
+        ],
+        "es": [
+          "moreno"
+        ]
+      },
+      "notes": {
+        "en": "For hair: brun (dark brown), blond, roux (red), châtain (light brown).",
+        "de": "Für Haare: brun, blond, roux (rot), châtain (hellbraun).",
+        "tr": "Saç için: brun, blond, roux (kızıl), châtain (açık kahve).",
+        "bs": "Za kosu: brun, blond, roux (riđ), châtain (kestenjast).",
+        "es": "Para el pelo: brun, blond, roux (pelirrojo), châtain (castaño)."
+      }
+    },
+    {
+      "id": "fr-v-blond",
+      "t": "blond",
+      "pos": "adjective",
+      "forms": {
+        "f": "blonde"
+      },
+      "translations": {
+        "en": [
+          "blond"
+        ],
+        "de": [
+          "blond"
+        ],
+        "tr": [
+          "sarışın"
+        ],
+        "bs": [
+          "plav (kosa)"
+        ],
+        "es": [
+          "rubio"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-roux",
+      "t": "roux",
+      "pos": "adjective",
+      "forms": {
+        "f": "rousse"
+      },
+      "translations": {
+        "en": [
+          "red-haired",
+          "ginger"
+        ],
+        "de": [
+          "rothaarig"
+        ],
+        "tr": [
+          "kızıl saçlı"
+        ],
+        "bs": [
+          "riđ"
+        ],
+        "es": [
+          "pelirrojo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-barbe",
+      "t": "barbe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les barbes",
+      "translations": {
+        "en": [
+          "beard"
+        ],
+        "de": [
+          "der Bart",
+          "Bart"
+        ],
+        "tr": [
+          "sakal"
+        ],
+        "bs": [
+          "brada"
+        ],
+        "es": [
+          "la barba",
+          "barba"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-noir",
+    "fr-v-blanc",
+    "fr-v-marron"
+  ],
+  "sentences": [
+    {
+      "t": "Mon frère est grand et mince.",
+      "translations": {
+        "en": [
+          "My brother is tall and slim."
+        ],
+        "de": [
+          "Mein Bruder ist groß und schlank."
+        ],
+        "tr": [
+          "Erkek kardeşim uzun boylu ve ince."
+        ],
+        "bs": [
+          "Moj brat je visok i vitak."
+        ],
+        "es": [
+          "Mi hermano es alto y delgado."
+        ]
+      },
+      "focus": "mince"
+    },
+    {
+      "t": "Elle a les cheveux longs et blonds.",
+      "translations": {
+        "en": [
+          "She has long blond hair."
+        ],
+        "de": [
+          "Sie hat lange blonde Haare."
+        ],
+        "tr": [
+          "Uzun sarı saçları var."
+        ],
+        "bs": [
+          "Ima dugu plavu kosu."
+        ],
+        "es": [
+          "Tiene el pelo largo y rubio."
+        ]
+      },
+      "focus": "cheveux"
+    },
+    {
+      "t": "Il a les yeux bleus et une barbe.",
+      "translations": {
+        "en": [
+          "He has blue eyes and a beard."
+        ],
+        "de": [
+          "Er hat blaue Augen und einen Bart."
+        ],
+        "tr": [
+          "Mavi gözleri ve sakalı var."
+        ],
+        "bs": [
+          "Ima plave oči i bradu."
+        ],
+        "es": [
+          "Tiene los ojos azules y barba."
+        ]
+      },
+      "focus": "yeux"
+    },
+    {
+      "t": "Ma cousine est petite et rousse.",
+      "translations": {
+        "en": [
+          "My cousin is short and red-haired."
+        ],
+        "de": [
+          "Meine Cousine ist klein und rothaarig."
+        ],
+        "tr": [
+          "Kuzenim kısa boylu ve kızıl saçlı."
+        ],
+        "bs": [
+          "Moja rođaka je niska i riđa."
+        ],
+        "es": [
+          "Mi prima es bajita y pelirroja."
+        ]
+      },
+      "focus": "rousse"
+    }
+  ],
+  "culturalNote": {
+    "en": "Hair and eyes go with avoir + les: J’ai les yeux verts (not “mes yeux sont verts” in everyday speech).",
+    "de": "Haare und Augen mit avoir + les: J’ai les yeux verts.",
+    "tr": "Saç ve göz avoir + les ile: J’ai les yeux verts.",
+    "bs": "Kosa i oči idu s avoir + les: J’ai les yeux verts.",
+    "es": "Pelo y ojos con avoir + les: J’ai les yeux verts."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of “grand” is …",
+        "de": "Das Gegenteil von „grand“ ist …",
+        "tr": "“grand” kelimesinin zıddı …",
+        "bs": "Suprotno od „grand“ je …",
+        "es": "Lo contrario de «grand» es …"
+      },
+      "options": [
+        "petit",
+        "long",
+        "mince"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "antonym_selection",
+      "question": {
+        "en": "The opposite of “long” is …",
+        "de": "Das Gegenteil von „long“ ist …",
+        "tr": "“long” kelimesinin zıddı …",
+        "bs": "Suprotno od „long“ je …",
+        "es": "Lo contrario de «long» es …"
+      },
+      "options": [
+        "court",
+        "brun",
+        "grand"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "categorize",
+      "type": "word_categorization",
+      "categories": [
+        {
+          "label": "les cheveux",
+          "items": [
+            "blonds",
+            "roux",
+            "courts"
+          ]
+        },
+        {
+          "label": "les yeux",
+          "items": [
+            "bleus",
+            "verts",
+            "marron"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Hair or eyes? (some colours fit both; choose the most typical)",
+        "de": "Haare oder Augen?",
+        "tr": "Saç mı göz mü?",
+        "bs": "Kosa ili oči?",
+        "es": "¿Pelo u ojos?"
+      }
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Elle ___ les cheveux courts. Il ___ grand.",
+      "translation": {
+        "en": "She has short hair. He is tall.",
+        "de": "Sie hat kurze Haare. Er ist groß.",
+        "tr": "Kısa saçları var. O uzun boylu.",
+        "bs": "Ima kratku kosu. On je visok.",
+        "es": "Tiene el pelo corto. Él es alto."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "answers": [
+            "est"
+          ]
+        }
+      ],
+      "explanation": {
+        "en": "avoir les cheveux/les yeux …, être grand/petit/mince.",
+        "de": "avoir für Haare/Augen, être für die Statur.",
+        "tr": "saç/göz için avoir, boy için être.",
+        "bs": "avoir za kosu/oči, être za stas.",
+        "es": "avoir para pelo/ojos, être para la estatura."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "sentence_transformation",
+      "question": {
+        "en": "Feminine: “Il est grand et blond.” → Elle …",
+        "de": "Feminin: „Il est grand et blond.“ → Elle …",
+        "tr": "Dişil: “Il est grand et blond.” → Elle …",
+        "bs": "Ženski rod: „Il est grand et blond.“ → Elle …",
+        "es": "Femenino: «Il est grand et blond.» → Elle …"
+      },
+      "answers": [
+        "Elle est grande et blonde."
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “She has long blond hair.”",
+        "de": "Ordne: „Sie hat lange blonde Haare.“",
+        "tr": "Sıralayın: “Uzun sarı saçları var.”",
+        "bs": "Poredajte: „Ima dugu plavu kosu.“",
+        "es": "Ordena: «Tiene el pelo largo y rubio.»"
+      },
+      "items": [
+        "Elle",
+        "a",
+        "les",
+        "cheveux",
+        "longs",
+        "et",
+        "blonds."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “He has blue eyes and a beard.”",
+        "de": "Übersetze ins Französische: „Er hat blaue Augen und einen Bart.“",
+        "tr": "Fransızcaya çevirin: “Mavi gözleri ve sakalı var.”",
+        "bs": "Prevedite na francuski: „Ima plave oči i bradu.“",
+        "es": "Traduce al francés: «Tiene los ojos azules y barba.»"
+      },
+      "answers": [
+        "Il a les yeux bleus et une barbe."
+      ]
+    }
+  ]
+}

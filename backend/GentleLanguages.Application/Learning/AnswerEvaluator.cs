@@ -31,6 +31,8 @@ public static partial class AnswerEvaluator
     private static partial Regex EdgeApostrophes();
     [GeneratedRegex(@"[’ʼ`´]")]
     private static partial Regex Apostrophes();
+    [GeneratedRegex(@"(\p{L})'\s+(?=\p{L})")]
+    private static partial Regex FrenchElisionSpace();
 
     private static readonly CultureInfo Tr = CultureInfo.GetCultureInfo("tr-TR");
     private static readonly CultureInfo En = CultureInfo.GetCultureInfo("en-US");
@@ -41,6 +43,7 @@ public static partial class AnswerEvaluator
         ["tr"] = [("kiz", "kız"), ("acı", "açı"), ("sık", "şık"), ("kil", "kıl"), ("sis", "şiş"), ("ol", "öl"), ("kor", "kör"), ("us", "üs"), ("cam", "çam"), ("sut", "süt"), ("koy", "köy"), ("yuz", "yüz"), ("bas", "baş"), ("es", "eş")],
         ["bs"] = [("sto", "što"), ("kuca", "kuća"), ("zena", "žena"), ("sesir", "šešir"), ("cas", "čas"), ("sat", "šat"), ("kosa", "koša"), ("zito", "žito"), ("casa", "čaša"), ("lice", "liče")],
         ["es"] = [("ano", "año"), ("anos", "años"), ("papa", "papá"), ("mama", "mamá"), ("si", "sí"), ("tu", "tú"), ("el", "él"), ("mi", "mí"), ("te", "té"), ("se", "sé"), ("mas", "más"), ("esta", "está"), ("hablo", "habló"), ("pena", "peña"), ("cana", "caña"), ("sueno", "sueño")],
+        ["fr"] = [("a", "à"), ("ou", "où"), ("la", "là"), ("du", "dû"), ("sur", "sûr"), ("mur", "mûr"), ("des", "dès"), ("cru", "crû"), ("fut", "fût"), ("jeune", "jeûne"), ("tache", "tâche"), ("foret", "forêt"), ("mais", "maïs"), ("notre", "nôtre"), ("votre", "vôtre"), ("prés", "près"), ("pêche", "péché"), ("pécher", "pêcher"), ("cote", "côte"), ("cote", "côté"), ("côte", "côté"), ("roder", "rôder"), ("pale", "pâle"), ("sale", "salé"), ("marche", "marché"), ("parle", "parlé"), ("aime", "aimé"), ("mange", "mangé"), ("travaille", "travaillé"), ("retraite", "retraité")],
         ["en"] = [],
     };
 
@@ -48,11 +51,19 @@ public static partial class AnswerEvaluator
 
     public static string Clean(string s) => Ws().Replace(Apostrophes().Replace(s.Normalize(NormalizationForm.FormC), "'"), " ").Trim();
 
+    /// <summary>
+    /// Mirrors normalizeAnswer in evaluation.ts. French: typographic spaces before ; : ! ? and inside « » vanish with the
+    /// punctuation, "l' homme" equals "l'homme", and the ligatures œ/æ equal oe/ae.
+    /// </summary>
     public static string Normalize(string s, string lang)
     {
-        var t = Punct().Replace(Clean(s), " ");
+        var t = Clean(s);
+        if (lang == "fr") t = FrenchElisionSpace().Replace(t, "${1}'");
+        t = Punct().Replace(t, " ");
         t = EdgeApostrophes().Replace(t, "$1");
-        return Ws().Replace(CaseFold(t, lang), " ").Trim();
+        t = CaseFold(t, lang);
+        if (lang == "fr") t = t.Replace("œ", "oe").Replace("æ", "ae");
+        return Ws().Replace(t, " ").Trim();
     }
 
     public static string StripDiacritics(string s)

@@ -1,0 +1,248 @@
+{
+  "id": "fr-a1-c19-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Talk about your hobbies: what you do, how often, with whom.",
+    "de": "Über deine Hobbys sprechen: was, wie oft, mit wem.",
+    "tr": "Hobileriniz hakkında konuşun: ne, ne sıklıkla, kiminle.",
+    "bs": "Govorite o hobijima: šta, koliko često, s kim.",
+    "es": "Habla de tus aficiones: qué, con qué frecuencia, con quién."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-passion",
+      "t": "passion",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les passions",
+      "translations": {
+        "en": [
+          "passion"
+        ],
+        "de": [
+          "die Leidenschaft",
+          "Leidenschaft"
+        ],
+        "tr": [
+          "tutku"
+        ],
+        "bs": [
+          "strast"
+        ],
+        "es": [
+          "la pasión",
+          "pasión"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-seul",
+      "t": "seul",
+      "pos": "adjective",
+      "forms": {
+        "f": "seule"
+      },
+      "translations": {
+        "en": [
+          "alone"
+        ],
+        "de": [
+          "allein"
+        ],
+        "tr": [
+          "yalnız"
+        ],
+        "bs": [
+          "sam"
+        ],
+        "es": [
+          "solo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-temps-libre",
+      "t": "temps libre",
+      "pos": "noun",
+      "gender": "m",
+      "translations": {
+        "en": [
+          "free time"
+        ],
+        "de": [
+          "die Freizeit",
+          "Freizeit"
+        ],
+        "tr": [
+          "boş zaman"
+        ],
+        "bs": [
+          "slobodno vrijeme"
+        ],
+        "es": [
+          "el tiempo libre",
+          "tiempo libre"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-loisir",
+    "fr-v-jouer",
+    "fr-v-faire"
+  ],
+  "sentences": [
+    {
+      "t": "Pendant mon temps libre, je lis et je fais du sport.",
+      "translations": {
+        "en": [
+          "In my free time I read and do sport."
+        ],
+        "de": [
+          "In meiner Freizeit lese ich und mache Sport."
+        ],
+        "tr": [
+          "Boş zamanımda okurum ve spor yaparım."
+        ],
+        "bs": [
+          "U slobodno vrijeme čitam i bavim se sportom."
+        ],
+        "es": [
+          "En mi tiempo libre leo y hago deporte."
+        ]
+      },
+      "focus": "temps libre"
+    },
+    {
+      "t": "Je fais du vélo seule ou avec ma sœur.",
+      "translations": {
+        "en": [
+          "I cycle alone or with my sister."
+        ],
+        "de": [
+          "Ich fahre allein oder mit meiner Schwester Rad."
+        ],
+        "tr": [
+          "Tek başıma ya da kız kardeşimle bisiklete binerim."
+        ],
+        "bs": [
+          "Vozim bicikl sama ili sa sestrom."
+        ],
+        "es": [
+          "Monto en bici sola o con mi hermana."
+        ]
+      },
+      "focus": "seule"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "speak",
+      "type": "read_aloud",
+      "text": "Pendant mon temps libre, je joue de la guitare. Le samedi, je fais du foot avec mes amis. Je ne regarde jamais la télé."
+    },
+    {
+      "archetype": "speak",
+      "type": "answer_spoken_question",
+      "question": "Qu’est-ce que vous faites pendant votre temps libre ? Et avec qui ?",
+      "modelAnswer": "Pendant mon temps libre, je fais du yoga et je lis des romans. Le week-end, je fais des randonnées avec ma famille."
+    },
+    {
+      "archetype": "speak",
+      "type": "presentation",
+      "question": {
+        "en": "Present your favourite hobby in 4–5 sentences: what, when, where, with whom, why.",
+        "de": "Stell dein Lieblingshobby in 4–5 Sätzen vor.",
+        "tr": "En sevdiğiniz hobiyi 4–5 cümleyle anlatın.",
+        "bs": "Predstavite omiljeni hobi u 4–5 rečenica.",
+        "es": "Presenta tu afición favorita en 4–5 frases."
+      },
+      "modelAnswer": "Ma passion, c’est la natation. Je nage trois fois par semaine à la piscine, le matin avant le travail. Je nage seul, mais parfois avec mon frère. J’adore la natation parce que c’est calme."
+    },
+    {
+      "archetype": "roleplay",
+      "type": "free_conversation",
+      "setup": {
+        "en": "Chat with a new classmate about your free time.",
+        "de": "Unterhalte dich mit einer neuen Kursteilnehmerin über eure Freizeit.",
+        "tr": "Yeni bir sınıf arkadaşınızla boş zamanınız hakkında sohbet edin.",
+        "bs": "Razgovarajte s novom kolegicom o slobodnom vremenu.",
+        "es": "Charla con una nueva compañera sobre el tiempo libre."
+      },
+      "turns": [
+        {
+          "speaker": "Lucie",
+          "t": "Qu’est-ce que tu fais le week-end ?",
+          "translations": {
+            "en": "What do you do at the weekend?",
+            "de": "Was machst du am Wochenende?",
+            "tr": "Hafta sonu ne yapıyorsun?",
+            "bs": "Šta radiš vikendom?",
+            "es": "¿Qué haces el fin de semana?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Le week-end, je fais du sport et je sors avec mes amis.",
+          "learner": true
+        },
+        {
+          "speaker": "Lucie",
+          "t": "Tu fais quel sport ? Et tu vas souvent au cinéma ?",
+          "translations": {
+            "en": "What sport do you do? And do you often go to the cinema?",
+            "de": "Welchen Sport machst du? Und gehst du oft ins Kino?",
+            "tr": "Hangi sporu yapıyorsun? Sık sık sinemaya gider misin?",
+            "bs": "Kojim sportom se baviš? Ideš li često u kino?",
+            "es": "¿Qué deporte haces? ¿Y vas a menudo al cine?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Je joue au tennis. Je vais parfois au cinéma.",
+          "learner": true
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “In my free time I read and do sport.”",
+        "de": "Ordne: „In meiner Freizeit lese ich und mache Sport.“",
+        "tr": "Sıralayın: “Boş zamanımda okurum ve spor yaparım.”",
+        "bs": "Poredajte: „U slobodno vrijeme čitam i bavim se sportom.“",
+        "es": "Ordena: «En mi tiempo libre leo y hago deporte.»"
+      },
+      "items": [
+        "Pendant",
+        "mon",
+        "temps",
+        "libre,",
+        "je",
+        "lis",
+        "et",
+        "je",
+        "fais",
+        "du",
+        "sport."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “I cycle alone or with my sister.”",
+        "de": "Übersetze ins Französische: „Ich fahre allein oder mit meiner Schwester Rad.“",
+        "tr": "Fransızcaya çevirin: “Tek başıma ya da kız kardeşimle bisiklete binerim.”",
+        "bs": "Prevedite na francuski: „Vozim bicikl sama ili sa sestrom.“",
+        "es": "Traduce al francés: «Monto en bici sola o con mi hermana.»"
+      },
+      "answers": [
+        "Je fais du vélo seule ou avec ma sœur."
+      ]
+    }
+  ]
+}

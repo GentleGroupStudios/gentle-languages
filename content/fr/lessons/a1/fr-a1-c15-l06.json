@@ -1,0 +1,421 @@
+{
+  "id": "fr-a1-c15-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a neighbourhood map description and find the places.",
+    "de": "Lies eine Beschreibung eines Stadtplans und finde die Orte.",
+    "tr": "Bir mahalle haritasının açıklamasını okuyun ve yerleri bulun.",
+    "bs": "Pročitajte opis plana kvarta i pronađite mjesta.",
+    "es": "Lee la descripción del plano de un barrio y encuentra los lugares."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-plan",
+      "t": "plan",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les plans",
+      "translations": {
+        "en": [
+          "map (of a town)",
+          "plan"
+        ],
+        "de": [
+          "der Stadtplan",
+          "Stadtplan",
+          "der Plan",
+          "Plan"
+        ],
+        "tr": [
+          "şehir haritası",
+          "plan"
+        ],
+        "bs": [
+          "plan grada",
+          "plan"
+        ],
+        "es": [
+          "el plano",
+          "plano"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-avenue",
+      "t": "avenue",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les avenues",
+      "translations": {
+        "en": [
+          "avenue"
+        ],
+        "de": [
+          "die Allee",
+          "Allee",
+          "die Avenue",
+          "Avenue"
+        ],
+        "tr": [
+          "cadde"
+        ],
+        "bs": [
+          "avenija"
+        ],
+        "es": [
+          "la avenida",
+          "avenida"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-pont",
+      "t": "pont",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les ponts",
+      "translations": {
+        "en": [
+          "bridge"
+        ],
+        "de": [
+          "die Brücke",
+          "Brücke"
+        ],
+        "tr": [
+          "köprü"
+        ],
+        "bs": [
+          "most"
+        ],
+        "es": [
+          "el puente",
+          "puente"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-au-bout-de",
+      "t": "au bout de",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "at the end of"
+        ],
+        "de": [
+          "am Ende von"
+        ],
+        "tr": [
+          "sonunda"
+        ],
+        "bs": [
+          "na kraju"
+        ],
+        "es": [
+          "al final de"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-quartier",
+    "fr-v-en-face-de",
+    "fr-v-pres-de"
+  ],
+  "sentences": [
+    {
+      "t": "Regarde le plan du quartier.",
+      "translations": {
+        "en": [
+          "Look at the map of the neighbourhood."
+        ],
+        "de": [
+          "Schau dir den Plan des Viertels an."
+        ],
+        "tr": [
+          "Mahallenin haritasına bak."
+        ],
+        "bs": [
+          "Pogledaj plan kvarta."
+        ],
+        "es": [
+          "Mira el plano del barrio."
+        ]
+      },
+      "focus": "plan",
+      "register": "informal"
+    },
+    {
+      "t": "L’école est au bout de l’avenue.",
+      "translations": {
+        "en": [
+          "The school is at the end of the avenue."
+        ],
+        "de": [
+          "Die Schule ist am Ende der Allee."
+        ],
+        "tr": [
+          "Okul caddenin sonunda."
+        ],
+        "bs": [
+          "Škola je na kraju avenije."
+        ],
+        "es": [
+          "El colegio está al final de la avenida."
+        ]
+      },
+      "focus": "au bout de"
+    },
+    {
+      "t": "Traversez le pont et tournez à droite.",
+      "translations": {
+        "en": [
+          "Cross the bridge and turn right."
+        ],
+        "de": [
+          "Überqueren Sie die Brücke und biegen Sie rechts ab."
+        ],
+        "tr": [
+          "Köprüyü geçin ve sağa dönün."
+        ],
+        "bs": [
+          "Pređite most i skrenite desno."
+        ],
+        "es": [
+          "Cruce el puente y gire a la derecha."
+        ]
+      },
+      "focus": "pont"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "The neighbourhood map",
+      "de": "Der Plan des Viertels",
+      "tr": "Mahalle haritası",
+      "bs": "Plan kvarta",
+      "es": "El plano del barrio"
+    },
+    "genre": "article",
+    "text": "Bienvenue dans le quartier des Tilleuls (fictif) !\n\nLe quartier est petit et calme. Au centre, il y a la place du Marché, avec une fontaine. Le marché est le mardi et le samedi matin.\n\nSur la place, en face de la fontaine, il y a la mairie. À côté de la mairie, il y a la poste et une banque. La boulangerie « Au bon pain » (fictive) est au coin de la place et de la rue Victor-Hugo.\n\nDans la rue Victor-Hugo, il y a une pharmacie, un café et un petit supermarché. Au bout de la rue, il y a l’école primaire et le parc.\n\nPour aller à la gare, prenez l’avenue de la République, traversez le pont et tournez à gauche. C’est à quinze minutes à pied.",
+    "translation": {
+      "en": "Welcome to the Tilleuls neighbourhood (fictional)!\n\nThe neighbourhood is small and quiet. In the centre there is the market square with a fountain. The market is on Tuesday and Saturday mornings.\n\nOn the square, opposite the fountain, there is the town hall. Next to the town hall there is the post office and a bank. The “Au bon pain” bakery (fictional) is on the corner of the square and Victor-Hugo Street.\n\nIn Victor-Hugo Street there is a pharmacy, a café and a small supermarket. At the end of the street there is the primary school and the park.\n\nTo go to the station, take République Avenue, cross the bridge and turn left. It’s fifteen minutes on foot.",
+      "de": "Willkommen im Viertel Les Tilleuls (fiktiv)!\n\nDas Viertel ist klein und ruhig. In der Mitte liegt der Marktplatz mit einem Brunnen. Markt ist dienstags und samstags vormittags.\n\nAm Platz, gegenüber dem Brunnen, ist das Rathaus. Neben dem Rathaus sind die Post und eine Bank. Die Bäckerei „Au bon pain“ (fiktiv) liegt an der Ecke Platz / Rue Victor-Hugo.\n\nIn der Rue Victor-Hugo gibt es eine Apotheke, ein Café und einen kleinen Supermarkt. Am Ende der Straße sind die Grundschule und der Park.\n\nZum Bahnhof: Nehmen Sie die Avenue de la République, überqueren Sie die Brücke und biegen Sie links ab. Zu Fuß fünfzehn Minuten.",
+      "tr": "Tilleuls mahallesine (kurgusal) hoş geldiniz!\n\nMahalle küçük ve sakin. Ortada fıskiyeli Pazar Meydanı var. Pazar salı ve cumartesi sabahları kurulur.\n\nMeydanda, fıskiyenin karşısında belediye binası var. Belediyenin yanında postane ve bir banka var. “Au bon pain” fırını (kurgusal) meydanla Victor-Hugo Sokağı’nın köşesinde.\n\nVictor-Hugo Sokağı’nda bir eczane, bir kafe ve küçük bir süpermarket var. Sokağın sonunda ilkokul ve park var.\n\nGara gitmek için République Caddesi’ni izleyin, köprüyü geçin ve sola dönün. Yürüyerek on beş dakika.",
+      "bs": "Dobro došli u kvart Les Tilleuls (izmišljen)!\n\nKvart je mali i miran. U sredini je pijačni trg s fontanom. Pijaca je utorkom i subotom ujutro.\n\nNa trgu, preko puta fontane, nalazi se općina. Pored općine su pošta i banka. Pekara „Au bon pain“ (izmišljena) je na uglu trga i ulice Victor-Hugo.\n\nU ulici Victor-Hugo ima apoteka, kafić i mali supermarket. Na kraju ulice su osnovna škola i park.\n\nDo stanice: idite avenijom République, pređite most i skrenite lijevo. Pješke je petnaest minuta.",
+      "es": "¡Bienvenidos al barrio de Les Tilleuls (ficticio)!\n\nEl barrio es pequeño y tranquilo. En el centro está la plaza del Mercado, con una fuente. El mercado es los martes y los sábados por la mañana.\n\nEn la plaza, enfrente de la fuente, está el ayuntamiento. Al lado del ayuntamiento están correos y un banco. La panadería «Au bon pain» (ficticia) está en la esquina de la plaza con la calle Victor-Hugo.\n\nEn la calle Victor-Hugo hay una farmacia, un café y un supermercado pequeño. Al final de la calle están el colegio y el parque.\n\nPara ir a la estación, coja la avenida de la République, cruce el puente y gire a la izquierda. Está a quince minutos a pie."
+    },
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "What is next to the town hall?",
+          "de": "Was ist neben dem Rathaus?",
+          "tr": "Belediyenin yanında ne var?",
+          "bs": "Šta je pored općine?",
+          "es": "¿Qué hay al lado del ayuntamiento?"
+        },
+        "options": [
+          {
+            "en": "the post office and a bank",
+            "de": "die Post und eine Bank",
+            "tr": "postane ve bir banka",
+            "bs": "pošta i banka",
+            "es": "correos y un banco"
+          },
+          {
+            "en": "the school and the park",
+            "de": "die Schule und der Park",
+            "tr": "okul ve park",
+            "bs": "škola i park",
+            "es": "el colegio y el parque"
+          },
+          {
+            "en": "a pharmacy",
+            "de": "eine Apotheke",
+            "tr": "bir eczane",
+            "bs": "apoteka",
+            "es": "una farmacia"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "The market is every day.",
+          "de": "Der Markt ist jeden Tag.",
+          "tr": "Pazar her gün kurulur.",
+          "bs": "Pijaca je svaki dan.",
+          "es": "El mercado es todos los días."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "To go to the station, you …",
+          "de": "Zum Bahnhof …",
+          "tr": "Gara gitmek için …",
+          "bs": "Do stanice …",
+          "es": "Para ir a la estación …"
+        },
+        "options": [
+          {
+            "en": "cross the bridge and turn left",
+            "de": "überquert man die Brücke und biegt links ab",
+            "tr": "köprüyü geçip sola dönersiniz",
+            "bs": "pređete most i skrenete lijevo",
+            "es": "se cruza el puente y se gira a la izquierda"
+          },
+          {
+            "en": "go to the end of Victor-Hugo Street",
+            "de": "geht man bis zum Ende der Rue Victor-Hugo",
+            "tr": "Victor-Hugo Sokağı’nın sonuna gidersiniz",
+            "bs": "idete do kraja ulice Victor-Hugo",
+            "es": "se va al final de la calle Victor-Hugo"
+          },
+          {
+            "en": "take the bus at the town hall",
+            "de": "nimmt man den Bus am Rathaus",
+            "tr": "belediyede otobüse binersiniz",
+            "bs": "uzmete autobus kod općine",
+            "es": "se coge el autobús en el ayuntamiento"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“une fontaine” is …",
+          "de": "„une fontaine“ ist …",
+          "tr": "“une fontaine” …",
+          "bs": "„une fontaine“ je …",
+          "es": "«une fontaine» es …"
+        },
+        "options": [
+          {
+            "en": "a fountain",
+            "de": "ein Brunnen",
+            "tr": "fıskiye|çeşme",
+            "bs": "fontana",
+            "es": "una fuente"
+          },
+          {
+            "en": "a shop",
+            "de": "ein Geschäft",
+            "tr": "dükkân",
+            "bs": "prodavnica",
+            "es": "una tienda"
+          },
+          {
+            "en": "a bridge",
+            "de": "eine Brücke",
+            "tr": "köprü",
+            "bs": "most",
+            "es": "un puente"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "missing_paragraph",
+      "question": {
+        "en": "Which sentence could come at the end of the text?",
+        "de": "Welcher Satz könnte am Ende des Textes stehen?",
+        "tr": "Metnin sonuna hangi cümle gelebilir?",
+        "bs": "Koja rečenica može doći na kraj teksta?",
+        "es": "¿Qué frase podría ir al final del texto?"
+      },
+      "options": [
+        "Bonne visite dans notre quartier !",
+        "Je me lève à sept heures.",
+        "Ma sœur a deux enfants."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "A friend is coming to your place. Write the way from the station (or a bus stop) to your home (4–5 instructions).",
+        "de": "Eine Freundin besucht dich. Beschreib den Weg vom Bahnhof zu dir (4–5 Anweisungen).",
+        "tr": "Bir arkadaşınız size geliyor. Gardan evinize yolu yazın (4–5 talimat).",
+        "bs": "Prijateljica dolazi kod vas. Napišite put od stanice do vaše kuće (4–5 uputa).",
+        "es": "Una amiga viene a tu casa. Escribe el camino desde la estación (4–5 instrucciones)."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "À la sortie de la gare, tourne à droite. Continue tout droit jusqu’au rond-point. Au rond-point, prends la deuxième rue à gauche. Traverse le pont. Mon immeuble est en face de la pharmacie, au numéro 12.",
+      "checklist": [
+        {
+          "en": "I use the imperative with tu.",
+          "de": "Ich benutze den Imperativ mit tu.",
+          "tr": "tu ile emir kipini kullanıyorum.",
+          "bs": "Koristim imperativ s tu.",
+          "es": "Uso el imperativo con tu."
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “Look at the map of the neighbourhood.”",
+        "de": "Ordne: „Schau dir den Plan des Viertels an.“",
+        "tr": "Sıralayın: “Mahallenin haritasına bak.”",
+        "bs": "Poredajte: „Pogledaj plan kvarta.“",
+        "es": "Ordena: «Mira el plano del barrio.»"
+      },
+      "items": [
+        "Regarde",
+        "le",
+        "plan",
+        "du",
+        "quartier."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “The school is at the end of the avenue.”",
+        "de": "Übersetze ins Französische: „Die Schule ist am Ende der Allee.“",
+        "tr": "Fransızcaya çevirin: “Okul caddenin sonunda.”",
+        "bs": "Prevedite na francuski: „Škola je na kraju avenije.“",
+        "es": "Traduce al francés: «El colegio está al final de la avenida.»"
+      },
+      "answers": [
+        "L’école est au bout de l’avenue."
+      ]
+    }
+  ]
+}

@@ -317,6 +317,7 @@ public static class EmailTemplates
         "tr" => ($"{app}: E-postanızı doğrulayın", Wrap($"Merhaba {name}!", "Lütfen e-posta adresinizi doğrulayın.", link, "E-postayı doğrula")),
         "bs" => ($"{app}: Potvrdite e-mail", Wrap($"Zdravo, {name}!", "Molimo potvrdite svoju e-mail adresu.", link, "Potvrdi e-mail")),
         "es" => ($"{app}: Confirma tu correo electrónico", Wrap($"¡Hola, {name}!", "Confirma tu dirección de correo electrónico.", link, "Confirmar correo")),
+        "fr" => ($"{app} : confirmez votre adresse e-mail", Wrap($"Bonjour {name} !", "Veuillez confirmer votre adresse e-mail.", link, "Confirmer l’adresse e-mail")),
         _ => ($"{app}: Confirm your email", Wrap($"Hi {name}!", "Please confirm your email address.", link, "Confirm email")),
     };
 
@@ -326,6 +327,7 @@ public static class EmailTemplates
         "tr" => ($"{app}: Şifre sıfırlama", Wrap($"Merhaba {name}!", "Şifrenizi sıfırlamak istediniz. Siz istemediyseniz bu e-postayı dikkate almayın.", link, "Yeni şifre belirle")),
         "bs" => ($"{app}: Resetovanje lozinke", Wrap($"Zdravo, {name}!", "Zatražili ste resetovanje lozinke. Ako niste, zanemarite ovaj e-mail.", link, "Postavi novu lozinku")),
         "es" => ($"{app}: Restablecer la contraseña", Wrap($"¡Hola, {name}!", "Has solicitado restablecer tu contraseña. Si no has sido tú, ignora este correo.", link, "Crear una contraseña nueva")),
+        "fr" => ($"{app} : réinitialisation du mot de passe", Wrap($"Bonjour {name} !", "Vous avez demandé à réinitialiser votre mot de passe. Si ce n’est pas le cas, ignorez cet e-mail.", link, "Choisir un nouveau mot de passe")),
         _ => ($"{app}: Reset your password", Wrap($"Hi {name}!", "You asked to reset your password. If you didn't, ignore this email.", link, "Set a new password")),
     };
 }

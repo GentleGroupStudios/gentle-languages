@@ -18,7 +18,7 @@
  */
 import type { ExerciseType, Skill } from './exercise-types';
 
-export type LanguageCode = 'en' | 'de' | 'tr' | 'bs' | 'es';
+export type LanguageCode = 'en' | 'de' | 'tr' | 'bs' | 'es' | 'fr';
 export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 export type ContentStatus = 'draft' | 'reviewed' | 'approved' | 'published';
 export type LessonKind =

@@ -13,6 +13,7 @@ export function detectInterfaceLanguage(): LanguageCode {
       const code = l.languageCode?.toLowerCase();
       if (code === 'hr' || code === 'sr') return 'bs';
       if (code === 'ca' || code === 'gl' || code === 'eu') return 'es'; // Catalan/Galician/Basque devices in Spain
+      if (code === 'br' || code === 'oc' || code === 'co') return 'fr'; // Breton/Occitan/Corsican devices in France
       if (isLanguageCode(code)) return code;
     }
   } catch {

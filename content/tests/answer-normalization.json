@@ -40,6 +40,22 @@
     { "lang": "es", "answers": ["El niño está en casa."], "input": "el niño está en casa", "verdict": "correct" },
     { "lang": "es", "answers": ["Él habla español."], "input": "El habla español", "verdict": "incorrect" },
     { "lang": "es", "answers": ["La biblioteca está cerrada."], "input": "La bibliotca está cerrada", "verdict": "almost", "feedback": "typo" },
-    { "lang": "es", "answers": ["Nosotros hablamos."], "input": "Nosotros hablan", "verdict": "incorrect" }
+    { "lang": "es", "answers": ["Nosotros hablamos."], "input": "Nosotros hablan", "verdict": "incorrect" },
+    { "lang": "fr", "answers": ["Il habite à Paris."], "input": "Il habite a Paris", "verdict": "incorrect" },
+    { "lang": "fr", "answers": ["Où est la gare ?"], "input": "Ou est la gare", "verdict": "incorrect" },
+    { "lang": "fr", "answers": ["Où est la gare ?"], "input": "Où est la gare?", "verdict": "correct" },
+    { "lang": "fr", "answers": ["Bonjour !"], "input": "Bonjour !", "verdict": "correct" },
+    { "lang": "fr", "answers": ["Comment ça va ?"], "input": "comment ca va", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "fr", "answers": ["J'aime l'école."], "input": "J'aime l'ecole", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "fr", "answers": ["J'ai un frère."], "input": "J’ai un frère", "verdict": "correct" },
+    { "lang": "fr", "answers": ["J’ai un frère."], "input": "J' ai un frère.", "verdict": "correct" },
+    { "lang": "fr", "answers": ["C'est un œuf."], "input": "C'est un oeuf", "verdict": "correct" },
+    { "lang": "fr", "answers": ["« Merci », dit-elle."], "input": "Merci dit-elle", "verdict": "correct" },
+    { "lang": "fr", "answers": ["Il est sûr de lui."], "input": "Il est sur de lui", "verdict": "incorrect" },
+    { "lang": "fr", "answers": ["Elle a parlé avec moi."], "input": "Elle a parle avec moi", "verdict": "incorrect" },
+    { "lang": "fr", "answers": ["Le café est très bon."], "input": "Le cafe est tres bon", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "fr", "answers": ["Le garçon mange une pomme."], "input": "Le garcon mange une pomme", "verdict": "almost", "feedback": "missing_diacritic" },
+    { "lang": "fr", "answers": ["La bibliothèque est fermée."], "input": "La biblothèque est fermée", "verdict": "almost", "feedback": "typo" },
+    { "lang": "fr", "answers": ["Nous habitons ici."], "input": "Nous habitez ici", "verdict": "incorrect" }
   ]
 }

@@ -1,0 +1,338 @@
+{
+  "id": "fr-a1-c07-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Write about your family. Use possessives and adjectives.",
+    "de": "Schreib über deine Familie. Benutze Possessivbegleiter und Adjektive.",
+    "tr": "Aileniz hakkında yazın. İyelik sözcükleri ve sıfatlar kullanın.",
+    "bs": "Pišite o svojoj porodici. Koristite posvojne pridjeve i pridjeve.",
+    "es": "Escribe sobre tu familia. Usa posesivos y adjetivos."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-vivre",
+      "t": "vivre",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je vis",
+        "3sg": "il vit",
+        "perfect": "il a vécu",
+        "1pl": "nous vivons",
+        "3pl": "ils vivent"
+      },
+      "translations": {
+        "en": [
+          "to live"
+        ],
+        "de": [
+          "leben"
+        ],
+        "tr": [
+          "yaşamak"
+        ],
+        "bs": [
+          "živjeti"
+        ],
+        "es": [
+          "vivir"
+        ]
+      },
+      "notes": {
+        "en": "habiter = to live somewhere (address); vivre = to live (in general, also with someone).",
+        "de": "habiter = wohnen; vivre = leben (auch mit jemandem).",
+        "tr": "habiter = bir yerde oturmak; vivre = yaşamak (biriyle de).",
+        "bs": "habiter = stanovati; vivre = živjeti (i s nekim).",
+        "es": "habiter = residir en un lugar; vivre = vivir (también con alguien)."
+      }
+    },
+    {
+      "id": "fr-v-compagnon",
+      "t": "compagnon",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les compagnons",
+      "forms": {
+        "f": "compagne"
+      },
+      "translations": {
+        "en": [
+          "partner (in a couple)"
+        ],
+        "de": [
+          "der Lebensgefährte",
+          "Lebensgefährte",
+          "der Partner",
+          "Partner"
+        ],
+        "tr": [
+          "hayat arkadaşı",
+          "partner"
+        ],
+        "bs": [
+          "partner",
+          "životni saputnik"
+        ],
+        "es": [
+          "la pareja",
+          "pareja",
+          "el compañero",
+          "compañero"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-ne",
+      "t": "né",
+      "pos": "adjective",
+      "forms": {
+        "f": "née"
+      },
+      "translations": {
+        "en": [
+          "born"
+        ],
+        "de": [
+          "geboren"
+        ],
+        "tr": [
+          "doğmuş"
+        ],
+        "bs": [
+          "rođen"
+        ],
+        "es": [
+          "nacido"
+        ]
+      },
+      "example": {
+        "t": "Je suis née en 1995.",
+        "translations": {
+          "en": "I was born in 1995.",
+          "de": "Ich bin 1995 geboren.",
+          "tr": "1995’te doğdum.",
+          "bs": "Rođena sam 1995.",
+          "es": "Nací en 1995."
+        }
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-famille",
+    "fr-v-marie",
+    "fr-v-enfant-unique"
+  ],
+  "sentences": [
+    {
+      "t": "Je vis avec mon compagnon et notre chat.",
+      "translations": {
+        "en": [
+          "I live with my partner and our cat."
+        ],
+        "de": [
+          "Ich lebe mit meinem Partner und unserer Katze."
+        ],
+        "tr": [
+          "Partnerim ve kedimizle yaşıyorum."
+        ],
+        "bs": [
+          "Živim s partnerom i našom mačkom."
+        ],
+        "es": [
+          "Vivo con mi pareja y nuestro gato."
+        ]
+      },
+      "focus": "compagnon"
+    },
+    {
+      "t": "Mon frère est né à Sarajevo.",
+      "translations": {
+        "en": [
+          "My brother was born in Sarajevo."
+        ],
+        "de": [
+          "Mein Bruder ist in Sarajevo geboren."
+        ],
+        "tr": [
+          "Erkek kardeşim Saraybosna’da doğdu.",
+          "Erkek kardeşim Saraybosna'da doğdu."
+        ],
+        "bs": [
+          "Moj brat je rođen u Sarajevu."
+        ],
+        "es": [
+          "Mi hermano nació en Sarajevo."
+        ]
+      },
+      "focus": "né"
+    },
+    {
+      "t": "Mes parents vivent à la campagne.",
+      "translations": {
+        "en": [
+          "My parents live in the countryside."
+        ],
+        "de": [
+          "Meine Eltern leben auf dem Land."
+        ],
+        "tr": [
+          "Annemle babam kırsalda yaşıyor."
+        ],
+        "bs": [
+          "Moji roditelji žive na selu."
+        ],
+        "es": [
+          "Mis padres viven en el campo."
+        ]
+      },
+      "focus": "vivent"
+    }
+  ],
+  "exercises": [
+    {
+      "archetype": "open",
+      "type": "text_correction",
+      "task": {
+        "en": "Correct the text (4 mistakes): “Je m’appelle Selin. Ma frère s’appelle Can. Mon mère est infirmière. Mes parents est divorcés. Ma sœur est marié.”",
+        "de": "Korrigiere den Text (4 Fehler).",
+        "tr": "Metni düzeltin (4 hata).",
+        "bs": "Ispravite tekst (4 greške).",
+        "es": "Corrige el texto (4 errores)."
+      },
+      "minWords": 10,
+      "maxWords": 40,
+      "rubric": [
+        "grammar"
+      ],
+      "modelAnswer": "Je m’appelle Selin. Mon frère s’appelle Can. Ma mère est infirmière. Mes parents sont divorcés. Ma sœur est mariée."
+    },
+    {
+      "archetype": "open",
+      "type": "description",
+      "task": {
+        "en": "Describe your family (or an invented family) in 5–6 sentences: who, names, ages, jobs, where they live.",
+        "de": "Beschreib deine Familie (oder eine erfundene) in 5–6 Sätzen: wer, Namen, Alter, Berufe, Wohnort.",
+        "tr": "Ailenizi (ya da uydurma bir aileyi) 5–6 cümleyle anlatın: kim, isimler, yaşlar, meslekler, nerede yaşadıkları.",
+        "bs": "Opišite svoju (ili izmišljenu) porodicu u 5–6 rečenica: ko, imena, godine, zanimanja, gdje žive.",
+        "es": "Describe tu familia (o una inventada) en 5–6 frases: quién, nombres, edades, profesiones, dónde viven."
+      },
+      "minWords": 35,
+      "maxWords": 90,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Nous sommes quatre dans ma famille. Mon père s’appelle Emir, il a cinquante-deux ans et il est ingénieur. Ma mère s’appelle Amra, elle est professeure. J’ai une sœur, Lana. Elle a dix-neuf ans et elle est étudiante. Mes grands-parents vivent à Mostar.",
+      "checklist": [
+        {
+          "en": "I use mon / ma / mes correctly.",
+          "de": "Ich benutze mon / ma / mes richtig.",
+          "tr": "mon / ma / mes’i doğru kullanıyorum.",
+          "bs": "Pravilno koristim mon / ma / mes.",
+          "es": "Uso bien mon / ma / mes."
+        },
+        {
+          "en": "I say ages with avoir: il a … ans.",
+          "de": "Ich gebe das Alter mit avoir an: il a … ans.",
+          "tr": "Yaşı avoir ile söylüyorum: il a … ans.",
+          "bs": "Godine kažem s avoir: il a … ans.",
+          "es": "Digo la edad con avoir: il a … ans."
+        },
+        {
+          "en": "Adjectives agree: elle est mariée.",
+          "de": "Adjektive sind angeglichen: elle est mariée.",
+          "tr": "Sıfatlar uyumlu: elle est mariée.",
+          "bs": "Pridjevi su usklađeni: elle est mariée.",
+          "es": "Los adjetivos concuerdan: elle est mariée."
+        }
+      ]
+    },
+    {
+      "archetype": "open",
+      "type": "informal_email",
+      "task": {
+        "en": "A French friend asks: “Tu as une grande famille ?” Answer in a short message (3–4 sentences).",
+        "de": "Eine französische Freundin fragt: „Tu as une grande famille ?“ Antworte kurz (3–4 Sätze).",
+        "tr": "Fransız bir arkadaşınız soruyor: “Tu as une grande famille ?” Kısa bir mesajla cevap verin (3–4 cümle).",
+        "bs": "Prijateljica iz Francuske pita: „Tu as une grande famille ?“ Odgovorite kratkom porukom (3–4 rečenice).",
+        "es": "Una amiga francesa pregunta: «Tu as une grande famille ?» Responde con un mensaje corto (3–4 frases)."
+      },
+      "minWords": 20,
+      "maxWords": 60,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Salut Claire ! Non, ma famille est petite. J’ai un frère, il a vingt ans. Mes parents vivent à Izmir. Et toi ? Bises, Deniz",
+      "checklist": [
+        {
+          "en": "I start with Salut … ! and end with Bises or À bientôt.",
+          "de": "Ich beginne mit Salut … ! und ende mit Bises oder À bientôt.",
+          "tr": "Salut … ! ile başlayıp Bises ya da À bientôt ile bitiriyorum.",
+          "bs": "Počinjem sa Salut … ! i završavam s Bises ili À bientôt.",
+          "es": "Empiezo con Salut … ! y termino con Bises o À bientôt."
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “I live with my partner and our cat.”",
+        "de": "Ordne: „Ich lebe mit meinem Partner und unserer Katze.“",
+        "tr": "Sıralayın: “Partnerim ve kedimizle yaşıyorum.”",
+        "bs": "Poredajte: „Živim s partnerom i našom mačkom.“",
+        "es": "Ordena: «Vivo con mi pareja y nuestro gato.»"
+      },
+      "items": [
+        "Je",
+        "vis",
+        "avec",
+        "mon",
+        "compagnon",
+        "et",
+        "notre",
+        "chat."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “My parents live in the countryside.”",
+        "de": "Übersetze ins Französische: „Meine Eltern leben auf dem Land.“",
+        "tr": "Fransızcaya çevirin: “Annemle babam kırsalda yaşıyor.”",
+        "bs": "Prevedite na francuski: „Moji roditelji žive na selu.“",
+        "es": "Traduce al francés: «Mis padres viven en el campo.»"
+      },
+      "answers": [
+        "Mes parents vivent à la campagne."
+      ]
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Mon frère est né à Sarajevo."
+      ],
+      "audioText": "Mon frère est né à Sarajevo."
+    }
+  ]
+}

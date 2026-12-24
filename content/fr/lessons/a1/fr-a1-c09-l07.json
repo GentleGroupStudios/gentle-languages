@@ -1,0 +1,537 @@
+{
+  "id": "fr-a1-c09-l07",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Read a café menu and order with du, de la, des.",
+    "de": "Lies eine Café-Karte und bestelle mit du, de la, des.",
+    "tr": "Bir kafe menüsünü okuyun ve du, de la, des ile sipariş verin.",
+    "bs": "Pročitajte jelovnik kafića i naručite s du, de la, des.",
+    "es": "Lee la carta de un café y pide con du, de la, des."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-plat",
+      "t": "plat",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les plats",
+      "translations": {
+        "en": [
+          "dish",
+          "main course"
+        ],
+        "de": [
+          "das Gericht",
+          "Gericht",
+          "das Hauptgericht",
+          "Hauptgericht"
+        ],
+        "tr": [
+          "yemek",
+          "ana yemek"
+        ],
+        "bs": [
+          "jelo",
+          "glavno jelo"
+        ],
+        "es": [
+          "el plato",
+          "plato"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-entree",
+      "t": "entrée",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les entrées",
+      "translations": {
+        "en": [
+          "starter",
+          "entrance"
+        ],
+        "de": [
+          "die Vorspeise",
+          "Vorspeise",
+          "der Eingang",
+          "Eingang"
+        ],
+        "tr": [
+          "başlangıç",
+          "giriş"
+        ],
+        "bs": [
+          "predjelo",
+          "ulaz"
+        ],
+        "es": [
+          "el entrante",
+          "entrante",
+          "la entrada",
+          "entrada"
+        ]
+      },
+      "notes": {
+        "en": "In France une entrée = a starter (in the USA “entrée” means main course).",
+        "de": "In Frankreich ist une entrée die Vorspeise.",
+        "tr": "Fransa’da une entrée başlangıç yemeğidir.",
+        "bs": "U Francuskoj une entrée = predjelo.",
+        "es": "En Francia une entrée es el primer plato."
+      }
+    },
+    {
+      "id": "fr-v-dessert",
+      "t": "dessert",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les desserts",
+      "translations": {
+        "en": [
+          "dessert"
+        ],
+        "de": [
+          "der Nachtisch",
+          "Nachtisch",
+          "das Dessert",
+          "Dessert"
+        ],
+        "tr": [
+          "tatlı"
+        ],
+        "bs": [
+          "desert"
+        ],
+        "es": [
+          "el postre",
+          "postre"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-euro",
+      "t": "euro",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les euros",
+      "translations": {
+        "en": [
+          "euro"
+        ],
+        "de": [
+          "der Euro",
+          "Euro"
+        ],
+        "tr": [
+          "avro"
+        ],
+        "bs": [
+          "euro"
+        ],
+        "es": [
+          "el euro",
+          "euro"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-salade",
+      "t": "salade",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les salades",
+      "translations": {
+        "en": [
+          "salad",
+          "lettuce"
+        ],
+        "de": [
+          "der Salat",
+          "Salat"
+        ],
+        "tr": [
+          "salata",
+          "marul"
+        ],
+        "bs": [
+          "salata"
+        ],
+        "es": [
+          "la ensalada",
+          "ensalada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-jambon",
+      "t": "jambon",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les jambons",
+      "translations": {
+        "en": [
+          "ham"
+        ],
+        "de": [
+          "der Schinken",
+          "Schinken"
+        ],
+        "tr": [
+          "jambon"
+        ],
+        "bs": [
+          "šunka"
+        ],
+        "es": [
+          "el jamón",
+          "jamón"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-carte",
+    "fr-v-boisson",
+    "fr-v-croissant"
+  ],
+  "sentences": [
+    {
+      "t": "En entrée, je prends une salade.",
+      "translations": {
+        "en": [
+          "As a starter, I’ll have a salad.",
+          "As a starter, I'll have a salad."
+        ],
+        "de": [
+          "Als Vorspeise nehme ich einen Salat."
+        ],
+        "tr": [
+          "Başlangıç olarak salata alıyorum."
+        ],
+        "bs": [
+          "Za predjelo uzimam salatu."
+        ],
+        "es": [
+          "De primero, tomo una ensalada."
+        ]
+      },
+      "focus": "entrée"
+    },
+    {
+      "t": "Le plat du jour coûte douze euros.",
+      "translations": {
+        "en": [
+          "The dish of the day costs twelve euros."
+        ],
+        "de": [
+          "Das Tagesgericht kostet zwölf Euro."
+        ],
+        "tr": [
+          "Günün yemeği on iki avro."
+        ],
+        "bs": [
+          "Dnevno jelo košta dvanaest eura."
+        ],
+        "es": [
+          "El plato del día cuesta doce euros."
+        ]
+      },
+      "focus": "plat"
+    },
+    {
+      "t": "Il y a du jambon dans la salade ?",
+      "alt": [
+        "Est-ce qu’il y a du jambon dans la salade ?"
+      ],
+      "translations": {
+        "en": [
+          "Is there ham in the salad?"
+        ],
+        "de": [
+          "Ist Schinken im Salat?"
+        ],
+        "tr": [
+          "Salatada jambon var mı?"
+        ],
+        "bs": [
+          "Ima li šunke u salati?"
+        ],
+        "es": [
+          "¿Hay jamón en la ensalada?"
+        ]
+      },
+      "focus": "jambon"
+    }
+  ],
+  "reading": {
+    "title": {
+      "en": "The café menu",
+      "de": "Die Karte des Cafés",
+      "tr": "Kafenin menüsü",
+      "bs": "Jelovnik kafića",
+      "es": "La carta del café"
+    },
+    "genre": "professional",
+    "text": "Café des Tilleuls (fictif)\n\nBoissons chaudes\nCafé : 1,80 €\nCafé crème : 3,20 €\nThé : 2,80 €\nChocolat chaud : 3,50 €\n\nBoissons froides\nJus d’orange pressé : 4,00 €\nEau gazeuse (50 cl) : 3,00 €\nCarafe d’eau : gratuite\n\nÀ midi\nSalade végétarienne : 9,50 €\nCroque-monsieur (pain, jambon, fromage) et salade : 10,00 €\nPlat du jour : poulet, riz et légumes : 12,50 €\n\nDesserts\nGâteau au chocolat : 4,50 €\nFromage blanc et confiture : 3,80 €\n\nOuvert du lundi au samedi, de 8 h à 18 h.",
+    "translation": {
+      "en": "Café des Tilleuls (fictional)\n\nHot drinks\nCoffee: €1.80\nWhite coffee: €3.20\nTea: €2.80\nHot chocolate: €3.50\n\nCold drinks\nFreshly squeezed orange juice: €4.00\nSparkling water (50 cl): €3.00\nJug of tap water: free\n\nAt lunchtime\nVegetarian salad: €9.50\nCroque-monsieur (bread, ham, cheese) and salad: €10.00\nDish of the day: chicken, rice and vegetables: €12.50\n\nDesserts\nChocolate cake: €4.50\nFromage blanc (soft white cheese) and jam: €3.80\n\nOpen Monday to Saturday, 8 a.m. to 6 p.m.",
+      "de": "Café des Tilleuls (fiktiv)\n\nHeiße Getränke\nKaffee: 1,80 €\nMilchkaffee: 3,20 €\nTee: 2,80 €\nKakao: 3,50 €\n\nKalte Getränke\nFrisch gepresster Orangensaft: 4,00 €\nSprudelwasser (50 cl): 3,00 €\nKaraffe Leitungswasser: gratis\n\nMittags\nVegetarischer Salat: 9,50 €\nCroque-monsieur (Brot, Schinken, Käse) mit Salat: 10,00 €\nTagesgericht: Hähnchen, Reis und Gemüse: 12,50 €\n\nDesserts\nSchokoladenkuchen: 4,50 €\nQuark (fromage blanc) mit Marmelade: 3,80 €\n\nGeöffnet Montag bis Samstag, 8–18 Uhr.",
+      "tr": "Café des Tilleuls (kurgusal)\n\nSıcak içecekler\nKahve: 1,80 €\nSütlü kahve: 3,20 €\nÇay: 2,80 €\nSıcak çikolata: 3,50 €\n\nSoğuk içecekler\nTaze sıkılmış portakal suyu: 4,00 €\nGazlı su (50 cl): 3,00 €\nSürahi su: ücretsiz\n\nÖğle\nVejetaryen salata: 9,50 €\nCroque-monsieur (ekmek, jambon, peynir) ve salata: 10,00 €\nGünün yemeği: tavuk, pilav ve sebze: 12,50 €\n\nTatlılar\nÇikolatalı pasta: 4,50 €\nFromage blanc (yumuşak beyaz peynir) ve reçel: 3,80 €\n\nPazartesiden cumartesiye, 8.00–18.00 arası açık.",
+      "bs": "Café des Tilleuls (izmišljen)\n\nTopla pića\nKafa: 1,80 €\nKafa s mlijekom: 3,20 €\nČaj: 2,80 €\nTopla čokolada: 3,50 €\n\nHladna pića\nSvježe cijeđeni sok od narandže: 4,00 €\nGazirana voda (50 cl): 3,00 €\nBokal vode: besplatno\n\nZa ručak\nVegetarijanska salata: 9,50 €\nCroque-monsieur (hljeb, šunka, sir) i salata: 10,00 €\nDnevno jelo: piletina, riža i povrće: 12,50 €\n\nDeserti\nČokoladni kolač: 4,50 €\nFromage blanc (mladi sir) i džem: 3,80 €\n\nOtvoreno od ponedjeljka do subote, od 8 do 18 sati.",
+      "es": "Café des Tilleuls (ficticio)\n\nBebidas calientes\nCafé: 1,80 €\nCafé con leche: 3,20 €\nTé: 2,80 €\nChocolate caliente: 3,50 €\n\nBebidas frías\nZumo de naranja natural: 4,00 €\nAgua con gas (50 cl): 3,00 €\nJarra de agua: gratis\n\nAl mediodía\nEnsalada vegetariana: 9,50 €\nCroque-monsieur (pan, jamón, queso) y ensalada: 10,00 €\nPlato del día: pollo, arroz y verduras: 12,50 €\n\nPostres\nPastel de chocolate: 4,50 €\nFromage blanc (queso fresco batido) y mermelada: 3,80 €\n\nAbierto de lunes a sábado, de 8 a 18 h."
+    },
+    "glossary": [
+      {
+        "t": "un croque-monsieur",
+        "translations": {
+          "en": "a toasted ham and cheese sandwich",
+          "de": "ein überbackenes Schinken-Käse-Sandwich",
+          "tr": "jambonlu peynirli tost",
+          "bs": "tost sa šunkom i sirom",
+          "es": "un sándwich caliente de jamón y queso"
+        }
+      },
+      {
+        "t": "pressé",
+        "translations": {
+          "en": "freshly squeezed",
+          "de": "frisch gepresst",
+          "tr": "taze sıkılmış",
+          "bs": "svježe cijeđen",
+          "es": "exprimido"
+        }
+      },
+      {
+        "t": "ouvert",
+        "translations": {
+          "en": "open",
+          "de": "geöffnet",
+          "tr": "açık",
+          "bs": "otvoreno",
+          "es": "abierto"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "type": "specific_information",
+        "question": {
+          "en": "How much is a tea?",
+          "de": "Wie viel kostet ein Tee?",
+          "tr": "Çay ne kadar?",
+          "bs": "Koliko košta čaj?",
+          "es": "¿Cuánto cuesta un té?"
+        },
+        "options": [
+          "€2.80",
+          "€1.80",
+          "€3.20"
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "The jug of tap water is free.",
+          "de": "Die Karaffe Wasser ist gratis.",
+          "tr": "Sürahi su ücretsiz.",
+          "bs": "Bokal vode je besplatan.",
+          "es": "La jarra de agua es gratis."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "mc_comprehension",
+        "question": {
+          "en": "A vegetarian can eat …",
+          "de": "Eine Vegetarierin kann … essen.",
+          "tr": "Vejetaryen biri … yiyebilir.",
+          "bs": "Vegetarijanac može jesti …",
+          "es": "Un vegetariano puede comer …"
+        },
+        "options": [
+          {
+            "en": "the salad and the chocolate cake",
+            "de": "den Salat und den Schokoladenkuchen",
+            "tr": "salata ve çikolatalı pasta",
+            "bs": "salatu i čokoladni kolač",
+            "es": "la ensalada y el pastel de chocolate"
+          },
+          {
+            "en": "the croque-monsieur",
+            "de": "den Croque-monsieur",
+            "tr": "croque-monsieur",
+            "bs": "croque-monsieur",
+            "es": "el croque-monsieur"
+          },
+          {
+            "en": "the dish of the day",
+            "de": "das Tagesgericht",
+            "tr": "günün yemeği",
+            "bs": "dnevno jelo",
+            "es": "el plato del día"
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "type": "true_false",
+        "question": {
+          "en": "The café is open on Sunday.",
+          "de": "Das Café ist sonntags geöffnet.",
+          "tr": "Kafe pazar günü açık.",
+          "bs": "Kafić radi nedjeljom.",
+          "es": "El café abre el domingo."
+        },
+        "options": [
+          {
+            "en": "true",
+            "de": "richtig",
+            "tr": "doğru",
+            "bs": "tačno",
+            "es": "verdadero"
+          },
+          {
+            "en": "false",
+            "de": "falsch",
+            "tr": "yanlış",
+            "bs": "netačno",
+            "es": "falso"
+          }
+        ],
+        "correct": 1
+      },
+      {
+        "type": "contextual_vocabulary",
+        "question": {
+          "en": "“gratuite” means …",
+          "de": "„gratuite“ bedeutet …",
+          "tr": "“gratuite” … demektir",
+          "bs": "„gratuite“ znači …",
+          "es": "«gratuite» significa …"
+        },
+        "options": [
+          {
+            "en": "free (no cost)",
+            "de": "kostenlos",
+            "tr": "ücretsiz",
+            "bs": "besplatno",
+            "es": "gratis"
+          },
+          {
+            "en": "cold",
+            "de": "kalt",
+            "tr": "soğuk",
+            "bs": "hladno",
+            "es": "frío"
+          },
+          {
+            "en": "small",
+            "de": "klein",
+            "tr": "küçük",
+            "bs": "malo",
+            "es": "pequeño"
+          }
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "scenario_decision",
+      "question": {
+        "en": "You have €6 and you want a hot drink and a dessert. What can you order?",
+        "de": "Du hast 6 € und möchtest ein heißes Getränk und einen Nachtisch. Was kannst du bestellen?",
+        "tr": "6 avronuz var; sıcak bir içecek ve bir tatlı istiyorsunuz. Ne sipariş edebilirsiniz?",
+        "bs": "Imate 6 € i želite toplo piće i desert. Šta možete naručiti?",
+        "es": "Tienes 6 € y quieres una bebida caliente y un postre. ¿Qué puedes pedir?"
+      },
+      "options": [
+        "un café et du fromage blanc",
+        "un chocolat chaud et un gâteau au chocolat",
+        "un thé et un gâteau au chocolat"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "open",
+      "type": "short_message",
+      "task": {
+        "en": "You are at the Café des Tilleuls (fictional). Write what you order for lunch, with du / de la / des and je voudrais.",
+        "de": "Du bist im (fiktiven) Café des Tilleuls. Schreib, was du mittags bestellst.",
+        "tr": "(Kurgusal) Café des Tilleuls’tesiniz. Öğle yemeği için ne sipariş ettiğinizi yazın.",
+        "bs": "U (izmišljenom) Café des Tilleuls ste. Napišite šta naručujete za ručak.",
+        "es": "Estás en el Café des Tilleuls (ficticio). Escribe qué pides para comer."
+      },
+      "minWords": 15,
+      "maxWords": 50,
+      "rubric": [
+        "grammar",
+        "vocabulary",
+        "task"
+      ],
+      "modelAnswer": "Bonjour ! Je voudrais le plat du jour, s’il vous plaît, et une carafe d’eau. En dessert, je prends du fromage blanc avec de la confiture."
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “As a starter, I’ll have a salad.”",
+        "de": "Ordne: „Als Vorspeise nehme ich einen Salat.“",
+        "tr": "Sıralayın: “Başlangıç olarak salata alıyorum.”",
+        "bs": "Poredajte: „Za predjelo uzimam salatu.“",
+        "es": "Ordena: «De primero, tomo una ensalada.»"
+      },
+      "items": [
+        "En",
+        "entrée,",
+        "je",
+        "prends",
+        "une",
+        "salade."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Le plat du jour coûte douze euros."
+      ],
+      "audioText": "Le plat du jour coûte douze euros."
+    }
+  ]
+}

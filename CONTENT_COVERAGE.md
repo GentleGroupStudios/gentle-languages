@@ -13,22 +13,23 @@ Generated 2026-12-24 by `scripts/content/coverage-report.ts` from `content/dist`
 | Turkish (Türkçe) | 150 / 150 | 1410 / 1410 / 1,410 | 5795 (7,800) | 26954 | 154 | 9 | 0 | 100% |
 | Bosnian (Bosanski) | 150 / 150 | 1410 / 1410 / 1,410 | 5132 (7,800) | 24680 | 175 | 0 | 0 | 100% |
 | Spanish (Español) | 150 / 150 | 1410 / 1410 / 1,410 | 5513 (7,800) | 27766 | 203 | 0 | 0 | 100% |
+| French (Français) | 20 / 150 | 160 / 160 / 1,410 | 889 (7,800) | 3529 | 37 | 0 | 0 | 100% |
 
-**Totals:** 7050 of 7050 planned lesson slots authored (project target 7,050); 26134 vocabulary entries (target 39,000); 125175 exercises; 830 grammar topics; 29 readings; 15 library dialogues.
+**Totals:** 7210 of 7210 planned lesson slots authored (project target 8,460); 27023 vocabulary entries (target 46,800); 128704 exercises; 867 grammar topics; 29 readings; 15 library dialogues.
 
-Course pairs: all 20 directed combinations are served from these 5 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
+Course pairs: all 30 directed combinations are served from these 6 target-language packages. Each package carries explanations and translations for the other languages, so a lesson is written once per target language and localized per instruction language. Translations into es, fr are optional for now (see REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts) and fall back to English.
 
 ## Exercises by skill (all languages)
 
 | Skill | Exercises |
 |---|---:|
-| vocabulary | 71976 |
-| grammar | 18695 |
-| listening | 12772 |
-| reading | 6739 |
-| speaking | 6241 |
-| writing | 5947 |
-| communication | 2805 |
+| vocabulary | 74078 |
+| grammar | 19316 |
+| listening | 13150 |
+| reading | 6815 |
+| speaking | 6383 |
+| writing | 6100 |
+| communication | 2862 |
 
 Exercise types used in content: 70 of 70 types in the engine catalog.
 
@@ -36,7 +37,7 @@ Exercise types used in content: 70 of 70 types in the engine catalog.
 
 No pre-recorded or pre-generated audio files are shipped. Exercises carry `audio.text`; the app plays it with server TTS when Azure Speech is configured, otherwise with the device text-to-speech. Synthetic voices are never presented as native-speaker recordings.
 
-## English (target `en`, instruction languages: de, tr, bs; optional: es)
+## English (target `en`, instruction languages: de, tr, bs; optional: es, fr)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -48,6 +49,7 @@ No pre-recorded or pre-generated audio files are shipped. Exercises carry `audio
 
 Translation completeness: 63859 of 63859 multilingual text fields have all required instruction languages (100%).
 Optional `es` translations: 0 of 63859 present (0%); missing ones fall back to English.
+Optional `fr` translations: 0 of 63859 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -206,7 +208,7 @@ Optional `es` translations: 0 of 63859 present (0%); missing ones fall back to E
 
 </details>
 
-## German (Deutsch) (target `de`, instruction languages: en, tr, bs; optional: es)
+## German (Deutsch) (target `de`, instruction languages: en, tr, bs; optional: es, fr)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -218,6 +220,7 @@ Optional `es` translations: 0 of 63859 present (0%); missing ones fall back to E
 
 Translation completeness: 44047 of 44047 multilingual text fields have all required instruction languages (100%).
 Optional `es` translations: 0 of 44047 present (0%); missing ones fall back to English.
+Optional `fr` translations: 0 of 44047 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -376,7 +379,7 @@ Optional `es` translations: 0 of 44047 present (0%); missing ones fall back to E
 
 </details>
 
-## Turkish (Türkçe) (target `tr`, instruction languages: en, de, bs; optional: es)
+## Turkish (Türkçe) (target `tr`, instruction languages: en, de, bs; optional: es, fr)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -388,6 +391,7 @@ Optional `es` translations: 0 of 44047 present (0%); missing ones fall back to E
 
 Translation completeness: 63148 of 63148 multilingual text fields have all required instruction languages (100%).
 Optional `es` translations: 0 of 63148 present (0%); missing ones fall back to English.
+Optional `fr` translations: 0 of 63148 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -546,7 +550,7 @@ Optional `es` translations: 0 of 63148 present (0%); missing ones fall back to E
 
 </details>
 
-## Bosnian (Bosanski) (target `bs`, instruction languages: en, de, tr; optional: es)
+## Bosnian (Bosanski) (target `bs`, instruction languages: en, de, tr; optional: es, fr)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -558,6 +562,7 @@ Optional `es` translations: 0 of 63148 present (0%); missing ones fall back to E
 
 Translation completeness: 58074 of 58074 multilingual text fields have all required instruction languages (100%).
 Optional `es` translations: 0 of 58074 present (0%); missing ones fall back to English.
+Optional `fr` translations: 0 of 58074 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -716,7 +721,7 @@ Optional `es` translations: 0 of 58074 present (0%); missing ones fall back to E
 
 </details>
 
-## Spanish (Español) (target `es`, instruction languages: en, de, tr, bs)
+## Spanish (Español) (target `es`, instruction languages: en, de, tr, bs; optional: fr)
 
 | Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -727,6 +732,7 @@ Optional `es` translations: 0 of 58074 present (0%); missing ones fall back to E
 | C1 | 40 (40) | 400 / 400 (400) | 1243 (2500) | 7176 | 3329 | 1384 | 425 | 488 | 934 | 518 | 98 | 41 | 0 | 0 | draft: 400 |
 
 Translation completeness: 59893 of 59893 multilingual text fields have all required instruction languages (100%).
+Optional `fr` translations: 0 of 59893 present (0%); missing ones fall back to English.
 
 <details><summary>Per chapter</summary>
 
@@ -882,5 +888,45 @@ Translation completeness: 59893 of 59893 multilingual text fields have all requi
 | es-c1-c38 | variation-latam | 10 / 10 | 185 |
 | es-c1-c39 | critical-thinking | 10 / 10 | 191 |
 | es-c1-c40 | review-c1 | 10 / 10 | 138 |
+
+</details>
+
+## French (Français) (target `fr`, instruction languages: en, de, tr, bs; optional: es)
+
+| Level | Chapters (target) | Lessons authored / planned (target) | Vocabulary (target) | Exercises | vocab | grammar | reading | writing | listening | speaking | communication | Grammar topics | Readings | Dialogues | Status |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| A1 | 20 (20) | 160 / 160 (160) | 889 (800) | 3529 | 2102 | 621 | 76 | 153 | 378 | 142 | 57 | 37 | 0 | 0 | draft: 160 |
+| A2 | 0 (25) | 0 / 0 (200) | 0 (1000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B1 | 0 (30) | 0 / 0 (300) | 0 (1500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| B2 | 0 (35) | 0 / 0 (350) | 0 (2000) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| C1 | 0 (40) | 0 / 0 (400) | 0 (2500) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+
+Translation completeness: 8410 of 8410 multilingual text fields have all required instruction languages (100%).
+Optional `es` translations: 8410 of 8410 present (100%); missing ones fall back to English.
+
+<details><summary>Per chapter</summary>
+
+| Chapter | Topic | Lessons authored / planned | Exercises |
+|---|---|---:|---:|
+| fr-a1-c01 | greetings | 8 / 8 | 173 |
+| fr-a1-c02 | introductions | 8 / 8 | 172 |
+| fr-a1-c03 | countries-languages | 8 / 8 | 174 |
+| fr-a1-c04 | objects | 8 / 8 | 179 |
+| fr-a1-c05 | numbers | 8 / 8 | 179 |
+| fr-a1-c06 | work | 8 / 8 | 176 |
+| fr-a1-c07 | family | 8 / 8 | 172 |
+| fr-a1-c08 | description | 8 / 8 | 182 |
+| fr-a1-c09 | food | 8 / 8 | 183 |
+| fr-a1-c10 | shopping | 8 / 8 | 181 |
+| fr-a1-c11 | calendar | 8 / 8 | 184 |
+| fr-a1-c12 | time | 8 / 8 | 173 |
+| fr-a1-c13 | daily-routine | 8 / 8 | 160 |
+| fr-a1-c14 | home | 8 / 8 | 171 |
+| fr-a1-c15 | town | 8 / 8 | 173 |
+| fr-a1-c16 | travel | 8 / 8 | 173 |
+| fr-a1-c17 | weather | 8 / 8 | 171 |
+| fr-a1-c18 | health | 8 / 8 | 190 |
+| fr-a1-c19 | free-time | 8 / 8 | 188 |
+| fr-a1-c20 | plans | 8 / 8 | 175 |
 
 </details>

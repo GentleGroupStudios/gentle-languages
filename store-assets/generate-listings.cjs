@@ -3,6 +3,8 @@
 // Claims must stay true to the build being submitted (see STORE_RELEASE_CHECKLIST.md §7).
 // es (Spanish UI): only publish once Spanish explanations exist in the course content (until then es falls back to English),
 // and update all languages to "5 languages" once the Spanish course itself is published.
+// fr (French UI): same rule — do not publish the fr listing before French translations of the existing course content exist
+// (until then fr falls back to English) and update all languages again once the French course itself is published.
 const fs = require('fs');
 const path = require('path');
 
@@ -161,6 +163,37 @@ MOTIVACIÓN SIN PRESIÓN
 Objetivos diarios, rachas, logros y progreso semanal, sin agobios. Recordatorios solo si los quieres.
 
 Los certificados de la aplicación confirman que has completado evaluaciones internas; no son titulaciones oficiales de idiomas.`,
+  },
+  fr: {
+    name: 'Gentle Languages', subtitle: '4 langues à apprendre, A1 à C1',
+    promo: 'Apprenez l’anglais, l’allemand, le turc ou le bosnien pas à pas, du niveau A1 au C1, avec des explications dans la langue que vous parlez déjà.',
+    short: 'Anglais, allemand, turc et bosnien du A1 au C1, à votre rythme.',
+    keywords: 'apprendre anglais,apprendre allemand,turc,bosnien,vocabulaire,grammaire,cecrl,a1,b1,cartes',
+    whatsNew: 'Première version.',
+    desc: `Gentle Languages vous aide à apprendre une nouvelle langue avec calme et régularité, grâce à des leçons structurées, des révisions intelligentes et beaucoup de pratique.
+
+APPRENEZ DANS VOTRE LANGUE
+Choisissez n’importe quelle combinaison entre l’anglais, l’allemand, le turc et le bosnien. Les explications, les traductions et les indices s’affichent dans la langue que vous parlez déjà.
+
+UN PARCOURS CLAIR DU A1 AU C1
+Les leçons suivent les niveaux du Cadre européen commun de référence pour les langues (CECRL)\u00a0: chapitres, unités et courtes leçons de 5 à 15 minutes avec des objectifs clairs. Le contenu des cours s’enrichit en permanence.
+
+UN VOCABULAIRE QUI RESTE
+La répétition espacée (FSRS) planifie chaque mot juste avant que vous ne l’oubliiez. Enregistrez vos favoris, créez vos propres listes de mots et entraînez-vous sur les mots difficiles.
+
+TRAVAILLEZ TOUTES LES COMPÉTENCES
+Exercices de vocabulaire, de grammaire, de compréhension écrite et orale, d’expression écrite et orale, des cartes mémoire à la construction de phrases, en passant par les dictées et les dialogues. Les erreurs sont expliquées, pas sanctionnées.
+
+TUTEUR IA FACULTATIF
+Discutez, jouez des situations du quotidien et recevez des commentaires sur vos textes, adaptés à votre niveau. (Connexion internet nécessaire\u00a0; la disponibilité peut dépendre de votre formule.)
+
+APPRENEZ HORS LIGNE
+Téléchargez des chapitres et continuez à apprendre sans connexion. Votre progression se synchronise dès que vous êtes de nouveau en ligne.
+
+UNE MOTIVATION EN DOUCEUR
+Objectifs quotidiens, séries, succès et progression hebdomadaire, sans pression. Des rappels uniquement si vous le souhaitez.
+
+Les certificats de l’application attestent des évaluations réussies dans l’application\u00a0; ce ne sont pas des diplômes de langue officiels.`,
   },
 };
 

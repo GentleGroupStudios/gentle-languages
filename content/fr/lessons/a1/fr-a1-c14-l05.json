@@ -1,0 +1,475 @@
+{
+  "id": "fr-a1-c14-l05",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Visit a flat to rent and ask questions.",
+    "de": "Eine Mietwohnung besichtigen und Fragen stellen.",
+    "tr": "Kiralık bir daireyi gezin ve sorular sorun.",
+    "bs": "Pogledajte stan za iznajmljivanje i postavljajte pitanja.",
+    "es": "Visita un piso de alquiler y haz preguntas."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-louer",
+      "t": "louer",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je loue",
+        "3sg": "il loue",
+        "perfect": "il a loué"
+      },
+      "translations": {
+        "en": [
+          "to rent"
+        ],
+        "de": [
+          "mieten",
+          "vermieten"
+        ],
+        "tr": [
+          "kiralamak"
+        ],
+        "bs": [
+          "iznajmiti"
+        ],
+        "es": [
+          "alquilar"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-proprietaire",
+      "t": "propriétaire",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les propriétaires",
+      "forms": {
+        "f": "propriétaire"
+      },
+      "translations": {
+        "en": [
+          "owner",
+          "landlord"
+        ],
+        "de": [
+          "der Eigentümer",
+          "Eigentümer",
+          "der Vermieter",
+          "Vermieter"
+        ],
+        "tr": [
+          "ev sahibi"
+        ],
+        "bs": [
+          "vlasnik",
+          "stanodavac"
+        ],
+        "es": [
+          "el propietario",
+          "propietario",
+          "el casero",
+          "casero"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-meuble-adj",
+      "t": "meublé",
+      "pos": "adjective",
+      "forms": {
+        "f": "meublée"
+      },
+      "translations": {
+        "en": [
+          "furnished"
+        ],
+        "de": [
+          "möbliert"
+        ],
+        "tr": [
+          "eşyalı"
+        ],
+        "bs": [
+          "namješten"
+        ],
+        "es": [
+          "amueblado"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-metre-carre",
+      "t": "mètre carré",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les mètres carrés",
+      "translations": {
+        "en": [
+          "square metre"
+        ],
+        "de": [
+          "der Quadratmeter",
+          "Quadratmeter"
+        ],
+        "tr": [
+          "metrekare"
+        ],
+        "bs": [
+          "kvadratni metar"
+        ],
+        "es": [
+          "el metro cuadrado",
+          "metro cuadrado"
+        ]
+      },
+      "notes": {
+        "en": "Written m²: 45 m² = quarante-cinq mètres carrés.",
+        "de": "Geschrieben m².",
+        "tr": "m² olarak yazılır.",
+        "bs": "Piše se m².",
+        "es": "Se escribe m²."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-appartement",
+    "fr-v-piece",
+    "fr-v-cuisine"
+  ],
+  "sentences": [
+    {
+      "t": "Je voudrais louer un appartement meublé.",
+      "translations": {
+        "en": [
+          "I would like to rent a furnished flat.",
+          "I'd like to rent a furnished flat."
+        ],
+        "de": [
+          "Ich möchte eine möblierte Wohnung mieten."
+        ],
+        "tr": [
+          "Eşyalı bir daire kiralamak istiyorum."
+        ],
+        "bs": [
+          "Želim iznajmiti namješten stan."
+        ],
+        "es": [
+          "Quisiera alquilar un piso amueblado."
+        ]
+      },
+      "focus": "louer"
+    },
+    {
+      "t": "L’appartement fait cinquante mètres carrés.",
+      "translations": {
+        "en": [
+          "The flat is fifty square metres."
+        ],
+        "de": [
+          "Die Wohnung hat fünfzig Quadratmeter."
+        ],
+        "tr": [
+          "Daire elli metrekare."
+        ],
+        "bs": [
+          "Stan ima pedeset kvadratnih metara."
+        ],
+        "es": [
+          "El piso tiene cincuenta metros cuadrados."
+        ]
+      },
+      "focus": "mètres carrés"
+    },
+    {
+      "t": "La propriétaire habite au premier étage.",
+      "translations": {
+        "en": [
+          "The landlady lives on the first floor."
+        ],
+        "de": [
+          "Die Vermieterin wohnt im ersten Stock."
+        ],
+        "tr": [
+          "Ev sahibi birinci katta oturuyor."
+        ],
+        "bs": [
+          "Vlasnica živi na prvom spratu."
+        ],
+        "es": [
+          "La propietaria vive en el primer piso."
+        ]
+      },
+      "focus": "propriétaire"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Visiting the flat",
+      "de": "Die Wohnungsbesichtigung",
+      "tr": "Daireyi gezmek",
+      "bs": "Razgledanje stana",
+      "es": "La visita del piso"
+    },
+    "context": {
+      "en": "Ana visits a flat in Nantes with the owner, M. Garnier. (Fictional characters.)",
+      "de": "Ana besichtigt mit dem Eigentümer, Herrn Garnier, eine Wohnung in Nantes. (Fiktive Personen.)",
+      "tr": "Ana, ev sahibi Bay Garnier ile Nantes’ta bir daire geziyor. (Kurgusal kişiler.)",
+      "bs": "Ana s vlasnikom, gospodinom Garnierom, razgleda stan u Nantesu. (Izmišljeni likovi.)",
+      "es": "Ana visita un piso en Nantes con el propietario, el Sr. Garnier. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "M. Garnier",
+        "t": "Bonjour, entrez ! Voici le salon. Il est grand et très clair.",
+        "translations": {
+          "en": "Hello, come in! Here is the living room. It’s big and very bright.",
+          "de": "Guten Tag, kommen Sie herein! Hier ist das Wohnzimmer. Es ist groß und sehr hell.",
+          "tr": "Merhaba, buyurun! İşte salon. Büyük ve çok aydınlık.",
+          "bs": "Dobar dan, uđite! Ovo je dnevna soba. Velika je i vrlo svijetla.",
+          "es": "¡Buenos días, pase! Este es el salón. Es grande y muy luminoso."
+        }
+      },
+      {
+        "speaker": "Ana",
+        "t": "Oh oui, c’est joli ! Et la cuisine, elle est où ?",
+        "translations": {
+          "en": "Oh yes, it’s nice! And where is the kitchen?",
+          "de": "Oh ja, schön! Und wo ist die Küche?",
+          "tr": "Evet, çok hoş! Mutfak nerede?",
+          "bs": "O da, lijepo je! A gdje je kuhinja?",
+          "es": "¡Ah, sí, qué bonito! ¿Y la cocina dónde está?"
+        }
+      },
+      {
+        "speaker": "M. Garnier",
+        "t": "Elle est à côté du salon. Il y a un frigo et une machine à laver.",
+        "translations": {
+          "en": "It’s next to the living room. There is a fridge and a washing machine.",
+          "de": "Neben dem Wohnzimmer. Es gibt einen Kühlschrank und eine Waschmaschine.",
+          "tr": "Salonun yanında. Buzdolabı ve çamaşır makinesi var.",
+          "bs": "Pored dnevne sobe. Ima frižider i mašina za veš.",
+          "es": "Está al lado del salón. Hay nevera y lavadora."
+        }
+      },
+      {
+        "speaker": "Ana",
+        "t": "Il y a combien de chambres ?",
+        "translations": {
+          "en": "How many bedrooms are there?",
+          "de": "Wie viele Schlafzimmer gibt es?",
+          "tr": "Kaç yatak odası var?",
+          "bs": "Koliko ima spavaćih soba?",
+          "es": "¿Cuántos dormitorios hay?"
+        }
+      },
+      {
+        "speaker": "M. Garnier",
+        "t": "Une chambre, en face de la salle de bains. L’appartement fait quarante-deux mètres carrés.",
+        "translations": {
+          "en": "One bedroom, opposite the bathroom. The flat is forty-two square metres.",
+          "de": "Ein Schlafzimmer, gegenüber dem Bad. Die Wohnung hat 42 Quadratmeter.",
+          "tr": "Bir yatak odası, banyonun karşısında. Daire kırk iki metrekare.",
+          "bs": "Jedna spavaća soba, preko puta kupatila. Stan ima 42 kvadrata.",
+          "es": "Un dormitorio, enfrente del baño. El piso tiene cuarenta y dos metros cuadrados."
+        }
+      },
+      {
+        "speaker": "Ana",
+        "t": "Et il y a un ascenseur ?",
+        "translations": {
+          "en": "And is there a lift?",
+          "de": "Und gibt es einen Aufzug?",
+          "tr": "Asansör var mı?",
+          "bs": "A ima li lift?",
+          "es": "¿Y hay ascensor?"
+        }
+      },
+      {
+        "speaker": "M. Garnier",
+        "t": "Non, il n’y a pas d’ascenseur. Mais c’est au deuxième étage seulement.",
+        "translations": {
+          "en": "No, there is no lift. But it’s only on the second floor.",
+          "de": "Nein, es gibt keinen Aufzug. Aber es ist nur im zweiten Stock.",
+          "tr": "Hayır, asansör yok. Ama sadece ikinci katta.",
+          "bs": "Ne, nema lifta. Ali je samo na drugom spratu.",
+          "es": "No, no hay ascensor. Pero solo es un segundo piso."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "How many bedrooms does the flat have?",
+        "de": "Wie viele Schlafzimmer hat die Wohnung?",
+        "tr": "Dairede kaç yatak odası var?",
+        "bs": "Koliko spavaćih soba ima stan?",
+        "es": "¿Cuántos dormitorios tiene el piso?"
+      },
+      "options": [
+        {
+          "en": "one",
+          "de": "eins",
+          "tr": "bir",
+          "bs": "jednu",
+          "es": "uno"
+        },
+        {
+          "en": "two",
+          "de": "zwei",
+          "tr": "iki",
+          "bs": "dvije",
+          "es": "dos"
+        },
+        {
+          "en": "three",
+          "de": "drei",
+          "tr": "üç",
+          "bs": "tri",
+          "es": "tres"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Which is true?",
+        "de": "Was stimmt?",
+        "tr": "Hangisi doğru?",
+        "bs": "Šta je tačno?",
+        "es": "¿Qué es verdad?"
+      },
+      "options": [
+        {
+          "en": "There is no lift.",
+          "de": "Es gibt keinen Aufzug.",
+          "tr": "Asansör yok.",
+          "bs": "Nema lifta.",
+          "es": "No hay ascensor."
+        },
+        {
+          "en": "The kitchen is dark.",
+          "de": "Die Küche ist dunkel.",
+          "tr": "Mutfak karanlık.",
+          "bs": "Kuhinja je mračna.",
+          "es": "La cocina es oscura."
+        },
+        {
+          "en": "The flat is on the fourth floor.",
+          "de": "Die Wohnung ist im vierten Stock.",
+          "tr": "Daire dördüncü katta.",
+          "bs": "Stan je na četvrtom spratu.",
+          "es": "El piso está en la cuarta planta."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_completion",
+      "question": "Ana : Il y a un balcon ? — M. Garnier : ___",
+      "options": [
+        "Non, il n’y a pas de balcon.",
+        "Non, il n’y a pas un balcon.",
+        "Oui, il n’y a pas de balcon."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You visit a flat. Ask about the rooms, the size and the lift.",
+        "de": "Du besichtigst eine Wohnung. Frag nach Zimmern, Größe und Aufzug.",
+        "tr": "Bir daire geziyorsunuz. Odaları, büyüklüğü ve asansörü sorun.",
+        "bs": "Razgledate stan. Pitajte o sobama, veličini i liftu.",
+        "es": "Visitas un piso. Pregunta por las habitaciones, el tamaño y el ascensor."
+      },
+      "turns": [
+        {
+          "speaker": "Propriétaire",
+          "t": "Voici l’appartement. Vous avez des questions ?",
+          "translations": {
+            "en": "Here is the flat. Do you have any questions?",
+            "de": "Hier ist die Wohnung. Haben Sie Fragen?",
+            "tr": "İşte daire. Sorunuz var mı?",
+            "bs": "Evo stana. Imate li pitanja?",
+            "es": "Aquí está el piso. ¿Tiene preguntas?"
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Il y a combien de chambres ?",
+          "learner": true,
+          "options": [
+            "Il y a combien de chambres ?",
+            "Combien chambres il y a ?",
+            "Il y a combien des chambres ?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Propriétaire",
+          "t": "Deux chambres. L’appartement fait soixante mètres carrés.",
+          "translations": {
+            "en": "Two bedrooms. The flat is sixty square metres.",
+            "de": "Zwei Schlafzimmer. Die Wohnung hat sechzig Quadratmeter.",
+            "tr": "İki yatak odası. Daire altmış metrekare.",
+            "bs": "Dvije spavaće sobe. Stan ima šezdeset kvadrata.",
+            "es": "Dos dormitorios. El piso tiene sesenta metros cuadrados."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Est-ce qu’il y a un ascenseur ?",
+          "learner": true,
+          "options": [
+            "Est-ce qu’il y a un ascenseur ?",
+            "Est-ce que il y a un ascenseur ?",
+            "Il est un ascenseur ?"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "Je voudrais louer un appartement meublé."
+    },
+    {
+      "type": "listen_type",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and type the sentence.",
+        "de": "Hör zu und tippe den Satz.",
+        "tr": "Dinleyin ve cümleyi yazın.",
+        "bs": "Slušajte i otkucajte rečenicu.",
+        "es": "Escucha y escribe la frase."
+      },
+      "question": {
+        "en": "What do you hear?",
+        "de": "Was hörst du?",
+        "tr": "Ne duyuyorsunuz?",
+        "bs": "Šta čujete?",
+        "es": "¿Qué oyes?"
+      },
+      "answers": [
+        "La propriétaire habite au premier étage."
+      ],
+      "audioText": "La propriétaire habite au premier étage."
+    }
+  ]
+}

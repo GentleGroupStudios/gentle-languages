@@ -32,18 +32,20 @@ enforced by `npm run content:validate` (run inside `scripts/`).
 | `tr` | Turkish | Standard Istanbul Turkish | Correct `İ/i` and `I/ı` always. Use suffix hyphen notation in grammar (`-ler/-lar`). |
 | `bs` | Bosnian | Standard Bosnian, Latin script, ijekavian | `mlijeko`, `historija`, `kahva/kafa` (both accepted), `hljeb`. Note Croatian/Serbian variants as accepted alternatives only where natural. |
 | `es` | Spanish | European Spanish (Castilian, es-ES) | Use *vosotros* and Spain-standard vocabulary (`ordenador`, `móvil`, `coche`, `zumo`). Latin American variants may be mentioned in `notes`/`region` or accepted as alternatives where natural. Always write accents, `ñ` and opening `¿ ¡`. Give gender + plural for nouns. |
+| `fr` | French | Standard French of France (fr-FR) | Belgian, Swiss and Canadian variants (`septante/nonante`, `déjeuner/dîner/souper`, `courriel`) may be mentioned in `notes`/`region` or accepted as alternatives where natural; the taught form is the France standard. Always write accents, `ç` and `œ`; use the apostrophe for elision (`l'école`, `j'ai`). Give gender + plural for nouns (irregular plurals such as `journal → journaux`). Invented entities are labelled `(fictif/fictive)`. See `content/fr/PROGRESS.md`. |
 
-**Spanish translations are optional (for now).** Every localized map must contain `en`, `de`, `tr` and
+**Spanish and French translations are optional (for now).** Every localized map must contain `en`, `de`, `tr` and
 `bs` (minus the target language) — see `REQUIRED_TRANSLATION_LANGS` in `scripts/content/schema.ts`.
-`es` may be added to any map and is used when present; when missing, apps and API fall back to English.
-The validator prints one summary line per course (`optional "es" translations: X of Y`). Spanish course
-content (`content/es`) must carry en, de, tr and bs. Once the Spanish retrofit of existing content is done,
-add `es` to `REQUIRED_TRANSLATION_LANGS` (and to `Languages.RequiredTranslations` in the backend).
+`es` and `fr` may be added to any map and are used when present; when missing, apps and API fall back to English.
+The validator prints one summary line per course and optional language (`optional "es" translations: X of Y`,
+`optional "fr" translations: X of Y`). Spanish and French course content (`content/es`, `content/fr`) must carry
+en, de, tr and bs. Once the retrofit of existing content into a language is done, add it to
+`REQUIRED_TRANSLATION_LANGS` (and to `Languages.RequiredTranslations` in the backend and `REQUIRED_LANGS` in the admin app).
 
 **Names**: keep personal names identical in all translations (Lena stays Lena) so answers stay
-comparable. Prefer names that are pronounceable in all five languages.
+comparable. Prefer names that are pronounceable in all six languages.
 
-**Formal/informal**: German *Sie/du*, Turkish *siz/sen*, Bosnian *Vi/ti*, Spanish *usted/tú* (plural *ustedes/vosotros*). Mark `register` on sentences
+**Formal/informal**: German *Sie/du*, Turkish *siz/sen*, Bosnian *Vi/ti*, Spanish *usted/tú* (plural *ustedes/vosotros*), French *vous/tu*. Mark `register` on sentences
 and vocabulary. When the instruction language has no T/V distinction (English), mention it in
 `notes` or the exercise `hint`.
 
@@ -137,7 +139,7 @@ use one of these archetypes: `choice`, `cloze`, `input`, `order`, `match`, `cate
 `roleplay` (`flashcard` is generated only). The `type` must match its archetype.
 
 `Text` fields accept either a plain string (= target-language text) or a localized object
-(`{"en":…, "tr":…, "bs":…}` = instruction-language text; `"es"` is optional until the Spanish retrofit).
+(`{"en":…, "tr":…, "bs":…}` = instruction-language text; `"es"` and `"fr"` are optional until their retrofit).
 
 ```json
 { "archetype": "choice", "type": "article_selection",

@@ -1,0 +1,442 @@
+{
+  "id": "fr-a1-c08-l06",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Find a person in a group: Qui est-ce ? C’est la femme avec …",
+    "de": "Eine Person in einer Gruppe finden: Qui est-ce ? C’est la femme avec …",
+    "tr": "Bir gruptaki kişiyi bulun: Qui est-ce ? C’est la femme avec …",
+    "bs": "Pronađite osobu u grupi: Qui est-ce ? C’est la femme avec …",
+    "es": "Encuentra a una persona en un grupo: Qui est-ce ? C’est la femme avec …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-avec",
+      "t": "avec",
+      "pos": "preposition",
+      "translations": {
+        "en": [
+          "with"
+        ],
+        "de": [
+          "mit"
+        ],
+        "tr": [
+          "ile"
+        ],
+        "bs": [
+          "s",
+          "sa"
+        ],
+        "es": [
+          "con"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-connaitre",
+      "t": "connaître",
+      "pos": "verb",
+      "forms": {
+        "1sg": "je connais",
+        "3sg": "il connaît",
+        "perfect": "il a connu",
+        "1pl": "nous connaissons"
+      },
+      "translations": {
+        "en": [
+          "to know (a person, a place)"
+        ],
+        "de": [
+          "kennen"
+        ],
+        "tr": [
+          "tanımak",
+          "bilmek"
+        ],
+        "bs": [
+          "poznavati"
+        ],
+        "es": [
+          "conocer"
+        ]
+      },
+      "example": {
+        "t": "Tu connais Marc ?",
+        "translations": {
+          "en": "Do you know Marc?",
+          "de": "Kennst du Marc?",
+          "tr": "Marc’ı tanıyor musun?",
+          "bs": "Poznaješ li Marca?",
+          "es": "¿Conoces a Marc?"
+        }
+      }
+    },
+    {
+      "id": "fr-v-chemise",
+      "t": "chemise",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les chemises",
+      "translations": {
+        "en": [
+          "shirt"
+        ],
+        "de": [
+          "das Hemd",
+          "Hemd"
+        ],
+        "tr": [
+          "gömlek"
+        ],
+        "bs": [
+          "košulja"
+        ],
+        "es": [
+          "la camisa",
+          "camisa"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-robe",
+      "t": "robe",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les robes",
+      "translations": {
+        "en": [
+          "dress"
+        ],
+        "de": [
+          "das Kleid",
+          "Kleid"
+        ],
+        "tr": [
+          "elbise"
+        ],
+        "bs": [
+          "haljina"
+        ],
+        "es": [
+          "el vestido",
+          "vestido"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-qui-est-ce",
+    "fr-v-porter",
+    "fr-v-cheveux"
+  ],
+  "sentences": [
+    {
+      "t": "C’est l’homme avec la chemise blanche.",
+      "translations": {
+        "en": [
+          "It’s the man with the white shirt.",
+          "It's the man with the white shirt."
+        ],
+        "de": [
+          "Das ist der Mann mit dem weißen Hemd."
+        ],
+        "tr": [
+          "Beyaz gömlekli adam."
+        ],
+        "bs": [
+          "To je čovjek s bijelom košuljom."
+        ],
+        "es": [
+          "Es el hombre de la camisa blanca."
+        ]
+      },
+      "focus": "avec"
+    },
+    {
+      "t": "Tu connais la femme en robe verte ?",
+      "alt": [
+        "Est-ce que tu connais la femme en robe verte ?"
+      ],
+      "translations": {
+        "en": [
+          "Do you know the woman in the green dress?"
+        ],
+        "de": [
+          "Kennst du die Frau im grünen Kleid?"
+        ],
+        "tr": [
+          "Yeşil elbiseli kadını tanıyor musun?"
+        ],
+        "bs": [
+          "Poznaješ li ženu u zelenoj haljini?"
+        ],
+        "es": [
+          "¿Conoces a la mujer del vestido verde?"
+        ]
+      },
+      "focus": "connais",
+      "register": "informal"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Who is that?",
+      "de": "Wer ist das?",
+      "tr": "Kim bu?",
+      "bs": "Ko je to?",
+      "es": "¿Quién es?"
+    },
+    "context": {
+      "en": "At a wedding party, Inès asks her friend Théo about the guests. (Fictional characters.)",
+      "de": "Auf einer Hochzeitsfeier fragt Inès ihren Freund Théo nach den Gästen. (Fiktive Personen.)",
+      "tr": "Bir düğünde Inès, arkadaşı Théo’ya davetlileri soruyor. (Kurgusal kişiler.)",
+      "bs": "Na svadbi Inès pita prijatelja Théa o gostima. (Izmišljeni likovi.)",
+      "es": "En una boda, Inès le pregunta a su amigo Théo por los invitados. (Personajes ficticios.)"
+    },
+    "lines": [
+      {
+        "speaker": "Inès",
+        "t": "Théo, qui est-ce, l’homme avec la barbe ?",
+        "translations": {
+          "en": "Théo, who is the man with the beard?",
+          "de": "Théo, wer ist der Mann mit dem Bart?",
+          "tr": "Théo, sakallı adam kim?",
+          "bs": "Théo, ko je onaj čovjek s bradom?",
+          "es": "Théo, ¿quién es el hombre de la barba?"
+        }
+      },
+      {
+        "speaker": "Théo",
+        "t": "Le grand, avec la chemise bleue ? C’est Antoine, le frère de la mariée.",
+        "translations": {
+          "en": "The tall one with the blue shirt? That’s Antoine, the bride’s brother.",
+          "de": "Der Große mit dem blauen Hemd? Das ist Antoine, der Bruder der Braut.",
+          "tr": "Mavi gömlekli uzun boylu olan mı? Antoine, gelinin erkek kardeşi.",
+          "bs": "Onaj visoki s plavom košuljom? To je Antoine, mladin brat.",
+          "es": "¿El alto de la camisa azul? Es Antoine, el hermano de la novia."
+        }
+      },
+      {
+        "speaker": "Inès",
+        "t": "Il est sympa ?",
+        "translations": {
+          "en": "Is he nice?",
+          "de": "Ist er nett?",
+          "tr": "Sevimli biri mi?",
+          "bs": "Je li drag?",
+          "es": "¿Es majo?"
+        }
+      },
+      {
+        "speaker": "Théo",
+        "t": "Oui, très. Il est drôle, mais un peu bavard !",
+        "translations": {
+          "en": "Yes, very. He is funny, but a bit chatty!",
+          "de": "Ja, sehr. Er ist lustig, aber ein bisschen gesprächig!",
+          "tr": "Evet, çok. Komik ama biraz geveze!",
+          "bs": "Da, jako. Duhovit je, ali malo pričljiv!",
+          "es": "Sí, mucho. Es gracioso, ¡pero un poco hablador!"
+        }
+      },
+      {
+        "speaker": "Inès",
+        "t": "Et la femme en robe jaune, à côté de lui ?",
+        "translations": {
+          "en": "And the woman in the yellow dress next to him?",
+          "de": "Und die Frau im gelben Kleid neben ihm?",
+          "tr": "Ya onun yanındaki sarı elbiseli kadın?",
+          "bs": "A žena u žutoj haljini pored njega?",
+          "es": "¿Y la mujer del vestido amarillo a su lado?"
+        }
+      },
+      {
+        "speaker": "Théo",
+        "t": "C’est sa femme, Nora. Elle est médecin. Tu ne la connais pas ?",
+        "translations": {
+          "en": "That’s his wife, Nora. She’s a doctor. Don’t you know her?",
+          "de": "Das ist seine Frau Nora. Sie ist Ärztin. Kennst du sie nicht?",
+          "tr": "Karısı Nora. Doktor. Onu tanımıyor musun?",
+          "bs": "To je njegova žena Nora. Ljekarka je. Zar je ne poznaješ?",
+          "es": "Es su mujer, Nora. Es médica. ¿No la conoces?"
+        }
+      },
+      {
+        "speaker": "Inès",
+        "t": "Non. Elle a l’air gentille.",
+        "translations": {
+          "en": "No. She looks kind.",
+          "de": "Nein. Sie sieht nett aus.",
+          "tr": "Hayır. Nazik birine benziyor.",
+          "bs": "Ne. Izgleda ljubazno.",
+          "es": "No. Parece amable."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "Who is Antoine?",
+        "de": "Wer ist Antoine?",
+        "tr": "Antoine kim?",
+        "bs": "Ko je Antoine?",
+        "es": "¿Quién es Antoine?"
+      },
+      "options": [
+        {
+          "en": "the bride’s brother",
+          "de": "der Bruder der Braut",
+          "tr": "gelinin erkek kardeşi",
+          "bs": "mladin brat",
+          "es": "el hermano de la novia"
+        },
+        {
+          "en": "Théo’s brother",
+          "de": "Théos Bruder",
+          "tr": "Théo’nun kardeşi",
+          "bs": "Théov brat",
+          "es": "el hermano de Théo"
+        },
+        {
+          "en": "a doctor",
+          "de": "ein Arzt",
+          "tr": "bir doktor",
+          "bs": "ljekar",
+          "es": "un médico"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "dialogue_comprehension",
+      "question": {
+        "en": "What is Nora wearing?",
+        "de": "Was trägt Nora?",
+        "tr": "Nora ne giyiyor?",
+        "bs": "Šta nosi Nora?",
+        "es": "¿Qué lleva Nora?"
+      },
+      "options": [
+        {
+          "en": "a yellow dress",
+          "de": "ein gelbes Kleid",
+          "tr": "sarı bir elbise",
+          "bs": "žutu haljinu",
+          "es": "un vestido amarillo"
+        },
+        {
+          "en": "a blue shirt",
+          "de": "ein blaues Hemd",
+          "tr": "mavi bir gömlek",
+          "bs": "plavu košulju",
+          "es": "una camisa azul"
+        },
+        {
+          "en": "a green dress",
+          "de": "ein grünes Kleid",
+          "tr": "yeşil bir elbise",
+          "bs": "zelenu haljinu",
+          "es": "un vestido verde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "speaker_intention",
+      "question": {
+        "en": "Théo says “un peu bavard”. He means Antoine …",
+        "de": "Théo sagt „un peu bavard“. Er meint, Antoine …",
+        "tr": "Théo “un peu bavard” diyor. Antoine’ın … demek istiyor",
+        "bs": "Théo kaže „un peu bavard“. Misli da Antoine …",
+        "es": "Théo dice «un peu bavard». Quiere decir que Antoine …"
+      },
+      "options": [
+        {
+          "en": "talks a lot",
+          "de": "redet viel",
+          "tr": "çok konuşuyor",
+          "bs": "mnogo priča",
+          "es": "habla mucho"
+        },
+        {
+          "en": "is shy",
+          "de": "schüchtern ist",
+          "tr": "utangaç",
+          "bs": "je stidljiv",
+          "es": "es tímido"
+        },
+        {
+          "en": "is unkind",
+          "de": "unfreundlich ist",
+          "tr": "kaba",
+          "bs": "je neljubazan",
+          "es": "es antipático"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "roleplay",
+      "type": "guided_conversation",
+      "setup": {
+        "en": "You are at a party with a friend. Ask who someone is and react.",
+        "de": "Du bist mit einer Freundin auf einer Party. Frag, wer jemand ist, und reagiere.",
+        "tr": "Bir arkadaşınızla bir partidesiniz. Birinin kim olduğunu sorun ve tepki verin.",
+        "bs": "Na zabavi ste s prijateljicom. Pitajte ko je neko i reagujte.",
+        "es": "Estás en una fiesta con una amiga. Pregunta quién es alguien y reacciona."
+      },
+      "turns": [
+        {
+          "speaker": "Vous",
+          "t": "Qui est-ce, la femme avec les lunettes ?",
+          "learner": true,
+          "options": [
+            "Qui est-ce, la femme avec les lunettes ?",
+            "Qui est la femme avec lunettes ?",
+            "Qu’est-ce que c’est, la femme ?"
+          ],
+          "correct": 0
+        },
+        {
+          "speaker": "Amie",
+          "t": "C’est ma collègue, Sarah. Elle est très drôle.",
+          "translations": {
+            "en": "That’s my colleague Sarah. She is very funny.",
+            "de": "Das ist meine Kollegin Sarah. Sie ist sehr lustig.",
+            "tr": "İş arkadaşım Sarah. Çok komik.",
+            "bs": "To je moja kolegica Sarah. Jako je duhovita.",
+            "es": "Es mi compañera Sarah. Es muy graciosa."
+          }
+        },
+        {
+          "speaker": "Vous",
+          "t": "Ah oui ? Elle a l’air sympa.",
+          "learner": true,
+          "options": [
+            "Ah oui ? Elle a l’air sympa.",
+            "Ah oui ? C’est sympa elle.",
+            "Ah oui ? Il est sympa."
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "archetype": "speak",
+      "instruction": {
+        "en": "Listen and repeat.",
+        "de": "Hör zu und sprich nach.",
+        "tr": "Dinleyin ve tekrar edin.",
+        "bs": "Slušajte i ponovite.",
+        "es": "Escucha y repite."
+      },
+      "text": "C’est l’homme avec la chemise blanche."
+    }
+  ]
+}

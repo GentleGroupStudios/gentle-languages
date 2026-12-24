@@ -60,6 +60,7 @@ public class WritingService(IAppDbContext db, IAiProvider ai, AiUsageGuard guard
         "tr" => "Yapay zekâ destekli alıştırma geri bildirimi. Resmî bir değerlendirme veya CEFR sertifikası değildir.",
         "bs" => "Povratna informacija za vježbu uz pomoć umjetne inteligencije. Nije službena ocjena niti CEFR certifikat.",
         "es" => "Comentarios de práctica con ayuda de IA. No es una evaluación oficial ni un certificado MCER.",
+        "fr" => "Retour d’entraînement assisté par l’IA. Il ne s’agit ni d’une évaluation officielle ni d’une certification CECRL.",
         _ => "AI-assisted practice feedback. Not an official assessment or CEFR certification.",
     };
 

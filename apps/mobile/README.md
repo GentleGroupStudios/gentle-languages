@@ -1,7 +1,7 @@
 # Gentle Languages — learner app
 
 Expo SDK 58 (expo-router, React 19, RN 0.88, Reanimated 4, React Compiler) app for iOS, Android and web.
-Learners study English, German, Turkish, Bosnian and Spanish (20 directed course pairs, CEFR A1–C1). All course
+Learners study English, German, Turkish, Bosnian, Spanish and French (30 directed course pairs, CEFR A1–C1). All course
 content comes from the backend described in [`docs/API.md`](../../docs/API.md). The app ships no course data.
 
 ## Setup
@@ -80,7 +80,7 @@ src/
   features/offline     storage (SQLite / IndexedDB), downloads, outbox, sync engine, audio cache, local FSRS
   features/audio       TTS (server /tts → expo-audio, fallback expo-speech), recorder, speech capabilities
   features/…           auth (social), lesson submit, notifications, billing (RevenueCat), tutor, export
-  i18n/                i18next setup, locale-aware formatting, locales/{en,de,tr,bs,es}.json
+  i18n/                i18next setup, locale-aware formatting, locales/{en,de,tr,bs,es,fr}.json
 ```
 
 **Auth.**
@@ -97,8 +97,8 @@ src/
 - Speaking and listening exercises are skipped when disabled in settings.
 - Attempts are submitted with a client UUID `attemptId`, so retries are idempotent. Practice sessions post to `/practice/attempts`.
 
-**i18n.** The interface language (app UI) is independent of the course's instruction language. Plurals use CLDR categories (Bosnian has `few`, Spanish has `many`). Missing keys fall back to English (`fallbackLng`). `__tests__/i18n.test.ts` checks:
-- that all four locales have the same key set;
+**i18n.** The interface language (app UI) is independent of the course's instruction language. Plurals use CLDR categories (Bosnian has `few`, Spanish and French have `many`). Missing keys fall back to English (`fallbackLng`). `__tests__/i18n.test.ts` checks:
+- that all six locales have the same key set;
 - that each locale has every plural category it needs;
 - that interpolation variables match English;
 - that all 70 exercise instructions exist.

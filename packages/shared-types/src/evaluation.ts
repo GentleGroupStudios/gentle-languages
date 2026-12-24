@@ -19,6 +19,7 @@ export const MINIMAL_PAIRS: Record<string, [string, string][]> = {
   tr: [['kiz', 'kız'], ['acı', 'açı'], ['sık', 'şık'], ['kil', 'kıl'], ['sis', 'şiş'], ['ol', 'öl'], ['kor', 'kör'], ['us', 'üs'], ['cam', 'çam'], ['sut', 'süt'], ['koy', 'köy'], ['yuz', 'yüz'], ['bas', 'baş'], ['es', 'eş']],
   bs: [['sto', 'što'], ['kuca', 'kuća'], ['zena', 'žena'], ['sesir', 'šešir'], ['cas', 'čas'], ['sat', 'šat'], ['kosa', 'koša'], ['zito', 'žito'], ['casa', 'čaša'], ['lice', 'liče']],
   es: [['ano', 'año'], ['anos', 'años'], ['papa', 'papá'], ['mama', 'mamá'], ['si', 'sí'], ['tu', 'tú'], ['el', 'él'], ['mi', 'mí'], ['te', 'té'], ['se', 'sé'], ['mas', 'más'], ['esta', 'está'], ['hablo', 'habló'], ['pena', 'peña'], ['cana', 'caña'], ['sueno', 'sueño']],
+  fr: [['a', 'à'], ['ou', 'où'], ['la', 'là'], ['du', 'dû'], ['sur', 'sûr'], ['mur', 'mûr'], ['des', 'dès'], ['cru', 'crû'], ['fut', 'fût'], ['jeune', 'jeûne'], ['tache', 'tâche'], ['foret', 'forêt'], ['mais', 'maïs'], ['notre', 'nôtre'], ['votre', 'vôtre'], ['prés', 'près'], ['pêche', 'péché'], ['pécher', 'pêcher'], ['cote', 'côte'], ['cote', 'côté'], ['côte', 'côté'], ['roder', 'rôder'], ['pale', 'pâle'], ['sale', 'salé'], ['marche', 'marché'], ['parle', 'parlé'], ['aime', 'aimé'], ['mange', 'mangé'], ['travaille', 'travaillé'], ['retraite', 'retraité']],
   en: [],
 };
 
@@ -31,11 +32,19 @@ export function cleanText(s: string): string {
   return s.normalize('NFC').replace(/[’ʼ`´]/g, "'").replace(/\s+/g, ' ').trim();
 }
 
-/** Full normalization used for comparison: clean + strip punctuation (keeps word-internal apostrophes) + case fold. */
+/**
+ * Full normalization used for comparison: clean + strip punctuation (keeps word-internal apostrophes) + case fold.
+ * French: typographic spaces before ; : ! ? and inside « » (incl. U+00A0/U+202F) are whitespace and vanish with the
+ * punctuation; ’ and ' are the same apostrophe; "l' homme" equals "l'homme"; œ/æ equal oe/ae.
+ */
 export function normalizeAnswer(s: string, lang: LanguageCode): string {
-  let t = cleanText(s).replace(PUNCT, ' ');
+  let t = cleanText(s);
+  if (lang === 'fr') t = t.replace(/(\p{L})'\s+(?=\p{L})/gu, "$1'"); // elision typed with a space: "j' ai" → "j'ai"
+  t = t.replace(PUNCT, ' ');
   t = t.replace(/(^|\s)'+|'+(?=\s|$)/g, '$1'); // leading/trailing apostrophes only
-  return caseFold(t, lang).replace(/\s+/g, ' ').trim();
+  t = caseFold(t, lang);
+  if (lang === 'fr') t = t.replace(/œ/g, 'oe').replace(/æ/g, 'ae'); // ligatures typed without the special key
+  return t.replace(/\s+/g, ' ').trim();
 }
 
 export function stripDiacritics(s: string): string {

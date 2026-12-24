@@ -1,0 +1,616 @@
+{
+  "id": "fr-a1-c14-l01",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "The rooms of a house or flat: la cuisine, le salon, la chambre …",
+    "de": "Die Zimmer einer Wohnung: la cuisine, le salon, la chambre …",
+    "tr": "Bir evin odaları: la cuisine, le salon, la chambre …",
+    "bs": "Prostorije u kući ili stanu: la cuisine, le salon, la chambre …",
+    "es": "Las habitaciones de una casa: la cuisine, le salon, la chambre …"
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-piece",
+      "t": "pièce",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les pièces",
+      "translations": {
+        "en": [
+          "room"
+        ],
+        "de": [
+          "das Zimmer",
+          "Zimmer",
+          "der Raum",
+          "Raum"
+        ],
+        "tr": [
+          "oda"
+        ],
+        "bs": [
+          "soba",
+          "prostorija"
+        ],
+        "es": [
+          "la habitación",
+          "habitación",
+          "la pieza",
+          "pieza"
+        ]
+      },
+      "example": {
+        "t": "Un appartement de trois pièces.",
+        "translations": {
+          "en": "A three-room flat.",
+          "de": "Eine Dreizimmerwohnung.",
+          "tr": "Üç odalı bir daire.",
+          "bs": "Trosoban stan.",
+          "es": "Un piso de tres habitaciones."
+        }
+      }
+    },
+    {
+      "id": "fr-v-chambre",
+      "t": "chambre",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les chambres",
+      "translations": {
+        "en": [
+          "bedroom"
+        ],
+        "de": [
+          "das Schlafzimmer",
+          "Schlafzimmer"
+        ],
+        "tr": [
+          "yatak odası"
+        ],
+        "bs": [
+          "spavaća soba"
+        ],
+        "es": [
+          "el dormitorio",
+          "dormitorio"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-cuisine",
+      "t": "cuisine",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les cuisines",
+      "translations": {
+        "en": [
+          "kitchen",
+          "cooking"
+        ],
+        "de": [
+          "die Küche",
+          "Küche"
+        ],
+        "tr": [
+          "mutfak"
+        ],
+        "bs": [
+          "kuhinja"
+        ],
+        "es": [
+          "la cocina",
+          "cocina"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-salon",
+      "t": "salon",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les salons",
+      "translations": {
+        "en": [
+          "living room"
+        ],
+        "de": [
+          "das Wohnzimmer",
+          "Wohnzimmer"
+        ],
+        "tr": [
+          "salon",
+          "oturma odası"
+        ],
+        "bs": [
+          "dnevna soba"
+        ],
+        "es": [
+          "el salón",
+          "salón"
+        ]
+      },
+      "notes": {
+        "en": "Also le séjour.",
+        "de": "Auch le séjour.",
+        "tr": "le séjour da denir.",
+        "bs": "I le séjour.",
+        "es": "También le séjour."
+      }
+    },
+    {
+      "id": "fr-v-salle-de-bains",
+      "t": "salle de bains",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les salles de bains",
+      "translations": {
+        "en": [
+          "bathroom"
+        ],
+        "de": [
+          "das Badezimmer",
+          "Badezimmer"
+        ],
+        "tr": [
+          "banyo"
+        ],
+        "bs": [
+          "kupatilo"
+        ],
+        "es": [
+          "el cuarto de baño",
+          "cuarto de baño"
+        ]
+      },
+      "notes": {
+        "en": "Also spelled salle de bain.",
+        "de": "Auch: salle de bain.",
+        "tr": "salle de bain de yazılır.",
+        "bs": "Piše se i salle de bain.",
+        "es": "También salle de bain."
+      }
+    },
+    {
+      "id": "fr-v-toilettes",
+      "t": "toilettes",
+      "pos": "noun",
+      "gender": "f",
+      "translations": {
+        "en": [
+          "toilet"
+        ],
+        "de": [
+          "die Toilette",
+          "Toilette"
+        ],
+        "tr": [
+          "tuvalet"
+        ],
+        "bs": [
+          "toalet",
+          "WC"
+        ],
+        "es": [
+          "el baño",
+          "baño",
+          "el aseo",
+          "aseo"
+        ]
+      },
+      "notes": {
+        "en": "Plural: les toilettes. Also les W.-C.",
+        "de": "Plural: les toilettes. Auch les W.-C.",
+        "tr": "Çoğul: les toilettes. les W.-C. da denir.",
+        "bs": "Množina: les toilettes. I les W.-C.",
+        "es": "Plural: les toilettes. También les W.-C."
+      }
+    },
+    {
+      "id": "fr-v-jardin",
+      "t": "jardin",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les jardins",
+      "translations": {
+        "en": [
+          "garden"
+        ],
+        "de": [
+          "der Garten",
+          "Garten"
+        ],
+        "tr": [
+          "bahçe"
+        ],
+        "bs": [
+          "bašta",
+          "vrt"
+        ],
+        "es": [
+          "el jardín",
+          "jardín"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-etage",
+      "t": "étage",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les étages",
+      "translations": {
+        "en": [
+          "floor (storey)"
+        ],
+        "de": [
+          "der Stock",
+          "Stock",
+          "die Etage",
+          "Etage"
+        ],
+        "tr": [
+          "kat"
+        ],
+        "bs": [
+          "sprat"
+        ],
+        "es": [
+          "la planta",
+          "planta",
+          "el piso",
+          "piso"
+        ]
+      },
+      "example": {
+        "t": "J’habite au troisième étage.",
+        "translations": {
+          "en": "I live on the third floor.",
+          "de": "Ich wohne im dritten Stock.",
+          "tr": "Üçüncü katta oturuyorum.",
+          "bs": "Živim na trećem spratu.",
+          "es": "Vivo en el tercer piso."
+        }
+      },
+      "notes": {
+        "en": "le rez-de-chaussée = ground floor; le premier étage = the floor above.",
+        "de": "le rez-de-chaussée = Erdgeschoss.",
+        "tr": "le rez-de-chaussée = zemin kat.",
+        "bs": "le rez-de-chaussée = prizemlje.",
+        "es": "le rez-de-chaussée = la planta baja."
+      }
+    },
+    {
+      "id": "fr-v-balcon",
+      "t": "balcon",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les balcons",
+      "translations": {
+        "en": [
+          "balcony"
+        ],
+        "de": [
+          "der Balkon",
+          "Balkon"
+        ],
+        "tr": [
+          "balkon"
+        ],
+        "bs": [
+          "balkon"
+        ],
+        "es": [
+          "el balcón",
+          "balcón"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-maison",
+    "fr-v-appartement"
+  ],
+  "sentences": [
+    {
+      "t": "L’appartement a trois pièces.",
+      "translations": {
+        "en": [
+          "The flat has three rooms."
+        ],
+        "de": [
+          "Die Wohnung hat drei Zimmer."
+        ],
+        "tr": [
+          "Dairenin üç odası var."
+        ],
+        "bs": [
+          "Stan ima tri sobe."
+        ],
+        "es": [
+          "El piso tiene tres habitaciones."
+        ]
+      },
+      "focus": "pièces"
+    },
+    {
+      "t": "La cuisine est petite, mais le salon est grand.",
+      "translations": {
+        "en": [
+          "The kitchen is small, but the living room is big."
+        ],
+        "de": [
+          "Die Küche ist klein, aber das Wohnzimmer ist groß."
+        ],
+        "tr": [
+          "Mutfak küçük ama salon büyük."
+        ],
+        "bs": [
+          "Kuhinja je mala, ali dnevna soba je velika."
+        ],
+        "es": [
+          "La cocina es pequeña, pero el salón es grande."
+        ]
+      },
+      "focus": "salon"
+    },
+    {
+      "t": "Les toilettes sont à côté de la salle de bains.",
+      "translations": {
+        "en": [
+          "The toilet is next to the bathroom."
+        ],
+        "de": [
+          "Die Toilette ist neben dem Bad."
+        ],
+        "tr": [
+          "Tuvalet banyonun yanında."
+        ],
+        "bs": [
+          "Toalet je pored kupatila."
+        ],
+        "es": [
+          "El aseo está al lado del baño."
+        ]
+      },
+      "focus": "toilettes"
+    },
+    {
+      "t": "Nous habitons au rez-de-chaussée, avec un petit jardin.",
+      "translations": {
+        "en": [
+          "We live on the ground floor, with a small garden."
+        ],
+        "de": [
+          "Wir wohnen im Erdgeschoss mit einem kleinen Garten."
+        ],
+        "tr": [
+          "Zemin katta, küçük bir bahçeyle oturuyoruz."
+        ],
+        "bs": [
+          "Živimo u prizemlju, s malom baštom."
+        ],
+        "es": [
+          "Vivimos en la planta baja, con un jardincito."
+        ]
+      },
+      "focus": "jardin"
+    }
+  ],
+  "culturalNote": {
+    "en": "In France, a flat is described by its number of rooms: un T2 / F2 = living room + 1 bedroom (kitchen and bathroom not counted). Floors: le rez-de-chaussée (RDC) is the ground floor. In Belgium, an apartment is often “un appartement deux chambres”.",
+    "de": "In Frankreich zählt man Zimmer: un T2 / F2 = Wohnzimmer + 1 Schlafzimmer (Küche und Bad nicht gezählt). Le rez-de-chaussée ist das Erdgeschoss.",
+    "tr": "Fransa’da daire oda sayısıyla anlatılır: un T2 / F2 = salon + 1 yatak odası (mutfak ve banyo sayılmaz). Le rez-de-chaussée zemin kattır.",
+    "bs": "U Francuskoj se stan opisuje brojem soba: un T2 / F2 = dnevna + 1 spavaća soba (kuhinja i kupatilo se ne broje). Le rez-de-chaussée je prizemlje.",
+    "es": "En Francia el piso se describe por número de piezas: un T2 / F2 = salón + 1 dormitorio (sin contar cocina ni baño). Le rez-de-chaussée es la planta baja."
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ pièce",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "pièce (room) is feminine.",
+        "de": "pièce (das Zimmer) ist feminin.",
+        "tr": "pièce (oda) dişil bir isimdir.",
+        "bs": "pièce (soba) je ženskog roda.",
+        "es": "pièce (la habitación) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ chambre",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "chambre (bedroom) is feminine.",
+        "de": "chambre (das Schlafzimmer) ist feminin.",
+        "tr": "chambre (yatak odası) dişil bir isimdir.",
+        "bs": "chambre (spavaća soba) je ženskog roda.",
+        "es": "chambre (el dormitorio) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ cuisine",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 1,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "cuisine (kitchen) is feminine.",
+        "de": "cuisine (die Küche) ist feminin.",
+        "tr": "cuisine (mutfak) dişil bir isimdir.",
+        "bs": "cuisine (kuhinja) je ženskog roda.",
+        "es": "cuisine (la cocina) es femenino."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "___ salon",
+      "options": [
+        "le",
+        "la"
+      ],
+      "correct": 0,
+      "instruction": {
+        "en": "Choose the article.",
+        "de": "Wähle den Artikel.",
+        "tr": "Artikeli seçin.",
+        "bs": "Izaberite član.",
+        "es": "Elige el artículo."
+      },
+      "explanation": {
+        "en": "salon (living room) is masculine.",
+        "de": "salon (das Wohnzimmer) ist maskulin.",
+        "tr": "salon (salon) eril bir isimdir.",
+        "bs": "salon (dnevna soba) je muškog roda.",
+        "es": "salon (el salón) es masculino."
+      }
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "la cuisine",
+          "right": "faire la cuisine"
+        },
+        {
+          "left": "la chambre",
+          "right": "dormir"
+        },
+        {
+          "left": "la salle de bains",
+          "right": "se doucher"
+        },
+        {
+          "left": "le salon",
+          "right": "regarder la télé"
+        }
+      ],
+      "instruction": {
+        "en": "Which room for which activity?",
+        "de": "Welches Zimmer für welche Tätigkeit?",
+        "tr": "Hangi oda hangi etkinlik için?",
+        "bs": "Koja prostorija za koju aktivnost?",
+        "es": "¿Qué habitación para qué actividad?"
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "image_to_word",
+      "question": {
+        "en": "🛁",
+        "de": "🛁",
+        "tr": "🛁",
+        "bs": "🛁",
+        "es": "🛁"
+      },
+      "options": [
+        "la salle de bains",
+        "la cuisine",
+        "le jardin"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "vocabulary_in_context",
+      "question": "On dort dans la ___ .",
+      "options": [
+        "chambre",
+        "cuisine",
+        "salon"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "write_word",
+      "question": {
+        "en": "Write in French: “the garden”",
+        "de": "Schreib auf Französisch: „der Garten“",
+        "tr": "Fransızca yazın: “bahçe”",
+        "bs": "Napišite na francuskom: „bašta“",
+        "es": "Escribe en francés: «el jardín»"
+      },
+      "answers": [
+        "le jardin"
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “The flat has three rooms.”",
+        "de": "Ordne: „Die Wohnung hat drei Zimmer.“",
+        "tr": "Sıralayın: “Dairenin üç odası var.”",
+        "bs": "Poredajte: „Stan ima tri sobe.“",
+        "es": "Ordena: «El piso tiene tres habitaciones.»"
+      },
+      "items": [
+        "L’appartement",
+        "a",
+        "trois",
+        "pièces."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "dictation",
+      "archetype": "input",
+      "instruction": {
+        "en": "Listen and write what you hear.",
+        "de": "Hör zu und schreib, was du hörst.",
+        "tr": "Dinleyin ve duyduğunuzu yazın.",
+        "bs": "Slušajte i napišite šta čujete.",
+        "es": "Escucha y escribe lo que oyes."
+      },
+      "question": {
+        "en": "Write the sentence you hear.",
+        "de": "Schreib den Satz, den du hörst.",
+        "tr": "Duyduğunuz cümleyi yazın.",
+        "bs": "Napišite rečenicu koju čujete.",
+        "es": "Escribe la frase que oyes."
+      },
+      "answers": [
+        "Les toilettes sont à côté de la salle de bains."
+      ],
+      "audioText": "Les toilettes sont à côté de la salle de bains."
+    }
+  ]
+}

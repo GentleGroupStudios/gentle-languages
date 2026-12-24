@@ -1,0 +1,551 @@
+{
+  "id": "fr-a1-c10-l02",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Quantities: un kilo de, une bouteille de, un peu de … After a quantity, just de (d’).",
+    "de": "Mengen: un kilo de, une bouteille de, un peu de … Nach einer Mengenangabe nur de (d’).",
+    "tr": "Miktarlar: un kilo de, une bouteille de, un peu de … Miktardan sonra sadece de (d’).",
+    "bs": "Količine: un kilo de, une bouteille de, un peu de … Poslije količine samo de (d’).",
+    "es": "Cantidades: un kilo de, une bouteille de, un peu de … Tras una cantidad, solo de (d’)."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-kilo",
+      "t": "kilo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les kilos",
+      "translations": {
+        "en": [
+          "kilo"
+        ],
+        "de": [
+          "das Kilo",
+          "Kilo"
+        ],
+        "tr": [
+          "kilo"
+        ],
+        "bs": [
+          "kilogram"
+        ],
+        "es": [
+          "el kilo",
+          "kilo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-gramme",
+      "t": "gramme",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les grammes",
+      "translations": {
+        "en": [
+          "gram"
+        ],
+        "de": [
+          "das Gramm",
+          "Gramm"
+        ],
+        "tr": [
+          "gram"
+        ],
+        "bs": [
+          "gram"
+        ],
+        "es": [
+          "el gramo",
+          "gramo"
+        ]
+      },
+      "example": {
+        "t": "deux cents grammes de jambon",
+        "translations": {
+          "en": "two hundred grams of ham",
+          "de": "zweihundert Gramm Schinken",
+          "tr": "iki yüz gram jambon",
+          "bs": "dvjesto grama šunke",
+          "es": "doscientos gramos de jamón"
+        }
+      }
+    },
+    {
+      "id": "fr-v-litre",
+      "t": "litre",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les litres",
+      "translations": {
+        "en": [
+          "litre"
+        ],
+        "de": [
+          "der Liter",
+          "Liter"
+        ],
+        "tr": [
+          "litre"
+        ],
+        "bs": [
+          "litar"
+        ],
+        "es": [
+          "el litro",
+          "litro"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-paquet",
+      "t": "paquet",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les paquets",
+      "translations": {
+        "en": [
+          "packet",
+          "pack"
+        ],
+        "de": [
+          "die Packung",
+          "Packung",
+          "das Päckchen",
+          "Päckchen"
+        ],
+        "tr": [
+          "paket"
+        ],
+        "bs": [
+          "paket",
+          "kesa"
+        ],
+        "es": [
+          "el paquete",
+          "paquete"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-boite",
+      "t": "boîte",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les boîtes",
+      "translations": {
+        "en": [
+          "box",
+          "tin",
+          "can"
+        ],
+        "de": [
+          "die Dose",
+          "Dose",
+          "die Schachtel",
+          "Schachtel"
+        ],
+        "tr": [
+          "kutu",
+          "konserve"
+        ],
+        "bs": [
+          "kutija",
+          "konzerva"
+        ],
+        "es": [
+          "la caja",
+          "caja",
+          "la lata",
+          "lata"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-morceau",
+      "t": "morceau",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "les morceaux",
+      "translations": {
+        "en": [
+          "piece"
+        ],
+        "de": [
+          "das Stück",
+          "Stück"
+        ],
+        "tr": [
+          "parça"
+        ],
+        "bs": [
+          "komad"
+        ],
+        "es": [
+          "el trozo",
+          "trozo",
+          "el pedazo",
+          "pedazo"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-tranche",
+      "t": "tranche",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "les tranches",
+      "translations": {
+        "en": [
+          "slice"
+        ],
+        "de": [
+          "die Scheibe",
+          "Scheibe"
+        ],
+        "tr": [
+          "dilim"
+        ],
+        "bs": [
+          "kriška"
+        ],
+        "es": [
+          "la loncha",
+          "loncha",
+          "la rebanada",
+          "rebanada"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-combien",
+      "t": "combien",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "how much",
+          "how many"
+        ],
+        "de": [
+          "wie viel",
+          "wie viele"
+        ],
+        "tr": [
+          "ne kadar",
+          "kaç tane"
+        ],
+        "bs": [
+          "koliko"
+        ],
+        "es": [
+          "cuánto"
+        ]
+      },
+      "example": {
+        "t": "Combien de pommes ?",
+        "translations": {
+          "en": "How many apples?",
+          "de": "Wie viele Äpfel?",
+          "tr": "Kaç elma?",
+          "bs": "Koliko jabuka?",
+          "es": "¿Cuántas manzanas?"
+        }
+      }
+    },
+    {
+      "id": "fr-v-trop",
+      "t": "trop",
+      "pos": "adverb",
+      "translations": {
+        "en": [
+          "too",
+          "too much"
+        ],
+        "de": [
+          "zu",
+          "zu viel"
+        ],
+        "tr": [
+          "çok fazla"
+        ],
+        "bs": [
+          "previše"
+        ],
+        "es": [
+          "demasiado"
+        ]
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-tomate",
+    "fr-v-pomme",
+    "fr-v-bouteille"
+  ],
+  "sentences": [
+    {
+      "t": "Un kilo de tomates, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "A kilo of tomatoes, please."
+        ],
+        "de": [
+          "Ein Kilo Tomaten, bitte."
+        ],
+        "tr": [
+          "Bir kilo domates lütfen."
+        ],
+        "bs": [
+          "Kilogram paradajza, molim."
+        ],
+        "es": [
+          "Un kilo de tomates, por favor."
+        ]
+      },
+      "focus": "kilo de"
+    },
+    {
+      "t": "Je prends une bouteille d’eau et un paquet de riz.",
+      "translations": {
+        "en": [
+          "I’ll take a bottle of water and a packet of rice.",
+          "I'll take a bottle of water and a packet of rice."
+        ],
+        "de": [
+          "Ich nehme eine Flasche Wasser und eine Packung Reis."
+        ],
+        "tr": [
+          "Bir şişe su ve bir paket pirinç alıyorum."
+        ],
+        "bs": [
+          "Uzimam flašu vode i paket riže."
+        ],
+        "es": [
+          "Me llevo una botella de agua y un paquete de arroz."
+        ]
+      },
+      "focus": "paquet de"
+    },
+    {
+      "t": "Quatre tranches de jambon, s’il vous plaît.",
+      "translations": {
+        "en": [
+          "Four slices of ham, please."
+        ],
+        "de": [
+          "Vier Scheiben Schinken, bitte."
+        ],
+        "tr": [
+          "Dört dilim jambon lütfen."
+        ],
+        "bs": [
+          "Četiri kriške šunke, molim."
+        ],
+        "es": [
+          "Cuatro lonchas de jamón, por favor."
+        ]
+      },
+      "focus": "tranches"
+    },
+    {
+      "t": "Il y a trop de sucre dans ce gâteau.",
+      "translations": {
+        "en": [
+          "There is too much sugar in this cake.",
+          "There's too much sugar in this cake."
+        ],
+        "de": [
+          "In diesem Kuchen ist zu viel Zucker."
+        ],
+        "tr": [
+          "Bu pastada çok fazla şeker var."
+        ],
+        "bs": [
+          "U ovom kolaču ima previše šećera."
+        ],
+        "es": [
+          "Este pastel tiene demasiado azúcar."
+        ]
+      },
+      "focus": "trop de"
+    },
+    {
+      "t": "Combien de pommes voulez-vous ?",
+      "alt": [
+        "Vous voulez combien de pommes ?"
+      ],
+      "translations": {
+        "en": [
+          "How many apples do you want?"
+        ],
+        "de": [
+          "Wie viele Äpfel möchten Sie?"
+        ],
+        "tr": [
+          "Kaç elma istiyorsunuz?"
+        ],
+        "bs": [
+          "Koliko jabuka želite?"
+        ],
+        "es": [
+          "¿Cuántas manzanas quiere?"
+        ]
+      },
+      "focus": "Combien",
+      "register": "formal"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "fr-g-partitive",
+    "summary": {
+      "en": "With quantities, use de / d’ (not du, de la, des): un kilo de pommes, une bouteille d’eau, beaucoup de sucre, un peu de lait, trop de sel, combien de … ?",
+      "de": "Bei Mengen steht nur de / d’: un kilo de pommes, une bouteille d’eau, beaucoup de sucre, un peu de lait.",
+      "tr": "Miktarlarla sadece de / d’: un kilo de pommes, une bouteille d’eau, beaucoup de sucre, un peu de lait.",
+      "bs": "S količinama samo de / d’: un kilo de pommes, une bouteille d’eau, beaucoup de sucre, un peu de lait.",
+      "es": "Con cantidades, solo de / d’: un kilo de pommes, une bouteille d’eau, beaucoup de sucre, un peu de lait."
+    },
+    "examples": [
+      {
+        "t": "un litre de lait, un morceau de fromage",
+        "translations": {
+          "en": "a litre of milk, a piece of cheese",
+          "de": "ein Liter Milch, ein Stück Käse",
+          "tr": "bir litre süt, bir parça peynir",
+          "bs": "litar mlijeka, komad sira",
+          "es": "un litro de leche, un trozo de queso"
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "un kilo ___ oranges",
+      "options": [
+        "d’",
+        "des",
+        "de les"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "choice",
+      "type": "article_selection",
+      "question": "beaucoup ___ fromage",
+      "options": [
+        "de",
+        "du",
+        "le"
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "match",
+      "type": "word_matching",
+      "pairs": [
+        {
+          "left": "une bouteille",
+          "right": "d’eau"
+        },
+        {
+          "left": "un paquet",
+          "right": "de pâtes"
+        },
+        {
+          "left": "une tranche",
+          "right": "de jambon"
+        },
+        {
+          "left": "un morceau",
+          "right": "de fromage"
+        },
+        {
+          "left": "une boîte",
+          "right": "de thon"
+        }
+      ],
+      "instruction": {
+        "en": "Match the quantity with the product.",
+        "de": "Verbinde Menge und Produkt.",
+        "tr": "Miktarı ürünle eşleştirin.",
+        "bs": "Povežite količinu s proizvodom.",
+        "es": "Une la cantidad con el producto."
+      }
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct: “Je voudrais un kilo des pommes.”",
+        "de": "Korrigiere: „Je voudrais un kilo des pommes.“",
+        "tr": "Düzeltin: “Je voudrais un kilo des pommes.”",
+        "bs": "Ispravite: „Je voudrais un kilo des pommes.“",
+        "es": "Corrige: «Je voudrais un kilo des pommes.»"
+      },
+      "answers": [
+        "Je voudrais un kilo de pommes."
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Je voudrais deux litres ___ lait et un peu ___ beurre.",
+      "translation": {
+        "en": "I would like two litres of milk and a little butter.",
+        "de": "Ich möchte zwei Liter Milch und ein bisschen Butter.",
+        "tr": "İki litre süt ve biraz tereyağı istiyorum.",
+        "bs": "Želio bih dva litra mlijeka i malo putera.",
+        "es": "Quisiera dos litros de leche y un poco de mantequilla."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "de"
+          ]
+        },
+        {
+          "answers": [
+            "de"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “A kilo of tomatoes, please.”",
+        "de": "Ordne: „Ein Kilo Tomaten, bitte.“",
+        "tr": "Sıralayın: “Bir kilo domates lütfen.”",
+        "bs": "Poredajte: „Kilogram paradajza, molim.“",
+        "es": "Ordena: «Un kilo de tomates, por favor.»"
+      },
+      "items": [
+        "Un",
+        "kilo",
+        "de",
+        "tomates,",
+        "s’il",
+        "vous",
+        "plaît."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “I’ll take a bottle of water and a packet of rice.”",
+        "de": "Übersetze ins Französische: „Ich nehme eine Flasche Wasser und eine Packung Reis.“",
+        "tr": "Fransızcaya çevirin: “Bir şişe su ve bir paket pirinç alıyorum.”",
+        "bs": "Prevedite na francuski: „Uzimam flašu vode i paket riže.“",
+        "es": "Traduce al francés: «Me llevo una botella de agua y un paquete de arroz.»"
+      },
+      "answers": [
+        "Je prends une bouteille d’eau et un paquet de riz."
+      ]
+    }
+  ]
+}

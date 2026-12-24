@@ -22,6 +22,8 @@ export const LANGUAGES: Record<LanguageCode, LanguageMeta> = {
   bs: { code: 'bs', nativeName: 'Bosanski', locale: 'bs-BA', ttsFallbacks: ['hr-HR', 'sr-Latn-RS', 'bs'], specialCharacters: ['č', 'ć', 'dž', 'đ', 'š', 'ž'] },
   // European Spanish (Castilian) is the course standard; Latin American voices are only a fallback.
   es: { code: 'es', nativeName: 'Español', locale: 'es-ES', ttsFallbacks: ['es-MX', 'es-US', 'es'], specialCharacters: ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'] },
+  // Standard French of France is the course standard; Canadian, Belgian and Swiss voices are only a fallback.
+  fr: { code: 'fr', nativeName: 'Français', locale: 'fr-FR', ttsFallbacks: ['fr-CA', 'fr-BE', 'fr-CH', 'fr'], specialCharacters: ['à', 'â', 'ç', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'ü', 'ÿ', 'œ', 'æ', '«', '»'] },
 };
 
 export const LANGUAGE_CODES = Object.keys(LANGUAGES) as LanguageCode[];

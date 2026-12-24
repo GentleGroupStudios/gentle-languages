@@ -6,14 +6,15 @@ using GentleLanguages.Domain;
 
 namespace GentleLanguages.Tests.Unit;
 
-/// <summary>Language registry, optional Spanish translations with English fallback, and Spanish answer normalisation.</summary>
+/// <summary>Language registry, optional Spanish/French translations with English fallback, and Spanish/French answer normalisation.</summary>
 public class LanguageSupportTests
 {
     [Fact]
-    public void Five_languages_are_supported()
+    public void Six_languages_are_supported()
     {
-        Languages.All.Should().Equal("en", "de", "tr", "bs", "es");
+        Languages.All.Should().Equal("en", "de", "tr", "bs", "es", "fr");
         Languages.IsValid("es").Should().BeTrue();
+        Languages.IsValid("fr").Should().BeTrue();
         Languages.IsValid("hr").Should().BeFalse();
     }
 
@@ -53,4 +54,46 @@ public class LanguageSupportTests
     [InlineData("Sí, quiero.", "Sí quiero", "correct")]
     public void Spanish_accents_are_handled_leniently_except_minimal_pairs(string expected, string input, string verdict) =>
         AnswerEvaluator.MatchText(input, [expected], "es", new MatchOptions()).Verdict.Should().Be(verdict);
+
+    [Fact]
+    public void French_translations_are_optional_for_existing_content()
+    {
+        Languages.RequiredTranslations.Should().Equal("en", "de", "tr", "bs");
+        L10n.Missing(new JsonObject { ["en"] = "Hello", ["tr"] = "Merhaba", ["bs"] = "Zdravo" }, "de").Should().BeEmpty();
+        L10n.Missing(new JsonObject { ["de"] = "Hallo", ["tr"] = "Merhaba", ["bs"] = "Zdravo" }, "fr").Should().Equal("en");
+    }
+
+    [Theory]
+    [InlineData("""{"en":"Hello","de":"Hallo"}""")]
+    [InlineData("""{"en":"Hello","de":"Hallo","fr":""}""")]
+    [InlineData("""{"en":"Hello","de":"Hallo","fr":null}""")]
+    public void Missing_french_falls_back_to_english(string json) =>
+        L10n.Get(json, "fr").Should().Be("Hello");
+
+    [Fact]
+    public void French_is_used_when_present() =>
+        L10n.Get("""{"en":"Hello","fr":"Bonjour"}""", "fr").Should().Be("Bonjour");
+
+    [Theory]
+    [InlineData("Bonjour\u00a0!", "bonjour")]
+    [InlineData("« Ça va\u202f? »", "ça va")]
+    [InlineData("J’ai faim ; et toi ?", "j'ai faim et toi")]
+    [InlineData("L' école", "l'école")]
+    [InlineData("Un ŒUF, une sœur", "un oeuf une soeur")]
+    public void French_typography_is_normalised(string input, string expected) =>
+        AnswerEvaluator.Normalize(input, "fr").Should().Be(expected);
+
+    [Theory]
+    [InlineData("Il va à Lyon.", "il va a lyon", "incorrect")]       // a/à is a minimal pair
+    [InlineData("Où habites-tu ?", "ou habites-tu", "incorrect")]    // ou/où
+    [InlineData("Je suis sûr.", "je suis sur", "incorrect")]         // sûr/sur
+    [InlineData("Le garçon est très gentil.", "le garcon est tres gentil", "almost")]
+    [InlineData("C’est un œuf.", "c'est un oeuf", "correct")]
+    [InlineData("J’habite à Paris.", "J' habite à Paris !", "correct")]
+    public void French_accents_are_handled_leniently_except_minimal_pairs(string expected, string input, string verdict) =>
+        AnswerEvaluator.MatchText(input, [expected], "fr", new MatchOptions()).Verdict.Should().Be(verdict);
+
+    [Fact]
+    public void French_only_rules_do_not_change_other_languages() =>
+        AnswerEvaluator.Normalize("L' œuf", "en").Should().Be("l œuf");
 }

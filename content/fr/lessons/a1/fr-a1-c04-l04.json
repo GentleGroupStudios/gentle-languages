@@ -1,0 +1,505 @@
+{
+  "id": "fr-a1-c04-l04",
+  "status": "draft",
+  "version": 1,
+  "intro": {
+    "en": "Indefinite articles (un, une, des) for something new or unknown, definite articles (le, la, les) for something known or in general.",
+    "de": "Unbestimmte Artikel (un, une, des) für Neues oder Unbekanntes, bestimmte (le, la, les) für Bekanntes oder Allgemeines.",
+    "tr": "Yeni ya da bilinmeyen şeyler için belirsiz artikeller (un, une, des), bilinen ya da genel şeyler için belirli artikeller (le, la, les).",
+    "bs": "Neodređeni članovi (un, une, des) za nešto novo ili nepoznato, određeni (le, la, les) za poznato ili općenito.",
+    "es": "Artículos indefinidos (un, une, des) para algo nuevo o desconocido; definidos (le, la, les) para algo conocido o en general."
+  },
+  "vocabulary": [
+    {
+      "id": "fr-v-un",
+      "t": "un",
+      "pos": "article",
+      "translations": {
+        "en": [
+          "a",
+          "an"
+        ],
+        "de": [
+          "ein"
+        ],
+        "tr": [
+          "bir"
+        ],
+        "bs": [
+          "jedan",
+          "(neodređeni član)"
+        ],
+        "es": [
+          "un"
+        ]
+      },
+      "example": {
+        "t": "un livre",
+        "translations": {
+          "en": "a book",
+          "de": "ein Buch",
+          "tr": "bir kitap",
+          "bs": "knjiga",
+          "es": "un libro"
+        }
+      }
+    },
+    {
+      "id": "fr-v-une",
+      "t": "une",
+      "pos": "article",
+      "translations": {
+        "en": [
+          "a",
+          "an"
+        ],
+        "de": [
+          "eine"
+        ],
+        "tr": [
+          "bir"
+        ],
+        "bs": [
+          "jedna",
+          "(neodređeni član)"
+        ],
+        "es": [
+          "una"
+        ]
+      },
+      "example": {
+        "t": "une chaise",
+        "translations": {
+          "en": "a chair",
+          "de": "ein Stuhl",
+          "tr": "bir sandalye",
+          "bs": "stolica",
+          "es": "una silla"
+        }
+      }
+    },
+    {
+      "id": "fr-v-des",
+      "t": "des",
+      "pos": "article",
+      "translations": {
+        "en": [
+          "some",
+          "(plural of un/une)"
+        ],
+        "de": [
+          "(Plural von ein/eine)",
+          "einige"
+        ],
+        "tr": [
+          "(çoğul belirsiz artikel)",
+          "birkaç"
+        ],
+        "bs": [
+          "(množina od un/une)",
+          "neki"
+        ],
+        "es": [
+          "unos",
+          "unas"
+        ]
+      },
+      "example": {
+        "t": "des livres",
+        "translations": {
+          "en": "books|some books",
+          "de": "Bücher",
+          "tr": "kitaplar",
+          "bs": "knjige",
+          "es": "unos libros|libros"
+        }
+      },
+      "notes": {
+        "en": "des is needed in French where English and German use no article: J’ai des livres (I have books).",
+        "de": "des steht, wo im Deutschen kein Artikel steht: J’ai des livres (Ich habe Bücher).",
+        "tr": "İngilizcede ve Almancada artikel olmayan yerde Fransızcada des gerekir: J’ai des livres.",
+        "bs": "des je potreban gdje u bosanskom nema člana: J’ai des livres (Imam knjige).",
+        "es": "des es necesario donde el español a menudo no pone artículo: J’ai des livres (Tengo libros)."
+      }
+    },
+    {
+      "id": "fr-v-le",
+      "t": "le",
+      "pos": "article",
+      "translations": {
+        "en": [
+          "the"
+        ],
+        "de": [
+          "der",
+          "das"
+        ],
+        "tr": [
+          "(belirli artikel, eril)"
+        ],
+        "bs": [
+          "(određeni član, muški rod)"
+        ],
+        "es": [
+          "el"
+        ]
+      },
+      "notes": {
+        "en": "le and la become l’ before a vowel or silent h: l’ami, l’école, l’hôtel.",
+        "de": "le und la werden vor Vokal oder stummem h zu l’.",
+        "tr": "le ve la ünlü ya da okunmayan h’den önce l’ olur.",
+        "bs": "le i la ispred samoglasnika ili nijemog h postaju l’.",
+        "es": "le y la se convierten en l’ delante de vocal o h muda."
+      }
+    },
+    {
+      "id": "fr-v-la-art",
+      "t": "la",
+      "pos": "article",
+      "translations": {
+        "en": [
+          "the"
+        ],
+        "de": [
+          "die",
+          "das"
+        ],
+        "tr": [
+          "(belirli artikel, dişil)"
+        ],
+        "bs": [
+          "(određeni član, ženski rod)"
+        ],
+        "es": [
+          "la"
+        ]
+      }
+    },
+    {
+      "id": "fr-v-les",
+      "t": "les",
+      "pos": "article",
+      "translations": {
+        "en": [
+          "the (plural)"
+        ],
+        "de": [
+          "die (Plural)"
+        ],
+        "tr": [
+          "(belirli artikel, çoğul)"
+        ],
+        "bs": [
+          "(određeni član, množina)"
+        ],
+        "es": [
+          "los",
+          "las"
+        ]
+      },
+      "notes": {
+        "en": "Liaison before a vowel: les‿enfants (“lé-zenfants”).",
+        "de": "Liaison vor Vokal: les‿enfants.",
+        "tr": "Ünlüden önce liaison: les‿enfants.",
+        "bs": "Liaison ispred samoglasnika: les‿enfants.",
+        "es": "Liaison delante de vocal: les‿enfants."
+      }
+    }
+  ],
+  "reviewVocabulary": [
+    "fr-v-sac",
+    "fr-v-cahier"
+  ],
+  "sentences": [
+    {
+      "t": "C’est un livre. C’est le livre de Paul.",
+      "translations": {
+        "en": [
+          "It is a book. It is Paul’s book.",
+          "It's a book. It's Paul’s book.",
+          "It is a book. It is Paul's book.",
+          "It's a book. It's Paul's book."
+        ],
+        "de": [
+          "Das ist ein Buch. Das ist das Buch von Paul."
+        ],
+        "tr": [
+          "Bu bir kitap. Bu Paul’ün kitabı.",
+          "Bu bir kitap. Bu Paul'ün kitabı."
+        ],
+        "bs": [
+          "To je knjiga. To je Paulova knjiga."
+        ],
+        "es": [
+          "Es un libro. Es el libro de Paul."
+        ]
+      },
+      "focus": "le livre"
+    },
+    {
+      "t": "Il y a une lampe sur la table.",
+      "translations": {
+        "en": [
+          "There is a lamp on the table.",
+          "There's a lamp on the table."
+        ],
+        "de": [
+          "Auf dem Tisch steht eine Lampe."
+        ],
+        "tr": [
+          "Masanın üstünde bir lamba var."
+        ],
+        "bs": [
+          "Na stolu je lampa."
+        ],
+        "es": [
+          "Hay una lámpara en la mesa."
+        ]
+      },
+      "focus": "une lampe"
+    },
+    {
+      "t": "Il y a des photos dans le cahier.",
+      "translations": {
+        "en": [
+          "There are photos in the notebook."
+        ],
+        "de": [
+          "Im Heft sind Fotos."
+        ],
+        "tr": [
+          "Defterde fotoğraflar var."
+        ],
+        "bs": [
+          "U svesci ima fotografija."
+        ],
+        "es": [
+          "Hay fotos en el cuaderno."
+        ]
+      },
+      "focus": "des photos"
+    },
+    {
+      "t": "Les enfants sont à l’école.",
+      "translations": {
+        "en": [
+          "The children are at school."
+        ],
+        "de": [
+          "Die Kinder sind in der Schule."
+        ],
+        "tr": [
+          "Çocuklar okulda."
+        ],
+        "bs": [
+          "Djeca su u školi."
+        ],
+        "es": [
+          "Los niños están en la escuela."
+        ]
+      },
+      "focus": "Les enfants"
+    }
+  ],
+  "grammarNote": {
+    "topicId": "fr-g-articles",
+    "summary": {
+      "en": "Indefinite: un (m), une (f), des (plural). Definite: le (m), la (f), l’ (before a vowel or silent h), les (plural). Use un/une/des for something mentioned for the first time, le/la/les for something known, unique or in general (J’aime le café). After a negation, un/une/des become de: Il n’y a pas de livre.",
+      "de": "Unbestimmt: un, une, des. Bestimmt: le, la, l’, les. un/une/des für etwas Neues, le/la/les für Bekanntes, Einzigartiges oder Allgemeines (J’aime le café). Nach Verneinung werden un/une/des zu de.",
+      "tr": "Belirsiz: un, une, des. Belirli: le, la, l’, les. İlk kez söz edilen şey için un/une/des, bilinen, tek ya da genel şeyler için le/la/les (J’aime le café). Olumsuzlukta un/une/des → de.",
+      "bs": "Neodređeni: un, une, des. Određeni: le, la, l’, les. un/une/des za nešto prvi put spomenuto, le/la/les za poznato, jedinstveno ili općenito (J’aime le café). Poslije negacije un/une/des postaju de.",
+      "es": "Indefinidos: un, une, des. Definidos: le, la, l’, les. un/une/des para algo mencionado por primera vez; le/la/les para algo conocido, único o en general (J’aime le café). Tras una negación, un/une/des pasan a de."
+    },
+    "examples": [
+      {
+        "t": "J’ai un ordinateur. L’ordinateur est neuf.",
+        "translations": {
+          "en": "I have a computer. The computer is new.",
+          "de": "Ich habe einen Computer. Der Computer ist neu.",
+          "tr": "Bir bilgisayarım var. Bilgisayar yeni.",
+          "bs": "Imam računar. Računar je nov.",
+          "es": "Tengo un ordenador. El ordenador es nuevo."
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "archetype": "cloze",
+      "type": "fill_blank",
+      "text": "Il y a ___ stylo sur la table. ___ stylo est rouge.",
+      "translation": {
+        "en": "There is a pen on the table. The pen is red.",
+        "de": "Auf dem Tisch liegt ein Stift. Der Stift ist rot.",
+        "tr": "Masada bir kalem var. Kalem kırmızı.",
+        "bs": "Na stolu je hemijska. Hemijska je crvena.",
+        "es": "Hay un bolígrafo en la mesa. El bolígrafo es rojo."
+      },
+      "blanks": [
+        {
+          "answers": [
+            "un"
+          ],
+          "options": [
+            "un",
+            "une",
+            "le"
+          ]
+        },
+        {
+          "answers": [
+            "Le"
+          ],
+          "options": [
+            "Un",
+            "Le",
+            "La"
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "cloze",
+      "type": "multiple_blanks",
+      "text": "___ école, ___ livres, ___ chaise, ___ cahier",
+      "translation": {
+        "en": "the school, the books, the chair, the notebook",
+        "de": "die Schule, die Bücher, der Stuhl, das Heft",
+        "tr": "okul, kitaplar, sandalye, defter",
+        "bs": "škola, knjige, stolica, sveska",
+        "es": "la escuela, los libros, la silla, el cuaderno"
+      },
+      "blanks": [
+        {
+          "answers": [
+            "l’"
+          ]
+        },
+        {
+          "answers": [
+            "les"
+          ]
+        },
+        {
+          "answers": [
+            "la"
+          ]
+        },
+        {
+          "answers": [
+            "le"
+          ]
+        }
+      ],
+      "instruction": {
+        "en": "Write the definite article.",
+        "de": "Schreib den bestimmten Artikel.",
+        "tr": "Belirli artikeli yazın.",
+        "bs": "Napišite određeni član.",
+        "es": "Escribe el artículo definido."
+      }
+    },
+    {
+      "archetype": "choice",
+      "type": "correct_sentence_selection",
+      "question": {
+        "en": "Which sentence is correct French? (“I have books.”)",
+        "de": "Welcher Satz ist richtig? („Ich habe Bücher.“)",
+        "tr": "Hangi cümle doğru Fransızca? (“Kitaplarım var.”)",
+        "bs": "Koja rečenica je tačna? („Imam knjige.“)",
+        "es": "¿Qué frase es correcta? («Tengo libros».)"
+      },
+      "options": [
+        "J’ai des livres.",
+        "J’ai livres.",
+        "J’ai les livre."
+      ],
+      "correct": 0
+    },
+    {
+      "archetype": "input",
+      "type": "grammar_correction",
+      "question": {
+        "en": "Correct the mistake: “Le école est ici.”",
+        "de": "Korrigiere: „Le école est ici.“",
+        "tr": "Hatayı düzeltin: “Le école est ici.”",
+        "bs": "Ispravite: „Le école est ici.“",
+        "es": "Corrige: «Le école est ici»."
+      },
+      "answers": [
+        "L’école est ici."
+      ]
+    },
+    {
+      "archetype": "choice",
+      "type": "reverse_translation",
+      "question": {
+        "en": "What does “des” correspond to in “des enfants”?",
+        "de": "Was entspricht „des“ in „des enfants“?",
+        "tr": "“des enfants” içindeki “des” neye karşılık gelir?",
+        "bs": "Čemu odgovara „des“ u „des enfants“?",
+        "es": "¿A qué corresponde «des» en «des enfants»?"
+      },
+      "options": [
+        {
+          "en": "the plural of “un/une” (“children”)",
+          "de": "Plural von „ein/eine“ („Kinder“)",
+          "tr": "“un/une”nin çoğulu (“çocuklar”)",
+          "bs": "množina od „un/une“ („djeca“)",
+          "es": "el plural de «un/une» («niños»)"
+        },
+        {
+          "en": "“the”",
+          "de": "„die“",
+          "tr": "“belirli artikel”",
+          "bs": "„određeni član“",
+          "es": "«los»"
+        },
+        {
+          "en": "“from”",
+          "de": "„aus“",
+          "tr": "“-den”",
+          "bs": "„iz“",
+          "es": "«de»"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "type": "word_ordering",
+      "archetype": "order",
+      "question": {
+        "en": "Put in order: “There is a lamp on the table.”",
+        "de": "Ordne: „Auf dem Tisch steht eine Lampe.“",
+        "tr": "Sıralayın: “Masanın üstünde bir lamba var.”",
+        "bs": "Poredajte: „Na stolu je lampa.“",
+        "es": "Ordena: «Hay una lámpara en la mesa.»"
+      },
+      "items": [
+        "Il",
+        "y",
+        "a",
+        "une",
+        "lampe",
+        "sur",
+        "la",
+        "table."
+      ],
+      "unit": "word"
+    },
+    {
+      "type": "translate_sentence",
+      "archetype": "input",
+      "question": {
+        "en": "Translate into French: “There are photos in the notebook.”",
+        "de": "Übersetze ins Französische: „Im Heft sind Fotos.“",
+        "tr": "Fransızcaya çevirin: “Defterde fotoğraflar var.”",
+        "bs": "Prevedite na francuski: „U svesci ima fotografija.“",
+        "es": "Traduce al francés: «Hay fotos en el cuaderno.»"
+      },
+      "answers": [
+        "Il y a des photos dans le cahier."
+      ]
+    }
+  ]
+}

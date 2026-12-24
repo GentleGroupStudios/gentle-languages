@@ -9,29 +9,31 @@
  *  - `t` always holds TARGET-language text.
  *  - L10n objects hold text in INSTRUCTION languages (every language in
  *    REQUIRED_TRANSLATION_LANGS except the target language is required; the
- *    target itself and not-yet-required languages such as "es" are optional).
+ *    target itself and not-yet-required languages such as "es" and "fr" are optional).
  *  - Translation arrays: the first entry is the primary translation, further
  *    entries are additional ACCEPTED answers (same meaning, different wording).
  */
 import { z } from 'zod';
 
-export const LANGS = ['en', 'de', 'tr', 'bs', 'es'] as const;
+export const LANGS = ['en', 'de', 'tr', 'bs', 'es', 'fr'] as const;
 export type Lang = (typeof LANGS)[number];
 
 /**
  * Instruction languages every localized map (L10n / L10nList) MUST contain, minus the target language itself.
  *
- * Spanish ("es") is a supported course and UI language but is deliberately NOT required yet: the existing
- * en/de/tr/bs content was written before Spanish existed and has no Spanish strings. Missing "es" entries fall
- * back to English at runtime (mobile i18n/content helpers and backend L10n.Pick), and the validator prints one
- * summary line per course instead of a warning per field. Spanish course content (content/es) still has to carry
- * en, de, tr and bs, because those are all in this list.
+ * Spanish ("es") and French ("fr") are supported course and UI languages but are deliberately NOT required yet:
+ * the existing en/de/tr/bs content was written before they existed and has no Spanish/French strings (Spanish
+ * content has no French strings either). Missing "es"/"fr" entries fall back to English at runtime (mobile
+ * i18n/content helpers and backend L10n.Pick), and the validator prints one summary line per course and optional
+ * language instead of a warning per field. Spanish and French course content (content/es, content/fr) still has
+ * to carry en, de, tr and bs, because those are all in this list.
  *
- * To switch Spanish on once the retrofit of existing content is done: add 'es' here and to
- * Languages.RequiredTranslations in backend/GentleLanguages.Domain/Enums.cs.
+ * To switch a language on once the retrofit of existing content is done: add it here, to
+ * Languages.RequiredTranslations in backend/GentleLanguages.Domain/Enums.cs and to REQUIRED_LANGS in
+ * apps/admin/src/components/ui.tsx.
  */
 export const REQUIRED_TRANSLATION_LANGS: readonly Lang[] = ['en', 'de', 'tr', 'bs'];
-/** Supported languages whose translations are tracked but optional (currently: es). */
+/** Supported languages whose translations are tracked but optional (currently: es, fr). */
 export const OPTIONAL_TRANSLATION_LANGS: readonly Lang[] = LANGS.filter((l) => !REQUIRED_TRANSLATION_LANGS.includes(l));
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 export type Level = (typeof LEVELS)[number];
