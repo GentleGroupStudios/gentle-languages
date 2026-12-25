@@ -5,7 +5,8 @@
   "intro": {
     "en": "A doctor explains a diagnosis to a patient (invented).",
     "de": "Eine Ärztin erklärt eine Diagnose.",
-    "tr": "Bir doktor teşhisi açıklıyor."
+    "tr": "Bir doktor teşhisi açıklıyor.",
+    "es": "Un médico explica un diagnóstico a un paciente (inventado)."
   },
   "vocabulary": [
     {
@@ -21,6 +22,9 @@
         ],
         "tr": [
           "paniğe gerek yok"
+        ],
+        "es": [
+          "no hay motivo para alarmarse"
         ]
       }
     },
@@ -40,6 +44,9 @@
         ],
         "tr": [
           "kontrol muayenesi"
+        ],
+        "es": [
+          "revisión de control"
         ]
       }
     },
@@ -57,6 +64,10 @@
         ],
         "tr": [
           "uymak"
+        ],
+        "es": [
+          "atenerse a",
+          "cumplir"
         ]
       }
     }
@@ -67,12 +78,14 @@
     "title": {
       "en": "Dijagnoza",
       "de": "Die Diagnose",
-      "tr": "Teşhis"
+      "tr": "Teşhis",
+      "es": "El diagnóstico"
     },
     "context": {
       "en": "Dr. Mehmedović explains test results to Mr. Kovač.",
       "de": "Dr. Mehmedović erklärt Ergebnisse.",
-      "tr": "Dr. Mehmedović sonuçları açıklıyor."
+      "tr": "Dr. Mehmedović sonuçları açıklıyor.",
+      "es": "El Dr. Mehmedović explica los resultados de unas pruebas al señor Kovač."
     },
     "lines": [
       {
@@ -81,7 +94,8 @@
         "translations": {
           "en": "Mr Kovač, the results show that you have type 2 diabetes. I know it sounds serious, but it’s no reason to panic.",
           "de": "Herr Kovač, Sie haben Typ-2-Diabetes. Kein Grund zur Panik.",
-          "tr": "Bay Kovač, sonuçlar tip 2 diyabetiniz olduğunu gösteriyor. Ciddi geliyor ama paniğe gerek yok."
+          "tr": "Bay Kovač, sonuçlar tip 2 diyabetiniz olduğunu gösteriyor. Ciddi geliyor ama paniğe gerek yok.",
+          "es": "Señor Kovač, los resultados muestran que tiene diabetes tipo 2. Sé que suena serio, pero no hay motivo para alarmarse."
         }
       },
       {
@@ -90,7 +104,8 @@
         "translations": {
           "en": "What exactly does that mean? Do I have to go on insulin straight away?",
           "de": "Was heißt das genau? Muss ich sofort Insulin nehmen?",
-          "tr": "Bu tam olarak ne demek? Hemen insüline mi başlamalıyım?"
+          "tr": "Bu tam olarak ne demek? Hemen insüline mi başlamalıyım?",
+          "es": "¿Qué significa eso exactamente? ¿Tengo que empezar con insulina enseguida?"
         }
       },
       {
@@ -99,7 +114,8 @@
         "translations": {
           "en": "Usually not. Simply put, your body doesn’t use sugar the way it should. The first step is a change of diet, more exercise and probably tablets.",
           "de": "Meist nicht. Einfach gesagt nutzt Ihr Körper Zucker nicht richtig …",
-          "tr": "Çoğu zaman hayır. Basitçe söylemek gerekirse vücudunuz şekeri olması gerektiği gibi kullanmıyor …"
+          "tr": "Çoğu zaman hayır. Basitçe söylemek gerekirse vücudunuz şekeri olması gerektiği gibi kullanmıyor …",
+          "es": "Normalmente no. Dicho de forma sencilla, su cuerpo no utiliza el azúcar como debería. El primer paso es cambiar la alimentación, moverse más y, probablemente, tomar pastillas."
         }
       },
       {
@@ -108,7 +124,8 @@
         "translations": {
           "en": "And if I stick to all that?",
           "de": "Und wenn ich mich an alles halte?",
-          "tr": "Peki bunların hepsine uyarsam?"
+          "tr": "Peki bunların hepsine uyarsam?",
+          "es": "¿Y si cumplo con todo eso?"
         }
       },
       {
@@ -117,7 +134,8 @@
         "translations": {
           "en": "Then the chances are good that we keep the disease under control. See you at the check-up in three months, and if you have questions before then, feel free to call.",
           "de": "Dann stehen die Chancen gut … Kontrolle in drei Monaten.",
-          "tr": "O zaman hastalığı kontrol altında tutma şansımız yüksek. Üç ay sonra kontrolde görüşürüz …"
+          "tr": "O zaman hastalığı kontrol altında tutma şansımız yüksek. Üç ay sonra kontrolde görüşürüz …",
+          "es": "Entonces hay muchas posibilidades de mantener la enfermedad bajo control. Nos vemos en la revisión dentro de tres meses y, si tiene preguntas antes, no dude en llamar."
         }
       }
     ]
@@ -129,23 +147,27 @@
       "question": {
         "en": "What is the first step of treatment?",
         "de": "Erster Behandlungsschritt?",
-        "tr": "Tedavinin ilk adımı?"
+        "tr": "Tedavinin ilk adımı?",
+        "es": "¿Cuál es el primer paso del tratamiento?"
       },
       "options": [
         {
           "en": "diet, exercise and probably tablets",
           "de": "Ernährung, Bewegung, ggf. Tabletten",
-          "tr": "beslenme, hareket ve muhtemelen tablet"
+          "tr": "beslenme, hareket ve muhtemelen tablet",
+          "es": "dieta, ejercicio y, probablemente, pastillas"
         },
         {
           "en": "insulin immediately",
           "de": "sofort Insulin",
-          "tr": "hemen insülin"
+          "tr": "hemen insülin",
+          "es": "insulina de inmediato"
         },
         {
           "en": "surgery",
           "de": "Operation",
-          "tr": "ameliyat"
+          "tr": "ameliyat",
+          "es": "una operación"
         }
       ],
       "correct": 0
@@ -156,23 +178,27 @@
       "question": {
         "en": "Why does the doctor say “Jednostavno rečeno …”?",
         "de": "Warum „Jednostavno rečeno“?",
-        "tr": "Doktor neden “Jednostavno rečeno” diyor?"
+        "tr": "Doktor neden “Jednostavno rečeno” diyor?",
+        "es": "¿Por qué dice el médico “Jednostavno rečeno …”?"
       },
       "options": [
         {
           "en": "to signal a simplified explanation for a lay person",
           "de": "um eine vereinfachte Erklärung anzukündigen",
-          "tr": "sade bir açıklama yapacağını belirtmek için"
+          "tr": "sade bir açıklama yapacağını belirtmek için",
+          "es": "para señalar una explicación simplificada para un profano"
         },
         {
           "en": "to end the conversation",
           "de": "um das Gespräch zu beenden",
-          "tr": "konuşmayı bitirmek için"
+          "tr": "konuşmayı bitirmek için",
+          "es": "para terminar la conversación"
         },
         {
           "en": "to criticise the patient",
           "de": "um den Patienten zu kritisieren",
-          "tr": "hastayı eleştirmek için"
+          "tr": "hastayı eleştirmek için",
+          "es": "para criticar al paciente"
         }
       ],
       "correct": 0
@@ -183,7 +209,8 @@
       "setup": {
         "en": "You are a doctor. Explain a (simple, invented) diagnosis of high blood pressure to a worried patient: reassure, explain simply, give two steps, arrange a check-up.",
         "de": "Du bist Ärztin/Arzt. Erkläre eine Diagnose.",
-        "tr": "Doktor olarak bir teşhisi açıklayın."
+        "tr": "Doktor olarak bir teşhisi açıklayın.",
+        "es": "Haces de médico. Explica un diagnóstico (sencillo e inventado) de hipertensión a una paciente preocupada: tranquilízala, explícalo con sencillez, indica dos pasos y concierta una revisión."
       },
       "turns": [
         {
@@ -192,7 +219,8 @@
           "translations": {
             "en": "Doctor, is it something serious? I’m very worried.",
             "de": "Herr Doktor, ist es ernst?",
-            "tr": "Doktor, ciddi bir şey mi? Çok endişeliyim."
+            "tr": "Doktor, ciddi bir şey mi? Çok endişeliyim.",
+            "es": "Doctor, ¿es algo grave? Estoy muy preocupada."
           }
         },
         {
@@ -212,7 +240,8 @@
           "translations": {
             "en": "What should I do?",
             "de": "Was soll ich tun?",
-            "tr": "Ne yapmalıyım?"
+            "tr": "Ne yapmalıyım?",
+            "es": "¿Qué tengo que hacer?"
           }
         },
         {

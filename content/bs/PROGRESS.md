@@ -321,7 +321,7 @@ Open: native-speaker review of all C1 content (see REVIEW_NOTES.md → C1).
 `es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
 the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts bs` and
 then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
-Status: es not started, fr not started.
+Status: es done 2026-12-25 (34,005 of 34,005 maps, see "es translations" below), fr not started.
 
 ## es translations (Spanish explanations for this course)
 
@@ -342,8 +342,8 @@ Status 2026-12-25 (unique source strings):
 | a2 | 4421 | 4421 | 0 |
 | b1 | 5857 | 5857 | 0 |
 | b2 | 4838 | 4838 | 0 |
-| c1 | 5143 | 80 | 5063 |
-| grammar | 2295 | 2 | 2293 |
-| curriculum | 3356 | 21 | 3335 |
-| total | 29798 | 19107 | 10691 |
+| c1 | 5143 | 5143 | 0 |
+| grammar | 2295 | 2295 | 0 |
+| curriculum | 3356 | 3356 | 0 |
+| total | 29798 | 29798 | 0 |
 <!-- ES-STATUS-END -->
