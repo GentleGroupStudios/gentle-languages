@@ -354,3 +354,27 @@ C1 conventions: readings (genres academic/article/essay/professional/culture) ca
 | 38 | Globale Herausforderungen | de-g-konjunktiv-ii-mixed | done |
 | 39 | Daten und Berichte | de-g-describing-data | done |
 | 40 | Rückblick C1 | (review of earlier C1 topics) | done |
+
+## es translations (Spanish explanations for this course)
+
+`es` comes from the translation memory `content/de/i18n/es/<part>.json` (see `content/i18n/README.md`), applied with
+`cd scripts && npx tsx content/apply-translations.ts de` after every generator run (generate → apply-translations →
+validate → build). Never write `es` into `_src` or directly into the lesson JSON.
+Resume: `npx tsx content/extract-translations.ts de es` (counts + batches in `scratch/i18n/de/es/`), translate a batch
+into `{"<key>": "<Spanish>"}`, `npx tsx content/merge-translations.ts de es <file>`, apply, validate.
+
+<!-- ES-STATUS-START -->
+Status 2026-12-25 (unique source strings):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 2914 | 2914 | 0 |
+| a2 | 3459 | 3459 | 0 |
+| b1 | 2939 | 2939 | 0 |
+| b2 | 3455 | 3455 | 0 |
+| c1 | 3402 | 3402 | 0 |
+| grammar | 2302 | 2302 | 0 |
+| curriculum | 3641 | 3641 | 0 |
+| other | 342 | 342 | 0 |
+| total | 22454 | 22454 | 0 |
+<!-- ES-STATUS-END -->

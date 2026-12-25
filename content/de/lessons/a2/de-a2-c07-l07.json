@@ -5,7 +5,8 @@
   "intro": {
     "en": "Something is wrong with your online order. Write a short message to customer service.",
     "tr": "Çevrimiçi siparişinizde bir sorun var. Müşteri hizmetlerine kısa bir mesaj yazın.",
-    "bs": "Nešto nije u redu s vašom online narudžbom. Napišite kratku poruku korisničkoj službi."
+    "bs": "Nešto nije u redu s vašom online narudžbom. Napišite kratku poruku korisničkoj službi.",
+    "es": "Hay un problema con tu pedido por internet. Escribe un mensaje breve al servicio de atención al cliente."
   },
   "vocabulary": [
     {
@@ -23,6 +24,9 @@
         ],
         "bs": [
           "narudžba"
+        ],
+        "es": [
+          "pedido"
         ]
       }
     },
@@ -42,6 +46,10 @@
         "bs": [
           "isporuka",
           "dostava"
+        ],
+        "es": [
+          "entrega",
+          "envío"
         ]
       }
     },
@@ -62,6 +70,9 @@
         ],
         "bs": [
           "paket"
+        ],
+        "es": [
+          "paquete"
         ]
       }
     },
@@ -80,6 +91,9 @@
         ],
         "bs": [
           "korisnička služba"
+        ],
+        "es": [
+          "atención al cliente"
         ]
       }
     }
@@ -104,6 +118,9 @@
         ],
         "bs": [
           "Paket mi je stigao jučer."
+        ],
+        "es": [
+          "Ayer llegó mi paquete."
         ]
       },
       "focus": "Paket"
@@ -119,6 +136,9 @@
         ],
         "bs": [
           "Nažalost, poslali ste mi pogrešnu veličinu."
+        ],
+        "es": [
+          "Por desgracia, me han enviado la talla equivocada."
         ]
       },
       "focus": "falsche"
@@ -134,6 +154,9 @@
         ],
         "bs": [
           "Broj moje narudžbe je 48213."
+        ],
+        "es": [
+          "Mi número de pedido es 48213."
         ]
       },
       "focus": "Bestellnummer"
@@ -149,6 +172,9 @@
         ],
         "bs": [
           "Imam pitanje u vezi s isporukom."
+        ],
+        "es": [
+          "Tengo una pregunta sobre mi envío."
         ]
       },
       "focus": "Lieferung"
@@ -158,14 +184,16 @@
     "title": {
       "en": "A message to customer service",
       "tr": "Müşteri hizmetlerine bir mesaj",
-      "bs": "Poruka korisničkoj službi"
+      "bs": "Poruka korisničkoj službi",
+      "es": "Un mensaje al servicio de atención al cliente"
     },
     "genre": "email",
     "text": "Sehr geehrte Damen und Herren,\n\nam 3. November habe ich bei Ihnen eine schwarze Winterjacke in Größe M bestellt (Bestellnummer 48213). Gestern ist das Paket angekommen. Leider ist in dem Paket eine blaue Jacke in Größe L. Die blaue Farbe gefällt mir nicht, und die Jacke ist zu groß. Ich möchte die Jacke gern umtauschen. Könnten Sie mir bitte die schwarze Jacke in Größe M schicken? Wie kann ich die falsche Jacke zurückschicken?\n\nVielen Dank im Voraus.\nMit freundlichen Grüßen\nLena Fischer",
     "translation": {
       "en": "Dear Sir or Madam,\n\nOn 3 November I ordered a black winter jacket in size M from you (order number 48213). The parcel arrived yesterday. Unfortunately the parcel contains a blue jacket in size L. I don't like the blue colour, and the jacket is too big. I would like to exchange the jacket. Could you please send me the black jacket in size M? How can I send the wrong jacket back?\n\nThank you in advance.\nKind regards\nLena Fischer",
       "tr": "Sayın yetkili,\n\n3 Kasım'da sizden M bedeninde siyah bir kışlık mont sipariş ettim (sipariş numarası 48213). Paket dün geldi. Maalesef pakette L bedeninde mavi bir mont var. Mavi rengi beğenmiyorum ve mont çok büyük. Montu değiştirmek istiyorum. Bana lütfen M bedeninde siyah montu gönderebilir misiniz? Yanlış montu nasıl geri gönderebilirim?\n\nŞimdiden çok teşekkürler.\nSaygılarımla\nLena Fischer",
-      "bs": "Poštovani,\n\n3. novembra sam kod vas naručila crnu zimsku jaknu u veličini M (broj narudžbe 48213). Paket je stigao jučer. Nažalost, u paketu je plava jakna u veličini L. Plava boja mi se ne sviđa, a jakna je prevelika. Željela bih zamijeniti jaknu. Biste li mi, molim vas, poslali crnu jaknu u veličini M? Kako mogu vratiti pogrešnu jaknu?\n\nUnaprijed hvala.\nS poštovanjem\nLena Fischer"
+      "bs": "Poštovani,\n\n3. novembra sam kod vas naručila crnu zimsku jaknu u veličini M (broj narudžbe 48213). Paket je stigao jučer. Nažalost, u paketu je plava jakna u veličini L. Plava boja mi se ne sviđa, a jakna je prevelika. Željela bih zamijeniti jaknu. Biste li mi, molim vas, poslali crnu jaknu u veličini M? Kako mogu vratiti pogrešnu jaknu?\n\nUnaprijed hvala.\nS poštovanjem\nLena Fischer",
+      "es": "Estimados señores:\n\nEl 3 de noviembre les pedí una chaqueta de invierno negra en la talla M (número de pedido 48213). El paquete llegó ayer. Por desgracia, el paquete contiene una chaqueta azul en la talla L. No me gusta el color azul y la chaqueta me queda demasiado grande. Me gustaría cambiar la chaqueta. ¿Podrían enviarme, por favor, la chaqueta negra en la talla M? ¿Cómo puedo devolver la chaqueta equivocada?\n\nMuchas gracias de antemano.\nUn saludo cordial,\nLena Fischer"
     },
     "questions": [
       {
@@ -173,23 +201,27 @@
         "question": {
           "en": "What did Lena order?",
           "tr": "Lena ne sipariş etti?",
-          "bs": "Šta je Lena naručila?"
+          "bs": "Šta je Lena naručila?",
+          "es": "¿Qué pidió Lena?"
         },
         "options": [
           {
             "en": "a black jacket in M",
             "tr": "M beden siyah bir mont",
-            "bs": "crnu jaknu u M"
+            "bs": "crnu jaknu u M",
+            "es": "una chaqueta negra en M"
           },
           {
             "en": "a blue jacket in L",
             "tr": "L beden mavi bir mont",
-            "bs": "plavu jaknu u L"
+            "bs": "plavu jaknu u L",
+            "es": "una chaqueta azul en L"
           },
           {
             "en": "a black jacket in L",
             "tr": "L beden siyah bir mont",
-            "bs": "crnu jaknu u L"
+            "bs": "crnu jaknu u L",
+            "es": "una chaqueta negra en L"
           }
         ],
         "correct": 0
@@ -199,23 +231,27 @@
         "question": {
           "en": "What does Lena want?",
           "tr": "Lena ne istiyor?",
-          "bs": "Šta Lena želi?"
+          "bs": "Šta Lena želi?",
+          "es": "¿Qué quiere Lena?"
         },
         "options": [
           {
             "en": "to exchange the jacket",
             "tr": "montu değiştirmek",
-            "bs": "zamijeniti jaknu"
+            "bs": "zamijeniti jaknu",
+            "es": "cambiar la chaqueta"
           },
           {
             "en": "her money back",
             "tr": "parasını geri",
-            "bs": "novac nazad"
+            "bs": "novac nazad",
+            "es": "que le devuelvan el dinero"
           },
           {
             "en": "a second jacket",
             "tr": "ikinci bir mont",
-            "bs": "drugu jaknu"
+            "bs": "drugu jaknu",
+            "es": "una segunda chaqueta"
           }
         ],
         "correct": 0
@@ -229,7 +265,8 @@
       "task": {
         "en": "You ordered white trainers (size 42) online, but you received grey ones in size 44. Write an email (50–70 words) to customer service: what did you order, what arrived, what do you want?",
         "tr": "İnternetten beyaz spor ayakkabı (42 numara) sipariş ettiniz ama 44 numara gri ayakkabı geldi. Müşteri hizmetlerine bir e-posta yazın (50–70 sözcük): ne sipariş ettiniz, ne geldi, ne istiyorsunuz?",
-        "bs": "Naručili ste online bijele patike (broj 42), ali ste dobili sive u broju 44. Napišite e-mail (50–70 riječi) korisničkoj službi: šta ste naručili, šta je stiglo, šta želite?"
+        "bs": "Naručili ste online bijele patike (broj 42), ali ste dobili sive u broju 44. Napišite e-mail (50–70 riječi) korisničkoj službi: šta ste naručili, šta je stiglo, šta želite?",
+        "es": "Has pedido por internet unas zapatillas deportivas blancas (talla 42), pero te han llegado unas grises de la talla 44. Escribe un correo (50–70 palabras) al servicio de atención al cliente: ¿qué pediste, qué llegó, qué quieres?"
       },
       "minWords": 50,
       "maxWords": 70,
@@ -244,17 +281,20 @@
         {
           "en": "formal greeting and closing",
           "tr": "resmî hitap ve kapanış",
-          "bs": "formalni pozdrav i završetak"
+          "bs": "formalni pozdrav i završetak",
+          "es": "saludo y despedida formales"
         },
         {
           "en": "correct adjective endings (weiße Turnschuhe, die falschen Schuhe)",
           "tr": "doğru sıfat ekleri (weiße Turnschuhe, die falschen Schuhe)",
-          "bs": "ispravni nastavci pridjeva (weiße Turnschuhe, die falschen Schuhe)"
+          "bs": "ispravni nastavci pridjeva (weiße Turnschuhe, die falschen Schuhe)",
+          "es": "terminaciones de adjetivo correctas (weiße Turnschuhe, die falschen Schuhe)"
         },
         {
           "en": "a polite request with könnten",
           "tr": "könnten ile kibar bir rica",
-          "bs": "ljubazna molba s könnten"
+          "bs": "ljubazna molba s könnten",
+          "es": "una petición educada con könnten"
         }
       ]
     }

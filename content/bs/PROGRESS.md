@@ -315,3 +315,35 @@ C1 totals (2026-12-23): 400 lessons, 1,918 exercises (≈4.8 per lesson), 66 dis
 1,024 new C1 vocabulary items (5,132 total minus 4,108 from A1–B2), 26 new C1 grammar topics (175 grammar files in total).
 Validator: `npx tsx content/validate.ts --lang bs` → 0 errors, 0 warnings; `npx tsx content/build.ts` succeeds.
 Open: native-speaker review of all C1 content (see REVIEW_NOTES.md → C1).
+
+## Spanish/French translations of this course (es, fr)
+
+`es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
+the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts bs` and
+then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
+Status: es not started, fr not started.
+
+## es translations (Spanish explanations for this course)
+
+`es` comes from the translation memory `content/bs/i18n/es/<part>.json` (see `content/i18n/README.md`), applied with
+`cd scripts && npx tsx content/apply-translations.ts bs` after every generator run (generate → apply-translations →
+validate → build). Never write `es` into `_src` or directly into the lesson JSON.
+Resume: `npx tsx content/extract-translations.ts bs es` (counts + batches in `scratch/i18n/bs/es/`), translate a batch
+into `{"<key>": "<Spanish>"}`, `npx tsx content/merge-translations.ts bs es <file>`, apply, validate.
+The Bosnian material (words, sentences, forms, quoted examples) stays Bosnian; only the English/German/Turkish
+explanations and glosses are translated (European Spanish, *tú* in instructions).
+
+<!-- ES-STATUS-START -->
+Status 2026-12-25 (unique source strings):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 3888 | 3888 | 0 |
+| a2 | 4421 | 4421 | 0 |
+| b1 | 5857 | 5857 | 0 |
+| b2 | 4838 | 4838 | 0 |
+| c1 | 5143 | 80 | 5063 |
+| grammar | 2295 | 2 | 2293 |
+| curriculum | 3356 | 21 | 3335 |
+| total | 29798 | 19107 | 10691 |
+<!-- ES-STATUS-END -->

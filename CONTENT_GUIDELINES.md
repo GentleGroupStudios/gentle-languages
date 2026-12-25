@@ -42,6 +42,12 @@ The validator prints one summary line per course and optional language (`optiona
 en, de, tr and bs. Once the retrofit of existing content into a language is done, add it to
 `REQUIRED_TRANSLATION_LANGS` (and to `Languages.RequiredTranslations` in the backend and `REQUIRED_LANGS` in the admin app).
 
+**Retrofitting es/fr into the en/de/tr/bs courses** uses a translation memory per course
+(`content/<course>/i18n/<lang>/<part>.json`, see [content/i18n/README.md](content/i18n/README.md)), never the lesson
+JSON or the generator sources: generators rewrite whole files without `es`/`fr`, and
+`scripts/content/apply-translations.ts` writes them back. Always run **generate → apply-translations → validate →
+build**.
+
 **Names**: keep personal names identical in all translations (Lena stays Lena) so answers stay
 comparable. Prefer names that are pronounceable in all six languages.
 
@@ -196,6 +202,9 @@ npm run content:validate              # all languages, writes content/coverage.j
 npm run content:validate -- --lang tr # one language
 npm run content:build                 # validate + expand exercises → content/dist/*.json
 npm run content:coverage              # regenerate CONTENT_COVERAGE.md
+npx tsx content/apply-translations.ts  # after any generator run: write es/fr from content/<course>/i18n into the JSON
+npx tsx content/extract-translations.ts de es [part]    # es/fr translation status + translator batches (scratch/, gitignored)
+npx tsx content/merge-translations.ts de es <file.json> # add translated batches to the memory
 npm run content:generate -- --lang de --level A2 --chapter 5   # optional AI-assisted drafting (needs ANTHROPIC_API_KEY)
 ```
 

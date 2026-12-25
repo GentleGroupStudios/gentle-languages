@@ -216,3 +216,10 @@ Totals so far: 1072 new vocabulary items, 322 example sentences, 1907 exercises,
 | c39 | Data, Trends and Reports | nominalization, advanced-participle-clauses | done (10 lessons, 21 new words, 47 exercises, 27 types) |
 | c40 | C1 Exam Practice | all C1 topics | done (10 lessons, 11 new words, 56 exercises, 25 types) |
 <!-- C1-STATUS-END -->
+
+## Spanish/French translations of this course (es, fr)
+
+`es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
+the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts en` and
+then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
+Status: es not started, fr not started.

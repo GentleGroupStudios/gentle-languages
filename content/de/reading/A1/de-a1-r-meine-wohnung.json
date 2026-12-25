@@ -8,14 +8,16 @@
     "en": "My flat",
     "tr": "Dairem",
     "bs": "Moj stan",
-    "de": "Meine Wohnung"
+    "de": "Meine Wohnung",
+    "es": "Mi piso"
   },
   "genre": "email",
   "text": "Liebe Selma,\n\nich habe jetzt eine Wohnung in München! Die Wohnung ist klein, aber hell. Sie hat zwei Zimmer, eine Küche und ein Bad. Das Wohnzimmer ist groß. Dort stehen ein Sofa, ein Tisch und zwei Stühle. Das Schlafzimmer ist klein. Da sind ein Bett und ein Schrank.\n\nDie Küche ist neu. Leider habe ich keinen Balkon. Die Miete ist 850 Euro. Das ist teuer, aber die Wohnung ist im Zentrum. Das Krankenhaus ist nur zehn Minuten weg.\n\nBesuchst du mich bald?\n\nLiebe Grüße\nAmra",
   "translation": {
     "en": "Dear Selma,\n\nI now have a flat in Munich! The flat is small but bright. It has two rooms, a kitchen and a bathroom. The living room is big. There is a sofa, a table and two chairs there. The bedroom is small. There is a bed and a wardrobe.\n\nThe kitchen is new. Unfortunately I don't have a balcony. The rent is 850 euros. That is expensive, but the flat is in the centre. The hospital is only ten minutes away.\n\nWill you visit me soon?\n\nLove,\nAmra",
     "tr": "Sevgili Selma,\n\nartık Münih'te bir dairem var! Daire küçük ama aydınlık. İki odası, bir mutfağı ve bir banyosu var. Oturma odası büyük. Orada bir kanepe, bir masa ve iki sandalye var. Yatak odası küçük. Orada bir yatak ve bir dolap var.\n\nMutfak yeni. Maalesef balkonum yok. Kira 850 avro. Bu pahalı ama daire merkezde. Hastane sadece on dakika uzaklıkta.\n\nYakında beni ziyaret eder misin?\n\nSevgiler\nAmra",
-    "bs": "Draga Selma,\n\nsada imam stan u Minhenu! Stan je mali, ali svijetao. Ima dvije sobe, kuhinju i kupatilo. Dnevna soba je velika. Tamo su kauč, sto i dvije stolice. Spavaća soba je mala. Tamo su krevet i ormar.\n\nKuhinja je nova. Nažalost, nemam balkon. Kirija je 850 eura. To je skupo, ali stan je u centru. Bolnica je udaljena samo deset minuta.\n\nHoćeš li me uskoro posjetiti?\n\nSrdačan pozdrav\nAmra"
+    "bs": "Draga Selma,\n\nsada imam stan u Minhenu! Stan je mali, ali svijetao. Ima dvije sobe, kuhinju i kupatilo. Dnevna soba je velika. Tamo su kauč, sto i dvije stolice. Spavaća soba je mala. Tamo su krevet i ormar.\n\nKuhinja je nova. Nažalost, nemam balkon. Kirija je 850 eura. To je skupo, ali stan je u centru. Bolnica je udaljena samo deset minuta.\n\nHoćeš li me uskoro posjetiti?\n\nSrdačan pozdrav\nAmra",
+    "es": "Querida Selma:\n\n¡Ya tengo piso en Múnich! El piso es pequeño, pero luminoso. Tiene dos habitaciones, una cocina y un baño. El salón es grande. Hay un sofá, una mesa y dos sillas. El dormitorio es pequeño. Hay una cama y un armario.\n\nLa cocina es nueva. Por desgracia, no tengo balcón. El alquiler es de 850 euros. Es caro, pero el piso está en el centro. El hospital está a solo diez minutos.\n\n¿Vendrás a verme pronto?\n\nUn abrazo,\nAmra"
   },
   "questions": [
     {
@@ -23,7 +25,8 @@
       "question": {
         "en": "How many rooms does the flat have?",
         "tr": "Dairenin kaç odası var?",
-        "bs": "Koliko soba ima stan?"
+        "bs": "Koliko soba ima stan?",
+        "es": "¿Cuántas habitaciones tiene el piso?"
       },
       "options": [
         "1",
@@ -37,18 +40,21 @@
       "question": {
         "en": "Amra has a balcony.",
         "tr": "Amra'nın balkonu var.",
-        "bs": "Amra ima balkon."
+        "bs": "Amra ima balkon.",
+        "es": "Amra tiene balcón."
       },
       "options": [
         {
           "en": "true",
           "tr": "doğru",
-          "bs": "tačno"
+          "bs": "tačno",
+          "es": "verdadero"
         },
         {
           "en": "false",
           "tr": "yanlış",
-          "bs": "netačno"
+          "bs": "netačno",
+          "es": "falso"
         }
       ],
       "correct": 1
@@ -58,23 +64,27 @@
       "question": {
         "en": "What is in the bedroom?",
         "tr": "Yatak odasında ne var?",
-        "bs": "Šta je u spavaćoj sobi?"
+        "bs": "Šta je u spavaćoj sobi?",
+        "es": "¿Qué hay en el dormitorio?"
       },
       "options": [
         {
           "en": "a sofa and a table",
           "tr": "bir kanepe ve bir masa",
-          "bs": "kauč i sto"
+          "bs": "kauč i sto",
+          "es": "un sofá y una mesa"
         },
         {
           "en": "a bed and a wardrobe",
           "tr": "bir yatak ve bir dolap",
-          "bs": "krevet i ormar"
+          "bs": "krevet i ormar",
+          "es": "una cama y un armario"
         },
         {
           "en": "two chairs",
           "tr": "iki sandalye",
-          "bs": "dvije stolice"
+          "bs": "dvije stolice",
+          "es": "dos sillas"
         }
       ],
       "correct": 1
@@ -84,23 +94,27 @@
       "question": {
         "en": "Why is the flat good for Amra despite the rent?",
         "tr": "Kiraya rağmen daire Amra için neden iyi?",
-        "bs": "Zašto je stan dobar za Amru uprkos kiriji?"
+        "bs": "Zašto je stan dobar za Amru uprkos kiriji?",
+        "es": "¿Por qué el piso es bueno para Amra a pesar del alquiler?"
       },
       "options": [
         {
           "en": "It is in the centre, near the hospital.",
           "tr": "Merkezde, hastaneye yakın.",
-          "bs": "U centru je, blizu bolnice."
+          "bs": "U centru je, blizu bolnice.",
+          "es": "Está en el centro, cerca del hospital."
         },
         {
           "en": "It is very big.",
           "tr": "Çok büyük.",
-          "bs": "Jako je velik."
+          "bs": "Jako je velik.",
+          "es": "Es muy grande."
         },
         {
           "en": "It has a garden.",
           "tr": "Bahçesi var.",
-          "bs": "Ima baštu."
+          "bs": "Ima baštu.",
+          "es": "Tiene jardín."
         }
       ],
       "correct": 0

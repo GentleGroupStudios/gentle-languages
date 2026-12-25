@@ -5,7 +5,8 @@
   "intro": {
     "en": "Listen to a radio weather forecast. Focus on regions, temperatures and weather words.",
     "tr": "Radyodaki bir hava durumu tahminini dinleyin. Bölgelere, sıcaklıklara ve hava sözcüklerine odaklanın.",
-    "bs": "Slušajte vremensku prognozu na radiju. Obratite pažnju na regije, temperature i riječi za vrijeme."
+    "bs": "Slušajte vremensku prognozu na radiju. Obratite pažnju na regije, temperature i riječi za vrijeme.",
+    "es": "Escucha el parte meteorológico de la radio. Fíjate en las regiones, las temperaturas y las palabras del tiempo."
   },
   "vocabulary": [
     {
@@ -25,6 +26,10 @@
         "bs": [
           "vremenska prognoza",
           "izvještaj o vremenu"
+        ],
+        "es": [
+          "parte meteorológico",
+          "previsión del tiempo"
         ]
       }
     },
@@ -42,6 +47,9 @@
           "sıcaklık"
         ],
         "bs": [
+          "temperatura"
+        ],
+        "es": [
           "temperatura"
         ]
       }
@@ -62,6 +70,9 @@
         "bs": [
           "grmljavina",
           "nevrijeme"
+        ],
+        "es": [
+          "tormenta"
         ]
       }
     },
@@ -81,6 +92,9 @@
         ],
         "bs": [
           "magla"
+        ],
+        "es": [
+          "niebla"
         ]
       }
     },
@@ -98,6 +112,10 @@
         ],
         "bs": [
           "minus"
+        ],
+        "es": [
+          "menos",
+          "bajo cero"
         ]
       }
     }
@@ -121,6 +139,10 @@
         ],
         "bs": [
           "Slušajte sada vremensku prognozu."
+        ],
+        "es": [
+          "Escuchen ahora el parte meteorológico.",
+          "Y ahora, la previsión del tiempo."
         ]
       },
       "focus": "Wetterbericht",
@@ -137,6 +159,9 @@
         ],
         "bs": [
           "Temperature su između deset i petnaest stepeni."
+        ],
+        "es": [
+          "Las temperaturas están entre diez y quince grados."
         ]
       },
       "focus": "Temperaturen"
@@ -152,6 +177,9 @@
         ],
         "bs": [
           "Poslijepodne će biti grmljavine."
+        ],
+        "es": [
+          "Por la tarde habrá tormentas."
         ]
       },
       "focus": "Gewitter"
@@ -167,6 +195,9 @@
         ],
         "bs": [
           "Ujutro je maglovito. Oprez u magli!"
+        ],
+        "es": [
+          "Por la mañana hay niebla. ¡Cuidado con la niebla!"
         ]
       },
       "focus": "Nebel"
@@ -183,6 +214,10 @@
         ],
         "bs": [
           "Noću minus tri stepena."
+        ],
+        "es": [
+          "Por la noche, tres grados bajo cero.",
+          "Por la noche, menos tres grados."
         ]
       },
       "focus": "minus"
@@ -192,12 +227,14 @@
     "title": {
       "en": "The weather forecast",
       "tr": "Hava durumu",
-      "bs": "Vremenska prognoza"
+      "bs": "Vremenska prognoza",
+      "es": "El parte meteorológico"
     },
     "context": {
       "en": "A weather forecast on the radio on Friday evening.",
       "tr": "Cuma akşamı radyoda bir hava durumu tahmini.",
-      "bs": "Vremenska prognoza na radiju u petak navečer."
+      "bs": "Vremenska prognoza na radiju u petak navečer.",
+      "es": "Un parte meteorológico en la radio un viernes por la noche."
     },
     "lines": [
       {
@@ -206,7 +243,8 @@
         "translations": {
           "en": "And now the weather for tomorrow, Saturday.",
           "tr": "Ve şimdi yarın, cumartesi için hava durumu.",
-          "bs": "A sada vrijeme za sutra, subotu."
+          "bs": "A sada vrijeme za sutra, subotu.",
+          "es": "Y ahora el tiempo para mañana, sábado."
         }
       },
       {
@@ -215,7 +253,8 @@
         "translations": {
           "en": "In the north it will be cloudy and windy, in the afternoon it will rain. Highs of twelve degrees.",
           "tr": "Kuzeyde hava bulutlu ve rüzgârlı, öğleden sonra yağmur yağacak. En yüksek sıcaklık on iki derece.",
-          "bs": "Na sjeveru oblačno i vjetrovito, poslijepodne kiša. Najviša temperatura dvanaest stepeni."
+          "bs": "Na sjeveru oblačno i vjetrovito, poslijepodne kiša. Najviša temperatura dvanaest stepeni.",
+          "es": "En el norte estará nublado y hará viento; por la tarde lloverá. Máximas de doce grados."
         }
       },
       {
@@ -224,7 +263,8 @@
         "translations": {
           "en": "In the south the sun will shine. Temperatures will rise to eighteen degrees.",
           "tr": "Güneyde güneş parlayacak. Sıcaklıklar on sekiz dereceye çıkacak.",
-          "bs": "Na jugu će sijati sunce. Temperature rastu do osamnaest stepeni."
+          "bs": "Na jugu će sijati sunce. Temperature rastu do osamnaest stepeni.",
+          "es": "En el sur brillará el sol. Las temperaturas subirán hasta los dieciocho grados."
         }
       },
       {
@@ -233,7 +273,8 @@
         "translations": {
           "en": "In the evening there will be thunderstorms in the Alps. At night it will cool down to five degrees.",
           "tr": "Akşam Alplerde gök gürültülü sağanak var. Gece sıcaklık beş dereceye düşecek.",
-          "bs": "Navečer grmljavina u Alpima. Noću se rashlađuje na pet stepeni."
+          "bs": "Navečer grmljavina u Alpima. Noću se rashlađuje na pet stepeni.",
+          "es": "Por la tarde-noche habrá tormentas en los Alpes. Por la noche bajarán hasta los cinco grados."
         }
       }
     ]
@@ -245,23 +286,27 @@
       "question": {
         "en": "How is the weather in the north tomorrow?",
         "tr": "Yarın kuzeyde hava nasıl?",
-        "bs": "Kakvo je sutra vrijeme na sjeveru?"
+        "bs": "Kakvo je sutra vrijeme na sjeveru?",
+        "es": "¿Qué tiempo hará mañana en el norte?"
       },
       "options": [
         {
           "en": "cloudy, windy, rain in the afternoon",
           "tr": "bulutlu, rüzgârlı, öğleden sonra yağmur",
-          "bs": "oblačno, vjetrovito, poslijepodne kiša"
+          "bs": "oblačno, vjetrovito, poslijepodne kiša",
+          "es": "nublado, viento, lluvia por la tarde"
         },
         {
           "en": "sunny and 18 degrees",
           "tr": "güneşli ve 18 derece",
-          "bs": "sunčano i 18 stepeni"
+          "bs": "sunčano i 18 stepeni",
+          "es": "soleado y 18 grados"
         },
         {
           "en": "snow",
           "tr": "kar",
-          "bs": "snijeg"
+          "bs": "snijeg",
+          "es": "nieve"
         }
       ],
       "correct": 0
@@ -272,23 +317,27 @@
       "question": {
         "en": "Where is it warmest?",
         "tr": "En sıcak nerede?",
-        "bs": "Gdje je najtoplije?"
+        "bs": "Gdje je najtoplije?",
+        "es": "¿Dónde hará más calor?"
       },
       "options": [
         {
           "en": "in the south",
           "tr": "güneyde",
-          "bs": "na jugu"
+          "bs": "na jugu",
+          "es": "en el sur"
         },
         {
           "en": "in the north",
           "tr": "kuzeyde",
-          "bs": "na sjeveru"
+          "bs": "na sjeveru",
+          "es": "en el norte"
         },
         {
           "en": "in the Alps at night",
           "tr": "gece Alplerde",
-          "bs": "noću u Alpima"
+          "bs": "noću u Alpima",
+          "es": "en los Alpes por la noche"
         }
       ],
       "correct": 0
@@ -299,7 +348,8 @@
       "question": {
         "en": "Listen and write the temperature as a number.",
         "tr": "Dinleyin ve sıcaklığı rakamla yazın.",
-        "bs": "Slušajte i napišite temperaturu brojem."
+        "bs": "Slušajte i napišite temperaturu brojem.",
+        "es": "Escucha y escribe la temperatura en cifras."
       },
       "answers": [
         "-7",

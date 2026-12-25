@@ -302,3 +302,10 @@ See curriculum/B2/*.json and curriculum/C1/*.json (chapter topics follow the CEF
 
 - **C1 complete: 400 lessons (c01–c40 × 10).** Schema limits met: reading questions limited to true_false / mc_comprehension / main_idea / specific_information / contextual_vocabulary; fixed genre and rubric lists; unknown types (e.g. `report`, `register_choice`, `error_detection`, `listen_order`) rejected – reports written as `description` / `formal_email` / `essay`; no postposition POS (`preposition` used). `speaker_intention` needs audio or a lesson dialogue.
 - Open: native review of all C1 content and verification of every factual claim listed in REVIEW_NOTES.md "## C1".
+
+## Spanish/French translations of this course (es, fr)
+
+`es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
+the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts tr` and
+then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
+Status: es not started, fr not started.
