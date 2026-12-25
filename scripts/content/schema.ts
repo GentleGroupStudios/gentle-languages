@@ -21,7 +21,8 @@ export type Lang = (typeof LANGS)[number];
 /**
  * Instruction languages every localized map (L10n / L10nList) MUST contain, minus the target language itself.
  *
- * Spanish ("es") and French ("fr") are supported course and UI languages but are deliberately NOT required yet:
+ * Spanish ("es") became required on 2026-12-25 after all en/de/tr/bs content was translated (content/<course>/i18n/es,
+ * applied with scripts/content/apply-translations.ts). French ("fr") is a supported course and UI language but is NOT required yet:
  * the existing en/de/tr/bs content was written before they existed and has no Spanish/French strings (Spanish
  * content has no French strings either). Missing "es"/"fr" entries fall back to English at runtime (mobile
  * i18n/content helpers and backend L10n.Pick), and the validator prints one summary line per course and optional
@@ -32,8 +33,8 @@ export type Lang = (typeof LANGS)[number];
  * Languages.RequiredTranslations in backend/GentleLanguages.Domain/Enums.cs and to REQUIRED_LANGS in
  * apps/admin/src/components/ui.tsx.
  */
-export const REQUIRED_TRANSLATION_LANGS: readonly Lang[] = ['en', 'de', 'tr', 'bs'];
-/** Supported languages whose translations are tracked but optional (currently: es, fr). */
+export const REQUIRED_TRANSLATION_LANGS: readonly Lang[] = ['en', 'de', 'tr', 'bs', 'es'];
+/** Supported languages whose translations are tracked but optional (currently: fr). */
 export const OPTIONAL_TRANSLATION_LANGS: readonly Lang[] = LANGS.filter((l) => !REQUIRED_TRANSLATION_LANGS.includes(l));
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 export type Level = (typeof LEVELS)[number];
