@@ -25,7 +25,7 @@ The person who carries out the action takes the **dative**: *Ustaya kapıyı tam
 (With intransitive verbs the causee is accusative: *Çocuğu güldürdüm.*)
 
 ### Official style: causative + passive
-*Belgelerin tercüme ettir**il**mesi gerekmektedir.* · *Fotokopilerin onayla**t**ıl**ması zorunludur.*
+*Belgelerin tercüme ettir**il**mesi gerekmektedir.* · *Fotokopilerin onaylat**ıl**ması zorunludur.*
 Read right to left: onayla-t-ıl-ma-sı = "its being caused to be certified".`,
     de: `## Kausative stapeln
 

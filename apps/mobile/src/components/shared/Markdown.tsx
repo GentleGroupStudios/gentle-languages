@@ -1,98 +1,50 @@
-import { Fragment, type ReactNode } from 'react';
-import { Linking, View } from 'react-native';
+import { Fragment } from 'react';
+import { Linking, Text as RNText, View } from 'react-native';
 
 import { Text } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { fonts } from '@/design/tokens';
 
-/**
- * Small, dependency-free Markdown renderer for grammar explanations and legal documents.
- * Supports: # headings, paragraphs, **bold**, *italic*, `code`, [links](url), - / 1. lists, > quotes, tables, ---.
- */
-type Block =
-  | { k: 'h'; level: number; text: string }
-  | { k: 'p'; text: string }
-  | { k: 'ul' | 'ol'; items: string[] }
-  | { k: 'quote'; text: string }
-  | { k: 'hr' }
-  | { k: 'table'; rows: string[][] }
-  | { k: 'code'; text: string };
+import { type InlineNode, parseInline, parseMarkdown } from './markdownParse';
 
-export function parseMarkdown(src: string): Block[] {
-  const lines = src.replace(/\r\n/g, '\n').split('\n');
-  const out: Block[] = [];
-  let i = 0;
-  while (i < lines.length) {
-    const line = lines[i];
-    if (!line.trim()) { i++; continue; }
-    if (line.startsWith('```')) {
-      const buf: string[] = [];
-      i++;
-      while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]);
-      i++;
-      out.push({ k: 'code', text: buf.join('\n') });
-      continue;
-    }
-    const h = /^(#{1,6})\s+(.*)$/.exec(line);
-    if (h) { out.push({ k: 'h', level: h[1].length, text: h[2] }); i++; continue; }
-    if (/^(-{3,}|\*{3,})\s*$/.test(line)) { out.push({ k: 'hr' }); i++; continue; }
-    if (/^\s*\|.*\|\s*$/.test(line)) {
-      const rows: string[][] = [];
-      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) {
-        const cells = lines[i].trim().slice(1, -1).split('|').map((c) => c.trim());
-        if (!cells.every((c) => /^:?-{2,}:?$/.test(c))) rows.push(cells);
-        i++;
-      }
-      out.push({ k: 'table', rows });
-      continue;
-    }
-    if (/^\s*[-*+]\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) items.push(lines[i++].replace(/^\s*[-*+]\s+/, ''));
-      out.push({ k: 'ul', items });
-      continue;
-    }
-    if (/^\s*\d+[.)]\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) items.push(lines[i++].replace(/^\s*\d+[.)]\s+/, ''));
-      out.push({ k: 'ol', items });
-      continue;
-    }
-    if (line.startsWith('>')) {
-      const buf: string[] = [];
-      while (i < lines.length && lines[i].startsWith('>')) buf.push(lines[i++].replace(/^>\s?/, ''));
-      out.push({ k: 'quote', text: buf.join(' ') });
-      continue;
-    }
-    const buf: string[] = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{1,6}\s|```|>|\s*[-*+]\s|\s*\d+[.)]\s|\s*\|)/.test(lines[i])) buf.push(lines[i++].trim());
-    out.push({ k: 'p', text: buf.join(' ') });
-  }
-  return out;
+export { parseInline, parseMarkdown };
+
+function InlineNodes({ nodes, color, bold, italic, strike }: { nodes: InlineNode[]; color?: string; bold?: boolean; italic?: boolean; strike?: boolean }) {
+  const { colors } = useTheme();
+  return (
+    <>
+      {nodes.map((n, k) => {
+        if (typeof n === 'string') return <Fragment key={k}>{n}</Fragment>;
+        // Spans use the plain RN Text so they inherit the parent's variant (size, colour, line height).
+        if (n.t === 'code') return <RNText key={k} style={{ fontFamily: fonts.mono, backgroundColor: colors.surfaceAlt }}>{n.text}</RNText>;
+        if (n.t === 'link') return <RNText key={k} style={{ color: colors.primary, textDecorationLine: 'underline' }} accessibilityRole="link" onPress={() => Linking.openURL(n.url)}>{n.label}</RNText>;
+        const b = bold || n.t === 'b';
+        const it = italic || n.t === 'i';
+        const st = strike || n.t === 's';
+        return (
+          <RNText key={k} style={{ color: color ? ((colors as unknown as Record<string, string>)[color] ?? color) : undefined, fontWeight: b ? '700' : undefined, fontStyle: it ? 'italic' : undefined, textDecorationLine: st ? 'line-through' : undefined }}>
+            <InlineNodes nodes={n.children} color={color} bold={b} italic={it} strike={st} />
+          </RNText>
+        );
+      })}
+    </>
+  );
 }
 
 function Inline({ text, color }: { text: string; color?: string }) {
-  const { colors } = useTheme();
-  const nodes: ReactNode[] = [];
-  const re = /(\*\*[^*]+\*\*|__[^_]+__|\*[^*]+\*|_[^_]+_|`[^`]+`|\[[^\]]+\]\([^)]+\))/g;
-  let last = 0;
-  let m: RegExpExecArray | null;
-  let key = 0;
-  while ((m = re.exec(text))) {
-    if (m.index > last) nodes.push(text.slice(last, m.index));
-    const tok = m[0];
-    if (tok.startsWith('**') || tok.startsWith('__')) nodes.push(<Text key={key++} style={{ fontWeight: '700' }} color={color}>{tok.slice(2, -2)}</Text>);
-    else if (tok.startsWith('`')) nodes.push(<Text key={key++} style={{ fontFamily: fonts.mono, backgroundColor: colors.surfaceAlt }}>{tok.slice(1, -1)}</Text>);
-    else if (tok.startsWith('[')) {
-      const [, label, url] = /\[([^\]]+)\]\(([^)]+)\)/.exec(tok)!;
-      nodes.push(<Text key={key++} color="primary" style={{ textDecorationLine: 'underline' }} accessibilityRole="link" onPress={() => Linking.openURL(url)}>{label}</Text>);
-    } else nodes.push(<Text key={key++} style={{ fontStyle: 'italic' }} color={color}>{tok.slice(1, -1)}</Text>);
-    last = m.index + tok.length;
-  }
-  if (last < text.length) nodes.push(text.slice(last));
-  return <>{nodes.map((n, i) => <Fragment key={i}>{n}</Fragment>)}</>;
+  return <InlineNodes nodes={parseInline(text)} color={color} />;
 }
 
+/** Inline Markdown (bold, italic, strike, code, links) inside a parent <Text>, for short texts such as grammar summaries. */
+export function InlineMarkdown({ text, color }: { text: string; color?: string }) {
+  return <Inline text={text} color={color} />;
+}
+
+/**
+ * Small, dependency-free Markdown renderer for grammar explanations and legal documents.
+ * Supports: # headings, paragraphs, **bold**, *italic*, ~~strike~~ (also nested, CommonMark rules), `code`,
+ * [links](url), - / 1. lists, > quotes, tables, ---.
+ */
 export function Markdown({ source, lang }: { source: string; lang?: string }) {
   const { colors, radius } = useTheme();
   const blocks = parseMarkdown(source);

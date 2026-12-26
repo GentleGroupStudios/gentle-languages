@@ -36,7 +36,7 @@ Store requirements change. Re-check the current Apple App Store Review Guideline
 ## 4. Apple App Store
 - ☑ App icon 1024×1024 PNG, no transparency: `store-assets/marketing/brand/png/icon-1024.png` (Gentlingo mark, 2026-12-26).
 - ☑ iPhone 6.9" screenshots 1290×2796, 8 per locale (en, de, tr, bs, es, fr), framed + raw: `store-assets/ios/<lang>/screenshots/`. Captured from the real web build with real progress on a local LocalDB API; no AI tutor or speaking screen (not enabled / needs a microphone).
-- ☐ 13" iPad screenshots (2064×2752) — required while `supportsTablet: true`. Capture them or set `supportsTablet: false`. **[Owner decision]**
+- ☑ 13" iPad screenshots 2064×2752, 8 per locale, framed + raw: `store-assets/ios/<lang>/screenshots-ipad/` (tablet layout of the real web build at 1032×1376 @2). Needed while `supportsTablet: true`.
 - ☑ Name (≤ 30), subtitle (≤ 30), promotional text (≤ 170), description (≤ 4000), keywords (≤ 100 bytes), what's new: drafts in `store-assets/ios/{en,de,tr,bs,es,fr}/` (limits checked by `generate-listings.cjs`). ☐ Native-speaker check per language. Bosnian is not an App Store language: use the English listing for Bosnia.
 - ☐ **French (`fr`) listing:** French translations of all course content exist (2026-12-26). Do not publish it before `docs/legal/*.fr.md` have been legally reviewed.
 - ☐ Support URL, marketing URL (optional), privacy policy URL.
@@ -64,7 +64,7 @@ Collected and linked to the user: email address (registered accounts), display n
 - ☑ Screenshot accounts with real progress (local LocalDB, lessons/reviews completed through the API, email verified via the real link) — store-assets/README.md.
 - ☐ Review demo account on production (complete lessons through the app, not by editing the DB).
 - ☑ Captured with the web build at device sizes (workflow in `store-assets/README.md`). Retake after UI changes.
-- ☑ Sequence and captions (localized en/de/tr/bs/es/fr): 1 Learn every day · 2 A1–C1 path · 3 Smart vocabulary repetition · 4 Grammar · 5 Real-life conversations · 6 Listening & pronunciation · 7 AI tutor · 8 Progress & achievements. Only show features that work in the build being submitted (e.g., omit the AI tutor screenshot if AI is not enabled at launch).
+- ☑ Sequence and captions (localized en/de/tr/bs/es/fr), same for iPhone, iPad and Play: 1 Home / daily goal · 2 Chapter path · 3 Vocabulary review · 4 Grammar · 5 Dialogue · 6 Listening · 7 Statistics · 8 Quests & badges. AI tutor and speaking are not shown (AI is disabled in this build, so the app hides the tutor tab; speaking needs a microphone). Add an AI tutor screenshot only if AI ships.
 - ☐ No mock-ups that misrepresent features; no national flags as the only language indicator.
 
 ## 8. Final checks before submission

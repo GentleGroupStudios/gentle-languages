@@ -50,11 +50,55 @@ interface Ctx {
   focusPool: string[];
 }
 
-function vocabChoices(v: VocabItem, ctx: Ctx, n = 3): VocabItem[] {
-  const others = ctx.pool.filter((o) => o.id !== v.id && o.t !== v.t
-    && !Object.values(o.translations).some((tr, i) => tr[0] === Object.values(v.translations)[i]?.[0]));
-  const samePos = others.filter((o) => o.pos === v.pos);
-  const chosen = pick(samePos.length >= n ? samePos : others, n, ctx.rnd);
+/** Comparison key for generated answer options: case-, Unicode-form-, whitespace- and punctuation-insensitive (symbols such as − ° € stay). */
+export function optionKey(s: string | undefined | null): string {
+  return (s ?? '').normalize('NFKC').toLocaleLowerCase('en').replace(/[\s\p{P}]+/gu, ' ').trim();
+}
+
+/** Drops options that would look the same as an earlier one (see optionKey). */
+export function uniqueOptions(list: string[]): string[] {
+  const seen = new Set<string>();
+  return list.filter((o) => { const k = optionKey(o); if (!k || seen.has(k)) return false; seen.add(k); return true; });
+}
+
+/** Option keys of an item: the target text and, per language, every accepted gloss (the primary one is shown). */
+function optionKeys(v: VocabItem): { target: string; gloss: Map<string, Set<string>> } {
+  return {
+    target: optionKey(v.t),
+    gloss: new Map(Object.entries(v.translations).map(([lang, list]) => [lang, new Set((list ?? []).map(optionKey).filter(Boolean))])),
+  };
+}
+
+/**
+ * True when two items would show the same option text, or share an accepted gloss, in the target language or in any
+ * instruction language (fr "salut" is a gloss of both "hi" and "hello", so both answers would be right).
+ */
+function collides(a: ReturnType<typeof optionKeys>, b: ReturnType<typeof optionKeys>): boolean {
+  if (a.target === b.target) return true;
+  for (const [lang, ga] of a.gloss) {
+    const gb = b.gloss.get(lang);
+    if (gb) for (const g of ga) if (gb.has(g)) return true;
+  }
+  return false;
+}
+
+/**
+ * Picks up to n distractors for v. No two options (v included) may show the same text in the target language or in
+ * any instruction language, e.g. fr "salut" for both "Hallo" and "Tschüss", or "Hallo"/"hallo". Same part of speech
+ * is preferred; other parts of speech fill up when the same-POS pool has too few distinct items.
+ */
+export function vocabChoices(v: VocabItem, pool: VocabItem[], rnd: () => number, n = 3): VocabItem[] {
+  const taken = [optionKeys(v)];
+  const chosen: VocabItem[] = [];
+  const candidates = pool.filter((o) => o.id !== v.id);
+  const ordered = [...shuffle(candidates.filter((o) => o.pos === v.pos), rnd), ...shuffle(candidates.filter((o) => o.pos !== v.pos), rnd)];
+  for (const o of ordered) {
+    if (chosen.length >= n) break;
+    const k = optionKeys(o);
+    if (taken.some((t) => collides(t, k))) continue;
+    taken.push(k);
+    chosen.push(o);
+  }
   return chosen;
 }
 
@@ -87,7 +131,7 @@ function deriveExercises(src: LessonSource, kind: string, ctx: Ctx, vocabById: M
 
   // 2. Recognition: MC translation / reverse / listen-select
   focusVocab.forEach((v, i) => {
-    const distractors = vocabChoices(v, ctx);
+    const distractors = vocabChoices(v, ctx.pool, ctx.rnd);
     if (distractors.length < 2) return;
     const opts = shuffle([v, ...distractors], ctx.rnd);
     const correct = opts.findIndex((o) => o.id === v.id);
@@ -122,7 +166,8 @@ function deriveExercises(src: LessonSource, kind: string, ctx: Ctx, vocabById: M
     const tokens = tokenize(s.t);
     const rotation = i % 4;
     if (rotation === 0 && !s.noOrder && tokens.length >= 3 && tokens.length <= 12) {
-      const distractorWords = pick(ctx.pool.map((v) => v.t).filter((w) => !s.t.includes(w) && tokenize(w).length === 1), tokens.length > 6 ? 1 : 2, ctx.rnd);
+      const tokenKeys = new Set(tokens.map(optionKey));
+      const distractorWords = pick(uniqueOptions(ctx.pool.map((v) => v.t).filter((w) => !s.t.includes(w) && tokenize(w).length === 1 && !tokenKeys.has(optionKey(w)))), tokens.length > 6 ? 1 : 2, ctx.rnd);
       mk('word_ordering', { question: primary(s.translations), items: tokens, distractors: distractorWords, unit: 'word', alternatives: (s.alt ?? []).map(tokenize) });
     } else if (rotation === 1) {
       mk('translate_sentence', { question: primary(s.translations), answers: targets, answerLang: 'target' });
@@ -133,7 +178,7 @@ function deriveExercises(src: LessonSource, kind: string, ctx: Ctx, vocabById: M
     }
     if (s.focus) {
       const text = s.t.replace(s.focus, '___');
-      const others = pick(ctx.focusPool.filter((f) => f !== s.focus && f.toLowerCase() !== s.focus!.toLowerCase()), 2, ctx.rnd);
+      const others = pick(uniqueOptions(ctx.focusPool.filter((f) => optionKey(f) !== optionKey(s.focus))), 2, ctx.rnd);
       const options = others.length >= 2 ? shuffle([s.focus, ...others], ctx.rnd) : null;
       mk('fill_blank', { text, translation: primary(s.translations), blanks: [{ answers: [s.focus], options }] });
     }
@@ -148,7 +193,7 @@ function deriveExercises(src: LessonSource, kind: string, ctx: Ctx, vocabById: M
       const line = lines[idx];
       const pool = ctx.pool.flatMap((v) => (v.example ? [v.example.t] : [])).filter((t) => t !== line.t);
       const others = lines.filter((_, k) => k !== idx && k !== idx - 1).map((l) => l.t);
-      const distractors = pick([...new Set([...others, ...pool])].filter((t) => t !== line.t), 2, ctx.rnd);
+      const distractors = pick(uniqueOptions([...others, ...pool].filter((t) => optionKey(t) !== optionKey(line.t))), 2, ctx.rnd);
       if (distractors.length < 2) continue;
       const opts = shuffle([line.t, ...distractors], ctx.rnd);
       const context = lines.slice(Math.max(0, idx - 2), idx).map((l) => `${l.speaker}: ${l.t}`).join('\n');

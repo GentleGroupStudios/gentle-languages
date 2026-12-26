@@ -3,6 +3,7 @@ import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { useActiveCourse, useBookmarkLesson, useLesson } from '@/api/hooks';
+import { InlineMarkdown } from '@/components/shared/Markdown';
 import { Button, Card, Chip, EmptyState, Icon, IconButton, Notice, QueryView, Screen, Section, Text } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
@@ -34,7 +35,7 @@ export default function LessonIntro() {
               {offline ? <Notice tone="info" icon="downloaded" message={t('lesson.offlineCopy')} /> : null}
               {l.status !== 'published' ? <Chip label={t(`contentStatus.${l.status}`)} tone="warning" size="sm" /> : null}
               {l.targetTitle ? <Text variant="target" lang={tLocale}>{l.targetTitle}</Text> : null}
-              {l.intro ? <Text>{l.intro}</Text> : null}
+              {l.intro ? <Text><InlineMarkdown text={l.intro} /></Text> : null}
               <Chip icon="clock" label={t('common.minutes', { count: l.estimatedMinutes })} />
               {l.objectives.length ? (
                 <Section title={t('lesson.objectives')}>
@@ -69,7 +70,7 @@ export default function LessonIntro() {
                 <Section title={t('lesson.grammarNote')}>
                   <Card tone="primary" onPress={() => router.push({ pathname: '/grammar/[id]', params: { id: l.grammarNote!.topicId } })} accessibilityLabel={l.grammarNote.title}>
                     <Text variant="bodyStrong">{l.grammarNote.title}</Text>
-                    <Text color="textMuted">{l.grammarNote.summary}</Text>
+                    <Text color="textMuted"><InlineMarkdown text={l.grammarNote.summary} /></Text>
                     {l.grammarNote.examples.map((ex, i) => (
                       <View key={i} style={{ marginTop: 6 }}>
                         <Text lang={tLocale} style={{ fontStyle: 'italic' }}>{ex.t}</Text>
@@ -97,7 +98,7 @@ export default function LessonIntro() {
                   </Card>
                 </Section>
               ) : null}
-              {l.culturalNote ? <Notice tone="info" icon="globe" title={t('lesson.culturalNote')} message={l.culturalNote} /> : null}
+              {l.culturalNote ? <Notice tone="info" icon="globe" title={t('lesson.culturalNote')} message={<InlineMarkdown text={l.culturalNote} />} /> : null}
               {!l.exercises.length ? <EmptyState icon="leaf" title={t('lesson.noExercises')} message={t('lesson.noExercisesBody')} compact /> : null}
             </>
           );

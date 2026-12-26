@@ -1,7 +1,7 @@
 import type { EvaluationResult, ExerciseDto, ExerciseResponse } from '@gentle/shared';
 import * as Haptics from 'expo-haptics';
 import { useEffect, useRef, useState } from 'react';
-import { Platform, ScrollView, View, type ScrollViewInstance } from 'react-native';
+import { Platform, ScrollView, useWindowDimensions, View, type ScrollViewInstance } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -37,6 +37,9 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
   const { t } = useTranslation();
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
+  // Tablets: centre short exercises vertically instead of leaving a large empty area below them.
+  const { width: winW, height: winH } = useWindowDimensions();
+  const centred = winW >= 700 && winH >= 900;
   const settings = useSettings();
   const [session, setSession] = useState<SessionState>(() =>
     createSession(exercises, { speakingEnabled: settings.speakingEnabled, listeningEnabled: settings.listeningEnabled, retryWrong: retryWrong && feedback }),
@@ -159,7 +162,7 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
           {[title, remaining !== null ? t('player.timeLeft', { time: `${Math.floor(remaining / 60000)}:${String(Math.floor((remaining % 60000) / 1000)).padStart(2, '0')}` }) : null].filter(Boolean).join(' · ')}
         </Text>
       ) : null}
-      <ScrollView ref={scrollRef} style={{ flex: 1 }} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 20, gap: 20, width: '100%', maxWidth: maxContentWidth, alignSelf: 'center', paddingBottom: 40 }}>
+      <ScrollView ref={scrollRef} style={{ flex: 1 }} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 20, gap: 20, width: '100%', maxWidth: maxContentWidth, alignSelf: 'center', paddingBottom: 40, ...(centred ? { flexGrow: 1, justifyContent: 'center' as const } : null) }}>
         {item.retry ? <Notice tone="info" icon="refresh" message={t('player.retryNotice')} /> : null}
         <ExercisePrompt exercise={item.exercise} />
         <ExerciseRenderer key={`${item.exercise.id}-${session.index}`} exercise={item.exercise} value={draft} onChange={setDraft} onSubmit={(r) => check(r)} locked={!!evaluation} evaluation={evaluation} />

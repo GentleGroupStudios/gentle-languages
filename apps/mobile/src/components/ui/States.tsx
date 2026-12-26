@@ -52,7 +52,7 @@ export function ErrorState({ error, onRetry, compact, title }: ErrorProps) {
 }
 
 /** Inline notice banner (info / warning / success / danger). */
-export function Notice({ tone = 'info', icon, title, message, action }: { tone?: 'info' | 'warning' | 'success' | 'danger'; icon?: IconName; title?: string; message: string; action?: React.ReactNode }) {
+export function Notice({ tone = 'info', icon, title, message, action }: { tone?: 'info' | 'warning' | 'success' | 'danger'; icon?: IconName; title?: string; message: React.ReactNode; action?: React.ReactNode }) {
   const { colors, radius } = useTheme();
   const map = { info: [colors.infoSoft, colors.info], warning: [colors.warningSoft, colors.warning], success: [colors.successSoft, colors.success], danger: [colors.dangerSoft, colors.danger] } as const;
   const [bg, fg] = map[tone];

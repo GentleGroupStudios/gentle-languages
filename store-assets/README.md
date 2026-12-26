@@ -13,6 +13,8 @@ store-assets/
   ios/{en,de,tr,bs,es,fr}/listing.md            # name, subtitle, promotional text, keywords, what's new, description
   ios/{lang}/screenshots/01-home.png …          # 1290×2796 framed marketing screenshots (upload these)
   ios/{lang}/screenshots/raw/…                  # 1290×2796 raw captures of the real app (no frame)
+  ios/{lang}/screenshots-ipad/01-home.png …     # 2064×2752 framed iPad 13" screenshots (upload these)
+  ios/{lang}/screenshots-ipad/raw/…             # 2064×2752 raw iPad captures (tablet layout)
   android/{lang}/listing.md                     # title, short + full description, release notes
   android/{lang}/screenshots/01-home.png …      # 1080×1920 framed (upload these)
   android/{lang}/screenshots/raw/…              # 1080×1920 raw captures
@@ -67,7 +69,7 @@ The script renders:
 
 ## Screenshots: capture workflow
 
-Screenshots must show **real screens of the app**. Never mock up features that don't exist. The current set (2026-12-26) was captured from the Expo **web build** against a **local** API with LocalDB and real progress. Retake it when the UI changes.
+Screenshots must show **real screens of the app**. Never mock up features that don't exist. The current set (iPhone, iPad and Play, retaken 2026-12-26 after the display fixes) was captured from the Expo **web build** against a **local** API with LocalDB and real progress. Retake it when the UI changes.
 
 1. **Local backend, LocalDB only.** Never point a screenshot run at a remote database. Run the built API with a non-Development environment, so .NET user-secrets (which may hold production values) are **not loaded**, and pass the connection string on the command line:
 
@@ -84,7 +86,7 @@ Screenshots must show **real screens of the app**. Never mock up features that d
    The log must say `Hosting environment: Screens` and `Jwt:SigningKey is not configured` (proof that no secrets were loaded). Content is imported from `content/dist` automatically.
 
    For verification emails, point `Email__SmtpHost` to a local SMTP sink (e.g. `127.0.0.1:2525`, `Email__UseSsl=false`) and use the link from the captured mail.
-2. **Accounts with real progress.** Register `screens-<lang>@localhost.test` through the API or app (random password, never committed). Verify the email with the real link and complete onboarding. Then complete about 14 A1 lessons through the lesson-attempt API, and leave the vocabulary reviews **due** so the review screen shows a card. Never edit the database to fake progress. Course per listing language:
+2. **Accounts with natural progress.** Register `screens-<lang>@localhost.test` through the API or app (random password, never committed; an old account is removed with `DELETE /me`, never in the database). Verify the email with the real link and complete onboarding with a 15-minute daily goal. Then complete the first **3** A1 lessons through the lesson-attempt API with realistic answer times (7–23 s per exercise), answer a few reviews and rate some words hard or forgotten, so a few cards are **due** about 10 minutes later for the review screen. Result: roughly 15 minutes and 270–330 XP today, goal just reached, 1-day streak (a longer streak needs real activity on several days; never backdate attempts). Never edit the database to fake progress. Chapter 2 is still locked for these accounts, so the dialogue comes from chapter 1 (`…-a1-c01-l04`); grammar topics and library items are not locked. Course per listing language:
 
    | Listing | Course | Learner name |
    |---|---|---|
@@ -98,10 +100,11 @@ Screenshots must show **real screens of the app**. Never mock up features that d
 3. **Web build:** `cd apps/mobile && EXPO_PUBLIC_API_URL=http://localhost:5090 npx expo export -p web --output-dir <tmp>/web`. Serve it on `localhost:8099` with SPA fallback and the `Cross-Origin-Opener-Policy: same-origin` / `Cross-Origin-Embedder-Policy: credentialless` headers (needed by expo-sqlite on web).
 4. **Capture:** use headless Chrome through the DevTools protocol (no extra npm dependency) with a light colour scheme and the locale emulated:
    - iOS 6.9": viewport 430×932 @3 → 1290×2796
-   - Play phone: 360×640 @3 → 1080×1920 (Play rejects aspect ratios over 2:1)
+   - Play phone: 360×640 @3 → 1080×1920 (Play rejects aspect ratios over 2:1; 360 px is also the narrowest common Android width, so it checks wrapping)
+   - iPad 13": viewport 1032×1376 @2 → 2064×2752 with an iPad user agent. At this width the app uses its tablet layout: navigation sidebar on the left, content in a centred column of at most 760 px (`Screen` in `apps/mobile/src/components/ui/Screen.tsx`, breakpoint `wideBreakpoint` = 900).
 5. **Sequence** (same in every locale):
    1. `01-home`: Home / daily goal
-   2. `02-path`: Chapter path (A1, lessons with progress)
+   2. `02-path`: Chapter path (A1 chapter 1, first lessons done)
    3. `03-review`: Vocabulary review (spaced repetition)
    4. `04-grammar`: Grammar topic explained in the UI language
    5. `05-dialogue`: Dialogue with translations
@@ -110,7 +113,7 @@ Screenshots must show **real screens of the app**. Never mock up features that d
    8. `08-achievements`: Quests and badges
 
    **Not captured:** the AI tutor (disabled in this build; capture it only if AI ships, as an extra screen) and speaking/pronunciation (needs a microphone and Azure speech, so it cannot be captured honestly from a headless browser).
-6. **Frame:** brand-coloured background, logo mark and a short caption on top, the raw screenshot below. Captions (translated, truthful) are in the table below. The raw files stay in `screenshots/raw/`.
+6. **Frame:** brand-coloured background, logo mark and a short caption on top, the raw screenshot below (iPhone 1290×2796, iPad 2064×2752, Play 1080×1920; same captions). Captions (translated, truthful) are in the table below. The raw files stay in `screenshots/raw/`.
 
 The scratch scripts used for this run (API launcher, learner, CDP driver, framer) are not committed. The steps above reproduce them.
 

@@ -16,10 +16,11 @@ export const TAB_META: Record<string, { icon: IconName; label: string }> = {
 };
 
 /** Bottom tab bar on phones, labelled sidebar on wide screens (web/tablet). */
-export function AppTabBar({ state, descriptors, emitter, navigateToTab, insets, sidebar }: BottomTabBarProps & { sidebar: boolean }) {
+export function AppTabBar({ state, descriptors, emitter, navigateToTab, insets, sidebar, hidden = [] }: BottomTabBarProps & { sidebar: boolean; hidden?: string[] }) {
   const { t } = useTranslation();
   const { colors, radius } = useTheme();
   const items = state.routes.map((route, index) => {
+    if (hidden.includes(route.name) && index !== state.index) return null;
     const focused = index === state.index;
     const meta = TAB_META[route.name] ?? { icon: 'dot' as IconName, label: route.name };
     const label = t(meta.label);

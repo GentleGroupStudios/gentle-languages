@@ -147,7 +147,7 @@ module.exports = {
     ],
     xa: 't0 r0',
     x: [
-      C('specific_information', 'What did MESS originally stand for? // Wofür stand MESS? // MESS başlangıçta ne anlama geliyordu?', ['Mala eksperimentalna scena Sarajevo // Kleine experimentelle Bühne // Küçük Deneysel Sahne Saraybosna', 'Muzički evropski scenski susreti // … // …', 'Međunarodni eksperimentalni studio // … // …'], 0),
+      C('specific_information', 'What did MESS originally stand for? // Wofür stand MESS? // MESS başlangıçta ne anlama geliyordu?', ['Mala eksperimentalna scena Sarajevo', 'Muzički evropski scenski susreti', 'Međunarodni eksperimentalni studio'], 0),
       C('true_false', 'According to the note, MESS stopped during the siege. // MESS pausierte während der Belagerung. // MESS kuşatma sırasında durdu.', ['true // richtig // doğru', 'false // falsch // yanlış'], 1),
       W('informal_email', 'Write an informal email (90–120 words) inviting a friend to a festival performance: what, when, why it’s worth seeing, a practical detail. // Lade einen Freund zu einer Vorstellung ein. // Bir arkadaşı gösteriye davet edin.', 90, 120, 'Ćao Mirza,\n\nimam dvije karte za predstavu na festivalu u subotu u osam. Riječ je o gostovanju jednog pozorišta iz Ljubljane – predstava je skoro bez riječi, samo pokret i muzika, pa nema veze što ne znaš slovenski. Kritike su odlične, a meni je reditelj već poznat po jednoj predstavi koju sam gledala prošle godine i od koje nisam mogla spavati. Hajde da se nađemo u pola osam ispred ulaza, da ne žurimo. Javi do četvrtka, da kartu ne dam nekom drugom!\n\nPozdrav,\nNejra', ck3('reg', 'len'), { rubric: ['task', 'formality', 'vocabulary', 'grammar'] }),
     ],

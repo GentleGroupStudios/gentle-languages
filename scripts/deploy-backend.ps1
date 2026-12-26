@@ -34,7 +34,7 @@ $profile = Join-Path $root 'backend/GentleLanguages.Api/Properties/PublishProfil
 $args = @('publish', $api, '-c', 'Release', "/p:PublishProfile=$profile")
 if ($WhatIf) {
   # Local folder publish only (no upload) to verify the package.
-  $args = @('publish', $api, '-c', 'Release', '-r', 'win-x64', '--self-contained', 'true', '-o', (Join-Path $root 'artifacts/api'))
+  $args = @('publish', $api, '-c', 'Release', '-r', 'win-x86', '--self-contained', 'true', '-o', (Join-Path $root 'artifacts/api'))
 } else {
   $args += "/p:Password=$($env:MONSTERASP_DEPLOY_PASSWORD)"
 }

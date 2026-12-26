@@ -9,6 +9,16 @@ const BUNDLE_ID = process.env.APP_BUNDLE_ID?.trim() || 'de.gentlegroup.languages
 const EAS_PROJECT_ID = process.env.EAS_PROJECT_ID?.trim() || undefined;
 const VERSION = process.env.APP_VERSION?.trim() || '1.0.0';
 
+/**
+ * LOCAL TEST BUILDS ONLY: LOCAL_ANDROID_CLEARTEXT=true lets an Android release build talk to a plain-HTTP API on the
+ * developer machine (emulator: http://10.0.2.2:5090). Never set it for store builds; it is refused together with
+ * APP_ENV=production or an https API URL. See docs/LOCAL_ANDROID_TESTING.md.
+ */
+const LOCAL_CLEARTEXT = process.env.LOCAL_ANDROID_CLEARTEXT === 'true';
+if (LOCAL_CLEARTEXT && (process.env.APP_ENV === 'production' || process.env.EXPO_PUBLIC_API_URL?.startsWith('https://'))) {
+  throw new Error('LOCAL_ANDROID_CLEARTEXT is for local test builds against an http:// API only, never for production/store builds.');
+}
+
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: APP_NAME,
@@ -81,6 +91,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-apple-authentication',
     'expo-web-browser',
     'expo-sharing',
+    ...(LOCAL_CLEARTEXT ? ['./plugins/with-local-cleartext'] : []),
   ],
   experiments: {
     typedRoutes: false,

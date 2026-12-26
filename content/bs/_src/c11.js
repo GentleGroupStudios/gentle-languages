@@ -179,7 +179,7 @@ module.exports = {
       ], [['slaviti', 'to celebrate // feiern // kutlamak'], ['musliman', 'Muslim // Muslim // Müslüman'], ['katolik', 'Catholic // Katholik // Katolik'], ['pravoslavac', 'Orthodox Christian // orthodoxer Christ // Ortodoks']]),
     x: [
       M('word_matching', [['Bajram', 'Bajram šerif mubarek olsun!'], ['Božić', 'Sretan Božić!'], ['Nova godina', 'Sretna Nova godina!'], ['rođendan', 'Sretan rođendan!']], { i: 'Match the occasion and the greeting. // Ordne Anlass und Gruß zu. // Durumu ve tebriği eşleştirin.' }),
-      C('scenario_decision', 'Your neighbour Hajra brings you baklava at Bajram. What do you say? // Deine Nachbarin bringt dir zu Bayram Baklava. Was sagst du? // Komşunuz bayramda baklava getiriyor. Ne dersiniz?', ['Hvala! Bajram šerif mubarek olsun! // Danke! … // Teşekkürler! …', 'Sretan rođendan! // … // …', 'Dobar tek, laku noć! // … // …'], 0),
+      C('scenario_decision', 'Your neighbour Hajra brings you baklava at Bajram. What do you say? // Deine Nachbarin bringt dir zu Bayram Baklava. Was sagst du? // Komşunuz bayramda baklava getiriyor. Ne dersiniz?', ['Hvala! Bajram šerif mubarek olsun!', 'Sretan rođendan!', 'Dobar tek, laku noć!'], 0),
     ],
   },
   7: {

@@ -55,7 +55,8 @@ export default function LevelOverview() {
                         </View>
                         <View style={{ flex: 1, gap: 4 }}>
                           <Text variant="bodyStrong">{c.title}</Text>
-                          <Text variant="caption" color="textMuted" numberOfLines={1}>{c.topic}</Text>
+                          {/* c.topic is an internal tag (e.g. "countries-languages"); show the localized description instead */}
+                          <Text variant="caption" color="textMuted" numberOfLines={2}>{c.description.trim() || t('home.lessonsAvailable', { count: authored })}</Text>
                           <ProgressBar value={c.progressPercent / 100} label={t('level.chapterProgress')} height={6} />
                           {authored < lessons.length ? <Chip size="sm" label={t('level.partiallyAvailable', { count: authored, total: lessons.length })} tone="warning" /> : null}
                         </View>

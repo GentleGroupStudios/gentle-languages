@@ -38,8 +38,9 @@ These steps need your accounts, money or decisions. Nobody can do them for you.
 | Play icon 512 | `store-assets/marketing/brand/png/play-icon-512.png` |
 | Play feature graphic 1024×500 | `store-assets/marketing/brand/png/feature-graphic-1024x500.png` |
 | iPhone 6.9" screenshots 1290×2796 (upload these) | `store-assets/ios/<lang>/screenshots/*.png` |
+| iPad 13" screenshots 2064×2752 (upload these) | `store-assets/ios/<lang>/screenshots-ipad/*.png` |
 | Play phone screenshots 1080×1920 (upload these) | `store-assets/android/<lang>/screenshots/*.png` |
-| Raw captures without frame (backup / alternative) | `store-assets/{ios,android}/<lang>/screenshots/raw/` |
+| Raw captures without frame (backup / alternative) | `store-assets/{ios,android}/<lang>/screenshots/raw/`, `store-assets/ios/<lang>/screenshots-ipad/raw/` |
 | App Review notes / App access | `store-assets/review-notes.md` |
 | App Privacy and Data safety answers, age ratings | `store-assets/privacy-answers.md` |
 
@@ -97,7 +98,7 @@ Language availability changes. Check it in the console while you set up the list
 
 Screenshots: under "iPhone 6.9" Display", upload `ios/<lang>/screenshots/01-…08-…png` in order. Apple uses these for the smaller iPhones too.
 
-**iPad:** `supportsTablet` is currently `true`, so Apple will ask for 13" iPad screenshots (2064×2752). Either capture them (the web build at 1032×1376 @2, same workflow as in README) or set `supportsTablet: false` in `apps/mobile/app.config.ts` before the build. **[Owner decision]**
+**iPad:** `supportsTablet` is `true`, so Apple asks for 13" iPad screenshots. Under "iPad 13" Display", upload `ios/<lang>/screenshots-ipad/01-…08-…png` (2064×2752, portrait) in order. They show the app's tablet layout (navigation sidebar, centred reading column), captured from the same build and accounts as the iPhone set. If you set `supportsTablet: false` instead, skip them.
 
 **A7. Build:** upload the production build via EAS (`eas submit -p ios`, or Transporter). Export compliance is answered by `ITSAppUsesNonExemptEncryption=false`.
 
@@ -145,7 +146,7 @@ Screenshots: under "iPhone 6.9" Display", upload `ios/<lang>/screenshots/01-…0
 - App icon: `marketing/brand/png/play-icon-512.png`
 - Feature graphic: `marketing/brand/png/feature-graphic-1024x500.png`. It is language-neutral, so the same file works for all languages.
 - Phone screenshots: `android/<lang>/screenshots/01-…08-…png` (1080×1920, 8 per language, which is the maximum).
-- Tablet screenshots: only if you want the tablet badge. Optional, not prepared.
+- Tablet screenshots: only if you want the tablet badge. Optional, not prepared for Play (the iPad set in `ios/<lang>/screenshots-ipad/` has a 3:4 ratio and could be reused for a 10" tablet slot after checking Play's current tablet rules).
 
 **B5. Monetize** (only if Premium ships): create subscriptions `gentle_premium_monthly` and `gentle_premium_annual` with base plans and prices, link them in RevenueCat, and test with license testers.
 

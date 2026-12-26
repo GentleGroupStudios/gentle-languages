@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { useActiveCourse } from '@/api/hooks';
-import { Markdown } from '@/components/shared/Markdown';
+import { InlineMarkdown, Markdown } from '@/components/shared/Markdown';
 import { Button, Card, Chip, Icon, QueryView, Screen, Section, Text } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
@@ -59,13 +59,13 @@ export default function GrammarDetail() {
                     <Card key={i} tone="sunken">
                       <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
                         <Icon name="close" size={18} color={colors.danger} />
-                        <Text lang={locale} style={{ textDecorationLine: 'line-through', flex: 1 }}>{m.wrong}</Text>
+                        <Text lang={locale} style={{ textDecorationLine: 'line-through', flex: 1 }}><InlineMarkdown text={m.wrong} /></Text>
                       </View>
                       <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
                         <Icon name="check" size={18} color={colors.success} />
-                        <Text lang={locale} variant="bodyStrong" style={{ flex: 1 }}>{m.right}</Text>
+                        <Text lang={locale} variant="bodyStrong" style={{ flex: 1 }}><InlineMarkdown text={m.right} /></Text>
                       </View>
-                      <Text variant="caption" color="textMuted">{m.explanation}</Text>
+                      <Text variant="caption" color="textMuted"><InlineMarkdown text={m.explanation} /></Text>
                     </Card>
                   ))}
                 </Section>

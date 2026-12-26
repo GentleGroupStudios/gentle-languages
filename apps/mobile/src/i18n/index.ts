@@ -2,6 +2,7 @@ import type { LanguageCode } from '@gentle/shared';
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 
+import { queryClient } from '@/api/queryClient';
 import { usePreferences } from '@/stores/preferences';
 import bs from './locales/bs.json';
 import de from './locales/de.json';
@@ -30,9 +31,15 @@ export function initI18n(lang?: LanguageCode) {
     initAsync: false,
     react: { useSuspense: false },
   });
+  // web: <html lang> follows the UI language (screen readers, browser hyphenation of headings)
+  const syncDocumentLang = (l: string) => { if (typeof document !== 'undefined') document.documentElement.lang = l; };
+  syncDocumentLang(i18n.language);
+  i18n.on('languageChanged', syncDocumentLang);
   // follow interface-language changes from settings
   usePreferences.subscribe((s, prev) => {
-    if (s.settings.interfaceLanguage !== prev.settings.interfaceLanguage) void i18n.changeLanguage(s.settings.interfaceLanguage);
+    if (s.settings.interfaceLanguage === prev.settings.interfaceLanguage) return;
+    // Server texts (recommendations, level names, …) are localized via Accept-Language: refetch them in the new language.
+    void i18n.changeLanguage(s.settings.interfaceLanguage).then(() => queryClient.invalidateQueries());
   });
   return i18n;
 }

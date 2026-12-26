@@ -8,6 +8,7 @@ import { focusRing, type InteractionState } from '@/components/ui/focus';
 import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
 import { motion } from '@/design/tokens';
+import { formatIpa } from '@/lib/text';
 import { AudioButton } from '../parts/AudioButton';
 import type { ExerciseOf, RendererProps } from '../types';
 
@@ -37,7 +38,7 @@ export function FlashcardRenderer({ exercise, onSubmit, locked }: RendererProps<
         <Animated.View style={[face, elevation.mid, front]}>
           <Text variant="display" align="center" lang={tLocale}>{d.front}</Text>
           {genderLabel || d.plural ? <Text color="textMuted" align="center">{[genderLabel, d.plural ? `${t('vocab.plural')}: ${d.plural}` : null].filter(Boolean).join(' · ')}</Text> : null}
-          {d.ipa ? <Text color="textSubtle" variant="callout">/{d.ipa}/</Text> : null}
+          {formatIpa(d.ipa) ? <Text color="textSubtle" variant="callout">{formatIpa(d.ipa)}</Text> : null}
           <Text variant="caption" color="textSubtle" style={{ position: 'absolute', bottom: 16 }}>{t('flashcards.tapToReveal')}</Text>
         </Animated.View>
         <Animated.View style={[face, elevation.mid, back]}>

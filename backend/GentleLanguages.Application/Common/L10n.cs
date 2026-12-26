@@ -27,7 +27,8 @@ public static class L10n
     private static bool Present(JsonNode? n) => n switch
     {
         null => false,
-        JsonValue jv when jv.TryGetValue<string>(out var s) => !string.IsNullOrWhiteSpace(s),
+        // "…" alone is an authoring placeholder for "not translated yet": fall back like a missing value.
+        JsonValue jv when jv.TryGetValue<string>(out var s) => !string.IsNullOrWhiteSpace(s) && s.Trim() is not ("…" or "..."),
         JsonArray a => a.Count > 0,
         _ => true,
     };

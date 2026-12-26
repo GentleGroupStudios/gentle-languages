@@ -10,6 +10,7 @@ import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
 import { AudioButton } from '@/features/exercises/parts/AudioButton';
 import { formatDate } from '@/i18n/format';
+import { formatIpa } from '@/lib/text';
 
 /** Word detail. Grammar fields render only when the server provides them for this language. */
 export default function VocabularyDetail() {
@@ -37,7 +38,7 @@ export default function VocabularyDetail() {
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
                   <View style={{ flex: 1, gap: 4 }}>
                     <Text variant="display" lang={locale}>{w.text}</Text>
-                    {w.ipa ? <Text color="textMuted">/{w.ipa}/</Text> : null}
+                    {formatIpa(w.ipa) ? <Text color="textMuted">{formatIpa(w.ipa)}</Text> : null}
                   </View>
                   <AudioButton text={w.text} lang={w.language} />
                 </View>

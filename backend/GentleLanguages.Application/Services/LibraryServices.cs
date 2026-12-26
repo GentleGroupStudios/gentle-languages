@@ -117,7 +117,7 @@ public class LibraryService(IAppDbContext db, CatalogService catalog, IOptions<C
     }
 }
 
-public class PracticeService(IAppDbContext db, CatalogService catalog, IOptions<ContentOptions> content, TimeProvider clock)
+public class PracticeService(IAppDbContext db, CatalogService catalog, IOptions<ContentOptions> content, TimeProvider clock, IAiProvider ai)
 {
     public async Task<PracticeSummaryDto> SummaryAsync(Guid userId, string courseId, CancellationToken ct)
     {
@@ -215,7 +215,7 @@ public class PracticeService(IAppDbContext db, CatalogService catalog, IOptions<
         var hasListening = await db.LibraryItems.AnyAsync(i => i.TargetLanguage == ctx.Enrollment.TargetLanguage && i.Kind == "listening" && i.Level == ctx.Enrollment.CurrentLevel, ct);
         if (hasListening && settings?.ListeningEnabled != false) list.Add(new("listening", T.Listening, ctx.Enrollment.CurrentLevel, 6, null, preferred.Contains("listening") ? 55 : 35));
         if (settings?.SpeakingEnabled != false) list.Add(new("speaking", T.Speaking, ctx.Enrollment.CurrentLevel, 5, null, preferred.Contains("speaking") ? 50 : 30));
-        list.Add(new("ai_tutor", T.Ai, T.AiSub, 10, null, 20));
+        if (ai.Enabled) list.Add(new("ai_tutor", T.Ai, T.AiSub, 10, null, 20)); // never recommend a disabled feature
         // Fit the plan into the daily goal: always keep top item, then add while time allows.
         var ordered = list.OrderByDescending(r => r.Priority).ToList();
         var plan = new List<RecommendationDto>();

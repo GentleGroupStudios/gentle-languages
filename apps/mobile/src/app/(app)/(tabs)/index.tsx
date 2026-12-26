@@ -9,6 +9,7 @@ import {
 } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { formatNumber, formatPercent } from '@/i18n/format';
+import { dailyGoalView } from '@/lib/goal';
 import { recommendationHref, recommendationIcon } from '@/lib/routes';
 import { useSession } from '@/stores/session';
 
@@ -23,6 +24,7 @@ export default function LearnHome() {
   const { gamification, recommendations } = useHomeData(courseId);
   const refreshing = overview.isRefetching || gamification.isRefetching;
   const g = gamification.data;
+  const goal = g ? dailyGoalView(g.dailyGoal.minutesToday, g.dailyGoal.targetMinutes, g.dailyGoal.completed) : null;
 
   if (!courseId || !target || !instruction) {
     return (
@@ -43,12 +45,13 @@ export default function LearnHome() {
         void gamification.refetch();
         void recommendations.refetch();
       }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingTop: 12 }}>
-        <View style={{ flex: 1 }}>
+      {/* wraps the course badge below the title on narrow screens instead of squeezing the title mid-word */}
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: 12, rowGap: 8, paddingTop: 12 }}>
+        <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 150 }}>
           <Text variant="caption" color="textMuted">{t('home.greeting', { name: user?.displayName ?? '' })}</Text>
           <Text variant="title" accessibilityRole="header">{t('tabs.learn')}</Text>
         </View>
-        <Card onPress={() => router.push('/courses')} padded={false} accessibilityLabel={t('home.switchCourse')} style={{ paddingHorizontal: 12, paddingVertical: 8 }}>
+        <Card onPress={() => router.push('/courses')} padded={false} accessibilityLabel={t('home.switchCourse')} style={{ paddingHorizontal: 12, paddingVertical: 8, flexShrink: 0 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             <CoursePairBadge target={target} instruction={instruction} />
             <Icon name="chevronDown" size={18} color={colors.textSubtle} />
@@ -64,11 +67,18 @@ export default function LearnHome() {
           <Skeleton height={72} />
         ) : g ? (
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
-            <ProgressRing value={g.dailyGoal.targetMinutes ? g.dailyGoal.minutesToday / g.dailyGoal.targetMinutes : 0} label={t('home.dailyGoalA11y', { done: g.dailyGoal.minutesToday, target: g.dailyGoal.targetMinutes })} size={76} color={g.dailyGoal.completed ? colors.success : colors.primary}>
-              <Text variant="bodyStrong">{g.dailyGoal.minutesToday}/{g.dailyGoal.targetMinutes}</Text>
+            <ProgressRing value={goal!.ratio} label={t('home.dailyGoalA11y', { done: goal!.minutes, target: goal!.target })} size={76} color={goal!.reached ? colors.success : colors.primary}>
+              {goal!.reached ? (
+                <View style={{ alignItems: 'center' }}>
+                  <Icon name="check" size={22} color={colors.success} />
+                  <Text variant="caption" color="textMuted">{t('common.minutesShort', { count: goal!.minutes })}</Text>
+                </View>
+              ) : (
+                <Text variant="bodyStrong">{goal!.fraction}</Text>
+              )}
             </ProgressRing>
             <View style={{ flex: 1, gap: 4 }}>
-              <Text variant="subheading">{g.dailyGoal.completed ? t('home.goalDone') : t('home.goalProgress', { count: Math.max(0, g.dailyGoal.targetMinutes - g.dailyGoal.minutesToday) })}</Text>
+              <Text variant="subheading">{goal!.reached ? t('home.goalDone') : t('home.goalProgress', { count: goal!.remaining })}</Text>
               <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
                 <Chip icon="flame" tone={g.streak.todayCompleted ? 'accent' : 'neutral'} label={t('home.streakDays', { count: g.streak.current })} />
                 <Chip icon="star" tone="primary" label={t('home.xpToday', { xp: formatNumber(g.dailyGoal.xpToday, lang) })} />
@@ -113,7 +123,10 @@ export default function LearnHome() {
       {recommendations.data && recommendations.data.length ? (
         <Section title={t('home.recommended')}>
           <View style={{ gap: 10 }}>
-            {[...recommendations.data].sort((a, b) => b.priority - a.priority).slice(0, 4).map((r, i) => (
+            {[...recommendations.data].sort((a, b) => b.priority - a.priority).slice(0, 4).map((rec, i) => {
+              // weak_skill carries the raw skill key (e.g. "vocabulary") as subtitle: show the localized skill name
+              const r = rec.kind === 'weak_skill' ? { ...rec, subtitle: t(`skills.${rec.subtitle}`, { defaultValue: rec.subtitle }) } : rec;
+              return (
               <Card key={`${r.kind}-${i}`} onPress={() => router.push(recommendationHref(r, courseId))} accessibilityLabel={`${r.title}. ${r.subtitle}`}>
                 <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
                   <View style={{ width: 40, height: 40, borderRadius: 12, backgroundColor: colors.accentSoft, alignItems: 'center', justifyContent: 'center' }}>
@@ -126,7 +139,8 @@ export default function LearnHome() {
                   <Text variant="caption" color="textSubtle">{t('common.minutesShort', { count: r.estimatedMinutes })}</Text>
                 </View>
               </Card>
-            ))}
+              );
+            })}
           </View>
         </Section>
       ) : null}

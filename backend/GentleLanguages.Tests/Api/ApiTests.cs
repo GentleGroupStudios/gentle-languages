@@ -89,6 +89,17 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
         (await res.Content.ReadFromJsonAsync<JsonObject>())!["code"]!.GetValue<string>().Should().NotBeNullOrEmpty();
     }
 
+    [Fact]
+    public async Task Recommendations_skip_the_ai_tutor_when_ai_is_disabled()
+    {
+        var client = await factory.GuestAsync(); // tests run with Ai:Provider=none
+        (await client.PostAsJsonAsync($"/api/v1/courses/{Course}/enroll", new { startLevel = "A1" })).EnsureSuccessStatusCode();
+        var recs = await client.GetFromJsonAsync<JsonArray>($"/api/v1/recommendations?courseId={Course}&ui=de");
+        var kinds = recs!.Select(r => r!["kind"]!.GetValue<string>()).ToList();
+        kinds.Should().Contain("continue_lesson").And.NotContain("ai_tutor");
+        recs!.First(r => r!["kind"]!.GetValue<string>() == "continue_lesson")!["title"]!.GetValue<string>().Should().Be("Weiterlernen");
+    }
+
     private static async Task<(string lessonId, JsonArray exercises)> FirstLesson(HttpClient client)
     {
         (await client.PostAsJsonAsync($"/api/v1/courses/{Course}/enroll", new { startLevel = "A1" })).EnsureSuccessStatusCode();

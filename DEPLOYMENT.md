@@ -2,7 +2,7 @@
 
 | Part | Target | How |
 |---|---|---|
-| API (ASP.NET Core, .NET 10) | MonsterASP.NET site `site117704` → `gentle-languages.tryasp.net` | Web Deploy, self-contained win-x64 (`scripts/deploy-backend.ps1`) |
+| API (ASP.NET Core, .NET 10) | MonsterASP.NET site `site117704` → `gentle-languages.tryasp.net` | Web Deploy, self-contained win-x86 (`scripts/deploy-backend.ps1`; the app pool is 32-bit) |
 | Database | MonsterASP SQL Server `db87713` on `db87713.databaseasp.net` | EF Core migrations, applied by reviewed idempotent script |
 | Learner web app | Vercel (existing connection) | Expo web export of `apps/mobile` |
 | Admin app | Vercel (separate project) | Vite build of `apps/admin` |
@@ -29,7 +29,9 @@ No secret is stored in git. Each lives in one place only:
 
 ## 2. Database
 
-The database server resolves to a private address and is reachable only from the hosting network, so migrations cannot be run from a developer machine directly.
+Remote access works through the public host name `db87713.public.databaseasp.net` (Encrypt=True; TrustServerCertificate=True). The internal name `db87713.databaseasp.net` is reachable only from the hosting network.
+
+**First production setup (done 2026-12-26):** the reviewed idempotent script was applied to the empty database (64 tables), the API was deployed, and the content was imported from a developer machine with `GentleLanguages.Api.exe import-content` (64-bit build, `ASPNETCORE_ENVIRONMENT=Production`, run from `backend/GentleLanguages.Api` so it reads the local, git-ignored `appsettings.Production.json`). Startup auto-import is switched **off** on the server (`Content:AutoImport=false`): the 32-bit app pool on the shared plan recycled the process during the large first import. Import content updates the same way (from a developer machine), or switch the app pool to 64-bit first. Known issue: the CLI import writes all data but does not finalize its `ContentImportJobs` record (status stays "running").
 
 **Recommended procedure (reviewed script):**
 1. Generate the script: `dotnet ef migrations script --idempotent -p backend/GentleLanguages.Infrastructure -s backend/GentleLanguages.Api -o scripts/db/migrate-idempotent.sql` (already generated for `InitialCreate`).
@@ -50,9 +52,9 @@ $env:MONSTERASP_DEPLOY_PASSWORD = '<from the .publishSettings file>'
 ./scripts/deploy-backend.ps1 -WhatIf    # local folder publish to artifacts/api only (no upload)
 ```
 
-The script uses `backend/GentleLanguages.Api/Properties/PublishProfiles/MonsterASP.template.pubxml` (site, URL and user name from the existing profile, without the password). It publishes **self-contained** for win-x64, so it works regardless of the .NET runtime installed on the host (≈150 MB). App offline (`app_offline.htm`) is used during the upload.
+The script uses `backend/GentleLanguages.Api/Properties/PublishProfiles/MonsterASP.template.pubxml` (site, URL and user name from the existing profile, without the password). It publishes **self-contained** for win-x86 (the MonsterASP app pool runs 32-bit; win-x64 fails with HTTP 500.32), so it works regardless of the .NET runtime installed on the host (≈150 MB). App offline (`app_offline.htm`) is used during the upload.
 
-Visual Studio alternative: import the existing `.publishSettings` file (Publish → Import profile) and publish `GentleLanguages.Api`; set *Deployment mode: Self-contained*, *Target runtime: win-x64*.
+Visual Studio alternative: import the existing `.publishSettings` file (Publish → Import profile) and publish `GentleLanguages.Api`; set *Deployment mode: Self-contained*, *Target runtime: win-x86*.
 
 **Verify after deploying:**
 - `GET https://gentle-languages.tryasp.net/api/health` → `{"status":"healthy", …}`

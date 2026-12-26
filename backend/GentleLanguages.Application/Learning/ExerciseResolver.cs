@@ -35,15 +35,19 @@ public static class ExerciseResolver
             ["timeLimitSec"] = dist["timeLimitSec"]?.GetValue<int?>(),
             ["vocabularyIds"] = new JsonArray((dist["vocabularyIds"] as JsonArray ?? []).Select(x => (JsonNode?)JsonValue.Create(x?.GetValue<string>())).ToArray()),
             ["generated"] = dist["generated"]?.GetValue<bool>() ?? false,
-            ["data"] = ResolveData(archetype, data, targetLanguage, lang),
+            // generated vocabulary quizzes compare options loosely (see DistinctOptions); everything else exactly
+            ["data"] = ResolveData(archetype, data, targetLanguage, lang, (dist["generated"]?.GetValue<bool>() ?? false) && VocabularyQuizTypes.Contains(dist["type"]?.GetValue<string>() ?? "")),
         };
         return dto;
     }
 
+    /// <summary>Generated word quizzes: options are single words or glosses, so "Hallo"/"hallo" or two "salut" are duplicates.</summary>
+    private static readonly HashSet<string> VocabularyQuizTypes = ["multiple_choice_translation", "reverse_translation", "listen_select"];
+
     private static JsonArray Arr(IEnumerable<string> items) => new(items.Select(s => (JsonNode?)JsonValue.Create(s)).ToArray());
     private static bool IsTarget(JsonNode? n) => n is JsonValue;
 
-    private static JsonObject ResolveData(string archetype, JsonObject d, string target, string lang)
+    private static JsonObject ResolveData(string archetype, JsonObject d, string target, string lang, bool looseOptions)
     {
         switch (archetype)
         {
@@ -51,16 +55,18 @@ public static class ExerciseResolver
             {
                 var options = d["options"] as JsonArray ?? [];
                 var correctNode = d["correct"];
-                var correct = correctNode is JsonArray ca ? ca.Select(x => x!.GetValue<int>()).ToList() : [correctNode?.GetValue<int>() ?? 0];
+                var correctRaw = correctNode is JsonArray ca ? ca.Select(x => x!.GetValue<int>()).ToList() : [correctNode?.GetValue<int>() ?? 0];
+                var optionsAreTarget = options.Count > 0 && IsTarget(options[0]);
+                var (texts, correct) = DistinctOptions(options.Select(o => L10n.Text(o, lang) ?? "").ToList(), correctRaw, optionsAreTarget ? target : lang, looseOptions);
                 return new JsonObject
                 {
                     ["question"] = L10n.Text(d["question"], lang),
                     ["questionIsTarget"] = IsTarget(d["question"]),
                     ["passage"] = L10n.Text(d["passage"], lang),
-                    ["options"] = new JsonArray(options.Select(o => (JsonNode?)new JsonObject { ["text"] = L10n.Text(o, lang) ?? "", ["image"] = null }).ToArray()),
-                    ["optionsAreTarget"] = options.Count > 0 && IsTarget(options[0]),
+                    ["options"] = new JsonArray(texts.Select(t => (JsonNode?)new JsonObject { ["text"] = t, ["image"] = null }).ToArray()),
+                    ["optionsAreTarget"] = optionsAreTarget,
                     ["correct"] = new JsonArray(correct.Select(i => (JsonNode?)JsonValue.Create(i)).ToArray()),
-                    ["multiple"] = correctNode is JsonArray { Count: > 1 },
+                    ["multiple"] = correct.Count > 1,
                 };
             }
             case "cloze":
@@ -71,7 +77,7 @@ public static class ExerciseResolver
                     ["blanks"] = new JsonArray((d["blanks"] as JsonArray ?? []).Select(b => (JsonNode?)new JsonObject
                     {
                         ["answers"] = Arr(L10n.List(b?["answers"], lang)),
-                        ["options"] = b?["options"] is JsonArray opts ? Arr(L10n.List(opts, lang)) : null,
+                        ["options"] = b?["options"] is JsonArray opts ? Arr(DistinctOptions(L10n.List(opts, lang).ToList(), [], target, looseOptions).Options) : null,
                     }).ToArray()),
                 };
             case "input":
@@ -92,7 +98,7 @@ public static class ExerciseResolver
                 {
                     ["question"] = L10n.Text(d["question"], lang),
                     ["items"] = Arr(L10n.List(d["items"], lang)),
-                    ["distractors"] = Arr(L10n.List(d["distractors"], lang)),
+                    ["distractors"] = Arr(OrderDistractors(L10n.List(d["items"], lang).ToList(), L10n.List(d["distractors"], lang).ToList(), target, looseOptions)),
                     ["unit"] = d["unit"]?.GetValue<string>() ?? "word",
                     ["alternatives"] = new JsonArray((d["alternatives"] as JsonArray ?? []).Select(a => (JsonNode?)Arr(L10n.List(a, lang))).ToArray()),
                 };
@@ -143,14 +149,19 @@ public static class ExerciseResolver
                 {
                     ["setup"] = L10n.Text(d["setup"], lang) ?? "",
                     ["scenarioId"] = d["scenarioId"]?.GetValue<string>(),
-                    ["turns"] = new JsonArray((d["turns"] as JsonArray ?? []).Select(t => (JsonNode?)new JsonObject
+                    ["turns"] = new JsonArray((d["turns"] as JsonArray ?? []).Select(t =>
                     {
-                        ["speaker"] = t?["speaker"]?.GetValue<string>() ?? "",
-                        ["t"] = t?["t"]?.GetValue<string>() ?? "",
-                        ["translation"] = L10n.Text(t?["translations"], lang),
-                        ["learner"] = t?["learner"]?.GetValue<bool>() ?? false,
-                        ["options"] = t?["options"] is JsonArray o ? Arr(L10n.List(o, lang)) : null,
-                        ["correct"] = t?["correct"]?.GetValue<int?>(),
+                        var c = t?["correct"]?.GetValue<int?>();
+                        var opts = t?["options"] is JsonArray o ? DistinctOptions(L10n.List(o, lang).ToList(), c is int ci ? [ci] : [], target, looseOptions) : default;
+                        return (JsonNode?)new JsonObject
+                        {
+                            ["speaker"] = t?["speaker"]?.GetValue<string>() ?? "",
+                            ["t"] = t?["t"]?.GetValue<string>() ?? "",
+                            ["translation"] = L10n.Text(t?["translations"], lang),
+                            ["learner"] = t?["learner"]?.GetValue<bool>() ?? false,
+                            ["options"] = opts.Options is null ? null : Arr(opts.Options),
+                            ["correct"] = opts.Options is null ? c : opts.Correct.Count > 0 ? opts.Correct[0] : c,
+                        };
                     }).ToArray()),
                 };
             case "flashcard":
@@ -169,6 +180,40 @@ public static class ExerciseResolver
                 return (JsonObject)d.DeepClone();
         }
     }
+
+    /// <summary>
+    /// Removes answer options the learner would see twice. Generated exercises (vocabulary quizzes) compare loosely —
+    /// case, whitespace and punctuation are ignored (<see cref="AnswerEvaluator.Normalize"/>), e.g. two words that both
+    /// translate to French "salut", or "Hallo"/"hallo". Authored exercises often test exactly those differences
+    /// ("Julia is German." vs "Julia is german."), so there only options with identical text (whitespace aside) merge.
+    /// The first occurrence is kept; if any copy was a correct answer, the kept option is correct. Indices in
+    /// <paramref name="correct"/> are remapped to the shortened list. Empty options are dropped.
+    /// </summary>
+    public static (List<string> Options, List<int> Correct) DistinctOptions(IReadOnlyList<string> options, IReadOnlyList<int> correct, string lang, bool loose = true)
+    {
+        var kept = new List<string>();
+        var keyIndex = new Dictionary<string, int>();
+        var map = new int[options.Count];
+        for (var i = 0; i < options.Count; i++)
+        {
+            var key = OptionKey(options[i] ?? "", lang, loose);
+            if (key.Length == 0 && string.IsNullOrWhiteSpace(options[i])) { map[i] = -1; continue; }
+            if (!keyIndex.TryGetValue(key, out var k)) { k = kept.Count; keyIndex[key] = k; kept.Add(options[i]!); }
+            map[i] = k;
+        }
+        var newCorrect = correct.Where(c => c >= 0 && c < map.Length && map[c] >= 0).Select(c => map[c]).Distinct().OrderBy(x => x).ToList();
+        return (kept, newCorrect);
+    }
+
+    /// <summary>Word-order distractor tiles must not repeat each other or look like a tile of the solution.</summary>
+    private static List<string> OrderDistractors(List<string> items, List<string> distractors, string lang, bool loose)
+    {
+        var used = new HashSet<string>(items.Select(i => OptionKey(i, lang, loose)));
+        return distractors.Where(x => used.Add(OptionKey(x, lang, loose))).ToList();
+    }
+
+    private static string OptionKey(string s, string lang, bool loose) =>
+        loose ? AnswerEvaluator.Normalize(s, lang) : string.Join(' ', s.Normalize().Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries));
 
     /// <summary>Short human-readable prompt for mistake lists.</summary>
     public static string PromptOf(JsonObject dto)

@@ -4,12 +4,13 @@ import { useTranslation } from 'react-i18next';
 
 import { Text, TextField } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
+import { languageNameIn } from '@/lib/languageNames';
 import { AudioButton } from '../parts/AudioButton';
 import { insertAt, SpecialCharBar } from '../parts/SpecialCharBar';
 import type { ExerciseOf, RendererProps } from '../types';
 
 export function InputRenderer({ exercise, value, onChange, onSubmit, locked }: RendererProps<ExerciseOf<'input'>>) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const d = exercise.data;
   const text = value?.kind === 'input' ? value.value : '';
   const sel = useRef<{ start: number; end: number } | null>(null);
@@ -33,7 +34,7 @@ export function InputRenderer({ exercise, value, onChange, onSubmit, locked }: R
         testID="input-answer"
         label={t('exercise.yourAnswer')}
         hideLabel
-        placeholder={t('exercise.typeAnswer', { language: LANGUAGES[d.answerLang].nativeName })}
+        placeholder={t('exercise.typeAnswer', { language: languageNameIn(d.answerLang, i18n.language) })}
         value={text}
         onChangeText={set}
         editable={!locked}

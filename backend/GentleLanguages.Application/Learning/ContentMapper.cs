@@ -53,9 +53,23 @@ public static class ContentMapper
     public static JsonObject VocabularyExercise(VocabularyEntry v, IReadOnlyList<VocabularyEntry> distractorPool, string instruction, string mode, Random rnd)
     {
         var brief = Brief(v, instruction);
-        var others = distractorPool.Where(o => o.Id != v.Id && o.Text != v.Text).OrderBy(_ => rnd.Next()).Take(3).ToList();
-        JsonObject dist;
         string Tr(VocabularyEntry e) => Brief(e, instruction).Translation;
+        // Distractors must not look like the answer or like each other, neither as target word nor as translation
+        // (e.g. fr "salut" for both "Hallo" and "Tschüss", or "Hallo" vs "hallo").
+        var seenText = new HashSet<string> { AnswerEvaluator.Normalize(v.Text, v.Language) };
+        // all accepted translations count: "hi" (fr salut, coucou) must not be a distractor for "hello" (bonjour, salut)
+        var seenTr = new HashSet<string>(brief.Translations.Append(brief.Translation).Select(x => AnswerEvaluator.Normalize(x, instruction)));
+        var others = new List<VocabularyEntry>();
+        foreach (var o in distractorPool.Where(o => o.Id != v.Id).OrderBy(_ => rnd.Next()))
+        {
+            if (others.Count == 3) break;
+            var nt = AnswerEvaluator.Normalize(o.Text, v.Language);
+            var ob = Brief(o, instruction);
+            var ntrs = ob.Translations.Append(ob.Translation).Select(x => AnswerEvaluator.Normalize(x, instruction)).Where(x => x.Length > 0).ToList();
+            if (nt.Length == 0 || ntrs.Count == 0 || seenText.Contains(nt) || ntrs.Any(seenTr.Contains)) continue;
+            seenText.Add(nt); seenTr.UnionWith(ntrs); others.Add(o);
+        }
+        JsonObject dist;
         if (mode == "recall" || others.Count < 2)
         {
             dist = new JsonObject
