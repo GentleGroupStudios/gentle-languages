@@ -1,6 +1,8 @@
-# Gentle Languages
+# Gentlingo
 
-A language-learning platform for iOS, Android and the web. It teaches **English, German, Turkish, Bosnian, Spanish and French** (Spanish course content in draft, French course content not started yet) in all **30 directed course pairs** (for example, German explained in Turkish) on a CEFR **A1–C1** path. Features: structured lessons, a generic exercise engine, FSRS spaced repetition, reading, listening, writing and speaking practice, placement tests and assessments, an optional AI tutor, gamification, offline learning, and an administration panel.
+> Public app name: **Gentlingo**. The repository, solution, namespaces, bundle id (`de.gentlegroup.languages`), URL scheme and database keep the technical name `gentle-languages` / `GentleLanguages`.
+
+A language-learning platform for iOS, Android and the web. It teaches **English, German, Turkish, Bosnian, Spanish and French** (all course content is draft) in all **30 directed course pairs** (for example, German explained in Turkish) on a CEFR **A1–C1** path. Features: structured lessons, a generic exercise engine, FSRS spaced repetition, reading, listening, writing and speaking practice, placement tests and assessments, an optional AI tutor, gamification, offline learning, and an administration panel.
 
 > Status: in active development. See [DEVELOPMENT_PROGRESS.md](DEVELOPMENT_PROGRESS.md) for what is implemented and verified, and [CONTENT_COVERAGE.md](CONTENT_COVERAGE.md) for the actual amount of course content. All course content is currently AI-assisted **draft** content that has not been professionally reviewed.
 

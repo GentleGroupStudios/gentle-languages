@@ -108,7 +108,7 @@ try
     builder.Services.AddHealthChecks().AddDbContextCheck<AppDbContext>("database", HealthStatus.Unhealthy, ["ready"]);
     builder.Services.AddOpenApi("v1", o => o.AddDocumentTransformer((doc, _, _) =>
     {
-        doc.Info.Title = "Gentle Languages API";
+        doc.Info.Title = "Gentlingo API";
         doc.Info.Version = "v1";
         return Task.CompletedTask;
     }));

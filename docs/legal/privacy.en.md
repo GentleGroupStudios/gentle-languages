@@ -5,7 +5,7 @@
 Last updated: December 2026 · Version 2026-12-draft
 
 ## 1. Who is responsible
-[Company name, address, email] ("we") is the controller for personal data processed in the Gentle Languages app and website. Contact for privacy questions: [privacy email].
+[Company name, address, email] ("we") is the controller for personal data processed in the Gentlingo app and website. Contact for privacy questions: [privacy email].
 
 ## 2. What we process and why
 | Data | Purpose | Legal basis (GDPR) |

@@ -5,7 +5,7 @@
 Son güncelleme: Aralık 2026 · Sürüm 2026-12-draft
 
 ## 1. Sorumlu taraf
-Gentle Languages uygulaması ve web sitesinde işlenen kişisel verilerden [şirket adı, adres, e-posta] ("biz") sorumludur. Gizlilik soruları için iletişim: [gizlilik e-postası].
+Gentlingo uygulaması ve web sitesinde işlenen kişisel verilerden [şirket adı, adres, e-posta] ("biz") sorumludur. Gizlilik soruları için iletişim: [gizlilik e-postası].
 
 ## 2. Hangi verileri neden işliyoruz
 | Veri | Amaç | Hukuki dayanak (GDPR/KVKK) |

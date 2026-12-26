@@ -6,7 +6,8 @@
     "en": "Dialogue: returning a faulty product.",
     "de": "Dialog: ein defektes Produkt zurückgeben.",
     "bs": "Dijalog: vraćanje neispravnog proizvoda.",
-    "es": "Diálogo: devolver un producto defectuoso."
+    "es": "Diálogo: devolver un producto defectuoso.",
+    "fr": "Dialogue : rapporter un produit défectueux."
   },
   "vocabulary": [
     {
@@ -26,6 +27,10 @@
         ],
         "es": [
           "servicio técnico"
+        ],
+        "fr": [
+          "service technique",
+          "service après-vente"
         ]
       }
     },
@@ -45,6 +50,9 @@
         ],
         "es": [
           "periodo de garantía"
+        ],
+        "fr": [
+          "durée de garantie"
         ]
       }
     },
@@ -65,6 +73,9 @@
         "es": [
           "encargado de la tienda",
           "gerente de la tienda"
+        ],
+        "fr": [
+          "responsable du magasin"
         ]
       }
     },
@@ -84,6 +95,10 @@
         ],
         "es": [
           "inaceptable"
+        ],
+        "fr": [
+          "inacceptable",
+          "inadmissible"
         ]
       }
     },
@@ -106,6 +121,10 @@
         "es": [
           "indiferente",
           "poco atento"
+        ],
+        "fr": [
+          "indifférent",
+          "peu serviable"
         ]
       }
     }
@@ -133,6 +152,9 @@
         ],
         "es": [
           "Tenemos que enviar el aparato al servicio técnico."
+        ],
+        "fr": [
+          "Nous devons envoyer l’appareil au service après-vente."
         ]
       },
       "focus": "teknik servise"
@@ -151,6 +173,9 @@
         ],
         "es": [
           "El periodo de garantía todavía no ha terminado."
+        ],
+        "fr": [
+          "La garantie n’a pas encore expiré."
         ]
       },
       "focus": "Garanti süresi"
@@ -169,6 +194,9 @@
         ],
         "es": [
           "Quisiera hablar con el encargado de la tienda."
+        ],
+        "fr": [
+          "J’aimerais parler au responsable du magasin."
         ]
       },
       "focus": "Mağaza müdürüyle"
@@ -187,6 +215,9 @@
         ],
         "es": [
           "Esperar tres semanas es inaceptable."
+        ],
+        "fr": [
+          "Attendre trois semaines, c’est inacceptable."
         ]
       },
       "focus": "kabul edilemez"
@@ -206,6 +237,9 @@
         "es": [
           "El dependiente fue muy poco atento.",
           "La dependienta fue muy poco atenta."
+        ],
+        "fr": [
+          "Le vendeur a été très peu serviable."
         ]
       },
       "focus": "ilgisizdi"
@@ -216,13 +250,15 @@
       "en": "Arızalı kulaklık",
       "de": "Defekte Kopfhörer",
       "bs": "Neispravne slušalice",
-      "es": "Auriculares defectuosos"
+      "es": "Auriculares defectuosos",
+      "fr": "Arızalı kulaklık"
     },
     "context": {
       "en": "Kenan returns wireless headphones to an electronics shop.",
       "de": "Kenan bringt kabellose Kopfhörer zurück.",
       "bs": "Kenan vraća bežične slušalice u prodavnicu elektronike.",
-      "es": "Kenan devuelve unos auriculares inalámbricos en una tienda de electrónica."
+      "es": "Kenan devuelve unos auriculares inalámbricos en una tienda de electrónica.",
+      "fr": "Kenan rapporte un casque sans fil dans un magasin d’électronique."
     },
     "lines": [
       {
@@ -232,7 +268,8 @@
           "en": "Hello, how can I help you?",
           "de": "Bitte, wie kann ich helfen?",
           "bs": "Izvolite, kako vam mogu pomoći?",
-          "es": "Buenos días, ¿en qué puedo ayudarle?"
+          "es": "Buenos días, ¿en qué puedo ayudarle?",
+          "fr": "Bonjour, comment puis-je vous aider ?"
         }
       },
       {
@@ -242,7 +279,8 @@
           "en": "I bought these headphones here last week. There's no sound on the left side. I'd like to exchange or return them.",
           "de": "Ich habe diese Kopfhörer letzte Woche hier gekauft. Links kommt kein Ton. Ich möchte sie umtauschen oder zurückgeben.",
           "bs": "Prošle sedmice sam ovdje kupio ove slušalice. Na lijevoj strani nema zvuka. Želim ih zamijeniti ili vratiti.",
-          "es": "Compré estos auriculares aquí la semana pasada. Por el lado izquierdo no se oye nada. Quisiera cambiarlos o devolverlos."
+          "es": "Compré estos auriculares aquí la semana pasada. Por el lado izquierdo no se oye nada. Quisiera cambiarlos o devolverlos.",
+          "fr": "J’ai acheté ce casque ici la semaine dernière. Il n’y a pas de son du côté gauche. J’aimerais l’échanger ou me le faire rembourser."
         }
       },
       {
@@ -252,7 +290,8 @@
           "en": "Do you have the receipt?",
           "de": "Haben Sie den Kassenbon?",
           "bs": "Imate li račun?",
-          "es": "¿Tiene el tique?"
+          "es": "¿Tiene el tique?",
+          "fr": "Avez-vous le ticket de caisse ?"
         }
       },
       {
@@ -262,7 +301,8 @@
           "en": "Yes, here. I have the box and the warranty card too.",
           "de": "Ja, hier. Den Karton und den Garantieschein auch.",
           "bs": "Da, evo. Imam i kutiju i garantni list.",
-          "es": "Sí, aquí está. Tengo también la caja y el certificado de garantía."
+          "es": "Sí, aquí está. Tengo también la caja y el certificado de garantía.",
+          "fr": "Oui, le voici. J’ai aussi la boîte et le bon de garantie."
         }
       },
       {
@@ -272,7 +312,8 @@
           "en": "Unfortunately we don't exchange opened products. We have to send it to the repair service; it takes two or three weeks.",
           "de": "Leider tauschen wir geöffnete Waren nicht um. Wir müssen es zum Kundendienst schicken, das dauert zwei, drei Wochen.",
           "bs": "Nažalost, otvorene proizvode ne mijenjamo. Moramo ga poslati u servis, to traje dvije-tri sedmice.",
-          "es": "Lamentablemente, no cambiamos productos abiertos. Tenemos que enviarlos al servicio técnico; tarda dos o tres semanas."
+          "es": "Lamentablemente, no cambiamos productos abiertos. Tenemos que enviarlos al servicio técnico; tarda dos o tres semanas.",
+          "fr": "Malheureusement, nous n’échangeons pas les produits ouverts. Nous devons l’envoyer au service après-vente ; ça prend deux ou trois semaines."
         }
       },
       {
@@ -282,7 +323,8 @@
           "en": "But the product is faulty! Although it's only a week old, it doesn't work. How was I supposed to notice the fault without opening it?",
           "de": "Aber das Produkt ist defekt! Obwohl es erst eine Woche alt ist, funktioniert es nicht. Wie sollte ich den Fehler bemerken, ohne es zu öffnen?",
           "bs": "Ali proizvod je neispravan! Iako je star sedmicu, ne radi. Kako sam mogao primijetiti kvar a da ga ne otvorim?",
-          "es": "¡Pero el producto es defectuoso! Aunque solo tiene una semana, no funciona. ¿Cómo iba a notar el fallo sin abrirlo?"
+          "es": "¡Pero el producto es defectuoso! Aunque solo tiene una semana, no funciona. ¿Cómo iba a notar el fallo sin abrirlo?",
+          "fr": "Mais le produit est défectueux ! Bien qu’il n’ait qu’une semaine, il ne marche pas. Comment étais-je censé remarquer le défaut sans l’ouvrir ?"
         }
       },
       {
@@ -292,7 +334,8 @@
           "en": "That's the rule, sir; there's nothing I can do.",
           "de": "So ist die Regel, mein Herr, ich kann nichts tun.",
           "bs": "Takvo je pravilo, gospodine, ja tu ne mogu ništa.",
-          "es": "Es la norma, señor; no puedo hacer nada."
+          "es": "Es la norma, señor; no puedo hacer nada.",
+          "fr": "C’est la règle, monsieur ; je ne peux rien faire."
         }
       },
       {
@@ -302,7 +345,8 @@
           "en": "Waiting three weeks without headphones is unacceptable. Could I speak to the store manager, please?",
           "de": "Drei Wochen ohne Kopfhörer zu warten ist inakzeptabel. Kann ich bitte den Filialleiter sprechen?",
           "bs": "Čekati tri sedmice bez slušalica je neprihvatljivo. Mogu li razgovarati sa šefom prodavnice, molim vas?",
-          "es": "Esperar tres semanas sin auriculares es inaceptable. ¿Podría hablar con el encargado de la tienda, por favor?"
+          "es": "Esperar tres semanas sin auriculares es inaceptable. ¿Podría hablar con el encargado de la tienda, por favor?",
+          "fr": "Attendre trois semaines sans casque, c’est inacceptable. Pourrais-je parler au responsable du magasin, s’il vous plaît ?"
         }
       },
       {
@@ -312,7 +356,8 @@
           "en": "Hello, I heard the situation. You're right: the product is new and faulty. Let's give you a new one straight away.",
           "de": "Hallo, ich habe es gehört. Sie haben recht: Das Produkt ist neu und defekt. Wir geben Ihnen sofort ein neues.",
           "bs": "Zdravo, čuo sam o čemu se radi. U pravu ste: proizvod je nov i neispravan. Odmah ćemo vam dati novi.",
-          "es": "Hola, he oído lo que pasa. Tiene razón: el producto es nuevo y está defectuoso. Le damos uno nuevo ahora mismo."
+          "es": "Hola, he oído lo que pasa. Tiene razón: el producto es nuevo y está defectuoso. Le damos uno nuevo ahora mismo.",
+          "fr": "Bonjour, j’ai entendu ce qui se passe. Vous avez raison : le produit est neuf et défectueux. Nous allons vous en donner un nouveau tout de suite."
         }
       }
     ]
@@ -325,26 +370,30 @@
         "en": "What is wrong with the headphones?",
         "de": "Was ist mit den Kopfhörern?",
         "bs": "Šta nije u redu sa slušalicama?",
-        "es": "¿Qué les pasa a los auriculares?"
+        "es": "¿Qué les pasa a los auriculares?",
+        "fr": "Quel est le problème avec le casque ?"
       },
       "options": [
         {
           "en": "no sound on the left side",
           "de": "links kein Ton",
           "bs": "nema zvuka na lijevoj strani",
-          "es": "no se oye por el lado izquierdo"
+          "es": "no se oye por el lado izquierdo",
+          "fr": "pas de son du côté gauche"
         },
         {
           "en": "they are scratched",
           "de": "sie sind zerkratzt",
           "bs": "izgrebane su",
-          "es": "están rayados"
+          "es": "están rayados",
+          "fr": "il est rayé"
         },
         {
           "en": "the box is missing",
           "de": "der Karton fehlt",
           "bs": "nema kutije",
-          "es": "falta la caja"
+          "es": "falta la caja",
+          "fr": "la boîte manque"
         }
       ],
       "correct": 0
@@ -356,26 +405,30 @@
         "en": "How does the problem end?",
         "de": "Wie endet das Problem?",
         "bs": "Kako se problem završava?",
-        "es": "¿Cómo termina el problema?"
+        "es": "¿Cómo termina el problema?",
+        "fr": "Comment le problème se termine-t-il ?"
       },
       "options": [
         {
           "en": "the manager gives him a new pair",
           "de": "der Filialleiter gibt ihm neue",
           "bs": "šef mu daje nove",
-          "es": "el encargado le da unos nuevos"
+          "es": "el encargado le da unos nuevos",
+          "fr": "le responsable lui donne un nouveau casque"
         },
         {
           "en": "he waits three weeks",
           "de": "er wartet drei Wochen",
           "bs": "čeka tri sedmice",
-          "es": "espera tres semanas"
+          "es": "espera tres semanas",
+          "fr": "il attend trois semaines"
         },
         {
           "en": "he gets nothing",
           "de": "er bekommt nichts",
           "bs": "ne dobije ništa",
-          "es": "no recibe nada"
+          "es": "no recibe nada",
+          "fr": "il n’obtient rien"
         }
       ],
       "correct": 0
@@ -387,26 +440,30 @@
         "en": "Why does Kenan ask for the manager?",
         "de": "Warum verlangt Kenan den Filialleiter?",
         "bs": "Zašto Kenan traži šefa?",
-        "es": "¿Por qué pide Kenan hablar con el encargado?"
+        "es": "¿Por qué pide Kenan hablar con el encargado?",
+        "fr": "Pourquoi Kenan demande-t-il à voir le responsable ?"
       },
       "options": [
         {
           "en": "the employee only repeats the rule",
           "de": "der Mitarbeiter wiederholt nur die Regel",
           "bs": "radnik samo ponavlja pravilo",
-          "es": "el empleado solo repite la norma"
+          "es": "el empleado solo repite la norma",
+          "fr": "l’employé ne fait que répéter la règle"
         },
         {
           "en": "he wants a discount on other products",
           "de": "er will Rabatt",
           "bs": "želi popust",
-          "es": "quiere un descuento en otros productos"
+          "es": "quiere un descuento en otros productos",
+          "fr": "il veut une remise sur d’autres produits"
         },
         {
           "en": "he knows the manager personally",
           "de": "er kennt ihn persönlich",
           "bs": "lično ga poznaje",
-          "es": "conoce personalmente al encargado"
+          "es": "conoce personalmente al encargado",
+          "fr": "il connaît personnellement le responsable"
         }
       ],
       "correct": 0
@@ -419,7 +476,8 @@
         "en": "Although it's a week old, it doesn't work. · How was I supposed to notice the fault without opening it?",
         "de": "Obwohl es eine Woche alt ist, funktioniert es nicht. · Wie sollte ich den Fehler bemerken, ohne es zu öffnen?",
         "bs": "Iako je star sedmicu, ne radi. · Kako sam mogao primijetiti kvar a da ga ne otvorim?",
-        "es": "Aunque tiene una semana, no funciona. · ¿Cómo iba a notar el fallo sin abrirlo?"
+        "es": "Aunque tiene una semana, no funciona. · ¿Cómo iba a notar el fallo sin abrirlo?",
+        "fr": "Bien qu’il n’ait qu’une semaine, il ne marche pas. · Comment étais-je censé remarquer le défaut sans l’ouvrir ?"
       },
       "blanks": [
         {
@@ -451,7 +509,8 @@
         "en": "Return a faulty kettle. Explain the problem and ask for a solution.",
         "de": "Gib einen defekten Wasserkocher zurück.",
         "bs": "Vrati neispravno kuhalo za vodu.",
-        "es": "Devuelve un hervidor defectuoso. Explica el problema y pide una solución."
+        "es": "Devuelve un hervidor defectuoso. Explica el problema y pide una solución.",
+        "fr": "Rapportez une bouilloire défectueuse. Expliquez le problème et demandez une solution."
       },
       "turns": [
         {
@@ -461,7 +520,8 @@
             "en": "Hello, is there a problem?",
             "de": "Bitte, gibt es ein Problem?",
             "bs": "Izvolite, ima li neki problem?",
-            "es": "Dígame, ¿hay algún problema?"
+            "es": "Dígame, ¿hay algún problema?",
+            "fr": "Bonjour, il y a un problème ?"
           }
         },
         {
@@ -482,7 +542,8 @@
             "en": "Do you have the receipt with you?",
             "de": "Haben Sie den Bon dabei?",
             "bs": "Imate li račun kod sebe?",
-            "es": "¿Tiene el tique a mano?"
+            "es": "¿Tiene el tique a mano?",
+            "fr": "Vous avez le ticket de caisse sur vous ?"
           }
         },
         {

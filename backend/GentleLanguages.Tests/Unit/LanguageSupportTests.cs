@@ -22,11 +22,11 @@ public class LanguageSupportTests
     public void Spanish_translations_are_required()
     {
         Languages.RequiredTranslations.Should().Contain("es");
-        var map = new JsonObject { ["en"] = "Hello", ["tr"] = "Merhaba", ["bs"] = "Zdravo" };
+        var map = new JsonObject { ["en"] = "Hello", ["tr"] = "Merhaba", ["bs"] = "Zdravo", ["fr"] = "Bonjour" };
         L10n.Missing(map, "de").Should().Equal("es");
         map["es"] = "Hola";
         L10n.Missing(map, "de").Should().BeEmpty();
-        L10n.Missing(new JsonObject { ["de"] = "Hallo", ["tr"] = "Merhaba", ["bs"] = "Zdravo" }, "es").Should().Equal("en");
+        L10n.Missing(new JsonObject { ["de"] = "Hallo", ["tr"] = "Merhaba", ["bs"] = "Zdravo", ["fr"] = "Bonjour" }, "es").Should().Equal("en");
     }
 
     [Theory]
@@ -58,10 +58,13 @@ public class LanguageSupportTests
         AnswerEvaluator.MatchText(input, [expected], "es", new MatchOptions()).Verdict.Should().Be(verdict);
 
     [Fact]
-    public void French_translations_are_optional_for_existing_content()
+    public void French_translations_are_required()
     {
-        Languages.RequiredTranslations.Should().Equal("en", "de", "tr", "bs", "es");
-        L10n.Missing(new JsonObject { ["en"] = "Hello", ["tr"] = "Merhaba", ["bs"] = "Zdravo", ["es"] = "Hola" }, "de").Should().BeEmpty();
+        Languages.RequiredTranslations.Should().Equal("en", "de", "tr", "bs", "es", "fr");
+        var map = new JsonObject { ["en"] = "Hello", ["tr"] = "Merhaba", ["bs"] = "Zdravo", ["es"] = "Hola" };
+        L10n.Missing(map, "de").Should().Equal("fr");
+        map["fr"] = "Bonjour";
+        L10n.Missing(map, "de").Should().BeEmpty();
         L10n.Missing(new JsonObject { ["de"] = "Hallo", ["tr"] = "Merhaba", ["bs"] = "Zdravo", ["es"] = "Hola" }, "fr").Should().Equal("en");
     }
 

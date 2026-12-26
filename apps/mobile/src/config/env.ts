@@ -9,7 +9,7 @@ function defaultApiUrl(): string {
 }
 
 export const env = {
-  appName: trim(process.env.EXPO_PUBLIC_APP_NAME) ?? 'Gentle Languages',
+  appName: trim(process.env.EXPO_PUBLIC_APP_NAME) ?? 'Gentlingo',
   apiUrl: (trim(process.env.EXPO_PUBLIC_API_URL) ?? defaultApiUrl()).replace(/\/+$/, ''),
   appleSignIn: process.env.EXPO_PUBLIC_APPLE_SIGN_IN === 'true',
   google: {

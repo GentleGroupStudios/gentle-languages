@@ -3,7 +3,7 @@ namespace GentleLanguages.Application.Common;
 public class AppOptions
 {
     public const string Section = "App";
-    public string Name { get; set; } = "Gentle Languages";
+    public string Name { get; set; } = "Gentlingo";
     public string PublicWebUrl { get; set; } = "http://localhost:8081";
     public string? PublicApiUrl { get; set; }
     public string SupportEmail { get; set; } = "support@example.com";
@@ -93,7 +93,7 @@ public class EmailOptions
     public string? Username { get; set; }
     public string? Password { get; set; }
     public string From { get; set; } = "no-reply@example.com";
-    public string FromName { get; set; } = "Gentle Languages";
+    public string FromName { get; set; } = "Gentlingo";
 }
 
 public class ExternalAuthOptions

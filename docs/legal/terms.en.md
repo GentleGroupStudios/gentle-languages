@@ -5,10 +5,10 @@
 Last updated: December 2026 · Version 2026-12-draft
 
 ## 1. Provider
-Gentle Languages is provided by [company name, address] ("we").
+Gentlingo is provided by [company name, address] ("we").
 
 ## 2. The service
-Gentle Languages is a language-learning app with courses for English, German, Turkish and Bosnian at CEFR levels A1–C1, practice, reviews and optional AI and speech features. Course content is being expanded continuously; content marked as draft has not yet been reviewed by language professionals.
+Gentlingo is a language-learning app with courses for English, German, Turkish, Bosnian, Spanish and French at CEFR levels A1–C1, practice, reviews and optional AI and speech features. Course content is being expanded continuously; content marked as draft has not yet been reviewed by language professionals.
 
 ## 3. Accounts
 You can learn as a guest or register with an email address. Keep your password confidential. You may delete your account at any time in the app.

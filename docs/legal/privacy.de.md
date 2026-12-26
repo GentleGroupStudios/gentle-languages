@@ -5,7 +5,7 @@
 Stand: Dezember 2026 · Version 2026-12-draft
 
 ## 1. Verantwortlicher
-[Firmenname, Anschrift, E-Mail] („wir“) ist Verantwortlicher für die Verarbeitung personenbezogener Daten in der App und auf der Website Gentle Languages. Kontakt für Datenschutzfragen: [Datenschutz-E-Mail].
+[Firmenname, Anschrift, E-Mail] („wir“) ist Verantwortlicher für die Verarbeitung personenbezogener Daten in der App und auf der Website Gentlingo. Kontakt für Datenschutzfragen: [Datenschutz-E-Mail].
 
 ## 2. Welche Daten wir verarbeiten und warum
 | Daten | Zweck | Rechtsgrundlage (DSGVO) |

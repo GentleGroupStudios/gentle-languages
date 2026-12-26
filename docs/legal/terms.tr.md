@@ -5,10 +5,10 @@
 Son güncelleme: Aralık 2026 · Sürüm 2026-12-draft
 
 ## 1. Sağlayıcı
-Gentle Languages, [şirket adı, adres] ("biz") tarafından sunulmaktadır.
+Gentlingo, [şirket adı, adres] ("biz") tarafından sunulmaktadır.
 
 ## 2. Hizmet
-Gentle Languages; İngilizce, Almanca, Türkçe ve Boşnakça için CEFR A1–C1 seviyelerinde kurslar, alıştırmalar, tekrarlar ve isteğe bağlı yapay zekâ ile konuşma özellikleri sunan bir dil öğrenme uygulamasıdır. Kurs içerikleri sürekli genişletilmektedir; taslak olarak işaretlenen içerikler henüz dil uzmanlarınca incelenmemiştir.
+Gentlingo; İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca için CEFR A1–C1 seviyelerinde kurslar, alıştırmalar, tekrarlar ve isteğe bağlı yapay zekâ ile konuşma özellikleri sunan bir dil öğrenme uygulamasıdır. Kurs içerikleri sürekli genişletilmektedir; taslak olarak işaretlenen içerikler henüz dil uzmanlarınca incelenmemiştir.
 
 ## 3. Hesaplar
 Misafir olarak öğrenebilir veya bir e-posta adresiyle kayıt olabilirsiniz. Parolanızı gizli tutun. Hesabınızı dilediğiniz zaman uygulamadan silebilirsiniz.

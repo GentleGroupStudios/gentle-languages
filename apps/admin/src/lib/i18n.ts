@@ -3,7 +3,7 @@ import { initReactI18next } from 'react-i18next';
 
 /** The admin panel is an internal tool: English and German. Learner-facing UI is fully localized in en/de/tr/bs/es/fr. */
 const en = {
-  appName: 'Gentle Languages Admin',
+  appName: 'Gentlingo Admin',
   nav: { dashboard: 'Dashboard', users: 'Users', lessons: 'Lessons', vocabulary: 'Vocabulary', content: 'Other content', reports: 'Reports', imports: 'Import & export', flags: 'Feature flags', settings: 'Settings', audit: 'Audit log', inbox: 'Feedback & support', ai: 'AI usage', system: 'System' },
   common: {
     save: 'Save', cancel: 'Cancel', search: 'Search', loading: 'Loading…', empty: 'Nothing here yet.', error: 'Something went wrong.', retry: 'Retry',
@@ -37,7 +37,7 @@ type Dict = typeof en;
 type DeepPartial<T> = { [K in keyof T]?: T[K] extends object ? DeepPartial<T[K]> : string };
 
 const de: DeepPartial<Dict> = {
-  appName: 'Gentle Languages Verwaltung',
+  appName: 'Gentlingo Verwaltung',
   nav: { dashboard: 'Übersicht', users: 'Nutzer', lessons: 'Lektionen', vocabulary: 'Wortschatz', content: 'Weitere Inhalte', reports: 'Berichte', imports: 'Import & Export', flags: 'Feature-Flags', settings: 'Einstellungen', audit: 'Audit-Log', inbox: 'Feedback & Support', ai: 'KI-Nutzung', system: 'System' },
   common: {
     save: 'Speichern', cancel: 'Abbrechen', search: 'Suchen', loading: 'Wird geladen…', empty: 'Noch keine Einträge.', error: 'Etwas ist schiefgelaufen.', retry: 'Erneut versuchen',

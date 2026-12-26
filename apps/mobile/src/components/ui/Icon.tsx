@@ -4,7 +4,7 @@ import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { useTheme } from '@/design/theme';
 
 /**
- * Line icon set (24×24 grid, 1.8 stroke, round caps) drawn for Gentle Languages.
+ * Line icon set (24×24 grid, 1.8 stroke, round caps) drawn for Gentlingo.
  * Icons are decorative by default (hidden from screen readers) — the surrounding control carries the label.
  */
 const P: Record<string, string[]> = {

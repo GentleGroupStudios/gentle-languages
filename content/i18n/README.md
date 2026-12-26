@@ -2,7 +2,12 @@
 
 The en/de/tr/bs courses were written before Spanish and French existed, so their localized maps
 (`{"en": …, "de": …, "tr": …, "bs": …}`) have no `es`/`fr`. These are added afterwards from a
-**translation memory** that lives next to each course and is applied after every generator run:
+**translation memory** that lives next to each course and is applied after every generator run.
+The Spanish course (`content/es`, maps `{"en", "de", "tr", "bs"}`) is handled the same way for `fr`
+(`I18N_COURSES` includes `es`; its source language is English, `sourceLang('es') = 'en'`). A course is never
+translated into its own language: `isPair(course, lang)` is false for `es`/`es`, so extract, merge and apply skip
+that pair. In `apply-translations.ts`, `es` is read as the course only when it is the first argument and is
+followed by a language that is not a course (`es fr`); otherwise it is the language (`de es`, `es de`, `es` alone).
 
 ```text
 content/<course>/i18n/<lang>/<part>.json     part = a1 a2 b1 b2 c1 grammar curriculum other
@@ -61,7 +66,8 @@ markdown, `{{placeholders}}`, `___`, line breaks, emoji and array semantics. "(f
 |---|---|---|
 | de | done 2026-12-25: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "es translations") | done 2026-12-26: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "fr translations") |
 | en | done 2026-12-25: 33,274 unique strings, 35,500 of 35,500 maps (details in `content/en/PROGRESS.md` → "es translations") | done 2026-12-26: 33,274 unique strings, 35,500 of 35,500 maps (details in `content/en/PROGRESS.md` → "fr translations") |
-| tr | done 2026-12-25: 37,444 unique strings, 40,021 of 40,021 maps (details in `content/tr/PROGRESS.md` → "es translations") | not started |
+| tr | done 2026-12-25: 37,444 unique strings, 40,021 of 40,021 maps (details in `content/tr/PROGRESS.md` → "es translations") | done 2026-12-26: 37,444 unique strings, 40,021 of 40,021 maps (details in `content/tr/PROGRESS.md` → "fr translations") |
 | bs | done 2026-12-25: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "es translations") | done 2026-12-26: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "fr translations") |
+| es | — (course language) | done 2026-12-26: 33,144 unique strings, 38,171 of 38,171 maps (details in `content/es/PROGRESS.md` → "fr translations") |
 
 `es` becomes required (`REQUIRED_TRANSLATION_LANGS`) only when all four courses are done.

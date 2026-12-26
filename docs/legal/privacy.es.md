@@ -5,7 +5,7 @@
 Última actualización: diciembre de 2026 · Versión 2026-12-draft
 
 ## 1. Responsable
-[Nombre de la empresa, dirección, correo electrónico] («nosotros») es el responsable del tratamiento de los datos personales tratados en la aplicación y el sitio web de Gentle Languages. Contacto para cuestiones de privacidad: [correo de privacidad].
+[Nombre de la empresa, dirección, correo electrónico] («nosotros») es el responsable del tratamiento de los datos personales tratados en la aplicación y el sitio web de Gentlingo. Contacto para cuestiones de privacidad: [correo de privacidad].
 
 ## 2. Qué datos tratamos y por qué
 | Datos | Finalidad | Base jurídica (RGPD) |

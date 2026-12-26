@@ -1,5 +1,5 @@
 /**
- * Gentle Languages — REST API contract (v1).
+ * Gentlingo — REST API contract (v1).
  *
  * Base URL: {API_BASE_URL}/api/v1
  * Conventions:

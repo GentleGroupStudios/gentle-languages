@@ -6,12 +6,11 @@ public static class Languages
 
     /// <summary>
     /// Instruction languages every localized content map must contain (minus the course's own target language).
-    /// Mirrors REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts. Spanish ("es") is required since 2026-12-25; French ("fr") is
-    /// not listed yet: existing content has no French translations so far and falls back to English at runtime
-    /// (see L10n.Pick). Add "fr" here (and in schema.ts and the admin REQUIRED_LANGS) once its retrofit of
-    /// existing content is complete.
+    /// Mirrors REQUIRED_TRANSLATION_LANGS in scripts/content/schema.ts. Spanish ("es") is required since 2026-12-25 and French ("fr")
+    /// since 2026-12-26, after all existing content was translated. A missing entry still falls back to English at
+    /// runtime (see L10n.Pick).
     /// </summary>
-    public static readonly string[] RequiredTranslations = ["en", "de", "tr", "bs", "es"];
+    public static readonly string[] RequiredTranslations = ["en", "de", "tr", "bs", "es", "fr"];
 
     public static bool IsValid(string? code) => code is not null && All.Contains(code);
 }

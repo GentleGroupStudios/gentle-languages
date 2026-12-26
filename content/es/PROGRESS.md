@@ -240,3 +240,33 @@ All files are `"status": "draft"`. Structure as in the other languages' C1: 40 c
 **Course totals (A1 + A2 + B1 + B2 + C1):** 1,410 lessons, 5,513 vocabulary items, 6,371 sentences, 203 grammar topics, 69 distinct exercise types. `validate.ts --lang es`: 0 errors, 0 warnings. `build.ts`: es 1,410 lessons (27,766 exercises). Native review: see `REVIEW_NOTES.md` ("## C1").
 
 **Spanish explanations in the other courses:** the en/de/tr/bs courses get `es` from per-course translation memories (`content/<course>/i18n/es/`), applied with `scripts/content/apply-translations.ts` — see `content/i18n/README.md`.
+
+## fr translations (French explanations for this course)
+
+`fr` comes from the translation memory `content/es/i18n/fr/<part>.json` (same workflow as in the other courses, see
+`content/i18n/README.md`), applied with `cd scripts && npx tsx content/apply-translations.ts es fr` after every
+generator run (generate → apply-translations es fr → validate → build). Never write `fr` into `_src` or directly into
+the lesson JSON. The source language of this memory is English (`sourceLang('es') = 'en'`); `es` itself is not a
+translation target of the Spanish course. Status: draft (machine-assisted, not reviewed by a native speaker).
+Resume: `npx tsx content/extract-translations.ts es fr` (counts + batches in `scratch/i18n/es/fr/`), translate a batch
+into `{"<key>": "<French>"}`, `npx tsx content/merge-translations.ts es fr <file>`, apply, validate.
+The Spanish material (words, sentences, forms, quoted examples, Spanish prompts) stays Spanish; only the English
+explanations and glosses are translated (standard French, *vous* in instructions, *tú* → *tu* and *usted* → *vous* in
+dialogue glosses; English comparisons, proverb equivalents and false-friend notes adapted to French where natural).
+165 strings were reused from other courses' fr memories at extraction. Regeneration check: `node content/es/_src/gen.js`
++ `apply-translations es fr` reproduces the lesson, grammar and curriculum files byte for byte.
+
+<!-- FR-STATUS-START -->
+Status 2026-12-26 (unique source strings; 38,171 of 38,171 maps filled):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 4033 | 4033 | 0 |
+| a2 | 5040 | 5040 | 0 |
+| b1 | 7209 | 7209 | 0 |
+| b2 | 5595 | 5595 | 0 |
+| c1 | 5599 | 5599 | 0 |
+| grammar | 2500 | 2500 | 0 |
+| curriculum | 3168 | 3168 | 0 |
+| total | 33144 | 33144 | 0 |
+<!-- FR-STATUS-END -->

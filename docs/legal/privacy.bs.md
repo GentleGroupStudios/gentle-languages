@@ -5,7 +5,7 @@
 Posljednje ažuriranje: decembar 2026 · Verzija 2026-12-draft
 
 ## 1. Odgovorna strana
-[Naziv firme, adresa, e-mail] („mi“) je kontrolor ličnih podataka koji se obrađuju u aplikaciji i na web-stranici Gentle Languages. Kontakt za pitanja o privatnosti: [e-mail za privatnost].
+[Naziv firme, adresa, e-mail] („mi“) je kontrolor ličnih podataka koji se obrađuju u aplikaciji i na web-stranici Gentlingo. Kontakt za pitanja o privatnosti: [e-mail za privatnost].
 
 ## 2. Koje podatke obrađujemo i zašto
 | Podaci | Svrha | Pravni osnov (GDPR) |

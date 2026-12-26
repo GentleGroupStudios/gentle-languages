@@ -75,7 +75,7 @@ public static class L10n
     public static string Serialize(object? value) => JsonSerializer.Serialize(value, Json);
     public static JsonNode? Parse(string? json) => string.IsNullOrWhiteSpace(json) ? null : JsonNode.Parse(json);
 
-    /// <summary>Returns required instruction languages missing from a localized map (optional languages such as "es" and "fr" are not reported; see Languages.RequiredTranslations).</summary>
+    /// <summary>Returns required instruction languages missing from a localized map (see Languages.RequiredTranslations).</summary>
     public static IEnumerable<string> Missing(JsonObject o, string targetLanguage) =>
         Languages.RequiredTranslations.Where(l => l != targetLanguage && !o.ContainsKey(l));
 }

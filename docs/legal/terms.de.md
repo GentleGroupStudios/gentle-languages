@@ -5,10 +5,10 @@
 Stand: Dezember 2026 · Version 2026-12-draft
 
 ## 1. Anbieter
-Gentle Languages wird von [Firmenname, Anschrift] („wir“) bereitgestellt.
+Gentlingo wird von [Firmenname, Anschrift] („wir“) bereitgestellt.
 
 ## 2. Leistung
-Gentle Languages ist eine Sprachlern-App mit Kursen für Englisch, Deutsch, Türkisch und Bosnisch auf den GER-Niveaus A1–C1, Übungen, Wiederholungen sowie optionalen KI- und Sprachfunktionen. Die Kursinhalte werden laufend erweitert; als Entwurf gekennzeichnete Inhalte wurden noch nicht von Sprachfachleuten geprüft.
+Gentlingo ist eine Sprachlern-App mit Kursen für Englisch, Deutsch, Türkisch, Bosnisch, Spanisch und Französisch auf den GER-Niveaus A1–C1, Übungen, Wiederholungen sowie optionalen KI- und Sprachfunktionen. Die Kursinhalte werden laufend erweitert; als Entwurf gekennzeichnete Inhalte wurden noch nicht von Sprachfachleuten geprüft.
 
 ## 3. Konten
 Sie können als Gast lernen oder sich mit einer E-Mail-Adresse registrieren. Halten Sie Ihr Passwort geheim. Sie können Ihr Konto jederzeit in der App löschen.

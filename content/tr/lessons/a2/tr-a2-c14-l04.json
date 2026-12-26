@@ -6,7 +6,8 @@
     "en": "Listening: voicemail messages – the signal tone, call me back as soon as possible, I couldn't reach you.",
     "de": "Hören: Mailbox-Nachrichten – der Signalton, ruf mich so bald wie möglich zurück, ich konnte dich nicht erreichen.",
     "bs": "Slušanje: poruke na govornoj pošti – zvučni signal, nazovi me što prije, nisam te mogao dobiti.",
-    "es": "Comprensión auditiva: mensajes en el buzón de voz (la señal, llámame lo antes posible, no he podido localizarte)."
+    "es": "Comprensión auditiva: mensajes en el buzón de voz (la señal, llámame lo antes posible, no he podido localizarte).",
+    "fr": "Compréhension orale : des messages vocaux – le bip sonore, rappelle-moi dès que possible, je n’ai pas réussi à te joindre."
   },
   "vocabulary": [
     {
@@ -28,6 +29,10 @@
           "señal",
           "la señal",
           "pitido"
+        ],
+        "fr": [
+          "le bip sonore",
+          "bip"
         ]
       }
     },
@@ -56,6 +61,11 @@
           "localizar",
           "contactar con",
           "llegar"
+        ],
+        "fr": [
+          "joindre",
+          "atteindre",
+          "arriver"
         ]
       },
       "example": {
@@ -64,7 +74,8 @@
           "en": "I just couldn't reach you.",
           "de": "Ich konnte dich einfach nicht erreichen.",
           "bs": "Nikako te nisam mogao dobiti.",
-          "es": "No hubo manera de localizarte."
+          "es": "No hubo manera de localizarte.",
+          "fr": "Je n’ai vraiment pas réussi à te joindre."
         }
       }
     },
@@ -85,6 +96,9 @@
         "es": [
           "cuanto antes",
           "lo antes posible"
+        ],
+        "fr": [
+          "dès que possible"
         ]
       }
     },
@@ -105,6 +119,10 @@
         "es": [
           "responder",
           "ponerse en contacto (con alguien)"
+        ],
+        "fr": [
+          "recontacter",
+          "revenir vers (quelqu’un)"
         ]
       },
       "example": {
@@ -113,7 +131,8 @@
           "en": "We'll get back to you as soon as possible.",
           "de": "Wir melden uns so bald wie möglich.",
           "bs": "Javit ćemo vam se što prije.",
-          "es": "Nos pondremos en contacto con usted lo antes posible."
+          "es": "Nos pondremos en contacto con usted lo antes posible.",
+          "fr": "Nous reviendrons vers vous dès que possible."
         }
       },
       "register": "formal"
@@ -135,13 +154,17 @@
         "es": [
           "no está disponible",
           "no se le puede localizar"
+        ],
+        "fr": [
+          "injoignable"
         ]
       },
       "notes": {
         "en": "Typical operator message: \"Aradığınız kişiye şu anda ulaşılamıyor.\"",
         "de": "Typische Ansage.",
         "bs": "Tipična poruka operatera.",
-        "es": "Mensaje típico de la operadora: \"Aradığınız kişiye şu anda ulaşılamıyor.\""
+        "es": "Mensaje típico de la operadora: \"Aradığınız kişiye şu anda ulaşılamıyor.\"",
+        "fr": "Message typique de l’opérateur : « Aradığınız kişiye şu anda ulaşılamıyor. »"
       }
     }
   ],
@@ -166,6 +189,9 @@
         ],
         "es": [
           "Deje su mensaje después de la señal."
+        ],
+        "fr": [
+          "Laissez votre message après le bip sonore."
         ]
       },
       "focus": "Sinyal sesinden"
@@ -184,6 +210,9 @@
         ],
         "es": [
           "Ayer no pude localizarte, tenías el móvil apagado."
+        ],
+        "fr": [
+          "Je n’ai pas réussi à te joindre hier ; ton téléphone était éteint."
         ]
       },
       "focus": "ulaşamadım"
@@ -202,6 +231,9 @@
         ],
         "es": [
           "Por favor, llámeme lo antes posible."
+        ],
+        "fr": [
+          "Veuillez me rappeler dès que possible."
         ]
       },
       "focus": "en kısa zamanda"
@@ -221,6 +253,9 @@
         "es": [
           "Le respondo mañana.",
           "Mañana me pongo en contacto con usted."
+        ],
+        "fr": [
+          "Je reviendrai vers vous demain."
         ]
       },
       "focus": "dönüş yaparım"
@@ -240,6 +275,9 @@
         ],
         "es": [
           "La persona a la que llama no está disponible en este momento."
+        ],
+        "fr": [
+          "Votre correspondant n’est pas joignable pour le moment."
         ]
       },
       "focus": "ulaşılamıyor"
@@ -250,13 +288,15 @@
       "en": "Sesli mesajlar",
       "de": "Sprachnachrichten",
       "bs": "Glasovne poruke",
-      "es": "Mensajes de voz"
+      "es": "Mensajes de voz",
+      "fr": "Sesli mesajlar"
     },
     "context": {
       "en": "Three messages on Kenan's voicemail on Monday morning.",
       "de": "Drei Nachrichten auf Kenans Mailbox am Montagmorgen.",
       "bs": "Tri poruke na Kenanovoj govornoj pošti u ponedjeljak ujutro.",
-      "es": "Tres mensajes en el buzón de voz de Kenan el lunes por la mañana."
+      "es": "Tres mensajes en el buzón de voz de Kenan el lunes por la mañana.",
+      "fr": "Trois messages sur la messagerie de Kenan, lundi matin."
     },
     "lines": [
       {
@@ -266,7 +306,8 @@
           "en": "Kenan, son, it's your mum. I haven't been able to reach you for two days – I'm worried. Your phone is always off. Give me a call sometime this evening, OK? Kisses.",
           "de": "Kenan, mein Sohn, hier ist Mama. Seit zwei Tagen erreiche ich dich nicht, ich mache mir Sorgen. Dein Handy ist immer aus. Ruf mich heute Abend mal an, ja? Küsschen.",
           "bs": "Kenane, sine, mama je. Dva dana te ne mogu dobiti, zabrinula sam se. Telefon ti je stalno isključen. Nazovi me nekad uveče, može? Ljubim te.",
-          "es": "Kenan, hijo, soy mamá. Llevo dos días sin poder localizarte y estoy preocupada. Siempre tienes el móvil apagado. Llámame esta noche, ¿vale? Besos."
+          "es": "Kenan, hijo, soy mamá. Llevo dos días sin poder localizarte y estoy preocupada. Siempre tienes el móvil apagado. Llámame esta noche, ¿vale? Besos.",
+          "fr": "Kenan, mon fils, c’est maman. Je n’arrive pas à te joindre depuis deux jours – je m’inquiète. Ton téléphone est toujours éteint. Appelle-moi ce soir, d’accord ? Bisous."
         }
       },
       {
@@ -276,7 +317,8 @@
           "en": "Hello, we're calling from Gülüş Dental Clinic about your appointment tomorrow at eleven. The doctor isn't in tomorrow – shall we move your appointment to Thursday? Please get back to us as soon as possible.",
           "de": "Hallo, hier ist die Zahnklinik Gülüş. Es geht um Ihren Termin morgen um elf. Der Arzt ist morgen nicht da – sollen wir den Termin auf Donnerstag legen? Bitte melden Sie sich so bald wie möglich.",
           "bs": "Zdravo, zovemo iz Stomatološke klinike Gülüş zbog vašeg termina sutra u jedanaest. Doktor sutra nije tu – da vam pomjerimo termin na četvrtak? Molimo, javite nam se što prije.",
-          "es": "Hola, le llamamos de la Clínica Dental Gülüş por su cita de mañana a las once. El doctor no estará mañana, ¿le cambiamos la cita al jueves? Por favor, póngase en contacto con nosotros lo antes posible."
+          "es": "Hola, le llamamos de la Clínica Dental Gülüş por su cita de mañana a las once. El doctor no estará mañana, ¿le cambiamos la cita al jueves? Por favor, póngase en contacto con nosotros lo antes posible.",
+          "fr": "Bonjour, nous vous appelons de la clinique dentaire Gülüş au sujet de votre rendez-vous de demain à onze heures. Le docteur ne sera pas là demain – pouvons-nous déplacer votre rendez-vous à jeudi ? Merci de nous recontacter dès que possible."
         }
       },
       {
@@ -286,7 +328,8 @@
           "en": "Hey mate, what's up? Gökhan's birthday is on Saturday – we thought we'd throw a surprise party. You come too! Let me get the cake, and you bring the drinks. Let's keep in touch!",
           "de": "Hey, was geht? Am Samstag hat Gökhan Geburtstag, wir dachten, wir machen eine Überraschungsparty. Komm auch! Ich besorge die Torte, du bringst die Getränke. Wir hören voneinander!",
           "bs": "Brate, šta ima? U subotu je Gökhanov rođendan, mislili smo da napravimo zabavu iznenađenja. Dođi i ti! Ja ću kupiti tortu, a ti donesi piće. Čujemo se!",
-          "es": "¡Hola, tío! ¿Qué tal? El sábado es el cumpleaños de Gökhan y hemos pensado hacerle una fiesta sorpresa. ¡Tú también vienes! Yo compro la tarta y tú traes las bebidas. ¡Seguimos en contacto!"
+          "es": "¡Hola, tío! ¿Qué tal? El sábado es el cumpleaños de Gökhan y hemos pensado hacerle una fiesta sorpresa. ¡Tú también vienes! Yo compro la tarta y tú traes las bebidas. ¡Seguimos en contacto!",
+          "fr": "Salut mon vieux, quoi de neuf ? C’est l’anniversaire de Gökhan samedi – on s’est dit qu’on allait lui faire une fête surprise. Viens aussi ! Moi, je m’occupe du gâteau, et toi, tu apportes les boissons. On se tient au courant !"
         }
       }
     ]
@@ -299,26 +342,30 @@
         "en": "Why is Kenan's mother worried?",
         "de": "Warum macht sich Kenans Mutter Sorgen?",
         "bs": "Zašto je Kenanova mama zabrinuta?",
-        "es": "¿Por qué está preocupada la madre de Kenan?"
+        "es": "¿Por qué está preocupada la madre de Kenan?",
+        "fr": "Pourquoi la mère de Kenan s’inquiète-t-elle ?"
       },
       "options": [
         {
           "en": "She couldn't reach him for two days.",
           "de": "Sie erreicht ihn seit zwei Tagen nicht.",
           "bs": "Dva dana ga ne može dobiti.",
-          "es": "Lleva dos días sin poder localizarlo."
+          "es": "Lleva dos días sin poder localizarlo.",
+          "fr": "Elle n’a pas réussi à le joindre depuis deux jours."
         },
         {
           "en": "He is ill.",
           "de": "Er ist krank.",
           "bs": "Bolestan je.",
-          "es": "Está enfermo."
+          "es": "Está enfermo.",
+          "fr": "Il est malade."
         },
         {
           "en": "He lost his phone.",
           "de": "Er hat sein Handy verloren.",
           "bs": "Izgubio je telefon.",
-          "es": "Ha perdido el móvil."
+          "es": "Ha perdido el móvil.",
+          "fr": "Il a perdu son téléphone."
         }
       ],
       "correct": 0
@@ -330,26 +377,30 @@
         "en": "What does the clinic suggest?",
         "de": "Was schlägt die Klinik vor?",
         "bs": "Šta klinika predlaže?",
-        "es": "¿Qué propone la clínica?"
+        "es": "¿Qué propone la clínica?",
+        "fr": "Que propose la clinique ?"
       },
       "options": [
         {
           "en": "moving the appointment to Thursday",
           "de": "den Termin auf Donnerstag zu verlegen",
           "bs": "pomjeriti termin na četvrtak",
-          "es": "cambiar la cita al jueves"
+          "es": "cambiar la cita al jueves",
+          "fr": "déplacer le rendez-vous à jeudi"
         },
         {
           "en": "cancelling the appointment",
           "de": "den Termin abzusagen",
           "bs": "otkazati termin",
-          "es": "cancelar la cita"
+          "es": "cancelar la cita",
+          "fr": "annuler le rendez-vous"
         },
         {
           "en": "coming earlier tomorrow",
           "de": "morgen früher zu kommen",
           "bs": "doći ranije sutra",
-          "es": "ir mañana más temprano"
+          "es": "ir mañana más temprano",
+          "fr": "venir plus tôt demain"
         }
       ],
       "correct": 0
@@ -361,26 +412,30 @@
         "en": "What should Kenan bring to the party?",
         "de": "Was soll Kenan zur Party mitbringen?",
         "bs": "Šta Kenan treba donijeti na zabavu?",
-        "es": "¿Qué tiene que llevar Kenan a la fiesta?"
+        "es": "¿Qué tiene que llevar Kenan a la fiesta?",
+        "fr": "Que doit apporter Kenan à la fête ?"
       },
       "options": [
         {
           "en": "the drinks",
           "de": "die Getränke",
           "bs": "piće",
-          "es": "las bebidas"
+          "es": "las bebidas",
+          "fr": "les boissons"
         },
         {
           "en": "the cake",
           "de": "die Torte",
           "bs": "tortu",
-          "es": "la tarta"
+          "es": "la tarta",
+          "fr": "le gâteau"
         },
         {
           "en": "a present",
           "de": "ein Geschenk",
           "bs": "poklon",
-          "es": "un regalo"
+          "es": "un regalo",
+          "fr": "un cadeau"
         }
       ],
       "correct": 0
@@ -406,7 +461,8 @@
         "en": "What does Kenan have to do after each message?",
         "de": "Was muss Kenan nach jeder Nachricht tun?",
         "bs": "Šta Kenan treba uraditi nakon svake poruke?",
-        "es": "¿Qué tiene que hacer Kenan después de cada mensaje?"
+        "es": "¿Qué tiene que hacer Kenan después de cada mensaje?",
+        "fr": "Que doit faire Kenan après chaque message ?"
       }
     },
     {
@@ -418,19 +474,22 @@
           "en": "to share the tasks",
           "de": "Aufgaben verteilen",
           "bs": "podijeliti zadatke",
-          "es": "repartir las tareas"
+          "es": "repartir las tareas",
+          "fr": "répartir les tâches"
         },
         {
           "en": "to complain",
           "de": "sich beschweren",
           "bs": "žaliti se",
-          "es": "para quejarse"
+          "es": "para quejarse",
+          "fr": "pour se plaindre"
         },
         {
           "en": "to say sorry",
           "de": "sich entschuldigen",
           "bs": "izviniti se",
-          "es": "pedir perdón"
+          "es": "pedir perdón",
+          "fr": "s’excuser"
         }
       ],
       "correct": 0
@@ -444,7 +503,8 @@
             "en": "formal",
             "de": "formell",
             "bs": "formalno",
-            "es": "formal"
+            "es": "formal",
+            "fr": "formel"
           },
           "items": [
             "Lütfen bize dönüş yapın.",
@@ -456,7 +516,8 @@
             "en": "informal",
             "de": "informell",
             "bs": "neformalno",
-            "es": "informal"
+            "es": "informal",
+            "fr": "familier"
           },
           "items": [
             "Kanka, n'aber?",

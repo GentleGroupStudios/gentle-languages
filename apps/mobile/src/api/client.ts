@@ -35,7 +35,7 @@ export interface ApiClientOptions {
 }
 
 /**
- * Typed fetch wrapper for the Gentle Languages API.
+ * Typed fetch wrapper for the Gentlingo API.
  * - Problem Details → ApiError, transport failures → NetworkError, cancellation via AbortSignal.
  * - Access token in memory only; refresh token persisted by TokenStore (native) or cookie (web).
  * - Refresh is single-flight: concurrent 401s share one /auth/refresh call.

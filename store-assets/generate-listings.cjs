@@ -1,212 +1,400 @@
 // Generates the store listing drafts (store-assets/{ios,android}/{lang}/listing.md) and enforces store length limits.
 //   node store-assets/generate-listings.cjs
-// Claims must stay true to the build being submitted (see STORE_RELEASE_CHECKLIST.md §7).
-// es (Spanish UI): only publish once Spanish explanations exist in the course content (until then es falls back to English),
-// and update all languages to "5 languages" once the Spanish course itself is published.
-// fr (French UI): same rule — do not publish the fr listing before French translations of the existing course content exist
-// (until then fr falls back to English) and update all languages again once the French course itself is published.
+//
+// DRAFTS: every text below still needs a check by a native speaker of that language before upload.
+// Claims must stay true to the build being submitted (STORE_RELEASE_CHECKLIST.md §7). Numbers come from
+// `scripts/content/build.ts` output (1,410 lessons per course, 4,478–5,795 words per course, 70 exercise types
+// in packages/shared-types/src/exercise-types.ts).
+//
+// `desc` is the main description. It is true for a build WITHOUT the optional providers (no AI tutor, no cloud
+// speech, no subscription). The `optional` blocks may be appended only if the matching feature is live in the
+// submitted build:
+//   ai       -> Ai:Provider=anthropic + Ai:ApiKey on the server (AI tutor, role-play, writing feedback)
+//   speech   -> Speech:Provider=azure + Speech:Key/Region on the server (pronunciation feedback, neural voices)
+//   premium  -> Billing:MonetizationEnabled=true + RevenueCat keys + store products (paid subscription)
+// The script checks that `desc` + all optional blocks together still fit into 4,000 characters.
 const fs = require('fs');
 const path = require('path');
 
 const L = {
   en: {
-    name: 'Gentle Languages', subtitle: 'Learn 4 languages, A1 to C1',
-    promo: 'Learn English, German, Turkish or Bosnian step by step from A1 to C1 — explained in the language you already speak.',
-    short: 'Learn English, German, Turkish & Bosnian from A1 to C1, at your own pace.',
-    keywords: 'learn german,learn english,turkish,bosnian,vocabulary,grammar,cefr,a1,b1,flashcards,language',
-    whatsNew: 'First release.',
-    desc: `Gentle Languages helps you learn a new language calmly and consistently — with structured lessons, smart reviews and plenty of practice.
+    name: 'Gentlingo: Learn Languages',
+    subtitle: 'Calm daily lessons, A1 to C1',
+    promo: 'English, German, Turkish, Bosnian, Spanish or French: learn any of them from any other, with every explanation in the language you already speak.',
+    short: '6 languages, A1 to C1: short lessons, smart reviews, explained in your language',
+    keywords: 'german,english,turkish,bosnian,spanish,french,vocabulary,grammar,cefr,flashcards,speak,study',
+    whatsNew: 'Welcome to Gentlingo! Our first release brings six languages, 30 language pairs, full A1–C1 courses, spaced-repetition reviews and offline learning. We would love to hear what you think.',
+    desc: `Gentlingo is the calm way to learn a new language. Short lessons, smart reviews and plenty of practice take you step by step from your very first words (A1) to confident, nuanced language (C1). No ads. No pressure.
 
-LEARN IN YOUR OWN LANGUAGE
-Choose any pair of English, German, Turkish and Bosnian. Explanations, translations and hints appear in the language you already speak.
+LEARN FROM THE LANGUAGE YOU ALREADY SPEAK
+• Six languages: English, German, Turkish, Bosnian, Spanish and French
+• Learn any of them from any other: 30 language pairs
+• The app and every explanation, hint and translation appear in your language
 
 A CLEAR PATH FROM A1 TO C1
-Lessons follow the levels of the Common European Framework of Reference (CEFR): chapters, units and short lessons of 5–15 minutes with clear goals. Course content is being expanded continuously.
+• 1,410 lessons per course, organized by CEFR level, chapter and unit
+• Short lessons with a clear goal fit into any day
+• Not sure where to start? A placement test suggests your level
 
-VOCABULARY THAT STICKS
-Spaced repetition (FSRS) schedules each word for review right before you would forget it. Save favorites, build your own word lists and practise difficult words.
+PRACTICE THAT FEELS GOOD
+• 70 exercise types: flashcards, gap fills, sentence building, matching, dictation, listening and more
+• Grammar explained simply, with clear examples
+• Everyday dialogues, reading texts and listening practice
+• Mistakes are explained, not punished, and collected so you can practise them again
 
-PRACTISE EVERY SKILL
-Vocabulary, grammar, reading, listening, writing and speaking exercises — from flashcards and sentence building to dictation and dialogues. Mistakes are explained, not punished.
+WORDS THAT STAY
+• Spaced repetition (FSRS) brings each word back just before you would forget it
+• Over 4,000 words per course, with example sentences
+• Save favourites and build your own word lists
 
-OPTIONAL AI TUTOR
-Chat, role-play everyday situations and get feedback on your writing — adapted to your level. (Requires an internet connection; availability may depend on your plan.)
+GENTLE MOTIVATION
+• Daily goal, streaks, XP and achievements
+• Clear statistics show how far you have come
+• Reminders only if you want them
 
-LEARN OFFLINE
-Download chapters and keep learning without a connection. Your progress syncs when you are back online.
+LEARN ANYWHERE
+• Start right away as a guest and create an account later; your progress comes with you
+• Download chapters and keep learning offline; your progress syncs when you are back online
 
-STAY MOTIVATED, GENTLY
-Daily goals, streaks, achievements and weekly progress — without pressure. Reminders only if you want them.
+YOUR DATA STAYS YOURS
+• No ads, and your data is never sold
+• Export or delete your data at any time in the app
 
-Certificates in the app confirm completed in-app assessments; they are not official language qualifications.`,
+Good to know: our courses are new and we keep refining them. Certificates in the app confirm completed in-app assessments; they are not official language qualifications.`,
+    optional: {
+      ai: `AI TUTOR
+• Chat and role-play everyday situations with an AI tutor that adapts to your level
+• Get friendly feedback on your writing
+(Internet connection required; daily limits apply.)`,
+      speech: `SPEAK WITH CONFIDENCE
+• Record yourself and get pronunciation feedback (for supported languages)
+• Listen to natural-sounding voices`,
+      premium: `GENTLINGO PREMIUM (OPTIONAL)
+Learning stays available without a subscription. Premium adds unlimited offline chapters and higher daily AI limits. Payment is charged to your Apple ID or Google account. The subscription renews automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel it in your store account settings.`,
+    },
   },
-  de: {
-    name: 'Gentle Languages', subtitle: '4 Sprachen lernen, A1 bis C1',
-    promo: 'Lerne Englisch, Deutsch, Türkisch oder Bosnisch Schritt für Schritt von A1 bis C1 – erklärt in deiner eigenen Sprache.',
-    short: 'Englisch, Deutsch, Türkisch & Bosnisch lernen – von A1 bis C1, in deinem Tempo.',
-    keywords: 'deutsch lernen,englisch lernen,türkisch,bosnisch,vokabeln,grammatik,ger,a1,b1,karteikarten,sprache',
-    whatsNew: 'Erste Version.',
-    desc: `Mit Gentle Languages lernst du eine neue Sprache ruhig und beständig – mit klar aufgebauten Lektionen, cleveren Wiederholungen und viel Übung.
 
-LERNEN IN DEINER SPRACHE
-Wähle eine beliebige Kombination aus Englisch, Deutsch, Türkisch und Bosnisch. Erklärungen, Übersetzungen und Tipps erscheinen in der Sprache, die du schon sprichst.
+  de: {
+    name: 'Gentlingo: Sprachen lernen',
+    subtitle: 'Ruhig lernen von A1 bis C1',
+    promo: 'Englisch, Deutsch, Türkisch, Bosnisch, Spanisch oder Französisch: Lerne jede Sprache aus jeder anderen heraus – mit allen Erklärungen in deiner Sprache.',
+    short: '6 Sprachen von A1 bis C1: kurze Lektionen, kluge Wiederholung, in deiner Sprache',
+    keywords: 'englisch,deutsch,türkisch,bosnisch,spanisch,französisch,vokabeln,grammatik,ger,karteikarten',
+    whatsNew: 'Willkommen bei Gentlingo! Die erste Version bringt sechs Sprachen, 30 Sprachkombinationen, vollständige Kurse von A1 bis C1, verteilte Wiederholung und Offline-Lernen. Wir freuen uns auf dein Feedback.',
+    desc: `Gentlingo ist der entspannte Weg zu einer neuen Sprache. Kurze Lektionen, kluge Wiederholungen und viel Übung führen dich Schritt für Schritt von den ersten Wörtern (A1) bis zu sicherer, nuancierter Sprache (C1). Ohne Werbung. Ohne Druck.
+
+LERNE AUS DER SPRACHE, DIE DU SCHON SPRICHST
+• Sechs Sprachen: Englisch, Deutsch, Türkisch, Bosnisch, Spanisch und Französisch
+• Lerne jede davon aus jeder anderen: 30 Sprachkombinationen
+• Die App und alle Erklärungen, Tipps und Übersetzungen erscheinen in deiner Sprache
 
 EIN KLARER WEG VON A1 BIS C1
-Die Lektionen folgen den Niveaustufen des Gemeinsamen Europäischen Referenzrahmens (GER): Kapitel, Einheiten und kurze Lektionen von 5–15 Minuten mit klaren Zielen. Die Kursinhalte werden laufend erweitert.
+• 1.410 Lektionen pro Kurs, geordnet nach GER-Niveau, Kapitel und Einheit
+• Kurze Lektionen mit klarem Ziel passen in jeden Tag
+• Du weißt nicht, wo du anfangen sollst? Ein Einstufungstest schlägt dir dein Niveau vor
+
+ÜBEN, DAS SPASS MACHT
+• 70 Übungsarten: Karteikarten, Lückentexte, Satzbau, Zuordnen, Diktat, Hörverstehen und mehr
+• Grammatik einfach erklärt, mit klaren Beispielen
+• Alltagsdialoge, Lesetexte und Hörübungen
+• Fehler werden erklärt, nicht bestraft – und gesammelt, damit du sie gezielt wiederholen kannst
 
 WÖRTER, DIE HÄNGEN BLEIBEN
-Verteiltes Wiederholen (FSRS) plant jedes Wort genau dann zur Wiederholung ein, bevor du es vergessen würdest. Speichere Favoriten, lege eigene Wortlisten an und übe schwierige Wörter.
+• Verteiltes Wiederholen (FSRS) holt jedes Wort zurück, kurz bevor du es vergessen würdest
+• Über 4.000 Wörter pro Kurs, mit Beispielsätzen
+• Speichere Favoriten und lege eigene Wortlisten an
 
-ALLE FERTIGKEITEN ÜBEN
-Wortschatz, Grammatik, Lesen, Hören, Schreiben und Sprechen – von Karteikarten und Satzbau bis zu Diktat und Dialogen. Fehler werden erklärt, nicht bestraft.
+SANFTE MOTIVATION
+• Tagesziel, Serien, XP und Erfolge
+• Übersichtliche Statistiken zeigen, wie weit du schon bist
+• Erinnerungen nur, wenn du sie möchtest
 
-OPTIONALER KI-TUTOR
-Chatte, spiele Alltagssituationen durch und erhalte Feedback zu deinen Texten – passend zu deinem Niveau. (Internetverbindung erforderlich; Verfügbarkeit kann vom Tarif abhängen.)
+LERNEN, WO DU WILLST
+• Sofort als Gast starten und später ein Konto anlegen – dein Fortschritt bleibt erhalten
+• Kapitel herunterladen und offline weiterlernen; dein Fortschritt wird synchronisiert, sobald du wieder online bist
 
-OFFLINE LERNEN
-Lade Kapitel herunter und lerne ohne Verbindung weiter. Dein Fortschritt wird synchronisiert, sobald du wieder online bist.
+DEINE DATEN GEHÖREN DIR
+• Keine Werbung, und deine Daten werden nie verkauft
+• Exportiere oder lösche deine Daten jederzeit in der App
 
-SANFT MOTIVIERT
-Tagesziele, Serien, Erfolge und Wochenfortschritt – ohne Druck. Erinnerungen nur, wenn du sie möchtest.
-
-Zertifikate in der App bestätigen abgeschlossene In-App-Tests; sie sind keine offiziellen Sprachnachweise.`,
+Gut zu wissen: Unsere Kurse sind neu und werden laufend verfeinert. Zertifikate in der App bestätigen abgeschlossene In-App-Tests; sie sind keine offiziellen Sprachnachweise.`,
+    optional: {
+      ai: `KI-TUTOR
+• Chatte und spiele Alltagssituationen mit einem KI-Tutor durch, der sich deinem Niveau anpasst
+• Erhalte freundliches Feedback zu deinen Texten
+(Internetverbindung erforderlich; es gelten Tageslimits.)`,
+      speech: `SICHER SPRECHEN
+• Nimm dich auf und erhalte Feedback zu deiner Aussprache (für unterstützte Sprachen)
+• Höre natürlich klingende Stimmen`,
+      premium: `GENTLINGO PREMIUM (OPTIONAL)
+Lernen bleibt auch ohne Abo möglich. Premium bietet unbegrenzt viele Offline-Kapitel und höhere tägliche KI-Limits. Die Zahlung erfolgt über deine Apple-ID bzw. dein Google-Konto. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt wird; verwalten oder kündigen kannst du es in den Einstellungen deines Store-Kontos.`,
+    },
   },
-  tr: {
-    name: 'Gentle Languages', subtitle: '4 dil öğrenin, A1’den C1’e',
-    promo: 'İngilizce, Almanca, Türkçe veya Boşnakçayı A1’den C1’e adım adım öğrenin – zaten konuştuğunuz dilde açıklamalarla.',
-    short: 'İngilizce, Almanca, Türkçe ve Boşnakça öğrenin – A1’den C1’e, kendi hızınızda.',
-    keywords: 'almanca öğren,ingilizce öğren,boşnakça,türkçe,kelime,dilbilgisi,cefr,a1,b1,dil',
-    whatsNew: 'İlk sürüm.',
-    desc: `Gentle Languages ile yeni bir dili sakin ve düzenli bir şekilde öğrenin – yapılandırılmış dersler, akıllı tekrarlar ve bol alıştırmayla.
 
-KENDİ DİLİNİZDE ÖĞRENİN
-İngilizce, Almanca, Türkçe ve Boşnakça arasından istediğiniz dil çiftini seçin. Açıklamalar, çeviriler ve ipuçları zaten konuştuğunuz dilde gösterilir.
+  tr: {
+    name: 'Gentlingo: Dil Öğren',
+    subtitle: 'A1’den C1’e sakin dersler',
+    promo: 'İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca veya Fransızca: Hepsini birbirinden öğrenin, tüm açıklamalar zaten konuştuğunuz dilde.',
+    short: 'A1’den C1’e 6 dil: kısa dersler, akıllı tekrar, açıklamalar kendi dilinizde',
+    keywords: 'almanca,ingilizce,ispanyolca,fransızca,boşnakça,kelime,dilbilgisi,kelime kartı,konuşma',
+    whatsNew: 'Gentlingo’ya hoş geldiniz! İlk sürümde altı dil, 30 dil çifti, A1’den C1’e eksiksiz kurslar, aralıklı tekrar ve çevrimdışı öğrenme sizi bekliyor. Görüşlerinizi duymak isteriz.',
+    desc: `Gentlingo, yeni bir dili sakin bir şekilde öğrenmenin yolu. Kısa dersler, akıllı tekrarlar ve bol alıştırma sizi ilk kelimelerinizden (A1) akıcı ve incelikli bir dil seviyesine (C1) adım adım taşır. Reklam yok. Baskı yok.
+
+ZATEN KONUŞTUĞUNUZ DİLDEN ÖĞRENİN
+• Altı dil: İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca
+• Her birini diğerlerinden herhangi biriyle öğrenin: 30 dil çifti
+• Uygulama ve tüm açıklamalar, ipuçları ve çeviriler sizin dilinizde
 
 A1’DEN C1’E NET BİR YOL
-Dersler Avrupa Ortak Dil Referans Çerçevesi (CEFR) seviyelerini izler: bölümler, üniteler ve net hedefleri olan 5–15 dakikalık kısa dersler. Kurs içerikleri sürekli genişletilmektedir.
+• Her kursta CEFR seviyesine, bölüme ve üniteye göre düzenlenmiş 1.410 ders
+• Net hedefli kısa dersler her güne sığar
+• Nereden başlayacağınızdan emin değil misiniz? Seviye testi size uygun seviyeyi önerir
+
+KEYİFLİ ALIŞTIRMALAR
+• 70 alıştırma türü: kelime kartları, boşluk doldurma, cümle kurma, eşleştirme, dikte, dinleme ve daha fazlası
+• Basitçe anlatılan dilbilgisi ve açık örnekler
+• Günlük hayattan diyaloglar, okuma metinleri ve dinleme alıştırmaları
+• Hatalar cezalandırılmaz, açıklanır ve tekrar çalışabilmeniz için bir araya toplanır
 
 AKILDA KALAN KELİMELER
-Aralıklı tekrar (FSRS), her kelimeyi tam unutmak üzereyken tekrar için planlar. Favorilerinizi kaydedin, kendi kelime listelerinizi oluşturun ve zor kelimeleri çalışın.
+• Aralıklı tekrar (FSRS) her kelimeyi tam unutmak üzereyken karşınıza çıkarır
+• Her kursta örnek cümleli 4.000’den fazla kelime
+• Favorilerinizi kaydedin ve kendi kelime listelerinizi oluşturun
 
-TÜM BECERİLERİ GELİŞTİRİN
-Kelime, dilbilgisi, okuma, dinleme, yazma ve konuşma alıştırmaları – kelime kartlarından cümle kurmaya, dikteden diyaloglara kadar. Hatalar cezalandırılmaz, açıklanır.
+NAZİK MOTİVASYON
+• Günlük hedef, seriler, XP ve başarılar
+• Anlaşılır istatistikler ne kadar ilerlediğinizi gösterir
+• Hatırlatmalar yalnızca isterseniz
 
-İSTEĞE BAĞLI YAPAY ZEKÂ ÖĞRETMENİ
-Sohbet edin, günlük durumları canlandırın ve yazdıklarınız hakkında seviyenize uygun geri bildirim alın. (İnternet bağlantısı gerekir; kullanılabilirlik planınıza bağlı olabilir.)
+HER YERDE ÖĞRENİN
+• Hemen misafir olarak başlayın, hesabı sonra oluşturun; ilerlemeniz sizinle gelir
+• Bölümleri indirin ve çevrimdışı öğrenmeye devam edin; tekrar çevrimiçi olduğunuzda ilerlemeniz senkronize edilir
 
-ÇEVRİMDIŞI ÖĞRENİN
-Bölümleri indirin ve bağlantı olmadan öğrenmeye devam edin. İlerlemeniz tekrar çevrimiçi olduğunuzda senkronize edilir.
+VERİLERİNİZ SİZİN
+• Reklam yok, verileriniz asla satılmaz
+• Verilerinizi istediğiniz zaman uygulamadan dışa aktarın veya silin
 
-NAZİKÇE MOTİVE OLUN
-Günlük hedefler, seriler, başarılar ve haftalık ilerleme – baskı olmadan. Hatırlatmalar yalnızca isterseniz.
-
-Uygulamadaki sertifikalar yalnızca uygulama içi değerlendirmelerin tamamlandığını gösterir; resmî dil yeterlilik belgesi değildir.`,
+Bilmekte fayda var: Kurslarımız yeni ve sürekli geliştiriliyor. Uygulamadaki sertifikalar, uygulama içi değerlendirmelerin tamamlandığını gösterir; resmî dil yeterlilik belgesi değildir.`,
+    optional: {
+      ai: `YAPAY ZEKÂ ÖĞRETMENİ
+• Seviyenize uyum sağlayan bir yapay zekâ öğretmeniyle sohbet edin ve günlük durumları canlandırın
+• Yazdıklarınız hakkında nazik geri bildirim alın
+(İnternet bağlantısı gerekir; günlük kullanım sınırları geçerlidir.)`,
+      speech: `KENDİNİZDEN EMİN KONUŞUN
+• Sesinizi kaydedin ve telaffuzunuz hakkında geri bildirim alın (desteklenen dillerde)
+• Doğal sesli seslendirmeleri dinleyin`,
+      premium: `GENTLINGO PREMIUM (İSTEĞE BAĞLI)
+Abonelik olmadan da öğrenmeye devam edebilirsiniz. Premium sınırsız çevrimdışı bölüm ve daha yüksek günlük yapay zekâ sınırları sunar. Ödeme Apple Kimliğinizden veya Google hesabınızdan alınır. Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; mağaza hesabı ayarlarınızdan yönetebilir veya iptal edebilirsiniz.`,
+    },
   },
-  bs: {
-    name: 'Gentle Languages', subtitle: 'Učite 4 jezika, od A1 do C1',
-    promo: 'Učite engleski, njemački, turski ili bosanski korak po korak od A1 do C1 – uz objašnjenja na jeziku koji već govorite.',
-    short: 'Učite engleski, njemački, turski i bosanski – od A1 do C1, svojim tempom.',
-    keywords: 'učiti njemački,učiti engleski,turski,bosanski,riječi,gramatika,a1,b1,kartice,jezik',
-    whatsNew: 'Prva verzija.',
-    desc: `Gentle Languages vam pomaže da novi jezik učite smireno i redovno – uz strukturirane lekcije, pametna ponavljanja i mnogo vježbe.
 
-UČITE NA SVOM JEZIKU
-Odaberite bilo koju kombinaciju engleskog, njemačkog, turskog i bosanskog. Objašnjenja, prijevodi i savjeti prikazuju se na jeziku koji već govorite.
+  bs: {
+    name: 'Gentlingo: Učite jezike',
+    subtitle: 'Mirno učenje od A1 do C1',
+    promo: 'Engleski, njemački, turski, bosanski, španski ili francuski: učite bilo koji od njih iz bilo kojeg drugog, uz sva objašnjenja na jeziku koji već govorite.',
+    short: '6 jezika od A1 do C1: kratke lekcije i pametno ponavljanje, na vašem jeziku',
+    keywords: 'njemački,engleski,turski,španski,francuski,riječi,gramatika,kartice,vokabular,govor',
+    whatsNew: 'Dobro došli u Gentlingo! Prva verzija donosi šest jezika, 30 jezičkih kombinacija, kompletne kurseve od A1 do C1, ponavljanje u razmacima i učenje bez interneta. Radujemo se vašim utiscima.',
+    desc: `Gentlingo je smiren način da naučite novi jezik. Kratke lekcije, pametna ponavljanja i mnogo vježbe vode vas korak po korak od prvih riječi (A1) do sigurnog, bogatog izražavanja (C1). Bez reklama. Bez pritiska.
+
+UČITE IZ JEZIKA KOJI VEĆ GOVORITE
+• Šest jezika: engleski, njemački, turski, bosanski, španski i francuski
+• Učite bilo koji od njih iz bilo kojeg drugog: 30 jezičkih kombinacija
+• Aplikacija i sva objašnjenja, savjeti i prijevodi su na vašem jeziku
 
 JASAN PUT OD A1 DO C1
-Lekcije prate nivoe Zajedničkog evropskog referentnog okvira za jezike (ZEROJ): poglavlja, cjeline i kratke lekcije od 5 do 15 minuta s jasnim ciljevima. Sadržaj kurseva se stalno proširuje.
+• 1.410 lekcija po kursu, poredanih po nivoima ZEROJ-a, poglavljima i cjelinama
+• Kratke lekcije s jasnim ciljem stanu u svaki dan
+• Ne znate odakle početi? Test za određivanje nivoa predložit će vam nivo
+
+VJEŽBANJE KOJE PRIJA
+• 70 vrsta vježbi: kartice, popunjavanje praznina, slaganje rečenica, povezivanje, diktat, slušanje i još mnogo toga
+• Gramatika objašnjena jednostavno, s jasnim primjerima
+• Svakodnevni dijalozi, tekstovi za čitanje i vježbe slušanja
+• Greške se objašnjavaju, a ne kažnjavaju, i čuvaju se da ih možete ponovo vježbati
 
 RIJEČI KOJE OSTAJU U PAMĆENJU
-Razmaknuto ponavljanje (FSRS) zakazuje svaku riječ za ponavljanje upravo prije nego što biste je zaboravili. Sačuvajte omiljene riječi, napravite vlastite liste i vježbajte teške riječi.
-
-VJEŽBAJTE SVE VJEŠTINE
-Vježbe iz vokabulara, gramatike, čitanja, slušanja, pisanja i govora – od kartica i slaganja rečenica do diktata i dijaloga. Greške se objašnjavaju, a ne kažnjavaju.
-
-OPCIONALNI AI TUTOR
-Razgovarajte, uvježbavajte svakodnevne situacije i dobijte povratnu informaciju o svom pisanju – prilagođenu vašem nivou. (Potrebna je internetska veza; dostupnost može zavisiti od paketa.)
-
-UČITE BEZ INTERNETA
-Preuzmite poglavlja i nastavite učiti bez veze. Vaš napredak se sinhronizuje kada ponovo budete online.
+• Ponavljanje u razmacima (FSRS) vraća svaku riječ upravo prije nego što biste je zaboravili
+• Više od 4.000 riječi po kursu, s primjerima rečenica
+• Sačuvajte omiljene riječi i napravite vlastite liste
 
 NJEŽNA MOTIVACIJA
-Dnevni ciljevi, nizovi, dostignuća i sedmični napredak – bez pritiska. Podsjetnici samo ako ih želite.
+• Dnevni cilj, nizovi, XP i dostignuća
+• Pregledna statistika pokazuje koliko ste napredovali
+• Podsjetnici samo ako ih želite
 
-Certifikati u aplikaciji potvrđuju završene provjere u aplikaciji; nisu zvanične jezičke kvalifikacije.`,
+UČITE GDJE GOD STE
+• Počnite odmah kao gost, a račun napravite kasnije; vaš napredak ide s vama
+• Preuzmite poglavlja i nastavite učiti bez interneta; napredak se sinhronizuje kada ponovo budete online
+
+VAŠI PODACI SU VAŠI
+• Bez reklama, a vaši podaci se nikada ne prodaju
+• Izvezite ili izbrišite svoje podatke u bilo kojem trenutku u aplikaciji
+
+Dobro je znati: naši kursevi su novi i stalno ih usavršavamo. Certifikati u aplikaciji potvrđuju završene provjere u aplikaciji; nisu zvanične jezičke kvalifikacije.`,
+    optional: {
+      ai: `AI TUTOR
+• Razgovarajte i uvježbavajte svakodnevne situacije s AI tutorom koji se prilagođava vašem nivou
+• Dobijte ljubaznu povratnu informaciju o svom pisanju
+(Potrebna je internetska veza; vrijede dnevna ograničenja.)`,
+      speech: `GOVORITE SIGURNO
+• Snimite se i dobijte povratnu informaciju o izgovoru (za podržane jezike)
+• Slušajte glasove prirodnog zvuka`,
+      premium: `GENTLINGO PREMIUM (OPCIONALNO)
+Učenje ostaje dostupno i bez pretplate. Premium donosi neograničen broj poglavlja za učenje bez interneta i veća dnevna AI ograničenja. Plaćanje se naplaćuje preko vašeg Apple ID-a ili Google računa. Pretplata se automatski obnavlja ako se ne otkaže najmanje 24 sata prije kraja tekućeg perioda; upravljati njome ili je otkazati možete u postavkama računa u trgovini.`,
+    },
   },
-  es: {
-    name: 'Gentle Languages', subtitle: 'Aprende 4 idiomas, A1 a C1',
-    promo: 'Aprende inglés, alemán, turco o bosnio paso a paso del A1 al C1, con explicaciones en el idioma que ya hablas.',
-    short: 'Aprende inglés, alemán, turco y bosnio del A1 al C1, a tu ritmo.',
-    keywords: 'aprender inglés,aprender alemán,turco,bosnio,vocabulario,gramática,mcer,a1,b1,tarjetas',
-    whatsNew: 'Primera versión.',
-    desc: `Gentle Languages te ayuda a aprender un idioma nuevo con calma y constancia, con lecciones bien estructuradas, repasos inteligentes y mucha práctica.
 
-APRENDE EN TU IDIOMA
-Elige cualquier combinación de inglés, alemán, turco y bosnio. Las explicaciones, las traducciones y las pistas aparecen en el idioma que ya hablas.
+  es: {
+    name: 'Gentlingo: Aprende idiomas',
+    subtitle: 'Aprende con calma, A1 a C1',
+    promo: 'Inglés, alemán, turco, bosnio, español o francés: aprende cualquiera de ellos desde cualquier otro, con todas las explicaciones en el idioma que ya hablas.',
+    short: '6 idiomas del A1 al C1: lecciones breves y repasos inteligentes, en tu idioma',
+    keywords: 'inglés,alemán,francés,turco,bosnio,vocabulario,gramática,mcer,tarjetas,hablar,estudiar',
+    whatsNew: '¡Te damos la bienvenida a Gentlingo! La primera versión trae seis idiomas, 30 combinaciones, cursos completos del A1 al C1, repaso espaciado y aprendizaje sin conexión. Nos encantará conocer tu opinión.',
+    desc: `Gentlingo es la forma tranquila de aprender un idioma nuevo. Lecciones breves, repasos inteligentes y mucha práctica te llevan paso a paso desde tus primeras palabras (A1) hasta un idioma seguro y lleno de matices (C1). Sin anuncios. Sin presión.
+
+APRENDE DESDE EL IDIOMA QUE YA HABLAS
+• Seis idiomas: inglés, alemán, turco, bosnio, español y francés
+• Aprende cualquiera de ellos desde cualquier otro: 30 combinaciones
+• La aplicación y todas las explicaciones, pistas y traducciones, en tu idioma
 
 UN CAMINO CLARO DEL A1 AL C1
-Las lecciones siguen los niveles del Marco Común Europeo de Referencia para las Lenguas (MCER): capítulos, unidades y lecciones breves de 5 a 15 minutos con objetivos claros. El contenido de los cursos se amplía continuamente.
+• 1410 lecciones por curso, ordenadas por nivel del MCER, capítulo y unidad
+• Lecciones breves con un objetivo claro que caben en cualquier día
+• ¿No sabes por dónde empezar? Una prueba de nivel te sugiere el tuyo
 
-VOCABULARIO QUE SE QUEDA
-El repaso espaciado (FSRS) programa cada palabra justo antes de que la olvides. Guarda tus favoritas, crea tus propias listas de palabras y practica las más difíciles.
+PRÁCTICA QUE SIENTA BIEN
+• 70 tipos de ejercicios: tarjetas, huecos, construcción de frases, emparejar, dictados, comprensión auditiva y mucho más
+• Gramática explicada de forma sencilla, con ejemplos claros
+• Diálogos cotidianos, textos de lectura y ejercicios de escucha
+• Los errores se explican, no se castigan, y se guardan para que puedas practicarlos de nuevo
 
-PRACTICA TODAS LAS DESTREZAS
-Ejercicios de vocabulario, gramática, comprensión lectora y auditiva, expresión escrita y oral: desde tarjetas y construcción de frases hasta dictados y diálogos. Los errores se explican, no se castigan.
+PALABRAS QUE SE QUEDAN
+• El repaso espaciado (FSRS) te devuelve cada palabra justo antes de que la olvides
+• Más de 4000 palabras por curso, con frases de ejemplo
+• Guarda tus favoritas y crea tus propias listas de palabras
 
-TUTOR DE IA OPCIONAL
-Chatea, practica situaciones cotidianas con juegos de rol y recibe comentarios sobre tus textos, adaptados a tu nivel. (Requiere conexión a internet; la disponibilidad puede depender de tu plan.)
+MOTIVACIÓN SIN AGOBIOS
+• Objetivo diario, rachas, XP y logros
+• Estadísticas claras que muestran cuánto has avanzado
+• Recordatorios solo si los quieres
 
-APRENDE SIN CONEXIÓN
-Descarga capítulos y sigue aprendiendo sin conexión. Tu progreso se sincroniza cuando vuelvas a estar en línea.
+APRENDE DONDE QUIERAS
+• Empieza ahora como invitado y crea tu cuenta más tarde; tu progreso te acompaña
+• Descarga capítulos y sigue aprendiendo sin conexión; tu progreso se sincroniza al volver a estar en línea
 
-MOTIVACIÓN SIN PRESIÓN
-Objetivos diarios, rachas, logros y progreso semanal, sin agobios. Recordatorios solo si los quieres.
+TUS DATOS SON TUYOS
+• Sin anuncios, y nunca vendemos tus datos
+• Exporta o elimina tus datos cuando quieras desde la aplicación
 
-Los certificados de la aplicación confirman que has completado evaluaciones internas; no son titulaciones oficiales de idiomas.`,
+Conviene saber: nuestros cursos son nuevos y los seguimos mejorando. Los certificados de la aplicación confirman evaluaciones completadas dentro de ella; no son titulaciones oficiales de idiomas.`,
+    optional: {
+      ai: `TUTOR CON IA
+• Conversa y practica situaciones cotidianas con un tutor de IA que se adapta a tu nivel
+• Recibe comentarios amables sobre lo que escribes
+(Requiere conexión a internet; se aplican límites diarios.)`,
+      speech: `HABLA CON CONFIANZA
+• Grábate y recibe comentarios sobre tu pronunciación (en los idiomas compatibles)
+• Escucha voces de sonido natural`,
+      premium: `GENTLINGO PREMIUM (OPCIONAL)
+Puedes seguir aprendiendo sin suscripción. Premium añade capítulos sin conexión ilimitados y límites diarios de IA más altos. El pago se carga a tu ID de Apple o a tu cuenta de Google. La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual; puedes gestionarla o cancelarla en los ajustes de tu cuenta de la tienda.`,
+    },
   },
-  fr: {
-    name: 'Gentle Languages', subtitle: '4 langues à apprendre, A1 à C1',
-    promo: 'Apprenez l’anglais, l’allemand, le turc ou le bosnien pas à pas, du niveau A1 au C1, avec des explications dans la langue que vous parlez déjà.',
-    short: 'Anglais, allemand, turc et bosnien du A1 au C1, à votre rythme.',
-    keywords: 'apprendre anglais,apprendre allemand,turc,bosnien,vocabulaire,grammaire,cecrl,a1,b1,cartes',
-    whatsNew: 'Première version.',
-    desc: `Gentle Languages vous aide à apprendre une nouvelle langue avec calme et régularité, grâce à des leçons structurées, des révisions intelligentes et beaucoup de pratique.
 
-APPRENEZ DANS VOTRE LANGUE
-Choisissez n’importe quelle combinaison entre l’anglais, l’allemand, le turc et le bosnien. Les explications, les traductions et les indices s’affichent dans la langue que vous parlez déjà.
+  fr: {
+    name: 'Gentlingo – Cours de langues',
+    subtitle: 'Apprendre en douceur, A1 à C1',
+    promo: 'Anglais, allemand, turc, bosnien, espagnol ou français : apprenez chacune de ces langues depuis n’importe quelle autre, avec toutes les explications dans votre langue.',
+    short: '6 langues du A1 au C1 : leçons courtes, révisions malines, dans votre langue',
+    keywords: 'anglais,allemand,espagnol,turc,bosnien,vocabulaire,grammaire,cecrl,cartes,parler,apprendre',
+    whatsNew: 'Bienvenue sur Gentlingo ! Cette première version propose six langues, 30 combinaisons, des cours complets du A1 au C1, la répétition espacée et l’apprentissage hors ligne. Votre avis nous intéresse.',
+    desc: `Gentlingo, c’est la façon sereine d’apprendre une nouvelle langue. Des leçons courtes, des révisions intelligentes et beaucoup de pratique vous mènent pas à pas de vos premiers mots (A1) à une langue sûre et nuancée (C1). Sans publicité. Sans pression.
+
+APPRENEZ DEPUIS LA LANGUE QUE VOUS PARLEZ DÉJÀ
+• Six langues : anglais, allemand, turc, bosnien, espagnol et français
+• Apprenez chacune depuis n’importe quelle autre : 30 combinaisons
+• L’application et toutes les explications, indices et traductions s’affichent dans votre langue
 
 UN PARCOURS CLAIR DU A1 AU C1
-Les leçons suivent les niveaux du Cadre européen commun de référence pour les langues (CECRL)\u00a0: chapitres, unités et courtes leçons de 5 à 15 minutes avec des objectifs clairs. Le contenu des cours s’enrichit en permanence.
+• 1 410 leçons par cours, classées par niveau du CECRL, chapitre et unité
+• Des leçons courtes avec un objectif clair, faciles à caser dans votre journée
+• Vous ne savez pas par où commencer ? Un test de positionnement vous propose votre niveau
 
-UN VOCABULAIRE QUI RESTE
-La répétition espacée (FSRS) planifie chaque mot juste avant que vous ne l’oubliiez. Enregistrez vos favoris, créez vos propres listes de mots et entraînez-vous sur les mots difficiles.
+UNE PRATIQUE AGRÉABLE
+• 70 types d’exercices : cartes mémoire, textes à trous, construction de phrases, associations, dictées, écoute et bien plus
+• Une grammaire expliquée simplement, avec des exemples clairs
+• Des dialogues du quotidien, des textes à lire et des exercices d’écoute
+• Les erreurs sont expliquées, pas sanctionnées, et regroupées pour que vous puissiez les retravailler
 
-TRAVAILLEZ TOUTES LES COMPÉTENCES
-Exercices de vocabulaire, de grammaire, de compréhension écrite et orale, d’expression écrite et orale, des cartes mémoire à la construction de phrases, en passant par les dictées et les dialogues. Les erreurs sont expliquées, pas sanctionnées.
-
-TUTEUR IA FACULTATIF
-Discutez, jouez des situations du quotidien et recevez des commentaires sur vos textes, adaptés à votre niveau. (Connexion internet nécessaire\u00a0; la disponibilité peut dépendre de votre formule.)
-
-APPRENEZ HORS LIGNE
-Téléchargez des chapitres et continuez à apprendre sans connexion. Votre progression se synchronise dès que vous êtes de nouveau en ligne.
+DES MOTS QUI RESTENT
+• La répétition espacée (FSRS) vous repropose chaque mot juste avant que vous ne l’oubliiez
+• Plus de 4 000 mots par cours, avec des phrases d’exemple
+• Enregistrez vos favoris et créez vos propres listes de mots
 
 UNE MOTIVATION EN DOUCEUR
-Objectifs quotidiens, séries, succès et progression hebdomadaire, sans pression. Des rappels uniquement si vous le souhaitez.
+• Objectif quotidien, séries, XP et succès
+• Des statistiques claires montrent le chemin parcouru
+• Des rappels uniquement si vous le souhaitez
 
-Les certificats de l’application attestent des évaluations réussies dans l’application\u00a0; ce ne sont pas des diplômes de langue officiels.`,
+APPRENEZ PARTOUT
+• Commencez tout de suite en tant qu’invité et créez un compte plus tard : votre progression vous suit
+• Téléchargez des chapitres et continuez hors ligne ; votre progression se synchronise dès votre retour en ligne
+
+VOS DONNÉES VOUS APPARTIENNENT
+• Pas de publicité, et vos données ne sont jamais vendues
+• Exportez ou supprimez vos données à tout moment dans l’application
+
+Bon à savoir : nos cours sont récents et nous les améliorons en continu. Les certificats de l’application attestent des évaluations réussies dans l’application ; ce ne sont pas des diplômes de langue officiels.`,
+    optional: {
+      ai: `TUTEUR IA
+• Discutez et jouez des situations du quotidien avec un tuteur IA qui s’adapte à votre niveau
+• Recevez des retours bienveillants sur vos textes
+(Connexion internet nécessaire ; des limites quotidiennes s’appliquent.)`,
+      speech: `PARLEZ AVEC ASSURANCE
+• Enregistrez-vous et recevez des retours sur votre prononciation (pour les langues prises en charge)
+• Écoutez des voix au son naturel`,
+      premium: `GENTLINGO PREMIUM (FACULTATIF)
+Vous pouvez continuer à apprendre sans abonnement. Premium ajoute des chapitres hors ligne illimités et des limites quotidiennes d’IA plus élevées. Le paiement est débité de votre identifiant Apple ou de votre compte Google. L’abonnement se renouvelle automatiquement s’il n’est pas résilié au moins 24 heures avant la fin de la période en cours ; vous pouvez le gérer ou le résilier dans les réglages de votre compte de la boutique.`,
+    },
   },
 };
 
-const limits = { name: 30, subtitle: 30, promo: 170, short: 80, desc: 4000 };
+const limits = { name: 30, subtitle: 30, promo: 170, short: 80, desc: 4000, whatsNew: 500 };
+const optionalTitles = {
+  ai: 'Only if the AI tutor is enabled (Ai:Provider=anthropic + API key)',
+  speech: 'Only if cloud speech is enabled (Speech:Provider=azure + key/region)',
+  premium: 'Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products)',
+};
 const dir = __dirname;
+const chars = (s) => [...s].length;
+const problems = [];
 for (const [lang, t] of Object.entries(L)) {
-  for (const [k, max] of Object.entries(limits)) if ([...t[k]].length > max) throw new Error(`${lang}.${k} is ${[...t[k]].length} > ${max}`);
-  if (Buffer.byteLength(t.keywords) > 100) throw new Error(`${lang}.keywords is ${Buffer.byteLength(t.keywords)} bytes > 100`);
+  for (const [k, max] of Object.entries(limits)) if (chars(t[k]) > max) problems.push(`${lang}.${k} is ${chars(t[k])} > ${max}`);
+  const full = [t.desc, ...Object.values(t.optional)].join('\n\n');
+  if (chars(full) > 4000) problems.push(`${lang}: description + all optional blocks is ${chars(full)} > 4000`);
+  if (Buffer.byteLength(t.keywords) > 100) problems.push(`${lang}.keywords is ${Buffer.byteLength(t.keywords)} bytes > 100`);
+  const nameWords = t.name.toLowerCase().split(/[\s:–-]+/).filter((w) => w.length > 2);
+  for (const kw of t.keywords.split(',')) {
+    if (kw !== kw.trim() || !kw) problems.push(`${lang}.keywords: empty entry or spaces around commas`);
+    if (nameWords.includes(kw.trim().toLowerCase())) problems.push(`${lang}.keywords repeats a word from the app name: ${kw}`);
+  }
+  if (/gentlingo/i.test(t.keywords)) problems.push(`${lang}.keywords contains the app name`);
+}
+if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+
+const optionalMd = (t) => Object.entries(t.optional)
+  .map(([k, v]) => `### Optional block: ${k}\n<!-- ${optionalTitles[k]}. Append to the end of the description, before the "Good to know" paragraph is fine too. -->\n${v}`)
+  .join('\n\n');
+
+for (const [lang, t] of Object.entries(L)) {
   fs.mkdirSync(path.join(dir, 'ios', lang), { recursive: true });
   fs.mkdirSync(path.join(dir, 'android', lang), { recursive: true });
+  const banner = `<!-- DRAFT: needs a native-speaker check (${lang}) before upload. Generated by store-assets/generate-listings.cjs — edit there, not here. -->`;
   fs.writeFileSync(path.join(dir, 'ios', lang, 'listing.md'),
-    `<!-- DRAFT for App Store Connect (${lang}). Limits: name 30, subtitle 30, promotional text 170, keywords 100 bytes, description 4000. -->\n\n## Name\n${t.name}\n\n## Subtitle\n${t.subtitle}\n\n## Promotional text\n${t.promo}\n\n## Keywords\n${t.keywords}\n\n## What's new\n${t.whatsNew}\n\n## Description\n${t.desc}\n`);
+    `${banner}\n<!-- App Store Connect. Limits: name 30, subtitle 30, promotional text 170, keywords 100 bytes, description 4000. -->\n\n## Name\n${t.name}\n\n## Subtitle\n${t.subtitle}\n\n## Promotional text\n${t.promo}\n\n## Keywords\n${t.keywords}\n\n## What's new (1.0)\n${t.whatsNew}\n\n## Description\n${t.desc}\n\n## Optional description blocks\n${optionalMd(t)}\n`);
   fs.writeFileSync(path.join(dir, 'android', lang, 'listing.md'),
-    `<!-- DRAFT for Google Play (${lang}). Limits: title 30, short description 80, full description 4000. -->\n\n## Title\n${t.name}\n\n## Short description\n${t.short}\n\n## Release notes\n${t.whatsNew}\n\n## Full description\n${t.desc}\n`);
-  console.log(`${lang}: ok (description ${t.desc.length} chars, keywords ${Buffer.byteLength(t.keywords)} bytes)`);
+    `${banner}\n<!-- Google Play Console. Limits: title 30, short description 80, full description 4000, release notes 500. -->\n\n## Title\n${t.name}\n\n## Short description\n${t.short}\n\n## Release notes (1.0)\n${t.whatsNew}\n\n## Full description\n${t.desc}\n\n## Optional description blocks\n${optionalMd(t)}\n`);
+  const full = chars([t.desc, ...Object.values(t.optional)].join('\n\n'));
+  console.log(`${lang}: ok (name ${chars(t.name)}, subtitle ${chars(t.subtitle)}, promo ${chars(t.promo)}, short ${chars(t.short)}, description ${chars(t.desc)} / with all optional blocks ${full}, keywords ${Buffer.byteLength(t.keywords)} bytes)`);
 }

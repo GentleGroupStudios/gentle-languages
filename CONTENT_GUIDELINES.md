@@ -1,6 +1,6 @@
 # Content Guidelines
 
-This document is the authoring standard for all educational content in Gentle Languages.
+This document is the authoring standard for all educational content in Gentlingo.
 Machine-readable rules live in [scripts/content/schema.ts](scripts/content/schema.ts) and are
 enforced by `npm run content:validate` (run inside `scripts/`).
 

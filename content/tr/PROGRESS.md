@@ -308,7 +308,8 @@ See curriculum/B2/*.json and curriculum/C1/*.json (chapter topics follow the CEF
 `es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
 the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts tr` and
 then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
-Status: es done 2026-12-25 (37,444 unique strings, 40,021 of 40,021 maps; see "es translations" below), fr not started.
+Status: es done 2026-12-25 (37,444 unique strings, 40,021 of 40,021 maps; see "es translations" below), fr done
+2026-12-26 (37,444 unique strings, 40,021 of 40,021 maps; see "fr translations" below).
 
 ## es translations (Spanish explanations for this course)
 
@@ -339,4 +340,39 @@ Status 2026-12-25 (unique source strings):
 
 Done 2026-12-25: all 40,021 localized fields have `es` (validate INFO: es 40,021 of 40,021); 0 stale, 0 unused
 memory entries; crude-word check of the memory clean; regeneration test (generator → apply-translations) reproduces
+the course byte for byte.
+
+## fr translations (French explanations for this course)
+
+`fr` comes from the translation memory `content/tr/i18n/fr/<part>.json` (same workflow as `es`, see
+`content/i18n/README.md`), applied with `cd scripts && npx tsx content/apply-translations.ts tr fr` after every
+generator run (generate → apply-translations tr es / tr fr → validate → build). Never write `fr` into `_src` or
+directly into the lesson JSON. Status: draft (machine-assisted, not reviewed by a native speaker).
+Resume: `npx tsx content/extract-translations.ts tr fr` (counts + batches in `scratch/i18n/tr/fr/`), translate a batch
+into `{"<key>": "<French>"}`, `npx tsx content/merge-translations.ts tr fr <file>`, apply, validate.
+The Turkish material (words, sentences, suffixes, quoted forms) stays Turkish; only the English explanations,
+instructions, translations and glosses are translated (standard French, *vous* in instructions, *tu* between
+friends, *vous* for Turkish *siz*; English/German comparisons in the grammar notes adapted to French, Bosnian
+comparisons kept; "Türkiye" used throughout, also where the English source says "Turkey"). About 2,400 strings were
+reused from the `fr` memories of the other courses (identical English strings, checked); curriculum titles built
+from fixed templates use the same French template prefixes as the other courses.
+
+<!-- FR-STATUS-START -->
+Status 2026-12-26 (unique source strings; 40,021 of 40,021 maps filled):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 3802 | 3802 | 0 |
+| a2 | 5850 | 5850 | 0 |
+| b1 | 6479 | 6479 | 0 |
+| b2 | 6946 | 6946 | 0 |
+| c1 | 7820 | 7820 | 0 |
+| grammar | 2807 | 2807 | 0 |
+| curriculum | 3529 | 3529 | 0 |
+| other | 211 | 211 | 0 |
+| total | 37444 | 37444 | 0 |
+<!-- FR-STATUS-END -->
+
+Done 2026-12-26: all 40,021 localized fields have `fr`; 0 stale, 0 unused memory entries; Cyrillic, crude-word and
+empty-value checks of the memory clean; regeneration test (generator → apply-translations tr es / tr fr) reproduces
 the course byte for byte.

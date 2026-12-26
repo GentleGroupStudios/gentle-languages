@@ -5,10 +5,10 @@
 Dernière mise à jour : décembre 2026 · Version 2026-12-draft
 
 ## 1. Fournisseur
-Gentle Languages est un service fourni par [nom de l’entreprise, adresse] (« nous »).
+Gentlingo est un service fourni par [nom de l’entreprise, adresse] (« nous »).
 
 ## 2. Le service
-Gentle Languages est une application d’apprentissage des langues proposant des cours d’anglais, d’allemand, de turc, de bosnien et d’espagnol aux niveaux A1 à C1 du CECRL, des exercices, des révisions ainsi que des fonctionnalités facultatives d’IA et de reconnaissance vocale. Le contenu des cours est enrichi en permanence ; le contenu marqué comme brouillon n’a pas encore été relu par des professionnels de la langue.
+Gentlingo est une application d’apprentissage des langues proposant des cours d’anglais, d’allemand, de turc, de bosnien, d’espagnol et de français aux niveaux A1 à C1 du CECRL, des exercices, des révisions ainsi que des fonctionnalités facultatives d’IA et de reconnaissance vocale. Le contenu des cours est enrichi en permanence ; le contenu marqué comme brouillon n’a pas encore été relu par des professionnels de la langue.
 
 ## 3. Comptes
 Vous pouvez apprendre en tant qu’invité ou vous inscrire avec une adresse e-mail. Gardez votre mot de passe confidentiel. Vous pouvez supprimer votre compte à tout moment dans l’application.

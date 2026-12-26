@@ -1,4 +1,4 @@
-# Gentle Languages — learner app
+# Gentlingo — learner app
 
 Expo SDK 58 (expo-router, React 19, RN 0.88, Reanimated 4, React Compiler) app for iOS, Android and web.
 Learners study English, German, Turkish, Bosnian, Spanish and French (30 directed course pairs, CEFR A1–C1). All course
@@ -27,7 +27,7 @@ Every `EXPO_PUBLIC_*` value is embedded in the bundle, so never put secrets in t
 | Variable | Purpose |
 | --- | --- |
 | `EXPO_PUBLIC_API_URL` | Backend origin, without `/api/v1`. Set it to `/` for same-origin web deployments (Vercel rewrite). |
-| `EXPO_PUBLIC_APP_NAME` | Display name. Default: "Gentle Languages". |
+| `EXPO_PUBLIC_APP_NAME` | Display name. Default: "Gentlingo". |
 | `APP_BUNDLE_ID` | iOS bundle id / Android package. Build time only. Default: `de.gentlegroup.languages`. |
 | `EAS_PROJECT_ID` | EAS project id. Required for Expo push tokens and EAS Update. |
 | `EXPO_PUBLIC_APPLE_SIGN_IN` | `true` shows Sign in with Apple (iOS). |

@@ -1,7 +1,7 @@
 import { Platform } from 'react-native';
 
 /**
- * Gentle Languages design tokens.
+ * Gentlingo design tokens.
  * Identity: calm "ink & paper" — deep lagoon teal, warm clay accent, paper-toned surfaces,
  * editorial serif headings over a humanist sans body. Feedback colours are soft (no punitive red flashes).
  * All text/background pairs below meet WCAG AA (≥ 4.5:1 for body text); `highContrast` variants push to AAA.

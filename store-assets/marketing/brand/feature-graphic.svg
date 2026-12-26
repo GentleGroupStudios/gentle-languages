@@ -1,12 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
-  <rect width="1024" height="500" fill="#1E5A55"/>
-  <g transform="translate(60 70) scale(0.36)">
-    <path d="M398 232 h318 a112 112 0 0 1 112 112 v170 a112 112 0 0 1 -112 112 h-6 l40 92 l-128 -92 h-224 a112 112 0 0 1 -112 -112 v-170 a112 112 0 0 1 112 -112 z" fill="#C2603A"/>
-    <path d="M306 388 h326 a118 118 0 0 1 118 118 v172 a118 118 0 0 1 -118 118 h-212 l-150 104 l46 -104 h-10 a118 118 0 0 1 -118 -118 v-172 a118 118 0 0 1 118 -118 z" fill="#FBF8F3"/>
-    <rect x="300" y="520" width="330" height="48" rx="24" fill="#1E5A55"/>
-    <rect x="300" y="616" width="220" height="48" rx="24" fill="#1E5A55" opacity="0.55"/>
+  <!-- Google Play feature graphic (1024x500) for Gentlingo. Language-neutral: language names are written natively. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A7169"/>
+      <stop offset="1" stop-color="#164541"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="500" fill="url(#bg)"/>
+  <circle cx="930" cy="40" r="170" fill="#FBF8F3" opacity="0.05"/>
+  <circle cx="990" cy="470" r="120" fill="#C2603A" opacity="0.12"/>
+  <g transform="translate(40 52) scale(0.42)">
+    <rect x="196" y="200" width="632" height="560" rx="176" fill="#FBF8F3"/>
+    <path d="M300 690 Q306 800 232 864 Q372 846 470 748 Z" fill="#FBF8F3"/>
+    <rect x="424" y="628" width="176" height="30" rx="15" fill="#1E5A55" opacity="0.28"/>
+    <path d="M512 640 C512 590 506 520 514 446" stroke="#1E5A55" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <path d="M506 505 Q383 506 338 392 Q461 390 506 505 Z" fill="#1E5A55"/>
+    <path d="M518 455 Q657 462 700 330 Q561 322 518 455 Z" fill="#C2603A"/>
+    <path d="M494 488 Q430 448 372 404" stroke="#FBF8F3" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.75"/>
+    <path d="M534 440 Q604 396 670 350" stroke="#FBF8F3" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.75"/>
   </g>
-  <text x="420" y="225" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="64" font-weight="700" fill="#FBF8F3">Gentle Languages</text>
-  <text x="420" y="290" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="#DCEBE8">English · Deutsch · Türkçe · Bosanski</text>
-  <text x="420" y="340" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="#DCEBE8">A1 → C1, at your own pace</text>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="440" y="200" font-size="84" font-weight="700" fill="#FBF8F3" letter-spacing="-1">Gentlingo</text>
+    <text x="442" y="262" font-size="34" font-weight="600" fill="#F3B79C">A1 → C1</text>
+    <text x="442" y="322" font-size="25" fill="#DCEBE8">English · Deutsch · Türkçe</text>
+    <text x="442" y="358" font-size="25" fill="#DCEBE8">Bosanski · Español · Français</text>
+  </g>
 </svg>
