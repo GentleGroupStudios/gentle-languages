@@ -1,9 +1,13 @@
 /**
  * Write optional-language translations (es, fr) from the translation memory into the content JSON.
  *
- *   npx tsx content/apply-translations.ts [de|en|tr|bs ...] [es|fr ...] [--dry-run]
+ *   npx tsx content/apply-translations.ts [de|en|tr|bs|es ...] [es|fr ...] [--dry-run]
  *
- * Defaults: all four courses, every language that has a memory folder (content/<course>/i18n/<lang>/).
+ * "es" is both a course and a language: it means the course only when it is the first argument and a language
+ * follows (`es fr`); otherwise it is the language (`es`, `de es`, `de es fr`). A course never gets its own
+ * language (es/es is skipped).
+ *
+ * Defaults: all courses, every language that has a memory folder (content/<course>/i18n/<lang>/).
  * For every localized map in lessons, grammar, curriculum, reading and dialogues the source text (English, or
  * German for the English course) is looked up in the memory; the translation is inserted right after the
  * existing languages (es after bs, fr after es), so key order stays stable. Idempotent: files are only
@@ -17,21 +21,28 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  I18N_COURSES, I18N_LANGS, Src, contentFiles, isCourse, isI18nLang, keyOf, loadMemory, memoryDir, parseArgs,
+  I18N_COURSES, I18N_LANGS, Src, contentFiles, isCourse, isI18nLang, isPair, keyOf, loadMemory, memoryDir, parseArgs,
   readJson, scratchDir, setLang, sourceLang, walkMaps, writeJson,
 } from './i18n';
 
 function main() {
   const { flags, pos } = parseArgs(process.argv.slice(2));
+  const usage = 'usage: apply-translations.ts [de|en|tr|bs|es ...] [es|fr ...] [--dry-run]';
   const bad = pos.filter((p) => !isCourse(p) && !isI18nLang(p));
-  if (bad.length) { console.error(`unknown argument(s): ${bad.join(' ')}\nusage: apply-translations.ts [de|en|tr|bs ...] [es|fr ...] [--dry-run]`); process.exit(2); }
-  const courses = pos.filter(isCourse);
-  const langs = pos.filter(isI18nLang);
+  if (bad.length) { console.error(`unknown argument(s): ${bad.join(' ')}\n${usage}`); process.exit(2); }
+  // "es" (course and language): a course only as first argument followed by a language, else a language
+  const asCourse = (p: string, i: number) => isCourse(p)
+    && (!isI18nLang(p) || (i === 0 && pos.slice(1).some((q) => isI18nLang(q) && !isCourse(q))));
+  const courses = [...new Set(pos.filter((p, i) => asCourse(p, i)))];
+  const langs = [...new Set(pos.filter((p, i) => !asCourse(p, i) && isI18nLang(p)))];
+  const explicit = courses.flatMap((c) => langs.filter((l) => !isPair(c, l)).map((l) => `${c}/${l}`));
+  if (explicit.length) { console.error(`invalid course/language pair(s): ${explicit.join(' ')} (a course never gets its own language)\n${usage}`); process.exit(2); }
   const dry = flags.has('dry-run');
   let failed = false;
 
   for (const course of courses.length ? courses : I18N_COURSES) {
-    for (const lang of langs.length ? langs : I18N_LANGS.filter((l) => fs.existsSync(memoryDir(course, l)))) {
+    const pairLangs = (langs.length ? langs : I18N_LANGS.filter((l) => fs.existsSync(memoryDir(course, l)))).filter((l) => isPair(course, l));
+    for (const lang of pairLangs) {
       const srcLang = sourceLang(course);
       let mem;
       try { mem = loadMemory(course, lang); } catch (e) { console.error(`ERROR ${(e as Error).message}`); failed = true; continue; }

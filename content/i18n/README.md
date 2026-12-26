@@ -60,7 +60,7 @@ markdown, `{{placeholders}}`, `___`, line breaks, emoji and array semantics. "(f
 | Course | es | fr |
 |---|---|---|
 | de | done 2026-12-25: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "es translations") | done 2026-12-26: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "fr translations") |
-| en | done 2026-12-25: 33,274 unique strings, 35,500 of 35,500 maps (details in `content/en/PROGRESS.md` → "es translations") | not started |
+| en | done 2026-12-25: 33,274 unique strings, 35,500 of 35,500 maps (details in `content/en/PROGRESS.md` → "es translations") | done 2026-12-26: 33,274 unique strings, 35,500 of 35,500 maps (details in `content/en/PROGRESS.md` → "fr translations") |
 | tr | done 2026-12-25: 37,444 unique strings, 40,021 of 40,021 maps (details in `content/tr/PROGRESS.md` → "es translations") | not started |
 | bs | done 2026-12-25: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "es translations") | done 2026-12-26: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "fr translations") |
 

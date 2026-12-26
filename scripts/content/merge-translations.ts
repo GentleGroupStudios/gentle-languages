@@ -10,15 +10,15 @@
  * {{placeholders}} changed, Cyrillic) are rejected; format warnings are printed.
  */
 import {
-  Entry, PARTS, Part, Src, checkTranslation, contentFiles, isCourse, isI18nLang, keyOf, loadMemory, parseArgs,
+  Entry, PARTS, Part, Src, checkTranslation, contentFiles, isCourse, isI18nLang, isPair, keyOf, loadMemory, parseArgs,
   readJson, saveMemory, sourceLang, walkMaps,
 } from './i18n';
 
 function main() {
   const { flags, pos } = parseArgs(process.argv.slice(2));
   const [course, lang, ...inputs] = pos;
-  if (!isCourse(course) || !isI18nLang(lang) || !inputs.length) {
-    console.error('usage: merge-translations.ts <de|en|tr|bs> <es|fr> <file.json> [...] [--force]');
+  if (!isCourse(course) || !isI18nLang(lang) || !isPair(course, lang) || !inputs.length) {
+    console.error('usage: merge-translations.ts <de|en|tr|bs|es> <es|fr> (lang != course) <file.json> [...] [--force]');
     process.exit(2);
   }
   const force = flags.has('force');

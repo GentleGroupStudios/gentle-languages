@@ -11,7 +11,7 @@
  *           short glosses whose source is ambiguous (e.g. en "light" for both "leicht" and "Licht").
  *
  * Generators rewrite lesson JSON without these languages; apply-translations.ts writes them back from the
- * memory, so the memory (not the lesson JSON) is the source of truth for es/fr in en/de/tr/bs courses.
+ * memory, so the memory (not the lesson JSON) is the source of truth for es/fr in en/de/tr/bs courses (and fr in es).
  * The i18n folders are never read by load.ts / validate.ts / build.ts (they only glob lessons, grammar,
  * reading, dialogues and curriculum).
  */
@@ -22,8 +22,11 @@ import fg from 'fast-glob';
 import { CONTENT, ROOT } from './load';
 import { LANGS, Lang } from './schema';
 
-/** Courses whose content is retrofitted with optional languages. */
-export const I18N_COURSES = ['de', 'en', 'tr', 'bs'] as const;
+/**
+ * Courses whose content is retrofitted with optional languages. A course never gets its own language as
+ * instruction language (course es + lang es does not exist): use isPair() before touching a course/lang pair.
+ */
+export const I18N_COURSES = ['de', 'en', 'tr', 'bs', 'es'] as const;
 export type I18nCourse = (typeof I18N_COURSES)[number];
 /** Languages handled by the memory (must be optional, not-yet-required instruction languages). */
 export const I18N_LANGS = ['es', 'fr'] as const;
@@ -214,3 +217,5 @@ export function parseArgs(argv: string[]) {
 
 export const isCourse = (x: string | undefined): x is I18nCourse => !!x && (I18N_COURSES as readonly string[]).includes(x);
 export const isI18nLang = (x: string | undefined): x is I18nLang => !!x && (I18N_LANGS as readonly string[]).includes(x);
+/** A valid course/language pair: the instruction language is never the course language (no es/es). */
+export const isPair = (course: string, lang: string): boolean => course !== lang;

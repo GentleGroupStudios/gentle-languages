@@ -4,7 +4,7 @@
  *
  *   npx tsx content/extract-translations.ts <course> <lang> [part] [--batch=300] [--no-reuse] [--report]
  *
- *  - course: de | en | tr | bs     lang: es | fr     part: a1 a2 b1 b2 c1 grammar curriculum other
+ *  - course: de | en | tr | bs | es     lang: es | fr (not the course language: no es/es)     part: a1 a2 b1 b2 c1 grammar curriculum other
  *  - Counts done / missing unique source strings (and maps) per part.
  *  - Unless --no-reuse: longer sentences (>= 25 chars) already translated in another course's memory with the
  *    same source language are copied into this course's memory first.
@@ -18,7 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  Entry, I18N_COURSES, PARTS, Part, Src, contentFiles, isCourse, isI18nLang, keyOf, loadMemory, parseArgs,
+  Entry, I18N_COURSES, PARTS, Part, Src, contentFiles, isCourse, isI18nLang, isPair, keyOf, loadMemory, parseArgs,
   readJson, saveMemory, scratchDir, sourceLang, walkMaps, writeJson,
 } from './i18n';
 
@@ -27,8 +27,8 @@ interface Item { key: string; src: Src; part: Part; n: number; ctx: string[]; ot
 function main() {
   const { flags, pos } = parseArgs(process.argv.slice(2));
   const [course, lang, onlyPart] = pos;
-  if (!isCourse(course) || !isI18nLang(lang) || (onlyPart && !(PARTS as readonly string[]).includes(onlyPart))) {
-    console.error('usage: extract-translations.ts <de|en|tr|bs> <es|fr> [part] [--batch=300] [--no-reuse] [--report]');
+  if (!isCourse(course) || !isI18nLang(lang) || !isPair(course, lang) || (onlyPart && !(PARTS as readonly string[]).includes(onlyPart))) {
+    console.error('usage: extract-translations.ts <de|en|tr|bs|es> <es|fr> (lang != course) [part] [--batch=300] [--no-reuse] [--report]');
     process.exit(2);
   }
   const batchSize = Number(flags.get('batch') ?? 300);
@@ -63,7 +63,7 @@ function main() {
   if (!flags.has('no-reuse')) {
     let reused = 0;
     for (const other of I18N_COURSES) {
-      if (other === course || sourceLang(other) !== srcLang) continue;
+      if (other === course || !isPair(other, lang) || sourceLang(other) !== srcLang) continue;
       const om = loadMemory(other, lang);
       for (const [key, { entry }] of om) {
         const it = items.get(key);

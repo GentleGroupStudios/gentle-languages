@@ -222,7 +222,8 @@ Totals so far: 1072 new vocabulary items, 322 example sentences, 1907 exercises,
 `es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
 the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts en` and
 then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
-Status: es done 2026-12-25 (35,500 of 35,500 maps; see "es translations" below), fr not started.
+Status: es done 2026-12-25 (35,500 of 35,500 maps; see "es translations" below), fr done 2026-12-26 (35,500 of
+35,500 maps; see "fr translations" below).
 
 ## es translations (Spanish explanations for this course)
 
@@ -249,3 +250,31 @@ Status 2026-12-25 (unique source strings):
 | curriculum | 3693 | 3693 | 0 |
 | total | 33274 | 33274 | 0 |
 <!-- ES-STATUS-END -->
+
+## fr translations (French explanations for this course)
+
+`fr` comes from the translation memory `content/en/i18n/fr/<part>.json` (same workflow as `es`, see
+`content/i18n/README.md`), applied with `cd scripts && npx tsx content/apply-translations.ts en` after every
+generator run (generate → apply-translations → validate → build). Never write `fr` into `_src` or directly into the
+lesson JSON. Status: draft (machine-assisted, not reviewed by a native speaker).
+The memory key is the **German** text of each map (this course has no `en` field in most maps).
+Resume: `npx tsx content/extract-translations.ts en fr` (counts + batches in `scratch/i18n/en/fr/`), translate a batch
+into `{"<key>": "<French>"}`, `npx tsx content/merge-translations.ts en fr <file>`, apply, validate.
+The English material (words, sentences, quoted forms, English grammar labels) stays English; only the German/Turkish/
+Bosnian explanations, instructions, translations and glosses are translated (standard French, *vous* in instructions;
+German comparisons adapted to French where natural). No strings were reused from other memories.
+
+<!-- FR-STATUS-START -->
+Status 2026-12-26 (unique source strings; 35,500 of 35,500 maps filled):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 4397 | 4397 | 0 |
+| a2 | 6975 | 6975 | 0 |
+| b1 | 5659 | 5659 | 0 |
+| b2 | 5025 | 5025 | 0 |
+| c1 | 5197 | 5197 | 0 |
+| grammar | 2328 | 2328 | 0 |
+| curriculum | 3693 | 3693 | 0 |
+| total | 33274 | 33274 | 0 |
+<!-- FR-STATUS-END -->
