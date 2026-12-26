@@ -321,7 +321,8 @@ Open: native-speaker review of all C1 content (see REVIEW_NOTES.md → C1).
 `es`/`fr` in this course come from the translation memory in `i18n/<lang>/` (see `content/i18n/README.md`), not from
 the generators. After regenerating anything run `cd scripts && npx tsx content/apply-translations.ts bs` and
 then validate/build. Never edit `es`/`fr` directly in the lesson JSON or in `_src`.
-Status: es done 2026-12-25 (34,005 of 34,005 maps, see "es translations" below), fr not started.
+Status: es done 2026-12-25 (34,005 of 34,005 maps, see "es translations" below), fr done 2026-12-26 (34,005 of
+34,005 maps, see "fr translations" below).
 
 ## es translations (Spanish explanations for this course)
 
@@ -347,3 +348,31 @@ Status 2026-12-25 (unique source strings):
 | curriculum | 3356 | 3356 | 0 |
 | total | 29798 | 29798 | 0 |
 <!-- ES-STATUS-END -->
+
+## fr translations (French explanations for this course)
+
+`fr` comes from the translation memory `content/bs/i18n/fr/<part>.json` (same workflow as `es`, see
+`content/i18n/README.md`), applied with `cd scripts && npx tsx content/apply-translations.ts bs fr` after every
+generator run (generate → apply-translations bs es / bs fr → validate → build). Never write `fr` into `_src` or
+directly into the lesson JSON. Status: draft (machine-assisted, not reviewed by a native speaker).
+Resume: `npx tsx content/extract-translations.ts bs fr` (counts + batches in `scratch/i18n/bs/fr/`), translate a batch
+into `{"<key>": "<French>"}`, `npx tsx content/merge-translations.ts bs fr <file>`, apply, validate.
+The Bosnian material (words, sentences, forms, quoted examples) stays Bosnian; only the English/German/Turkish
+explanations and glosses are translated (standard French, *vous* in instructions; English comparisons adapted to
+French where natural). 1,849 strings were reused (identical Bosnian-only strings and identical English strings from
+`content/de/i18n/fr`).
+
+<!-- FR-STATUS-START -->
+Status 2026-12-26 (unique source strings; 34,005 of 34,005 maps filled):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 3888 | 3888 | 0 |
+| a2 | 4421 | 4421 | 0 |
+| b1 | 5857 | 5857 | 0 |
+| b2 | 4838 | 4838 | 0 |
+| c1 | 5143 | 5143 | 0 |
+| grammar | 2295 | 2295 | 0 |
+| curriculum | 3356 | 3356 | 0 |
+| total | 29798 | 29798 | 0 |
+<!-- FR-STATUS-END -->

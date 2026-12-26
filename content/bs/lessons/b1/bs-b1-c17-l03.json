@@ -6,7 +6,8 @@
     "en": "Lejla calls technical support: she can’t log in.",
     "de": "Lejla ruft den technischen Support an: Sie kann sich nicht anmelden.",
     "tr": "Lejla teknik desteği arıyor: giriş yapamıyor.",
-    "es": "Lejla llama al servicio técnico: no puede iniciar sesión."
+    "es": "Lejla llama al servicio técnico: no puede iniciar sesión.",
+    "fr": "Lejla appelle l’assistance technique : elle n’arrive pas à se connecter."
   },
   "vocabulary": [
     {
@@ -28,6 +29,9 @@
         "es": [
           "servicio técnico",
           "soporte técnico"
+        ],
+        "fr": [
+          "assistance technique"
         ]
       }
     },
@@ -50,6 +54,9 @@
         ],
         "es": [
           "mensaje de error"
+        ],
+        "fr": [
+          "message d’erreur"
         ]
       }
     },
@@ -74,6 +81,9 @@
         ],
         "es": [
           "reiniciar"
+        ],
+        "fr": [
+          "redémarrer"
         ]
       }
     },
@@ -96,6 +106,10 @@
         "es": [
           "no responde",
           "se ha quedado colgado"
+        ],
+        "fr": [
+          "ne répond pas",
+          "est bloqué"
         ]
       }
     }
@@ -107,13 +121,15 @@
       "en": "I can’t log in",
       "de": "Ich kann mich nicht anmelden",
       "tr": "Giriş yapamıyorum",
-      "es": "No puedo iniciar sesión"
+      "es": "No puedo iniciar sesión",
+      "fr": "Je n’arrive pas à me connecter"
     },
     "context": {
       "en": "Lejla calls the support line of her internet bank (fictional bank).",
       "de": "Lejla ruft den Support ihrer Onlinebank an (fiktive Bank).",
       "tr": "Lejla internet bankasının destek hattını arıyor (kurgusal banka).",
-      "es": "Lejla llama a la línea de asistencia de su banca por internet (banco ficticio)."
+      "es": "Lejla llama a la línea de asistencia de su banca por internet (banco ficticio).",
+      "fr": "Lejla appelle l’assistance de sa banque en ligne (banque fictive)."
     },
     "lines": [
       {
@@ -123,7 +139,8 @@
           "en": "Technical support, good afternoon. How can I help you?",
           "de": "Technischer Support, guten Tag. Wie kann ich Ihnen helfen?",
           "tr": "Teknik destek, iyi günler. Size nasıl yardımcı olabilirim?",
-          "es": "Servicio técnico, buenas tardes. ¿En qué puedo ayudarle?"
+          "es": "Servicio técnico, buenas tardes. ¿En qué puedo ayudarle?",
+          "fr": "Assistance technique, bonjour. Que puis-je faire pour vous ?"
         }
       },
       {
@@ -133,7 +150,8 @@
           "en": "Hello. I can’t log into the app. Every time I get an error message.",
           "de": "Guten Tag. Ich kann mich nicht in der App anmelden. Jedes Mal bekomme ich eine Fehlermeldung.",
           "tr": "İyi günler. Uygulamaya giriş yapamıyorum. Her seferinde hata mesajı alıyorum.",
-          "es": "Hola. No puedo entrar en la aplicación. Cada vez me sale un mensaje de error."
+          "es": "Hola. No puedo entrar en la aplicación. Cada vez me sale un mensaje de error.",
+          "fr": "Bonjour. Je n’arrive pas à me connecter à l’application. À chaque fois, j’ai un message d’erreur."
         }
       },
       {
@@ -143,7 +161,8 @@
           "en": "What exactly does the message say?",
           "de": "Was steht genau in der Meldung?",
           "tr": "Mesajda tam olarak ne yazıyor?",
-          "es": "¿Qué pone exactamente en el mensaje?"
+          "es": "¿Qué pone exactamente en el mensaje?",
+          "fr": "Que dit exactement le message ?"
         }
       },
       {
@@ -153,7 +172,8 @@
           "en": "“Wrong username or password.” But I’m sure the password is correct.",
           "de": "„Falscher Benutzername oder Passwort.“ Aber ich bin sicher, dass das Passwort stimmt.",
           "tr": "“Kullanıcı adı veya şifre yanlış.” Ama şifrenin doğru olduğundan eminim.",
-          "es": "“Nombre de usuario o contraseña incorrectos.” Pero estoy segura de que la contraseña es correcta."
+          "es": "“Nombre de usuario o contraseña incorrectos.” Pero estoy segura de que la contraseña es correcta.",
+          "fr": "« Nom d’utilisateur ou mot de passe incorrect. » Mais je suis sûre que le mot de passe est correct."
         }
       },
       {
@@ -163,7 +183,8 @@
           "en": "Have you changed your password recently? Or updated the app?",
           "de": "Haben Sie in letzter Zeit das Passwort geändert? Oder die App aktualisiert?",
           "tr": "Son zamanlarda şifrenizi değiştirdiniz mi? Ya da uygulamayı güncellediniz mi?",
-          "es": "¿Ha cambiado la contraseña últimamente? ¿O ha actualizado la aplicación?"
+          "es": "¿Ha cambiado la contraseña últimamente? ¿O ha actualizado la aplicación?",
+          "fr": "Avez-vous changé votre mot de passe récemment ? Ou mis à jour l’application ?"
         }
       },
       {
@@ -173,7 +194,8 @@
           "en": "Not the password, but the app updated yesterday. It hasn’t worked since.",
           "de": "Das Passwort nicht, aber die App hat sich gestern aktualisiert. Seitdem geht sie nicht.",
           "tr": "Şifreyi değiştirmedim ama uygulama dün güncellendi. O zamandan beri çalışmıyor.",
-          "es": "La contraseña no, pero la aplicación se actualizó ayer. Desde entonces no funciona."
+          "es": "La contraseña no, pero la aplicación se actualizó ayer. Desde entonces no funciona.",
+          "fr": "Pas le mot de passe, mais l’application s’est mise à jour hier. Depuis, ça ne marche plus."
         }
       },
       {
@@ -183,7 +205,8 @@
           "en": "I understand. Please delete the app, restart your phone and install it again. If that doesn’t help either, you can reset your password by clicking “Forgotten password”.",
           "de": "Verstehe. Bitte löschen Sie die App, starten Sie das Handy neu und installieren Sie sie erneut. Wenn das auch nicht hilft, können Sie das Passwort mit einem Klick auf „Passwort vergessen“ zurücksetzen.",
           "tr": "Anlıyorum. Lütfen uygulamayı silin, telefonu yeniden başlatın ve tekrar yükleyin. O da işe yaramazsa “Şifremi unuttum”a tıklayarak şifrenizi sıfırlayabilirsiniz.",
-          "es": "Entiendo. Por favor, borre la aplicación, reinicie el móvil y vuelva a instalarla. Si eso tampoco funciona, puede restablecer la contraseña pulsando en “¿Has olvidado la contraseña?”."
+          "es": "Entiendo. Por favor, borre la aplicación, reinicie el móvil y vuelva a instalarla. Si eso tampoco funciona, puede restablecer la contraseña pulsando en “¿Has olvidado la contraseña?”.",
+          "fr": "Je comprends. Veuillez supprimer l’application, redémarrer votre téléphone et la réinstaller. Si cela ne suffit pas, vous pouvez réinitialiser votre mot de passe en cliquant sur « Mot de passe oublié »."
         }
       },
       {
@@ -193,7 +216,8 @@
           "en": "OK, I’ll try. Thank you for your patience.",
           "de": "In Ordnung, ich probiere es. Danke für Ihre Geduld.",
           "tr": "Tamam, deneyeceğim. Sabrınız için teşekkürler.",
-          "es": "De acuerdo, lo intentaré. Gracias por su paciencia."
+          "es": "De acuerdo, lo intentaré. Gracias por su paciencia.",
+          "fr": "D’accord, je vais essayer. Merci pour votre patience."
         }
       }
     ]
@@ -206,26 +230,30 @@
         "en": "When did the problem start?",
         "de": "Wann begann das Problem?",
         "tr": "Sorun ne zaman başladı?",
-        "es": "¿Cuándo empezó el problema?"
+        "es": "¿Cuándo empezó el problema?",
+        "fr": "Quand le problème a-t-il commencé ?"
       },
       "options": [
         {
           "en": "after the app updated",
           "de": "nach dem Update der App",
           "tr": "uygulama güncellendikten sonra",
-          "es": "después de que se actualizara la aplicación"
+          "es": "después de que se actualizara la aplicación",
+          "fr": "après la mise à jour de l’application"
         },
         {
           "en": "after she changed the password",
           "de": "nachdem sie das Passwort geändert hatte",
           "tr": "şifreyi değiştirdikten sonra",
-          "es": "después de cambiar la contraseña"
+          "es": "después de cambiar la contraseña",
+          "fr": "après qu’elle a changé de mot de passe"
         },
         {
           "en": "when she bought a new phone",
           "de": "als sie ein neues Handy kaufte",
           "tr": "yeni telefon aldığında",
-          "es": "cuando se compró un móvil nuevo"
+          "es": "cuando se compró un móvil nuevo",
+          "fr": "quand elle a acheté un nouveau téléphone"
         }
       ],
       "correct": 0
@@ -237,7 +265,8 @@
         "en": "Put the operator’s instructions in order.",
         "de": "Bring die Anweisungen in die richtige Reihenfolge.",
         "tr": "Operatörün talimatlarını sıraya koyun.",
-        "es": "Ordena las instrucciones del operador."
+        "es": "Ordena las instrucciones del operador.",
+        "fr": "Mettez dans l’ordre les instructions de l’opérateur."
       },
       "items": [
         "Obrišite aplikaciju.",
@@ -254,7 +283,8 @@
         "en": "Operater: „Šta tačno piše u poruci?“ – Best answer:",
         "de": "Beste Antwort:",
         "tr": "En iyi cevap:",
-        "es": "Operater: „Šta tačno piše u poruci?“ – La mejor respuesta:"
+        "es": "Operater: „Šta tačno piše u poruci?“ – La mejor respuesta:",
+        "fr": "Operater : „Šta tačno piše u poruci?“ – Meilleure réponse :"
       },
       "options": [
         "Piše da je lozinka pogrešna.",
@@ -270,7 +300,8 @@
         "en": "Call tech support: your laptop is frozen and doesn’t respond. Describe the problem and follow the advice.",
         "de": "Ruf den Support an: Dein Laptop reagiert nicht.",
         "tr": "Teknik desteği arayın: dizüstü bilgisayarınız donmuş, yanıt vermiyor.",
-        "es": "Llama al servicio técnico: tu portátil se ha quedado colgado y no responde. Describe el problema y sigue los consejos."
+        "es": "Llama al servicio técnico: tu portátil se ha quedado colgado y no responde. Describe el problema y sigue los consejos.",
+        "fr": "Appelez l’assistance technique : votre ordinateur portable est bloqué et ne répond plus. Décrivez le problème et suivez les conseils."
       },
       "turns": [
         {
@@ -280,7 +311,8 @@
             "en": "Support, go ahead.",
             "de": "Support, bitte.",
             "tr": "Destek, buyurun.",
-            "es": "Soporte, dígame."
+            "es": "Soporte, dígame.",
+            "fr": "Assistance, je vous écoute."
           }
         },
         {
@@ -295,7 +327,8 @@
             "en": "Have you tried restarting it?",
             "de": "Haben Sie versucht, ihn neu zu starten?",
             "tr": "Yeniden başlatmayı denediniz mi?",
-            "es": "¿Ha probado a reiniciarlo?"
+            "es": "¿Ha probado a reiniciarlo?",
+            "fr": "Avez-vous essayé de le redémarrer ?"
           }
         },
         {

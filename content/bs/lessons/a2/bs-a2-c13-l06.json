@@ -6,7 +6,8 @@
     "en": "Read guest reviews of a hotel in Mostar.",
     "de": "Lies Gästebewertungen eines Hotels in Mostar.",
     "tr": "Mostar’daki bir otel için misafir yorumlarını okuyun.",
-    "es": "Lee las opiniones de los clientes de un hotel de Mostar."
+    "es": "Lee las opiniones de los clientes de un hotel de Mostar.",
+    "fr": "Lisez les avis de clients sur un hôtel à Mostar."
   },
   "vocabulary": [
     {
@@ -28,6 +29,9 @@
         ],
         "es": [
           "personal"
+        ],
+        "fr": [
+          "personnel"
         ]
       }
     },
@@ -50,6 +54,9 @@
         ],
         "es": [
           "limpieza"
+        ],
+        "fr": [
+          "propreté"
         ]
       }
     },
@@ -74,6 +81,9 @@
         ],
         "es": [
           "ubicación"
+        ],
+        "fr": [
+          "emplacement"
         ]
       }
     },
@@ -103,6 +113,10 @@
           "puntuación",
           "nota",
           "valoración"
+        ],
+        "fr": [
+          "note",
+          "évaluation"
         ]
       }
     },
@@ -128,6 +142,9 @@
         "es": [
           "merecer la pena",
           "compensar"
+        ],
+        "fr": [
+          "valoir la peine"
         ]
       },
       "example": {
@@ -136,7 +153,8 @@
           "en": "It’s worth it!",
           "de": "Es lohnt sich!",
           "tr": "Değer!",
-          "es": "¡Merece la pena!"
+          "es": "¡Merece la pena!",
+          "fr": "Ça vaut la peine !"
         }
       }
     }
@@ -156,7 +174,8 @@
       "en": "Guest reviews",
       "de": "Gästebewertungen",
       "tr": "Misafir yorumları",
-      "es": "Opiniones de los clientes"
+      "es": "Opiniones de los clientes",
+      "fr": "Avis des clients"
     },
     "genre": "message",
     "text": "Hotel „Stari grad“, Mostar – utisci gostiju\n\n★★★★★ Mehmet, Istanbul\nOdlična lokacija, samo dvije minute pješke do Starog mosta. Osoblje je jako ljubazno, a doručak bogat: domaći sir, kajmak, pita i svježe voće. Isplati se svaka marka!\n\n★★★☆☆ Julia, Beč\nSoba je bila čista i lijepa, ali jako bučna. Ispod prozora je kafić koji radi do dva ujutro. Pitala sam da li mogu dobiti drugu sobu, ali hotel je bio pun. Za mirne goste: tražite sobu na drugoj strani.\n\n★★★★☆ Haris, Tuzla\nSve preporuke za čistoću i ljubazno osoblje. Jedini nedostatak je parking: hotel nema svoj, pa smo auto ostavili na javnom parkingu, deset maraka dnevno.\n\nProsječna ocjena: 4,0 / 5",
@@ -167,7 +186,8 @@
           "en": "guests’ impressions",
           "de": "Eindrücke der Gäste",
           "tr": "misafir izlenimleri",
-          "es": "impresiones de los clientes"
+          "es": "impresiones de los clientes",
+          "fr": "impressions des clients"
         }
       },
       {
@@ -176,7 +196,8 @@
           "en": "rich|plentiful",
           "de": "reichhaltig",
           "tr": "zengin|bol",
-          "es": "abundante|completo"
+          "es": "abundante|completo",
+          "fr": "riche|copieux"
         }
       },
       {
@@ -185,7 +206,8 @@
           "en": "public car park",
           "de": "öffentlicher Parkplatz",
           "tr": "halka açık otopark",
-          "es": "aparcamiento público"
+          "es": "aparcamiento público",
+          "fr": "parking public"
         }
       },
       {
@@ -194,7 +216,8 @@
           "en": "per day",
           "de": "pro Tag",
           "tr": "günlük",
-          "es": "al día"
+          "es": "al día",
+          "fr": "par jour"
         }
       },
       {
@@ -203,7 +226,8 @@
           "en": "average",
           "de": "durchschnittlich",
           "tr": "ortalama",
-          "es": "medio"
+          "es": "medio",
+          "fr": "moyen"
         }
       }
     ],
@@ -214,26 +238,30 @@
           "en": "How far is the hotel from the Old Bridge?",
           "de": "Wie weit ist das Hotel von der Alten Brücke?",
           "tr": "Otel Eski Köprü’ye ne kadar uzakta?",
-          "es": "¿A qué distancia está el hotel del Puente Viejo?"
+          "es": "¿A qué distancia está el hotel del Puente Viejo?",
+          "fr": "À quelle distance du Vieux Pont se trouve l’hôtel ?"
         },
         "options": [
           {
             "en": "two minutes on foot",
             "de": "zwei Minuten zu Fuß",
             "tr": "yürüyerek iki dakika",
-            "es": "a dos minutos andando"
+            "es": "a dos minutos andando",
+            "fr": "à deux minutes à pied"
           },
           {
             "en": "ten minutes by car",
             "de": "zehn Minuten mit dem Auto",
             "tr": "arabayla on dakika",
-            "es": "a diez minutos en coche"
+            "es": "a diez minutos en coche",
+            "fr": "à dix minutes en voiture"
           },
           {
             "en": "two kilometres",
             "de": "zwei Kilometer",
             "tr": "iki kilometre",
-            "es": "a dos kilómetros"
+            "es": "a dos kilómetros",
+            "fr": "à deux kilomètres"
           }
         ],
         "correct": 0
@@ -244,26 +272,30 @@
           "en": "What was Julia’s problem?",
           "de": "Was war Julias Problem?",
           "tr": "Julia’nın sorunu neydi?",
-          "es": "¿Qué problema tuvo Julia?"
+          "es": "¿Qué problema tuvo Julia?",
+          "fr": "Quel était le problème de Julia ?"
         },
         "options": [
           {
             "en": "noise from a café",
             "de": "Lärm von einem Café",
             "tr": "kafeden gelen gürültü",
-            "es": "el ruido de una cafetería"
+            "es": "el ruido de una cafetería",
+            "fr": "le bruit d’un café"
           },
           {
             "en": "a dirty room",
             "de": "ein schmutziges Zimmer",
             "tr": "kirli oda",
-            "es": "una habitación sucia"
+            "es": "una habitación sucia",
+            "fr": "une chambre sale"
           },
           {
             "en": "bad breakfast",
             "de": "schlechtes Frühstück",
             "tr": "kötü kahvaltı",
-            "es": "un mal desayuno"
+            "es": "un mal desayuno",
+            "fr": "un mauvais petit-déjeuner"
           }
         ],
         "correct": 0
@@ -274,20 +306,23 @@
           "en": "The hotel has its own parking.",
           "de": "Das Hotel hat einen eigenen Parkplatz.",
           "tr": "Otelin kendi otoparkı var.",
-          "es": "El hotel tiene aparcamiento propio."
+          "es": "El hotel tiene aparcamiento propio.",
+          "fr": "L’hôtel a son propre parking."
         },
         "options": [
           {
             "en": "true",
             "de": "richtig",
             "tr": "doğru",
-            "es": "verdadero"
+            "es": "verdadero",
+            "fr": "vrai"
           },
           {
             "en": "false",
             "de": "falsch",
             "tr": "yanlış",
-            "es": "falso"
+            "es": "falso",
+            "fr": "faux"
           }
         ],
         "correct": 1
@@ -298,26 +333,30 @@
           "en": "What does Haris praise?",
           "de": "Was lobt Haris?",
           "tr": "Haris neyi övüyor?",
-          "es": "¿Qué elogia Haris?"
+          "es": "¿Qué elogia Haris?",
+          "fr": "Que loue Haris ?"
         },
         "options": [
           {
             "en": "cleanliness and staff",
             "de": "Sauberkeit und Personal",
             "tr": "temizlik ve personel",
-            "es": "la limpieza y el personal"
+            "es": "la limpieza y el personal",
+            "fr": "la propreté et le personnel"
           },
           {
             "en": "the parking",
             "de": "den Parkplatz",
             "tr": "otoparkı",
-            "es": "el aparcamiento"
+            "es": "el aparcamiento",
+            "fr": "le parking"
           },
           {
             "en": "the view",
             "de": "die Aussicht",
             "tr": "manzarayı",
-            "es": "las vistas"
+            "es": "las vistas",
+            "fr": "la vue"
           }
         ],
         "correct": 0
@@ -328,26 +367,30 @@
           "en": "“Isplati se svaka marka” means …",
           "de": "„Isplati se svaka marka“ bedeutet …",
           "tr": "“Isplati se svaka marka” … demektir.",
-          "es": "“Isplati se svaka marka” significa…"
+          "es": "“Isplati se svaka marka” significa…",
+          "fr": "« Isplati se svaka marka » signifie …"
         },
         "options": [
           {
             "en": "it’s worth every mark",
             "de": "es ist jede Mark wert",
             "tr": "her kuruşuna değer",
-            "es": "merece la pena cada marco"
+            "es": "merece la pena cada marco",
+            "fr": "ça vaut chaque mark dépensé"
           },
           {
             "en": "you must pay in marks",
             "de": "man muss in Mark zahlen",
             "tr": "mark ile ödemek gerekir",
-            "es": "hay que pagar en marcos"
+            "es": "hay que pagar en marcos",
+            "fr": "il faut payer en marks"
           },
           {
             "en": "it is cheap",
             "de": "es ist billig",
             "tr": "ucuz",
-            "es": "es barato"
+            "es": "es barato",
+            "fr": "c’est bon marché"
           }
         ],
         "correct": 0
@@ -364,7 +407,8 @@
             "en": "positive",
             "de": "positiv",
             "tr": "olumlu",
-            "es": "positivo"
+            "es": "positivo",
+            "fr": "positif"
           },
           "items": [
             "odlična lokacija",
@@ -377,7 +421,8 @@
             "en": "negative",
             "de": "negativ",
             "tr": "olumsuz",
-            "es": "negativo"
+            "es": "negativo",
+            "fr": "négatif"
           },
           "items": [
             "bučna soba",
@@ -393,7 +438,8 @@
         "en": "Write a short hotel review (30–50 words): one positive and one negative point, and a star rating.",
         "de": "Schreib eine kurze Hotelbewertung (30–50 Wörter): ein Plus, ein Minus, Sterne.",
         "tr": "Kısa bir otel yorumu yazın (30–50 kelime): bir olumlu, bir olumsuz nokta ve yıldız puanı.",
-        "es": "Escribe una breve opinión sobre un hotel (30–50 palabras): un punto positivo, uno negativo y una puntuación en estrellas."
+        "es": "Escribe una breve opinión sobre un hotel (30–50 palabras): un punto positivo, uno negativo y una puntuación en estrellas.",
+        "fr": "Écrivez un court avis sur un hôtel (30 à 50 mots) : un point positif, un point négatif et une note en étoiles."
       },
       "minWords": 30,
       "maxWords": 50,
@@ -408,13 +454,15 @@
           "en": "I gave a positive and a negative point.",
           "de": "Ein Plus und ein Minus genannt.",
           "tr": "Bir olumlu ve bir olumsuz nokta verdim.",
-          "es": "He dado un punto positivo y uno negativo."
+          "es": "He dado un punto positivo y uno negativo.",
+          "fr": "J’ai donné un point positif et un point négatif."
         },
         {
           "en": "I used the perfekat.",
           "de": "Perfekt benutzt.",
           "tr": "Perfekat kullandım.",
-          "es": "He usado el perfekat."
+          "es": "He usado el perfekat.",
+          "fr": "J’ai utilisé le perfekat."
         }
       ]
     }

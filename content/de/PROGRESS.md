@@ -378,3 +378,28 @@ Status 2026-12-25 (unique source strings):
 | other | 342 | 342 | 0 |
 | total | 22454 | 22454 | 0 |
 <!-- ES-STATUS-END -->
+
+## fr translations (French explanations for this course)
+
+`fr` comes from the translation memory `content/de/i18n/fr/<part>.json` (same workflow as `es`, see
+`content/i18n/README.md`), applied with `cd scripts && npx tsx content/apply-translations.ts de fr` after every
+generator run (generate → apply-translations de es / de fr → validate → build). Never write `fr` into `_src` or
+directly into the lesson JSON. Status: draft (machine-assisted, not reviewed by a native speaker).
+Resume: `npx tsx content/extract-translations.ts de fr` (counts + batches in `scratch/i18n/de/fr/`), translate a batch
+into `{"<key>": "<French>"}`, `npx tsx content/merge-translations.ts de fr <file>`, apply, validate.
+
+<!-- FR-STATUS-START -->
+Status 2026-12-26 (unique source strings; 23,310 of 23,310 maps filled):
+
+| part | unique | done | missing |
+|---|---|---|---|
+| a1 | 2914 | 2914 | 0 |
+| a2 | 3459 | 3459 | 0 |
+| b1 | 2939 | 2939 | 0 |
+| b2 | 3455 | 3455 | 0 |
+| c1 | 3402 | 3402 | 0 |
+| grammar | 2302 | 2302 | 0 |
+| curriculum | 3641 | 3641 | 0 |
+| other | 342 | 342 | 0 |
+| total | 22454 | 22454 | 0 |
+<!-- FR-STATUS-END -->

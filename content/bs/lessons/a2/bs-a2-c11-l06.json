@@ -6,7 +6,8 @@
     "en": "Read a bus timetable notice for the summer.",
     "de": "Lies einen Fahrplanhinweis für den Sommer.",
     "tr": "Yaz dönemi için bir otobüs tarifesi duyurusunu okuyun.",
-    "es": "Lee un aviso sobre los horarios de autobús de verano."
+    "es": "Lee un aviso sobre los horarios de autobús de verano.",
+    "fr": "Lisez un avis sur les horaires d’été des bus."
   },
   "vocabulary": [
     {
@@ -28,6 +29,10 @@
         "es": [
           "los días laborables",
           "entre semana"
+        ],
+        "fr": [
+          "les jours ouvrables",
+          "en semaine"
         ]
       }
     },
@@ -47,6 +52,9 @@
         ],
         "es": [
           "los festivos"
+        ],
+        "fr": [
+          "les jours fériés"
         ]
       }
     },
@@ -74,6 +82,11 @@
           "trayecto",
           "viaje",
           "conducción"
+        ],
+        "fr": [
+          "trajet",
+          "voyage",
+          "conduite"
         ]
       }
     },
@@ -99,6 +112,10 @@
         "es": [
           "válido",
           "vigente"
+        ],
+        "fr": [
+          "valable",
+          "en vigueur"
         ]
       }
     },
@@ -123,6 +140,10 @@
         "es": [
           "cambio",
           "modificación"
+        ],
+        "fr": [
+          "modification",
+          "changement"
         ]
       }
     }
@@ -140,7 +161,8 @@
       "en": "Timetable change",
       "de": "Fahrplanänderung",
       "tr": "Tarife değişikliği",
-      "es": "Cambio de horario"
+      "es": "Cambio de horario",
+      "fr": "Changement d’horaires"
     },
     "genre": "news",
     "text": "OBAVJEŠTENJE O IZMJENI REDA VOŽNJE\nLinija 31E: Sarajevo (Baščaršija) – Vrelo Bosne\n\nOd 1. jula do 31. augusta važi ljetni red vožnje.\n\nRadnim danom autobusi voze svakih 20 minuta, od 6:00 do 22:00.\nSubotom, nedjeljom i praznikom autobusi voze svakih 30 minuta, od 7:00 do 23:00.\n\nZbog radova na putu, autobusi tokom jula neće stajati na stanici Ilidža – centar. Putnici mogu koristiti stanicu Ilidža – Terme, oko 300 metara dalje.\n\nVožnja od Baščaršije do Vrela Bosne traje oko 45 minuta. Karte kupujte na kioscima ili kod vozača (uz doplatu od 0,50 KM).\n\nHvala na razumijevanju!",
@@ -151,7 +173,8 @@
           "en": "notice|announcement",
           "de": "die Mitteilung",
           "tr": "duyuru",
-          "es": "aviso|anuncio"
+          "es": "aviso|anuncio",
+          "fr": "avis|annonce"
         }
       },
       {
@@ -160,7 +183,8 @@
           "en": "road works",
           "de": "Straßenbauarbeiten",
           "tr": "yol çalışmaları",
-          "es": "obras en la carretera"
+          "es": "obras en la carretera",
+          "fr": "travaux sur la route"
         }
       },
       {
@@ -169,7 +193,8 @@
           "en": "further",
           "de": "weiter",
           "tr": "daha ileride",
-          "es": "más adelante"
+          "es": "más adelante",
+          "fr": "plus loin"
         }
       },
       {
@@ -178,7 +203,8 @@
           "en": "surcharge",
           "de": "der Aufpreis",
           "tr": "ek ücret",
-          "es": "recargo"
+          "es": "recargo",
+          "fr": "supplément"
         }
       },
       {
@@ -187,7 +213,8 @@
           "en": "understanding",
           "de": "das Verständnis",
           "tr": "anlayış",
-          "es": "comprensión"
+          "es": "comprensión",
+          "fr": "compréhension"
         }
       }
     ],
@@ -198,26 +225,30 @@
           "en": "How often do buses run on weekdays?",
           "de": "Wie oft fahren die Busse werktags?",
           "tr": "Hafta içi otobüsler ne sıklıkla geçiyor?",
-          "es": "¿Con qué frecuencia pasan los autobuses entre semana?"
+          "es": "¿Con qué frecuencia pasan los autobuses entre semana?",
+          "fr": "À quelle fréquence les bus circulent-ils en semaine ?"
         },
         "options": [
           {
             "en": "every 20 minutes",
             "de": "alle 20 Minuten",
             "tr": "20 dakikada bir",
-            "es": "cada 20 minutos"
+            "es": "cada 20 minutos",
+            "fr": "toutes les 20 minutes"
           },
           {
             "en": "every 30 minutes",
             "de": "alle 30 Minuten",
             "tr": "30 dakikada bir",
-            "es": "cada 30 minutos"
+            "es": "cada 30 minutos",
+            "fr": "toutes les 30 minutes"
           },
           {
             "en": "every hour",
             "de": "jede Stunde",
             "tr": "saatte bir",
-            "es": "cada hora"
+            "es": "cada hora",
+            "fr": "toutes les heures"
           }
         ],
         "correct": 0
@@ -228,26 +259,30 @@
           "en": "Why won’t buses stop at Ilidža – centar in July?",
           "de": "Warum halten die Busse im Juli nicht an Ilidža – centar?",
           "tr": "Otobüsler temmuzda neden Ilidža – centar’da durmayacak?",
-          "es": "¿Por qué no pararán los autobuses en Ilidža – centar en julio?"
+          "es": "¿Por qué no pararán los autobuses en Ilidža – centar en julio?",
+          "fr": "Pourquoi les bus ne s’arrêteront-ils pas à Ilidža – centar en juillet ?"
         },
         "options": [
           {
             "en": "road works",
             "de": "Bauarbeiten",
             "tr": "yol çalışmaları",
-            "es": "obras en la carretera"
+            "es": "obras en la carretera",
+            "fr": "travaux sur la route"
           },
           {
             "en": "a strike",
             "de": "ein Streik",
             "tr": "grev",
-            "es": "por una huelga"
+            "es": "por una huelga",
+            "fr": "une grève"
           },
           {
             "en": "a festival",
             "de": "ein Festival",
             "tr": "bir festival",
-            "es": "por un festival"
+            "es": "por un festival",
+            "fr": "un festival"
           }
         ],
         "correct": 0
@@ -258,20 +293,23 @@
           "en": "A ticket from the driver is more expensive.",
           "de": "Ein Fahrschein beim Fahrer ist teurer.",
           "tr": "Şoförden alınan bilet daha pahalı.",
-          "es": "El billete comprado al conductor es más caro."
+          "es": "El billete comprado al conductor es más caro.",
+          "fr": "Un ticket acheté au chauffeur est plus cher."
         },
         "options": [
           {
             "en": "true",
             "de": "richtig",
             "tr": "doğru",
-            "es": "verdadero"
+            "es": "verdadero",
+            "fr": "vrai"
           },
           {
             "en": "false",
             "de": "falsch",
             "tr": "yanlış",
-            "es": "falso"
+            "es": "falso",
+            "fr": "faux"
           }
         ],
         "correct": 0
@@ -282,26 +320,30 @@
           "en": "How long is the ride?",
           "de": "Wie lange dauert die Fahrt?",
           "tr": "Yolculuk ne kadar sürüyor?",
-          "es": "¿Cuánto dura el trayecto?"
+          "es": "¿Cuánto dura el trayecto?",
+          "fr": "Combien de temps dure le trajet ?"
         },
         "options": [
           {
             "en": "about 45 minutes",
             "de": "ca. 45 Minuten",
             "tr": "yaklaşık 45 dakika",
-            "es": "unos 45 minutos"
+            "es": "unos 45 minutos",
+            "fr": "environ 45 minutes"
           },
           {
             "en": "20 minutes",
             "de": "20 Minuten",
             "tr": "20 dakika",
-            "es": "20 minutos"
+            "es": "20 minutos",
+            "fr": "20 minutes"
           },
           {
             "en": "2 hours",
             "de": "2 Stunden",
             "tr": "2 saat",
-            "es": "2 horas"
+            "es": "2 horas",
+            "fr": "2 heures"
           }
         ],
         "correct": 0
@@ -316,7 +358,8 @@
         "en": "Until when do buses run on Sundays?",
         "de": "Bis wann fahren die Busse sonntags?",
         "tr": "Pazar günleri otobüsler saat kaça kadar çalışıyor?",
-        "es": "¿Hasta qué hora circulan los autobuses los domingos?"
+        "es": "¿Hasta qué hora circulan los autobuses los domingos?",
+        "fr": "Jusqu’à quelle heure les bus circulent-ils le dimanche ?"
       },
       "options": [
         "23:00",
@@ -332,7 +375,8 @@
         "en": "Write a message to a friend (25–40 words): you want to go to Vrelo Bosne on Saturday by bus 31E; suggest a time.",
         "de": "Schreib einer Freundin (25–40 Wörter): Du möchtest am Samstag mit dem Bus 31E zum Vrelo Bosne; schlag eine Zeit vor.",
         "tr": "Bir arkadaşınıza yazın (25–40 kelime): cumartesi 31E otobüsüyle Vrelo Bosne’ye gitmek istiyorsunuz; bir saat önerin.",
-        "es": "Escribe un mensaje a un amigo (25–40 palabras): quieres ir el sábado a Vrelo Bosne en el autobús 31E; propón una hora."
+        "es": "Escribe un mensaje a un amigo (25–40 palabras): quieres ir el sábado a Vrelo Bosne en el autobús 31E; propón una hora.",
+        "fr": "Écrivez un message à un ami (25 à 40 mots) : vous voulez aller à Vrelo Bosne samedi avec le bus 31E ; proposez une heure."
       },
       "minWords": 25,
       "maxWords": 40,
@@ -347,13 +391,15 @@
           "en": "I suggested a day and a time.",
           "de": "Tag und Uhrzeit vorgeschlagen.",
           "tr": "Gün ve saat önerdim.",
-          "es": "He propuesto un día y una hora."
+          "es": "He propuesto un día y una hora.",
+          "fr": "J’ai proposé un jour et une heure."
         },
         {
           "en": "I used information from the timetable.",
           "de": "Infos aus dem Fahrplan benutzt.",
           "tr": "Tarifedeki bilgileri kullandım.",
-          "es": "He usado información del horario."
+          "es": "He usado información del horario.",
+          "fr": "J’ai utilisé les informations des horaires."
         }
       ]
     }

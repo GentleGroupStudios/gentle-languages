@@ -53,15 +53,15 @@ them; re-extract and translate them again.
 European Spanish (Spain), *tú* in instructions as in `content/es` and `apps/mobile/src/i18n/locales/es.json`,
 *vosotros* for German *ihr*, *usted* for *Sie*. Translate from the source text, cross-check the other languages,
 never translate the target-language material (German words, sentences and quotes stay German). Keep `a|b`, ` // `,
-markdown, `{{placeholders}}`, `___`, line breaks, emoji and array semantics. "(fictional)" → "(ficticio/ficticia)".
+markdown, `{{placeholders}}`, `___`, line breaks, emoji and array semantics. "(fictional)" → "(ficticio/ficticia)" (es), "(fictif/fictive)" (fr).
 
 ## Status
 
 | Course | es | fr |
 |---|---|---|
-| de | done 2026-12-25: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "es translations") | not started |
+| de | done 2026-12-25: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "es translations") | done 2026-12-26: 22,454 unique strings, 23,310 of 23,310 maps (details in `content/de/PROGRESS.md` → "fr translations") |
 | en | done 2026-12-25: 33,274 unique strings, 35,500 of 35,500 maps (details in `content/en/PROGRESS.md` → "es translations") | not started |
 | tr | done 2026-12-25: 37,444 unique strings, 40,021 of 40,021 maps (details in `content/tr/PROGRESS.md` → "es translations") | not started |
-| bs | done 2026-12-25: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "es translations") | not started |
+| bs | done 2026-12-25: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "es translations") | done 2026-12-26: 29,798 unique strings, 34,005 of 34,005 maps (details in `content/bs/PROGRESS.md` → "fr translations") |
 
 `es` becomes required (`REQUIRED_TRANSLATION_LANGS`) only when all four courses are done.
