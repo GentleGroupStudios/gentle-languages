@@ -26,12 +26,12 @@ export function LanguageBadge({ code, showName = true, size = 'md' }: { code: La
  * Compact course pair: target flag + name, then a small flag of the language it is taught from.
  * No "via …" sentence on screen (it crowded headers); the full pair is the accessibility label.
  */
-export function CoursePairBadge({ target, instruction, showInstruction = true }: { target: LanguageCode; instruction: LanguageCode; showInstruction?: boolean }) {
+export function CoursePairBadge({ target, instruction, showInstruction = true, showName = true }: { target: LanguageCode; instruction: LanguageCode; showInstruction?: boolean; showName?: boolean }) {
   const { t } = useTranslation();
   return (
     <View accessible accessibilityLabel={t('course.pairLabel', { target: LANGUAGES[target].nativeName, instruction: LANGUAGES[instruction].nativeName })} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexShrink: 1 }}>
       <Flag code={target} size={30} accessibilityLabel={null} />
-      <Text variant="bodyStrong" numberOfLines={1} lang={LANGUAGES[target].locale} style={{ flexShrink: 1 }}>{LANGUAGES[target].nativeName}</Text>
+      {showName ? <Text variant="bodyStrong" numberOfLines={1} lang={LANGUAGES[target].locale} style={{ flexShrink: 1 }}>{LANGUAGES[target].nativeName}</Text> : null}
       {showInstruction ? (
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 3, opacity: 0.8 }}>
           <Text color="textSubtle" variant="caption">·</Text>

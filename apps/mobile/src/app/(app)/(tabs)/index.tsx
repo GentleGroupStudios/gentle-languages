@@ -43,7 +43,7 @@ export default function LearnHome() {
 
   const cont = overview.data?.continueLesson;
   const currentLevel = overview.data?.enrollment.currentLevel;
-  const name = user?.displayName?.split(' ')[0] ?? '';
+  const name = user && !user.isGuest ? user.displayName?.split(' ')[0] ?? '' : '';
   const todayBlock = (
     <>
         {/* Today: daily goal as a postmark, streak as a lantern */}
@@ -217,15 +217,17 @@ export default function LearnHome() {
         void recommendations.refetch();
       }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingTop: 14 }}>
-        <Illustration name="tomo-head" width={48} plate="always" />
+        {/* narrow phones (360 dp): skip the small Tomo head so long titles like "Aujourd’hui" fit on one line */}
+        {width >= 400 ? <Illustration name="tomo-head" width={48} plate="always" /> : null}
         {/* the title side always gets the room; the course chip is compact (flags + one name) */}
         <View style={{ flex: 1, minWidth: 0 }}>
-          <Text variant="caption" color="textMuted" numberOfLines={1}>{t('home.greeting', { name })}</Text>
+          <Text variant="caption" color="textMuted" numberOfLines={1}>{name ? t('home.greeting', { name }) : t('home.greetingPlain')}</Text>
           <Text variant="title" accessibilityRole="header" numberOfLines={1}>{t('home.today')}</Text>
         </View>
         <Card onPress={() => router.push('/courses')} padded={false} accessibilityLabel={t('home.switchCourse')} style={{ paddingHorizontal: 10, paddingVertical: 6, borderRadius: 999, maxWidth: '55%' }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, flexShrink: 1 }}>
-            <CoursePairBadge target={target} instruction={instruction} />
+            {/* phones: flags only, so the title never truncates; the full pair is the accessibility label */}
+            <CoursePairBadge target={target} instruction={instruction} showName={width >= 600} />
             <Icon name="chevronDown" size={16} color={colors.textSubtle} />
           </View>
         </Card>
