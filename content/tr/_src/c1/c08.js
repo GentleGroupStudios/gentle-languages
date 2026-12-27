@@ -10,7 +10,7 @@ const ch = {
       n('söylev', 'speech|address (formal) // die Rede|Ansprache // govor|obraćanje'),
       n('nutuk', 'oration|(coll.) lecture // die Rede; (ugs.) Standpauke // govor; (kol.) prodika'),
       ph('retorik soru', 'rhetorical question // die rhetorische Frage // retoričko pitanje'),
-      n('üçleme', 'triad|rule of three|trilogy // die Dreierfigur|Trilogie // trojka|trilogija'),
+      n('üçleme', 'triad|rule of three|trilogy // die Dreierfigur|Trilogie // trijada|trilogija'),
       n('coşku', 'enthusiasm|fervour // die Begeisterung // oduševljenje|zanos'),
       n('slogan', 'slogan // der Slogan // slogan'),
       n('sesleniş', 'address|appeal (to an audience) // die Anrede|der Appell // obraćanje|apel'),
@@ -27,7 +27,7 @@ const ch = {
       s('Bir konuşmanın ikna gücü, yalnızca sözlerden değil, ses tonundan da gelir.', 'A speech\'s persuasive power comes not only from the words but also from the tone of voice. // Überzeugungskraft kommt auch vom Tonfall. // Moć uvjeravanja govora ne dolazi samo od riječi, nego i od tona glasa.', 'ikna gücü'),
     ],
     x: [
-      M('word_matching', [['söylev', 'speech // Rede // govor'], ['retorik soru', 'rhetorical question // rhetorische Frage // retoričko pitanje'], ['üçleme', 'rule of three // Dreierfigur // trojka'], ['coşku', 'enthusiasm // Begeisterung // oduševljenje'], ['ikna gücü', 'persuasive power // Überzeugungskraft // moć uvjeravanja']]),
+      M('word_matching', [['söylev', 'speech // Rede // govor'], ['retorik soru', 'rhetorical question // rhetorische Frage // retoričko pitanje'], ['üçleme', 'rule of three // Dreierfigur // trijada'], ['coşku', 'enthusiasm // Begeisterung // oduševljenje'], ['ikna gücü', 'persuasive power // Überzeugungskraft // moć uvjeravanja']]),
       C('mc_comprehension', '"Annem bana yine nutuk attı." Here "nutuk" means… // Hier bedeutet „nutuk“ … // Ovdje „nutuk“ znači…', ['a long, preachy lecture // eine Standpauke // duga prodika', 'a historical speech // eine historische Rede // historijski govor', 'a poem // ein Gedicht // pjesma'], 0),
       K('word_categorization', [['what a speaker says // was gesagt wird // šta govornik kaže', ['retorik soru', 'üçleme', 'slogan']], ['effect on listeners // Wirkung // učinak', ['coşku', 'ikna gücü']]]),
       C('vocabulary_in_context', 'Seçim kampanyasının ___ "Birlikte daha güçlüyüz!" idi.', ['sloganı', 'nutku', 'coşkusu'], 0),

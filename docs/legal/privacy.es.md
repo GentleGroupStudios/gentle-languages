@@ -5,7 +5,7 @@
 Última actualización: diciembre de 2026 · Versión 2026-12-draft
 
 ## 1. Responsable
-[Nombre de la empresa, dirección, correo electrónico] («nosotros») es el responsable del tratamiento de los datos personales tratados en la aplicación y el sitio web de Gentlingo. Contacto para cuestiones de privacidad: [correo de privacidad].
+Gentle Group, Girardetstraße 17, 42109 Wuppertal, Alemania, office@gentlegroup.de («nosotros») es el responsable del tratamiento de los datos personales tratados en la aplicación y el sitio web de Gentlingo. Contacto para cuestiones de privacidad: office@gentlegroup.de.
 
 ## 2. Qué datos tratamos y por qué
 | Datos | Finalidad | Base jurídica (RGPD) |
@@ -27,7 +27,7 @@ No vendemos datos personales, no mostramos publicidad y no utilizamos SDK de pub
 - Funciones de IA (opcionales): Anthropic PBC, EE. UU.: el texto de las conversaciones y los textos enviados se transmiten para generar una respuesta. [Confirmar el contrato de encargo del tratamiento y el mecanismo de transferencia, p. ej., cláusulas contractuales tipo de la UE.]
 - Funciones de voz (opcionales): Microsoft Azure AI Speech: el audio se envía para su reconocimiento y nosotros no lo almacenamos. [Confirmar la región.]
 - Notificaciones push: Expo (650 Industries), Apple Push Notification service, Firebase Cloud Messaging.
-- Envío de correos electrónicos: [proveedor SMTP].
+- Envío de correos electrónicos: netcup GmbH, Karlsruhe, Alemania.
 
 ## 4. Conservación
 - Datos de la cuenta y de aprendizaje: hasta que elimines tu cuenta.
@@ -37,7 +37,7 @@ No vendemos datos personales, no mostramos publicidad y no utilizamos SDK de pub
 - Registros técnicos: [30] días.
 
 ## 5. Tus derechos
-Puedes acceder a tus datos, rectificarlos, exportarlos (Perfil → Privacidad → Exportar mis datos) y eliminarlos (Perfil → Privacidad → Eliminar cuenta), limitar el tratamiento u oponerte a él, retirar tu consentimiento en cualquier momento y presentar una reclamación ante una autoridad de control. Contacto: [correo de privacidad].
+Puedes acceder a tus datos, rectificarlos, exportarlos (Perfil → Privacidad → Exportar mis datos) y eliminarlos (Perfil → Privacidad → Eliminar cuenta), limitar el tratamiento u oponerte a él, retirar tu consentimiento en cualquier momento y presentar una reclamación ante una autoridad de control. Contacto: office@gentlegroup.de.
 
 ## 6. Menores
 La aplicación está pensada para personas de [16] años o más, o menores con el consentimiento de sus padres o tutores cuando sea necesario.

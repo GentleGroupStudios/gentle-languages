@@ -13,7 +13,7 @@ module.exports = {
       n('buhardilla', 'f', 'buhardillas', 'attic (room)|garret // die Dachkammer // çatı katı // potkrovlje'),
       n('sótano', 'm', 'sótanos', 'basement|cellar // der Keller // bodrum // podrum', { id: 'sotano' }),
       n('cuesta', 'f', 'cuestas', 'slope|hill // die Steigung|der Hang // yokuş // uzbrdica|nizbrdica', { ex: ['cuesta arriba / cuesta abajo', 'uphill / downhill // bergauf / bergab // yokuş yukarı / aşağı // uzbrdo / nizbrdo'] }),
-      n('adoquín', 'm', 'adoquines', 'cobblestone|paving stone // der Pflasterstein // parke taşı // kaldrma kamen', { id: 'adoquin' }),
+      n('adoquín', 'm', 'adoquines', 'cobblestone|paving stone // der Pflasterstein // parke taşı // kamena kocka|kamen za kaldrmu', { id: 'adoquin' }),
       n('fachada', 'f', 'fachadas', 'façade|front // die Fassade // cephe // fasada'),
       n('tejado', 'm', 'tejados', 'roof // das Dach // çatı // krov'),
       n('arraigo', 'm', '-', 'roots|attachment (to a place) // die Verwurzelung // köklülük|bağlılık // ukorijenjenost|pripadnost'),

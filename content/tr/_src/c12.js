@@ -76,7 +76,7 @@ module.exports = {
     i: '"Where to?" – Nereye? The dative -(y)A shows direction: eve (home), okula (to school), İstanbul\'a, Ankara\'ya. It also means "to someone": bana (to me). // „Wohin?“ – Nereye? Der Dativ -(y)A zeigt die Richtung: eve, okula, İstanbul\'a. Er heißt auch „jemandem“: bana (mir). // „Kamo?“ – Nereye? Dativ -(y)A pokazuje smjer: eve (kući), okula (u školu), İstanbul\'a. Znači i „nekome“: bana (meni).',
     r: 'gitmek gelmek ev okul is market',
     v: [
-      v('nereye', 'adverb', 'where to // wohin // kamo|kuda', { ex: ['Nereye gidiyorsun?', 'Where are you going? // Wohin gehst du? // Kamo ideš?'] }),
+      v('nereye', 'adverb', 'where to // wohin // kuda|kamo', { ex: ['Nereye gidiyorsun?', 'Where are you going? // Wohin gehst du? // Kuda ideš?'] }),
       n('pazar', 'market (open-air) // der Markt (Wochenmarkt) // pijaca|pazar', { n: 'Also "Sunday": pazar günü. // Auch „Sonntag“. // Znači i „nedjelja“.' }),
       vb('vermek', 'veriyorum', 'to give // geben // dati|davati'),
       vb('göndermek', 'gönderiyorum', 'to send // schicken|senden // poslati|slati'),

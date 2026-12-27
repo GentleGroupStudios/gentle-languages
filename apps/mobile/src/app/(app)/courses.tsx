@@ -6,7 +6,9 @@ import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { PageIntro } from '@/components/brand';
-import { AllPairsNote } from '@/components/shared/NativeLanguagePicker';
+import { Flag } from '@gentlingo/brand/flags';
+import { AllPairsNote, NativeLanguageChooser } from '@/components/shared/NativeLanguagePicker';
+import { useCoursePairSwitch } from '@/components/shared/NativeLanguageSwitch';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { applyMe, useCourses, useLang } from '@/api/hooks';
@@ -33,6 +35,8 @@ export default function Courses() {
   const [removeFor, setRemoveFor] = useState<EnrollmentDto | null>(null);
   const [level, setLevel] = useState<CefrLevel>('A1');
   const [showAll, setShowAll] = useState(false);
+  const [nativeOpen, setNativeOpen] = useState(false);
+  const pair = useCoursePairSwitch();
 
   const refreshMe = async () => {
     const fresh = await api.me.get();
@@ -64,6 +68,19 @@ export default function Courses() {
     <Screen title={t('courses.title')} back>
       <PageIntro art="spot-passport" lead={t('intro.courses')} />
       {error ? <Notice tone="danger" message={error} /> : null}
+      {pair.error ? <Notice tone="danger" message={pair.error} /> : null}
+      {/* native language = app language + language of explanations; same picker and course-switch offer as Settings */}
+      <Card onPress={() => setNativeOpen(true)} accessibilityLabel={`${t('courses.nativeLanguage')}: ${LANGUAGES[lang].nativeName}. ${t('courses.changeNative')}`} testID="courses-native-language">
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Flag code={lang} size={36} accessibilityLabel={null} />
+          <View style={{ flex: 1, gap: 2 }}>
+            <Text variant="caption" color="textMuted">{t('courses.nativeLanguage')}</Text>
+            <Text variant="bodyStrong" lang={LANGUAGES[lang].locale}>{LANGUAGES[lang].nativeName}</Text>
+          </View>
+          <Text variant="callout" weight="600" color="primary">{t('courses.changeNative')}</Text>
+          <Icon name="chevronRight" size={16} color={colors.primary} />
+        </View>
+      </Card>
       <Section title={t('courses.yourCourses')}>
         <View style={{ gap: 10 }}>
           {enrollments.map((e) => {
@@ -126,6 +143,20 @@ export default function Courses() {
           )}
         </QueryView>
       </Section>
+
+      <BottomSheet visible={nativeOpen} onDismiss={() => setNativeOpen(false)} title={t('courses.nativeLanguage')}>
+        <Text color="textMuted">{t('settings.nativeLanguageNote')}</Text>
+        <NativeLanguageChooser
+          grid
+          label={t('courses.nativeLanguage')}
+          onChosen={(l) => {
+            setNativeOpen(false);
+            // let the sheet close before the course-switch dialog opens (two modals at once misbehave on Android)
+            setTimeout(() => pair.onNativeChosen(l), 350);
+          }}
+        />
+      </BottomSheet>
+      {pair.dialog}
 
       <BottomSheet visible={!!addCourse} onDismiss={() => setAddCourse(null)} title={addCourse?.title}>
         <Text color="textMuted">{t('courses.pickStartLevel')}</Text>

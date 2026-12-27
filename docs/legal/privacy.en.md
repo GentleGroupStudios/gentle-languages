@@ -5,7 +5,7 @@
 Last updated: December 2026 · Version 2026-12-draft
 
 ## 1. Who is responsible
-[Company name, address, email] ("we") is the controller for personal data processed in the Gentlingo app and website. Contact for privacy questions: [privacy email].
+Gentle Group, Girardetstraße 17, 42109 Wuppertal, Germany, office@gentlegroup.de ("we") is the controller for personal data processed in the Gentlingo app and website. Contact for privacy questions: office@gentlegroup.de.
 
 ## 2. What we process and why
 | Data | Purpose | Legal basis (GDPR) |
@@ -27,7 +27,7 @@ We do not sell personal data, show advertising, or use third-party advertising o
 - AI features (optional): Anthropic PBC, USA — conversation text and writing submissions are sent to generate a reply. [Confirm data processing agreement and transfer mechanism, e.g. EU Standard Contractual Clauses.]
 - Speech features (optional): Microsoft Azure AI Speech — audio is sent for recognition and is not stored by us. [Confirm region.]
 - Push notifications: Expo (650 Industries), Apple Push Notification service, Firebase Cloud Messaging.
-- Email delivery: [SMTP provider].
+- Email delivery: netcup GmbH, Karlsruhe, Germany.
 
 ## 4. Retention
 - Account and learning data: until you delete your account.
@@ -37,7 +37,7 @@ We do not sell personal data, show advertising, or use third-party advertising o
 - Technical logs: [30] days.
 
 ## 5. Your rights
-You can access, correct, export (Profile → Privacy → Export my data) and delete (Profile → Privacy → Delete account) your data, restrict or object to processing, withdraw consent at any time, and complain to a supervisory authority. Contact: [privacy email].
+You can access, correct, export (Profile → Privacy → Export my data) and delete (Profile → Privacy → Delete account) your data, restrict or object to processing, withdraw consent at any time, and complain to a supervisory authority. Contact: office@gentlegroup.de.
 
 ## 6. Children
 The app is intended for users aged [16] and older, or younger with parental consent where required.

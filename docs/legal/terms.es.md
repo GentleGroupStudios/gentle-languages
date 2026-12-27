@@ -5,7 +5,7 @@
 Última actualización: diciembre de 2026 · Versión 2026-12-draft
 
 ## 1. Proveedor
-Gentlingo es un servicio de [nombre de la empresa, dirección] («nosotros»).
+Gentlingo es un servicio de Gentle Group, Girardetstraße 17, 42109 Wuppertal, Alemania («nosotros»).
 
 ## 2. El servicio
 Gentlingo es una aplicación para aprender idiomas con cursos de inglés, alemán, turco, bosnio, español y francés en los niveles A1–C1 del MCER, práctica, repasos y funciones opcionales de IA y de voz. El contenido de los cursos se amplía continuamente; el contenido marcado como borrador aún no ha sido revisado por profesionales de la lengua.

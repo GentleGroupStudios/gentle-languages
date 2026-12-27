@@ -243,8 +243,8 @@ public class AuthService(
     {
         if (user.Email is null || user.EmailConfirmed) return;
         var token = Encode(await users.GenerateEmailConfirmationTokenAsync(user));
-        var link = $"{app.Value.PublicWebUrl.TrimEnd('/')}/verify-email?userId={user.Id}&token={token}";
         var ui = await db.UserSettings.Where(s => s.UserId == user.Id).Select(s => s.InterfaceLanguage).FirstOrDefaultAsync(ct) ?? "en";
+        var link = $"{app.Value.PublicWebUrl.TrimEnd('/')}/verify-email?userId={user.Id}&token={token}&lang={ui}";
         var (subject, body) = EmailTemplates.Verify(ui, app.Value.Name, user.DisplayName, link);
         await email.SendAsync(user.Email, subject, body, ct);
     }
@@ -268,8 +268,8 @@ public class AuthService(
         var user = await users.FindByEmailAsync(req.Email.Trim());
         if (user is null || user.IsGuest) return; // never reveal whether an account exists
         var token = Encode(await users.GeneratePasswordResetTokenAsync(user));
-        var link = $"{app.Value.PublicWebUrl.TrimEnd('/')}/reset-password?email={WebUtility.UrlEncode(user.Email)}&token={token}";
         var ui = await db.UserSettings.Where(s => s.UserId == user.Id).Select(s => s.InterfaceLanguage).FirstOrDefaultAsync(ct) ?? "en";
+        var link = $"{app.Value.PublicWebUrl.TrimEnd('/')}/reset-password?email={WebUtility.UrlEncode(user.Email)}&token={token}&lang={ui}";
         var (subject, body) = EmailTemplates.Reset(ui, app.Value.Name, user.DisplayName, link);
         await email.SendAsync(user.Email!, subject, body, ct);
     }
@@ -303,11 +303,15 @@ public class AuthService(
 public static class EmailTemplates
 {
     private static string Wrap(string title, string text, string link, string button) => $"""
-        <div style="font-family:system-ui,sans-serif;max-width:520px;margin:auto;padding:24px;color:#1d2433">
-          <h2 style="color:#2f5d50">{WebUtility.HtmlEncode(title)}</h2>
-          <p>{WebUtility.HtmlEncode(text)}</p>
-          <p><a href="{link}" style="display:inline-block;background:#2f5d50;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none">{WebUtility.HtmlEncode(button)}</a></p>
-          <p style="font-size:12px;color:#667">{WebUtility.HtmlEncode(link)}</p>
+        <div style="background:#FBF3E6;padding:24px 12px;font-family:system-ui,-apple-system,'Segoe UI',sans-serif">
+          <div style="max-width:520px;margin:auto;background:#FFFDF8;border:1px solid #E8D6BD;border-radius:18px;padding:28px 24px;color:#3A211D">
+            <p style="font-family:Georgia,serif;font-size:20px;color:#1F5660;margin:0 0 16px">Gentlingo</p>
+            <h2 style="font-family:Georgia,serif;font-weight:400;font-size:24px;margin:0 0 10px">{WebUtility.HtmlEncode(title)}</h2>
+            <p style="margin:0 0 20px;line-height:1.5">{WebUtility.HtmlEncode(text)}</p>
+            <p style="margin:0 0 20px"><a href="{link}" style="display:inline-block;background:#1F5660;color:#ffffff;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:600">{WebUtility.HtmlEncode(button)}</a></p>
+            <p style="font-size:12px;color:#8A7670;word-break:break-all;margin:0">{WebUtility.HtmlEncode(link)}</p>
+          </div>
+          <p style="max-width:520px;margin:14px auto 0;font-size:11px;line-height:1.5;color:#8A7670;text-align:center">Gentle Group · Girardetstraße 17 · 42109 Wuppertal · Deutschland · office@gentlegroup.de</p>
         </div>
         """;
 

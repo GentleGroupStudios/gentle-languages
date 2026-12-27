@@ -13,7 +13,10 @@
     "update": "Update",
     "platform": "Platform",
     "server": "Server",
-    "copyright": "© {{year}} Gentle Group"
+    "copyright": "© {{year}} Gentle Group",
+    "imprint": "Imprint",
+    "vatId": "VAT ID",
+    "taxNumber": "Tax number"
   },
   "account": {
     "title": "Account & security",
@@ -29,7 +32,11 @@
     "thisDevice": "This device",
     "unknownDevice": "Unknown device",
     "verified": "Email address verified",
-    "notVerified": "Email address not verified yet"
+    "notVerified": "Email address not verified yet",
+    "signOutAll": "Sign out on all devices",
+    "signOutAllTitle": "Sign out everywhere?",
+    "signOutAllBody": "All devices, this one included, will be signed out. Your progress stays in your account; sign in again to continue.",
+    "signOutAllDone": "Signed out on all devices."
   },
   "achievements": {
     "title": "Achievements",
@@ -67,11 +74,13 @@
     "exitTitle": "Leave this test?",
     "exitMessage": "If you leave now, this test attempt will not be saved.",
     "placementTitle": "Placement test",
-    "placementBody": "Answer a few questions so we can suggest a starting level. Skip anything you don't know — guessing makes the result less accurate.",
+    "placementBody": "Questions start easy and slowly get harder. The test stops by itself when a level gets too hard for you. If you don’t know an answer, tap “I don’t know”: guessing makes the result less accurate.",
     "chapterTitle": "Chapter test",
     "chapterBody": "Check what you've learned in this chapter. Pass it to mark the chapter as complete.",
     "levelTitle": "Level test",
-    "levelBody": "A longer test covering the whole level. Take your time — you can retake it whenever you like."
+    "levelBody": "A longer test covering the whole level. Take your time — you can retake it whenever you like.",
+    "levelProgress": "Level {{level}} · question {{current}}/{{total}}",
+    "tooHard": "This is too hard: finish test"
   },
   "audio": {
     "play": "Play audio",
@@ -125,7 +134,11 @@
     "verifySuccessBody": "Thank you! Your email address has been verified.",
     "verifyFailed": "This confirmation link is invalid or has expired. Request a new one from your profile.",
     "verifyMissing": "This link is incomplete. Please open the full link from the email.",
-    "resendVerification": "Resend confirmation email"
+    "resendVerification": "Resend confirmation email",
+    "guestTitle": "No account needed",
+    "guestBody": "Start right away, without email. Your progress is saved in an anonymous profile linked to this phone. If you sign out or uninstall the app, it is lost. Create an account any time to keep it on all your devices.",
+    "continueWithoutAccount": "Continue without account",
+    "orCreate": "or create an account"
   },
   "chapter": {
     "title": "Chapter",
@@ -192,7 +205,9 @@
     "removed": "Course removed.",
     "allTargets": "From {{language}} you can learn all five other languages. Add as many courses as you like; each keeps its own progress.",
     "showAll": "Show all 30 combinations",
-    "showMine": "Only courses explained in {{language}}"
+    "showMine": "Only courses explained in {{language}}",
+    "nativeLanguage": "Your native language",
+    "changeNative": "Change"
   },
   "deleteAccount": {
     "title": "Delete account",
@@ -203,12 +218,12 @@
     "done": "Your account has been deleted."
   },
   "downloads": {
-    "title": "Downloads",
-    "intro": "Downloaded chapters can be played without an internet connection. Your answers are synced when you're back online.",
-    "download": "Download",
-    "downloaded": "Downloaded",
+    "title": "Offline chapters",
+    "intro": "Lessons always work with internet. Chapters saved here are stored on this phone (lessons and audio), so you can also learn without internet. Your answers sync when you are back online.",
+    "download": "Save for offline",
+    "downloaded": "Saved offline",
     "progress": "Downloading {{percent}}",
-    "done": "Chapter downloaded.",
+    "done": "Chapter saved for offline use.",
     "removeHint": "Removes the offline copy from this device",
     "removed": "Download removed.",
     "removeOne": "Remove download {{title}}",
@@ -217,7 +232,7 @@
     "removeAllBody": "All offline lessons and audio will be deleted from this device. Your progress is not affected.",
     "removedAll": "All downloads removed.",
     "emptyTitle": "No downloads yet",
-    "emptyBody": "Open a chapter and tap “Download” to learn offline.",
+    "emptyBody": "Open a chapter and tap “Save for offline” to learn without internet.",
     "storage": "Storage used",
     "lessons": "Offline lessons",
     "meta": "{{lessons}} lessons · {{size}} · {{date}}",
@@ -234,7 +249,12 @@
       "hint": "This happens when content changed or the data was invalid. Your other progress is safe.",
       "clear": "Dismiss",
       "cleared": "Sync issues dismissed."
-    }
+    },
+    "savedState": "Saved on this phone",
+    "removeSaved": "Remove",
+    "savedHint": "The lessons and audio of this chapter also work without internet. Your results sync when you are back online.",
+    "chapterHint": "Optional. Lessons always work with internet. Save the chapter to also do its lessons on the go, without internet.",
+    "offlineCantSave": "Connect to the internet to save this chapter."
   },
   "errors": {
     "title": "Something went wrong",
@@ -372,7 +392,10 @@
       "scenario_decision": "What would you say in this situation?",
       "roleplay": "Act out the conversation.",
       "interactive_conversation": "Continue the conversation."
-    }
+    },
+    "matchTryAgain": "Not a pair. Try another one.",
+    "useKeyboard": "Use keyboard",
+    "useTiles": "Use word tiles"
   },
   "explore": {
     "dictionary": "Dictionary",
@@ -411,7 +434,9 @@
       "punctuation": "Check the punctuation.",
       "word_order": "The words are right, but the order isn't.",
       "partial": "Partly correct."
-    }
+    },
+    "dontKnow": "No problem, here's the answer",
+    "cheer": "{{count}} right in a row! Keep it up."
   },
   "flashcards": {
     "title": "Flashcards",
@@ -474,7 +499,7 @@
     "q2": "What happens when I make a mistake?",
     "a2": "Nothing bad — mistakes are part of learning. Wrong answers come back at the end of the lesson and later in your reviews. There are no lives or lock-outs.",
     "q3": "Can I learn offline?",
-    "a3": "Yes. Download chapters from the chapter page. Your answers are saved on the device and synced automatically when you're online again.",
+    "a3": "Yes. Open a chapter and tap “Save for offline”: its lessons and audio are stored on your phone. Your answers are saved on the device and synced automatically when you are online again.",
     "q4": "Are the AI scores official certificates?",
     "a4": "No. AI feedback and practice scores help you improve, but they are not official CEFR results.",
     "q5": "How do I learn several languages?",
@@ -535,7 +560,10 @@
     "today": "Today",
     "dailyGoal": "Daily goal",
     "stampCollected": "stamp collected",
-    "collected": "Collected"
+    "collected": "Collected",
+    "exitTitle": "Do you want to leave Gentlingo?",
+    "exitLeave": "Leave",
+    "exitStay": "Stay"
   },
   "leaderboard": {
     "title": "Weekly leaderboard",
@@ -699,7 +727,10 @@
     "deniedTitle": "Notifications are blocked",
     "denied": "Allow notifications for this app in your device settings to get reminders.",
     "permissionDenied": "Notifications weren't allowed. You can turn them on later in Settings.",
-    "webUnsupported": "Reminders are available in the iOS and Android apps."
+    "webUnsupported": "Reminders are available in the iOS and Android apps.",
+    "howItWorks": "The reminder is set on this phone, so it also works without internet. It skips the day once you have reached your daily goal.",
+    "test": "Send a test reminder",
+    "testSent": "The test reminder will appear in a few seconds."
   },
   "offline": {
     "banner": "Offline — downloaded lessons still work",
@@ -748,7 +779,11 @@
     "progress": "Exercise {{current}} of {{total}}",
     "counter": "{{current}}/{{total}}",
     "retryNotice": "Let's try this one again.",
-    "timeLeft": "Time left: {{time}}"
+    "timeLeft": "Time left: {{time}}",
+    "dontKnow": "I don't know",
+    "dontKnowHint": "Shows the correct answer. The word comes back soon for practice.",
+    "combo": "×{{count}}",
+    "comboA11y": "{{count}} right in a row"
   },
   "pos": {
     "noun": "noun",
@@ -901,7 +936,10 @@
     "nextLesson": "Next lesson",
     "done": "Done",
     "none": "No results to show",
-    "accuracy": "Accuracy"
+    "accuracy": "Accuracy",
+    "xpShort": "XP",
+    "time": "Time",
+    "bestCombo": "Best run"
   },
   "review": {
     "title": "Review",
@@ -952,8 +990,8 @@
     "preferredActivities": "Favourite activities",
     "preferredActivitiesSub": "We'll recommend more of these.",
     "coursesSub": "Languages, levels and progress",
-    "soundEffects": "Sound effects",
-    "soundEffectsSub": "Short sounds and vibration for answers.",
+    "soundEffects": "Vibration",
+    "soundEffectsSub": "A short vibration for right and wrong answers.",
     "autoplayAudio": "Play audio automatically",
     "autoplayAudioSub": "Plays words and sentences when an exercise opens.",
     "playbackRate": "Speech speed",
@@ -1231,7 +1269,9 @@
     "tryGuest": "Try without an account",
     "guestHint": "You can create an account later and keep your progress.",
     "interfaceLanguage": "App language",
-    "note": "Every word is a letter from somewhere."
+    "note": "Every word is a letter from somewhere.",
+    "nativeBody": "Menus, explanations and translations will appear in this language.",
+    "changeLanguage": "Change native language"
   },
   "writing": {
     "title": "Writing",

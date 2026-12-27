@@ -137,7 +137,7 @@ module.exports = {
       v('bonne idée !', 'expression', 'good idea! // gute Idee! // iyi fikir! // dobra ideja! // ¡buena idea!', { id: 'bonne-idee' }),
       v('pourquoi pas ?', 'expression', 'why not? // warum nicht? // neden olmasın? // zašto ne? // ¿por qué no?', { id: 'pourquoi-pas' }),
       v('dommage !', 'expression', 'what a pity! // schade! // yazık! // šteta! // ¡qué pena!', { id: 'dommage' }),
-      v('une autre fois', 'expression', 'another time // ein anderes Mal // başka bir zaman // drugi put // otra vez', { id: 'une-autre-fois' }),
+      v('une autre fois', 'expression', 'another time // ein anderes Mal // başka bir zaman // drugi put // en otra ocasión|otro día', { id: 'une-autre-fois' }),
     ],
     s: [
       s('Tu as envie de sortir ce soir ?', 'Do you feel like going out tonight? // Hast du Lust, heute Abend auszugehen? // Bu akşam dışarı çıkmak ister misin? // Imaš li volje izaći večeras? // ¿Te apetece salir esta noche?', 'envie', { reg: 'informal' }),

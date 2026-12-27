@@ -82,9 +82,9 @@ module.exports = {
     i: 'Verbs with the dative and dative plural: pomoći, zahvaliti, vjerovati, čestitati; prijateljima, kolegama. // Verben mit Dativ und Dativ Plural: pomoći, zahvaliti, vjerovati, čestitati; prijateljima, kolegama. // Yönelme hâli alan fiiller ve çoğul yönelme: pomoći, zahvaliti, vjerovati, čestitati; prijateljima, kolegama.',
     r: 'pomoci rodjak kolega roditelji',
     v: [
-      vb('zahvaliti', 'zahvalim,zahvale,zahvalio', 'to thank (+ dative) // danken (+ Dativ) // teşekkür etmek (+ yönelme)'),
-      vb('odgovoriti', 'odgovorim,odgovore,odgovorio', 'to answer|to reply (+ dative) // antworten (+ Dativ) // cevap vermek (+ yönelme)'),
-      vb('smetati', 'smeta,smetaju,smetao', 'to bother|to disturb (+ dative) // stören (+ Dativ) // rahatsız etmek (+ yönelme)', { ex: ['Smeta li vam muzika?', 'Does the music bother you? // Stört Sie die Musik? // Müzik sizi rahatsız ediyor mu?'] }),
+      vb('zahvaliti', 'zahvalim,zahvale,zahvalio', 'to thank (Bosnian: + dative) // danken (bosn.: + Dativ) // teşekkür etmek (Boşnakçada + yönelme)'),
+      vb('odgovoriti', 'odgovorim,odgovore,odgovorio', 'to answer|to reply (Bosnian: + dative) // antworten (bosn.: + Dativ) // cevap vermek (Boşnakçada + yönelme)'),
+      vb('smetati', 'smeta,smetaju,smetao', 'to bother|to disturb (Bosnian: + dative) // stören (bosn.: + Dativ) // rahatsız etmek (Boşnakçada + yönelme)', { ex: ['Smeta li vam muzika?', 'Does the music bother you? // Stört Sie die Musik? // Müzik sizi rahatsız ediyor mu?'] }),
     ],
     s: [
       s('Svaki dan pomažem sestri oko zadaće.', 'Every day I help my sister with her homework. // Jeden Tag helfe ich meiner Schwester bei den Hausaufgaben. // Her gün kız kardeşime ödevinde yardım ediyorum.', 'sestri'),

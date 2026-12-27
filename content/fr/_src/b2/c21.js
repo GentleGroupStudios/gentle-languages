@@ -53,7 +53,7 @@ module.exports = {
     v: [
       n('manifestant', 'm', 's', 'demonstrator|protester // der Demonstrant // gösterici // demonstrant // el manifestante', { f: { f: 'manifestante' } }),
       n('pancarte', 'f', 's', 'placard|sign // das Schild|Plakat // pankart // transparent|natpis // la pancarta'),
-      n('cortège', 'm', 's', 'procession|march // der Demonstrationszug // yürüyüş kortejı // povorka // la comitiva|el cortejo', { id: 'cortege' }),
+      n('cortège', 'm', 's', 'procession|march // der Demonstrationszug // yürüyüş korteji|kortej // povorka // la comitiva|el cortejo', { id: 'cortege' }),
       vb('défiler', 'je défile,il défile,il a défilé', 'to march|to parade // marschieren|vorbeiziehen // yürümek|geçit yapmak // defilovati|marširati // desfilar', { id: 'defiler' }),
       vb('mobiliser', 'je mobilise,il mobilise,il a mobilisé', 'to mobilise // mobilisieren // harekete geçirmek // mobilizirati // movilizar'),
     ],

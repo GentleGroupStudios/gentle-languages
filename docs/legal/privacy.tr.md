@@ -5,7 +5,7 @@
 Son güncelleme: Aralık 2026 · Sürüm 2026-12-draft
 
 ## 1. Sorumlu taraf
-Gentlingo uygulaması ve web sitesinde işlenen kişisel verilerden [şirket adı, adres, e-posta] ("biz") sorumludur. Gizlilik soruları için iletişim: [gizlilik e-postası].
+Gentlingo uygulaması ve web sitesinde işlenen kişisel verilerden Gentle Group, Girardetstraße 17, 42109 Wuppertal, Almanya, office@gentlegroup.de ("biz") sorumludur. Gizlilik soruları için iletişim: office@gentlegroup.de.
 
 ## 2. Hangi verileri neden işliyoruz
 | Veri | Amaç | Hukuki dayanak (GDPR/KVKK) |
@@ -27,7 +27,7 @@ Kişisel verileri satmıyoruz, reklam göstermiyoruz ve üçüncü taraf reklam 
 - Yapay zekâ özellikleri (isteğe bağlı): Anthropic PBC, ABD — sohbet metinleri ve yazma gönderimleri yanıt üretmek için iletilir. [Veri işleme sözleşmesi ve aktarım dayanağı, ör. AB Standart Sözleşme Maddeleri, teyit edilmelidir.]
 - Konuşma özellikleri (isteğe bağlı): Microsoft Azure AI Speech — ses tanıma için iletilir ve tarafımızca saklanmaz. [Bölge teyit edilmelidir.]
 - Bildirimler: Expo (650 Industries), Apple Push Notification Service, Firebase Cloud Messaging.
-- E-posta gönderimi: [SMTP sağlayıcısı].
+- E-posta gönderimi: netcup GmbH, Karlsruhe, Almanya.
 
 ## 4. Saklama süreleri
 - Hesap ve öğrenme verileri: hesabınızı silene kadar.
@@ -37,7 +37,7 @@ Kişisel verileri satmıyoruz, reklam göstermiyoruz ve üçüncü taraf reklam 
 - Teknik kayıtlar: [30] gün.
 
 ## 5. Haklarınız
-Verilerinize erişme, düzeltme, dışa aktarma (Profil → Gizlilik → Verilerimi dışa aktar) ve silme (Profil → Gizlilik → Hesabı sil), işlemeyi kısıtlama veya itiraz etme, rızanızı her zaman geri alma ve denetim makamına şikâyette bulunma hakkına sahipsiniz. İletişim: [gizlilik e-postası].
+Verilerinize erişme, düzeltme, dışa aktarma (Profil → Gizlilik → Verilerimi dışa aktar) ve silme (Profil → Gizlilik → Hesabı sil), işlemeyi kısıtlama veya itiraz etme, rızanızı her zaman geri alma ve denetim makamına şikâyette bulunma hakkına sahipsiniz. İletişim: office@gentlegroup.de.
 
 ## 6. Çocuklar
 Uygulama [16] yaş ve üzeri kullanıcılar ya da gerektiğinde veli onayı bulunan daha küçük kullanıcılar içindir.

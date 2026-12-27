@@ -138,7 +138,7 @@ module.exports = {
       n('ticket de caisse', 'm', 'tickets de caisse', 'receipt // der Kassenbon // fiş // račun (iz kase) // el tique|el recibo', { id: 'ticket-de-caisse' }),
       n('défaut', 'm', 's', 'flaw|defect // der Fehler|der Mangel // kusur // greška|nedostatak // el defecto', { id: 'defaut' }),
       n('trou', 'm', 's', 'hole // das Loch // delik // rupa // el agujero'),
-      n('avoir', 'm', 's', 'credit note // die Gutschrift // alışveriş kuponu|iade kuponu // kredit|vaučer // el vale', { id: 'avoir-credit', n: 'Same word as the verb avoir. // Wie das Verb avoir. // avoir fiiliyle aynı sözcük. // Ista riječ kao glagol avoir. // Igual que el verbo avoir.' }),
+      n('avoir', 'm', 's', 'credit note // die Gutschrift // alışveriş kuponu|iade kuponu // vaučer|dobropis // el vale', { id: 'avoir-credit', n: 'Same word as the verb avoir. // Wie das Verb avoir. // avoir fiiliyle aynı sözcük. // Ista riječ kao glagol avoir. // Igual que el verbo avoir.' }),
     ],
     s: [
       s('Bonjour, je voudrais échanger ce pull. Il est trop petit.', 'Hello, I’d like to exchange this jumper. It’s too small. // Guten Tag, ich möchte diesen Pullover umtauschen. Er ist zu klein. // Merhaba, bu kazağı değiştirmek istiyorum. Çok küçük. // Dobar dan, htio bih zamijeniti ovaj džemper. Premalen je. // Buenos días, quería cambiar este jersey. Es demasiado pequeño.', 'échanger'),

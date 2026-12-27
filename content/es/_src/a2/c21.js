@@ -138,7 +138,7 @@ module.exports = {
       v('pasarlo genial', 'expression', 'to have a great time // sich super amüsieren // çok iyi vakit geçirmek // odlično se provesti', { id: 'pasarlo-genial', reg: 'informal', n: 'Opposite: pasarlo fatal. // Gegenteil: pasarlo fatal. // Zıttı: pasarlo fatal. // Suprotno: pasarlo fatal.' }),
       v('hasta las tantas', 'expression', 'until all hours|until very late // bis spät in die Nacht // gece geç saatlere kadar // do kasno u noć', { id: 'hasta-las-tantas', reg: 'informal' }),
       vb('trasnochar', 'trasnocho,trasnocha', 'to stay up late // lange aufbleiben // geç saate kadar uyumamak // ostati budan dokasno'),
-      aj('animado', 'animada', 'lively|in good spirits // lebhaft|gut gelaunt // hareketli|neşeli // živ|raspoložen'),
+      aj('animado', 'animada', 'lively|in good spirits // lebhaft|gut gelaunt // hareketli|neşeli // živahan|raspoložen'),
     ],
     s: [
       s('¡Nos lo pasamos genial en la boda!', 'We had a great time at the wedding! // Wir haben uns auf der Hochzeit super amüsiert! // Düğünde çok iyi vakit geçirdik! // Odlično smo se proveli na vjenčanju!', 'lo pasamos genial'),

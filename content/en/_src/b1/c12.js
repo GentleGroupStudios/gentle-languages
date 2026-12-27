@@ -256,7 +256,7 @@ Finally, remember that an interview is a conversation, not a test. The company w
       obj: ['Practice answering typical interview questions out loud // Typische Interviewfragen laut beantworten üben // Tipik mülakat sorularını sesli cevaplama alıştırması yapın // Vježbajte naglas odgovaranje na tipična pitanja'],
       i: 'Übung macht den Meister – auch beim Vorstellungsgespräch. // Mülakatta da pratik mükemmelleştirir. // Vježba čini majstora – i na razgovoru za posao.',
       v: [
-        n('self-starter', 'Selbststarter(in)|selbstständig arbeitende Person // kendi kendine iş başlatan kişi // osoba s inicijativom', { id: 'self-starter', ex: ["I'm a self-starter – I don't need someone to tell me what to do.", 'Ich arbeite selbstständig – ich brauche niemanden, der mir sagt, was ich tun soll. // Kendi kendime iş başlatırım – bana ne yapacağımı söyleyecek birine ihtiyacım yok. // Imam inicijativu – ne treba mi neko da mi govori šta da radim.'] }),
+        n('self-starter', 'Selbststarter(in)|selbstständig arbeitende Person // inisiyatif sahibi kişi|kendi kendini motive eden kişi // osoba s inicijativom', { id: 'self-starter', ex: ["I'm a self-starter – I don't need someone to tell me what to do.", 'Ich arbeite selbstständig – ich brauche niemanden, der mir sagt, was ich tun soll. // Kendi kendime iş başlatırım – bana ne yapacağımı söyleyecek birine ihtiyacım yok. // Imam inicijativu – ne treba mi neko da mi govori šta da radim.'] }),
       ],
       r: 'strength weakness ambitious flexible',
       x: [

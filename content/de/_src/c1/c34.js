@@ -36,7 +36,7 @@ module.exports = {
   },
   3: {
     i: "Reading: before and after – a draft and its edited version. // Okuma: önce ve sonra – taslak ve düzeltilmiş hali. // Čitanje: prije i poslije – nacrt i uređena verzija.",
-    v: [n('Rohfassung', 'f', 'die Rohfassungen', "first draft // ilk taslak // prva verzija|sirova verzija"), w('weitschweifig', 'adjective', "long-winded // lafı uzatan // razvučen|opširan"), n('Füllsel', 'n', 'die Füllsel', "padding, filler // dolgu // punjenje|suvišne riječi")],
+    v: [n('Rohfassung', 'f', 'die Rohfassungen', "first draft // ilk taslak // prva verzija|sirova verzija"), w('weitschweifig', 'adjective', "long-winded // lafı uzatan // razvučen|opširan"), n('Füllsel', 'n', 'die Füllsel', "padding, filler // dolgu // suvišne riječi|popuna")],
     r: 'redundanz praegnant straffen',
     rd: rd('Vorher – nachher', 'professional', `
 Fiktives Beispiel – Rohfassung und überarbeitete Fassung einer Mitteilung im Intranet

@@ -64,7 +64,7 @@ module.exports = {
     v: [
       n('permanencia', 'f', 'permanencias', 'minimum contract period|lock-in period // die Mindestvertragslaufzeit // taahhüt süresi // minimalni period ugovora', { n: 'In contracts: el compromiso de permanencia. // In Verträgen. // Sözleşmelerde. // U ugovorima.' }),
       n('penalización', 'f', 'penalizaciones', 'penalty|fine // die Vertragsstrafe|die Strafgebühr // ceza|cayma bedeli // kazna|penal', { id: 'penalizacion' }),
-      aj('abusivo', 'abusiva', 'unfair|abusive // missbräuchlich|unfair // haksız|kötüye kullanılan // nepošten|zloupotrebljiv', { ex: ['una cláusula abusiva', 'an unfair clause // eine missbräuchliche Klausel // haksız bir madde // nepoštena klauzula'] }),
+      aj('abusivo', 'abusiva', 'unfair|abusive // missbräuchlich|unfair // haksız|kötüye kullanılan // nepošten|nepravedan', { ex: ['una cláusula abusiva', 'an unfair clause // eine missbräuchliche Klausel // haksız bir madde // nepoštena klauzula'] }),
       vb('prorrogar', 'prorrogo,prorroga', 'to extend|to prolong // verlängern // uzatmak // produžiti', { reg: 'formal' }),
       n('desistimiento', 'm', '-', 'withdrawal (from a contract) // der Widerruf // cayma // odustanak (od ugovora)', { reg: 'formal', ex: ['el derecho de desistimiento', 'the right of withdrawal // das Widerrufsrecht // cayma hakkı // pravo na odustanak'] }),
     ],

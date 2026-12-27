@@ -8,7 +8,7 @@ module.exports = {
     v: [
       n('sveznajući pripovjedač', 'm', null, 'omniscient narrator // der allwissende Erzähler // her şeyi bilen anlatıcı'),
       n('nepouzdani pripovjedač', 'm', null, 'unreliable narrator // der unzuverlässige Erzähler // güvenilmez anlatıcı'),
-      n('treće lice', 'n', null, 'third person // die dritte Person // üçüncü tekil şahıs'),
+      n('treće lice', 'n', null, 'third person // die dritte Person // üçüncü şahıs|üçüncü kişi'),
       n('retrospektiva', 'f', 'retrospektive', 'flashback|retrospective // die Rückblende // geriye dönüş'),
       v('fragmentaran', 'adjective', 'fragmentary // fragmentarisch // parçalı', { f: { f: 'fragmentarna', n: 'fragmentarno' } }),
       n('autofikcija', 'f', null, 'autofiction // die Autofiktion // otokurmaca'),

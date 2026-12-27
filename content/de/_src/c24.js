@@ -53,9 +53,9 @@ module.exports = {
     rd: rd('Stadt oder Land?', 'article', `
 Jedes Jahr ziehen in Deutschland Hunderttausende Menschen um – und viele stellen sich die gleiche Frage: Stadt oder Land?
 
-Familie Yılmaz hat sich vor zwei Jahren für das Land entschieden. Sie wohnt jetzt in einem Dorf in der Nähe von Paderborn. „Die Mieten sind zwar viel niedriger als in Köln, aber wir brauchen zwei Autos", sagt Vater Hakan. Jeden Tag pendelt er 45 Minuten zur Arbeit. Die Kinder genießen dagegen den großen Garten und die Freiheit. „Hier kennt jeder jeden", erzählt Mutter Gül. „Das ist einerseits schön, andererseits weiß das ganze Dorf sofort, wenn bei uns etwas los ist."
+Familie Yılmaz hat sich vor zwei Jahren für das Land entschieden. Sie wohnt jetzt in einem Dorf in der Nähe von Paderborn. „Die Mieten sind zwar viel niedriger als in Köln, aber wir brauchen zwei Autos“, sagt Vater Hakan. Jeden Tag pendelt er 45 Minuten zur Arbeit. Die Kinder genießen dagegen den großen Garten und die Freiheit. „Hier kennt jeder jeden“, erzählt Mutter Gül. „Das ist einerseits schön, andererseits weiß das ganze Dorf sofort, wenn bei uns etwas los ist.“
 
-Ganz anders Adnan Šehić (31), Softwareentwickler in München. „Ich habe weder ein Auto noch einen Führerschein – ich brauche beides nicht", sagt er. In der Stadt gibt es sowohl Kinos und Restaurants als auch Sportvereine und Sprachcafés, die man zu Fuß erreicht. Der Nachteil: Für seine 45-Quadratmeter-Wohnung zahlt er fast die Hälfte seines Gehalts.
+Ganz anders Adnan Šehić (31), Softwareentwickler in München. „Ich habe weder ein Auto noch einen Führerschein – ich brauche beides nicht“, sagt er. In der Stadt gibt es sowohl Kinos und Restaurants als auch Sportvereine und Sprachcafés, die man zu Fuß erreicht. Der Nachteil: Für seine 45-Quadratmeter-Wohnung zahlt er fast die Hälfte seines Gehalts.
 
 Seit der Corona-Zeit hat sich etwas verändert. Weil viele Menschen im Homeoffice arbeiten, ist das Leben auf dem Land attraktiver geworden. Manche Dörfer bauen schnelles Internet und Co-Working-Räume, um junge Familien anzuziehen.
 
@@ -66,7 +66,7 @@ Experten meinen: Es gibt nicht die richtige Antwort. Wer Ruhe, Platz und Natur s
         q('specific_information', 'Wie lange pendelt Hakan zur Arbeit?', ['45 Minuten', '15 Minuten', 'zwei Stunden'], 0),
         TF('Adnan hat ein Auto, aber keinen Führerschein.', false),
         q('mc_comprehension', 'Warum ist das Land seit der Corona-Zeit attraktiver?', ['Viele Menschen arbeiten im Homeoffice.', 'Die Mieten in der Stadt sind gesunken.', 'Auf dem Land gibt es mehr Kinos.'], 0),
-        q('contextual_vocabulary', '„Hier kennt jeder jeden." bedeutet:', ['Alle Leute im Dorf kennen sich.', 'Niemand kennt sich.', 'Man muss sich vorstellen.'], 0),
+        q('contextual_vocabulary', '„Hier kennt jeder jeden.“ bedeutet:', ['Alle Leute im Dorf kennen sich.', 'Niemand kennt sich.', 'Man muss sich vorstellen.'], 0),
       ]),
     x: [
       K('word_categorization', [['Stadt: Vorteil', ['kurze Wege', 'viel Kultur', 'kein Auto nötig']], ['Land: Vorteil', ['niedrige Mieten', 'großer Garten', 'Natur und Ruhe']]]),
@@ -95,7 +95,7 @@ Experten meinen: Es gibt nicht die richtige Antwort. Wer Ruhe, Platz und Natur s
     i: 'Home office – yes or no? // Evden çalışma – evet mi hayır mı? // Rad od kuće – da ili ne?',
     g: ['de-g-two-part-conjunctions', 'In discussions, two-part conjunctions help to weigh arguments: zwar … aber, einerseits … andererseits, nicht nur … sondern auch. // Tartışmalarda iki parçalı bağlaçlar argümanları tartmaya yardım eder. // U raspravama dvodijelni veznici pomažu odvagnuti argumente.',
       [['Das Homeoffice spart nicht nur Zeit, sondern auch Geld.', 'Working from home saves not only time but also money. // Evden çalışma sadece zaman değil, para da kazandırıyor. // Rad od kuće štedi ne samo vrijeme nego i novac.']]],
-    v: [n('Arbeitsweg', 'm', 'die Arbeitswege', 'commute|way to work // işe gidiş yolu // put do posla'), w('isoliert', 'adjective', 'isolated // yalıtılmış, yalnız // izolovan')],
+    v: [n('Arbeitsweg', 'm', 'die Arbeitswege', 'commute|way to work // işe gidiş yolu // put do posla'), w('isoliert', 'adjective', 'isolated // izole|yalnız kalmış // izolovan')],
     r: 'homeoffice vorteil nachteil zwar',
     d: dl('Homeoffice – ja oder nein? // Evden çalışma – evet mi hayır mı? // Rad od kuće – da ili ne?', 'Two colleagues discuss a new rule: three office days per week. // İki iş arkadaşı yeni bir kuralı tartışıyor: haftada üç gün ofis. // Dvoje kolega razgovaraju o novom pravilu: tri dana u kancelariji sedmično.', [
       ['Jasmin', 'Hast du die Mail gelesen? Ab Oktober müssen wir drei Tage pro Woche ins Büro.', 'Have you read the email? From October we have to come to the office three days a week. // E-postayı okudun mu? Ekimden itibaren haftada üç gün ofise gelmek zorundayız. // Jesi li pročitala mail? Od oktobra moramo tri dana sedmično u kancelariju.'],
@@ -131,7 +131,7 @@ Experten meinen: Es gibt nicht die richtige Antwort. Wer Ruhe, Platz und Natur s
     x: [
       C('extended_listening', 'Welche zwei Argumente nennt Frau Lindner für das Tempolimit?', ['mehr Sicherheit und weniger CO₂', 'weniger Stau und billigere Autos', 'mehr Freiheit und weniger Kosten'], 0),
       C('extended_listening', 'Wo passieren laut Herrn Brückner die meisten Unfälle?', ['auf Landstraßen', 'auf Autobahnen', 'in Städten'], 0),
-      C('speaker_intention', 'Was will Herr Brückner mit „Da muss ich widersprechen" zeigen?', ['Er ist anderer Meinung.', 'Er stimmt zu.', 'Er hat die Frage nicht verstanden.'], 0),
+      C('speaker_intention', 'Was will Herr Brückner mit „Da muss ich widersprechen“ zeigen?', ['Er ist anderer Meinung.', 'Er stimmt zu.', 'Er hat die Frage nicht verstanden.'], 0),
       Z('listen_complete', 'Ein Tempolimit bringt ___ mehr Sicherheit ___ weniger CO₂.', [['sowohl'], ['als auch']], null, { audio: 'Ein Tempolimit bringt sowohl mehr Sicherheit als auch weniger CO2.' }),
     ],
   },

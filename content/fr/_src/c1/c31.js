@@ -16,7 +16,7 @@ module.exports = {
       v('sans réserve', 'expression', 'unreservedly|wholeheartedly // vorbehaltlos // çekincesiz // bez rezerve // sin reservas', { id: 'sans-reserve' }),
       n('référent', 'm', 's', 'contact person|designated adviser // die Ansprechperson // sorumlu kişi|irtibat kişisi // referentna osoba // el referente|la persona de contacto', { id: 'referent' }),
       v('à titre gracieux', 'expression', 'free of charge (formal) // unentgeltlich // ücretsiz olarak (resmî) // besplatno (formalno) // a título gratuito', { id: 'a-titre-gracieux', reg: 'formal' }),
-      n('rectificatif', 'm', 's', 'correction (document) // die Berichtigung // düzeltme belgesi // ispravak // la rectificación', { id: 'rectificatif' }),
+      n('rectificatif', 'm', 's', 'correction (document) // die Berichtigung // düzeltme belgesi // ispravka|ispravak // la rectificación', { id: 'rectificatif' }),
       v('en tout état de cause', 'expression', 'in any case // auf jeden Fall // her hâlükârda // u svakom slučaju // en cualquier caso', { id: 'en-tout-etat-de-cause', reg: 'formal' }),
       aj('déférent', '', 'deferential // ehrerbietig // saygılı // pun poštovanja // deferente', { id: 'deferent' }),
       v('revenir vers quelqu’un', 'expression', 'to get back to someone (business) // sich bei jemandem zurückmelden // birine geri dönüş yapmak // javiti se nekome // volver a contactar a alguien', { id: 'revenir-vers' }),

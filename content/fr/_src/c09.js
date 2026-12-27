@@ -46,7 +46,7 @@ module.exports = {
       n('vin', 'm', 's', 'wine // der Wein // şarap // vino // el vino'),
       n('verre', 'm', 's', 'glass // das Glas // bardak // čaša // el vaso|la copa'),
       n('tasse', 'f', 's', 'cup // die Tasse // fincan // šolja // la taza'),
-      aj('gazeux', 'gazeuse', 'sparkling|fizzy // mit Kohlensäure|sprudelnd // gazlı // gazirana // con gas', { ex: ['De l’eau gazeuse ou plate ?', 'Sparkling or still water? // Mit oder ohne Kohlensäure? // Gazlı mı sade mi? // Gazirana ili negazirana voda? // ¿Agua con gas o sin gas?'] }),
+      aj('gazeux', 'gazeuse', 'sparkling|fizzy // mit Kohlensäure|sprudelnd // gazlı // gaziran|gazirana // con gas', { ex: ['De l’eau gazeuse ou plate ?', 'Sparkling or still water? // Mit oder ohne Kohlensäure? // Gazlı mı sade mi? // Gazirana ili negazirana voda? // ¿Agua con gas o sin gas?'] }),
     ],
     s: [
       s('Je bois un thé au lait.', 'I drink tea with milk. // Ich trinke Tee mit Milch. // Sütlü çay içiyorum. // Pijem čaj s mlijekom. // Tomo té con leche.', 'thé'),
@@ -126,7 +126,7 @@ module.exports = {
       n('croissant', 'm', 's', 'croissant // das Croissant|das Hörnchen // kruvasan // kroasan // el cruasán'),
       n('addition', 'f', 's', 'bill|check (restaurant) // die Rechnung // hesap // račun // la cuenta', { ex: ['L’addition, s’il vous plaît !', 'The bill, please! // Die Rechnung, bitte! // Hesap lütfen! // Račun, molim! // ¡La cuenta, por favor!'] }),
       n('carte', 'f', 's', 'menu|card|map // die Speisekarte|die Karte // menü|kart|harita // jelovnik|karta // la carta|el mapa', { n: 'la carte = the menu (list of dishes); le menu = a fixed-price set meal. // la carte = Speisekarte; le menu = festes Menü. // la carte = yemek listesi; le menu = sabit fiyatlı menü. // la carte = jelovnik; le menu = meni po fiksnoj cijeni. // la carte = la carta; le menu = el menú del día.' }),
-      v('sur place', 'expression', 'to eat in|on site // zum Hieressen|vor Ort // içeride (yemek için) // na licu mjesta|ovdje // para tomar aquí', { ex: ['Sur place ou à emporter ?', 'Eat in or take away? // Zum Hieressen oder zum Mitnehmen? // Burada mı, paket mi? // Ovdje ili za ponijeti? // ¿Para tomar aquí o para llevar?'] }),
+      v('sur place', 'expression', 'to eat in|on site // zum Hieressen|vor Ort // içeride (yemek için) // ovdje (u lokalu)|na licu mjesta // para tomar aquí', { ex: ['Sur place ou à emporter ?', 'Eat in or take away? // Zum Hieressen oder zum Mitnehmen? // Burada mı, paket mi? // Ovdje ili za ponijeti? // ¿Para tomar aquí o para llevar?'] }),
       v('à emporter', 'expression', 'to take away|to go // zum Mitnehmen // paket (götürmek için) // za ponijeti // para llevar', { id: 'a-emporter', region: 'France, Belgium' }),
     ],
     s: [

@@ -157,7 +157,7 @@ Die Debatte zeigt: Beim Pass geht es zwar um Rechte und Formulare, aber auch um 
       n('Diskriminierung', 'f', 'die Diskriminierungen', "discrimination // ayrımcılık // diskriminacija"),
       n('Vielfalt', 'f', '(kein Plural)', "diversity // çeşitlilik // raznolikost"),
       vb('ausgrenzen', 'grenzt aus|grenzte aus|hat ausgegrenzt', "to exclude, to marginalize // dışlamak // isključiti|marginalizovati"),
-      n('Anlaufstelle', 'f', 'die Anlaufstellen', "point of contact, advice centre // başvuru noktası // kontakt punkt|savjetovalište"),
+      n('Anlaufstelle', 'f', 'die Anlaufstellen', "point of contact, advice centre // başvuru noktası // kontaktna tačka|savjetovalište"),
       n('Ehrenamt', 'n', 'die Ehrenämter', "voluntary work // gönüllü görev // volonterski rad"),
       w('gleichberechtigt', 'adjective', "with equal rights // eşit haklara sahip // ravnopravan"),
     ],

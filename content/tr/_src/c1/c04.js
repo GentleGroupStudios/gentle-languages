@@ -16,7 +16,7 @@ const ch = {
       adv('fevkalade', 'extraordinarily|exceptionally // außerordentlich // izvanredno|izuzetno', { reg: 'formal' }),
       adv('ekseriya', 'mostly|usually // meistens // uglavnom|obično', { reg: 'formal' }),
       adv('katiyen', 'absolutely (not) // keinesfalls|absolut (nicht) // nikako|apsolutno (ne)'),
-      adv('mecburen', 'of necessity|having no choice // notgedrungen // nužno|prisilno'),
+      adv('mecburen', 'of necessity|having no choice // notgedrungen // silom prilika|nužno'),
     ],
     s: [
       s('Bu yıl kış nispeten ılık geçti.', 'This year the winter was relatively mild. // Der Winter war relativ mild. // Ove godine zima je bila relativno blaga.', 'nispeten'),

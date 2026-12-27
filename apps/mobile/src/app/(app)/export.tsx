@@ -15,7 +15,7 @@ export default function ExportData() {
   const run = useMutation({
     mutationFn: async () => {
       const content = await api.me.exportData();
-      return saveExport(content, `gentle-languages-export-${new Date().toISOString().slice(0, 10)}.json`);
+      return saveExport(content, `gentlingo-export-${new Date().toISOString().slice(0, 10)}.json`);
     },
     onSuccess: (r) => toast(r === 'shared' ? t('export.shared') : t('export.saved'), 'success'),
     onError: (e) => toast(t(errorMessageKey(e)), 'danger'),

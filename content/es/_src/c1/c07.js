@@ -8,7 +8,7 @@ module.exports = {
     i: 'Register at work: cordial, escueto (curt, very brief), protocolario (formal, by protocol), campechano (down-to-earth, hearty), cortante (curt, sharp), brusco (abrupt), distendido (relaxed), cercano (approachable), la jerarquía, el tratamiento (form of address), la diplomacia. Revise: seco, el trato, el tacto, tutear, tratar de usted. // Register im Beruf. // İş yerinde üslup. // Registar na poslu.',
     r: 'cordial seco trato tacto tutear tratar-de-usted',
     v: [
-      aj('escueto', 'escueta', 'curt|very brief // knapp|kurz angebunden // kısa ve kuru // šturo|kratak'),
+      aj('escueto', 'escueta', 'curt|very brief // knapp|kurz angebunden // kısa ve kuru // štur|kratak'),
       aj('protocolario', 'protocolaria', 'formal|ceremonial // protokollarisch|förmlich // protokole uygun|resmî // protokolaran'),
       aj('campechano', 'campechana', 'down-to-earth|hearty // leutselig|bodenständig // samimi|halktan // srdačan|neusiljen'),
       aj('cortante', 'cortante', 'curt|sharp (tone) // schroff // ters|sert (ton) // osoran|oštar'),

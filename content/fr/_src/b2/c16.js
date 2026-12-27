@@ -91,7 +91,7 @@ module.exports = {
     r: 'isolement solitude benevole association se-mobiliser tisser-des-liens',
     v: [
       v('rompre l’isolement', 'expression', 'to break (someone’s) isolation // die Isolation durchbrechen // yalnızlığı kırmak // prekinuti izolaciju // romper el aislamiento', { id: 'rompre-l-isolement' }),
-      n('parrainage', 'm', 's', 'sponsorship|mentoring scheme // die Patenschaft // sponsorluk|kanatlandırma // kumstvo|mentorstvo // el apadrinamiento|la mentoría'),
+      n('parrainage', 'm', 's', 'sponsorship|mentoring scheme // die Patenschaft // sponsorluk|mentorluk // mentorstvo|sponzorstvo|kumstvo // el apadrinamiento|la mentoría'),
       n('accompagnement', 'm', 's', 'support|guidance // die Begleitung|Unterstützung // destek|eşlik // podrška|praćenje // el acompañamiento'),
       n('alphabétisation', 'f', '-', 'literacy teaching // die Alphabetisierung // okuma-yazma öğretimi // opismenjavanje // la alfabetización', { id: 'alphabetisation' }),
       n('illettrisme', 'm', '-', 'functional illiteracy // der funktionale Analphabetismus // işlevsel okuryazarsızlık // funkcionalna nepismenost // el analfabetismo funcional', { n: 'Illettrisme: the person went to school but has difficulty reading and writing; analphabétisme: never learnt. // Illettrisme: zur Schule gegangen, aber Schwierigkeiten beim Lesen; analphabétisme: nie gelernt. // Illettrisme: okula gitmiş ama okumada zorlanan; analphabétisme: hiç öğrenmemiş. // Illettrisme: išao u školu, ali teško čita; analphabétisme: nikad nije naučio. // Illettrisme: fue a la escuela pero tiene dificultades; analphabétisme: nunca aprendió.' }),

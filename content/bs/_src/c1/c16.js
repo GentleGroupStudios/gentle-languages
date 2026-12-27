@@ -13,9 +13,9 @@ module.exports = {
       n('negiranje', 'n', null, 'denial // die Leugnung // inkâr'),
       n('revizionizam', 'm', null, '(historical) revisionism // der Revisionismus // revizyonizm'),
       v('individualna odgovornost', 'phrase', 'individual responsibility // die individuelle Verantwortung // bireysel sorumluluk'),
-      v('kolektivna krivica', 'phrase', 'collective guilt // die Kollektivschuld // kolektif suç'),
+      v('kolektivna krivica', 'phrase', 'collective guilt // die Kollektivschuld // kolektif suçluluk|toplu suçluluk'),
       n('preživjeli', 'm', 'preživjeli', 'survivor // der Überlebende // hayatta kalan', { n: 'Adjectival noun; f. preživjela. // Substantiviertes Adjektiv. // Sıfat kökenli isim.' }),
-      n('posmrtni ostaci', 'm', null, 'mortal remains // die sterblichen Überreste // ölümlü kalıntılar|cenaze kalıntıları', { n: 'Plural only. // Nur Plural. // Yalnızca çoğul.' }),
+      n('posmrtni ostaci', 'm', null, 'mortal remains // die sterblichen Überreste // naaş|cenaze kalıntıları', { n: 'Plural only. // Nur Plural. // Yalnızca çoğul.' }),
       n('narativ', 'm', 'narativi', 'narrative // das Narrativ // anlatı', { id: 'narativ-c1' }),
     ],
     s: [

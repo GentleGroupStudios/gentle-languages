@@ -75,20 +75,20 @@ module.exports = {
     rd: rd('Wohnungssuche in der Großstadt', 'article', `
 Wer in München, Berlin, Hamburg oder Frankfurt eine Wohnung sucht, braucht vor allem eins: Geduld. Auf eine gute Anzeige, die online erscheint, melden sich oft mehr als hundert Interessenten – manchmal schon in der ersten Stunde.
 
-„Zur Besichtigung kamen fünfzig Leute, die alle mit einer Mappe voller Dokumente vor der Tür standen", erzählt Amra Hodžić, die als Krankenpflegerin in München arbeitet. „Ich habe sechs Monate gesucht, bis ich endlich eine Zusage bekommen habe."
+„Zur Besichtigung kamen fünfzig Leute, die alle mit einer Mappe voller Dokumente vor der Tür standen“, erzählt Amra Hodžić, die als Krankenpflegerin in München arbeitet. „Ich habe sechs Monate gesucht, bis ich endlich eine Zusage bekommen habe.“
 
 Der Grund ist einfach: In den Großstädten gibt es zu wenige Wohnungen, die bezahlbar sind. Die Mieten sind in den letzten zehn Jahren stark gestiegen; in München zahlt man inzwischen oft über 20 Euro pro Quadratmeter. Viele Menschen, die in der Stadt arbeiten, ziehen deshalb ins Umland und pendeln.
 
 Experten geben Tipps, die die Chancen verbessern: Man sollte alle Unterlagen schon vorher vorbereiten – Gehaltsnachweise, eine Schufa-Auskunft und eine Mieterselbstauskunft. Außerdem lohnt es sich, schnell und persönlich zu antworten. Eine kurze Nachricht, in der man sich freundlich vorstellt, ist besser als ein Standardtext. Und: Auch Freunde und Kollegen fragen! Viele Wohnungen werden nie öffentlich angeboten, sondern direkt an Bekannte weitergegeben.
 
-Was kann die Politik tun? Die Städte bauen mehr Sozialwohnungen, und in vielen Regionen gilt die „Mietpreisbremse", die zu starke Mieterhöhungen verhindern soll. Doch bis sich der Markt entspannt, werden noch Jahre vergehen.`,
+Was kann die Politik tun? Die Städte bauen mehr Sozialwohnungen, und in vielen Regionen gilt die „Mietpreisbremse“, die zu starke Mieterhöhungen verhindern soll. Doch bis sich der Markt entspannt, werden noch Jahre vergehen.`,
       [['der Interessent', 'interested party // ilgilenen kişi // zainteresirana osoba'], ['die Zusage', 'acceptance, yes // olumlu cevap // pozitivan odgovor'], ['pendeln', 'to commute // işe gidip gelmek // putovati na posao'], ['der Gehaltsnachweis', 'proof of income // maaş belgesi // potvrda o plati'], ['die Mietpreisbremse', 'rent cap // kira artış freni // ograničenje kirija']],
       [
         q('main_idea', 'Was ist das Hauptthema?', ['Die Wohnungssuche in Großstädten ist sehr schwierig.', 'Amra hat eine Wohnung gekauft.', 'Die Mieten sinken.'], 0),
         q('specific_information', 'Wie lange hat Amra gesucht?', ['sechs Monate', 'eine Stunde', 'zehn Jahre'], 0),
         TF('Viele Menschen ziehen wegen der hohen Mieten ins Umland.', true),
         q('mc_comprehension', 'Welcher Tipp steht NICHT im Text?', ['einen Makler mit hoher Provision nehmen', 'Unterlagen vorher vorbereiten', 'Freunde und Kollegen fragen'], 0),
-        q('contextual_vocabulary', '„bis sich der Markt entspannt" bedeutet:', ['bis die Situation leichter wird', 'bis der Markt schließt', 'bis alle Wohnungen verkauft sind'], 0),
+        q('contextual_vocabulary', '„bis sich der Markt entspannt“ bedeutet:', ['bis die Situation leichter wird', 'bis der Markt schließt', 'bis alle Wohnungen verkauft sind'], 0),
       ]),
     x: [
       M('match_headings', [['Absatz 1', 'Viele Bewerber für wenige Anzeigen'], ['Absatz 2', 'Eine persönliche Erfahrung'], ['Absatz 3', 'Gründe für die Wohnungsnot'], ['Absatz 4', 'Tipps für die Suche'], ['Absatz 5', 'Was die Politik macht']]),
@@ -113,7 +113,7 @@ Was kann die Politik tun? Die Städte bauen mehr Sozialwohnungen, und in vielen 
     x: [
       C('dialogue_comprehension', 'Was ist in den Nebenkosten enthalten?', ['die Heizung', 'der Strom', 'der Keller'], 0),
       C('dialogue_comprehension', 'Wo stehen die Fahrräder?', ['im Hof', 'im Keller', 'im Flur'], 0),
-      C('speaker_intention', 'Was meint Frau Krüger mit „Sehr gut vorbereitet!"?', ['Sie hat einen positiven Eindruck von Emre.', 'Sie findet Emre zu ungeduldig.', 'Sie möchte die Unterlagen nicht.'], 0),
+      C('speaker_intention', 'Was meint Frau Krüger mit „Sehr gut vorbereitet!“?', ['Sie hat einen positiven Eindruck von Emre.', 'Sie findet Emre zu ungeduldig.', 'Sie möchte die Unterlagen nicht.'], 0),
       R('guided_conversation', 'You are at a viewing. Ask the landlord questions. // Bir daire gezisindesiniz. Ev sahibine sorular sorun. // Na razgledanju ste. Postavite pitanja stanodavcu.', [
         ['Herr Brandt', 'So, das ist die Wohnung. Haben Sie Fragen?', 'So, this is the flat. Do you have any questions? // İşte daire bu. Sorularınız var mı? // Evo, ovo je stan. Imate li pitanja?'],
         LT(['Wie hoch ist die Kaution?', 'Wie hoch ist die Kaution ist?', 'Wo ist die Kaution hoch?'], 0),

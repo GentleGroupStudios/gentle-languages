@@ -1,5 +1,17 @@
 import { Platform } from 'react-native';
 
+/** Publisher details (imprint / contact), shown in About. */
+export const COMPANY = {
+  name: 'Gentle Group',
+  street: 'Girardetstraße 17',
+  city: '42109 Wuppertal',
+  country: 'Deutschland',
+  vatId: 'DE346263022',
+  taxNumber: '132/5007/3899',
+  phone: '+49 175 4701892',
+  email: 'office@gentlegroup.de',
+} as const;
+
 /** Runtime configuration (EXPO_PUBLIC_* are inlined at build time). */
 const trim = (v: string | undefined) => (v && v.trim() ? v.trim() : undefined);
 
@@ -17,7 +29,7 @@ export const env = {
     iosClientId: trim(process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID),
     androidClientId: trim(process.env.EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID),
   },
-  supportEmail: trim(process.env.EXPO_PUBLIC_SUPPORT_EMAIL),
+  supportEmail: trim(process.env.EXPO_PUBLIC_SUPPORT_EMAIL) ?? COMPANY.email,
 } as const;
 
 export const apiBase = `${env.apiUrl}/api/v1`;

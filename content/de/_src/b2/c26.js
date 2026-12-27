@@ -6,7 +6,7 @@ module.exports = {
     v: [
       w('gewissermaßen', 'adverb', "to a certain extent, so to speak // bir bakıma // u određenoj mjeri|takoreći"),
       w('im Grunde', 'phrase', "basically, essentially // aslında, esasen // u osnovi"),
-      w('tendenziell', 'adverb', "tendentially, on the whole // genel eğilim olarak // tendenciozno|uglavnom", { n: "Not 'tendentious' (= tendenziös). // 'Taraflı' anlamına gelmez (= tendenziös). // Ne znači 'pristrasan' (= tendenziös)." }),
+      w('tendenziell', 'adverb', "tendentially, on the whole // genel eğilim olarak // uglavnom|generalno uzevši", { n: "Not 'tendentious' (= tendenziös). // 'Taraflı' anlamına gelmez (= tendenziös). // Ne znači 'pristrasan' (= tendenziös)." }),
       w('bedingt', 'adverb', "to a limited extent // kısmen, sınırlı ölçüde // uslovno|djelimično", { id: 'bedingt-eingeschraenkt' }),
       w('differenziert', 'adjective', "nuanced, differentiated // ayrıntılı, farklı yönleri gözeten // nijansiran|diferenciran"),
       n('Verallgemeinerung', 'f', 'die Verallgemeinerungen', "generalization // genelleme // generalizacija|uopštavanje"),

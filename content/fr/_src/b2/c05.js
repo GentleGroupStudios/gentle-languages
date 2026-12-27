@@ -148,7 +148,7 @@ module.exports = {
     r: 'prevoir imprevu parapluie',
     v: [
       n('précaution', 'f', 's', 'precaution // die Vorsichtsmaßnahme // önlem // mjera opreza // la precaución', { id: 'precaution', ex: ['par précaution', 'as a precaution // vorsichtshalber // önlem olarak // iz predostrožnosti // por precaución'] }),
-      aj('prévoyant', 'prévoyante', 'far-sighted|well-prepared // vorausschauend // ileriyi gören|tedbirli // predusretljiv|razborit // previsor', { id: 'prevoyant' }),
+      aj('prévoyant', 'prévoyante', 'far-sighted|well-prepared // vorausschauend // ileriyi gören|tedbirli // dalekovid|predostrožan|razborit // previsor', { id: 'prevoyant' }),
       vb('se prémunir contre', 'je me prémunis,il se prémunit,il s’est prémuni', 'to protect oneself against // sich schützen gegen // kendini … karşı korumak // zaštititi se od // protegerse contra', { id: 'se-premunir-contre', reg: 'formal' }),
       n('éventualité', 'f', 's', 'possibility|eventuality // die Eventualität|der Fall // olasılık // mogućnost|eventualnost // la eventualidad', { id: 'eventualite', ex: ['dans l’éventualité d’une grève', 'in the event of a strike // im Fall eines Streiks // olası bir grev durumunda // u slučaju štrajka // en caso de huelga'] }),
       v('le cas échéant', 'expression', 'if need be|where applicable // gegebenenfalls // gerekirse // po potrebi|ako bude potrebno // llegado el caso', { id: 'le-cas-echeant', reg: 'formal' }),

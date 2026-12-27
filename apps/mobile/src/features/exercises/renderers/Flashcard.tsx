@@ -48,7 +48,7 @@ export function FlashcardRenderer({ exercise, onSubmit, locked }: RendererProps<
         </Animated.View>
       </Pressable>
       <View style={{ alignItems: 'center' }}>
-        <AudioButton text={d.front} lang={exercise.targetLanguage} url={exercise.audio?.url} />
+        <AudioButton text={d.front} lang={exercise.targetLanguage} url={exercise.audio?.url} autoPlay />
       </View>
       {flipped && !locked ? (
         <View style={{ gap: 8 }}>

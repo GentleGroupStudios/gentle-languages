@@ -33,8 +33,8 @@ module.exports = {
     i: 'Reflexive verbs of emotion: radovati se, bojati se, ljutiti se, brinuti se, nadati se, sjećati se. // Reflexive Gefühlsverben: radovati se, bojati se, ljutiti se, brinuti se, nadati se, sjećati se. // Duygu bildiren dönüşlü fiiller: radovati se, bojati se, ljutiti se, brinuti se, nadati se, sjećati se.',
     r: 'osjecati-se ljut zabrinut sjecati-se',
     v: [
-      vb('radovati se', 'radujem se,raduju se,radovao se', 'to look forward to|to be glad (+ dat.) // sich freuen (auf/über) // sevinmek|dört gözle beklemek (+ yönelme)'),
-      vb('bojati se', 'bojim se,boje se,bojao se', 'to be afraid of (+ gen.) // Angst haben vor (+ Gen.) // korkmak (+ tamlayan)'),
+      vb('radovati se', 'radujem se,raduju se,radovao se', 'to look forward to|to be glad (Bosnian: + dat.) // sich freuen (auf/über) // sevinmek|dört gözle beklemek (Boşnakçada + yönelme)'),
+      vb('bojati se', 'bojim se,boje se,bojao se', 'to be afraid of (Bosnian: + gen.) // Angst haben vor (bosn.: + Gen.) // korkmak (Boşnakçada + tamlayan)'),
       vb('ljutiti se', 'ljutim se,ljute se,ljutio se', 'to be angry (na + acc.) // sich ärgern (über) // kızmak (na + belirtme)'),
       vb('brinuti se', 'brinem se,brinu se,brinuo se', 'to worry (za/o + acc./loc.) // sich Sorgen machen // endişelenmek'),
       vb('nadati se', 'nadam se,nadaju se,nadao se', 'to hope // hoffen // ummak'),
@@ -66,7 +66,7 @@ module.exports = {
       v('svejedno mi je', 'phrase', 'I don’t mind|it’s all the same to me // es ist mir egal // benim için fark etmez'),
       v('teško mi je', 'phrase', 'it’s hard for me // es fällt mir schwer // benim için zor'),
       v('neugodno mi je', 'phrase', 'I feel awkward|embarrassed // es ist mir unangenehm // utanıyorum|rahatsız hissediyorum'),
-      v('nedostaje mi', 'phrase', 'I miss (+ nom.) // mir fehlt|ich vermisse // özlüyorum', { ex: ['Nedostaješ mi.', 'I miss you. // Du fehlst mir. // Seni özlüyorum.'] }),
+      v('nedostaje mi', 'phrase', 'I miss (Bosnian: + nom.) // mir fehlt|ich vermisse // özlüyorum', { ex: ['Nedostaješ mi.', 'I miss you. // Du fehlst mir. // Seni özlüyorum.'] }),
       v('lakše mi je', 'phrase', 'I feel relieved|it’s easier for me // mir ist leichter // içim rahatladı'),
     ],
     s: [

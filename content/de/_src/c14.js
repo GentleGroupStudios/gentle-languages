@@ -155,7 +155,7 @@ Ernährungsexperten betonen, dass es nicht nur um die einzelnen Zutaten geht. Ge
       C('extended_listening', 'Wie viele Erwachsene haben laut Dr. Marić regelmäßig Schlafprobleme?', ['etwa ein Drittel', 'fast alle', 'etwa zehn Prozent'], 0),
       C('extended_listening', 'Was ist laut Dr. Marić der größte Fehler?', ['das Handy im Bett', 'zu viel Sport', 'ein kaltes Schlafzimmer'], 0),
       I('listen_type', 'Wie lange wirkt Koffein? Bis zu … Stunden.', ['acht', '8', 'acht Stunden']),
-      C('speaker_intention', 'Warum sagt Dr. Marić: „Dafür gibt es warme Decken."?', ['Sie antwortet mit Humor auf Toms Einwand.', 'Sie verkauft Decken.', 'Sie ist verärgert.'], 0),
+      C('speaker_intention', 'Warum sagt Dr. Marić: „Dafür gibt es warme Decken.“?', ['Sie antwortet mit Humor auf Toms Einwand.', 'Sie verkauft Decken.', 'Sie ist verärgert.'], 0),
     ],
   },
   8: {

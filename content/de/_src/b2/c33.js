@@ -76,7 +76,7 @@ module.exports = {
     v: [
       vb('gendern', 'gendert|genderte|hat gegendert', "to use gender-inclusive language // cinsiyet kapsayıcı dil kullanmak // koristiti rodno osjetljiv jezik"),
       n('Gendersternchen', 'n', 'die Gendersternchen', "gender asterisk (Lehrer*innen) // cinsiyet yıldızı // rodna zvjezdica"),
-      w('geschlechtergerecht', 'adjective', "gender-fair // cinsiyet adil // rodno pravedan"),
+      w('geschlechtergerecht', 'adjective', "gender-fair // cinsiyete duyarlı|cinsiyet açısından adil // rodno pravedan"),
       n('Paarform', 'f', 'die Paarformen', "pair form (Lehrerinnen und Lehrer) // çift biçim // dvojni oblik"),
       w('generisch', 'adjective', "generic // genel // generički"),
       n('Lesbarkeit', 'f', '(kein Plural)', "readability // okunabilirlik // čitljivost"),

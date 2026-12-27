@@ -35,7 +35,7 @@ module.exports = {
     v: [
       vb('preplaviti', 'preplavim,preplave,preplavio', 'to flood|to overrun // überschwemmen|überfluten // istila etmek|doldurmak'),
       n('kruzer', 'm', 'kruzeri', 'cruise ship // das Kreuzfahrtschiff // yolcu gemisi|kruvaziyer'),
-      v('na štetu', 'phrase', 'at the expense of (+ gen.) // zu Lasten von // … zararına'),
+      v('na štetu', 'phrase', 'at the expense of (Bosnian: + gen.) // zu Lasten von // … zararına'),
     ],
     rd: rd2('Previše turista na Starom mostu?', 'article',
       'Ovo je izmišljen komentar izmišljenog autora; opisane pojave su općenite.\n\nKo je ljeti, oko podne, pokušao preći Stari most, zna o čemu govorim. Kamene ulice Kujundžiluka preplave grupe jednodnevnih posjetilaca, koji često dolaze autobusima s jadranske obale, gdje su ih iskrcali kruzeri. Za nekoliko sati vide most, naprave fotografiju, kupe magnet – i odu.\n\nNe treba biti nepravedan: turizam je Mostaru donio posao, obnovljene kuće i ime u svijetu. Stari most i stari dio grada upisani su na UNESCO-vu listu svjetske baštine, i potpuno je razumljivo da ih ljudi žele vidjeti. Mnoge porodice žive od apartmana, restorana i suvenirnica.\n\nAli postavlja se pitanje: ko od toga ima najviše koristi? Jednodnevni posjetilac u gradu ostavi malo novca, a gužva ostaje. Neki stanovnici starog grada kažu da su se odselili jer im je život u centru postao nepodnošljiv, a kuće se pretvaraju u apartmane, na štetu komšiluka.\n\nRješenje, po mom mišljenju, nije manje turista, nego drugačiji turizam: ljudi koji ostaju duže, upoznaju i okolinu – Blagaj, Počitelj, vinograde – i koji ne dolaze svi u isto vrijeme. Za to su potrebni planiranje, saradnja s turoperatorima i, nažalost, rijetka vrlina – strpljenje.',
@@ -83,7 +83,7 @@ module.exports = {
     r: 'vodic-person skakac prema-legendi',
     v: [
       n('turistički vodič', 'm', 'turistički vodiči', 'tour guide // der Reiseführer (Person) // turist rehberi', { n: 'Feminine: turistička vodičica. // Weiblich: vodičica. // Dişil: vodičica.' }),
-      v('pazite na', 'phrase', 'watch out for|mind (+ acc.) // achten Sie auf // … -e dikkat edin'),
+      v('pazite na', 'phrase', 'watch out for|mind (Bosnian: + acc.) // achten Sie auf // … -e dikkat edin'),
     ],
     s: [
       s('Prema legendi, graditelj je strahovao da most neće izdržati.', 'According to legend, the builder feared the bridge would not hold. // Der Legende nach fürchtete der Baumeister, die Brücke würde nicht halten. // Efsaneye göre mimar köprünün dayanmayacağından korkuyordu.', 'Prema legendi'),

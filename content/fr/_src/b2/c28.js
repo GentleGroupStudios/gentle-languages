@@ -58,7 +58,7 @@ module.exports = {
       aj('déroutant', 'déroutante', 'disconcerting|puzzling // verwirrend|irritierend // şaşırtıcı // zbunjujući // desconcertante', { id: 'deroutant' }),
       aj('convenu', 'convenue', 'predictable|conventional // vorhersehbar|konventionell // klişe|beklenen // predvidiv|konvencionalan // previsible|convencional'),
       v('tenir en haleine', 'expression', 'to keep in suspense // in Atem halten // nefesini tutturmak|merakta bırakmak // držati u napetosti // mantener en vilo', { id: 'tenir-en-haleine' }),
-      n('longueurs', 'f', '-', 'slow|tedious passages // Längen (im Text) // uzun ve sıkıcı bölümler // razvučeni dijelovi // pasajes pesados|altibajos de ritmo', { id: 'longueurs', n: 'Always plural in this sense: il y a des longueurs. // In diesem Sinn immer Plural. // Bu anlamda hep çoğul. // U ovom značenju uvijek množina. // Siempre en plural en este sentido.' }),
+      n('longueurs', 'f', '-', 'tedious passages|slow passages // Längen (im Text) // uzun ve sıkıcı bölümler // razvučeni dijelovi // pasajes pesados|altibajos de ritmo', { id: 'longueurs', n: 'Always plural in this sense: il y a des longueurs. // In diesem Sinn immer Plural. // Bu anlamda hep çoğul. // U ovom značenju uvijek množina. // Siempre en plural en este sentido.' }),
     ],
     s: [
       s('Ce roman m’a tenu en haleine jusqu’à la dernière page.', 'This novel kept me in suspense until the last page. // Dieser Roman hat mich bis zur letzten Seite in Atem gehalten. // Bu roman beni son sayfaya kadar merakta bıraktı. // Ovaj roman me držao u napetosti do posljednje stranice. // Esta novela me mantuvo en vilo hasta la última página.', 'tenu en haleine'),

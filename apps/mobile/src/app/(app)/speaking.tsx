@@ -7,9 +7,10 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { useActiveCourse, usePracticeSession, useSpeechCapabilities, useUpdateSettings } from '@/api/hooks';
-import { Button, Card, Chip, EmptyState, Icon, IconButton, Notice, ProgressBar, Screen, Section, Text, TextField } from '@/components/ui';
+import { Button, Card, Chip, EmptyState, Icon, Notice, ProgressBar, Screen, Section, Text, TextField } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
+import { MicButton } from '@/components/shared/MicButton';
 import { useSpeechRecorder } from '@/features/audio/recorder';
 import { appendAudioFile } from '@/features/audio/upload';
 import { AudioButton } from '@/features/exercises/parts/AudioButton';
@@ -21,7 +22,7 @@ type SpeakExercise = Extract<ExerciseDto, { archetype: 'speak' }>;
 /** Speaking studio: record any sentence (authored prompts or your own), listen back, compare with the model, optional cloud assessment. */
 export default function SpeakingScreen() {
   const { t } = useTranslation();
-  const { colors, radius } = useTheme();
+  const { colors } = useTheme();
   const settings = useSettings();
   const update = useUpdateSettings();
   const { courseId, target } = useActiveCourse();
@@ -120,15 +121,14 @@ export default function SpeakingScreen() {
         </Card>
       ) : (
         <View style={{ alignItems: 'center', gap: 10 }}>
-          <IconButton
-            icon={rec.isRecording ? 'stop' : 'mic'}
+          <MicButton
+            recording={rec.isRecording}
+            level={rec.level}
             label={rec.isRecording ? t('speak.stopRecording') : t('speak.startRecording')}
-            variant="filled"
-            size={34}
-            color={colors.onPrimary}
+            size={92}
             disabled={assessing}
             onPress={toggle}
-            style={{ width: 92, height: 92, borderRadius: radius.pill, backgroundColor: rec.isRecording ? colors.accent : colors.primary }}
+            testID="studio-record"
           />
           <Text variant="caption" color="textMuted" accessibilityLiveRegion="polite">
             {rec.isRecording ? t('speak.recording', { seconds: Math.floor(rec.durationMs / 1000) }) : rec.uri ? t('speak.recorded') : t('speak.tapToRecord')}

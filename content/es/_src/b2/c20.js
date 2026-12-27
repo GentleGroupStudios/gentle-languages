@@ -143,7 +143,7 @@ module.exports = {
     v: [
       v('suplantación de identidad', 'noun', 'identity theft|impersonation // der Identitätsdiebstahl // kimlik hırsızlığı // krađa identiteta', { id: 'suplantacion-de-identidad', g: 'f', pl: '-' }),
       n('ciberdelincuente', 'm', 'ciberdelincuentes', 'cybercriminal // der Cyberkriminelle // siber suçlu // sajber kriminalac', { f: { feminine: 'ciberdelincuente' } }),
-      vb('filtrar', 'filtro,filtra', 'to leak; to filter // durchsickern lassen; filtern // sızdırmak; süzmek // procuriti; filtrirati', { id: 'filtrar-datos' }),
+      vb('filtrar', 'filtro,filtra', 'to leak; to filter // durchsickern lassen; filtern // sızdırmak; süzmek // odati (podatke); filtrirati', { id: 'filtrar-datos' }),
       n('filtración', 'f', 'filtraciones', 'leak (of data) // das Datenleck // sızıntı // curenje (podataka)', { id: 'filtracion' }),
       vb('vulnerar', 'vulnero,vulnera', 'to breach|to violate // verletzen // ihlal etmek // narušiti|prekršiti', { reg: 'formal' }),
     ],

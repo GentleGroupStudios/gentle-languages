@@ -63,7 +63,7 @@ module.exports = {
       n('kazan', 'cauldron|large pot // der Kessel // kazan'),
       ph('ödünç almak', 'to borrow // leihen (sich) // posuditi (od nekoga)'),
       vb('doğurmak', 'doğuruyor', 'to give birth // gebären // roditi'),
-      ph('akıl almak', 'to be believable // glaubhaft sein // biti vjerovatno', { id: 'akil-almak', n: 'Mostly negative: akıl almaz – unbelievable. // Meist verneint: akıl almaz – unglaublich. // Uglavnom odrično: akıl almaz – nevjerovatno.' }),
+      ph('akıl almak', 'to be believable // glaubhaft sein // biti za povjerovati|biti uvjerljivo', { id: 'akil-almak', n: 'Mostly negative: akıl almaz – unbelievable. // Meist verneint: akıl almaz – unglaublich. // Uglavnom odrično: akıl almaz – nevjerovatno.' }),
     ],
     s: [
       s('Komşudan büyük bir kazan ödünç aldık.', 'We borrowed a big pot from the neighbour. // Wir liehen uns beim Nachbarn einen großen Kessel. // Posudili smo od komšije veliki kazan.', 'ödünç aldık'),

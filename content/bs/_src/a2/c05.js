@@ -36,7 +36,7 @@ module.exports = {
     r: 'htjeti moci zeljeti molim',
     v: [
       v('htio bih', 'phrase', 'I would like (m.) // ich möchte (m.) // isterdim (e.)', { n: 'Woman: htjela bih. // Frau: htjela bih. // Kadın: htjela bih.' }),
-      v('molio bih', 'phrase', 'I would ask for (m.) // ich hätte gern|ich bitte um (m.) // rica ederim (e.)', { reg: 'formal', n: 'Woman: molila bih. + accusative: Molio bih račun. // Frau: molila bih. // Kadın: molila bih.' }),
+      v('molio bih', 'phrase', 'I would ask for (m.) // ich hätte gern|ich bitte um (m.) // rica ediyorum (e.)|rica ederim', { reg: 'formal', n: 'Woman: molila bih. + accusative: Molio bih račun. // Frau: molila bih. // Kadın: molila bih.' }),
       v('mogli biste', 'phrase', 'could you (polite) // könnten Sie // … -abilir misiniz (kibar)', { reg: 'formal', ex: ['Biste li mi mogli donijeti vode?', 'Could you bring me some water? // Könnten Sie mir Wasser bringen? // Bana biraz su getirebilir misiniz?'] }),
       vb('naručiti', 'naručim,naruče,naručio', 'to order // bestellen // sipariş etmek'),
       vb('preporučiti', 'preporučim,preporuče,preporučio', 'to recommend // empfehlen // tavsiye etmek'),
@@ -191,7 +191,7 @@ module.exports = {
       n('usluga', 'f', 'usluge', 'service // der Service|die Bedienung // hizmet|servis'),
       n('ambijent', 'm', 'ambijenti', 'atmosphere|ambience // das Ambiente // ortam|atmosfer'),
       v('ljubazno', 'adverb', 'kindly|friendly // freundlich // nazik bir şekilde'),
-      v('preskup', 'adjective', 'too expensive // zu teuer // çok pahalı', { f: { f: 'preskupa', n: 'preskupo' } }),
+      v('preskup', 'adjective', 'too expensive // zu teuer // fazla pahalı|çok pahalı', { f: { f: 'preskupa', n: 'preskupo' } }),
     ],
     s: [
       s('Hrana je bila jako ukusna.', 'The food was very tasty. // Das Essen war sehr lecker. // Yemekler çok lezzetliydi.', 'ukusna'),

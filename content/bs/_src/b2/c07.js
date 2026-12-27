@@ -94,9 +94,9 @@ module.exports = {
     i: 'Cause and effect: zbog, uslijed, zahvaljujući, dovesti do, stoga. // Ursache und Wirkung: zbog, uslijed, zahvaljujući, dovesti do, stoga. // Neden ve sonuç: zbog, uslijed, zahvaljujući, dovesti do, stoga.',
     r: 'uzrok posljedica stoga',
     v: [
-      v('uslijed', 'preposition', 'as a result of (+ Gen, formal) // infolge (+ Gen.) // sonucunda (+ -in hâli)', { n: 'Also spelled usljed. // Auch usljed. // usljed de yazılır.' }),
-      v('zahvaljujući', 'preposition', 'thanks to (+ Dat) // dank (+ Dat.) // sayesinde (+ yönelme hâli)'),
-      v('dovesti do', 'phrase', 'to lead to (+ Gen) // führen zu // yol açmak'),
+      v('uslijed', 'preposition', 'as a result of (Bosnian: + Gen, formal) // infolge (bosn.: + Gen.) // sonucunda (Boşnakçada + -in hâli)', { n: 'Also spelled usljed. // Auch usljed. // usljed de yazılır.' }),
+      v('zahvaljujući', 'preposition', 'thanks to (Bosnian: + Dat) // dank (bosn.: + Dat.) // sayesinde (Boşnakçada + yönelme hâli)'),
+      v('dovesti do', 'phrase', 'to lead to (Bosnian: + Gen) // führen zu // yol açmak'),
       vb('prouzrokovati', 'prouzrokujem,prouzrokuju,prouzrokovao', 'to cause // verursachen // neden olmak'),
     ],
     s: [

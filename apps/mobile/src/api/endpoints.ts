@@ -51,8 +51,14 @@ export function createEndpoints(c: ApiClient) {
       resetPassword: (b: ResetPasswordRequest) => c.post<void>('/auth/reset-password', b, { auth: false }),
       changePassword: (b: ChangePasswordRequest) => c.post<void>('/auth/change-password', b),
       providers: (signal?: S) => c.get<AuthProvidersDto>('/auth/providers', { signal, auth: false }),
-      sessions: (signal?: S) => c.get<SessionDto[]>('/auth/sessions', { signal }),
+      // native apps keep the refresh token in secure storage (no cookie): send it so the API can mark "this device"
+      sessions: async (signal?: S) => {
+        const current = await c.currentRefreshToken();
+        return c.get<SessionDto[]>('/auth/sessions', { signal, headers: current ? { 'X-Refresh-Token': current } : undefined });
+      },
       revokeSession: (id: string) => c.delete<void>(`/auth/sessions/${enc(id)}`),
+      /** signs out every device, this one included */
+      revokeAllSessions: () => c.delete<void>('/auth/sessions'),
     },
     me: {
       get: (signal?: S) => c.get<MeDto>('/me', { signal }),

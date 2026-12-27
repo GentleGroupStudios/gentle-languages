@@ -266,6 +266,43 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
     }
 
     [Fact]
+    public async Task Placement_goes_from_easy_to_hard_with_quick_objective_items_only()
+    {
+        var client = await factory.GuestAsync();
+        var a = await client.GetFromJsonAsync<JsonObject>($"/api/v1/assessments/placement/{Course}");
+        var sections = a!["sections"]!.AsArray();
+        var levels = sections.Select(s => s!["level"]!.GetValue<string>()).ToList();
+        levels.Should().BeInAscendingOrder(StringComparer.Ordinal, "easier levels come first");
+        var types = sections.SelectMany(s => s!["exercises"]!.AsArray()).Select(x => x!["type"]!.GetValue<string>()).ToList();
+        types.Should().NotBeEmpty();
+        types.Should().OnlyContain(t => !t.StartsWith("listen") && !t.Contains("write") && !t.Contains("essay") && !t.StartsWith("repeat") && t != "dictation" && t != "translate_sentence" && t != "vocabulary_recall");
+        foreach (var g in sections.GroupBy(s => s!["level"]!.GetValue<string>()))
+            g.Sum(s => s!["exercises"]!.AsArray().Count).Should().BeLessThanOrEqualTo(5);
+    }
+
+    [Fact]
+    public async Task Email_link_pages_render_in_the_users_language_and_reject_bad_links()
+    {
+        var client = factory.CreateClient();
+        var bad = await client.GetAsync("/verify-email?userId=not-a-guid&token=x&lang=bs");
+        bad.StatusCode.Should().Be(HttpStatusCode.BadRequest);
+        (await bad.Content.ReadAsStringAsync()).Should().Contain("Ovaj link više ne radi");
+
+        var unknown = await client.GetAsync($"/verify-email?userId={Guid.NewGuid()}&token=abc&lang=de");
+        unknown.StatusCode.Should().Be(HttpStatusCode.BadRequest);
+
+        var form = await client.GetAsync("/reset-password?email=a%40b.de&token=t&lang=fr");
+        form.StatusCode.Should().Be(HttpStatusCode.OK);
+        (await form.Content.ReadAsStringAsync()).Should().Contain("Choisir un nouveau mot de passe").And.Contain("name=\"token\"");
+
+        var mismatch = await client.PostAsync("/reset-password", new FormUrlEncodedContent(new Dictionary<string, string>
+        {
+            ["email"] = "a@b.de", ["token"] = "t", ["password"] = "longenough1", ["repeat"] = "different1", ["lang"] = "en",
+        }));
+        (await mismatch.Content.ReadAsStringAsync()).Should().Contain("The passwords do not match.");
+    }
+
+    [Fact]
     public async Task App_is_free_every_user_has_full_access_and_billing_endpoints_are_gone()
     {
         var client = await factory.GuestAsync();

@@ -246,9 +246,9 @@ module.exports = {
     r: 'mairie plainte signaler',
     v: [
       n('maire', 'm', 's', 'mayor // der Bürgermeister|die Bürgermeisterin // belediye başkanı // gradonačelnik|načelnik // el alcalde|la alcaldesa', { n: 'le maire / la maire; formal address: Madame la Maire, Monsieur le Maire. // le maire / la maire; Anrede: Madame la Maire, Monsieur le Maire. // le maire / la maire; hitap: Madame la Maire, Monsieur le Maire. // le maire / la maire; obraćanje: Madame la Maire, Monsieur le Maire. // le maire / la maire; tratamiento: Madame la Maire, Monsieur le Maire.' }),
-      n('pétition', 'f', 's', 'petition // die Petition // dilekçe|imza kampanyası // peticija // la petición|la recogida de firmas', { id: 'petition' }),
+      n('pétition', 'f', 's', 'petition // die Petition // imza kampanyası|dilekçe // peticija // la petición|la recogida de firmas', { id: 'petition' }),
       n('citoyen', 'm', 's', 'citizen // der Bürger // yurttaş|vatandaş // građanin // el ciudadano', { f: { f: 'citoyenne' } }),
-      n('citoyenneté', 'f', 's', 'citizenship // die Staatsbürgerschaft|das Bürgersein // yurttaşlık // građanstvo // la ciudadanía', { id: 'citoyennete' }),
+      n('citoyenneté', 'f', 's', 'citizenship // die Staatsbürgerschaft|das Bürgersein // yurttaşlık // državljanstvo|građanstvo // la ciudadanía', { id: 'citoyennete' }),
     ],
     s: [
       s('La maire a reçu les habitants pour discuter du projet.', 'The mayor met the residents to discuss the project. // Die Bürgermeisterin hat die Bewohner empfangen, um über das Projekt zu sprechen. // Belediye başkanı projeyi konuşmak için sakinleri kabul etti. // Gradonačelnica je primila stanovnike da razgovaraju o projektu. // La alcaldesa recibió a los vecinos para hablar del proyecto.', 'maire'),

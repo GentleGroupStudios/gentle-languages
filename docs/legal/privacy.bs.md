@@ -5,7 +5,7 @@
 Posljednje ažuriranje: decembar 2026 · Verzija 2026-12-draft
 
 ## 1. Odgovorna strana
-[Naziv firme, adresa, e-mail] („mi“) je kontrolor ličnih podataka koji se obrađuju u aplikaciji i na web-stranici Gentlingo. Kontakt za pitanja o privatnosti: [e-mail za privatnost].
+Gentle Group, Girardetstraße 17, 42109 Wuppertal, Njemačka, office@gentlegroup.de („mi“) je kontrolor ličnih podataka koji se obrađuju u aplikaciji i na web-stranici Gentlingo. Kontakt za pitanja o privatnosti: office@gentlegroup.de.
 
 ## 2. Koje podatke obrađujemo i zašto
 | Podaci | Svrha | Pravni osnov (GDPR) |
@@ -27,7 +27,7 @@ Ne prodajemo lične podatke, ne prikazujemo reklame i ne koristimo reklamne ni S
 - AI funkcije (opcionalno): Anthropic PBC, SAD — tekst razgovora i radovi za pisanje šalju se radi generisanja odgovora. [Potvrditi ugovor o obradi podataka i osnov prijenosa, npr. standardne ugovorne klauzule EU.]
 - Govorne funkcije (opcionalno): Microsoft Azure AI Speech — zvuk se šalje radi prepoznavanja i mi ga ne pohranjujemo. [Potvrditi regiju.]
 - Obavještenja: Expo (650 Industries), Apple Push Notification Service, Firebase Cloud Messaging.
-- Slanje e-maila: [SMTP pružalac].
+- Slanje e-maila: netcup GmbH, Karlsruhe, Njemačka.
 
 ## 4. Rokovi čuvanja
 - Podaci o računu i učenju: dok ne izbrišete račun.
@@ -37,7 +37,7 @@ Ne prodajemo lične podatke, ne prikazujemo reklame i ne koristimo reklamne ni S
 - Tehnički zapisi: [30] dana.
 
 ## 5. Vaša prava
-Imate pravo na pristup, ispravku, izvoz (Profil → Privatnost → Izvezi moje podatke) i brisanje (Profil → Privatnost → Izbriši račun) podataka, ograničenje ili prigovor na obradu, povlačenje pristanka u bilo kojem trenutku i žalbu nadzornom organu. Kontakt: [e-mail za privatnost].
+Imate pravo na pristup, ispravku, izvoz (Profil → Privatnost → Izvezi moje podatke) i brisanje (Profil → Privatnost → Izbriši račun) podataka, ograničenje ili prigovor na obradu, povlačenje pristanka u bilo kojem trenutku i žalbu nadzornom organu. Kontakt: office@gentlegroup.de.
 
 ## 6. Djeca
 Aplikacija je namijenjena korisnicima od [16] godina naviše, odnosno mlađima uz saglasnost roditelja gdje je to potrebno.

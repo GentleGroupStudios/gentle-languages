@@ -5,7 +5,7 @@
 Posljednje ažuriranje: decembar 2026 · Verzija 2026-12-draft
 
 ## 1. Pružalac
-Gentlingo pruža [naziv firme, adresa] („mi“).
+Gentlingo pruža Gentle Group, Girardetstraße 17, 42109 Wuppertal, Njemačka („mi“).
 
 ## 2. Usluga
 Gentlingo je aplikacija za učenje jezika s kursevima engleskog, njemačkog, turskog, bosanskog, španskog i francuskog jezika na nivoima ZEOJ A1–C1, vježbama, ponavljanjima i opcionalnim AI i govornim funkcijama. Sadržaj kurseva se stalno proširuje; sadržaj označen kao nacrt još nisu pregledali jezički stručnjaci.

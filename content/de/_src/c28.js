@@ -33,13 +33,13 @@ module.exports = {
     rd: rd('Porträt einer Ehrenamtlichen', 'article', `
 Jeden Dienstagnachmittag sitzt Gülsen Arslan (58) in der Stadtteilbibliothek in Duisburg-Marxloh und hilft Kindern bei den Hausaufgaben. Seit neun Jahren macht sie das – ehrenamtlich, ohne einen Cent dafür zu bekommen.
 
-„Als ich 1987 aus Izmir hierherkam, hat mir niemand geholfen", erzählt sie. „Meine Kinder hatten in der Schule große Probleme, und ich konnte ihnen nichts erklären, weil mein Deutsch nicht gut genug war. Ich wollte, dass es anderen Familien besser geht."
+„Als ich 1987 aus Izmir hierherkam, hat mir niemand geholfen“, erzählt sie. „Meine Kinder hatten in der Schule große Probleme, und ich konnte ihnen nichts erklären, weil mein Deutsch nicht gut genug war. Ich wollte, dass es anderen Familien besser geht.“
 
-Heute betreut sie jede Woche etwa acht Kinder – manche kommen aus Syrien, andere aus Rumänien, Bulgarien oder Bosnien. „Jeder bringt etwas anderes mit. Einer kann super rechnen, aber nicht lesen. Eine andere spricht vier Sprachen, aber hat keine Geduld." Gülsen lacht. „Mit Geduld kenne ich mich aus – ich habe vier Enkel."
+Heute betreut sie jede Woche etwa acht Kinder – manche kommen aus Syrien, andere aus Rumänien, Bulgarien oder Bosnien. „Jeder bringt etwas anderes mit. Einer kann super rechnen, aber nicht lesen. Eine andere spricht vier Sprachen, aber hat keine Geduld.“ Gülsen lacht. „Mit Geduld kenne ich mich aus – ich habe vier Enkel.“
 
-Außerdem ist sie Patin für zwei junge Frauen, die neu in Deutschland sind. Sie begleitet sie zu Ämtern, zum Arzt und zu Elternabenden. „Manchmal erklärt man etwas, und plötzlich versteht man selbst, wie kompliziert das alles ist", sagt sie.
+Außerdem ist sie Patin für zwei junge Frauen, die neu in Deutschland sind. Sie begleitet sie zu Ämtern, zum Arzt und zu Elternabenden. „Manchmal erklärt man etwas, und plötzlich versteht man selbst, wie kompliziert das alles ist“, sagt sie.
 
-Warum macht sie das? „Man bekommt so viel zurück. Wenn ein Kind, das am Anfang nichts verstanden hat, plötzlich eine Zwei in Deutsch schreibt – das ist besser als jedes Gehalt."
+Warum macht sie das? „Man bekommt so viel zurück. Wenn ein Kind, das am Anfang nichts verstanden hat, plötzlich eine Zwei in Deutsch schreibt – das ist besser als jedes Gehalt.“
 
 In Deutschland engagieren sich knapp 29 Millionen Menschen ehrenamtlich – im Sport, in Kirchen und Moscheen, bei der Feuerwehr oder in der Nachbarschaftshilfe.`,
       [['betreuen', 'to look after // ilgilenmek, bakmak // brinuti se o'], ['sich auskennen mit', 'to know about // bir konuda bilgili olmak // razumjeti se u'], ['das Amt', 'public office // resmî daire // ured, institucija'], ['der Elternabend', 'parents\' evening // veli toplantısı // roditeljski sastanak'], ['knapp', 'just under // -e yakın, az farkla // nešto manje od']],
@@ -47,8 +47,8 @@ In Deutschland engagieren sich knapp 29 Millionen Menschen ehrenamtlich – im S
         q('main_idea', 'Warum engagiert sich Gülsen?', ['Sie hatte selbst keine Hilfe und möchte, dass es anderen besser geht.', 'Sie bekommt dafür Geld.', 'Ihre Enkel gehen in die Bibliothek.'], 0),
         q('specific_information', 'Wie viele Kinder betreut Gülsen jede Woche?', ['etwa acht', 'vier', 'neun'], 0),
         TF('Gülsen ist auch Patin für zwei junge Frauen.', true),
-        q('mc_comprehension', 'Was ist für Gülsen „besser als jedes Gehalt"?', ['der Erfolg eines Kindes', 'ein Dankesbrief', 'eine Medaille'], 0),
-        q('contextual_vocabulary', '„Mit Geduld kenne ich mich aus" bedeutet:', ['Ich weiß, wie man geduldig ist.', 'Ich habe keine Geduld.', 'Ich kenne jemanden mit Namen Geduld.'], 0),
+        q('mc_comprehension', 'Was ist für Gülsen „besser als jedes Gehalt“?', ['der Erfolg eines Kindes', 'ein Dankesbrief', 'eine Medaille'], 0),
+        q('contextual_vocabulary', '„Mit Geduld kenne ich mich aus“ bedeutet:', ['Ich weiß, wie man geduldig ist.', 'Ich habe keine Geduld.', 'Ich kenne jemanden mit Namen Geduld.'], 0),
       ]),
     x: [
       W('summarization', 'Summarize Gülsen\'s volunteer work and her motivation in 4–5 sentences (50–70 words). // Gülsen\'in gönüllü çalışmasını ve motivasyonunu 4–5 cümlede özetleyin (50–70 sözcük). // Sažmite Gülseninov volonterski rad i motivaciju u 4–5 rečenica (50–70 riječi).', 50, 70, ['grammar', 'coherence', 'task'],
@@ -119,9 +119,9 @@ In Deutschland engagieren sich knapp 29 Millionen Menschen ehrenamtlich – im S
     v: [n('Vereinsleben', 'n', '(kein Plural)', 'club life // dernek hayatı // život udruženja'), n('Schützenverein', 'm', 'die Schützenvereine', 'shooting club // atıcılık derneği // streljačko društvo'), w('gemeinnützig', 'adjective', 'non-profit // kamu yararına // neprofitni|opšte korisni')],
     r: 'verein mitglied ehrenamt',
     rd: rd('Das Vereinsleben', 'culture', `
-„Drei Deutsche, ein Verein" – so lautet ein bekannter Witz. Und tatsächlich: In Deutschland gibt es über 600 000 eingetragene Vereine. Es gibt Sportvereine, Gesangsvereine, Kleingartenvereine, Karnevalsvereine, Schützenvereine und sogar Vereine für Menschen, die gern Gummienten sammeln.
+„Drei Deutsche, ein Verein“ – so lautet ein bekannter Witz. Und tatsächlich: In Deutschland gibt es über 600 000 eingetragene Vereine. Es gibt Sportvereine, Gesangsvereine, Kleingartenvereine, Karnevalsvereine, Schützenvereine und sogar Vereine für Menschen, die gern Gummienten sammeln.
 
-Um einen Verein zu gründen, braucht man nur sieben Personen und eine Satzung. Viele Vereine sind „gemeinnützig", das heißt, sie arbeiten nicht für Gewinn, sondern für das Gemeinwohl. Dafür zahlen sie weniger Steuern.
+Um einen Verein zu gründen, braucht man nur sieben Personen und eine Satzung. Viele Vereine sind „gemeinnützig“, das heißt, sie arbeiten nicht für Gewinn, sondern für das Gemeinwohl. Dafür zahlen sie weniger Steuern.
 
 Der größte Verein Deutschlands ist der FC Bayern München mit über 300 000 Mitgliedern. Aber typischer sind kleine Vereine im Dorf oder im Stadtteil, in denen jeder jeden kennt. Hier trainiert der Bäcker die Kinder, und die Zahnärztin organisiert das Sommerfest.
 
@@ -131,7 +131,7 @@ Allerdings haben viele Vereine heute Nachwuchsprobleme. Junge Menschen engagiere
       [['eingetragen', 'registered // tescilli // registrovan'], ['die Satzung', 'statutes // tüzük // statut'], ['das Gemeinwohl', 'common good // kamu yararı // opšte dobro'], ['Kontakte knüpfen', 'to make contacts // bağlantı kurmak // sklapati poznanstva'], ['der Nachwuchs', 'new generation // yeni kuşak // podmladak'], ['der Vorstand', 'board // yönetim kurulu // upravni odbor']],
       [
         q('specific_information', 'Wie viele Personen braucht man, um einen Verein zu gründen?', ['sieben', 'drei', 'hundert'], 0),
-        q('mc_comprehension', 'Was bedeutet „gemeinnützig"?', ['Der Verein arbeitet für das Gemeinwohl, nicht für Gewinn.', 'Der Verein ist für alle kostenlos.', 'Der Verein gehört der Stadt.'], 0),
+        q('mc_comprehension', 'Was bedeutet „gemeinnützig“?', ['Der Verein arbeitet für das Gemeinwohl, nicht für Gewinn.', 'Der Verein ist für alle kostenlos.', 'Der Verein gehört der Stadt.'], 0),
         TF('Der FC Bayern München ist ein typischer kleiner Verein.', false),
         q('main_idea', 'Welches Problem haben viele Vereine heute?', ['Es gibt zu wenig junge Leute, die sich langfristig engagieren.', 'Es gibt zu viele Mitglieder.', 'Sie bekommen kein Geld.'], 0),
       ]),
@@ -148,7 +148,7 @@ Allerdings haben viele Vereine heute Nachwuchsprobleme. Junge Menschen engagiere
     r: 'nachbar helfen ehrenamtlich',
     d: dl('Nachbarschaftshilfe // Komşu yardımlaşması // Komšijska pomoć', 'Local radio: reporter Nina visits a neighbourhood help group in Bremen. // Yerel radyo: muhabir Nina Bremen\'de bir komşu yardımlaşma grubunu ziyaret ediyor. // Lokalni radio: reporterka Nina posjećuje grupu komšijske pomoći u Bremenu.', [
       ['Nina', 'Ich bin hier im Nachbarschaftstreff in Bremen-Gröpelingen. Herr Petrović, Sie haben die Gruppe gegründet. Wie kam es dazu?', 'I\'m here at the neighbourhood centre in Bremen-Gröpelingen. Mr Petrović, you founded the group. How did that come about? // Bremen-Gröpelingen\'deki mahalle buluşma yerindeyim. Bay Petrović, grubu siz kurdunuz. Nasıl oldu? // Ovdje sam u komšijskom centru u Bremen-Gröpelingenu. Gospodine Petroviću, vi ste osnovali grupu. Kako je do toga došlo?'],
-      ['Herr Petrović', 'Während Corona haben wir gemerkt: Viele ältere Leute im Haus hatten niemanden, der für sie einkaufen konnte. Also habe ich einen Aushang gemacht: „Braucht jemand Hilfe?" Am ersten Tag haben sich zwölf Leute gemeldet.', 'During Covid we noticed: many older people in the building had no one who could shop for them. So I put up a notice: "Does anyone need help?" On the first day twelve people got in touch. // Korona sırasında fark ettik: Binadaki birçok yaşlının onlar için alışveriş yapacak kimsesi yoktu. Ben de bir ilan astım: "Yardıma ihtiyacı olan var mı?" İlk gün on iki kişi başvurdu. // Za vrijeme korone primijetili smo: mnogi stariji ljudi u zgradi nisu imali nikoga ko bi im išao u kupovinu. Pa sam okačio oglas: "Treba li nekome pomoć?" Prvog dana javilo se dvanaest ljudi.'],
+      ['Herr Petrović', 'Während Corona haben wir gemerkt: Viele ältere Leute im Haus hatten niemanden, der für sie einkaufen konnte. Also habe ich einen Aushang gemacht: „Braucht jemand Hilfe?“ Am ersten Tag haben sich zwölf Leute gemeldet.', 'During Covid we noticed: many older people in the building had no one who could shop for them. So I put up a notice: "Does anyone need help?" On the first day twelve people got in touch. // Korona sırasında fark ettik: Binadaki birçok yaşlının onlar için alışveriş yapacak kimsesi yoktu. Ben de bir ilan astım: "Yardıma ihtiyacı olan var mı?" İlk gün on iki kişi başvurdu. // Za vrijeme korone primijetili smo: mnogi stariji ljudi u zgradi nisu imali nikoga ko bi im išao u kupovinu. Pa sam okačio oglas: "Treba li nekome pomoć?" Prvog dana javilo se dvanaest ljudi.'],
       ['Nina', 'Und heute?', 'And today? // Ya bugün? // A danas?'],
       ['Herr Petrović', 'Heute sind wir über fünfzig. Jeder macht etwas anderes: Einer repariert Fahrräder, eine Studentin hilft bei Formularen, und Frau Yıldız kocht einmal im Monat für alle.', 'Today we\'re over fifty. Everyone does something different: one person repairs bikes, a student helps with forms, and Ms Yıldız cooks for everyone once a month. // Bugün elliyi aştık. Herkes farklı bir şey yapıyor: Biri bisiklet tamir ediyor, bir öğrenci form doldurmaya yardım ediyor, Yıldız Hanım da ayda bir herkese yemek yapıyor. // Danas nas je preko pedeset. Svako radi nešto drugo: jedan popravlja bicikle, jedna studentica pomaže s formularima, a gospođa Yıldız jednom mjesečno kuha za sve.'],
       ['Nina', 'Kostet das etwas?', 'Does it cost anything? // Bir ücreti var mı? // Košta li to nešto?'],

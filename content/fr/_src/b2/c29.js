@@ -122,7 +122,7 @@ module.exports = {
     r: 'accent se-moquer-de neutre',
     v: [
       n('intonation', 'f', 's', 'intonation // die Intonation|Satzmelodie // tonlama // intonacija // la entonación'),
-      aj('chantant', 'chantante', 'sing-song|melodious // singend|melodisch // ahenkli|şarkı söyler gibi // pjevan|melodičan // cantarín'),
+      aj('chantant', 'chantante', 'sing-song|melodious // singend|melodisch // ahenkli|şarkı söyler gibi // melodičan|pjevuckav // cantarín'),
       v('rouler les r', 'expression', 'to roll one’s r’s // das R rollen // r’leri yuvarlamak // kotrljati r // pronunciar la r vibrante', { id: 'rouler-les-r' }),
       vb('traîner', 'je traîne,il traîne,il a traîné', 'to drag; to drawl // schleppen; dehnen (beim Sprechen) // sürüklemek; uzatarak konuşmak // vući; razvlačiti (riječi) // arrastrar', { id: 'trainer' }),
       n('glottophobie', 'f', '-', 'accent or language discrimination // die Sprach- bzw. Akzentdiskriminierung // aksan ayrımcılığı // diskriminacija po govoru // la glotofobia'),

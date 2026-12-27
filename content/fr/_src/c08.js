@@ -193,7 +193,7 @@ module.exports = {
     v: [
       v('avoir l’air', 'expression', 'to look|to seem // aussehen|wirken // görünmek // izgledati // parecer', { id: 'avoir-l-air', ex: ['Tu as l’air fatigué.', 'You look tired. // Du siehst müde aus. // Yorgun görünüyorsun. // Izgledaš umorno. // Pareces cansado.'] }),
       v('assez', 'adverb', 'quite|rather|enough // ziemlich|genug // oldukça|yeterince // prilično|dosta // bastante', { ex: ['Il est assez grand.', 'He is quite tall. // Er ist ziemlich groß. // Oldukça uzun boylu. // Prilično je visok. // Es bastante alto.'] }),
-      v('plutôt', 'adverb', 'rather|quite // eher|ziemlich // daha çok|oldukça // prije|radije|prilično // más bien', { id: 'plutot' }),
+      v('plutôt', 'adverb', 'rather|quite // eher|ziemlich // daha çok|oldukça // radije|prilično|prije // más bien', { id: 'plutot' }),
       aj('fatigué', 'fatiguée', 'tired // müde // yorgun // umoran // cansado'),
     ],
     s: [

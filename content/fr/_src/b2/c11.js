@@ -178,7 +178,7 @@ module.exports = {
     r: 'pour-que objectif arbitrer',
     v: [
       v('dans le but de', 'expression', 'with the aim of // mit dem Ziel // … amacıyla // s ciljem da // con el fin de', { id: 'dans-le-but-de' }),
-      v('en vue de', 'expression', 'with a view to // im Hinblick auf // … amacıyla|… için // s obzirom na|u cilju // con vistas a', { id: 'en-vue-de', reg: 'formal' }),
+      v('en vue de', 'expression', 'with a view to // im Hinblick auf // … amacıyla|… için // s ciljem|u cilju|radi // con vistas a', { id: 'en-vue-de', reg: 'formal' }),
       v('histoire de', 'expression', 'just to|so as to (informal) // nur um (ugs.) // sırf … için (gündelik) // čisto da (kolokv.) // para (coloquial)|a ver si', { id: 'histoire-de', reg: 'informal' }),
     ],
     s: [

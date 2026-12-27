@@ -44,7 +44,7 @@ module.exports = {
     i: 'Formal address: usted (one person) and ustedes (several people) take third-person verb forms: ¿Puede usted …? ¿Pueden ustedes …? Pronouns: le / lo / la, les, su, se. In Spain: tú / vosotros (informal) and usted / ustedes (formal). In Latin America ustedes is used for all plural “you”, formal and informal. // Formelle Anrede: usted / ustedes mit Verbformen der 3. Person. // Resmî hitap: usted / ustedes üçüncü kişi fiil biçimleriyle. // Formalno obraćanje: usted / ustedes s glagolskim oblicima trećeg lica.',
     r: 'usted ustedes senora senor disculpa',
     v: [
-      vb('tutear', 'tuteo,tutea', 'to address someone as tú // duzen // “sen” diye hitap etmek // persirati|obraćati se s „ti“', { ex: ['¿Nos tuteamos?', 'Shall we use tú? // Wollen wir uns duzen? // Sen diye konuşalım mı? // Hoćemo li na „ti“?'] }),
+      vb('tutear', 'tuteo,tutea', 'to address someone as tú // duzen // “sen” diye hitap etmek // tikati|obraćati se s „ti“', { ex: ['¿Nos tuteamos?', 'Shall we use tú? // Wollen wir uns duzen? // Sen diye konuşalım mı? // Hoćemo li na „ti“?'] }),
       v('tratar de usted', 'expression', 'to address someone as usted // siezen // “siz” diye hitap etmek // obraćati se s „Vi“', { id: 'tratar-de-usted' }),
       v('disculpe', 'expression', 'excuse me (formal) // entschuldigen Sie // affedersiniz // izvinite', { reg: 'formal' }),
       n('caballero', 'm', 'caballeros', 'gentleman|sir // der Herr // beyefendi // gospodin', { reg: 'formal', ex: ['¿Qué desea, caballero?', 'What would you like, sir? // Was wünschen Sie, mein Herr? // Ne arzu edersiniz, beyefendi? // Šta želite, gospodine?'] }),

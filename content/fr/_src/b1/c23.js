@@ -109,7 +109,7 @@ module.exports = {
       n('fait divers', 'm', 'faits divers', 'local news item (accident, crime) // die Vermischtes-Meldung|der Polizeibericht // asayiş haberi|üçüncü sayfa haberi // crna hronika|vijest iz hronike // el suceso', { id: 'fait-divers' }),
       n('cambriolage', 'm', 's', 'burglary // der Einbruch // hırsızlık (eve girme) // provala // el robo (con allanamiento)'),
       n('suspect', 'm', 's', 'suspect // der Verdächtige // şüpheli // osumnjičeni // el sospechoso', { f: { f: 'suspecte' } }),
-      vb('interpeller', 'j’interpelle,il interpelle,il a interpellé', 'to arrest (for questioning) // festnehmen // gözaltına almak // privesti // detener|interpelar'),
+      vb('interpeller', 'j’interpelle,il interpelle,il a interpellé', 'to arrest (for questioning) // festnehmen // gözaltına almak // privesti // detener|arrestar'),
     ],
     s: [
       s('Ce fait divers a fait la une du journal local.', 'This news item made the front page of the local paper. // Diese Meldung war auf der Titelseite der Lokalzeitung. // Bu asayiş haberi yerel gazetenin manşetine çıktı. // Ova vijest iz hronike bila je na naslovnici lokalnih novina. // Este suceso fue portada del periódico local.', 'fait divers'),

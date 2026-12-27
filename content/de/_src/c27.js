@@ -35,13 +35,13 @@ module.exports = {
     rd: rd('Tipps zum Vokabellernen', 'article', `
 Wer eine Sprache lernt, kennt das Problem: Heute gelernt, morgen vergessen. Das Vergessen ist ganz normal – unser Gedächtnis sortiert alles aus, was wir nicht brauchen. Mit diesen Tipps bleiben neue Wörter länger im Kopf.
 
-Erstens: Lernen Sie Wörter nie allein, sondern im Zusammenhang. Statt „der Termin" schreiben Sie „einen Termin beim Arzt vereinbaren". Beim Lesen und Hören merken Sie sich ganze Sätze viel besser.
+Erstens: Lernen Sie Wörter nie allein, sondern im Zusammenhang. Statt „der Termin“ schreiben Sie „einen Termin beim Arzt vereinbaren“. Beim Lesen und Hören merken Sie sich ganze Sätze viel besser.
 
 Zweitens: Wiederholen Sie regelmäßig. Das beste Werkzeug dafür sind Karteikarten oder eine App, die die Wörter in immer größeren Abständen zeigt – nach einem Tag, nach drei Tagen, nach einer Woche. Zum Wiederholen reichen oft zehn Minuten am Tag.
 
 Drittens: Nutzen Sie alle Sinne. Sprechen Sie die Wörter laut aus, schreiben Sie sie mit der Hand, verbinden Sie sie mit Bildern. Viele Menschen lernen beim Gehen besser als am Schreibtisch.
 
-Viertens: Kleben Sie Zettel an Dinge in Ihrer Wohnung – „der Kühlschrank", „das Fensterbrett". Beim Kochen oder Zähneputzen lernen Sie dann ganz nebenbei.
+Viertens: Kleben Sie Zettel an Dinge in Ihrer Wohnung – „der Kühlschrank“, „das Fensterbrett“. Beim Kochen oder Zähneputzen lernen Sie dann ganz nebenbei.
 
 Und zum Schluss: Haben Sie Geduld. Das Lernen einer Sprache ist ein Marathon, kein Sprint.`,
       [['der Zusammenhang', 'context // bağlam // kontekst'], ['das Werkzeug', 'tool // araç // alat'], ['der Abstand', 'interval|distance // aralık|mesafe // razmak'], ['der Sinn', 'sense // duyu // čulo'], ['nebenbei', 'on the side // bu arada, yan yana // usput']],
@@ -49,7 +49,7 @@ Und zum Schluss: Haben Sie Geduld. Das Lernen einer Sprache ist ein Marathon, ke
         q('main_idea', 'Worum geht es in dem Text?', ['wie man Vokabeln besser behalten kann', 'warum man Sprachen schnell vergisst', 'wie man eine App programmiert'], 0),
         q('specific_information', 'Wie viel Zeit reicht laut Text oft zum Wiederholen?', ['zehn Minuten am Tag', 'eine Stunde am Tag', 'einmal pro Woche'], 0),
         TF('Man soll Wörter allein ohne Zusammenhang lernen.', false),
-        q('mc_comprehension', 'Was bedeutet „Das Lernen einer Sprache ist ein Marathon, kein Sprint"?', ['Man braucht viel Zeit und Ausdauer.', 'Man soll beim Lernen laufen.', 'Man lernt schnell.'], 0),
+        q('mc_comprehension', 'Was bedeutet „Das Lernen einer Sprache ist ein Marathon, kein Sprint“?', ['Man braucht viel Zeit und Ausdauer.', 'Man soll beim Lernen laufen.', 'Man lernt schnell.'], 0),
       ]),
     x: [
       M('match_headings', [['Tipp 1', 'Wörter im Kontext lernen'], ['Tipp 2', 'Regelmäßig wiederholen'], ['Tipp 3', 'Mit allen Sinnen lernen'], ['Tipp 4', 'Zettel in der Wohnung']]),
@@ -68,7 +68,7 @@ Und zum Schluss: Haben Sie Geduld. Das Lernen einer Sprache ist ein Marathon, ke
       s('Zum Üben schreibe ich jeden Abend drei Sätze ins Tagebuch.', 'For practice I write three sentences in my diary every evening. // Pratik yapmak için her akşam günlüğüme üç cümle yazıyorum. // Za vježbu svako veče pišem tri rečenice u dnevnik.', 'Zum Üben'),
     ],
     x: [
-      I('sentence_transformation', 'Schreiben Sie mit „beim": Wenn ich jogge, kann ich gut nachdenken.', ['Beim Joggen kann ich gut nachdenken.']),
+      I('sentence_transformation', 'Schreiben Sie mit „beim“: Wenn ich jogge, kann ich gut nachdenken.', ['Beim Joggen kann ich gut nachdenken.']),
       Z('multiple_blanks', '___ (Lesen) lerne ich viele neue Wörter. Für das ___ (Schreiben) brauche ich mehr Zeit. Ich habe ein Heft ___ (Notieren).', [['Beim'], ['Schreiben'], ['zum Notieren']]),
       C('correct_sentence_selection', 'Which sentence is correct? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Das Schwimmen macht mir Spaß.', 'Das schwimmen macht mir Spaß.', 'Der Schwimmen macht mir Spaß.'], 0),
       I('grammar_correction', 'Korrigieren Sie: Bei dem lesen bin ich eingeschlafen.', ['Beim Lesen bin ich eingeschlafen.']),
@@ -107,9 +107,9 @@ Ob Spanisch, Yoga, Steuererklärung oder Töpfern – an der Volkshochschule (VH
 
 Die Idee ist über hundert Jahre alt. Nach dem Ersten Weltkrieg sollten alle Bürgerinnen und Bürger Zugang zu Bildung bekommen – nicht nur die Reichen. Bis heute sind die Kurse deshalb relativ günstig, weil die Städte und Gemeinden sie mitfinanzieren.
 
-Für Zugewanderte sind die Volkshochschulen besonders wichtig. Viele Integrationskurse finden dort statt, ebenso Prüfungen wie der „Deutsch-Test für Zuwanderer" oder die telc-Prüfungen. Aber die VHS ist auch ein Ort zum Kennenlernen: Im Kochkurs oder im Chor trifft man Menschen aus der Nachbarschaft.
+Für Zugewanderte sind die Volkshochschulen besonders wichtig. Viele Integrationskurse finden dort statt, ebenso Prüfungen wie der „Deutsch-Test für Zuwanderer“ oder die telc-Prüfungen. Aber die VHS ist auch ein Ort zum Kennenlernen: Im Kochkurs oder im Chor trifft man Menschen aus der Nachbarschaft.
 
-Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen". Und das nehmen manche wörtlich: Die älteste Teilnehmerin der VHS Hamburg war 2023 stolze 96 Jahre alt – sie lernte Italienisch, „für die nächste Reise".`,
+Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen“. Und das nehmen manche wörtlich: Die älteste Teilnehmerin der VHS Hamburg war 2023 stolze 96 Jahre alt – sie lernte Italienisch, „für die nächste Reise“.`,
       [['das Töpfern', 'pottery // çömlekçilik // grnčarstvo'], ['der Zugang', 'access // erişim // pristup'], ['die Gemeinde', 'municipality // belediye // općina'], ['wörtlich nehmen', 'to take literally // kelimesi kelimesine almak // shvatiti doslovno']],
       [
         q('specific_information', 'Wie viele Volkshochschulen gibt es in Deutschland?', ['rund 850', 'rund 270', 'rund 8 500'], 0),
@@ -120,7 +120,7 @@ Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen". Und das nehmen
     c: 'In Switzerland, similar institutions are called "Volkshochschule" in some cantons, but adult courses are also offered by "Klubschule Migros", run by the supermarket chain. // İsviçre\'de bazı kantonlarda benzer kurumlar "Volkshochschule" olarak adlandırılır, ancak yetişkin kursları süpermarket zinciri tarafından işletilen "Klubschule Migros" tarafından da sunulur. // U Švicarskoj se slične ustanove u nekim kantonima zovu "Volkshochschule", ali kurseve za odrasle nudi i "Klubschule Migros", koju vodi lanac supermarketa.',
     x: [
       W('open_question', 'Which VHS course would you like to take, and why? Is there something similar in your home country? (50–70 words) // Hangi VHS kursuna katılmak isterdiniz ve neden? Memleketinizde benzer bir şey var mı? (50–70 sözcük) // Koji VHS kurs biste željeli pohađati i zašto? Postoji li nešto slično u vašoj zemlji? (50–70 riječi)', 50, 70, ['grammar', 'task'],
-        'Ich würde gern einen Fotografiekurs machen, weil ich gern reise und schönere Fotos machen möchte. In der Türkei gibt es die „Halk Eğitim Merkezleri", die ganz ähnlich sind. Meine Mutter hat dort Nähen gelernt. Die Kurse sind dort sogar kostenlos.', []),
+        'Ich würde gern einen Fotografiekurs machen, weil ich gern reise und schönere Fotos machen möchte. In der Türkei gibt es die „Halk Eğitim Merkezleri“, die ganz ähnlich sind. Meine Mutter hat dort Nähen gelernt. Die Kurse sind dort sogar kostenlos.', []),
     ],
   },
   6: {
@@ -137,7 +137,7 @@ Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen". Und das nehmen
       ['Beraterin', 'Dann können Sie eine Kenntnisprüfung machen oder einen Anpassungslehrgang besuchen. Das dauert zwar etwas länger, aber viele schaffen es. Und für das Bezahlen der Gebühren gibt es oft Zuschüsse.', 'Then you can take a knowledge test or attend an adaptation course. It takes a bit longer, but many people manage it. And there are often grants for paying the fees. // O zaman bir bilgi sınavına girebilir ya da uyum kursuna katılabilirsiniz. Biraz daha uzun sürer ama birçok kişi başarıyor. Ücretlerin ödenmesi için de çoğu zaman destek var. // Onda možete polagati ispit znanja ili pohađati kurs prilagođavanja. To doduše traje malo duže, ali mnogi uspiju. A za plaćanje naknada često postoje subvencije.'],
     ]),
     x: [
-      C('extended_listening', 'Was bedeutet „reglementierter Beruf"?', ['Man darf nur mit offizieller Anerkennung arbeiten.', 'Der Beruf ist sehr gut bezahlt.', 'Man braucht keine Prüfung.'], 0),
+      C('extended_listening', 'Was bedeutet „reglementierter Beruf“?', ['Man darf nur mit offizieller Anerkennung arbeiten.', 'Der Beruf ist sehr gut bezahlt.', 'Man braucht keine Prüfung.'], 0),
       C('extended_listening', 'Welches Deutschniveau braucht Selma insgesamt?', ['B2 und eine Fachsprachprüfung C1', 'nur A2', 'B1'], 0),
       K('word_categorization', [['Dokumente für den Antrag', ['Diplom', 'Zeugnis mit Fächern', 'Arbeitsnachweise']], ['Wege, wenn es nicht gleichwertig ist', ['Kenntnisprüfung', 'Anpassungslehrgang']]]),
       Z('listen_complete', 'Sie brauchen ___ Übersetzungen von einem vereidigten Übersetzer.', ['beglaubigte'], null, { audio: 'Sie brauchen beglaubigte Übersetzungen von einem vereidigten Übersetzer.' }),
@@ -157,7 +157,7 @@ Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen". Und das nehmen
       I('sentence_transformation', 'Nominalstil: Ich benutze diese App, um Vokabeln zu wiederholen. → … zum …', ['Ich benutze diese App zum Wiederholen von Vokabeln.', 'Ich benutze diese App zum Vokabelwiederholen.', 'Ich benutze diese App zum Wiederholen der Vokabeln.']),
       I('sentence_transformation', 'Verbalstil: Zum Anmelden brauchen Sie einen Ausweis. → Um …', ['Um sich anzumelden, brauchen Sie einen Ausweis.']),
       K('word_categorization', [['Nominalstil', ['zum Lernen', 'beim Ausfüllen', 'nach dem Unterschreiben']], ['Verbalstil', ['um zu lernen', 'wenn Sie ausfüllen', 'nachdem Sie unterschrieben haben']]]),
-      C('mc_comprehension', '„Das Formular ist zum Ausdrucken." Was bedeutet das?', ['Man soll das Formular drucken.', 'Das Formular ist schon gedruckt.', 'Man darf das Formular nicht drucken.'], 0),
+      C('mc_comprehension', '„Das Formular ist zum Ausdrucken.“ Was bedeutet das?', ['Man soll das Formular drucken.', 'Das Formular ist schon gedruckt.', 'Man darf das Formular nicht drucken.'], 0),
     ],
   },
   8: {
@@ -178,7 +178,7 @@ Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen". Und das nehmen
     r: 'weiterbildung umschulung abschluss ausbildung',
     x: [
       W('formal_email', 'Write a motivation letter (110–140 words) for a further-training course (e.g. "Pflegehelfer/in", "Buchhaltung", "Erzieher/in"). Explain your background, why you want to do the course and your goals. Use at least two nominalized infinitives (beim …, zum …). // Bir mesleki gelişim kursu için motivasyon mektubu yazın (110–140 sözcük) (örn. "Pflegehelfer/in", "Buchhaltung", "Erzieher/in"). Geçmişinizi, kursu neden yapmak istediğinizi ve hedeflerinizi açıklayın. En az iki isimleşmiş mastar kullanın (beim …, zum …). // Napišite motivaciono pismo (110–140 riječi) za kurs usavršavanja (npr. "Pflegehelfer/in", "Buchhaltung", "Erzieher/in"). Objasnite svoje iskustvo, zašto želite kurs i svoje ciljeve. Koristite bar dva poimeničena infinitiva (beim …, zum …).', 110, 140, ['grammar', 'formality', 'structure', 'task'],
-        'Bewerbung um einen Platz im Kurs „Erzieherin in Teilzeit"\n\nSehr geehrte Damen und Herren,\n\nhiermit bewerbe ich mich um einen Platz in Ihrem Kurs, der im September beginnt.\n\nIn Bosnien habe ich Pädagogik studiert und drei Jahre in einem Kindergarten in Zenica gearbeitet. Seit 2021 lebe ich in Stuttgart und arbeite als Helferin in einer Kita. Beim Arbeiten mit den Kindern merke ich jeden Tag, dass dies mein Traumberuf ist. Leider wird mein Studium hier nicht vollständig anerkannt.\n\nZum Erreichen meines Ziels möchte ich die Ausbildung zur staatlich anerkannten Erzieherin machen. Meine Deutschkenntnisse habe ich mit dem B1-Zertifikat nachgewiesen und verbessere sie beim Lesen von Fachbüchern weiter.\n\nÜber eine Einladung zu einem Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAmina Kovačević',
+        'Bewerbung um einen Platz im Kurs „Erzieherin in Teilzeit“\n\nSehr geehrte Damen und Herren,\n\nhiermit bewerbe ich mich um einen Platz in Ihrem Kurs, der im September beginnt.\n\nIn Bosnien habe ich Pädagogik studiert und drei Jahre in einem Kindergarten in Zenica gearbeitet. Seit 2021 lebe ich in Stuttgart und arbeite als Helferin in einer Kita. Beim Arbeiten mit den Kindern merke ich jeden Tag, dass dies mein Traumberuf ist. Leider wird mein Studium hier nicht vollständig anerkannt.\n\nZum Erreichen meines Ziels möchte ich die Ausbildung zur staatlich anerkannten Erzieherin machen. Meine Deutschkenntnisse habe ich mit dem B1-Zertifikat nachgewiesen und verbessere sie beim Lesen von Fachbüchern weiter.\n\nÜber eine Einladung zu einem Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAmina Kovačević',
         ['subject and formal opening // konu ve resmî hitap // predmet i formalan početak', 'background // geçmiş // iskustvo', 'motivation // motivasyon // motivacija', 'goals // hedefler // ciljevi', 'two nominalized infinitives // iki isimleşmiş mastar // dva poimeničena infinitiva']),
     ],
   },
@@ -187,7 +187,7 @@ Das Motto vieler Volkshochschulen heißt „lebenslanges Lernen". Und das nehmen
     r: 'weiterbildung zertifikat abschluss volkshochschule umschulung gebuehr anerkennung beglaubigung uebersetzung gleichwertig einstufungstest ermaessigung',
     x: [
       Z('multiple_blanks', '___ (Lernen) höre ich gern ruhige Musik. Ich habe einen Stift ___ (Markieren). Das ___ (Wiederholen) ist wichtig.', [['Beim'], ['zum Markieren'], ['Wiederholen']]),
-      I('sentence_transformation', 'Schreiben Sie mit „beim": Während ich im Zug fahre, lese ich deutsche Zeitungen.', ['Beim Zugfahren lese ich deutsche Zeitungen.', 'Beim Fahren im Zug lese ich deutsche Zeitungen.']),
+      I('sentence_transformation', 'Schreiben Sie mit „beim“: Während ich im Zug fahre, lese ich deutsche Zeitungen.', ['Beim Zugfahren lese ich deutsche Zeitungen.', 'Beim Fahren im Zug lese ich deutsche Zeitungen.']),
       M('definition_matching', [['die Anerkennung', 'Ein ausländischer Abschluss wird offiziell akzeptiert.'], ['die Umschulung', 'Man lernt einen neuen Beruf.'], ['der Einstufungstest', 'Er zeigt, welcher Kurs passt.'], ['die Beglaubigung', 'Ein Amt bestätigt, dass eine Kopie echt ist.']]),
       C('correct_sentence_selection', 'Which sentence is correct? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Zum Ausfüllen des Antrags brauchen Sie einen Kugelschreiber.', 'Zum ausfüllen den Antrag brauchen Sie einen Kugelschreiber.', 'Zu Ausfüllen des Antrags brauchen Sie einen Kugelschreiber.'], 0),
       P('answer_spoken_question', { q: 'Welche Weiterbildung möchten Sie in den nächsten Jahren machen – und warum?', model: 'Ich möchte einen Kurs in Projektmanagement machen. Beim Arbeiten merke ich, dass mir Organisieren viel Spaß macht.' }),

@@ -6,7 +6,7 @@ module.exports = {
     i: 'Cooking verbs: fry, stew, peel, pour, drain, roll out … // Kochverben: braten, dünsten, schälen, gießen, abgießen, ausrollen … // Yemek fiilleri: kızartmak, buğulamak, soymak, dökmek, süzmek, açmak …',
     v: [
       vb('pržiti', 'pržim,prže,pržio', 'to fry // braten|frittieren // kızartmak'),
-      vb('dinstati', 'dinstam,dinstaju,dinstao', 'to stew|to braise|to sauté // dünsten // buğulamak|soteleme'),
+      vb('dinstati', 'dinstam,dinstaju,dinstao', 'to stew|to braise|to sauté // dünsten // buğulamak|sotelemek'),
       vb('oguliti', 'ogulim,ogule,ogulio', 'to peel // schälen // soymak'),
       vb('sipati', 'sipam,sipaju,sipao', 'to pour // gießen|einschenken // dökmek|koymak (sıvı)'),
       vb('ocijediti', 'ocijedim,ocijede,ocijedio', 'to drain // abgießen|abtropfen lassen // süzmek'),

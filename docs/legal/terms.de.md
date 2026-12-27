@@ -5,7 +5,7 @@
 Stand: Dezember 2026 · Version 2026-12-draft
 
 ## 1. Anbieter
-Gentlingo wird von [Firmenname, Anschrift] („wir“) bereitgestellt.
+Gentlingo wird von Gentle Group, Girardetstraße 17, 42109 Wuppertal, Deutschland („wir“) bereitgestellt.
 
 ## 2. Leistung
 Gentlingo ist eine Sprachlern-App mit Kursen für Englisch, Deutsch, Türkisch, Bosnisch, Spanisch und Französisch auf den GER-Niveaus A1–C1, Übungen, Wiederholungen sowie optionalen KI- und Sprachfunktionen. Die Kursinhalte werden laufend erweitert; als Entwurf gekennzeichnete Inhalte wurden noch nicht von Sprachfachleuten geprüft.

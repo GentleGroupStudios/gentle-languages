@@ -63,7 +63,7 @@ module.exports = {
     v: [
       n('hambre', 'f', '-', 'hunger // der Hunger // açlık // glad', { n: 'Feminine, but el hambre in the singular (stressed a): tengo mucha hambre. // Feminin, aber el hambre (betontes a): tengo mucha hambre. // Dişil ama tekilde el hambre (vurgulu a): tengo mucha hambre. // Ženskog roda, ali el hambre (naglašeno a): tengo mucha hambre.' }),
       n('sed', 'f', '-', 'thirst // der Durst // susuzluk // žeđ'),
-      n('sueño', 'm', 'sueños', 'sleepiness|dream // die Müdigkeit|der Traum // uykusuzluk|rüya // pospanost|san', { ex: ['Tengo sueño.', 'I’m sleepy. // Ich bin müde. // Uykum var. // Pospan/a sam.'] }),
+      n('sueño', 'm', 'sueños', 'sleepiness|dream // die Müdigkeit|der Traum // uyku|rüya // pospanost|san', { ex: ['Tengo sueño.', 'I’m sleepy. // Ich bin müde. // Uykum var. // Pospan/a sam.'] }),
       n('miedo', 'm', 'miedos', 'fear // die Angst // korku // strah', { ex: ['Tengo miedo de los perros.', 'I’m afraid of dogs. // Ich habe Angst vor Hunden. // Köpeklerden korkarım. // Bojim se pasa.'] }),
     ],
     s: [

@@ -93,7 +93,7 @@ module.exports = {
     v: [
       n('trac', 'm', '-', 'stage fright|nerves // das Lampenfieber // sahne korkusu|heyecan // trema // el miedo escénico|los nervios', { ex: ['avoir le trac', 'to have stage fright // Lampenfieber haben // sahne korkusu yaşamak // imati tremu // tener nervios'] }),
       vb('vaincre', 'je vaincs,il vainc,il a vaincu', 'to overcome|to defeat // überwinden|besiegen // yenmek // savladati|pobijediti // vencer|superar'),
-      n('mains moites', 'f', '-', 'sweaty|clammy hands // feuchte Hände // terli eller // znojni dlanovi // las manos sudorosas', { id: 'mains-moites' }),
+      n('mains moites', 'f', '-', 'sweaty hands|clammy hands // feuchte Hände // terli eller // znojni dlanovi // las manos sudorosas', { id: 'mains-moites' }),
       n('trou de mémoire', 'm', 'trous de mémoire', 'memory lapse|blank // der Blackout|die Gedächtnislücke // anlık unutkanlık // praznina u sjećanju|blokada // la laguna|el quedarse en blanco', { id: 'trou-de-memoire' }),
       vb('balbutier', 'je balbutie,il balbutie,il a balbutié', 'to stammer|to mumble // stammeln // kekelemek|geveleyerek konuşmak // mucati|zamuckivati // balbucear'),
       n('orateur', 'm', 's', 'speaker|orator // der Redner // hatip|konuşmacı // govornik // el orador', { f: { f: 'oratrice' } }),

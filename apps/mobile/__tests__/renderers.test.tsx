@@ -6,8 +6,8 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import '@/i18n/setup';
 import { ExercisePlayer } from '@/features/exercises/ExercisePlayer';
-import { evaluateLocal, isResponseComplete, ExerciseRenderer } from '@/features/exercises/registry';
-import type { SessionState } from '@/features/exercises/session';
+import { allowsDontKnow, dontKnowResponse, evaluateLocal, isResponseComplete, ExerciseRenderer } from '@/features/exercises/registry';
+import { summarize, toSubmissions, type SessionState } from '@/features/exercises/session';
 
 const base = {
   skill: 'vocabulary' as const, difficulty: 1, xp: 5, level: 'A1' as const, targetLanguage: 'de' as const, instructionLanguage: 'en' as const,
@@ -133,5 +133,41 @@ describe('ExercisePlayer', () => {
     expect(onFinish).toHaveBeenCalledTimes(1);
     const state = onFinish.mock.calls[0][0];
     expect(state.answers.map((a) => a.evaluation.verdict)).toEqual(['incorrect', 'correct']);
+  });
+});
+
+describe('"I don\'t know" on typing exercises', () => {
+  it('is offered only where the learner has to type', () => {
+    expect(allowsDontKnow(input)).toBe(true);
+    expect(allowsDontKnow(cloze)).toBe(true);
+    expect(allowsDontKnow(choice)).toBe(false);
+    expect(allowsDontKnow(order)).toBe(false);
+    // a cloze with only drop-down blanks needs no typing
+    expect(allowsDontKnow({ ...cloze, data: { ...cloze.data, blanks: [{ answers: ['heiße'], options: ['heiße', 'heißt'] }] } } as ExerciseDto)).toBe(false);
+  });
+
+  it('grades an empty answer as incorrect and still shows the correct answer', () => {
+    const ev = evaluateLocal(input, dontKnowResponse(input)!, { acceptMissingDiacritics: false });
+    expect(ev.verdict).toBe('incorrect');
+    expect(ev.correctAnswer).toBe('heißen');
+    expect(evaluateLocal(cloze, dontKnowResponse(cloze)!, { acceptMissingDiacritics: false }).verdict).toBe('incorrect');
+  });
+
+  it('moves on without typing: answer shown, counted as a miss, retried at the end, sent to the API as a normal wrong answer', async () => {
+    const onFinish = jest.fn<void, [SessionState]>();
+    await render(<ExercisePlayer exercises={[input]} title="Test" onFinish={onFinish} onExit={() => {}} />, { wrapper: Providers });
+    // Check stays disabled with an empty field, but "I don't know" is available
+    await fireEvent.press(screen.getByTestId('player-dont-know'));
+    expect(screen.getByText("No problem, here's the answer")).toBeTruthy();
+    expect(screen.getAllByText('heißen').length).toBeGreaterThan(0);
+    await fireEvent.press(screen.getByTestId('feedback-continue'));
+    // it comes back once at the end; give up again
+    expect(screen.getByText("Let's try this one again.")).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('player-dont-know'));
+    await fireEvent.press(screen.getByTestId('feedback-continue'));
+
+    const state = onFinish.mock.calls[0][0];
+    expect(summarize(state)).toMatchObject({ total: 1, graded: 1, correct: 0, skipped: 0 });
+    expect(toSubmissions(state)).toEqual([{ exerciseId: 'ex-input', response: { kind: 'input', value: '' }, timeMs: expect.any(Number), clientVerdict: 'incorrect' }]);
   });
 });

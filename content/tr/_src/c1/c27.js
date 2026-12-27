@@ -177,8 +177,8 @@ const ch = {
   7: {
     i: 'Grammar: generalising carefully – genellikle, çoğunlukla, -mA eğiliminde olmak, belirli koşullarda, her … değil; quantifiers and hedges with reporting verbs. // Grammatik: vorsichtig verallgemeinern. // Gramatika: oprezno generalizovanje.',
     v: [
-      adj('genellenebilir', 'generalisable // verallgemeinerbar // generalizirajuć|primjenjiv općenito'),
-      adj('istisnai', 'exceptional // ausnahmsweise|außergewöhnlich // izuzetan'),
+      adj('genellenebilir', 'generalisable // verallgemeinerbar // koji se može generalizovati|primjenjiv općenito'),
+      adj('istisnai', 'exceptional // außergewöhnlich|ausnahmsweise // izuzetan'),
       ph('-me eğiliminde olmak', 'to tend to (do) // dazu neigen, … zu tun // imati tendenciju da'),
       adj('kesitsel', 'cross-sectional // Querschnitts- // presječni'),
     ],

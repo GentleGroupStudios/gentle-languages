@@ -135,8 +135,8 @@ module.exports = {
     r: 'u-vezi-s',
     v: [
       v('u skladu s', 'phrase', 'in accordance with // gemäß|im Einklang mit // uyarınca|uygun olarak', { n: '+ instrumental: u skladu sa zakonom. // + Instrumental. // + araç hali.' }),
-      v('shodno', 'preposition', 'pursuant to|according to (+ dative) // gemäß (+ Dativ) // uyarınca (+ yönelme hali)', { reg: 'formal' }),
-      v('na osnovu', 'phrase', 'on the basis of (+ genitive) // auf Grund (+ Genitiv) // esasına göre|dayanarak'),
+      v('shodno', 'preposition', 'pursuant to|according to (Bosnian: + dative) // gemäß (bosn.: + Dativ) // uyarınca (Boşnakçada + yönelme hali)', { reg: 'formal' }),
+      v('na osnovu', 'phrase', 'on the basis of (Bosnian: + genitive) // auf Grund (bosn.: + Genitiv) // esasına göre|dayanarak'),
       v('naveden', 'adjective', 'stated|mentioned // angegeben|genannt // belirtilen', { f: { f: 'navedena', n: 'navedeno' } }),
     ],
     s: [

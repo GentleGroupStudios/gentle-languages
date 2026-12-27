@@ -212,7 +212,7 @@ module.exports = {
     i: 'Culture: tú or usted? How people address each other in Spain and in Latin America, and the plural forms vosotros and ustedes. Words: el tuteo (using tú), el voseo (using vos), el trato (way of addressing / treating someone). Revise: tutear, tratar de usted. // Kultur: tú oder usted? // Kültür: tú mu usted mi? // Kultura: tú ili usted?',
     r: 'tutear tratar-de-usted ustedes vosotros',
     v: [
-      n('tuteo', 'm', '-', 'using the informal tú // das Duzen // senli konuşma // persiranje na ti|tikanje'),
+      n('tuteo', 'm', '-', 'using the informal tú // das Duzen // senli konuşma // tikanje|obraćanje na ti'),
       n('voseo', 'm', '-', 'using vos for “you” // der Gebrauch von vos // vos kullanımı // upotreba zamjenice vos'),
       n('trato', 'm', 'tratos', 'way of addressing|treatment|deal // die Anrede|die Behandlung // hitap|davranış // oslovljavanje|odnos', { ex: ['un trato amable', 'a friendly manner // ein freundlicher Umgang // nazik bir davranış // ljubazan odnos'] }),
     ],

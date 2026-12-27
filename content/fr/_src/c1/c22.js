@@ -120,7 +120,7 @@ module.exports = {
     v: [
       n('inauguration', 'f', 's', 'inauguration|opening // die Einweihung // açılış // svečano otvaranje // la inauguración'),
       n('dévoilement', 'm', 's', 'unveiling // die Enthüllung // açılış|perde kaldırma // otkrivanje // el descubrimiento (de una placa)', { id: 'devoilement' }),
-      v('verre de l’amitié', 'noun', 'reception drink|friendly drink after a ceremony // der Umtrunk // dostluk kadehi|ikram // zdravica prijateljstva|domjenak // el vino de honor', { id: 'verre-de-l-amitie', g: 'm', pl: '-' }),
+      v('verre de l’amitié', 'noun', 'reception drink|friendly drink after a ceremony // der Umtrunk // dostluk kadehi|ikram // domjenak|zdravica prijateljstva // el vino de honor', { id: 'verre-de-l-amitie', g: 'm', pl: '-' }),
       n('préséance', 'f', '-', 'precedence (protocol order) // der Vorrang (Protokoll) // protokol önceliği // prvenstvo (protokol) // la precedencia', { id: 'preseance' }),
     ],
     s: [

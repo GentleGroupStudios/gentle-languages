@@ -9,7 +9,7 @@ module.exports = {
       n('Kalauer', 'm', 'die Kalauer', "corny pun // soğuk espri, kelime oyunu // otrcana igra riječi"),
       n('Selbstironie', 'f', '(kein Plural)', "self-irony // kendiyle dalga geçme // samoironija"),
       w('schlagfertig', 'adjective', "quick-witted // hazırcevap // duhovito spreman na odgovor"),
-      w('jemanden auf den Arm nehmen', 'phrase', "to pull someone's leg // birine işletmek // nekoga zafrkavati"),
+      w('jemanden auf den Arm nehmen', 'phrase', "to pull someone's leg // birini işletmek // nekoga zafrkavati"),
       n('Spott', 'm', '(kein Plural)', "mockery // alay // poruga|ruganje"),
       n('Parodie', 'f', 'die Parodien', "parody // parodi // parodija"),
     ],

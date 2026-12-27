@@ -30,7 +30,7 @@ module.exports = {
   },
   2: {
     i: "Family today: changing family structures. // Günümüzde aile: değişen aile yapıları. // Porodica danas: mijenjanje porodičnih struktura.",
-    v: [w('alleinerziehend', 'adjective', "single (parent) // tek ebeveyn // samohrani"), n('Lebensform', 'f', 'die Lebensformen', "way of life, living arrangement // yaşam biçimi // oblik života"), n('Rollenbild', 'n', 'die Rollenbilder', "role model, (gender) role image // rol modeli, rol anlayışı // predstava o ulogama"), vb('sich wandeln', 'wandelt sich|wandelte sich|hat sich gewandelt', "to change, to transform // değişmek, dönüşmek // mijenjati se")],
+    v: [w('alleinerziehend', 'adjective', "single (parent) // tek ebeveyn // samohrani"), n('Lebensform', 'f', 'die Lebensformen', "way of life, living arrangement // yaşam biçimi // oblik života"), n('Rollenbild', 'n', 'die Rollenbilder', "(gender) role image|conception of roles // rol anlayışı|rol algısı // predstava o ulogama"), vb('sich wandeln', 'wandelt sich|wandelte sich|hat sich gewandelt', "to change, to transform // değişmek, dönüşmek // mijenjati se")],
     r: 'familie patchworkfamilie gesellschaft-society',
     rd: rd('Familie heute – vielfältiger als je zuvor', 'article', `
 Vater, Mutter, zwei Kinder, ein Haus am Stadtrand: Dieses Bild prägte lange die Vorstellung von „der Familie“. Wer heute durch eine deutsche Großstadt geht, sieht eine viel größere Vielfalt an Lebensformen.

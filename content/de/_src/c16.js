@@ -37,9 +37,9 @@ Fast jeder Jugendliche in Deutschland zwischen 12 und 19 Jahren besitzt ein eige
 
 Was machen sie dort? Am beliebtesten sind Messenger wie WhatsApp, gefolgt von Videoplattformen wie YouTube und TikTok. Instagram nutzen vor allem Mädchen, um Fotos zu teilen und Influencern zu folgen. Viele Jugendliche informieren sich auch über Nachrichten fast nur noch über soziale Medien.
 
-Eltern und Lehrkräfte sehen das oft kritisch. Sie befürchten, dass die Jugendlichen weniger schlafen, sich schlechter konzentrieren und weniger Zeit mit Freunden „in echt" verbringen. Auch Cybermobbing ist ein großes Problem: Etwa jeder fünfte Jugendliche hat schon erlebt, dass falsche oder peinliche Informationen über ihn verbreitet wurden.
+Eltern und Lehrkräfte sehen das oft kritisch. Sie befürchten, dass die Jugendlichen weniger schlafen, sich schlechter konzentrieren und weniger Zeit mit Freunden „in echt“ verbringen. Auch Cybermobbing ist ein großes Problem: Etwa jeder fünfte Jugendliche hat schon erlebt, dass falsche oder peinliche Informationen über ihn verbreitet wurden.
 
-Die Jugendlichen selbst sehen es differenzierter. „Ohne Handy wäre ich total isoliert", sagt die 15-jährige Elif aus Bielefeld. „Alles, was in meiner Klasse passiert, wird im Gruppenchat besprochen." Trotzdem hat sie sich eine Grenze gesetzt: Abends um neun kommt das Handy in die Küche – eine Regel, die sie mit ihren Eltern zusammen gemacht hat.
+Die Jugendlichen selbst sehen es differenzierter. „Ohne Handy wäre ich total isoliert“, sagt die 15-jährige Elif aus Bielefeld. „Alles, was in meiner Klasse passiert, wird im Gruppenchat besprochen.“ Trotzdem hat sie sich eine Grenze gesetzt: Abends um neun kommt das Handy in die Küche – eine Regel, die sie mit ihren Eltern zusammen gemacht hat.
 
 Einige Schulen verbieten Handys inzwischen während des Unterrichts oder sogar in den Pausen. Ob das hilft, ist umstritten.`,
       [['besitzen', 'to own // sahip olmak // posjedovati'], ['befürchten', 'to fear // korkmak, endişe etmek // bojati se'], ['peinlich', 'embarrassing // utandırıcı // neugodan, sramotan'], ['verbreiten', 'to spread // yaymak // širiti'], ['umstritten', 'controversial // tartışmalı // sporan']],
@@ -48,7 +48,7 @@ Einige Schulen verbieten Handys inzwischen während des Unterrichts oder sogar i
         q('mc_comprehension', 'Was befürchten Eltern und Lehrkräfte NICHT?', ['dass Jugendliche zu viel Sport machen', 'dass sie weniger schlafen', 'dass sie sich schlechter konzentrieren'], 0),
         TF('Elif hat mit ihren Eltern eine Handyregel gemacht.', true),
         q('main_idea', 'Welcher Satz fasst den Text am besten zusammen?', ['Smartphones sind für Jugendliche wichtig, bringen aber auch Probleme.', 'Alle Schulen verbieten Handys.', 'Jugendliche nutzen keine sozialen Medien mehr.'], 0),
-        q('contextual_vocabulary', '„Ob das hilft, ist umstritten" bedeutet:', ['Die Meinungen dazu sind unterschiedlich.', 'Es hilft sicher.', 'Es hilft sicher nicht.'], 0),
+        q('contextual_vocabulary', '„Ob das hilft, ist umstritten“ bedeutet:', ['Die Meinungen dazu sind unterschiedlich.', 'Es hilft sicher.', 'Es hilft sicher nicht.'], 0),
       ]),
     x: [
       W('open_question', 'Should smartphones be banned in schools? Give your opinion with two reasons (60–80 words). // Akıllı telefonlar okullarda yasaklanmalı mı? İki nedenle görüşünüzü belirtin (60–80 sözcük). // Treba li zabraniti pametne telefone u školama? Iznesite mišljenje s dva razloga (60–80 riječi).', 60, 80, ['grammar', 'coherence', 'task'],
@@ -100,12 +100,12 @@ Einige Schulen verbieten Handys inzwischen während des Unterrichts oder sogar i
       ['Tarik', 'Mama, das ist eine Falschmeldung. Die gibt es schon seit Jahren. Wer hat das geschickt?', 'Mum, that\'s fake news. It\'s been around for years. Who sent it? // Anne, bu yalan haber. Yıllardır dolaşıyor. Kim gönderdi? // Mama, to je lažna vijest. Kruži već godinama. Ko je to poslao?'],
       ['Mama (Sanela)', 'Tante Mevlida. Und sie hat es von jemandem, der bei einer Telefonfirma arbeitet.', 'Aunt Mevlida. And she got it from someone who works at a phone company. // Mevlida teyzen. O da bir telefon şirketinde çalışan birinden almış. // Tetka Mevlida. A ona je dobila od nekoga ko radi u telefonskoj firmi.'],
       ['Tarik', 'Das sagen sie immer. Schau mal: Gibt es eine Quelle? Einen Link zu einer seriösen Zeitung?', 'That\'s what they always say. Look: is there a source? A link to a reputable newspaper? // Hep öyle derler. Bak: Bir kaynak var mı? Güvenilir bir gazeteye bağlantı? // To uvijek kažu. Pogledaj: ima li izvora? Link na neke ozbiljne novine?'],
-      ['Mama (Sanela)', 'Nein … nur viele Ausrufezeichen. Und am Ende steht: „Bitte an alle weiterleiten!"', 'No … just lots of exclamation marks. And at the end it says: "Please forward to everyone!" // Hayır… sadece bir sürü ünlem işareti. Sonunda da "Lütfen herkese iletin!" yazıyor. // Ne … samo puno uskličnika. A na kraju piše: "Molim proslijedite svima!"'],
+      ['Mama (Sanela)', 'Nein … nur viele Ausrufezeichen. Und am Ende steht: „Bitte an alle weiterleiten!“', 'No … just lots of exclamation marks. And at the end it says: "Please forward to everyone!" // Hayır… sadece bir sürü ünlem işareti. Sonunda da "Lütfen herkese iletin!" yazıyor. // Ne … samo puno uskličnika. A na kraju piše: "Molim proslijedite svima!"'],
       ['Tarik', 'Siehst du? Das ist typisch. Alles, was dich unter Druck setzt, ist verdächtig. Am besten googelst du kurz, bevor du etwas teilst.', 'See? That\'s typical. Anything that puts you under pressure is suspicious. Best to google it quickly before you share something. // Gördün mü? Bu tipik. Seni baskı altına alan her şey şüphelidir. En iyisi bir şey paylaşmadan önce kısaca Google\'da arat. // Vidiš? To je tipično. Sve što te stavlja pod pritisak je sumnjivo. Najbolje je da kratko proguglaš prije nego što nešto podijeliš.'],
       ['Mama (Sanela)', 'Du hast recht. Dann schreibe ich Tante Mevlida das jetzt auch – aber nett!', 'You\'re right. Then I\'ll write that to Aunt Mevlida too – but nicely! // Haklısın. O zaman ben de bunu Mevlida teyzene yazayım – ama kibarca! // U pravu si. Onda ću i ja to sad napisati tetki Mevlidi – ali lijepo!'],
     ]),
     x: [
-      C('dialogue_comprehension', 'Woran erkennt Tarik die Falschmeldung?', ['keine Quelle, viele Ausrufezeichen, „an alle weiterleiten"', 'Sie kommt von der Tante.', 'Sie ist auf Deutsch.'], 0),
+      C('dialogue_comprehension', 'Woran erkennt Tarik die Falschmeldung?', ['keine Quelle, viele Ausrufezeichen, „an alle weiterleiten“', 'Sie kommt von der Tante.', 'Sie ist auf Deutsch.'], 0),
       C('dialogue_comprehension', 'Was rät Tarik seiner Mutter?', ['vor dem Teilen kurz zu recherchieren', 'die Gruppe zu verlassen', 'WhatsApp zu löschen'], 0),
       R('guided_conversation', 'A friend shares a dubious message. React politely. // Bir arkadaşınız şüpheli bir mesaj paylaşıyor. Kibarca tepki verin. // Prijatelj dijeli sumnjivu poruku. Reagujte pristojno.', [
         ['Freundin', 'Hast du gelesen? Zitronenwasser heilt Krebs! Das muss jeder wissen!', 'Have you read it? Lemon water cures cancer! Everyone needs to know! // Okudun mu? Limonlu su kanseri iyileştiriyor! Herkes bilmeli! // Jesi li pročitala? Voda s limunom liječi rak! To svi moraju znati!'],
@@ -129,7 +129,7 @@ Einige Schulen verbieten Handys inzwischen während des Unterrichts oder sogar i
       ['Jan', 'Klingt nach einem Traumjob.', 'Sounds like a dream job. // Rüya gibi bir iş gibi duruyor. // Zvuči kao posao iz snova.'],
       ['Melis', 'Viele denken das. Aber ich arbeite oft sieben Tage die Woche: kochen, fotografieren, schneiden, Kommentare beantworten. Und es gibt auch Hasskommentare, was am Anfang sehr wehgetan hat.', 'Many people think so. But I often work seven days a week: cooking, taking photos, editing, answering comments. And there are hate comments too, which hurt a lot at the beginning. // Birçok kişi öyle düşünüyor. Ama sık sık haftada yedi gün çalışıyorum: yemek, fotoğraf, kurgu, yorumlara cevap. Bir de nefret yorumları var, ki başta çok canımı yaktı. // Mnogi tako misle. Ali često radim sedam dana u sedmici: kuham, fotografišem, montiram, odgovaram na komentare. A ima i komentara mržnje, što me na početku jako boljelo.'],
       ['Jan', 'Und was ist das Schönste an deinem Job?', 'And what\'s the best thing about your job? // Peki işinin en güzel yanı ne? // A šta je najljepše u tvom poslu?'],
-      ['Melis', 'Wenn mir jemand schreibt: „Ich habe das Rezept meiner Mutter wiedergefunden, das ich als Kind gegessen habe." Das ist das Schönste, was ich mir vorstellen kann.', 'When someone writes to me: "I found my mother\'s recipe again that I ate as a child." That\'s the most wonderful thing I can imagine. // Biri bana "Çocukken yediğim annemin tarifini yeniden buldum." diye yazdığında. Hayal edebileceğim en güzel şey bu. // Kad mi neko napiše: "Ponovo sam našao majčin recept koji sam jeo kao dijete." To je najljepše što mogu zamisliti.'],
+      ['Melis', 'Wenn mir jemand schreibt: „Ich habe das Rezept meiner Mutter wiedergefunden, das ich als Kind gegessen habe.“ Das ist das Schönste, was ich mir vorstellen kann.', 'When someone writes to me: "I found my mother\'s recipe again that I ate as a child." That\'s the most wonderful thing I can imagine. // Biri bana "Çocukken yediğim annemin tarifini yeniden buldum." diye yazdığında. Hayal edebileceğim en güzel şey bu. // Kad mi neko napiše: "Ponovo sam našao majčin recept koji sam jeo kao dijete." To je najljepše što mogu zamisliti.'],
     ]),
     x: [
       C('extended_listening', 'Womit hat Melis angefangen?', ['mit den Rezepten ihrer Oma', 'mit Modevideos', 'mit Reisefotos'], 0),
@@ -157,7 +157,7 @@ Einige Schulen verbieten Handys inzwischen während des Unterrichts oder sogar i
     ],
     x: [
       M('word_matching', [['der Datenschutz', 'data protection // veri koruma // zaštita podataka'], ['die Privatsphäre', 'privacy // mahremiyet // privatnost'], ['löschen', 'to delete // silmek // izbrisati'], ['öffentlich', 'public // herkese açık // javan']]),
-      C('scenario_decision', 'Eine Webseite fragt: „Alle Cookies akzeptieren?" Sie möchten möglichst wenige Daten teilen. Was klicken Sie?', ['„Nur notwendige Cookies"', '„Alle akzeptieren"', 'Ich klicke nichts und schließe den Computer.'], 0),
+      C('scenario_decision', 'Eine Webseite fragt: „Alle Cookies akzeptieren?“ Sie möchten möglichst wenige Daten teilen. Was klicken Sie?', ['„Nur notwendige Cookies“', '„Alle akzeptieren“', 'Ich klicke nichts und schließe den Computer.'], 0),
       K('word_categorization', [['sicher', ['ein starkes Passwort', 'ein privates Profil', 'Zwei-Faktor-Anmeldung']], ['riskant', ['das Geburtsdatum als Passwort', 'die Adresse öffentlich posten', 'allen Cookies zustimmen']]]),
     ],
   },
@@ -166,11 +166,11 @@ Einige Schulen verbieten Handys inzwischen während des Unterrichts oder sogar i
     v: [n('Überwachung', 'f', '(kein Plural)', 'surveillance // gözetim // nadzor')],
     r: 'datenschutz privatsphaere',
     rd: rd('Warum Deutsche ihre Daten schützen', 'culture', `
-Als Google 2010 sein Programm „Street View" in Deutschland startete, passierte etwas, was es in keinem anderen Land gab: Fast 250 000 Haushalte verlangten, dass ihr Haus unkenntlich gemacht wird. Auf der Karte sah man plötzlich ganze Straßen mit verpixelten Häusern.
+Als Google 2010 sein Programm „Street View“ in Deutschland startete, passierte etwas, was es in keinem anderen Land gab: Fast 250 000 Haushalte verlangten, dass ihr Haus unkenntlich gemacht wird. Auf der Karte sah man plötzlich ganze Straßen mit verpixelten Häusern.
 
-Warum sind viele Deutsche beim Thema Daten so vorsichtig? Historiker nennen zwei Gründe. Im Nationalsozialismus wurden Listen und Daten benutzt, um Menschen zu verfolgen. Und in der DDR sammelte die Staatssicherheit, die „Stasi", Informationen über Millionen Bürger – oft mit Hilfe von Nachbarn, Kollegen und sogar Familienmitgliedern.
+Warum sind viele Deutsche beim Thema Daten so vorsichtig? Historiker nennen zwei Gründe. Im Nationalsozialismus wurden Listen und Daten benutzt, um Menschen zu verfolgen. Und in der DDR sammelte die Staatssicherheit, die „Stasi“, Informationen über Millionen Bürger – oft mit Hilfe von Nachbarn, Kollegen und sogar Familienmitgliedern.
 
-Daraus entstand die Idee der „informationellen Selbstbestimmung": Jeder soll selbst entscheiden, wer welche Daten über ihn hat. 1983 hat das Bundesverfassungsgericht dieses Recht offiziell anerkannt. Die europäische Datenschutz-Grundverordnung (DSGVO), die seit 2018 gilt, ist stark von deutschen Ideen beeinflusst.
+Daraus entstand die Idee der „informationellen Selbstbestimmung“: Jeder soll selbst entscheiden, wer welche Daten über ihn hat. 1983 hat das Bundesverfassungsgericht dieses Recht offiziell anerkannt. Die europäische Datenschutz-Grundverordnung (DSGVO), die seit 2018 gilt, ist stark von deutschen Ideen beeinflusst.
 
 Im Alltag merkt man das an vielen Stellen: Viele Deutsche zahlen lieber bar, Ärzte dürfen Befunde nicht einfach per E-Mail schicken, und an der Klingel steht oft nur ein Nachname. Kritiker sagen, der strenge Datenschutz macht die Digitalisierung langsamer. Für viele ist er aber ein wichtiger Teil der Freiheit.`,
       [['unkenntlich machen', 'to make unrecognizable // tanınmaz hâle getirmek // učiniti neprepoznatljivim'], ['verfolgen', 'to persecute|to follow // zulmetmek|takip etmek // progoniti'], ['die Selbstbestimmung', 'self-determination // kendi kaderini tayin // samoodređenje'], ['anerkennen', 'to recognize // tanımak, kabul etmek // priznati'], ['der Befund', 'medical result // tetkik sonucu // nalaz']],

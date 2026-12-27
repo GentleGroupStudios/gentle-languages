@@ -28,7 +28,7 @@ module.exports = {
   },
   2: {
     i: "The gene scissors CRISPR: an article presenting chances and risks. // Gen makası CRISPR: fırsatları ve riskleri sunan bir makale. // Genske škare CRISPR: članak o šansama i rizicima.",
-    v: [n('Genschere', 'f', 'die Genscheren', "gene scissors (CRISPR) // gen makası // genske škare"), n('Erbkrankheit', 'f', 'die Erbkrankheiten', "hereditary disease // kalıtsal hastalık // nasljedna bolest"), w('unabsehbar', 'adjective', "unforeseeable // önceden kestirilemez // nepredvidiv")],
+    v: [n('Genschere', 'f', 'die Genscheren', "gene scissors (CRISPR) // gen makası // genske makaze|genske škare"), n('Erbkrankheit', 'f', 'die Erbkrankheiten', "hereditary disease // kalıtsal hastalık // nasljedna bolest"), w('unabsehbar', 'adjective', "unforeseeable // önceden kestirilemez // nepredvidiv")],
     r: 'erbgut eingreifen embryo gentechnik',
     rd: rd('Die Genschere: Heilung oder Hybris?', 'article', `
 Mit der Methode CRISPR/Cas9, oft einfach „Genschere“ genannt, lässt sich das Erbgut von Pflanzen, Tieren und Menschen gezielter, schneller und günstiger verändern als mit älteren Verfahren. Die Biochemikerinnen Emmanuelle Charpentier und Jennifer Doudna erhielten für die Entwicklung der Methode 2020 den Nobelpreis für Chemie.

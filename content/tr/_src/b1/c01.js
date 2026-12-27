@@ -122,7 +122,7 @@ module.exports = {
   5: {
     i: 'Culture: interview etiquette in Türkiye – punctuality, dress, tea, first names and titles. // Kultur: Etikette im Vorstellungsgespräch in der Türkei – Pünktlichkeit, Kleidung, Tee, Vornamen und Titel. // Kultura: bonton na razgovoru za posao u Turskoj – tačnost, odjeća, čaj, imena i titule.',
     v: [
-      ph('resmî kıyafet', 'formal clothes // formelle Kleidung // svečana|poslovna odjeća'),
+      ph('resmî kıyafet', 'formal clothes // formelle Kleidung // svečana odjeća|poslovna odjeća'),
       adj('dakik', 'punctual // pünktlich // tačan', { ex: ['Görüşmeye dakik gelin.', 'Be punctual for the interview. // Kommen Sie pünktlich zum Gespräch. // Dođite tačno na razgovor.'] }),
       ph('ilk izlenim', 'first impression // der erste Eindruck // prvi utisak'),
       ph('maaş beklentisi', 'salary expectation // die Gehaltsvorstellung // očekivana plata'),

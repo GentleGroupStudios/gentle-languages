@@ -132,7 +132,7 @@ module.exports = {
     v: [
       n('durak', 'stop (bus, tram) // die Haltestelle // stanica (autobuska, tramvajska)', { n: 'otobüs durağı = bus stop. // Bushaltestelle. // autobuska stanica.' }),
       n('havalimanı', 'airport // der Flughafen // aerodrom', { n: 'Also havaalanı. // Auch havaalanı. // I havaalanı.' }),
-      n('otogar', 'coach station|bus terminal // der Busbahnhof // autobuski kolodvor|autobuska stanica (međugradska)' ),
+      n('otogar', 'coach station|bus terminal // der Busbahnhof // autobuska stanica|autobuski kolodvor' ),
       n('iskele', 'pier|landing stage // der Anleger|die Schiffsanlegestelle // pristanište|skela', { n: 'Bosnian skela comes from iskele. // Bosnisch skela kommt von iskele. // Bosanska skela dolazi od iskele.' }),
       n('aktarma', 'change|transfer (between lines) // das Umsteigen // presjedanje', { ex: ['Taksim\'de aktarma yapıyoruz.', 'We change at Taksim. // Am Taksim steigen wir um. // Na Taksimu presjedamo.'] }),
     ],
@@ -144,7 +144,7 @@ module.exports = {
       s('Bir kere aktarma yapıyorsunuz.', 'You change once. // Sie steigen einmal um. // Presjedate jednom.', 'aktarma'),
     ],
     x: [
-      M('word_matching', [['durak', 'bus stop // Haltestelle // stanica'], ['havalimanı', 'airport // Flughafen // aerodrom'], ['otogar', 'coach station // Busbahnhof // autobuski kolodvor'], ['iskele', 'pier // Anleger // pristanište'], ['aktarma', 'change // Umsteigen // presjedanje']]),
+      M('word_matching', [['durak', 'bus stop // Haltestelle // stanica'], ['havalimanı', 'airport // Flughafen // aerodrom'], ['otogar', 'coach station // Busbahnhof // autobuska stanica'], ['iskele', 'pier // Anleger // pristanište'], ['aktarma', 'change // Umsteigen // presjedanje']]),
       C('vocabulary_in_context', 'Where do you take a plane? // Wo nimmst du das Flugzeug? // Gdje se ide na avion?', ['havalimanında', 'iskelede', 'durakta'], 0),
       C('vocabulary_in_context', 'Where do you get on the ferry? // Wo steigst du in die Fähre? // Gdje se ulazi na trajekt?', ['iskelede', 'otogarda', 'havalimanında'], 0),
       Z('fill_blank', 'Metro___ iniyorum, sonra tramvay___ biniyorum.', ['dan :: dan,a,da', 'a :: a,dan,da'], 'I get off the metro, then I get on the tram. // Ich steige aus der U-Bahn aus und dann in die Straßenbahn. // Izlazim iz metroa, pa ulazim u tramvaj.'),

@@ -56,7 +56,7 @@ module.exports = {
     i: 'Calling the insurance company after water damage: giving the contract number, describing the damage, arranging an expert’s visit. Words: le numéro de contrat, l’expertise, le justificatif, prendre en charge, la vétusté. Reused: l’expert, déclarer, le délai, la facture. // Anruf bei der Versicherung nach einem Wasserschaden. Wörter: le numéro de contrat, l’expertise, le justificatif, prendre en charge, la vétusté. // Su hasarından sonra sigorta şirketini aramak. Sözcükler: le numéro de contrat, l’expertise, le justificatif, prendre en charge, la vétusté. // Poziv osiguravaču nakon štete od vode. Riječi: le numéro de contrat, l’expertise, le justificatif, prendre en charge, la vétusté. // Llamar a la aseguradora tras unos daños por agua. Palabras: le numéro de contrat, l’expertise, le justificatif, prendre en charge, la vétusté.',
     r: 'expert declarer delai facture justificatif prendre-en-charge vetuste',
     v: [
-      n('numéro de contrat', 'm', 'numéros de contrat', 'policy number // die Vertragsnummer // poliçe numarası // broj ugovora|police // el número de póliza', { id: 'numero-de-contrat' }),
+      n('numéro de contrat', 'm', 'numéros de contrat', 'policy number // die Vertragsnummer // poliçe numarası // broj police|broj ugovora // el número de póliza', { id: 'numero-de-contrat' }),
       n('expertise', 'f', 's', 'expert assessment|survey // das Gutachten // ekspertiz // vještačenje|procjena // el peritaje'),
     ],
     s: [
@@ -142,7 +142,7 @@ module.exports = {
       vb('souscrire', 'je souscris,il souscrit,il a souscrit', 'to take out (a policy)|to subscribe // abschließen (Vertrag) // (poliçe) yaptırmak // sklopiti (policu) // contratar|suscribir', { ex: ['souscrire une assurance', 'to take out insurance // eine Versicherung abschließen // sigorta yaptırmak // sklopiti osiguranje // contratar un seguro'] }),
       vb('couvrir', 'je couvre,il couvre,il a couvert', 'to cover // decken|abdecken // kapsamak|karşılamak // pokriti // cubrir', { ex: ['Je suis couvert(e) en cas de vol ?', 'Am I covered in case of theft? // Bin ich bei Diebstahl versichert? // Hırsızlık durumunda teminatım var mı? // Jesam li pokriven u slučaju krađe? // ¿Estoy cubierto en caso de robo?'] }),
       n('résiliation', 'f', 's', 'cancellation (of a contract) // die Kündigung // fesih // raskid (ugovora) // la rescisión|la baja', { id: 'resiliation' }),
-      n('assurance habitation', 'f', 'assurances habitation', 'home insurance // die Hausratversicherung|Wohngebäudeversicherung // konut sigortası // osiguranje stana|kuće // el seguro de hogar', { id: 'assurance-habitation' }),
+      n('assurance habitation', 'f', 'assurances habitation', 'home insurance // die Hausratversicherung|Wohngebäudeversicherung // konut sigortası // osiguranje stana|osiguranje kuće // el seguro de hogar', { id: 'assurance-habitation' }),
       n('responsabilité civile', 'f', '-', 'third-party liability // die Haftpflicht // üçüncü şahıs sorumluluğu // odgovornost prema trećim licima // la responsabilidad civil', { id: 'responsabilite-civile' }),
       v('tous risques', 'expression', 'comprehensive (insurance) // Vollkasko // kasko (tam kapsamlı) // kasko (puno pokriće) // a todo riesgo', { id: 'tous-risques' }),
       v('au tiers', 'expression', 'third-party only (insurance) // Haftpflicht (nur) // yalnızca zorunlu trafik sigortası // samo obavezno (osiguranje) // a terceros', { id: 'au-tiers' }),

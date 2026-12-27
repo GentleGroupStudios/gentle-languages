@@ -21,7 +21,7 @@ module.exports = {
       n('convenance', 'f', 's', 'propriety|convenience // die Schicklichkeit // görgü|uygunluk // pristojnost|prikladnost // la conveniencia|el decoro', { ex: ['par convenance', 'out of propriety // aus Anstand // görgü gereği // iz pristojnosti // por decoro'] }),
       n('remerciements', 'm', '-', 'thanks|acknowledgements // der Dank|die Danksagung // teşekkürler // zahvale // los agradecimientos', { id: 'remerciements' }),
       vb('louer', 'je loue,il loue,il a loué', 'to praise // loben|preisen // övmek // hvaliti // alabar|elogiar', { id: 'louer-c1', reg: 'formal' }),
-      n('louange', 'f', 's', 'praise // das Lob|der Lobpreis // övgü // hvala|pohvala // la alabanza'),
+      n('louange', 'f', 's', 'praise // das Lob|der Lobpreis // övgü // pohvala|hvala // la alabanza'),
     ],
     s: [
       s('Le directeur n’a même pas daigné répondre à notre lettre.', 'The director did not even deign to answer our letter. // Der Direktor hat sich nicht einmal herabgelassen, unseren Brief zu beantworten. // Müdür mektubumuza cevap vermeye bile tenezzül etmedi. // Direktor se nije ni udostojio odgovoriti na naše pismo. // El director ni siquiera se dignó contestar nuestra carta.', 'daigné'),

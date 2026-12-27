@@ -11,6 +11,19 @@ namespace GentleLanguages.Application.Services;
 public class AssessmentService(IAppDbContext db, CatalogService catalog, LessonService lessons, GamificationService gamification, TimeProvider clock)
 {
     private static readonly string[] Gradable = ["choice", "cloze", "input", "order", "match", "categorize"];
+
+    private const int PlacementPerLevel = 5;
+
+    /// <summary>Item types allowed in the placement test, easiest first (recognition before production).</summary>
+    private static readonly Dictionary<string, int> PlacementRank = new()
+    {
+        ["multiple_choice_translation"] = 0, ["image_to_word"] = 1, ["reverse_translation"] = 2, ["word_matching"] = 3,
+        ["article_selection"] = 4, ["vocabulary_in_context"] = 5, ["correct_sentence_selection"] = 6, ["word_ordering"] = 7,
+        ["tense_selection"] = 8, ["case_selection"] = 9, ["synonym_selection"] = 10, ["true_false"] = 11, ["mc_comprehension"] = 12,
+        ["definition_matching"] = 13, ["antonym_selection"] = 14, ["sentence_ordering"] = 15,
+    };
+
+    private static int SkillRank(string skill) => skill switch { "vocabulary" => 0, "grammar" => 1, "reading" => 2, _ => 3 };
     public const string CertificateDisclaimer = "Internal course completion certificate. This is not an officially recognized CEFR language qualification.";
 
     private async Task<List<Exercise>> Pool(string target, IEnumerable<string> lessonIds, CancellationToken ct)
@@ -47,13 +60,21 @@ public class AssessmentService(IAppDbContext db, CatalogService catalog, LessonS
         var lessonRows = await db.Lessons.AsNoTracking().Where(l => l.TargetLanguage == course.TargetLanguage && l.IsAuthored).Select(l => new { l.Id, l.Level }).ToListAsync(ct);
         var rnd = new Random();
         var chosen = new List<Exercise>();
+        // Easy first, harder later: only quick objective items (pick / match / order; no typing, writing,
+        // speaking or listening), 5 per level strictly A1 → C1, and the easiest item types first in each level.
+        // The client stops after the first level scored below 60% (unanswered items count as wrong).
         foreach (var level in CefrLevels.All)
         {
-            var pool = await Pool(course.TargetLanguage, lessonRows.Where(l => l.Level == level).Select(l => l.Id), ct);
-            chosen.AddRange(Balanced(pool, 6, rnd));
+            var pool = (await Pool(course.TargetLanguage, lessonRows.Where(l => l.Level == level).Select(l => l.Id), ct))
+                .Where(x => PlacementRank.ContainsKey(x.Type)).ToList();
+            var pick = pool.GroupBy(x => x.Type).OrderBy(g => PlacementRank[g.Key])
+                .SelectMany(g => g.OrderBy(x => x.Difficulty).ThenBy(_ => rnd.Next()).Take(2))
+                .Take(PlacementPerLevel).ToList();
+            if (pick.Count < PlacementPerLevel) pick.AddRange(pool.Except(pick).OrderBy(_ => rnd.Next()).Take(PlacementPerLevel - pick.Count));
+            chosen.AddRange(pick.OrderBy(x => SkillRank(x.Skill)).ThenBy(x => PlacementRank[x.Type]).ThenBy(x => x.Difficulty));
         }
         var title = e.InstructionLanguage switch { "de" => "Einstufungstest", "tr" => "Seviye belirleme sınavı", "bs" => "Test za određivanje nivoa", "es" => "Prueba de nivel", "fr" => "Test de niveau", _ => "Placement test" };
-        return await Create(userId, "placement", e, null, null, title, 20, 0.6, chosen, ct);
+        return await Create(userId, "placement", e, null, null, title, 15, 0.6, chosen, ct);
     }
 
     public async Task<AssessmentDto> ChapterTestAsync(Guid userId, string chapterId, string courseId, CancellationToken ct)

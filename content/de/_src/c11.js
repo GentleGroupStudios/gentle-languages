@@ -46,7 +46,7 @@ module.exports = {
     x: [
       C('dialogue_comprehension', 'Warum kann Lisa nicht an der Besprechung teilnehmen?', ['Sie hat einen Kundentermin.', 'Sie muss zum Arzt.', 'Sie hat keine Lust.'], 0),
       C('dialogue_comprehension', 'Was macht Lisa für Selma?', ['Sie leitet Markus eine Mail weiter.', 'Sie geht zur Besprechung.', 'Sie ruft den Arzt an.'], 0),
-      C('appropriate_response', 'Ein Kollege fragt: „Kannst du heute meinen Dienst übernehmen?" Sie können nicht. Was sagen Sie höflich?', ['Tut mir leid, heute geht es leider nicht. Vielleicht kann ich dir nächste Woche helfen.', 'Nein.', 'Warum fragst du immer mich?'], 0),
+      C('appropriate_response', 'Ein Kollege fragt: „Kannst du heute meinen Dienst übernehmen?“ Sie können nicht. Was sagen Sie höflich?', ['Tut mir leid, heute geht es leider nicht. Vielleicht kann ich dir nächste Woche helfen.', 'Nein.', 'Warum fragst du immer mich?'], 0),
       R('roleplay', 'Ask a colleague for a favour. // Bir iş arkadaşından iyilik isteyin. // Zamolite kolegu za uslugu.', [
         ['Kollege', 'Hallo! Was gibt\'s?', 'Hi! What\'s up? // Merhaba! Ne var ne yok? // Zdravo! Šta ima?'],
         LT(['Könntest du mir einen Gefallen tun? Ich brauche Hilfe mit der Präsentation.', 'Mach meine Präsentation!', 'Du hast Zeit, oder?'], 0),
@@ -120,13 +120,13 @@ module.exports = {
     rd: rd('E-Mail-Knigge', 'professional', `
 Im Durchschnitt bekommen Büroangestellte jeden Tag Dutzende E-Mails. Damit Ihre Nachricht gelesen wird, sollten Sie ein paar Regeln beachten.
 
-Die Betreffzeile ist das Wichtigste. Sie sollte kurz und konkret sein: „Angebot Firma Kranz – Rückmeldung bis Freitag" ist besser als „Frage" oder „Wichtig!!!".
+Die Betreffzeile ist das Wichtigste. Sie sollte kurz und konkret sein: „Angebot Firma Kranz – Rückmeldung bis Freitag“ ist besser als „Frage“ oder „Wichtig!!!“.
 
 Kommen Sie schnell zum Punkt. Schreiben Sie im ersten Satz, worum es geht und was Sie vom Empfänger brauchen. Lange Einleitungen kosten Zeit.
 
-Überlegen Sie, wer die Mail wirklich bekommen muss. Viele Leute setzen das ganze Team „in CC", um sich abzusichern. Das führt zu vollen Postfächern und dazu, dass niemand sich verantwortlich fühlt.
+Überlegen Sie, wer die Mail wirklich bekommen muss. Viele Leute setzen das ganze Team „in CC“, um sich abzusichern. Das führt zu vollen Postfächern und dazu, dass niemand sich verantwortlich fühlt.
 
-Achten Sie auf die Anrede. In vielen deutschen Firmen schreibt man „Hallo Frau Weber" oder „Liebe Frau Weber", gegenüber Kunden aber meistens noch „Sehr geehrte Frau Weber". Wenn jemand Sie duzt, können Sie in der Antwort auch duzen.
+Achten Sie auf die Anrede. In vielen deutschen Firmen schreibt man „Hallo Frau Weber“ oder „Liebe Frau Weber“, gegenüber Kunden aber meistens noch „Sehr geehrte Frau Weber“. Wenn jemand Sie duzt, können Sie in der Antwort auch duzen.
 
 Vergessen Sie den Anhang nicht! Ein Tipp: Hängen Sie die Datei an, bevor Sie den Text schreiben.
 
@@ -134,7 +134,7 @@ Und schließlich: Schreiben Sie keine E-Mails, wenn Sie wütend sind. Warten Sie
       [['Dutzende', 'dozens // düzinelerce // desetine'], ['zum Punkt kommen', 'to get to the point // sadede gelmek // preći na stvar'], ['sich absichern', 'to cover oneself // kendini güvenceye almak // osigurati se'], ['das Postfach', 'inbox // gelen kutusu // poštanski sandučić'], ['wütend', 'angry // öfkeli // ljut']],
       [
         q('main_idea', 'Worum geht es in dem Text?', ['Tipps für gute berufliche E-Mails', 'die Geschichte der E-Mail', 'Computerprobleme im Büro'], 0),
-        q('specific_information', 'Welche Betreffzeile ist laut Text gut?', ['„Angebot Firma Kranz – Rückmeldung bis Freitag"', '„Wichtig!!!"', '„Frage"'], 0),
+        q('specific_information', 'Welche Betreffzeile ist laut Text gut?', ['„Angebot Firma Kranz – Rückmeldung bis Freitag“', '„Wichtig!!!“', '„Frage“'], 0),
         TF('Man sollte möglichst viele Kollegen in CC setzen.', false),
         q('mc_comprehension', 'Was soll man tun, wenn man wütend ist?', ['eine Nacht warten', 'sofort antworten', 'den Chef in CC setzen'], 0),
       ]),
@@ -176,7 +176,7 @@ Und schließlich: Schreiben Sie keine E-Mails, wenn Sie wütend sind. Warten Sie
         ['Jonas', 'Ja, das kann ich machen. Bis wann?', 'Yes, I can do that. By when? // Evet, yapabilirim. Ne zamana kadar? // Da, mogu. Do kada?'],
         LT(['Bis Ende des Monats, damit wir noch genug Zeit für die Bestellung haben.', 'Irgendwann.', 'Gestern.'], 0),
       ]),
-      C('appropriate_response', 'Am Ende der Besprechung sagt die Chefin: „Gibt es noch Fragen?" Sie haben keine. Was sagen Sie?', ['Nein, von meiner Seite ist alles klar.', 'Endlich vorbei!', 'Fragen? Nein, danke, ich esse nichts.'], 0),
+      C('appropriate_response', 'Am Ende der Besprechung sagt die Chefin: „Gibt es noch Fragen?“ Sie haben keine. Was sagen Sie?', ['Nein, von meiner Seite ist alles klar.', 'Endlich vorbei!', 'Fragen? Nein, danke, ich esse nichts.'], 0),
     ],
   },
   9: {
@@ -184,29 +184,29 @@ Und schließlich: Schreiben Sie keine E-Mails, wenn Sie wütend sind. Warten Sie
     v: [w('direkt', 'adjective', 'direct // doğrudan // direktan'), w('indirekt', 'adjective', 'indirect // dolaylı // indirektan'), n('Kritik', 'f', 'die Kritiken', 'criticism // eleştiri // kritika')],
     r: 'rueckmeldung besprechung',
     rd: rd('Direkt oder unhöflich?', 'culture', `
-Als Mirza aus Tuzla in einer Münchner IT-Firma anfing, war er in der ersten Woche schockiert. In einer Besprechung sagte ein Kollege zu seinem Vorschlag: „Das funktioniert so nicht." Kein „vielleicht", kein „interessante Idee, aber …". Mirza dachte, der Kollege mag ihn nicht.
+Als Mirza aus Tuzla in einer Münchner IT-Firma anfing, war er in der ersten Woche schockiert. In einer Besprechung sagte ein Kollege zu seinem Vorschlag: „Das funktioniert so nicht.“ Kein „vielleicht“, kein „interessante Idee, aber …“. Mirza dachte, der Kollege mag ihn nicht.
 
 Erst später hat er verstanden: In Deutschland trennt man im Beruf oft zwischen der Sache und der Person. Kritik an einer Idee ist keine Kritik am Menschen. Nach der Besprechung hat derselbe Kollege Mirza zum Mittagessen eingeladen, um mit ihm über den Vorschlag weiterzusprechen.
 
-Kommunikationsforscher nennen die deutsche Kommunikation „direkt" und „sachorientiert". In der Türkei oder in Bosnien ist es oft wichtiger, die Beziehung zu schützen: Man sagt Nein lieber indirekt, zum Beispiel „Das ist schwierig" oder „Wir schauen mal".
+Kommunikationsforscher nennen die deutsche Kommunikation „direkt“ und „sachorientiert“. In der Türkei oder in Bosnien ist es oft wichtiger, die Beziehung zu schützen: Man sagt Nein lieber indirekt, zum Beispiel „Das ist schwierig“ oder „Wir schauen mal“.
 
-Das kann zu Missverständnissen führen. Eine Deutsche hört „Wir schauen mal" und wartet auf eine Antwort. Ein Kollege aus Sarajevo hört „Das ist falsch" und fühlt sich verletzt.
+Das kann zu Missverständnissen führen. Eine Deutsche hört „Wir schauen mal“ und wartet auf eine Antwort. Ein Kollege aus Sarajevo hört „Das ist falsch“ und fühlt sich verletzt.
 
-Mirzas Tipp für Neue: „Nimm Kritik nicht persönlich. Und wenn du etwas nicht willst, sag es lieber klar – aber freundlich."
+Mirzas Tipp für Neue: „Nimm Kritik nicht persönlich. Und wenn du etwas nicht willst, sag es lieber klar – aber freundlich.“
 
 Übrigens: Auch innerhalb des deutschsprachigen Raums gibt es Unterschiede. In Österreich und in der Schweiz kommuniziert man oft etwas indirekter und höflicher als in Deutschland.`,
       [['trennen', 'to separate // ayırmak // razdvojiti'], ['sachorientiert', 'focused on facts // işe/konuya odaklı // usmjeren na činjenice'], ['die Beziehung', 'relationship // ilişki // odnos'], ['das Missverständnis', 'misunderstanding // yanlış anlama // nesporazum'], ['verletzt', 'hurt // kırılmış // povrijeđen']],
       [
         q('mc_comprehension', 'Warum war Mirza in der ersten Woche schockiert?', ['Ein Kollege hat seine Idee sehr direkt kritisiert.', 'Niemand hat mit ihm gesprochen.', 'Die Besprechungen waren zu lang.'], 0),
         TF('Der Kollege mochte Mirza nicht.', false),
-        q('specific_information', 'Was bedeutet „Wir schauen mal" oft in der Türkei oder Bosnien?', ['ein höfliches Nein', 'ein klares Ja', 'Wir sehen fern.'], 0),
+        q('specific_information', 'Was bedeutet „Wir schauen mal“ oft in der Türkei oder Bosnien?', ['ein höfliches Nein', 'ein klares Ja', 'Wir sehen fern.'], 0),
         q('main_idea', 'Was ist Mirzas wichtigster Rat?', ['Kritik nicht persönlich nehmen und selbst klar, aber freundlich sprechen.', 'In Deutschland nie Kritik äußern.', 'Immer indirekt antworten.'], 0),
       ]),
     c: 'Austrian German softens requests more: "Könnten Sie vielleicht …?", "Wäre es eventuell möglich …?" Swiss German speakers often use diminutives and "bitte" generously. A blunt "Das ist falsch." is more typical of Germany. // Avusturya Almancasında ricalar daha yumuşak: "Könnten Sie vielleicht …?", "Wäre es eventuell möglich …?" İsviçre\'de küçültme ekleri ve "bitte" bolca kullanılır. Sert bir "Das ist falsch." daha çok Almanya\'ya özgüdür. // U Austriji se molbe više ublažavaju: "Könnten Sie vielleicht …?", "Wäre es eventuell möglich …?" U Švicarskoj se često koriste deminutivi i "bitte". Grubo "Das ist falsch." tipičnije je za Njemačku.',
     x: [
-      C('speaker_intention', 'Eine Kollegin aus Sarajevo sagt: „Das ist ein bisschen schwierig." Was meint sie wahrscheinlich?', ['Sie möchte es eher nicht machen.', 'Sie macht es sofort.', 'Sie versteht die Frage nicht.'], 0, { audio: 'Hm, das ist ein bisschen schwierig. Wir schauen mal.' }),
+      C('speaker_intention', 'Eine Kollegin aus Sarajevo sagt: „Das ist ein bisschen schwierig.“ Was meint sie wahrscheinlich?', ['Sie möchte es eher nicht machen.', 'Sie macht es sofort.', 'Sie versteht die Frage nicht.'], 0, { audio: 'Hm, das ist ein bisschen schwierig. Wir schauen mal.' }),
       W('argument', 'Is direct communication at work better or worse? Give your opinion with one example (60–80 words). // İş yerinde doğrudan iletişim daha mı iyi, daha mı kötü? Bir örnekle görüşünüzü belirtin (60–80 sözcük). // Je li direktna komunikacija na poslu bolja ili lošija? Iznesite mišljenje s jednim primjerom (60–80 riječi).', 60, 80, ['grammar', 'coherence', 'task'],
-        'Ich finde direkte Kommunikation im Beruf meistens besser, weil sie Zeit spart. Wenn meine Chefin sagt: „Das ist falsch, bitte ändern Sie es", weiß ich genau, was ich tun muss. Aber man sollte freundlich bleiben, damit sich niemand verletzt fühlt. In meiner Heimat sagt man vieles indirekt, und manchmal versteht man dann nicht, was der andere wirklich will.', []),
+        'Ich finde direkte Kommunikation im Beruf meistens besser, weil sie Zeit spart. Wenn meine Chefin sagt: „Das ist falsch, bitte ändern Sie es“, weiß ich genau, was ich tun muss. Aber man sollte freundlich bleiben, damit sich niemand verletzt fühlt. In meiner Heimat sagt man vieles indirekt, und manchmal versteht man dann nicht, was der andere wirklich will.', []),
     ],
   },
   10: {

@@ -7,7 +7,7 @@ module.exports = {
     v: [
       n('invitation', 'f', 's', 'invitation // die Einladung // davet // poziv(nica) // la invitación'),
       n('invité', 'm', 's', 'guest // der Gast // davetli // gost // el invitado', { id: 'invite', f: { f: 'invitée' } }),
-      v('ça te dit ?', 'expression', 'do you fancy it?|are you up for it? // hast du Lust? // ister misin? // bi li ti se? // ¿te apetece?', { id: 'ca-te-dit', reg: 'informal', ex: ['Ça te dit d’aller au cinéma ?', 'Do you fancy going to the cinema? // Hast du Lust, ins Kino zu gehen? // Sinemaya gitmek ister misin? // Bi li išao u kino? // ¿Te apetece ir al cine?'] }),
+      v('ça te dit ?', 'expression', 'do you fancy it?|are you up for it? // hast du Lust? // ister misin? // jesi li za?|bi li ti se dalo? // ¿te apetece?', { id: 'ca-te-dit', reg: 'informal', ex: ['Ça te dit d’aller au cinéma ?', 'Do you fancy going to the cinema? // Hast du Lust, ins Kino zu gehen? // Sinemaya gitmek ister misin? // Bi li išao u kino? // ¿Te apetece ir al cine?'] }),
       v('volontiers', 'adverb', 'gladly|I’d love to // gern // memnuniyetle // rado // con mucho gusto' ),
       v('avec plaisir', 'expression', 'with pleasure // mit Vergnügen // zevkle // sa zadovoljstvom // con mucho gusto', { id: 'avec-plaisir' }),
       v('carrément', 'adverb', 'totally|absolutely // total|auf jeden Fall // kesinlikle // apsolutno // totalmente|por supuesto', { id: 'carrement', reg: 'informal' }),

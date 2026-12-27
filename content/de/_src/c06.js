@@ -146,7 +146,7 @@ Achtung: Wer sich nicht oder zu spät anmeldet, muss mit einem Bußgeld rechnen.
     ],
     x: [
       M('word_matching', [['Vorname', 'Emre'], ['Familienname', 'Kaya'], ['Geburtsort', 'Izmir'], ['Staatsangehörigkeit', 'türkisch'], ['Familienstand', 'ledig']]),
-      C('vocabulary_in_context', 'Auf dem Formular steht „Anschrift". Was schreiben Sie?', ['Lindenstraße 12, 50733 Köln', 'Emre Kaya', '12.04.1990'], 0),
+      C('vocabulary_in_context', 'Auf dem Formular steht „Anschrift“. Was schreiben Sie?', ['Lindenstraße 12, 50733 Köln', 'Emre Kaya', '12.04.1990'], 0),
       W('short_message', 'Fill in a registration form for yourself in German (name, date and place of birth, nationality, marital status, address). You may invent details. // Kendiniz için Almanca bir kayıt formu doldurun. Bilgileri uydurabilirsiniz. // Popunite prijavni formular za sebe na njemačkom. Možete izmisliti podatke.', 15, 40, ['spelling', 'task'],
         'Familienname: HODŽIĆ\nGeburtsname: KOVAČEVIĆ\nVorname: AMRA\nGeburtsdatum: 14.03.1994\nGeburtsort: SARAJEVO\nStaatsangehörigkeit: bosnisch-herzegowinisch\nFamilienstand: verheiratet\nAnschrift: Lindenstraße 12, 80331 München', []),
       I('vocabulary_recall', 'German for "widowed": // "dul" Almancada: // "udovac/udovica" na njemačkom:', ['verwitwet']),
@@ -178,7 +178,7 @@ Achtung: Wer sich nicht oder zu spät anmeldet, muss mit einem Bußgeld rechnen.
     v: [n('Bürokratie', 'f', '(kein Plural)', 'bureaucracy // bürokrasi // birokratija'), n('Bescheid', 'm', 'die Bescheide', 'official notice|decision // resmî karar|bildirim // rješenje|obavještenje'), n('Widerspruch', 'm', 'die Widersprüche', 'objection|appeal // itiraz // žalba|prigovor')],
     r: 'behoerde frist termin',
     rd: rd('Bürokratie in Deutschland', 'culture', `
-„Ohne Termin geht gar nichts" – diesen Satz hören Neuankömmlinge in Deutschland oft. Tatsächlich ist die deutsche Verwaltung gründlich: Für fast alles gibt es ein Formular, eine Frist und eine zuständige Stelle. Das kann anstrengend sein, hat aber auch Vorteile: Die Regeln gelten für alle, und Entscheidungen werden schriftlich begründet.
+„Ohne Termin geht gar nichts“ – diesen Satz hören Neuankömmlinge in Deutschland oft. Tatsächlich ist die deutsche Verwaltung gründlich: Für fast alles gibt es ein Formular, eine Frist und eine zuständige Stelle. Das kann anstrengend sein, hat aber auch Vorteile: Die Regeln gelten für alle, und Entscheidungen werden schriftlich begründet.
 
 Ein paar Tipps: Bewahren Sie alle Briefe vom Amt in einem Ordner auf. Wichtige Dokumente sollten immer als Kopie vorhanden sein. Wenn Sie einen Bescheid nicht verstehen, ist es Ihr gutes Recht, nachzufragen. Und wenn Sie mit einer Entscheidung nicht einverstanden sind, können Sie meistens innerhalb eines Monats Widerspruch einlegen.
 

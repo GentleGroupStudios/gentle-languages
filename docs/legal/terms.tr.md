@@ -5,7 +5,7 @@
 Son güncelleme: Aralık 2026 · Sürüm 2026-12-draft
 
 ## 1. Sağlayıcı
-Gentlingo, [şirket adı, adres] ("biz") tarafından sunulmaktadır.
+Gentlingo, Gentle Group, Girardetstraße 17, 42109 Wuppertal, Almanya ("biz") tarafından sunulmaktadır.
 
 ## 2. Hizmet
 Gentlingo; İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca için CEFR A1–C1 seviyelerinde kurslar, alıştırmalar, tekrarlar ve isteğe bağlı yapay zekâ ile konuşma özellikleri sunan bir dil öğrenme uygulamasıdır. Kurs içerikleri sürekli genişletilmektedir; taslak olarak işaretlenen içerikler henüz dil uzmanlarınca incelenmemiştir.

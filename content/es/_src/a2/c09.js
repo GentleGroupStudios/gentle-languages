@@ -107,7 +107,7 @@ module.exports = {
       n('trozo', 'm', 'trozos', 'piece|chunk // das Stück // parça // komad', { ex: ['en trozos pequeños', 'in small pieces // in kleinen Stücken // küçük parçalar halinde // na male komade'] }),
       vb('picar', 'pico,pica', 'to chop finely|to mince|to snack // fein hacken|naschen // ince doğramak|atıştırmak // sitno sjeckati|grickati', { f: { preterite: 'picó' } }),
       vb('asar', 'aso,asa', 'to roast|to grill // braten (im Ofen)|grillen // fırında pişirmek|ızgara yapmak // peći|pržiti na roštilju'),
-      vb('cocer', 'cuezo,cuece', 'to cook|to boil (food) // kochen|garen // haşlamak|pişirmek // kuhati|barenje', { n: 'o → ue and c → z in yo: cuezo. Hervir is mainly for liquids; cocer for food in water. // o → ue, yo: cuezo. Hervir für Flüssigkeiten, cocer für Lebensmittel. // o → ue, yo: cuezo. hervir sıvılar için, cocer yiyecekler için. // o → ue, yo: cuezo. hervir za tečnosti, cocer za hranu u vodi.' }),
+      vb('cocer', 'cuezo,cuece', 'to cook|to boil (food) // kochen|garen // haşlamak|pişirmek // kuhati|bariti', { n: 'o → ue and c → z in yo: cuezo. Hervir is mainly for liquids; cocer for food in water. // o → ue, yo: cuezo. Hervir für Flüssigkeiten, cocer für Lebensmittel. // o → ue, yo: cuezo. hervir sıvılar için, cocer yiyecekler için. // o → ue, yo: cuezo. hervir za tečnosti, cocer za hranu u vodi.' }),
       aj('dorado', 'dorada', 'golden (brown) // goldbraun // altın rengi|kızarmış // zlatan|zlatno-smeđ'),
       v('se dice', 'expression', 'one says|it is said // man sagt // denir // kaže se', { ex: ['¿Cómo se dice «spoon» en español?', 'How do you say “spoon” in Spanish? // Wie sagt man „spoon“ auf Spanisch? // İspanyolcada “spoon” nasıl denir? // Kako se kaže „spoon“ na španskom?'] }),
     ],

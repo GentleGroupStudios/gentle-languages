@@ -133,7 +133,7 @@ module.exports = {
     r: 'lo-siento me-encantaria ocupado venir-bien rechazar',
     v: [
       v('¡Qué pena!', 'expression', 'What a shame! // Wie schade! // Ne yazık! // Šteta!', { id: 'que-pena' }),
-      v('otra vez será', 'expression', 'maybe next time // ein andermal // başka sefere // drugi put će biti', { id: 'otra-vez-sera' }),
+      v('otra vez será', 'expression', 'maybe next time // ein andermal // başka sefere // neki drugi put|drugi put', { id: 'otra-vez-sera' }),
       n('compromiso', 'm', 'compromisos', 'commitment|prior engagement // die Verpflichtung|der Termin // taahhüt|başka bir işi olmak // obaveza', { ex: ['Tengo un compromiso.', 'I have a prior engagement. // Ich habe schon einen Termin. // Başka bir işim var. // Imam obavezu.'] }),
       v('por desgracia', 'expression', 'unfortunately // leider // ne yazık ki // nažalost', { id: 'por-desgracia' }),
       n('excusa', 'f', 'excusas', 'excuse // die Ausrede // bahane // izgovor'),

@@ -20,7 +20,7 @@ module.exports = {
       n('tiret', 'm', 's', 'dash // der Gedankenstrich // uzun çizgi // crtica|crta // la raya|el guion largo'),
       n('crochet', 'm', 's', 'square bracket // die eckige Klammer // köşeli ayraç // uglasta zagrada // el corchete'),
       n('italique', 'm', 's', 'italics // die Kursivschrift // italik // kurziv // la cursiva'),
-      aj('pointilleux', 'pointilleuse', 'fussy|meticulous // pingelig|penibel // titiz // cjepidlaka|pedantan // quisquilloso|puntilloso'),
+      aj('pointilleux', 'pointilleuse', 'fussy|meticulous // pingelig|penibel // titiz // pedantan|cjepidlački // quisquilloso|puntilloso'),
     ],
     s: [
       s('Le correcteur a relevé une coquille dans le titre.', 'The proofreader spotted a typo in the title. // Der Korrektor hat im Titel einen Druckfehler entdeckt. // Düzeltmen başlıkta bir dizgi hatası buldu. // Lektor je primijetio štamparsku grešku u naslovu. // El corrector detectó una errata en el título.', 'coquille'),

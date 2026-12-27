@@ -214,7 +214,7 @@ Would I do it again? Yes, I would. But this time, I'd bring more bread.
       gt: ['en-g-relative-clauses-defining', 'en-g-question-tags', 'en-g-indirect-questions', 'en-g-reflexive-pronouns', 'en-g-zero-first-conditional'],
       i: 'Alle Strukturen aus den Kapiteln 5–9 in einer Lektion. // 5–9. bölümlerdeki tüm yapılar tek derste. // Sve strukture iz poglavlja 5–9 u jednoj lekciji.',
       v: [
-        w('rewarding', 'adjective', 'lohnend|bereichernd // tatmin edici|doyurucu // isplativ|ispunjavajući', { ipa: '/rɪˈwɔrdɪŋ/', ex: ['Learning a language is hard but very rewarding.', 'Eine Sprache zu lernen ist schwer, aber sehr bereichernd. // Bir dil öğrenmek zor ama çok tatmin edici. // Učenje jezika je teško, ali vrlo ispunjavajuće.'] }),
+        w('rewarding', 'adjective', 'lohnend|bereichernd // tatmin edici|doyurucu // ispunjavajući|vrijedan truda', { ipa: '/rɪˈwɔrdɪŋ/', ex: ['Learning a language is hard but very rewarding.', 'Eine Sprache zu lernen ist schwer, aber sehr bereichernd. // Bir dil öğrenmek zor ama çok tatmin edici. // Učenje jezika je teško, ali vrlo ispunjavajuće.'] }),
         n('patience', 'Geduld // sabır // strpljenje', { ipa: '/ˈpeɪʃəns/', ex: ['Thank you for your patience.', 'Danke für Ihre Geduld. // Sabrınız için teşekkürler. // Hvala na strpljenju.'] }),
       ],
       r: 'patient',

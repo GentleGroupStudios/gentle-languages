@@ -14,7 +14,7 @@ module.exports = {
       n('seguimiento', 'm', 'seguimientos', 'follow-up|monitoring // die Nachverfolgung // takip // praćenje', { ex: ['una reunión de seguimiento', 'a follow-up meeting // ein Folgetreffen // takip toplantısı // sastanak za praćenje'] }),
       v('próximos pasos', 'noun', 'next steps // die nächsten Schritte // sonraki adımlar // sljedeći koraci', { id: 'proximos-pasos', g: 'm', pl: '-' }),
       n('consenso', 'm', 'consensos', 'consensus // der Konsens // uzlaşı // konsenzus'),
-      v('de cara a', 'preposition', 'with a view to|for|ahead of // im Hinblick auf // … için|… açısından // s obzirom na|za', { id: 'de-cara-a' }),
+      v('de cara a', 'preposition', 'with a view to|for|ahead of // im Hinblick auf // … için|… açısından // s ciljem|uoči|za', { id: 'de-cara-a' }),
       v('con vistas a', 'preposition', 'with a view to // mit Blick auf // … amacıyla // s ciljem', { id: 'con-vistas-a', reg: 'formal' }),
     ],
     s: [
@@ -152,7 +152,7 @@ module.exports = {
     i: 'Listen to a negotiation between a fictional textile supplier and a fictional chain of shops about price, quantities and the length of the contract. Words: la contraoferta (counter-offer), el pedido (revise), la unidad (unit), razonable. // Hör eine Verhandlung. // Bir müzakere dinleyin. // Slušajte pregovore.',
     r: 'negociar margen ceder pedido',
     v: [
-      n('contraoferta', 'f', 'contraofertas', 'counter-offer // das Gegenangebot // karşı teklif // protuponuda'),
+      n('contraoferta', 'f', 'contraofertas', 'counter-offer // das Gegenangebot // karşı teklif // kontraponuda|protuponuda'),
       aj('razonable', 'razonable', 'reasonable // vernünftig|angemessen // makul // razuman'),
     ],
     s: [
@@ -187,7 +187,7 @@ module.exports = {
     ],
     x: [
       C('appropriate_response', '—Seis euros es nuestro último precio. —…', ['¿Y si llegamos a un punto intermedio, cinco setenta y cinco?', '¡Qué caro! Adiós.', 'Vale, lo que usted diga.'], 0),
-      M('word_matching', [['estar dispuesto a', 'to be willing to // bereit sein // hazır olmak // biti spreman'], ['ceder', 'to give way // nachgeben // taviz vermek // popustiti'], ['mediar', 'to mediate // vermitteln // arabuluculuk etmek // posredovati'], ['contraoferta', 'counter-offer // Gegenangebot // karşı teklif // protuponuda']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
+      M('word_matching', [['estar dispuesto a', 'to be willing to // bereit sein // hazır olmak // biti spreman'], ['ceder', 'to give way // nachgeben // taviz vermek // popustiti'], ['mediar', 'to mediate // vermitteln // arabuluculuk etmek // posredovati'], ['contraoferta', 'counter-offer // Gegenangebot // karşı teklif // kontraponuda']], { i: 'Match. // Ordne zu. // Eşleştirin. // Povežite.' }),
       I('vocabulary_recall', 'Spanish expression for “to meet halfway”: llegar a un … // Spanisch für „sich in der Mitte treffen“: // “orta yolda buluşmak”: // „naći sredinu“:', 'llegar a un punto intermedio|punto intermedio'),
     ],
     xa: 'o0 t2 d3',

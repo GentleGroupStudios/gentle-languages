@@ -3,13 +3,16 @@ import { Linking, Platform } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { useUpdateSettings } from '@/api/hooks';
-import { Button, Card, Notice, Screen, Section, SwitchRow, Text } from '@/components/ui';
+import { Button, Card, Notice, Screen, Section, SwitchRow, Text, toast } from '@/components/ui';
 import { TimeChooser } from '@/components/shared/TimeChooser';
-import { getPermission, notificationsSupported, registerPushToken, requestPermission } from '@/features/notifications';
+import { getPermission, notificationsSupported, registerPushToken, requestPermission, sendTestReminder } from '@/features/notifications';
 import { isWithinQuietHours } from '@/features/notifications/schedule';
 import { useSettings } from '@/stores/preferences';
 
-/** Reminder time, quiet hours and notification categories. Permission is requested only when the user turns reminders on. */
+/**
+ * Daily reminder (a local notification scheduled on this phone, works offline) and quiet hours. Permission is
+ * requested only when the user turns reminders on (Android 13+: POST_NOTIFICATIONS prompt).
+ */
 export default function NotificationSettings() {
   const { t } = useTranslation();
   const s = useSettings();
@@ -30,7 +33,9 @@ export default function NotificationSettings() {
     update.mutate({ notificationsEnabled: on, reminderTime: on ? (s.reminderTime ?? '19:00') : s.reminderTime });
   };
 
-  const quiet = !!(s.quietHoursStart && s.quietHoursEnd);
+  // The API ignores null in a settings patch, so "off" is stored as an empty range (start = end), which matches
+  // nothing on the phone or on the server.
+  const quiet = !!(s.quietHoursStart && s.quietHoursEnd && s.quietHoursStart !== s.quietHoursEnd);
   const reminderInQuiet = quiet && s.reminderTime ? isWithinQuietHours(s.reminderTime, s.quietHoursStart, s.quietHoursEnd) : false;
 
   return (
@@ -50,7 +55,7 @@ export default function NotificationSettings() {
           </Section>
           <Section title={t('notifications.quietHours')}>
             <Card padded={false}>
-              <SwitchRow title={t('notifications.quietHoursEnable')} subtitle={t('notifications.quietHoursSub')} value={quiet} onValueChange={(v) => update.mutate(v ? { quietHoursStart: '22:00', quietHoursEnd: '07:00' } : { quietHoursStart: null, quietHoursEnd: null })} />
+              <SwitchRow title={t('notifications.quietHoursEnable')} subtitle={t('notifications.quietHoursSub')} value={quiet} onValueChange={(v) => update.mutate(v ? { quietHoursStart: '22:00', quietHoursEnd: '07:00' } : { quietHoursStart: '00:00', quietHoursEnd: '00:00' })} />
             </Card>
             {quiet ? (
               <>
@@ -60,15 +65,19 @@ export default function NotificationSettings() {
               </>
             ) : null}
           </Section>
-          <Section title={t('notifications.categories')}>
-            <Card padded={false}>
-              <SwitchRow title={t('notifications.streak')} value={s.notifyStreak} onValueChange={(v) => update.mutate({ notifyStreak: v })} />
-              <SwitchRow title={t('notifications.reviews')} value={s.notifyReviews} onValueChange={(v) => update.mutate({ notifyReviews: v })} />
-              <SwitchRow title={t('notifications.weekly')} value={s.notifyWeeklySummary} onValueChange={(v) => update.mutate({ notifyWeeklySummary: v })} />
-              <SwitchRow title={t('notifications.achievements')} value={s.notifyAchievements} onValueChange={(v) => update.mutate({ notifyAchievements: v })} />
-              <SwitchRow title={t('notifications.newContent')} value={s.notifyNewContent} onValueChange={(v) => update.mutate({ notifyNewContent: v })} />
-            </Card>
-          </Section>
+          {/* The per-category switches (streak, reviews, weekly summary, achievements, new content) were removed: no such
+              notifications are sent by the app or the server yet, so they did nothing. */}
+          <Text variant="caption" color="textMuted">{t('notifications.howItWorks')}</Text>
+          <Button
+            variant="secondary"
+            icon="bell"
+            label={t('notifications.test')}
+            onPress={async () => {
+              const ok = await sendTestReminder({ title: t('notifications.reminderTitle'), body: t('notifications.reminderBody', { minutes: s.dailyGoalMinutes }) });
+              toast(ok ? t('notifications.testSent') : t('notifications.denied'), ok ? 'success' : 'warning');
+            }}
+            testID="notifications-test"
+          />
         </>
       ) : null}
     </Screen>

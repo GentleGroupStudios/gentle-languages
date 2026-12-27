@@ -135,7 +135,7 @@ const ch = {
     v: [
       ph('fikir değiştirmek', 'to change one\'s mind // seine Meinung ändern // promijeniti mišljenje'),
       ph('haksızlık etmek', 'to be unfair (to someone) // jemandem Unrecht tun // biti nepravedan prema nekome'),
-      ph('hakkını vermek', 'to give someone their due|to do justice to // jemandem Gerechtigkeit widerfahren lassen // odati priznanje|dati nekome za pravo'),
+      ph('hakkını vermek', 'to give someone their due|to do justice to // jemandem Gerechtigkeit widerfahren lassen // odati priznanje|uraditi kako treba'),
     ],
     s: [
       s('Belgeseli izledikten sonra fikrimi değiştirdim.', 'After watching the documentary I changed my mind. // Ich änderte meine Meinung. // Nakon što sam pogledao dokumentarac, promijenio sam mišljenje.', 'fikrimi değiştirdim'),

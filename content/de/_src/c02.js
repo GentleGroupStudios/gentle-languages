@@ -58,9 +58,9 @@ Wenn ich an meine Grundschule in Zenica denke, sehe ich sofort Frau Begić vor m
 
 Am ersten Tag gab sie mir eine Aufgabe: Ich sollte jeden Morgen die Blumen am Fenster gießen. Das klingt nicht besonders wichtig, aber für mich war es eine Ehre. Immer wenn ich die Gießkanne holte, fühlte ich mich ein bisschen größer.
 
-Frau Begić war streng, aber gerecht. Wenn jemand seine Hausaufgaben vergessen hatte, schimpfte sie nicht. Sie fragte nur: „Und was machst du morgen anders?" Wenn wir gute Noten hatten, erzählte sie uns am Freitag eine Geschichte aus ihrer eigenen Kindheit.
+Frau Begić war streng, aber gerecht. Wenn jemand seine Hausaufgaben vergessen hatte, schimpfte sie nicht. Sie fragte nur: „Und was machst du morgen anders?“ Wenn wir gute Noten hatten, erzählte sie uns am Freitag eine Geschichte aus ihrer eigenen Kindheit.
 
-Als ich zehn war, zog meine Familie nach Deutschland. Am letzten Schultag schenkte mir Frau Begić ein kleines Heft. Auf der ersten Seite stand: „Für deine neuen Wörter." Ich schrieb in dieses Heft meine ersten deutschen Vokabeln.
+Als ich zehn war, zog meine Familie nach Deutschland. Am letzten Schultag schenkte mir Frau Begić ein kleines Heft. Auf der ersten Seite stand: „Für deine neuen Wörter.“ Ich schrieb in dieses Heft meine ersten deutschen Vokabeln.
 
 Heute bin ich selbst Lehrerin in Stuttgart. Und in meinem Klassenzimmer gibt es Blumen am Fenster – und jedes Jahr ein Kind, das sie gießen darf.`,
       [['schüchtern', 'shy // utangaç // stidljiv'], ['gießen', 'to water // sulamak // zalijevati'], ['die Ehre', 'honour // onur, şeref // čast'], ['gerecht', 'fair, just // adil // pravedan'], ['schimpfen', 'to scold // azarlamak // grditi']],
@@ -69,7 +69,7 @@ Heute bin ich selbst Lehrerin in Stuttgart. Und in meinem Klassenzimmer gibt es 
         TF('Die Autorin war als Kind sehr mutig und gesprächig.', false),
         q('specific_information', 'Was machte Frau Begić, wenn jemand die Hausaufgaben vergessen hatte?', ['Sie fragte, was das Kind morgen anders macht.', 'Sie schimpfte laut.', 'Sie rief die Eltern an.'], 0),
         TF('Die Autorin benutzte das Heft für deutsche Wörter.', true),
-        q('contextual_vocabulary', '„streng, aber gerecht" bedeutet:', ['Sie hatte klare Regeln, behandelte aber alle fair.', 'Sie war unfreundlich und unfair.', 'Sie hatte keine Regeln.'], 0),
+        q('contextual_vocabulary', '„streng, aber gerecht“ bedeutet:', ['Sie hatte klare Regeln, behandelte aber alle fair.', 'Sie war unfreundlich und unfair.', 'Sie hatte keine Regeln.'], 0),
       ]),
     x: [
       C('missing_paragraph', 'Which sentence fits best at the end of paragraph 2? // 2. paragrafın sonuna en iyi hangi cümle uyar? // Koja rečenica najbolje pristaje na kraj 2. pasusa?', ['Nach ein paar Wochen sprach ich auch mit den anderen Kindern.', 'Frau Begić hatte drei Kinder.', 'Die Schule hatte einen großen Sportplatz.'], 0),
@@ -93,7 +93,7 @@ Heute bin ich selbst Lehrerin in Stuttgart. Und in meinem Klassenzimmer gibt es 
     x: [
       C('dialogue_comprehension', 'Wann gab es bei Amras Oma Tufahije?', ['immer sonntags', 'nur an Geburtstagen', 'wenn Amra krank war'], 0),
       C('dialogue_comprehension', 'Was passierte mit Emres Sütlaç?', ['Er brannte an.', 'Er schmeckte wie bei der Mutter.', 'Er war zu süß.'], 0),
-      C('speaker_intention', 'Warum sagt Amra am Ende „Das erzähle ich dir beim nächsten Kaffee"?', ['Sie möchte sich wieder treffen.', 'Sie hat keine Lust zu reden.', 'Sie ist beleidigt.'], 0),
+      C('speaker_intention', 'Warum sagt Amra am Ende „Das erzähle ich dir beim nächsten Kaffee“?', ['Sie möchte sich wieder treffen.', 'Sie hat keine Lust zu reden.', 'Sie ist beleidigt.'], 0),
       R('guided_conversation', 'A friend asks about your childhood. Choose the right answers. // Bir arkadaşınız çocukluğunuzu soruyor. Doğru cevapları seçin. // Prijatelj pita o vašem djetinjstvu. Izaberite tačne odgovore.', [
         ['Tom', 'Was war dein Lieblingsessen, als du klein warst?', 'What was your favourite food when you were little? // Küçükken en sevdiğin yemek neydi? // Šta ti je bilo omiljeno jelo kad si bio mali?'],
         LT(['Pita mit Spinat. Wenn meine Mutter sie backte, war ich glücklich.', 'Pita mit Spinat. Als meine Mutter sie immer backte, war ich glücklich.', 'Pita mit Spinat. Wann meine Mutter sie backte, war ich glücklich.'], 0, 'Du'),

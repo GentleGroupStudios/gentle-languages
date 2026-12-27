@@ -93,7 +93,7 @@ module.exports = {
     i: 'Formal nominal chains: u cilju unapređenja saradnje, radi postizanja dogovora; when to unpack them. // Nominalketten. // İsim zincirleri.',
     r: 'unapredjenje',
     v: [
-      v('u cilju', 'preposition', 'with the aim of (+ gen.) // mit dem Ziel // … amacıyla', { reg: 'formal' }),
+      v('u cilju', 'preposition', 'with the aim of (Bosnian: + gen.) // mit dem Ziel // … amacıyla', { reg: 'formal' }),
     ],
     s: [
       s('U cilju unapređenja saradnje dogovoreno je jačanje razmjene studenata.', 'With the aim of improving cooperation, it was agreed to strengthen student exchange. // Mit dem Ziel der Verbesserung … // İşbirliğini geliştirmek amacıyla öğrenci değişiminin güçlendirilmesi kararlaştırıldı.', 'U cilju unapređenja saradnje'),

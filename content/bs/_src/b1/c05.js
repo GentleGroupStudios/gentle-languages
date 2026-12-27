@@ -108,7 +108,7 @@ module.exports = {
     r: 'kisobran',
     v: [
       n('pripovjedač', 'm', 'pripovjedači', 'narrator|storyteller // der Erzähler // anlatıcı'),
-      vb('pozajmiti', 'pozajmim,pozajme,pozajmio', 'to lend|to borrow // leihen|ausleihen // ödünç vermek|almak'),
+      vb('pozajmiti', 'pozajmim,pozajme,pozajmio', 'to lend|to borrow // leihen|ausleihen // ödünç vermek|ödünç almak'),
     ],
     s: [
       s('Možete li mi pozajmiti kišobran?', 'Could you lend me an umbrella? // Können Sie mir einen Regenschirm leihen? // Bana bir şemsiye ödünç verebilir misiniz?', 'pozajmiti'),

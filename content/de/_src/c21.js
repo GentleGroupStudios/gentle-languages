@@ -4,7 +4,7 @@ module.exports = {
   1: {
     i: 'Faults and breakdowns. // Arızalar ve aksaklıklar. // Kvarovi i zastoji.',
     v: [
-      n('Panne', 'f', 'die Pannen', 'breakdown|mishap // arıza (araç)|aksilik // kvar|pehar'),
+      n('Panne', 'f', 'die Pannen', 'breakdown|mishap // arıza (araç)|aksilik // kvar|peh'),
       n('Defekt', 'm', 'die Defekte', 'defect|fault // arıza, kusur // kvar|defekt'),
       n('Fehlermeldung', 'f', 'die Fehlermeldungen', 'error message // hata mesajı // poruka o grešci'),
       n('Störung', 'f', 'die Störungen', 'disruption|fault // arıza, kesinti // smetnja|kvar'),
@@ -54,7 +54,7 @@ module.exports = {
       ['IT-Support', 'IT-Support, Lukas Brandt. Was kann ich für Sie tun?', 'IT support, Lukas Brandt. What can I do for you? // BT destek, Lukas Brandt. Sizin için ne yapabilirim? // IT podrška, Lukas Brandt. Šta mogu učiniti za vas?'],
       ['Sabina', 'Hallo, hier ist Sabina Hadžić aus der Buchhaltung. Ich habe ein Problem mit meinem Laptop. Seit ich gestern das Update installiert habe, stürzt das Buchhaltungsprogramm ständig ab.', 'Hello, this is Sabina Hadžić from accounting. I have a problem with my laptop. Since I installed the update yesterday, the accounting program keeps crashing. // Merhaba, muhasebeden Sabina Hadžić. Dizüstü bilgisayarımla ilgili bir sorunum var. Dün güncellemeyi yüklediğimden beri muhasebe programı sürekli çöküyor. // Zdravo, ovdje Sabina Hadžić iz računovodstva. Imam problem s laptopom. Otkako sam juče instalirala ažuriranje, računovodstveni program se stalno ruši.'],
       ['IT-Support', 'Okay. Wann genau stürzt es ab?', 'Okay. When exactly does it crash? // Tamam. Tam olarak ne zaman çöküyor? // U redu. Kada se tačno ruši?'],
-      ['Sabina', 'Immer, sobald ich eine Rechnung drucken will. Dann kommt eine Fehlermeldung: „Fehler 0x80" oder so ähnlich.', 'Always as soon as I want to print an invoice. Then there\'s an error message: "Error 0x80" or something like that. // Her zaman bir fatura yazdırmak istediğim anda. Sonra bir hata mesajı çıkıyor: "Fehler 0x80" ya da buna benzer bir şey. // Uvijek čim želim odštampati fakturu. Onda izađe poruka o grešci: "Fehler 0x80" ili tako nešto.'],
+      ['Sabina', 'Immer, sobald ich eine Rechnung drucken will. Dann kommt eine Fehlermeldung: „Fehler 0x80“ oder so ähnlich.', 'Always as soon as I want to print an invoice. Then there\'s an error message: "Error 0x80" or something like that. // Her zaman bir fatura yazdırmak istediğim anda. Sonra bir hata mesajı çıkıyor: "Fehler 0x80" ya da buna benzer bir şey. // Uvijek čim želim odštampati fakturu. Onda izađe poruka o grešci: "Fehler 0x80" ili tako nešto.'],
       ['IT-Support', 'Haben Sie den Laptop neu gestartet, nachdem das Update fertig war?', 'Did you restart the laptop after the update had finished? // Güncelleme bittikten sonra bilgisayarı yeniden başlattınız mı? // Jeste li ponovo pokrenuli laptop nakon što je ažuriranje završeno?'],
       ['Sabina', 'Hm … nein, ich glaube nicht. Ich habe ihn einfach zugeklappt.', 'Hm … no, I don\'t think so. I just closed the lid. // Hm… hayır, sanmıyorum. Sadece kapağını kapattım. // Hm … ne, mislim da nisam. Samo sam ga zatvorila.'],
       ['IT-Support', 'Dann machen wir das jetzt zuerst. Bevor Sie neu starten, speichern Sie bitte alle offenen Dateien. Wenn es danach immer noch nicht geht, verbinde ich mich per Fernwartung mit Ihrem Laptop.', 'Then let\'s do that first. Before you restart, please save all open files. If it still doesn\'t work after that, I\'ll connect to your laptop by remote maintenance. // O zaman önce bunu yapalım. Yeniden başlatmadan önce lütfen açık dosyaları kaydedin. Sonrasında hâlâ çalışmazsa bilgisayarınıza uzaktan bağlanırım. // Onda to prvo uradimo. Prije nego što ponovo pokrenete, molim vas sačuvajte sve otvorene datoteke. Ako ni poslije ne bude radilo, povezat ću se na vaš laptop daljinski.'],
@@ -96,7 +96,7 @@ module.exports = {
     v: [n('Schadensmeldung', 'f', 'die Schadensmeldungen', 'damage report|claim // hasar bildirimi // prijava štete'), n('Versicherung', 'f', 'die Versicherungen', 'insurance // sigorta // osiguranje'), n('Haupthahn', 'm', 'die Haupthähne', 'main water valve // ana vana // glavni ventil')],
     r: 'undicht tropfen nachbar',
     rd: rd('Die Schadensmeldung', 'professional', `
-Hausratversicherung „Sicher Wohnen" – Schadensmeldung
+Hausratversicherung „Sicher Wohnen“ – Schadensmeldung
 
 Versicherungsnehmer: Mirsad Kovačević, Lindenstraße 14, 70173 Stuttgart
 Vertragsnummer: HR-2287-445
@@ -167,12 +167,12 @@ Mirsad Kovačević`,
     r: 'missverstaendnis wie-bitte',
     s: [
       s('Habe ich Sie richtig verstanden, dass der Termin am Freitag ist?', 'Did I understand you correctly that the appointment is on Friday? // Randevunun cuma günü olduğunu doğru mu anladım? // Jesam li vas dobro razumio da je termin u petak?', 'richtig verstanden'),
-      s('Was meinen Sie mit „zeitnah"?', 'What do you mean by "promptly"? // "Zeitnah" ile ne demek istiyorsunuz? // Šta mislite pod "zeitnah"?', 'meinen'),
+      s('Was meinen Sie mit „zeitnah“?', 'What do you mean by "promptly"? // "Zeitnah" ile ne demek istiyorsunuz? // Šta mislite pod "zeitnah"?', 'meinen'),
       s('Wir sollten das kurz klären, bevor wir weitermachen.', 'We should clarify that briefly before we continue. // Devam etmeden önce bunu kısaca netleştirmeliyiz. // Trebali bismo to kratko razjasniti prije nego nastavimo.', 'klären'),
     ],
     x: [
       C('appropriate_response', 'Die Mitarbeiterin spricht sehr schnell und Sie verstehen die Nummer nicht. Was sagen Sie?', ['Entschuldigung, könnten Sie die Nummer bitte langsamer wiederholen?', 'Was?', 'Sprechen Sie Englisch, bitte.'], 0),
-      C('appropriate_response', 'Der Techniker sagt: „Wir kommen zeitnah." Sie wissen nicht, was das genau heißt.', ['Was meinen Sie mit „zeitnah"? Heute oder diese Woche?', 'Okay, danke.', 'Zeitnah ist schlecht.'], 0),
+      C('appropriate_response', 'Der Techniker sagt: „Wir kommen zeitnah.“ Sie wissen nicht, was das genau heißt.', ['Was meinen Sie mit „zeitnah“? Heute oder diese Woche?', 'Okay, danke.', 'Zeitnah ist schlecht.'], 0),
       M('word_matching', [['Könnten Sie das buchstabieren?', 'einen Namen Buchstabe für Buchstabe hören'], ['Habe ich Sie richtig verstanden …?', 'prüfen, ob man etwas richtig verstanden hat'], ['Was meinen Sie mit …?', 'nach der Bedeutung fragen'], ['Könnten Sie das wiederholen?', 'etwas noch einmal hören']]),
     ],
   },

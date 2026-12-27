@@ -42,7 +42,7 @@ module.exports = {
     r: 'devoir pouvoir conseiller essayer sieste',
     v: [
       n('conseil', 'm', 's', 'piece of advice|tip // der Rat(schlag)|der Tipp // öğüt|tavsiye // savjet // el consejo', { n: 'Countable in French: un conseil, des conseils. // Zählbar: un conseil, des conseils. // Fransızcada sayılabilir: un conseil, des conseils. // Brojiv: un conseil, des conseils. // Contable: un conseil, des conseils.' }),
-      v('tu devrais', 'expression', 'you should // du solltest // -malısın // trebao|trebala bi // deberías', { id: 'tu-devrais' }),
+      v('tu devrais', 'expression', 'you should // du solltest // -malısın // trebao bi|trebala bi // deberías', { id: 'tu-devrais' }),
       v('il vaudrait mieux', 'expression', 'it would be better (to) // es wäre besser // … daha iyi olur // bilo bi bolje // sería mejor|más valdría', { id: 'il-vaudrait-mieux' }),
       v('pourquoi ne pas … ?', 'expression', 'why not …? // warum nicht …? // neden … değil? // zašto ne …? // ¿por qué no …?', { id: 'pourquoi-ne-pas' }),
       aj('efficace', '', 'effective // wirksam|effektiv // etkili // djelotvoran|efikasan // eficaz'),

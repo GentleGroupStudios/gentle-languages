@@ -150,7 +150,7 @@ module.exports = {
         n('winner', 'Gewinner(in)|Sieger(in) // kazanan // pobjednik|pobjednica', { ipa: '/ˈwɪnɚ/', ex: ['And the winner is … Lisa!', 'Und die Gewinnerin ist … Lisa! // Ve kazanan … Lisa! // A pobjednica je … Lisa!'] }),
         n('contest', 'Wettbewerb // yarışma // takmičenje', { ipa: '/ˈkɑntɛst/', ex: ['She won a singing contest.', 'Sie hat einen Gesangswettbewerb gewonnen. // Bir şarkı yarışması kazandı. // Pobijedila je na takmičenju u pjevanju.'], n: 'BrE oft: competition. // BrE\'de genelde competition. // BrE često: competition.' }),
         w('in first place', 'phrase', 'auf Platz eins|auf dem ersten Platz // birinci sırada // na prvom mjestu', { id: 'in-first-place', ex: ['In first place is the pizza place on Main Street.', 'Auf Platz eins liegt die Pizzeria in der Main Street. // Birinci sırada Main Street\'teki pizzacı var. // Na prvom mjestu je picerija u Main Streetu.'], n: 'Auch: in second/third/last place. // Ayrıca: in second/third/last place. // Također: in second/third/last place.' }),
-        w('top ten', 'phrase', 'Top Ten|die zehn Besten // ilk on // prvih deset|top deset', { id: 'top-ten', ex: ["It's in the top ten.", 'Es ist unter den Top Ten. // İlk on içinde. // Među prvih je deset.'] }),
+        w('top ten', 'phrase', 'Top Ten|die zehn Besten // ilk on // prvih deset|top deset', { id: 'top-ten', ex: ["It's in the top ten.", 'Es ist unter den Top Ten. // İlk on içinde. // Među prvih deset je.'] }),
       ],
       r: 'favorite number prize',
       s: [

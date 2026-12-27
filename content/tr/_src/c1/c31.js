@@ -95,7 +95,7 @@ const ch = {
     i: 'Listening: voices from Anatolia – a (fictional) oral-history recording with an elderly woman from the Aegean region; understanding dialect features in context. // Hören: Stimmen aus Anatolien. // Slušanje: glasovi iz Anadolije.',
     v: [
       n('gari', 'so|now|then (Aegean discourse word) // also|nun (ägäisches Diskurswort) // pa|eto|sad (egejska diskursna riječ)', { reg: 'informal' }),
-      n('Yörük', 'Yörük (traditionally nomadic Turkmen groups) // Yörük (traditionell nomadische Gruppen) // Jürük (tradicionalno nomadske grupe)'),
+      n('Yörük', 'Yörük (traditionally nomadic Turkmen groups) // Yörük (traditionell nomadische Gruppen) // Juruk (tradicionalno nomadske grupe)'),
       ph('sözlü tarih', 'oral history // die Oral History|mündliche Geschichte // usmena historija'),
     ],
     s: [

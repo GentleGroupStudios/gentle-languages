@@ -11,6 +11,7 @@ import { applyMe, useActiveCourse, useLang } from '@/api/hooks';
 import { Button, Card, EmptyState, Icon, Notice, QueryView, Screen, Text } from '@/components/ui';
 import { CEFR_LEVELS } from '@/config/languages';
 import { useTheme } from '@/design/theme';
+import { placementPlan, placementPosition, shouldStopPlacement } from '@/features/assessment/placement';
 import { ExercisePlayer } from '@/features/exercises/ExercisePlayer';
 import { summarize, type SessionState } from '@/features/exercises/session';
 import { useIsOnline } from '@/features/offline';
@@ -50,7 +51,17 @@ export default function Assessment() {
       return api.assessments.level(level!, courseId!, signal);
     },
   });
-  const exercises = useMemo(() => q.data?.sections.flatMap((s) => s.exercises) ?? [], [q.data]);
+  // placement runs easiest level first and stops by itself once a level is too hard
+  const plan = useMemo(() => (kind === 'placement' && q.data ? placementPlan(q.data.sections) : null), [kind, q.data]);
+  const exercises = useMemo(() => plan?.exercises ?? q.data?.sections.flatMap((s) => s.exercises) ?? [], [plan, q.data]);
+  const stopWhen = useCallback((s: SessionState) => (plan ? shouldStopPlacement(s, plan.levelOf) : false), [plan]);
+  const progressHint = useCallback(
+    (s: SessionState) => {
+      const p = plan ? placementPosition(s, plan.levelOf) : null;
+      return p ? t('assessment.levelProgress', p) : null;
+    },
+    [plan, t],
+  );
   const [deadline, setDeadline] = useState<number | null>(null);
 
   const onFinish = useCallback(
@@ -83,7 +94,12 @@ export default function Assessment() {
   }
 
   if (started && q.data) {
-    return <ExercisePlayer exercises={exercises} title={q.data.title} feedback={false} retryWrong={false} deadline={deadline} onFinish={onFinish} onExit={() => (router.canGoBack() ? router.back() : router.replace('/'))} exitConfirmTitle={t('assessment.exitTitle')} exitConfirmMessage={t('assessment.exitMessage')} />;
+    return (
+      <ExercisePlayer exercises={exercises} title={q.data.title} feedback={false} retryWrong={false} deadline={deadline} onFinish={onFinish} onExit={() => (router.canGoBack() ? router.back() : router.replace('/'))} exitConfirmTitle={t('assessment.exitTitle')} exitConfirmMessage={t('assessment.exitMessage')}
+        dontKnowEverywhere
+        {...(plan ? { stopWhen, progressHint, finishEarlyLabel: t('assessment.tooHard') } : null)}
+      />
+    );
   }
 
   return (

@@ -24,8 +24,8 @@ export type Dict = typeof en;
 const dicts: Record<Locale, Dict> = { en, de, tr, bs, es, fr };
 export const t = (l: Locale): Dict => dicts[l];
 
-export type PageKey = 'home' | 'privacy' | 'terms' | 'support' | 'delete-account';
-export const pages: PageKey[] = ['home', 'privacy', 'terms', 'support', 'delete-account'];
+export type PageKey = 'home' | 'privacy' | 'terms' | 'support' | 'delete-account' | 'imprint';
+export const pages: PageKey[] = ['home', 'privacy', 'terms', 'support', 'delete-account', 'imprint'];
 
 /** Path of a page in a locale, always with a trailing slash: /, /de/, /privacy/, /de/privacy/ */
 export function pathFor(locale: Locale, page: PageKey = 'home'): string {

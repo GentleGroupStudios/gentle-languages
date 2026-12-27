@@ -49,7 +49,7 @@ module.exports = {
     i: 'Infinitive clauses after verbs of perception and laisser: j’entends la pluie tomber / tomber la pluie; je les vois partir; participle agreement in perception structures. // Infinitivsätze nach Wahrnehmungsverben. // Algı fiillerinden sonra mastar cümleleri. // Infinitivne rečenice nakon glagola opažanja. // Oraciones de infinitivo tras verbos de percepción.',
     r: 'urbaniste beton bitume',
     v: [
-      n('parvis', 'm', '-', 'square in front of a building|forecourt // der Vorplatz // ön avlu|meydan // predvorje|plato // el atrio|la explanada'),
+      n('parvis', 'm', '-', 'square in front of a building|forecourt // der Vorplatz // ön avlu|meydan // plato ispred zgrade|predvorje // el atrio|la explanada'),
       n('esplanade', 'f', 's', 'esplanade // die Esplanade // gezinti alanı // esplanada // la explanada'),
       n('berge', 'f', 's', 'riverbank // das Ufer // ırmak kıyısı // obala (rijeke) // la orilla|la ribera'),
     ],

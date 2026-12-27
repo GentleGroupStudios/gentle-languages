@@ -9,7 +9,7 @@ module.exports = {
     v: [
       vb('rebatir', 'rebato,rebate', 'to counter|to rebut // widerlegen|entgegnen // çürütmek // pobiti|osporiti'),
       n('réplica', 'f', 'réplicas', 'reply|rebuttal; replica // die Erwiderung; die Nachbildung // karşılık|cevap; replika // replika|odgovor', { id: 'replica' }),
-      n('contraargumento', 'm', 'contraargumentos', 'counter-argument // das Gegenargument // karşı argüman // protuargument'),
+      n('contraargumento', 'm', 'contraargumentos', 'counter-argument // das Gegenargument // karşı argüman // kontraargument|protuargument'),
       n('moderador', 'm', 'moderadores', 'moderator|presenter of a debate // der Moderator // moderatör // moderator', { f: { feminine: 'moderadora' } }),
       v('cara a cara', 'noun', 'head-to-head debate; face to face // das Duell|das Streitgespräch; von Angesicht zu Angesicht // yüz yüze tartışma // sučeljavanje; licem u lice', { id: 'cara-a-cara', g: 'm', pl: '-' }),
       vb('discrepar', 'discrepo,discrepa', 'to disagree // anderer Meinung sein // aynı fikirde olmamak // ne slagati se', { reg: 'formal' }),

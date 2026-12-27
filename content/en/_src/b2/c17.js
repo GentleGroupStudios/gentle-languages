@@ -106,7 +106,7 @@ My view is simple. Use AI as you would use a very fast, very well-read assistant
     5: {
       i: 'Spekulieren mit gemischten Konditionalsätzen: Wenn Maschinen denken könnten … // Karma koşul cümleleriyle tahmin yürütmek: Makineler düşünebilseydi … // Spekulisati miješanim kondicionalnim rečenicama: Kad bi mašine mogle misliti …',
       v: [
-        w('self-aware', 'adjective', 'selbstbewusst (mit Bewusstsein) // öz farkındalığa sahip // svjestan sebe', { id: 'self-aware', ex: ['If machines were self-aware, would they have rights?', 'Wenn Maschinen ein Bewusstsein hätten, hätten sie dann Rechte? // Makineler öz farkındalığa sahip olsaydı hakları olur muydu? // Kad bi mašine bile svjesne sebe, bi li imale prava?'] }),
+        w('self-aware', 'adjective', 'sich seiner selbst bewusst|mit eigenem Bewusstsein // öz farkındalığa sahip // svjestan sebe', { id: 'self-aware', ex: ['If machines were self-aware, would they have rights?', 'Wenn Maschinen ein Bewusstsein hätten, hätten sie dann Rechte? // Makineler öz farkındalığa sahip olsaydı hakları olur muydu? // Kad bi mašine bile svjesne sebe, bi li imale prava?'] }),
       ],
       r: 'artificial-intelligence invent internet',
       s: [

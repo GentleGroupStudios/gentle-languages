@@ -5,7 +5,7 @@
 Stand: Dezember 2026 · Version 2026-12-draft
 
 ## 1. Verantwortlicher
-[Firmenname, Anschrift, E-Mail] („wir“) ist Verantwortlicher für die Verarbeitung personenbezogener Daten in der App und auf der Website Gentlingo. Kontakt für Datenschutzfragen: [Datenschutz-E-Mail].
+Gentle Group, Girardetstraße 17, 42109 Wuppertal, Deutschland, office@gentlegroup.de („wir“) ist Verantwortlicher für die Verarbeitung personenbezogener Daten in der App und auf der Website Gentlingo. Kontakt für Datenschutzfragen: office@gentlegroup.de.
 
 ## 2. Welche Daten wir verarbeiten und warum
 | Daten | Zweck | Rechtsgrundlage (DSGVO) |
@@ -27,7 +27,7 @@ Wir verkaufen keine personenbezogenen Daten, zeigen keine Werbung und verwenden 
 - KI-Funktionen (optional): Anthropic PBC, USA — Gesprächstexte und Schreibeinreichungen werden zur Erzeugung einer Antwort übermittelt. [Auftragsverarbeitungsvertrag und Übermittlungsgrundlage, z. B. EU-Standardvertragsklauseln, bestätigen.]
 - Sprachfunktionen (optional): Microsoft Azure AI Speech — Audio wird zur Erkennung übermittelt und von uns nicht gespeichert. [Region bestätigen.]
 - Push-Benachrichtigungen: Expo (650 Industries), Apple Push Notification Service, Firebase Cloud Messaging.
-- E-Mail-Versand: [SMTP-Anbieter].
+- E-Mail-Versand: netcup GmbH, Karlsruhe, Deutschland.
 
 ## 4. Speicherdauer
 - Konto- und Lerndaten: bis zur Löschung Ihres Kontos.
@@ -37,7 +37,7 @@ Wir verkaufen keine personenbezogenen Daten, zeigen keine Werbung und verwenden 
 - Technische Protokolle: [30] Tage.
 
 ## 5. Ihre Rechte
-Sie haben das Recht auf Auskunft, Berichtigung, Datenübertragbarkeit (Profil → Datenschutz → Meine Daten exportieren), Löschung (Profil → Datenschutz → Konto löschen), Einschränkung und Widerspruch, auf jederzeitigen Widerruf von Einwilligungen sowie auf Beschwerde bei einer Aufsichtsbehörde. Kontakt: [Datenschutz-E-Mail].
+Sie haben das Recht auf Auskunft, Berichtigung, Datenübertragbarkeit (Profil → Datenschutz → Meine Daten exportieren), Löschung (Profil → Datenschutz → Konto löschen), Einschränkung und Widerspruch, auf jederzeitigen Widerruf von Einwilligungen sowie auf Beschwerde bei einer Aufsichtsbehörde. Kontakt: office@gentlegroup.de.
 
 ## 6. Kinder
 Die App richtet sich an Personen ab [16] Jahren bzw. an jüngere Personen mit Zustimmung der Erziehungsberechtigten, sofern erforderlich.

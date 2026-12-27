@@ -170,7 +170,7 @@ module.exports = {
     i: 'Culture: French cinema and its institutions — the Lumière brothers, the CNC, the avance sur recettes, the Cannes festival, the Césars, the “cultural exception”, and the Avignon theatre festival. // Kultur: das französische Kino und seine Institutionen. // Kültür: Fransız sineması ve kurumları. // Kultura: francuski film i institucije. // Cultura: el cine francés y sus instituciones.',
     r: 'septieme-art festival long-metrage realisateur',
     v: [
-      v('exception culturelle', 'noun', 'cultural exception // die kulturelle Ausnahme // kültürel istisna // kulturna iznimka // la excepción cultural', { id: 'exception-culturelle', g: 'f', pl: '-' }),
+      v('exception culturelle', 'noun', 'cultural exception // die kulturelle Ausnahme // kültürel istisna // kulturni izuzetak|kulturna iznimka // la excepción cultural', { id: 'exception-culturelle', g: 'f', pl: '-' }),
       v('avance sur recettes', 'noun', 'advance on receipts (French film funding) // der Vorschuss auf Einnahmen // gişe gelirine karşı avans // predujam na prihode // el anticipo sobre taquilla', { id: 'avance-sur-recettes', g: 'f', pl: '-' }),
     ],
     s: [

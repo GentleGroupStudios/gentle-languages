@@ -42,6 +42,33 @@ function contract(s) {
 }
 function uniq(a) { return [...new Set(a)]; }
 const ap = (l) => uniq([...l, ...l.map((x) => x.replace(/’/g, "'"))]);
+// German noun glosses are also accepted without article; weak adjective endings become strong
+// ("der spanische Ausweis" → "spanischer Ausweis", "das hohe Alter" → "hohes Alter", "der Deutsche" → "Deutscher").
+const DE_NOMADJ = new Set("Deutsche Erwachsene Bekannte Verwandte Angestellte Beamte Kranke Jugendliche Arbeitslose Reisende Vorsitzende Abgeordnete Fremde Alte Tote Verletzte Gefangene Selbstständige Selbständige Auszubildende Studierende Behinderte Obdachlose Geflüchtete Heilige Gesandte Verlobte Geliebte Vorgesetzte Beschuldigte Angeklagte Verdächtige Betroffene Freiwillige Überlebende Verstorbene Lehrende Arme Reiche Blinde Liebste Delegierte Bedienstete Sachverständige Geschädigte Interessierte Anwesende Lernende Mitreisende Einheimische Gleichaltrige Alleinerziehende Berufstätige Minderjährige Volljährige Gläubige Prominente Hinterbliebene Pflegebedürftige Wahlberechtigte Asylsuchende Schutzsuchende Werktätige Hausangestellte Zugezogene Neue Ungläubige Illegale Promovierte Abwesende Schwerverletzte Bundesangestellte Ehrenamtliche Kriminelle Intellektuelle Grüne Liberale Konservative Radikale Linke Rechte Weise Fromme Gelehrte Gewählte Beauftragte Bevollmächtigte Erziehungsberechtigte Unterhaltsberechtigte Versicherte Arbeitssuchende Leidtragende Notleidende Hilfsbedürftige Kriegsversehrte Vertriebene Heranwachsende Halbwüchsige Ältere Jüngere Kleine Große Erste Letzte".split(' '));
+function deStrongSeg(seg) {
+  const m = seg.match(/^(der|die|das) (.+)$/);
+  if (!m) return seg;
+  const art = m[1]; const ws = m[2].split(' '); const out = []; let i = 0;
+  for (; i < ws.length; i++) {
+    const w = ws[i];
+    if (/^\p{Lu}/u.test(w) || /^[(„"]/.test(w)) break;
+    if (['die', 'der', 'das', 'eine', 'ohne', 'gegen', 'zwischen'].includes(w)) out.push(w);
+    else if (art === 'der' && /e$/.test(w)) out.push(w + 'r');
+    else if (art === 'das' && /e$/.test(w)) out.push(w + 's');
+    else if (art === 'die' && /en$/.test(w)) out.push(w.slice(0, -1));
+    else out.push(w);
+  }
+  if (i < ws.length) {
+    const h = ws[i]; const core = h.replace(/[,;.:)]+$/, ''); const tail = h.slice(core.length);
+    if (art === 'der' && DE_NOMADJ.has(core)) out.push(core + 'r' + tail);
+    else if (art === 'das' && DE_NOMADJ.has(core)) out.push(core + 's' + tail);
+    else if (art === 'die' && /en$/.test(core) && DE_NOMADJ.has(core.slice(0, -1)) && i === ws.length - 1) out.push(core.slice(0, -1) + tail);
+    else out.push(h);
+    out.push(...ws.slice(i + 1));
+  }
+  return out.join(' ');
+}
+const deNoArticle = (d) => d.split('; ').map(deStrongSeg).join('; ');
 function tl(s, { noun = false, sentence = false } = {}) {
   const p = s.split(SEP);
   if (p.length !== 5) throw new Error('translation list needs 5 parts (en // de // tr // bs // es): ' + s);
@@ -49,7 +76,7 @@ function tl(s, { noun = false, sentence = false } = {}) {
   for (const [k, a] of Object.entries({ en, de, tr, bs, es })) if (!a.length) throw new Error('empty ' + k + ' in: ' + s);
   if (sentence) en = uniq([...en, ...en.map(contract)]);
   if (noun) {
-    de = uniq(de.flatMap((d) => { const m = d.match(/^(der|die|das) (.+)$/); return m ? [d, m[2]] : [d]; }));
+    de = uniq(de.flatMap((d) => { const m = d.match(/^(der|die|das) (.+)$/); return m ? [d, deNoArticle(d)] : [d]; }));
     es = uniq(es.flatMap((d) => { const m = d.match(/^(el|la|los|las) (.+)$/); return m ? [d, m[2]] : [d]; }));
   }
   return { en: ap(en), de: ap(de), tr: ap(tr), bs: ap(bs), es: ap(es) };

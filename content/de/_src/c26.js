@@ -82,7 +82,7 @@ module.exports = {
       Z('multiple_blanks', 'Wo kommst du ___? – Aus Bern. Und wo fährst du jetzt ___? – Nach Basel.', [['her', ['her', 'hin', 'rein']], ['hin', ['hin', 'her', 'raus']]]),
       C('mc_comprehension', 'Sie stehen im Zimmer. Jemand klopft. Was sagen Sie?', ['Herein!', 'Hinein!', 'Hinaus!'], 0),
       K('word_categorization', [['zum Sprecher hin (her-)', ['Komm herein!', 'Komm herunter!', 'Woher?']], ['vom Sprecher weg (hin-)', ['Geh hinaus!', 'Geh hinauf!', 'Wohin?']]]),
-      I('sentence_transformation', 'Fragen Sie mit „hin" am Ende: Wohin fahrt ihr im Sommer?', ['Wo fahrt ihr im Sommer hin?']),
+      I('sentence_transformation', 'Fragen Sie mit „hin“ am Ende: Wohin fahrt ihr im Sommer?', ['Wo fahrt ihr im Sommer hin?']),
     ],
   },
   5: {
@@ -125,7 +125,7 @@ Den Antrag auf Entschädigung stellen Sie online, in der App oder mit dem Fahrga
         TF('Wenn man mindestens 20 Minuten Verspätung erwartet, darf man einen anderen Zug nehmen.', true),
         q('mc_comprehension', 'Wann darf man ein Taxi nehmen?', ['wenn der letzte Zug ausfällt und man nicht vor Mitternacht ankommt', 'immer bei 30 Minuten Verspätung', 'nie'], 0),
         q('specific_information', 'Wie lange hat man Zeit für den Antrag?', ['ein Jahr', 'einen Monat', 'zwei Wochen'], 0),
-        q('contextual_vocabulary', '„Belege aufheben" bedeutet hier:', ['Quittungen nicht wegwerfen', 'Quittungen vom Boden aufheben', 'Quittungen ungültig machen'], 0),
+        q('contextual_vocabulary', '„Belege aufheben“ bedeutet hier:', ['Quittungen nicht wegwerfen', 'Quittungen vom Boden aufheben', 'Quittungen ungültig machen'], 0),
       ]),
     x: [
       C('scenario_decision', 'Ihr Regionalzug hat 40 Minuten Verspätung. Ein ICE fährt in 5 Minuten zum gleichen Ziel. Sie haben ein Sparpreis-Ticket. Was dürfen Sie?', ['den ICE nehmen, weil die Zugbindung aufgehoben ist', 'nichts, ich muss warten', 'ein Taxi auf Kosten der Bahn nehmen'], 0),
@@ -189,7 +189,7 @@ Den Antrag auf Entschädigung stellen Sie online, in der App oder mit dem Fahrga
     x: [
       Z('multiple_blanks', 'Ich stelle den Koffer neben ___ Tür. Jetzt steht er neben ___ Tür. Geh mal ___ (nach unten), dort ist das Fundbüro. Es ist ___ (Position) im Untergeschoss.', [['die', ['die', 'der', 'den']], ['der', ['der', 'die', 'den']], ['runter', ['runter', 'unten', 'rauf']], ['unten', ['unten', 'runter', 'oben']]]),
       C('correct_sentence_selection', 'Which sentence is correct? // Hangi cümle doğru? // Koja rečenica je tačna?', ['Wo fährt der Zug hin?', 'Wo fährt der Zug her hin?', 'Wohin fährt der Zug hin?'], 0),
-      I('sentence_transformation', 'Fragen Sie nach der Herkunft mit „her" am Ende: Woher kommt dieser Zug?', ['Wo kommt dieser Zug her?']),
+      I('sentence_transformation', 'Fragen Sie nach der Herkunft mit „her“ am Ende: Woher kommt dieser Zug?', ['Wo kommt dieser Zug her?']),
       M('definition_matching', [['die Durchsage', 'eine Information über Lautsprecher'], ['der Ersatzverkehr', 'Busse statt Züge'], ['überbucht', 'mehr Passagiere als Plätze'], ['das Fundbüro', 'Hier bekommt man verlorene Sachen zurück.']]),
       P('answer_spoken_question', { q: 'Erzählen Sie von einer Reise, bei der etwas schiefgegangen ist.', model: 'Letzten Sommer ist mein Flug nach Antalya ausgefallen. Wir mussten eine Nacht im Hotel am Flughafen bleiben. Am nächsten Tag hat alles geklappt, und später habe ich eine Entschädigung von 400 Euro bekommen.' }),
     ],

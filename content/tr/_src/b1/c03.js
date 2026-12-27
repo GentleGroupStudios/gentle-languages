@@ -206,7 +206,7 @@ module.exports = {
     v: [
       adj('mümkün', 'possible // möglich // moguć', { id: 'mumkun-b1' }),
       adj('imkânsız', 'impossible // unmöglich // nemoguć'),
-      adj('şart', 'essential|a must // Bedingung|unerlässlich // uslov|obavezno', { ex: ['Ehliyet şart.', 'A driving licence is a must. // Führerschein ist Pflicht. // Vozačka je uslov.'] }),
+      adj('şart', 'essential|a must // unerlässlich|Bedingung // neophodno|obavezno|uslov', { ex: ['Ehliyet şart.', 'A driving licence is a must. // Führerschein ist Pflicht. // Vozačka je uslov.'] }),
       ph('yeterli', 'enough|sufficient // ausreichend|genug // dovoljan', { id: 'yeterli-b1' }),
     ],
     s: [

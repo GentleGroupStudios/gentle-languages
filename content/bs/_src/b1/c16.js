@@ -61,7 +61,7 @@ module.exports = {
       v('skroman', 'adjective', 'modest // bescheiden // alçakgönüllü|mütevazı', { f: { f: 'skromna', n: 'skromno' } }),
       v('bezbrižan', 'adjective', 'carefree // sorglos // kaygısız', { f: { f: 'bezbrižna', n: 'bezbrižno' } }),
       n('uspomena', 'f', 'uspomene', 'memory|keepsake // die Erinnerung|das Andenken // anı|hatıra'),
-      n('stoka', 'f', null, 'livestock // das Vieh // hayvanlar|büyükbaş'),
+      n('stoka', 'f', null, 'livestock // das Vieh // çiftlik hayvanları|büyükbaş hayvanlar'),
       v('viknuti', 'verb', 'to shout // rufen // seslenmek|bağırmak'),
     ],
     rd: rd('Three generations // Drei Generationen // Üç kuşak', 'story',
@@ -73,7 +73,7 @@ module.exports = {
         q('true_false', 'Mirsada’s mother called her on the phone when lunch was ready. // Mirsadas Mutter rief sie per Telefon zum Essen. // Mirsada’nın annesi yemek hazır olunca onu telefonla arardı.', TF, 1),
         q('mc_comprehension', 'What does Dino do when he visits his grandma? // Was macht Dino bei seiner Oma? // Dino ninesini ziyaret edince ne yapıyor?', ['He leaves his phone in his pocket and listens to her. // Er lässt das Handy in der Tasche und hört zu. // Telefonu cebinde bırakıp onu dinliyor.', 'He shows her videos. // Er zeigt ihr Videos. // Ona video gösteriyor.', 'He studies. // Er lernt. // Ders çalışıyor.'], 0),
       ],
-      [['nana', 'grandma (Bosniak usage) // Oma (bosniakisch) // nine (Boşnak kullanımı)'], ['stoka', 'livestock // das Vieh // hayvanlar|büyükbaş'], ['u jednom pravcu', 'one way // pro Weg // tek yön'], ['viknuti', 'to shout // rufen // seslenmek|bağırmak'], ['sačuvati', 'to keep|to preserve // bewahren // saklamak|korumak']]),
+      [['nana', 'grandma (Bosniak usage) // Oma (bosniakisch) // nine (Boşnak kullanımı)'], ['stoka', 'livestock // das Vieh // çiftlik hayvanları|büyükbaş hayvanlar'], ['u jednom pravcu', 'one way // pro Weg // tek yön'], ['viknuti', 'to shout // rufen // seslenmek|bağırmak'], ['sačuvati', 'to keep|to preserve // bewahren // saklamak|korumak']]),
     x: [
       K('word_categorization', [['Hajra’s childhood // Hajras Kindheit // Hajra’nın çocukluğu', ['selo', 'stoka', 'pješke u školu']], ['Mirsada’s childhood // Mirsadas Kindheit // Mirsada’nın çocukluğu', ['neboder', 'igra ispred zgrade', 'ljeto kod nane']], ['Dino today // Dino heute // bugün Dino', ['video-poziv', 'poruke', 'studij u Sarajevu']]]),
       I('complete_sentence', 'Complete from the text: “Sve ___ se slažu u jednom.” // Ergänze aus dem Text: // Metinden tamamlayın:', 'troje'),

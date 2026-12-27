@@ -197,7 +197,7 @@ module.exports = {
       n('vouvoiement', 'm', '-', 'using vous (formal address) // das Siezen // « vous » diye hitap // persiranje // el tratamiento de usted' ),
       n('tutoiement', 'm', '-', 'using tu (informal address) // das Duzen // « tu » diye hitap // tikanje // el tuteo'),
       n('familiarité', 'f', 's', 'over-familiarity|informality // die Vertraulichkeit|Plumpvertraulichkeit // laubalilik|samimiyet // prisnost|familijarnost // la familiaridad|las confianzas', { id: 'familiarite' }),
-      aj('déplacé', 'déplacée', 'inappropriate|out of place // unangebracht // yersiz|uygunsuz // neumjesno // fuera de lugar', { id: 'deplace' }),
+      aj('déplacé', 'déplacée', 'inappropriate|out of place // unangebracht // yersiz|uygunsuz // neumjestan|neprikladan // fuera de lugar', { id: 'deplace' }),
       n('supérieur hiérarchique', 'm', 'supérieurs hiérarchiques', 'line manager|superior // der/die Vorgesetzte // amir|üst // nadređeni // el superior jerárquico', { id: 'superieur-hierarchique', f: { f: 'supérieure hiérarchique' } }),
       n('N+1', 'm', '-', 'direct boss (office jargon) // direkte(r) Vorgesetzte(r) (Bürojargon) // doğrudan amir (ofis jargonu) // direktni šef (žargon) // el jefe directo (jerga de oficina)', { id: 'n-plus-un', reg: 'informal' }),
     ],

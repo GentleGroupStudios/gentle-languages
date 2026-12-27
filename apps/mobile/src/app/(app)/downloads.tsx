@@ -1,4 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { router } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
@@ -6,7 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
-import { useLang } from '@/api/hooks';
+import { useActiveCourse, useLang } from '@/api/hooks';
 import { Button, Card, Chip, Dialog, EmptyState, IconButton, Notice, QueryView, Screen, Section, StatTile, Text, toast } from '@/components/ui';
 import { downloads, outbox, useDownloadProgress, useIsOnline, type DownloadRecord } from '@/features/offline';
 import { formatBytes, formatDate, formatNumber } from '@/i18n/format';
@@ -19,6 +20,7 @@ export default function Downloads() {
   const qc = useQueryClient();
   const online = useIsOnline();
   const me = useSession((s) => s.me);
+  const { courseId: activeCourseId } = useActiveCourse();
   const [confirmAll, setConfirmAll] = useState(false);
   const setProgress = useDownloadProgress((s) => s.set);
   const list = useQuery({ queryKey: ['downloads', 'all'], queryFn: () => downloads.list() });
@@ -87,7 +89,11 @@ export default function Downloads() {
                 {recs.filter((r) => r.courseId === cid).map((r) => {
                   const old = outdated.has(`${r.courseId}:${r.chapterId}`);
                   return (
-                    <Card key={r.chapterId}>
+                    <Card
+                      key={r.chapterId}
+                      // saved chapters of the active course open directly (works offline too)
+                      onPress={r.courseId === activeCourseId ? () => router.push({ pathname: '/chapter/[chapterId]', params: { chapterId: r.chapterId, level: r.level } }) : undefined}
+                      accessibilityLabel={r.title ?? r.chapterId}>
                       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
                         <View style={{ flex: 1, gap: 4 }}>
                           <View style={{ flexDirection: 'row', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>

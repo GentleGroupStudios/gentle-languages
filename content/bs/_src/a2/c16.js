@@ -162,7 +162,7 @@ module.exports = {
     r: 'boljeti vrti-mi-se-u-glavi osip mucnina',
     v: [
       v('već dva dana', 'phrase', 'for two days already // schon seit zwei Tagen // iki gündür'),
-      v('sve gore', 'phrase', 'worse and worse // immer schlimmer // gittikçe kötü'),
+      v('sve gore', 'phrase', 'worse and worse // immer schlimmer // gittikçe daha kötü'),
       vb('svrbiti', 'svrbi,svrbe,svrbio', 'to itch // jucken // kaşınmak', { ex: ['Svrbi me ruka.', 'My arm itches. // Mein Arm juckt. // Kolum kaşınıyor.'] }),
       vb('peći', 'peče,peku,pekao', 'to burn|to sting // brennen // yanmak|sızlamak', { id: 'peci-sting', n: 'Also “to bake”. // Auch „backen“. // “pişirmek” anlamı da var.' }),
     ],

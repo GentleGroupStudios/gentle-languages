@@ -133,7 +133,7 @@ Now the garden is open every day from sunrise to sunset. Each bed is used by a d
       v: [
         w('keep it down', 'phrase', 'leiser sein // sesini kısmak|gürültü yapmamak // biti tiši', { id: 'keep-it-down', reg: 'informal', ex: ['Could you keep it down, please? The baby is sleeping.', 'Könnten Sie bitte etwas leiser sein? Das Baby schläft. // Biraz sessiz olabilir misiniz lütfen? Bebek uyuyor. // Možete li biti malo tiši, molim vas? Beba spava.'] }),
         vb('put up with', 'puts up with|put up with|put up with|putting up with', 'ertragen|sich gefallen lassen // katlanmak // trpjeti|podnositi', { id: 'put-up-with', ex: ["I can't put up with the noise anymore.", 'Ich kann den Lärm nicht mehr ertragen. // Artık bu gürültüye katlanamıyorum. // Ne mogu više trpjeti tu buku.'] }),
-        w('annoying', 'adjective', 'nervig|ärgerlich // sinir bozucu // dosadan|iritantan', { ipa: '/əˈnɔɪɪŋ/', ex: ['The noise is really annoying.', 'Der Lärm ist wirklich nervig. // Gürültü gerçekten sinir bozucu. // Buka je stvarno iritantna.'] }),
+        w('annoying', 'adjective', 'nervig|ärgerlich // sinir bozucu // iritantan|naporan|dosadan', { ipa: '/əˈnɔɪɪŋ/', ex: ['The noise is really annoying.', 'Der Lärm ist wirklich nervig. // Gürültü gerçekten sinir bozucu. // Buka je stvarno iritantna.'] }),
         w("get on someone's nerves", 'phrase', 'jemandem auf die Nerven gehen // birinin sinirine dokunmak // ići nekome na živce', { id: 'get-on-nerves', reg: 'informal', ex: ['The barking dog is getting on my nerves.', 'Der bellende Hund geht mir auf die Nerven. // Havlayan köpek sinirime dokunuyor. // Pas koji laje ide mi na živce.'] }),
       ],
       r: 'noise apologize turn-down complain considerate',

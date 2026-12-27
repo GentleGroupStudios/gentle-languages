@@ -184,7 +184,7 @@ module.exports = {
       vb('investigar', 'investigo,investiga', 'to investigate|to research // ermitteln|forschen // soruşturmak|araştırmak // istraživati', { n: 'Spelling: investigué. // investigué. // investigué. // investigué.' }),
       n('robo', 'm', 'robos', 'theft|robbery // der Diebstahl // hırsızlık // krađa|pljačka'),
       n('ladrón', 'm', 'ladrones', 'thief|burglar // der Dieb // hırsız // lopov', { id: 'ladron', f: { feminine: 'ladrona' } }),
-      n('coartada', 'f', 'coartadas', 'alibi // das Alibi // tanıksız/kanıtlı mazeret|alibi // alibi'),
+      n('coartada', 'f', 'coartadas', 'alibi // das Alibi // alibi|suç anında başka yerde bulunma kanıtı // alibi'),
       aj('culpable', null, 'guilty // schuldig // suçlu // kriv', { ant: ['inocente'] }),
       aj('inocente', null, 'innocent // unschuldig // masum // nevin'),
     ],

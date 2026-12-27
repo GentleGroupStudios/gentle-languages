@@ -58,8 +58,8 @@ module.exports = {
     v: [
       vb('zabrinuti se', 'zabrinem,zabrinu,zabrinuo', 'to get worried // sich Sorgen machen // endişelenmek'),
       vb('suočiti se', 'suočim,suoče,suočio', 'to face|to confront (s + instr.) // sich stellen|konfrontiert werden // yüzleşmek'),
-      vb('posvetiti se', 'posvetim,posvete,posvetio', 'to devote oneself (+ dat.) // sich widmen // kendini adamak'),
-      vb('prepustiti se', 'prepustim,prepuste,prepustio', 'to give in|to surrender (+ dat.) // sich hingeben|sich überlassen // kendini bırakmak|teslim olmak'),
+      vb('posvetiti se', 'posvetim,posvete,posvetio', 'to devote oneself (Bosnian: + dat.) // sich widmen // kendini adamak'),
+      vb('prepustiti se', 'prepustim,prepuste,prepustio', 'to give in|to surrender (Bosnian: + dat.) // sich hingeben|sich überlassen // kendini bırakmak|teslim olmak'),
     ],
     s: [
       s('Prije ili kasnije morat ćeš se suočiti sa svojim strahom.', 'Sooner or later you’ll have to face your fear. // Früher oder später musst du dich deiner Angst stellen. // Er ya da geç korkunla yüzleşmek zorunda kalacaksın.', 'suočiti'),

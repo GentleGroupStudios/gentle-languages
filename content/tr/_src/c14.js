@@ -8,7 +8,7 @@ module.exports = {
       n('saat', 'hour|clock|watch|o\'clock // die Stunde|die Uhr // sat|sahat', { pl: 'saatler', n: 'Bosnian sahat comes from saat. saat → saati (no softening). // Bosnisch sahat kommt von saat. // Bosanski sahat dolazi od saat.' }),
       n('dakika', 'minute // die Minute // minuta', { pl: 'dakikalar' }),
       n('saniye', 'second // die Sekunde // sekunda', { pl: 'saniyeler' }),
-      v('buçuk', 'numeral', 'and a half|half past // halb (nach) // i po', { ex: ['saat üç buçuk', 'half past three // halb vier // tri i po'] }),
+      v('buçuk', 'numeral', 'and a half|half past // einhalb|halb // i po', { ex: ['saat üç buçuk', 'half past three // halb vier // tri i po'] }),
       n('çeyrek', 'quarter // das Viertel // četvrt|četvrtina' ),
       n('öğle', 'noon|midday // der Mittag // podne', { ex: ['öğle yemeği', 'lunch // Mittagessen // ručak'] }),
       ph('gece yarısı', 'midnight // Mitternacht // ponoć' ),

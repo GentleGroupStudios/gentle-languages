@@ -120,7 +120,7 @@ module.exports = {
       n('FLE', 'm', '-', 'French as a foreign language // Französisch als Fremdsprache // yabancı dil olarak Fransızca // francuski kao strani jezik // francés lengua extranjera', { id: 'fle', n: 'Short for « français langue étrangère ». // Abkürzung für « français langue étrangère ». // « français langue étrangère » kısaltması. // Skraćenica od « français langue étrangère ». // Sigla de « français langue étrangère ».' }),
       n('immersion', 'f', '-', 'immersion // das Eintauchen|die Immersion // dil ortamına dalma // uranjanje|imerzija // la inmersión'),
       n('faux ami', 'm', 'faux amis', 'false friend (word) // der falsche Freund // yalancı eşdeğer // lažni prijatelj (riječ) // el falso amigo', { id: 'faux-ami' }),
-      v('se jeter à l’eau', 'expression', 'to take the plunge // ins kalte Wasser springen // cesaret edip atılmak // baciti se u vatru|odvažiti se // lanzarse al agua|tirarse a la piscina', { id: 'se-jeter-a-l-eau' }),
+      v('se jeter à l’eau', 'expression', 'to take the plunge // ins kalte Wasser springen // cesaret edip atılmak // odvažiti se|skočiti u hladnu vodu // lanzarse al agua|tirarse a la piscina', { id: 'se-jeter-a-l-eau' }),
     ],
     s: [
       s('Elle enseigne le FLE à des adultes arrivés récemment en France.', 'She teaches French as a foreign language to adults who recently arrived in France. // Sie unterrichtet Französisch als Fremdsprache für Erwachsene, die kürzlich nach Frankreich gekommen sind. // Fransa’ya yeni gelmiş yetişkinlere yabancı dil olarak Fransızca öğretiyor. // Predaje francuski kao strani jezik odraslima koji su nedavno došli u Francusku. // Enseña francés lengua extranjera a adultos recién llegados a Francia.', 'FLE'),

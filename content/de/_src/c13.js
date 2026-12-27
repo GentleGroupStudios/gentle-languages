@@ -62,7 +62,7 @@ Sie haben Rückenschmerzen, und Ihre Hausärztin meint, Sie sollten zum Orthopä
     i: 'Adjectives used as nouns: der Kranke, ein Kranker. // İsim olarak kullanılan sıfatlar: der Kranke, ein Kranker. // Pridjevi kao imenice: der Kranke, ein Kranker.',
     g: ['de-g-adjectives-as-nouns', 'Many adjectives and participles can be used as nouns for people: krank → der/die Kranke, angestellt → der/die Angestellte, versichert → der/die Versicherte. They are written with a capital letter but keep adjective endings: der Kranke, ein Kranker, die Kranken, Kranke (no article). Feminine: die Kranke, eine Kranke. Words like der Deutsche, der Erwachsene, der Bekannte, der Verwandte work the same way. // Birçok sıfat ve ortaç kişiler için isim olarak kullanılabilir: krank → der/die Kranke, angestellt → der/die Angestellte. Büyük harfle yazılır ama sıfat çekim eklerini korur: der Kranke, ein Kranker, die Kranken, Kranke (artikelsiz). der Deutsche, der Erwachsene, der Bekannte, der Verwandte da aynı şekilde çekimlenir. // Mnogi pridjevi i participi mogu se koristiti kao imenice za osobe: krank → der/die Kranke, angestellt → der/die Angestellte. Pišu se velikim slovom, ali zadržavaju pridjevske nastavke: der Kranke, ein Kranker, die Kranken, Kranke (bez člana). Isto tako der Deutsche, der Erwachsene, der Bekannte, der Verwandte.',
       [['Ein Bekannter von mir arbeitet als Pfleger.', 'An acquaintance of mine works as a nurse. // Bir tanıdığım hemşire olarak çalışıyor. // Jedan moj poznanik radi kao medicinski tehničar.']]],
-    v: [n('Angestellte', 'm', 'die Angestellten', 'employee // memur, çalışan // namještenik|zaposlenik', { f: 'Angestellte' }), n('Arbeitslose', 'm', 'die Arbeitslosen', 'unemployed person // işsiz // nezaposleni', { f: 'Arbeitslose' }), n('Erwachsene', 'm', 'die Erwachsenen', 'adult // yetişkin // odrasla osoba', { f: 'Erwachsene' })],
+    v: [n('Angestellte', 'm', 'die Angestellten', 'employee // çalışan|maaşlı çalışan // namještenik|zaposlenik', { f: 'Angestellte' }), n('Arbeitslose', 'm', 'die Arbeitslosen', 'unemployed person // işsiz // nezaposleni', { f: 'Arbeitslose' }), n('Erwachsene', 'm', 'die Erwachsenen', 'adult // yetişkin // odrasla osoba', { f: 'Erwachsene' })],
     r: 'krank bekannte verwandte',
     s: [
       s('Die Angestellten zahlen die Hälfte des Beitrags.', 'Employees pay half of the contribution. // Çalışanlar primin yarısını öder. // Zaposleni plaćaju polovinu doprinosa.', 'Angestellten'),
@@ -94,7 +94,7 @@ Sie haben Rückenschmerzen, und Ihre Hausärztin meint, Sie sollten zum Orthopä
     ]),
     x: [
       C('dialogue_comprehension', 'Wogegen ist Hasan allergisch?', ['gegen Penicillin', 'gegen Nüsse', 'gegen nichts'], 0),
-      C('dialogue_comprehension', 'Was bedeutet „nüchtern bleiben" hier?', ['nichts essen und nichts trinken', 'keinen Alkohol trinken', 'im Bett bleiben'], 0),
+      C('dialogue_comprehension', 'Was bedeutet „nüchtern bleiben“ hier?', ['nichts essen und nichts trinken', 'keinen Alkohol trinken', 'im Bett bleiben'], 0),
       R('roleplay', 'You are being admitted to hospital. Answer the nurse. // Hastaneye yatırılıyorsunuz. Hemşireye cevap verin. // Primaju vas u bolnicu. Odgovorite sestri.', [
         ['Pfleger', 'Haben Sie Allergien?', 'Do you have any allergies? // Alerjiniz var mı? // Imate li alergije?'],
         LT(['Ja, ich bin allergisch gegen Pflaster.', 'Ja, ich habe Allergie Pflaster.', 'Allergien? Gern.'], 0),
@@ -155,7 +155,7 @@ Wer in ein deutschsprachiges Land zieht, muss sich krankenversichern. Aber die S
 
 In Deutschland gibt es gesetzliche und private Krankenkassen. Angestellte, die weniger als etwa 73 000 Euro im Jahr verdienen, sind automatisch gesetzlich versichert. Den Beitrag – rund 15 Prozent des Bruttogehalts plus Zusatzbeitrag – teilen sich Arbeitnehmer und Arbeitgeber. Kinder und Ehepartner ohne eigenes Einkommen sind kostenlos mitversichert.
 
-In Österreich ist man über die Arbeit automatisch bei der Österreichischen Gesundheitskasse versichert. Man kann aber zusätzlich zu einem „Wahlarzt" gehen, der privat abrechnet; einen Teil der Kosten bekommt man zurück.
+In Österreich ist man über die Arbeit automatisch bei der Österreichischen Gesundheitskasse versichert. Man kann aber zusätzlich zu einem „Wahlarzt“ gehen, der privat abrechnet; einen Teil der Kosten bekommt man zurück.
 
 Die Schweiz funktioniert anders: Jeder Einwohner muss selbst eine Grundversicherung abschließen. Die Prämie hängt nicht vom Einkommen ab, sondern vom Wohnort und vom Alter. Für Menschen mit kleinem Einkommen gibt es Zuschüsse.
 

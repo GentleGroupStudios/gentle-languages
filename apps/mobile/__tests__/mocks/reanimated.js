@@ -6,7 +6,7 @@ module.exports = (() => {
   const RN = require('react-native');
   const passthrough = (C) => C;
   const anim = (to) => to;
-  const layout = { duration: () => layout, delay: () => layout, springify: () => layout, reduceMotion: () => layout };
+  const layout = { duration: () => layout, delay: () => layout, springify: () => layout, damping: () => layout, stiffness: () => layout, reduceMotion: () => layout };
   const Animated = {
     View: RN.View, Text: RN.Text, ScrollView: RN.ScrollView, FlatList: RN.FlatList, Image: RN.Image,
     createAnimatedComponent: passthrough,
@@ -24,7 +24,7 @@ module.exports = (() => {
     withTiming: anim, withSpring: anim, withDelay: (_d, a) => a, withRepeat: (a) => a, withSequence: (...a) => a[a.length - 1],
     cancelAnimation: () => {},
     Easing: new Proxy({}, { get: () => () => () => 0 }),
-    FadeInUp: layout, FadeOutDown: layout, FadeInDown: layout, FadeIn: layout, FadeOut: layout,
+    FadeInUp: layout, FadeOutDown: layout, FadeInDown: layout, FadeIn: layout, FadeOut: layout, SlideInDown: layout, ZoomIn: layout, LinearTransition: layout,
     ReduceMotion: { System: 'system', Always: 'always', Never: 'never' },
   };
 })();

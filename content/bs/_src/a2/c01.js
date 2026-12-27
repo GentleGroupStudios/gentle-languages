@@ -155,7 +155,7 @@ module.exports = {
       vb('nedostajati', 'nedostajem,nedostaju,nedostajao', 'to be missed|to miss (someone) // fehlen|vermissen // özlenmek|eksik olmak', { ex: ['Nedostaješ mi.', 'I miss you. (lit. you are missing to me) // Du fehlst mir. // Seni özledim.'], n: 'The person who misses is in the dative: Nedostaješ mi. // Wer vermisst, steht im Dativ. // Özleyen kişi yönelme hâlindedir.' }),
       n('novost', 'f', 'novosti', 'news|novelty // die Neuigkeit // haber|yenilik'),
       v('sretno', 'interjection', 'good luck // viel Glück // bol şans|iyi şanslar'),
-      n('zagrljaj', 'm', 'zagrljaji', 'hug // die Umarmung // sarılma|kucaklama', { ex: ['Veliki zagrljaj!', 'Big hug! // Fette Umarmung! // Kocaman sarılıyorum!'] }),
+      n('zagrljaj', 'm', 'zagrljaji', 'hug // die Umarmung // sarılma|kucaklama', { ex: ['Veliki zagrljaj!', 'Big hug! // Dicke Umarmung! // Kocaman sarılıyorum!'] }),
       vb('javiti', 'javim,jave,javio', 'to let know|to inform // Bescheid sagen|mitteilen // haber vermek', { ex: ['Javi mi kad stigneš.', 'Let me know when you arrive. // Sag mir Bescheid, wenn du ankommst. // Varınca bana haber ver.'] }),
     ],
     rd: rd('A message from Selma // Eine Nachricht von Selma // Selma’dan bir mesaj', 'message',

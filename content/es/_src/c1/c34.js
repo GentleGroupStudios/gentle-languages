@@ -67,7 +67,7 @@ module.exports = {
     r: 'masificacion turistificacion ecotasa derrama gentrificacion si-bien no-obstante',
     v: [
       n('saturación', 'f', 'saturaciones', 'saturation|overcrowding // die Überfüllung|die Sättigung // doygunluk|aşırı kalabalık // zasićenost|prenatrpanost', { id: 'saturacion' }),
-      v('alquiler vacacional', 'noun', 'holiday rental // die Ferienvermietung // tatil amaçlı kiralama // odmorišni najam', { id: 'alquiler-vacacional', g: 'm', pl: 'alquileres vacacionales' }),
+      v('alquiler vacacional', 'noun', 'holiday rental // die Ferienvermietung // tatil amaçlı kiralama // turistički najam|najam za odmor', { id: 'alquiler-vacacional', g: 'm', pl: 'alquileres vacacionales' }),
       v('empleo estacional', 'noun', 'seasonal employment // die Saisonarbeit // mevsimlik istihdam // sezonsko zaposlenje', { id: 'empleo-estacional', g: 'm', pl: 'empleos estacionales' }),
     ],
     s: [

@@ -37,7 +37,7 @@ module.exports = {
     v: [
       vb('régner', 'je règne,il règne,il a régné', 'to reign // herrschen|regieren // hüküm sürmek // vladati // reinar', { id: 'regner' }),
       vb('fonder', 'je fonde,il fonde,il a fondé', 'to found // gründen // kurmak // osnovati // fundar'),
-      vb('épouser', 'j’épouse,il épouse,il a épousé', 'to marry (someone) // heiraten // biriyle evlenmek // oženiti|udati se za // casarse con', { id: 'epouser' }),
+      vb('épouser', 'j’épouse,il épouse,il a épousé', 'to marry (someone) // heiraten // biriyle evlenmek // oženiti se (nekim)|udati se za // casarse con', { id: 'epouser' }),
       n('empereur', 'm', 's', 'emperor // der Kaiser // imparator // car|imperator // el emperador', { f: { f: 'impératrice' } }),
     ],
     s: [

@@ -11,7 +11,7 @@ module.exports = {
       v('costar un ojo de la cara', 'expression', 'to cost an arm and a leg // ein Vermögen kosten // ateş pahası olmak // koštati kao svetog Petra kajgana', { id: 'costar-un-ojo-de-la-cara', reg: 'informal' }),
       v('no pegar ojo', 'expression', 'not to sleep a wink // kein Auge zutun // gözüne uyku girmemek // ne oka sklopiti', { id: 'no-pegar-ojo', reg: 'informal' }),
       v('hablar por los codos', 'expression', 'to talk nineteen to the dozen // wie ein Wasserfall reden // çenesi düşük olmak // pričati kao navijen', { id: 'hablar-por-los-codos', reg: 'informal' }),
-      v('ponerse en la piel de', 'expression', 'to put oneself in someone’s shoes // sich in jemanden hineinversetzen // birinin yerine koymak // staviti se u nečiju kožu', { id: 'ponerse-en-la-piel-de' }),
+      v('ponerse en la piel de', 'expression', 'to put oneself in someone’s shoes // sich in jemanden hineinversetzen // kendini birinin yerine koymak // staviti se u nečiju kožu', { id: 'ponerse-en-la-piel-de' }),
       v('no tener pelos en la lengua', 'expression', 'to speak one’s mind|not to mince words // kein Blatt vor den Mund nehmen // lafını esirgememek // nemati dlake na jeziku', { id: 'no-tener-pelos-en-la-lengua', reg: 'informal' }),
       v('tener buena mano', 'expression', 'to have a knack (for something) // ein Händchen haben // eli yatkın olmak // imati dobru ruku (za nešto)', { id: 'tener-buena-mano' }),
     ],

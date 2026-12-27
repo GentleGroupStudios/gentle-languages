@@ -196,7 +196,7 @@ const ch = {
   8: {
     i: 'Culture: editorial conventions in Turkish media – headline, spot, lead (5N1K), inverted pyramid, news language, columns and corrections. // Kultur: redaktionelle Konventionen in türkischen Medien. // Kultura: urednička pravila u turskim medijima.',
     v: [
-      n('spot', 'standfirst|summary line under a headline // der Vorspann|die Unterzeile // nadnaslov|podnaslov sa sažetkom'),
+      n('spot', 'standfirst|summary line under a headline // der Vorspann|die Unterzeile // podnaslov sa sažetkom|uvodni sažetak'),
       ph('haber girişi', 'news lead (first paragraph) // der Nachrichteneinstieg|Lead // uvod vijesti|lid'),
       ph('ters piramit', 'inverted pyramid (news structure) // die umgekehrte Pyramide // obrnuta piramida'),
       n('mahlas', 'pen name|pseudonym // das Pseudonym // pseudonim|književno ime'),

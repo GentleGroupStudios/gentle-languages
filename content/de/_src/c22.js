@@ -16,8 +16,8 @@ module.exports = {
     ],
     r: 'empfaenger anhang',
     s: [
-      s('Wenn man den Namen nicht kennt, schreibt man „Sehr geehrte Damen und Herren".', 'If you don\'t know the name, you write "Sehr geehrte Damen und Herren". // İsmi bilmiyorsanız "Sehr geehrte Damen und Herren" yazarsınız. // Ako ne znate ime, pišete "Sehr geehrte Damen und Herren".', 'Sehr geehrte'),
-      s('Unter Kollegen reicht oft „Viele Grüße".', 'Among colleagues "Viele Grüße" is often enough. // İş arkadaşları arasında çoğu zaman "Viele Grüße" yeterli. // Među kolegama često je dovoljno "Viele Grüße".', 'Viele Grüße'),
+      s('Wenn man den Namen nicht kennt, schreibt man „Sehr geehrte Damen und Herren“.', 'If you don\'t know the name, you write "Sehr geehrte Damen und Herren". // İsmi bilmiyorsanız "Sehr geehrte Damen und Herren" yazarsınız. // Ako ne znate ime, pišete "Sehr geehrte Damen und Herren".', 'Sehr geehrte'),
+      s('Unter Kollegen reicht oft „Viele Grüße“.', 'Among colleagues "Viele Grüße" is often enough. // İş arkadaşları arasında çoğu zaman "Viele Grüße" yeterli. // Među kolegama često je dovoljno "Viele Grüße".', 'Viele Grüße'),
       s('Dieser Brief ist mir zu förmlich.', 'This letter is too formal for me. // Bu mektup bana fazla resmî. // Ovo pismo mi je previše formalno.', 'förmlich'),
     ],
     x: [
@@ -62,7 +62,7 @@ Sena`,
       [
         q('main_idea', 'Was haben beide E-Mails gemeinsam?', ['Die Absenderin sagt einen Termin ab, weil ihr Sohn krank ist.', 'Beide sind an Ärzte geschrieben.', 'Beide laden zu einer Party ein.'], 0),
         q('specific_information', 'Wann hat Senada in der nächsten Woche Zeit?', ['montags und donnerstags', 'nur am Mittwoch', 'am Wochenende'], 0),
-        q('mc_comprehension', 'Welches Wort zeigt, dass E-Mail 2 informell ist?', ['„Hi"', '„Verständnis"', '„vereinbaren"'], 0),
+        q('mc_comprehension', 'Welches Wort zeigt, dass E-Mail 2 informell ist?', ['„Hi“', '„Verständnis“', '„vereinbaren“'], 0),
         TF('In beiden E-Mails wird ein neuer Termin vorgeschlagen.', true),
       ]),
     x: [
@@ -81,8 +81,8 @@ Sena`,
       s('Mein Postfach ist so voll, dass keine Mails mehr ankommen.', 'My inbox is so full that no more emails are getting through. // Gelen kutum o kadar dolu ki artık e-posta gelmiyor. // Sanduče mi je toliko puno da više ne stižu mailovi.', 'so voll'),
     ],
     x: [
-      I('sentence_transformation', 'Verbinden Sie mit „so … dass": Der Kaffee war heiß. Ich habe mir die Zunge verbrannt.', ['Der Kaffee war so heiß, dass ich mir die Zunge verbrannt habe.']),
-      I('sentence_transformation', 'Verbinden Sie mit „sodass": Es gab einen Stau. Wir kamen zu spät.', ['Es gab einen Stau, sodass wir zu spät kamen.', 'Es gab einen Stau, so dass wir zu spät kamen.', 'Es gab einen Stau, sodass wir zu spät gekommen sind.']),
+      I('sentence_transformation', 'Verbinden Sie mit „so … dass“: Der Kaffee war heiß. Ich habe mir die Zunge verbrannt.', ['Der Kaffee war so heiß, dass ich mir die Zunge verbrannt habe.']),
+      I('sentence_transformation', 'Verbinden Sie mit „sodass“: Es gab einen Stau. Wir kamen zu spät.', ['Es gab einen Stau, sodass wir zu spät kamen.', 'Es gab einen Stau, so dass wir zu spät kamen.', 'Es gab einen Stau, sodass wir zu spät gekommen sind.']),
       Z('fill_blank', 'Die Musik war ___ laut, ___ wir uns nicht unterhalten konnten.', [['so', ['so', 'sodass', 'zu']], ['dass', ['dass', 'sodass', 'weil']]]),
       O('word_ordering', 'I forgot the attachment, so I had to send the email again. // Eki unuttum, bu yüzden e-postayı tekrar göndermek zorunda kaldım. // Zaboravio sam prilog, tako da sam morao ponovo poslati mail.', 'Ich || habe || den || Anhang || vergessen || , || sodass || ich || die || Mail || noch || einmal || schicken || musste'),
     ],
@@ -122,21 +122,21 @@ Sena`,
     rd: rd('E-Mail-Knigge', 'culture', `
 Sie oder du? Hallo oder Sehr geehrte? Wer auf Deutsch E-Mails schreibt, muss viele kleine Entscheidungen treffen. Hier die wichtigsten Regeln.
 
-Die Anrede: An Behörden, unbekannte Firmen oder in einer Bewerbung schreibt man „Sehr geehrte Frau …" oder „Sehr geehrter Herr …". Titel werden genannt: „Sehr geehrte Frau Dr. Kaiser". Wenn man sich schon kennt, ist „Liebe Frau Kaiser" oder „Hallo Frau Kaiser" üblich. „Hallo" allein, ohne Namen, wirkt etwas unpersönlich.
+Die Anrede: An Behörden, unbekannte Firmen oder in einer Bewerbung schreibt man „Sehr geehrte Frau …“ oder „Sehr geehrter Herr …“. Titel werden genannt: „Sehr geehrte Frau Dr. Kaiser“. Wenn man sich schon kennt, ist „Liebe Frau Kaiser“ oder „Hallo Frau Kaiser“ üblich. „Hallo“ allein, ohne Namen, wirkt etwas unpersönlich.
 
-Nach der Anrede steht ein Komma, und der erste Satz beginnt klein: „Sehr geehrte Frau Kaiser, vielen Dank für …". Viele Lernende schreiben hier einen Großbuchstaben – ein typischer Fehler.
+Nach der Anrede steht ein Komma, und der erste Satz beginnt klein: „Sehr geehrte Frau Kaiser, vielen Dank für …“. Viele Lernende schreiben hier einen Großbuchstaben – ein typischer Fehler.
 
 Duzen oder siezen? In Deutschland, Österreich und der Schweiz siezt man im Beruf zunächst. Wer älter oder ranghöher ist, bietet das Du an. In Start-ups, in der IT oder im Sportverein duzt man sich oft sofort. Wenn jemand Ihnen auf Du antwortet, dürfen Sie zurückduzen.
 
-Der Schluss: „Mit freundlichen Grüßen" ist immer richtig. „Freundliche Grüße" oder „Beste Grüße" sind etwas moderner. Nach der Grußformel steht kein Komma!
+Der Schluss: „Mit freundlichen Grüßen“ ist immer richtig. „Freundliche Grüße“ oder „Beste Grüße“ sind etwas moderner. Nach der Grußformel steht kein Komma!
 
 Und noch ein Tipp: Schreiben Sie nie in GROSSBUCHSTABEN – das wirkt, als würden Sie schreien.`,
       [['die Behörde', 'authority, public office // resmî kurum // nadležni organ, ustanova'], ['üblich', 'common, usual // olağan // uobičajen'], ['ranghöher', 'higher in rank // rütbece daha yüksek // višeg ranga'], ['wirken', 'to seem, to come across // izlenimi vermek // djelovati']],
       [
-        q('specific_information', 'Wie beginnt der erste Satz nach der Anrede?', ['mit einem kleinen Buchstaben', 'mit einem Großbuchstaben', 'mit „Hallo"'], 0),
-        TF('Nach „Mit freundlichen Grüßen" steht ein Komma.', false),
+        q('specific_information', 'Wie beginnt der erste Satz nach der Anrede?', ['mit einem kleinen Buchstaben', 'mit einem Großbuchstaben', 'mit „Hallo“'], 0),
+        TF('Nach „Mit freundlichen Grüßen“ steht ein Komma.', false),
         q('mc_comprehension', 'Wer bietet normalerweise das Du an?', ['die ältere oder ranghöhere Person', 'die jüngere Person', 'immer der Mann'], 0),
-        q('contextual_vocabulary', 'Was bedeutet „Das wirkt, als würden Sie schreien"?', ['Es sieht so aus, als würden Sie schreien.', 'Sie müssen schreien.', 'Das hilft beim Schreien.'], 0),
+        q('contextual_vocabulary', 'Was bedeutet „Das wirkt, als würden Sie schreien“?', ['Es sieht so aus, als würden Sie schreien.', 'Sie müssen schreien.', 'Das hilft beim Schreien.'], 0),
       ]),
     x: [
       W('text_correction', 'Correct the 4 etiquette mistakes in this email opening and closing. // Bu e-postanın hitap ve kapanışındaki 4 görgü hatasını düzeltin. // Ispravite 4 greške bontona u ovom početku i završetku maila.', 20, 60, ['formality', 'spelling'],
@@ -174,9 +174,9 @@ Und noch ein Tipp: Schreiben Sie nie in GROSSBUCHSTABEN – das wirkt, als würd
       ['Dr. Weber', 'Merve, können Sie bitte eine kurze Mail an Herrn Petrović schreiben? Ich diktiere.', 'Merve, could you please write a short email to Mr Petrović? I\'ll dictate. // Merve, Bay Petrović\'e kısa bir e-posta yazabilir misiniz? Ben dikte edeceğim. // Merve, možete li napisati kratak mail gospodinu Petroviću? Ja ću diktirati.'],
       ['Merve', 'Klar. Ich bin bereit.', 'Sure. I\'m ready. // Tabii. Hazırım. // Naravno. Spremna sam.'],
       ['Dr. Weber', 'Betreff: Verschiebung der Besprechung. Sehr geehrter Herr Petrović, Komma. Leider bin ich am Donnerstag auf einer Konferenz, sodass wir unsere Besprechung verschieben müssen. Punkt.', 'Subject: Postponement of the meeting. Dear Mr Petrović, comma. Unfortunately I\'m at a conference on Thursday, so we have to postpone our meeting. Full stop. // Konu: Toplantının ertelenmesi. Sayın Bay Petrović, virgül. Maalesef perşembe günü bir konferanstayım, bu yüzden toplantımızı ertelememiz gerekiyor. Nokta. // Predmet: Odgađanje sastanka. Poštovani gospodine Petroviću, zarez. Nažalost, u četvrtak sam na konferenciji, tako da moramo odgoditi naš sastanak. Tačka.'],
-      ['Merve', '„… verschieben müssen." Okay.', '"… have to postpone." Okay. // "… ertelememiz gerekiyor." Tamam. // "… odgoditi sastanak." U redu.'],
+      ['Merve', '„… verschieben müssen.“ Okay.', '"… have to postpone." Okay. // "… ertelememiz gerekiyor." Tamam. // "… odgoditi sastanak." U redu.'],
       ['Dr. Weber', 'Wäre Ihnen Montag, der 20., um 14 Uhr recht? Fragezeichen. Ich wäre Ihnen dankbar, wenn Sie mir kurz Bescheid geben könnten. Punkt. Mit freundlichen Grüßen, und dann mein Name.', 'Would Monday the 20th at 2 pm suit you? Question mark. I would be grateful if you could let me know briefly. Full stop. Yours sincerely, and then my name. // 20\'si pazartesi saat 14 size uyar mı? Soru işareti. Kısaca haber verebilirseniz minnettar olurum. Nokta. Saygılarımla, sonra da adım. // Da li vam odgovara ponedjeljak, 20., u 14 sati? Upitnik. Bila bih vam zahvalna ako biste mi kratko javili. Tačka. S poštovanjem, i onda moje ime.'],
-      ['Merve', 'Nach „Mit freundlichen Grüßen" kein Komma, oder?', 'No comma after "Mit freundlichen Grüßen", right? // "Mit freundlichen Grüßen"den sonra virgül yok, değil mi? // Poslije "Mit freundlichen Grüßen" nema zareza, zar ne?'],
+      ['Merve', 'Nach „Mit freundlichen Grüßen“ kein Komma, oder?', 'No comma after "Mit freundlichen Grüßen", right? // "Mit freundlichen Grüßen"den sonra virgül yok, değil mi? // Poslije "Mit freundlichen Grüßen" nema zareza, zar ne?'],
       ['Dr. Weber', 'Genau. Sie kennen sich besser aus als ich!', 'Exactly. You know more about it than I do! // Aynen. Siz benden daha iyi biliyorsunuz! // Tačno. Vi se bolje razumijete od mene!'],
     ]),
     x: [
@@ -202,7 +202,7 @@ Und noch ein Tipp: Schreiben Sie nie in GROSSBUCHSTABEN – das wirkt, als würd
     r: 'anrede grussformel betreff foermlich absage anfrage mitteilen folglich infolgedessen duzen siezen',
     x: [
       Z('multiple_blanks', 'Mein Computer war ___ alt, ___ ich einen neuen kaufen musste. Die Lieferung dauerte lange, ___ konnte ich eine Woche nicht arbeiten.', [['so', ['so', 'sodass', 'zu']], ['dass', ['dass', 'sodass', 'weil']], ['folglich', ['folglich', 'sodass', 'dass']]]),
-      I('sentence_transformation', 'Verbinden Sie mit „so … dass": Die Prüfung war schwer. Viele sind durchgefallen.', ['Die Prüfung war so schwer, dass viele durchgefallen sind.']),
+      I('sentence_transformation', 'Verbinden Sie mit „so … dass“: Die Prüfung war schwer. Viele sind durchgefallen.', ['Die Prüfung war so schwer, dass viele durchgefallen sind.']),
       C('correct_sentence_selection', 'Which ending is correct for a formal letter? // Resmî bir mektup için hangi kapanış doğru? // Koji završetak je ispravan za formalno pismo?', ['Mit freundlichen Grüßen\nMaria Schulz', 'Mit freundlichen Grüßen,\nMaria Schulz', 'Mit freundliche Grüße\nMaria Schulz'], 0),
       K('word_categorization', [['formell', ['Ich wäre Ihnen dankbar, wenn …', 'Für Rückfragen stehe ich gern zur Verfügung.', 'Sehr geehrter Herr Bauer,']], ['informell', ['Meld dich mal!', 'Hi Tom,', 'Liebe Grüße']]]),
       P('answer_spoken_question', { q: 'Schreiben Sie lieber E-Mails oder Sprachnachrichten? Warum?', model: 'Im Beruf schreibe ich lieber E-Mails, weil man alles nachlesen kann. Mit meiner Familie schicke ich Sprachnachrichten, sodass sie meine Stimme hören.' }),

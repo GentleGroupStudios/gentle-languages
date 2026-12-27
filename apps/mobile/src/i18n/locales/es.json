@@ -13,7 +13,10 @@
     "update": "Actualización",
     "platform": "Plataforma",
     "server": "Servidor",
-    "copyright": "© {{year}} Gentle Group"
+    "copyright": "© {{year}} Gentle Group",
+    "imprint": "Aviso legal",
+    "vatId": "NIF-IVA",
+    "taxNumber": "Número fiscal"
   },
   "account": {
     "title": "Cuenta y seguridad",
@@ -29,7 +32,11 @@
     "thisDevice": "Este dispositivo",
     "unknownDevice": "Dispositivo desconocido",
     "verified": "Dirección de correo verificada",
-    "notVerified": "Dirección de correo aún sin verificar"
+    "notVerified": "Dirección de correo aún sin verificar",
+    "signOutAll": "Cerrar sesión en todos los dispositivos",
+    "signOutAllTitle": "¿Cerrar sesión en todas partes?",
+    "signOutAllBody": "Se cerrará la sesión en todos los dispositivos, incluido este. Tu progreso se queda en tu cuenta; vuelve a iniciar sesión para continuar.",
+    "signOutAllDone": "Sesión cerrada en todos los dispositivos."
   },
   "achievements": {
     "title": "Logros",
@@ -70,11 +77,13 @@
     "exitTitle": "¿Salir de este test?",
     "exitMessage": "Si sales ahora, este intento no se guardará.",
     "placementTitle": "Prueba de nivel",
-    "placementBody": "Responde a unas preguntas para que podamos sugerirte un nivel inicial. Sáltate lo que no sepas: si adivinas, el resultado será menos preciso.",
+    "placementBody": "Las preguntas empiezan fáciles y se vuelven más difíciles poco a poco. La prueba se detiene sola cuando un nivel te resulta demasiado difícil. Si no sabes una respuesta, toca «No lo sé»: adivinar hace que el resultado sea menos preciso.",
     "chapterTitle": "Prueba del capítulo",
     "chapterBody": "Comprueba lo que has aprendido en este capítulo. Apruébala para marcar el capítulo como completado.",
     "levelTitle": "Prueba de nivel",
-    "levelBody": "Una prueba más larga que abarca todo el nivel. Tómate tu tiempo: puedes repetirla cuando quieras."
+    "levelBody": "Una prueba más larga que abarca todo el nivel. Tómate tu tiempo: puedes repetirla cuando quieras.",
+    "levelProgress": "Nivel {{level}} · pregunta {{current}}/{{total}}",
+    "tooHard": "Es demasiado difícil: terminar la prueba"
   },
   "audio": {
     "play": "Reproducir audio",
@@ -129,7 +138,11 @@
     "verifySuccessBody": "¡Gracias! Tu dirección de correo se ha verificado.",
     "verifyFailed": "Este enlace de confirmación no es válido o ha caducado. Pide uno nuevo desde tu perfil.",
     "verifyMissing": "Este enlace está incompleto. Abre el enlace completo del correo.",
-    "resendVerification": "Reenviar correo de confirmación"
+    "resendVerification": "Reenviar correo de confirmación",
+    "guestTitle": "No necesitas cuenta",
+    "guestBody": "Empieza ya, sin correo electrónico. Tu progreso se guarda en un perfil anónimo vinculado a este teléfono. Si cierras sesión o desinstalas la app, se pierde. Crea una cuenta cuando quieras para conservarlo en todos tus dispositivos.",
+    "continueWithoutAccount": "Continuar sin cuenta",
+    "orCreate": "o crea una cuenta"
   },
   "chapter": {
     "title": "Capítulo",
@@ -199,7 +212,9 @@
     "removed": "Curso quitado.",
     "allTargets": "Desde tu idioma ({{language}}) puedes aprender los otros cinco idiomas. Añade tantos cursos como quieras; cada uno conserva su propio progreso.",
     "showAll": "Mostrar las 30 combinaciones",
-    "showMine": "Solo cursos explicados en {{language}}"
+    "showMine": "Solo cursos explicados en {{language}}",
+    "nativeLanguage": "Tu idioma materno",
+    "changeNative": "Cambiar"
   },
   "deleteAccount": {
     "title": "Eliminar cuenta",
@@ -210,12 +225,12 @@
     "done": "Tu cuenta se ha eliminado."
   },
   "downloads": {
-    "title": "Descargas",
-    "intro": "Los capítulos descargados se pueden usar sin conexión a internet. Tus respuestas se sincronizan cuando vuelvas a estar en línea.",
-    "download": "Descargar",
-    "downloaded": "Descargado",
+    "title": "Capítulos sin conexión",
+    "intro": "Con internet, las lecciones siempre funcionan. Los capítulos guardados aquí se almacenan en este teléfono (lecciones y audio), para que también puedas aprender sin internet. Tus respuestas se sincronizan cuando vuelvas a estar en línea.",
+    "download": "Guardar sin conexión",
+    "downloaded": "Guardado sin conexión",
     "progress": "Descargando {{percent}}",
-    "done": "Capítulo descargado.",
+    "done": "Capítulo guardado para usar sin conexión.",
     "removeHint": "Elimina la copia sin conexión de este dispositivo",
     "removed": "Descarga eliminada.",
     "removeOne": "Eliminar la descarga {{title}}",
@@ -224,7 +239,7 @@
     "removeAllBody": "Todas las lecciones y los audios sin conexión se eliminarán de este dispositivo. Tu progreso no se ve afectado.",
     "removedAll": "Todas las descargas eliminadas.",
     "emptyTitle": "Aún no hay descargas",
-    "emptyBody": "Abre un capítulo y toca «Descargar» para aprender sin conexión.",
+    "emptyBody": "Abre un capítulo y toca «Guardar sin conexión» para aprender sin internet.",
     "storage": "Espacio usado",
     "lessons": "Lecciones sin conexión",
     "meta": "{{lessons}} lecciones · {{size}} · {{date}}",
@@ -243,7 +258,12 @@
       "hint": "Esto ocurre cuando el contenido ha cambiado o los datos no eran válidos. El resto de tu progreso está a salvo.",
       "clear": "Descartar",
       "cleared": "Problemas de sincronización descartados."
-    }
+    },
+    "savedState": "Guardado en este teléfono",
+    "removeSaved": "Quitar",
+    "savedHint": "Las lecciones y el audio de este capítulo también funcionan sin internet. Tus resultados se sincronizan cuando vuelvas a estar en línea.",
+    "chapterHint": "Opcional. Con internet, las lecciones siempre funcionan. Guarda el capítulo para hacer sus lecciones también sin internet.",
+    "offlineCantSave": "Conéctate a internet para guardar este capítulo."
   },
   "errors": {
     "title": "Algo ha salido mal",
@@ -382,7 +402,10 @@
       "scenario_decision": "¿Qué dirías en esta situación?",
       "roleplay": "Representa la conversación.",
       "interactive_conversation": "Continúa la conversación."
-    }
+    },
+    "matchTryAgain": "No es una pareja. Prueba con otra.",
+    "useKeyboard": "Usar el teclado",
+    "useTiles": "Usar fichas de palabras"
   },
   "explore": {
     "dictionary": "Diccionario",
@@ -421,7 +444,9 @@
       "punctuation": "Revisa la puntuación.",
       "word_order": "Las palabras son correctas, pero el orden no.",
       "partial": "Parcialmente correcto."
-    }
+    },
+    "dontKnow": "No pasa nada, aquí tienes la respuesta",
+    "cheer": "¡{{count}} correctas seguidas! Sigue así."
   },
   "flashcards": {
     "title": "Tarjetas",
@@ -486,7 +511,7 @@
     "q2": "¿Qué pasa si me equivoco?",
     "a2": "Nada malo: equivocarse forma parte del aprendizaje. Las respuestas incorrectas vuelven al final de la lección y más adelante en tus repasos. No hay vidas ni bloqueos.",
     "q3": "¿Puedo aprender sin conexión?",
-    "a3": "Sí. Descarga capítulos desde la página del capítulo. Tus respuestas se guardan en el dispositivo y se sincronizan automáticamente cuando vuelvas a estar en línea.",
+    "a3": "Sí. Abre un capítulo y toca «Guardar sin conexión»: sus lecciones y su audio se guardan en tu teléfono. Tus respuestas se guardan en el dispositivo y se sincronizan automáticamente cuando vuelvas a estar en línea.",
     "q4": "¿Las puntuaciones de la IA son certificados oficiales?",
     "a4": "No. Los comentarios de la IA y las puntuaciones de práctica te ayudan a mejorar, pero no son resultados oficiales del MCER.",
     "q5": "¿Cómo aprendo varios idiomas?",
@@ -550,7 +575,10 @@
     "today": "Hoy",
     "dailyGoal": "Meta diaria",
     "stampCollected": "sello conseguido",
-    "collected": "Conseguido"
+    "collected": "Conseguido",
+    "exitTitle": "¿Quieres salir de Gentlingo?",
+    "exitLeave": "Salir",
+    "exitStay": "Quedarme"
   },
   "leaderboard": {
     "title": "Clasificación semanal",
@@ -717,7 +745,10 @@
     "deniedTitle": "Las notificaciones están bloqueadas",
     "denied": "Permite las notificaciones de esta aplicación en los ajustes de tu dispositivo para recibir recordatorios.",
     "permissionDenied": "No se han permitido las notificaciones. Puedes activarlas más tarde en Ajustes.",
-    "webUnsupported": "Los recordatorios están disponibles en las aplicaciones para iOS y Android."
+    "webUnsupported": "Los recordatorios están disponibles en las aplicaciones para iOS y Android.",
+    "howItWorks": "El recordatorio se programa en este teléfono, así que también funciona sin internet. El día que alcanzas tu objetivo diario no aparece.",
+    "test": "Enviar un recordatorio de prueba",
+    "testSent": "El recordatorio de prueba aparecerá en unos segundos."
   },
   "offline": {
     "banner": "Sin conexión: las lecciones descargadas siguen funcionando",
@@ -769,7 +800,11 @@
     "progress": "Ejercicio {{current}} de {{total}}",
     "counter": "{{current}}/{{total}}",
     "retryNotice": "Vamos a intentar este otra vez.",
-    "timeLeft": "Tiempo restante: {{time}}"
+    "timeLeft": "Tiempo restante: {{time}}",
+    "dontKnow": "No lo sé",
+    "dontKnowHint": "Muestra la respuesta correcta. La palabra volverá pronto para practicar.",
+    "combo": "×{{count}}",
+    "comboA11y": "{{count}} correctas seguidas"
   },
   "pos": {
     "noun": "sustantivo",
@@ -929,7 +964,10 @@
     "nextLesson": "Siguiente lección",
     "done": "Hecho",
     "none": "No hay resultados que mostrar",
-    "accuracy": "Precisión"
+    "accuracy": "Precisión",
+    "xpShort": "XP",
+    "time": "Tiempo",
+    "bestCombo": "Mejor racha"
   },
   "review": {
     "title": "Repaso",
@@ -981,8 +1019,8 @@
     "preferredActivities": "Actividades favoritas",
     "preferredActivitiesSub": "Te recomendaremos más de estas.",
     "coursesSub": "Idiomas, niveles y progreso",
-    "soundEffects": "Efectos de sonido",
-    "soundEffectsSub": "Sonidos breves y vibración al responder.",
+    "soundEffects": "Vibración",
+    "soundEffectsSub": "Una vibración breve para respuestas correctas e incorrectas.",
     "autoplayAudio": "Reproducir audio automáticamente",
     "autoplayAudioSub": "Reproduce palabras y frases al abrir un ejercicio.",
     "playbackRate": "Velocidad de la voz",
@@ -1266,7 +1304,9 @@
     "tryGuest": "Probar sin cuenta",
     "guestHint": "Puedes crear una cuenta más tarde y conservar tu progreso.",
     "interfaceLanguage": "Idioma de la aplicación",
-    "note": "Cada palabra es una carta de algún lugar."
+    "note": "Cada palabra es una carta de algún lugar.",
+    "nativeBody": "Los menús, las explicaciones y las traducciones aparecerán en este idioma.",
+    "changeLanguage": "Cambiar idioma materno"
   },
   "writing": {
     "title": "Expresión escrita",

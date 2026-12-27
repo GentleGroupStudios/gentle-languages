@@ -1,10 +1,12 @@
+import { useQuery } from '@tanstack/react-query';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import { api } from '@/api';
 import { useMe, useSpeechCapabilities } from '@/api/hooks';
 import { toast } from '@/components/ui';
 import { setCloudTtsLanguages } from '@/features/audio/speech';
-import { registerPushToken, scheduleDailyReminder, useNotificationDeepLinks } from '@/features/notifications';
+import { cancelDailyReminders, registerPushToken, scheduleDailyReminder, useNotificationDeepLinks } from '@/features/notifications';
 import { startSyncEngine, syncNow } from '@/features/offline';
 import { useSettings } from '@/stores/preferences';
 import { useSession } from '@/stores/session';
@@ -19,6 +21,9 @@ export function AppEffects() {
   useMe();
   const caps = useSpeechCapabilities();
   useNotificationDeepLinks(signedIn);
+  // same query as Home: once today's goal is reached, today's reminder is dropped
+  const summary = useQuery({ queryKey: ['gamification', 'summary'], enabled: signedIn, queryFn: ({ signal }) => api.gamification.summary(signal) });
+  const doneToday = !!summary.data?.dailyGoal.completed;
 
   useEffect(() => {
     startSyncEngine(() => useSession.getState().status === 'signedIn');
@@ -30,10 +35,14 @@ export function AppEffects() {
   }, [caps.data]);
 
   useEffect(() => {
-    if (!signedIn) return;
-    void scheduleDailyReminder(settings, { title: t('notifications.reminderTitle'), body: t('notifications.reminderBody', { minutes: settings.dailyGoalMinutes }) }).catch(() => {});
+    // signed out: no reminders for an account that is no longer on this phone
+    if (!signedIn) {
+      void cancelDailyReminders().catch(() => {});
+      return;
+    }
+    void scheduleDailyReminder(settings, { title: t('notifications.reminderTitle'), body: t('notifications.reminderBody', { minutes: settings.dailyGoalMinutes }) }, { doneToday }).catch(() => {});
     if (settings.notificationsEnabled) void registerPushToken();
-  }, [signedIn, settings, t]);
+  }, [signedIn, settings, t, doneToday]);
 
   useEffect(() => {
     if (expired) toast(t('auth.sessionExpired'), 'warning');

@@ -34,13 +34,13 @@ module.exports = {
     v: [n('Burnout', 'n', '(kein Plural)', 'burnout // tükenmişlik sendromu // sagorijevanje'), n('Erholung', 'f', '(kein Plural)', 'recovery|rest // dinlenme, toparlanma // odmor|oporavak')],
     r: 'ueberfordert erschoepft druck ueberstunde',
     rd: rd('Ausgebrannt', 'article', `
-Jahrelang war Murat K. der Erste im Büro und der Letzte, der ging. Der 41-jährige Projektleiter aus Köln hat Mails im Urlaub beantwortet und nachts Präsentationen vorbereitet. „Ich dachte, das gehört dazu", sagt er heute.
+Jahrelang war Murat K. der Erste im Büro und der Letzte, der ging. Der 41-jährige Projektleiter aus Köln hat Mails im Urlaub beantwortet und nachts Präsentationen vorbereitet. „Ich dachte, das gehört dazu“, sagt er heute.
 
 Vor zwei Jahren kam der Zusammenbruch. Obwohl er acht Stunden im Bett lag, war er morgens völlig erschöpft. Er konnte sich nicht mehr konzentrieren, vergaß Termine und reagierte gereizt auf seine Familie. Seine Hausärztin stellte die Diagnose: Burnout.
 
 Burnout ist keine offizielle Krankheit, sondern ein Syndrom, das durch chronischen Stress am Arbeitsplatz entsteht. Typisch sind drei Merkmale: totale Erschöpfung, innere Distanz zur Arbeit und das Gefühl, nichts mehr zu schaffen. Laut Umfragen fühlt sich in Deutschland etwa jeder vierte Beschäftigte häufig gestresst.
 
-Murat war drei Monate krankgeschrieben und hat danach eine Therapie gemacht. Trotzdem war der Weg zurück schwer. „Obwohl ich wieder gesund war, hatte ich Angst vor dem ersten Arbeitstag." Heute arbeitet er in Teilzeit und schaltet sein Diensthandy um 18 Uhr aus.
+Murat war drei Monate krankgeschrieben und hat danach eine Therapie gemacht. Trotzdem war der Weg zurück schwer. „Obwohl ich wieder gesund war, hatte ich Angst vor dem ersten Arbeitstag.“ Heute arbeitet er in Teilzeit und schaltet sein Diensthandy um 18 Uhr aus.
 
 Expertinnen raten: Pausen ernst nehmen, Grenzen setzen und früh Hilfe suchen – beim Hausarzt, beim Betriebsrat oder bei einer Beratungsstelle.`,
       [['der Zusammenbruch', 'breakdown // çöküş // slom'], ['gereizt', 'irritable // sinirli // razdražljiv'], ['krankgeschrieben sein', 'to be on sick leave // raporlu olmak // biti na bolovanju'], ['der Betriebsrat', 'works council // işçi temsilciliği // radničko vijeće'], ['Grenzen setzen', 'to set boundaries // sınır koymak // postaviti granice']],
@@ -49,7 +49,7 @@ Expertinnen raten: Pausen ernst nehmen, Grenzen setzen und früh Hilfe suchen �
         q('specific_information', 'Wie lange war Murat krankgeschrieben?', ['drei Monate', 'zwei Jahre', 'acht Wochen'], 0),
         TF('Burnout ist eine offizielle Krankheit.', false),
         q('mc_comprehension', 'Was hat sich in Murats Arbeitsleben geändert?', ['Er arbeitet in Teilzeit und ist abends nicht erreichbar.', 'Er arbeitet jetzt mehr als früher.', 'Er hat die Firma gekauft.'], 0),
-        q('contextual_vocabulary', '„Ich dachte, das gehört dazu." bedeutet:', ['Ich dachte, das ist normal.', 'Ich dachte, das gehört mir.', 'Ich dachte, das ist verboten.'], 0),
+        q('contextual_vocabulary', '„Ich dachte, das gehört dazu.“ bedeutet:', ['Ich dachte, das ist normal.', 'Ich dachte, das gehört mir.', 'Ich dachte, das ist verboten.'], 0),
       ]),
     x: [
       W('summarization', 'Summarize Murat\'s story in 4–5 sentences (50–70 words). // Murat\'ın hikâyesini 4–5 cümlede özetleyin (50–70 sözcük). // Sažmite Muratovu priču u 4–5 rečenica (50–70 riječi).', 50, 70, ['grammar', 'coherence', 'task'],
@@ -160,11 +160,11 @@ Expertinnen raten: Pausen ernst nehmen, Grenzen setzen und früh Hilfe suchen �
     v: [n('Feierabend', 'm', 'die Feierabende', 'end of the working day|evening off // mesai bitimi // kraj radnog dana'), vb('abschalten', 'schaltet ab|schaltete ab|hat abgeschaltet', 'to switch off|to unwind // kapatmak|kafasını dinlemek // isključiti|opustiti se')],
     r: 'erholung urlaub',
     rd: rd('Feierabend ist Feierabend', 'culture', `
-„Schönen Feierabend!" – diesen Satz hört man in deutschen Büros jeden Tag gegen 17 Uhr. Für viele Menschen in Deutschland ist die Grenze zwischen Arbeit und Freizeit sehr wichtig. Wer um fünf geht, gilt nicht als faul, sondern als gut organisiert.
+„Schönen Feierabend!“ – diesen Satz hört man in deutschen Büros jeden Tag gegen 17 Uhr. Für viele Menschen in Deutschland ist die Grenze zwischen Arbeit und Freizeit sehr wichtig. Wer um fünf geht, gilt nicht als faul, sondern als gut organisiert.
 
-Einige große Firmen leiten nach Feierabend keine E-Mails mehr an Diensthandys weiter. In Frankreich gibt es sogar ein „Recht auf Nichterreichbarkeit". In Deutschland wird darüber noch diskutiert.
+Einige große Firmen leiten nach Feierabend keine E-Mails mehr an Diensthandys weiter. In Frankreich gibt es sogar ein „Recht auf Nichterreichbarkeit“. In Deutschland wird darüber noch diskutiert.
 
-Für Zugewanderte ist das manchmal überraschend. „In Istanbul habe ich oft bis acht oder neun Uhr abends gearbeitet", erzählt Deniz, die jetzt in Frankfurt lebt. „Obwohl ich hier weniger Stunden arbeite, schaffe ich genauso viel, weil die Arbeit besser geplant ist." Edin aus Mostar sieht es kritischer: „Die Kollegen sind nett, aber nach 17 Uhr verschwinden alle sofort. Bei uns geht man nach der Arbeit noch zusammen auf einen Kaffee."
+Für Zugewanderte ist das manchmal überraschend. „In Istanbul habe ich oft bis acht oder neun Uhr abends gearbeitet“, erzählt Deniz, die jetzt in Frankfurt lebt. „Obwohl ich hier weniger Stunden arbeite, schaffe ich genauso viel, weil die Arbeit besser geplant ist.“ Edin aus Mostar sieht es kritischer: „Die Kollegen sind nett, aber nach 17 Uhr verschwinden alle sofort. Bei uns geht man nach der Arbeit noch zusammen auf einen Kaffee.“
 
 Auch Pausen sind gesetzlich geregelt: Wer mehr als sechs Stunden arbeitet, muss mindestens 30 Minuten Pause machen. Und Sonntag ist in Deutschland und Österreich für die meisten ein Ruhetag – viele Geschäfte sind geschlossen.`,
       [['gelten als', 'to be considered // olarak görülmek // smatrati se'], ['die Nichterreichbarkeit', 'being unreachable // ulaşılamaz olma // nedostupnost'], ['verschwinden', 'to disappear // kaybolmak // nestati'], ['gesetzlich geregelt', 'regulated by law // yasayla düzenlenmiş // zakonski uređeno']],

@@ -179,7 +179,7 @@ module.exports = {
     i: 'Lead a meeting: open, keep to the agenda, give the floor, summarise, close. // Eine Sitzung leiten. // Bir toplantıyı yönetin.',
     r: 'dnevni-red',
     v: [
-      v('dati riječ', 'phrase', 'to give the floor // das Wort erteilen // söz vermek'),
+      v('dati riječ', 'phrase', 'to give the floor // das Wort erteilen // söz hakkı vermek|sözü vermek'),
       v('vratimo se na temu', 'phrase', 'let’s get back to the topic // kommen wir zurück zum Thema // konuya dönelim'),
       v('sumirati', 'verb', 'to sum up // zusammenfassen // özetlemek', { id: 'sumirati-c1' }),
     ],

@@ -116,7 +116,7 @@ module.exports = {
     v: [
       v('u prvom planu', 'phrase', 'in the foreground // im Vordergrund // ön planda'),
       v('u pozadini', 'phrase', 'in the background // im Hintergrund // arka planda'),
-      vb('odisati', 'odišem,odišu,odisao', 'to radiate|to exude (+ Instr) // ausstrahlen // saçmak|yaymak (araç hâli ile)'),
+      vb('odisati', 'odišem,odišu,odisao', 'to radiate|to exude (Bosnian: + Instr) // ausstrahlen // saçmak|yaymak (araç hâli ile)'),
       n('kompozicija', 'f', 'kompozicije', 'composition // die Komposition // kompozisyon'),
     ],
     s: [

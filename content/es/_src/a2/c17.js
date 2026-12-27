@@ -40,7 +40,7 @@ module.exports = {
     r: 'profesora profesor asignatura colegio que',
     v: [
       v('tutor', 'noun', 'form tutor|tutor // der Klassenlehrer|der Tutor // sınıf öğretmeni|danışman // razrednik|tutor', { g: 'm', pl: 'los tutores', f: { f: 'tutora' } }),
-      n('trimestre', 'm', 'trimestres', 'term (three months)|quarter // das Trimester|das Quartal // dönem (üç ay) // tromjesečje|polugodište'),
+      n('trimestre', 'm', 'trimestres', 'term (three months)|quarter // das Trimester|das Quartal // dönem (üç ay) // tromjesečje'),
       n('evaluación', 'f', 'evaluaciones', 'assessment|evaluation // die Bewertung|die Leistungsbeurteilung // değerlendirme // ocjenjivanje|evaluacija', { id: 'evaluacion' }),
     ],
     s: [

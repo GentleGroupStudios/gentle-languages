@@ -104,7 +104,7 @@ module.exports = {
     r: 'imprescindible disponible a-estrenar atico trastero cocina-americana',
     v: [
       vb('abstenerse', 'me abstengo,se abstiene', 'to refrain|to abstain // sich enthalten|absehen von // kaçınmak|uzak durmak // suzdržati se', { reg: 'formal', n: 'In adverts: Abstenerse agencias = no agencies. // In Anzeigen: keine Makler. // İlanlarda: emlakçılar aramasın. // U oglasima: agencije ne zvati.' }),
-      n('tendedero', 'm', 'tendederos', 'clothes horse|drying area // der Wäscheständer // çamaşır askısı|çamaşır kurutma yeri // sušilica za veš' ),
+      n('tendedero', 'm', 'tendederos', 'clothes horse|drying area // der Wäscheständer // çamaşır askısı|çamaşır kurutma yeri // stalak za sušenje veša|sušilo za veš' ),
       n('azotea', 'f', 'azoteas', 'flat roof (terrace) // die Dachterrasse // teras çatı // ravni krov|krovna terasa'),
     ],
     s: [

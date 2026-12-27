@@ -62,8 +62,8 @@ module.exports = {
     v: [
       v('pleuvoir', 'verb', 'to rain // regnen // yağmur yağmak // padati (kiša) // llover', { f: { '3sg': 'il pleut', perfect: 'il a plu' } }),
       v('neiger', 'verb', 'to snow // schneien // kar yağmak // padati (snijeg) // nevar', { f: { '3sg': 'il neige', perfect: 'il a neigé' } }),
-      aj('nuageux', 'nuageuse', 'cloudy // bewölkt // bulutlu // oblačno // nublado'),
-      aj('ensoleillé', 'ensoleillée', 'sunny // sonnig // güneşli // sunčano // soleado', { id: 'ensoleille' }),
+      aj('nuageux', 'nuageuse', 'cloudy // bewölkt // bulutlu // oblačan|oblačno // nublado'),
+      aj('ensoleillé', 'ensoleillée', 'sunny // sonnig // güneşli // sunčan|sunčano // soleado', { id: 'ensoleille' }),
     ],
     s: [
       s('Il pleut, prends ton parapluie !', 'It’s raining, take your umbrella! // Es regnet, nimm deinen Regenschirm! // Yağmur yağıyor, şemsiyeni al! // Pada kiša, uzmi kišobran! // Está lloviendo, ¡coge el paraguas!', 'pleut', { reg: 'informal' }),

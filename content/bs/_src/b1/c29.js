@@ -36,7 +36,7 @@ module.exports = {
     r: 'smjeti morati obavezan ne-smije-se',
     v: [
       v('dužan', 'adjective', 'obliged|required (to) // verpflichtet // yükümlü|mecbur', { f: { f: 'dužna', n: 'dužno' }, n: 'biti dužan + inf./da: Poslodavac je dužan … // Der Arbeitgeber ist verpflichtet … // İşveren … yükümlüdür.' }),
-      v('imati pravo na', 'phrase', 'to have the right to (+ acc.) // Anspruch haben auf|das Recht haben auf // … hakkına sahip olmak'),
+      v('imati pravo na', 'phrase', 'to have the right to (Bosnian: + acc.) // Anspruch haben auf|das Recht haben auf // … hakkına sahip olmak'),
       v('mora se', 'phrase', 'one must|it has to be done // man muss // … -ılmalı'),
     ],
     s: [

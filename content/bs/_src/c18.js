@@ -160,7 +160,7 @@ module.exports = {
       vb('odmoriti se', 'odmorim se,odmore se,odmorio se', 'to rest (perfective) // sich ausruhen // dinlenmek', { n: 'Perfective of odmarati se. // Perfektiv zu odmarati se. // odmarati se’nin bitmişlik biçimi.' }),
       vb('ozdraviti', 'ozdravim,ozdrave,ozdravio', 'to get well|to recover // gesund werden // iyileşmek', { ex: ['Brzo ozdravi!', 'Get well soon! // Gute Besserung! // Geçmiş olsun!'] }),
       v('u krevetu', 'phrase', 'in bed // im Bett // yatakta'),
-      v('nemoj', 'particle', 'don’t (+ infinitive) // tu nicht // yapma', { ex: ['Nemoj ići na posao!', 'Don’t go to work! // Geh nicht zur Arbeit! // İşe gitme!'], n: 'Plural/formal nemojte. // Plural/höflich nemojte. // Çoğul/resmî nemojte.' }),
+      v('nemoj', 'particle', 'don’t (+ infinitive) // nicht (+ Imperativ)|tu das nicht // yapma', { ex: ['Nemoj ići na posao!', 'Don’t go to work! // Geh nicht zur Arbeit! // İşe gitme!'], n: 'Plural/formal nemojte. // Plural/höflich nemojte. // Çoğul/resmî nemojte.' }),
     ],
     s: [
       s('Pij puno čaja i odmori se!', 'Drink lots of tea and rest! // Trink viel Tee und ruh dich aus! // Bol çay iç ve dinlen!', 'Pij'),

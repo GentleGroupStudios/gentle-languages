@@ -32,8 +32,8 @@ module.exports = {
     i: 'Noun + adjective collocations and intensifiers: un argument de poids, une pluie battante, une peur bleue, une nuit blanche, un échec cuisant, grièvement blessé (not « gravement blessé »), un fumeur invétéré. // Nomen-Adjektiv-Kollokationen und Verstärker. // İsim + sıfat eşdizimleri ve pekiştiriciler. // Kolokacije imenica + pridjev i pojačivači. // Colocaciones sustantivo + adjetivo e intensificadores.',
     r: 'argument',
     v: [
-      n('argument de poids', 'm', 'arguments de poids', 'weighty argument // ein gewichtiges Argument // güçlü argüman // težak|jak argument // un argumento de peso', { id: 'argument-de-poids' }),
-      n('pluie battante', 'f', 'pluies battantes', 'driving|pouring rain // der Platzregen // sağanak yağmur // pljusak // la lluvia torrencial', { id: 'pluie-battante' }),
+      n('argument de poids', 'm', 'arguments de poids', 'weighty argument // ein gewichtiges Argument // güçlü argüman // jak argument|težak argument // un argumento de peso', { id: 'argument-de-poids' }),
+      n('pluie battante', 'f', 'pluies battantes', 'pouring rain|driving rain // der Platzregen // sağanak yağmur // pljusak // la lluvia torrencial', { id: 'pluie-battante' }),
       n('peur bleue', 'f', 'peurs bleues', 'terrible fright // die Heidenangst // ödü kopmak|müthiş korku // smrtni strah // el miedo cerval', { id: 'peur-bleue' }),
       n('nuit blanche', 'f', 'nuits blanches', 'sleepless night // die schlaflose Nacht // uykusuz gece // neprospavana noć // la noche en blanco', { id: 'nuit-blanche' }),
       n('échec cuisant', 'm', 'échecs cuisants', 'bitter failure // die bittere Niederlage // ağır yenilgi // bolan neuspjeh // el fracaso estrepitoso', { id: 'echec-cuisant' }),
@@ -63,7 +63,7 @@ module.exports = {
       n('bruits de couloir', 'm', '-', 'office gossip|rumours // der Flurfunk // koridor dedikoduları // tračevi u hodniku // los rumores de pasillo', { id: 'bruits-de-couloir', n: 'Plural. // Plural. // Çoğul. // Množina. // Plural.' }),
       v('mettre la puce à l’oreille', 'expression', 'to make someone suspicious // stutzig machen // kuşkulandırmak // probuditi sumnju // dar mala espina', { id: 'mettre-la-puce-a-l-oreille' }),
       v('poser un lapin', 'expression', 'to stand someone up // jemanden versetzen // ekmek (randevuya gelmemek) // ne doći na dogovoreni sastanak // dejar plantado', { id: 'poser-un-lapin', reg: 'informal' }),
-      v('coûter les yeux de la tête', 'expression', 'to cost an arm and a leg // ein Vermögen kosten // dudu dudu fiyatına // koštati brdo para // costar un ojo de la cara', { id: 'couter-les-yeux-de-la-tete' }),
+      v('coûter les yeux de la tête', 'expression', 'to cost an arm and a leg // ein Vermögen kosten // ateş pahasına olmak|çok pahalıya mal olmak // koštati brdo para // costar un ojo de la cara', { id: 'couter-les-yeux-de-la-tete' }),
       v('avoir du pain sur la planche', 'expression', 'to have a lot on one’s plate // viel zu tun haben // yapacak çok işi olmak // imati puno posla // tener mucho trabajo por delante', { id: 'avoir-du-pain-sur-la-planche' }),
       v('mettre les pieds dans le plat', 'expression', 'to put one’s foot in it // ins Fettnäpfchen treten // pot kırmak // napraviti gaf // meter la pata', { id: 'mettre-les-pieds-dans-le-plat' }),
     ],
@@ -232,7 +232,7 @@ module.exports = {
     i: 'Writing: tell the story of an unusual day using idioms and collocations naturally (not too many!), in an informal or standard register. Words: une journée pas comme les autres, de fil en aiguille, du jour au lendemain. // Schreiben: Erzähle von einem ungewöhnlichen Tag mit Redewendungen. Wörter: une journée pas comme les autres, de fil en aiguille, du jour au lendemain. // Yazma: deyimlerle sıra dışı bir günü anlatın. Sözcükler: une journée pas comme les autres, de fil en aiguille, du jour au lendemain. // Pisanje: ispričajte neobičan dan koristeći idiome. Riječi: une journée pas comme les autres, de fil en aiguille, du jour au lendemain. // Expresión escrita: cuenta un día fuera de lo común con modismos. Palabras: une journée pas comme les autres, de fil en aiguille, du jour au lendemain.',
     r: 'poser-un-lapin il-pleut-des-cordes',
     v: [
-      v('de fil en aiguille', 'expression', 'one thing leading to another // eins führte zum anderen // laf lafı açtı // jedno je vodilo drugom // una cosa llevó a la otra', { id: 'de-fil-en-aiguille' }),
+      v('de fil en aiguille', 'expression', 'one thing leading to another // eins führte zum anderen // bir şey diğerine yol açtı|laf lafı açtı // jedno je vodilo drugom // una cosa llevó a la otra', { id: 'de-fil-en-aiguille' }),
       v('du jour au lendemain', 'expression', 'overnight|from one day to the next // von heute auf morgen // bir gecede // preko noći // de la noche a la mañana', { id: 'du-jour-au-lendemain' }),
     ],
     s: [

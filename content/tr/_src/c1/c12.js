@@ -95,7 +95,7 @@ const ch = {
     i: 'Listening: a (fictional) storyteller performs a short anecdote at a festival – listen for tense shifts and audience address. // Hören: Ein Erzähler tritt auf. // Slušanje: nastup pripovjedača.',
     v: [
       adj('nefes kesici', 'breathtaking // atemberaubend // koji oduzima dah'),
-      adj('uğursuz', 'unlucky|ominous|ill-omened // unheilvoll // zlosretan|baksuzan'),
+      adj('uğursuz', 'unlucky|ominous|ill-omened // unheilvoll // baksuzan|zlokoban'),
       n('şehzade', 'prince (son of a sultan) // der Prinz // princ|šehzada'),
     ],
     s: [
@@ -186,7 +186,7 @@ const ch = {
     i: 'Culture: the Book of Dede Korkut – Oghuz epic tales, the wise bard Dede Korkut and his kopuz. // Kultur: das Buch des Dede Korkut. // Kultura: Knjiga Dede Korkuta.',
     v: [
       n('ozan', 'bard|minstrel // der Barde // pjesnik-pjevač|ozan'),
-      n('kopuz', 'kopuz (old Turkic string instrument) // die Kopuz (Laute) // kopuz (staro tursko žičano glazbalo)'),
+      n('kopuz', 'kopuz (old Turkic string instrument) // die Kopuz (Laute) // kopuz (stari turski žičani instrument)'),
       n('alp', 'hero|warrior (old Turkic) // der Held (alttürk.) // junak|ratnik (staroturski)', { reg: 'literary' }),
       n('efsane', 'legend // die Legende|Sage // legenda'),
     ],

@@ -32,26 +32,26 @@ module.exports = {
     v: [n('Heimat', 'f', '(kein Plural)', 'homeland // memleket, yurt // domovina'), n('Zugehörigkeit', 'f', '(kein Plural)', 'belonging // aidiyet // pripadnost')],
     r: 'wert gewohnheit klischee',
     rd: rd('Zwischen zwei Kulturen', 'essay', `
-„Wo kommst du eigentlich her?" Diese Frage hört Lejla Osmanović (27) ständig. Geboren wurde sie in Ulm, ihre Eltern kamen 1993 als Kriegsflüchtlinge aus Bosnien. „Wenn ich sage ‚aus Ulm', fragen die Leute: ‚Nein, ich meine, wo kommst du wirklich her?'"
+„Wo kommst du eigentlich her?“ Diese Frage hört Lejla Osmanović (27) ständig. Geboren wurde sie in Ulm, ihre Eltern kamen 1993 als Kriegsflüchtlinge aus Bosnien. „Wenn ich sage ‚aus Ulm', fragen die Leute: ‚Nein, ich meine, wo kommst du wirklich her?'“
 
-In Deutschland ist Lejla oft „die Bosnierin". Im Sommer in Bihać, bei der Familie, ist sie „die Deutsche". „Meine Cousinen lachen, weil ich immer pünktlich bin und Termine im Kalender eintrage", erzählt sie. „Und hier wundern sich meine Kollegen, dass ich bei jedem Besuch Essen mitbringe und dreimal ‚Nein, danke' sage, bevor ich etwas annehme."
+In Deutschland ist Lejla oft „die Bosnierin“. Im Sommer in Bihać, bei der Familie, ist sie „die Deutsche“. „Meine Cousinen lachen, weil ich immer pünktlich bin und Termine im Kalender eintrage“, erzählt sie. „Und hier wundern sich meine Kollegen, dass ich bei jedem Besuch Essen mitbringe und dreimal ‚Nein, danke' sage, bevor ich etwas annehme.“
 
-Je älter sie wird, desto entspannter sieht sie das. „Früher dachte ich, ich muss mich entscheiden. Heute weiß ich: Ich habe zwei Heimaten. Das ist kein Problem, sondern ein Reichtum."
+Je älter sie wird, desto entspannter sieht sie das. „Früher dachte ich, ich muss mich entscheiden. Heute weiß ich: Ich habe zwei Heimaten. Das ist kein Problem, sondern ein Reichtum.“
 
-Ähnlich geht es Murat Kaya (34) aus Wien. Er arbeitet als Lehrer und sagt: „Viele meiner Schüler leben zwischen zwei oder drei Kulturen. Je mehr Sprachen sie sprechen, desto mehr Perspektiven haben sie." Trotzdem kennt auch er das Gefühl, nirgends ganz dazuzugehören. „Wenn ich in Istanbul Türkisch spreche, hört man meinen österreichischen Akzent."
+Ähnlich geht es Murat Kaya (34) aus Wien. Er arbeitet als Lehrer und sagt: „Viele meiner Schüler leben zwischen zwei oder drei Kulturen. Je mehr Sprachen sie sprechen, desto mehr Perspektiven haben sie.“ Trotzdem kennt auch er das Gefühl, nirgends ganz dazuzugehören. „Wenn ich in Istanbul Türkisch spreche, hört man meinen österreichischen Akzent.“
 
-Wissenschaftler sprechen von „hybriden Identitäten". Menschen wie Lejla und Murat mischen Gewohnheiten, Werte und Sprachen aus verschiedenen Kulturen – und schaffen so etwas Neues.`,
+Wissenschaftler sprechen von „hybriden Identitäten“. Menschen wie Lejla und Murat mischen Gewohnheiten, Werte und Sprachen aus verschiedenen Kulturen – und schaffen so etwas Neues.`,
       [['der Kriegsflüchtling', 'war refugee // savaş mültecisi // ratna izbjeglica'], ['sich wundern', 'to be surprised // şaşırmak // čuditi se'], ['der Reichtum', 'wealth, richness // zenginlik // bogatstvo'], ['nirgends', 'nowhere // hiçbir yerde // nigdje'], ['dazugehören', 'to belong // ait olmak // pripadati']],
       [
         q('main_idea', 'Worum geht es in dem Text?', ['um Menschen, die zwischen zwei Kulturen leben', 'um die Geschichte Bosniens', 'um eine Schule in Wien'], 0),
         q('specific_information', 'Warum lachen Lejlas Cousinen?', ['weil sie immer pünktlich ist und alles im Kalender einträgt', 'weil sie kein Bosnisch spricht', 'weil sie zu viel Essen mitbringt'], 0),
         TF('Lejla glaubt heute, dass sie sich für eine Kultur entscheiden muss.', false),
         q('mc_comprehension', 'Was sagt Murat über seine Schüler?', ['Je mehr Sprachen sie sprechen, desto mehr Perspektiven haben sie.', 'Sie sprechen nur Deutsch.', 'Sie haben keine Probleme.'], 0),
-        q('contextual_vocabulary', '„Das ist kein Problem, sondern ein Reichtum." Lejla meint:', ['Zwei Kulturen zu haben ist etwas Positives.', 'Sie ist reich.', 'Sie hat viele Probleme.'], 0),
+        q('contextual_vocabulary', '„Das ist kein Problem, sondern ein Reichtum.“ Lejla meint:', ['Zwei Kulturen zu haben ist etwas Positives.', 'Sie ist reich.', 'Sie hat viele Probleme.'], 0),
       ]),
     x: [
       W('open_question', 'Do you know the feeling of living between two cultures? Write about yourself or someone you know (60–80 words). // İki kültür arasında yaşama duygusunu biliyor musunuz? Kendiniz ya da tanıdığınız biri hakkında yazın (60–80 sözcük). // Poznajete li osjećaj života između dvije kulture? Pišite o sebi ili nekome koga poznajete (60–80 riječi).', 60, 80, ['grammar', 'coherence', 'task'],
-        'Ja, das Gefühl kenne ich. Ich lebe seit acht Jahren in Deutschland. Wenn ich in der Türkei bin, sagen meine Freunde, dass ich „deutsch" geworden bin, weil ich immer pünktlich bin. Hier in Deutschland bin ich „der Türke". Je länger ich hier lebe, desto mehr merke ich, dass ich etwas von beiden Kulturen habe. Das finde ich inzwischen schön.', []),
+        'Ja, das Gefühl kenne ich. Ich lebe seit acht Jahren in Deutschland. Wenn ich in der Türkei bin, sagen meine Freunde, dass ich „deutsch“ geworden bin, weil ich immer pünktlich bin. Hier in Deutschland bin ich „der Türke“. Je länger ich hier lebe, desto mehr merke ich, dass ich etwas von beiden Kulturen habe. Das finde ich inzwischen schön.', []),
     ],
   },
   3: {
@@ -89,7 +89,7 @@ Wissenschaftler sprechen von „hybriden Identitäten". Menschen wie Lejla und M
     x: [
       C('dialogue_comprehension', 'Was überrascht Can bei den Webers?', ['dass man die Schuhe anlassen kann', 'dass es Salat gibt', 'dass die Webers pünktlich sind'], 0),
       C('dialogue_comprehension', 'Warum hatte Can am Ende noch Hunger?', ['Er hat aus Höflichkeit Nein gesagt, und Frau Weber hat nicht noch einmal gefragt.', 'Es gab zu wenig Essen.', 'Er mochte das Essen nicht.'], 0),
-      C('speaker_intention', 'Was meint Elif mit „In Deutschland ist ein Nein ein Nein"?', ['Man nimmt die Antwort wörtlich und fragt nicht nochmal.', 'Deutsche sagen oft Nein.', 'Man darf nicht Nein sagen.'], 0),
+      C('speaker_intention', 'Was meint Elif mit „In Deutschland ist ein Nein ein Nein“?', ['Man nimmt die Antwort wörtlich und fragt nicht nochmal.', 'Deutsche sagen oft Nein.', 'Man darf nicht Nein sagen.'], 0),
       R('roleplay', 'You are a guest at a German family\'s dinner. // Bir Alman ailesinin akşam yemeğinde misafirsiniz. // Gost ste na večeri kod njemačke porodice.', [
         ['Gastgeberin', 'Herzlich willkommen! Kommen Sie rein.', 'Welcome! Come in. // Hoş geldiniz! Buyurun. // Dobro došli! Uđite.'],
         LT(['Vielen Dank für die Einladung! Hier, ein paar Blumen für Sie.', 'Hallo. Wo ist das Essen?', 'Ja.'], 0),
@@ -124,15 +124,15 @@ Wissenschaftler sprechen von „hybriden Identitäten". Menschen wie Lejla und M
     v: [w('Klartext reden', 'phrase', 'to speak plainly // açık konuşmak // govoriti otvoreno', { id: 'klartext-reden' }), w('ehrlich', 'adjective', 'honest // dürüst // iskren'), w('taktvoll', 'adjective', 'tactful // nazik, düşünceli // taktičan')],
     r: 'direkt indirekt kritik',
     rd: rd('Klartext reden', 'culture', `
-„Dein Kuchen ist zu trocken." – Für viele Menschen aus der Türkei oder vom Balkan wäre so ein Satz bei einem Besuch undenkbar. In Deutschland hört man ihn manchmal sogar unter Freunden. Ist das unhöflich?
+„Dein Kuchen ist zu trocken.“ – Für viele Menschen aus der Türkei oder vom Balkan wäre so ein Satz bei einem Besuch undenkbar. In Deutschland hört man ihn manchmal sogar unter Freunden. Ist das unhöflich?
 
 Kommunikationswissenschaftler sagen: Nicht unbedingt. In der deutschen Kultur gilt Ehrlichkeit als Zeichen von Respekt. Wer offen sagt, was er denkt, nimmt den anderen ernst. Diplomatische Umwege dagegen können als unehrlich oder sogar als manipulativ empfunden werden.
 
-Ein Beispiel aus dem Büro: Eine bosnische Mitarbeiterin fragt ihren Chef: „Wäre es vielleicht möglich, dass ich am Freitag etwas früher gehe, wenn es nicht stört?" Der Chef antwortet: „Nein, Freitag geht nicht." Für sie klingt das hart. Für ihn ist es einfach eine klare Information.
+Ein Beispiel aus dem Büro: Eine bosnische Mitarbeiterin fragt ihren Chef: „Wäre es vielleicht möglich, dass ich am Freitag etwas früher gehe, wenn es nicht stört?“ Der Chef antwortet: „Nein, Freitag geht nicht.“ Für sie klingt das hart. Für ihn ist es einfach eine klare Information.
 
-Allerdings: Auch Deutsche mögen keine Unhöflichkeit. Der Unterschied liegt eher darin, wie man Kritik verpackt. Typisch deutsch ist es, die Sache klar zu benennen, aber freundlich im Ton zu bleiben: „Der Kuchen ist ein bisschen trocken – aber der Geschmack ist toll!"
+Allerdings: Auch Deutsche mögen keine Unhöflichkeit. Der Unterschied liegt eher darin, wie man Kritik verpackt. Typisch deutsch ist es, die Sache klar zu benennen, aber freundlich im Ton zu bleiben: „Der Kuchen ist ein bisschen trocken – aber der Geschmack ist toll!“
 
-Und in Österreich? Dort gilt man mit zu viel Klartext schnell als „Piefke" – ein nicht ganz freundliches Wort für Deutsche. Wiener verpacken Kritik gern charmant und mit Humor. Je weiter man nach Süden kommt, desto indirekter wird die Kommunikation, sagen viele.`,
+Und in Österreich? Dort gilt man mit zu viel Klartext schnell als „Piefke“ – ein nicht ganz freundliches Wort für Deutsche. Wiener verpacken Kritik gern charmant und mit Humor. Je weiter man nach Süden kommt, desto indirekter wird die Kommunikation, sagen viele.`,
       [['undenkbar', 'unthinkable // düşünülemez // nezamislivo'], ['der Umweg', 'detour // dolambaçlı yol // zaobilaznica'], ['empfinden', 'to perceive, to feel // algılamak, hissetmek // doživjeti'], ['verpacken', 'to wrap, to package // paketlemek, sunmak // upakovati'], ['benennen', 'to name // adlandırmak // imenovati']],
       [
         q('main_idea', 'Was ist die Hauptaussage des Textes?', ['Direkte Kritik ist in Deutschland oft ein Zeichen von Ehrlichkeit, nicht von Unhöflichkeit.', 'Deutsche sind unhöflich.', 'Man darf in Deutschland nie kritisieren.'], 0),
@@ -142,7 +142,7 @@ Und in Österreich? Dort gilt man mit zu viel Klartext schnell als „Piefke" �
       ]),
     x: [
       K('word_categorization', [['direkt', ['Das ist falsch.', 'Freitag geht nicht.', 'Der Kuchen ist zu trocken.']], ['indirekt', ['Hm, das ist vielleicht nicht ganz ideal …', 'Wir schauen mal.', 'Wäre es eventuell möglich …?']]]),
-      I('sentence_transformation', 'Machen Sie diese Kritik taktvoller: „Deine Präsentation war langweilig."', ['Deine Präsentation war interessant, aber vielleicht ein bisschen lang.', 'Die Präsentation könnte etwas lebendiger sein.']),
+      I('sentence_transformation', 'Machen Sie diese Kritik taktvoller: „Deine Präsentation war langweilig.“', ['Deine Präsentation war interessant, aber vielleicht ein bisschen lang.', 'Die Präsentation könnte etwas lebendiger sein.']),
     ],
   },
   7: {

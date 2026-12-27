@@ -41,10 +41,12 @@ export default function ChapterOverview() {
                 </View>
                 <View style={{ marginTop: 10, gap: 6 }}>
                   <ProgressBar value={chapter.progressPercent / 100} label={t('level.chapterProgress')} />
-                  <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-                    <Text variant="caption" color="textMuted">{formatPercent(chapter.progressPercent / 100, lang)}</Text>
-                    {courseId && level ? <DownloadChapterButton courseId={courseId} chapterId={chapter.id} level={level} title={chapter.title} /> : null}
-                  </View>
+                  <Text variant="caption" color="textMuted">{formatPercent(chapter.progressPercent / 100, lang)}</Text>
+                  {courseId && level ? (
+                    <View style={{ borderTopWidth: 1, borderStyle: 'dashed', borderColor: colors.border, paddingTop: 10, marginTop: 4 }}>
+                      <DownloadChapterButton courseId={courseId} chapterId={chapter.id} level={level} title={chapter.title} />
+                    </View>
+                  ) : null}
                 </View>
               </Card>
               {chapter.objectives.length ? (

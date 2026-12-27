@@ -8,7 +8,7 @@ module.exports = {
       n('Vorwurf', 'm', 'die Vorwürfe', "accusation, reproach // suçlama, sitem // prigovor|prijekor"),
       vb('eskalieren', 'eskaliert|eskalierte|ist eskaliert', "to escalate // tırmanmak // eskalirati"),
       vb('kränken', 'kränkt|kränkte|hat gekränkt', "to hurt (feelings), to offend // gücendirmek, kırmak // uvrijediti|povrijediti"),
-      w('nachtragend', 'adjective', "resentful, unforgiving // kin tutan // zlopamtilo|osvetoljubiv"),
+      w('nachtragend', 'adjective', "resentful, unforgiving // kin tutan // zlopamtljiv|kivan"),
       vb('sich versöhnen', 'versöhnt sich|versöhnte sich|hat sich versöhnt', "to make up, to reconcile // barışmak // pomiriti se"),
       n('Spannung', 'f', 'die Spannungen', "tension // gerginlik // napetost"),
       n('Krach', 'm', '(kein Plural)', "row, trouble (colloquial) // kavga, tartışma (günlük dil) // svađa|frka (kolokvijalno)"),

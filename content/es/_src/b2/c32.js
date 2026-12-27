@@ -153,7 +153,7 @@ module.exports = {
     r: 'obrador arrepentirse emprender arriesgarse',
     v: [
       n('bufete', 'm', 'bufetes', 'law firm // die Anwaltskanzlei // hukuk bürosu // advokatska kancelarija'),
-      v('masa madre', 'noun', 'sourdough starter // der Sauerteig // ekşi maya // kvasac (kiselo tijesto)', { id: 'masa-madre', g: 'f', pl: '-' }),
+      v('masa madre', 'noun', 'sourdough starter // der Sauerteig // ekşi maya // kiselo tijesto|prirodni kvasac', { id: 'masa-madre', g: 'f', pl: '-' }),
       n('panadero', 'm', 'panaderos', 'baker // der Bäcker // fırıncı // pekar', { f: { feminine: 'panadera' } }),
     ],
     s: [

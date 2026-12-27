@@ -82,7 +82,7 @@ module.exports = {
     rd: rd('Sicher im Online-Banking: 6 Tipps Ihrer Bank', 'professional', `
 Online-Banking ist praktisch – aber auch Betrüger nutzen das Internet. Mit diesen Tipps schützen Sie Ihr Geld:
 
-1. Die Bank fragt nie nach Ihrem Passwort. Weder per E-Mail noch am Telefon werden Sie von Mitarbeitern unserer Bank nach Ihrer PIN oder TAN gefragt. Solche Nachrichten sind immer Betrug („Phishing").
+1. Die Bank fragt nie nach Ihrem Passwort. Weder per E-Mail noch am Telefon werden Sie von Mitarbeitern unserer Bank nach Ihrer PIN oder TAN gefragt. Solche Nachrichten sind immer Betrug („Phishing“).
 
 2. Prüfen Sie die Adresse der Internetseite. Geben Sie die Adresse unserer Bank immer selbst ein, statt auf Links in E-Mails zu klicken.
 
@@ -102,7 +102,7 @@ Online-Banking ist praktisch – aber auch Betrüger nutzen das Internet. Mit di
       ]),
     x: [
       I('sentence_transformation', 'Genitiv aus dem Text: die Adresse von unserer Bank → die Adresse …', ['die Adresse unserer Bank']),
-      C('scenario_decision', 'Sie bekommen eine SMS: „Ihr Konto wird gesperrt. Bestätigen Sie Ihre PIN hier: www.sparkasse-sicher.info". Was tun Sie?', ['nichts eingeben und die Bank über die offizielle Nummer informieren', 'die PIN schnell eingeben', 'die SMS an Freunde schicken'], 0),
+      C('scenario_decision', 'Sie bekommen eine SMS: „Ihr Konto wird gesperrt. Bestätigen Sie Ihre PIN hier: www.sparkasse-sicher.info“. Was tun Sie?', ['nichts eingeben und die Bank über die offizielle Nummer informieren', 'die PIN schnell eingeben', 'die SMS an Freunde schicken'], 0),
     ],
   },
   5: {
@@ -127,7 +127,7 @@ Online-Banking ist praktisch – aber auch Betrüger nutzen das Internet. Mit di
     r: 'sperren geheimzahl karte geldautomat kontostand',
     d: dl('Meine Karte ist gesperrt! // Kartım bloke oldu! // Kartica mi je blokirana!', 'Emre calls the hotline of his bank. // Emre bankasının çağrı merkezini arıyor. // Emre zove korisnički servis svoje banke.', [
       ['Hotline', 'Willkommen beim Kundenservice der Rheinbank. Mein Name ist Schulz. Wie kann ich helfen?', 'Welcome to Rheinbank customer service. My name is Schulz. How can I help? // Rheinbank müşteri hizmetlerine hoş geldiniz. Adım Schulz. Nasıl yardımcı olabilirim? // Dobro došli u korisnički servis Rheinbanke. Moje ime je Schulz. Kako mogu pomoći?'],
-      ['Emre', 'Guten Tag. Der Geldautomat hat meine Karte nicht akzeptiert. Da steht „Karte gesperrt".', 'Hello. The cash machine didn\'t accept my card. It says "card blocked". // İyi günler. Bankamatik kartımı kabul etmedi. "Kart bloke" yazıyor. // Dobar dan. Bankomat nije prihvatio moju karticu. Piše "kartica blokirana".'],
+      ['Emre', 'Guten Tag. Der Geldautomat hat meine Karte nicht akzeptiert. Da steht „Karte gesperrt“.', 'Hello. The cash machine didn\'t accept my card. It says "card blocked". // İyi günler. Bankamatik kartımı kabul etmedi. "Kart bloke" yazıyor. // Dobar dan. Bankomat nije prihvatio moju karticu. Piše "kartica blokirana".'],
       ['Hotline', 'Haben Sie vielleicht dreimal die falsche Geheimzahl eingegeben?', 'Did you perhaps enter the wrong PIN three times? // Belki üç kez yanlış şifre mi girdiniz? // Jeste li možda tri puta unijeli pogrešan PIN?'],
       ['Emre', 'Hm, ja, das kann sein. Ich habe eine neue Karte und habe die Nummern verwechselt.', 'Hmm, yes, that may be. I have a new card and mixed up the numbers. // Hmm, evet, olabilir. Yeni bir kartım var ve numaraları karıştırdım. // Hm, da, moguće je. Imam novu karticu i pomiješao sam brojeve.'],
       ['Hotline', 'Für die Entsperrung muss ich zuerst Ihre Identität prüfen. Wie lautet Ihr Geburtsdatum und die Postleitzahl Ihrer Adresse?', 'To unblock it I first need to check your identity. What is your date of birth and the postcode of your address? // Kilidi açmak için önce kimliğinizi doğrulamam gerekiyor. Doğum tarihiniz ve adresinizin posta kodu nedir? // Za deblokadu prvo moram provjeriti vaš identitet. Koji je vaš datum rođenja i poštanski broj vaše adrese?'],
@@ -138,7 +138,7 @@ Online-Banking ist praktisch – aber auch Betrüger nutzen das Internet. Mit di
       C('extended_listening', 'Warum ist Emres Karte gesperrt?', ['Er hat dreimal die falsche PIN eingegeben.', 'Die Karte wurde gestohlen.', 'Sein Konto ist leer.'], 0),
       C('extended_listening', 'Was fragt die Hotline, um die Identität zu prüfen?', ['Geburtsdatum und Postleitzahl', 'PIN und Passwort', 'Kontostand und Gehalt'], 0),
       I('listen_type', 'Ab wann kann Emre wieder normal bezahlen? (ein Wort)', ['morgen', 'ab morgen'], { audio: 'Ab morgen können Sie wieder ganz normal bezahlen und abheben.' }),
-      C('speaker_intention', 'Was meint Emre mit „Das kann sein"?', ['Er gibt zu, dass er vielleicht einen Fehler gemacht hat.', 'Er ist sicher, dass alles richtig war.', 'Er ist verärgert.'], 0),
+      C('speaker_intention', 'Was meint Emre mit „Das kann sein“?', ['Er gibt zu, dass er vielleicht einen Fehler gemacht hat.', 'Er ist sicher, dass alles richtig war.', 'Er ist verärgert.'], 0),
     ],
   },
   7: {
@@ -174,13 +174,13 @@ Online-Banking ist praktisch – aber auch Betrüger nutzen das Internet. Mit di
     v: [n('Bargeld', 'n', '(kein Plural)', 'cash // nakit // gotovina'), n('Sparkasse', 'f', 'die Sparkassen', 'savings bank // tasarruf bankası (Sparkasse) // štedionica (Sparkasse)')],
     r: 'konto karte sparen girokonto',
     rd: rd('Nur Bares ist Wahres?', 'culture', `
-„Nur Bares ist Wahres" – nur Bargeld ist echtes Geld. Dieses Sprichwort zeigt eine typisch deutsche Haltung. Lange Zeit wurde in Deutschland und Österreich mehr bar bezahlt als in fast allen anderen Ländern Europas. Noch heute akzeptieren manche Bäckereien, Kneipen und kleine Läden keine Karten.
+„Nur Bares ist Wahres“ – nur Bargeld ist echtes Geld. Dieses Sprichwort zeigt eine typisch deutsche Haltung. Lange Zeit wurde in Deutschland und Österreich mehr bar bezahlt als in fast allen anderen Ländern Europas. Noch heute akzeptieren manche Bäckereien, Kneipen und kleine Läden keine Karten.
 
 Woher kommt diese Liebe zum Bargeld? Viele Menschen sagen, dass sie mit Bargeld ihre Ausgaben besser kontrollieren können. Außerdem spielt der Datenschutz eine Rolle: Wer bar bezahlt, hinterlässt keine Datenspuren. Historisch haben die Deutschen zudem zwei große Inflationen erlebt, in denen Ersparnisse fast wertlos wurden – das hat das Verhältnis zum Geld geprägt.
 
 Seit der Corona-Pandemie zahlen aber auch in Deutschland immer mehr Menschen mit Karte oder Smartphone. In der Schweiz ist kontaktloses Bezahlen mit der App TWINT sehr beliebt.
 
-Auch das Sparen hat Tradition. Fast jede Stadt hat ihre Sparkasse, und viele Kinder bekommen schon früh ein Sparbuch. In der Türkei investieren viele Familien eher in Gold oder Immobilien, und in Bosnien und Herzegowina sparte man früher oft in D-Mark oder Euro „unter der Matratze".`,
+Auch das Sparen hat Tradition. Fast jede Stadt hat ihre Sparkasse, und viele Kinder bekommen schon früh ein Sparbuch. In der Türkei investieren viele Familien eher in Gold oder Immobilien, und in Bosnien und Herzegowina sparte man früher oft in D-Mark oder Euro „unter der Matratze“.`,
       [['das Sprichwort', 'proverb // atasözü // poslovica'], ['die Haltung', 'attitude // tutum // stav'], ['die Datenspur', 'data trail // veri izi // digitalni trag'], ['wertlos', 'worthless // değersiz // bezvrijedan'], ['prägen', 'to shape // şekillendirmek // oblikovati']],
       [
         q('main_idea', 'Was ist das Thema?', ['die deutsche Beziehung zu Bargeld und Sparen', 'wie man ein Konto eröffnet', 'Gold als Geldanlage in der Türkei'], 0),

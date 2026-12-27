@@ -43,7 +43,7 @@ module.exports = {
       [['Zwei Modelle stehen zur Wahl: Ersteres ist billiger, Letzteres flexibler.', "Two models are available: the former is cheaper, the latter more flexible. // Seçilebilecek iki model var: ilki daha ucuz, ikincisi daha esnek. // Na izboru su dva modela: prvi je jeftiniji, drugi fleksibilniji."]]],
     v: [
       n('Überleitung', 'f', 'die Überleitungen', "transition // geçiş // prelaz"),
-      w('der rote Faden', 'phrase', "the common thread // ana fikir çizgisi, kırmızı çizgi // nit vodilja", { id: 'roter-faden' }),
+      w('der rote Faden', 'phrase', "the common thread // ana fikir çizgisi|ana çizgi // nit vodilja", { id: 'roter-faden' }),
     ],
     r: 'einwand gegenposition',
     s: [

@@ -76,7 +76,7 @@ Sie haben eine Einladung zum Vorstellungsgespräch bekommen? Herzlichen Glückwu
 
 1. Informieren Sie sich über die Firma: Was produziert sie? Wie viele Mitarbeitende hat sie? Personaler merken schnell, ob Sie sich damit beschäftigt haben.
 2. Lesen Sie die Stellenanzeige noch einmal genau. Überlegen Sie, welche Erfahrungen zu den Anforderungen passen.
-3. Bereiten Sie typische Fragen vor: „Erzählen Sie etwas über sich." „Warum wollen Sie bei uns arbeiten?" „Wo sehen Sie sich in fünf Jahren?"
+3. Bereiten Sie typische Fragen vor: „Erzählen Sie etwas über sich.“ „Warum wollen Sie bei uns arbeiten?“ „Wo sehen Sie sich in fünf Jahren?“
 4. Seien Sie pünktlich – am besten zehn Minuten vor dem Termin. Wenn Sie wirklich zu spät kommen, rufen Sie unbedingt an.
 5. Achten Sie auf Ihre Kleidung. Sie sollte zur Branche passen: In einer Bank trägt man eher Anzug, in einer Werbeagentur kann es lockerer sein.
 6. Der erste Eindruck zählt: fester Händedruck, Blickkontakt, ein freundliches Lächeln.
@@ -92,7 +92,7 @@ Und keine Sorge, wenn Sie nervös sind: Das sind fast alle Bewerber – auch die
         TF('Man sollte bei der Frage nach Schwächen sagen, dass man keine hat.', false),
         q('specific_information', 'Was soll man tun, wenn man zu spät kommt?', ['anrufen', 'einfach später kommen', 'einen neuen Termin per E-Mail verlangen'], 0),
         q('mc_comprehension', 'Warum soll man am Ende eigene Fragen stellen?', ['Das zeigt Interesse.', 'Das Gespräch wird kürzer.', 'Man bekommt dann mehr Gehalt.'], 0),
-        q('contextual_vocabulary', '„Der erste Eindruck zählt" bedeutet:', ['Der erste Eindruck ist sehr wichtig.', 'Man muss bis zehn zählen.', 'Der erste Eindruck ist egal.'], 0),
+        q('contextual_vocabulary', '„Der erste Eindruck zählt“ bedeutet:', ['Der erste Eindruck ist sehr wichtig.', 'Man muss bis zehn zählen.', 'Der erste Eindruck ist egal.'], 0),
       ]),
     x: [
       K('word_categorization', [['vor dem Gespräch', ['über die Firma informieren', 'Fragen vorbereiten', 'Kleidung auswählen']], ['im Gespräch', ['Blickkontakt halten', 'Beispiele nennen', 'eigene Fragen stellen']]]),
@@ -170,7 +170,7 @@ Und keine Sorge, wenn Sie nervös sind: Das sind fast alle Bewerber – auch die
     rd: rd('Kleidung und erster Eindruck', 'culture', `
 In Deutschland, Österreich und der Schweiz ist der erste Eindruck im Vorstellungsgespräch wichtig, aber man muss sich nicht verkleiden. Die Faustregel lautet: eine Stufe eleganter als die Leute, die dort jeden Tag arbeiten. In einer IT-Firma reichen oft eine gute Hose und ein Hemd, in einer Bank oder Kanzlei erwartet man eher Anzug oder Kostüm.
 
-Zur Begrüßung gibt man sich normalerweise die Hand – kurz und fest – und schaut dem Gegenüber in die Augen. Seit der Corona-Zeit verzichten manche Firmen darauf; dann reicht ein freundliches Nicken. Man siezt sich und spricht die Personen mit „Frau" oder „Herr" und Nachnamen an, bis sie etwas anderes anbieten. In vielen Start-ups duzt man sich allerdings sofort.
+Zur Begrüßung gibt man sich normalerweise die Hand – kurz und fest – und schaut dem Gegenüber in die Augen. Seit der Corona-Zeit verzichten manche Firmen darauf; dann reicht ein freundliches Nicken. Man siezt sich und spricht die Personen mit „Frau“ oder „Herr“ und Nachnamen an, bis sie etwas anderes anbieten. In vielen Start-ups duzt man sich allerdings sofort.
 
 Vor dem eigentlichen Gespräch gibt es oft ein bisschen Smalltalk: Haben Sie gut hergefunden? Möchten Sie etwas trinken? Hier sind kurze, positive Antworten ideal. Politik, Religion und Geld sind keine Smalltalk-Themen.
 
@@ -184,7 +184,7 @@ Viele Bewerber aus der Türkei oder vom Balkan sind überrascht, wie direkt deut
       ]),
     c: 'Salary expectations ("Gehaltsvorstellung") are usually given as gross annual salary ("brutto im Jahr"), e.g. "Meine Gehaltsvorstellung liegt bei 48.000 Euro brutto im Jahr." In Austria salaries are often quoted per month, paid 14 times a year. // Maaş beklentisi genellikle yıllık brüt olarak belirtilir: "Meine Gehaltsvorstellung liegt bei 48.000 Euro brutto im Jahr." Avusturya\'da maaşlar çoğu zaman aylık olarak söylenir ve yılda 14 kez ödenir. // Očekivana plata ("Gehaltsvorstellung") obično se navodi kao bruto godišnje, npr. "Meine Gehaltsvorstellung liegt bei 48.000 Euro brutto im Jahr." U Austriji se plate često navode mjesečno i isplaćuju 14 puta godišnje.',
     x: [
-      C('appropriate_response', 'Die Personalerin fragt: „Haben Sie gut hergefunden?" Was antworten Sie?', ['Ja, danke, ohne Probleme. Ich bin mit der S-Bahn gekommen.', 'Nein. Ihre Firma ist schrecklich schwer zu finden und das Navi ist kaputt und …', 'Was meinen Sie damit?'], 0),
+      C('appropriate_response', 'Die Personalerin fragt: „Haben Sie gut hergefunden?“ Was antworten Sie?', ['Ja, danke, ohne Probleme. Ich bin mit der S-Bahn gekommen.', 'Nein. Ihre Firma ist schrecklich schwer zu finden und das Navi ist kaputt und …', 'Was meinen Sie damit?'], 0),
       W('open_question', 'What makes a good first impression in your culture? Compare with Germany (50–70 words). // Kültürünüzde iyi bir ilk izlenimi ne sağlar? Almanya ile karşılaştırın (50–70 sözcük). // Šta u vašoj kulturi ostavlja dobar prvi utisak? Uporedite s Njemačkom (50–70 riječi).', 50, 70, ['grammar', 'vocabulary', 'task'],
         'In der Türkei ist Höflichkeit sehr wichtig. Man fragt zuerst nach der Familie oder bietet Tee an. In Deutschland ist das Gespräch sachlicher, und man kommt schneller zum Thema. In beiden Ländern sind Pünktlichkeit, gepflegte Kleidung und ein freundliches Lächeln wichtig.', []),
     ],

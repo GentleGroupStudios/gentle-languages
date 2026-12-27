@@ -47,7 +47,7 @@ Wichtig: Die Versicherung zahlt nicht, wenn Sie einen Schaden absichtlich verurs
         TF('Die private Haftpflichtversicherung ist gesetzlich Pflicht.', false),
         q('specific_information', 'Was kostet eine Haftpflichtversicherung ungefähr?', ['50 bis 100 Euro im Jahr', '50 bis 100 Euro im Monat', 'mehrere Hunderttausend Euro'], 0),
         q('mc_comprehension', 'Wann zahlt die Versicherung NICHT?', ['wenn man den Schaden absichtlich verursacht', 'wenn man einen Fußgänger übersieht', 'wenn ein Kind etwas kaputt macht'], 0),
-        q('contextual_vocabulary', '„aus Versehen" bedeutet:', ['ohne Absicht', 'mit Absicht', 'mit Versicherung'], 0),
+        q('contextual_vocabulary', '„aus Versehen“ bedeutet:', ['ohne Absicht', 'mit Absicht', 'mit Versicherung'], 0),
       ]),
     x: [
       C('missing_paragraph', 'Which sentence could follow "Schnell kommen Kosten von mehreren Hunderttausend Euro zusammen."? // Hangi cümle gelebilir? // Koja rečenica bi mogla slijediti?', ['Ohne Versicherung kann das das finanzielle Ende bedeuten.', 'Fahrradfahren ist sehr gesund.', 'Die Hausratversicherung ist günstiger.'], 0),

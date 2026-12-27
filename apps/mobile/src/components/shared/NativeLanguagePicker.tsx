@@ -16,10 +16,12 @@ interface ListProps {
   exclude?: LanguageCode[];
   /** One column of taller rows (tablet onboarding, where there is room). */
   large?: boolean;
+  /** Two columns of compact tiles on every width (one-screen onboarding / welcome). */
+  grid?: boolean;
 }
 
 /** Six large stamp-flag rows (flag + endonym). Two columns on wide screens unless large. */
-export function FlagLanguageList({ value, onChange, label, exclude = [], large = false }: ListProps) {
+export function FlagLanguageList({ value, onChange, label, exclude = [], large = false, grid = false }: ListProps) {
   const { colors } = useTheme();
   const { t } = useTranslation();
   return (
@@ -34,12 +36,12 @@ export function FlagLanguageList({ value, onChange, label, exclude = [], large =
             selected={selected}
             accessibilityLabel={t('a11y.language', { name: meta.nativeName, code: code.toUpperCase() })}
             padded={false}
-            style={{ flexGrow: 1, flexBasis: large ? '100%' : 260 }}
+            style={{ flexGrow: 1, flexBasis: grid ? '40%' : large ? '100%' : 260 }}
             testID={`lang-${code}`}>
-            <View style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: large ? 12 : 7, paddingHorizontal: large ? 18 : 14, gap: large ? 18 : 14 }}>
-              <Flag code={code} size={large ? 52 : 40} accessibilityLabel={null} />
-              <Text variant="subheading" lang={meta.locale} style={{ flex: 1 }}>{meta.nativeName}</Text>
-              {selected ? <Icon name="check" color={colors.primary} /> : null}
+            <View style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: grid ? 10 : large ? 12 : 7, paddingHorizontal: grid ? 10 : large ? 18 : 14, gap: grid ? 10 : large ? 18 : 14 }}>
+              <Flag code={code} size={grid ? 34 : large ? 52 : 40} accessibilityLabel={null} />
+              <Text variant={grid ? 'bodyStrong' : 'subheading'} lang={meta.locale} style={{ flex: 1 }} numberOfLines={1}>{meta.nativeName}</Text>
+              {selected ? <Icon name="check" size={grid ? 18 : undefined} color={colors.primary} /> : null}
             </View>
           </Card>
         );
@@ -52,13 +54,14 @@ export function FlagLanguageList({ value, onChange, label, exclude = [], large =
  * Native-language chooser: the native language is the app language and the language of every explanation.
  * Choosing switches the UI at once (preferences → i18n) and is saved to the account settings when signed in.
  */
-export function NativeLanguageChooser({ onChosen, label, large }: { onChosen?: (l: LanguageCode) => void; label: string; large?: boolean }) {
+export function NativeLanguageChooser({ onChosen, label, large, grid }: { onChosen?: (l: LanguageCode) => void; label: string; large?: boolean; grid?: boolean }) {
   const value = usePreferences((s) => s.settings.interfaceLanguage);
   const update = useUpdateSettings();
   return (
     <FlagLanguageList
       label={label}
       large={large}
+      grid={grid}
       value={value}
       onChange={(l) => {
         if (l !== value) update.mutate({ interfaceLanguage: l });

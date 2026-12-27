@@ -150,7 +150,7 @@ module.exports = {
     i: 'Talk about sleeping and getting up: ¿Madrugas? — Sí, me levanto a las seis. // Über Schlafen und Aufstehen sprechen: ¿Madrugas? — Sí, me levanto a las seis. // Uyku ve kalkış hakkında konuşun: ¿Madrugas? — Sí, me levanto a las seis. // Razgovarajte o spavanju i ustajanju: ¿Madrugas? — Sí, me levanto a las seis.',
     r: 'madrugar dormir acostarse levantarse despertador',
     v: [
-      aj('dormido', 'dormida', 'asleep // eingeschlafen|schlafend // uykuda // zaspao|pospan'),
+      aj('dormido', 'dormida', 'asleep // eingeschlafen|schlafend // uykuda // zaspao|usnuo'),
       n('serie', 'f', 'series', 'series|TV series // die Serie // dizi // serija'),
       v('de verdad', 'expression', 'really|seriously // wirklich|echt // gerçekten // stvarno|zaista'),
       v('qué horror', 'expression', 'how awful|oh no // wie schrecklich|oh je // ne korkunç|aman // užas|grozno'),

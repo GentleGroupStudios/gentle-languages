@@ -94,7 +94,7 @@ const ch = {
   4: {
     i: 'Listening: a (fictional) editorial meeting – choosing the front page, weighing news value, verification and fairness. // Hören: eine fiktive Redaktionssitzung. // Slušanje: izmišljeni sastanak redakcije.',
     v: [
-      ph('haber merkezi', 'news desk|newsroom // die Nachrichtenzentrale // informativni centar|deska'),
+      ph('haber merkezi', 'news desk|newsroom // die Nachrichtenzentrale // informativni centar|redakcija vijesti'),
       n('kulis', 'behind-the-scenes information|backstage // Hintergrundinformationen|Kulisse // kuloari|informacije iz kuloara'),
       ph('özel haber', 'exclusive (story) // die Exklusivmeldung // ekskluzivna vijest'),
     ],

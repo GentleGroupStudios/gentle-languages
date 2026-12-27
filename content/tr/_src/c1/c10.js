@@ -196,7 +196,7 @@ const ch = {
     v: [
       adj('ahenkli', 'harmonious|melodious // harmonisch|wohlklingend // skladan|melodičan'),
       n('musiki', 'music (Ottoman/literary) // die Musik (gehoben) // muzika (knjiški)', { reg: 'literary', n: 'Everyday word: müzik. // Alltag: müzik. // Svakodnevno: müzik.' }),
-      adj('uzun soluklu', 'long-winded|long-lasting|sustained // langatmig|langfristig // dugog daha|dugotrajan'),
+      adj('uzun soluklu', 'long-term|long-lasting|sustained // langfristig|lang anhaltend // dugog daha|dugotrajan'),
     ],
     s: [
       s('Şairin dizeleri çok ahenkli; yüksek sesle okununca daha da güzel.', 'The poet\'s lines are very melodious; they\'re even more beautiful read aloud. // Sehr wohlklingend. // Pjesnikovi stihovi su vrlo skladni; naglas pročitani još su ljepši.', 'ahenkli'),

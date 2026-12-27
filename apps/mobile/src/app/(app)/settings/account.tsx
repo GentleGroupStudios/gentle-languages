@@ -1,5 +1,6 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useState } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
@@ -7,9 +8,10 @@ import { z } from 'zod';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { useLang } from '@/api/hooks';
-import { Button, Card, Chip, IconButton, ListRow, Notice, QueryView, Screen, Section, Text, TextField, toast } from '@/components/ui';
+import { Button, Card, Chip, Dialog, IconButton, ListRow, Notice, QueryView, Screen, Section, Text, TextField, toast } from '@/components/ui';
 import { passwordSchema } from '@/features/auth/schemas';
 import { useIsOnline } from '@/features/offline';
+import { clearLocalUserData } from '@/features/session/bootstrap';
 import { formatDateTime } from '@/i18n/format';
 import { useSession } from '@/stores/session';
 
@@ -26,6 +28,13 @@ export default function AccountSettings() {
   const revoke = useMutation({
     mutationFn: (id: string) => api.auth.revokeSession(id),
     onSuccess: () => { toast(t('account.sessionRevoked'), 'success'); void qc.invalidateQueries({ queryKey: ['auth', 'sessions'] }); },
+    onError: (e) => toast(t(errorMessageKey(e)), 'danger'),
+  });
+  const [confirmAll, setConfirmAll] = useState(false);
+  const revokeAll = useMutation({
+    mutationFn: () => api.auth.revokeAllSessions(),
+    // this device is signed out too: clear it locally right away
+    onSuccess: async () => { setConfirmAll(false); toast(t('account.signOutAllDone'), 'success'); await clearLocalUserData(); },
     onError: (e) => toast(t(errorMessageKey(e)), 'danger'),
   });
   const resend = useMutation({ mutationFn: () => api.auth.resendVerification(), onSuccess: () => toast(t('verify.resent'), 'success'), onError: (e) => toast(t(errorMessageKey(e)), 'danger') });
@@ -68,7 +77,18 @@ export default function AccountSettings() {
             </Card>
           )}
         </QueryView>
+        <Button variant="secondary" icon="logout" label={t('account.signOutAll')} onPress={() => setConfirmAll(true)} disabled={!online} testID="account-signout-all" />
       </Section>
+      <Dialog
+        visible={confirmAll}
+        title={t('account.signOutAllTitle')}
+        message={t('account.signOutAllBody')}
+        onDismiss={() => setConfirmAll(false)}
+        actions={[
+          { label: t('account.signOutAll'), variant: 'danger', loading: revokeAll.isPending, onPress: () => revokeAll.mutate() },
+          { label: t('common.cancel'), variant: 'ghost', onPress: () => setConfirmAll(false) },
+        ]}
+      />
     </Screen>
   );
 }

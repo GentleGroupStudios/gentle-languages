@@ -6,8 +6,9 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { useSpeechCapabilities } from '@/api/hooks';
-import { Button, Card, Icon, IconButton, Notice, ProgressBar, Text } from '@/components/ui';
+import { Button, Card, Icon, Notice, ProgressBar, Text } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
+import { MicButton } from '@/components/shared/MicButton';
 import { useTheme } from '@/design/theme';
 import { useSpeechRecorder } from '@/features/audio/recorder';
 import { appendAudioFile } from '@/features/audio/upload';
@@ -21,7 +22,7 @@ import type { ExerciseOf, RendererProps } from '../types';
  */
 export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: RendererProps<ExerciseOf<'speak'>>) {
   const { t } = useTranslation();
-  const { colors, radius } = useTheme();
+  const { colors } = useTheme();
   const d = exercise.data;
   const locale = LANGUAGES[exercise.targetLanguage].locale;
   const rec = useSpeechRecorder();
@@ -80,7 +81,7 @@ export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: R
         <Card tone="sunken">
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Text variant="target" lang={locale} style={{ flex: 1 }}>{d.text}</Text>
-            <AudioButton text={d.text} lang={exercise.targetLanguage} url={exercise.audio?.url} label={t('speak.listenModel')} />
+            <AudioButton text={d.text} lang={exercise.targetLanguage} url={exercise.audio?.url} label={t('speak.listenModel')} autoPlay />
           </View>
         </Card>
       ) : null}
@@ -108,15 +109,14 @@ export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: R
           {/* Once a recording exists the recorder gets compact (smaller mic beside "play mine"), so the
               self-rating below stays on screen without scrolling. */}
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
-            <IconButton
-              icon={rec.isRecording ? 'stop' : 'mic'}
+            <MicButton
+              recording={rec.isRecording}
+              level={rec.level}
               label={rec.isRecording ? t('speak.stopRecording') : t('speak.startRecording')}
-              variant="filled"
-              size={recorded ? 26 : 34}
-              color={colors.onPrimary}
+              size={recorded ? 60 : 88}
               disabled={locked || assessing}
               onPress={toggleRecord}
-              style={{ width: recorded ? 60 : 88, height: recorded ? 60 : 88, borderRadius: radius.pill, backgroundColor: rec.isRecording ? colors.accent : colors.primary }}
+              testID="speak-record"
             />
             {recorded ? (
               <Button

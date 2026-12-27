@@ -87,6 +87,23 @@ export interface SessionSummary {
   retried: number;
   fixedOnRetry: number;
   skipped: number;
+  /** longest run of accepted answers in a row (retries included) */
+  bestCombo: number;
+  /** total answering time in ms */
+  timeMs: number;
+}
+
+/** Current and best run of accepted answers in a row. */
+export function comboStats(answers: AnswerRecord[]): { current: number; best: number } {
+  let current = 0;
+  let best = 0;
+  for (const a of answers) {
+    // self-rated flashcards and ungraded answers neither count nor break the run
+    if (a.evaluation.verdict === 'ungraded' || a.response.kind === 'flashcard') continue;
+    current = isAccepted(a.evaluation.verdict) ? current + 1 : 0;
+    best = Math.max(best, current);
+  }
+  return { current, best };
 }
 
 export function summarize(s: SessionState): SessionSummary {
@@ -104,6 +121,8 @@ export function summarize(s: SessionState): SessionSummary {
     retried: retries.length,
     fixedOnRetry: retries.filter((a) => isAccepted(a.evaluation.verdict)).length,
     skipped: s.skipped.length,
+    bestCombo: comboStats(s.answers).best,
+    timeMs: s.answers.reduce((n, a) => n + a.timeMs, 0),
   };
 }
 

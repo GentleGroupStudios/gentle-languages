@@ -35,10 +35,10 @@ module.exports = {
     v: [n('Bedienungsanleitung', 'f', 'die Bedienungsanleitungen', 'user manual // kullanım kılavuzu // uputstvo za upotrebu'), n('Wassertank', 'm', 'die Wassertanks', 'water tank // su haznesi // rezervoar za vodu'), vb('entkalken', 'entkalkt|entkalkte|hat entkalkt', 'to descale // kireçten arındırmak // očistiti od kamenca')],
     r: 'geraet einschalten ausschalten taste',
     rd: rd('Die Bedienungsanleitung', 'professional', `
-Kaffeemaschine „Aroma Easy" – Kurzanleitung
+Kaffeemaschine „Aroma Easy“ – Kurzanleitung
 
 Vor dem ersten Gebrauch
-Die Maschine wird ausgepackt und auf eine gerade, trockene Fläche gestellt. Der Wassertank wird herausgenommen, mit klarem Wasser gespült und bis zur Markierung „MAX" gefüllt.
+Die Maschine wird ausgepackt und auf eine gerade, trockene Fläche gestellt. Der Wassertank wird herausgenommen, mit klarem Wasser gespült und bis zur Markierung „MAX“ gefüllt.
 
 Kaffee zubereiten
 1. Die Maschine wird mit der Taste ⏻ eingeschaltet. Nach etwa 30 Sekunden leuchtet die grüne Lampe.
@@ -57,7 +57,7 @@ Die Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät au
         q('specific_information', 'Wie oft muss die Maschine entkalkt werden?', ['alle drei Monate', 'täglich', 'einmal im Jahr'], 0),
         TF('Die Maschine darf in die Spülmaschine.', false),
         q('mc_comprehension', 'Warum schaltet sich die Maschine nach 9 Minuten aus?', ['um Energie zu sparen', 'weil sie kaputt ist', 'weil der Tank leer ist'], 0),
-        q('contextual_vocabulary', 'Was bedeutet „Die grüne Lampe leuchtet"?', ['Die grüne Lampe ist an.', 'Die grüne Lampe ist kaputt.', 'Die grüne Lampe ist aus.'], 0),
+        q('contextual_vocabulary', 'Was bedeutet „Die grüne Lampe leuchtet“?', ['Die grüne Lampe ist an.', 'Die grüne Lampe ist kaputt.', 'Die grüne Lampe ist aus.'], 0),
       ]),
     x: [
       O('sentence_ordering', 'Bringen Sie die Schritte in die richtige Reihenfolge.', 'Der Wassertank wird gefüllt. || Die Maschine wird eingeschaltet. || Eine Kapsel wird eingelegt. || Eine Tasse wird unter den Auslauf gestellt. || Die Taste wird gedrückt.'),
@@ -93,7 +93,7 @@ Die Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät au
       s('Lassen Sie das Gerät bitte zwei Stunden laden.', 'Please let the device charge for two hours. // Lütfen cihazı iki saat şarjda bırakın. // Molim vas, ostavite uređaj da se puni dva sata.', 'Lassen Sie'),
     ],
     x: [
-      C('mc_comprehension', 'Was bedeutet „Meine Eltern lassen mich nicht ins Konzert gehen"?', ['Die Eltern erlauben es nicht.', 'Die Eltern gehen nicht ins Konzert.', 'Die Eltern bringen mich ins Konzert.'], 0),
+      C('mc_comprehension', 'Was bedeutet „Meine Eltern lassen mich nicht ins Konzert gehen“?', ['Die Eltern erlauben es nicht.', 'Die Eltern gehen nicht ins Konzert.', 'Die Eltern bringen mich ins Konzert.'], 0),
       Z('multiple_blanks', 'Ich habe meinen Schlüssel im Büro ___. Ich habe die Tür vom Hausmeister öffnen ___.', [['gelassen', ['gelassen', 'lassen', 'gelasst']], ['lassen', ['lassen', 'gelassen', 'gelasst']]]),
       I('translate_sentence', 'Translate: Let me help you! (du) // Çevirin: Sana yardım edeyim! // Prevedite: Pusti da ti pomognem!', ['Lass mich dir helfen!', 'Lass mich dir helfen']),
       M('word_matching', [['Lass das!', 'Hör auf damit!'], ['Lass mich mal!', 'Ich möchte es versuchen.'], ['Ich lasse es reparieren.', 'Jemand anderes repariert es.'], ['Ich habe es zu Hause gelassen.', 'Ich habe es nicht mitgenommen.']]),
@@ -116,7 +116,7 @@ Die Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät au
     x: [
       C('dialogue_comprehension', 'Was ist mit Lejlas Handy passiert?', ['Es ist ins Waschbecken gefallen.', 'Es ist auf den Boden gefallen.', 'Der Akku ist explodiert.'], 0),
       C('dialogue_comprehension', 'Wann lohnt sich die Reparatur laut Techniker nicht?', ['wenn die Platine beschädigt ist', 'wenn nur der Bildschirm kaputt ist', 'wenn das Handy älter als ein Jahr ist'], 0),
-      C('speaker_intention', 'Warum sagt Lejla am Ende „Ah – geht ja nicht"?', ['Ihr Handy ist kaputt, man kann sie nicht anrufen.', 'Der Techniker hat keine Zeit.', 'Sie hat keine E-Mail-Adresse.'], 0),
+      C('speaker_intention', 'Warum sagt Lejla am Ende „Ah – geht ja nicht“?', ['Ihr Handy ist kaputt, man kann sie nicht anrufen.', 'Der Techniker hat keine Zeit.', 'Sie hat keine E-Mail-Adresse.'], 0),
       R('roleplay', 'Bring your broken laptop to a repair shop. // Bozuk dizüstü bilgisayarınızı tamirhaneye götürün. // Donesite pokvareni laptop u servis.', [
         ['Techniker', 'Was ist denn das Problem?', 'So what\'s the problem? // Sorun ne? // U čemu je problem?'],
         LT(['Mein Laptop geht nicht mehr an, obwohl der Akku voll ist.', 'Laptop kaputt.', 'Ich will einen neuen.'], 0),
@@ -134,7 +134,7 @@ Die Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät au
       ['Frau Wolf', 'NetzPlus Technik, Sie sprechen mit Sandra Wolf. Wie kann ich helfen?', 'NetzPlus technical support, you\'re speaking to Sandra Wolf. How can I help? // NetzPlus teknik destek, Sandra Wolf ile görüşüyorsunuz. Nasıl yardımcı olabilirim? // NetzPlus tehnička podrška, razgovarate sa Sandrom Wolf. Kako mogu pomoći?'],
       ['Yusuf', 'Guten Tag, Yusuf Arslan. Seit heute Morgen funktioniert unser Internet nicht.', 'Good afternoon, Yusuf Arslan. Our internet hasn\'t been working since this morning. // İyi günler, Yusuf Arslan. Bu sabahtan beri internetimiz çalışmıyor. // Dobar dan, Yusuf Arslan. Od jutros nam ne radi internet.'],
       ['Frau Wolf', 'Das tut mir leid. Welche Lampen leuchten am Router?', 'I\'m sorry. Which lights are on on the router? // Üzgünüm. Modemde hangi ışıklar yanıyor? // Žao mi je. Koje lampice svijetle na ruteru?'],
-      ['Yusuf', 'Die Power-Lampe ist grün, aber die Lampe „Internet" blinkt rot.', 'The power light is green, but the "Internet" light is flashing red. // Güç ışığı yeşil ama "Internet" ışığı kırmızı yanıp sönüyor. // Lampica za napajanje je zelena, ali lampica "Internet" trepće crveno.'],
+      ['Yusuf', 'Die Power-Lampe ist grün, aber die Lampe „Internet“ blinkt rot.', 'The power light is green, but the "Internet" light is flashing red. // Güç ışığı yeşil ama "Internet" ışığı kırmızı yanıp sönüyor. // Lampica za napajanje je zelena, ali lampica "Internet" trepće crveno.'],
       ['Frau Wolf', 'Bitte schalten Sie den Router aus, warten Sie 30 Sekunden und schalten Sie ihn wieder ein. Ich bleibe dran.', 'Please switch off the router, wait 30 seconds and switch it on again. I\'ll stay on the line. // Lütfen modemi kapatın, 30 saniye bekleyin ve tekrar açın. Hatta bekliyorum. // Molim vas isključite ruter, sačekajte 30 sekundi i ponovo ga uključite. Ostajem na liniji.'],
       ['Yusuf', '… So, jetzt blinkt sie immer noch rot.', '… Right, it\'s still flashing red. // … Evet, hâlâ kırmızı yanıp sönüyor. // … Evo, i dalje trepće crveno.'],
       ['Frau Wolf', 'Dann liegt es nicht an Ihrem Gerät. Ich sehe gerade, dass in Ihrer Straße die Leitung gestört ist. Ein Techniker wird geschickt, die Störung wird bis morgen 12 Uhr behoben.', 'Then it\'s not your device. I can see that the line in your street is faulty. A technician is being sent; the fault will be fixed by 12 noon tomorrow. // O zaman sorun cihazınızda değil. Şu an sokağınızdaki hatta arıza olduğunu görüyorum. Bir teknisyen gönderiliyor, arıza yarın saat 12\'ye kadar giderilecek. // Onda nije do vašeg uređaja. Vidim da je u vašoj ulici smetnja na liniji. Šalje se tehničar, smetnja će biti otklonjena do sutra u 12 sati.'],
@@ -176,7 +176,7 @@ Die Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät au
       [['Danach wird der Code eingegeben.', 'Then the code is entered. // Sonra kod girilir. // Zatim se unosi kod.']]],
     r: 'herunterladen sich-anmelden passwort speichern',
     x: [
-      P('presentation', { q: 'Explain to a classmate how something works – e.g. buying a ticket with a transport app or making a video call. Use the passive at least three times and zuerst/dann/danach/zum Schluss. // Bir sınıf arkadaşınıza bir şeyin nasıl çalıştığını anlatın – örn. ulaşım uygulamasıyla bilet almak ya da görüntülü arama yapmak. En az üç kez edilgen yapı ve zuerst/dann/danach/zum Schluss kullanın. // Objasnite kolegi kako nešto radi – npr. kupovina karte u aplikaciji za prevoz ili video-poziv. Koristite pasiv bar tri puta i zuerst/dann/danach/zum Schluss.', model: 'Ich erkläre, wie man ein Ticket mit der App kauft. Zuerst wird die App heruntergeladen und man meldet sich mit einer E-Mail-Adresse an. Dann wird das Ziel eingegeben, zum Beispiel „Hauptbahnhof". Danach wird das passende Ticket ausgewählt und mit Kreditkarte oder PayPal bezahlt. Zum Schluss wird das Ticket als QR-Code auf dem Handy gespeichert. Bei der Kontrolle zeigt man einfach den Code.' }),
+      P('presentation', { q: 'Explain to a classmate how something works – e.g. buying a ticket with a transport app or making a video call. Use the passive at least three times and zuerst/dann/danach/zum Schluss. // Bir sınıf arkadaşınıza bir şeyin nasıl çalıştığını anlatın – örn. ulaşım uygulamasıyla bilet almak ya da görüntülü arama yapmak. En az üç kez edilgen yapı ve zuerst/dann/danach/zum Schluss kullanın. // Objasnite kolegi kako nešto radi – npr. kupovina karte u aplikaciji za prevoz ili video-poziv. Koristite pasiv bar tri puta i zuerst/dann/danach/zum Schluss.', model: 'Ich erkläre, wie man ein Ticket mit der App kauft. Zuerst wird die App heruntergeladen und man meldet sich mit einer E-Mail-Adresse an. Dann wird das Ziel eingegeben, zum Beispiel „Hauptbahnhof“. Danach wird das passende Ticket ausgewählt und mit Kreditkarte oder PayPal bezahlt. Zum Schluss wird das Ticket als QR-Code auf dem Handy gespeichert. Bei der Kontrolle zeigt man einfach den Code.' }),
       R('interactive_conversation', 'Your neighbour (70) asks how to make a video call. Explain step by step. // 70 yaşındaki komşunuz nasıl görüntülü arama yapılacağını soruyor. Adım adım anlatın. // Vaš komšija (70) pita kako se obavlja video-poziv. Objasnite korak po korak.', [
         ['Herr Kraus', 'Meine Enkelin will mit mir per Video telefonieren. Aber wie geht das?', 'My granddaughter wants to video call me. But how does that work? // Torunum benimle görüntülü konuşmak istiyor. Ama bu nasıl oluyor? // Unuka želi sa mnom razgovarati putem videa. Ali kako to ide?'],
         LT(['Das ist ganz einfach. Zuerst öffnen Sie die App hier – das grüne Symbol.', 'Keine Ahnung, fragen Sie Ihre Enkelin.', 'Das wird gemacht.'], 0),
@@ -195,7 +195,7 @@ Die Maschine schaltet sich aus: Nach 9 Minuten ohne Benutzung wird das Gerät au
     r: 'garantie akku kaputt reparieren',
     x: [
       W('description', 'Write an online review of a device you own (80–100 words): what it is, what you like, what problems you had (use lassen at least once), stars and recommendation. // Sahip olduğunuz bir cihaz için çevrimiçi yorum yazın (80–100 sözcük): ne olduğu, neyi beğendiğiniz, hangi sorunları yaşadığınız (en az bir kez lassen kullanın), yıldız ve tavsiye. // Napišite online recenziju uređaja koji imate (80–100 riječi): šta je, šta vam se sviđa, koje ste probleme imali (bar jednom koristite lassen), zvjezdice i preporuka.', 80, 100, ['grammar', 'vocabulary', 'structure', 'task'],
-        '★★★☆☆ Gute Idee, aber nicht perfekt\n\nIch habe den Saugroboter „CleanBot 3" vor einem Jahr gekauft. Er lässt sich einfach mit einer App steuern, und die Wohnung ist jeden Tag sauber, auch wenn ich arbeite. Das finde ich super. Leider hat der Akku nach acht Monaten nur noch 20 Minuten gehalten. Ich habe ihn über die Garantie austauschen lassen, aber das hat drei Wochen gedauert. Außerdem bleibt der Roboter oft unter dem Sofa hängen. Das Preis-Leistungs-Verhältnis ist okay. Für kleine Wohnungen kann ich ihn empfehlen, für große eher nicht.',
+        '★★★☆☆ Gute Idee, aber nicht perfekt\n\nIch habe den Saugroboter „CleanBot 3“ vor einem Jahr gekauft. Er lässt sich einfach mit einer App steuern, und die Wohnung ist jeden Tag sauber, auch wenn ich arbeite. Das finde ich super. Leider hat der Akku nach acht Monaten nur noch 20 Minuten gehalten. Ich habe ihn über die Garantie austauschen lassen, aber das hat drei Wochen gedauert. Außerdem bleibt der Roboter oft unter dem Sofa hängen. Das Preis-Leistungs-Verhältnis ist okay. Für kleine Wohnungen kann ich ihn empfehlen, für große eher nicht.',
         ['title and stars // başlık ve yıldız // naslov i zvjezdice', 'positive points // olumlu yönler // pozitivne strane', 'problems // sorunlar // problemi', 'lassen', 'recommendation // tavsiye // preporuka'].map((x) => (x.includes(' // ') ? x : x + ' // ' + x + ' // ' + x))),
       C('correct_sentence_selection', 'Which sentence means "The device is easy to use"? // Hangisi "Cihaz kolay kullanılıyor" demek? // Koja rečenica znači "Uređaj se lako koristi"?', ['Das Gerät lässt sich leicht bedienen.', 'Das Gerät lässt mich leicht.', 'Das Gerät hat sich leicht gelassen.'], 0),
     ],

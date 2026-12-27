@@ -56,7 +56,7 @@ module.exports = {
       n('conseil de classe', 'm', 'conseils de classe', 'class council (end-of-term staff meeting) // die Klassenkonferenz // sınıf kurulu // razredno vijeće // la junta de evaluación', { id: 'conseil-de-classe' }),
       vb('bavarder', 'je bavarde,il bavarde,il a bavardé', 'to chat (in class) // schwätzen|plaudern // gevezelik etmek // brbljati|pričati // charlar|hablar en clase'),
       n('soutien scolaire', 'm', '-', 'extra tutoring|academic support // die Nachhilfe // ek ders|akademik destek // dopunska nastava|instrukcije // el apoyo escolar|las clases particulares', { id: 'soutien-scolaire' }),
-      vb('s’investir', 'je m’investis,il s’investit,il s’est investi', 'to put effort in|to get involved // sich engagieren|sich einsetzen // kendini vermek|emek harcamak // uložiti se|angažovati se // implicarse|esforzarse', { id: 's-investir' }),
+      vb('s’investir', 'je m’investis,il s’investit,il s’est investi', 'to put effort in|to get involved // sich engagieren|sich einsetzen // kendini vermek|emek harcamak // uložiti trud|angažovati se // implicarse|esforzarse', { id: 's-investir' }),
       n('comportement', 'm', 's', 'behaviour // das Verhalten // davranış // ponašanje // el comportamiento'),
     ],
     s: [

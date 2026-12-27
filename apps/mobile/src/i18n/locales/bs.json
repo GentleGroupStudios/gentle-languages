@@ -13,7 +13,10 @@
     "update": "Ažuriranje",
     "platform": "Platforma",
     "server": "Server",
-    "copyright": "© {{year}} Gentle Group"
+    "copyright": "© {{year}} Gentle Group",
+    "imprint": "Impresum",
+    "vatId": "PDV broj",
+    "taxNumber": "Porezni broj"
   },
   "account": {
     "title": "Račun i sigurnost",
@@ -29,7 +32,11 @@
     "thisDevice": "Ovaj uređaj",
     "unknownDevice": "Nepoznat uređaj",
     "verified": "E-mail adresa je potvrđena",
-    "notVerified": "E-mail adresa još nije potvrđena"
+    "notVerified": "E-mail adresa još nije potvrđena",
+    "signOutAll": "Odjavi se na svim uređajima",
+    "signOutAllTitle": "Odjaviti se svuda?",
+    "signOutAllBody": "Svi uređaji, uključujući ovaj, bit će odjavljeni. Napredak ostaje na tvom računu; prijavi se ponovo da nastaviš.",
+    "signOutAllDone": "Odjavljen/a si na svim uređajima."
   },
   "achievements": {
     "title": "Dostignuća",
@@ -70,11 +77,13 @@
     "exitTitle": "Napustiti test?",
     "exitMessage": "Ako sada izađeš, ovaj pokušaj testa neće biti sačuvan.",
     "placementTitle": "Test za određivanje nivoa",
-    "placementBody": "Odgovori na nekoliko pitanja kako bismo ti predložili početni nivo. Preskoči ono što ne znaš — nagađanje čini rezultat manje tačnim.",
+    "placementBody": "Pitanja počinju lagano i postepeno postaju teža. Test se sam završi kad ti neki nivo postane pretežak. Ako ne znaš odgovor, dodirni „Ne znam“: nagađanje čini rezultat manje tačnim.",
     "chapterTitle": "Test poglavlja",
     "chapterBody": "Provjeri šta si naučio/la u ovom poglavlju. Kad položiš test, poglavlje se smatra završenim.",
     "levelTitle": "Test nivoa",
-    "levelBody": "Duži test koji obuhvata cijeli nivo. Ne žuri — možeš ga ponoviti kad god želiš."
+    "levelBody": "Duži test koji obuhvata cijeli nivo. Ne žuri — možeš ga ponoviti kad god želiš.",
+    "levelProgress": "Nivo {{level}} · pitanje {{current}}/{{total}}",
+    "tooHard": "Preteško je: završi test"
   },
   "audio": {
     "play": "Pusti zvuk",
@@ -129,7 +138,11 @@
     "verifySuccessBody": "Hvala! Tvoja e-mail adresa je potvrđena.",
     "verifyFailed": "Ovaj link za potvrdu nije važeći ili je istekao. Zatraži novi u svom profilu.",
     "verifyMissing": "Ovaj link je nepotpun. Otvori cijeli link iz e-maila.",
-    "resendVerification": "Ponovo pošalji e-mail za potvrdu"
+    "resendVerification": "Ponovo pošalji e-mail za potvrdu",
+    "guestTitle": "Račun nije potreban",
+    "guestBody": "Počni odmah, bez e-maila. Tvoj napredak se čuva u anonimnom profilu vezanom za ovaj telefon. Ako se odjaviš ili deinstaliraš aplikaciju, napredak se gubi. Račun možeš napraviti bilo kad i zadržati napredak na svim uređajima.",
+    "continueWithoutAccount": "Nastavi bez računa",
+    "orCreate": "ili napravi račun"
   },
   "chapter": {
     "title": "Poglavlje",
@@ -199,7 +212,9 @@
     "removed": "Kurs je uklonjen.",
     "allTargets": "Sa svog jezika ({{language}}) možeš učiti svih pet ostalih jezika. Dodaj koliko god kurseva želiš; svaki zadržava svoj napredak.",
     "showAll": "Prikaži svih 30 kombinacija",
-    "showMine": "Samo kursevi s objašnjenjima na jeziku {{language}}"
+    "showMine": "Samo kursevi s objašnjenjima na jeziku {{language}}",
+    "nativeLanguage": "Tvoj maternji jezik",
+    "changeNative": "Promijeni"
   },
   "deleteAccount": {
     "title": "Izbriši račun",
@@ -210,12 +225,12 @@
     "done": "Tvoj račun je izbrisan."
   },
   "downloads": {
-    "title": "Preuzimanja",
-    "intro": "Preuzeta poglavlja možeš koristiti bez interneta. Odgovori se sinhronizuju kad ponovo budeš online.",
-    "download": "Preuzmi",
-    "downloaded": "Preuzeto",
+    "title": "Offline poglavlja",
+    "intro": "Uz internet lekcije uvijek rade. Ovdje sačuvana poglavlja (lekcije i audio) nalaze se na ovom telefonu, pa možeš učiti i bez interneta. Odgovori se sinhronizuju kad ponovo budeš online.",
+    "download": "Sačuvaj za offline",
+    "downloaded": "Sačuvano za offline",
     "progress": "Preuzimanje {{percent}}",
-    "done": "Poglavlje je preuzeto.",
+    "done": "Poglavlje je sačuvano za offline.",
     "removeHint": "Uklanja offline kopiju s ovog uređaja",
     "removed": "Preuzimanje je uklonjeno.",
     "removeOne": "Ukloni preuzimanje {{title}}",
@@ -224,7 +239,7 @@
     "removeAllBody": "Sve offline lekcije i zvučni zapisi bit će izbrisani s ovog uređaja. Tvoj napredak ostaje netaknut.",
     "removedAll": "Sva preuzimanja su uklonjena.",
     "emptyTitle": "Još nema preuzimanja",
-    "emptyBody": "Otvori poglavlje i dodirni „Preuzmi“ da učiš offline.",
+    "emptyBody": "Otvori poglavlje i dodirni „Sačuvaj za offline“ da učiš bez interneta.",
     "storage": "Zauzeti prostor",
     "lessons": "Offline lekcije",
     "meta": "Lekcija: {{lessons}} · {{size}} · {{date}}",
@@ -243,7 +258,12 @@
       "hint": "To se dešava kada se sadržaj promijenio ili podaci nisu bili ispravni. Vaš ostali napredak je siguran.",
       "clear": "Zatvori",
       "cleared": "Problemi sa sinhronizacijom su zatvoreni."
-    }
+    },
+    "savedState": "Sačuvano na ovom telefonu",
+    "removeSaved": "Ukloni",
+    "savedHint": "Lekcije i audio ovog poglavlja rade i bez interneta. Tvoji rezultati se sinhronizuju kad ponovo budeš online.",
+    "chapterHint": "Nije obavezno. Uz internet lekcije uvijek rade. Sačuvaj poglavlje da njegove lekcije radiš i u pokretu, bez interneta.",
+    "offlineCantSave": "Poveži se s internetom da sačuvaš ovo poglavlje."
   },
   "errors": {
     "title": "Nešto nije u redu",
@@ -382,7 +402,10 @@
       "scenario_decision": "Šta bi rekao/la u ovoj situaciji?",
       "roleplay": "Odglumi razgovor.",
       "interactive_conversation": "Nastavi razgovor."
-    }
+    },
+    "matchTryAgain": "To nije par. Pokušaj s drugim.",
+    "useKeyboard": "Koristi tastaturu",
+    "useTiles": "Koristi kartice s riječima"
   },
   "explore": {
     "dictionary": "Rječnik",
@@ -421,7 +444,9 @@
       "punctuation": "Provjeri interpunkciju.",
       "word_order": "Riječi su tačne, ali redoslijed nije.",
       "partial": "Djelimično tačno."
-    }
+    },
+    "dontKnow": "Nema problema, evo odgovora",
+    "cheer": "{{count}} puta zaredom tačno! Samo nastavi."
   },
   "flashcards": {
     "title": "Kartice",
@@ -486,7 +511,7 @@
     "q2": "Šta se dešava kad pogriješim?",
     "a2": "Ništa loše — greške su dio učenja. Netačni odgovori vraćaju se na kraju lekcije i kasnije u ponavljanjima. Nema života ni zaključavanja.",
     "q3": "Mogu li učiti offline?",
-    "a3": "Da. Preuzmi poglavlja na stranici poglavlja. Odgovori se čuvaju na uređaju i automatski sinhronizuju kad ponovo budeš online.",
+    "a3": "Da. Otvori poglavlje i dodirni „Sačuvaj za offline“: lekcije i audio se čuvaju na tvom telefonu. Odgovori ostaju na uređaju i automatski se sinhronizuju kad ponovo budeš online.",
     "q4": "Jesu li AI ocjene zvanični certifikati?",
     "a4": "Nisu. AI povratne informacije i rezultati vježbi pomažu ti da napreduješ, ali nisu zvanični CEFR rezultati.",
     "q5": "Kako da učim više jezika?",
@@ -550,7 +575,10 @@
     "today": "Danas",
     "dailyGoal": "Dnevni cilj",
     "stampCollected": "pečat osvojen",
-    "collected": "Osvojeno"
+    "collected": "Osvojeno",
+    "exitTitle": "Želiš li izaći iz Gentlinga?",
+    "exitLeave": "Izađi",
+    "exitStay": "Ostani"
   },
   "leaderboard": {
     "title": "Sedmična rang-lista",
@@ -717,7 +745,10 @@
     "deniedTitle": "Obavještenja su blokirana",
     "denied": "Dozvoli obavještenja za ovu aplikaciju u postavkama uređaja da dobijaš podsjetnike.",
     "permissionDenied": "Obavještenja nisu dozvoljena. Možeš ih uključiti kasnije u Postavkama.",
-    "webUnsupported": "Podsjetnici su dostupni u aplikacijama za iOS i Android."
+    "webUnsupported": "Podsjetnici su dostupni u aplikacijama za iOS i Android.",
+    "howItWorks": "Podsjetnik je postavljen na ovom telefonu, pa radi i bez interneta. Kad ispuniš dnevni cilj, tog dana ga preskače.",
+    "test": "Pošalji probni podsjetnik",
+    "testSent": "Probni podsjetnik stiže za nekoliko sekundi."
   },
   "offline": {
     "banner": "Offline — preuzete lekcije i dalje rade",
@@ -769,7 +800,11 @@
     "progress": "Vježba {{current}} od {{total}}",
     "counter": "{{current}}/{{total}}",
     "retryNotice": "Pokušajmo ovo još jednom.",
-    "timeLeft": "Preostalo vrijeme: {{time}}"
+    "timeLeft": "Preostalo vrijeme: {{time}}",
+    "dontKnow": "Ne znam",
+    "dontKnowHint": "Prikazuje tačan odgovor. Riječ se uskoro vraća za vježbu.",
+    "combo": "×{{count}}",
+    "comboA11y": "{{count}} puta zaredom tačno"
   },
   "pos": {
     "noun": "imenica",
@@ -929,7 +964,10 @@
     "nextLesson": "Sljedeća lekcija",
     "done": "Gotovo",
     "none": "Nema rezultata za prikaz",
-    "accuracy": "Tačnost"
+    "accuracy": "Tačnost",
+    "xpShort": "XP",
+    "time": "Vrijeme",
+    "bestCombo": "Najbolji niz"
   },
   "review": {
     "title": "Ponavljanje",
@@ -981,8 +1019,8 @@
     "preferredActivities": "Omiljene aktivnosti",
     "preferredActivitiesSub": "Preporučit ćemo ti više takvih.",
     "coursesSub": "Jezici, nivoi i napredak",
-    "soundEffects": "Zvučni efekti",
-    "soundEffectsSub": "Kratki zvukovi i vibracija uz odgovore.",
+    "soundEffects": "Vibracija",
+    "soundEffectsSub": "Kratka vibracija za tačne i netačne odgovore.",
     "autoplayAudio": "Automatski pusti zvuk",
     "autoplayAudioSub": "Pušta riječi i rečenice kad se vježba otvori.",
     "playbackRate": "Brzina govora",
@@ -1266,7 +1304,9 @@
     "tryGuest": "Probaj bez računa",
     "guestHint": "Kasnije možeš napraviti račun i zadržati napredak.",
     "interfaceLanguage": "Jezik aplikacije",
-    "note": "Svaka riječ je pismo odnekud."
+    "note": "Svaka riječ je pismo odnekud.",
+    "nativeBody": "Meniji, objašnjenja i prijevodi bit će na ovom jeziku.",
+    "changeLanguage": "Promijeni maternji jezik"
   },
   "writing": {
     "title": "Pisanje",

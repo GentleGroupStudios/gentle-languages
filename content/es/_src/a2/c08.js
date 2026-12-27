@@ -198,7 +198,7 @@ module.exports = {
     i: 'Compare your town with another place you know: size, people, weather, prices, transport, culture. Use sin embargo (however) and en general (in general). // Vergleiche deine Stadt mit einem anderen Ort: Größe, Menschen, Wetter, Preise, Verkehr, Kultur. Benutze sin embargo und en general. // Şehrinizi bildiğiniz başka bir yerle karşılaştırın: büyüklük, insanlar, hava, fiyatlar, ulaşım, kültür. sin embargo ve en general kullanın. // Uporedite svoj grad s drugim mjestom koje poznajete: veličina, ljudi, vrijeme, cijene, prevoz, kultura. Koristite sin embargo i en general.',
     r: 'ciudad clima ventaja desventaja mejor',
     v: [
-      n('habitante', 'm', 'habitantes', 'inhabitant // der Einwohner // sakin|nüfus // stanovnik', { n: 'el / la habitante. // el / la habitante. // el / la habitante. // el / la habitante.' }),
+      n('habitante', 'm', 'habitantes', 'inhabitant // der Einwohner // sakin|oturan kişi // stanovnik', { n: 'el / la habitante. // el / la habitante. // el / la habitante. // el / la habitante.' }),
       n('población', 'f', 'poblaciones', 'population|town // die Bevölkerung|die Ortschaft // nüfus|yerleşim yeri // stanovništvo|naselje', { id: 'poblacion' }),
       v('sin embargo', 'expression', 'however|nevertheless // jedoch|trotzdem // ancak|yine de // međutim|ipak'),
       v('en general', 'expression', 'in general|generally // im Allgemeinen // genel olarak // općenito|uglavnom'),

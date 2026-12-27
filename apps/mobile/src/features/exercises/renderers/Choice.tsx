@@ -47,7 +47,7 @@ export function ChoiceRenderer({ exercise, value, onChange, locked }: RendererPr
       {d.question ? (
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <Text variant={d.questionIsTarget ? 'target' : 'subheading'} lang={d.questionIsTarget ? targetLocale : instrLocale} style={{ flex: 1 }}>{d.question}</Text>
-          {d.questionIsTarget ? <AudioButton text={d.question.replace(/_{2,}/g, '…')} lang={exercise.targetLanguage} /> : null}
+          {d.questionIsTarget ? <AudioButton text={d.question.replace(/_{2,}/g, '…')} lang={exercise.targetLanguage} autoPlay /> : null}
         </View>
       ) : null}
       {d.multiple ? <Text variant="caption" color="textMuted">{t('exercise.selectAll')}</Text> : null}

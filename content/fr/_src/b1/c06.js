@@ -134,7 +134,7 @@ module.exports = {
     r: 'furieux stresse se-calmer',
     v: [
       aj('agacé', 'agacée', 'annoyed|irritated // genervt|gereizt // canı sıkılmış|sinirli // iznerviran // molesto|irritado', { id: 'agace' }),
-      aj('énervé', 'énervée', 'irritated|wound up // aufgeregt|genervt // sinirli // nervozan|iznerviran // nervioso|enfadado', { id: 'enerve', reg: 'informal' }),
+      aj('énervé', 'énervée', 'irritated|wound up // genervt|gereizt // sinirli // nervozan|iznerviran // irritado|enfadado', { id: 'enerve', reg: 'informal' }),
       v('être dans tous ses états', 'expression', 'to be in a real state|to be very upset // ganz aufgelöst sein // çok telaşlı/perişan olmak // biti sav izvan sebe // estar fuera de sí|estar hecho un manojo de nervios', { id: 'etre-dans-tous-ses-etats', reg: 'informal' }),
       vb('pleurer', 'je pleure,il pleure,il a pleuré', 'to cry // weinen // ağlamak // plakati // llorar'),
       vb('rire', 'je ris,il rit,il a ri', 'to laugh // lachen // gülmek // smijati se // reír'),

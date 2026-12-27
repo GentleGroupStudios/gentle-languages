@@ -151,7 +151,7 @@ module.exports = {
     v: [
       n('achat d’impulsion', 'm', 'achats d’impulsion', 'impulse purchase // der Impulskauf // anlık satın alma // impulsivna kupovina // la compra por impulso', { id: 'achat-d-impulsion' }),
       aj('impulsif', 'impulsive', 'impulsive // impulsiv // dürtüsel // impulsivan // impulsivo'),
-      aj('dépensier', 'dépensière', 'spendthrift|extravagant // verschwenderisch // savurgan // rasipnički // derrochador|gastador', { id: 'depensier' }),
+      aj('dépensier', 'dépensière', 'spendthrift|extravagant // verschwenderisch // savurgan // rasipan|rasipnički // derrochador|gastador', { id: 'depensier' }),
       n('label', 'm', 's', 'quality label|certification // das Gütesiegel // kalite etiketi|sertifika // oznaka kvaliteta|certifikat // el sello|la etiqueta de calidad'),
       aj('éco-responsable', '', 'eco-friendly|environmentally responsible // umweltbewusst|nachhaltig // çevre dostu // ekološki odgovoran // ecorresponsable', { id: 'eco-responsable' }),
       n('écoblanchiment', 'm', '-', 'greenwashing // das Greenwashing // yeşil aklama // greenwashing|ekološko zavaravanje // el lavado verde|el greenwashing', { id: 'ecoblanchiment', n: 'The anglicism « greenwashing » is very common in France. // „greenwashing“ ist in Frankreich sehr üblich. // « greenwashing » Fransa’da çok yaygın. // « greenwashing » je vrlo čest u Francuskoj. // « greenwashing » es muy habitual en Francia.' }),

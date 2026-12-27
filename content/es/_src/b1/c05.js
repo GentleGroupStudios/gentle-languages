@@ -144,7 +144,7 @@ module.exports = {
       v('ponerse nervioso', 'expression', 'to get nervous // nervös werden // heyecanlanmak|gerilmek // postati nervozan', { id: 'ponerse-nervioso' }),
       v('ponerse rojo', 'expression', 'to blush|to go red // rot werden // kızarmak // pocrvenjeti', { id: 'ponerse-rojo' }),
       v('quedarse sin palabras', 'expression', 'to be lost for words // sprachlos sein // söyleyecek söz bulamamak // ostati bez riječi', { id: 'quedarse-sin-palabras' }),
-      v('quedarse en blanco', 'expression', 'to go blank (mind) // ein Blackout haben // aklı durmak|kafası bomboş olmak // blokirati (zaboraviti sve)', { id: 'quedarse-en-blanco', reg: 'informal' }),
+      v('quedarse en blanco', 'expression', 'to go blank (mind) // einen Blackout haben // aklı durmak|kafası bomboş olmak // blokirati (zaboraviti sve)', { id: 'quedarse-en-blanco', reg: 'informal' }),
       aj('tenso', 'tensa', 'tense // angespannt // gergin // napet'),
       aj('relajado', 'relajada', 'relaxed // entspannt // rahat // opušten', { ant: ['tenso'] }),
     ],

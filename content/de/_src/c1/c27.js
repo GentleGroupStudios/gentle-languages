@@ -89,7 +89,7 @@ Sicher ist nur: Wer eine Fremdsprache lernt, begegnet diesen Bildern auf Schritt
       w('aus der Haut fahren', 'phrase', "to hit the roof // tepesi atmak // pobjesniti|izaći iz kože"),
       w('jemandem auf den Keks gehen', 'phrase', "to get on someone's nerves (colloquial) // birinin sinirine dokunmak // ići nekome na živce (kolokv.)"),
       w('im siebten Himmel sein', 'phrase', "to be on cloud nine // yedinci kat göklerde olmak // biti na sedmom nebu"),
-      w('die Nerven verlieren', 'phrase', "to lose one's nerve // sinirleri bozulmak // izgubiti živce"),
+      w('die Nerven verlieren', 'phrase', "to lose one's cool|to lose one's temper // sinirleri bozulmak // izgubiti živce"),
       w('jemandem fällt ein Stein vom Herzen', 'phrase', "a weight falls off someone's mind // içi rahatlamak // pasti kamen sa srca"),
       w('Schmetterlinge im Bauch haben', 'phrase', "to have butterflies in one's stomach (in love) // aşık olup içi kıpır kıpır olmak // imati leptiriće u stomaku"),
     ],

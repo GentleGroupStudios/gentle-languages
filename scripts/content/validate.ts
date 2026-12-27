@@ -8,6 +8,7 @@ import path from 'node:path';
 import { EXERCISE_TYPES, exerciseTypeInfo } from '../../packages/shared-types/src/exercise-types';
 import { Issue, LoadedLanguage, availableLanguages, requiredInstructionLangs, loadLanguage, CONTENT } from './load';
 import { LANGS, Lang, ExplicitExercise, OPTIONAL_TRANSLATION_LANGS } from './schema';
+import { validateGlossPins } from './gloss-pins';
 
 const LANG_SET = new Set<string>(LANGS);
 
@@ -173,6 +174,8 @@ export function validateLanguage(L: LoadedLanguage, issues: Issue[]) {
       if (q.correct >= q.options.length) issues.push({ level: 'error', file, message: `questions[${i}] correct out of range` });
     });
   }
+  // known false friends / sense errors (content/tests/gloss-pins.json)
+  validateGlossPins(L, issues);
 }
 
 export function coverage(L: LoadedLanguage) {

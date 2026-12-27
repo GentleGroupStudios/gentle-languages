@@ -8,7 +8,7 @@ module.exports = {
       n('Windrad', 'n', 'die Windräder', "wind turbine // rüzgâr türbini // vjetrenjača|vjetroturbina"),
       n('Wasserkraft', 'f', '(kein Plural)', "hydropower // hidroelektrik enerji // hidroenergija"),
       n('Erdwärme', 'f', '(kein Plural)', "geothermal energy // jeotermal enerji // geotermalna energija"),
-      n('Biogas', 'n', '(kein Plural)', "biogas // biyogaz // bioplin"),
+      n('Biogas', 'n', '(kein Plural)', "biogas // biyogaz // biogas|bioplin"),
       n('Kernkraft', 'f', '(kein Plural)', "nuclear power // nükleer enerji // nuklearna energija"),
       n('Stromnetz', 'n', 'die Stromnetze', "power grid // elektrik şebekesi // električna mreža"),
       n('Stromspeicher', 'm', 'die Stromspeicher', "electricity storage, battery // elektrik deposu // spremnik električne energije"),

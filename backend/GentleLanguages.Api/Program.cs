@@ -157,6 +157,7 @@ try
 
     app.MapHealthEndpoints();
     app.MapMediaEndpoints();
+    app.MapAccountPageEndpoints(); // /verify-email and /reset-password pages opened from emails
     var v1 = app.MapGroup("/api/v1").WithOpenApi();
     v1.MapAuthEndpoints();
     v1.MapMeEndpoints();

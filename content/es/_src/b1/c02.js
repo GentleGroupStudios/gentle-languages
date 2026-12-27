@@ -133,7 +133,7 @@ module.exports = {
       n('posguerra', 'f', '-', 'post-war period // die Nachkriegszeit // savaş sonrası dönem // poslijeratni period'),
       vb('coser', 'coso,cose', 'to sew // nähen // dikmek (dikiş) // šiti'),
       n('costurera', 'f', 'costureras', 'seamstress|dressmaker // die Näherin|die Schneiderin // terzi (kadın) // krojačica|švelja'),
-      vb('enviudar', 'enviudo,enviuda', 'to be widowed // verwitwen|Witwe(r) werden // dul kalmak // ostati udovica|udovac'),
+      vb('enviudar', 'enviudo,enviuda', 'to be widowed // Witwe(r) werden|verwitwet werden // dul kalmak // ostati udovica|udovac'),
       n('guerra', 'f', 'guerras', 'war // der Krieg // savaş // rat'),
     ],
     s: [

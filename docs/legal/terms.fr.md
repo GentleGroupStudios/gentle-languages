@@ -5,7 +5,7 @@
 Dernière mise à jour : décembre 2026 · Version 2026-12-draft
 
 ## 1. Fournisseur
-Gentlingo est un service fourni par [nom de l’entreprise, adresse] (« nous »).
+Gentlingo est un service fourni par Gentle Group, Girardetstraße 17, 42109 Wuppertal, Allemagne (« nous »).
 
 ## 2. Le service
 Gentlingo est une application d’apprentissage des langues proposant des cours d’anglais, d’allemand, de turc, de bosnien, d’espagnol et de français aux niveaux A1 à C1 du CECRL, des exercices, des révisions ainsi que des fonctionnalités facultatives d’IA et de reconnaissance vocale. Le contenu des cours est enrichi en permanence ; le contenu marqué comme brouillon n’a pas encore été relu par des professionnels de la langue.

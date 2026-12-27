@@ -65,3 +65,40 @@ export function isResponseComplete(ex: ExerciseDto, r: ExerciseResponse | null):
 export function evaluateLocal(ex: ExerciseDto, r: ExerciseResponse, opts: { acceptMissingDiacritics: boolean }): EvaluationResult {
   return evaluate(ex, r, { acceptMissingDiacritics: opts.acceptMissingDiacritics, allowTypos: true });
 }
+
+/** Archetypes where the learner has to type: they offer "I don't know" so nobody is forced to type to move on. */
+export function allowsDontKnow(ex: ExerciseDto): boolean {
+  switch (ex.archetype) {
+    case 'input':
+    case 'open':
+      return true;
+    case 'cloze':
+      return ex.data.blanks.some((b) => !b.options?.length);
+    default:
+      return false;
+  }
+}
+
+/**
+ * "I don't know" as an ordinary, empty answer of the exercise's own kind: the local and the server evaluator both grade
+ * it incorrect (show the correct answer, count it as a miss, spaced repetition rates it "again"), with no new API.
+ */
+export function dontKnowResponse(ex: ExerciseDto): ExerciseResponse | null {
+  switch (ex.archetype) {
+    case 'input': return { kind: 'input', value: '' };
+    case 'open': return { kind: 'open', text: '' };
+    case 'cloze': return { kind: 'cloze', values: ex.data.blanks.map(() => '') };
+    default: return null;
+  }
+}
+
+/** Tests: "I don't know" on any objective item, as an empty answer that both evaluators grade incorrect. */
+export function emptyResponse(ex: ExerciseDto): ExerciseResponse | null {
+  switch (ex.archetype) {
+    case 'choice': return { kind: 'choice', selected: [] };
+    case 'order': return { kind: 'order', sequence: [] };
+    case 'match': return { kind: 'match', pairs: [] };
+    case 'categorize': return { kind: 'categorize', assignments: {} };
+    default: return dontKnowResponse(ex);
+  }
+}

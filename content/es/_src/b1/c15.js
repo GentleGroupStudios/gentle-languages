@@ -64,7 +64,7 @@ module.exports = {
     r: 'teletrabajar cobertura consultorio ritmo-de-vida',
     v: [
       n('teletrabajo', 'm', '-', 'remote work|working from home // die Telearbeit|das Homeoffice // uzaktan çalışma // rad od kuće'),
-      aj('aislado', 'aislada', 'isolated // isoliert|abgelegen // yalıtılmış|ıssız // izolovan', { n: 'Accent on i when stressed: aíslo. Adjective: aislado. // Adjektiv. // Sıfat. // Pridjev.' }),
+      aj('aislado', 'aislada', 'isolated // isoliert|abgelegen // izole|ıssız|yalıtılmış // izolovan', { n: 'Accent on i when stressed: aíslo. Adjective: aislado. // Adjektiv. // Sıfat. // Pridjev.' }),
       v('servicios', 'noun', 'services (public) // die Dienstleistungen|die Infrastruktur // hizmetler // usluge|javne službe', { id: 'servicios', g: 'm', pl: 'los servicios', n: 'Also los servicios = toilets (in public places). // Auch: Toiletten. // Ayrıca: tuvaletler. // Također: toaleti.' }),
     ],
     s: [

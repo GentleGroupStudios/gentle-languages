@@ -1,7 +1,7 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Net;
 using System.Net.Http.Headers;
-using System.Net.Mail;
+
 using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Text;
@@ -111,12 +111,26 @@ public sealed class SmtpEmailSender(IOptions<EmailOptions> options, ILogger<Smtp
             log.LogWarning("Email not sent (SMTP not configured): to *@{Domain}, subject '{Subject}'", domain, subject);
             return;
         }
-        using var client = new SmtpClient(_o.SmtpHost, _o.SmtpPort) { EnableSsl = _o.UseSsl };
-        if (!string.IsNullOrEmpty(_o.Username)) client.Credentials = new NetworkCredential(_o.Username, _o.Password);
-        using var msg = new MailMessage { From = new MailAddress(_o.From, _o.FromName), Subject = subject, Body = htmlBody, IsBodyHtml = true };
-        msg.To.Add(to);
-        await client.SendMailAsync(msg, ct);
+        // MailKit: port 465 = implicit TLS (SslOnConnect), otherwise STARTTLS when UseSsl (e.g. 587).
+        var msg = new MimeKit.MimeMessage();
+        msg.From.Add(new MimeKit.MailboxAddress(_o.FromName, _o.From));
+        msg.To.Add(MimeKit.MailboxAddress.Parse(to));
+        msg.Subject = subject;
+        msg.Body = new MimeKit.BodyBuilder { HtmlBody = htmlBody, TextBody = HtmlToText(htmlBody) }.ToMessageBody();
+        var security = _o.SmtpPort == 465 ? MailKit.Security.SecureSocketOptions.SslOnConnect
+            : _o.UseSsl ? MailKit.Security.SecureSocketOptions.StartTls : MailKit.Security.SecureSocketOptions.None;
+        using var client = new MailKit.Net.Smtp.SmtpClient { Timeout = 20000 };
+        await client.ConnectAsync(_o.SmtpHost!, _o.SmtpPort, security, ct);
+        if (!string.IsNullOrEmpty(_o.Username)) await client.AuthenticateAsync(_o.Username, _o.Password ?? "", ct);
+        await client.SendAsync(new MailKit.SendRequest(msg), ct);
+        await client.DisconnectAsync(true, ct);
+        log.LogInformation("Email sent to *@{Domain}, subject '{Subject}'", to[(to.IndexOf('@') + 1)..], subject);
     }
+
+    private static string HtmlToText(string html) =>
+        WebUtility.HtmlDecode(System.Text.RegularExpressions.Regex.Replace(
+            System.Text.RegularExpressions.Regex.Replace(html, @"<(br|/p|/h\d|/li)\s*/?>", "\n", System.Text.RegularExpressions.RegexOptions.IgnoreCase),
+            "<[^>]+>", "")).Trim();
 }
 
 /// <summary>Validates Google and Apple identity tokens against the providers' published keys.</summary>

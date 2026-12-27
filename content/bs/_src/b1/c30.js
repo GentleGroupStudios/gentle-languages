@@ -34,7 +34,7 @@ module.exports = {
     r: 'na-tvom-mjestu',
     v: [
       v('kad bih mogao', 'phrase', 'if I could (m) // wenn ich könnte // yapabilseydim (erkek)', { n: 'f. kad bih mogla // weibl. kad bih mogla // kadın: kad bih mogla' }),
-      v('da mi je', 'phrase', 'if only I had|I wish I had (+ nom.) // hätte ich doch // keşke … olsa', { n: 'Da mi je više vremena! = If only I had more time! // Hätte ich doch mehr Zeit! // Keşke daha çok vaktim olsa!' }),
+      v('da mi je', 'phrase', 'if only I had|I wish I had (Bosnian: + nom.) // hätte ich doch // keşke … olsa', { n: 'Da mi je više vremena! = If only I had more time! // Hätte ich doch mehr Zeit! // Keşke daha çok vaktim olsa!' }),
     ],
     s: [
       s('Kad bih mogla, živjela bih pola godine u Mostaru.', 'If I could, I would live in Mostar for half the year. // Wenn ich könnte, würde ich ein halbes Jahr in Mostar leben. // Yapabilseydim yılın yarısını Mostar’da yaşardım.', 'Kad bih mogla', { alt: ['Kad bih mogao, živio bih pola godine u Mostaru.'] }),

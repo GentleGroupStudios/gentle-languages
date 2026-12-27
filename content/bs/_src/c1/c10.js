@@ -9,7 +9,7 @@ module.exports = {
       n('podjela vlasti', 'f', null, 'separation of powers // die Gewaltenteilung // kuvvetler ayrılığı'),
       n('sudska vlast', 'f', null, 'judicial power|the judiciary // die Judikative // yargı erki'),
       n('Parlamentarna skupština', 'f', null, 'Parliamentary Assembly (of BiH) // die Parlamentarische Versammlung // Parlamento Meclisi'),
-      n('Predstavnički dom', 'm', null, 'House of Representatives // das Abgeordnetenhaus // Temsilciler Meclisi'),
+      n('Predstavnički dom', 'm', null, 'House of Representatives // das Repräsentantenhaus|das Abgeordnetenhaus // Temsilciler Meclisi'),
       n('Dom naroda', 'm', null, 'House of Peoples // das Haus der Völker // Halklar Meclisi'),
       n('Službeni glasnik', 'm', null, 'Official Gazette // das Amtsblatt // Resmî Gazete'),
       v('pravosnažan', 'adjective', 'final (legally binding, no appeal possible) // rechtskräftig // kesinleşmiş', { f: { f: 'pravosnažna', n: 'pravosnažno' } }),

@@ -231,7 +231,7 @@ module.exports = {
     r: 'a-corto-plazo a-largo-plazo meta objetivo independizarse ahorrar',
     v: [
       v('a medio plazo', 'expression', 'in the medium term // mittelfristig // orta vadede // srednjoročno', { id: 'a-medio-plazo' }),
-      v('de aquí a', 'expression', 'from now until|within // von jetzt bis|in // şu andan … -e kadar // odavde do|za', { id: 'de-aqui-a', ex: ['de aquí a cinco años', 'five years from now // in fünf Jahren // beş yıl içinde // za pet godina'] }),
+      v('de aquí a', 'expression', 'from now until|within // von jetzt bis|in // şu andan … -e kadar // od sada do|za', { id: 'de-aqui-a', ex: ['de aquí a cinco años', 'five years from now // in fünf Jahren // beş yıl içinde // za pet godina'] }),
     ],
     s: [
       s('A medio plazo me gustaría cambiar de trabajo.', 'In the medium term I’d like to change jobs. // Mittelfristig möchte ich die Stelle wechseln. // Orta vadede iş değiştirmek isterim. // Srednjoročno bih volio promijeniti posao.', 'A medio plazo'),

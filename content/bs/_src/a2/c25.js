@@ -158,7 +158,7 @@ module.exports = {
     i: 'Speaking: talk about your life – past, present and future. // Sprechen: über dein Leben – Vergangenheit, Gegenwart, Zukunft. // Konuşma: hayatınızı anlatın – geçmiş, şimdi ve gelecek.',
     r: 'kad nedostaje-mi radovati-se volio-bih',
     v: [
-      v('što se tiče', 'phrase', 'as for|regarding (+ gen.) // was … betrifft // … konusuna gelince', { ex: ['Što se tiče posla, zadovoljan sam.', 'As for work, I’m satisfied. // Was die Arbeit betrifft, bin ich zufrieden. // İşe gelince, memnunum.'] }),
+      v('što se tiče', 'phrase', 'as for|regarding (Bosnian: + gen.) // was … betrifft // … konusuna gelince', { ex: ['Što se tiče posla, zadovoljan sam.', 'As for work, I’m satisfied. // Was die Arbeit betrifft, bin ich zufrieden. // İşe gelince, memnunum.'] }),
       v('s jedne strane … s druge strane', 'phrase', 'on the one hand … on the other hand // einerseits … andererseits // bir yandan … öte yandan'),
       v('na kraju krajeva', 'phrase', 'after all|in the end // letzten Endes // sonuçta'),
     ],

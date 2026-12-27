@@ -13,7 +13,10 @@
     "update": "Update",
     "platform": "Plattform",
     "server": "Server",
-    "copyright": "© {{year}} Gentle Group"
+    "copyright": "© {{year}} Gentle Group",
+    "imprint": "Impressum",
+    "vatId": "USt-IdNr.",
+    "taxNumber": "Steuernummer"
   },
   "account": {
     "title": "Konto & Sicherheit",
@@ -29,7 +32,11 @@
     "thisDevice": "Dieses Gerät",
     "unknownDevice": "Unbekanntes Gerät",
     "verified": "E-Mail-Adresse bestätigt",
-    "notVerified": "E-Mail-Adresse noch nicht bestätigt"
+    "notVerified": "E-Mail-Adresse noch nicht bestätigt",
+    "signOutAll": "Auf allen Geräten abmelden",
+    "signOutAllTitle": "Überall abmelden?",
+    "signOutAllBody": "Alle Geräte, auch dieses, werden abgemeldet. Dein Fortschritt bleibt in deinem Konto; melde dich erneut an, um weiterzumachen.",
+    "signOutAllDone": "Auf allen Geräten abgemeldet."
   },
   "achievements": {
     "title": "Erfolge",
@@ -67,11 +74,13 @@
     "exitTitle": "Test verlassen?",
     "exitMessage": "Wenn du jetzt gehst, wird dieser Testversuch nicht gespeichert.",
     "placementTitle": "Einstufungstest",
-    "placementBody": "Beantworte ein paar Fragen, damit wir dir ein Startniveau vorschlagen können. Überspring, was du nicht weißt – Raten macht das Ergebnis ungenauer.",
+    "placementBody": "Die Fragen beginnen leicht und werden langsam schwerer. Der Test endet von selbst, wenn ein Niveau zu schwer für dich wird. Wenn du eine Antwort nicht weißt, tippe auf „Weiß ich nicht“: Raten macht das Ergebnis ungenauer.",
     "chapterTitle": "Kapiteltest",
     "chapterBody": "Prüfe, was du in diesem Kapitel gelernt hast. Bestehst du ihn, gilt das Kapitel als abgeschlossen.",
     "levelTitle": "Niveautest",
-    "levelBody": "Ein längerer Test über das ganze Niveau. Lass dir Zeit – du kannst ihn jederzeit wiederholen."
+    "levelBody": "Ein längerer Test über das ganze Niveau. Lass dir Zeit – du kannst ihn jederzeit wiederholen.",
+    "levelProgress": "Niveau {{level}} · Frage {{current}}/{{total}}",
+    "tooHard": "Zu schwer: Test beenden"
   },
   "audio": {
     "play": "Audio abspielen",
@@ -125,7 +134,11 @@
     "verifySuccessBody": "Danke! Deine E-Mail-Adresse wurde bestätigt.",
     "verifyFailed": "Dieser Bestätigungslink ist ungültig oder abgelaufen. Fordere in deinem Profil einen neuen an.",
     "verifyMissing": "Dieser Link ist unvollständig. Bitte öffne den vollständigen Link aus der E-Mail.",
-    "resendVerification": "Bestätigungs-E-Mail erneut senden"
+    "resendVerification": "Bestätigungs-E-Mail erneut senden",
+    "guestTitle": "Kein Konto nötig",
+    "guestBody": "Leg sofort los, ohne E-Mail. Dein Fortschritt wird in einem anonymen Profil gespeichert, das an dieses Handy gebunden ist. Wenn du dich abmeldest oder die App deinstallierst, geht er verloren. Du kannst jederzeit ein Konto erstellen, um ihn auf all deinen Geräten zu behalten.",
+    "continueWithoutAccount": "Ohne Konto weiter",
+    "orCreate": "oder Konto erstellen"
   },
   "chapter": {
     "title": "Kapitel",
@@ -192,7 +205,9 @@
     "removed": "Kurs entfernt.",
     "allTargets": "Mit {{language}} als Ausgangssprache kannst du alle fünf anderen Sprachen lernen. Füge so viele Kurse hinzu, wie du möchtest – jeder behält seinen eigenen Fortschritt.",
     "showAll": "Alle 30 Kombinationen zeigen",
-    "showMine": "Nur Kurse mit Erklärungen auf {{language}}"
+    "showMine": "Nur Kurse mit Erklärungen auf {{language}}",
+    "nativeLanguage": "Deine Muttersprache",
+    "changeNative": "Ändern"
   },
   "deleteAccount": {
     "title": "Konto löschen",
@@ -203,12 +218,12 @@
     "done": "Dein Konto wurde gelöscht."
   },
   "downloads": {
-    "title": "Downloads",
-    "intro": "Heruntergeladene Kapitel kannst du ohne Internet nutzen. Deine Antworten werden synchronisiert, sobald du wieder online bist.",
-    "download": "Herunterladen",
-    "downloaded": "Heruntergeladen",
+    "title": "Offline-Kapitel",
+    "intro": "Mit Internet funktionieren die Lektionen immer. Hier gespeicherte Kapitel liegen auf diesem Handy (Lektionen und Audio), damit du auch ohne Internet lernen kannst. Deine Antworten werden synchronisiert, sobald du wieder online bist.",
+    "download": "Offline speichern",
+    "downloaded": "Offline gespeichert",
     "progress": "Wird heruntergeladen: {{percent}}",
-    "done": "Kapitel heruntergeladen.",
+    "done": "Kapitel für offline gespeichert.",
     "removeHint": "Entfernt die Offline-Kopie von diesem Gerät",
     "removed": "Download entfernt.",
     "removeOne": "Download {{title}} entfernen",
@@ -217,7 +232,7 @@
     "removeAllBody": "Alle Offline-Lektionen und Audiodateien werden von diesem Gerät gelöscht. Dein Fortschritt bleibt erhalten.",
     "removedAll": "Alle Downloads entfernt.",
     "emptyTitle": "Noch keine Downloads",
-    "emptyBody": "Öffne ein Kapitel und tippe auf „Herunterladen“, um offline zu lernen.",
+    "emptyBody": "Öffne ein Kapitel und tippe auf „Offline speichern“, um ohne Internet zu lernen.",
     "storage": "Belegter Speicher",
     "lessons": "Offline-Lektionen",
     "meta": "{{lessons}} Lektionen · {{size}} · {{date}}",
@@ -234,7 +249,12 @@
       "hint": "Das passiert, wenn sich Inhalte geändert haben oder Daten ungültig waren. Dein übriger Fortschritt ist sicher.",
       "clear": "Ausblenden",
       "cleared": "Synchronisierungsprobleme ausgeblendet."
-    }
+    },
+    "savedState": "Auf diesem Handy gespeichert",
+    "removeSaved": "Entfernen",
+    "savedHint": "Lektionen und Audio dieses Kapitels funktionieren auch ohne Internet. Deine Ergebnisse werden synchronisiert, sobald du wieder online bist.",
+    "chapterHint": "Optional. Mit Internet funktionieren die Lektionen immer. Speichere das Kapitel, um seine Lektionen auch unterwegs ohne Internet zu machen.",
+    "offlineCantSave": "Verbinde dich mit dem Internet, um dieses Kapitel zu speichern."
   },
   "errors": {
     "title": "Etwas ist schiefgelaufen",
@@ -372,7 +392,10 @@
       "scenario_decision": "Was würdest du in dieser Situation sagen?",
       "roleplay": "Spiel das Gespräch durch.",
       "interactive_conversation": "Führe das Gespräch weiter."
-    }
+    },
+    "matchTryAgain": "Kein Paar. Versuch ein anderes.",
+    "useKeyboard": "Tastatur verwenden",
+    "useTiles": "Wortkärtchen verwenden"
   },
   "explore": {
     "dictionary": "Wörterbuch",
@@ -411,7 +434,9 @@
       "punctuation": "Prüfe die Satzzeichen.",
       "word_order": "Die Wörter stimmen, aber nicht die Reihenfolge.",
       "partial": "Teilweise richtig."
-    }
+    },
+    "dontKnow": "Kein Problem, hier ist die Antwort",
+    "cheer": "{{count}} richtig in Folge! Weiter so."
   },
   "flashcards": {
     "title": "Karteikarten",
@@ -474,7 +499,7 @@
     "q2": "Was passiert, wenn ich einen Fehler mache?",
     "a2": "Nichts Schlimmes – Fehler gehören zum Lernen. Falsche Antworten kommen am Ende der Lektion und später in deinen Wiederholungen noch einmal. Es gibt keine Leben und keine Sperren.",
     "q3": "Kann ich offline lernen?",
-    "a3": "Ja. Lade Kapitel auf der Kapitelseite herunter. Deine Antworten werden auf dem Gerät gespeichert und automatisch synchronisiert, sobald du wieder online bist.",
+    "a3": "Ja. Öffne ein Kapitel und tippe auf „Offline speichern“: Lektionen und Audio werden auf deinem Handy gespeichert. Deine Antworten bleiben auf dem Gerät und werden automatisch synchronisiert, sobald du wieder online bist.",
     "q4": "Sind die KI-Bewertungen offizielle Zertifikate?",
     "a4": "Nein. KI-Feedback und Übungsergebnisse helfen dir beim Lernen, sind aber keine offiziellen GER-Ergebnisse.",
     "q5": "Wie lerne ich mehrere Sprachen?",
@@ -535,7 +560,10 @@
     "today": "Heute",
     "dailyGoal": "Tagesziel",
     "stampCollected": "Stempel gesammelt",
-    "collected": "Gesammelt"
+    "collected": "Gesammelt",
+    "exitTitle": "Möchtest du Gentlingo verlassen?",
+    "exitLeave": "Verlassen",
+    "exitStay": "Bleiben"
   },
   "leaderboard": {
     "title": "Wochenrangliste",
@@ -699,7 +727,10 @@
     "deniedTitle": "Benachrichtigungen sind blockiert",
     "denied": "Erlaube Benachrichtigungen für diese App in den Geräteeinstellungen, um Erinnerungen zu erhalten.",
     "permissionDenied": "Benachrichtigungen wurden nicht erlaubt. Du kannst sie später in den Einstellungen aktivieren.",
-    "webUnsupported": "Erinnerungen gibt es in den Apps für iOS und Android."
+    "webUnsupported": "Erinnerungen gibt es in den Apps für iOS und Android.",
+    "howItWorks": "Die Erinnerung wird auf diesem Handy gestellt und funktioniert daher auch ohne Internet. Sobald du dein Tagesziel erreicht hast, entfällt sie für diesen Tag.",
+    "test": "Test-Erinnerung senden",
+    "testSent": "Die Test-Erinnerung erscheint in wenigen Sekunden."
   },
   "offline": {
     "banner": "Offline – heruntergeladene Lektionen funktionieren weiter",
@@ -748,7 +779,11 @@
     "progress": "Übung {{current}} von {{total}}",
     "counter": "{{current}}/{{total}}",
     "retryNotice": "Versuchen wir das noch einmal.",
-    "timeLeft": "Verbleibende Zeit: {{time}}"
+    "timeLeft": "Verbleibende Zeit: {{time}}",
+    "dontKnow": "Weiß ich nicht",
+    "dontKnowHint": "Zeigt die richtige Antwort. Das Wort kommt bald zum Üben wieder.",
+    "combo": "×{{count}}",
+    "comboA11y": "{{count}} richtig in Folge"
   },
   "pos": {
     "noun": "Nomen",
@@ -901,7 +936,10 @@
     "nextLesson": "Nächste Lektion",
     "done": "Fertig",
     "none": "Keine Ergebnisse vorhanden",
-    "accuracy": "Genauigkeit"
+    "accuracy": "Genauigkeit",
+    "xpShort": "XP",
+    "time": "Zeit",
+    "bestCombo": "Beste Serie"
   },
   "review": {
     "title": "Wiederholung",
@@ -952,8 +990,8 @@
     "preferredActivities": "Lieblingsaktivitäten",
     "preferredActivitiesSub": "Davon empfehlen wir dir mehr.",
     "coursesSub": "Sprachen, Niveaus und Fortschritt",
-    "soundEffects": "Soundeffekte",
-    "soundEffectsSub": "Kurze Töne und Vibration bei Antworten.",
+    "soundEffects": "Vibration",
+    "soundEffectsSub": "Eine kurze Vibration bei richtigen und falschen Antworten.",
     "autoplayAudio": "Audio automatisch abspielen",
     "autoplayAudioSub": "Spielt Wörter und Sätze ab, sobald eine Übung geöffnet wird.",
     "playbackRate": "Sprechgeschwindigkeit",
@@ -1231,7 +1269,9 @@
     "tryGuest": "Ohne Konto ausprobieren",
     "guestHint": "Du kannst später ein Konto erstellen und deinen Fortschritt behalten.",
     "interfaceLanguage": "App-Sprache",
-    "note": "Jedes Wort ist ein Brief von irgendwoher."
+    "note": "Jedes Wort ist ein Brief von irgendwoher.",
+    "nativeBody": "Menüs, Erklärungen und Übersetzungen erscheinen in dieser Sprache.",
+    "changeLanguage": "Muttersprache ändern"
   },
   "writing": {
     "title": "Schreiben",

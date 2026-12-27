@@ -105,13 +105,13 @@ const ch = {
     v: [
       n('vekâletname', 'power of attorney (document) // die Vollmacht // punomoć'),
       n('vekil', 'proxy|authorised representative // der Bevollmächtigte // punomoćnik|zastupnik'),
-      ph('aslı gibidir', '"true copy of the original" (certification) // „Original entspricht der Abschrift" // „vjerno originalu"'),
+      ph('aslı gibidir', '"true copy of the original" (certification) // „Abschrift stimmt mit dem Original überein“ // „vjerno originalu“'),
       n('tescil', 'registration (official) // die Eintragung // upis|registracija'),
     ],
     s: [
       s('Annem için babama vekâletname verdi.', 'My mother gave my father power of attorney. // Meine Mutter erteilte meinem Vater eine Vollmacht. // Majka je dala ocu punomoć.', 'vekâletname'),
       s('Ben yurt dışındayken işlemlerimi vekilim takip ediyor.', 'While I\'m abroad, my proxy handles my paperwork. // Während ich im Ausland bin, kümmert sich mein Bevollmächtigter. // Dok sam u inostranstvu, moje poslove vodi punomoćnik.', 'vekilim'),
-      s('Fotokopilerin "aslı gibidir" onayı noterden alınır.', 'The "true copy" certification for photocopies is obtained from a notary. // Die Beglaubigung der Kopien erfolgt beim Notar. // Ovjera kopija „vjerno originalu" dobija se kod notara.', 'aslı gibidir'),
+      s('Fotokopilerin "aslı gibidir" onayı noterden alınır.', 'The "true copy" certification for photocopies is obtained from a notary. // Die Beglaubigung der Kopien erfolgt beim Notar. // Ovjera kopija „vjerno originalu“ dobija se kod notara.', 'aslı gibidir'),
       s('Şirketin tescil işlemleri iki gün sürdü.', 'The company\'s registration took two days. // Die Eintragung der Firma dauerte zwei Tage. // Registracija firme trajala je dva dana.', 'tescil'),
     ],
     x: [

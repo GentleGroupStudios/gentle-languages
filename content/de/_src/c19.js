@@ -38,8 +38,8 @@ module.exports = {
     ],
     x: [
       Z('verb_conjugation', 'Ihr ___ (sollen) früher losfahren. Sie ___ (sollen) einen Termin machen, Herr Yılmaz.', [['solltet'], ['sollten']]),
-      I('sentence_transformation', 'Geben Sie einen Rat mit „An deiner Stelle": Ich bin immer müde.', ['An deiner Stelle würde ich früher ins Bett gehen.', 'An deiner Stelle würde ich mehr schlafen.', 'An deiner Stelle würde ich zum Arzt gehen.']),
-      C('appropriate_response', 'Ihr Freund sagt: „Ich finde keine Wohnung." Welcher Rat ist höflich?', ['Du könntest doch mal bei einer Wohnungsgenossenschaft fragen.', 'Such halt besser!', 'Das ist dein Problem.'], 0),
+      I('sentence_transformation', 'Geben Sie einen Rat mit „An deiner Stelle“: Ich bin immer müde.', ['An deiner Stelle würde ich früher ins Bett gehen.', 'An deiner Stelle würde ich mehr schlafen.', 'An deiner Stelle würde ich zum Arzt gehen.']),
+      C('appropriate_response', 'Ihr Freund sagt: „Ich finde keine Wohnung.“ Welcher Rat ist höflich?', ['Du könntest doch mal bei einer Wohnungsgenossenschaft fragen.', 'Such halt besser!', 'Das ist dein Problem.'], 0),
       Z('fill_blank', 'Wie ___ es, wenn wir zusammen lernen? Du ___ auch die Lehrerin fragen.', [['wäre', ['wäre', 'würde', 'hätte']], ['könntest', ['könntest', 'kannst sollen', 'würdest']]]),
     ],
   },
@@ -145,7 +145,7 @@ Ihre Dr. Sommer`,
       C('extended_listening', 'Warum ruft die Mutter an?', ['Ihr Sohn zieht sich zurück und wird vielleicht online gemobbt.', 'Ihr Sohn hat schlechte Noten.', 'Ihr Sohn will von zu Hause weg.'], 0),
       C('extended_listening', 'Was rät die Beraterin NICHT?', ['den Sohn zum Reden zwingen', 'mit der Lehrerin sprechen', 'dem Sohn zeigen, dass sie da ist'], 0),
       Z('listen_complete', 'Ich würde mit der Lehrerin und dem ___ sprechen.', ['Schulpsychologen'], null, { audio: 'Ich würde mit der Lehrerin und dem Schulpsychologen sprechen.' }),
-      C('speaker_intention', 'Warum sagt die Beraterin „Das ist in dem Alter nicht ungewöhnlich"?', ['um die Mutter zu beruhigen', 'um das Gespräch zu beenden', 'um die Mutter zu kritisieren'], 0),
+      C('speaker_intention', 'Warum sagt die Beraterin „Das ist in dem Alter nicht ungewöhnlich“?', ['um die Mutter zu beruhigen', 'um das Gespräch zu beenden', 'um die Mutter zu kritisieren'], 0),
     ],
   },
   7: {
@@ -170,26 +170,26 @@ Ihre Dr. Sommer`,
     v: [w('ungefragt', 'adjective', 'unasked|unsolicited // sorulmadan // nepitano')],
     r: 'rat ratschlag direkt indirekt',
     rd: rd('Ratschläge geben – aber wie?', 'culture', `
-„Ratschläge sind auch Schläge" – dieses deutsche Sprichwort zeigt, dass gut gemeinte Tipps nicht immer gut ankommen. Besonders ungefragte Ratschläge können verletzen.
+„Ratschläge sind auch Schläge“ – dieses deutsche Sprichwort zeigt, dass gut gemeinte Tipps nicht immer gut ankommen. Besonders ungefragte Ratschläge können verletzen.
 
-In Deutschland gilt es als höflich, nur dann einen Rat zu geben, wenn man gefragt wird. Unter Freunden ist man dann aber oft recht direkt: „Du solltest dich wirklich mal beim Arzt melden." Im Beruf und gegenüber Fremden verwendet man lieber den Konjunktiv: „Wäre es nicht vielleicht besser, wenn …?" oder „Ich würde vorschlagen, dass …".
+In Deutschland gilt es als höflich, nur dann einen Rat zu geben, wenn man gefragt wird. Unter Freunden ist man dann aber oft recht direkt: „Du solltest dich wirklich mal beim Arzt melden.“ Im Beruf und gegenüber Fremden verwendet man lieber den Konjunktiv: „Wäre es nicht vielleicht besser, wenn …?“ oder „Ich würde vorschlagen, dass …“.
 
 In vielen türkischen und bosnischen Familien ist es dagegen normal, dass Ältere Jüngeren Ratschläge geben – auch ungefragt. Die Tante kommentiert die Frisur, der Onkel die Berufswahl, und die Nachbarin weiß, wie man ein Baby richtig anzieht. Das ist meistens nicht böse gemeint, sondern zeigt: Ich kümmere mich um dich.
 
-Für junge Menschen, die zwischen zwei Kulturen leben, kann das zu Konflikten führen. „Meine deutschen Freundinnen finden es seltsam, dass meine Oma mir sagt, wen ich heiraten soll", erzählt Selin (24) aus Stuttgart. „Aber ich weiß, dass sie mich liebt. Ich höre zu, nicke – und mache dann, was ich will."
+Für junge Menschen, die zwischen zwei Kulturen leben, kann das zu Konflikten führen. „Meine deutschen Freundinnen finden es seltsam, dass meine Oma mir sagt, wen ich heiraten soll“, erzählt Selin (24) aus Stuttgart. „Aber ich weiß, dass sie mich liebt. Ich höre zu, nicke – und mache dann, was ich will.“
 
-Kommunikationstrainer raten: Bevor Sie einen Rat geben, fragen Sie: „Möchtest du meine Meinung hören?" Und wenn Sie einen ungefragten Rat bekommen: „Danke, ich denke darüber nach" ist meistens eine gute Antwort.`,
+Kommunikationstrainer raten: Bevor Sie einen Rat geben, fragen Sie: „Möchtest du meine Meinung hören?“ Und wenn Sie einen ungefragten Rat bekommen: „Danke, ich denke darüber nach“ ist meistens eine gute Antwort.`,
       [['das Sprichwort', 'proverb // atasözü // poslovica'], ['gut ankommen', 'to be well received // iyi karşılanmak // biti dobro prihvaćen'], ['sich kümmern um', 'to take care of // ilgilenmek // brinuti se o'], ['seltsam', 'strange // tuhaf // čudno'], ['nicken', 'to nod // başını sallamak // klimati glavom']],
       [
-        q('mc_comprehension', 'Was bedeutet das Sprichwort „Ratschläge sind auch Schläge"?', ['Ratschläge können verletzen.', 'Man sollte immer Ratschläge geben.', 'Ratschläge sind lustig.'], 0),
+        q('mc_comprehension', 'Was bedeutet das Sprichwort „Ratschläge sind auch Schläge“?', ['Ratschläge können verletzen.', 'Man sollte immer Ratschläge geben.', 'Ratschläge sind lustig.'], 0),
         q('specific_information', 'Wie gibt man im Beruf in Deutschland eher Ratschläge?', ['mit dem Konjunktiv, indirekt', 'sehr direkt und laut', 'gar nicht'], 0),
         TF('Selin macht immer genau das, was ihre Oma sagt.', false),
         q('main_idea', 'Was empfehlen Kommunikationstrainer?', ['vorher fragen, ob der andere einen Rat hören möchte', 'nie Ratschläge geben', 'Ratschläge nur schriftlich geben'], 0),
       ]),
     x: [
-      C('appropriate_response', 'Ihre Tante sagt ungefragt: „Du solltest dir die Haare kürzer schneiden." Was ist eine höfliche Antwort?', ['Danke, ich denke darüber nach.', 'Das geht dich nichts an!', 'Und du solltest abnehmen.'], 0),
+      C('appropriate_response', 'Ihre Tante sagt ungefragt: „Du solltest dir die Haare kürzer schneiden.“ Was ist eine höfliche Antwort?', ['Danke, ich denke darüber nach.', 'Das geht dich nichts an!', 'Und du solltest abnehmen.'], 0),
       W('open_question', 'Who gives you advice (asked or unasked)? How do you react? (50–70 words) // Size kim tavsiye veriyor (istenmiş ya da istenmemiş)? Nasıl tepki veriyorsunuz? (50–70 sözcük) // Ko vam daje savjete (tražene ili netražene)? Kako reagujete? (50–70 riječi)', 50, 70, ['grammar', 'task'],
-        'Meine Mutter gibt mir fast jeden Tag Ratschläge, meistens ungefragt: Ich sollte mehr essen, wärmer anziehen und früher schlafen. Früher hat mich das geärgert. Heute weiß ich, dass sie sich Sorgen macht. Ich sage dann: „Du hast recht, Mama" – und mache trotzdem, was ich für richtig halte. Wenn ich wirklich einen Rat brauche, frage ich meine beste Freundin.', []),
+        'Meine Mutter gibt mir fast jeden Tag Ratschläge, meistens ungefragt: Ich sollte mehr essen, wärmer anziehen und früher schlafen. Früher hat mich das geärgert. Heute weiß ich, dass sie sich Sorgen macht. Ich sage dann: „Du hast recht, Mama“ – und mache trotzdem, was ich für richtig halte. Wenn ich wirklich einen Rat brauche, frage ich meine beste Freundin.', []),
     ],
   },
   9: {
@@ -222,7 +222,7 @@ Damir`,
       Z('multiple_blanks', 'Du ___ mit dem Nachbar___ reden. An deiner Stelle ___ ich ihm einen Brief schreiben. Es ___ besser, wenn du ruhig bleibst.', [['solltest', ['solltest', 'sollst', 'sollen']], ['n', ['n', 'en', '–']], ['würde', ['würde', 'wurde', 'werde']], ['wäre', ['wäre', 'war', 'ist']]]),
       C('case_selection', 'Hast du schon mit dem ___ gesprochen?', ['Kunden', 'Kunde', 'Kundes'], 0),
       C('case_selection', 'Die Frau ___ Präsidenten ist Ärztin.', ['des', 'der', 'dem'], 0),
-      I('sentence_transformation', 'Machen Sie einen höflichen Vorschlag mit „Wie wäre es, wenn …": Geh doch zum Sprachcafé!', ['Wie wäre es, wenn du zum Sprachcafé gehst?', 'Wie wäre es, wenn du zum Sprachcafé gehen würdest?']),
+      I('sentence_transformation', 'Machen Sie einen höflichen Vorschlag mit „Wie wäre es, wenn …“: Geh doch zum Sprachcafé!', ['Wie wäre es, wenn du zum Sprachcafé gehst?', 'Wie wäre es, wenn du zum Sprachcafé gehen würdest?']),
       P('answer_spoken_question', { q: 'Welchen Rat würden Sie einer Person geben, die gerade neu in Ihre Stadt gezogen ist?', model: 'Ich würde ihr raten, einen Deutschkurs oder einen Verein zu suchen. Außerdem sollte sie sich bei den Nachbarn vorstellen.' }),
     ],
   },

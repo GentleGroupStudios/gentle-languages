@@ -149,7 +149,7 @@ const ch = {
     r: 'siluet kentsel-donusum tarihi-doku depreme-dayanikli',
     v: [
       n('gökdelen', 'skyscraper // der Wolkenkratzer // neboder'),
-      ph('eski doku', 'old urban fabric // die alte Bausubstanz // stara gradska jezgra|stari urbani tkivo'),
+      ph('eski doku', 'old urban fabric // die alte Bausubstanz // staro gradsko jezgro|staro urbano tkivo'),
       n('betonarme', 'reinforced concrete // der Stahlbeton // armirani beton'),
       adj('tescilli', 'listed (protected building)|registered // denkmalgeschützt|eingetragen // zaštićen (spomenik)|registrovan'),
     ],

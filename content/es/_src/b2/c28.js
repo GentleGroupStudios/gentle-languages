@@ -142,7 +142,7 @@ module.exports = {
     r: 'obra-de-teatro reparto estreno aplaudir escenario butaca',
     v: [
       v('puesta en escena', 'noun', 'staging|production // die Inszenierung // sahneleme // postavka|režija', { id: 'puesta-en-escena', g: 'f', pl: 'puestas en escena' }),
-      n('telón', 'm', 'telones', 'curtain (theatre) // der Vorhang // perde // zastor', { id: 'telon' }),
+      n('telón', 'm', 'telones', 'curtain (theatre) // der Vorhang // perde // zavjesa|zastor', { id: 'telon' }),
       n('entreacto', 'm', 'entreactos', 'interval|intermission // die Pause // perde arası // pauza (između činova)'),
       n('ovación', 'f', 'ovaciones', 'ovation // die Ovation // ayakta alkış // ovacije', { id: 'ovacion' }),
       vb('interpretar', 'interpreto,interpreta', 'to perform|to play (a role); to interpret // spielen|interpretieren // oynamak|yorumlamak // tumačiti|igrati (ulogu)'),

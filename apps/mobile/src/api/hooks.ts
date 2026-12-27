@@ -88,7 +88,21 @@ export function useCourseOverview(courseId: string | null) {
   return useQuery({
     queryKey: ['course', courseId, 'overview'],
     enabled: !!courseId,
-    queryFn: ({ signal }) => api.courses.overview(courseId!, signal),
+    queryFn: async ({ signal }) => {
+      const key = `cache:overview:${courseId}`;
+      try {
+        const res = await api.courses.overview(courseId!, signal);
+        void storage.set(key, res);
+        return res;
+      } catch (e) {
+        // offline (e.g. cold start without internet): the last seen overview keeps Home and the levels reachable
+        if (isNetworkError(e)) {
+          const cached = await storage.get<Awaited<ReturnType<typeof api.courses.overview>>>(key);
+          if (cached) return cached;
+        }
+        throw e;
+      }
+    },
   });
 }
 
@@ -97,11 +111,19 @@ export function useLevel(courseId: string | null, level: CefrLevel | null) {
     queryKey: ['course', courseId, 'level', level],
     enabled: !!courseId && !!level,
     queryFn: async ({ signal }) => {
-      const res = await api.courses.level(courseId!, level!, signal);
-      void storage.set(`cache:level:${courseId}:${level}`, res);
-      return res;
+      try {
+        const res = await api.courses.level(courseId!, level!, signal);
+        void storage.set(`cache:level:${courseId}:${level}`, res);
+        return res;
+      } catch (e) {
+        // offline: the last seen structure, so downloaded chapters stay reachable after a cold start without internet
+        if (isNetworkError(e)) {
+          const cached = await cachedLevel(courseId!, level!);
+          if (cached) return cached;
+        }
+        throw e;
+      }
     },
-    // offline: fall back to the last seen structure (lesson availability may have changed meanwhile)
     placeholderData: keepPreviousData,
   });
 }

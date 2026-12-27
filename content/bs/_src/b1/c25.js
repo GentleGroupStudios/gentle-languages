@@ -186,7 +186,7 @@ module.exports = {
     i: 'Write about a holiday in your country. // Schreib über einen Feiertag in deinem Land. // Ülkenizdeki bir bayramı yazın.',
     v: [
       v('pada (u)', 'phrase', 'falls (on a date) // fällt (auf) // … denk gelir', { n: 'Ove godine Bajram pada u martu. // Dieses Jahr fällt Bajram in den März. // Bu yıl Bayram marta denk geliyor.' }),
-      v('najviše se radujem', 'phrase', 'I look forward most to // ich freue mich am meisten auf // en çok … için sevinirim'),
+      v('najviše se radujem', 'phrase', 'I look forward most to // ich freue mich am meisten auf // en çok … dört gözle bekliyorum|en çok … için seviniyorum'),
     ],
     s: [
       s('Najviše se radujem zajedničkom ručku.', 'I look forward most to the meal together. // Am meisten freue ich mich auf das gemeinsame Essen. // En çok birlikte yenen yemeği dört gözle beklerim.', 'Najviše se radujem'),

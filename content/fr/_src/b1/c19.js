@@ -160,7 +160,7 @@ module.exports = {
     r: 'bagages valise bruyant climatisation fuite receptionniste',
     v: [
       n('bagage cabine', 'm', 'bagages cabine', 'hand luggage|cabin bag // das Handgepäck // kabin bagajı // ručni prtljag // el equipaje de mano', { id: 'bagage-cabine' }),
-      n('soute', 'f', 's', 'hold (of a plane) // der Frachtraum // bagaj bölümü (uçak) // prtljažnik (aviona) // la bodega', { ex: ['un bagage en soute', 'a checked bag // ein aufgegebenes Gepäckstück // teslim edilen bagaj // predani prtljag // una maleta facturada'] }),
+      n('soute', 'f', 's', 'hold (of a plane) // der Frachtraum // bagaj bölümü (uçak) // prtljažni prostor (aviona) // la bodega', { ex: ['un bagage en soute', 'a checked bag // ein aufgegebenes Gepäckstück // teslim edilen bagaj // predani prtljag // una maleta facturada'] }),
       n('tapis à bagages', 'm', 'tapis à bagages', 'baggage carousel // das Gepäckband // bagaj bandı // traka za prtljag // la cinta de equipajes', { id: 'tapis-a-bagages' }),
       aj('insonorisé', 'insonorisée', 'soundproofed // schallisoliert // ses yalıtımlı // zvučno izolovan // insonorizado', { id: 'insonorise' }),
       n('réclamation', 'f', 's', 'complaint|claim // die Reklamation|die Beschwerde // şikâyet|talep // reklamacija|žalba // la reclamación', { id: 'reclamation' }),

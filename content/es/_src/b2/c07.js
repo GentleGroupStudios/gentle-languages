@@ -100,7 +100,7 @@ module.exports = {
     r: 'al-dia-siguiente el-dia-anterior aquel-dia',
     v: [
       v('la semana siguiente', 'expression', 'the following week // die Woche darauf // ertesi hafta // sljedeće sedmice', { id: 'la-semana-siguiente' }),
-      n('víspera', 'f', 'vísperas', 'eve|day before // der Vorabend|der Vortag // arife|bir önceki gün // uoči|predvečerje', { id: 'vispera', ex: ['la víspera del examen', 'the day before the exam // der Tag vor der Prüfung // sınavdan bir gün önce // dan uoči ispita'] }),
+      n('víspera', 'f', 'vísperas', 'eve|day before // der Vorabend|der Vortag // arife|bir önceki gün // dan uoči|predvečerje', { id: 'vispera', ex: ['la víspera del examen', 'the day before the exam // der Tag vor der Prüfung // sınavdan bir gün önce // dan uoči ispita'] }),
     ],
     s: [
       s('Me dijo que aquel día no podía quedar porque tenía médico.', 'She told me she couldn’t meet that day because she had a doctor’s appointment. // Sie sagte mir, dass sie an jenem Tag nicht konnte, weil sie einen Arzttermin hatte. // O gün doktoru olduğu için buluşamayacağını söyledi. // Rekla mi je da se tog dana ne može naći jer ima doktora.', 'aquel día'),

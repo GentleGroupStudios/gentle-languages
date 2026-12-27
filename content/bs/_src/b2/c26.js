@@ -98,7 +98,7 @@ module.exports = {
     r: 'sponzor drustvene-mreze',
     v: [
       n('organizator', 'm', 'organizatori', 'organiser // der Organisator // düzenleyici|organizatör', { n: 'Feminine: organizatorica. // Weiblich: organizatorica. // Dişil: organizatorica.' }),
-      n('plakat', 'm', 'plakati', 'poster // das Plakat // afiş'),
+      n('plakat', 'm', 'plakati', 'affiche // das Plakat // afiş'),
       n('letak', 'm', 'leci', 'flyer|leaflet // das Flugblatt // broşür|el ilanı'),
       v('preuzeti na sebe', 'phrase', 'to take on (a task) // übernehmen // üstlenmek'),
     ],

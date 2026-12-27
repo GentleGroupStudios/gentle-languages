@@ -96,7 +96,13 @@ public class VocabularyService(IAppDbContext db, IOptions<ContentOptions> conten
         // Direction B: entry language is `from` (search headword), show translations into `to`.
         var b = Visible().AsNoTracking().Include(v => v.Translations)
             .Where(v => v.Language == from && (v.Text == q || v.Text.StartsWith(q)));
-        var list = (await a.Take(25).ToListAsync(ct)).Concat(await b.Take(25).ToListAsync(ct)).DistinctBy(v => v.Id).ToList();
+        var list = (await a.Take(25).ToListAsync(ct)).Concat(await b.Take(25).ToListAsync(ct)).DistinctBy(v => v.Id)
+            // Most useful meaning first: exact matches, then beginner levels (A1 before C1), special senses
+            // such as modal particles last (so "ja" leads with "yes", not the particle).
+            .OrderBy(v => (v.Language == from ? v.Text == q : v.Translations.Any(t => t.Language == from && t.NormalizedText == nq)) ? 0 : 1)
+            .ThenBy(v => v.Level ?? "Z")
+            .ThenBy(v => v.Id.EndsWith("-particle", StringComparison.Ordinal) ? 1 : 0)
+            .ToList();
         return list.Select(v =>
         {
             var showLang = v.Language == to ? from : to;

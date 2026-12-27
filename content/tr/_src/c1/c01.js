@@ -145,7 +145,7 @@ const ch = {
     i: 'Dialogue: a (fictional) PhD student meets her supervisor to discuss a draft chapter. // Dialog: eine Doktorandin bei ihrer Betreuerin (fiktiv). // Dijalog: doktorandica kod mentorice (izmišljeno).',
     r: 'gozden-gecirmek',
     v: [
-      ph('tez danışmanı', 'thesis supervisor // die Doktormutter|der Betreuer // mentor teze'),
+      ph('tez danışmanı', 'thesis supervisor // der Betreuer|die Betreuerin|Doktorvater|Doktormutter // mentor teze'),
       n('dipnot', 'footnote // die Fußnote // fusnota'),
       ph('tez izleme komitesi', 'thesis monitoring committee // das Promotionskomitee // komisija za praćenje teze', { reg: 'technical' }),
     ],

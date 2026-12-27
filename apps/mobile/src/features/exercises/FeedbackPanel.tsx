@@ -2,7 +2,7 @@ import type { EvaluationResult, ExerciseDto, WritingFeedbackDto } from '@gentle/
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import Animated, { FadeInDown } from 'react-native-reanimated';
+import Animated, { FadeInDown, SlideInDown } from 'react-native-reanimated';
 
 import { api } from '@/api';
 import { useActiveCourse, useAiStatus } from '@/api/hooks';
@@ -12,6 +12,7 @@ import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
 import { useIsOnline } from '@/features/offline/connectivity';
 import { AudioButton } from './parts/AudioButton';
+import { ComboChip, isComboMilestone } from './parts/ComboChip';
 import { WritingFeedbackView } from './parts/WritingFeedback';
 
 interface Props {
@@ -20,32 +21,46 @@ interface Props {
   responseText?: string | null;
   onContinue: () => void;
   continueLabel: string;
+  /** the learner tapped "I don't know": a calm "here is the answer" instead of "not quite" */
+  dontKnow?: boolean;
+  /** right answers in a row including this one (Tomo cheers at 3, 5, 10 …) */
+  combo?: number;
 }
 
 /** Tomo's reaction per verdict: delighted, thoughtful, or calmly reading the right answer with you. */
 const TOMO: Record<EvaluationResult['verdict'], IllustrationName> = { correct: 'tomo-celebrate', almost: 'tomo-think', incorrect: 'tomo-read-letter', ungraded: 'tomo-read-letter' };
 
 /** Inline feedback after "Check": verdict, the "almost" note, correct answer (with audio), explanation. */
-export function FeedbackPanel({ exercise, evaluation, responseText, onContinue, continueLabel }: Props) {
+export function FeedbackPanel({ exercise, evaluation, responseText, onContinue, continueLabel, dontKnow, combo = 0 }: Props) {
   const { t } = useTranslation();
   const { colors, radius, reducedMotion } = useTheme();
   const v = evaluation.verdict;
   const { style: wobbleStyle, wobble } = useWobble();
   useEffect(() => {
-    if (v === 'incorrect' || v === 'almost') wobble();
+    if (v === 'incorrect' || v === 'almost' || (v === 'correct' && isComboMilestone(combo))) wobble();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [v]);
-  const tone = v === 'correct' ? { bg: colors.successSoft, fg: colors.success, edge: colors.success } : v === 'almost' ? { bg: colors.highlightSoft, fg: colors.warning, edge: colors.highlight } : v === 'ungraded' ? { bg: colors.infoSoft, fg: colors.info, edge: colors.info } : { bg: colors.accentSoft, fg: colors.accent, edge: colors.accent };
+  // teal when right, warm rust when not (never alarm red)
+  const tone = v === 'correct' ? { bg: colors.primarySoft, fg: colors.primary, edge: colors.primary } : v === 'almost' ? { bg: colors.highlightSoft, fg: colors.warning, edge: colors.highlight } : v === 'ungraded' ? { bg: colors.infoSoft, fg: colors.info, edge: colors.info } : { bg: colors.accentSoft, fg: colors.accent, edge: colors.accent };
   const showAnswer = evaluation.correctAnswer && (v !== 'correct' || evaluation.feedback === 'case') && exercise.archetype !== 'open';
   const locale = LANGUAGES[exercise.targetLanguage].locale;
+  const cheer = (v === 'correct' || v === 'almost') && isComboMilestone(combo);
   return (
-    <Animated.View entering={reducedMotion ? undefined : FadeInDown.duration(200)} style={{ backgroundColor: tone.bg, borderTopLeftRadius: radius.sheet, borderTopRightRadius: radius.sheet, borderTopWidth: 4, borderColor: tone.edge, padding: 20, paddingTop: 16, gap: 10 }}>
+    <Animated.View entering={reducedMotion ? FadeInDown.duration(1) : SlideInDown.springify().damping(18).stiffness(170)} style={{ backgroundColor: tone.bg, borderTopLeftRadius: radius.sheet, borderTopRightRadius: radius.sheet, borderTopWidth: 4, borderColor: tone.edge, padding: 20, paddingTop: 16, gap: 10 }}>
       <View accessibilityRole="alert" accessibilityLiveRegion="assertive" style={{ gap: 6 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Animated.View style={wobbleStyle}>
             <Illustration name={TOMO[v]} width={76} />
           </Animated.View>
-          <Text variant="title" color={tone.fg} style={{ flex: 1, fontSize: 24, lineHeight: 30 }}>{t(`feedback.verdict.${v}`)}</Text>
+          <View style={{ flex: 1, gap: 4 }}>
+            <Text variant="title" color={tone.fg} style={{ fontSize: 24, lineHeight: 30 }}>{dontKnow ? t('feedback.dontKnow') : t(`feedback.verdict.${v}`)}</Text>
+            {cheer ? (
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                <ComboChip count={combo} />
+                <Text variant="callout" weight="700" color={tone.fg} style={{ flexShrink: 1 }}>{t('feedback.cheer', { count: combo })}</Text>
+              </View>
+            ) : null}
+          </View>
         </View>
         {evaluation.feedback ? <Text>{t(`feedback.note.${evaluation.feedback}`)}</Text> : null}
         {showAnswer ? (
@@ -66,7 +81,7 @@ export function FeedbackPanel({ exercise, evaluation, responseText, onContinue, 
         ) : null}
       </View>
       {exercise.archetype === 'open' && responseText ? <AiWritingFeedback exercise={exercise} text={responseText} /> : null}
-      <Button label={continueLabel} onPress={onContinue} size="lg" variant={v === 'correct' ? 'primary' : 'primary'} testID="feedback-continue" />
+      <Button label={continueLabel} onPress={onContinue} size="lg" variant={v === 'correct' || v === 'ungraded' ? 'primary' : 'accent'} testID="feedback-continue" />
     </Animated.View>
   );
 }

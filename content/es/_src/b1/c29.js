@@ -194,7 +194,7 @@ module.exports = {
     r: 'automatizar sustituir formacion robot teletrabajo',
     v: [
       n('programador', 'm', 'programadores', 'programmer // der Programmierer // programcı // programer', { f: { feminine: 'programadora' } }),
-      v('puesto de trabajo', 'noun', 'job|position // der Arbeitsplatz|die Stelle // iş yeri|pozisyon // radno mjesto', { id: 'puesto-de-trabajo', g: 'm', pl: 'los puestos de trabajo' }),
+      v('puesto de trabajo', 'noun', 'job|position // der Arbeitsplatz|die Stelle // iş|pozisyon|kadro // radno mjesto', { id: 'puesto-de-trabajo', g: 'm', pl: 'los puestos de trabajo' }),
       n('innovación', 'f', 'innovaciones', 'innovation // die Innovation // yenilik|inovasyon // inovacija', { id: 'innovacion' }),
       aj('tecnológico', 'tecnológica', 'technological // technologisch // teknolojik // tehnološki', { id: 'tecnologico' }),
     ],

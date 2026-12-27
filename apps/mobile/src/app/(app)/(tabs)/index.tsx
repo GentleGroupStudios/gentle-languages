@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 import { useActiveCourse, useCourseOverview, useHomeData, useLang } from '@/api/hooks';
 import { AirmailStripe, HandNote, Illustration, LevelStamp, PostmarkWaves, StreakLantern } from '@/components/brand';
+import { ExitConfirm } from '@/components/nav/ExitConfirm';
 import { AccountBanner } from '@/components/shared/GuestBanner';
 import {
   Button, Card, Chip, CoursePairBadge, EmptyState, ErrorState, Icon, IconButton, ProgressBar, ProgressRing, Screen, Section, Skeleton, SkeletonList, Text,
@@ -37,6 +38,7 @@ export default function LearnHome() {
     return (
       <Screen header={false} tabRoot>
         <EmptyState icon="globe" illustration="tomo-search-map" title={t('home.noCourseTitle')} message={t('home.noCourseBody')} actionLabel={t('home.chooseCourse')} onAction={() => router.push('/courses')} />
+        <ExitConfirm />
       </Screen>
     );
   }
@@ -249,6 +251,7 @@ export default function LearnHome() {
         </>
       )}
       <Button variant="ghost" icon="globe" label={t('home.manageCourses')} onPress={() => router.push('/courses')} />
+      <ExitConfirm />
     </Screen>
   );
 }

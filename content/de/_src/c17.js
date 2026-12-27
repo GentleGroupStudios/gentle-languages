@@ -46,7 +46,7 @@ Bürgermeisterin Haller wiedergewählt
 Mit 58 Prozent der Stimmen wurde Petra Haller am Sonntag für weitere sechs Jahre im Amt bestätigt. Die Wahlbeteiligung lag bei 61 Prozent.
 
 Neues Jugendzentrum eröffnet
-Nach zwei Jahren Bauzeit wurde das Jugendzentrum „Hafen" am Wochenende eröffnet. Das Projekt wurde zur Hälfte von der Stadt und zur Hälfte von Spenden finanziert.
+Nach zwei Jahren Bauzeit wurde das Jugendzentrum „Hafen“ am Wochenende eröffnet. Das Projekt wurde zur Hälfte von der Stadt und zur Hälfte von Spenden finanziert.
 
 Hund rettet Familie aus brennendem Haus
 In Bergheim wurde eine vierköpfige Familie in der Nacht zum Montag von ihrem Hund geweckt. Wenig später stand die Küche in Flammen. Alle konnten sich retten.`,
@@ -59,7 +59,7 @@ In Bergheim wurde eine vierköpfige Familie in der Nacht zum Montag von ihrem Hu
       ]),
     x: [
       M('match_headings', [['Meldung 1', 'Verkehr'], ['Meldung 2', 'Kriminalität'], ['Meldung 3', 'Politik'], ['Meldung 4', 'Freizeit und Jugend']]),
-      I('sentence_transformation', 'Schreiben Sie die Schlagzeile als ganzen Satz: „Taschendieb festgenommen"', ['Ein Taschendieb wurde festgenommen.', 'Der Taschendieb wurde festgenommen.']),
+      I('sentence_transformation', 'Schreiben Sie die Schlagzeile als ganzen Satz: „Taschendieb festgenommen“', ['Ein Taschendieb wurde festgenommen.', 'Der Taschendieb wurde festgenommen.']),
     ],
   },
   3: {
@@ -173,7 +173,7 @@ In Bergheim wurde eine vierköpfige Familie in der Nacht zum Montag von ihrem Hu
     v: [w('öffentlich-rechtlich', 'adjective', 'public-service (broadcasting) // kamu yayıncılığı // javni (servis)'), n('Rundfunkbeitrag', 'm', 'die Rundfunkbeiträge', 'broadcasting fee // yayın ücreti // RTV pristojba')],
     r: 'nachrichten werbung zeitung',
     rd: rd('Öffentlich-rechtlich und privat', 'culture', `
-Wer in Deutschland eine Wohnung hat, bekommt bald einen Brief vom „Beitragsservice". Jede Wohnung muss den Rundfunkbeitrag bezahlen – zurzeit etwa 18 Euro im Monat –, egal, ob man einen Fernseher hat oder nicht. Mit diesem Geld werden die öffentlich-rechtlichen Sender finanziert: ARD, ZDF, Deutschlandfunk und die regionalen Sender wie WDR oder BR.
+Wer in Deutschland eine Wohnung hat, bekommt bald einen Brief vom „Beitragsservice“. Jede Wohnung muss den Rundfunkbeitrag bezahlen – zurzeit etwa 18 Euro im Monat –, egal, ob man einen Fernseher hat oder nicht. Mit diesem Geld werden die öffentlich-rechtlichen Sender finanziert: ARD, ZDF, Deutschlandfunk und die regionalen Sender wie WDR oder BR.
 
 Die Idee entstand nach dem Zweiten Weltkrieg. Im Nationalsozialismus waren Radio und Zeitungen für Propaganda missbraucht worden. Deshalb sollten die neuen Sender unabhängig sein – vom Staat und von der Werbung. Sie haben den Auftrag, die Bevölkerung neutral zu informieren, zu bilden und zu unterhalten.
 
@@ -201,7 +201,7 @@ Kritiker meinen, der Beitrag sei zu hoch und die Sender seien zu groß. Befürwo
     r: 'meldung schlagzeile berichten-ueber',
     x: [
       W('description', 'Write a short news report (60–80 words) for a local newspaper about an event in your town (real or invented). Include a headline, answer the W-questions, and use the passive at least three times. // Kasabanızdaki bir olay hakkında (gerçek veya uydurma) yerel gazete için kısa bir haber yazın (60–80 sözcük). Bir başlık ekleyin, W-sorularını yanıtlayın ve en az üç kez edilgen yapı kullanın. // Napišite kratku vijest (60–80 riječi) za lokalne novine o događaju u vašem mjestu (stvarnom ili izmišljenom). Dodajte naslov, odgovorite na W-pitanja i bar tri puta koristite pasiv.', 60, 80, ['grammar', 'structure', 'task'],
-        'Neuer Spielplatz im Stadtpark eröffnet\n\nAm Samstagvormittag wurde im Stadtpark von Gelsenkirchen ein neuer Spielplatz eröffnet. Die Anlage wurde in nur drei Monaten gebaut und kostete rund 200 000 Euro. Ein Teil des Geldes wurde von Bürgerinnen und Bürgern gespendet. Bei der Eröffnung wurden Würstchen und Kuchen verkauft; der Erlös geht an den Kindergarten „Regenbogen". Bürgermeister Klein sagte: „Hier können jetzt alle Kinder zusammen spielen."',
+        'Neuer Spielplatz im Stadtpark eröffnet\n\nAm Samstagvormittag wurde im Stadtpark von Gelsenkirchen ein neuer Spielplatz eröffnet. Die Anlage wurde in nur drei Monaten gebaut und kostete rund 200 000 Euro. Ein Teil des Geldes wurde von Bürgerinnen und Bürgern gespendet. Bei der Eröffnung wurden Würstchen und Kuchen verkauft; der Erlös geht an den Kindergarten „Regenbogen“. Bürgermeister Klein sagte: „Hier können jetzt alle Kinder zusammen spielen.“',
         ['headline // başlık // naslov', 'W-questions // W-soruları // W-pitanja', 'three passive forms // üç edilgen yapı // tri pasivna oblika', 'neutral style // tarafsız üslup // neutralan stil']),
       O('sentence_ordering', 'Bringen Sie die Meldung in die richtige Reihenfolge.', 'Feuer in Schule – keine Verletzten || Am Dienstagmorgen brach in der Grundschule Nord ein Feuer aus. || Alle 230 Kinder wurden sofort evakuiert. || Das Feuer wurde nach einer Stunde von der Feuerwehr gelöscht. || Die Ursache wird noch untersucht.'),
     ],
@@ -213,7 +213,7 @@ Kritiker meinen, der Beitrag sei zu hoch und die Sender seien zu groß. Befürwo
       Z('multiple_blanks', 'Heute ___ im Rathaus ein neuer Bürgermeister gewählt. Gestern ___ die Hauptstraße gesperrt. Der Dieb ist inzwischen gefasst ___.', [['wird', ['wird', 'wurde', 'ist']], ['wurde', ['wurde', 'wird', 'ist']], ['worden', ['worden', 'geworden', 'wurde']]]),
       I('sentence_transformation', 'Passiv Perfekt: Man hat das Museum renoviert.', ['Das Museum ist renoviert worden.']),
       I('sentence_transformation', 'Passiv Präteritum: Die Polizei warnte die Autofahrer.', ['Die Autofahrer wurden von der Polizei gewarnt.', 'Die Autofahrer wurden gewarnt.']),
-      C('tense_selection', 'Welche Zeitform? „Das Spiel ist abgesagt worden."', ['Passiv Perfekt', 'Passiv Präsens', 'Passiv Präteritum'], 0),
+      C('tense_selection', 'Welche Zeitform? „Das Spiel ist abgesagt worden.“', ['Passiv Perfekt', 'Passiv Präsens', 'Passiv Präteritum'], 0),
       W('text_correction', 'Find and correct the 3 mistakes. // 3 hatayı bulun ve düzeltin. // Pronađite i ispravite 3 greške.', 20, 50, ['grammar'],
         'Gestern wurde in Graz ein neues Museum eröffnet. Es ist von einer jungen Architektin geplant worden. Viele Besucher wurden von der Bürgermeisterin begrüßt.',
         ['wurde + participle // wurde + ortaç // wurde + particip', 'worden, not geworden // geworden değil worden // worden, ne geworden', 'plural: wurden // çoğul: wurden // množina: wurden'], { source: 'Gestern wird in Graz ein neues Museum eröffnet. Es ist von einer jungen Architektin geplant geworden. Viele Besucher wurde von der Bürgermeisterin begrüßt.' }),

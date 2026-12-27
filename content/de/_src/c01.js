@@ -39,20 +39,20 @@ module.exports = {
     rd: rd('Ein Leben zwischen zwei Ländern', 'story', `
 Fatima Hodžić wurde 1948 in einem kleinen Dorf bei Tuzla geboren. Sie wuchs mit fünf Geschwistern auf, und das Geld war immer knapp. Schon als Kind half sie ihren Eltern auf dem Feld. Die Schule besuchte sie nur acht Jahre lang, obwohl sie gern weitergelernt hätte.
 
-1970 las sie in einer Zeitung, dass Firmen in Deutschland Arbeitskräfte suchten. Sie zögerte nicht lange: Im Herbst 1971 stieg sie in Sarajevo in einen Zug nach München. „Ich hatte einen Koffer, ein Wörterbuch und große Angst", erzählte sie später ihrer Enkelin Amra.
+1970 las sie in einer Zeitung, dass Firmen in Deutschland Arbeitskräfte suchten. Sie zögerte nicht lange: Im Herbst 1971 stieg sie in Sarajevo in einen Zug nach München. „Ich hatte einen Koffer, ein Wörterbuch und große Angst“, erzählte sie später ihrer Enkelin Amra.
 
 In München arbeitete sie zuerst in einer Fabrik, die Elektrogeräte herstellte. Sie wohnte mit drei anderen Frauen in einem Wohnheim. Abends lernte sie Deutsch, meistens mit dem Wörterbuch und dem Radio. Dort lernte sie auch ihren Mann Mehmed kennen, der als Schweißer arbeitete. Die beiden heirateten 1974 und bekamen zwei Kinder.
 
 Eigentlich wollten Fatima und Mehmed nur ein paar Jahre bleiben und dann mit dem gesparten Geld ein Haus in Bosnien bauen. Das Haus bauten sie tatsächlich, aber sie lebten nie darin. Die Kinder gingen in München zur Schule, und später kamen die Enkel. Während des Krieges in den Neunzigerjahren nahmen sie Verwandte bei sich auf.
 
-Heute ist Fatima über siebzig und lebt im Sommer in ihrem Haus bei Tuzla, im Winter bei ihrer Familie in München. „Wo ist meine Heimat?", fragt sie manchmal. „Ich glaube, ich habe zwei."`,
+Heute ist Fatima über siebzig und lebt im Sommer in ihrem Haus bei Tuzla, im Winter bei ihrer Familie in München. „Wo ist meine Heimat?“, fragt sie manchmal. „Ich glaube, ich habe zwei.“`,
       [['knapp', 'scarce, tight // kıt, az // oskudan'], ['die Arbeitskraft', 'worker, labour // işgücü, işçi // radna snaga'], ['zögern', 'to hesitate // tereddüt etmek // oklijevati'], ['das Wohnheim', 'hostel, dormitory // yurt // dom (za stanovanje)'], ['der Schweißer', 'welder // kaynakçı // varilac'], ['aufnehmen', 'to take in // yanına almak // primiti (kod sebe)'], ['die Heimat', 'home, homeland // memleket, vatan // domovina, zavičaj']],
       [
         q('main_idea', 'Worum geht es im Text?', ['um das Leben einer Gastarbeiterin zwischen Bosnien und Deutschland', 'um die Geschichte einer Fabrik in München', 'um den Hausbau in Bosnien'], 0),
         TF('Fatima ging nach der Schule auf die Universität.', false),
         q('specific_information', 'Wie lernte Fatima Deutsch?', ['abends mit Wörterbuch und Radio', 'in einem Sprachkurs der Firma', 'von ihren Kindern'], 0),
         TF('Fatima und Mehmed haben nie in ihrem Haus in Bosnien gewohnt.', true),
-        q('contextual_vocabulary', '„Das Geld war immer knapp" bedeutet:', ['Es gab wenig Geld.', 'Das Geld war sicher.', 'Es gab viel Geld.'], 0),
+        q('contextual_vocabulary', '„Das Geld war immer knapp“ bedeutet:', ['Es gab wenig Geld.', 'Das Geld war sicher.', 'Es gab viel Geld.'], 0),
       ]),
     x: [
       O('sentence_ordering', 'Bringen Sie Fatimas Leben in die richtige Reihenfolge.', 'Sie wurde in der Nähe von Tuzla geboren. || Sie las eine Anzeige in der Zeitung. || Sie fuhr mit dem Zug nach München. || Sie heiratete Mehmed. || Sie lebt heute in zwei Ländern.'),
@@ -105,7 +105,7 @@ Heute ist Fatima über siebzig und lebt im Sommer in ihrem Haus bei Tuzla, im Wi
     i: 'A radio portrait of the chef Emine Yıldız. Listen for the stages of her life. // Aşçı Emine Yıldız\'ın radyo portresi. Hayat evrelerine dikkat edin. // Radijski portret kuharice Emine Yıldız. Slušajte faze njenog života.',
     r: 'aufwachsen ausbildung auswandern',
     d: dl('Ein Porträt im Radio: Emine Yıldız // Radyoda bir portre: Emine Yıldız // Portret na radiju: Emine Yıldız', 'Radio programme "Lebenswege", Radio Köln. // "Lebenswege" programı, Radio Köln. // Emisija "Lebenswege", Radio Köln.', [
-      ['Moderator', 'Willkommen bei „Lebenswege". Heute stellen wir Emine Yıldız vor, die Köchin des bekanntesten anatolischen Restaurants in Köln.', 'Welcome to "Life Paths". Today we introduce Emine Yıldız, the chef of the best-known Anatolian restaurant in Cologne. // "Hayat Yolları"na hoş geldiniz. Bugün Köln\'ün en tanınmış Anadolu restoranının aşçısı Emine Yıldız\'ı tanıtıyoruz. // Dobro došli u "Životne puteve". Danas predstavljamo Emine Yıldız, kuharicu najpoznatijeg anadolskog restorana u Kölnu.'],
+      ['Moderator', 'Willkommen bei „Lebenswege“. Heute stellen wir Emine Yıldız vor, die Köchin des bekanntesten anatolischen Restaurants in Köln.', 'Welcome to "Life Paths". Today we introduce Emine Yıldız, the chef of the best-known Anatolian restaurant in Cologne. // "Hayat Yolları"na hoş geldiniz. Bugün Köln\'ün en tanınmış Anadolu restoranının aşçısı Emine Yıldız\'ı tanıtıyoruz. // Dobro došli u "Životne puteve". Danas predstavljamo Emine Yıldız, kuharicu najpoznatijeg anadolskog restorana u Kölnu.'],
       ['Moderator', 'Emine Yıldız wurde 1965 in Kayseri geboren. Ihre Mutter kochte für Hochzeiten im ganzen Dorf, und Emine half ihr schon mit acht Jahren.', 'Emine Yıldız was born in Kayseri in 1965. Her mother cooked for weddings in the whole village, and Emine helped her from the age of eight. // Emine Yıldız 1965\'te Kayseri\'de doğdu. Annesi bütün köyün düğünlerinde yemek yapardı; Emine sekiz yaşından beri ona yardım ediyordu. // Emine Yıldız je rođena 1965. u Kayseriju. Njena majka je kuhala za svadbe u cijelom selu, a Emine joj je pomagala već s osam godina.'],
       ['Moderator', '1979 zog die Familie nach Köln, weil der Vater dort bei Ford arbeitete. Emine sprach kein Wort Deutsch und war in der Schule sehr allein.', 'In 1979 the family moved to Cologne because her father worked for Ford there. Emine didn\'t speak a word of German and was very lonely at school. // 1979\'da aile Köln\'e taşındı, çünkü babası orada Ford\'da çalışıyordu. Emine tek kelime Almanca bilmiyordu ve okulda çok yalnızdı. // 1979. porodica se preselila u Köln jer je otac tamo radio u Fordu. Emine nije znala ni riječ njemačkog i u školi je bila jako usamljena.'],
       ['Emine', 'Das Kochen hat mich gerettet. In der Pause brachte ich Börek mit, und plötzlich wollten alle neben mir sitzen.', 'Cooking saved me. At break time I brought börek, and suddenly everyone wanted to sit next to me. // Yemek yapmak beni kurtardı. Teneffüste börek getirirdim ve birden herkes yanımda oturmak istedi. // Kuhanje me spasilo. Za odmor sam donosila burek i odjednom su svi htjeli sjediti pored mene.'],
@@ -145,7 +145,7 @@ Heute ist Fatima über siebzig und lebt im Sommer in ihrem Haus bei Tuzla, im Wi
     ],
     x: [
       M('word_matching', [['Erfolg', 'Misserfolg'], ['aufgeben', 'weitermachen'], ['verlassen', 'bleiben'], ['Neuanfang', 'Ende']], { ins: 'Match the opposites. // Zıt anlamlıları eşleştirin. // Spojite suprotnosti.' }),
-      C('synonym_selection', 'Welches Wort passt? „Damals" = …', ['früher, in der Vergangenheit', 'heute', 'bald'], 0),
+      C('synonym_selection', 'Welches Wort passt? „Damals“ = …', ['früher, in der Vergangenheit', 'heute', 'bald'], 0),
       Z('fill_blank', 'Mit 30 ___ ich meinen sicheren Job auf und machte mich selbstständig. Es war eine große ___, aber ich ___ es nicht.', [['gab', ['gab', 'gebe', 'gibt']], ['Herausforderung', ['Herausforderung', 'Rente', 'Kindheit']], ['bereue', ['bereue', 'verlasse', 'heirate']]]),
       P('answer_spoken_question', { q: 'Was war ein Wendepunkt in Ihrem Leben?', model: 'Ein Wendepunkt war mein Umzug nach Deutschland. Ich verließ meine Familie und begann ganz neu. Das war schwer, aber ich bereue es nicht.' }),
     ],
@@ -174,7 +174,7 @@ Heute ist Fatima über siebzig und lebt im Sommer in ihrem Haus bei Tuzla, im Wi
     x: [
       C('dialogue_comprehension', 'Wo ist Oma Becker aufgewachsen?', ['in Leipzig', 'in Hamburg', 'in Berlin'], 0),
       C('dialogue_comprehension', 'Was schickte die Tante?', ['Pakete mit Kaffee und Schokolade', 'Briefe mit Geld', 'Fotos aus Hamburg'], 0),
-      C('speaker_intention', 'Warum sagt Lena „Du bist eine echte Zeitzeugin!"?', ['Sie bewundert Omas Erfahrungen.', 'Sie kritisiert Oma.', 'Sie will das Gespräch beenden.'], 0),
+      C('speaker_intention', 'Warum sagt Lena „Du bist eine echte Zeitzeugin!“?', ['Sie bewundert Omas Erfahrungen.', 'Sie kritisiert Oma.', 'Sie will das Gespräch beenden.'], 0),
       R('guided_conversation', 'Interview an older person about their childhood. Choose good questions. // Yaşlı birine çocukluğu hakkında röportaj yapın. İyi sorular seçin. // Intervjuišite stariju osobu o djetinjstvu. Izaberite dobra pitanja.', [
         LT(['Wo sind Sie aufgewachsen?', 'Wo wachsen Sie auf?', 'Wo sind Sie aufwachsen?'], 0),
         ['Herr Kaya', 'In einem Dorf an der Schwarzmeerküste.', 'In a village on the Black Sea coast. // Karadeniz kıyısında bir köyde. // U selu na obali Crnog mora.'],
@@ -196,7 +196,7 @@ Heute ist Fatima über siebzig und lebt im Sommer in ihrem Haus bei Tuzla, im Wi
     rd: rd('Geschichte in Lebensgeschichten', 'culture', `
 1949: Nach dem Zweiten Weltkrieg entstanden zwei deutsche Staaten, die Bundesrepublik im Westen und die DDR im Osten.
 
-1955–1968: Die westdeutsche Wirtschaft wuchs schnell und brauchte Arbeitskräfte. Deutschland schloss Anwerbeabkommen mit Italien, Spanien, Griechenland, der Türkei (1961) und Jugoslawien (1968). Die „Gastarbeiter" sollten nur ein paar Jahre bleiben – viele blieben für immer.
+1955–1968: Die westdeutsche Wirtschaft wuchs schnell und brauchte Arbeitskräfte. Deutschland schloss Anwerbeabkommen mit Italien, Spanien, Griechenland, der Türkei (1961) und Jugoslawien (1968). Die „Gastarbeiter“ sollten nur ein paar Jahre bleiben – viele blieben für immer.
 
 1961: Die DDR baute die Berliner Mauer. Familien wurden über Nacht getrennt.
 

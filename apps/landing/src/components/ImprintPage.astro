@@ -1,0 +1,32 @@
+---
+import DocShell from './DocShell.astro';
+import { t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+const i = d.imprint;
+---
+<DocShell locale={locale} page="imprint" title={i.title} description={i.desc} art="/art/tomo-wave.svg">
+  <section class="card">
+    <h2>{i.provider}</h2>
+    <p>Gentle Group<br />Girardetstraße 17<br />42109 Wuppertal<br />{i.country}</p>
+    <p>{i.rep}: <mark class="ph">[Name]</mark></p>
+  </section>
+  <section class="card">
+    <h2>{i.contact}</h2>
+    <p>{i.phone}: <a href="tel:+491754701892">+49 175 4701892</a><br />
+    {i.email}: <a href="mailto:office@gentlegroup.de">office@gentlegroup.de</a>, <a href="mailto:certidevelopment@gmail.com">certidevelopment@gmail.com</a></p>
+  </section>
+  <section class="card">
+    <h2>{i.vat}</h2>
+    <p>DE346263022</p>
+  </section>
+  <section class="card">
+    <h2>{i.content}</h2>
+    <p><mark class="ph">[Name]</mark>, Girardetstraße 17, 42109 Wuppertal</p>
+  </section>
+  <section class="card">
+    <h2>{i.dispute}</h2>
+    <p>{i.disputeText}</p>
+  </section>
+</DocShell>

@@ -12,7 +12,7 @@ const ch = {
       ph('aşırı turizm', 'overtourism // der Übertourismus|Massentourismus // pretjerani turizam'),
       ph('yerel halk', 'local people|locals // die Einheimischen // lokalno stanovništvo'),
       ph('kültürel miras', 'cultural heritage // das kulturelle Erbe // kulturno naslijeđe'),
-      n('gezgin', 'traveller (independent) // der Reisende|Weltenbummler // putnik|putopisac'),
+      n('gezgin', 'traveller (independent) // der Reisende|Weltenbummler // putnik'),
       ph('hediyelik eşya', 'souvenirs|gift items // die Souvenirs // suveniri'),
       adj('otantik', 'authentic // authentisch // autentičan'),
       vb('keşfetmek', 'keşfediyorum', 'to discover|to explore // entdecken // otkriti|istražiti'),

@@ -145,7 +145,7 @@ module.exports = {
     i: 'Dialogue: a family chat group receives an alarming message. Should we forward it? Use reformulation markers and argue politely. Words: alarmista, difundir (revise), la cadena (chain message). // Sollen wir es weiterleiten? // İletmeli miyiz? // Da li da proslijedimo?',
     r: 'reenviar bulo fuente o-sea mejor-dicho',
     v: [
-      aj('alarmista', 'alarmista', 'alarmist // panikmachend|alarmistisch // panik yaratan // alarmantan|panični'),
+      aj('alarmista', 'alarmista', 'alarmist // panikmachend|alarmistisch // panik yaratan // alarmistički|panični'),
       n('cadena', 'f', 'cadenas', 'chain message // der Kettenbrief // zincir mesaj // lančana poruka', { id: 'cadena-mensaje' }),
     ],
     s: [

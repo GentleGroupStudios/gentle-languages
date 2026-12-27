@@ -91,7 +91,7 @@ module.exports = {
     r: 'rembourser consommateur remboursement',
     v: [
       n('droit de rétractation', 'm', '-', 'right of withdrawal // das Widerrufsrecht // cayma hakkı // pravo na odustanak // el derecho de desistimiento', { id: 'droit-de-retractation' }),
-      vb('se rétracter', 'je me rétracte,il se rétracte,il s’est rétracté', 'to withdraw|to back out // widerrufen|zurücktreten // caymak // odustati|povući // desistir|retractarse', { id: 'se-retracter' }),
+      vb('se rétracter', 'je me rétracte,il se rétracte,il s’est rétracté', 'to withdraw|to back out // widerrufen|zurücktreten // caymak // odustati|povući se // desistir|retractarse', { id: 'se-retracter' }),
       n('frais de retour', 'm', '-', 'return shipping costs // die Rücksendekosten // iade kargo ücreti // troškovi povrata // los gastos de devolución', { id: 'frais-de-retour', n: 'Always plural. // Immer Plural. // Hep çoğul. // Uvijek množina. // Siempre en plural.' }),
       v('sur mesure', 'expression', 'made to measure|custom-made // maßgefertigt // ısmarlama|kişiye özel // po mjeri // a medida', { id: 'sur-mesure' }),
       aj('périssable', '', 'perishable // verderblich // çabuk bozulan // kvarljiv // perecedero', { id: 'perissable' }),

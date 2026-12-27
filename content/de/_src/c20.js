@@ -84,7 +84,7 @@ module.exports = {
       I('sentence_transformation', 'Bilden Sie einen irrealen Bedingungssatz: Der Wecker hat nicht geklingelt. Ich bin zu spät gekommen.', ['Wenn der Wecker geklingelt hätte, wäre ich nicht zu spät gekommen.', 'Hätte der Wecker geklingelt, wäre ich nicht zu spät gekommen.']),
       Z('multiple_blanks', 'Wenn du mich ___ (fragen), ___ ich dir ___ (helfen).', [['gefragt hättest'], ['hätte'], ['geholfen']]),
       O('word_ordering', 'If it hadn\'t rained, we would have gone hiking. // Yağmur yağmasaydı yürüyüşe giderdik. // Da nije padala kiša, išli bismo planinariti.', 'Wenn || es || nicht || geregnet || hätte || , || wären || wir || wandern || gegangen'),
-      C('mc_comprehension', '„Hätte ich das Angebot nur angenommen!" Was bedeutet das?', ['Ich habe das Angebot nicht angenommen und bereue es.', 'Ich nehme das Angebot jetzt an.', 'Ich habe das Angebot angenommen und bin froh.'], 0),
+      C('mc_comprehension', '„Hätte ich das Angebot nur angenommen!“ Was bedeutet das?', ['Ich habe das Angebot nicht angenommen und bereue es.', 'Ich nehme das Angebot jetzt an.', 'Ich habe das Angebot angenommen und bin froh.'], 0),
     ],
   },
   5: {
@@ -92,15 +92,15 @@ module.exports = {
     v: [n('Pauschalreise', 'f', 'die Pauschalreisen', 'package holiday // paket tur // paket-aranžman'), n('Reiseveranstalter', 'm', 'die Reiseveranstalter', 'tour operator // tur operatörü // turistička agencija|organizator putovanja'), n('Prospekt', 'm', 'die Prospekte', 'brochure // broşür // prospekt')],
     r: 'beschwerde enttaeuscht mangel',
     rd: rd('Der Horrorurlaub', 'story', `
-Zwei Wochen Sonne, Strand und Erholung – das hatten sich Branka und Marko aus Graz für ihre Hochzeitsreise gewünscht. Sie buchten eine Pauschalreise nach Spanien: Hotel „Mar Azul", vier Sterne, Meerblick, All-inclusive.
+Zwei Wochen Sonne, Strand und Erholung – das hatten sich Branka und Marko aus Graz für ihre Hochzeitsreise gewünscht. Sie buchten eine Pauschalreise nach Spanien: Hotel „Mar Azul“, vier Sterne, Meerblick, All-inclusive.
 
-Schon bei der Ankunft gab es die erste Überraschung. Statt eines Zimmers mit Meerblick bekamen sie eines mit Blick auf eine Baustelle. „Ab sieben Uhr morgens wurde dort gebohrt", erzählt Marko. „An Ausschlafen war nicht zu denken."
+Schon bei der Ankunft gab es die erste Überraschung. Statt eines Zimmers mit Meerblick bekamen sie eines mit Blick auf eine Baustelle. „Ab sieben Uhr morgens wurde dort gebohrt“, erzählt Marko. „An Ausschlafen war nicht zu denken.“
 
-Der Pool, der im Prospekt so schön ausgesehen hatte, war wegen Reparaturarbeiten geschlossen. Das Essen am Buffet war oft kalt, und zweimal wurde Branka nach dem Abendessen schlecht. Der Strand war nicht „direkt am Hotel", wie es im Katalog stand, sondern zwanzig Minuten zu Fuß entfernt – über eine stark befahrene Straße.
+Der Pool, der im Prospekt so schön ausgesehen hatte, war wegen Reparaturarbeiten geschlossen. Das Essen am Buffet war oft kalt, und zweimal wurde Branka nach dem Abendessen schlecht. Der Strand war nicht „direkt am Hotel“, wie es im Katalog stand, sondern zwanzig Minuten zu Fuß entfernt – über eine stark befahrene Straße.
 
-„Wir hätten die Bewertungen im Internet lesen sollen", sagt Branka heute. „Dann hätten wir gewusst, dass das Hotel seit Monaten eine Baustelle ist."
+„Wir hätten die Bewertungen im Internet lesen sollen“, sagt Branka heute. „Dann hätten wir gewusst, dass das Hotel seit Monaten eine Baustelle ist.“
 
-Nach der Rückkehr schrieben die beiden einen Beschwerdebrief an den Reiseveranstalter. Sie listeten alle Mängel auf und schickten Fotos mit. Nach sechs Wochen kam die Antwort: Der Veranstalter erstattete ihnen 30 Prozent des Reisepreises. „Das macht den Urlaub nicht besser", meint Marko. „Aber immerhin haben sie den Fehler zugegeben."
+Nach der Rückkehr schrieben die beiden einen Beschwerdebrief an den Reiseveranstalter. Sie listeten alle Mängel auf und schickten Fotos mit. Nach sechs Wochen kam die Antwort: Der Veranstalter erstattete ihnen 30 Prozent des Reisepreises. „Das macht den Urlaub nicht besser“, meint Marko. „Aber immerhin haben sie den Fehler zugegeben.“
 
 Ihr Tipp: Mängel immer sofort vor Ort bei der Reiseleitung melden und mit Fotos dokumentieren. Und: Wenn sie gewusst hätten, wie viel Ärger es gibt, wären sie lieber zu Hause geblieben – am Grazer Schlossberg ist es nämlich auch schön.`,
       [['die Hochzeitsreise', 'honeymoon // balayı // medeni mjesec'], ['bohren', 'to drill // delmek // bušiti'], ['stark befahren', 'busy (road) // yoğun trafikli // prometan'], ['zugeben', 'to admit // kabul etmek, itiraf etmek // priznati'], ['vor Ort', 'on site // yerinde // na licu mjesta'], ['die Reiseleitung', 'tour guide/rep // tur rehberliği // vodič|predstavnik agencije']],
@@ -109,10 +109,10 @@ Ihr Tipp: Mängel immer sofort vor Ort bei der Reiseleitung melden und mit Fotos
         q('specific_information', 'Wie weit war der Strand wirklich entfernt?', ['zwanzig Minuten zu Fuß', 'direkt am Hotel', 'zwei Kilometer mit dem Bus'], 0),
         q('specific_information', 'Wie viel Geld haben sie zurückbekommen?', ['30 Prozent des Reisepreises', 'den ganzen Reisepreis', 'nichts'], 0),
         TF('Branka und Marko haben die Mängel sofort vor Ort gemeldet.', false),
-        q('contextual_vocabulary', '„An Ausschlafen war nicht zu denken." bedeutet:', ['Man konnte nicht lange schlafen.', 'Man durfte nicht an Schlaf denken.', 'Sie haben sehr gut geschlafen.'], 0),
+        q('contextual_vocabulary', '„An Ausschlafen war nicht zu denken.“ bedeutet:', ['Man konnte nicht lange schlafen.', 'Man durfte nicht an Schlaf denken.', 'Sie haben sehr gut geschlafen.'], 0),
       ]),
     x: [
-      I('sentence_transformation', 'Was hätten Branka und Marko anders machen sollen? Schreiben Sie einen Satz mit „hätten … sollen".', ['Sie hätten die Bewertungen lesen sollen.', 'Sie hätten die Bewertungen im Internet lesen sollen.', 'Sie hätten die Mängel sofort melden sollen.']),
+      I('sentence_transformation', 'Was hätten Branka und Marko anders machen sollen? Schreiben Sie einen Satz mit „hätten … sollen“.', ['Sie hätten die Bewertungen lesen sollen.', 'Sie hätten die Bewertungen im Internet lesen sollen.', 'Sie hätten die Mängel sofort melden sollen.']),
       M('match_headings', [['Absatz 2', 'Ein Zimmer mit Lärm'], ['Absatz 3', 'Pool, Essen und Strand'], ['Absatz 5', 'Die Antwort des Veranstalters'], ['Absatz 6', 'Tipps für andere Reisende']]),
     ],
   },
@@ -168,7 +168,7 @@ Ihr Tipp: Mängel immer sofort vor Ort bei der Reiseleitung melden und mit Fotos
     r: 'beschwerde mangel erstattung reiseveranstalter frist',
     x: [
       W('formal_email', 'Write a letter of complaint to a tour operator (100–130 words) about a holiday that was not as described: describe 2–3 problems, say what you had expected (Konjunktiv II past), demand a partial refund and set a deadline. // Bir tur operatörüne, anlatıldığı gibi olmayan bir tatil hakkında şikâyet mektubu yazın (100–130 sözcük): 2–3 sorunu anlatın, ne beklediğinizi söyleyin (geçmiş Konjunktiv II), kısmi iade talep edin ve süre verin. // Napišite žalbu turističkoj agenciji (100–130 riječi) o odmoru koji nije bio kako je opisano: opišite 2–3 problema, recite šta ste očekivali (konjunktiv II prošlosti), zatražite djelimični povrat novca i postavite rok.', 100, 130, ['grammar', 'formality', 'structure', 'task'],
-        'Betreff: Beschwerde – Pauschalreise Hotel „Mar Azul", 3.–17. Juni, Buchungsnummer 55821\n\nSehr geehrte Damen und Herren,\n\nvom 3. bis 17. Juni haben meine Frau und ich bei Ihnen eine Pauschalreise nach Spanien gemacht. Leider entsprach der Urlaub nicht Ihrer Beschreibung.\n\nLaut Katalog hätte unser Zimmer Meerblick haben sollen. Stattdessen blickten wir auf eine Baustelle, auf der ab 7 Uhr gearbeitet wurde. Außerdem war der Pool die ganze Zeit geschlossen, und der Strand lag nicht „direkt am Hotel", sondern 20 Minuten entfernt. Ich hätte erwartet, dass Sie uns vor der Reise über die Bauarbeiten informieren.\n\nAus diesen Gründen fordere ich eine Erstattung von 40 Prozent des Reisepreises. Fotos lege ich bei. Bitte antworten Sie mir bis zum 15. Juli.\n\nMit freundlichen Grüßen\nMarko Perić',
+        'Betreff: Beschwerde – Pauschalreise Hotel „Mar Azul“, 3.–17. Juni, Buchungsnummer 55821\n\nSehr geehrte Damen und Herren,\n\nvom 3. bis 17. Juni haben meine Frau und ich bei Ihnen eine Pauschalreise nach Spanien gemacht. Leider entsprach der Urlaub nicht Ihrer Beschreibung.\n\nLaut Katalog hätte unser Zimmer Meerblick haben sollen. Stattdessen blickten wir auf eine Baustelle, auf der ab 7 Uhr gearbeitet wurde. Außerdem war der Pool die ganze Zeit geschlossen, und der Strand lag nicht „direkt am Hotel“, sondern 20 Minuten entfernt. Ich hätte erwartet, dass Sie uns vor der Reise über die Bauarbeiten informieren.\n\nAus diesen Gründen fordere ich eine Erstattung von 40 Prozent des Reisepreises. Fotos lege ich bei. Bitte antworten Sie mir bis zum 15. Juli.\n\nMit freundlichen Grüßen\nMarko Perić',
         ['subject with booking number // rezervasyon numaralı konu // predmet s brojem rezervacije', '2–3 problems // 2–3 sorun // 2–3 problema', 'Konjunktiv II past', 'clear demand and deadline // açık talep ve süre // jasan zahtjev i rok', 'formal style // resmî üslup // formalan stil'].map((x) => (x.includes(' // ') ? x : x + ' // ' + x + ' // ' + x))),
       O('sentence_ordering', 'Bringen Sie die Teile des Beschwerdebriefs in die richtige Reihenfolge.', 'Sehr geehrte Damen und Herren, || am 3. Mai habe ich bei Ihnen einen Laptop bestellt. || Leider war das Gerät bei der Lieferung beschädigt. || Ich hätte erwartet, dass die Ware besser verpackt ist. || Bitte schicken Sie mir bis zum 20. Mai ein neues Gerät. || Mit freundlichen Grüßen'),
     ],

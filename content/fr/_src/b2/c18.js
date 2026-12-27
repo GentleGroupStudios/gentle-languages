@@ -118,7 +118,7 @@ module.exports = {
       aj('ringard', 'ringarde', 'old-fashioned|uncool (informal) // altmodisch|uncool (ugs.) // demode|modası geçmiş (gündelik) // staromodan|zastario (kolokv.) // anticuado|hortera (coloquial)', { reg: 'informal' }),
       v('à la page', 'expression', 'up to date|in the know // auf dem Laufenden|modern // güncel|zamana ayak uydurmuş // u toku|moderan // al día|a la última', { id: 'a-la-page' }),
       v('donner des leçons', 'expression', 'to lecture (someone)|to moralise // belehren // akıl vermek|ders vermek // držati predavanja|soliti pamet // dar lecciones|sermonear', { id: 'donner-des-lecons' }),
-      aj('condescendant', 'condescendante', 'condescending // herablassend // küçümseyici // snishodljiv // condescendiente'),
+      aj('condescendant', 'condescendante', 'condescending // herablassend // küçümseyici // pokroviteljski|snishodljiv // condescendiente'),
       vb('rabâcher', 'je rabâche,il rabâche,il a rabâché', 'to keep repeating|to harp on // immer wieder dasselbe erzählen // aynı şeyi tekrarlayıp durmak // stalno ponavljati // repetir una y otra vez', { id: 'rabacher' }),
     ],
     s: [

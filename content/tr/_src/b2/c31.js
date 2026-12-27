@@ -9,7 +9,7 @@ const ch = {
     v: [
       n('zanaat', 'craft|trade // das Handwerk // zanat'),
       n('zanaatkâr', 'craftsman|artisan // der Handwerker // zanatlija'),
-      n('bakırcı', 'coppersmith // der Kupferschmied // kazandžija|kujundžija (bakra)'),
+      n('bakırcı', 'coppersmith // der Kupferschmied // kazandžija'),
       n('kuyumcu', 'goldsmith|jeweller // der Goldschmied|Juwelier // kujundžija|zlatar'),
       n('lonca', 'guild (Ottoman craft guild) // die Zunft // esnaf|ceh'),
       n('sebil', 'public drinking fountain (kiosk) // der Sebil (Brunnenhaus) // sebilj'),
@@ -151,7 +151,7 @@ const ch = {
       n('cezve', 'small long-handled coffee pot // das Kaffeekännchen (Cezve) // džezva'),
       n('köpük', 'foam|froth // der Schaum // pjena'),
       n('telve', 'coffee grounds // der Kaffeesatz // talog kafe'),
-      n('kahvehane', 'traditional coffeehouse // das Kaffeehaus // kahva|kafana (tradicionalna)'),
+      n('kahvehane', 'traditional coffeehouse // das Kaffeehaus // kahvana|kafana (tradicionalna)'),
       n('lokum', 'Turkish delight // das Lokum // rahatlokum'),
       ph('kahve falı', 'coffee-cup reading // das Kaffeesatzlesen // gledanje u šoljicu (kafu)'),
     ],

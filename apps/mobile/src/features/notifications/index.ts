@@ -11,7 +11,7 @@ import { Platform } from 'react-native';
 import { api } from '@/api';
 import { deviceTimeZone } from '@/config/defaults';
 import { storage } from '@/features/offline/storage';
-import { effectiveReminderTime } from './schedule';
+import { effectiveReminderTime, upcomingReminderDates } from './schedule';
 
 const REMINDER_ID = 'gl-daily-reminder';
 export const notificationsSupported = Platform.OS !== 'web';
@@ -28,31 +28,63 @@ export async function getPermission(): Promise<'granted' | 'denied' | 'undetermi
   return p.granted ? 'granted' : p.canAskAgain ? 'undetermined' : 'denied';
 }
 
+/** Android 8+: a notification posted to a channel that does not exist is dropped, so make sure it exists first. */
+async function ensureChannel() {
+  if (Platform.OS !== 'android') return;
+  await Notifications.setNotificationChannelAsync('reminders', {
+    name: i18next.t('notifications.channelName'),
+    // eslint-disable-next-line import/namespace -- enum is re-exported via `export *`, which the import plugin cannot follow (tsc verifies it)
+    importance: Notifications.AndroidImportance.DEFAULT,
+  });
+}
+
+/** Android 13+ shows the POST_NOTIFICATIONS system prompt here (the channel must exist first). */
 export async function requestPermission(): Promise<boolean> {
   if (!notificationsSupported) return false;
-  if (Platform.OS === 'android') {
-    await Notifications.setNotificationChannelAsync('reminders', {
-      name: i18next.t('notifications.channelName'),
-      // eslint-disable-next-line import/namespace -- enum is re-exported via `export *`, which the import plugin cannot follow (tsc verifies it)
-      importance: Notifications.AndroidImportance.DEFAULT,
-    });
-  }
+  await ensureChannel();
   const p = await Notifications.requestPermissionsAsync();
   return p.granted;
 }
 
-/** (Re)schedule the local daily reminder from settings. Copy is passed in already localized. */
-export async function scheduleDailyReminder(settings: UserSettingsDto, copy: { title: string; body: string }) {
+/** Cancel every scheduled daily reminder (also the older single repeating one). */
+export async function cancelDailyReminders() {
   if (!notificationsSupported) return;
-  await Notifications.cancelScheduledNotificationAsync(REMINDER_ID).catch(() => {});
+  const all = await Notifications.getAllScheduledNotificationsAsync().catch(() => []);
+  await Promise.all(all.filter((n) => n.identifier.startsWith(REMINDER_ID)).map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier).catch(() => {})));
+}
+
+/**
+ * (Re)schedule the local daily reminder from settings: one local notification per day for the next two weeks at the
+ * chosen time (moved out of quiet hours). Today's is skipped once the daily goal is reached. Rescheduled on every app
+ * start and settings change, so it keeps rolling forward. Copy is passed in already localized.
+ */
+export async function scheduleDailyReminder(settings: UserSettingsDto, copy: { title: string; body: string }, opts: { doneToday?: boolean } = {}) {
+  if (!notificationsSupported) return;
+  await cancelDailyReminders();
   if (!settings.notificationsEnabled || !settings.reminderTime) return;
   if ((await getPermission()) !== 'granted') return;
+  await ensureChannel();
   const { hour, minute } = effectiveReminderTime(settings.reminderTime, settings.quietHoursStart, settings.quietHoursEnd);
+  const dates = upcomingReminderDates(new Date(), hour, minute, !!opts.doneToday);
+  for (let i = 0; i < dates.length; i++) {
+    await Notifications.scheduleNotificationAsync({
+      identifier: `${REMINDER_ID}-${i}`,
+      content: { title: copy.title, body: copy.body, data: { url: '/' } },
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: dates[i], channelId: 'reminders' },
+    });
+  }
+}
+
+/** "Send a test reminder": the same notification a few seconds from now, so the learner can check it arrives. */
+export async function sendTestReminder(copy: { title: string; body: string }): Promise<boolean> {
+  if (!notificationsSupported || (await getPermission()) !== 'granted') return false;
+  await ensureChannel();
   await Notifications.scheduleNotificationAsync({
-    identifier: REMINDER_ID,
+    identifier: 'gl-test-reminder',
     content: { title: copy.title, body: copy.body, data: { url: '/' } },
-    trigger: { type: Notifications.SchedulableTriggerInputTypes.DAILY, hour, minute, channelId: 'reminders' },
+    trigger: { type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL, seconds: 5, channelId: 'reminders' },
   });
+  return true;
 }
 
 /** Register the Expo push token with the backend (requires an EAS project id and a physical device). */

@@ -7,8 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { applyMe, useCourses } from '@/api/hooks';
-import { LanguagePicker } from '@/components/shared/LanguagePicker';
-import { AllPairsNote, NativeLanguageChooser } from '@/components/shared/NativeLanguagePicker';
+import { FlagLanguageList } from '@/components/shared/NativeLanguagePicker';
 import { TimeChooser } from '@/components/shared/TimeChooser';
 import { Illustration, LevelStamp, StepTrail, type IllustrationName } from '@/components/brand';
 import { Button, Card, Icon, type IconName, Notice, Screen, SwitchRow, Text } from '@/components/ui';
@@ -18,12 +17,13 @@ import { useTheme } from '@/design/theme';
 import { notificationsSupported, requestPermission } from '@/features/notifications';
 import { usePreferences } from '@/stores/preferences';
 
-// The native language is the app language and the language of all explanations (one question, not two).
-type Step = 'native' | 'target' | 'goal' | 'level' | 'daily' | 'notifications';
-const STEPS: Step[] = ['native', 'target', 'goal', 'level', 'daily', 'notifications'];
+// The native language (= app language and language of all explanations) is chosen on the first screen (welcome),
+// before the account step; here it is the course's instruction language.
+type Step = 'target' | 'goal' | 'level' | 'daily' | 'notifications';
+const STEPS: Step[] = ['target', 'goal', 'level', 'daily', 'notifications'];
 /** Tomo accompanies every step */
 const ART: Record<Step, IllustrationName> = {
-  native: 'onboarding-welcome', target: 'onboarding-language', goal: 'onboarding-goal',
+  target: 'onboarding-language', goal: 'onboarding-goal',
   level: 'tomo-think', daily: 'tomo-streak-lantern', notifications: 'onboarding-ready',
 };
 const GOAL_ICON: Record<(typeof LEARNING_GOALS)[number], IconName> = {
@@ -33,8 +33,9 @@ const GOAL_ICON: Record<(typeof LEARNING_GOALS)[number], IconName> = {
 export default function Onboarding() {
   const { t } = useTranslation();
   const { height: winH, width: winW } = useWindowDimensions();
-  // Tablets and tall screens have room for the full illustration above the six flag rows.
+  // Tablets have room for a bigger Tomo; short phones (≤ 760 dp) get the tightest layout.
   const tall = winW >= 700 && winH >= 1000;
+  const short = winH < 760;
   const { colors } = useTheme();
   const ui = usePreferences((s) => s.settings.interfaceLanguage);
   const courses = useCourses();
@@ -52,7 +53,6 @@ export default function Onboarding() {
 
   const courseExists = (tgt: LanguageCode) => !courses.data || courses.data.some((c) => c.targetLanguage === tgt && c.instructionLanguage === instruction);
   const canNext = {
-    native: true,
     target: !!target && target !== instruction && courseExists(target),
     goal: !!goal,
     level: !!level,
@@ -83,7 +83,6 @@ export default function Onboarding() {
 
   const next = () => (step < STEPS.length - 1 ? setStep(step + 1) : finish());
   const titles: Record<Step, string> = {
-    native: t('onboarding.nativeTitle'),
     target: t('onboarding.targetTitle'),
     goal: t('onboarding.goalTitle'),
     level: t('onboarding.levelTitle'),
@@ -91,43 +90,46 @@ export default function Onboarding() {
     notifications: t('onboarding.notificationsTitle'),
   };
 
+  // One screen per step, no scrolling: Tomo sits beside the title and shrinks on short phones.
+  const art = short ? 64 : tall ? 120 : 84;
+  const tile = { paddingVertical: short ? 8 : 10, paddingHorizontal: 12 };
+
   return (
     <Screen
-      header={step > 0}
+      header={false}
       scrollResetKey={step}
-      back={step > 0 ? () => setStep(step - 1) : undefined}
-      footer={<Button label={step === STEPS.length - 1 ? t('onboarding.finish') : t('common.continue')} size="lg" disabled={!canNext} loading={busy} onPress={next} testID="onboarding-next" />}>
+      contentStyle={{ gap: short ? 10 : 14, paddingTop: 8 }}
+      footer={(
+        <View style={{ flexDirection: 'row', gap: 10 }}>
+          {step > 0 ? <Button label={t('common.back')} variant="secondary" size="lg" icon="back" onPress={() => setStep(step - 1)} style={{ flexGrow: 0 }} testID="onboarding-back" /> : null}
+          <View style={{ flex: 1 }}>
+            <Button label={step === STEPS.length - 1 ? t('onboarding.finish') : t('common.continue')} size="lg" disabled={!canNext} loading={busy} onPress={next} testID="onboarding-next" />
+          </View>
+        </View>
+      )}>
       <StepTrail current={step} total={STEPS.length} label={t('onboarding.progress', { current: step + 1, total: STEPS.length })} />
-      <View style={{ alignItems: 'center', marginTop: 4 }}>
-        <Illustration name={ART[current]} width={current === 'native' ? (tall ? 240 : 120) : ART[current].startsWith('onboarding-') ? 260 : 150} />
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Illustration name={ART[current]} width={art} />
+        <Text variant="title" accessibilityRole="header" style={{ flex: 1, fontSize: short ? 24 : undefined, lineHeight: short ? 30 : undefined }}>{titles[current]}</Text>
       </View>
-      <Text variant="title" accessibilityRole="header">{titles[current]}</Text>
       {error ? <Notice tone="danger" message={error} /> : null}
-
-      {current === 'native' ? (
-        <>
-          <Text color="textMuted">{t('onboarding.nativeBody')}</Text>
-          <NativeLanguageChooser label={titles.native} large={tall} onChosen={(l) => { if (target === l) setTarget(null); }} />
-          <AllPairsNote from={null} text={t('onboarding.allPairs')} />
-        </>
-      ) : null}
 
       {current === 'target' ? (
         <>
-          <AllPairsNote from={instruction} text={t('onboarding.targetFrom', { language: LANGUAGES[instruction].nativeName })} />
+          <Text color="textMuted">{t('onboarding.targetFrom', { language: LANGUAGES[instruction].nativeName })}</Text>
           {courses.error ? <Notice tone="warning" message={t(errorMessageKey(courses.error))} /> : null}
-          <LanguagePicker label={titles.target} value={target} onChange={setTarget} exclude={[instruction]} />
+          <FlagLanguageList label={titles.target} value={target} onChange={setTarget} exclude={[instruction]} grid />
           {target && !courseExists(target) ? <Notice tone="info" message={t('onboarding.courseUnavailable')} /> : null}
         </>
       ) : null}
 
       {current === 'goal' ? (
-        <View accessibilityRole="radiogroup" accessibilityLabel={titles.goal} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+        <View accessibilityRole="radiogroup" accessibilityLabel={titles.goal} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
           {LEARNING_GOALS.map((g) => (
-            <Card key={g} onPress={() => setGoal(g)} selected={goal === g} accessibilityLabel={t(`goals.${g}`)} style={{ flexGrow: 1, flexBasis: 150 }} padded={false}>
-              <View style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 10, padding: 14 }} accessibilityState={{ checked: goal === g }}>
-                <Icon name={GOAL_ICON[g]} size={24} color={goal === g ? colors.primary : colors.textMuted} accent={goal === g ? colors.highlight : null} />
-                <Text variant="bodyStrong" style={{ flex: 1 }}>{t(`goals.${g}`)}</Text>
+            <Card key={g} onPress={() => setGoal(g)} selected={goal === g} accessibilityLabel={t(`goals.${g}`)} style={{ flexGrow: 1, flexBasis: '40%' }} padded={false}>
+              <View style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8, ...tile }} accessibilityState={{ checked: goal === g }}>
+                <Icon name={GOAL_ICON[g]} size={22} color={goal === g ? colors.primary : colors.textMuted} accent={goal === g ? colors.highlight : null} />
+                <Text variant="bodyStrong" style={{ flex: 1 }} numberOfLines={2}>{t(`goals.${g}`)}</Text>
               </View>
             </Card>
           ))}
@@ -135,37 +137,38 @@ export default function Onboarding() {
       ) : null}
 
       {current === 'level' ? (
-        <View style={{ gap: 10 }} accessibilityRole="radiogroup" accessibilityLabel={titles.level}>
-          <Card onPress={() => setLevel('placement')} selected={level === 'placement'} accessibilityLabel={t('onboarding.placement')}>
-            <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-              <Illustration name="spot-map" width={48} />
+        <View style={{ gap: 8 }} accessibilityRole="radiogroup" accessibilityLabel={titles.level}>
+          <Card onPress={() => setLevel('placement')} selected={level === 'placement'} accessibilityLabel={`${t('onboarding.placement')}. ${t('onboarding.placementBody')}`} padded={false}>
+            <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center', ...tile }}>
+              <Illustration name="spot-map" width={short ? 36 : 44} />
               <View style={{ flex: 1 }}>
                 <Text variant="bodyStrong">{t('onboarding.placement')}</Text>
                 <Text variant="caption" color="textMuted">{t('onboarding.placementBody')}</Text>
               </View>
             </View>
           </Card>
-          {CEFR_LEVELS.map((l) => (
-            <Card key={l} onPress={() => setLevel(l)} selected={level === l} accessibilityLabel={`${l}, ${t(`levels.${l}.name`)}`}>
-              <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-                <LevelStamp level={l} size={48} />
-                <View style={{ flex: 1 }}>
-                  <Text variant="bodyStrong">{t(`levels.${l}.name`)}</Text>
-                  <Text variant="caption" color="textMuted">{t(`levels.${l}.description`)}</Text>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+            {CEFR_LEVELS.map((l) => (
+              <Card key={l} onPress={() => setLevel(l)} selected={level === l} accessibilityLabel={`${l}, ${t(`levels.${l}.name`)}. ${t(`levels.${l}.description`)}`} style={{ flexGrow: 1, flexBasis: '40%' }} padded={false}>
+                <View style={{ flexDirection: 'row', gap: 10, alignItems: 'center', ...tile }}>
+                  <LevelStamp level={l} size={short ? 34 : 40} />
+                  <Text variant="bodyStrong" style={{ flex: 1 }} numberOfLines={2}>{t(`levels.${l}.name`)}</Text>
                 </View>
-              </View>
-            </Card>
-          ))}
+              </Card>
+            ))}
+          </View>
+          {/* the chosen level's description, instead of six long captions */}
+          {level && level !== 'placement' ? <Text variant="caption" color="textMuted" accessibilityLiveRegion="polite">{t(`levels.${level}.description`)}</Text> : null}
         </View>
       ) : null}
 
       {current === 'daily' ? (
         <>
           <Text color="textMuted">{t('onboarding.dailyBody')}</Text>
-          <View accessibilityRole="radiogroup" accessibilityLabel={titles.daily} style={{ gap: 10 }}>
+          <View accessibilityRole="radiogroup" accessibilityLabel={titles.daily} style={{ gap: 8 }}>
             {DAILY_GOALS.map((m) => (
-              <Card key={m} onPress={() => setDaily(m)} selected={daily === m} accessibilityLabel={t('onboarding.minutesPerDay', { count: m })}>
-                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+              <Card key={m} onPress={() => setDaily(m)} selected={daily === m} accessibilityLabel={t('onboarding.minutesPerDay', { count: m })} padded={false}>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: short ? 10 : 12, paddingHorizontal: 16 }}>
                   <Text variant="bodyStrong">{t('onboarding.minutesPerDay', { count: m })}</Text>
                   <Text variant="caption" color="textMuted">{t(`onboarding.dailyLabel.${m}`)}</Text>
                 </View>

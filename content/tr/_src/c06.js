@@ -142,7 +142,7 @@ module.exports = {
     r: 'var yok kalem defter silgi kac bu su',
     v: [
       n('silgi', 'eraser|rubber // der Radiergummi // gumica (za brisanje)', { pl: 'silgiler' }),
-      n('kırtasiye', 'stationery shop|stationery // der Schreibwarenladen|die Schreibwaren // knjižara|papirnica', { n: 'Every Turkish neighbourhood has one, near schools. // In jedem Viertel, meist bei Schulen. // U svakom naselju, obično blizu škola.' }),
+      n('kırtasiye', 'stationery shop|stationery // der Schreibwarenladen|die Schreibwaren // papirnica|knjižara', { n: 'Every Turkish neighbourhood has one, near schools. // In jedem Viertel, meist bei Schulen. // U svakom naselju, obično blizu škola.' }),
       n('tane', 'piece|item (counter) // das Stück // komad', { ex: ['Kaç tane?', 'How many? // Wie viele (Stück)? // Koliko komada?'], n: 'Counting word: iki tane kalem (two pens), üç tane = three (pieces). // Zählwort: iki tane kalem (zwei Stifte). // Riječ za brojanje: iki tane kalem (dvije olovke).' }),
       v('buyurun', 'interjection', 'here you are|go ahead|can I help you? // bitte schön|bitte|was darf es sein? // izvolite', { n: 'Very common polite word: offering, inviting, answering the phone. Informal: buyur. // Sehr häufig: anbieten, einladen, ans Telefon gehen. Informell: buyur. // Vrlo često: nuđenje, pozivanje, javljanje na telefon. Isto kao bosansko „izvolite“.' }),
     ],

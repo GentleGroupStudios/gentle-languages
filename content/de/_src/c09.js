@@ -65,7 +65,7 @@ Haben wir Ihr Interesse geweckt? Dann senden Sie Ihre Bewerbungsunterlagen (Ansc
         TF('Man braucht unbedingt eine deutsche Ausbildung.', false),
         q('mc_comprehension', 'Was bietet die Firma NICHT?', ['eine Wohnung', 'einen Firmenwagen', 'einen Deutschkurs'], 0),
         q('specific_information', 'Bis wann muss man sich bewerben?', ['bis zum 31. Januar', 'bis zum 1. März', 'sofort'], 0),
-        q('contextual_vocabulary', '„Haben wir Ihr Interesse geweckt?" bedeutet:', ['Interessieren Sie sich jetzt für die Stelle?', 'Haben Sie gut geschlafen?', 'Haben Sie schon bei uns gearbeitet?'], 0),
+        q('contextual_vocabulary', '„Haben wir Ihr Interesse geweckt?“ bedeutet:', ['Interessieren Sie sich jetzt für die Stelle?', 'Haben Sie gut geschlafen?', 'Haben Sie schon bei uns gearbeitet?'], 0),
       ]),
     x: [
       C('long_reading', 'Emre ist Elektroingenieur aus der Türkei, hat Deutsch B2, aber keinen Führerschein. Was stimmt?', ['Ihm fehlt eine Voraussetzung: der Führerschein.', 'Er erfüllt alle Voraussetzungen.', 'Seine Ausbildung wird nicht anerkannt.'], 0),
@@ -147,16 +147,16 @@ Das Anschreiben ist eine Seite lang. Darin erklären Sie, warum Sie sich für ge
 
 Der Lebenslauf ist tabellarisch, ein bis zwei Seiten lang und wird meistens antichronologisch geschrieben – die aktuelle Stelle steht oben. Ein Foto ist seit einigen Jahren nicht mehr Pflicht; viele Bewerber schicken trotzdem eins mit. Am Ende stehen oft Ort, Datum und Unterschrift.
 
-Zeugnisse sind in Deutschland besonders wichtig. Arbeitgeber schreiben am Ende eines Arbeitsverhältnisses ein Arbeitszeugnis, das in einer eigenen „Geheimsprache" formuliert ist: „Er hat sich bemüht" klingt freundlich, ist aber eine schlechte Bewertung!
+Zeugnisse sind in Deutschland besonders wichtig. Arbeitgeber schreiben am Ende eines Arbeitsverhältnisses ein Arbeitszeugnis, das in einer eigenen „Geheimsprache“ formuliert ist: „Er hat sich bemüht“ klingt freundlich, ist aber eine schlechte Bewertung!
 
-Wer einen Abschluss aus dem Ausland hat, sollte ihn anerkennen lassen. Für viele Berufe, etwa in der Pflege oder Medizin, ist die Anerkennung sogar Pflicht. Informationen gibt es auf dem Portal „Anerkennung in Deutschland".
+Wer einen Abschluss aus dem Ausland hat, sollte ihn anerkennen lassen. Für viele Berufe, etwa in der Pflege oder Medizin, ist die Anerkennung sogar Pflicht. Informationen gibt es auf dem Portal „Anerkennung in Deutschland“.
 
 In Österreich und der Schweiz sind die Regeln ähnlich; in der Schweiz werden oft auch Referenzen (Kontaktdaten früherer Chefs) angegeben.`,
       [['auffallen', 'to stand out // dikkat çekmek // upasti u oči'], ['das Arbeitsverhältnis', 'employment // iş ilişkisi // radni odnos'], ['sich bemühen', 'to make an effort // çaba göstermek // truditi se'], ['die Bewertung', 'evaluation // değerlendirme // ocjena']],
       [
         q('specific_information', 'Aus welchen drei Teilen besteht eine Bewerbung?', ['Anschreiben, Lebenslauf, Zeugnisse', 'Foto, Pass, Lebenslauf', 'Anschreiben, Vertrag, Gehaltsnachweis'], 0),
         TF('Ein Bewerbungsfoto ist in Deutschland Pflicht.', false),
-        q('mc_comprehension', 'Was bedeutet „Er hat sich bemüht" in einem Arbeitszeugnis?', ['eine schlechte Bewertung', 'eine sehr gute Bewertung', 'dass er viele Überstunden gemacht hat'], 0),
+        q('mc_comprehension', 'Was bedeutet „Er hat sich bemüht“ in einem Arbeitszeugnis?', ['eine schlechte Bewertung', 'eine sehr gute Bewertung', 'dass er viele Überstunden gemacht hat'], 0),
         TF('In der Pflege ist die Anerkennung ausländischer Abschlüsse Pflicht.', true),
       ]),
     c: 'Typical "Zeugnissprache": "stets zu unserer vollsten Zufriedenheit" = very good; "zu unserer Zufriedenheit" = only satisfactory. Never write negative things about a former employer in an application. // Tipik "referans dili": "stets zu unserer vollsten Zufriedenheit" = çok iyi; "zu unserer Zufriedenheit" = sadece yeterli. Başvuruda eski işvereniniz hakkında asla olumsuz şeyler yazmayın. // Tipičan "jezik preporuka": "stets zu unserer vollsten Zufriedenheit" = odlično; "zu unserer Zufriedenheit" = samo zadovoljavajuće. U prijavi nikad ne pišite ništa negativno o bivšem poslodavcu.',
@@ -168,7 +168,7 @@ In Österreich und der Schweiz sind die Regeln ähnlich; in der Schweiz werden o
   },
   7: {
     i: 'The cover letter: structure and phrases. // Ön yazı: yapı ve kalıplar. // Propratno pismo: struktura i fraze.',
-    v: [w('mit großem Interesse', 'phrase', 'with great interest // büyük ilgiyle // s velikim interesom'), w('Über eine Einladung … würde ich mich freuen.', 'phrase', 'I would be pleased to receive an invitation … // Bir davet … beni mutlu eder. // Bio bih zadovoljan pozivom …', { id: 'ueber-eine-einladung-wuerde-ich-mich-freuen' })],
+    v: [w('mit großem Interesse', 'phrase', 'with great interest // büyük ilgiyle // s velikim interesom'), w('Über eine Einladung … würde ich mich freuen.', 'phrase', 'I would be pleased to receive an invitation … // Bir davet … beni mutlu eder. // Obradovao bih se pozivu …', { id: 'ueber-eine-einladung-wuerde-ich-mich-freuen' })],
     r: 'anschreiben stelle sich-bewerben berufserfahrung kenntnisse teamfaehig',
     x: [
       O('sentence_ordering', 'Ordnen Sie die Teile eines Anschreibens.', 'Betreff: Bewerbung als … || Sehr geehrte Frau Schmidt, || mit großem Interesse habe ich Ihre Anzeige gelesen. || Zurzeit arbeite ich als … und habe Erfahrung in … || Besonders reizt mich an Ihrer Firma, dass … || Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen. || Mit freundlichen Grüßen'),
@@ -195,7 +195,7 @@ In Österreich und der Schweiz sind die Regeln ähnlich; in der Schweiz werden o
     x: [
       C('dialogue_comprehension', 'Was ist das Problem mit Selmas Anschreiben?', ['Es ist nicht individuell auf die Firma bezogen.', 'Es ist zu lang.', 'Es hat zu viele Fehler.'], 0),
       C('dialogue_comprehension', 'Was bietet die Beraterin an? (zwei Dinge)', ['die Kosten der Anerkennung und einen Berufssprachkurs', 'eine Stelle und eine Wohnung', 'Arbeitslosengeld und ein Auto'], 0),
-      C('speaker_intention', 'Mit „Wenn ich Sie wäre, …" will die Beraterin …', ['einen Rat geben.', 'Selma kritisieren.', 'über sich selbst sprechen.'], 0),
+      C('speaker_intention', 'Mit „Wenn ich Sie wäre, …“ will die Beraterin …', ['einen Rat geben.', 'Selma kritisieren.', 'über sich selbst sprechen.'], 0),
       I('listen_type', 'Wie viele Bewerbungen hat Selma geschickt? (Zahl)', ['20', 'zwanzig'], { audio: 'Ich habe schon zwanzig Bewerbungen geschickt, aber nur Absagen bekommen.' }),
     ],
   },

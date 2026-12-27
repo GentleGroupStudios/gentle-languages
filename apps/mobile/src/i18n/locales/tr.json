@@ -13,7 +13,10 @@
     "update": "Güncelleme",
     "platform": "Platform",
     "server": "Sunucu",
-    "copyright": "© {{year}} Gentle Group"
+    "copyright": "© {{year}} Gentle Group",
+    "imprint": "Künye",
+    "vatId": "KDV kimlik no.",
+    "taxNumber": "Vergi numarası"
   },
   "account": {
     "title": "Hesap ve güvenlik",
@@ -29,7 +32,11 @@
     "thisDevice": "Bu cihaz",
     "unknownDevice": "Bilinmeyen cihaz",
     "verified": "E-posta adresi doğrulandı",
-    "notVerified": "E-posta adresi henüz doğrulanmadı"
+    "notVerified": "E-posta adresi henüz doğrulanmadı",
+    "signOutAll": "Tüm cihazlarda oturumu kapat",
+    "signOutAllTitle": "Her yerde oturum kapatılsın mı?",
+    "signOutAllBody": "Bu cihaz dahil tüm cihazlarda oturum kapatılır. İlerlemeniz hesabınızda kalır; devam etmek için tekrar giriş yapın.",
+    "signOutAllDone": "Tüm cihazlarda oturum kapatıldı."
   },
   "achievements": {
     "title": "Başarılar",
@@ -67,11 +74,13 @@
     "exitTitle": "Sınavdan çıkılsın mı?",
     "exitMessage": "Şimdi çıkarsanız bu sınav denemesi kaydedilmez.",
     "placementTitle": "Seviye belirleme sınavı",
-    "placementBody": "Size bir başlangıç seviyesi önerebilmemiz için birkaç soruyu yanıtlayın. Bilmediklerinizi atlayın — tahmin etmek sonucu daha az doğru yapar.",
+    "placementBody": "Sorular kolay başlar ve yavaş yavaş zorlaşır. Bir seviye sizin için fazla zorlaştığında test kendiliğinden biter. Cevabı bilmiyorsanız “Bilmiyorum” seçeneğine dokunun: tahmin etmek sonucu daha az doğru yapar.",
     "chapterTitle": "Bölüm sınavı",
     "chapterBody": "Bu bölümde öğrendiklerinizi kontrol edin. Sınavı geçerseniz bölüm tamamlanmış sayılır.",
     "levelTitle": "Seviye sınavı",
-    "levelBody": "Tüm seviyeyi kapsayan daha uzun bir sınav. Acele etmeyin — istediğiniz zaman tekrar girebilirsiniz."
+    "levelBody": "Tüm seviyeyi kapsayan daha uzun bir sınav. Acele etmeyin — istediğiniz zaman tekrar girebilirsiniz.",
+    "levelProgress": "Seviye {{level}} · soru {{current}}/{{total}}",
+    "tooHard": "Bu çok zor: testi bitir"
   },
   "audio": {
     "play": "Sesi oynat",
@@ -125,7 +134,11 @@
     "verifySuccessBody": "Teşekkürler! E-posta adresiniz doğrulandı.",
     "verifyFailed": "Bu onay bağlantısı geçersiz veya süresi dolmuş. Profilinizden yenisini isteyin.",
     "verifyMissing": "Bu bağlantı eksik. Lütfen e-postadaki bağlantının tamamını açın.",
-    "resendVerification": "Onay e-postasını yeniden gönder"
+    "resendVerification": "Onay e-postasını yeniden gönder",
+    "guestTitle": "Hesap gerekmez",
+    "guestBody": "E-posta olmadan hemen başlayın. İlerlemeniz bu telefona bağlı anonim bir profilde saklanır. Oturumu kapatırsanız veya uygulamayı silerseniz kaybolur. Tüm cihazlarınızda korumak için istediğiniz zaman hesap oluşturabilirsiniz.",
+    "continueWithoutAccount": "Hesapsız devam et",
+    "orCreate": "veya hesap oluşturun"
   },
   "chapter": {
     "title": "Bölüm",
@@ -192,7 +205,9 @@
     "removed": "Kurs kaldırıldı.",
     "allTargets": "{{language}} üzerinden diğer beş dilin hepsini öğrenebilirsiniz. İstediğiniz kadar kurs ekleyin; her biri kendi ilerlemesini korur.",
     "showAll": "30 kombinasyonun hepsini göster",
-    "showMine": "Yalnızca {{language}} açıklamalı kurslar"
+    "showMine": "Yalnızca {{language}} açıklamalı kurslar",
+    "nativeLanguage": "Ana diliniz",
+    "changeNative": "Değiştir"
   },
   "deleteAccount": {
     "title": "Hesabı sil",
@@ -203,12 +218,12 @@
     "done": "Hesabınız silindi."
   },
   "downloads": {
-    "title": "İndirilenler",
-    "intro": "İndirilen bölümleri internet olmadan kullanabilirsiniz. Cevaplarınız tekrar çevrimiçi olduğunuzda eşitlenir.",
-    "download": "İndir",
-    "downloaded": "İndirildi",
+    "title": "Çevrimdışı bölümler",
+    "intro": "Dersler internetle her zaman çalışır. Burada kaydedilen bölümler (dersler ve sesler) bu telefonda saklanır, böylece internetsiz de öğrenebilirsiniz. Cevaplarınız tekrar çevrimiçi olduğunuzda eşitlenir.",
+    "download": "Çevrimdışı için kaydet",
+    "downloaded": "Çevrimdışı kaydedildi",
     "progress": "İndiriliyor: {{percent}}",
-    "done": "Bölüm indirildi.",
+    "done": "Bölüm çevrimdışı kullanım için kaydedildi.",
     "removeHint": "Çevrimdışı kopyayı bu cihazdan siler",
     "removed": "İndirme silindi.",
     "removeOne": "{{title}} indirmesini sil",
@@ -217,7 +232,7 @@
     "removeAllBody": "Tüm çevrimdışı dersler ve ses dosyaları bu cihazdan silinir. İlerlemeniz etkilenmez.",
     "removedAll": "Tüm indirmeler silindi.",
     "emptyTitle": "Henüz indirme yok",
-    "emptyBody": "Çevrimdışı öğrenmek için bir bölüm açıp “İndir”e dokunun.",
+    "emptyBody": "İnternetsiz öğrenmek için bir bölüm açın ve “Çevrimdışı için kaydet”e dokunun.",
     "storage": "Kullanılan alan",
     "lessons": "Çevrimdışı dersler",
     "meta": "{{lessons}} ders · {{size}} · {{date}}",
@@ -234,7 +249,12 @@
       "hint": "Bu, içerik değiştiğinde veya veriler geçersiz olduğunda olur. Diğer ilerlemeniz güvende.",
       "clear": "Kapat",
       "cleared": "Senkronizasyon sorunları kapatıldı."
-    }
+    },
+    "savedState": "Bu telefonda kayıtlı",
+    "removeSaved": "Kaldır",
+    "savedHint": "Bu bölümün dersleri ve sesleri internetsiz de çalışır. Sonuçlarınız tekrar çevrimiçi olduğunuzda eşitlenir.",
+    "chapterHint": "İsteğe bağlı. Dersler internetle her zaman çalışır. Bölümü kaydederek derslerini yolda internetsiz de yapabilirsiniz.",
+    "offlineCantSave": "Bu bölümü kaydetmek için internete bağlanın."
   },
   "errors": {
     "title": "Bir sorun oluştu",
@@ -372,7 +392,10 @@
       "scenario_decision": "Bu durumda ne söylerdiniz?",
       "roleplay": "Konuşmayı canlandırın.",
       "interactive_conversation": "Sohbeti sürdürün."
-    }
+    },
+    "matchTryAgain": "Bu bir çift değil. Başka birini deneyin.",
+    "useKeyboard": "Klavyeyi kullan",
+    "useTiles": "Kelime kartlarını kullan"
   },
   "explore": {
     "dictionary": "Sözlük",
@@ -411,7 +434,9 @@
       "punctuation": "Noktalama işaretlerini kontrol edin.",
       "word_order": "Kelimeler doğru ama sırası değil.",
       "partial": "Kısmen doğru."
-    }
+    },
+    "dontKnow": "Sorun değil, işte cevap",
+    "cheer": "Üst üste {{count}} doğru! Böyle devam edin."
   },
   "flashcards": {
     "title": "Kartlar",
@@ -474,7 +499,7 @@
     "q2": "Hata yaptığımda ne olur?",
     "a2": "Kötü bir şey olmaz — hatalar öğrenmenin parçasıdır. Yanlış cevaplar dersin sonunda ve daha sonra tekrarlarınızda yeniden karşınıza çıkar. Can veya kilitlenme yoktur.",
     "q3": "Çevrimdışı öğrenebilir miyim?",
-    "a3": "Evet. Bölüm sayfasından bölümleri indirin. Cevaplarınız cihazda saklanır ve tekrar çevrimiçi olduğunuzda otomatik olarak eşitlenir.",
+    "a3": "Evet. Bir bölüm açın ve “Çevrimdışı için kaydet”e dokunun: dersleri ve sesleri telefonunuza kaydedilir. Cevaplarınız cihazda saklanır ve tekrar çevrimiçi olduğunuzda otomatik olarak eşitlenir.",
     "q4": "Yapay zekâ puanları resmî sertifika mı?",
     "a4": "Hayır. Yapay zekâ geri bildirimi ve alıştırma puanları gelişmenize yardımcı olur, ancak resmî CEFR sonuçları değildir.",
     "q5": "Birden fazla dili nasıl öğrenirim?",
@@ -535,7 +560,10 @@
     "today": "Bugün",
     "dailyGoal": "Günlük hedef",
     "stampCollected": "damga kazanıldı",
-    "collected": "Kazanıldı"
+    "collected": "Kazanıldı",
+    "exitTitle": "Gentlingo’dan çıkmak istiyor musunuz?",
+    "exitLeave": "Çık",
+    "exitStay": "Kal"
   },
   "leaderboard": {
     "title": "Haftalık sıralama",
@@ -699,7 +727,10 @@
     "deniedTitle": "Bildirimler engellendi",
     "denied": "Hatırlatma almak için cihaz ayarlarından bu uygulamanın bildirimlerine izin verin.",
     "permissionDenied": "Bildirimlere izin verilmedi. Daha sonra Ayarlar'dan açabilirsiniz.",
-    "webUnsupported": "Hatırlatıcılar iOS ve Android uygulamalarında kullanılabilir."
+    "webUnsupported": "Hatırlatıcılar iOS ve Android uygulamalarında kullanılabilir.",
+    "howItWorks": "Hatırlatıcı bu telefonda ayarlanır, bu yüzden internetsiz de çalışır. Günlük hedefinize ulaştığınız gün hatırlatma gelmez.",
+    "test": "Deneme hatırlatıcısı gönder",
+    "testSent": "Deneme hatırlatıcısı birkaç saniye içinde görünecek."
   },
   "offline": {
     "banner": "Çevrimdışı — indirilen dersler çalışmaya devam ediyor",
@@ -748,7 +779,11 @@
     "progress": "Alıştırma {{current}} / {{total}}",
     "counter": "{{current}}/{{total}}",
     "retryNotice": "Bunu bir kez daha deneyelim.",
-    "timeLeft": "Kalan süre: {{time}}"
+    "timeLeft": "Kalan süre: {{time}}",
+    "dontKnow": "Bilmiyorum",
+    "dontKnowHint": "Doğru cevabı gösterir. Kelime pratik için yakında tekrar gelir.",
+    "combo": "×{{count}}",
+    "comboA11y": "Üst üste {{count}} doğru"
   },
   "pos": {
     "noun": "isim",
@@ -901,7 +936,10 @@
     "nextLesson": "Sonraki ders",
     "done": "Tamam",
     "none": "Gösterilecek sonuç yok",
-    "accuracy": "Doğruluk"
+    "accuracy": "Doğruluk",
+    "xpShort": "XP",
+    "time": "Süre",
+    "bestCombo": "En iyi seri"
   },
   "review": {
     "title": "Tekrar",
@@ -952,8 +990,8 @@
     "preferredActivities": "Sevdiğiniz etkinlikler",
     "preferredActivitiesSub": "Bunlardan daha fazlasını öneririz.",
     "coursesSub": "Diller, seviyeler ve ilerleme",
-    "soundEffects": "Ses efektleri",
-    "soundEffectsSub": "Cevaplar için kısa sesler ve titreşim.",
+    "soundEffects": "Titreşim",
+    "soundEffectsSub": "Doğru ve yanlış cevaplarda kısa bir titreşim.",
     "autoplayAudio": "Sesi otomatik oynat",
     "autoplayAudioSub": "Alıştırma açıldığında kelimeleri ve cümleleri oynatır.",
     "playbackRate": "Konuşma hızı",
@@ -1231,7 +1269,9 @@
     "tryGuest": "Hesapsız deneyin",
     "guestHint": "Daha sonra hesap oluşturup ilerlemenizi koruyabilirsiniz.",
     "interfaceLanguage": "Uygulama dili",
-    "note": "Her kelime bir yerden gelen bir mektuptur."
+    "note": "Her kelime bir yerden gelen bir mektuptur.",
+    "nativeBody": "Menüler, açıklamalar ve çeviriler bu dilde görünür.",
+    "changeLanguage": "Ana dili değiştir"
   },
   "writing": {
     "title": "Yazma",

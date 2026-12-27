@@ -33,13 +33,13 @@ module.exports = {
     v: [n('Verpackung', 'f', 'die Verpackungen', 'packaging // ambalaj // ambalaža'), n('Mehrweg', 'm', '(kein Plural)', 'reusable (system) // tekrar kullanılabilir (sistem) // povratna ambalaža')],
     r: 'umwelt nachhaltig verschwenden',
     rd: rd('Plastikfrei leben', 'story', `
-Vor drei Jahren hat Familie Begić aus Salzburg ein Experiment gestartet: einen Monat ohne Plastik. „Wir dachten, das wird einfach", erzählt Mama Alma. „Dann haben wir in den Kühlschrank geschaut. Joghurt, Käse, Wurst, Gemüse – alles war in Plastik verpackt."
+Vor drei Jahren hat Familie Begić aus Salzburg ein Experiment gestartet: einen Monat ohne Plastik. „Wir dachten, das wird einfach“, erzählt Mama Alma. „Dann haben wir in den Kühlschrank geschaut. Joghurt, Käse, Wurst, Gemüse – alles war in Plastik verpackt.“
 
 Der erste Einkauf dauerte doppelt so lange wie sonst. Im Supermarkt fanden sie kaum Gemüse ohne Verpackung. Also gingen sie auf den Bauernmarkt, wo man Obst und Gemüse lose kaufen kann. Käse und Wurst ließen sie sich an der Theke in mitgebrachte Dosen packen. Milch und Joghurt kauften sie im Mehrwegglas.
 
-Am schwierigsten war es mit den Kindern. „Gummibärchen gibt es nur in Plastik", lacht der zehnjährige Dino. „Das war für mich das Schlimmste." Die Familie hat dann selbst Fruchtgummi gemacht – mit mäßigem Erfolg.
+Am schwierigsten war es mit den Kindern. „Gummibärchen gibt es nur in Plastik“, lacht der zehnjährige Dino. „Das war für mich das Schlimmste.“ Die Familie hat dann selbst Fruchtgummi gemacht – mit mäßigem Erfolg.
 
-Nach einem Monat hatte die Familie statt vier gelben Säcken nur noch einen halben. Ganz ohne Plastik leben sie heute nicht mehr, aber vieles ist geblieben: Einkaufstaschen aus Stoff, Mehrwegflaschen, feste Seife statt Duschgel. „Es geht nicht darum, perfekt zu sein", sagt Alma. „Jedes Stück Plastik, das wir nicht kaufen, ist ein Gewinn."
+Nach einem Monat hatte die Familie statt vier gelben Säcken nur noch einen halben. Ganz ohne Plastik leben sie heute nicht mehr, aber vieles ist geblieben: Einkaufstaschen aus Stoff, Mehrwegflaschen, feste Seife statt Duschgel. „Es geht nicht darum, perfekt zu sein“, sagt Alma. „Jedes Stück Plastik, das wir nicht kaufen, ist ein Gewinn.“
 
 In Salzburg gibt es inzwischen auch zwei Unverpackt-Läden. Dort bringt man eigene Behälter mit und füllt Nudeln, Reis oder Waschmittel ab.`,
       [['lose', 'loose, unpackaged // açık, ambalajsız // rinfuzno, bez ambalaže'], ['die Theke', 'counter // tezgâh // pult'], ['mäßig', 'moderate, mediocre // orta derece // umjeren, osrednji'], ['der gelbe Sack', 'yellow recycling bag // sarı geri dönüşüm torbası // žuta vreća za reciklažu'], ['der Behälter', 'container // kap // posuda']],
@@ -48,7 +48,7 @@ In Salzburg gibt es inzwischen auch zwei Unverpackt-Läden. Dort bringt man eige
         q('specific_information', 'Wo hat die Familie Obst und Gemüse gekauft?', ['auf dem Bauernmarkt', 'im Supermarkt', 'im Internet'], 0),
         TF('Die Familie lebt heute komplett ohne Plastik.', false),
         q('mc_comprehension', 'Was war für Dino am schwierigsten?', ['dass es Gummibärchen nur in Plastik gibt', 'der lange Einkauf', 'feste Seife'], 0),
-        q('contextual_vocabulary', '„Jedes Stück Plastik, das wir nicht kaufen, ist ein Gewinn." Was bedeutet „Gewinn" hier?', ['etwas Positives', 'ein Lottopreis', 'Geld von der Firma'], 0),
+        q('contextual_vocabulary', '„Jedes Stück Plastik, das wir nicht kaufen, ist ein Gewinn.“ Was bedeutet „Gewinn“ hier?', ['etwas Positives', 'ein Lottopreis', 'Geld von der Firma'], 0),
       ]),
     x: [
       W('summarization', 'Summarize the family\'s experiment in 3–4 sentences (40–60 words). // Ailenin deneyini 3–4 cümlede özetleyin (40–60 sözcük). // Sažmite eksperiment porodice u 3–4 rečenice (40–60 riječi).', 40, 60, ['grammar', 'coherence', 'task'],
@@ -68,7 +68,7 @@ In Salzburg gibt es inzwischen auch zwei Unverpackt-Läden. Dort bringt man eige
       s('Das Licht ist an. Die Nachbarn werden schon zu Hause sein.', 'The light is on. The neighbours must be home already. // Işık açık. Komşular eve gelmiştir. // Svjetlo je upaljeno. Komšije su sigurno već kod kuće.', 'werden'),
     ],
     x: [
-      C('mc_comprehension', 'Was bedeutet „Er wird wohl krank sein"?', ['Ich vermute, dass er krank ist.', 'Er wird morgen krank.', 'Ich weiß sicher, dass er krank ist.'], 0),
+      C('mc_comprehension', 'Was bedeutet „Er wird wohl krank sein“?', ['Ich vermute, dass er krank ist.', 'Er wird morgen krank.', 'Ich weiß sicher, dass er krank ist.'], 0),
       I('sentence_transformation', 'Drücken Sie eine Vermutung aus: Vielleicht ist der Zug schon weg. (wohl)', ['Der Zug wird wohl schon weg sein.']),
       Z('multiple_blanks', 'Wo ist Ali? – Er ___ wohl noch in der Arbeit ___. Und die Kinder? – Die ___ bestimmt schon schlafen.', [['wird'], ['sein'], ['werden']]),
       R('guided_conversation', 'Make assumptions. // Tahminde bulunun. // Iznesite pretpostavke.', [
@@ -112,7 +112,7 @@ In Salzburg gibt es inzwischen auch zwei Unverpackt-Läden. Dort bringt man eige
     ]),
     x: [
       C('dialogue_comprehension', 'Welche Maßnahme wird NICHT sofort umgesetzt?', ['Solarmodule auf dem Dach', 'eigene Tassen', 'Fahrgemeinschaften'], 0),
-      C('dialogue_comprehension', 'Was meint Frau Kern mit „Das wird wohl teuer sein"?', ['Sie vermutet, dass es viel kostet.', 'Sie weiß genau, was es kostet.', 'Sie will es nicht.'], 0),
+      C('dialogue_comprehension', 'Was meint Frau Kern mit „Das wird wohl teuer sein“?', ['Sie vermutet, dass es viel kostet.', 'Sie weiß genau, was es kostet.', 'Sie will es nicht.'], 0),
       R('roleplay', 'Your class wants to become greener. Make suggestions. // Sınıfınız daha çevreci olmak istiyor. Önerilerde bulunun. // Vaš razred želi biti ekološkiji. Dajte prijedloge.', [
         ['Lehrerin', 'Was können wir in unserem Kursraum für die Umwelt tun?', 'What can we do for the environment in our classroom? // Sınıfımızda çevre için ne yapabiliriz? // Šta možemo učiniti za okoliš u našoj učionici?'],
         LT(['Wir könnten das Licht ausmachen, wenn wir in die Pause gehen.', 'Wir können Umwelt.', 'Nichts, das bringt sowieso nichts.'], 0),
@@ -146,7 +146,7 @@ In Salzburg gibt es inzwischen auch zwei Unverpackt-Läden. Dort bringt man eige
       n('Strom', 'm', '(kein Plural)', 'electricity // elektrik // struja'),
       n('Ökostrom', 'm', '(kein Plural)', 'green electricity // yeşil elektrik // zelena struja'),
       n('Windkraft', 'f', '(kein Plural)', 'wind power // rüzgâr enerjisi // energija vjetra'),
-      n('Solaranlage', 'f', 'die Solaranlagen', 'solar system|solar panels // güneş enerjisi sistemi // solarni sistem'),
+      n('Solaranlage', 'f', 'die Solaranlagen', 'solar installation|solar panels // güneş enerjisi sistemi // solarni sistem'),
       n('Elektroauto', 'n', 'die Elektroautos', 'electric car // elektrikli araba // električni automobil'),
       n('Wärmepumpe', 'f', 'die Wärmepumpen', 'heat pump // ısı pompası // toplotna pumpa'),
       n('Verbrauch', 'm', '(kein Plural)', 'consumption // tüketim // potrošnja'),
@@ -173,7 +173,7 @@ Wer neu nach Deutschland kommt, steht oft ratlos vor vier oder fünf Mülltonnen
 
 Deutschland gilt als Recycling-Weltmeister, und tatsächlich wird mehr als die Hälfte des Hausmülls recycelt. Kritiker weisen aber darauf hin, dass ein großer Teil des Plastikmülls exportiert oder verbrannt wird. Und pro Kopf produzieren die Deutschen mehr Verpackungsmüll als fast alle anderen in Europa.
 
-Auch bei der Energie hat sich viel getan. Mit der „Energiewende" hat Deutschland 2023 seine letzten Atomkraftwerke abgeschaltet. Heute stammt mehr als die Hälfte des Stroms aus erneuerbaren Quellen wie Wind und Sonne. Kohle wird aber immer noch verbrannt; der Ausstieg soll spätestens 2038 kommen.
+Auch bei der Energie hat sich viel getan. Mit der „Energiewende“ hat Deutschland 2023 seine letzten Atomkraftwerke abgeschaltet. Heute stammt mehr als die Hälfte des Stroms aus erneuerbaren Quellen wie Wind und Sonne. Kohle wird aber immer noch verbrannt; der Ausstieg soll spätestens 2038 kommen.
 
 Österreich bekommt den größten Teil seines Stroms aus Wasserkraft, und die Schweiz hat ebenfalls viele Wasserkraftwerke in den Alpen. In der Türkei und in Bosnien und Herzegowina spielt Kohle noch eine große Rolle, doch auch dort werden immer mehr Solaranlagen gebaut.`,
       [['ratlos', 'at a loss // çaresiz, ne yapacağını bilmeyen // bespomoćan'], ['der Restmüll', 'residual waste // diğer atıklar // ostali otpad'], ['hinweisen auf', 'to point out // dikkat çekmek // ukazati na'], ['das Atomkraftwerk', 'nuclear power plant // nükleer santral // nuklearna elektrana'], ['der Ausstieg', 'phase-out // aşamalı çıkış // izlazak, napuštanje']],

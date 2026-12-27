@@ -95,7 +95,7 @@ module.exports = {
     r: 'criarse verso-libre octosilabo copla romance-poema recitar recital ritmo',
     v: [
       vb('atragantarse', 'me atraganto,se atraganta', 'to choke|to stick in one’s throat // sich verschlucken|nicht hinunterbekommen // boğazına takılmak // zagrcnuti se'),
-      n('juglar', 'm', 'juglares', 'minstrel // der Spielmann // ozan|halk şairi (Orta Çağ) // žongler|putujući pjevač'),
+      n('juglar', 'm', 'juglares', 'minstrel // der Spielmann // ozan|halk şairi (Orta Çağ) // putujući pjevač (srednji vijek)|srednjovjekovni zabavljač'),
       n('etiqueta', 'f', 'etiquetas', 'label // das Etikett|die Bezeichnung // etiket // etiketa', { id: 'etiqueta-clasificacion' }),
     ],
     s: [

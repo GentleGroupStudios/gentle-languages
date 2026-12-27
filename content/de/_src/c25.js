@@ -21,7 +21,7 @@ module.exports = {
     ],
     x: [
       K('word_categorization', [['zustimmen', ['Genau!', 'Da haben Sie recht.', 'Das finde ich auch.']], ['teilweise zustimmen', ['Da ist etwas dran, aber …', 'Im Prinzip ja, aber …', 'Das stimmt zum Teil.']], ['widersprechen', ['Das sehe ich anders.', 'Im Gegenteil!', 'Da bin ich mir nicht so sicher.']]]),
-      C('appropriate_response', 'Ihr Kollege sagt: „Meetings am Freitagnachmittag sind sinnlos." Sie sind seiner Meinung. Was sagen Sie?', ['Genau! Da denkt sowieso jeder ans Wochenende.', 'Das sehe ich anders.', 'Im Gegenteil!'], 0),
+      C('appropriate_response', 'Ihr Kollege sagt: „Meetings am Freitagnachmittag sind sinnlos.“ Sie sind seiner Meinung. Was sagen Sie?', ['Genau! Da denkt sowieso jeder ans Wochenende.', 'Das sehe ich anders.', 'Im Gegenteil!'], 0),
       M('word_matching', [['zustimmen', 'to agree // katılmak // složiti se'], ['widersprechen', 'to disagree // itiraz etmek // proturječiti'], ['überzeugen', 'to convince // ikna etmek // uvjeriti'], ['der Standpunkt', 'point of view // bakış açısı // stav']]),
     ],
   },
@@ -84,13 +84,13 @@ module.exports = {
     v: [n('Leserbrief', 'm', 'die Leserbriefe', 'letter to the editor // okur mektubu // pismo čitatelja'), n('Fahrverbot', 'n', 'die Fahrverbote', 'driving ban // trafiğe çıkma yasağı // zabrana vožnje'), n('Innenstadt', 'f', 'die Innenstädte', 'city centre // şehir merkezi // centar grada')],
     r: 'standpunkt argument ueberzeugen',
     rd: rd('Leserbriefe', 'message', `
-Zum Artikel „Autofreie Innenstadt ab 2027?" vom 3. Mai
+Zum Artikel „Autofreie Innenstadt ab 2027?“ vom 3. Mai
 
 Endlich! Ich wohne seit zwanzig Jahren in der Altstadt und kann nachts wegen des Verkehrs kaum schlafen. Statt immer mehr Parkplätze zu bauen, sollte die Stadt Bäume pflanzen und Radwege schaffen. Andere Städte wie Kopenhagen oder Wien zeigen, dass es funktioniert. Ich bin zu hundert Prozent dafür.
 Renate Holzer, Altstadt
 
 Typisch! Wieder wird etwas beschlossen, ohne die Geschäftsleute zu fragen. Ich habe ein Schuhgeschäft in der Fußgängerzone. Schon jetzt kommen weniger Kunden, weil die Parkgebühren so hoch sind. Wenn die Innenstadt autofrei wird, fahren die Leute ins Einkaufszentrum am Stadtrand. Statt dass die Politik uns hilft, macht sie uns das Leben schwer.
-Senad Begić, Inhaber „Schuh-Eck"
+Senad Begić, Inhaber „Schuh-Eck“
 
 Ich sehe beide Seiten. Als Mutter mit zwei kleinen Kindern finde ich weniger Autos gut. Aber meine Mutter ist 78 und kann nicht mehr gut laufen. Wie kommt sie dann zum Arzt in der Innenstadt? Bevor man ein Fahrverbot beschließt, braucht man gute Lösungen – zum Beispiel kostenlose Kleinbusse.
 Aylin Demir, Weststadt`,
@@ -125,7 +125,7 @@ Aylin Demir, Weststadt`,
     x: [
       C('extended_listening', 'Welches Argument nennt Dr. Arnold für die Vier-Tage-Woche?', ['Erholte Menschen arbeiten produktiver.', 'Firmen sparen Geld für Strom.', 'Die Kunden wollen es.'], 0),
       C('extended_listening', 'Was ist Herrn Krämers Hauptproblem?', ['Seine Kunden wollen fünf Tage bedient werden.', 'Er arbeitet zu viel.', 'Er hat zu viele Mitarbeiter.'], 0),
-      C('speaker_intention', 'Was bedeutet Herrn Krämers letzter Satz „Damit könnte ich leben"?', ['Er akzeptiert den Kompromiss.', 'Er ist dagegen.', 'Er will umziehen.'], 0),
+      C('speaker_intention', 'Was bedeutet Herrn Krämers letzter Satz „Damit könnte ich leben“?', ['Er akzeptiert den Kompromiss.', 'Er ist dagegen.', 'Er will umziehen.'], 0),
       Z('listen_complete', 'Firmen haben genauso viel geschafft, ___ einen ganzen Tag länger ___ arbeiten.', [['ohne'], ['zu']], null, { audio: 'In Pilotprojekten haben Firmen genauso viel geschafft, ohne einen ganzen Tag länger zu arbeiten.' }),
     ],
   },

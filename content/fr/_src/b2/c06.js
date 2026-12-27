@@ -178,7 +178,7 @@ module.exports = {
     r: 'n-importe-quoi',
     v: [
       v('quel que soit', 'expression', 'whatever|whichever (+ noun) // was auch immer|welcher auch immer // … ne olursa olsun // kakav god|koji god // sea cual sea', { id: 'quel-que-soit', n: 'Agrees: quelle que soit, quels que soient, quelles que soient. // Angleichung. // Uyum. // Slaganje. // Concordancia.' }),
-      v('quoi que', 'conjunction', 'whatever // was auch immer // her ne // štagod // lo que sea que', { id: 'quoi-que', n: '+ subjunctive. ≠ quoique (although). // + Subjonctif. ≠ quoique. // + subjonctif. ≠ quoique. // + subjonctif. ≠ quoique. // + subjuntivo. ≠ quoique.' }),
+      v('quoi que', 'conjunction', 'whatever // was auch immer // her ne // šta god // lo que sea que', { id: 'quoi-que', n: '+ subjunctive. ≠ quoique (although). // + Subjonctif. ≠ quoique. // + subjonctif. ≠ quoique. // + subjonctif. ≠ quoique. // + subjuntivo. ≠ quoique.' }),
     ],
     s: [
       s('Quel que soit ton choix, nous te soutiendrons.', 'Whatever your choice, we will support you. // Wie auch immer du dich entscheidest, wir unterstützen dich. // Seçimin ne olursa olsun seni destekleyeceğiz. // Kakav god bio tvoj izbor, podržat ćemo te. // Sea cual sea tu elección, te apoyaremos.', 'Quel que soit'),

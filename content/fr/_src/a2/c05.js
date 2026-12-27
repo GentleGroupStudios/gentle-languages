@@ -131,7 +131,7 @@ module.exports = {
     i: 'Read a short story (fictional): a man misses his train… and it is his lucky day. // Lies eine kurze Geschichte (fiktiv): Ein Mann verpasst seinen Zug … und es ist sein Glückstag. // Kısa bir öykü okuyun (kurgusal): bir adam trenini kaçırıyor… ve bu onun şanslı günü. // Pročitajte kratku priču (izmišljenu): čovjek propusti voz… a to mu je sretan dan. // Lee un relato corto (ficticio): un hombre pierde el tren… y es su día de suerte.',
     r: 'chance quai train rater',
     v: [
-      aj('ancien', 'ancienne', 'former|old // ehemalig|alt // eski // bivši|stari // antiguo|exalumno', { ex: ['mon ancien collègue', 'my former colleague // mein ehemaliger Kollege // eski iş arkadaşım // moj bivši kolega // mi antiguo compañero'], n: 'Before the noun = former: un ancien élève. After the noun = old: un meuble ancien. // Vor dem Nomen = ehemalig; danach = alt. // İsimden önce = eski (önceki); sonra = eski (antika). // Ispred imenice = bivši; iza = star. // Delante del sustantivo = antiguo (ex); detrás = antiguo (viejo).' }),
+      aj('ancien', 'ancienne', 'former|old // ehemalig|alt // eski // bivši|stari // antiguo|ex', { ex: ['mon ancien collègue', 'my former colleague // mein ehemaliger Kollege // eski iş arkadaşım // moj bivši kolega // mi antiguo compañero'], n: 'Before the noun = former: un ancien élève. After the noun = old: un meuble ancien. // Vor dem Nomen = ehemalig; danach = alt. // İsimden önce = eski (önceki); sonra = eski (antika). // Ispred imenice = bivši; iza = star. // Delante del sustantivo = antiguo (ex); detrás = antiguo (viejo).' }),
       v('par hasard', 'expression', 'by chance // zufällig // tesadüfen // slučajno // por casualidad', { id: 'par-hasard' }),
       vb('reconnaître', 'je reconnais,il reconnaît,il a reconnu', 'to recognise // erkennen|wiedererkennen // tanımak // prepoznati // reconocer', { id: 'reconnaitre' }),
       aj('chanceux', 'chanceuse', 'lucky // glücklich (Glück habend) // şanslı // sretan (koji ima sreće) // afortunado|con suerte'),
@@ -166,7 +166,7 @@ module.exports = {
       n('auditeur', 'm', 's', 'listener // der Zuhörer|der Hörer // dinleyici // slušalac // el oyente', { f: { f: 'auditrice' } }),
       n('témoin', 'm', 's', 'witness // der Zeuge // tanık // svjedok // el testigo', { id: 'temoin' }),
       vb('sauver', 'je sauve,il sauve,il a sauvé', 'to save|to rescue // retten // kurtarmak // spasiti // salvar'),
-      aj('coincé', 'coincée', 'stuck // festgesteckt|eingeklemmt // sıkışmış|mahsur // zaglavljen // atrapado|atascado', { id: 'coince' }),
+      aj('coincé', 'coincée', 'stuck // feststeckend|eingeklemmt // sıkışmış|mahsur // zaglavljen // atrapado|atascado', { id: 'coince' }),
       n('échelle', 'f', 's', 'ladder // die Leiter // merdiven (seyyar) // ljestve // la escalera de mano', { id: 'echelle' }),
       vb('miauler', 'je miaule,il miaule,il a miaulé', 'to miaow // miauen // miyavlamak // mijaukati // maullar'),
     ],
