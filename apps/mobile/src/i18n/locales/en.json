@@ -7,6 +7,7 @@
   "about": {
     "title": "About",
     "tagline": "Calm, thorough language learning — one step at a time.",
+    "free": "Completely free: no subscription, no in-app purchases, no ads.",
     "body": "Gentlingo teaches English, German, Turkish, Bosnian, Spanish and French from A1 to C1 — each one from any of the others — with authored lessons, spaced repetition and optional AI practice. Practice scores are learning aids, not official certifications.",
     "version": "Version",
     "update": "Update",
@@ -63,6 +64,7 @@
     "needsOnline": "Tests are scored on the server, so you need an internet connection to start one.",
     "noFeedbackNote": "You'll see your results at the end — there is no feedback between questions.",
     "certificateDisclaimer": "Passing gives you an in-app certificate of progress. It is not an official CEFR certificate.",
+    "exitTitle": "Leave this test?",
     "exitMessage": "If you leave now, this test attempt will not be saved.",
     "placementTitle": "Placement test",
     "placementBody": "Answer a few questions so we can suggest a starting level. Skip anything you don't know — guessing makes the result less accurate.",
@@ -132,7 +134,8 @@
     "notYetAvailable": "Not yet available",
     "testTitle": "Chapter test",
     "testBody": "Ready to check your progress? You can take the test any time — it's most useful once you've done the chapter's lessons.",
-    "startTest": "Take chapter test"
+    "startTest": "Take chapter test",
+    "unitLabel": "Unit {{n}}"
   },
   "common": {
     "back": "Back",
@@ -186,13 +189,15 @@
     "removeTitle": "Remove this course?",
     "removeBody": "You can keep your progress in case you come back later, or delete it permanently.",
     "removeKeep": "Remove, keep progress",
-    "removed": "Course removed."
+    "removed": "Course removed.",
+    "allTargets": "From {{language}} you can learn all five other languages. Add as many courses as you like; each keeps its own progress.",
+    "showAll": "Show all 30 combinations",
+    "showMine": "Only courses explained in {{language}}"
   },
   "deleteAccount": {
     "title": "Delete account",
     "warningTitle": "This cannot be undone",
     "warning": "Your account, progress, conversations and settings will be permanently deleted.",
-    "subscriptionNote": "Deleting your account does not cancel a subscription bought through the App Store or Google Play. Please cancel it in your store account first.",
     "typeConfirm": "Type {{word}} to confirm",
     "action": "Delete my account permanently",
     "done": "Your account has been deleted."
@@ -222,7 +227,6 @@
     "updatesAvailable_one": "{{count}} chapter has newer content.",
     "updatesAvailable_other": "{{count}} chapters have newer content.",
     "offlineCheck": "Connect to the internet to check for updates.",
-    "premiumRequired": "Offline downloads are part of Premium.",
     "syncIssues": {
       "title": "Sync issues",
       "body_one": "{{count}} change could not be saved on the server.",
@@ -248,7 +252,6 @@
       "unauthorized": "Please sign in again.",
       "conflict": "This conflicts with existing data.",
       "concurrency_conflict": "This was changed elsewhere in the meantime. Please reload and try again.",
-      "premium_required": "This feature is part of Premium.",
       "invalid_credentials": "Email or password is incorrect.",
       "invalid_token": "This link or code is invalid or has expired.",
       "invalid_external_token": "Sign-in with this provider failed. Please try again.",
@@ -262,7 +265,6 @@
       "tts_unavailable": "Server audio isn't available — using your device's voice instead.",
       "speech_unavailable": "Speech assessment isn't available right now.",
       "provider_not_configured": "This service isn't set up on the server yet.",
-      "billing_unavailable": "Purchases are currently unavailable.",
       "rate_limited": "Too many requests. Please wait a moment and try again.",
       "internal_error": "The server ran into a problem. Please try again in a moment."
     }
@@ -479,6 +481,8 @@
     "a5": "Open “Your courses” and add another course. Each course keeps its own progress, and you can switch at any time.",
     "q6": "How do I delete my data?",
     "a6": "Go to Profile → Privacy. You can export your data or delete your account permanently there.",
+    "q7": "Does Gentlingo cost anything?",
+    "a7": "No. Gentlingo is completely free: no subscription, no in-app purchases and no ads.",
     "feedback": "Send feedback",
     "feedbackLabel": "Your feedback",
     "feedbackThanks": "Thank you for your feedback!",
@@ -629,7 +633,25 @@
     "markCompleted": "Mark as completed",
     "completedToast": "Marked as completed.",
     "emptyTitle": "Nothing here yet",
-    "emptyBody": "New texts for your level are added regularly."
+    "emptyBody": "New texts for your level are added regularly.",
+    "genre": {
+      "academic": "Academic",
+      "article": "Article",
+      "conversation": "Conversation",
+      "culture": "Culture",
+      "dialogue": "Dialogue",
+      "discussion": "Discussion",
+      "email": "Email",
+      "essay": "Essay",
+      "interview": "Interview",
+      "lecture": "Lecture",
+      "message": "Message",
+      "news": "News",
+      "podcast": "Podcast",
+      "professional": "Work life",
+      "story": "Story",
+      "telephone": "Phone call"
+    }
   },
   "listening": {
     "playAll": "Play dialogue",
@@ -687,12 +709,11 @@
   },
   "onboarding": {
     "progress": "Step {{current}} of {{total}}",
-    "interfaceTitle": "Which language should the app use?",
-    "interfaceBody": "Menus and buttons will appear in this language.",
-    "instructionTitle": "Which language should explanations be in?",
-    "instructionBody": "Translations and grammar explanations use this language. It can differ from the app language.",
+    "nativeTitle": "What is your native language?",
+    "nativeBody": "Gentlingo speaks your language: menus, explanations and translations. You can change it any time in Settings.",
+    "allPairs": "6 languages, 30 combinations: every language can be learned from every other.",
     "targetTitle": "What do you want to learn?",
-    "targetBody": "Explanations in {{language}}.",
+    "targetFrom": "Learn any of these from {{language}}. Start with one; you can add more courses later.",
     "courseUnavailable": "This combination isn't available yet.",
     "goalTitle": "Why are you learning?",
     "levelTitle": "Where do you want to start?",
@@ -904,8 +925,13 @@
     "title": "Settings",
     "general": "General",
     "accountSection": "Account",
-    "interfaceLanguage": "App language",
-    "interfaceLanguageNote": "This only changes the app's menus. The language of explanations is set per course.",
+    "nativeLanguage": "Native language",
+    "nativeLanguageNote": "Menus, explanations and translations appear in your native language. Each course keeps its own progress.",
+    "switchCourseTitle": "Learn {{target}} via {{language}}?",
+    "switchCourseBody": "Your current course explains {{target}} in {{old}}. You can continue {{target}} with explanations in {{language}}. Each course keeps its own progress.",
+    "switchCourseYes": "Continue via {{language}}",
+    "switchCourseKeep": "Keep current course",
+    "switchCourseDone": "Now learning {{target}} via {{language}}.",
     "learning": "Learning",
     "learningSub": "Daily goal, answers, skills",
     "notifications": "Notifications",
@@ -1055,49 +1081,6 @@
     "timesMissed_one": "missed {{count}} time",
     "timesMissed_other": "missed {{count}} times"
   },
-  "subscription": {
-    "title": "Subscription",
-    "premium": "Premium",
-    "free": "Free",
-    "freePlan": "Free plan",
-    "premiumActive": "Premium is active",
-    "plans": "Plans",
-    "noPlans": "No plans available at the moment.",
-    "trial_one": "{{count}}-day free trial",
-    "trial_other": "{{count}}-day free trial",
-    "per": {
-      "month": "per month",
-      "year": "per year"
-    },
-    "status": {
-      "active": "Active",
-      "trial": "Trial",
-      "grace": "Payment issue — still active",
-      "cancelled": "Cancelled",
-      "expired": "Expired"
-    },
-    "renews": "renews on {{date}}",
-    "expires": "ends on {{date}}",
-    "current": "Your current plan",
-    "subscribe": "Subscribe",
-    "buySandbox": "Activate test purchase",
-    "cancelSandbox": "Cancel test subscription",
-    "purchased": "Thank you! Premium is now active.",
-    "cancelled": "Subscription cancelled.",
-    "restore": "Restore purchases",
-    "restored": "Purchases restored.",
-    "manage": "Manage subscription",
-    "upgradeCta": "Get Premium",
-    "sandbox": "Test mode",
-    "sandboxTitle": "Test mode",
-    "sandboxBody": "Purchases here are simulated — no money is charged.",
-    "disabled": "Subscriptions aren't available at the moment.",
-    "webInfo": "Subscriptions can be bought in the iOS or Android app. Premium then works here too.",
-    "storeNotConfigured": "In-app purchases aren't set up in this build.",
-    "productMissing": "This plan isn't available in your store yet.",
-    "guestNote": "Create an account before subscribing so your purchase is linked to it.",
-    "legal": "Subscriptions renew automatically until cancelled. You can cancel at any time in your store account."
-  },
   "sync": {
     "title": "Sync",
     "pending_one": "{{count}} change waiting to sync",
@@ -1137,7 +1120,6 @@
     "usageLabel": "Daily AI messages used",
     "disclaimer": "The tutor can make mistakes. Its feedback is a learning aid, not a certification.",
     "limitReached": "You've used all AI messages for today. More tomorrow!",
-    "limitReachedFree": "You've used today's free AI messages. Premium includes more.",
     "recent": "Recent conversations",
     "history": "History",
     "noConversations": "No conversations yet.",
@@ -1242,6 +1224,7 @@
   "welcome": {
     "tagline": "Learn languages calmly and thoroughly.",
     "pitch": "English, German, Turkish, Bosnian, Spanish and French — from your first words to confident conversations.",
+    "allPairs": "6 languages · 30 combinations · every language from every language",
     "getStarted": "Get started",
     "haveAccount": "I already have an account",
     "tryGuest": "Try without an account",
@@ -1301,5 +1284,18 @@
     "practice": "Practice",
     "review": "Review",
     "ai_conversation": "AI conversation"
+  },
+  "intro": {
+    "settings": "Make Gentlingo your own: language, reminders, sound and appearance.",
+    "stats": "A calm look back at how far you have come.",
+    "courses": "Your courses side by side. You can switch at any time; each course keeps its own progress.",
+    "help": "Answers to common questions, and a way to write to us.",
+    "achievements": "Small goals for the day and the week, and the stamps you have collected."
+  },
+  "notFound": {
+    "title": "This page went astray",
+    "body": "Tomo searched the whole map, but this page could not be found.",
+    "note": "Every letter finds its way home.",
+    "home": "Back to the start"
   }
 }

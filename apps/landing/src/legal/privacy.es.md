@@ -17,17 +17,15 @@
 | Token de notificaciones push del dispositivo y plataforma | Enviar los recordatorios que hayas activado | Art. 6.1.a) consentimiento, revocable en los ajustes |
 | Conversaciones con el tutor de IA y textos enviados para recibir comentarios | Generar las respuestas del tutor y los comentarios | Art. 6.1.b); solo si usas estas funciones |
 | Grabaciones de voz en los ejercicios orales | Reconocimiento de voz y comentarios sobre la pronunciación | Art. 6.1.b); solo si usas estas funciones |
-| Estado de la suscripción (de Apple y Google a través de RevenueCat) | Desbloquear las funciones premium | Art. 6.1.b) |
 | Registros técnicos: dirección IP, hora de la solicitud, errores | Seguridad, prevención de abusos, resolución de problemas | Art. 6.1.f) interés legítimo |
 
-No vendemos datos personales, no mostramos publicidad y no utilizamos SDK de publicidad ni de seguimiento de terceros.
+No vendemos datos personales, no mostramos publicidad y no utilizamos SDK de publicidad ni de seguimiento de terceros. Gentlingo es gratuito; no tratamos datos de pago ni de compras.
 
 ## 3. Proveedores de servicios (encargados del tratamiento)
 - Alojamiento y base de datos: [MonsterASP.NET / proveedor de alojamiento, ubicación].
 - Alojamiento web: Vercel Inc. (aplicación web estática).
 - Funciones de IA (opcionales): Anthropic PBC, EE. UU.: el texto de las conversaciones y los textos enviados se transmiten para generar una respuesta. [Confirmar el contrato de encargo del tratamiento y el mecanismo de transferencia, p. ej., cláusulas contractuales tipo de la UE.]
 - Funciones de voz (opcionales): Microsoft Azure AI Speech: el audio se envía para su reconocimiento y nosotros no lo almacenamos. [Confirmar la región.]
-- Suscripciones: RevenueCat Inc., Apple, Google.
 - Notificaciones push: Expo (650 Industries), Apple Push Notification service, Firebase Cloud Messaging.
 - Envío de correos electrónicos: [proveedor SMTP].
 
@@ -37,7 +35,6 @@ No vendemos datos personales, no mostramos publicidad y no utilizamos SDK de pub
 - Grabaciones de voz: se procesan en tiempo real y no se almacenan en nuestros servidores.
 - Sesiones caducadas y registros de sincronización: se eliminan automáticamente en un plazo de 30 a 60 días.
 - Registros técnicos: [30] días.
-- Registros de compras: según lo exija la normativa fiscal.
 
 ## 5. Tus derechos
 Puedes acceder a tus datos, rectificarlos, exportarlos (Perfil → Privacidad → Exportar mis datos) y eliminarlos (Perfil → Privacidad → Eliminar cuenta), limitar el tratamiento u oponerte a él, retirar tu consentimiento en cualquier momento y presentar una reclamación ante una autoridad de control. Contacto: [correo de privacidad].

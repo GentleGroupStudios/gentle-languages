@@ -22,8 +22,9 @@ No secret is stored in git. Each lives in one place only:
 | Anthropic API key (AI tutor, writing feedback) | Server `Ai:ApiKey` with `Ai:Provider=anthropic`. Optional. |
 | Azure Speech key + region | Server `Speech:Key`, `Speech:Region`, `Speech:Provider=azure`. Optional. |
 | SMTP credentials | Server `Email:*`. Without them, verification and reset emails are not sent (logged as skipped). |
-| RevenueCat secret key, webhook secret | Server `Billing:*`. Without them, billing runs in sandbox mode. |
-| RevenueCat public SDK keys, Google client ids | Mobile build env (`EXPO_PUBLIC_*`) — public by design. |
+| Google client ids | Mobile build env (`EXPO_PUBLIC_*`) — public by design. |
+
+**No billing.** Gentlingo is completely free (decision of 2026-12-27). There is no RevenueCat, no store products and no `Billing` section any more. Obsolete keys that can be deleted from the server's `appsettings.Production.json` if present (they are ignored): `Billing:*` (`Mode`, `RevenueCatSecretKey`, `WebhookAuthorization`, `EntitlementId`, `FreeOfflineChapters`, `MonetizationEnabled`), `Ai:FreeDailyMessages`, `Ai:PremiumDailyMessages`, `Ai:FreeDailyWritingEvaluations`, `Ai:PremiumDailyWritingEvaluations`. The per-user AI fair-use limits are now `Ai:DailyMessages` (default 200) and `Ai:DailyWritingEvaluations` (default 50), the same for every user. The mobile env keys `EXPO_PUBLIC_REVENUECAT_*` are not needed.
 
 `appsettings.Production.json` survives deployments because the publish profile uses `SkipExtraFilesOnServer`. Upload it once with the MonsterASP file manager (or FTP).
 

@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { useActiveCourse, useLang, useLevel } from '@/api/hooks';
 import { Illustration, LevelStamp, PostmarkWaves } from '@/components/brand';
 import { Button, Card, Chip, Icon, ProgressBar, QueryView, Screen, Section, Text } from '@/components/ui';
-import { CEFR_LEVELS } from '@/config/languages';
+import { CEFR_LEVELS, levelTitle } from '@/config/languages';
 import { useTheme } from '@/design/theme';
 import { formatPercent, scoreRatio } from '@/i18n/format';
 
@@ -32,7 +32,7 @@ export default function LevelOverview() {
                 </View>
                 <View style={{ flex: 1, gap: 4 }}>
                   <Text variant="overline" color="primary">{d.level.level} · {t(`levels.${d.level.level}.name`)}</Text>
-                  <Text variant="title" style={{ fontSize: 24, lineHeight: 30 }}>{d.level.title}</Text>
+                  <Text variant="title" style={{ fontSize: 24, lineHeight: 30 }}>{levelTitle(d.level.title)}</Text>
                 </View>
               </View>
               <Text color="textMuted" style={{ marginTop: 10 }}>{d.level.description}</Text>

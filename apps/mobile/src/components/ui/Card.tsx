@@ -23,19 +23,18 @@ interface CardProps {
  * Pressing sinks the card onto its edge. Tinted tones keep the same shape, so every screen feels like one stationery set.
  */
 export function Card({ children, onPress, accessibilityLabel, accessibilityHint, tone = 'default', padded = true, style, disabled, testID, selected }: CardProps) {
-  const { colors, radius, scheme } = useTheme();
+  const { colors, radius, tones: tn } = useTheme();
   const edge = usePaperEdge();
-  const dark = scheme === 'dark';
   const tones = {
     default: { bg: colors.surface, border: colors.border, edge },
     sunken: { bg: colors.surfaceAlt, border: colors.border, edge: colors.border },
-    primary: { bg: colors.primarySoft, border: dark ? '#2C4A4C' : '#C6DDD9', edge: dark ? '#14292B' : '#B5D1CC' },
-    accent: { bg: colors.accentSoft, border: dark ? '#5E3627' : '#F1C9B5', edge: dark ? '#2E1A13' : '#E9B9A1' },
-    highlight: { bg: colors.highlightSoft, border: dark ? '#56431F' : '#F1D79C', edge: dark ? '#2A200E' : '#E9C77F' },
-    success: { bg: colors.successSoft, border: dark ? '#344A2C' : '#CADDB8', edge: dark ? '#172212' : '#B7CFA1' },
-    warning: { bg: colors.warningSoft, border: dark ? '#56431F' : '#F1D79C', edge: dark ? '#2A200E' : '#E9C77F' },
-    danger: { bg: colors.dangerSoft, border: dark ? '#5E2C27' : '#F0C3BA', edge: dark ? '#2E1512' : '#E6AFA4' },
-    info: { bg: colors.infoSoft, border: dark ? '#2E3E52' : '#C5D5E6', edge: dark ? '#141D28' : '#B2C5DB' },
+    primary: { bg: colors.primarySoft, ...tn.primary },
+    accent: { bg: colors.accentSoft, ...tn.accent },
+    highlight: { bg: colors.highlightSoft, ...tn.highlight },
+    success: { bg: colors.successSoft, ...tn.success },
+    warning: { bg: colors.warningSoft, ...tn.highlight },
+    danger: { bg: colors.dangerSoft, ...tn.danger },
+    info: { bg: colors.infoSoft, ...tn.info },
   }[tone];
   const r = radius.card;
   const base = (pressed: boolean): ViewStyle => ({

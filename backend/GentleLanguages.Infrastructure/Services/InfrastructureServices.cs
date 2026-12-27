@@ -165,49 +165,6 @@ public sealed class ExternalTokenValidator(IOptions<ExternalAuthOptions> options
     }
 }
 
-/// <summary>RevenueCat REST v1 subscriber lookup (server-side entitlement verification).</summary>
-public sealed class RevenueCatClient(HttpClient http, IOptions<BillingOptions> options) : IRevenueCatClient
-{
-    private readonly BillingOptions _o = options.Value;
-    public bool IsConfigured => _o.Mode == "live" && !string.IsNullOrWhiteSpace(_o.RevenueCatSecretKey);
-
-    public async Task<IReadOnlyList<StoreEntitlement>> GetActiveEntitlementsAsync(string appUserId, CancellationToken ct)
-    {
-        if (!IsConfigured) return [];
-        using var req = new HttpRequestMessage(HttpMethod.Get, $"https://api.revenuecat.com/v1/subscribers/{Uri.EscapeDataString(appUserId)}");
-        req.Headers.Authorization = new AuthenticationHeaderValue("Bearer", _o.RevenueCatSecretKey);
-        using var res = await http.SendAsync(req, ct);
-        if (!res.IsSuccessStatusCode) throw AppException.Unavailable("billing_unavailable", "Could not verify the subscription right now.");
-        using var doc = JsonDocument.Parse(await res.Content.ReadAsStringAsync(ct));
-        var sub = doc.RootElement.GetProperty("subscriber");
-        var managementUrl = sub.TryGetProperty("management_url", out var mu) && mu.ValueKind == JsonValueKind.String ? mu.GetString() : null;
-        var subscriptions = sub.TryGetProperty("subscriptions", out var s) ? s : default;
-        var list = new List<StoreEntitlement>();
-        if (!sub.TryGetProperty("entitlements", out var ents)) return list;
-        foreach (var e in ents.EnumerateObject())
-        {
-            var exp = Date(e.Value, "expires_date");
-            if (exp is { } x && x <= DateTime.UtcNow) continue;
-            var product = e.Value.TryGetProperty("product_identifier", out var p) ? p.GetString() ?? "" : "";
-            JsonElement details = default;
-            var hasDetails = subscriptions.ValueKind == JsonValueKind.Object && subscriptions.TryGetProperty(product, out details);
-            list.Add(new StoreEntitlement(
-                e.Name, exp,
-                hasDetails && details.TryGetProperty("store", out var st) ? st.GetString() ?? "" : "",
-                product,
-                hasDetails && details.TryGetProperty("is_sandbox", out var sb) && sb.ValueKind == JsonValueKind.True,
-                hasDetails && details.TryGetProperty("original_purchase_date", out _) && details.TryGetProperty("store_transaction_id", out var tx) ? tx.GetString() : null,
-                Date(e.Value, "purchase_date"),
-                hasDetails && (!details.TryGetProperty("unsubscribe_detected_at", out var un) || un.ValueKind == JsonValueKind.Null),
-                managementUrl));
-        }
-        return list;
-    }
-
-    private static DateTime? Date(JsonElement e, string name) =>
-        e.TryGetProperty(name, out var v) && v.ValueKind == JsonValueKind.String && DateTime.TryParse(v.GetString(), null, System.Globalization.DateTimeStyles.AdjustToUniversal | System.Globalization.DateTimeStyles.AssumeUniversal, out var d) ? d : null;
-}
-
 /// <summary>Stores cached audio on local disk below a configured folder; served by the API under /media.</summary>
 public sealed class LocalFileStore(IOptions<SpeechOptions> options, IHostEnvironment env, IOptions<AppOptions> app) : IFileStore
 {

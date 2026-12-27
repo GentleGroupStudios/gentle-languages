@@ -36,6 +36,7 @@ export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: R
   const playerStatus = useAudioPlayerStatus(player);
   const reference = d.text ?? d.expected[0] ?? d.modelAnswer ?? '';
   const selfRating = value?.kind === 'speak' ? value.selfRating : undefined;
+  const recorded = !!rec.uri && !rec.isRecording;
 
   // State resets per exercise because the player keys renderers by item (fresh mount, fresh recorder).
 
@@ -104,35 +105,39 @@ export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: R
         </Card>
       ) : (
         <View style={{ alignItems: 'center', gap: 10 }}>
-          <IconButton
-            icon={rec.isRecording ? 'stop' : 'mic'}
-            label={rec.isRecording ? t('speak.stopRecording') : t('speak.startRecording')}
-            variant="filled"
-            size={34}
-            color={colors.onPrimary}
-            disabled={locked || assessing}
-            onPress={toggleRecord}
-            style={{ width: 88, height: 88, borderRadius: radius.pill, backgroundColor: rec.isRecording ? colors.accent : colors.primary }}
-          />
+          {/* Once a recording exists the recorder gets compact (smaller mic beside "play mine"), so the
+              self-rating below stays on screen without scrolling. */}
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
+            <IconButton
+              icon={rec.isRecording ? 'stop' : 'mic'}
+              label={rec.isRecording ? t('speak.stopRecording') : t('speak.startRecording')}
+              variant="filled"
+              size={recorded ? 26 : 34}
+              color={colors.onPrimary}
+              disabled={locked || assessing}
+              onPress={toggleRecord}
+              style={{ width: recorded ? 60 : 88, height: recorded ? 60 : 88, borderRadius: radius.pill, backgroundColor: rec.isRecording ? colors.accent : colors.primary }}
+            />
+            {recorded ? (
+              <Button
+                size="sm"
+                variant="secondary"
+                icon={playerStatus.playing ? 'pause' : 'play'}
+                label={playerStatus.playing ? t('speak.pausePlayback') : t('speak.playMine')}
+                onPress={() => {
+                  if (playerStatus.playing) player.pause();
+                  else {
+                    void player.seekTo(0);
+                    player.play();
+                  }
+                }}
+              />
+            ) : null}
+          </View>
           <Text variant="caption" color="textMuted" accessibilityLiveRegion="polite">
             {rec.isRecording ? t('speak.recording', { seconds: Math.floor(rec.durationMs / 1000) }) : rec.uri ? t('speak.recorded') : t('speak.tapToRecord')}
           </Text>
           {rec.error ? <Text variant="caption" color="danger">{t('speak.recordError')}</Text> : null}
-          {rec.uri && !rec.isRecording ? (
-            <Button
-              size="sm"
-              variant="secondary"
-              icon={playerStatus.playing ? 'pause' : 'play'}
-              label={playerStatus.playing ? t('speak.pausePlayback') : t('speak.playMine')}
-              onPress={() => {
-                if (playerStatus.playing) player.pause();
-                else {
-                  void player.seekTo(0);
-                  player.play();
-                }
-              }}
-            />
-          ) : null}
         </View>
       )}
 
@@ -155,7 +160,6 @@ export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: R
         </Card>
       ) : null}
       {assessError ? <Notice tone="info" message={t('speak.assessFailed')} /> : null}
-      {!canAssess && rec.uri ? <Notice tone="info" message={online ? t('speak.noAssessment') : t('speak.offlineAssessment')} /> : null}
 
       {(rec.uri || assessment) && !locked && !rec.isRecording ? (
         <View style={{ gap: 8 }}>
@@ -165,6 +169,13 @@ export function SpeakRenderer({ exercise, value, onChange, onSubmit, locked }: R
               <Button key={r} size="sm" label={t(`speak.rating.${r}`)} variant={selfRating === r ? 'primary' : 'secondary'} style={{ flexGrow: 1 }} onPress={() => setRating(r)} accessibilityLabel={t(`speak.rating.${r}`)} />
             ))}
           </View>
+          {/* The hint comes after the rating buttons: a short caption instead of a large notice above them. */}
+          {!canAssess ? (
+            <View style={{ flexDirection: 'row', gap: 6, alignItems: 'flex-start' }}>
+              <Icon name="info" size={14} color={colors.textMuted} />
+              <Text variant="caption" color="textMuted" style={{ flex: 1 }}>{online ? t('speak.noAssessment') : t('speak.offlineAssessment')}</Text>
+            </View>
+          ) : null}
         </View>
       ) : null}
       {locked && d.modelAnswer ? (

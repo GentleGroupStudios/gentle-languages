@@ -69,6 +69,59 @@ export function getPalette(scheme: 'light' | 'dark', highContrast: boolean): Pal
   return highContrast ? contrastBoost(base, scheme === 'dark') : base;
 }
 
+/**
+ * Stationery tones: border and printed-edge colours for tinted cards, postcards and letterpress buttons, plus a few
+ * fixed brand surfaces (airmail stripe, passport cover). Kept here so components never hardcode colours.
+ */
+export interface StationeryTones {
+  primary: { border: string; edge: string };
+  accent: { border: string; edge: string };
+  highlight: { border: string; edge: string };
+  success: { border: string; edge: string };
+  danger: { border: string; edge: string };
+  info: { border: string; edge: string };
+  /** dark edge under solid buttons */
+  buttonEdge: { primary: string; accent: string };
+  /** crisp edge under paper surfaces */
+  paperEdge: string;
+  airmail: { red: string; teal: string };
+  /** passport cover band (profile) and the text printed on it */
+  passportCover: string;
+  onPassportCover: string;
+  /** small numbered badge on a filled (selected) tile */
+  onFilled: string;
+}
+
+const tonesLight: StationeryTones = {
+  primary: { border: '#C6DDD9', edge: '#B5D1CC' },
+  accent: { border: '#F1C9B5', edge: '#E9B9A1' },
+  highlight: { border: '#F1D79C', edge: '#E9C77F' },
+  success: { border: '#CADDB8', edge: '#B7CFA1' },
+  danger: { border: '#F0C3BA', edge: '#E6AFA4' },
+  info: { border: '#C5D5E6', edge: '#B2C5DB' },
+  buttonEdge: { primary: '#123840', accent: '#7E2E17' },
+  paperEdge: '#E7D3B8',
+  airmail: { red: '#D24B3E', teal: '#1F5660' },
+  passportCover: '#1F5660',
+  onPassportCover: '#FFF8EC',
+  onFilled: '#FFFFFF',
+};
+const tonesDark: StationeryTones = {
+  primary: { border: '#2C4A4C', edge: '#14292B' },
+  accent: { border: '#5E3627', edge: '#2E1A13' },
+  highlight: { border: '#56431F', edge: '#2A200E' },
+  success: { border: '#344A2C', edge: '#172212' },
+  danger: { border: '#5E2C27', edge: '#2E1512' },
+  info: { border: '#2E3E52', edge: '#141D28' },
+  buttonEdge: { primary: '#4E8F90', accent: '#B86C4C' },
+  paperEdge: '#110B09',
+  airmail: { red: '#E07A68', teal: '#86C8C9' },
+  passportCover: '#1E3F45',
+  onPassportCover: '#FFF8EC',
+  onFilled: '#FFFFFF',
+};
+export const getTones = (scheme: 'light' | 'dark'): StationeryTones => (scheme === 'dark' ? tonesDark : tonesLight);
+
 export const spacing = brandSpacing;
 export const radius = brandRadius;
 

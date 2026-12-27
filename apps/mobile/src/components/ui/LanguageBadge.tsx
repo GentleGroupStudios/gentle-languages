@@ -1,38 +1,43 @@
 import type { LanguageCode } from '@gentle/shared';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
+import { Flag } from '@gentlingo/brand/flags';
 
 import { LANGUAGES } from '@/config/languages';
-import { useTheme } from '@/design/theme';
 import { Text } from './Text';
 
-/** Language identity without flags: ISO code tile + native name (languages are not countries). */
+/** Language identity: the language's stamp flag + native name (the name always comes with the flag). */
 export function LanguageBadge({ code, showName = true, size = 'md' }: { code: LanguageCode; showName?: boolean; size?: 'sm' | 'md' | 'lg' }) {
-  const { colors, radius } = useTheme();
   const { t } = useTranslation();
   const meta = LANGUAGES[code];
-  const tile = size === 'lg' ? 48 : size === 'sm' ? 26 : 34;
-  const tint = { en: colors.chart[2], de: colors.chart[0], tr: colors.chart[1], bs: colors.chart[4], es: colors.chart[6], fr: colors.chart[3] }[code];
+  const flag = size === 'lg' ? 52 : size === 'sm' ? 30 : 38;
   return (
     <View
       accessible
       accessibilityLabel={t('a11y.language', { name: meta.nativeName, code: code.toUpperCase() })}
       style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-      <View style={{ width: tile, height: tile, borderRadius: radius.sm, borderWidth: 1.5, borderColor: tint, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.surface }}>
-        <Text variant={size === 'lg' ? 'subheading' : 'caption'} style={{ fontWeight: '800', color: tint, letterSpacing: 0.5 }}>{code.toUpperCase()}</Text>
-      </View>
+      <Flag code={code} size={flag} accessibilityLabel={null} />
       {showName ? <Text variant={size === 'lg' ? 'subheading' : 'bodyStrong'} lang={meta.locale}>{meta.nativeName}</Text> : null}
     </View>
   );
 }
 
-/** "Deutsch ← English" pair for a course (target from instruction). */
-export function CoursePairBadge({ target, instruction }: { target: LanguageCode; instruction: LanguageCode }) {
+/**
+ * Compact course pair: target flag + name, then a small flag of the language it is taught from.
+ * No "via …" sentence on screen (it crowded headers); the full pair is the accessibility label.
+ */
+export function CoursePairBadge({ target, instruction, showInstruction = true }: { target: LanguageCode; instruction: LanguageCode; showInstruction?: boolean }) {
   const { t } = useTranslation();
   return (
-    <View accessible accessibilityLabel={t('course.pairLabel', { target: LANGUAGES[target].nativeName, instruction: LANGUAGES[instruction].nativeName })} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-      <LanguageBadge code={target} size="sm" />
-      <Text color="textSubtle" variant="caption">{t('course.via', { language: LANGUAGES[instruction].nativeName })}</Text>
+    <View accessible accessibilityLabel={t('course.pairLabel', { target: LANGUAGES[target].nativeName, instruction: LANGUAGES[instruction].nativeName })} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexShrink: 1 }}>
+      <Flag code={target} size={30} accessibilityLabel={null} />
+      <Text variant="bodyStrong" numberOfLines={1} lang={LANGUAGES[target].locale} style={{ flexShrink: 1 }}>{LANGUAGES[target].nativeName}</Text>
+      {showInstruction ? (
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 3, opacity: 0.8 }}>
+          <Text color="textSubtle" variant="caption">·</Text>
+          <Flag code={instruction} size={20} accessibilityLabel={null} />
+        </View>
+      ) : null}
     </View>
   );
 }

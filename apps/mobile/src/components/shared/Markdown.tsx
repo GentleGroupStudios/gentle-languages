@@ -9,7 +9,7 @@ import { type InlineNode, parseInline, parseMarkdown } from './markdownParse';
 
 export { parseInline, parseMarkdown };
 
-function InlineNodes({ nodes, color, bold, italic, strike }: { nodes: InlineNode[]; color?: string; bold?: boolean; italic?: boolean; strike?: boolean }) {
+function InlineNodes({ nodes, color, bold, italic, strike, display }: { nodes: InlineNode[]; color?: string; bold?: boolean; italic?: boolean; strike?: boolean; display?: boolean }) {
   const { colors } = useTheme();
   return (
     <>
@@ -22,8 +22,8 @@ function InlineNodes({ nodes, color, bold, italic, strike }: { nodes: InlineNode
         const it = italic || n.t === 'i';
         const st = strike || n.t === 's';
         return (
-          <RNText key={k} style={{ color: color ? ((colors as unknown as Record<string, string>)[color] ?? color) : undefined, fontWeight: b ? '700' : undefined, fontStyle: it ? 'italic' : undefined, textDecorationLine: st ? 'line-through' : undefined }}>
-            <InlineNodes nodes={n.children} color={color} bold={b} italic={it} strike={st} />
+          <RNText key={k} style={{ color: color ? ((colors as unknown as Record<string, string>)[color] ?? color) : undefined, fontFamily: b && !display ? fonts.bodyBold : undefined, fontStyle: it ? 'italic' : undefined, textDecorationLine: st ? 'line-through' : undefined }}>
+            <InlineNodes nodes={n.children} color={color} bold={b} italic={it} strike={st} display={display} />
           </RNText>
         );
       })}
@@ -31,8 +31,9 @@ function InlineNodes({ nodes, color, bold, italic, strike }: { nodes: InlineNode
   );
 }
 
-function Inline({ text, color }: { text: string; color?: string }) {
-  return <InlineNodes nodes={parseInline(text)} color={color} />;
+/** Bold spans switch to the bold Figtree face (never fontWeight); inside Young Serif headings (`display`) they keep the serif. */
+function Inline({ text, color, display }: { text: string; color?: string; display?: boolean }) {
+  return <InlineNodes nodes={parseInline(text)} color={color} display={display} />;
 }
 
 /** Inline Markdown (bold, italic, strike, code, links) inside a parent <Text>, for short texts such as grammar summaries. */
@@ -53,7 +54,7 @@ export function Markdown({ source, lang }: { source: string; lang?: string }) {
       {blocks.map((b, i) => {
         switch (b.k) {
           case 'h':
-            return <Text key={i} variant={b.level <= 1 ? 'title' : b.level === 2 ? 'heading' : 'subheading'} accessibilityRole="header" lang={lang} style={{ marginTop: i ? 8 : 0 }}><Inline text={b.text} /></Text>;
+            return <Text key={i} variant={b.level <= 1 ? 'title' : b.level === 2 ? 'heading' : 'subheading'} accessibilityRole="header" lang={lang} style={{ marginTop: i ? 8 : 0 }}><Inline text={b.text} display /></Text>;
           case 'p':
             return <Text key={i} lang={lang} style={{ lineHeight: 25 }}><Inline text={b.text} /></Text>;
           case 'ul':
@@ -80,7 +81,7 @@ export function Markdown({ source, lang }: { source: string; lang?: string }) {
                 {b.rows.map((r, ri) => (
                   <View key={ri} style={{ flexDirection: 'row', backgroundColor: ri === 0 ? colors.surfaceAlt : colors.surface, borderTopWidth: ri ? 1 : 0, borderTopColor: colors.border }}>
                     {r.map((c, ci) => (
-                      <Text key={ci} lang={lang} style={{ flex: 1, padding: 8, fontWeight: ri === 0 ? '700' : '400' }} variant="callout"><Inline text={c} /></Text>
+                      <Text key={ci} lang={lang} style={{ flex: 1, padding: 8, fontFamily: ri === 0 ? fonts.bodyBold : fonts.body }} variant="callout"><Inline text={c} /></Text>
                     ))}
                   </View>
                 ))}

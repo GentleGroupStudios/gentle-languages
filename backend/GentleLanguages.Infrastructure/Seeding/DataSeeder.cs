@@ -9,7 +9,7 @@ namespace GentleLanguages.Infrastructure.Seeding;
 
 /// <summary>
 /// Idempotent reference-data seeding: roles, languages, the 30 directed courses, achievements, quests,
-/// subscription plans, feature flags and settings. Existing rows are updated, never deleted.
+/// feature flags and settings (no subscription plans: the app is free). Existing rows are updated, never deleted.
 /// No user accounts are created here (no default administrator password is ever shipped).
 /// </summary>
 public class DataSeeder(IAppDbContext db, RoleManager<AppRole> roles, ILogger<DataSeeder> log)
@@ -25,7 +25,6 @@ public class DataSeeder(IAppDbContext db, RoleManager<AppRole> roles, ILogger<Da
         await SeedLanguagesAsync(ct);
         await SeedAchievementsAsync(ct);
         await SeedQuestsAsync(ct);
-        await SeedPlansAsync(ct);
         await SeedFlagsAsync(ct);
         await db.SaveChangesAsync(ct);
         log.LogInformation("Reference data seeded");
@@ -135,42 +134,6 @@ public class DataSeeder(IAppDbContext db, RoleManager<AppRole> roles, ILogger<Da
         {
             if (!existing.TryGetValue(d.Key, out var q)) { q = new QuestDefinition { Key = d.Key }; db.QuestDefinitions.Add(q); }
             q.Period = d.Period; q.Metric = d.Metric; q.Target = d.Target; q.XpReward = d.Xp; q.TitleJson = d.Title;
-        }
-    }
-
-    private async Task SeedPlansAsync(CancellationToken ct)
-    {
-        var features = JsonSerializer.Serialize(new[]
-        {
-            new Dictionary<string, string> { ["en"] = "Extended AI tutor conversations", ["de"] = "Mehr Gespräche mit dem KI-Tutor", ["tr"] = "Yapay zekâ eğitmeniyle daha fazla sohbet", ["bs"] = "Više razgovora s AI tutorom", ["es"] = "Más conversaciones con el tutor de IA", ["fr"] = "Plus de conversations avec le tuteur IA" },
-            new Dictionary<string, string> { ["en"] = "Detailed writing feedback", ["de"] = "Ausführliches Feedback zu Texten", ["tr"] = "Ayrıntılı yazma geri bildirimi", ["bs"] = "Detaljna povratna informacija o pisanju", ["es"] = "Comentarios detallados sobre tus textos", ["fr"] = "Retours détaillés sur vos textes" },
-            new Dictionary<string, string> { ["en"] = "Download whole courses for offline use", ["de"] = "Ganze Kurse offline speichern", ["tr"] = "Kursların tamamını çevrimdışı indir", ["bs"] = "Preuzmi cijele kurseve za rad bez interneta", ["es"] = "Descarga cursos completos para usarlos sin conexión", ["fr"] = "Téléchargez des cours entiers pour les utiliser hors ligne" },
-            new Dictionary<string, string> { ["en"] = "Extended statistics", ["de"] = "Erweiterte Statistiken", ["tr"] = "Gelişmiş istatistikler", ["bs"] = "Proširena statistika", ["es"] = "Estadísticas ampliadas", ["fr"] = "Statistiques détaillées" },
-        });
-        var plans = new[]
-        {
-            new SubscriptionPlan
-            {
-                Id = "premium-monthly", Key = "premium_monthly", Period = "month", TrialDays = 7,
-                TitleJson = L("Premium monthly", "Premium monatlich", "Premium aylık", "Premium mjesečno", "Premium mensual", "Premium mensuel"),
-                DescriptionJson = L("Billed every month. Cancel anytime.", "Monatliche Abrechnung. Jederzeit kündbar.", "Her ay faturalandırılır. İstediğin zaman iptal et.", "Naplata svaki mjesec. Otkaži bilo kada.", "Se factura cada mes. Cancela cuando quieras.", "Facturé chaque mois. Résiliable à tout moment."),
-                FeaturesJson = features, IosProductId = "gentle_premium_monthly", AndroidProductId = "gentle_premium_monthly",
-            },
-            new SubscriptionPlan
-            {
-                Id = "premium-annual", Key = "premium_annual", Period = "year", TrialDays = 7,
-                TitleJson = L("Premium yearly", "Premium jährlich", "Premium yıllık", "Premium godišnje", "Premium anual", "Premium annuel"),
-                DescriptionJson = L("Billed once a year. Cancel anytime.", "Jährliche Abrechnung. Jederzeit kündbar.", "Yılda bir kez faturalandırılır. İstediğin zaman iptal et.", "Naplata jednom godišnje. Otkaži bilo kada.", "Se factura una vez al año. Cancela cuando quieras.", "Facturé une fois par an. Résiliable à tout moment."),
-                FeaturesJson = features, IosProductId = "gentle_premium_annual", AndroidProductId = "gentle_premium_annual",
-            },
-        };
-        var existing = await db.SubscriptionPlans.ToDictionaryAsync(p => p.Id, ct);
-        foreach (var p in plans)
-        {
-            if (!existing.TryGetValue(p.Id, out var e)) { db.SubscriptionPlans.Add(p); continue; }
-            e.Key = p.Key; e.Period = p.Period; e.TitleJson = p.TitleJson; e.DescriptionJson = p.DescriptionJson; e.FeaturesJson = p.FeaturesJson;
-            // Product ids, trial days and price display are owner-managed in the admin panel once set.
-            e.IosProductId ??= p.IosProductId; e.AndroidProductId ??= p.AndroidProductId;
         }
     }
 

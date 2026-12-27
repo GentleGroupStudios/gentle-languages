@@ -11,6 +11,10 @@ const d = t(locale);
       <p class="eyebrow"><span class="pm" aria-hidden="true"></span>{d.hero.eyebrow}</p>
       <h1 id="hero-title">{d.hero.title}</h1>
       <p class="lead">{d.hero.lead}</p>
+      <p class="pairs">
+        <span class="flags" aria-hidden="true">{(['en', 'de', 'tr', 'bs', 'es', 'fr'] as const).map((f, i) => <img src={`/art/flags/${f}.svg`} alt="" width="44" height="33" style={`--r:${[-4, 3, -2, 4, -3, 2][i]}deg`} />)}</span>
+        <strong>{d.hero.pairs}</strong>
+      </p>
       <StoreButtons locale={locale} class="hero-stores" />
       <p class="note hand" aria-hidden="true">
         <svg viewBox="0 0 60 40" width="52" height="34"><path d="M4 30 C 18 34, 34 30, 44 14 M36 12 l9 1 l-1 9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -53,7 +57,11 @@ const d = t(locale);
   }
   .pm { width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 2px solid var(--accent); box-shadow: inset 0 0 0 3px var(--highlight-soft), inset 0 0 0 5px var(--accent); }
   h1 { font-size: clamp(2.6rem, 5.9vw, 5.1rem); line-height: 1.0; letter-spacing: -.02em; margin-bottom: 1.5rem; }
-  .lead { margin-bottom: 2rem; font-size: clamp(1.1rem, 1.55vw, 1.3rem); }
+  .lead { margin-bottom: 1.2rem; font-size: clamp(1.1rem, 1.55vw, 1.3rem); }
+  .pairs { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-bottom: 2rem; }
+  .pairs strong { font-weight: 800; color: var(--primary); font-size: clamp(1.02rem, 1.4vw, 1.15rem); }
+  .flags { display: inline-flex; }
+  .flags img { width: 44px; height: 33px; margin-inline-end: -4px; rotate: var(--r); }
   .note { display: flex; align-items: center; gap: .3rem; margin-top: 1.4rem; font-size: 1.65rem; color: var(--accent); line-height: 1.1; }
   .note svg { transform: scaleY(-1) rotate(8deg); flex: none; }
 

@@ -164,7 +164,6 @@ try
     v1.MapLearningEndpoints();
     v1.MapPracticeEndpoints();
     v1.MapAiEndpoints();
-    v1.MapCommerceEndpoints();
     v1.MapAdminEndpoints();
 
     app.Run();

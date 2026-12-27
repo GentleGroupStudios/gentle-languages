@@ -13,8 +13,8 @@ const en = {
   },
   status: { draft: 'Draft', reviewed: 'Reviewed', approved: 'Approved', published: 'Published', planned: 'Planned' },
   login: { title: 'Sign in', email: 'Email', password: 'Password', submit: 'Sign in', notStaff: 'This account has no staff role.', invalid: 'Email or password is incorrect.' },
-  dashboard: { users: 'Users', activeToday: 'Active today', active7d: 'Active (7 days)', new7d: 'New (7 days)', guests: 'Guests', enrollments: 'Enrollments', lessons7d: 'Lessons completed (7 days)', content: 'Content', subscriptions: 'Subscriptions', ai: 'AI today', health: 'System health', lessonsAuthored: '{{a}} of {{b}} lesson slots authored', cost: 'Cost' },
-  users: { roles: 'Roles', suspend: 'Suspend', unsuspend: 'Unsuspend', suspended: 'Suspended', guest: 'Guest', premium: 'Premium', grantPremium: 'Grant premium (promotional)', expires: 'Expires (optional)', reason: 'Reason', saveRoles: 'Save roles', xp: 'XP', lastActive: 'Last active', created: 'Created' },
+  dashboard: { users: 'Users', activeToday: 'Active today', active7d: 'Active (7 days)', new7d: 'New (7 days)', guests: 'Guests', enrollments: 'Enrollments', lessons7d: 'Lessons completed (7 days)', content: 'Content', ai: 'AI today', health: 'System health', lessonsAuthored: '{{a}} of {{b}} lesson slots authored', cost: 'Cost' },
+  users: { roles: 'Roles', suspend: 'Suspend', unsuspend: 'Unsuspend', suspended: 'Suspended', guest: 'Guest', reason: 'Reason', saveRoles: 'Save roles', xp: 'XP', lastActive: 'Last active', created: 'Created' },
   lessons: { authored: 'Authored', exercises: 'Exercises', words: 'Words', kind: 'Kind', chapter: 'Chapter', onlyAuthored: 'Authored only' },
   editor: {
     title: '{{type}}: {{id}}', json: 'Document (JSON)', invalidJson: 'The JSON is not valid: {{message}}', conflict: 'Someone else saved this document in the meantime. Reload to see their changes.',
@@ -47,8 +47,8 @@ const de: DeepPartial<Dict> = {
   },
   status: { draft: 'Entwurf', reviewed: 'Geprüft', approved: 'Freigegeben', published: 'Veröffentlicht', planned: 'Geplant' },
   login: { title: 'Anmelden', email: 'E-Mail', password: 'Passwort', submit: 'Anmelden', notStaff: 'Dieses Konto hat keine Mitarbeiterrolle.', invalid: 'E-Mail oder Passwort ist falsch.' },
-  dashboard: { users: 'Nutzer', activeToday: 'Heute aktiv', active7d: 'Aktiv (7 Tage)', new7d: 'Neu (7 Tage)', guests: 'Gäste', enrollments: 'Einschreibungen', lessons7d: 'Abgeschlossene Lektionen (7 Tage)', content: 'Inhalte', subscriptions: 'Abonnements', ai: 'KI heute', health: 'Systemstatus', lessonsAuthored: '{{a}} von {{b}} Lektionsplätzen ausgearbeitet', cost: 'Kosten' },
-  users: { roles: 'Rollen', suspend: 'Sperren', unsuspend: 'Entsperren', suspended: 'Gesperrt', guest: 'Gast', premium: 'Premium', grantPremium: 'Premium gewähren (Aktion)', expires: 'Läuft ab (optional)', reason: 'Grund', saveRoles: 'Rollen speichern', xp: 'XP', lastActive: 'Zuletzt aktiv', created: 'Erstellt' },
+  dashboard: { users: 'Nutzer', activeToday: 'Heute aktiv', active7d: 'Aktiv (7 Tage)', new7d: 'Neu (7 Tage)', guests: 'Gäste', enrollments: 'Einschreibungen', lessons7d: 'Abgeschlossene Lektionen (7 Tage)', content: 'Inhalte', ai: 'KI heute', health: 'Systemstatus', lessonsAuthored: '{{a}} von {{b}} Lektionsplätzen ausgearbeitet', cost: 'Kosten' },
+  users: { roles: 'Rollen', suspend: 'Sperren', unsuspend: 'Entsperren', suspended: 'Gesperrt', guest: 'Gast', reason: 'Grund', saveRoles: 'Rollen speichern', xp: 'XP', lastActive: 'Zuletzt aktiv', created: 'Erstellt' },
   lessons: { authored: 'Ausgearbeitet', exercises: 'Übungen', words: 'Wörter', kind: 'Art', chapter: 'Kapitel', onlyAuthored: 'Nur ausgearbeitete' },
   editor: {
     title: '{{type}}: {{id}}', json: 'Dokument (JSON)', invalidJson: 'Das JSON ist ungültig: {{message}}', conflict: 'Jemand anderes hat dieses Dokument inzwischen gespeichert. Neu laden, um die Änderungen zu sehen.',

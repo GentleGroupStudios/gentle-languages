@@ -5,13 +5,13 @@
 Gentlingo: Sprachen lernen
 
 ## Short description
-6 Sprachen von A1 bis C1: kurze Lektionen, kluge Wiederholung, in deiner Sprache
+Lerne jede von 6 Sprachen aus jeder anderen, A1 bis C1. Kostenlos und ruhig
 
 ## Release notes (1.0)
-Willkommen bei Gentlingo! Die erste Version bringt sechs Sprachen, 30 Sprachkombinationen, vollständige Kurse von A1 bis C1, verteilte Wiederholung und Offline-Lernen. Wir freuen uns auf dein Feedback.
+Willkommen bei Gentlingo! Die erste Version bringt sechs Sprachen, 30 Sprachkombinationen, vollständige Kurse von A1 bis C1, verteilte Wiederholung und Offline-Lernen. Alles ist kostenlos, ohne Abo und ohne Werbung. Wir freuen uns auf dein Feedback.
 
 ## Full description
-Gentlingo ist der entspannte Weg zu einer neuen Sprache. Kurze Lektionen, kluge Wiederholungen und viel Übung führen dich Schritt für Schritt von den ersten Wörtern (A1) bis zu sicherer, nuancierter Sprache (C1). Ohne Werbung. Ohne Druck.
+Gentlingo ist der entspannte Weg zu einer neuen Sprache. Kurze Lektionen, kluge Wiederholungen und viel Übung führen dich Schritt für Schritt von den ersten Wörtern (A1) bis zu sicherer, nuancierter Sprache (C1). Komplett kostenlos: kein Abo, keine In-App-Käufe und keine Werbung. Ohne Druck.
 
 LERNE AUS DER SPRACHE, DIE DU SCHON SPRICHST
 • Sechs Sprachen: Englisch, Deutsch, Türkisch, Bosnisch, Spanisch und Französisch
@@ -44,7 +44,7 @@ LERNEN, WO DU WILLST
 • Kapitel herunterladen und offline weiterlernen; dein Fortschritt wird synchronisiert, sobald du wieder online bist
 
 DEINE DATEN GEHÖREN DIR
-• Keine Werbung, und deine Daten werden nie verkauft
+• Deine Daten werden nie verkauft
 • Exportiere oder lösche deine Daten jederzeit in der App
 
 Gut zu wissen: Unsere Kurse sind neu und werden laufend verfeinert. Zertifikate in der App bestätigen abgeschlossene In-App-Tests; sie sind keine offiziellen Sprachnachweise.
@@ -62,8 +62,3 @@ KI-TUTOR
 SICHER SPRECHEN
 • Nimm dich auf und erhalte Feedback zu deiner Aussprache (für unterstützte Sprachen)
 • Höre natürlich klingende Stimmen
-
-### Optional block: premium
-<!-- Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products). Append to the end of the description, before the "Good to know" paragraph is fine too. -->
-GENTLINGO PREMIUM (OPTIONAL)
-Lernen bleibt auch ohne Abo möglich. Premium bietet unbegrenzt viele Offline-Kapitel und höhere tägliche KI-Limits. Die Zahlung erfolgt über deine Apple-ID bzw. dein Google-Konto. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt wird; verwalten oder kündigen kannst du es in den Einstellungen deines Store-Kontos.

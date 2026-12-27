@@ -83,7 +83,7 @@ export default function Assessment() {
   }
 
   if (started && q.data) {
-    return <ExercisePlayer exercises={exercises} title={q.data.title} feedback={false} retryWrong={false} deadline={deadline} onFinish={onFinish} onExit={() => router.back()} exitConfirmMessage={t('assessment.exitMessage')} />;
+    return <ExercisePlayer exercises={exercises} title={q.data.title} feedback={false} retryWrong={false} deadline={deadline} onFinish={onFinish} onExit={() => (router.canGoBack() ? router.back() : router.replace('/'))} exitConfirmTitle={t('assessment.exitTitle')} exitConfirmMessage={t('assessment.exitMessage')} />;
   }
 
   return (
@@ -100,7 +100,7 @@ export default function Assessment() {
             <Card>
               <View style={{ gap: 10 }}>
                 <Row icon="list" text={t('assessment.questions', { count: exercises.length })} color={colors.primary} />
-                <Row icon="layers" text={t('assessment.sections', { count: a.sections.length })} color={colors.primary} />
+                {a.sections.length > 1 && a.sections.length < exercises.length ? <Row icon="layers" text={t('assessment.sections', { count: a.sections.length })} color={colors.primary} /> : null}
                 <Row icon="clock" text={a.timeLimitMinutes ? t('assessment.timeLimit', { count: a.timeLimitMinutes }) : t('assessment.noTimeLimit')} color={colors.primary} />
                 {kind !== 'placement' ? <Row icon="target" text={t('assessment.passScore', { score: formatPercent(scoreRatio(a.passScore), lang) })} color={colors.primary} /> : null}
               </View>

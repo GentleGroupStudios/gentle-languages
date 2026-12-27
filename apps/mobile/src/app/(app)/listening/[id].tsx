@@ -74,7 +74,7 @@ export default function ListeningPlayer() {
           <>
             <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap' }}>
               <Chip size="sm" label={d.level} />
-              <Chip size="sm" label={d.genre} />
+              <Chip size="sm" label={t(`library.genre.${d.genre}`, { defaultValue: d.genre })} />
               {d.synthetic ? <Chip size="sm" tone="info" label={t('listening.synthetic')} /> : null}
             </View>
             {d.dialogue.context ? <Text color="textMuted">{d.dialogue.context}</Text> : null}
@@ -93,7 +93,7 @@ export default function ListeningPlayer() {
                 <View key={i} style={{ flexDirection: 'row', gap: 8, alignItems: 'center', padding: 10, borderRadius: radius.md, backgroundColor: current === i ? colors.primarySoft : 'transparent' }}>
                   <IconButton icon="replay" label={t('listening.replayLine', { n: i + 1 })} onPress={() => { cancel.current = false; void playLine(i); }} size={18} variant="soft" />
                   <View style={{ flex: 1 }}>
-                    <Text variant="caption" color="primary" style={{ fontWeight: '700' }}>{ln.speaker}</Text>
+                    <Text variant="caption" color="primary" weight="700">{ln.speaker}</Text>
                     {transcript ? <Text lang={locale}>{ln.t}</Text> : <Text color="textSubtle">{t('listening.hiddenLine')}</Text>}
                     {translation ? <Text variant="caption" color="textMuted">{ln.translation}</Text> : null}
                   </View>

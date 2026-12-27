@@ -55,8 +55,8 @@ export default function Scenarios() {
         {selected ? (
           <View style={{ gap: 12 }}>
             <Text>{selected.description}</Text>
-            <Text variant="callout"><Text variant="callout" style={{ fontWeight: '700' }}>{t('tutor.aiRole')}: </Text>{selected.aiRole}</Text>
-            <Text variant="callout"><Text variant="callout" style={{ fontWeight: '700' }}>{t('tutor.yourRole')}: </Text>{selected.learnerRole}</Text>
+            <Text variant="callout"><Text variant="callout" weight="700">{t('tutor.aiRole')}: </Text>{selected.aiRole}</Text>
+            <Text variant="callout"><Text variant="callout" weight="700">{t('tutor.yourRole')}: </Text>{selected.learnerRole}</Text>
             {selected.goals.length ? (
               <View style={{ gap: 4 }}>
                 <Text variant="bodyStrong">{t('tutor.goals')}</Text>

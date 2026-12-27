@@ -7,6 +7,7 @@
   "about": {
     "title": "Hakkında",
     "tagline": "Dilleri sakin ve sağlam bir şekilde öğrenin — adım adım.",
+    "free": "Tamamen ücretsiz: abonelik, uygulama içi satın alma ve reklam yok.",
     "body": "Gentlingo; İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızcayı A1'den C1'e kadar – her birini diğerlerinden herhangi biri üzerinden – özenle hazırlanmış dersler, aralıklı tekrar ve isteğe bağlı yapay zekâ pratiğiyle öğretir. Alıştırma puanları öğrenme aracıdır, resmî sertifika değildir.",
     "version": "Sürüm",
     "update": "Güncelleme",
@@ -63,6 +64,7 @@
     "needsOnline": "Sınavlar sunucuda değerlendirilir; başlamak için internet bağlantısı gerekir.",
     "noFeedbackNote": "Sonucunuzu sonda göreceksiniz — sorular arasında geri bildirim verilmez.",
     "certificateDisclaimer": "Geçtiğinizde uygulama içi bir ilerleme sertifikası alırsınız. Bu resmî bir CEFR sertifikası değildir.",
+    "exitTitle": "Sınavdan çıkılsın mı?",
     "exitMessage": "Şimdi çıkarsanız bu sınav denemesi kaydedilmez.",
     "placementTitle": "Seviye belirleme sınavı",
     "placementBody": "Size bir başlangıç seviyesi önerebilmemiz için birkaç soruyu yanıtlayın. Bilmediklerinizi atlayın — tahmin etmek sonucu daha az doğru yapar.",
@@ -132,7 +134,8 @@
     "notYetAvailable": "Henüz hazır değil",
     "testTitle": "Bölüm sınavı",
     "testBody": "İlerlemenizi kontrol etmeye hazır mısınız? Sınava istediğiniz zaman girebilirsiniz; en faydalı olduğu an, bölümün derslerini bitirdiğiniz zamandır.",
-    "startTest": "Bölüm sınavına gir"
+    "startTest": "Bölüm sınavına gir",
+    "unitLabel": "Ünite {{n}}"
   },
   "common": {
     "back": "Geri",
@@ -186,13 +189,15 @@
     "removeTitle": "Bu kurs kaldırılsın mı?",
     "removeBody": "Daha sonra geri dönmek isterseniz ilerlemenizi saklayabilir ya da kalıcı olarak silebilirsiniz.",
     "removeKeep": "Kaldır, ilerlemeyi sakla",
-    "removed": "Kurs kaldırıldı."
+    "removed": "Kurs kaldırıldı.",
+    "allTargets": "{{language}} üzerinden diğer beş dilin hepsini öğrenebilirsiniz. İstediğiniz kadar kurs ekleyin; her biri kendi ilerlemesini korur.",
+    "showAll": "30 kombinasyonun hepsini göster",
+    "showMine": "Yalnızca {{language}} açıklamalı kurslar"
   },
   "deleteAccount": {
     "title": "Hesabı sil",
     "warningTitle": "Bu işlem geri alınamaz",
     "warning": "Hesabınız, ilerlemeniz, sohbetleriniz ve ayarlarınız kalıcı olarak silinir.",
-    "subscriptionNote": "Hesabınızı silmek, App Store veya Google Play üzerinden alınan aboneliği iptal etmez. Lütfen önce mağaza hesabınızdan iptal edin.",
     "typeConfirm": "Onaylamak için {{word}} yazın",
     "action": "Hesabımı kalıcı olarak sil",
     "done": "Hesabınız silindi."
@@ -222,7 +227,6 @@
     "updatesAvailable_one": "{{count}} bölümün daha yeni içeriği var.",
     "updatesAvailable_other": "{{count}} bölümün daha yeni içeriği var.",
     "offlineCheck": "Güncellemeleri kontrol etmek için internete bağlanın.",
-    "premiumRequired": "Çevrimdışı indirmeler Premium'a dahildir.",
     "syncIssues": {
       "title": "Senkronizasyon sorunları",
       "body_one": "{{count}} değişiklik sunucuya kaydedilemedi.",
@@ -248,7 +252,6 @@
       "unauthorized": "Lütfen tekrar giriş yapın.",
       "conflict": "Bu, mevcut verilerle çakışıyor.",
       "concurrency_conflict": "Bu, bu arada başka bir yerde değiştirildi. Lütfen yenileyip tekrar deneyin.",
-      "premium_required": "Bu özellik Premium'a dahildir.",
       "invalid_credentials": "E-posta veya şifre hatalı.",
       "invalid_token": "Bu bağlantı veya kod geçersiz ya da süresi dolmuş.",
       "invalid_external_token": "Bu sağlayıcıyla giriş başarısız oldu. Lütfen tekrar deneyin.",
@@ -262,7 +265,6 @@
       "tts_unavailable": "Sunucu sesi kullanılamıyor — bunun yerine cihazınızın sesi kullanılıyor.",
       "speech_unavailable": "Konuşma değerlendirmesi şu anda kullanılamıyor.",
       "provider_not_configured": "Bu hizmet sunucuda henüz kurulmamış.",
-      "billing_unavailable": "Satın alma şu anda mümkün değil.",
       "rate_limited": "Çok fazla istek. Lütfen biraz bekleyip tekrar deneyin.",
       "internal_error": "Sunucuda bir sorun oluştu. Lütfen biraz sonra tekrar deneyin."
     }
@@ -479,6 +481,8 @@
     "a5": "“Kurslarınız”ı açın ve başka bir kurs ekleyin. Her kursun kendi ilerlemesi vardır ve istediğiniz zaman geçiş yapabilirsiniz.",
     "q6": "Verilerimi nasıl silerim?",
     "a6": "Profil → Gizlilik bölümüne gidin. Orada verilerinizi dışa aktarabilir veya hesabınızı kalıcı olarak silebilirsiniz.",
+    "q7": "Gentlingo ücretli mi?",
+    "a7": "Hayır. Gentlingo tamamen ücretsizdir: abonelik, uygulama içi satın alma ve reklam yoktur.",
     "feedback": "Geri bildirim gönder",
     "feedbackLabel": "Geri bildiriminiz",
     "feedbackThanks": "Geri bildiriminiz için teşekkürler!",
@@ -629,7 +633,25 @@
     "markCompleted": "Tamamlandı olarak işaretle",
     "completedToast": "Tamamlandı olarak işaretlendi.",
     "emptyTitle": "Burada henüz bir şey yok",
-    "emptyBody": "Seviyenize uygun yeni metinler düzenli olarak ekleniyor."
+    "emptyBody": "Seviyenize uygun yeni metinler düzenli olarak ekleniyor.",
+    "genre": {
+      "academic": "Akademik",
+      "article": "Makale",
+      "conversation": "Sohbet",
+      "culture": "Kültür",
+      "dialogue": "Diyalog",
+      "discussion": "Tartışma",
+      "email": "E-posta",
+      "essay": "Deneme",
+      "interview": "Röportaj",
+      "lecture": "Ders",
+      "message": "Mesaj",
+      "news": "Haber",
+      "podcast": "Podcast",
+      "professional": "İş hayatı",
+      "story": "Hikâye",
+      "telephone": "Telefon görüşmesi"
+    }
   },
   "listening": {
     "playAll": "Diyaloğu oynat",
@@ -687,12 +709,11 @@
   },
   "onboarding": {
     "progress": "Adım {{current}} / {{total}}",
-    "interfaceTitle": "Uygulama hangi dilde olsun?",
-    "interfaceBody": "Menüler ve düğmeler bu dilde görünür.",
-    "instructionTitle": "Açıklamalar hangi dilde olsun?",
-    "instructionBody": "Çeviriler ve dil bilgisi açıklamaları bu dilde olur. Uygulama dilinden farklı olabilir.",
+    "nativeTitle": "Ana diliniz hangisi?",
+    "nativeBody": "Gentlingo sizin dilinizi konuşur: menüler, açıklamalar ve çeviriler. Bunu istediğiniz zaman Ayarlar’dan değiştirebilirsiniz.",
+    "allPairs": "6 dil, 30 kombinasyon: her dil diğer her dilden öğrenilebilir.",
     "targetTitle": "Ne öğrenmek istiyorsunuz?",
-    "targetBody": "Açıklamalar {{language}} dilinde olacak.",
+    "targetFrom": "Bunların hepsini {{language}} üzerinden öğrenebilirsiniz. Biriyle başlayın; daha sonra başka kurslar da ekleyebilirsiniz.",
     "courseUnavailable": "Bu kombinasyon henüz mevcut değil.",
     "goalTitle": "Neden öğreniyorsunuz?",
     "levelTitle": "Nereden başlamak istersiniz?",
@@ -904,8 +925,13 @@
     "title": "Ayarlar",
     "general": "Genel",
     "accountSection": "Hesap",
-    "interfaceLanguage": "Uygulama dili",
-    "interfaceLanguageNote": "Bu yalnızca uygulamanın menülerini değiştirir. Açıklamaların dili kurs bazında belirlenir.",
+    "nativeLanguage": "Ana dil",
+    "nativeLanguageNote": "Menüler, açıklamalar ve çeviriler ana dilinizde görünür. Her kurs kendi ilerlemesini korur.",
+    "switchCourseTitle": "{{target}}, {{language}} üzerinden öğrenilsin mi?",
+    "switchCourseBody": "Mevcut kursunuz {{target}} dilini {{old}} ile açıklıyor. {{target}} öğrenmeye {{language}} açıklamalarla devam edebilirsiniz. Her kurs kendi ilerlemesini korur.",
+    "switchCourseYes": "{{language}} üzerinden devam et",
+    "switchCourseKeep": "Mevcut kursu koru",
+    "switchCourseDone": "Artık {{target}} dilini {{language}} üzerinden öğreniyorsunuz.",
     "learning": "Öğrenme",
     "learningSub": "Günlük hedef, cevaplar, beceriler",
     "notifications": "Bildirimler",
@@ -1055,49 +1081,6 @@
     "timesMissed_one": "{{count}} kez yanlış",
     "timesMissed_other": "{{count}} kez yanlış"
   },
-  "subscription": {
-    "title": "Abonelik",
-    "premium": "Premium",
-    "free": "Ücretsiz",
-    "freePlan": "Ücretsiz plan",
-    "premiumActive": "Premium etkin",
-    "plans": "Planlar",
-    "noPlans": "Şu anda kullanılabilir plan yok.",
-    "trial_one": "{{count}} gün ücretsiz deneme",
-    "trial_other": "{{count}} gün ücretsiz deneme",
-    "per": {
-      "month": "aylık",
-      "year": "yıllık"
-    },
-    "status": {
-      "active": "Etkin",
-      "trial": "Deneme",
-      "grace": "Ödeme sorunu — hâlâ etkin",
-      "cancelled": "İptal edildi",
-      "expired": "Süresi doldu"
-    },
-    "renews": "{{date}} tarihinde yenilenir",
-    "expires": "{{date}} tarihinde sona erer",
-    "current": "Mevcut planınız",
-    "subscribe": "Abone ol",
-    "buySandbox": "Test satın alımını etkinleştir",
-    "cancelSandbox": "Test aboneliğini iptal et",
-    "purchased": "Teşekkürler! Premium artık etkin.",
-    "cancelled": "Abonelik iptal edildi.",
-    "restore": "Satın alımları geri yükle",
-    "restored": "Satın alımlar geri yüklendi.",
-    "manage": "Aboneliği yönet",
-    "upgradeCta": "Premium'a geç",
-    "sandbox": "Test modu",
-    "sandboxTitle": "Test modu",
-    "sandboxBody": "Buradaki satın alımlar simüle edilir — ücret alınmaz.",
-    "disabled": "Abonelikler şu anda kullanılamıyor.",
-    "webInfo": "Abonelikler iOS veya Android uygulamasından satın alınabilir. Premium ardından burada da çalışır.",
-    "storeNotConfigured": "Bu sürümde uygulama içi satın alma kurulmamış.",
-    "productMissing": "Bu plan mağazanızda henüz mevcut değil.",
-    "guestNote": "Satın alımınızın hesabınıza bağlanması için abone olmadan önce bir hesap oluşturun.",
-    "legal": "Abonelikler iptal edilene kadar otomatik olarak yenilenir. Mağaza hesabınızdan istediğiniz zaman iptal edebilirsiniz."
-  },
   "sync": {
     "title": "Eşitleme",
     "pending_one": "{{count}} değişiklik eşitlenmeyi bekliyor",
@@ -1137,7 +1120,6 @@
     "usageLabel": "Bugün kullanılan yapay zekâ mesajları",
     "disclaimer": "Öğretmen hata yapabilir. Geri bildirimi bir öğrenme aracıdır, sertifika değildir.",
     "limitReached": "Bugünkü tüm yapay zekâ mesajlarınızı kullandınız. Yarın yenileri gelecek!",
-    "limitReachedFree": "Bugünkü ücretsiz yapay zekâ mesajlarınızı kullandınız. Premium daha fazlasını sunar.",
     "recent": "Son sohbetler",
     "history": "Geçmiş",
     "noConversations": "Henüz sohbet yok.",
@@ -1242,6 +1224,7 @@
   "welcome": {
     "tagline": "Dilleri sakin ve sağlam bir şekilde öğrenin.",
     "pitch": "İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca — ilk kelimelerinizden kendinden emin sohbetlere.",
+    "allPairs": "6 dil · 30 kombinasyon · her dil her dilden",
     "getStarted": "Başlayın",
     "haveAccount": "Zaten bir hesabım var",
     "tryGuest": "Hesapsız deneyin",
@@ -1301,5 +1284,18 @@
     "practice": "Pratik",
     "review": "Tekrar",
     "ai_conversation": "Yapay zekâ sohbeti"
+  },
+  "intro": {
+    "settings": "Gentlingo’yu kendinize göre ayarlayın: dil, hatırlatıcılar, ses ve görünüm.",
+    "stats": "Ne kadar yol aldığınıza sakin bir bakış.",
+    "courses": "Kurslarınız bir arada. İstediğiniz zaman geçiş yapabilirsiniz; her kurs kendi ilerlemesini korur.",
+    "help": "Sık sorulan soruların yanıtları ve bize yazmanın bir yolu.",
+    "achievements": "Gün ve hafta için küçük hedefler ile topladığınız damgalar."
+  },
+  "notFound": {
+    "title": "Bu sayfa yolunu kaybetti",
+    "body": "Tomo bütün haritayı aradı, ancak bu sayfa bulunamadı.",
+    "note": "Her mektup yolunu bulur.",
+    "home": "Başa dön"
   }
 }

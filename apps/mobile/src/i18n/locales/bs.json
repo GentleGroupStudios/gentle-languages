@@ -7,6 +7,7 @@
   "about": {
     "title": "O aplikaciji",
     "tagline": "Jezike učiš smireno i temeljito — korak po korak.",
+    "free": "Potpuno besplatno: bez pretplate, bez kupovina u aplikaciji, bez reklama.",
     "body": "Gentlingo podučava engleski, njemački, turski, bosanski, španski i francuski od A1 do C1 – svaki jezik iz bilo kojeg drugog – uz pažljivo pripremljene lekcije, ponavljanje u razmacima i opcionalnu vježbu s vještačkom inteligencijom. Rezultati vježbi su pomoć u učenju, a ne zvanični certifikati.",
     "version": "Verzija",
     "update": "Ažuriranje",
@@ -66,6 +67,7 @@
     "needsOnline": "Testovi se ocjenjuju na serveru, pa ti za početak treba internetska veza.",
     "noFeedbackNote": "Rezultat ćeš vidjeti na kraju — između pitanja nema povratne informacije.",
     "certificateDisclaimer": "Kad položiš, dobijaš certifikat o napretku u aplikaciji. To nije zvanični CEFR certifikat.",
+    "exitTitle": "Napustiti test?",
     "exitMessage": "Ako sada izađeš, ovaj pokušaj testa neće biti sačuvan.",
     "placementTitle": "Test za određivanje nivoa",
     "placementBody": "Odgovori na nekoliko pitanja kako bismo ti predložili početni nivo. Preskoči ono što ne znaš — nagađanje čini rezultat manje tačnim.",
@@ -136,7 +138,8 @@
     "notYetAvailable": "Još nije dostupno",
     "testTitle": "Test poglavlja",
     "testBody": "Spreman/na da provjeriš napredak? Test možeš uraditi kad god želiš — najkorisniji je kad završiš lekcije poglavlja.",
-    "startTest": "Uradi test poglavlja"
+    "startTest": "Uradi test poglavlja",
+    "unitLabel": "Cjelina {{n}}"
   },
   "common": {
     "back": "Nazad",
@@ -193,13 +196,15 @@
     "removeTitle": "Ukloniti ovaj kurs?",
     "removeBody": "Možeš zadržati napredak za slučaj da se vratiš ili ga trajno izbrisati.",
     "removeKeep": "Ukloni, zadrži napredak",
-    "removed": "Kurs je uklonjen."
+    "removed": "Kurs je uklonjen.",
+    "allTargets": "Sa svog jezika ({{language}}) možeš učiti svih pet ostalih jezika. Dodaj koliko god kurseva želiš; svaki zadržava svoj napredak.",
+    "showAll": "Prikaži svih 30 kombinacija",
+    "showMine": "Samo kursevi s objašnjenjima na jeziku {{language}}"
   },
   "deleteAccount": {
     "title": "Izbriši račun",
     "warningTitle": "Ovo se ne može poništiti",
     "warning": "Tvoj račun, napredak, razgovori i postavke bit će trajno izbrisani.",
-    "subscriptionNote": "Brisanje računa ne otkazuje pretplatu kupljenu preko App Storea ili Google Playa. Prvo je otkaži u svom računu trgovine.",
     "typeConfirm": "Upiši {{word}} za potvrdu",
     "action": "Trajno izbriši moj račun",
     "done": "Tvoj račun je izbrisan."
@@ -230,7 +235,6 @@
     "updatesAvailable_few": "{{count}} poglavlja imaju noviji sadržaj.",
     "updatesAvailable_other": "{{count}} poglavlja ima noviji sadržaj.",
     "offlineCheck": "Poveži se na internet da provjeriš ažuriranja.",
-    "premiumRequired": "Offline preuzimanja su dio Premiuma.",
     "syncIssues": {
       "title": "Problemi sa sinhronizacijom",
       "body_one": "{{count}} promjena nije mogla biti sačuvana na serveru.",
@@ -257,7 +261,6 @@
       "unauthorized": "Prijavi se ponovo.",
       "conflict": "Ovo je u sukobu s postojećim podacima.",
       "concurrency_conflict": "Ovo je u međuvremenu promijenjeno na drugom mjestu. Učitaj ponovo i pokušaj opet.",
-      "premium_required": "Ova funkcija je dio Premiuma.",
       "invalid_credentials": "E-mail ili lozinka nisu tačni.",
       "invalid_token": "Ovaj link ili kod nije važeći ili je istekao.",
       "invalid_external_token": "Prijava preko ovog pružaoca nije uspjela. Pokušaj ponovo.",
@@ -271,7 +274,6 @@
       "tts_unavailable": "Zvuk sa servera nije dostupan — koristi se glas tvog uređaja.",
       "speech_unavailable": "Procjena govora trenutno nije dostupna.",
       "provider_not_configured": "Ova usluga još nije podešena na serveru.",
-      "billing_unavailable": "Kupovina trenutno nije moguća.",
       "rate_limited": "Previše zahtjeva. Sačekaj malo i pokušaj ponovo.",
       "internal_error": "Na serveru je došlo do problema. Pokušaj ponovo za trenutak."
     }
@@ -491,6 +493,8 @@
     "a5": "Otvori „Tvoji kursevi“ i dodaj još jedan kurs. Svaki kurs ima svoj napredak, a možeš ih mijenjati kad god želiš.",
     "q6": "Kako da izbrišem svoje podatke?",
     "a6": "Idi na Profil → Privatnost. Tamo možeš izvesti podatke ili trajno izbrisati račun.",
+    "q7": "Da li Gentlingo nešto košta?",
+    "a7": "Ne. Gentlingo je potpuno besplatan: bez pretplate, bez kupovina u aplikaciji i bez reklama.",
     "feedback": "Pošalji povratnu informaciju",
     "feedbackLabel": "Tvoja povratna informacija",
     "feedbackThanks": "Hvala na povratnoj informaciji!",
@@ -646,7 +650,25 @@
     "markCompleted": "Označi kao završeno",
     "completedToast": "Označeno kao završeno.",
     "emptyTitle": "Ovdje još nema ničega",
-    "emptyBody": "Novi tekstovi za tvoj nivo dodaju se redovno."
+    "emptyBody": "Novi tekstovi za tvoj nivo dodaju se redovno.",
+    "genre": {
+      "academic": "Akademski",
+      "article": "Članak",
+      "conversation": "Razgovor",
+      "culture": "Kultura",
+      "dialogue": "Dijalog",
+      "discussion": "Diskusija",
+      "email": "E-mail",
+      "essay": "Esej",
+      "interview": "Intervju",
+      "lecture": "Predavanje",
+      "message": "Poruka",
+      "news": "Vijesti",
+      "podcast": "Podcast",
+      "professional": "Posao",
+      "story": "Priča",
+      "telephone": "Telefonski razgovor"
+    }
   },
   "listening": {
     "playAll": "Pusti dijalog",
@@ -707,12 +729,11 @@
   },
   "onboarding": {
     "progress": "Korak {{current}} od {{total}}",
-    "interfaceTitle": "Na kojem jeziku želiš aplikaciju?",
-    "interfaceBody": "Meniji i dugmad bit će na ovom jeziku.",
-    "instructionTitle": "Na kojem jeziku želiš objašnjenja?",
-    "instructionBody": "Prijevodi i gramatička objašnjenja koriste ovaj jezik. Može se razlikovati od jezika aplikacije.",
+    "nativeTitle": "Koji je tvoj maternji jezik?",
+    "nativeBody": "Gentlingo govori tvojim jezikom: meniji, objašnjenja i prijevodi. To možeš promijeniti bilo kada u postavkama.",
+    "allPairs": "6 jezika, 30 kombinacija: svaki jezik možeš učiti sa svakog drugog.",
     "targetTitle": "Šta želiš učiti?",
-    "targetBody": "Objašnjenja na jeziku: {{language}}.",
+    "targetFrom": "Sve ove jezike možeš učiti sa svog jezika ({{language}}). Počni s jednim, a kasnije dodaj još kurseva.",
     "courseUnavailable": "Ova kombinacija još nije dostupna.",
     "goalTitle": "Zašto učiš?",
     "levelTitle": "Odakle želiš početi?",
@@ -932,8 +953,13 @@
     "title": "Postavke",
     "general": "Opće",
     "accountSection": "Račun",
-    "interfaceLanguage": "Jezik aplikacije",
-    "interfaceLanguageNote": "Ovo mijenja samo menije aplikacije. Jezik objašnjenja postavlja se za svaki kurs posebno.",
+    "nativeLanguage": "Maternji jezik",
+    "nativeLanguageNote": "Meniji, objašnjenja i prijevodi prikazuju se na tvom maternjem jeziku. Svaki kurs zadržava svoj napredak.",
+    "switchCourseTitle": "Nastaviti {{target}} na jeziku {{language}}?",
+    "switchCourseBody": "Tvoj trenutni kurs objašnjava {{target}} na jeziku {{old}}. Možeš nastaviti {{target}} s objašnjenjima na jeziku {{language}}. Svaki kurs zadržava svoj napredak.",
+    "switchCourseYes": "Nastavi na jeziku {{language}}",
+    "switchCourseKeep": "Zadrži trenutni kurs",
+    "switchCourseDone": "Sada učiš {{target}} na jeziku {{language}}.",
     "learning": "Učenje",
     "learningSub": "Dnevni cilj, odgovori, vještine",
     "notifications": "Obavještenja",
@@ -1085,50 +1111,6 @@
     "timesMissed_few": "pogrešno {{count}} puta",
     "timesMissed_other": "pogrešno {{count}} puta"
   },
-  "subscription": {
-    "title": "Pretplata",
-    "premium": "Premium",
-    "free": "Besplatno",
-    "freePlan": "Besplatni plan",
-    "premiumActive": "Premium je aktivan",
-    "plans": "Planovi",
-    "noPlans": "Trenutno nema dostupnih planova.",
-    "trial_one": "{{count}} dan besplatne probe",
-    "trial_few": "{{count}} dana besplatne probe",
-    "trial_other": "{{count}} dana besplatne probe",
-    "per": {
-      "month": "mjesečno",
-      "year": "godišnje"
-    },
-    "status": {
-      "active": "Aktivna",
-      "trial": "Proba",
-      "grace": "Problem s plaćanjem — još aktivna",
-      "cancelled": "Otkazana",
-      "expired": "Istekla"
-    },
-    "renews": "obnavlja se {{date}}",
-    "expires": "ističe {{date}}",
-    "current": "Tvoj trenutni plan",
-    "subscribe": "Pretplati se",
-    "buySandbox": "Aktiviraj testnu kupovinu",
-    "cancelSandbox": "Otkaži testnu pretplatu",
-    "purchased": "Hvala! Premium je sada aktivan.",
-    "cancelled": "Pretplata je otkazana.",
-    "restore": "Vrati kupovine",
-    "restored": "Kupovine su vraćene.",
-    "manage": "Upravljaj pretplatom",
-    "upgradeCta": "Uzmi Premium",
-    "sandbox": "Testni način",
-    "sandboxTitle": "Testni način",
-    "sandboxBody": "Kupovine su ovdje simulirane — ništa se ne naplaćuje.",
-    "disabled": "Pretplate trenutno nisu dostupne.",
-    "webInfo": "Pretplatu možeš kupiti u iOS ili Android aplikaciji. Premium će tada raditi i ovdje.",
-    "storeNotConfigured": "Kupovina u aplikaciji nije podešena u ovoj verziji.",
-    "productMissing": "Ovaj plan još nije dostupan u tvojoj trgovini.",
-    "guestNote": "Prije pretplate napravi račun kako bi kupovina bila povezana s njim.",
-    "legal": "Pretplate se automatski obnavljaju dok ih ne otkažeš. Otkazati možeš bilo kada u računu trgovine."
-  },
   "sync": {
     "title": "Sinhronizacija",
     "pending_one": "{{count}} promjena čeka sinhronizaciju",
@@ -1169,7 +1151,6 @@
     "usageLabel": "Danas iskorištene AI poruke",
     "disclaimer": "Tutor može griješiti. Njegove povratne informacije su pomoć u učenju, a ne certifikat.",
     "limitReached": "Iskoristio/la si sve AI poruke za danas. Sutra stižu nove!",
-    "limitReachedFree": "Iskoristio/la si današnje besplatne AI poruke. Premium nudi više.",
     "recent": "Nedavni razgovori",
     "history": "Historija",
     "noConversations": "Još nema razgovora.",
@@ -1278,6 +1259,7 @@
   "welcome": {
     "tagline": "Jezike učiš smireno i temeljito.",
     "pitch": "Engleski, njemački, turski, bosanski, španski i francuski — od prvih riječi do sigurnih razgovora.",
+    "allPairs": "6 jezika · 30 kombinacija · svaki jezik sa svakog jezika",
     "getStarted": "Započni",
     "haveAccount": "Već imam račun",
     "tryGuest": "Probaj bez računa",
@@ -1338,5 +1320,18 @@
     "practice": "Vježba",
     "review": "Ponavljanje",
     "ai_conversation": "AI razgovor"
+  },
+  "intro": {
+    "settings": "Prilagodi Gentlingo sebi: jezik, podsjetnici, zvuk i izgled.",
+    "stats": "Miran pogled na tvoj dosadašnji napredak.",
+    "courses": "Tvoji kursevi na jednom mjestu. Možeš ih mijenjati kad god želiš; svaki kurs čuva svoj napredak.",
+    "help": "Odgovori na česta pitanja i način da nam pišeš.",
+    "achievements": "Mali ciljevi za dan i sedmicu te tvoji sakupljeni pečati."
+  },
+  "notFound": {
+    "title": "Ova stranica je zalutala",
+    "body": "Tomo je pretražio cijelu mapu, ali ova stranica nije pronađena.",
+    "note": "Svako pismo nađe put kući.",
+    "home": "Nazad na početak"
   }
 }

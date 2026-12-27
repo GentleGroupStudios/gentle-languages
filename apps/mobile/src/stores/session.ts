@@ -39,4 +39,3 @@ export function activeEnrollment(me: MeDto | null): EnrollmentDto | null {
   return me.enrollments.find((e) => e.id === me.activeEnrollmentId) ?? me.enrollments.find((e) => e.isActive) ?? me.enrollments[0] ?? null;
 }
 
-export const isPremium = (me: MeDto | null) => !!me?.entitlements.some((e) => e.key === 'premium' && e.active);

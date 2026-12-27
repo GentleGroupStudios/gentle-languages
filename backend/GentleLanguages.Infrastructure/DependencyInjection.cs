@@ -27,7 +27,6 @@ public static class DependencyInjection
         services.Configure<ContentOptions>(config.GetSection(ContentOptions.Section));
         services.Configure<AiOptions>(config.GetSection(AiOptions.Section));
         services.Configure<SpeechOptions>(config.GetSection(SpeechOptions.Section));
-        services.Configure<BillingOptions>(config.GetSection(BillingOptions.Section));
         services.Configure<EmailOptions>(config.GetSection(EmailOptions.Section));
         services.Configure<ExternalAuthOptions>(config.GetSection(ExternalAuthOptions.Section));
 
@@ -70,7 +69,6 @@ public static class DependencyInjection
         services.AddScoped<IAuditLogger, AuditLogger>();
         services.AddSingleton<IEmailSender, SmtpEmailSender>();
         services.AddSingleton<IExternalTokenValidator, ExternalTokenValidator>();
-        services.AddHttpClient<IRevenueCatClient, RevenueCatClient>(c => c.Timeout = TimeSpan.FromSeconds(15));
         services.AddHttpClient<IPushSender, ExpoPushSender>(c => c.Timeout = TimeSpan.FromSeconds(20));
         services.AddSingleton<IFileStore, LocalFileStore>();
         services.AddScoped<IProviderStatus, ProviderStatus>();
@@ -101,7 +99,6 @@ public static class DependencyInjection
         services.AddScoped<MeService>();
         services.AddScoped<LegalService>();
         services.AddScoped<LessonService>();
-        services.AddScoped<SubscriptionService>();
         services.AddScoped<VocabularyService>();
         services.AddScoped<ReviewService>();
         services.AddScoped<GrammarService>();

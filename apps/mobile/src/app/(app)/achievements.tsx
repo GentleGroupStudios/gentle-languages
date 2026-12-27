@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { useLang } from '@/api/hooks';
 import { Card, Chip, EmptyState, Icon, type IconName, ProgressBar, QueryView, Screen, Section, Segmented, Text } from '@/components/ui';
@@ -23,6 +24,7 @@ export default function Achievements() {
 
   return (
     <Screen back title={t('achievements.title')} refreshing={achievements.isRefetching} onRefresh={() => { void achievements.refetch(); void quests.refetch(); }}>
+      <PageIntro art="tomo-proud-stamp" artWidth={92} lead={t('intro.achievements')} />
       <Section title={t('achievements.quests')}>
         <QueryView query={quests} compact isEmpty={(d) => d.length === 0} empty={<Text color="textMuted">{t('achievements.noQuests')}</Text>}>
           {(list) => (

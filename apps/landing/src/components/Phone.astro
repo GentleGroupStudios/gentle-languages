@@ -1,6 +1,6 @@
 ---
-// Stylised phone mockups drawn in HTML/CSS with brand assets (the app is being redesigned).
-// SCREENSHOT SLOT: set a path in src/data/screenshots.ts and this component shows the real image instead.
+// Phone frame for the home page. Shows the real app screenshot from src/data/screenshots.ts; an empty slot falls back
+// to the stylised mockup drawn in HTML/CSS with brand assets.
 import Icon from './Icon.astro';
 import { screenshots, type Screen } from '../data/screenshots';
 import { t, type Locale } from '../i18n/locales';
@@ -17,7 +17,7 @@ const bank = m.tiles.filter((x, i) => !(m.answer.includes(x) && m.tiles.indexOf(
 <div class={`phone ${cls}`}>
   <div class="screen">
     {shot ? (
-      <img class="shot" src={shot} alt={d.inside.screens[screen]} loading="lazy" decoding="async" />
+      <img class="shot" src={shot} alt={d.inside.screens[screen]} width="600" height="1300" loading="lazy" decoding="async" />
     ) : (
       <div class="app" role="img" aria-label={`${d.inside.screens[screen]}. ${d.inside.sketch}.`}>
         <div class="status" aria-hidden="true"><span class="num">9:41</span><span class="dots"><i></i><i></i><i></i></span></div>

@@ -17,17 +17,15 @@ Posljednje ažuriranje: decembar 2026 · Verzija 2026-12-draft
 | Token za obavještenja i platforma uređaja | Slanje podsjetnika koje ste uključili | Čl. 6(1)(a) pristanak, može se povući u postavkama |
 | Razgovori s AI tutorom i tekstovi poslani na povratnu informaciju o pisanju | Generisanje odgovora i povratnih informacija | Čl. 6(1)(b); samo kad koristite ove funkcije |
 | Glasovni snimci u vježbama govora | Prepoznavanje govora i povratna informacija o izgovoru | Čl. 6(1)(b); samo kad koristite ove funkcije |
-| Status pretplate (od Applea, Googlea putem RevenueCata) | Otključavanje premium funkcija | Čl. 6(1)(b) |
 | Tehnički zapisi: IP adresa, vrijeme zahtjeva, greške | Sigurnost, sprečavanje zloupotrebe, otklanjanje grešaka | Čl. 6(1)(f) legitimni interes |
 
-Ne prodajemo lične podatke, ne prikazujemo reklame i ne koristimo reklamne ni SDK-ove za praćenje trećih strana.
+Ne prodajemo lične podatke, ne prikazujemo reklame i ne koristimo reklamne ni SDK-ove za praćenje trećih strana. Gentlingo je besplatan; ne obrađujemo podatke o plaćanju ni kupovini.
 
 ## 3. Pružaoci usluga (obrađivači)
 - Hosting i baza podataka: [MonsterASP.NET / pružalac hostinga, lokacija].
 - Web hosting: Vercel Inc. (statična web-aplikacija).
 - AI funkcije (opcionalno): Anthropic PBC, SAD — tekst razgovora i radovi za pisanje šalju se radi generisanja odgovora. [Potvrditi ugovor o obradi podataka i osnov prijenosa, npr. standardne ugovorne klauzule EU.]
 - Govorne funkcije (opcionalno): Microsoft Azure AI Speech — zvuk se šalje radi prepoznavanja i mi ga ne pohranjujemo. [Potvrditi regiju.]
-- Pretplate: RevenueCat Inc., Apple, Google.
 - Obavještenja: Expo (650 Industries), Apple Push Notification Service, Firebase Cloud Messaging.
 - Slanje e-maila: [SMTP pružalac].
 
@@ -37,7 +35,6 @@ Ne prodajemo lične podatke, ne prikazujemo reklame i ne koristimo reklamne ni S
 - Glasovni snimci: obrađuju se u stvarnom vremenu i ne pohranjuju se na našim serverima.
 - Istekle sesije prijave i zapisi sinhronizacije: automatski se brišu u roku od 30–60 dana.
 - Tehnički zapisi: [30] dana.
-- Evidencija kupovina: koliko zahtijevaju poreski propisi.
 
 ## 5. Vaša prava
 Imate pravo na pristup, ispravku, izvoz (Profil → Privatnost → Izvezi moje podatke) i brisanje (Profil → Privatnost → Izbriši račun) podataka, ograničenje ili prigovor na obradu, povlačenje pristanka u bilo kojem trenutku i žalbu nadzornom organu. Kontakt: [e-mail za privatnost].

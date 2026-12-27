@@ -266,15 +266,27 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
     }
 
     [Fact]
-    public async Task Sandbox_subscription_unlocks_premium()
+    public async Task App_is_free_every_user_has_full_access_and_billing_endpoints_are_gone()
     {
         var client = await factory.GuestAsync();
-        var plans = await client.GetFromJsonAsync<JsonArray>("/api/v1/subscriptions/plans?ui=en");
-        var key = plans![0]!["key"]!.GetValue<string>();
-        var bought = await client.PostAsJsonAsync("/api/v1/subscriptions/sandbox/purchase", new { planKey = key });
-        bought.StatusCode.Should().Be(HttpStatusCode.OK);
-        var status = await client.GetFromJsonAsync<JsonObject>("/api/v1/subscriptions/me");
-        status!["entitlements"]!.AsArray().Should().Contain(e => e!["key"]!.GetValue<string>() == "premium" && e["active"]!.GetValue<bool>());
+        await FirstLesson(client);
+
+        var me = await client.GetFromJsonAsync<JsonObject>("/api/v1/me");
+        me!["entitlements"]!.AsArray().Should().ContainSingle(e => e!["key"]!.GetValue<string>() == "premium" && e["active"]!.GetValue<bool>());
+
+        var ai = await client.GetFromJsonAsync<JsonObject>("/api/v1/ai/status");
+        ai!["premium"]!.GetValue<bool>().Should().BeTrue("there is no paid tier: everyone gets the same full access");
+        ai["dailyLimit"]!.GetValue<int>().Should().Be(200);
+
+        // Offline downloads are unlimited, whatever the client says it already has.
+        var manifest = await client.GetFromJsonAsync<JsonObject>($"/api/v1/content/manifest?courseId={Course}");
+        var chapterId = manifest!["chapters"]!.AsArray()[0]!["chapterId"]!.GetValue<string>();
+        (await client.GetAsync($"/api/v1/content/chapters/{chapterId}?courseId={Course}&downloaded=50")).StatusCode.Should().Be(HttpStatusCode.OK);
+
+        foreach (var path in new[] { "/api/v1/subscriptions/plans?ui=en", "/api/v1/subscriptions/me" })
+            (await client.GetAsync(path)).StatusCode.Should().Be(HttpStatusCode.NotFound);
+        (await client.PostAsJsonAsync("/api/v1/subscriptions/sandbox/purchase", new { planKey = "premium_monthly" })).StatusCode.Should().Be(HttpStatusCode.NotFound);
+        (await client.PostAsJsonAsync("/api/v1/webhooks/revenuecat", new { @event = new { id = "x" } })).StatusCode.Should().Be(HttpStatusCode.NotFound);
     }
 
     [Fact]

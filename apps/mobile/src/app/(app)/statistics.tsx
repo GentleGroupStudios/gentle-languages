@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { useActiveCourse, useLang, useStatistics } from '@/api/hooks';
 import { BarChart, MasteryBars, StreakCalendar } from '@/components/charts';
 import { Card, QueryView, Screen, Section, Segmented, StatTile, Text } from '@/components/ui';
@@ -21,9 +22,14 @@ export default function Statistics() {
   const [metric, setMetric] = useState<'minutes' | 'xp'>('minutes');
   const [scope, setScope] = useState<'course' | 'all'>('course');
   const q = useStatistics(scope === 'course' ? courseId : null, range);
+  // Six tiles: 2 or 3 per row, so no tile is left alone on a stretched row (5 used to fit a tablet column).
+  const [tilesWidth, setTilesWidth] = useState(0);
+  const tileCols = tilesWidth >= 520 ? 3 : 2;
+  const tileWidth = tilesWidth ? Math.floor((tilesWidth - 10 * (tileCols - 1)) / tileCols) - 1 : 130;
 
   return (
     <Screen back title={t('stats.title')} refreshing={q.isRefetching} onRefresh={() => void q.refetch()}>
+      <PageIntro art="tomo-streak-lantern" artWidth={92} lead={t('intro.stats')} />
       <Segmented label={t('stats.range')} value={range} onChange={setRange} options={(['week', 'month', 'year', 'all'] as Range[]).map((r) => ({ value: r, label: t(`stats.ranges.${r}`) }))} />
       {courseId ? <Segmented label={t('stats.scope')} value={scope} onChange={setScope} options={[{ value: 'course', label: t('stats.thisCourse') }, { value: 'all', label: t('stats.allCourses') }]} /> : null}
       <QueryView query={q}>
@@ -34,13 +40,13 @@ export default function Statistics() {
           const delta = prev ? (total - prev) / prev : null;
           return (
             <>
-              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
-                <StatTile icon="clock" value={formatNumber(s.totals.minutes, lang)} label={t('stats.minutes')} />
-                <StatTile icon="star" value={formatNumber(s.totals.xp, lang)} label={t('stats.xp')} tone="accent" />
-                <StatTile icon="check" value={formatNumber(s.totals.lessonsCompleted, lang)} label={t('stats.lessons')} tone="success" />
-                <StatTile icon="cards" value={formatNumber(s.totals.wordsLearned, lang)} label={t('stats.words')} tone="info" />
-                <StatTile icon="target" value={formatPercent(scoreRatio(s.totals.accuracy), lang)} label={t('stats.accuracy')} />
-                <StatTile icon="flame" value={formatNumber(s.streak.current, lang)} label={t('home.streakDays', { count: s.streak.current })} tone="accent" />
+              <View onLayout={(e) => setTilesWidth(e.nativeEvent.layout.width)} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+                <StatTile icon="clock" value={formatNumber(s.totals.minutes, lang)} label={t('stats.minutes')} minWidth={tileWidth} />
+                <StatTile icon="star" value={formatNumber(s.totals.xp, lang)} label={t('stats.xp')} tone="accent" minWidth={tileWidth} />
+                <StatTile icon="check" value={formatNumber(s.totals.lessonsCompleted, lang)} label={t('stats.lessons')} tone="success" minWidth={tileWidth} />
+                <StatTile icon="cards" value={formatNumber(s.totals.wordsLearned, lang)} label={t('stats.words')} tone="info" minWidth={tileWidth} />
+                <StatTile icon="target" value={formatPercent(scoreRatio(s.totals.accuracy), lang)} label={t('stats.accuracy')} minWidth={tileWidth} />
+                <StatTile icon="flame" value={formatNumber(s.streak.current, lang)} label={t('home.streakDays', { count: s.streak.current })} tone="accent" minWidth={tileWidth} />
               </View>
 
               <Card>

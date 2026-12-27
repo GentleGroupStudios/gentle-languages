@@ -17,17 +17,15 @@ Last updated: December 2026 · Version 2026-12-draft
 | Device push token and platform | Sending the reminders you enabled | Art. 6(1)(a) consent, revocable in settings |
 | AI tutor conversations and texts submitted for writing feedback | Generating tutor replies and feedback | Art. 6(1)(b); only when you use these features |
 | Voice recordings in speaking exercises | Speech recognition and pronunciation feedback | Art. 6(1)(b); only when you use these features |
-| Subscription status (from Apple, Google via RevenueCat) | Unlocking premium features | Art. 6(1)(b) |
 | Technical logs: IP address, request time, errors | Security, abuse prevention, troubleshooting | Art. 6(1)(f) legitimate interest |
 
-We do not sell personal data, show advertising, or use third-party advertising or tracking SDKs.
+We do not sell personal data, show advertising, or use third-party advertising or tracking SDKs. Gentlingo is free of charge; we do not process payment or purchase data.
 
 ## 3. Service providers (processors)
 - Hosting and database: [MonsterASP.NET / hosting provider, location].
 - Web hosting: Vercel Inc. (static web app).
 - AI features (optional): Anthropic PBC, USA — conversation text and writing submissions are sent to generate a reply. [Confirm data processing agreement and transfer mechanism, e.g. EU Standard Contractual Clauses.]
 - Speech features (optional): Microsoft Azure AI Speech — audio is sent for recognition and is not stored by us. [Confirm region.]
-- Subscriptions: RevenueCat Inc., Apple, Google.
 - Push notifications: Expo (650 Industries), Apple Push Notification service, Firebase Cloud Messaging.
 - Email delivery: [SMTP provider].
 
@@ -37,7 +35,6 @@ We do not sell personal data, show advertising, or use third-party advertising o
 - Voice recordings: processed in real time and not stored on our servers.
 - Expired sign-in sessions and sync logs: deleted automatically within 30–60 days.
 - Technical logs: [30] days.
-- Purchase records: as required by tax law.
 
 ## 5. Your rights
 You can access, correct, export (Profile → Privacy → Export my data) and delete (Profile → Privacy → Delete account) your data, restrict or object to processing, withdraw consent at any time, and complain to a supervisory authority. Contact: [privacy email].

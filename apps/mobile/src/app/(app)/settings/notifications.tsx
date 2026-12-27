@@ -54,8 +54,8 @@ export default function NotificationSettings() {
             </Card>
             {quiet ? (
               <>
-                <TimeChooser label={t('notifications.quietFrom')} value={s.quietHoursStart!} onChange={(v) => update.mutate({ quietHoursStart: v })} />
-                <TimeChooser label={t('notifications.quietTo')} value={s.quietHoursEnd!} onChange={(v) => update.mutate({ quietHoursEnd: v })} />
+                <TimeChooser label={t('notifications.quietFrom')} showLabel value={s.quietHoursStart!} onChange={(v) => update.mutate({ quietHoursStart: v })} />
+                <TimeChooser label={t('notifications.quietTo')} showLabel value={s.quietHoursEnd!} onChange={(v) => update.mutate({ quietHoursEnd: v })} />
                 {reminderInQuiet ? <Text variant="caption" color="warning">{t('notifications.reminderShifted')}</Text> : null}
               </>
             ) : null}

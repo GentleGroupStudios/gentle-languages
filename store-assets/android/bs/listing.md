@@ -5,13 +5,13 @@
 Gentlingo: Učite jezike
 
 ## Short description
-6 jezika od A1 do C1: kratke lekcije i pametno ponavljanje, na vašem jeziku
+Učite bilo koji od 6 jezika iz bilo kojeg drugog, A1–C1. Besplatno i mirno
 
 ## Release notes (1.0)
-Dobro došli u Gentlingo! Prva verzija donosi šest jezika, 30 jezičkih kombinacija, kompletne kurseve od A1 do C1, ponavljanje u razmacima i učenje bez interneta. Radujemo se vašim utiscima.
+Dobro došli u Gentlingo! Prva verzija donosi šest jezika, 30 jezičkih kombinacija, kompletne kurseve od A1 do C1, ponavljanje u razmacima i učenje bez interneta. Sve je besplatno, bez pretplate i bez reklama. Radujemo se vašim utiscima.
 
 ## Full description
-Gentlingo je smiren način da naučite novi jezik. Kratke lekcije, pametna ponavljanja i mnogo vježbe vode vas korak po korak od prvih riječi (A1) do sigurnog, bogatog izražavanja (C1). Bez reklama. Bez pritiska.
+Gentlingo je smiren način da naučite novi jezik. Kratke lekcije, pametna ponavljanja i mnogo vježbe vode vas korak po korak od prvih riječi (A1) do sigurnog, bogatog izražavanja (C1). Potpuno besplatno: bez pretplate, bez kupovine u aplikaciji i bez reklama. Bez pritiska.
 
 UČITE IZ JEZIKA KOJI VEĆ GOVORITE
 • Šest jezika: engleski, njemački, turski, bosanski, španski i francuski
@@ -44,7 +44,7 @@ UČITE GDJE GOD STE
 • Preuzmite poglavlja i nastavite učiti bez interneta; napredak se sinhronizuje kada ponovo budete online
 
 VAŠI PODACI SU VAŠI
-• Bez reklama, a vaši podaci se nikada ne prodaju
+• Vaši podaci se nikada ne prodaju
 • Izvezite ili izbrišite svoje podatke u bilo kojem trenutku u aplikaciji
 
 Dobro je znati: naši kursevi su novi i stalno ih usavršavamo. Certifikati u aplikaciji potvrđuju završene provjere u aplikaciji; nisu zvanične jezičke kvalifikacije.
@@ -62,8 +62,3 @@ AI TUTOR
 GOVORITE SIGURNO
 • Snimite se i dobijte povratnu informaciju o izgovoru (za podržane jezike)
 • Slušajte glasove prirodnog zvuka
-
-### Optional block: premium
-<!-- Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products). Append to the end of the description, before the "Good to know" paragraph is fine too. -->
-GENTLINGO PREMIUM (OPCIONALNO)
-Učenje ostaje dostupno i bez pretplate. Premium donosi neograničen broj poglavlja za učenje bez interneta i veća dnevna AI ograničenja. Plaćanje se naplaćuje preko vašeg Apple ID-a ili Google računa. Pretplata se automatski obnavlja ako se ne otkaže najmanje 24 sata prije kraja tekućeg perioda; upravljati njome ili je otkazati možete u postavkama računa u trgovini.

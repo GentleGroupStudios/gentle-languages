@@ -11,11 +11,11 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo } from 'react';
 import { View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { SafeAreaInsetsContext, SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { queryClient, wireQueryManagers } from '@/api/queryClient';
 import { BootSplash } from '@/components/nav/BootSplash';
-import { OfflineBanner, ToastHost } from '@/components/ui';
+import { OfflineBanner, ToastHost, useOfflineBannerVisible } from '@/components/ui';
 import { ThemeProvider, useTheme } from '@/design/theme';
 import { AppEffects } from '@/features/session/AppEffects';
 import { bootstrapSession } from '@/features/session/bootstrap';
@@ -36,26 +36,32 @@ function RootNavigator() {
     return { ...base, colors: { ...base.colors, primary: theme.colors.primary, background: theme.colors.background, card: theme.colors.surface, text: theme.colors.text, border: theme.colors.border, notification: theme.colors.accent } };
   }, [theme]);
   const signedIn = status === 'signedIn';
+  const insets = useSafeAreaInsets();
+  const bannerShown = useOfflineBannerVisible();
+  // while the offline banner is shown it owns the status-bar inset, so screens below don't leave a second gap
+  const screenInsets = useMemo(() => (bannerShown ? { ...insets, top: 0 } : insets), [bannerShown, insets]);
 
   return (
     <NavThemeProvider value={navTheme}>
       <StatusBar style={theme.scheme === 'dark' ? 'light' : 'dark'} />
       <View style={{ flex: 1, backgroundColor: theme.colors.background }}>
-        <OfflineBanner />
-        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.background }, animation: theme.reducedMotion ? 'none' : 'default' }}>
-          <Stack.Protected guard={!signedIn} redirectTo={onboarded ? '(app)' : 'onboarding'}>
-            <Stack.Screen name="(auth)" />
-          </Stack.Protected>
-          <Stack.Protected guard={signedIn && !onboarded} redirectTo={signedIn ? '(app)' : '(auth)'}>
-            <Stack.Screen name="onboarding" options={{ gestureEnabled: false }} />
-          </Stack.Protected>
-          <Stack.Protected guard={signedIn && onboarded} redirectTo={signedIn ? 'onboarding' : '(auth)'}>
-            <Stack.Screen name="(app)" />
-          </Stack.Protected>
-          <Stack.Screen name="legal/[doc]" />
-          <Stack.Screen name="reset-password" />
-          <Stack.Screen name="verify-email" />
-        </Stack>
+        <OfflineBanner topInset={insets.top} />
+        <SafeAreaInsetsContext.Provider value={screenInsets}>
+          <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.background }, animation: theme.reducedMotion ? 'none' : 'default' }}>
+            <Stack.Protected guard={!signedIn} redirectTo={onboarded ? '(app)' : 'onboarding'}>
+              <Stack.Screen name="(auth)" />
+            </Stack.Protected>
+            <Stack.Protected guard={signedIn && !onboarded} redirectTo={signedIn ? '(app)' : '(auth)'}>
+              <Stack.Screen name="onboarding" options={{ gestureEnabled: false }} />
+            </Stack.Protected>
+            <Stack.Protected guard={signedIn && onboarded} redirectTo={signedIn ? 'onboarding' : '(auth)'}>
+              <Stack.Screen name="(app)" />
+            </Stack.Protected>
+            <Stack.Screen name="legal/[doc]" />
+            <Stack.Screen name="reset-password" />
+            <Stack.Screen name="verify-email" />
+          </Stack>
+        </SafeAreaInsetsContext.Provider>
         <AppEffects />
         <ToastHost />
       </View>

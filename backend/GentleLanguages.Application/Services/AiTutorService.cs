@@ -12,7 +12,7 @@ namespace GentleLanguages.Application.Services;
 /// Shared quota and cost guard for every AI feature. Counts per-user daily usage and stops all calls
 /// once the platform-wide daily cost limit is reached.
 /// </summary>
-public class AiUsageGuard(IAppDbContext db, IOptions<AiOptions> options, SubscriptionService subscriptions, TimeProvider clock)
+public class AiUsageGuard(IAppDbContext db, IOptions<AiOptions> options, TimeProvider clock)
 {
     private readonly AiOptions _o = options.Value;
 
@@ -20,13 +20,11 @@ public class AiUsageGuard(IAppDbContext db, IOptions<AiOptions> options, Subscri
 
     public async Task<(int used, int limit, bool premium)> QuotaAsync(Guid userId, string feature, CancellationToken ct)
     {
-        var premium = await subscriptions.IsPremiumAsync(userId, ct);
-        var limit = feature == "writing"
-            ? (premium ? _o.PremiumDailyWritingEvaluations : _o.FreeDailyWritingEvaluations)
-            : (premium ? _o.PremiumDailyMessages : _o.FreeDailyMessages);
+        // Gentlingo is free: one fair-use limit for every user; "premium" stays true for older clients.
+        var limit = feature == "writing" ? _o.DailyWritingEvaluations : _o.DailyMessages;
         var today = Today;
         var used = await db.AiUsageRecords.CountAsync(u => u.UserId == userId && u.Date == today && u.Feature == feature, ct);
-        return (used, limit, premium);
+        return (used, limit, true);
     }
 
     public async Task EnsureAllowedAsync(Guid userId, string feature, IAiProvider provider, CancellationToken ct)

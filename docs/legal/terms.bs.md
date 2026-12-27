@@ -13,8 +13,8 @@ Gentlingo je aplikacija za učenje jezika s kursevima engleskog, njemačkog, tur
 ## 3. Računi
 Možete učiti kao gost ili se registrovati e-mail adresom. Čuvajte lozinku u tajnosti. Račun možete izbrisati u bilo kojem trenutku u aplikaciji.
 
-## 4. Besplatne i premium funkcije
-Osnovno učenje je besplatno. Premium pretplate (mjesečne ili godišnje) otključavaju dodatne funkcije, kao što su prošireni AI razgovori i preuzimanja za rad bez interneta. Pretplate se kupuju i upravljaju putem Apple App Storea ili Google Playa i automatski se obnavljaju dok se ne otkažu u postavkama trgovine. Za plaćanje, otkazivanje i povrat novca važe uslovi odgovarajuće trgovine.
+## 4. Besplatno korištenje
+Gentlingo je besplatan. Sve funkcije dostupne su svim korisnicima bez pretplate, kupovine u aplikaciji ili reklama. Kako bi usluga ostala dostupna svima, za AI funkcije mogu važiti dnevna ograničenja korištenja koja su jednaka za sve korisnike.
 
 ## 5. AI i govorne funkcije
 Odgovori AI tutora i povratne informacije o pisanju generišu se automatski i mogu sadržavati greške. Povratna informacija o izgovoru je automatska procjena. Ništa od toga nije zvanična jezička provjera.

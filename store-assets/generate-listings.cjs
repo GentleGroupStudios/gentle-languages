@@ -6,12 +6,13 @@
 // `scripts/content/build.ts` output (1,410 lessons per course, 4,478–5,795 words per course, 70 exercise types
 // in packages/shared-types/src/exercise-types.ts).
 //
+// Gentlingo is completely free (owner decision 2026-12-27): no plans, no subscription, no in-app purchases, no trials,
+// no ads. Never add pricing, premium or trial claims to these texts.
+//
 // `desc` is the main description. It is true for a build WITHOUT the optional providers (no AI tutor, no cloud
-// speech, no subscription). The `optional` blocks may be appended only if the matching feature is live in the
-// submitted build:
+// speech). The `optional` blocks may be appended only if the matching feature is live in the submitted build:
 //   ai       -> Ai:Provider=anthropic + Ai:ApiKey on the server (AI tutor, role-play, writing feedback)
 //   speech   -> Speech:Provider=azure + Speech:Key/Region on the server (pronunciation feedback, neural voices)
-//   premium  -> Billing:MonetizationEnabled=true + RevenueCat keys + store products (paid subscription)
 // The script checks that `desc` + all optional blocks together still fit into 4,000 characters.
 const fs = require('fs');
 const path = require('path');
@@ -19,12 +20,12 @@ const path = require('path');
 const L = {
   en: {
     name: 'Gentlingo: Learn Languages',
-    subtitle: 'Calm daily lessons, A1 to C1',
+    subtitle: 'Any of 6 languages, from yours',
     promo: 'English, German, Turkish, Bosnian, Spanish or French: learn any of them from any other, with every explanation in the language you already speak.',
-    short: '6 languages, A1 to C1: short lessons, smart reviews, explained in your language',
+    short: 'Learn any of 6 languages from any other, A1 to C1. Free, calm, in your language',
     keywords: 'german,english,turkish,bosnian,spanish,french,vocabulary,grammar,cefr,flashcards,speak,study',
-    whatsNew: 'Welcome to Gentlingo! Our first release brings six languages, 30 language pairs, full A1–C1 courses, spaced-repetition reviews and offline learning. We would love to hear what you think.',
-    desc: `Gentlingo is the calm way to learn a new language. Short lessons, smart reviews and plenty of practice take you step by step from your very first words (A1) to confident, nuanced language (C1). No ads. No pressure.
+    whatsNew: 'Welcome to Gentlingo! Our first release brings six languages, 30 language pairs, full A1–C1 courses, spaced-repetition reviews and offline learning. Everything is free, with no subscription and no ads. We would love to hear what you think.',
+    desc: `Gentlingo is the calm way to learn a new language. Short lessons, smart reviews and plenty of practice take you step by step from your very first words (A1) to confident, nuanced language (C1). Completely free: no subscription, no in-app purchases and no ads. No pressure.
 
 LEARN FROM THE LANGUAGE YOU ALREADY SPEAK
 • Six languages: English, German, Turkish, Bosnian, Spanish and French
@@ -57,7 +58,7 @@ LEARN ANYWHERE
 • Download chapters and keep learning offline; your progress syncs when you are back online
 
 YOUR DATA STAYS YOURS
-• No ads, and your data is never sold
+• Your data is never sold
 • Export or delete your data at any time in the app
 
 Good to know: our courses are new and we keep refining them. Certificates in the app confirm completed in-app assessments; they are not official language qualifications.`,
@@ -69,19 +70,17 @@ Good to know: our courses are new and we keep refining them. Certificates in the
       speech: `SPEAK WITH CONFIDENCE
 • Record yourself and get pronunciation feedback (for supported languages)
 • Listen to natural-sounding voices`,
-      premium: `GENTLINGO PREMIUM (OPTIONAL)
-Learning stays available without a subscription. Premium adds unlimited offline chapters and higher daily AI limits. Payment is charged to your Apple ID or Google account. The subscription renews automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel it in your store account settings.`,
     },
   },
 
   de: {
     name: 'Gentlingo: Sprachen lernen',
-    subtitle: 'Ruhig lernen von A1 bis C1',
+    subtitle: '6 Sprachen, jede aus jeder',
     promo: 'Englisch, Deutsch, Türkisch, Bosnisch, Spanisch oder Französisch: Lerne jede Sprache aus jeder anderen heraus – mit allen Erklärungen in deiner Sprache.',
-    short: '6 Sprachen von A1 bis C1: kurze Lektionen, kluge Wiederholung, in deiner Sprache',
+    short: 'Lerne jede von 6 Sprachen aus jeder anderen, A1 bis C1. Kostenlos und ruhig',
     keywords: 'englisch,deutsch,türkisch,bosnisch,spanisch,französisch,vokabeln,grammatik,ger,karteikarten',
-    whatsNew: 'Willkommen bei Gentlingo! Die erste Version bringt sechs Sprachen, 30 Sprachkombinationen, vollständige Kurse von A1 bis C1, verteilte Wiederholung und Offline-Lernen. Wir freuen uns auf dein Feedback.',
-    desc: `Gentlingo ist der entspannte Weg zu einer neuen Sprache. Kurze Lektionen, kluge Wiederholungen und viel Übung führen dich Schritt für Schritt von den ersten Wörtern (A1) bis zu sicherer, nuancierter Sprache (C1). Ohne Werbung. Ohne Druck.
+    whatsNew: 'Willkommen bei Gentlingo! Die erste Version bringt sechs Sprachen, 30 Sprachkombinationen, vollständige Kurse von A1 bis C1, verteilte Wiederholung und Offline-Lernen. Alles ist kostenlos, ohne Abo und ohne Werbung. Wir freuen uns auf dein Feedback.',
+    desc: `Gentlingo ist der entspannte Weg zu einer neuen Sprache. Kurze Lektionen, kluge Wiederholungen und viel Übung führen dich Schritt für Schritt von den ersten Wörtern (A1) bis zu sicherer, nuancierter Sprache (C1). Komplett kostenlos: kein Abo, keine In-App-Käufe und keine Werbung. Ohne Druck.
 
 LERNE AUS DER SPRACHE, DIE DU SCHON SPRICHST
 • Sechs Sprachen: Englisch, Deutsch, Türkisch, Bosnisch, Spanisch und Französisch
@@ -114,7 +113,7 @@ LERNEN, WO DU WILLST
 • Kapitel herunterladen und offline weiterlernen; dein Fortschritt wird synchronisiert, sobald du wieder online bist
 
 DEINE DATEN GEHÖREN DIR
-• Keine Werbung, und deine Daten werden nie verkauft
+• Deine Daten werden nie verkauft
 • Exportiere oder lösche deine Daten jederzeit in der App
 
 Gut zu wissen: Unsere Kurse sind neu und werden laufend verfeinert. Zertifikate in der App bestätigen abgeschlossene In-App-Tests; sie sind keine offiziellen Sprachnachweise.`,
@@ -126,19 +125,17 @@ Gut zu wissen: Unsere Kurse sind neu und werden laufend verfeinert. Zertifikate 
       speech: `SICHER SPRECHEN
 • Nimm dich auf und erhalte Feedback zu deiner Aussprache (für unterstützte Sprachen)
 • Höre natürlich klingende Stimmen`,
-      premium: `GENTLINGO PREMIUM (OPTIONAL)
-Lernen bleibt auch ohne Abo möglich. Premium bietet unbegrenzt viele Offline-Kapitel und höhere tägliche KI-Limits. Die Zahlung erfolgt über deine Apple-ID bzw. dein Google-Konto. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt wird; verwalten oder kündigen kannst du es in den Einstellungen deines Store-Kontos.`,
     },
   },
 
   tr: {
     name: 'Gentlingo: Dil Öğren',
-    subtitle: 'A1’den C1’e sakin dersler',
+    subtitle: '6 dil, her biri diğerlerinden',
     promo: 'İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca veya Fransızca: Hepsini birbirinden öğrenin, tüm açıklamalar zaten konuştuğunuz dilde.',
-    short: 'A1’den C1’e 6 dil: kısa dersler, akıllı tekrar, açıklamalar kendi dilinizde',
+    short: '6 dilden birini diğer herhangi birinden öğrenin, A1–C1. Ücretsiz ve sakin',
     keywords: 'almanca,ingilizce,ispanyolca,fransızca,boşnakça,kelime,dilbilgisi,kelime kartı,konuşma',
-    whatsNew: 'Gentlingo’ya hoş geldiniz! İlk sürümde altı dil, 30 dil çifti, A1’den C1’e eksiksiz kurslar, aralıklı tekrar ve çevrimdışı öğrenme sizi bekliyor. Görüşlerinizi duymak isteriz.',
-    desc: `Gentlingo, yeni bir dili sakin bir şekilde öğrenmenin yolu. Kısa dersler, akıllı tekrarlar ve bol alıştırma sizi ilk kelimelerinizden (A1) akıcı ve incelikli bir dil seviyesine (C1) adım adım taşır. Reklam yok. Baskı yok.
+    whatsNew: 'Gentlingo’ya hoş geldiniz! İlk sürümde altı dil, 30 dil çifti, A1’den C1’e eksiksiz kurslar, aralıklı tekrar ve çevrimdışı öğrenme sizi bekliyor. Her şey ücretsizdir; abonelik ve reklam yoktur. Görüşlerinizi duymak isteriz.',
+    desc: `Gentlingo, yeni bir dili sakin bir şekilde öğrenmenin yolu. Kısa dersler, akıllı tekrarlar ve bol alıştırma sizi ilk kelimelerinizden (A1) akıcı ve incelikli bir dil seviyesine (C1) adım adım taşır. Tamamen ücretsiz: abonelik yok, uygulama içi satın alma yok, reklam yok. Baskı yok.
 
 ZATEN KONUŞTUĞUNUZ DİLDEN ÖĞRENİN
 • Altı dil: İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca
@@ -171,7 +168,7 @@ HER YERDE ÖĞRENİN
 • Bölümleri indirin ve çevrimdışı öğrenmeye devam edin; tekrar çevrimiçi olduğunuzda ilerlemeniz senkronize edilir
 
 VERİLERİNİZ SİZİN
-• Reklam yok, verileriniz asla satılmaz
+• Verileriniz asla satılmaz
 • Verilerinizi istediğiniz zaman uygulamadan dışa aktarın veya silin
 
 Bilmekte fayda var: Kurslarımız yeni ve sürekli geliştiriliyor. Uygulamadaki sertifikalar, uygulama içi değerlendirmelerin tamamlandığını gösterir; resmî dil yeterlilik belgesi değildir.`,
@@ -183,19 +180,17 @@ Bilmekte fayda var: Kurslarımız yeni ve sürekli geliştiriliyor. Uygulamadaki
       speech: `KENDİNİZDEN EMİN KONUŞUN
 • Sesinizi kaydedin ve telaffuzunuz hakkında geri bildirim alın (desteklenen dillerde)
 • Doğal sesli seslendirmeleri dinleyin`,
-      premium: `GENTLINGO PREMIUM (İSTEĞE BAĞLI)
-Abonelik olmadan da öğrenmeye devam edebilirsiniz. Premium sınırsız çevrimdışı bölüm ve daha yüksek günlük yapay zekâ sınırları sunar. Ödeme Apple Kimliğinizden veya Google hesabınızdan alınır. Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; mağaza hesabı ayarlarınızdan yönetebilir veya iptal edebilirsiniz.`,
     },
   },
 
   bs: {
     name: 'Gentlingo: Učite jezike',
-    subtitle: 'Mirno učenje od A1 do C1',
+    subtitle: '6 jezika, svaki iz svakog',
     promo: 'Engleski, njemački, turski, bosanski, španski ili francuski: učite bilo koji od njih iz bilo kojeg drugog, uz sva objašnjenja na jeziku koji već govorite.',
-    short: '6 jezika od A1 do C1: kratke lekcije i pametno ponavljanje, na vašem jeziku',
+    short: 'Učite bilo koji od 6 jezika iz bilo kojeg drugog, A1–C1. Besplatno i mirno',
     keywords: 'njemački,engleski,turski,španski,francuski,riječi,gramatika,kartice,vokabular,govor',
-    whatsNew: 'Dobro došli u Gentlingo! Prva verzija donosi šest jezika, 30 jezičkih kombinacija, kompletne kurseve od A1 do C1, ponavljanje u razmacima i učenje bez interneta. Radujemo se vašim utiscima.',
-    desc: `Gentlingo je smiren način da naučite novi jezik. Kratke lekcije, pametna ponavljanja i mnogo vježbe vode vas korak po korak od prvih riječi (A1) do sigurnog, bogatog izražavanja (C1). Bez reklama. Bez pritiska.
+    whatsNew: 'Dobro došli u Gentlingo! Prva verzija donosi šest jezika, 30 jezičkih kombinacija, kompletne kurseve od A1 do C1, ponavljanje u razmacima i učenje bez interneta. Sve je besplatno, bez pretplate i bez reklama. Radujemo se vašim utiscima.',
+    desc: `Gentlingo je smiren način da naučite novi jezik. Kratke lekcije, pametna ponavljanja i mnogo vježbe vode vas korak po korak od prvih riječi (A1) do sigurnog, bogatog izražavanja (C1). Potpuno besplatno: bez pretplate, bez kupovine u aplikaciji i bez reklama. Bez pritiska.
 
 UČITE IZ JEZIKA KOJI VEĆ GOVORITE
 • Šest jezika: engleski, njemački, turski, bosanski, španski i francuski
@@ -228,7 +223,7 @@ UČITE GDJE GOD STE
 • Preuzmite poglavlja i nastavite učiti bez interneta; napredak se sinhronizuje kada ponovo budete online
 
 VAŠI PODACI SU VAŠI
-• Bez reklama, a vaši podaci se nikada ne prodaju
+• Vaši podaci se nikada ne prodaju
 • Izvezite ili izbrišite svoje podatke u bilo kojem trenutku u aplikaciji
 
 Dobro je znati: naši kursevi su novi i stalno ih usavršavamo. Certifikati u aplikaciji potvrđuju završene provjere u aplikaciji; nisu zvanične jezičke kvalifikacije.`,
@@ -240,19 +235,17 @@ Dobro je znati: naši kursevi su novi i stalno ih usavršavamo. Certifikati u ap
       speech: `GOVORITE SIGURNO
 • Snimite se i dobijte povratnu informaciju o izgovoru (za podržane jezike)
 • Slušajte glasove prirodnog zvuka`,
-      premium: `GENTLINGO PREMIUM (OPCIONALNO)
-Učenje ostaje dostupno i bez pretplate. Premium donosi neograničen broj poglavlja za učenje bez interneta i veća dnevna AI ograničenja. Plaćanje se naplaćuje preko vašeg Apple ID-a ili Google računa. Pretplata se automatski obnavlja ako se ne otkaže najmanje 24 sata prije kraja tekućeg perioda; upravljati njome ili je otkazati možete u postavkama računa u trgovini.`,
     },
   },
 
   es: {
     name: 'Gentlingo: Aprende idiomas',
-    subtitle: 'Aprende con calma, A1 a C1',
+    subtitle: '6 idiomas, cada uno desde otro',
     promo: 'Inglés, alemán, turco, bosnio, español o francés: aprende cualquiera de ellos desde cualquier otro, con todas las explicaciones en el idioma que ya hablas.',
-    short: '6 idiomas del A1 al C1: lecciones breves y repasos inteligentes, en tu idioma',
+    short: 'Aprende cualquiera de 6 idiomas desde otro, del A1 al C1. Gratis y con calma',
     keywords: 'inglés,alemán,francés,turco,bosnio,vocabulario,gramática,mcer,tarjetas,hablar,estudiar',
-    whatsNew: '¡Te damos la bienvenida a Gentlingo! La primera versión trae seis idiomas, 30 combinaciones, cursos completos del A1 al C1, repaso espaciado y aprendizaje sin conexión. Nos encantará conocer tu opinión.',
-    desc: `Gentlingo es la forma tranquila de aprender un idioma nuevo. Lecciones breves, repasos inteligentes y mucha práctica te llevan paso a paso desde tus primeras palabras (A1) hasta un idioma seguro y lleno de matices (C1). Sin anuncios. Sin presión.
+    whatsNew: '¡Te damos la bienvenida a Gentlingo! La primera versión trae seis idiomas, 30 combinaciones, cursos completos del A1 al C1, repaso espaciado y aprendizaje sin conexión. Todo es gratis, sin suscripción y sin anuncios. Nos encantará conocer tu opinión.',
+    desc: `Gentlingo es la forma tranquila de aprender un idioma nuevo. Lecciones breves, repasos inteligentes y mucha práctica te llevan paso a paso desde tus primeras palabras (A1) hasta un idioma seguro y lleno de matices (C1). Totalmente gratis: sin suscripción, sin compras dentro de la app y sin anuncios. Sin presión.
 
 APRENDE DESDE EL IDIOMA QUE YA HABLAS
 • Seis idiomas: inglés, alemán, turco, bosnio, español y francés
@@ -285,7 +278,7 @@ APRENDE DONDE QUIERAS
 • Descarga capítulos y sigue aprendiendo sin conexión; tu progreso se sincroniza al volver a estar en línea
 
 TUS DATOS SON TUYOS
-• Sin anuncios, y nunca vendemos tus datos
+• Nunca vendemos tus datos
 • Exporta o elimina tus datos cuando quieras desde la aplicación
 
 Conviene saber: nuestros cursos son nuevos y los seguimos mejorando. Los certificados de la aplicación confirman evaluaciones completadas dentro de ella; no son titulaciones oficiales de idiomas.`,
@@ -297,19 +290,17 @@ Conviene saber: nuestros cursos son nuevos y los seguimos mejorando. Los certifi
       speech: `HABLA CON CONFIANZA
 • Grábate y recibe comentarios sobre tu pronunciación (en los idiomas compatibles)
 • Escucha voces de sonido natural`,
-      premium: `GENTLINGO PREMIUM (OPCIONAL)
-Puedes seguir aprendiendo sin suscripción. Premium añade capítulos sin conexión ilimitados y límites diarios de IA más altos. El pago se carga a tu ID de Apple o a tu cuenta de Google. La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual; puedes gestionarla o cancelarla en los ajustes de tu cuenta de la tienda.`,
     },
   },
 
   fr: {
     name: 'Gentlingo – Cours de langues',
-    subtitle: 'Apprendre en douceur, A1 à C1',
+    subtitle: 'Chaque langue depuis la vôtre',
     promo: 'Anglais, allemand, turc, bosnien, espagnol ou français : apprenez chacune de ces langues depuis n’importe quelle autre, avec toutes les explications dans votre langue.',
-    short: '6 langues du A1 au C1 : leçons courtes, révisions malines, dans votre langue',
+    short: 'Apprenez l’une des 6 langues depuis n’importe quelle autre, A1 à C1. Gratuit',
     keywords: 'anglais,allemand,espagnol,turc,bosnien,vocabulaire,grammaire,cecrl,cartes,parler,apprendre',
-    whatsNew: 'Bienvenue sur Gentlingo ! Cette première version propose six langues, 30 combinaisons, des cours complets du A1 au C1, la répétition espacée et l’apprentissage hors ligne. Votre avis nous intéresse.',
-    desc: `Gentlingo, c’est la façon sereine d’apprendre une nouvelle langue. Des leçons courtes, des révisions intelligentes et beaucoup de pratique vous mènent pas à pas de vos premiers mots (A1) à une langue sûre et nuancée (C1). Sans publicité. Sans pression.
+    whatsNew: 'Bienvenue sur Gentlingo ! Cette première version propose six langues, 30 combinaisons, des cours complets du A1 au C1, la répétition espacée et l’apprentissage hors ligne. Tout est gratuit, sans abonnement et sans publicité. Votre avis nous intéresse.',
+    desc: `Gentlingo, c’est la façon sereine d’apprendre une nouvelle langue. Des leçons courtes, des révisions intelligentes et beaucoup de pratique vous mènent pas à pas de vos premiers mots (A1) à une langue sûre et nuancée (C1). Entièrement gratuit : sans abonnement, sans achats intégrés et sans publicité. Sans pression.
 
 APPRENEZ DEPUIS LA LANGUE QUE VOUS PARLEZ DÉJÀ
 • Six langues : anglais, allemand, turc, bosnien, espagnol et français
@@ -342,7 +333,7 @@ APPRENEZ PARTOUT
 • Téléchargez des chapitres et continuez hors ligne ; votre progression se synchronise dès votre retour en ligne
 
 VOS DONNÉES VOUS APPARTIENNENT
-• Pas de publicité, et vos données ne sont jamais vendues
+• Vos données ne sont jamais vendues
 • Exportez ou supprimez vos données à tout moment dans l’application
 
 Bon à savoir : nos cours sont récents et nous les améliorons en continu. Les certificats de l’application attestent des évaluations réussies dans l’application ; ce ne sont pas des diplômes de langue officiels.`,
@@ -354,8 +345,6 @@ Bon à savoir : nos cours sont récents et nous les améliorons en continu. Les 
       speech: `PARLEZ AVEC ASSURANCE
 • Enregistrez-vous et recevez des retours sur votre prononciation (pour les langues prises en charge)
 • Écoutez des voix au son naturel`,
-      premium: `GENTLINGO PREMIUM (FACULTATIF)
-Vous pouvez continuer à apprendre sans abonnement. Premium ajoute des chapitres hors ligne illimités et des limites quotidiennes d’IA plus élevées. Le paiement est débité de votre identifiant Apple ou de votre compte Google. L’abonnement se renouvelle automatiquement s’il n’est pas résilié au moins 24 heures avant la fin de la période en cours ; vous pouvez le gérer ou le résilier dans les réglages de votre compte de la boutique.`,
     },
   },
 };
@@ -364,7 +353,6 @@ const limits = { name: 30, subtitle: 30, promo: 170, short: 80, desc: 4000, what
 const optionalTitles = {
   ai: 'Only if the AI tutor is enabled (Ai:Provider=anthropic + API key)',
   speech: 'Only if cloud speech is enabled (Speech:Provider=azure + key/region)',
-  premium: 'Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products)',
 };
 const dir = __dirname;
 const chars = (s) => [...s].length;

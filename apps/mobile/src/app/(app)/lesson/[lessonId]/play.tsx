@@ -50,5 +50,5 @@ export default function LessonPlay() {
       </Screen>
     );
   }
-  return <ExercisePlayer exercises={q.data.lesson.exercises} title={q.data.lesson.title} onFinish={onFinish} onExit={() => router.back()} />;
+  return <ExercisePlayer exercises={q.data.lesson.exercises} title={q.data.lesson.title} onFinish={onFinish} onExit={() => (router.canGoBack() ? router.back() : router.replace('/'))} />;
 }

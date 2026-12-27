@@ -2,7 +2,6 @@ import type { ReactNode } from 'react';
 import { Image, Pressable, Text as RNText, View, type StyleProp, type ViewStyle } from 'react-native';
 import Svg, { Circle, Defs, G, Path, Pattern, Rect, Text as SvgText } from 'react-native-svg';
 
-import { brand } from '@gentlingo/brand/tokens';
 import { focusRing, type InteractionState } from '@/components/ui/focus';
 import { useTheme } from '@/design/theme';
 import { fonts } from '@/design/tokens';
@@ -11,9 +10,9 @@ const GRAIN = require('@gentlingo/brand/textures/png/paper-grain.png');
 
 /** The crisp printed edge under a postcard (brand shadow `paper`, drawn as a solid edge so it is crisp on Android too). */
 export function usePaperEdge() {
-  const { scheme, highContrast, colors } = useTheme();
+  const { highContrast, colors, tones } = useTheme();
   if (highContrast) return colors.borderStrong;
-  return scheme === 'dark' ? '#110B09' : '#E7D3B8';
+  return tones.paperEdge;
 }
 
 /** Fine paper grain behind a whole screen. Purely decorative, very low contrast, fixed (does not scroll). */
@@ -29,9 +28,8 @@ export function PaperBackground() {
 
 /** Airmail border: alternating rust/teal slanted bars, the edge of an envelope. */
 export function AirmailStripe({ height = 6, style, radiusTop = 0 }: { height?: number; style?: StyleProp<ViewStyle>; radiusTop?: number }) {
-  const { scheme } = useTheme();
-  const red = scheme === 'dark' ? '#E07A68' : brand.stampRed;
-  const teal = scheme === 'dark' ? '#86C8C9' : brand.teal;
+  const { scheme, tones } = useTheme();
+  const { red, teal } = tones.airmail;
   const w = height * 4;
   const pid = `airmail-${height}-${scheme}`;
   return (
@@ -132,16 +130,15 @@ interface PostcardProps {
  * (brand shadow `paper`). Pressing it sinks the card onto its edge.
  */
 export function Postcard({ children, onPress, accessibilityLabel, accessibilityHint, airmail, tone = 'paper', padded = true, style, contentStyle, selected, disabled, testID, tilt }: PostcardProps) {
-  const { colors, radius, scheme } = useTheme();
+  const { colors, radius, tones: tn } = useTheme();
   const edge = usePaperEdge();
-  const dark = scheme === 'dark';
   const tones = {
     paper: { bg: colors.surface, border: colors.border },
     sunken: { bg: colors.surfaceAlt, border: colors.border },
-    teal: { bg: colors.primarySoft, border: dark ? '#2C4A4C' : '#C6DDD9' },
-    mustard: { bg: colors.highlightSoft, border: dark ? '#56431F' : '#F1D79C' },
-    rust: { bg: colors.accentSoft, border: dark ? '#5E3627' : '#F1C9B5' },
-    sage: { bg: colors.successSoft, border: dark ? '#344A2C' : '#CADDB8' },
+    teal: { bg: colors.primarySoft, border: tn.primary.border },
+    mustard: { bg: colors.highlightSoft, border: tn.highlight.border },
+    rust: { bg: colors.accentSoft, border: tn.accent.border },
+    sage: { bg: colors.successSoft, border: tn.success.border },
   }[tone];
   const pad = padded === true ? 16 : padded === false ? 0 : padded;
   const r = radius.card;

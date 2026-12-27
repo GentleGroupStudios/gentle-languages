@@ -32,12 +32,12 @@ export function Chip({ label, selected, onPress, icon, tone = 'neutral', accessi
   } as const;
   const [bg, fg] = selected ? [colors.primary, colors.onPrimary] : toneMap[tone];
   const content = (
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, flexShrink: 1 }}>
       {selected && onPress ? <Icon name="check" size={16} color={fg} /> : icon ? <Icon name={icon} size={16} color={fg} /> : null}
-      <Text variant="caption" color={fg} style={{ fontWeight: '600' }}>{label}</Text>
+      <Text variant="caption" color={fg} weight="600" style={{ flexShrink: 1 }}>{label}</Text>
     </View>
   );
-  const box = { backgroundColor: bg, borderRadius: radius.pill, paddingHorizontal: size === 'sm' ? 10 : 14, minHeight: size === 'sm' ? 28 : 36, justifyContent: 'center' as const, alignSelf: 'flex-start' as const };
+  const box = { backgroundColor: bg, borderRadius: radius.pill, paddingHorizontal: size === 'sm' ? 10 : 14, minHeight: size === 'sm' ? 28 : 36, justifyContent: 'center' as const, alignSelf: 'flex-start' as const, maxWidth: '100%' as const };
   if (!onPress) return <View style={box} testID={testID}>{content}</View>;
   return (
     <Pressable

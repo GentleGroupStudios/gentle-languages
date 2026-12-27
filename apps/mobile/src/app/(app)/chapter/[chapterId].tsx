@@ -58,7 +58,12 @@ export default function ChapterOverview() {
                 </Section>
               ) : null}
               {chapter.units.map((u) => (
-                <Section key={u.id} title={t('chapter.unit', { n: u.order, title: u.title })}>
+                <Section key={u.id}>
+                  {/* unit number in Figtree (Young Serif's 1 reads like I), unit name in the serif */}
+                  <View accessible accessibilityRole="header" accessibilityLabel={t('chapter.unit', { n: u.order, title: u.title })} style={{ gap: 2 }}>
+                    <Text variant="overline" color="accent">{t('chapter.unitLabel', { n: u.order })}</Text>
+                    <Text variant="heading">{u.title}</Text>
+                  </View>
                   <View style={{ gap: 0 }}>
                     {u.lessons.map((l, i) => {
                       // only lessons whose content isn't published yet are disabled — there is no progression lock

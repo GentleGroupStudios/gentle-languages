@@ -2,11 +2,13 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 import { AccessibilityInfo, useColorScheme, type TextStyle } from 'react-native';
 
 import { useSettings } from '@/stores/preferences';
-import { elevation, fonts, getPalette, radius, spacing, typeScale, type Palette, type TypeVariant } from './tokens';
+import { elevation, fonts, getPalette, getTones, radius, spacing, typeScale, type Palette, type StationeryTones, type TypeVariant } from './tokens';
 
 export interface Theme {
   scheme: 'light' | 'dark';
   colors: Palette;
+  /** border/edge colours for tinted stationery (cards, postcards, buttons) */
+  tones: StationeryTones;
   spacing: typeof spacing;
   radius: typeof radius;
   elevation: typeof elevation;
@@ -37,7 +39,7 @@ export function buildTheme(scheme: 'light' | 'dark', fontScale: number, reducedM
   const colors = getPalette(scheme, highContrast);
   const cache = new Map<TypeVariant, TextStyle>();
   return {
-    scheme, colors, spacing, radius, elevation, fontScale, reducedMotion, highContrast,
+    scheme, colors, tones: getTones(scheme), spacing, radius, elevation, fontScale, reducedMotion, highContrast,
     type: (variant) => {
       let s = cache.get(variant);
       if (!s) {

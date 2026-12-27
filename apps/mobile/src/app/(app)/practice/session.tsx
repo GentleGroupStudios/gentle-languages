@@ -46,7 +46,7 @@ export default function PracticeSession() {
     [q.data, courseId, title, attemptId, startedAt, setRun, qc, t],
   );
 
-  if (q.data && q.data.exercises.length) return <ExercisePlayer exercises={q.data.exercises} title={title} onFinish={onFinish} onExit={() => router.back()} />;
+  if (q.data && q.data.exercises.length) return <ExercisePlayer exercises={q.data.exercises} title={title} onFinish={onFinish} onExit={() => (router.canGoBack() ? router.back() : router.replace('/'))} />;
   return (
     <Screen back title={title}>
       <QueryView query={q}>{() => <EmptyState icon="leaf" title={t('practice.emptyTitle')} message={t('practice.emptyBody')} actionLabel={t('common.back')} onAction={() => router.back()} />}</QueryView>

@@ -26,6 +26,7 @@ export interface ExercisePlayerProps {
   onExit: () => void;
   onAnswer?: (record: AnswerRecord, exercise: ExerciseDto) => void;
   exitConfirmMessage?: string;
+  exitConfirmTitle?: string;
   /** epoch ms; when reached the session finishes with the answers given so far (timed tests) */
   deadline?: number | null;
 }
@@ -34,9 +35,9 @@ export interface ExercisePlayerProps {
 /** Milliseconds since `start` (event-handler use only). */
 const elapsedMs = (start: number) => Date.now() - start;
 
-export function ExercisePlayer({ exercises, title, feedback = true, retryWrong = true, onFinish, onExit, onAnswer, exitConfirmMessage, deadline }: ExercisePlayerProps) {
+export function ExercisePlayer({ exercises, title, feedback = true, retryWrong = true, onFinish, onExit, onAnswer, exitConfirmMessage, exitConfirmTitle, deadline }: ExercisePlayerProps) {
   const { t } = useTranslation();
-  const { colors } = useTheme();
+  const { colors, reducedMotion } = useTheme();
   const insets = useSafeAreaInsets();
   // Tablets: centre short exercises vertically instead of leaving a large empty area below them.
   const { width: winW, height: winH } = useWindowDimensions();
@@ -50,6 +51,12 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
   const [confirmExit, setConfirmExit] = useState(false);
   const startedAt = useRef(0); // set when each item is shown (effect below)
   const scrollRef = useRef<ScrollViewInstance>(null);
+  // the feedback panel takes room at the bottom: keep the answered options in view instead of hiding them under it
+  useEffect(() => {
+    if (!evaluation) return;
+    const id = setTimeout(() => scrollRef.current?.scrollToEnd({ animated: !reducedMotion }), 60);
+    return () => clearTimeout(id);
+  }, [evaluation, reducedMotion]);
   const finished = useRef(false);
   const [remaining, setRemaining] = useState<number | null>(() => (deadline ? Math.max(0, deadline - Date.now()) : null));
   const item = currentItem(session);
@@ -157,7 +164,7 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
         <IconButton icon="close" variant="paper" label={t('player.exit')} onPress={() => setConfirmExit(true)} testID="player-exit" />
         {/* Tomo rides along the route as the postcards get delivered */}
         <View style={{ flex: 1, justifyContent: 'center', paddingRight: 14 }}>
-          <ProgressBar value={total ? position / total : 0} label={t('player.progress', { current: position, total })} height={12} />
+          <ProgressBar value={total ? position / total : 0} label={t('player.progress', { current: Math.min(session.index + 1, total), total })} height={12} />
           <View pointerEvents="none" style={{ position: 'absolute', left: `${(total ? position / total : 0) * 100}%`, marginLeft: -14, top: -9 }}>
             <Illustration name="tomo-head" width={30} />
           </View>
@@ -187,7 +194,7 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
       </View>
       <Dialog
         visible={confirmExit}
-        title={t('player.exitTitle')}
+        title={exitConfirmTitle ?? t('player.exitTitle')}
         message={exitConfirmMessage ?? t('player.exitMessage')}
         onDismiss={() => setConfirmExit(false)}
         actions={[

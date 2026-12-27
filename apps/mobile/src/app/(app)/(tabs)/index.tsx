@@ -8,6 +8,7 @@ import { AccountBanner } from '@/components/shared/GuestBanner';
 import {
   Button, Card, Chip, CoursePairBadge, EmptyState, ErrorState, Icon, IconButton, ProgressBar, ProgressRing, Screen, Section, Skeleton, SkeletonList, Text,
 } from '@/components/ui';
+import { levelTitle } from '@/config/languages';
 import { useTheme } from '@/design/theme';
 import { formatNumber, formatPercent } from '@/i18n/format';
 import { dailyGoalView } from '@/lib/goal';
@@ -184,7 +185,7 @@ export default function LearnHome() {
                       <LevelStamp level={l.level} size={64} collected={started} />
                       <View style={{ flex: 1, gap: 6 }}>
                         <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                          <Text variant="bodyStrong" style={{ flex: 1 }}>{l.title}</Text>
+                          <Text variant="bodyStrong" style={{ flex: 1 }}>{levelTitle(l.title)}</Text>
                           {l.state === 'completed' ? <Chip size="sm" tone="success" icon="stamp" label={t('home.collected')} /> : l.level === currentLevel ? <Chip size="sm" tone="accent" label={t('home.yourLevel')} /> : null}
                         </View>
                         <ProgressBar value={l.progressPercent / 100} label={t('home.levelProgress', { level: l.level })} color={l.state === 'completed' ? colors.success : colors.primary} />
@@ -215,19 +216,17 @@ export default function LearnHome() {
         void gamification.refetch();
         void recommendations.refetch();
       }}>
-      {/* wraps the course badge below the title on narrow screens instead of squeezing the title mid-word */}
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: 12, rowGap: 10, paddingTop: 14 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, flexGrow: 1, flexShrink: 1, flexBasis: 200 }}>
-          <Illustration name="tomo-head" width={48} plate="always" />
-          <View style={{ flexShrink: 1 }}>
-            <Text variant="caption" color="textMuted" numberOfLines={1}>{t('home.greeting', { name })}</Text>
-            <Text variant="title" accessibilityRole="header">{t('home.today')}</Text>
-          </View>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingTop: 14 }}>
+        <Illustration name="tomo-head" width={48} plate="always" />
+        {/* the title side always gets the room; the course chip is compact (flags + one name) */}
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <Text variant="caption" color="textMuted" numberOfLines={1}>{t('home.greeting', { name })}</Text>
+          <Text variant="title" accessibilityRole="header" numberOfLines={1}>{t('home.today')}</Text>
         </View>
-        <Card onPress={() => router.push('/courses')} padded={false} accessibilityLabel={t('home.switchCourse')} style={{ paddingHorizontal: 12, paddingVertical: 8, flexShrink: 0, borderRadius: 999 }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+        <Card onPress={() => router.push('/courses')} padded={false} accessibilityLabel={t('home.switchCourse')} style={{ paddingHorizontal: 10, paddingVertical: 6, borderRadius: 999, maxWidth: '55%' }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, flexShrink: 1 }}>
             <CoursePairBadge target={target} instruction={instruction} />
-            <Icon name="chevronDown" size={18} color={colors.textSubtle} />
+            <Icon name="chevronDown" size={16} color={colors.textSubtle} />
           </View>
         </Card>
       </View>

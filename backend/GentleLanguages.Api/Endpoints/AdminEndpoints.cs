@@ -30,11 +30,6 @@ public static class AdminEndpoints
             await s.SuspendAsync(id, null, false, ct);
             return Results.NoContent();
         });
-        admin.MapPost("/users/{id:guid}/entitlements", async (Guid id, GrantEntitlementRequest r, AdminService s, CancellationToken ct) =>
-        {
-            await s.GrantEntitlementAsync(id, r, ct);
-            return Results.NoContent();
-        });
 
         // ---------------------------------------------------------------- content (literal routes before {entityType})
         var content = staff.MapGroup("/content");

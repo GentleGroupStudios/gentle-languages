@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { useLang } from '@/api/hooks';
@@ -58,7 +59,7 @@ export default function Downloads() {
 
   return (
     <Screen back title={t('downloads.title')} right={list.data?.length ? <Button size="sm" variant="ghost" label={t('downloads.removeAll')} onPress={() => setConfirmAll(true)} /> : undefined}>
-      <Text color="textMuted">{t('downloads.intro')}</Text>
+      <PageIntro art="spot-lantern" lead={t('downloads.intro')} />
       {rejected.data?.length ? (
         <Card>
           <View style={{ gap: 6 }}>

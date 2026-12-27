@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { useLang, useUpdateSettings } from '@/api/hooks';
@@ -28,7 +29,7 @@ export default function Privacy() {
 
   return (
     <Screen back title={t('privacy.title')}>
-      <Text color="textMuted">{t('privacy.intro')}</Text>
+      <PageIntro art="spot-envelope" lead={t('privacy.intro')} />
       <Section title={t('privacy.consents')}>
         <QueryView query={consents} compact>
           {(list) => {

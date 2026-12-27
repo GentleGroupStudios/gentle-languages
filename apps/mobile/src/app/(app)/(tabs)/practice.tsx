@@ -64,11 +64,10 @@ export default function PracticeHome() {
               return (
                 <Card key={s.skill} onPress={() => router.push({ pathname: '/practice/session', params: { skill: s.skill } })} disabled={disabled} style={{ flexGrow: 1, flexBasis: 150 }} accessibilityLabel={t('practice.skillA11y', { skill: t(`skills.${s.skill}`), percent: formatPercent(s.mastery, lang) })}>
                   <View style={{ gap: 8 }}>
-                    <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-                      <View style={{ width: 40, height: 40, borderRadius: 12, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' }}><Icon name={skillIcon[s.skill] ?? 'target'} color={colors.primary} /></View>
-                      {s.weak ? <Chip size="sm" tone="accent" label={t('practice.weak')} /> : null}
-                    </View>
+                    <View style={{ width: 40, height: 40, borderRadius: 12, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' }}><Icon name={skillIcon[s.skill] ?? 'target'} color={colors.primary} /></View>
                     <Text variant="bodyStrong">{t(`skills.${s.skill}`)}</Text>
+                    {/* the tag gets its own line under the title so it never collides with the icon tile, even in narrow tablet columns */}
+                    {s.weak ? <View style={{ alignSelf: 'flex-start', maxWidth: '100%' }}><Chip size="sm" tone="accent" icon="target" label={t('practice.weak')} /></View> : null}
                     <ProgressBar value={s.mastery} label={t('practice.mastery')} height={6} />
                     <Text variant="caption" color="textMuted">{disabled && s.available > 0 ? t('practice.disabledInSettings') : t('practice.available', { count: s.available })}</Text>
                   </View>

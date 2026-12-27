@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { useWindowDimensions, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
+import { Flag } from '@gentlingo/brand/flags';
 
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
@@ -18,7 +19,7 @@ import { usePreferences } from '@/stores/preferences';
 export default function Welcome() {
   const { t } = useTranslation();
   const { colors } = useTheme();
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   const wide = width >= 900;
   const ui = usePreferences((s) => s.settings.interfaceLanguage);
   const update = useUpdateSettings();
@@ -42,7 +43,7 @@ export default function Welcome() {
   const hero = (
     <Postcard airmail padded={0} style={{ width: '100%', maxWidth: wide ? 520 : 460, alignSelf: 'center' }}>
       <View style={{ alignItems: 'center', paddingTop: 18, paddingBottom: 14, paddingHorizontal: 12 }}>
-        <Illustration name="onboarding-welcome" width={wide ? 420 : Math.min(320, width - 80)} plateShape="card" />
+        <Illustration name="onboarding-welcome" width={wide ? 420 : Math.min(320, width - 80, Math.round(height * 0.3))} plateShape="card" />
         <Postmark label={`${today.getDate()}.${today.getMonth() + 1}`} sub={String(today.getFullYear())} size={60} color={colors.accent} style={{ position: 'absolute', bottom: 10, right: 14 }} />
       </View>
       <View style={{ borderTopWidth: 1, borderStyle: 'dashed', borderColor: colors.border, paddingVertical: 12, paddingHorizontal: 18, alignItems: 'center' }}>
@@ -62,11 +63,13 @@ export default function Welcome() {
         {LANGUAGE_CODES.map((c, i) => (
           <View
             key={c}
-            style={{ borderWidth: 1.5, borderStyle: 'dashed', borderColor: colors.chart[i % 6], borderRadius: 6, paddingHorizontal: 10, paddingVertical: 4, backgroundColor: colors.surface, transform: [{ rotate: `${(i % 3) - 1}deg` }] }}>
+            style={{ flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1.5, borderStyle: 'dashed', borderColor: colors.chart[i % 6], borderRadius: 6, paddingLeft: 5, paddingRight: 10, paddingVertical: 3, backgroundColor: colors.surface, transform: [{ rotate: `${(i % 3) - 1}deg` }] }}>
+            <Flag code={c} size={24} accessibilityLabel={null} />
             <Text variant="caption" weight="600" lang={LANGUAGES[c].locale}>{LANGUAGES[c].nativeName}</Text>
           </View>
         ))}
       </View>
+      <Text variant="callout" weight="600" color="primary" align={wide ? 'left' : 'center'}>{t('welcome.allPairs')}</Text>
       {error ? <Notice tone="danger" message={error} /> : null}
       <View style={{ gap: 10, marginTop: 4 }}>
         <Button label={t('welcome.getStarted')} size="lg" onPress={() => router.push('/register')} testID="welcome-register" />

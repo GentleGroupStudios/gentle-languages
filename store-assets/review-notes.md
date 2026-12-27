@@ -25,14 +25,14 @@ Gentlingo is a language-learning app with six languages: English, German, Turkis
 
 ## Optional features (keep only what applies to this build)
 
-- **AI tutor** *(only if `Ai:Provider=anthropic` is configured)*: text chat, role-play and writing feedback, adapted to the learner's level, with daily limits. Requests go to our server, which calls Anthropic's API. Content is limited to the language-learning context. If the feature is disabled, the AI Tutor tab shows that it is unavailable.
+- **AI tutor** *(only if `Ai:Provider=anthropic` is configured)*: text chat, role-play and writing feedback, adapted to the learner's level, with the same daily fair-use limit for every user. Requests go to our server, which calls Anthropic's API. Content is limited to the language-learning context. If the feature is disabled, the AI Tutor tab shows that it is unavailable.
 - **Pronunciation feedback** *(only if `Speech:Provider=azure` is configured)*: recording starts only when the learner taps the microphone in a speaking exercise. The audio is sent to Microsoft Azure Speech for assessment and is not stored. Without the feature, speaking exercises use self-rating and can be skipped.
-- **Subscription "Gentlingo Premium"** *(only if `Billing:MonetizationEnabled=true`)*: monthly or annual auto-renewing subscription (`gentle_premium_monthly`, `gentle_premium_annual`). It adds unlimited offline chapters and higher daily AI limits. All lessons stay usable without it. Purchases use StoreKit / Google Play Billing via RevenueCat. Restore purchases is available under Profile → Subscription.
 
 If a provider is not configured, the related feature is shown as unavailable. Nothing is simulated.
 
 ## Things to know
 
+- **Completely free.** There are no in-app purchases, subscriptions or trials, so there is nothing to purchase or restore during review. Every feature is available to every user.
 - **No ads.** No tracking across apps, no advertising identifiers.
 - **Certificates:** in-app certificates confirm only that in-app assessments were completed. They are **not** official language qualifications, and the app says so wherever they appear.
 - **Course content** is new and still being refined.

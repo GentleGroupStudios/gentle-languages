@@ -37,8 +37,7 @@ export default function Users() {
                 <tbody>{d.items.map((u) => (
                   <tr key={u.id}>
                     <td><button type="button" className="ghost" onClick={() => setSelected(u.id)}>{u.email ?? t('users.guest')}</button>
-                      {u.suspended && <span className="badge badge-unhealthy"> {t('users.suspended')}</span>}
-                      {u.premium && <span className="badge badge-published"> {t('users.premium')}</span>}</td>
+                      {u.suspended && <span className="badge badge-unhealthy"> {t('users.suspended')}</span>}</td>
                     <td>{u.displayName}</td><td className="small">{u.roles.join(', ')}</td><td>{u.xp}</td><td className="small">{fmtDate(u.lastActiveAt)}</td>
                   </tr>))}
                 </tbody>
@@ -60,15 +59,11 @@ function UserPanel({ id, onClose }: { id: string; onClose: () => void }) {
   const user = useQuery({ queryKey: ['user', id], queryFn: () => api<AdminUserDto>(`/admin/users/${id}`) });
   const [roles, setRoles] = useState<Role[] | null>(null);
   const [reason, setReason] = useState('');
-  const [expires, setExpires] = useState('');
   const refresh = () => { void qc.invalidateQueries({ queryKey: ['users'] }); void qc.invalidateQueries({ queryKey: ['user', id] }); };
 
   const saveRoles = useMutation({ mutationFn: (r: Role[]) => api(`/admin/users/${id}/roles`, { method: 'PUT', body: r }), onSuccess: refresh });
   const suspend = useMutation({
     mutationFn: (s: boolean) => api(`/admin/users/${id}/${s ? 'suspend' : 'unsuspend'}`, { method: 'POST', body: s ? { reason } : {} }), onSuccess: refresh,
-  });
-  const grant = useMutation({
-    mutationFn: () => api(`/admin/users/${id}/entitlements`, { body: { key: 'premium', expiresAt: expires ? new Date(expires).toISOString() : null } }), onSuccess: refresh,
   });
 
   return (
@@ -85,7 +80,6 @@ function UserPanel({ id, onClose }: { id: string; onClose: () => void }) {
                 <dt>{t('users.created')}</dt><dd>{fmtDate(u.createdAt)}</dd>
                 <dt>{t('users.lastActive')}</dt><dd>{fmtDate(u.lastActiveAt)}</dd>
                 <dt>{t('dashboard.enrollments')}</dt><dd>{u.enrollments}</dd>
-                <dt>{t('users.premium')}</dt><dd>{u.premium ? t('common.yes') : t('common.no')}</dd>
               </dl>
               {!u.isGuest && (
                 <>
@@ -108,12 +102,6 @@ function UserPanel({ id, onClose }: { id: string; onClose: () => void }) {
                 : <div className="row"><input placeholder={t('users.reason')} value={reason} onChange={(e) => setReason(e.target.value)} />
                   <button type="button" className="danger" onClick={() => suspend.mutate(true)}>{t('users.suspend')}</button></div>)}
               <ErrorText error={suspend.error} />
-              <h2>{t('users.grantPremium')}</h2>
-              <div className="row">
-                <label className="field"><span>{t('users.expires')}</span><input type="date" value={expires} onChange={(e) => setExpires(e.target.value)} /></label>
-                <button type="button" onClick={() => grant.mutate()} disabled={grant.isPending}>{t('common.save')}</button>
-              </div>
-              <ErrorText error={grant.error} />
             </>
           );
         }}

@@ -59,3 +59,11 @@ jest.mock('expo-notifications', () => {
     getExpoPushTokenAsync: jest.fn(async () => ({ data: 'ExponentPushToken[test]' })),
   };
 });
+
+// Brand fonts (Young Serif, Figtree, Caveat) are bundled assets; in tests they count as loaded so the root gate renders.
+jest.mock('expo-font', () => ({
+  ...jest.requireActual('expo-font'),
+  useFonts: () => [true, null],
+  isLoaded: () => true,
+  loadAsync: jest.fn(async () => {}),
+}));

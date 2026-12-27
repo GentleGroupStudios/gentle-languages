@@ -17,10 +17,6 @@ export const env = {
     iosClientId: trim(process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID),
     androidClientId: trim(process.env.EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID),
   },
-  revenueCat: {
-    ios: trim(process.env.EXPO_PUBLIC_REVENUECAT_IOS_KEY),
-    android: trim(process.env.EXPO_PUBLIC_REVENUECAT_ANDROID_KEY),
-  },
   supportEmail: trim(process.env.EXPO_PUBLIC_SUPPORT_EMAIL),
 } as const;
 
@@ -33,5 +29,3 @@ export function googleClientIdForPlatform(): string | undefined {
 }
 
 export const isGoogleConfigured = () => !!googleClientIdForPlatform();
-export const revenueCatKey = () =>
-  Platform.OS === 'ios' ? env.revenueCat.ios : Platform.OS === 'android' ? env.revenueCat.android : undefined;

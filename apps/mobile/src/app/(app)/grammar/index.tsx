@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import { ScrollView, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { useActiveCourse } from '@/api/hooks';
 import { Chip, EmptyState, Icon, ListGroup, ListRow, QueryView, Screen, Text, TextField } from '@/components/ui';
@@ -32,6 +33,7 @@ export default function GrammarLibrary() {
 
   return (
     <Screen back title={t('grammar.title')}>
+      <PageIntro art="spot-map" lead={t('explore.grammarSub')} />
       <TextField label={t('grammar.search')} hideLabel placeholder={t('grammar.search')} icon="search" value={query} onChangeText={setQuery} />
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
         {CEFR_LEVELS.map((l) => <Chip key={l} label={l} selected={level === l} onPress={() => setLevel(level === l ? undefined : l)} />)}

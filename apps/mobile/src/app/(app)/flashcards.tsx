@@ -3,6 +3,7 @@ import { router } from 'expo-router';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { useActiveCourse, useReviewSummary } from '@/api/hooks';
 import { Card, Icon, type IconName, Notice, Screen, Text } from '@/components/ui';
 import { useTheme } from '@/design/theme';
@@ -23,7 +24,7 @@ export default function Flashcards() {
   const summary = useReviewSummary(courseId).data?.summary;
   return (
     <Screen back title={t('flashcards.title')}>
-      <Text color="textMuted">{t('flashcards.intro')}</Text>
+      <PageIntro art="spot-postcard" lead={t('flashcards.intro')} />
       <Notice tone="info" message={t('flashcards.ratingsNote')} />
       <View style={{ gap: 10 }}>
         {DECKS.map((d) => {

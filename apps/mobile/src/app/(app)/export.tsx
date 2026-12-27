@@ -1,9 +1,10 @@
 import { useMutation } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
-import { Button, Card, Notice, Screen, Text, toast } from '@/components/ui';
+import { Button, Notice, Screen, toast } from '@/components/ui';
 import { saveExport } from '@/features/export/saveExport';
 import { useIsOnline } from '@/features/offline';
 
@@ -21,7 +22,7 @@ export default function ExportData() {
   });
   return (
     <Screen back title={t('export.title')}>
-      <Card tone="sunken"><Text>{t('export.body')}</Text></Card>
+      <PageIntro art="spot-envelope" lead={t('export.body')} />
       {!online ? <Notice tone="warning" message={t('common.offlineAction')} /> : null}
       <Button icon="download" label={t('export.action')} onPress={() => run.mutate()} loading={run.isPending} disabled={!online} />
     </Screen>

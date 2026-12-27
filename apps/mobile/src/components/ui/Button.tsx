@@ -31,17 +31,16 @@ export const Button = forwardRef<HostInstance, ButtonProps>(function Button(
   { label, onPress, variant = 'primary', size = 'md', icon, iconRight, loading, disabled, fullWidth, accessibilityLabel, accessibilityHint, style, testID },
   ref,
 ) {
-  const { colors, scheme } = useTheme();
+  const { colors, tones } = useTheme();
   const edge = usePaperEdge();
-  const dark = scheme === 'dark';
   // every solid button stands on a darker edge, like a letterpress key; pressing pushes it down onto the edge
   const palette: Record<ButtonVariant, { bg: string; fg: string; border: string; pressed: string; edge: string }> = {
-    primary: { bg: colors.primary, fg: colors.onPrimary, border: colors.primary, pressed: colors.primaryPressed, edge: dark ? '#4E8F90' : '#123840' },
-    accent: { bg: colors.accent, fg: colors.onAccent, border: colors.accent, pressed: colors.accent, edge: dark ? '#B86C4C' : '#7E2E17' },
+    primary: { bg: colors.primary, fg: colors.onPrimary, border: colors.primary, pressed: colors.primaryPressed, edge: tones.buttonEdge.primary },
+    accent: { bg: colors.accent, fg: colors.onAccent, border: colors.accent, pressed: colors.accent, edge: tones.buttonEdge.accent },
     secondary: { bg: colors.surface, fg: colors.text, border: colors.border, pressed: colors.surfaceAlt, edge },
-    soft: { bg: colors.primarySoft, fg: colors.primary, border: colors.primarySoft, pressed: colors.primarySoft, edge: dark ? '#14292B' : '#B5D1CC' },
+    soft: { bg: colors.primarySoft, fg: colors.primary, border: colors.primarySoft, pressed: colors.primarySoft, edge: tones.primary.edge },
     ghost: { bg: 'transparent', fg: colors.primary, border: 'transparent', pressed: colors.surfaceAlt, edge: 'transparent' },
-    danger: { bg: colors.dangerSoft, fg: colors.danger, border: colors.dangerSoft, pressed: colors.dangerSoft, edge: dark ? '#2E1512' : '#E6AFA4' },
+    danger: { bg: colors.dangerSoft, fg: colors.danger, border: colors.dangerSoft, pressed: colors.dangerSoft, edge: tones.danger.edge },
   };
   const p = palette[variant];
   const inactive = disabled || loading;

@@ -33,3 +33,9 @@ export const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 export const DAILY_GOALS = [5, 10, 15, 20, 30] as const;
 export const LEARNING_GOALS = ['travel', 'work', 'education', 'living_abroad', 'conversation', 'family', 'exam', 'personal'] as const;
 export const SKILLS = ['vocabulary', 'grammar', 'reading', 'writing', 'listening', 'speaking', 'communication'] as const;
+
+/**
+ * Level name without a leading level code. Course content titles levels inconsistently ("Beginner" next to
+ * "A2 — Elementary"); the stamp beside the title already shows the code, so the code is stripped here.
+ */
+export const levelTitle = (title: string) => title.replace(/^\s*[ABC][12]\s*[—–:·-]\s*/, '').trim() || title;

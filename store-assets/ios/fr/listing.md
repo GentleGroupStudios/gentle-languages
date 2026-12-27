@@ -5,7 +5,7 @@
 Gentlingo – Cours de langues
 
 ## Subtitle
-Apprendre en douceur, A1 à C1
+Chaque langue depuis la vôtre
 
 ## Promotional text
 Anglais, allemand, turc, bosnien, espagnol ou français : apprenez chacune de ces langues depuis n’importe quelle autre, avec toutes les explications dans votre langue.
@@ -14,10 +14,10 @@ Anglais, allemand, turc, bosnien, espagnol ou français : apprenez chacune de ce
 anglais,allemand,espagnol,turc,bosnien,vocabulaire,grammaire,cecrl,cartes,parler,apprendre
 
 ## What's new (1.0)
-Bienvenue sur Gentlingo ! Cette première version propose six langues, 30 combinaisons, des cours complets du A1 au C1, la répétition espacée et l’apprentissage hors ligne. Votre avis nous intéresse.
+Bienvenue sur Gentlingo ! Cette première version propose six langues, 30 combinaisons, des cours complets du A1 au C1, la répétition espacée et l’apprentissage hors ligne. Tout est gratuit, sans abonnement et sans publicité. Votre avis nous intéresse.
 
 ## Description
-Gentlingo, c’est la façon sereine d’apprendre une nouvelle langue. Des leçons courtes, des révisions intelligentes et beaucoup de pratique vous mènent pas à pas de vos premiers mots (A1) à une langue sûre et nuancée (C1). Sans publicité. Sans pression.
+Gentlingo, c’est la façon sereine d’apprendre une nouvelle langue. Des leçons courtes, des révisions intelligentes et beaucoup de pratique vous mènent pas à pas de vos premiers mots (A1) à une langue sûre et nuancée (C1). Entièrement gratuit : sans abonnement, sans achats intégrés et sans publicité. Sans pression.
 
 APPRENEZ DEPUIS LA LANGUE QUE VOUS PARLEZ DÉJÀ
 • Six langues : anglais, allemand, turc, bosnien, espagnol et français
@@ -50,7 +50,7 @@ APPRENEZ PARTOUT
 • Téléchargez des chapitres et continuez hors ligne ; votre progression se synchronise dès votre retour en ligne
 
 VOS DONNÉES VOUS APPARTIENNENT
-• Pas de publicité, et vos données ne sont jamais vendues
+• Vos données ne sont jamais vendues
 • Exportez ou supprimez vos données à tout moment dans l’application
 
 Bon à savoir : nos cours sont récents et nous les améliorons en continu. Les certificats de l’application attestent des évaluations réussies dans l’application ; ce ne sont pas des diplômes de langue officiels.
@@ -68,8 +68,3 @@ TUTEUR IA
 PARLEZ AVEC ASSURANCE
 • Enregistrez-vous et recevez des retours sur votre prononciation (pour les langues prises en charge)
 • Écoutez des voix au son naturel
-
-### Optional block: premium
-<!-- Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products). Append to the end of the description, before the "Good to know" paragraph is fine too. -->
-GENTLINGO PREMIUM (FACULTATIF)
-Vous pouvez continuer à apprendre sans abonnement. Premium ajoute des chapitres hors ligne illimités et des limites quotidiennes d’IA plus élevées. Le paiement est débité de votre identifiant Apple ou de votre compte Google. L’abonnement se renouvelle automatiquement s’il n’est pas résilié au moins 24 heures avant la fin de la période en cours ; vous pouvez le gérer ou le résilier dans les réglages de votre compte de la boutique.

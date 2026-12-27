@@ -126,7 +126,7 @@ export default function Reader() {
           {(rd) => (
             <>
               <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
-                <Chip size="sm" label={rd.genre} />
+                <Chip size="sm" label={t(`library.genre.${rd.genre}`, { defaultValue: rd.genre })} />
                 <Chip size="sm" icon="clock" label={t('common.minutesShort', { count: rd.estimatedMinutes })} />
                 <Chip size="sm" label={t('reader.words', { count: rd.wordCount })} />
               </View>

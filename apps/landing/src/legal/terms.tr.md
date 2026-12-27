@@ -13,8 +13,8 @@ Gentlingo; İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca 
 ## 3. Hesaplar
 Misafir olarak öğrenebilir veya bir e-posta adresiyle kayıt olabilirsiniz. Parolanızı gizli tutun. Hesabınızı dilediğiniz zaman uygulamadan silebilirsiniz.
 
-## 4. Ücretsiz ve premium özellikler
-Temel öğrenme ücretsizdir. Premium abonelikler (aylık veya yıllık) genişletilmiş yapay zekâ sohbetleri ve çevrimdışı indirmeler gibi ek özellikler sunar. Abonelikler Apple App Store veya Google Play üzerinden satın alınır ve yönetilir; mağaza ayarlarından iptal edilene kadar otomatik olarak yenilenir. Ödeme, iptal ve iadelerde ilgili mağazanın koşulları geçerlidir.
+## 4. Ücretsiz kullanım
+Gentlingo ücretsizdir. Tüm özellikler abonelik, uygulama içi satın alma veya reklam olmadan tüm kullanıcılara sunulur. Hizmetin herkes için erişilebilir kalması amacıyla yapay zekâ özelliklerinde tüm kullanıcılar için aynı olan günlük kullanım sınırları uygulanabilir.
 
 ## 5. Yapay zekâ ve konuşma özellikleri
 Yapay zekâ öğretmeninin yanıtları ve yazma geri bildirimleri otomatik olarak üretilir ve hata içerebilir. Telaffuz geri bildirimi otomatik bir tahmindir. Bunların hiçbiri resmî bir dil sınavı değildir.

@@ -76,7 +76,7 @@ interface ErrorProps {
   title?: string;
 }
 
-/** Friendly error with retry; distinguishes offline, not-found, premium and server failures. Tomo trips, never scolds. */
+/** Friendly error with retry; distinguishes offline, not-found and server failures. Tomo trips, never scolds. */
 export function ErrorState({ error, onRetry, compact, title }: ErrorProps) {
   const { t } = useTranslation();
   const offline = isNetworkError(error);

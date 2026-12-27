@@ -25,7 +25,8 @@ store-assets/    App Store / Google Play assets (per locale)
 - **Content pipeline**: lessons are authored once per *target* language as JSON with translations for the three other languages. `scripts/content` validates them (zod schema, duplicates, translations, answers), generates practice exercises and builds versioned packages. The API imports them idempotently (by hash), and admin edits are versioned with a draft → reviewed → approved → published workflow.
 - **Exercise engine**: 70 exercise types share a small set of archetypes. Exercises are rendered from data. Answers are evaluated with the same algorithm in TypeScript (offline, instant feedback) and C# (authoritative), tested against shared vectors (`content/tests/answer-normalization.json`). Language-aware case folding (Turkish İ/ı), diacritics, typos and word-order alternatives are handled without accepting meaning changes.
 - **Learning data**: per-course progress, FSRS-5 review scheduling, idempotent XP (one grant per source), streaks in the user's time zone, and an offline sync outbox with per-operation idempotency.
-- **Providers** (optional, server-side only): Anthropic Claude for the AI tutor and writing feedback (default model `claude-opus-5-5`, with usage limits and a daily cost cap), Azure AI Speech for recognition, pronunciation assessment and neural TTS, RevenueCat for subscriptions, SMTP for email, and Expo push notifications. Every feature degrades gracefully when its provider is not configured (for example, device TTS, sandbox billing, or AI shown as unavailable rather than faked).
+- **Providers** (optional, server-side only): Anthropic Claude for the AI tutor and writing feedback (default model `claude-opus-5-5`, with usage limits and a daily cost cap), Azure AI Speech for recognition, pronunciation assessment and neural TTS, SMTP for email, and Expo push notifications. Every feature degrades gracefully when its provider is not configured (for example, device TTS, or AI shown as unavailable rather than faked).
+- **Free for everyone** (owner decision 2026-12-27): no plans, subscription, in-app purchases, trials or ads. Every feature is available to every user; the AI features share one daily fair-use limit that is the same for all users.
 
 ## Prerequisites
 
@@ -75,4 +76,4 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) (API to MonsterASP via Web Deploy, database m
 
 ## Security
 
-Secrets are never committed: the publish profile, `.env*`, `appsettings.Production.json` and signing material are git-ignored. Local secrets use .NET user-secrets and production secrets live in the server's configuration. API keys for AI, speech and billing exist only on the server. See DEPLOYMENT.md § Secrets.
+Secrets are never committed: the publish profile, `.env*`, `appsettings.Production.json` and signing material are git-ignored. Local secrets use .NET user-secrets and production secrets live in the server's configuration. API keys for AI and speech exist only on the server. See DEPLOYMENT.md § Secrets.

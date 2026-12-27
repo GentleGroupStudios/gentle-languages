@@ -19,10 +19,6 @@ const ph = (s: string) => s.replace(/\[([^\]]+)\]/g, '<mark class="ph">[$1]</mar
     <p set:html={ph(x.noAppText)} />
   </section>
   <section class="card">
-    <h2>{x.subscriptionTitle}</h2>
-    <p>{x.subscriptionText}</p>
-  </section>
-  <section class="card">
     <h2>{x.retentionTitle}</h2>
     <p set:html={ph(x.retentionText)} />
     <p><a href={pathFor(locale, 'privacy')}>{d.legal.privacyTitle}</a></p>

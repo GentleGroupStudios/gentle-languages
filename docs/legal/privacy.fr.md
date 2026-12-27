@@ -17,17 +17,15 @@ Dernière mise à jour : décembre 2026 · Version 2026-12-draft
 | Jeton de notification push de l’appareil et plateforme | Envoyer les rappels que vous avez activés | Art. 6, paragraphe 1, point a) consentement, révocable dans les réglages |
 | Conversations avec le tuteur IA et textes soumis pour obtenir des commentaires | Générer les réponses du tuteur et les commentaires | Art. 6, paragraphe 1, point b) ; uniquement si vous utilisez ces fonctionnalités |
 | Enregistrements vocaux dans les exercices d’expression orale | Reconnaissance vocale et commentaires sur la prononciation | Art. 6, paragraphe 1, point b) ; uniquement si vous utilisez ces fonctionnalités |
-| Statut de l’abonnement (fourni par Apple et Google via RevenueCat) | Débloquer les fonctionnalités Premium | Art. 6, paragraphe 1, point b) |
 | Journaux techniques : adresse IP, heure de la requête, erreurs | Sécurité, prévention des abus, résolution des problèmes | Art. 6, paragraphe 1, point f) intérêt légitime |
 
-Nous ne vendons pas de données personnelles, n’affichons pas de publicité et n’utilisons pas de SDK tiers de publicité ou de suivi.
+Nous ne vendons pas de données personnelles, n’affichons pas de publicité et n’utilisons pas de SDK tiers de publicité ou de suivi. Gentlingo est gratuit ; nous ne traitons aucune donnée de paiement ou d’achat.
 
 ## 3. Prestataires (sous-traitants)
 - Hébergement et base de données : [MonsterASP.NET / hébergeur, localisation].
 - Hébergement web : Vercel Inc. (application web statique).
 - Fonctionnalités d’IA (facultatives) : Anthropic PBC, États-Unis ; le texte des conversations et les textes soumis sont transmis pour générer une réponse. [Confirmer l’accord de traitement des données et le mécanisme de transfert, p. ex. les clauses contractuelles types de l’UE.]
 - Fonctionnalités vocales (facultatives) : Microsoft Azure AI Speech ; l’audio est envoyé pour la reconnaissance et n’est pas conservé par nous. [Confirmer la région.]
-- Abonnements : RevenueCat Inc., Apple, Google.
 - Notifications push : Expo (650 Industries), Apple Push Notification service, Firebase Cloud Messaging.
 - Envoi d’e-mails : [fournisseur SMTP].
 
@@ -37,7 +35,6 @@ Nous ne vendons pas de données personnelles, n’affichons pas de publicité et
 - Enregistrements vocaux : traités en temps réel et non conservés sur nos serveurs.
 - Sessions de connexion expirées et journaux de synchronisation : supprimés automatiquement sous 30 à 60 jours.
 - Journaux techniques : [30] jours.
-- Justificatifs d’achat : selon les exigences de la législation fiscale.
 
 ## 5. Vos droits
 Vous pouvez accéder à vos données, les rectifier, les exporter (Profil → Confidentialité → Exporter mes données) et les supprimer (Profil → Confidentialité → Supprimer le compte), limiter le traitement ou vous y opposer, retirer votre consentement à tout moment et introduire une réclamation auprès d’une autorité de contrôle. Contact : [e-mail confidentialité].

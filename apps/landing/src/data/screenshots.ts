@@ -1,15 +1,19 @@
-// REAL SCREENSHOTS. The phone mockups on the home page are drawn in HTML/CSS while the app is being
-// redesigned. To show real screenshots instead, put portrait PNG/WebP files (9:19.5, e.g. 1290×2796)
-// in public/screenshots/<locale>/ and set the paths below. A slot with a path renders the image inside
-// the phone frame; an empty slot keeps the drawn sketch (and its "sketch" label).
+// REAL SCREENSHOTS of the app, per locale (same captures as the store screenshots: store-assets/ios/<lang>/screenshots/raw,
+// Expo web build against a local API with a demo account). Files: public/screenshots/<locale>/<screen>.webp, 600×1300.
+// Regenerate them from the raw iPhone captures when the app UI changes. An empty slot falls back to the drawn sketch.
 import type { Locale } from '../i18n/locales';
 
 export type Screen = 'home' | 'lesson' | 'review';
+const shots = (l: Locale): Record<Screen, string> => ({
+  home: `/screenshots/${l}/home.webp`,
+  lesson: `/screenshots/${l}/lesson.webp`,
+  review: `/screenshots/${l}/review.webp`,
+});
 export const screenshots: Record<Locale, Record<Screen, string>> = {
-  en: { home: '', lesson: '', review: '' }, // e.g. home: '/screenshots/en/home.webp'
-  de: { home: '', lesson: '', review: '' },
-  tr: { home: '', lesson: '', review: '' },
-  bs: { home: '', lesson: '', review: '' },
-  es: { home: '', lesson: '', review: '' },
-  fr: { home: '', lesson: '', review: '' },
+  en: shots('en'),
+  de: shots('de'),
+  tr: shots('tr'),
+  bs: shots('bs'),
+  es: shots('es'),
+  fr: shots('fr'),
 };

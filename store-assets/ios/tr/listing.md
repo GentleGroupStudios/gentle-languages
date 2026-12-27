@@ -5,7 +5,7 @@
 Gentlingo: Dil Öğren
 
 ## Subtitle
-A1’den C1’e sakin dersler
+6 dil, her biri diğerlerinden
 
 ## Promotional text
 İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca veya Fransızca: Hepsini birbirinden öğrenin, tüm açıklamalar zaten konuştuğunuz dilde.
@@ -14,10 +14,10 @@ A1’den C1’e sakin dersler
 almanca,ingilizce,ispanyolca,fransızca,boşnakça,kelime,dilbilgisi,kelime kartı,konuşma
 
 ## What's new (1.0)
-Gentlingo’ya hoş geldiniz! İlk sürümde altı dil, 30 dil çifti, A1’den C1’e eksiksiz kurslar, aralıklı tekrar ve çevrimdışı öğrenme sizi bekliyor. Görüşlerinizi duymak isteriz.
+Gentlingo’ya hoş geldiniz! İlk sürümde altı dil, 30 dil çifti, A1’den C1’e eksiksiz kurslar, aralıklı tekrar ve çevrimdışı öğrenme sizi bekliyor. Her şey ücretsizdir; abonelik ve reklam yoktur. Görüşlerinizi duymak isteriz.
 
 ## Description
-Gentlingo, yeni bir dili sakin bir şekilde öğrenmenin yolu. Kısa dersler, akıllı tekrarlar ve bol alıştırma sizi ilk kelimelerinizden (A1) akıcı ve incelikli bir dil seviyesine (C1) adım adım taşır. Reklam yok. Baskı yok.
+Gentlingo, yeni bir dili sakin bir şekilde öğrenmenin yolu. Kısa dersler, akıllı tekrarlar ve bol alıştırma sizi ilk kelimelerinizden (A1) akıcı ve incelikli bir dil seviyesine (C1) adım adım taşır. Tamamen ücretsiz: abonelik yok, uygulama içi satın alma yok, reklam yok. Baskı yok.
 
 ZATEN KONUŞTUĞUNUZ DİLDEN ÖĞRENİN
 • Altı dil: İngilizce, Almanca, Türkçe, Boşnakça, İspanyolca ve Fransızca
@@ -50,7 +50,7 @@ HER YERDE ÖĞRENİN
 • Bölümleri indirin ve çevrimdışı öğrenmeye devam edin; tekrar çevrimiçi olduğunuzda ilerlemeniz senkronize edilir
 
 VERİLERİNİZ SİZİN
-• Reklam yok, verileriniz asla satılmaz
+• Verileriniz asla satılmaz
 • Verilerinizi istediğiniz zaman uygulamadan dışa aktarın veya silin
 
 Bilmekte fayda var: Kurslarımız yeni ve sürekli geliştiriliyor. Uygulamadaki sertifikalar, uygulama içi değerlendirmelerin tamamlandığını gösterir; resmî dil yeterlilik belgesi değildir.
@@ -68,8 +68,3 @@ YAPAY ZEKÂ ÖĞRETMENİ
 KENDİNİZDEN EMİN KONUŞUN
 • Sesinizi kaydedin ve telaffuzunuz hakkında geri bildirim alın (desteklenen dillerde)
 • Doğal sesli seslendirmeleri dinleyin
-
-### Optional block: premium
-<!-- Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products). Append to the end of the description, before the "Good to know" paragraph is fine too. -->
-GENTLINGO PREMIUM (İSTEĞE BAĞLI)
-Abonelik olmadan da öğrenmeye devam edebilirsiniz. Premium sınırsız çevrimdışı bölüm ve daha yüksek günlük yapay zekâ sınırları sunar. Ödeme Apple Kimliğinizden veya Google hesabınızdan alınır. Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; mağaza hesabı ayarlarınızdan yönetebilir veya iptal edebilirsiniz.

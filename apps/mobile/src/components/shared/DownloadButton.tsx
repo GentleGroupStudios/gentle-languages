@@ -2,7 +2,7 @@ import type { CefrLevel } from '@gentle/shared';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 
-import { errorMessageKey, isApiError } from '@/api/errors';
+import { errorMessageKey } from '@/api/errors';
 import { Button, toast } from '@/components/ui';
 import { downloads, useDownloadProgress, useIsOnline } from '@/features/offline';
 import { formatPercent } from '@/i18n/format';
@@ -49,7 +49,7 @@ export function DownloadChapterButton({ courseId, chapterId, level, title }: { c
           void qc.invalidateQueries({ queryKey: ['downloads'] });
           toast(t('downloads.done'), 'success');
         } catch (e) {
-          toast(isApiError(e, 'premium_required') ? t('downloads.premiumRequired') : t(errorMessageKey(e)), 'danger');
+          toast(t(errorMessageKey(e)), 'danger');
         } finally {
           setProgress(chapterId, null);
         }

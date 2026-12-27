@@ -5,19 +5,23 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
+import { AllPairsNote } from '@/components/shared/NativeLanguagePicker';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { applyMe, useCourses, useLang } from '@/api/hooks';
 import {
-  BottomSheet, Button, Card, Chip, CoursePairBadge, Dialog, Notice, ProgressBar, QueryView, Screen, Section, Text, toast,
+  BottomSheet, Button, Card, Chip, CoursePairBadge, Dialog, Icon, Notice, ProgressBar, QueryView, Screen, Section, Text, toast,
 } from '@/components/ui';
-import { CEFR_LEVELS } from '@/config/languages';
+import { CEFR_LEVELS, LANGUAGES } from '@/config/languages';
 import { formatNumber, formatPercent } from '@/i18n/format';
 import { useSession } from '@/stores/session';
+import { useTheme } from '@/design/theme';
 
 /** Course switcher & language management: several enrollments with independent progress. */
 export default function Courses() {
   const { t } = useTranslation();
+  const { colors } = useTheme();
   const lang = useLang();
   const qc = useQueryClient();
   const me = useSession((s) => s.me);
@@ -28,6 +32,7 @@ export default function Courses() {
   const [levelFor, setLevelFor] = useState<EnrollmentDto | null>(null);
   const [removeFor, setRemoveFor] = useState<EnrollmentDto | null>(null);
   const [level, setLevel] = useState<CefrLevel>('A1');
+  const [showAll, setShowAll] = useState(false);
 
   const refreshMe = async () => {
     const fresh = await api.me.get();
@@ -57,6 +62,7 @@ export default function Courses() {
 
   return (
     <Screen title={t('courses.title')} back>
+      <PageIntro art="spot-passport" lead={t('intro.courses')} />
       {error ? <Notice tone="danger" message={error} /> : null}
       <Section title={t('courses.yourCourses')}>
         <View style={{ gap: 10 }}>
@@ -88,21 +94,34 @@ export default function Courses() {
       </Section>
 
       <Section title={t('courses.addCourse')}>
+        {/* every language from every language: the five targets for the native language first, all 30 pairs on request */}
+        <AllPairsNote from={lang} text={t('courses.allTargets', { language: LANGUAGES[lang].nativeName })} />
         <QueryView query={courses}>
           {(list) => (
             <View style={{ gap: 10 }}>
-              {list.filter((c) => !enrolledIds.has(c.id)).map((c) => (
+              {list
+                .filter((c) => !enrolledIds.has(c.id) && (showAll || c.instructionLanguage === lang))
+                .sort((a, b) => Number(b.instructionLanguage === lang) - Number(a.instructionLanguage === lang))
+                .map((c) => (
                 <Card key={c.id} onPress={() => { setLevel('A1'); setAddCourse(c); }} accessibilityLabel={c.title}>
-                  <View style={{ gap: 6 }}>
-                    <CoursePairBadge target={c.targetLanguage} instruction={c.instructionLanguage} />
-                    <Text variant="bodyStrong">{c.title}</Text>
-                    <Text variant="caption" color="textMuted" numberOfLines={2}>{c.description}</Text>
+                  {/* one tidy row: flags + language name, lesson count on the right (title/description only repeated the name) */}
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <View style={{ flex: 1, minWidth: 0 }}>
+                      <CoursePairBadge target={c.targetLanguage} instruction={c.instructionLanguage} showInstruction={c.instructionLanguage !== lang} />
+                    </View>
                     <Text variant="caption" color="textSubtle">
                       {t('courses.lessonsAvailable', { count: c.levels.reduce((n, l) => n + l.lessonsAvailable, 0) })}
                     </Text>
+                    <Icon name="chevronRight" size={16} color={colors.textSubtle} />
                   </View>
                 </Card>
               ))}
+              <Button
+                variant="ghost"
+                icon={showAll ? 'chevronUp' : 'chevronDown'}
+                label={showAll ? t('courses.showMine', { language: LANGUAGES[lang].nativeName }) : t('courses.showAll')}
+                onPress={() => setShowAll((v) => !v)}
+              />
             </View>
           )}
         </QueryView>

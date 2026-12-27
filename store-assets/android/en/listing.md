@@ -5,13 +5,13 @@
 Gentlingo: Learn Languages
 
 ## Short description
-6 languages, A1 to C1: short lessons, smart reviews, explained in your language
+Learn any of 6 languages from any other, A1 to C1. Free, calm, in your language
 
 ## Release notes (1.0)
-Welcome to Gentlingo! Our first release brings six languages, 30 language pairs, full A1–C1 courses, spaced-repetition reviews and offline learning. We would love to hear what you think.
+Welcome to Gentlingo! Our first release brings six languages, 30 language pairs, full A1–C1 courses, spaced-repetition reviews and offline learning. Everything is free, with no subscription and no ads. We would love to hear what you think.
 
 ## Full description
-Gentlingo is the calm way to learn a new language. Short lessons, smart reviews and plenty of practice take you step by step from your very first words (A1) to confident, nuanced language (C1). No ads. No pressure.
+Gentlingo is the calm way to learn a new language. Short lessons, smart reviews and plenty of practice take you step by step from your very first words (A1) to confident, nuanced language (C1). Completely free: no subscription, no in-app purchases and no ads. No pressure.
 
 LEARN FROM THE LANGUAGE YOU ALREADY SPEAK
 • Six languages: English, German, Turkish, Bosnian, Spanish and French
@@ -44,7 +44,7 @@ LEARN ANYWHERE
 • Download chapters and keep learning offline; your progress syncs when you are back online
 
 YOUR DATA STAYS YOURS
-• No ads, and your data is never sold
+• Your data is never sold
 • Export or delete your data at any time in the app
 
 Good to know: our courses are new and we keep refining them. Certificates in the app confirm completed in-app assessments; they are not official language qualifications.
@@ -62,8 +62,3 @@ AI TUTOR
 SPEAK WITH CONFIDENCE
 • Record yourself and get pronunciation feedback (for supported languages)
 • Listen to natural-sounding voices
-
-### Optional block: premium
-<!-- Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products). Append to the end of the description, before the "Good to know" paragraph is fine too. -->
-GENTLINGO PREMIUM (OPTIONAL)
-Learning stays available without a subscription. Premium adds unlimited offline chapters and higher daily AI limits. Payment is charged to your Apple ID or Google account. The subscription renews automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel it in your store account settings.

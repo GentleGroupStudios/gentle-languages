@@ -13,8 +13,8 @@ Gentlingo is a language-learning app with courses for English, German, Turkish, 
 ## 3. Accounts
 You can learn as a guest or register with an email address. Keep your password confidential. You may delete your account at any time in the app.
 
-## 4. Free and premium features
-Core learning is free. Premium subscriptions (monthly or annual) unlock additional features such as extended AI conversations and offline downloads. Subscriptions are purchased and managed through the Apple App Store or Google Play and renew automatically until cancelled in the store settings. Store terms apply to payment, cancellation and refunds.
+## 4. Free of charge
+Gentlingo is free of charge. All features are available to every user without a subscription, in-app purchases or advertising. To keep the service available to everyone, AI features may be subject to daily usage limits that are the same for all users.
 
 ## 5. AI and speech features
 AI tutor replies and writing feedback are generated automatically and can contain mistakes. Pronunciation feedback is an automated estimate. None of these are an official language assessment.

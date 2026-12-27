@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace GentleLanguages.Application.Services;
 
-public class MeService(IAppDbContext db, UserManager<AppUser> users, AuthService auth, CatalogService catalog, SubscriptionService subscriptions, IAuditLogger audit)
+public class MeService(IAppDbContext db, UserManager<AppUser> users, AuthService auth, CatalogService catalog, IAuditLogger audit)
 {
     private static readonly int[] Goals = [5, 10, 15, 20, 30];
     private static readonly string[] Themes = ["system", "light", "dark"];
@@ -33,7 +33,7 @@ public class MeService(IAppDbContext db, UserManager<AppUser> users, AuthService
         var dtos = new List<EnrollmentDto>();
         foreach (var e in enrollments) dtos.Add(catalog.ToEnrollmentDto(e, user.ActiveEnrollmentId, await catalog.LoadContext(userId, e.CourseId, ct)));
         var active = enrollments.Any(e => e.Id == user.ActiveEnrollmentId) ? user.ActiveEnrollmentId : enrollments.FirstOrDefault()?.Id;
-        return new MeDto(await auth.ToUserDto(user), ToDto(settings), user.OnboardingCompleted, dtos, active, await subscriptions.EntitlementsAsync(userId, ct));
+        return new MeDto(await auth.ToUserDto(user), ToDto(settings), user.OnboardingCompleted, dtos, active, FreeAccess.Entitlements);
     }
 
     public async Task<MeDto> UpdateProfileAsync(Guid userId, UpdateProfileRequest req, CancellationToken ct)

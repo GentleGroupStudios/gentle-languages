@@ -7,6 +7,7 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { useActiveCourse } from '@/api/hooks';
+import { PageIntro } from '@/components/brand';
 import { Card, Chip, EmptyState, ErrorState, Icon, ProgressBar, SkeletonList, Text } from '@/components/ui';
 import { CEFR_LEVELS } from '@/config/languages';
 import { useTheme } from '@/design/theme';
@@ -30,6 +31,7 @@ export function LibraryList({ kind }: { kind: 'reading' | 'listening' }) {
 
   return (
     <View style={{ flex: 1, gap: 10 }}>
+      <PageIntro art={kind === 'reading' ? 'spot-letter' : 'spot-teacup'} artWidth={64} lead={t(kind === 'reading' ? 'explore.readingSub' : 'explore.listeningSub')} />
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }} style={{ flexGrow: 0 }}>
         {CEFR_LEVELS.map((l) => <Chip key={l} label={l} selected={level === l} onPress={() => setLevel(level === l ? undefined : l)} />)}
       </ScrollView>
@@ -51,7 +53,7 @@ export function LibraryList({ kind }: { kind: 'reading' | 'listening' }) {
                 </View>
                 <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap' }}>
                   <Chip size="sm" label={item.level} />
-                  <Chip size="sm" label={item.genre} />
+                  <Chip size="sm" label={t(`library.genre.${item.genre}`, { defaultValue: item.genre })} />
                   <Chip size="sm" icon="clock" label={t('common.minutesShort', { count: item.estimatedMinutes })} />
                 </View>
                 {item.progressPercent > 0 && !item.completed ? <ProgressBar value={item.progressPercent / 100} label={t('library.progress')} height={5} /> : null}

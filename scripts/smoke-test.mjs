@@ -73,8 +73,6 @@ await call('POST', '/api/v1/sync', { deviceId: 'smoke', operations: [] });
 await call('GET', '/api/v1/ai/status');
 await call('GET', `/api/v1/ai/scenarios?courseId=${courseId}`);
 await call('GET', '/api/v1/speech/capabilities');
-await call('GET', '/api/v1/subscriptions/plans?ui=en');
-await call('GET', '/api/v1/subscriptions/me');
 await call('GET', '/api/v1/legal/privacy?lang=de');
 await call('GET', '/api/v1/admin/dashboard', undefined, { expect: [403] });
 await call('GET', '/api/v1/me/export');

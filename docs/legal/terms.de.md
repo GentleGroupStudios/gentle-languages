@@ -13,8 +13,8 @@ Gentlingo ist eine Sprachlern-App mit Kursen für Englisch, Deutsch, Türkisch, 
 ## 3. Konten
 Sie können als Gast lernen oder sich mit einer E-Mail-Adresse registrieren. Halten Sie Ihr Passwort geheim. Sie können Ihr Konto jederzeit in der App löschen.
 
-## 4. Kostenlose und Premium-Funktionen
-Das Kernlernangebot ist kostenlos. Premium-Abonnements (monatlich oder jährlich) schalten zusätzliche Funktionen frei, etwa erweiterte KI-Gespräche und Offline-Downloads. Abonnements werden über den Apple App Store oder Google Play abgeschlossen und verwaltet und verlängern sich automatisch, bis sie in den Store-Einstellungen gekündigt werden. Für Zahlung, Kündigung und Erstattung gelten die Bedingungen des jeweiligen Stores.
+## 4. Kostenlose Nutzung
+Gentlingo ist kostenlos. Alle Funktionen stehen allen Nutzerinnen und Nutzern ohne Abonnement, In-App-Käufe oder Werbung zur Verfügung. Damit der Dienst für alle verfügbar bleibt, können KI-Funktionen täglichen Nutzungsgrenzen unterliegen, die für alle gleich sind.
 
 ## 5. KI- und Sprachfunktionen
 Antworten des KI-Tutors und Schreibfeedback werden automatisch erzeugt und können Fehler enthalten. Aussprachefeedback ist eine automatische Einschätzung. Keine dieser Funktionen ist eine offizielle Sprachprüfung.

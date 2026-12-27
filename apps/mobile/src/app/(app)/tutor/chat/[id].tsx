@@ -8,7 +8,8 @@ import { useTranslation } from 'react-i18next';
 import { api } from '@/api';
 import { ApiError, errorMessageKey } from '@/api/errors';
 import { useAiStatus } from '@/api/hooks';
-import { Button, Chip, Dialog, EmptyState, IconButton, Notice, QueryView, Screen, Text, toast } from '@/components/ui';
+import { Illustration, usePaperEdge } from '@/components/brand';
+import { Button, Chip, Dialog, EmptyState, Icon, IconButton, Notice, QueryView, Screen, Text, toast } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
 import { AudioButton } from '@/features/exercises/parts/AudioButton';
@@ -20,7 +21,8 @@ import { useSession } from '@/stores/session';
 /** Chat / roleplay session with the AI tutor. */
 export default function TutorChat() {
   const { t } = useTranslation();
-  const { colors, radius, type } = useTheme();
+  const { colors, radius, type, tones } = useTheme();
+  const paperEdge = usePaperEdge();
   const qc = useQueryClient();
   const online = useIsOnline();
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -76,24 +78,31 @@ export default function TutorChat() {
   const renderMessage = ({ item }: { item: AiMessageDto }) => {
     const mine = item.role === 'user';
     return (
-      <View style={{ alignItems: mine ? 'flex-end' : 'flex-start', marginBottom: 12, gap: 6 }}>
-        <View
-          accessible
-          accessibilityLabel={`${mine ? t('tutor.you') : t('tutor.tutor')}: ${item.content}`}
-          style={{ maxWidth: '88%', padding: 12, borderRadius: radius.lg, borderBottomRightRadius: mine ? 4 : radius.lg, borderBottomLeftRadius: mine ? radius.lg : 4, backgroundColor: mine ? colors.primary : colors.surface, borderWidth: mine ? 0 : 1, borderColor: colors.border }}>
-          <Text color={mine ? colors.onPrimary : 'text'} lang={locale}>{item.content}</Text>
-          {showTranslations[item.id] && item.translation ? <Text variant="caption" color={mine ? colors.onPrimary : 'textMuted'} style={{ marginTop: 6, opacity: 0.9 }}>{item.translation}</Text> : null}
+      <View style={{ alignItems: mine ? 'flex-end' : 'flex-start', marginBottom: 14, gap: 6 }}>
+        {/* letters back and forth: Tomo's replies are postcards with his portrait, yours are teal notes on a printed edge */}
+        <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 8, maxWidth: '92%' }}>
+          {!mine ? <Illustration name="tomo-head" width={34} style={{ marginBottom: 4 }} /> : null}
+          <View
+            accessible
+            accessibilityLabel={`${mine ? t('tutor.you') : t('tutor.tutor')}: ${item.content}`}
+            style={{ flexShrink: 1, paddingHorizontal: 14, paddingVertical: 12, borderRadius: radius.lg, borderBottomRightRadius: mine ? 6 : radius.lg, borderBottomLeftRadius: mine ? radius.lg : 6, backgroundColor: mine ? colors.primary : colors.surface, borderWidth: 1, borderColor: mine ? colors.primary : colors.border, borderBottomWidth: 3, borderBottomColor: mine ? tones.buttonEdge.primary : paperEdge }}>
+            <Text color={mine ? colors.onPrimary : 'text'} lang={locale}>{item.content}</Text>
+            {showTranslations[item.id] && item.translation ? <Text variant="caption" color={mine ? colors.onPrimary : 'textMuted'} style={{ marginTop: 6, opacity: 0.9 }}>{item.translation}</Text> : null}
+          </View>
         </View>
         {!mine ? (
-          <View style={{ flexDirection: 'row', gap: 4 }}>
+          <View style={{ flexDirection: 'row', gap: 4, marginLeft: 42 }}>
             {target ? <AudioButton text={item.content} lang={target} label={t('tutor.listen')} /> : null}
             {item.translation ? <IconButton icon="translate" size={18} label={showTranslations[item.id] ? t('tutor.hideTranslation') : t('tutor.showTranslation')} selected={!!showTranslations[item.id]} onPress={() => setShowTranslations((s) => ({ ...s, [item.id]: !s[item.id] }))} /> : null}
           </View>
         ) : null}
         {item.corrections.map((c, i) => (
-          <View key={i} style={{ maxWidth: '88%', padding: 10, borderRadius: radius.md, backgroundColor: colors.warningSoft, gap: 2 }}>
-            <Text variant="caption" color="warning" style={{ fontWeight: '700' }}>{t('tutor.correction')}</Text>
-            <Text variant="callout"><Text variant="callout" style={{ textDecorationLine: 'line-through' }}>{c.original}</Text> → <Text variant="callout" style={{ fontWeight: '700' }}>{c.corrected}</Text></Text>
+          <View key={i} style={{ maxWidth: '88%', paddingVertical: 10, paddingHorizontal: 12, borderRadius: radius.md, backgroundColor: colors.highlightSoft, borderLeftWidth: 3, borderLeftColor: colors.accent, gap: 3 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+              <Icon name="pen" size={16} color={colors.accent} />
+              <Text variant="caption" color="accent" weight="700">{t('tutor.correction')}</Text>
+            </View>
+            <Text variant="callout"><Text variant="callout" style={{ textDecorationLine: 'line-through' }}>{c.original}</Text> → <Text variant="callout" weight="700">{c.corrected}</Text></Text>
             {c.explanation ? <Text variant="caption" color="textMuted">{c.explanation}</Text> : null}
           </View>
         ))}
@@ -164,8 +173,11 @@ export default function TutorChat() {
             ListFooterComponent={
               pending ? (
                 <View style={{ gap: 8, marginBottom: 12 }}>
-                  <View style={{ alignSelf: 'flex-end', maxWidth: '88%', padding: 12, borderRadius: radius.lg, backgroundColor: colors.primary, opacity: 0.7 }}><Text color={colors.onPrimary}>{pending}</Text></View>
-                  <Text variant="caption" color="textMuted" accessibilityLiveRegion="polite">{t('tutor.thinking')}</Text>
+                  <View style={{ alignSelf: 'flex-end', maxWidth: '88%', paddingHorizontal: 14, paddingVertical: 12, borderRadius: radius.lg, borderBottomRightRadius: 6, backgroundColor: colors.primary, opacity: 0.7 }}><Text color={colors.onPrimary}>{pending}</Text></View>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                    <Illustration name="tomo-think" width={44} />
+                    <Text variant="caption" color="textMuted" accessibilityLiveRegion="polite">{t('tutor.thinking')}</Text>
+                  </View>
                 </View>
               ) : undefined
             }

@@ -103,10 +103,19 @@ export function MatchRenderer({ exercise, value, onChange, locked }: RendererPro
   );
 }
 
+/** Relative luminance of a #RRGGBB colour (WCAG), to pick readable ink on a pair colour. */
+function luminance(hex: string) {
+  const v = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2];
+}
+
 function PairDot({ n, color }: { n: number; color: string }) {
+  const { tones, colors } = useTheme();
+  // light pair colours (mustard, sage) take dark ink, the deep ones white
+  const ink = /^#[0-9a-f]{6}$/i.test(color) && luminance(color) > 0.25 ? colors.onHighlight : tones.onFilled;
   return (
     <View style={{ width: 22, height: 22, borderRadius: 11, backgroundColor: color, alignItems: 'center', justifyContent: 'center' }}>
-      <Text variant="caption" color="#FFFFFF" style={{ fontWeight: '800', fontSize: 12 }}>{n}</Text>
+      <Text variant="code" color={ink} style={{ fontSize: 12 }}>{n}</Text>
     </View>
   );
 }

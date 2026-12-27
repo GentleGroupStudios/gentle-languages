@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Linking, Platform, Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { PageIntro } from '@/components/brand';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { Button, Card, Chip, Icon, Notice, Screen, Section, Text, TextField, toast } from '@/components/ui';
@@ -13,7 +14,7 @@ import { useTheme } from '@/design/theme';
 import { useIsOnline } from '@/features/offline';
 import { useSession } from '@/stores/session';
 
-const FAQ_COUNT = 6;
+const FAQ_COUNT = 7;
 const FEEDBACK_TYPES: FeedbackRequest['type'][] = ['bug', 'content', 'idea', 'other'];
 
 /** FAQ, in-app feedback and support requests. */
@@ -42,6 +43,7 @@ export default function Help() {
 
   return (
     <Screen back title={t('help.title')} keyboard>
+      <PageIntro art="tomo-read-letter" artWidth={92} lead={t('intro.help')} />
       <Section title={t('help.faq')}>
         <Card padded={false}>
           {Array.from({ length: FAQ_COUNT }, (_, i) => i + 1).map((n) => (

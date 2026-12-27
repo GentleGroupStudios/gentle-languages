@@ -8,9 +8,9 @@ import type {
   LessonResultDto, LevelDetailDto, LibraryItemSummaryDto, LibraryProgressRequest, ListeningDto, LoginRequest, MeDto,
   MistakeDto, OnboardingRequest, Paged, PracticeSessionDto, PracticeSummaryDto, QuestDto, ReadingDto,
   RecommendationDto, RegisterDeviceRequest, RegisterRequest, ResetPasswordRequest, ReviewAnswersRequest,
-  ReviewAnswersResultDto, ReviewMode, ReviewSessionDto, ReviewSummaryDto, RoleplayScenarioDto, SandboxPurchaseRequest,
+  ReviewAnswersResultDto, ReviewMode, ReviewSessionDto, ReviewSummaryDto, RoleplayScenarioDto,
   SendMessageRequest, SendMessageResponse, SessionDto, Skill, SpeechAssessmentDto, SpeechCapabilitiesDto,
-  StatisticsDto, SubscriptionPlanDto, SubscriptionStatusDto, SupportRequestDto, SyncRequest, SyncResponse,
+  StatisticsDto, SupportRequestDto, SyncRequest, SyncResponse,
   TtsRequest, TtsResponse, UpdateProfileRequest, UpdateSettingsRequest, UpgradeGuestRequest, UserSettingsDto,
   VerifyEmailRequest, VocabularyDetailDto, VocabularySummaryDto, WritingEvaluationRequest, WritingFeedbackDto,
 } from '@gentle/shared';
@@ -156,13 +156,6 @@ export function createEndpoints(c: ApiClient) {
       removeAll: () => c.delete<void>('/ai/conversations'),
       send: (id: string, b: SendMessageRequest) => c.post<SendMessageResponse>(`/ai/conversations/${enc(id)}/messages`, b, { timeoutMs: 60000 }),
       finish: (id: string) => c.post<ConversationResultDto>(`/ai/conversations/${enc(id)}/finish`, undefined, { timeoutMs: 60000 }),
-    },
-    subscriptions: {
-      plans: (ui: LanguageCode, signal?: S) => c.get<SubscriptionPlanDto[]>('/subscriptions/plans', { query: { ui }, signal, auth: false }),
-      me: (signal?: S) => c.get<SubscriptionStatusDto>('/subscriptions/me', { signal }),
-      sync: () => c.post<SubscriptionStatusDto>('/subscriptions/sync'),
-      sandboxPurchase: (b: SandboxPurchaseRequest) => c.post<SubscriptionStatusDto>('/subscriptions/sandbox/purchase', b),
-      sandboxCancel: () => c.post<SubscriptionStatusDto>('/subscriptions/sandbox/cancel'),
     },
     content: {
       manifest: (courseId: string, signal?: S) => c.get<ContentManifestDto>('/content/manifest', { query: { courseId }, signal }),

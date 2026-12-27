@@ -7,6 +7,7 @@
   "about": {
     "title": "À propos",
     "tagline": "Apprendre les langues avec calme et rigueur, pas à pas.",
+    "free": "Entièrement gratuit : pas d’abonnement, pas d’achats intégrés, pas de publicité.",
     "body": "Gentlingo enseigne l’anglais, l’allemand, le turc, le bosnien, l’espagnol et le français du niveau A1 au niveau C1, chaque langue depuis n’importe quelle autre, avec des leçons rédigées avec soin, des révisions espacées et une pratique facultative avec l’IA. Les scores d’entraînement sont des aides à l’apprentissage, pas des certifications officielles.",
     "version": "Version",
     "update": "Mise à jour",
@@ -66,6 +67,7 @@
     "needsOnline": "Les tests sont corrigés sur le serveur : il vous faut une connexion internet pour en commencer un.",
     "noFeedbackNote": "Vous verrez vos résultats à la fin ; il n’y a pas de correction entre les questions.",
     "certificateDisclaimer": "En cas de réussite, vous obtenez un certificat de progression dans l’application. Ce n’est pas un certificat officiel du CECRL.",
+    "exitTitle": "Quitter ce test ?",
     "exitMessage": "Si vous quittez maintenant, cette tentative ne sera pas enregistrée.",
     "placementTitle": "Test de niveau",
     "placementBody": "Répondez à quelques questions pour que nous puissions vous proposer un niveau de départ. Passez les questions dont vous ne connaissez pas la réponse : deviner rend le résultat moins précis.",
@@ -136,7 +138,8 @@
     "notYetAvailable": "Pas encore disponible",
     "testTitle": "Test du chapitre",
     "testBody": "Envie de faire le point ? Vous pouvez passer le test à tout moment ; il est plus utile une fois les leçons du chapitre terminées.",
-    "startTest": "Passer le test du chapitre"
+    "startTest": "Passer le test du chapitre",
+    "unitLabel": "Unité {{n}}"
   },
   "common": {
     "back": "Retour",
@@ -193,13 +196,15 @@
     "removeTitle": "Retirer ce cours ?",
     "removeBody": "Vous pouvez conserver votre progression au cas où vous reviendriez plus tard, ou la supprimer définitivement.",
     "removeKeep": "Retirer et conserver la progression",
-    "removed": "Cours retiré."
+    "removed": "Cours retiré.",
+    "allTargets": "Depuis votre langue ({{language}}), vous pouvez apprendre les cinq autres langues. Ajoutez autant de cours que vous voulez ; chacun conserve sa propre progression.",
+    "showAll": "Afficher les 30 combinaisons",
+    "showMine": "Seulement les cours expliqués en {{language}}"
   },
   "deleteAccount": {
     "title": "Supprimer le compte",
     "warningTitle": "Cette action est irréversible",
     "warning": "Votre compte, votre progression, vos conversations et vos réglages seront définitivement supprimés.",
-    "subscriptionNote": "La suppression de votre compte n’annule pas un abonnement souscrit via l’App Store ou Google Play. Veuillez d’abord l’annuler dans votre compte de la boutique.",
     "typeConfirm": "Saisissez {{word}} pour confirmer",
     "action": "Supprimer définitivement mon compte",
     "done": "Votre compte a été supprimé."
@@ -230,7 +235,6 @@
     "updatesAvailable_many": "{{count}} chapitres ont du contenu plus récent.",
     "updatesAvailable_other": "{{count}} chapitres ont du contenu plus récent.",
     "offlineCheck": "Connectez-vous à internet pour rechercher des mises à jour.",
-    "premiumRequired": "Les téléchargements hors ligne font partie de Premium.",
     "syncIssues": {
       "title": "Problèmes de synchronisation",
       "body_one": "{{count}} modification n’a pas pu être enregistrée sur le serveur.",
@@ -257,7 +261,6 @@
       "unauthorized": "Veuillez vous reconnecter.",
       "conflict": "Cela entre en conflit avec des données existantes.",
       "concurrency_conflict": "Cet élément a été modifié ailleurs entre-temps. Veuillez recharger et réessayer.",
-      "premium_required": "Cette fonctionnalité fait partie de Premium.",
       "invalid_credentials": "L’adresse e-mail ou le mot de passe est incorrect.",
       "invalid_token": "Ce lien ou ce code n’est pas valide ou a expiré.",
       "invalid_external_token": "La connexion avec ce fournisseur a échoué. Veuillez réessayer.",
@@ -271,7 +274,6 @@
       "tts_unavailable": "L’audio du serveur n’est pas disponible : la voix de votre appareil est utilisée à la place.",
       "speech_unavailable": "L’évaluation orale n’est pas disponible pour le moment.",
       "provider_not_configured": "Ce service n’est pas encore configuré sur le serveur.",
-      "billing_unavailable": "Les achats sont actuellement indisponibles.",
       "rate_limited": "Trop de requêtes. Veuillez patienter un instant et réessayer.",
       "internal_error": "Le serveur a rencontré un problème. Veuillez réessayer dans un instant."
     }
@@ -491,6 +493,8 @@
     "a5": "Ouvrez « Vos cours » et ajoutez un autre cours. Chaque cours conserve sa propre progression, et vous pouvez en changer à tout moment.",
     "q6": "Comment supprimer mes données ?",
     "a6": "Allez dans Profil → Confidentialité. Vous pouvez y exporter vos données ou supprimer définitivement votre compte.",
+    "q7": "Gentlingo est-il payant ?",
+    "a7": "Non. Gentlingo est entièrement gratuit : pas d’abonnement, pas d’achats intégrés et pas de publicité.",
     "feedback": "Envoyer un commentaire",
     "feedbackLabel": "Votre commentaire",
     "feedbackThanks": "Merci pour votre commentaire !",
@@ -646,7 +650,25 @@
     "markCompleted": "Marquer comme terminé",
     "completedToast": "Marqué comme terminé.",
     "emptyTitle": "Rien pour l’instant",
-    "emptyBody": "De nouveaux textes adaptés à votre niveau sont ajoutés régulièrement."
+    "emptyBody": "De nouveaux textes adaptés à votre niveau sont ajoutés régulièrement.",
+    "genre": {
+      "academic": "Académique",
+      "article": "Article",
+      "conversation": "Conversation",
+      "culture": "Culture",
+      "dialogue": "Dialogue",
+      "discussion": "Débat",
+      "email": "E-mail",
+      "essay": "Essai",
+      "interview": "Entretien",
+      "lecture": "Conférence",
+      "message": "Message",
+      "news": "Actualités",
+      "podcast": "Podcast",
+      "professional": "Vie professionnelle",
+      "story": "Récit",
+      "telephone": "Appel téléphonique"
+    }
   },
   "listening": {
     "playAll": "Écouter le dialogue",
@@ -707,12 +729,11 @@
   },
   "onboarding": {
     "progress": "Étape {{current}} sur {{total}}",
-    "interfaceTitle": "Dans quelle langue l’application doit-elle s’afficher ?",
-    "interfaceBody": "Les menus et les boutons s’afficheront dans cette langue.",
-    "instructionTitle": "Dans quelle langue voulez-vous les explications ?",
-    "instructionBody": "Les traductions et les explications de grammaire sont dans cette langue. Elle peut être différente de la langue de l’application.",
+    "nativeTitle": "Quelle est votre langue maternelle ?",
+    "nativeBody": "Gentlingo parle votre langue : menus, explications et traductions. Vous pouvez la changer à tout moment dans les réglages.",
+    "allPairs": "6 langues, 30 combinaisons : chaque langue s’apprend depuis n’importe quelle autre.",
     "targetTitle": "Que voulez-vous apprendre ?",
-    "targetBody": "Explications en {{language}}.",
+    "targetFrom": "Vous pouvez apprendre chacune de ces langues depuis la vôtre ({{language}}). Commencez par une ; vous pourrez ajouter d’autres cours plus tard.",
     "courseUnavailable": "Cette combinaison n’est pas encore disponible.",
     "goalTitle": "Pourquoi apprenez-vous ?",
     "levelTitle": "Par où voulez-vous commencer ?",
@@ -932,8 +953,13 @@
     "title": "Réglages",
     "general": "Général",
     "accountSection": "Compte",
-    "interfaceLanguage": "Langue de l’application",
-    "interfaceLanguageNote": "Ce réglage ne change que les menus de l’application. La langue des explications se règle pour chaque cours.",
+    "nativeLanguage": "Langue maternelle",
+    "nativeLanguageNote": "Les menus, les explications et les traductions s’affichent dans votre langue maternelle. Chaque cours conserve sa propre progression.",
+    "switchCourseTitle": "Apprendre {{target}} depuis {{language}} ?",
+    "switchCourseBody": "Votre cours actuel explique {{target}} en {{old}}. Vous pouvez continuer {{target}} avec des explications en {{language}}. Chaque cours conserve sa propre progression.",
+    "switchCourseYes": "Continuer depuis {{language}}",
+    "switchCourseKeep": "Garder le cours actuel",
+    "switchCourseDone": "Vous apprenez maintenant {{target}} depuis {{language}}.",
     "learning": "Apprentissage",
     "learningSub": "Objectif quotidien, réponses, compétences",
     "notifications": "Notifications",
@@ -1085,50 +1111,6 @@
     "timesMissed_many": "raté {{count}} fois",
     "timesMissed_other": "raté {{count}} fois"
   },
-  "subscription": {
-    "title": "Abonnement",
-    "premium": "Premium",
-    "free": "Gratuit",
-    "freePlan": "Formule gratuite",
-    "premiumActive": "Premium est actif",
-    "plans": "Formules",
-    "noPlans": "Aucune formule disponible pour le moment.",
-    "trial_one": "Essai gratuit de {{count}} jour",
-    "trial_many": "Essai gratuit de {{count}} jours",
-    "trial_other": "Essai gratuit de {{count}} jours",
-    "per": {
-      "month": "par mois",
-      "year": "par an"
-    },
-    "status": {
-      "active": "Actif",
-      "trial": "Essai",
-      "grace": "Problème de paiement, toujours actif",
-      "cancelled": "Résilié",
-      "expired": "Expiré"
-    },
-    "renews": "renouvelé le {{date}}",
-    "expires": "prend fin le {{date}}",
-    "current": "Votre formule actuelle",
-    "subscribe": "S’abonner",
-    "buySandbox": "Activer l’achat de test",
-    "cancelSandbox": "Résilier l’abonnement de test",
-    "purchased": "Merci ! Premium est maintenant actif.",
-    "cancelled": "Abonnement résilié.",
-    "restore": "Restaurer les achats",
-    "restored": "Achats restaurés.",
-    "manage": "Gérer l’abonnement",
-    "upgradeCta": "Passer à Premium",
-    "sandbox": "Mode test",
-    "sandboxTitle": "Mode test",
-    "sandboxBody": "Les achats sont simulés ici : aucun montant n’est débité.",
-    "disabled": "Les abonnements ne sont pas disponibles pour le moment.",
-    "webInfo": "Les abonnements s’achètent dans l’application iOS ou Android. Premium fonctionne ensuite ici aussi.",
-    "storeNotConfigured": "Les achats intégrés ne sont pas configurés dans cette version.",
-    "productMissing": "Cette formule n’est pas encore disponible dans votre boutique.",
-    "guestNote": "Créez un compte avant de vous abonner pour que votre achat y soit associé.",
-    "legal": "Les abonnements se renouvellent automatiquement jusqu’à leur résiliation. Vous pouvez résilier à tout moment dans votre compte de la boutique."
-  },
   "sync": {
     "title": "Synchronisation",
     "pending_one": "{{count}} modification en attente de synchronisation",
@@ -1169,7 +1151,6 @@
     "usageLabel": "Messages IA utilisés aujourd’hui",
     "disclaimer": "Le tuteur peut se tromper. Ses commentaires sont une aide à l’apprentissage, pas une certification.",
     "limitReached": "Vous avez utilisé tous vos messages IA pour aujourd’hui. À demain !",
-    "limitReachedFree": "Vous avez utilisé vos messages IA gratuits du jour. Premium en inclut davantage.",
     "recent": "Conversations récentes",
     "history": "Historique",
     "noConversations": "Aucune conversation pour l’instant.",
@@ -1278,6 +1259,7 @@
   "welcome": {
     "tagline": "Apprenez les langues avec calme et rigueur.",
     "pitch": "Anglais, allemand, turc, bosnien, espagnol et français : de vos premiers mots à des conversations en toute confiance.",
+    "allPairs": "6 langues · 30 combinaisons · chaque langue depuis n’importe quelle langue",
     "getStarted": "Commencer",
     "haveAccount": "J’ai déjà un compte",
     "tryGuest": "Essayer sans compte",
@@ -1338,5 +1320,18 @@
     "practice": "Entraînement",
     "review": "Révision",
     "ai_conversation": "Conversation avec l’IA"
+  },
+  "intro": {
+    "settings": "Personnalisez Gentlingo : langue, rappels, son et apparence.",
+    "stats": "Un regard serein sur le chemin déjà parcouru.",
+    "courses": "Vos cours côte à côte. Vous pouvez changer à tout moment ; chaque cours garde sa propre progression.",
+    "help": "Les réponses aux questions fréquentes et un moyen de nous écrire.",
+    "achievements": "De petits objectifs pour la journée et la semaine, et les tampons que vous avez réunis."
+  },
+  "notFound": {
+    "title": "Cette page s’est égarée",
+    "body": "Tomo a fouillé toute la carte, mais cette page est introuvable.",
+    "note": "Chaque lettre retrouve son chemin.",
+    "home": "Retour au début"
   }
 }

@@ -20,7 +20,7 @@ These steps need your accounts, money or decisions. Nobody can do them for you.
 6. **Decide which optional providers ship**, and set the keys on the server:
    - AI tutor: `Ai:Provider=anthropic` + `Ai:ApiKey`
    - Pronunciation and neural voices: `Speech:Provider=azure` + `Speech:Key` / `Speech:Region`
-   - Subscription: `Billing:MonetizationEnabled=true` + RevenueCat (server secret, webhook) and `EXPO_PUBLIC_REVENUECAT_IOS_KEY` / `..._ANDROID_KEY` in the app build. If you are not ready, set `Billing:MonetizationEnabled=false`.
+   - There is no billing provider: Gentlingo is completely free (no subscription, no in-app purchases, no ads; decision of 2026-12-27).
 
    This decision controls which optional description blocks, review notes and privacy rows you keep.
 7. **EAS build and signing.** Run `npx eas-cli@latest init` (→ `EAS_PROJECT_ID`), then `eas build --profile production` for iOS and Android. EAS manages certificates and the upload key; Play App Signing manages the release key. Set `EXPO_PUBLIC_API_URL` to the production API. `EXPO_PUBLIC_APP_NAME` defaults to "Gentlingo".
@@ -70,20 +70,17 @@ Language availability changes. Check it in the console while you set up the list
 - Category: **Education** (secondary, optional: Reference)
 - Content rights: the app does not contain third-party content you need rights for. Course content is authored by you; confirm this.
 - Age rating: answer the questionnaire as in `privacy-answers.md` → "Apple: Age rating".
-- Privacy policy URL, plus a localized URL per language if you have one.
+- Privacy policy URL: https://gentlingo.gentlegroup.de/privacy/ (localized: https://gentlingo.gentlegroup.de/de/privacy/, /tr/, /bs/, /es/, /fr/).
+- Account deletion URL (Google Play Data safety): https://gentlingo.gentlegroup.de/delete-account/
 
 **A3. Pricing and Availability:**
-- Price: Free (in-app purchases optional).
+- Price: **Free**. No in-app purchases, no subscriptions.
+- Agreements: the Free Apps agreement is enough. The Paid Apps agreement (and the tax and banking forms that come with it) is **not** needed.
 - Countries: as you decide. EU distribution needs the DSA "trader" information (address, phone, email are shown publicly).
 
 **A4. App Privacy:** copy the table from `privacy-answers.md`.
 
-**A5. Subscriptions** (only if Premium ships):
-- Subscription group "Gentlingo Premium" with products `gentle_premium_monthly` and `gentle_premium_annual`.
-- A localized display name and description per language.
-- A review screenshot of the paywall.
-- Optional 7-day introductory offer.
-- Because there are auto-renewing subscriptions, the description or the EULA field must link the terms of use (EULA) and the privacy policy. Add at the end of each description: "Terms of Use: https://<your-domain>/terms · Privacy: https://<your-domain>/privacy". Also append the optional `premium` block from the listing.
+**A5. In-app purchases and subscriptions:** none. Leave these sections empty. Still add at the end of each description: "Terms of Use: https://<your-domain>/terms · Privacy: https://<your-domain>/privacy" (recommended, not required).
 
 **A6. Version 1.0 → per localization** (paste from `ios/<lang>/listing.md`):
 
@@ -92,7 +89,7 @@ Language availability changes. Check it in the console while you set up the list
 | Promotional Text | Promotional text |
 | Description | Description (+ optional blocks for the features that ship) |
 | Keywords | Keywords |
-| Support URL / Marketing URL | your URLs |
+| Support URL / Marketing URL | https://gentlingo.gentlegroup.de/support/ / https://gentlingo.gentlegroup.de/ |
 | What's New | not shown for the first version; keep it for 1.0.1 |
 | Name / Subtitle (App Information, per language) | Name, Subtitle |
 
@@ -148,17 +145,17 @@ Screenshots: under "iPhone 6.9" Display", upload `ios/<lang>/screenshots/01-…0
 - Phone screenshots: `android/<lang>/screenshots/01-…08-…png` (1080×1920, 8 per language, which is the maximum).
 - Tablet screenshots: only if you want the tablet badge. Optional, not prepared for Play (the iPad set in `ios/<lang>/screenshots-ipad/` has a 3:4 ratio and could be reused for a 10" tablet slot after checking Play's current tablet rules).
 
-**B5. Monetize** (only if Premium ships): create subscriptions `gentle_premium_monthly` and `gentle_premium_annual` with base plans and prices, link them in RevenueCat, and test with license testers.
+**B5. Monetize:** nothing to set up. Set the app to **Free** under Pricing (note: on Google Play a free app can never be changed to paid). Do not create in-app products or subscriptions, and no payments profile is needed for the app.
 
 **B6. Release:**
 - Personal account: Testing → Closed testing → track with at least 12 testers for 14 days, then apply for production access.
 - Organization account: internal testing first, then Production → create release → upload the AAB from `eas build -p android --profile production` (or `eas submit -p android`) → release notes from "Release notes (1.0)" → review → roll out after your go-ahead.
 
-## C. Pricing and subscription notes
+## C. Pricing
 
-- All lessons are usable without a subscription. Premium adds unlimited offline chapters (free: `Billing:FreeOfflineChapters`, currently 2) and higher daily AI limits (free 15 / premium 200 messages; free 3 / premium 50 writing evaluations; configurable under `Ai:*`).
-- If the AI tutor does not ship, the main Premium benefit is offline chapters. Consider launching without monetization (`Billing:MonetizationEnabled=false`) and adding Premium in an update.
-- Prices per territory are set in each console; RevenueCat reads the products from there.
+- Gentlingo is completely free for everyone (decision of 2026-12-27): no plans, subscription, in-app purchases, trials or ads. Every feature is available to every user.
+- The AI tutor and writing feedback have one daily fair-use limit that is the same for every user (`Ai:DailyMessages`, default 200; `Ai:DailyWritingEvaluations`, default 50), plus the platform-wide cost cap `Ai:GlobalDailyCostLimitUsd`.
+- Offline downloads are unlimited.
 
 ## D. Final checklist on submission day
 
@@ -167,5 +164,5 @@ Screenshots: under "iPhone 6.9" Display", upload `ios/<lang>/screenshots/01-…0
 - [ ] Production API live; demo account works on the production build.
 - [ ] Description optional blocks and `review-notes.md` match the providers that are actually enabled.
 - [ ] Screenshots still match the build (retake them after UI changes: `store-assets/README.md`).
-- [ ] Physical device test (iPhone and Android): onboarding, lesson, review, offline, deletion, purchase (sandbox).
+- [ ] Physical device test (iPhone and Android): onboarding, lesson, review, offline, deletion.
 - [ ] Explicit go-ahead to submit.

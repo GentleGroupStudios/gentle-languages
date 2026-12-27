@@ -51,15 +51,18 @@ interface ScreenProps extends HeaderProps {
   tabRoot?: boolean;
   keyboard?: boolean;
   wide?: boolean;
+  /** when this value changes the page scrolls back to the top (multi-step flows on one route) */
+  scrollResetKey?: string | number;
 }
 
 /** Page scaffold: safe areas, centered readable column (max width on web/tablet), optional pull-to-refresh. */
-export function Screen({ children, scroll = true, header = true, footer, refreshing, onRefresh, contentStyle, tabRoot: _tabRoot, keyboard, wide, ...headerProps }: ScreenProps) {
+export function Screen({ children, scroll = true, header = true, footer, refreshing, onRefresh, contentStyle, tabRoot: _tabRoot, keyboard, wide, scrollResetKey, ...headerProps }: ScreenProps) {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
   const column: ViewStyle = { width: '100%', maxWidth: wide ? 1100 : maxContentWidth, alignSelf: 'center' };
   const body = scroll ? (
     <ScrollView
+      key={scrollResetKey}
       style={{ flex: 1 }}
       keyboardShouldPersistTaps="handled"
       contentContainerStyle={[{ paddingHorizontal: 20, paddingBottom: 32 + (footer ? 0 : insets.bottom), gap: 16 }, column, contentStyle]}

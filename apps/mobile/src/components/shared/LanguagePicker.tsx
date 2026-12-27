@@ -13,7 +13,7 @@ interface Props {
   compact?: boolean;
 }
 
-/** Radio list of languages shown by native name + code (never flags). */
+/** Radio list of languages: stamp flag + native name (via LanguageBadge). */
 export function LanguagePicker({ value, onChange, label, exclude = [], compact }: Props) {
   const { colors } = useTheme();
   return (

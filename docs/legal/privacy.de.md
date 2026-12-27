@@ -17,17 +17,15 @@ Stand: Dezember 2026 · Version 2026-12-draft
 | Push-Token und Plattform des Geräts | Versand der von Ihnen aktivierten Erinnerungen | Art. 6 Abs. 1 lit. a Einwilligung, in den Einstellungen widerrufbar |
 | Gespräche mit dem KI-Tutor und für Schreibfeedback eingereichte Texte | Erzeugung von Antworten und Feedback | Art. 6 Abs. 1 lit. b; nur bei Nutzung dieser Funktionen |
 | Sprachaufnahmen in Sprechübungen | Spracherkennung und Aussprachefeedback | Art. 6 Abs. 1 lit. b; nur bei Nutzung dieser Funktionen |
-| Abo-Status (von Apple, Google über RevenueCat) | Freischaltung von Premium-Funktionen | Art. 6 Abs. 1 lit. b |
 | Technische Protokolle: IP-Adresse, Zeitpunkt, Fehler | Sicherheit, Missbrauchsabwehr, Fehlerbehebung | Art. 6 Abs. 1 lit. f berechtigtes Interesse |
 
-Wir verkaufen keine personenbezogenen Daten, zeigen keine Werbung und verwenden keine Werbe- oder Tracking-SDKs von Drittanbietern.
+Wir verkaufen keine personenbezogenen Daten, zeigen keine Werbung und verwenden keine Werbe- oder Tracking-SDKs von Drittanbietern. Gentlingo ist kostenlos; wir verarbeiten keine Zahlungs- oder Kaufdaten.
 
 ## 3. Dienstleister (Auftragsverarbeiter)
 - Hosting und Datenbank: [MonsterASP.NET / Hosting-Anbieter, Standort].
 - Web-Hosting: Vercel Inc. (statische Web-App).
 - KI-Funktionen (optional): Anthropic PBC, USA — Gesprächstexte und Schreibeinreichungen werden zur Erzeugung einer Antwort übermittelt. [Auftragsverarbeitungsvertrag und Übermittlungsgrundlage, z. B. EU-Standardvertragsklauseln, bestätigen.]
 - Sprachfunktionen (optional): Microsoft Azure AI Speech — Audio wird zur Erkennung übermittelt und von uns nicht gespeichert. [Region bestätigen.]
-- Abonnements: RevenueCat Inc., Apple, Google.
 - Push-Benachrichtigungen: Expo (650 Industries), Apple Push Notification Service, Firebase Cloud Messaging.
 - E-Mail-Versand: [SMTP-Anbieter].
 
@@ -37,7 +35,6 @@ Wir verkaufen keine personenbezogenen Daten, zeigen keine Werbung und verwenden 
 - Sprachaufnahmen: werden in Echtzeit verarbeitet und nicht auf unseren Servern gespeichert.
 - Abgelaufene Anmeldesitzungen und Synchronisationsprotokolle: automatische Löschung nach 30–60 Tagen.
 - Technische Protokolle: [30] Tage.
-- Kaufbelege: gemäß steuerrechtlichen Aufbewahrungspflichten.
 
 ## 5. Ihre Rechte
 Sie haben das Recht auf Auskunft, Berichtigung, Datenübertragbarkeit (Profil → Datenschutz → Meine Daten exportieren), Löschung (Profil → Datenschutz → Konto löschen), Einschränkung und Widerspruch, auf jederzeitigen Widerruf von Einwilligungen sowie auf Beschwerde bei einer Aufsichtsbehörde. Kontakt: [Datenschutz-E-Mail].

@@ -147,9 +147,7 @@ public class ContentPackageService(
     IAppDbContext db,
     CurriculumCache curriculum,
     CatalogService catalog,
-    LessonService lessons,
-    SubscriptionService subscriptions,
-    IOptions<BillingOptions> billing)
+    LessonService lessons)
 {
     public async Task<ContentManifestDto> ManifestAsync(Guid userId, string courseId, CancellationToken ct)
     {
@@ -180,17 +178,14 @@ public class ContentPackageService(
     }
 
     /// <summary>
-    /// Builds a chapter package. With monetization on, free users may download at most
-    /// <see cref="BillingOptions.FreeOfflineChapters"/> distinct chapters (counted by the client-provided list).
+    /// Builds a chapter package. Downloads are unlimited for everyone (the app is free);
+    /// <paramref name="alreadyDownloaded"/> is accepted for client compatibility and ignored.
     /// </summary>
     public async Task<ChapterPackageDto> ChapterAsync(Guid userId, string courseId, string chapterId, int alreadyDownloaded, CancellationToken ct)
     {
         var ctx = await catalog.LoadContext(userId, courseId, ct);
         var chapter = ctx.Snap.Chapter(chapterId) ?? throw AppException.NotFound("Chapter not found.");
-        var b = billing.Value;
-        if (b.MonetizationEnabled && b.Mode != "disabled" && alreadyDownloaded >= b.FreeOfflineChapters
-            && !await subscriptions.IsPremiumAsync(userId, ct))
-            throw AppException.PremiumRequired($"Free accounts can keep {b.FreeOfflineChapters} chapters offline.");
+        _ = alreadyDownloaded;
 
         var ids = chapter.Lessons.Where(l => l.Available).Select(l => l.Id).ToList();
         var entities = await db.Lessons.AsNoTracking().Where(l => ids.Contains(l.Id)).ToListAsync(ct);

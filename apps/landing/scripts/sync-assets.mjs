@@ -44,6 +44,8 @@ const art = [
 ];
 for (const a of art) cp(path.join(brand, 'illustrations', 'svg', `${a}.svg`), path.join(pub, 'art', `${a}.svg`));
 for (const a of ['tomo-idle-animated', 'tomo-walk-animated']) cp(path.join(brand, 'animation', `${a}.svg`), path.join(pub, 'art', `${a}.svg`));
+// language stamp flags (packages/brand/flags/svg, written by build-flags.mjs)
+for (const f of ['en', 'de', 'tr', 'bs', 'es', 'fr']) cp(path.join(brand, 'flags', 'svg', `${f}.svg`), path.join(pub, 'art', 'flags', `${f}.svg`));
 
 // ---------- textures ----------
 for (const t of ['paper-grain', 'paper-fibers', 'airmail-border', 'postmark-waves', 'postal-dots', 'stamp-edge']) cp(path.join(brand, 'textures', `${t}.svg`), path.join(pub, 'tex', `${t}.svg`));

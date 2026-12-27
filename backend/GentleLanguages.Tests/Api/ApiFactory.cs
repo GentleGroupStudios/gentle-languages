@@ -21,7 +21,6 @@ public sealed class ApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
         builder.UseSetting("Jwt:SigningKey", "test-signing-key-test-signing-key-0123456789");
         builder.UseSetting("Content:DistPath", Path.Combine(TestPaths.RepoRoot, "content", "dist"));
         builder.UseSetting("Content:LegalPath", Path.Combine(TestPaths.RepoRoot, "docs", "legal"));
-        builder.UseSetting("Billing:Mode", "sandbox");
         builder.UseSetting("RateLimits:AuthPerMinute", "1000");
     }
 

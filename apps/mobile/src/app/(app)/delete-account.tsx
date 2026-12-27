@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
-import { Button, Card, Notice, Screen, Text, TextField, toast } from '@/components/ui';
+import { Button, Notice, Screen, TextField, toast } from '@/components/ui';
 import { unregisterPushToken } from '@/features/notifications';
 import { useIsOnline } from '@/features/offline';
 import { clearLocalUserData } from '@/features/session/bootstrap';
@@ -38,7 +38,6 @@ export default function DeleteAccount() {
   return (
     <Screen back title={t('deleteAccount.title')} keyboard>
       <Notice tone="danger" title={t('deleteAccount.warningTitle')} message={t('deleteAccount.warning')} />
-      <Card tone="sunken"><Text variant="callout">{t('deleteAccount.subscriptionNote')}</Text></Card>
       {needsPassword ? <TextField label={t('auth.password')} secureTextEntry secureToggle autoComplete="current-password" value={password} onChangeText={setPassword} /> : null}
       <TextField label={t('deleteAccount.typeConfirm', { word })} value={confirm} onChangeText={setConfirm} autoCapitalize="characters" autoCorrect={false} testID="delete-confirm" />
       {!online ? <Notice tone="warning" message={t('common.offlineAction')} /> : null}

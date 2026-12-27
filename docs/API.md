@@ -144,20 +144,14 @@ Auth column: `-` anonymous, `U` any signed-in user (guest included), `R` registe
 | POST | `/ai/conversations/{id}/messages` | U | SendMessageRequest → SendMessageResponse (503 `ai_unavailable`, 429 `ai_limit_reached`) |
 | POST | `/ai/conversations/{id}/finish` | U | ConversationResultDto |
 
-## Subscriptions
-| Method | Path | Auth | Response |
-|---|---|---|---|
-| GET | `/subscriptions/plans?ui=` | - | SubscriptionPlanDto[] |
-| GET | `/subscriptions/me` | U | SubscriptionStatusDto |
-| POST | `/subscriptions/sync` | U | → SubscriptionStatusDto (server re-validates with RevenueCat) |
-| POST | `/subscriptions/sandbox/purchase` · `/sandbox/cancel` | U | SandboxPurchaseRequest → SubscriptionStatusDto (only when Billing:Mode=Sandbox) |
-| POST | `/webhooks/revenuecat` | shared secret | 200 |
+## Subscriptions (removed)
+Gentlingo is completely free (2026-12-27). The `/subscriptions/*` and `/webhooks/revenuecat` endpoints were removed and return 404. `GET /me` always returns one active `premium` entitlement (source `free`), and `GET /ai/status` always reports `premium: true`; both are kept only for client compatibility.
 
 ## Offline & sync
 | Method | Path | Auth | Response |
 |---|---|---|---|
 | GET | `/content/manifest?courseId=` | U | ContentManifestDto |
-| GET | `/content/chapters/{chapterId}?courseId=` | U (premium for >1 chapter offline when monetization on) | ChapterPackageDto |
+| GET | `/content/chapters/{chapterId}?courseId=` | U (unlimited; the `downloaded` query value is ignored) | ChapterPackageDto |
 | POST | `/sync` | U | SyncRequest → SyncResponse |
 
 ## Notifications, feedback, legal
@@ -175,7 +169,6 @@ Auth column: `-` anonymous, `U` any signed-in user (guest included), `R` registe
 | GET | `/admin/users?q=&role=&page=` · GET `/admin/users/{id}` | Administrator+ |
 | PUT | `/admin/users/{id}/roles` (Role[]) | SuperAdministrator (Administrator may grant non-admin roles) |
 | POST | `/admin/users/{id}/suspend` · `/unsuspend` | Administrator+ |
-| POST | `/admin/users/{id}/entitlements` ({ key, expiresAt }) | Administrator+ (promotional) |
 | GET | `/admin/content/lessons?lang=&level=&status=&q=&page=` | ContentCreator, Translator, Reviewer, Admin+ |
 | GET/PUT | `/admin/content/{entityType}/{id}` (AdminContentDocumentDto) | ContentCreator, Translator (PUT), Reviewer, Admin+ |
 | POST | `/admin/content/{entityType}` (create) · DELETE `/admin/content/{entityType}/{id}` | ContentCreator, Admin+ |

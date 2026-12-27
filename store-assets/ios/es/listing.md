@@ -5,7 +5,7 @@
 Gentlingo: Aprende idiomas
 
 ## Subtitle
-Aprende con calma, A1 a C1
+6 idiomas, cada uno desde otro
 
 ## Promotional text
 Inglés, alemán, turco, bosnio, español o francés: aprende cualquiera de ellos desde cualquier otro, con todas las explicaciones en el idioma que ya hablas.
@@ -14,10 +14,10 @@ Inglés, alemán, turco, bosnio, español o francés: aprende cualquiera de ello
 inglés,alemán,francés,turco,bosnio,vocabulario,gramática,mcer,tarjetas,hablar,estudiar
 
 ## What's new (1.0)
-¡Te damos la bienvenida a Gentlingo! La primera versión trae seis idiomas, 30 combinaciones, cursos completos del A1 al C1, repaso espaciado y aprendizaje sin conexión. Nos encantará conocer tu opinión.
+¡Te damos la bienvenida a Gentlingo! La primera versión trae seis idiomas, 30 combinaciones, cursos completos del A1 al C1, repaso espaciado y aprendizaje sin conexión. Todo es gratis, sin suscripción y sin anuncios. Nos encantará conocer tu opinión.
 
 ## Description
-Gentlingo es la forma tranquila de aprender un idioma nuevo. Lecciones breves, repasos inteligentes y mucha práctica te llevan paso a paso desde tus primeras palabras (A1) hasta un idioma seguro y lleno de matices (C1). Sin anuncios. Sin presión.
+Gentlingo es la forma tranquila de aprender un idioma nuevo. Lecciones breves, repasos inteligentes y mucha práctica te llevan paso a paso desde tus primeras palabras (A1) hasta un idioma seguro y lleno de matices (C1). Totalmente gratis: sin suscripción, sin compras dentro de la app y sin anuncios. Sin presión.
 
 APRENDE DESDE EL IDIOMA QUE YA HABLAS
 • Seis idiomas: inglés, alemán, turco, bosnio, español y francés
@@ -50,7 +50,7 @@ APRENDE DONDE QUIERAS
 • Descarga capítulos y sigue aprendiendo sin conexión; tu progreso se sincroniza al volver a estar en línea
 
 TUS DATOS SON TUYOS
-• Sin anuncios, y nunca vendemos tus datos
+• Nunca vendemos tus datos
 • Exporta o elimina tus datos cuando quieras desde la aplicación
 
 Conviene saber: nuestros cursos son nuevos y los seguimos mejorando. Los certificados de la aplicación confirman evaluaciones completadas dentro de ella; no son titulaciones oficiales de idiomas.
@@ -68,8 +68,3 @@ TUTOR CON IA
 HABLA CON CONFIANZA
 • Grábate y recibe comentarios sobre tu pronunciación (en los idiomas compatibles)
 • Escucha voces de sonido natural
-
-### Optional block: premium
-<!-- Only if subscriptions are sold (Billing:MonetizationEnabled=true + RevenueCat + store products). Append to the end of the description, before the "Good to know" paragraph is fine too. -->
-GENTLINGO PREMIUM (OPCIONAL)
-Puedes seguir aprendiendo sin suscripción. Premium añade capítulos sin conexión ilimitados y límites diarios de IA más altos. El pago se carga a tu ID de Apple o a tu cuenta de Google. La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual; puedes gestionarla o cancelarla en los ajustes de tu cuenta de la tienda.

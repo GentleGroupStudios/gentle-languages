@@ -100,7 +100,8 @@ export interface EnrollmentDto {
   progressPercent: number; xp: number; continueLessonId: string | null;
 }
 
-export interface EntitlementDto { key: 'premium'; active: boolean; expiresAt: string | null; source: 'app_store' | 'play_store' | 'stripe' | 'sandbox' | 'promotional' | null; sandbox: boolean }
+/** Gentlingo is completely free: the server always returns one active 'premium' entitlement with source 'free'. Kept for client compatibility. */
+export interface EntitlementDto { key: 'premium'; active: boolean; expiresAt: string | null; source: 'free' | 'app_store' | 'play_store' | 'stripe' | 'sandbox' | 'promotional' | null; sandbox: boolean }
 
 export interface MeDto {
   user: UserDto;
@@ -411,6 +412,7 @@ export interface StatisticsDto {
 // ============================================================ AI tutor
 
 export type AiMode = 'chat' | 'roleplay' | 'grammar' | 'writing' | 'voice';
+/** `premium` is always true (the app is free); `dailyLimit` is the same fair-use cap for every user. */
 export interface AiStatusDto { enabled: boolean; provider: string | null; dailyLimit: number; usedToday: number; premium: boolean; voiceEnabled: boolean }
 export interface RoleplayScenarioDto { id: string; key: string; title: string; description: string; minLevel: CefrLevel; icon: string; aiRole: string; learnerRole: string; goals: string[] }
 export interface AiConversationSummaryDto { id: string; courseId: string; mode: AiMode; title: string; scenarioId: string | null; createdAt: string; updatedAt: string; messageCount: number; finished: boolean }
@@ -425,20 +427,6 @@ export interface CreateConversationRequest { courseId: string; mode: AiMode; sce
 export interface SendMessageRequest { content: string; idempotencyKey?: string }
 export interface SendMessageResponse { userMessage: AiMessageDto; assistantMessage: AiMessageDto; usage: { usedToday: number; dailyLimit: number } }
 export interface ConversationResultDto { summary: string; strengths: string[]; improvements: string[]; newVocabulary: { t: string; translation: string }[]; xpEarned: number }
-
-// ============================================================ Subscriptions
-
-export interface SubscriptionPlanDto {
-  id: string; key: 'premium_monthly' | 'premium_annual'; title: string; description: string;
-  period: 'month' | 'year'; priceDisplay: string | null; trialDays: number; features: string[];
-  storeProductIds: { ios: string | null; android: string | null };
-}
-export interface SubscriptionStatusDto {
-  mode: 'live' | 'sandbox' | 'disabled'; entitlements: EntitlementDto[];
-  subscription: { planKey: string; status: 'active' | 'trial' | 'grace' | 'cancelled' | 'expired'; renewsAt: string | null; expiresAt: string | null; store: string | null } | null;
-  managementUrl: string | null;
-}
-export interface SandboxPurchaseRequest { planKey: 'premium_monthly' | 'premium_annual' }
 
 // ============================================================ Offline sync & content packages
 
@@ -462,13 +450,12 @@ export interface AdminDashboardDto {
   users: { total: number; activeToday: number; active7d: number; newToday: number; new7d: number; guests: number };
   enrollments: number; lessonsCompleted7d: number;
   content: { languages: number; chapters: number; lessons: number; lessonsAvailable: number; vocabulary: number; grammar: number; exercises: number; readings: number; dialogues: number; byStatus: Record<ContentStatus, number> };
-  subscriptions: { active: number; trial: number; sandbox: number };
   ai: { messagesToday: number; tokensToday: number; costTodayUsd: number };
   health: { database: 'healthy' | 'unhealthy'; ai: 'configured' | 'not_configured'; speech: 'configured' | 'not_configured'; email: 'configured' | 'not_configured' };
 }
 export interface AdminUserDto {
   id: string; email: string | null; displayName: string; isGuest: boolean; emailVerified: boolean; roles: Role[];
-  createdAt: string; lastActiveAt: string | null; suspended: boolean; premium: boolean; enrollments: number; xp: number;
+  createdAt: string; lastActiveAt: string | null; suspended: boolean; enrollments: number; xp: number;
 }
 export interface AdminLessonListItemDto {
   id: string; courseTarget: LanguageCode; level: CefrLevel; chapterId: string; unitId: string; order: number; kind: LessonKind;

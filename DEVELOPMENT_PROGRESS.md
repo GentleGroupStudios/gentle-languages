@@ -37,7 +37,7 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
     - Access and refresh tokens with rotation; reuse detection revokes the whole token family.
     - Guest accounts that upgrade to registered accounts; lockout; email verification and password reset flows.
   - Platform: role policies, rate limiting, Problem Details errors, Serilog, health checks (`/health`, `/health/ready`), OpenAPI with Scalar docs.
-  - Endpoints for the catalog, learning and progress, practice, FSRS reviews, assessments, gamification (idempotent XP), sync (operation log), AI, speech, commerce (sandbox and RevenueCat webhook), admin and GDPR (data export, account deletion).
+  - Endpoints for the catalog, learning and progress, practice, FSRS reviews, assessments, gamification (idempotent XP), sync (operation log), AI, speech, admin and GDPR (data export, account deletion).
 - **Exercise evaluation**: the answer evaluator handles normalization, Turkish/German case rules, optional diacritics, typo tolerance and alternative answers. TypeScript and C# share one set of test vectors.
 - **Content pipeline**: schema, validation, build, coverage report, database import (idempotent, versioned) and an AI draft generator (`generate-ai.ts`, never run without approval).
 - **Admin panel**: dashboard, users and roles, a content editor with versioning and review workflow, vocabulary, duplicate and missing-translation reports, imports, feature flags, settings, audit log, inbox, AI usage, and system diagnostics.
@@ -87,9 +87,12 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
   - Anthropic (AI tutor and writing feedback)
   - Azure Speech (STT, pronunciation, TTS)
   - SMTP (email verification and password reset links are logged in development)
-  - RevenueCat and App Store / Play products
   - Google/Apple sign-in
   - Expo push (EAS project id)
+
+## Decisions
+
+- **2026-12-27: Gentlingo is completely free.** No plans, subscription, in-app purchases, trials or ads. The backend grants every user full access (`FreeAccess`): the `/subscriptions/*` and `/webhooks/revenuecat` endpoints and the admin "grant premium" endpoint were removed (404), offline downloads are unlimited, and the AI features use one fair-use limit for everyone (`Ai:DailyMessages`, `Ai:DailyWritingEvaluations`). The legacy billing tables stay in the schema unchanged (no migration) and are no longer read or written. Store texts, legal drafts and the admin panel were updated accordingly.
 
 ## Known issues and technical debt
 
@@ -112,6 +115,6 @@ The definition of done is in [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md). Content
    - `Bootstrap__AdminEmail` / `Bootstrap__AdminPassword` (one-time)
 2. Provide the WebDeploy password in `MONSTERASP_DEPLOY_PASSWORD` when deploying.
 3. Choose the API keys and budgets: Anthropic, Azure Speech, SMTP.
-4. Apple Developer and Google Play Console accounts, signing, RevenueCat project.
+4. Apple Developer and Google Play Console accounts, signing. (No RevenueCat or store products: the app is free.)
 5. Legal review of the privacy policy and terms. Trademark check for the app name.
 6. Native-speaker reviewers for content.

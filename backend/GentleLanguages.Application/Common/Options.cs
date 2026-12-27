@@ -44,10 +44,10 @@ public class AiOptions
     public string Model { get; set; } = "claude-opus-5-5";
     public string WritingModel { get; set; } = "claude-opus-5-5";
     public int MaxOutputTokens { get; set; } = 4000;
-    public int FreeDailyMessages { get; set; } = 15;
-    public int PremiumDailyMessages { get; set; } = 200;
-    public int FreeDailyWritingEvaluations { get; set; } = 3;
-    public int PremiumDailyWritingEvaluations { get; set; } = 50;
+    /// <summary>Fair-use cap per user and day, identical for everyone (the app is free; there is no paid tier).</summary>
+    public int DailyMessages { get; set; } = 200;
+    /// <summary>Fair-use cap per user and day for writing evaluations, identical for everyone.</summary>
+    public int DailyWritingEvaluations { get; set; } = 50;
     /// <summary>Hard stop for all AI calls once the platform-wide daily cost reaches this amount.</summary>
     public decimal GlobalDailyCostLimitUsd { get; set; } = 20m;
     public decimal InputCostPerMTokUsd { get; set; } = 4m;
@@ -69,19 +69,6 @@ public class SpeechOptions
     public string RecognitionLanguages { get; set; } = "en,de,tr,bs";
     public string TtsLanguages { get; set; } = "en,de,tr,bs";
     public bool Enabled => Provider != "none" && !string.IsNullOrWhiteSpace(Key) && !string.IsNullOrWhiteSpace(Region);
-}
-
-public class BillingOptions
-{
-    public const string Section = "Billing";
-    /// <summary>"disabled", "sandbox" (development entitlements, no payment) or "live" (RevenueCat).</summary>
-    public string Mode { get; set; } = "sandbox";
-    public string? RevenueCatSecretKey { get; set; }
-    public string? WebhookAuthorization { get; set; }
-    public string EntitlementId { get; set; } = "premium";
-    /// <summary>When true, free users can download only this many chapters for offline use.</summary>
-    public int FreeOfflineChapters { get; set; } = 2;
-    public bool MonetizationEnabled { get; set; } = true;
 }
 
 public class EmailOptions

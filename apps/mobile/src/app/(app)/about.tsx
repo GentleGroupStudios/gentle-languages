@@ -21,6 +21,7 @@ export default function About() {
         <Illustration name="tomo-hero" width={170} />
         <Lockup size={40} name={env.appName} />
         <Text color="textMuted" align="center">{t('about.tagline')}</Text>
+        <Text variant="callout" weight="800" color="primary" align="center">{t('about.free')}</Text>
       </View>
       <Card padded={false}>
         <ListRow title={t('about.version')} value={build ? `${version} (${build})` : version} />

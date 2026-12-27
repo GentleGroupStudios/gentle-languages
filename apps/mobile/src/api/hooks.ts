@@ -224,9 +224,6 @@ export function useAiStatus() {
   return useQuery({ queryKey: ['ai', 'status'], queryFn: ({ signal }) => api.ai.status(signal), staleTime: 60_000 });
 }
 
-export function useSubscriptionStatus() {
-  return useQuery({ queryKey: ['subscription', 'me'], queryFn: ({ signal }) => api.subscriptions.me(signal) });
-}
 
 /** Toggle a lesson bookmark (queued offline). */
 export function useBookmarkLesson(courseId: string | null) {

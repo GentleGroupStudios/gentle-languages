@@ -19,5 +19,4 @@ public class AppException(int status, string code, string title, string? detail 
     public static AppException Validation(string field, string message) => Validation(new Dictionary<string, string[]> { [field] = [message] });
     public static AppException Unavailable(string code, string detail) => new(503, code, "Service unavailable", detail);
     public static AppException TooMany(string code, string detail) => new(429, code, "Too many requests", detail);
-    public static AppException PremiumRequired(string detail) => new(402, "premium_required", "Premium required", detail);
 }

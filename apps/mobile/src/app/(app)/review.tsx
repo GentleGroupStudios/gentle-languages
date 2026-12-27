@@ -78,7 +78,7 @@ export default function Review() {
   );
 
   if (q.data && q.data.items.length > 0) {
-    return <ExercisePlayer exercises={exercises} title={flashcards ? t('flashcards.title') : t(`reviewMode.${mode}`)} onAnswer={onAnswer} onFinish={onFinish} onExit={() => router.back()} exitConfirmMessage={t('review.exitMessage')} />;
+    return <ExercisePlayer exercises={exercises} title={flashcards ? t('flashcards.title') : t(`reviewMode.${mode}`)} onAnswer={onAnswer} onFinish={onFinish} onExit={() => (router.canGoBack() ? router.back() : router.replace('/'))} exitConfirmMessage={t('review.exitMessage')} />;
   }
   return (
     <Screen back title={t('review.title')}>

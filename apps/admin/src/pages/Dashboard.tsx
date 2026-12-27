@@ -39,9 +39,6 @@ export default function Dashboard() {
                 {Object.entries(d.content.byStatus).map(([s, n]) => <span key={s}><StatusBadge status={s} /> {n}</span>)}
               </div>
             </section>
-            <section className="card"><h2>{t('dashboard.subscriptions')}</h2>
-              <dl className="kv"><dt>Active</dt><dd>{d.subscriptions.active}</dd><dt>Trial</dt><dd>{d.subscriptions.trial}</dd><dt>Sandbox</dt><dd>{d.subscriptions.sandbox}</dd></dl>
-            </section>
             <section className="card"><h2>{t('dashboard.ai')}</h2>
               <dl className="kv"><dt>{t('ai.messages')}</dt><dd>{d.ai.messagesToday}</dd><dt>Tokens</dt><dd>{d.ai.tokensToday.toLocaleString()}</dd>
                 <dt>{t('dashboard.cost')}</dt><dd>${d.ai.costTodayUsd.toFixed(2)}</dd></dl>

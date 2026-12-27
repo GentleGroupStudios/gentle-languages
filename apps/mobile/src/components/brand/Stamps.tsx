@@ -53,7 +53,7 @@ export function StreakLantern({ days, lit, size = 'md' }: { days: number; lit: b
       accessibilityLabel={t('home.streakDays', { count: days })}
       style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingLeft: 4, paddingRight: 12, minHeight: size === 'sm' ? 32 : 40, borderRadius: radius.pill, backgroundColor: lit ? colors.highlightSoft : colors.surfaceAlt, alignSelf: 'flex-start' }}>
       <Image source={illustrations['spot-lantern']} style={{ width: img, height: img, opacity: lit ? 1 : 0.55 }} resizeMode="contain" />
-      <Text variant={size === 'sm' ? 'caption' : 'bodyStrong'} weight="800" color={lit ? 'onHighlight' : 'textMuted'}>
+      <Text variant={size === 'sm' ? 'caption' : 'bodyStrong'} weight="800" color={lit ? 'text' : 'textMuted'}>
         {t('home.streakDays', { count: days })}
       </Text>
     </View>

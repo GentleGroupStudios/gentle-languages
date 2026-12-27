@@ -27,6 +27,8 @@ export interface ApiClientOptions {
   web: boolean;
   fetch?: typeof fetch;
   getLanguage?: () => string;
+  /** readable device name sent as X-Device, shown in the list of signed-in devices (native only) */
+  deviceName?: string | null;
   onAuthChange?: (auth: AuthResponse | null, reason: AuthChangeReason) => void;
   timeoutMs?: number;
   /** seconds before expiry at which the access token is refreshed proactively */
@@ -138,6 +140,7 @@ export class ApiClient {
     const lang = this.opts.getLanguage?.();
     if (lang) headers['Accept-Language'] = lang;
     if (this.opts.web) headers['X-Client'] = 'web';
+    if (this.opts.deviceName) headers['X-Device'] = this.opts.deviceName;
     if (o.auth !== false && this.accessToken) headers.Authorization = `Bearer ${this.accessToken}`;
     let body: BodyInit | undefined;
     if (o.form) body = o.form;

@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { api } from '@/api';
 import { useActiveCourse, useAiStatus, useLang } from '@/api/hooks';
 import { Illustration } from '@/components/brand';
-import { Button, Card, Chip, EmptyState, ErrorState, Icon, type IconName, ListGroup, ListRow, Notice, ProgressBar, Screen, Section, Skeleton, Text } from '@/components/ui';
+import { Button, Card, EmptyState, ErrorState, Icon, type IconName, ListGroup, ListRow, Notice, ProgressBar, Screen, Section, Skeleton, Text } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { useIsOnline } from '@/features/offline';
 import { useStartConversation } from '@/features/tutor/useStartConversation';
@@ -49,11 +49,9 @@ export default function TutorTab() {
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Illustration name="tomo-head-badge" width={44} />
             <Text variant="bodyStrong" style={{ flex: 1 }}>{t('tutor.usage', { used: s.usedToday, limit: s.dailyLimit })}</Text>
-            {s.premium ? <Chip size="sm" tone="accent" icon="gem" label={t('subscription.premium')} /> : null}
           </View>
           <ProgressBar value={s.dailyLimit ? s.usedToday / s.dailyLimit : 0} label={t('tutor.usageLabel')} height={6} />
-          {limitReached ? <Text variant="caption" color="warning">{s.premium ? t('tutor.limitReached') : t('tutor.limitReachedFree')}</Text> : <Text variant="caption" color="textMuted">{t('tutor.disclaimer')}</Text>}
-          {limitReached && !s.premium ? <Button size="sm" variant="accent" label={t('subscription.upgradeCta')} onPress={() => router.push('/subscription')} style={{ alignSelf: 'flex-start' }} /> : null}
+          {limitReached ? <Text variant="caption" color="warning">{t('tutor.limitReached')}</Text> : <Text variant="caption" color="textMuted">{t('tutor.disclaimer')}</Text>}
         </View>
       </Card>
 

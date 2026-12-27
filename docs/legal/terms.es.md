@@ -13,8 +13,8 @@ Gentlingo es una aplicación para aprender idiomas con cursos de inglés, alemá
 ## 3. Cuentas
 Puedes aprender como invitado o registrarte con una dirección de correo electrónico. Mantén tu contraseña en secreto. Puedes eliminar tu cuenta en cualquier momento desde la aplicación.
 
-## 4. Funciones gratuitas y premium
-Las funciones básicas de aprendizaje son gratuitas. Las suscripciones premium (mensuales o anuales) desbloquean funciones adicionales, como más conversaciones con la IA y descargas sin conexión. Las suscripciones se compran y gestionan a través de Apple App Store o Google Play y se renuevan automáticamente hasta que las canceles en los ajustes de la tienda. Al pago, la cancelación y los reembolsos se aplican las condiciones de la tienda.
+## 4. Uso gratuito
+Gentlingo es gratuito. Todas las funciones están disponibles para todos los usuarios sin suscripción, compras dentro de la aplicación ni publicidad. Para que el servicio siga disponible para todos, las funciones de IA pueden estar sujetas a límites de uso diarios, iguales para todos los usuarios.
 
 ## 5. Funciones de IA y de voz
 Las respuestas del tutor de IA y los comentarios sobre tus textos se generan automáticamente y pueden contener errores. Los comentarios sobre la pronunciación son una estimación automática. Nada de ello constituye una evaluación oficial de idiomas.

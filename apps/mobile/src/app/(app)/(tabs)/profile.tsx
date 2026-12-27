@@ -1,3 +1,4 @@
+import { Flag } from '@gentlingo/brand/flags';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
@@ -12,13 +13,13 @@ import { useTheme } from '@/design/theme';
 import { syncNow, useOutboxCount, useSyncStatus } from '@/features/offline';
 import { signOut } from '@/features/session/bootstrap';
 import { formatNumber, formatRelative } from '@/i18n/format';
-import { isPremium, useSession } from '@/stores/session';
+import { useSession } from '@/stores/session';
 
 /** Profile tab: identity, progress summary and every account/settings destination. */
 export default function ProfileTab() {
   const { t } = useTranslation();
   const lang = useLang();
-  const { colors, radius, scheme } = useTheme();
+  const { colors, radius, tones } = useTheme();
   const { courseId, target } = useActiveCourse();
   const overview = useCourseOverview(courseId);
   const levels = overview.data?.levels ?? [];
@@ -31,7 +32,6 @@ export default function ProfileTab() {
   const sync = useSyncStatus();
   const [confirm, setConfirm] = useState(false);
   const [busy, setBusy] = useState(false);
-  const premium = isPremium(me);
   const initials = (user?.displayName || '?').split(/\s+/).map((p) => p[0]).join('').slice(0, 2).toUpperCase();
 
   return (
@@ -39,8 +39,8 @@ export default function ProfileTab() {
       {/* The learner's passport: identity page with the level stamps collected so far */}
       <View style={{ paddingTop: 16 }}>
         <Card padded={false}>
-          <View style={{ backgroundColor: scheme === 'dark' ? '#1E3F45' : colors.primary, paddingHorizontal: 18, paddingVertical: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-            <Text variant="overline" style={{ color: '#FFF8EC', letterSpacing: 2.4 }}>{t('profile.passport')}</Text>
+          <View style={{ backgroundColor: tones.passportCover, paddingHorizontal: 18, paddingVertical: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+            <Text variant="overline" style={{ color: tones.onPassportCover, letterSpacing: 2.4 }}>{t('profile.passport')}</Text>
             <Chip icon="edit" label={t('profile.edit')} onPress={() => router.push('/profile/edit')} size="sm" />
           </View>
           <View style={{ flexDirection: 'row', gap: 16, padding: 18, alignItems: 'center' }}>
@@ -48,13 +48,17 @@ export default function ProfileTab() {
               <Logo size={60} />
               <Text variant="code" color="primary" style={{ marginTop: 4 }}>{initials}</Text>
             </View>
-            <View style={{ flex: 1, gap: 2 }}>
+            <View style={{ flex: 1, gap: 2, paddingRight: 40 }}>
               <Text variant="overline" color="textSubtle">{t('profile.holder')}</Text>
               <Text variant="title" accessibilityRole="header" numberOfLines={2} style={{ fontSize: 24, lineHeight: 30 }}>{user?.displayName ?? t('profile.title')}</Text>
               <Text color="textMuted" numberOfLines={1}>{user?.isGuest ? t('profile.guest') : user?.email}</Text>
               <View style={{ flexDirection: 'row', gap: 6, marginTop: 6, flexWrap: 'wrap' }}>
-                {target ? <Chip size="sm" tone="primary" icon="globe" label={LANGUAGES[target].nativeName} /> : null}
-                {premium ? <Chip size="sm" tone="accent" icon="gem" label={t('subscription.premium')} /> : null}
+                {target ? (
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                    <Flag code={target} size={30} accessibilityLabel={null} />
+                    <Chip size="sm" tone="primary" label={LANGUAGES[target].nativeName} />
+                  </View>
+                ) : null}
                 {user && !user.isGuest && !user.emailVerified ? <Chip size="sm" tone="warning" label={t('profile.unverified')} onPress={() => router.push('/verify-email')} /> : null}
               </View>
             </View>
@@ -84,7 +88,8 @@ export default function ProfileTab() {
           </View>
           <AirmailStripe height={6} />
         </Card>
-        <Postmark label={`${new Date().getFullYear()}`} size={52} color={colors.accent} rotate={14} style={{ position: 'absolute', left: 62, top: 150, opacity: 0.75 }} />
+        {/* the issue postmark sits on the passport page's corner, clear of the photo and the holder's initials */}
+        <Postmark label={`${new Date().getFullYear()}`} size={52} color={colors.accent} rotate={14} style={{ position: 'absolute', right: 14, top: 128, opacity: 0.6 }} />
       </View>
 
       <AccountBanner />
@@ -98,9 +103,9 @@ export default function ProfileTab() {
             </View>
             <ProgressBar value={g.nextLevelXp ? g.levelXp / g.nextLevelXp : 0} label={t('profile.levelProgress')} />
             <View style={{ flexDirection: 'row', gap: 10, flexWrap: 'wrap' }}>
-              <View style={{ flex: 1, minWidth: 120 }}><StatTile icon="flame" value={formatNumber(g.streak.current, lang)} label={t('home.streakDays', { count: g.streak.current })} tone="accent" /></View>
-              <View style={{ flex: 1, minWidth: 120 }}><StatTile icon="star" value={formatNumber(g.xpTotal, lang)} label={t('profile.totalXp')} /></View>
-              <View style={{ flex: 1, minWidth: 120 }}><StatTile icon="trophy" value={formatNumber(g.streak.longest, lang)} label={t('profile.longestStreak')} tone="info" /></View>
+              <StatTile icon="flame" value={formatNumber(g.streak.current, lang)} label={t('home.streakDays', { count: g.streak.current })} tone="accent" minWidth={92} />
+              <StatTile icon="star" value={formatNumber(g.xpTotal, lang)} label={t('profile.totalXp')} minWidth={92} />
+              <StatTile icon="trophy" value={formatNumber(g.streak.longest, lang)} label={t('profile.longestStreak')} tone="info" minWidth={92} />
             </View>
           </View>
         </Card>
@@ -119,7 +124,6 @@ export default function ProfileTab() {
       <Section title={t('profile.account')}>
         <ListGroup>
           <ListRow icon="settings" title={t('settings.title')} onPress={() => router.push('/settings')} testID="open-settings" />
-          <ListRow icon="gem" title={t('subscription.title')} value={premium ? t('subscription.premium') : t('subscription.free')} onPress={() => router.push('/subscription')} />
           <ListRow icon="shield" title={t('privacy.title')} onPress={() => router.push('/privacy')} />
           <ListRow icon="help" title={t('help.title')} onPress={() => router.push('/help')} />
           <ListRow icon="info" title={t('about.title')} onPress={() => router.push('/about')} />

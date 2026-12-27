@@ -11,14 +11,12 @@ namespace GentleLanguages.Application.Services;
 // ---------------------------------------------------------------- admin DTOs (mirror packages/shared-types/src/api.ts)
 public record AdminUsersStats(int Total, int ActiveToday, int Active7d, int NewToday, int New7d, int Guests);
 public record AdminContentStats(int Languages, int Chapters, int Lessons, int LessonsAvailable, int Vocabulary, int Grammar, int Exercises, int Readings, int Dialogues, Dictionary<string, int> ByStatus);
-public record AdminSubscriptionStats(int Active, int Trial, int Sandbox);
 public record AdminAiStats(int MessagesToday, int TokensToday, decimal CostTodayUsd);
 public record AdminHealth(string Database, string Ai, string Speech, string Email);
-public record AdminDashboardDto(AdminUsersStats Users, int Enrollments, int LessonsCompleted7d, AdminContentStats Content, AdminSubscriptionStats Subscriptions, AdminAiStats Ai, AdminHealth Health);
+public record AdminDashboardDto(AdminUsersStats Users, int Enrollments, int LessonsCompleted7d, AdminContentStats Content, AdminAiStats Ai, AdminHealth Health);
 public record AdminUserDto(Guid Id, string? Email, string DisplayName, bool IsGuest, bool EmailVerified, IReadOnlyList<string> Roles, DateTime CreatedAt,
-    DateTime? LastActiveAt, bool Suspended, bool Premium, int Enrollments, int Xp);
+    DateTime? LastActiveAt, bool Suspended, int Enrollments, int Xp);
 public record SuspendRequest(string? Reason);
-public record GrantEntitlementRequest(string Key, DateTime? ExpiresAt);
 public record FeatureFlagDto(string Key, bool Enabled, string? Description, DateTime UpdatedAt);
 public record UpdateFeatureFlagRequest(bool Enabled, string? Description);
 public record AppSettingDto(string Key, string Value, string? Description, bool IsSecret, DateTime UpdatedAt);
@@ -45,7 +43,6 @@ public class AdminService(
     UserManager<AppUser> users,
     ICurrentUser current,
     IAuditLogger audit,
-    SubscriptionService subscriptions,
     ContentImporter importer,
     IAiProvider ai,
     ISpeechProvider speech,
@@ -85,11 +82,6 @@ public class AdminService(
             await db.LibraryItems.CountAsync(i => i.Kind == "listening", ct),
             byStatus);
 
-        var subs = new AdminSubscriptionStats(
-            await db.UserSubscriptions.CountAsync(s => s.Status == SubscriptionStatus.Active, ct),
-            await db.UserSubscriptions.CountAsync(s => s.Status == SubscriptionStatus.Trial, ct),
-            await db.Entitlements.CountAsync(e => e.IsSandbox && e.RevokedAt == null && (e.ExpiresAt == null || e.ExpiresAt > now), ct));
-
         var aiToday = await db.AiUsageRecords.Where(u => u.Date == todayDate)
             .GroupBy(_ => 1)
             .Select(g => new { Count = g.Count(), Tokens = g.Sum(x => x.InputTokens + x.OutputTokens), Cost = g.Sum(x => x.CostUsd) })
@@ -103,7 +95,6 @@ public class AdminService(
             await db.CourseEnrollments.CountAsync(ct),
             await db.UserLessonProgress.CountAsync(p => p.Completed && p.CompletedAt >= week, ct),
             content,
-            subs,
             new AdminAiStats(aiToday?.Count ?? 0, aiToday?.Tokens ?? 0, aiToday?.Cost ?? 0),
             new AdminHealth(dbOk ? "healthy" : "unhealthy", ai.Enabled ? "configured" : "not_configured",
                 speech.Enabled ? "configured" : "not_configured", providers.EmailConfigured ? "configured" : "not_configured"));
@@ -141,7 +132,6 @@ public class AdminService(
     {
         var roleNames = await db.UserRoles.Where(ur => ur.UserId == u.Id).Join(db.Roles, ur => ur.RoleId, r => r.Id, (_, r) => r.Name!).ToListAsync(ct);
         return new AdminUserDto(u.Id, u.Email, u.DisplayName, u.IsGuest, u.EmailConfirmed, roleNames, u.CreatedAt, u.LastActiveAt, u.SuspendedAt != null,
-            await subscriptions.IsPremiumAsync(u.Id, ct),
             await db.CourseEnrollments.CountAsync(e => e.UserId == u.Id, ct),
             await db.XpTransactions.Where(x => x.UserId == u.Id).SumAsync(x => (int?)x.Amount, ct) ?? 0);
     }
@@ -192,15 +182,6 @@ public class AdminService(
             await db.RefreshTokens.Where(t => t.UserId == id && t.RevokedAt == null).ExecuteUpdateAsync(s => s.SetProperty(t => t.RevokedAt, Now), ct);
         await db.SaveChangesAsync(ct);
         await audit.LogAsync(suspend ? "user.suspend" : "user.unsuspend", "user", id.ToString(), new { reason }, ct);
-    }
-
-    public async Task GrantEntitlementAsync(Guid id, GrantEntitlementRequest r, CancellationToken ct)
-    {
-        if (r.Key != "premium") throw AppException.Validation("key", "Only the 'premium' entitlement exists.");
-        if (r.ExpiresAt is { } e && e <= Now) throw AppException.Validation("expiresAt", "Expiry must be in the future.");
-        _ = await db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == id, ct) ?? throw AppException.NotFound("User");
-        await subscriptions.GrantPromotionalAsync(id, r.ExpiresAt, ct);
-        await audit.LogAsync("user.entitlement.grant", "user", id.ToString(), new { r.Key, r.ExpiresAt }, ct);
     }
 
     // ------------------------------------------------------------------ flags & settings

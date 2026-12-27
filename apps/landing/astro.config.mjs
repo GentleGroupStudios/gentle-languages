@@ -2,11 +2,8 @@
 import { defineConfig } from 'astro/config';
 
 // Canonical origin for canonical/hreflang/sitemap/OG URLs.
-// Set SITE_URL (e.g. https://gentlingo.app) once the domain is known. On Vercel the production
-// domain is picked up automatically from VERCEL_PROJECT_PRODUCTION_URL.
-const site =
-  process.env.SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'https://gentlingo.example');
+// Production domain: gentlingo.gentlegroup.de. SITE_URL overrides it (e.g. for a staging build).
+const site = process.env.SITE_URL || 'https://gentlingo.gentlegroup.de';
 
 export default defineConfig({
   site,

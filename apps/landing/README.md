@@ -36,14 +36,14 @@ Their output is committed, so neither `npm run build` nor Vercel needs them.
 
 1. Create a Vercel project from this repository.
 2. Set **Root Directory** to `apps/landing`. Everything else comes from `vercel.json`: framework Astro, `npm run build`, output `dist`, trailing slashes and cache/security headers.
-3. Set the environment variable `SITE_URL` to the final origin, for example `https://gentlingo.app`. It is used for canonical URLs, hreflang, the sitemap and OG URLs. Without it, the build uses Vercel's `VERCEL_PROJECT_PRODUCTION_URL`. Local builds fall back to the placeholder `https://gentlingo.example`.
+3. The production domain is `https://gentlingo.gentlegroup.de` (set in `astro.config.mjs`; used for canonical URLs, hreflang, the sitemap and OG URLs). Set `SITE_URL` only to override it, e.g. for a staging build. In Vercel, add `gentlingo.gentlegroup.de` under Project → Domains and create the DNS record Vercel shows (usually a CNAME `gentlingo` → `cname.vercel-dns.com`) at the DNS host of gentlegroup.de.
 
 ## Where to change things
 
 | What | Where |
 |---|---|
 | **Store links** | `src/data/stores.ts`. An empty value shows "Coming soon" and no link. Paste the public App Store, Google Play or web-app URL and rebuild. |
-| **Real screenshots** | `src/data/screenshots.ts`. Put portrait images (9:19.5, for example 1290×2796 WebP or PNG) in `public/screenshots/<locale>/` and set the paths for `home`, `lesson` and `review`. A slot with a path shows the image inside the phone frame. An empty slot keeps the drawn HTML/CSS sketch, which carries a "sketch, not a screenshot" note. The mockup itself is in `src/components/Phone.astro`. |
+| **Real screenshots** | `src/data/screenshots.ts` points every locale to `public/screenshots/<locale>/{home,lesson,review}.webp` (600×1300 WebP, made from the raw iPhone store captures in `store-assets/ios/<lang>/screenshots/raw/`: `02-home`, `04-lesson`, `06-review`). Regenerate them when the app UI changes. An empty slot falls back to the drawn HTML/CSS sketch in `src/components/Phone.astro`, which carries a "sketch, not a screenshot" note. |
 | **Copy (all languages)** | `src/i18n/en.ts` sets the shape. `de.ts`, `tr.ts`, `bs.ts`, `es.ts` and `fr.ts` must match it, and TypeScript checks this. Claims follow `store-assets/generate-listings.cjs`. Only use numbers that can be traced to the repo. |
 | **Legal texts** | Edit `docs/legal/*.md` (the source of truth), then run `npm run assets`. `[bracketed]` placeholders are highlighted on the page. The support and delete-account texts are in the locale files (`support`, `deletion`). |
 | **Waitlist** | `src/components/sections/Cta.astro`. The form is switched off on purpose (`inert` and `disabled`, no action) because there is no backend. To turn it on, connect a privacy-friendly endpoint, remove `inert` and `disabled`, and update the privacy policy. |
@@ -80,7 +80,6 @@ apps/landing/
 ## Open items
 
 - Store URLs: fill in once the listings are live.
-- Real app screenshots: replace the sketches after the redesign.
 - Legal review: the privacy, terms, support and delete-account pages are drafts with a visible banner. They still have placeholders for the company name, address, emails, retention periods, minimum age and governing law.
 - Waitlist backend: none yet, so the form is disabled.
 - Native-speaker check of the de, tr, bs, es and fr copy before launch.
