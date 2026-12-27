@@ -42,13 +42,14 @@ export function buildTheme(scheme: 'light' | 'dark', fontScale: number, reducedM
       let s = cache.get(variant);
       if (!s) {
         const t = typeScale[variant];
+        // weight lives in the font family (Figtree_600SemiBold …); never set fontWeight on a custom face
         s = {
           fontSize: Math.round(t.size * fontScale),
           lineHeight: Math.round(t.line * fontScale),
-          fontWeight: t.weight,
-          fontFamily: fonts[t.family],
+          fontFamily: fonts[t.font],
           color: colors.text,
-          ...(variant === 'overline' ? { letterSpacing: 1.1, textTransform: 'uppercase' as const } : {}),
+          ...(t.tracking ? { letterSpacing: t.tracking } : {}),
+          ...('uppercase' in t && t.uppercase ? { textTransform: 'uppercase' as const } : {}),
         };
         cache.set(variant, s);
       }

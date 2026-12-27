@@ -1,0 +1,64 @@
+---
+import Icon from '../Icon.astro';
+import { pathFor, t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+---
+<section id="faq" class="section faq" aria-labelledby="faq-title">
+  <div class="wrap grid">
+    <div class="side">
+      <p class="kicker">{d.faq.kicker}</p>
+      <h2 id="faq-title" class="h2">{d.faq.title}</h2>
+      <div class="art">
+        <div class="plate disc" aria-hidden="true"></div>
+        <img src="/art/tomo-think.svg" alt="" width="640" height="640" loading="lazy" decoding="async" />
+      </div>
+      <p class="more"><a href={pathFor(locale, 'support')}>{d.faq.more}</a></p>
+    </div>
+    <div class="list">
+      {d.faq.items.map((f, i) => (
+        <details name="faq" open={i === 0}>
+          <summary><span>{f.q}</span><span class="pm" aria-hidden="true"><Icon name="plus" size={20} /></span></summary>
+          <div class="a"><p>{f.a}</p></div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq { background: var(--surface-alt); }
+  .grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+  .side { position: sticky; top: 110px; }
+  .art { position: relative; width: min(100%, 300px); aspect-ratio: 1; margin-top: 1rem; }
+  .disc { position: absolute; inset: 8%; }
+  .art img { position: relative; width: 100%; }
+  .more { margin-top: 1rem; font-weight: 600; }
+  .list { display: grid; gap: .9rem; }
+  details {
+    background: var(--surface); border: 2px solid var(--ink); border-radius: var(--r-lg);
+    box-shadow: var(--sh-paper);
+  }
+  :global(:root[data-theme='dark']) details { border-color: var(--border-strong); }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) details { border-color: var(--border-strong); } }
+  summary {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    padding: 1.1rem 1.3rem; cursor: pointer; list-style: none;
+    font-weight: 800; font-size: 1.06rem; line-height: 1.35;
+    border-radius: var(--r-lg);
+  }
+  summary::-webkit-details-marker { display: none; }
+  .pm { display: grid; place-items: center; flex: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--primary-soft); color: var(--text); transition: rotate .24s var(--ease-settle); }
+  details[open] .pm { rotate: 45deg; }
+  .a { padding: 0 1.3rem 1.25rem; color: var(--muted); }
+  .a p { border-top: 1.5px dashed var(--border); padding-top: .9rem; }
+  details::details-content { block-size: 0; overflow: clip; transition: block-size .3s var(--ease-settle), content-visibility .3s allow-discrete; }
+  details[open]::details-content { block-size: auto; }
+  @media (prefers-reduced-motion: reduce) { details::details-content { transition: none; } }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .side { position: static; }
+    .art { width: 200px; }
+  }
+</style>

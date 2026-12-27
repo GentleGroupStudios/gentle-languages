@@ -1,0 +1,52 @@
+---
+import StoreButtons from '../StoreButtons.astro';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+---
+<section id="get" class="section cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="card">
+      <img class="peek" src="/art/tomo-peek.svg" alt="" width="640" height="360" loading="lazy" />
+      <div class="inner"><div class="sheet">
+        <h2 id="cta-title" class="h2">{d.cta.title}</h2>
+        <p class="lead">{d.cta.lead}</p>
+        <StoreButtons locale={locale} class="cta-stores" />
+        <!-- WAITLIST: intentionally switched off. There is no backend; nothing is submitted or stored.
+             To enable it later, connect a privacy-friendly form endpoint, remove `disabled`/`inert`,
+             and update the privacy policy. -->
+        <form class="waitlist" action="#" method="get" aria-describedby="wl-note" onsubmit="return false" inert>
+          <label for="wl-email" class="sr-only">{d.cta.waitlistLabel}</label>
+          <input id="wl-email" type="email" placeholder={d.cta.waitlistPlaceholder} autocomplete="email" disabled />
+          <button class="btn" type="submit" disabled>{d.cta.waitlistButton}</button>
+        </form>
+        <p id="wl-note" class="wl-note">{d.cta.waitlistNote}</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cta { padding-top: clamp(6rem, 12vw, 10rem); }
+  .card { position: relative; max-width: 860px; margin-inline: auto; }
+  .peek { position: absolute; left: 50%; translate: -50% 0; bottom: calc(100% - 2px); width: min(300px, 62%); z-index: 2; }
+  .inner {
+    padding: 10px; border-radius: 22px;
+    background: repeating-linear-gradient(135deg, var(--stamp-red) 0 14px, var(--paper) 14px 24px, var(--teal) 24px 38px, var(--paper) 38px 48px);
+    box-shadow: var(--sh-high);
+  }
+  .sheet {
+    text-align: center; border-radius: 14px; background: var(--surface);
+    padding: clamp(2.2rem, 5vw, 3.5rem) clamp(1.2rem, 5vw, 4rem);
+  }
+  .lead { margin: 0 auto 1.8rem; }
+  .inner :global(.cta-stores) { justify-content: center; }
+  .waitlist { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; opacity: .7; }
+  .waitlist input {
+    min-height: 48px; min-width: min(100%, 18rem); flex: 1 1 14rem; max-width: 22rem;
+    padding: .7rem 1rem; border-radius: 999px; border: 2px solid var(--border-strong); background: var(--bg);
+  }
+  .waitlist .btn { background: var(--surface-alt); color: var(--text); }
+  .wl-note { margin-top: .8rem; font-size: .9rem; color: var(--muted); max-width: 34rem; margin-inline: auto; }
+</style>

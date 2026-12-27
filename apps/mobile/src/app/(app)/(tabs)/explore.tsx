@@ -6,15 +6,14 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { useActiveCourse } from '@/api/hooks';
-import { Card, Chip, EmptyState, ErrorState, Icon, type IconName, ListGroup, ListRow, Screen, Section, SkeletonList, Text, TextField } from '@/components/ui';
+import { Illustration, type IllustrationName } from '@/components/brand';
+import { Card, Chip, EmptyState, ErrorState, ListGroup, ListRow, Screen, Section, SkeletonList, Text, TextField } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
-import { useTheme } from '@/design/theme';
 import { AudioButton } from '@/features/exercises/parts/AudioButton';
 
 /** Explore tab: dictionary search plus the libraries (reading, listening, grammar, vocabulary). */
 export default function ExploreTab() {
   const { t } = useTranslation();
-  const { colors } = useTheme();
   const { courseId, target, instruction } = useActiveCourse();
   const [query, setQuery] = useState('');
   const [debounced, setDebounced] = useState('');
@@ -38,16 +37,22 @@ export default function ExploreTab() {
     return <Screen header={false} tabRoot><EmptyState icon="explore" title={t('home.noCourseTitle')} actionLabel={t('home.chooseCourse')} onAction={() => router.push('/courses')} /></Screen>;
   }
 
-  const tiles: { icon: IconName; title: string; sub: string; go: () => void }[] = [
-    { icon: 'book', title: t('library.reading'), sub: t('explore.readingSub'), go: () => router.push('/reading') },
-    { icon: 'headphones', title: t('library.listening'), sub: t('explore.listeningSub'), go: () => router.push('/listening') },
-    { icon: 'layers', title: t('grammar.title'), sub: t('explore.grammarSub'), go: () => router.push('/grammar') },
-    { icon: 'list', title: t('vocab.title'), sub: t('explore.vocabSub'), go: () => router.push('/vocabulary') },
+  const tiles: { art: IllustrationName; title: string; sub: string; go: () => void }[] = [
+    { art: 'spot-letter', title: t('library.reading'), sub: t('explore.readingSub'), go: () => router.push('/reading') },
+    { art: 'spot-teacup', title: t('library.listening'), sub: t('explore.listeningSub'), go: () => router.push('/listening') },
+    { art: 'spot-map', title: t('grammar.title'), sub: t('explore.grammarSub'), go: () => router.push('/grammar') },
+    { art: 'spot-postcard', title: t('vocab.title'), sub: t('explore.vocabSub'), go: () => router.push('/vocabulary') },
   ];
 
   return (
     <Screen header={false} tabRoot>
-      <Text variant="title" accessibilityRole="header" style={{ paddingTop: 12 }}>{t('tabs.explore')}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingTop: 14 }}>
+        <View style={{ flex: 1, gap: 2 }}>
+          <Text variant="title" accessibilityRole="header">{t('tabs.explore')}</Text>
+          <Text color="textMuted">{t('explore.subtitle')}</Text>
+        </View>
+        <Illustration name="spot-map" width={64} />
+      </View>
 
       <Section title={t('explore.dictionary')}>
         <TextField
@@ -74,7 +79,7 @@ export default function ExploreTab() {
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
                 <View style={{ flex: 1, gap: 4 }}>
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <Text variant="subheading" lang={LANGUAGES[e.language].locale}>{e.text}</Text>
+                    <Text variant="target" style={{ fontSize: 21, lineHeight: 28 }} lang={LANGUAGES[e.language].locale}>{e.text}</Text>
                     <Chip size="sm" label={e.level} />
                     {e.pos ? <Text variant="caption" color="textSubtle">{t(`pos.${e.pos}`, { defaultValue: e.pos })}</Text> : null}
                   </View>
@@ -93,8 +98,8 @@ export default function ExploreTab() {
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
           {tiles.map((x) => (
             <Card key={x.title} onPress={x.go} style={{ flexGrow: 1, flexBasis: 150 }} accessibilityLabel={x.title}>
-              <View style={{ gap: 8 }}>
-                <Icon name={x.icon} color={colors.primary} size={26} />
+              <View style={{ gap: 6 }}>
+                <Illustration name={x.art} width={60} style={{ marginLeft: -6, marginTop: -4 }} />
                 <Text variant="bodyStrong">{x.title}</Text>
                 <Text variant="caption" color="textMuted">{x.sub}</Text>
               </View>

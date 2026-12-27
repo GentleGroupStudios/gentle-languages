@@ -4,6 +4,7 @@ import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { PaperBackground } from '@/components/brand/Paper';
 import { useTheme } from '@/design/theme';
 import { maxContentWidth } from '@/design/tokens';
 import { IconButton } from './IconButton';
@@ -23,10 +24,10 @@ export function ScreenHeader({ title, subtitle, back, right, large, closeIcon }:
   const goBack = typeof back === 'function' ? back : () => (router.canGoBack() ? router.back() : router.replace('/'));
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 52, paddingHorizontal: 8 }}>
-      {back ? <IconButton icon={closeIcon ? 'close' : 'chevronLeft'} label={closeIcon ? t('common.close') : t('common.back')} onPress={goBack} /> : <View style={{ width: 8 }} />}
-      <View style={{ flex: 1, paddingHorizontal: 4 }}>
+      {back ? <IconButton icon={closeIcon ? 'close' : 'back'} variant="paper" label={closeIcon ? t('common.close') : t('common.back')} onPress={goBack} /> : <View style={{ width: 8 }} />}
+      <View style={{ flex: 1, paddingHorizontal: 6 }}>
         {title ? (
-          <Text variant={large ? 'title' : 'subheading'} numberOfLines={2} accessibilityRole="header">
+          <Text variant={large ? 'title' : 'heading'} style={large ? null : { fontSize: 19, lineHeight: 25 }} numberOfLines={2} accessibilityRole="header">
             {title}
           </Text>
         ) : null}
@@ -53,7 +54,7 @@ interface ScreenProps extends HeaderProps {
 }
 
 /** Page scaffold: safe areas, centered readable column (max width on web/tablet), optional pull-to-refresh. */
-export function Screen({ children, scroll = true, header = true, footer, refreshing, onRefresh, contentStyle, tabRoot, keyboard, wide, ...headerProps }: ScreenProps) {
+export function Screen({ children, scroll = true, header = true, footer, refreshing, onRefresh, contentStyle, tabRoot: _tabRoot, keyboard, wide, ...headerProps }: ScreenProps) {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
   const column: ViewStyle = { width: '100%', maxWidth: wide ? 1100 : maxContentWidth, alignSelf: 'center' };
@@ -69,11 +70,12 @@ export function Screen({ children, scroll = true, header = true, footer, refresh
     <View style={[{ flex: 1, paddingHorizontal: 20 }, column, contentStyle]}>{children}</View>
   );
   const content = (
-    <View style={{ flex: 1, backgroundColor: colors.background, paddingTop: tabRoot ? insets.top : insets.top }}>
+    <View style={{ flex: 1, backgroundColor: colors.background, paddingTop: insets.top }}>
+      <PaperBackground />
       {header ? <View style={column}><ScreenHeader {...headerProps} /></View> : null}
       {body}
       {footer ? (
-        <View style={{ borderTopWidth: 1, borderTopColor: colors.border, backgroundColor: colors.background, paddingBottom: Math.max(insets.bottom, 12), paddingTop: 12 }}>
+        <View style={{ borderTopWidth: 1, borderTopColor: colors.border, backgroundColor: colors.surface, paddingBottom: Math.max(insets.bottom, 12), paddingTop: 12 }}>
           <View style={[column, { paddingHorizontal: 20 }]}>{footer}</View>
         </View>
       ) : null}

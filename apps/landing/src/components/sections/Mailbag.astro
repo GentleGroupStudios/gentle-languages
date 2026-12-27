@@ -1,0 +1,102 @@
+---
+import Icon from '../Icon.astro';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const d = t(Astro.props.locale);
+const letters = [
+  { w: 'the letter', l: 'en', x: 0, y: 2, r: -9 },
+  { w: 'der Brief', l: 'de', x: 32, y: 0, r: 4 },
+  { w: 'mektup', l: 'tr', x: 64, y: 3, r: 10 },
+  { w: 'pismo', l: 'bs', x: 6, y: 25, r: 7 },
+  { w: 'la carta', l: 'es', x: 35, y: 23, r: -5 },
+  { w: 'la lettre', l: 'fr', x: 62, y: 26, r: -11 },
+];
+// gaps between reviews grow: positions along the line (percent)
+const dots = [0, 10, 23, 40, 65, 100];
+---
+<section id="review" class="section mailbag" aria-labelledby="review-title">
+  <div class="wrap grid">
+    <figure class="art" aria-label={d.review.letters}>
+      <ul class="letters">
+        {letters.map((e, i) => (
+          <li class="env" style={`--x:${e.x}%; --y:${e.y}%; --r:${e.r}deg; --i:${i}`} lang={e.l}><span class="hand">{e.w}</span></li>
+        ))}
+      </ul>
+      <img class="bag" src="/art/spot-mailbag.svg" alt="" width="240" height="240" loading="lazy" />
+    </figure>
+    <div>
+      <div class="head">
+        <p class="kicker">{d.review.kicker}</p>
+        <h2 id="review-title" class="h2">{d.review.title}</h2>
+        <p class="lead">{d.review.lead}</p>
+      </div>
+      <ul class="points">
+        {d.review.points.map((p) => <li><Icon name="check" size={20} />{p}</li>)}
+      </ul>
+      <figure class="rhythm">
+        <div class="line" aria-hidden="true">
+          {dots.map((p, i) => <span class="dot" style={`--p:${p}%; --i:${i}`}></span>)}
+        </div>
+        <div class="ends" aria-hidden="true"><span>{d.review.rhythmNow}</span><span>{d.review.rhythmLater}</span></div>
+        <figcaption>{d.review.rhythm}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mailbag { background: var(--surface-alt); }
+  .grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: center; }
+  .head { margin-bottom: 1.8rem; }
+  .art { position: relative; aspect-ratio: 1 / 1.05; max-width: 500px; width: 100%; justify-self: center; }
+  .bag { position: absolute; left: 50%; bottom: 0; translate: -50% 0; width: 78%; z-index: 2; }
+  .letters { list-style: none; padding: 0; position: absolute; inset: 0; }
+  .env {
+    position: absolute; left: var(--x); top: var(--y);
+    width: 36%; aspect-ratio: 1.6;
+    display: grid; place-items: end center; padding-bottom: 9%;
+    background:
+      linear-gradient(to top right, transparent calc(50% - 1px), #D9C3A6 calc(50% - 1px), #D9C3A6 calc(50% + 1px), transparent calc(50% + 1px)) left top / 50% 62% no-repeat,
+      linear-gradient(to top left, transparent calc(50% - 1px), #D9C3A6 calc(50% - 1px), #D9C3A6 calc(50% + 1px), transparent calc(50% + 1px)) right top / 50% 62% no-repeat,
+      #FFF8EC;
+    border: 2px solid #3A211D; border-radius: 6px;
+    box-shadow: 3px 3px 0 rgb(78 43 37 / .85);
+    rotate: var(--r);
+    color: #1F5660;
+  }
+  .env span { font-size: clamp(1.15rem, 2.2vw, 1.55rem); line-height: 1; background: #FFF8EC; padding: 0 .3rem; }
+  .points { list-style: none; padding: 0; display: grid; gap: .7rem; margin-bottom: 2.2rem; }
+  .points li { display: flex; gap: .7rem; align-items: flex-start; font-weight: 600; }
+  .points :global(.icon) { color: var(--success); flex: none; margin-top: .2rem; }
+
+  .rhythm { max-width: 30rem; }
+  .line { position: relative; height: 26px; margin-inline: 12px; }
+  .line::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed var(--border-strong); }
+  .dot {
+    position: absolute; left: var(--p); top: 50%; translate: -50% -50%;
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--surface); border: 2.5px solid var(--primary);
+    box-shadow: inset 0 0 0 4px var(--surface), inset 0 0 0 12px var(--primary);
+  }
+  .ends { display: flex; justify-content: space-between; font-size: .85rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--subtle); margin-top: .5rem; }
+  .rhythm figcaption { margin-top: .6rem; color: var(--muted); font-size: .95rem; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .art { view-timeline-name: --bag; }
+      .env { animation: drop linear both; animation-timeline: --bag; animation-range: entry 30% cover 55%; }
+      .env:nth-child(2) { animation-range: entry 45% cover 60%; }
+      .env:nth-child(3) { animation-range: entry 60% cover 65%; }
+      .env:nth-child(4) { animation-range: entry 75% cover 70%; }
+      .env:nth-child(5) { animation-range: entry 90% cover 75%; }
+      .env:nth-child(6) { animation-range: cover 10% cover 80%; }
+      .dot { animation: reveal linear both; animation-timeline: view(); animation-range: entry 40% cover 40%; }
+    }
+  }
+  @keyframes drop { from { opacity: 0; translate: 0 -120px; rotate: calc(var(--r) * -2); } }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .art { max-width: 380px; order: 2; }
+  }
+</style>

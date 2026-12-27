@@ -291,7 +291,8 @@ export function buildLanguage(L: LoadedLanguage) {
       intro: src.intro ?? null, culturalNote: src.culturalNote ?? null,
       vocabularyIds: src.vocabulary.map((v) => v.id), reviewVocabularyIds: src.reviewVocabulary,
       grammarNote: src.grammarNote ?? null, dialogue: src.dialogue ?? null, reading: src.reading ?? null,
-      exercises, hash: hashOf(src),
+      // Hash covers the built exercises too, so changes to generated exercises (e.g. option de-duplication) are imported.
+      exercises, hash: hashOf({ src, exercises }),
     });
   }
 

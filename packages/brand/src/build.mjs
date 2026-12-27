@@ -1,0 +1,267 @@
+#!/usr/bin/env node
+// Builds the whole Gentlingo brand package from code:
+//   node src/build.mjs [all|art|icons|tokens|appicon|guide]
+// Needs: `npm install` in packages/brand (opentype.js, used to turn text into outlines) and Chrome or Edge.
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { launch } from './render.mjs';
+import { pkg, repo, svgDoc, resetIds, k, font, FONTS, textD, g, C, E, S, P, O, rrD } from './lib.mjs';
+import { scenes, walkFrames, walkFrame } from './art.mjs';
+import { parts, head, tomo } from './tomo.mjs';
+import { icons, ICON_NAMES, ICON_GROUPS, iconSvg } from './icons.mjs';
+import * as T from './tokens.mjs';
+import * as A from './appicon.mjs';
+import * as pr from './props.mjs';
+
+const mode = process.argv[2] || 'all';
+const want = (m) => mode === 'all' || mode === m;
+const w = (p, s) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
+const rel = (p) => path.relative(repo, p).replace(/\\/g, '/');
+const out = (...p) => path.join(pkg, ...p);
+const r = await launch();
+const log = (...a) => console.log(...a);
+const vbOf = (s) => (s.vb || `0 0 ${s.w} ${s.h}`).split(' ').map(Number);
+const sceneSvg = (s) => { resetIds(s.name); const vb = vbOf(s); return svgDoc(vb[2], vb[3], s.draw(), { vb: vb.join(' '), title: `Tomo: ${s.name}` }); };
+
+// ============ illustrations ============
+const manifest = { illustrations: [], animation: [], icons: [], textures: [] };
+if (want('art')) {
+  for (const s of scenes) {
+    const svg = sceneSvg(s);
+    w(out('illustrations', 'svg', `${s.name}.svg`), svg);
+    const vb = vbOf(s), W = s.base, H = Math.round(s.base * vb[3] / vb[2]);
+    for (const [suffix, scale] of [['', 1], ['@2x', 2], ['@3x', 3]]) await r.svg(svg, W, H, out('illustrations', 'png', `${s.name}${suffix}.png`), { scale });
+    manifest.illustrations.push({ name: s.name, kind: s.kind, size: [W, H], use: s.desc });
+    log('art', s.name);
+  }
+  // ---- walk cycle (loading) ----
+  const frames = walkFrames.map((fr, i) => { resetIds(`walk${i}`); return walkFrame(fr); });
+  frames.forEach((inner, i) => w(out('animation', `tomo-walk-${i + 1}.svg`), svgDoc(640, 640, inner)));
+  for (let i = 0; i < frames.length; i++) for (const [suffix, scale] of [['', 1], ['@2x', 2], ['@3x', 3]]) await r.svg(svgDoc(640, 640, frames[i]), 160, 160, out('animation', 'png', `tomo-walk-${i + 1}${suffix}.png`), { scale });
+  const walkAnim = svgDoc(640, 640, `<style>.f{opacity:0;animation:walk .72s steps(1,end) infinite}.f1{animation-delay:0s}.f2{animation-delay:-.54s}.f3{animation-delay:-.36s}.f4{animation-delay:-.18s}@keyframes walk{0%{opacity:1}25%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}.f2{opacity:1}}</style>` +
+    frames.map((inner, i) => `<g class="f f${i + 1}">${inner}</g>`).join(''), { title: 'Tomo walking (loading)' });
+  w(out('animation', 'tomo-walk-animated.svg'), walkAnim);
+  // ---- layered rig ----
+  resetIds('parts');
+  const ps = parts();
+  const partsSvg = svgDoc(600, 600, ps.map((p) => `<g id="${p.id}" data-pivot="${p.pivot.join(' ')}"${p.hidden ? ' style="display:none"' : ''}>${p.svg}</g>`).join(''), { title: 'Tomo rig: named layers with pivots' });
+  w(out('animation', 'tomo-parts.svg'), partsSvg);
+  w(out('animation', 'tomo-parts.json'), JSON.stringify(ps.map((p) => ({ id: p.id, pivot: p.pivot, hiddenByDefault: !!p.hidden })), null, 2));
+  // idle loop (tail sway, breathing, blink) for web/landing
+  resetIds('idle');
+  const ip = parts();
+  const css = `<style>
+#tail{transform-origin:380px 460px;animation:sway 2.4s cubic-bezier(.45,0,.55,1) infinite alternate}
+#upper{transform-origin:300px 528px;animation:breathe 2.4s cubic-bezier(.45,0,.55,1) infinite alternate}
+#head-blink{animation:blink 4.8s infinite}#head{animation:blinkOff 4.8s infinite}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+@keyframes breathe{from{transform:scale(1,1)}to{transform:scale(1.012,1.018)}}
+@keyframes blink{0%,94%,100%{opacity:0}95%,98%{opacity:1}}@keyframes blinkOff{0%,94%,100%{opacity:1}95%,98%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#tail,#upper,#head,#head-blink{animation:none}#head-blink{opacity:0}}</style>`;
+  const by = Object.fromEntries(ip.map((p) => [p.id, p.svg]));
+  w(out('animation', 'tomo-idle-animated.svg'), svgDoc(640, 600, css + by.shadow + `<g id="tail">${by.tail}</g>` + by['leg-left'] + by['leg-right'] +
+    `<g id="upper">${by.torso}${by.satchel}${by.neckerchief}<g id="head">${by.head}</g><g id="head-blink" style="opacity:0">${by['head-blink']}</g>${by['arm-left']}${by['arm-right']}</g>`, { title: 'Tomo idle loop', vb: '-10 0 640 600' }));
+  manifest.animation = ['tomo-walk-1..4.svg (+png @1x/@2x/@3x, 160pt)', 'tomo-walk-animated.svg', 'tomo-idle-animated.svg', 'tomo-parts.svg', 'tomo-parts.json'];
+
+  // ---- RN require map ----
+  const names = scenes.map((s) => s.name);
+  w(out('illustrations', 'index.ts'), `// Generated by packages/brand/src/build.mjs. Metro picks @2x/@3x automatically.\n/* eslint-disable @typescript-eslint/no-require-imports */\nexport const illustrations = {\n${names.map((n) => `  '${n}': require('./png/${n}.png'),`).join('\n')}\n} as const;\nexport type IllustrationName = keyof typeof illustrations;\n\n/** intrinsic size in pt (@1x) */\nexport const illustrationSize: Record<IllustrationName, { width: number; height: number }> = {\n${manifest.illustrations.map((m) => `  '${m.name}': { width: ${m.size[0]}, height: ${m.size[1]} },`).join('\n')}\n};\n\nexport const walkFrames = [\n${[1, 2, 3, 4].map((i) => `  require('../animation/png/tomo-walk-${i}.png'),`).join('\n')}\n] as const;\n`);
+
+  // ---- textures ----
+  const tex = {
+    'paper-grain': svgDoc(256, 256, `<filter id="n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch" seed="7"/><feColorMatrix values="0 0 0 0 .30  0 0 0 0 .17  0 0 0 0 .14  0 0 0 .55 -.18"/></filter><rect width="256" height="256" filter="url(#n)"/>`),
+    'paper-fibers': svgDoc(200, 200, (() => { let s = ''; let seed = 3; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }; for (let i = 0; i < 70; i++) { const x = rnd() * 200, y = rnd() * 200, a = rnd() * Math.PI, l = 4 + rnd() * 10; s += `<path d="M${x.toFixed(1)} ${y.toFixed(1)} q${(Math.cos(a) * l / 2).toFixed(1)} ${(Math.sin(a) * l / 2 + 1.5).toFixed(1)} ${(Math.cos(a) * l).toFixed(1)} ${(Math.sin(a) * l).toFixed(1)}" stroke="#4E2B25" stroke-opacity="${(0.05 + rnd() * 0.07).toFixed(2)}" stroke-width="1" fill="none" stroke-linecap="round"/>`; } return s; })()),
+    'airmail-border': svgDoc(56, 14, `<rect width="56" height="14" fill="#FFF8EC"/><path d="M4 0h16l-8 14H-4z" fill="#D24B3E"/><path d="M32 0h16l-8 14H24z" fill="#1F5660"/><path d="M60 0h16l-8 14H52z" fill="#D24B3E"/>`),
+    'postal-dots': svgDoc(24, 24, `<circle cx="12" cy="12" r="1.3" fill="#4E2B25" fill-opacity=".14"/>`),
+    'postmark-waves': svgDoc(120, 40, `<path d="M0 10 Q15 2 30 10 T60 10 T90 10 T120 10 M0 30 Q15 22 30 30 T60 30 T90 30 T120 30" stroke="#1F5660" stroke-opacity=".16" stroke-width="2.5" fill="none"/>`),
+    'stamp-edge': svgDoc(16, 8, `<rect width="16" height="8" fill="#FFF8EC"/><circle cx="8" cy="0" r="4" fill="#FBF3E6"/>`),
+  };
+  for (const [n, s] of Object.entries(tex)) {
+    w(out('textures', `${n}.svg`), s);
+    const [, , tw, th] = s.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+    await r.svg(s, tw, th, out('textures', 'png', `${n}.png`), { scale: 2 });
+    manifest.textures.push(n);
+  }
+  // ---- logo / wordmark ----
+  resetIds('logo');
+  const wm = textD('Gentlingo', { family: 'display', size: 120, x: 0, y: 100, anchor: 'start' });
+  const wmW = Math.ceil(font(FONTS.display).getAdvanceWidth('Gentlingo', 120));
+  w(out('logo', 'wordmark.svg'), svgDoc(wmW + 8, 140, `<path d="${wm}" fill="${k.ink}"/>`, { title: 'Gentlingo' }));
+  w(out('logo', 'wordmark-light.svg'), svgDoc(wmW + 8, 140, `<path d="${wm}" fill="${k.paper}"/>`, { title: 'Gentlingo' }));
+  resetIds('lockup');
+  const lock = (ink) => svgDoc(wmW + 200, 170, g(C(200, 214, 176, k.teal) + C(200, 214, 176, 'none', `stroke="${k.ink}" stroke-width="7"`) + g(head({}), 'translate(-16 40) scale(.72)'), 'scale(.4) translate(10 0)') +
+    `<path d="${textD('Gentlingo', { family: 'display', size: 120, x: 190, y: 122, anchor: 'start' })}" fill="${ink}"/>`, { title: 'Gentlingo' });
+  w(out('logo', 'lockup.svg'), lock(k.ink));
+  w(out('logo', 'lockup-light.svg'), lock(k.paper));
+  await r.svg(lock(k.ink), (wmW + 200), 170, out('logo', 'png', 'lockup@2x.png'), { scale: 2 });
+}
+
+// ============ icons ============
+if (want('icons') || want('art')) {
+  for (const n of ICON_NAMES) {
+    w(out('icons', 'svg', `${n}.svg`), iconSvg(n));
+    w(out('icons', 'svg-line', `${n}.svg`), iconSvg(n, { accent: null }));
+  }
+  const pascal = (n) => n[0].toUpperCase() + n.slice(1);
+  const legacy = {
+    learn: 'learn', practice: 'practice', tutor: 'tutor', explore: 'explore', profile: 'profile', check: 'check', close: 'close',
+    chevronRight: 'chevronRight', chevronLeft: 'chevronLeft', chevronDown: 'chevronDown', chevronUp: 'chevronUp', arrowRight: 'next', plus: 'plus', minus: 'minus',
+    search: 'search', filter: 'filter', play: 'play', pause: 'pause', replay: 'replay', volume: 'volume', slow: 'slow', mic: 'mic', stop: 'stop', lock: 'lockOpen',
+    star: 'star', flame: 'lantern', trophy: 'trophy', settings: 'settings', bell: 'bell', download: 'download', downloaded: 'downloaded', trash: 'trash',
+    bookmark: 'bookmark', heart: 'heart', globe: 'globe', info: 'info', alert: 'warning', offline: 'offline', eye: 'eye', eyeOff: 'eyeOff', edit: 'edit',
+    send: 'send', refresh: 'refresh', book: 'grammar', headphones: 'headphones', pen: 'pencil', sparkles: 'star', chart: 'chart', calendar: 'calendar',
+    clock: 'clock', shield: 'shield', help: 'help', logout: 'logout', userPlus: 'userPlus', external: 'external', layers: 'layers', list: 'list', sun: 'sun',
+    moon: 'moon', textSize: 'textSize', share: 'share', mail: 'mail', key: 'key', gem: 'gem', translate: 'translate', lightbulb: 'lightbulb', target: 'target',
+    cards: 'cards', cloud: 'cloud', history: 'history', grid: 'grid', menu: 'menu', dot: 'dot', leaf: 'leaf',
+  };
+  const ts = `// Generated by packages/brand/src/build.mjs — do not edit by hand. 24×24 grid.
+export interface BrandIconDef {
+  /** line paths, stroked with \`color\` */
+  s: readonly string[];
+  /** accent fills, painted first and nudged +0.7/+0.7 (letterpress off-register look) */
+  a?: readonly string[];
+  /** solid details (eyes, dots), filled with \`color\` */
+  f?: readonly string[];
+}
+export type BrandIconName =
+${ICON_NAMES.map((n) => `  | '${n}'`).join('\n')};
+export const brandIconNames: readonly BrandIconName[] = [${ICON_NAMES.map((n) => `'${n}'`).join(', ')}];
+export const brandIconGroups: Record<string, readonly BrandIconName[]> = ${JSON.stringify(ICON_GROUPS, null, 2)} as Record<string, readonly BrandIconName[]>;
+export const iconData: Record<BrandIconName, BrandIconDef> = {
+${ICON_NAMES.map((n) => { const ic = icons[n]; return `  ${n}: { s: ${JSON.stringify(ic.s)}${ic.a ? `, a: ${JSON.stringify(ic.a)}` : ''}${ic.f ? `, f: ${JSON.stringify(ic.f)}` : ''} },`; }).join('\n')}
+};
+/** names used by the current apps/mobile Icon component → brand icon. 'google' and 'apple' stay as they are (brand marks). */
+export const legacyIconMap: Record<string, BrandIconName> = ${JSON.stringify(legacy, null, 2)};
+`;
+  w(out('icons', 'iconData.ts'), ts);
+  w(out('icons', 'BrandIcon.tsx'), `import { memo } from 'react';
+import Svg, { G, Path } from 'react-native-svg';
+
+import { iconData, type BrandIconName } from './iconData';
+
+export interface BrandIconProps {
+  name: BrandIconName;
+  /** px, default 24 */
+  size?: number;
+  /** line colour. Default cocoa ink #3A211D; pass theme.colors.text / primary */
+  color?: string;
+  /** accent fill colour, or null for a single-colour line icon (default). Use for active tabs and highlights. */
+  accent?: string | null;
+  /** default 2 at 24 px. Keep 1.8–2.2; the set is drawn for ~2 */
+  strokeWidth?: number;
+  /** set only when the icon carries meaning without visible text; otherwise it is hidden from screen readers */
+  accessibilityLabel?: string;
+}
+
+function BrandIconBase({ name, size = 24, color = '#3A211D', accent = null, strokeWidth = 2, accessibilityLabel }: BrandIconProps) {
+  const def = iconData[name];
+  const a11y = accessibilityLabel
+    ? { accessible: true, accessibilityRole: 'image' as const, accessibilityLabel }
+    : { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants' as const };
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none" {...a11y}>
+      {accent && def.a ? (
+        <G transform="translate(0.7 0.7)">
+          {def.a.map((d, i) => (
+            <Path key={\`a\${i}\`} d={d} fill={accent} />
+          ))}
+        </G>
+      ) : null}
+      {def.s.map((d, i) => (
+        <Path key={\`s\${i}\`} d={d} stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      ))}
+      {def.f?.map((d, i) => <Path key={\`f\${i}\`} d={d} fill={color} />)}
+    </Svg>
+  );
+}
+
+export const BrandIcon = memo(BrandIconBase);
+`);
+  w(out('icons', 'named.tsx'), `// Generated: one typed component per icon, e.g. <IconLearn size={26} color={c} accent={theme.colors.highlight} />
+import { BrandIcon, type BrandIconProps } from './BrandIcon';
+
+export type NamedIconProps = Omit<BrandIconProps, 'name'>;
+${ICON_NAMES.map((n) => `export const Icon${pascal(n)} = (p: NamedIconProps) => <BrandIcon name="${n}" {...p} />;`).join('\n')}
+`);
+  w(out('icons', 'index.ts'), `export { BrandIcon, type BrandIconProps } from './BrandIcon';\nexport { iconData, brandIconNames, brandIconGroups, legacyIconMap, type BrandIconName, type BrandIconDef } from './iconData';\nexport * from './named';\n`);
+  manifest.icons = ICON_NAMES;
+  log('icons', ICON_NAMES.length);
+}
+
+// ============ tokens ============
+if (want('tokens') || want('art')) {
+  // glyph check for every font
+  const glyphs = 'ğĞşŞıİçÇčČćĆžŽđĐšŠßñÑéÉœŒäöüÄÖÜàâêèîôûù¿¡«»';
+  const glyphCheck = Object.fromEntries(Object.entries(FONTS).map(([key, file]) => [file, [...glyphs].filter((c) => font(file).charToGlyphIndex(c) === 0).join('') || 'all present']));
+  const tokens = {
+    $schema: 'gentlingo-brand-tokens/1', name: 'Gentlingo', mascot: 'Tomo, the red panda letter carrier',
+    brand: T.brand, palette: T.palette, fonts: T.fonts, typeScale: T.typeScale, spacing: T.spacing, radius: T.radius, shadows: T.shadows, motion: T.motion,
+    illustration: { outline: k.ink, outlineWeight: '7 units per 600 (≈2.6 px at 240 pt)', palette: k },
+    glyphCheck,
+  };
+  w(out('tokens.json'), JSON.stringify(tokens, null, 2) + '\n');
+  const lit = (o) => JSON.stringify(o, null, 2);
+  w(out('tokens.ts'), `// Gentlingo design tokens. Generated from packages/brand/src/tokens.mjs — edit there and run \`npm run build\`.
+// Palette keys match apps/mobile/src/design/tokens.ts (Palette) plus: highlight, highlightSoft, onHighlight, illustrationPlate.
+// Every text pair is WCAG AA checked in the build (see README).
+//
+// Fonts (Expo):  npx expo install @expo-google-fonts/young-serif @expo-google-fonts/figtree @expo-google-fonts/caveat expo-font
+//   import { YoungSerif_400Regular } from '@expo-google-fonts/young-serif';
+//   import { Figtree_400Regular, Figtree_500Medium, Figtree_600SemiBold, Figtree_800ExtraBold } from '@expo-google-fonts/figtree';
+//   import { Caveat_600SemiBold } from '@expo-google-fonts/caveat';
+
+export const brand = ${lit(T.brand)} as const;
+
+export interface BrandPalette {
+${Object.keys(T.palette.light).map((key) => `  ${key}: ${key === 'chart' ? 'readonly string[]' : 'string'};`).join('\n')}
+}
+export const palette: { light: BrandPalette; dark: BrandPalette } = ${lit(T.palette)};
+
+export const fonts = ${lit(T.fonts)} as const;
+export type FontKey = keyof typeof fonts;
+
+export const typeScale = ${lit(T.typeScale)} as const satisfies Record<string, { size: number; line: number; font: FontKey; tracking: number; uppercase?: boolean }>;
+export type TypeVariant = keyof typeof typeScale;
+
+export const spacing = ${lit(T.spacing)} as const;
+export const radius = ${lit(T.radius)} as const;
+export const shadows = ${lit(T.shadows)} as const;
+export const motion = ${lit(T.motion)} as const;
+
+/** illustration colours (for drawing in code, e.g. charts or custom SVG that must match Tomo) */
+export const illustration = ${lit(k)} as const;
+`);
+  const rep = T.contrastReport();
+  w(out('contrast.json'), JSON.stringify(rep, null, 2) + '\n');
+  log('tokens; contrast failures:', rep.filter((x) => !x.pass).length, 'glyphs:', JSON.stringify(glyphCheck));
+}
+
+// ============ app icons ============
+if (want('appicon') || want('art')) {
+  const brandDir = path.join(repo, 'store-assets', 'marketing', 'brand');
+  const files = { 'icon.svg': A.iconSvg, 'adaptive-foreground.svg': A.adaptiveForegroundSvg, 'adaptive-background.svg': A.adaptiveBackgroundSvg, 'adaptive-monochrome.svg': A.adaptiveMonochromeSvg, 'splash-icon.svg': A.splashSvg, 'favicon.svg': A.faviconSvg, 'feature-graphic.svg': A.featureGraphicSvg };
+  for (const [f, fn] of Object.entries(files)) { resetIds(f.replace('.svg', '')); w(path.join(brandDir, f), fn()); }
+  await r.close();
+  execFileSync(process.execPath, [path.join(repo, 'scripts', 'render-brand.mjs')], { stdio: 'inherit' });
+  const r2 = await launch();
+  const iconSrc = fs.readFileSync(path.join(brandDir, 'icon.svg'), 'utf8');
+  for (const s of [29, 40, 60, 120, 180]) await r2.svg(iconSrc, s, s, path.join(brandDir, 'png', `icon-${s}.png`));
+  const uri = 'data:image/png;base64,' + fs.readFileSync(path.join(brandDir, 'png', 'icon-1024.png')).toString('base64');
+  await r2.shoot(A.iconPreviewHtml(uri), 1000, 100, path.join(brandDir, 'png', 'icon-preview.png'), { fullPage: true });
+  await r2.close();
+  globalThis.__r = null;
+} else { await r.close(); }
+
+// ============ guide ============
+if (want('guide') || want('art')) {
+  const { buildGuide } = await import('./guide.mjs');
+  const html = buildGuide({ sceneSvg });
+  w(out('guide.html'), html);
+  const r3 = await launch();
+  await r3.shoot(html, 1440, 900, out('guide.png'), { fullPage: true });
+  await r3.close();
+  log('guide');
+}
+if (want('art')) w(out('manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+log('done:', rel(pkg));

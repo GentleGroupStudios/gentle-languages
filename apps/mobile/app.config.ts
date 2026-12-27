@@ -45,7 +45,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   android: {
     package: BUNDLE_ID,
     adaptiveIcon: {
-      backgroundColor: '#1E5A55',
+      backgroundColor: '#1F5660',
       foregroundImage: './assets/images/android-icon-foreground.png',
       backgroundImage: './assets/images/android-icon-background.png',
       monochromeImage: './assets/images/android-icon-monochrome.png',
@@ -60,18 +60,18 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     favicon: './assets/images/favicon.png',
     name: APP_NAME,
     shortName: 'Gentlingo',
-    themeColor: '#1E5A55',
-    backgroundColor: '#FBF8F3',
+    themeColor: '#1F5660',
+    backgroundColor: '#FBF3E6',
   },
   plugins: [
     'expo-router',
     [
       'expo-splash-screen',
       {
-        backgroundColor: '#FBF8F3',
+        backgroundColor: '#FBF3E6',
         image: './assets/images/splash-icon.png',
         imageWidth: 96,
-        dark: { backgroundColor: '#111615', image: './assets/images/splash-icon.png' },
+        dark: { backgroundColor: '#1C1412', image: './assets/images/splash-icon.png' },
       },
     ],
     'expo-sqlite',
@@ -86,7 +86,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-localization',
     [
       'expo-notifications',
-      { color: '#1E5A55', defaultChannel: 'reminders' },
+      { color: '#1F5660', defaultChannel: 'reminders' },
     ],
     'expo-apple-authentication',
     'expo-web-browser',

@@ -1,0 +1,113 @@
+---
+import StoreButtons from '../StoreButtons.astro';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="eyebrow"><span class="pm" aria-hidden="true"></span>{d.hero.eyebrow}</p>
+      <h1 id="hero-title">{d.hero.title}</h1>
+      <p class="lead">{d.hero.lead}</p>
+      <StoreButtons locale={locale} class="hero-stores" />
+      <p class="note hand" aria-hidden="true">
+        <svg viewBox="0 0 60 40" width="52" height="34"><path d="M4 30 C 18 34, 34 30, 44 14 M36 12 l9 1 l-1 9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        {d.hero.note}
+      </p>
+    </div>
+
+    <div class="stage" role="img" aria-label={d.hero.stageLabel}>
+      <div class="disc plate" aria-hidden="true"></div>
+      <div class="waves" aria-hidden="true"></div>
+      <img class="pc pc1" src="/art/postcard-bridge.svg" alt="" width="180" height="128" />
+      <img class="pc pc2" src="/art/postcard-lattice.svg" alt="" width="180" height="128" />
+      <img class="pc pc3" src="/art/postcard-tower.svg" alt="" width="180" height="128" />
+      <img class="tomo" src="/art/tomo-idle-animated.svg" alt="" width="640" height="600" fetchpriority="high" />
+      <img class="badge" src="/art/badge-a1.svg" alt="" width="96" height="96" />
+      <div class="card" aria-hidden="true">
+        <div class="msg">
+          <p class="hand hi">{d.hero.cardGreeting}</p>
+          <p class="hand body">{d.hero.cardBody}</p>
+        </div>
+        <div class="addr">
+          <img class="stamp" src="/art/stamp-red.svg" alt="" width="62" height="72" />
+          <img class="postmark" src="/art/postmark.svg" alt="" width="100" height="60" />
+          <p class="hand to">{d.hero.cardTo}</p>
+          <i></i><i></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero { padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(3.5rem, 7vw, 6rem); overflow: clip; }
+  .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: .6rem;
+    padding: .4rem .95rem .4rem .5rem; border-radius: 999px;
+    background: var(--highlight-soft); color: var(--text);
+    font-size: .9rem; font-weight: 600; margin-bottom: 1.4rem;
+  }
+  .pm { width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 2px solid var(--accent); box-shadow: inset 0 0 0 3px var(--highlight-soft), inset 0 0 0 5px var(--accent); }
+  h1 { font-size: clamp(2.6rem, 5.9vw, 5.1rem); line-height: 1.0; letter-spacing: -.02em; margin-bottom: 1.5rem; }
+  .lead { margin-bottom: 2rem; font-size: clamp(1.1rem, 1.55vw, 1.3rem); }
+  .note { display: flex; align-items: center; gap: .3rem; margin-top: 1.4rem; font-size: 1.65rem; color: var(--accent); line-height: 1.1; }
+  .note svg { transform: scaleY(-1) rotate(8deg); flex: none; }
+
+  /* ---------- stage ---------- */
+  .stage { position: relative; aspect-ratio: 1 / 1; width: 100%; max-width: 600px; justify-self: center; }
+  .disc { position: absolute; inset: 9% 7% 7% 9%; }
+  .waves { position: absolute; inset: 14% 4% auto auto; width: 44%; height: 16%; background: url('/tex/postmark-waves.svg') 0 0 / 120px 40px; opacity: .9; mask: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); }
+  .tomo { position: absolute; left: 8%; bottom: 6%; width: 84%; height: auto; }
+  .pc { position: absolute; width: 30%; filter: drop-shadow(3px 4px 0 rgb(var(--shadow) / .25)); }
+  .pc1 { left: -2%; top: 12%; rotate: -12deg; }
+  .pc2 { right: -3%; top: 4%; rotate: 9deg; width: 27%; }
+  .pc3 { right: -5%; top: 44%; rotate: -5deg; width: 25%; }
+  .badge { position: absolute; left: 16%; top: -1%; width: 17%; rotate: -10deg; }
+  .card {
+    position: absolute; left: -6%; bottom: 0%; width: 50%;
+    aspect-ratio: 1.55;
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 6%;
+    padding: 5% 5.5%;
+    background: #FFF8EC; color: #3A211D;
+    border: 2px solid #3A211D; border-radius: 10px;
+    box-shadow: 4px 4px 0 rgb(78 43 37 / .9);
+    rotate: -6deg;
+    container-type: inline-size;
+  }
+  .msg { border-right: 1.5px solid #E1C9A8; padding-right: 6%; display: grid; align-content: start; gap: 2cqi; }
+  .hi { font-size: 8.4cqi; line-height: 1; color: #1F5660; }
+  .body { font-size: 6.2cqi; line-height: 1.12; color: #3A211D; }
+  .addr { position: relative; display: grid; align-content: end; gap: 7cqi; }
+  .addr i { display: block; height: 1.5px; background: #D9C3A6; }
+  .to { font-size: 7cqi; line-height: 1; margin-bottom: -2cqi; color: #3A211D; }
+  .stamp { position: absolute; right: -2%; top: -4%; width: 34%; rotate: 6deg; }
+  .postmark { position: absolute; right: 22%; top: 4%; width: 56%; opacity: .85; rotate: -10deg; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .card { animation: deliver 1.3s var(--ease-enter) .35s both; }
+    .badge { animation: pop .7s var(--ease-pop) 1.3s both; }
+    .pc1 { animation: bob 6s var(--ease-breathe) infinite alternate; }
+    .pc2 { animation: bob 7s var(--ease-breathe) -2s infinite alternate; }
+    .pc3 { animation: bob 6.5s var(--ease-breathe) -4s infinite alternate; }
+  }
+  @keyframes deliver {
+    from { opacity: 0; translate: 40% -30%; rotate: 14deg; scale: .7; }
+    60% { opacity: 1; }
+    to { opacity: 1; translate: 0 0; rotate: -6deg; scale: 1; }
+  }
+  @keyframes pop { from { opacity: 0; scale: 1.5; } 60% { opacity: 1; scale: .94; } to { scale: 1; } }
+  @keyframes bob { from { translate: 0 -5px; } to { translate: 0 6px; } }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .stage { max-width: 520px; }
+  }
+  @media (max-width: 520px) {
+    .card { width: 56%; left: -3%; bottom: -3%; }
+    .note { font-size: 1.45rem; }
+  }
+</style>

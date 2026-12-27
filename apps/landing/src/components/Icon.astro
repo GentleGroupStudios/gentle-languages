@@ -1,0 +1,16 @@
+---
+// Brand icons from packages/brand (copied by scripts/sync-assets.mjs), inlined so they inherit currentColor.
+// accent: true uses the two-colour letterpress variant (mustard offset fill) for highlighted spots only.
+interface Props { name: string; size?: number; accent?: boolean; class?: string; label?: string }
+const { name, size = 24, accent = false, class: cls = '', label } = Astro.props;
+const line = import.meta.glob('../brand/icons/svg-line/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const acc = import.meta.glob('../brand/icons/svg/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const raw = (accent ? acc : line)[`../brand/icons/${accent ? 'svg' : 'svg-line'}/${name}.svg`];
+if (!raw) throw new Error(`Unknown icon: ${name}`);
+const inner = raw
+  .replace(/^<svg[^>]*>/, '')
+  .replace(/<\/svg>\s*$/, '')
+  .replaceAll('#3A211D', 'currentColor')
+  .replaceAll('#E8B04B', 'var(--icon-accent, #E8B04B)');
+---
+<svg class={`icon ${cls}`} width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden={label ? undefined : 'true'} role={label ? 'img' : undefined} aria-label={label} set:html={inner} />

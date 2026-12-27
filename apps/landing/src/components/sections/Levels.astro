@@ -1,0 +1,137 @@
+---
+import Icon from '../Icon.astro';
+import { levelCodes } from '../../i18n/format';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const d = t(Astro.props.locale);
+// stamp positions on the passport spread (percent of the spread), with a little rotation each
+const pos = [
+  { x: 10, y: 22, r: -8, s: 25 },
+  { x: 33, y: 52, r: 6, s: 24 },
+  { x: 57, y: 14, r: -4, s: 25 },
+  { x: 76, y: 46, r: 9, s: 23 },
+  { x: 58, y: 64, r: -10, s: 24 },
+];
+---
+<section id="levels" class="section levels" aria-labelledby="levels-title">
+  <div class="wrap grid">
+    <div>
+      <div class="head">
+        <p class="kicker">{d.levels.kicker}</p>
+        <h2 id="levels-title" class="h2" set:html={levelCodes(d.levels.title)} />
+        <p class="lead">{d.levels.lead}</p>
+      </div>
+      <ol class="list">
+        {d.levels.items.map((l) => (
+          <li>
+            <span class={`code chip c-${l.code.toLowerCase()}`}>{l.code}</span>
+            <span class="txt"><span class="name">{l.name}</span><span class="desc">{l.text}</span></span>
+            <span class="open"><Icon name="lockOpen" size={18} /><span>{d.levels.open}</span></span>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <figure class="passport" aria-label={d.levels.passport}>
+      <div class="cover" aria-hidden="true">
+        <div class="page left">
+          <p class="pp-title">{d.levels.passport}</p>
+          <img class="pp-tomo" src="/art/tomo-head-badge.svg" alt="" width="72" height="72" loading="lazy" />
+          <div class="mrz"><span></span><span></span></div>
+        </div>
+        <div class="page right"></div>
+        {d.levels.items.map((l, i) => (
+          <img class={`stamp s${i}`} src={`/art/badge-${l.code.toLowerCase()}.svg`} alt="" width="160" height="160" loading="lazy"
+            style={`--x:${pos[i].x}%; --y:${pos[i].y}%; --r:${pos[i].r}deg; --s:${pos[i].s}%;`} />
+        ))}
+      </div>
+      <figcaption class="hand">{d.levels.passportNote}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+  .levels { background: var(--surface-alt); }
+  .levels::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: url('/tex/postmark-waves.svg') 0 0 / 240px 80px; opacity: .35;
+    mask: linear-gradient(180deg, #000, transparent 40%);
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1.08fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: center; position: relative; }
+  .head { margin-bottom: 2rem; }
+
+  .list { list-style: none; padding: 0; display: grid; gap: .25rem; }
+  .list li {
+    display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center;
+    padding: .8rem 0; border-bottom: 1.5px dashed var(--border-strong);
+  }
+  .list li:last-child { border-bottom: 0; }
+  .chip {
+    display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%;
+    font-size: 1rem; color: #FFF8EC; border: 2px solid var(--ink);
+  }
+  .c-a1 { background: #1F5660; }
+  .c-a2 { background: #E8B04B; color: #3A211D; }
+  .c-b1 { background: #AE4326; }
+  .c-b2 { background: #5F7A4E; }
+  .c-c1 { background: #A8352B; }
+  .txt { display: grid; }
+  .name { font-weight: 800; }
+  .desc { color: var(--muted); font-size: .98rem; line-height: 1.4; }
+  .open { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--success); }
+
+  /* ---------- passport ---------- */
+  .passport { position: relative; }
+  .cover {
+    position: relative; aspect-ratio: 1.42;
+    background: #1F5660; border: 2px solid var(--ink); border-radius: 18px;
+    padding: 2.2%;
+    display: grid; grid-template-columns: 1fr 1fr;
+    box-shadow: var(--sh-high);
+    rotate: 1.5deg;
+  }
+  .page {
+    position: relative;
+    background: #FFF8EC url('/tex/postal-dots.svg') 0 0 / 18px 18px;
+    border: 1.5px solid #3A211D;
+  }
+  .page.left { border-radius: 10px 2px 2px 10px; background-image: linear-gradient(90deg, transparent 88%, rgb(78 43 37 / .1)), url('/tex/postal-dots.svg'); background-size: auto, 18px 18px; padding: 8% 9%; display: flex; flex-direction: column; }
+  .page.right { border-radius: 2px 10px 10px 2px; background-image: linear-gradient(270deg, transparent 88%, rgb(78 43 37 / .1)), url('/tex/postmark-waves.svg'); background-size: auto, 140px 46px; background-blend-mode: normal; }
+  .pp-title { font-size: clamp(.62rem, 1.1vw, .8rem); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #1F5660; }
+  .pp-tomo { width: 26%; margin-top: auto; opacity: .95; }
+  .mrz { display: grid; gap: 5px; margin-top: 8%; }
+  .mrz span { height: 5px; border-radius: 3px; background: repeating-linear-gradient(90deg, rgb(58 33 29 / .35) 0 8px, transparent 8px 12px); }
+  .stamp {
+    position: absolute; left: var(--x); top: var(--y); width: var(--s); height: auto;
+    rotate: var(--r);
+    filter: drop-shadow(1px 2px 0 rgb(58 33 29 / .25));
+  }
+  figcaption { text-align: center; margin-top: 1.4rem; font-size: 1.7rem; color: var(--accent); line-height: 1.1; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .passport { view-timeline-name: --passport; }
+      .stamp { animation: land linear both; animation-timeline: --passport; }
+      .s0 { animation-range: entry 40% cover 32%; }
+      .s1 { animation-range: entry 60% cover 38%; }
+      .s2 { animation-range: entry 80% cover 44%; }
+      .s3 { animation-range: cover 20% cover 50%; }
+      .s4 { animation-range: cover 26% cover 56%; }
+    }
+  }
+  @keyframes land {
+    0% { opacity: 0; scale: 1.7; }
+    55% { opacity: 1; scale: .92; }
+    75% { scale: 1.04; }
+    100% { opacity: 1; scale: 1; }
+  }
+
+  @media (max-width: 960px) {
+    .grid { grid-template-columns: 1fr; }
+    .passport { max-width: 620px; justify-self: center; width: 100%; }
+  }
+  @media (max-width: 460px) {
+    .open span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .list li { gap: .8rem; }
+  }
+</style>

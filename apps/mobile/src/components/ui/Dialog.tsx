@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Modal, Pressable, ScrollView, View } from 'react-native';
 
+import { AirmailStripe } from '@/components/brand/Paper';
 import { useTheme } from '@/design/theme';
 import { Button, type ButtonVariant } from './Button';
 import { Text } from './Text';
@@ -32,7 +33,8 @@ export function Dialog({ visible, title, message, onDismiss, actions, children }
           onPress={() => {}}
           accessibilityViewIsModal
           accessibilityRole="alert"
-          style={[{ backgroundColor: colors.surface, borderRadius: radius.xl, padding: 24, gap: 16, width: '100%', maxWidth: 460, alignSelf: 'center', maxHeight: '85%' }, elevation.high]}>
+          style={[{ backgroundColor: colors.surface, borderRadius: radius.sheet, padding: 24, paddingTop: 30, gap: 16, width: '100%', maxWidth: 460, alignSelf: 'center', maxHeight: '85%', overflow: 'hidden' }, elevation.high]}>
+          <AirmailStripe height={6} style={{ position: 'absolute', top: 0, left: 0, right: 0 }} />
           <Text variant="heading" accessibilityRole="header">{title}</Text>
           <ScrollView style={{ flexGrow: 0 }} contentContainerStyle={{ gap: 12 }}>
             {message ? <Text color="textMuted">{message}</Text> : null}

@@ -9,7 +9,8 @@ import { errorMessageKey } from '@/api/errors';
 import { applyMe, useCourses, useUpdateSettings } from '@/api/hooks';
 import { LanguagePicker } from '@/components/shared/LanguagePicker';
 import { TimeChooser } from '@/components/shared/TimeChooser';
-import { Button, Card, Chip, Icon, Notice, ProgressBar, Screen, SwitchRow, Text } from '@/components/ui';
+import { Illustration, LevelStamp, StepTrail, type IllustrationName } from '@/components/brand';
+import { Button, Card, Icon, type IconName, Notice, Screen, SwitchRow, Text } from '@/components/ui';
 import { deviceTimeZone } from '@/config/defaults';
 import { CEFR_LEVELS, DAILY_GOALS, LANGUAGES, LEARNING_GOALS } from '@/config/languages';
 import { useTheme } from '@/design/theme';
@@ -18,6 +19,14 @@ import { usePreferences } from '@/stores/preferences';
 
 type Step = 'interface' | 'instruction' | 'target' | 'goal' | 'level' | 'daily' | 'notifications';
 const STEPS: Step[] = ['interface', 'instruction', 'target', 'goal', 'level', 'daily', 'notifications'];
+/** Tomo accompanies every step */
+const ART: Record<Step, IllustrationName> = {
+  interface: 'onboarding-welcome', instruction: 'tomo-read-letter', target: 'onboarding-language', goal: 'onboarding-goal',
+  level: 'tomo-think', daily: 'tomo-streak-lantern', notifications: 'onboarding-ready',
+};
+const GOAL_ICON: Record<(typeof LEARNING_GOALS)[number], IconName> = {
+  travel: 'postcard', work: 'mailbag', education: 'grammar', living_abroad: 'globe', conversation: 'chat', family: 'heart', exam: 'target', personal: 'leaf',
+};
 
 export default function Onboarding() {
   const { t } = useTranslation();
@@ -85,7 +94,10 @@ export default function Onboarding() {
       header={step > 0}
       back={step > 0 ? () => setStep(step - 1) : undefined}
       footer={<Button label={step === STEPS.length - 1 ? t('onboarding.finish') : t('common.continue')} size="lg" disabled={!canNext} loading={busy} onPress={next} testID="onboarding-next" />}>
-      <ProgressBar value={(step + 1) / STEPS.length} label={t('onboarding.progress', { current: step + 1, total: STEPS.length })} />
+      <StepTrail current={step} total={STEPS.length} label={t('onboarding.progress', { current: step + 1, total: STEPS.length })} />
+      <View style={{ alignItems: 'center', marginTop: 4 }}>
+        <Illustration name={ART[current]} width={ART[current].startsWith('onboarding-') ? 260 : 150} />
+      </View>
       <Text variant="title" accessibilityRole="header">{titles[current]}</Text>
       {error ? <Notice tone="danger" message={error} /> : null}
 
@@ -115,7 +127,12 @@ export default function Onboarding() {
       {current === 'goal' ? (
         <View accessibilityRole="radiogroup" accessibilityLabel={titles.goal} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
           {LEARNING_GOALS.map((g) => (
-            <Chip key={g} role="radio" label={t(`goals.${g}`)} selected={goal === g} onPress={() => setGoal(g)} />
+            <Card key={g} onPress={() => setGoal(g)} selected={goal === g} accessibilityLabel={t(`goals.${g}`)} style={{ flexGrow: 1, flexBasis: 150 }} padded={false}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, padding: 14 }} accessibilityState={{ checked: goal === g }}>
+                <Icon name={GOAL_ICON[g]} size={24} color={goal === g ? colors.primary : colors.textMuted} accent={goal === g ? colors.highlight : null} />
+                <Text variant="bodyStrong" style={{ flex: 1 }}>{t(`goals.${g}`)}</Text>
+              </View>
+            </Card>
           ))}
         </View>
       ) : null}
@@ -124,7 +141,7 @@ export default function Onboarding() {
         <View style={{ gap: 10 }} accessibilityRole="radiogroup" accessibilityLabel={titles.level}>
           <Card onPress={() => setLevel('placement')} selected={level === 'placement'} accessibilityLabel={t('onboarding.placement')}>
             <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-              <Icon name="target" color={colors.accent} />
+              <Illustration name="spot-map" width={48} />
               <View style={{ flex: 1 }}>
                 <Text variant="bodyStrong">{t('onboarding.placement')}</Text>
                 <Text variant="caption" color="textMuted">{t('onboarding.placementBody')}</Text>
@@ -134,7 +151,7 @@ export default function Onboarding() {
           {CEFR_LEVELS.map((l) => (
             <Card key={l} onPress={() => setLevel(l)} selected={level === l} accessibilityLabel={`${l}, ${t(`levels.${l}.name`)}`}>
               <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-                <Text variant="heading" color="primary" style={{ width: 40 }}>{l}</Text>
+                <LevelStamp level={l} size={48} />
                 <View style={{ flex: 1 }}>
                   <Text variant="bodyStrong">{t(`levels.${l}.name`)}</Text>
                   <Text variant="caption" color="textMuted">{t(`levels.${l}.description`)}</Text>

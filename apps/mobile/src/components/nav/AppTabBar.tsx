@@ -2,11 +2,14 @@ import type { BottomTabBarProps } from 'expo-router/js-tabs';
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
-import { Icon, type IconName, Logo, Text } from '@/components/ui';
+import { Illustration } from '@/components/brand/Illustration';
+import { AirmailStripe } from '@/components/brand/Paper';
+import { Icon, type IconName, Lockup, Text } from '@/components/ui';
 import { focusRing, type InteractionState } from '@/components/ui/focus';
 import { env } from '@/config/env';
 import { useTheme } from '@/design/theme';
 
+/** Tab icons from the brand set: postcard, satchel, Tomo's face, folded map, passport. */
 export const TAB_META: Record<string, { icon: IconName; label: string }> = {
   index: { icon: 'learn', label: 'tabs.learn' },
   practice: { icon: 'practice', label: 'tabs.practice' },
@@ -15,7 +18,7 @@ export const TAB_META: Record<string, { icon: IconName; label: string }> = {
   profile: { icon: 'profile', label: 'tabs.profile' },
 };
 
-/** Bottom tab bar on phones, labelled sidebar on wide screens (web/tablet). */
+/** Bottom tab bar on phones, a labelled stationery sidebar on wide screens (web/tablet). */
 export function AppTabBar({ state, descriptors, emitter, navigateToTab, insets, sidebar, hidden = [] }: BottomTabBarProps & { sidebar: boolean; hidden?: string[] }) {
   const { t } = useTranslation();
   const { colors, radius } = useTheme();
@@ -39,25 +42,35 @@ export function AppTabBar({ state, descriptors, emitter, navigateToTab, insets, 
         testID={`tab-${route.name}`}
         style={(s) => [
           sidebar
-            ? { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14, minHeight: 48, borderRadius: radius.md, backgroundColor: focused ? colors.primarySoft : (s as InteractionState).hovered ? colors.surfaceAlt : 'transparent' }
-            : { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 2, minHeight: 54, paddingVertical: 6 },
+            ? {
+                flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14, minHeight: 50, borderRadius: radius.lg,
+                backgroundColor: focused ? colors.primarySoft : (s as InteractionState).hovered ? colors.surfaceAlt : 'transparent',
+              }
+            : { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 2, minHeight: 58, paddingTop: 8, paddingBottom: 6 },
           focusRing(s as InteractionState, colors, radius.md),
         ]}>
-        <View style={!sidebar && focused ? { backgroundColor: colors.primarySoft, borderRadius: radius.pill, paddingHorizontal: 16, paddingVertical: 3 } : { paddingVertical: 3 }}>
-          <Icon name={meta.icon} size={24} color={focused ? colors.primary : colors.textSubtle} strokeWidth={focused ? 2.1 : 1.8} />
-        </View>
-        <Text variant="caption" style={{ fontSize: sidebar ? 15 : 12, fontWeight: focused ? '700' : '500', color: focused ? colors.primary : colors.textMuted }} numberOfLines={1}>{label}</Text>
+        {!sidebar ? (
+          <View style={{ position: 'absolute', top: 0, height: 3, width: 28, borderBottomLeftRadius: 3, borderBottomRightRadius: 3, backgroundColor: focused ? colors.primary : 'transparent' }} />
+        ) : null}
+        <Icon name={meta.icon} size={sidebar ? 24 : 26} color={focused ? colors.primary : colors.textSubtle} accent={focused ? colors.highlight : null} />
+        <Text variant="caption" weight={focused ? '800' : '500'} style={{ fontSize: sidebar ? 15 : 12, color: focused ? colors.primary : colors.textMuted }} numberOfLines={1}>{label}</Text>
       </Pressable>
     );
   });
   if (sidebar) {
     return (
-      <View accessibilityRole="tablist" style={{ width: 240, paddingTop: insets.top + 20, paddingHorizontal: 14, gap: 4, backgroundColor: colors.surface, borderRightWidth: 1, borderRightColor: colors.border }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 8, marginBottom: 20 }}>
-          <Logo size={34} />
-          <Text variant="subheading" style={{ fontFamily: undefined }}>{env.appName}</Text>
+      <View accessibilityRole="tablist" style={{ width: 248, backgroundColor: colors.surface, borderRightWidth: 1, borderRightColor: colors.border }}>
+        <AirmailStripe height={6} />
+        <View style={{ flex: 1, paddingTop: insets.top + 22, paddingHorizontal: 14, gap: 4 }}>
+          <View style={{ paddingHorizontal: 8, marginBottom: 24 }}>
+            <Lockup size={38} name={env.appName} />
+          </View>
+          {items}
+          <View style={{ flex: 1 }} />
+          <View style={{ alignItems: 'center', paddingBottom: insets.bottom + 20, opacity: 0.9 }}>
+            <Illustration name="spot-stamp-row" width={150} />
+          </View>
         </View>
-        {items}
       </View>
     );
   }

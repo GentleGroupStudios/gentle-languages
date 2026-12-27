@@ -36,7 +36,7 @@ export function BottomSheet({ visible, onDismiss, title, children, dismissable =
           accessibilityViewIsModal
           style={[
             { backgroundColor: colors.surface, paddingHorizontal: 20, paddingTop: 12, paddingBottom: Math.max(insets.bottom, 16) + 8, maxHeight: height * 0.88 },
-            wide ? { borderRadius: radius.xl, width: 520, alignSelf: 'center' } : { borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl },
+            wide ? { borderRadius: radius.sheet, width: 520, alignSelf: 'center' } : { borderTopLeftRadius: radius.sheet, borderTopRightRadius: radius.sheet },
             elevation.high,
             anim,
           ]}>

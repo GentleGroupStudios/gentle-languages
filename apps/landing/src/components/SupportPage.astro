@@ -1,0 +1,27 @@
+---
+import DocShell from './DocShell.astro';
+import { pathFor, t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+const ph = (s: string) => s.replace(/\[([^\]]+)\]/g, '<mark class="ph">[$1]</mark>');
+---
+<DocShell locale={locale} page="support" title={d.support.title} description={d.support.description} art="/art/tomo-wave.svg" draft>
+  <p class="lead-p">{d.support.lead}</p>
+  {d.support.sections.map((s) => (
+    <section class="card">
+      <h2>{s.title}</h2>
+      <p set:html={ph(s.text)} />
+    </section>
+  ))}
+  <h2>{d.support.linksTitle}</h2>
+  <ul>
+    <li><a href={`${pathFor(locale)}#faq`}>{d.support.faqLink}</a></li>
+    <li><a href={pathFor(locale, 'delete-account')}>{d.footer.deleteAccount}</a></li>
+    <li><a href={pathFor(locale, 'privacy')}>{d.legal.privacyTitle}</a></li>
+    <li><a href={pathFor(locale, 'terms')}>{d.legal.termsTitle}</a></li>
+  </ul>
+</DocShell>
+<style>
+  .lead-p { font-size: 1.2rem; color: var(--muted) !important; }
+</style>

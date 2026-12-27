@@ -1,0 +1,237 @@
+---
+// Stylised phone mockups drawn in HTML/CSS with brand assets (the app is being redesigned).
+// SCREENSHOT SLOT: set a path in src/data/screenshots.ts and this component shows the real image instead.
+import Icon from './Icon.astro';
+import { screenshots, type Screen } from '../data/screenshots';
+import { t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale; screen: Screen; class?: string }
+const { locale, screen, class: cls = '' } = Astro.props;
+const d = t(locale);
+const m = d.mock;
+const shot = screenshots[locale][screen];
+const scene: Record<Locale, string> = { en: 'timber', de: 'booth', tr: 'timber', bs: 'timber', es: 'booth', fr: 'orange' };
+const learnLang: Record<Locale, string> = { en: 'de', de: 'en', tr: 'de', bs: 'de', es: 'en', fr: 'es' };
+const target = learnLang[locale];
+const bank = m.tiles.filter((x, i) => !(m.answer.includes(x) && m.tiles.indexOf(x) === i));
+---
+<div class={`phone ${cls}`}>
+  <div class="screen">
+    {shot ? (
+      <img class="shot" src={shot} alt={d.inside.screens[screen]} loading="lazy" decoding="async" />
+    ) : (
+      <div class="app" role="img" aria-label={`${d.inside.screens[screen]}. ${d.inside.sketch}.`}>
+        <div class="status" aria-hidden="true"><span class="num">9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+
+        {screen === 'home' && (
+          <div class="pad home" aria-hidden="true">
+            <div class="row between">
+              <p class="greet">{m.greeting}</p>
+              <span class="chip lantern-chip"><Icon name="lantern" size={16} accent /><span class="num">12</span></span>
+            </div>
+            <div class="today">
+              <p class="over">{m.todays}</p>
+              <img src={`/art/postcard-${scene[locale]}.svg`} alt="" width="180" height="128" loading="lazy" />
+              <p class="unit num">{m.unit}</p>
+              <p class="ltitle">{m.lessonTitle}</p>
+              <div class="bar"><span style="width:62%"></span></div>
+              <span class="cta">{m.continueBtn}</span>
+            </div>
+            <div class="goal row">
+              <span class="ring" style="--p:80"></span>
+              <span><span class="gl">{m.goal}</span><span class="gv num">{m.goalValue}</span></span>
+            </div>
+            <div class="pass">
+              <p class="over">{m.passport}</p>
+              <div class="stamps">
+                <img src="/art/badge-a1.svg" alt="" width="40" height="40" loading="lazy" />
+                <img src="/art/badge-a2.svg" alt="" width="40" height="40" loading="lazy" />
+                <img class="todo" src="/art/badge-b1.svg" alt="" width="40" height="40" loading="lazy" />
+                <img class="todo" src="/art/badge-b2.svg" alt="" width="40" height="40" loading="lazy" />
+                <img class="todo" src="/art/badge-c1.svg" alt="" width="40" height="40" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        )}
+
+        {screen === 'lesson' && (
+          <div class="pad lesson" aria-hidden="true">
+            <div class="row top">
+              <Icon name="close" size={18} />
+              <div class="segs"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            </div>
+            <p class="over">{m.prompt}</p>
+            <div class="say">
+              <img src="/art/tomo-head.svg" alt="" width="44" height="44" loading="lazy" />
+              <p class="bubble">{m.source}<Icon name="volume" size={16} /></p>
+            </div>
+            <div class="answer" lang={target}>
+              {m.answer.map((w) => <span class="tile placed">{w}</span>)}
+              <span class="caret"></span>
+            </div>
+            <div class="lines"><i></i><i></i></div>
+            <div class="bankt" lang={target}>
+              {bank.map((w) => <span class="tile">{w}</span>)}
+            </div>
+            <span class="cta wide">{m.check}</span>
+          </div>
+        )}
+
+        {screen === 'review' && (
+          <div class="pad review" aria-hidden="true">
+            <div class="row between">
+              <p class="greet sm">{m.reviewTitle}</p>
+              <img src="/art/spot-mailbag.svg" alt="" width="40" height="40" loading="lazy" />
+            </div>
+            <p class="count">{m.reviewCount}</p>
+            <div class="deck">
+              <div class="card back2"></div>
+              <div class="card back1"></div>
+              <div class="card front">
+                <img class="pm" src="/art/postmark.svg" alt="" width="66" height="40" loading="lazy" />
+                <p class="lang-tag">{m.target}</p>
+                <p class="word" lang={target}>{m.word}</p>
+                <p class="ex" lang={target}>{m.example}</p>
+                <hr />
+                <p class="meaning">{m.meaning}</p>
+                <span class="play"><Icon name="play" size={14} /></span>
+              </div>
+            </div>
+            <div class="grades">
+              <span class="g again">{m.again}</span>
+              <span class="g good">{m.good}</span>
+              <span class="g easy">{m.easy}</span>
+            </div>
+          </div>
+        )}
+
+        {screen !== 'lesson' && (
+          <div class="tabs" aria-hidden="true">
+            {(['learn', 'practice', 'explore', 'profile'] as const).map((n, i) => (
+              <span class={`tab ${(screen === 'home' ? i === 0 : i === 1) ? 'on' : ''}`}>
+                <Icon name={n} size={18} accent={(screen === 'home' ? i === 0 : i === 1)} />
+                <span>{m.tabs[i]}</span>
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
+    )}
+  </div>
+</div>
+
+<style>
+  .phone {
+    --pw: 280px;
+    width: var(--pw);
+    aspect-ratio: 9 / 19.2;
+    padding: calc(var(--pw) * .035);
+    background: #2A1814;
+    border-radius: calc(var(--pw) * .16);
+    box-shadow:
+      inset 0 0 0 2px #4E2B25,
+      inset 0 0 0 4px #1A0F0C,
+      0 0 0 1.5px rgb(255 248 236 / .07),
+      var(--sh-high);
+    position: relative;
+    flex: none;
+  }
+  .phone::before { /* side button */
+    content: ''; position: absolute; right: -3px; top: 22%; width: 4px; height: 12%; border-radius: 3px; background: #2A1814;
+  }
+  .screen {
+    width: 100%; height: 100%; overflow: hidden; position: relative;
+    border-radius: calc(var(--pw) * .13);
+    background: #FBF3E6;
+    container-type: inline-size;
+  }
+  .screen::before { /* camera island */
+    content: ''; position: absolute; z-index: 3; top: 2.4cqi; left: 50%; translate: -50% 0;
+    width: 28cqi; height: 7.6cqi; border-radius: 99px; background: #140B09;
+  }
+  .shot { width: 100%; height: 100%; object-fit: cover; }
+
+  /* the drawn app is always the light app theme */
+  .app {
+    --ink: #3A211D; --muted: #664639; --teal: #1F5660; --paper: #FFFBF4;
+    height: 100%; display: flex; flex-direction: column;
+    color: var(--ink); font-size: 4.9cqi; line-height: 1.35;
+    background: #FBF3E6 url('/tex/postal-dots.svg') 0 0 / 8cqi 8cqi;
+  }
+  .status { display: flex; justify-content: space-between; align-items: center; padding: 3.4cqi 8cqi 0 9cqi; height: 12cqi; font-size: 4.3cqi; }
+  .dots { display: flex; gap: 1.2cqi; }
+  .dots i { width: 2.6cqi; height: 2.6cqi; border-radius: 50%; background: var(--ink); opacity: .75; }
+  .pad { flex: 1; padding: 2cqi 6cqi 4cqi; display: flex; flex-direction: column; gap: 3.6cqi; min-height: 0; }
+  .row { display: flex; align-items: center; gap: 3cqi; }
+  .between { justify-content: space-between; }
+  .greet { font-family: var(--f-display); font-size: 8.4cqi; line-height: 1.1; }
+  .greet.sm { font-size: 7.6cqi; }
+  .over { font-size: 3.4cqi; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #AE4326; }
+  .chip { display: inline-flex; align-items: center; gap: 1.4cqi; padding: 1.2cqi 2.8cqi; border-radius: 99px; background: #FBE8BE; font-size: 4cqi; border: 1.5px solid #E2C17E; }
+  .chip :global(.icon) { width: 5.4cqi; height: 5.4cqi; }
+
+  .today { background: var(--paper); border: 2px solid var(--ink); border-radius: 5cqi; padding: 4cqi; box-shadow: 1.2cqi 1.2cqi 0 #4E2B25; display: grid; gap: 1.6cqi; }
+  .today img { width: 72%; justify-self: center; rotate: -3deg; margin-block: 1cqi 1.5cqi; }
+  .unit { font-size: 3.6cqi; color: var(--muted); }
+  .ltitle { font-family: var(--f-display); font-size: 6.6cqi; line-height: 1.1; }
+  .bar { height: 2.2cqi; border-radius: 99px; background: #EFE1CC; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--teal); border-radius: inherit; }
+  .cta { display: block; text-align: center; background: var(--teal); color: #FFF8EC; border-radius: 99px; padding: 2.6cqi; font-weight: 800; font-size: 4.6cqi; margin-top: 1cqi; border: 2px solid var(--ink); }
+  .cta.wide { margin-top: 0; }
+  .goal { background: #F6EBDA; border-radius: 4cqi; padding: 2.8cqi 3.6cqi; }
+  .ring {
+    width: 9cqi; height: 9cqi; border-radius: 50%; flex: none;
+    background: conic-gradient(var(--teal) calc(var(--p) * 1%), #E8D7C0 0);
+    mask: radial-gradient(circle, transparent 52%, #000 54%);
+  }
+  .gl { display: block; font-size: 3.4cqi; color: var(--muted); font-weight: 600; }
+  .gv { font-size: 4.2cqi; }
+  .pass .stamps { display: flex; gap: 1.2cqi; margin-top: 1.6cqi; }
+  .stamps img { width: 15cqi; height: 15cqi; }
+  .stamps .todo { opacity: .38; }
+
+  .tabs { display: grid; grid-template-columns: repeat(4, 1fr); padding: 2.6cqi 3cqi 5cqi; border-top: 1.5px solid #E8D7C0; background: #FFFBF4; }
+  .tab { display: grid; justify-items: center; gap: .6cqi; font-size: 3cqi; font-weight: 600; color: #7A5A4C; }
+  .tab :global(.icon) { width: 6.4cqi; height: 6.4cqi; }
+  .tab.on { color: var(--teal); }
+
+  .lesson .top { gap: 4cqi; color: var(--muted); }
+  .lesson .top :global(.icon) { width: 6cqi; height: 6cqi; flex: none; }
+  .segs { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.2cqi; }
+  .segs i { height: 2.2cqi; border-radius: 99px; background: #EFE1CC; }
+  .segs i.on { background: var(--teal); }
+  .lesson .over { margin-top: 3cqi; }
+  .say { display: flex; align-items: flex-end; gap: 2cqi; }
+  .say img { width: 16cqi; height: 16cqi; flex: none; }
+  .bubble { position: relative; background: var(--paper); border: 2px solid var(--ink); border-radius: 4cqi 4cqi 4cqi 1cqi; padding: 3cqi 3.6cqi; font-family: var(--f-display); font-size: 5.6cqi; line-height: 1.25; display: flex; gap: 2cqi; align-items: center; }
+  .bubble :global(.icon) { width: 5.4cqi; height: 5.4cqi; flex: none; color: var(--teal); }
+  .answer { display: flex; flex-wrap: wrap; gap: 1.8cqi; align-items: center; min-height: 12cqi; margin-top: 2cqi; }
+  .lines { display: grid; gap: 11cqi; margin-top: -3.6cqi; }
+  .lines i { height: 1.5px; background: #D9C3A6; }
+  .caret { width: 2px; height: 7cqi; background: var(--teal); animation: blink 1.1s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
+  .bankt { display: flex; flex-wrap: wrap; gap: 2.6cqi; justify-content: center; margin-top: auto; margin-bottom: 6cqi; }
+  .tile { display: inline-block; padding: 2.4cqi 3.8cqi; background: var(--paper); border: 2px solid var(--ink); border-radius: 2.6cqi; box-shadow: 0 1cqi 0 #4E2B25; font-weight: 600; font-size: 4.6cqi; }
+  .tile.placed { background: #DCEBE8; }
+
+  .review .count { color: var(--muted); font-size: 4cqi; margin-top: -2cqi; }
+  .review .row img { width: 13cqi; height: 13cqi; }
+  .deck { position: relative; flex: 1; margin-top: 3cqi; }
+  .card { position: absolute; inset: 0 0 4cqi; border: 2px solid var(--ink); border-radius: 5cqi; background: var(--paper); }
+  .back2 { rotate: 5deg; background: #F9E0D2; translate: 2cqi 2cqi; }
+  .back1 { rotate: -3deg; background: #FBE8BE; }
+  .front { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.8cqi; padding: 5cqi; box-shadow: 1.2cqi 1.2cqi 0 #4E2B25; text-align: center; }
+  .front .pm { position: absolute; top: 3.6cqi; right: 3.6cqi; width: 20cqi; opacity: .8; height: auto; }
+  .lang-tag { font-size: 3.2cqi; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #AE4326; }
+  .word { font-family: var(--f-display); font-size: 10cqi; line-height: 1.05; }
+  .ex { font-size: 4.2cqi; color: var(--muted); }
+  .front hr { width: 60%; border: 0; border-top: 2px dashed #D9C3A6; margin: 2cqi 0; }
+  .meaning { font-family: var(--f-hand); font-weight: 600; font-size: 8cqi; color: var(--teal); line-height: 1; }
+  .play { position: absolute; left: 4cqi; bottom: 4cqi; width: 9cqi; height: 9cqi; border-radius: 50%; background: var(--teal); color: #FFF8EC; display: grid; place-items: center; }
+  .play :global(.icon) { width: 4.6cqi; height: 4.6cqi; }
+  .grades { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2cqi; }
+  .g { text-align: center; padding: 2.6cqi 1cqi; border-radius: 3cqi; border: 2px solid var(--ink); font-weight: 800; font-size: 4cqi; }
+  .again { background: #F9E0D2; color: #8A3219; }
+  .good { background: var(--teal); color: #FFF8EC; }
+  .easy { background: #E8B04B; color: var(--ink); }
+</style>

@@ -1,0 +1,60 @@
+---
+// The app is not in the stores yet: these are labels, not links.
+// STORE LINKS: when the listings are live, set the URLs in src/data/stores.ts. Entries with a URL
+// render as real links, entries without one keep the "Coming soon" label.
+import Icon from './Icon.astro';
+import { stores } from '../data/stores';
+import { t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale; class?: string }
+const { locale, class: cls = '' } = Astro.props;
+const d = t(locale);
+const items = [
+  { key: 'appStore', name: d.store.appStore, icon: 'download', url: stores.appStore },
+  { key: 'googlePlay', name: d.store.googlePlay, icon: 'download', url: stores.googlePlay },
+  { key: 'web', name: d.store.web, icon: 'globe', url: stores.web },
+] as const;
+---
+<ul class={`stores ${cls}`} aria-label={d.store.label}>
+  {items.map((s) => (
+    <li>
+      {s.url ? (
+        <a class="store live" href={s.url} rel="noopener">
+          <Icon name={s.icon} size={22} />
+          <span class="txt"><span class="name">{s.name}</span></span>
+        </a>
+      ) : (
+        <span class="store">
+          <Icon name={s.icon} size={22} />
+          <span class="txt"><span class="soon">{d.store.soon}</span><span class="name">{s.name}</span></span>
+        </span>
+      )}
+    </li>
+  ))}
+</ul>
+
+<style>
+  .stores { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+  .store {
+    position: relative;
+    display: inline-flex; align-items: center; gap: .7rem;
+    min-height: 56px; padding: .55rem 1.15rem .55rem .95rem;
+    background: var(--surface); color: var(--text);
+    border: 2px solid var(--ink); border-radius: 14px;
+    box-shadow: var(--sh-paper);
+    text-decoration: none;
+  }
+  :global(:root[data-theme='dark']) .store { border-color: var(--border-strong); }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .store { border-color: var(--border-strong); } }
+  /* perforated inner edge, like a stamp */
+  .store::after {
+    content: ''; position: absolute; inset: 4px; border-radius: 10px;
+    border: 1.5px dashed color-mix(in srgb, var(--border-strong) 60%, transparent);
+    pointer-events: none;
+  }
+  .store :global(.icon) { color: var(--primary); flex: none; }
+  .txt { display: grid; line-height: 1.15; }
+  .soon { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .name { font-weight: 800; font-size: 1.02rem; }
+  .live { background: var(--primary); color: var(--on-primary); }
+  .live :global(.icon) { color: var(--on-primary); }
+</style>

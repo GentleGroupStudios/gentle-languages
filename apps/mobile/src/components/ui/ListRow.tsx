@@ -3,6 +3,7 @@ import { Pressable, Switch, View } from 'react-native';
 
 import { useTheme } from '@/design/theme';
 import { minTouch } from '@/design/tokens';
+import { usePaperEdge } from '@/components/brand/Paper';
 import { focusRing, type InteractionState } from './focus';
 import { Icon, type IconName } from './Icon';
 import { Text } from './Text';
@@ -28,7 +29,7 @@ export function ListRow({ title, subtitle, icon, iconColor, value, right, onPres
   const inner = (
     <>
       {icon ? (
-        <View style={{ width: 36, height: 36, borderRadius: radius.sm, backgroundColor: danger ? colors.dangerSoft : colors.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
+        <View style={{ width: 38, height: 38, borderRadius: 12, backgroundColor: danger ? colors.dangerSoft : colors.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
           <Icon name={icon} size={20} color={iconColor ?? (danger ? colors.danger : colors.primary)} />
         </View>
       ) : null}
@@ -100,11 +101,12 @@ export function SwitchRow({ title, subtitle, value, onValueChange, icon, disable
 /** Grouped list container with dividers. */
 export function ListGroup({ children }: { children: ReactNode }) {
   const { colors, radius } = useTheme();
+  const edge = usePaperEdge();
   const items = (Array.isArray(children) ? children : [children]).flat().filter(Boolean);
   return (
-    <View style={{ backgroundColor: colors.surface, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.border, overflow: 'hidden' }}>
+    <View style={{ backgroundColor: colors.surface, borderRadius: radius.card, borderWidth: 1, borderColor: colors.border, borderBottomWidth: 4, borderBottomColor: edge, overflow: 'hidden' }}>
       {items.map((c, i) => (
-        <View key={i} style={i > 0 ? { borderTopWidth: 1, borderTopColor: colors.border } : null}>{c}</View>
+        <View key={i} style={i > 0 ? { borderTopWidth: 1, borderTopColor: colors.border, borderStyle: 'dashed' } : null}>{c}</View>
       ))}
     </View>
   );

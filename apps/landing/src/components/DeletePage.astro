@@ -1,0 +1,33 @@
+---
+import DocShell from './DocShell.astro';
+import { pathFor, t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+const x = d.deletion;
+const ph = (s: string) => s.replace(/\[([^\]]+)\]/g, '<mark class="ph">[$1]</mark>');
+---
+<DocShell locale={locale} page="delete-account" title={x.title} description={x.description} art="/art/spot-mailbag.svg" draft>
+  <p class="lead-p">{x.lead}</p>
+  <section class="card">
+    <h2>{x.inAppTitle}</h2>
+    <ol>{x.inAppSteps.map((s) => <li>{s}</li>)}</ol>
+    <p>{x.inAppNote}</p>
+  </section>
+  <section class="card">
+    <h2>{x.noAppTitle}</h2>
+    <p set:html={ph(x.noAppText)} />
+  </section>
+  <section class="card">
+    <h2>{x.subscriptionTitle}</h2>
+    <p>{x.subscriptionText}</p>
+  </section>
+  <section class="card">
+    <h2>{x.retentionTitle}</h2>
+    <p set:html={ph(x.retentionText)} />
+    <p><a href={pathFor(locale, 'privacy')}>{d.legal.privacyTitle}</a></p>
+  </section>
+</DocShell>
+<style>
+  .lead-p { font-size: 1.2rem; color: var(--muted) !important; }
+</style>

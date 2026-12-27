@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { useActiveCourse, useAiStatus, useLang } from '@/api/hooks';
+import { Illustration } from '@/components/brand';
 import { Button, Card, Chip, EmptyState, ErrorState, Icon, type IconName, ListGroup, ListRow, Notice, ProgressBar, Screen, Section, Skeleton, Text } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { useIsOnline } from '@/features/offline';
@@ -13,7 +14,7 @@ import { useStartConversation } from '@/features/tutor/useStartConversation';
 import { formatRelative } from '@/i18n/format';
 
 const MODES: { mode: AiMode; icon: IconName }[] = [
-  { mode: 'chat', icon: 'tutor' },
+  { mode: 'chat', icon: 'chat' },
   { mode: 'grammar', icon: 'layers' },
   { mode: 'writing', icon: 'pen' },
 ];
@@ -46,7 +47,7 @@ export default function TutorTab() {
       <Card tone="primary">
         <View style={{ gap: 10 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <Icon name="sparkles" color={colors.primary} />
+            <Illustration name="tomo-head-badge" width={44} />
             <Text variant="bodyStrong" style={{ flex: 1 }}>{t('tutor.usage', { used: s.usedToday, limit: s.dailyLimit })}</Text>
             {s.premium ? <Chip size="sm" tone="accent" icon="gem" label={t('subscription.premium')} /> : null}
           </View>
@@ -61,7 +62,7 @@ export default function TutorTab() {
           {MODES.map((m) => (
             <Card key={m.mode} onPress={() => start.mutate({ mode: m.mode })} disabled={limitReached || start.isPending} style={{ flexGrow: 1, flexBasis: 150 }} accessibilityLabel={t(`tutor.mode.${m.mode}`)} testID={`tutor-mode-${m.mode}`}>
               <View style={{ gap: 6 }}>
-                <Icon name={m.icon} color={colors.primary} />
+                <View style={{ width: 40, height: 40, borderRadius: 12, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' }}><Icon name={m.icon} color={colors.primary} /></View>
                 <Text variant="bodyStrong">{t(`tutor.mode.${m.mode}`)}</Text>
                 <Text variant="caption" color="textMuted">{t(`tutor.modeSub.${m.mode}`)}</Text>
               </View>
@@ -69,7 +70,7 @@ export default function TutorTab() {
           ))}
           <Card tone="accent" onPress={() => router.push('/tutor/scenarios')} disabled={limitReached} style={{ flexGrow: 1, flexBasis: 150 }} accessibilityLabel={t('tutor.mode.roleplay')}>
             <View style={{ gap: 6 }}>
-              <Icon name="globe" color={colors.accent} />
+              <Illustration name="spot-map" width={44} style={{ marginLeft: -4 }} />
               <Text variant="bodyStrong">{t('tutor.mode.roleplay')}</Text>
               <Text variant="caption" color="textMuted">{t('tutor.modeSub.roleplay')}</Text>
             </View>
@@ -94,7 +95,13 @@ export default function TutorTab() {
 
   return (
     <Screen header={false} tabRoot refreshing={status.isRefetching} onRefresh={() => { void status.refetch(); void recent.refetch(); }}>
-      <Text variant="title" accessibilityRole="header" style={{ paddingTop: 12 }}>{t('tabs.tutor')}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14, paddingTop: 14 }}>
+        <Illustration name="tomo-wave" width={92} />
+        <View style={{ flex: 1, gap: 2 }}>
+          <Text variant="title" accessibilityRole="header">{t('tabs.tutor')}</Text>
+          <Text color="textMuted">{t('tutor.subtitle')}</Text>
+        </View>
+      </View>
       {body}
     </Screen>
   );

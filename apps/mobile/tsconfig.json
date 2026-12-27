@@ -17,6 +17,18 @@
       ],
       "@gentle/shared/*": [
         "../../packages/shared-types/src/*"
+      ],
+      "@gentlingo/brand/*": [
+        "../../packages/brand/*"
+      ],
+      "react": [
+        "./node_modules/@types/react/index.d.ts"
+      ],
+      "react/*": [
+        "./node_modules/@types/react/*.d.ts"
+      ],
+      "react-native-svg": [
+        "./node_modules/react-native-svg/lib/typescript/index.d.ts"
       ]
     },
     "types": [
@@ -27,9 +39,11 @@
   "include": [
     "**/*.ts",
     "**/*.tsx",
-    ".expo/types/**/*.ts",
-    "expo-env.d.ts",
-    "../../packages/shared-types/src/**/*.ts"
+    "../../packages/shared-types/src/**/*.ts",
+    "../../packages/brand/tokens.ts",
+    "../../packages/brand/icons/**/*.ts",
+    "../../packages/brand/icons/**/*.tsx",
+    "../../packages/brand/illustrations/**/*.ts"
   ],
   "exclude": [
     "node_modules",

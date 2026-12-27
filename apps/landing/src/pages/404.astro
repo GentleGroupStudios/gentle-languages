@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { t } from '../i18n/locales';
+const d = t('en');
+---
+<Base locale="en" page="home" title={`${d.notFound.title} · Gentlingo`} description={d.notFound.text} noindex>
+  <section class="nf wrap">
+    <div class="art"><div class="plate disc" aria-hidden="true"></div><img src="/art/tomo-search-map.svg" alt="" width="640" height="640" /></div>
+    <h1>{d.notFound.title}</h1>
+    <p class="lead">{d.notFound.text}</p>
+    <a class="btn" href="/">{d.notFound.back}</a>
+  </section>
+</Base>
+<style>
+  .nf { text-align: center; padding-block: 3rem 6rem; display: grid; justify-items: center; gap: 1.2rem; }
+  .art { position: relative; width: min(320px, 80%); aspect-ratio: 1; }
+  .disc { position: absolute; inset: 8%; }
+  .art img { position: relative; width: 100%; }
+  h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+</style>

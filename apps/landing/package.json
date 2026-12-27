@@ -1,0 +1,23 @@
+{
+  "name": "@gentlingo/landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gentlingo marketing site (static, Astro).",
+  "scripts": {
+    "assets": "node scripts/sync-assets.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview --port 4321",
+    "shots": "node scripts/screenshots.mjs",
+    "og": "node scripts/render-og.mjs"
+  },
+  "dependencies": {
+    "astro": "~5.18.2",
+    "marked": "^15.0.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "subset-font": "^2.10.0"
+  }
+}

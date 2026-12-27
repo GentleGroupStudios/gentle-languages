@@ -1,0 +1,39 @@
+---
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const d = t(Astro.props.locale);
+---
+<div class="facts">
+  <ul class="wrap">
+    {d.facts.map((f) => <li>{f}</li>)}
+  </ul>
+</div>
+
+<style>
+  .facts {
+    position: relative;
+    background: var(--primary);
+    color: var(--on-primary);
+    padding-block: 1.3rem;
+    /* perforated top and bottom edges, like a sheet of stamps */
+    mask: radial-gradient(circle at 8px 0, #0000 5px, #000 5.5px) top / 16px 51% repeat-x,
+          radial-gradient(circle at 8px 100%, #0000 5px, #000 5.5px) bottom / 16px 51% repeat-x;
+  }
+  :global(:root[data-theme='dark']) .facts { background: #203739; color: #F7EBDD; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .facts { background: #203739; color: #F7EBDD; } }
+  ul {
+    list-style: none; padding: .3rem 0;
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+    gap: .6rem 0;
+  }
+  li { font-weight: 800; font-size: clamp(.95rem, 1.4vw, 1.08rem); letter-spacing: .01em; display: inline-flex; align-items: center; white-space: nowrap; }
+  li + li::before {
+    content: ''; width: .5rem; height: .5rem; margin-inline: clamp(.9rem, 2vw, 1.6rem);
+    border-radius: 50%; background: var(--highlight); flex: none;
+  }
+  @media (max-width: 640px) {
+    ul { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem 1rem; justify-items: start; padding-inline: .5rem; }
+    li { white-space: normal; }
+    li::before, li + li::before { content: ''; width: .5rem; height: .5rem; margin: 0 .6rem 0 0; border-radius: 50%; background: var(--highlight); flex: none; }
+  }
+</style>

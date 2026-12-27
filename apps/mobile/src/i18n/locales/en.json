@@ -131,7 +131,7 @@
     "youWillLearn": "You will learn",
     "notYetAvailable": "Not yet available",
     "testTitle": "Chapter test",
-    "testBody": "Ready to check your progress? The test unlocks when you've finished the chapter's lessons.",
+    "testBody": "Ready to check your progress? You can take the test any time — it's most useful once you've done the chapter's lessons.",
     "startTest": "Take chapter test"
   },
   "common": {
@@ -255,7 +255,6 @@
       "email_taken": "An account with this email already exists.",
       "email_not_verified": "Please confirm your email address first.",
       "account_locked": "Too many failed attempts. Your account is temporarily locked — try again later.",
-      "lesson_locked": "This lesson isn't unlocked yet.",
       "not_enrolled": "You're not enrolled in this course.",
       "ai_unavailable": "The AI tutor is currently unavailable.",
       "ai_limit_reached": "You've reached today's AI message limit.",
@@ -384,7 +383,8 @@
     "grammarSub": "Clear explanations and examples",
     "vocabSub": "All words in your course",
     "downloadsSub": "Manage offline chapters",
-    "coursesSub": "Add or switch languages"
+    "coursesSub": "Add or switch languages",
+    "subtitle": "Dictionary, reading, listening and grammar."
   },
   "export": {
     "title": "Export my data",
@@ -512,6 +512,8 @@
     "streakDays_other": "{{count}}-day streak",
     "xpToday": "{{xp}} XP today",
     "levels": "Levels",
+    "levelsHint": "Every level is open — start wherever you like.",
+    "yourLevel": "Your level",
     "levelProgress": "Progress in level {{level}}",
     "levelA11y": "Level {{level}}, {{title}}, {{percent}} complete",
     "lessonsDone": "{{done}} of {{total}} lessons",
@@ -524,7 +526,11 @@
     "noCourseBody": "Pick the language you want to learn and the language you want explanations in.",
     "chooseCourse": "Choose a course",
     "switchCourse": "Switch course",
-    "manageCourses": "Manage courses"
+    "manageCourses": "Manage courses",
+    "today": "Today",
+    "dailyGoal": "Daily goal",
+    "stampCollected": "stamp collected",
+    "collected": "Collected"
   },
   "leaderboard": {
     "title": "Weekly leaderboard",
@@ -576,7 +582,6 @@
     "checkpoint": "Checkpoint"
   },
   "lessonState": {
-    "locked": "Locked",
     "available": "Available",
     "in_progress": "In progress",
     "completed": "Completed"
@@ -767,7 +772,8 @@
     "writingSub": "Tasks with feedback or a checklist",
     "speakingSub": "Record yourself and compare",
     "emptyTitle": "Nothing to practise here yet",
-    "emptyBody": "Complete a few lessons and exercises for this skill will appear."
+    "emptyBody": "Complete a few lessons and exercises for this skill will appear.",
+    "subtitle": "Review what you have learned, a little each day."
   },
   "privacy": {
     "title": "Privacy",
@@ -807,7 +813,13 @@
     "displayName": "Display name",
     "emailFixed": "Your email address can't be changed here.",
     "saved": "Profile saved.",
-    "security": "Security"
+    "security": "Security",
+    "passport": "Language passport",
+    "holder": "Name",
+    "stamps": "Level stamps",
+    "stampsCount": "{{n}} of {{total}} collected",
+    "stampOpen": "open, not collected yet",
+    "stampsHint": "Finish a level to earn its stamp. Every level is open."
   },
   "reader": {
     "fontSize": "Text size",
@@ -866,7 +878,8 @@
     "practiceMistakes": "Practise mistakes",
     "nextLesson": "Next lesson",
     "done": "Done",
-    "none": "No results to show"
+    "none": "No results to show",
+    "accuracy": "Accuracy"
   },
   "review": {
     "title": "Review",
@@ -1172,7 +1185,8 @@
     "deleteOne": "Delete {{title}}",
     "deleteOneTitle": "Delete this conversation?",
     "deleteOneBody": "This conversation will be permanently deleted.",
-    "deleted": "Conversation deleted."
+    "deleted": "Conversation deleted.",
+    "subtitle": "Practise conversations with Tomo at your own pace."
   },
   "upgrade": {
     "title": "Create your account",
@@ -1232,7 +1246,8 @@
     "haveAccount": "I already have an account",
     "tryGuest": "Try without an account",
     "guestHint": "You can create an account later and keep your progress.",
-    "interfaceLanguage": "App language"
+    "interfaceLanguage": "App language",
+    "note": "Every word is a letter from somewhere."
   },
   "writing": {
     "title": "Writing",

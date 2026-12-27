@@ -59,8 +59,9 @@ public class LessonService(
         var ctx = await catalog.LoadContext(userId, courseId, ct);
         var lesson = await RequireLesson(lessonId, ct);
         if (lesson.TargetLanguage != ctx.Enrollment.TargetLanguage) throw AppException.NotFound("Lesson");
-        if (!ctx.Snap.LessonsById.TryGetValue(lessonId, out var meta) || !CatalogService.LessonAccessible(meta, ctx))
-            throw new AppException(403, "lesson_locked", "Lesson locked", "Complete earlier chapters first");
+        // No progression gate: any published lesson of any level is open to every enrolled learner.
+        if (!ctx.Snap.LessonsById.TryGetValue(lessonId, out var meta) || !CatalogService.LessonAccessible(meta))
+            throw AppException.NotFound("Lesson");
         return await BuildLessonDto(lesson, ctx.Enrollment, ctx, ct);
     }
 

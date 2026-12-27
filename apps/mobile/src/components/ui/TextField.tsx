@@ -24,7 +24,7 @@ export const TextField = forwardRef<TextInputInstance, TextFieldProps>(function 
   { label, error, hint, icon, secureToggle, hideLabel, multilineHeight, large, secureTextEntry, onFocus, onBlur, ...rest },
   ref,
 ) {
-  const { colors, radius, type, fontScale } = useTheme();
+  const { colors, type, fontScale } = useTheme();
   const { t } = useTranslation();
   const [focused, setFocused] = useState(false);
   const [hidden, setHidden] = useState(true);
@@ -36,7 +36,7 @@ export const TextField = forwardRef<TextInputInstance, TextFieldProps>(function 
           {label}
         </Text>
       ) : null}
-      <View style={[styles.field, { borderColor, borderRadius: radius.md, backgroundColor: colors.surface, minHeight: (large ? 56 : 48) * Math.max(1, fontScale * 0.9) }, focused ? { borderWidth: 2 } : null]}>
+      <View style={[styles.field, { borderColor, borderRadius: 14, backgroundColor: colors.surface, minHeight: (large ? 56 : 48) * Math.max(1, fontScale * 0.9) }, focused ? { borderWidth: 2 } : null]}>
         {icon ? <Icon name={icon} size={20} color={colors.textSubtle} /> : null}
         <TextInput
           ref={ref}
@@ -58,7 +58,7 @@ export const TextField = forwardRef<TextInputInstance, TextFieldProps>(function 
           style={[
             type(large ? 'target' : 'body'),
             styles.input,
-            { color: colors.text, fontFamily: large ? fonts.serif : fonts.sans },
+            { color: colors.text, fontFamily: large ? fonts.display : fonts.body },
             rest.multiline ? { minHeight: multilineHeight ?? 120, textAlignVertical: 'top', paddingTop: 12 } : null,
           ]}
         />
@@ -80,7 +80,7 @@ export const TextField = forwardRef<TextInputInstance, TextFieldProps>(function 
 
 const styles = StyleSheet.create({
   wrap: { gap: 6 },
-  label: { fontWeight: '600' },
+  label: { fontFamily: fonts.bodySemi },
   field: { flexDirection: 'row', alignItems: 'center', borderWidth: 1.5, paddingLeft: 12, gap: 8 },
   input: { flex: 1, paddingVertical: 10, paddingRight: 12, outlineStyle: 'none' } as object,
   msg: { flexDirection: 'row', gap: 6, alignItems: 'center' },

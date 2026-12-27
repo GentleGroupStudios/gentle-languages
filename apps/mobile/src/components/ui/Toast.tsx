@@ -40,7 +40,7 @@ export function ToastHost() {
             onPress={() => dismiss(it.id)}
             accessibilityRole="alert"
             accessibilityLabel={it.message}
-            style={[{ flexDirection: 'row', gap: 10, alignItems: 'center', backgroundColor: colors.text, borderRadius: radius.md, paddingVertical: 12, paddingHorizontal: 16 }, elevation.mid]}>
+            style={[{ flexDirection: 'row', gap: 10, alignItems: 'center', backgroundColor: colors.text, borderRadius: radius.lg, paddingVertical: 12, paddingHorizontal: 16 }, elevation.mid]}>
             <Icon name={icon[it.tone]} size={18} color={it.tone === 'danger' ? colors.dangerSoft : colors.textInverse} />
             <Text variant="callout" color="textInverse" style={{ flex: 1 }}>{it.message}</Text>
           </Pressable>

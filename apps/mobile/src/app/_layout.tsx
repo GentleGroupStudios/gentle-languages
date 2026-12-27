@@ -1,6 +1,10 @@
 import '@/i18n/setup';
 
+import { Caveat_600SemiBold } from '@expo-google-fonts/caveat';
+import { Figtree_400Regular, Figtree_500Medium, Figtree_600SemiBold, Figtree_800ExtraBold } from '@expo-google-fonts/figtree';
+import { YoungSerif_400Regular } from '@expo-google-fonts/young-serif';
 import { QueryClientProvider } from '@tanstack/react-query';
+import { useFonts } from 'expo-font';
 import { Stack, ThemeProvider as NavThemeProvider, DarkTheme, DefaultTheme } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -62,17 +66,24 @@ function RootNavigator() {
 function Gate() {
   const status = useSession((s) => s.status);
   const hydrated = usePreferences((s) => s.hydrated);
+  // brand faces (Young Serif, Figtree, Caveat) load before the native splash hides; on failure the app still starts
+  // with the platform fallback rather than hanging on the splash
+  const [fontsLoaded, fontError] = useFonts({
+    YoungSerif_400Regular, Figtree_400Regular, Figtree_500Medium, Figtree_600SemiBold, Figtree_800ExtraBold, Caveat_600SemiBold,
+  });
+  const fontsReady = fontsLoaded || !!fontError;
 
   useEffect(() => {
     if (!hydrated) return;
     void bootstrapSession();
   }, [hydrated]);
 
-  const booted = status !== 'booting';
+  const booted = status !== 'booting' && fontsReady;
   useEffect(() => {
     if (booted) void SplashScreen.hideAsync().catch(() => {});
   }, [booted]);
 
+  if (!fontsReady) return null;
   if (status === 'booting') return <BootSplash />;
   return <RootNavigator />;
 }

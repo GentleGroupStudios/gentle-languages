@@ -270,7 +270,7 @@ public class ContentImporter(IAppDbContext db, IMemoryCache cache, IOptions<Cont
             l.ConcurrencyStamp = Guid.NewGuid();
 
             UpsertExercises(lang, src["exercises"] as JsonArray ?? [], exByLesson.GetValueOrDefault(id) ?? [], e => e.LessonId = id);
-            db.ContentVersions.Add(new ContentVersion { EntityType = "lesson", EntityId = id, Version = version, Status = l.Status, DocumentJson = J(src), ChangedAt = Now, ChangedBy = by, Note = "import" });
+            db.ContentVersions.Add(new ContentVersion { EntityType = "lesson", EntityId = id, Version = version, Status = l.Status, DocumentJson = "null", ChangedAt = Now, ChangedBy = by, Note = "import" }); // no full snapshot: the source is in git and the hosted DB has a 1 GB quota
 
             if (++batch % 50 == 0) await db.SaveChangesAsync(ct);
         }
@@ -322,7 +322,7 @@ public class ContentImporter(IAppDbContext db, IMemoryCache cache, IOptions<Cont
             g.Level = S(src["level"], "A1"); g.Category = S(src["category"]); g.TitleJson = J(src["title"]); g.Status = Status(src["status"]);
             g.ContentJson = json; g.UpdatedAt = Now; g.ConcurrencyStamp = Guid.NewGuid();
             UpsertExercises(lang, src["exercises"] as JsonArray ?? [], exByTopic.GetValueOrDefault(id) ?? [], e => e.GrammarTopicId = id);
-            db.ContentVersions.Add(new ContentVersion { EntityType = "grammar", EntityId = id, Version = g.Version, Status = g.Status, DocumentJson = J(src), ChangedAt = Now, ChangedBy = by, Note = "import" });
+            db.ContentVersions.Add(new ContentVersion { EntityType = "grammar", EntityId = id, Version = g.Version, Status = g.Status, DocumentJson = "null", ChangedAt = Now, ChangedBy = by, Note = "import" }); // no full snapshot (see lessons)
         }
         await db.SaveChangesAsync(ct);
         db.ChangeTracker.Clear();

@@ -60,7 +60,6 @@ public class AssessmentService(IAppDbContext db, CatalogService catalog, LessonS
     {
         var ctx = await catalog.LoadContext(userId, courseId, ct);
         var ch = ctx.Snap.Chapter(chapterId) ?? throw AppException.NotFound("Chapter");
-        if (!CatalogService.ChapterUnlocked(ch, ctx)) throw new AppException(403, "lesson_locked", "Chapter locked");
         var pool = await Pool(ctx.Enrollment.TargetLanguage, ch.Lessons.Where(l => l.Available).Select(l => l.Id), ct);
         var title = L10n.Get(ch.TitleJson, ctx.Enrollment.InstructionLanguage);
         return await Create(userId, "chapter_test", ctx.Enrollment, ch.Level, ch.Id, title, 15, 0.7, Balanced(pool, 15, new Random()), ct);
@@ -70,7 +69,6 @@ public class AssessmentService(IAppDbContext db, CatalogService catalog, LessonS
     {
         var ctx = await catalog.LoadContext(userId, courseId, ct);
         var lv = ctx.Snap.Level(level) ?? throw AppException.NotFound("Level");
-        if (CefrLevels.Index(level) > CefrLevels.Index(ctx.Enrollment.CurrentLevel)) throw new AppException(403, "lesson_locked", "Level locked");
         var pool = await Pool(ctx.Enrollment.TargetLanguage, lv.Lessons.Where(l => l.Available).Select(l => l.Id), ct);
         return await Create(userId, "level_test", ctx.Enrollment, level, null, $"{level} — {L10n.Get(lv.TitleJson, ctx.Enrollment.InstructionLanguage)}", 40, 0.7, Balanced(pool, 30, new Random()), ct);
     }

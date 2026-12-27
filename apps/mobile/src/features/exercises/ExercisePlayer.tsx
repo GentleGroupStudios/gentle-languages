@@ -5,6 +5,7 @@ import { Platform, ScrollView, useWindowDimensions, View, type ScrollViewInstanc
 import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { Illustration, PaperBackground, TomoLoader } from '@/components/brand';
 import { Button, Dialog, IconButton, Notice, ProgressBar, Text } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { maxContentWidth } from '@/design/tokens';
@@ -142,7 +143,8 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
   if (!item) {
     return (
       <View style={{ flex: 1, backgroundColor: colors.background, alignItems: 'center', justifyContent: 'center', padding: 24 }}>
-        <Text color="textMuted">{t('common.loading')}</Text>
+        <PaperBackground />
+        <TomoLoader />
       </View>
     );
   }
@@ -150,12 +152,17 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
   const responseText = draft?.kind === 'open' ? draft.text : null;
   return (
     <View style={{ flex: 1, backgroundColor: colors.background, paddingTop: insets.top }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 8, paddingVertical: 6, width: '100%', maxWidth: maxContentWidth, alignSelf: 'center' }}>
-        <IconButton icon="close" label={t('player.exit')} onPress={() => setConfirmExit(true)} testID="player-exit" />
-        <View style={{ flex: 1 }}>
-          <ProgressBar value={total ? position / total : 0} label={t('player.progress', { current: position, total })} height={10} />
+      <PaperBackground />
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 10, paddingVertical: 8, width: '100%', maxWidth: maxContentWidth, alignSelf: 'center' }}>
+        <IconButton icon="close" variant="paper" label={t('player.exit')} onPress={() => setConfirmExit(true)} testID="player-exit" />
+        {/* Tomo rides along the route as the postcards get delivered */}
+        <View style={{ flex: 1, justifyContent: 'center', paddingRight: 14 }}>
+          <ProgressBar value={total ? position / total : 0} label={t('player.progress', { current: position, total })} height={12} />
+          <View pointerEvents="none" style={{ position: 'absolute', left: `${(total ? position / total : 0) * 100}%`, marginLeft: -14, top: -9 }}>
+            <Illustration name="tomo-head" width={30} />
+          </View>
         </View>
-        <Text variant="caption" color="textMuted" style={{ minWidth: 48, textAlign: 'right', paddingRight: 8 }}>{t('player.counter', { current: Math.min(session.index + 1, total), total })}</Text>
+        <Text variant="caption" weight="800" color="textMuted" style={{ minWidth: 48, textAlign: 'right', paddingRight: 8 }}>{t('player.counter', { current: Math.min(session.index + 1, total), total })}</Text>
       </View>
       {title || remaining !== null ? (
         <Text variant="caption" color={remaining !== null && remaining < 60000 ? 'warning' : 'textSubtle'} align="center" numberOfLines={1} accessibilityLiveRegion={remaining !== null && remaining < 60000 ? 'polite' : 'none'}>
@@ -173,7 +180,7 @@ export function ExercisePlayer({ exercises, title, feedback = true, retryWrong =
             <FeedbackPanel exercise={item.exercise} evaluation={evaluation} responseText={responseText} onContinue={next} continueLabel={isLast ? t('player.finish') : t('common.continue')} />
           </View>
         ) : !SELF_SUBMITTING.has(item.exercise.archetype) ? (
-          <View style={{ padding: 20, paddingBottom: Math.max(insets.bottom, 16), borderTopWidth: 1, borderTopColor: colors.border, gap: 8 }}>
+          <View style={{ padding: 20, paddingBottom: Math.max(insets.bottom, 16), borderTopWidth: 1, borderTopColor: colors.border, backgroundColor: colors.surface, gap: 8 }}>
             <Button label={feedback ? t('player.check') : t('common.continue')} onPress={() => check()} disabled={!canCheck} size="lg" testID="player-check" />
           </View>
         ) : null}

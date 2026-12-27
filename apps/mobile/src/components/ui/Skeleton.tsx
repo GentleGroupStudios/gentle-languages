@@ -24,7 +24,7 @@ export function SkeletonList({ rows = 4, card = true }: { rows?: number; card?: 
   return (
     <View accessible accessibilityRole="progressbar" accessibilityLabel={t('common.loading')} style={{ gap: 12 }}>
       {Array.from({ length: rows }).map((_, i) => (
-        <View key={i} style={card ? { backgroundColor: colors.surface, borderRadius: radius.lg, padding: 16, gap: 10, borderWidth: 1, borderColor: colors.border } : { gap: 8 }}>
+        <View key={i} style={card ? { backgroundColor: colors.surface, borderRadius: radius.card, padding: 16, gap: 10, borderWidth: 1, borderColor: colors.border, borderBottomWidth: 4 } : { gap: 8 }}>
           <Skeleton width="55%" height={18} />
           <Skeleton width="85%" height={12} />
         </View>

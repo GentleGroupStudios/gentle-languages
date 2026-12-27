@@ -135,7 +135,7 @@
     "youWillLearn": "Naučit ćeš",
     "notYetAvailable": "Još nije dostupno",
     "testTitle": "Test poglavlja",
-    "testBody": "Spreman/na da provjeriš napredak? Test se otključava kada završiš lekcije poglavlja.",
+    "testBody": "Spreman/na da provjeriš napredak? Test možeš uraditi kad god želiš — najkorisniji je kad završiš lekcije poglavlja.",
     "startTest": "Uradi test poglavlja"
   },
   "common": {
@@ -264,7 +264,6 @@
       "email_taken": "Račun s ovom e-mail adresom već postoji.",
       "email_not_verified": "Prvo potvrdi svoju e-mail adresu.",
       "account_locked": "Previše neuspjelih pokušaja. Račun je privremeno zaključan — pokušaj kasnije.",
-      "lesson_locked": "Ova lekcija još nije otključana.",
       "not_enrolled": "Nisi upisan/a na ovaj kurs.",
       "ai_unavailable": "AI tutor trenutno nije dostupan.",
       "ai_limit_reached": "Dostigao/la si današnje ograničenje AI poruka.",
@@ -394,7 +393,8 @@
     "grammarSub": "Jasna objašnjenja i primjeri",
     "vocabSub": "Sve riječi tvog kursa",
     "downloadsSub": "Upravljaj offline poglavljima",
-    "coursesSub": "Dodaj ili promijeni jezik"
+    "coursesSub": "Dodaj ili promijeni jezik",
+    "subtitle": "Rječnik, čitanje, slušanje i gramatika."
   },
   "export": {
     "title": "Izvezi moje podatke",
@@ -526,6 +526,8 @@
     "streakDays_other": "{{count}} dana zaredom",
     "xpToday": "{{xp}} XP danas",
     "levels": "Nivoi",
+    "levelsHint": "Svi nivoi su otvoreni — počni gdje god želiš.",
+    "yourLevel": "Tvoj nivo",
     "levelProgress": "Napredak na nivou {{level}}",
     "levelA11y": "Nivo {{level}}, {{title}}, završeno {{percent}}",
     "lessonsDone": "{{done}} od {{total}} lekcija",
@@ -539,7 +541,11 @@
     "noCourseBody": "Odaberi jezik koji želiš učiti i jezik na kojem želiš objašnjenja.",
     "chooseCourse": "Odaberi kurs",
     "switchCourse": "Promijeni kurs",
-    "manageCourses": "Upravljaj kursevima"
+    "manageCourses": "Upravljaj kursevima",
+    "today": "Danas",
+    "dailyGoal": "Dnevni cilj",
+    "stampCollected": "pečat osvojen",
+    "collected": "Osvojeno"
   },
   "leaderboard": {
     "title": "Sedmična rang-lista",
@@ -592,7 +598,6 @@
     "checkpoint": "Provjera"
   },
   "lessonState": {
-    "locked": "Zaključano",
     "available": "Dostupno",
     "in_progress": "U toku",
     "completed": "Završeno"
@@ -792,7 +797,8 @@
     "writingSub": "Zadaci s povratnom informacijom ili kontrolnom listom",
     "speakingSub": "Snimi se i uporedi",
     "emptyTitle": "Ovdje još nema šta da se vježba",
-    "emptyBody": "Završi nekoliko lekcija i ovdje će se pojaviti vježbe za ovu vještinu."
+    "emptyBody": "Završi nekoliko lekcija i ovdje će se pojaviti vježbe za ovu vještinu.",
+    "subtitle": "Ponavljaj naučeno, svaki dan pomalo."
   },
   "privacy": {
     "title": "Privatnost",
@@ -832,7 +838,13 @@
     "displayName": "Ime za prikaz",
     "emailFixed": "E-mail adresa se ovdje ne može promijeniti.",
     "saved": "Profil je sačuvan.",
-    "security": "Sigurnost"
+    "security": "Sigurnost",
+    "passport": "Jezički pasoš",
+    "holder": "Ime",
+    "stamps": "Pečati nivoa",
+    "stampsCount": "{{n}} od {{total}} osvojeno",
+    "stampOpen": "otvoren, još nije osvojen",
+    "stampsHint": "Završi nivo i osvoji njegov pečat. Svi nivoi su otvoreni."
   },
   "reader": {
     "fontSize": "Veličina teksta",
@@ -894,7 +906,8 @@
     "practiceMistakes": "Vježbaj greške",
     "nextLesson": "Sljedeća lekcija",
     "done": "Gotovo",
-    "none": "Nema rezultata za prikaz"
+    "none": "Nema rezultata za prikaz",
+    "accuracy": "Tačnost"
   },
   "review": {
     "title": "Ponavljanje",
@@ -1205,7 +1218,8 @@
     "deleteOne": "Izbriši {{title}}",
     "deleteOneTitle": "Izbrisati ovaj razgovor?",
     "deleteOneBody": "Ovaj razgovor bit će trajno izbrisan.",
-    "deleted": "Razgovor je izbrisan."
+    "deleted": "Razgovor je izbrisan.",
+    "subtitle": "Vježbaj razgovore s Tomom svojim tempom."
   },
   "upgrade": {
     "title": "Napravi račun",
@@ -1268,7 +1282,8 @@
     "haveAccount": "Već imam račun",
     "tryGuest": "Probaj bez računa",
     "guestHint": "Kasnije možeš napraviti račun i zadržati napredak.",
-    "interfaceLanguage": "Jezik aplikacije"
+    "interfaceLanguage": "Jezik aplikacije",
+    "note": "Svaka riječ je pismo odnekud."
   },
   "writing": {
     "title": "Pisanje",

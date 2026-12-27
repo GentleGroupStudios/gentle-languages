@@ -157,8 +157,9 @@ public class PracticeService(IAppDbContext db, CatalogService catalog, IOptions<
             var completed = ctx.Progress.Values.Where(p => p.Completed && !p.LessonId.StartsWith("test:")).Select(p => p.LessonId).ToList();
             if (completed.Count == 0)
             {
-                // nothing completed yet → practise from the first accessible lessons
-                completed = ctx.Snap.Sequence.Where(l => CatalogService.LessonAccessible(l, ctx)).Take(3).Select(l => l.Id).ToList();
+                // nothing completed yet → practise from the first open lessons of the learner's chosen level
+                var start = CefrLevels.Index(ctx.Enrollment.CurrentLevel);
+                completed = ctx.Snap.Sequence.Where(l => CatalogService.LessonAccessible(l) && CefrLevels.Index(l.Level) >= start).Take(3).Select(l => l.Id).ToList();
             }
             var q = db.Exercises.AsNoTracking().Where(x => x.LessonId != null && completed.Contains(x.LessonId) && x.Type != "flashcards");
             if (skill != "mixed") q = q.Where(x => x.Skill == skill);

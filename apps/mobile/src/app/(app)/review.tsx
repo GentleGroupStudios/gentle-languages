@@ -83,7 +83,7 @@ export default function Review() {
   return (
     <Screen back title={t('review.title')}>
       <QueryView query={q}>
-        {() => <EmptyState icon="check" title={t('review.emptyTitle')} message={t('review.emptyBody')} actionLabel={t('common.back')} onAction={() => router.back()} />}
+        {() => <EmptyState icon="check" illustration="tomo-sleep-mailbag" title={t('review.emptyTitle')} message={t('review.emptyBody')} actionLabel={t('common.back')} onAction={() => router.back()} />}
       </QueryView>
     </Screen>
   );

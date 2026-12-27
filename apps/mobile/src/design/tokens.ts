@@ -1,10 +1,19 @@
 import { Platform } from 'react-native';
 
+import {
+  motion as brandMotion,
+  palette as brandPalette,
+  radius as brandRadius,
+  shadows as brandShadows,
+  spacing as brandSpacing,
+  typeScale as brandTypeScale,
+} from '@gentlingo/brand/tokens';
+
 /**
- * Gentlingo design tokens.
- * Identity: calm "ink & paper" — deep lagoon teal, warm clay accent, paper-toned surfaces,
- * editorial serif headings over a humanist sans body. Feedback colours are soft (no punitive red flashes).
- * All text/background pairs below meet WCAG AA (≥ 4.5:1 for body text); `highContrast` variants push to AAA.
+ * Gentlingo design tokens, taken from the brand system (packages/brand/tokens.ts).
+ * Identity: "letters from somewhere" — warm paper, cocoa ink, deep teal, rust and mustard; the dark theme is a
+ * lamp-lit study (warm cocoa night, never blue-black). Feedback is soft: no punitive red flashes.
+ * All text/background pairs meet WCAG AA (see packages/brand/contrast.json); `highContrast` pushes towards AAA.
  */
 export interface Palette {
   background: string;
@@ -24,6 +33,10 @@ export interface Palette {
   accent: string;
   accentSoft: string;
   onAccent: string;
+  /** mustard: fills only (stamps, active accents). Text on it is always `onHighlight` */
+  highlight: string;
+  highlightSoft: string;
+  onHighlight: string;
   success: string;
   successSoft: string;
   warning: string;
@@ -35,78 +48,20 @@ export interface Palette {
   focus: string;
   overlay: string;
   shadow: string;
+  /** warm cream disc/card behind character art in dark mode (Tomo's chocolate body vanishes on dark surfaces) */
+  illustrationPlate: string;
   /** chart series */
   chart: [string, string, string, string, string, string, string];
 }
 
-const light: Palette = {
-  background: '#FBF8F3',
-  surface: '#FFFFFF',
-  surfaceAlt: '#F3EEE6',
-  surfaceSunken: '#ECE6DC',
-  border: '#E2DBD0',
-  borderStrong: '#B9B0A3',
-  text: '#1C2422',
-  textMuted: '#4F5A57',
-  textSubtle: '#6B7572',
-  textInverse: '#FBF8F3',
-  primary: '#1E5A55',
-  primaryPressed: '#164541',
-  primarySoft: '#DCEBE8',
-  onPrimary: '#FFFFFF',
-  accent: '#B5532F',
-  accentSoft: '#F6E2D8',
-  onAccent: '#FFFFFF',
-  success: '#2F6B3A',
-  successSoft: '#DDEFDD',
-  warning: '#8A5A00',
-  warningSoft: '#FBEBC8',
-  danger: '#A2353B',
-  dangerSoft: '#F8DEDF',
-  info: '#2D5B8C',
-  infoSoft: '#DEE8F4',
-  focus: '#2D5B8C',
-  overlay: 'rgba(20, 28, 26, 0.45)',
-  shadow: '#2A2118',
-  chart: ['#1E5A55', '#B5532F', '#2D5B8C', '#8A5A00', '#6B4E9B', '#2F6B3A', '#9A3D62'],
-};
-
-const dark: Palette = {
-  background: '#111615',
-  surface: '#1A201F',
-  surfaceAlt: '#222A28',
-  surfaceSunken: '#0C100F',
-  border: '#2E3836',
-  borderStrong: '#4C5956',
-  text: '#ECEFEC',
-  textMuted: '#B5BFBC',
-  textSubtle: '#94A09C',
-  textInverse: '#111615',
-  primary: '#7FC8BD',
-  primaryPressed: '#9AD6CD',
-  primarySoft: '#1F3734',
-  onPrimary: '#0B1F1C',
-  accent: '#EFA184',
-  accentSoft: '#3C2620',
-  onAccent: '#2A120A',
-  success: '#8BCB91',
-  successSoft: '#1E3221',
-  warning: '#E8C26A',
-  warningSoft: '#3A2F14',
-  danger: '#F09A9E',
-  dangerSoft: '#3D2022',
-  info: '#93BBE6',
-  infoSoft: '#1D2A3A',
-  focus: '#93BBE6',
-  overlay: 'rgba(0, 0, 0, 0.6)',
-  shadow: '#000000',
-  chart: ['#7FC8BD', '#EFA184', '#93BBE6', '#E8C26A', '#B9A3E3', '#8BCB91', '#E59BBE'],
-};
+const toPalette = (p: typeof brandPalette.light): Palette => ({ ...p, chart: [...p.chart] as Palette['chart'] });
+const light = toPalette(brandPalette.light);
+const dark = toPalette(brandPalette.dark);
 
 function contrastBoost(p: Palette, isDark: boolean): Palette {
   return isDark
-    ? { ...p, text: '#FFFFFF', textMuted: '#D3DAD7', textSubtle: '#BAC4C0', border: '#5A6865', borderStrong: '#8A9894', background: '#000000', surface: '#0E1312' }
-    : { ...p, text: '#000000', textMuted: '#2B3331', textSubtle: '#3F4946', border: '#8F877B', borderStrong: '#5E574D', primary: '#123C38', background: '#FFFFFF' };
+    ? { ...p, text: '#FFFFFF', textMuted: '#EADBCB', textSubtle: '#D2BFAE', border: '#7A6355', borderStrong: '#B39A8A', background: '#0F0B0A', surface: '#1B1412', primary: '#A6D9D9' }
+    : { ...p, text: '#1F110E', textMuted: '#3E2A22', textSubtle: '#52382D', border: '#957760', borderStrong: '#5E4434', primary: '#143C44', accent: '#8A3219', background: '#FFFBF4', surface: '#FFFFFF' };
 }
 
 export function getPalette(scheme: 'light' | 'dark', highContrast: boolean): Palette {
@@ -114,48 +69,74 @@ export function getPalette(scheme: 'light' | 'dark', highContrast: boolean): Pal
   return highContrast ? contrastBoost(base, scheme === 'dark') : base;
 }
 
-export const spacing = { xxs: 2, xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32, xxxl: 48 } as const;
-export const radius = { sm: 8, md: 12, lg: 18, xl: 26, pill: 999 } as const;
+export const spacing = brandSpacing;
+export const radius = brandRadius;
 
+/**
+ * Font families. Custom faces carry their weight in the family name (Figtree_600SemiBold …): never combine them with
+ * `fontWeight`, Android would fake bold or fall back to the system font. Young Serif has exactly one weight.
+ * `serif`/`sans` are kept as aliases for older call sites.
+ */
 export const fonts = {
-  serif: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia, "Iowan Old Style", "Times New Roman", serif' }) as string,
-  sans: Platform.select({ ios: 'System', android: 'sans-serif', default: '"Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif' }) as string,
+  display: 'YoungSerif_400Regular',
+  body: 'Figtree_400Regular',
+  bodyMedium: 'Figtree_500Medium',
+  bodySemi: 'Figtree_600SemiBold',
+  bodyBold: 'Figtree_800ExtraBold',
+  hand: 'Caveat_600SemiBold',
+  serif: 'YoungSerif_400Regular',
+  sans: 'Figtree_400Regular',
   mono: Platform.select({ ios: 'Menlo', android: 'monospace', default: 'ui-monospace, Menlo, Consolas, monospace' }) as string,
 };
+export type FontRole = 'display' | 'body' | 'bodyMedium' | 'bodySemi' | 'bodyBold' | 'hand';
+
+/** Figtree face for a requested weight (call sites still say weight="700"; the Text component maps it). */
+export function figtreeFor(weight: string | number | undefined): string {
+  const w = weight === 'bold' ? 700 : weight === 'normal' || weight === undefined ? 400 : Number(weight);
+  if (w >= 700) return fonts.bodyBold;
+  if (w >= 600) return fonts.bodySemi;
+  if (w >= 500) return fonts.bodyMedium;
+  return fonts.body;
+}
 
 /** Type scale (pt). Multiplied by the user's in-app font scale; OS dynamic type applies on top via allowFontScaling. */
 export const typeScale = {
-  display: { size: 34, line: 40, weight: '700', family: 'serif' },
-  title: { size: 26, line: 32, weight: '700', family: 'serif' },
-  heading: { size: 20, line: 26, weight: '700', family: 'serif' },
-  subheading: { size: 17, line: 23, weight: '600', family: 'sans' },
-  body: { size: 16, line: 23, weight: '400', family: 'sans' },
-  bodyStrong: { size: 16, line: 23, weight: '600', family: 'sans' },
-  callout: { size: 15, line: 21, weight: '400', family: 'sans' },
-  caption: { size: 13, line: 18, weight: '500', family: 'sans' },
-  overline: { size: 12, line: 16, weight: '700', family: 'sans' },
-  target: { size: 22, line: 30, weight: '500', family: 'serif' },
-} as const;
+  ...brandTypeScale,
+  /** numbers, counters, stats: Figtree (Young Serif's 1 reads like I) */
+  stat: { size: 28, line: 32, font: 'bodyBold', tracking: -0.3 },
+  /** small level codes and counters in badges */
+  code: { size: 13, line: 16, font: 'bodyBold', tracking: 0.6 },
+} as const satisfies Record<string, { size: number; line: number; font: FontRole; tracking: number; uppercase?: boolean }>;
 export type TypeVariant = keyof typeof typeScale;
 
+/** True for variants set in Young Serif (no numbers/level codes there: its "1" reads like "I"). */
+export const isDisplayVariant = (v: TypeVariant) => typeScale[v].font === 'display';
+
+type Shadow = { color: string; opacity: number; radius: number; offsetY: number; elevation: number; css: string };
+const shadowStyle = (s: Shadow, scheme: 'light' | 'dark' = 'light') =>
+  Platform.select({
+    web: { boxShadow: scheme === 'dark' ? s.css.replace(/rgba\((78|58),(43|33),(37|29),/g, 'rgba(0,0,0,') : s.css },
+    default: { shadowColor: s.color, shadowOffset: { width: 0, height: s.offsetY }, shadowOpacity: s.opacity, shadowRadius: s.radius, elevation: s.elevation },
+  }) as object;
+
+/** Warm, chocolate-tinted shadows. `paper` is a crisp 3 pt offset without blur: a card that looks printed. */
 export const elevation = {
   none: {},
-  low: Platform.select({
-    web: { boxShadow: '0 1px 2px rgba(42,33,24,0.06), 0 2px 8px rgba(42,33,24,0.05)' },
-    default: { shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.06, shadowRadius: 6, elevation: 1 },
-  }) as object,
-  mid: Platform.select({
-    web: { boxShadow: '0 4px 18px rgba(42,33,24,0.10)' },
-    default: { shadowOffset: { width: 0, height: 6 }, shadowOpacity: 0.1, shadowRadius: 14, elevation: 4 },
-  }) as object,
-  high: Platform.select({
-    web: { boxShadow: '0 12px 40px rgba(20,16,10,0.22)' },
-    default: { shadowOffset: { width: 0, height: 12 }, shadowOpacity: 0.18, shadowRadius: 24, elevation: 10 },
-  }) as object,
+  low: shadowStyle(brandShadows.low),
+  mid: shadowStyle(brandShadows.mid),
+  high: shadowStyle(brandShadows.high),
+  paper: shadowStyle(brandShadows.paper),
 };
 
 export const minTouch = 44;
 export const maxContentWidth = 760;
 export const wideBreakpoint = 900;
 
-export const motion = { fast: 140, base: 220, slow: 380 } as const;
+export const motion = {
+  fast: brandMotion.duration.fast,
+  base: brandMotion.duration.base,
+  slow: brandMotion.duration.slow,
+  gentle: brandMotion.duration.gentle,
+  idle: brandMotion.duration.idle,
+  spring: brandMotion.spring,
+} as const;

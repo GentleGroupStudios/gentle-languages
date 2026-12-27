@@ -8,7 +8,8 @@ namespace GentleLanguages.Application.Services;
 /// <summary>Languages, courses, enrollments and the learning path (progress-aware curriculum views).</summary>
 public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
 {
-    public const double ChapterUnlockRatio = 0.8;
+    /// <summary>Share of a chapter's lessons that counts it as "done" (used for chapter-test recommendations, never for gating).</summary>
+    public const double ChapterDoneRatio = 0.8;
     public static string ChapterTestKey(string chapterId) => $"test:{chapterId}";
     public static string LevelTestKey(string target, string level) => $"test:{target}-{level.ToLowerInvariant()}";
 
@@ -143,37 +144,28 @@ public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
     {
         if (ctx.Progress.TryGetValue(ChapterTestKey(ch.Id), out var test) && test.Completed) return true;
         var available = ch.Lessons.Where(l => l.Available).ToList();
-        if (available.Count == 0) return true; // nothing authored yet → never block progression
+        if (available.Count == 0) return false; // nothing authored yet → nothing to test
         var completed = available.Count(l => ctx.Progress.TryGetValue(l.Id, out var p) && p.Completed);
-        return completed >= Math.Ceiling(available.Count * ChapterUnlockRatio);
+        return completed >= Math.Ceiling(available.Count * ChapterDoneRatio);
     }
 
-    public static bool ChapterUnlocked(ChapterMeta ch, ProgressContext ctx)
-    {
-        var levelIdx = CefrLevels.Index(ch.Level);
-        var current = CefrLevels.Index(ctx.Enrollment.CurrentLevel);
-        if (levelIdx < current) return true;
-        if (levelIdx > current) return false;
-        var level = ctx.Snap.Level(ch.Level)!;
-        var prev = level.Chapters.Where(c => c.Order < ch.Order).OrderByDescending(c => c.Order).FirstOrDefault();
-        return prev is null || ChapterDone(prev, ctx) && ChapterUnlocked(prev, ctx);
-    }
-
-    public static bool LessonAccessible(LessonMeta l, ProgressContext ctx)
-    {
-        if (!l.Available) return false;
-        if (ctx.Progress.TryGetValue(l.Id, out var p) && (p.Completed || p.Attempts > 0)) return true;
-        var ch = ctx.Snap.Chapter(l.ChapterId);
-        return ch is not null && ChapterUnlocked(ch, ctx);
-    }
+    /// <summary>
+    /// Levels, chapters and lessons are never locked: every learner may start at any CEFR level.
+    /// A lesson is open as soon as its content is published (authored); progress only drives
+    /// "continue learning", recommendations and the displayed state.
+    /// </summary>
+    public static bool LessonAccessible(LessonMeta l) => l.Available;
 
     private static string LessonStateOf(LessonMeta l, ProgressContext ctx)
     {
         ctx.Progress.TryGetValue(l.Id, out var p);
         if (p?.Completed == true) return "completed";
-        if (!LessonAccessible(l, ctx)) return "locked";
         return p is { Attempts: > 0 } ? "in_progress" : "available";
     }
+
+    /// <summary>Progress-based state shared by levels and chapters (no "locked" state).</summary>
+    private static string ProgressState(int done, int available) =>
+        available > 0 && done >= available ? "completed" : done > 0 ? "in_progress" : "available";
 
     public static LessonSummaryDto ToSummary(LessonMeta l, ProgressContext ctx, string lang)
     {
@@ -189,10 +181,7 @@ public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
         var lessons = lv.Lessons.ToList();
         var available = lessons.Count(l => l.Available);
         var completed = lessons.Count(l => ctx.Progress.TryGetValue(l.Id, out var p) && p.Completed);
-        var idx = CefrLevels.Index(lv.Level);
-        var current = CefrLevels.Index(ctx.Enrollment.CurrentLevel);
-        var state = idx < current ? "completed" : idx == current ? (completed > 0 ? "in_progress" : "available") : "locked";
-        if (idx < current && completed < available) state = "available";
+        var state = ProgressState(completed, available);
         ctx.Progress.TryGetValue(LevelTestKey(ctx.Snap.TargetLanguage, lv.Level), out var test);
         return new LevelOverviewDto(lv.Level, L10n.Get(lv.TitleJson, lang), L10n.Get(lv.DescriptionJson, lang), L10n.GetList(lv.ObjectivesJson, lang),
             lv.Chapters.Count, lessons.Count, available, completed, Percent(completed, available), state, test is { Attempts: > 0 } ? test.BestScore : null);
@@ -219,7 +208,7 @@ public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
             && !(ctx.Progress.TryGetValue(last, out var lp) && lp.Completed) && lastMeta.Available)
             return lastMeta;
         return ctx.Snap.Sequence.FirstOrDefault(l => CefrLevels.Index(l.Level) >= start && l.Available
-            && !(ctx.Progress.TryGetValue(l.Id, out var p) && p.Completed) && LessonAccessible(l, ctx));
+            && !(ctx.Progress.TryGetValue(l.Id, out var p) && p.Completed));
     }
 
     public async Task<CourseOverviewDto> OverviewAsync(Guid userId, string courseId, string ui, CancellationToken ct)
@@ -250,13 +239,12 @@ public class CatalogService(IAppDbContext db, CurriculumCache curriculum)
         {
             var available = ch.Lessons.Count(l => l.Available);
             var done = ch.Lessons.Count(l => ctx.Progress.TryGetValue(l.Id, out var p) && p.Completed);
-            var unlocked = ChapterUnlocked(ch, ctx);
-            var state = available > 0 && done >= available ? "completed" : !unlocked ? "locked" : done > 0 ? "in_progress" : "available";
+            var state = ProgressState(done, available);
             ctx.Progress.TryGetValue(ChapterTestKey(ch.Id), out var test);
             return new ChapterDto(ch.Id, ch.Order, L10n.Get(ch.TitleJson, lang), L10n.Get(ch.DescriptionJson, lang), ch.Topic, L10n.GetList(ch.ObjectivesJson, lang),
                 Percent(done, available), state,
                 ch.Units.Select(u => new UnitDto(u.Id, u.Order, L10n.Get(u.TitleJson, lang), u.Lessons.Select(l => ToSummary(l, ctx, lang)).ToList())).ToList(),
-                unlocked && available > 0, test is { Attempts: > 0 } ? test.BestScore : null);
+                available > 0, test is { Attempts: > 0 } ? test.BestScore : null);
         }).ToList();
         return new LevelDetailDto(LevelOverview(lv, ctx, lang), chapters);
     }

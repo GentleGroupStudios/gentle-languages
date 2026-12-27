@@ -1,0 +1,89 @@
+---
+import Icon from '../Icon.astro';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const d = t(Astro.props.locale);
+const week = [true, true, true, false, true, true, true];
+---
+<section id="lantern" class="section lantern night" aria-labelledby="lantern-title">
+  <div class="wrap grid">
+    <div class="art">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="plate disc" aria-hidden="true"></div>
+      <img src="/art/tomo-streak-lantern.svg" alt="" width="640" height="640" loading="lazy" decoding="async" />
+    </div>
+    <div>
+      <div class="head">
+        <p class="kicker">{d.lantern.kicker}</p>
+        <h2 id="lantern-title" class="h2">{d.lantern.title}</h2>
+        <p class="lead">{d.lantern.lead}</p>
+      </div>
+      <ul class="points">
+        {d.lantern.points.map((p) => <li><Icon name="leaf" size={20} />{p}</li>)}
+      </ul>
+      <figure class="week">
+        <figcaption class="sr-only">{d.lantern.week}</figcaption>
+        <ol>
+          {week.map((lit, i) => (
+            <li class={lit ? 'lit' : 'rest'}>
+              <span class="lamp"><Icon name="lantern" size={26} accent={lit} /></span>
+              <span class="day" aria-hidden="true">{d.lantern.days[i]}</span>
+              <span class="sr-only">{d.lantern.days[i]}: {lit ? d.lantern.lit : d.lantern.rest}</span>
+            </li>
+          ))}
+        </ol>
+        <p class="legend" aria-hidden="true"><span class="hand">{d.lantern.hand}</span></p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<style>
+  .lantern {
+    background:
+      radial-gradient(ellipse 60% 70% at 22% 50%, rgb(237 192 106 / .14), transparent 70%),
+      var(--sunken);
+    color: var(--text);
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: center; }
+  .head { margin-bottom: 1.8rem; }
+  .art { position: relative; aspect-ratio: 1; max-width: 480px; width: 100%; justify-self: center; }
+  .glow {
+    position: absolute; inset: -22%;
+    background: radial-gradient(closest-side at 50% 52%, rgb(255 210 130 / .38), rgb(255 190 100 / .12) 55%, transparent 100%);
+  }
+  .disc { position: absolute; inset: 8%; box-shadow: 0 0 0 10px rgb(243 226 203 / .06), 0 0 80px rgb(255 200 120 / .25); }
+  .art img { position: relative; width: 100%; }
+  .points { list-style: none; padding: 0; display: grid; gap: .7rem; margin-bottom: 2.2rem; }
+  .points li { display: flex; gap: .7rem; align-items: flex-start; font-weight: 600; }
+  .points :global(.icon) { color: var(--success); flex: none; margin-top: .2rem; }
+
+  .week ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: .5rem; max-width: 30rem; }
+  .week li { display: grid; justify-items: center; gap: .4rem; }
+  .lamp {
+    width: 100%; max-width: 54px; aspect-ratio: 1; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--surface-alt); border: 1.5px solid var(--border);
+    color: var(--text);
+  }
+  .lit .lamp { background: radial-gradient(circle, rgb(237 192 106 / .35), var(--surface-alt) 70%); border-color: var(--highlight); box-shadow: 0 0 18px rgb(237 192 106 / .28); }
+  .rest .lamp { border-style: dashed; color: var(--subtle); }
+  .day { font-size: .8rem; font-weight: 800; letter-spacing: .04em; color: var(--muted); }
+  .legend { margin-top: 1rem; }
+  .legend .hand { font-size: 1.6rem; color: var(--highlight); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .glow { animation: kindle linear both; animation-timeline: view(); animation-range: entry 0% cover 50%; }
+    }
+    .lit .lamp { animation: flicker 3.2s var(--ease-breathe) infinite alternate; }
+    .lit:nth-child(2n) .lamp { animation-delay: -1.3s; }
+  }
+  @keyframes kindle { from { opacity: 0; scale: .7; } }
+  @keyframes flicker { from { box-shadow: 0 0 12px rgb(237 192 106 / .18); } to { box-shadow: 0 0 22px rgb(237 192 106 / .38); } }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .art { max-width: 340px; }
+  }
+</style>

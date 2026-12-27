@@ -1,19 +1,17 @@
 import { useQueryClient } from '@tanstack/react-query';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { ActivityIndicator } from 'react-native';
+import { TomoLoader } from '@/components/brand';
 import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { Button, EmptyState, Screen } from '@/components/ui';
-import { useTheme } from '@/design/theme';
 import { useSession } from '@/stores/session';
 
 /** Opened from the verification e-mail: /verify-email?userId=…&token=… */
 export default function VerifyEmail() {
   const { t } = useTranslation();
-  const { colors } = useTheme();
   const qc = useQueryClient();
   const { userId, token } = useLocalSearchParams<{ userId?: string; token?: string }>();
   const signedIn = useSession((s) => s.status === 'signedIn');
@@ -32,7 +30,7 @@ export default function VerifyEmail() {
 
   return (
     <Screen title={t('auth.verifyTitle')} back={() => router.replace('/')}>
-      {state.status === 'pending' ? <ActivityIndicator color={colors.primary} accessibilityLabel={t('common.loading')} /> : null}
+      {state.status === 'pending' ? <TomoLoader size={110} /> : null}
       {state.status === 'ok' ? <EmptyState icon="check" title={t('auth.verifySuccess')} message={t('auth.verifySuccessBody')} /> : null}
       {state.status === 'error' ? <EmptyState icon="alert" title={t('auth.verifyFailed')} message={state.message} /> : null}
       {state.status !== 'pending' ? <Button label={signedIn ? t('common.continue') : t('auth.signIn')} onPress={() => router.replace(signedIn ? '/' : '/sign-in')} /> : null}

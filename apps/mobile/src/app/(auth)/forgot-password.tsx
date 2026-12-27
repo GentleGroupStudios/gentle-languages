@@ -5,7 +5,8 @@ import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
 import { api } from '@/api';
-import { Button, Notice, Screen, Text, TextField } from '@/components/ui';
+import { Button, Notice, Screen, TextField } from '@/components/ui';
+import { AuthIntro } from '@/components/shared/AuthIntro';
 import { emailSchema } from '@/features/auth/schemas';
 import { useApiFormError } from '@/features/auth/useApiForm';
 
@@ -24,7 +25,7 @@ export default function ForgotPassword() {
   });
   return (
     <Screen title={t('auth.forgotTitle')} back keyboard>
-      <Text color="textMuted">{t('auth.forgotSubtitle')}</Text>
+      <AuthIntro art="tomo-think" text={t('auth.forgotSubtitle')} />
       {sent ? <Notice tone="success" message={t('auth.forgotSent')} /> : null}
       {formError ? <Notice tone="danger" message={formError} /> : null}
       <Controller control={control} name="email" render={({ field, fieldState }) => (

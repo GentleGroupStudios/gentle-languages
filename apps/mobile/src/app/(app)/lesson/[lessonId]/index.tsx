@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 import { useActiveCourse, useBookmarkLesson, useLesson } from '@/api/hooks';
 import { InlineMarkdown } from '@/components/shared/Markdown';
+import { HandNote, Illustration, LevelStamp } from '@/components/brand';
 import { Button, Card, Chip, EmptyState, Icon, IconButton, Notice, QueryView, Screen, Section, Text } from '@/components/ui';
 import { LANGUAGES } from '@/config/languages';
 import { useTheme } from '@/design/theme';
@@ -34,14 +35,27 @@ export default function LessonIntro() {
             <>
               {offline ? <Notice tone="info" icon="downloaded" message={t('lesson.offlineCopy')} /> : null}
               {l.status !== 'published' ? <Chip label={t(`contentStatus.${l.status}`)} tone="warning" size="sm" /> : null}
-              {l.targetTitle ? <Text variant="target" lang={tLocale}>{l.targetTitle}</Text> : null}
-              {l.intro ? <Text><InlineMarkdown text={l.intro} /></Text> : null}
-              <Chip icon="clock" label={t('common.minutes', { count: l.estimatedMinutes })} />
+              <Card padded={false}>
+                <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4, paddingHorizontal: 14, paddingTop: 14 }}>
+                  <Illustration name="tomo-read-letter" width={120} />
+                  <View style={{ flex: 1, gap: 8, paddingBottom: 12 }}>
+                    <View style={{ flexDirection: 'row', justifyContent: 'flex-end' }}><LevelStamp level={l.level} size={54} /></View>
+                    {l.targetTitle ? <Text variant="target" color="primary" lang={tLocale}>{l.targetTitle}</Text> : null}
+                  </View>
+                </View>
+                <View style={{ borderTopWidth: 1, borderStyle: 'dashed', borderColor: colors.border, padding: 16, gap: 10 }}>
+                  {l.intro ? <Text><InlineMarkdown text={l.intro} /></Text> : null}
+                  <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
+                    <Chip icon="clock" label={t('common.minutes', { count: l.estimatedMinutes })} />
+                    {l.vocabulary.length ? <HandNote size={21} rotate={-2}>{t('lesson.newWords', { count: l.vocabulary.length })}</HandNote> : null}
+                  </View>
+                </View>
+              </Card>
               {l.objectives.length ? (
                 <Section title={t('lesson.objectives')}>
                   {l.objectives.map((o, i) => (
-                    <View key={i} style={{ flexDirection: 'row', gap: 8 }}>
-                      <Icon name="check" size={18} color={colors.success} />
+                    <View key={i} style={{ flexDirection: 'row', gap: 10 }}>
+                      <View style={{ marginTop: 2 }}><Icon name="check" size={18} color={colors.success} /></View>
                       <Text style={{ flex: 1 }}>{o}</Text>
                     </View>
                   ))}
@@ -51,10 +65,10 @@ export default function LessonIntro() {
                 <Section title={t('lesson.newWords', { count: l.vocabulary.length })}>
                   <Card padded={false}>
                     {l.vocabulary.map((v, i) => (
-                      <View key={v.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, padding: 12, borderTopWidth: i ? 1 : 0, borderTopColor: colors.border }}>
+                      <View key={v.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderTopWidth: i ? 1 : 0, borderStyle: 'dashed', borderTopColor: colors.border }}>
                         <AudioButton text={v.text} lang={tLang} />
                         <View style={{ flex: 1 }}>
-                          <Text variant="bodyStrong" lang={tLocale}>
+                          <Text variant="target" style={{ fontSize: 19, lineHeight: 25 }} lang={tLocale}>
                             {v.text}
                             {v.gender ? <Text variant="caption" color="textMuted">  {t(`grammar.genderShort.${v.gender}`)}</Text> : null}
                           </Text>
@@ -87,7 +101,7 @@ export default function LessonIntro() {
                   <Card padded>
                     {l.dialogue.lines.map((ln, i) => (
                       <View key={i} style={{ flexDirection: 'row', gap: 8, marginBottom: 8, alignItems: 'flex-start' }}>
-                        <Text variant="caption" color="primary" style={{ width: 70, fontWeight: '700' }}>{ln.speaker}</Text>
+                        <Text variant="caption" color="accent" weight="800" style={{ width: 70 }}>{ln.speaker}</Text>
                         <View style={{ flex: 1 }}>
                           <Text lang={tLocale}>{ln.t}</Text>
                           <Text variant="caption" color="textMuted">{ln.translation}</Text>

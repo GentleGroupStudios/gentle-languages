@@ -1,0 +1,76 @@
+---
+import Phone from '../Phone.astro';
+import { screenshots } from '../../data/screenshots';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+const screens = ['home', 'lesson', 'review'] as const;
+const anySketch = screens.some((s) => !screenshots[locale][s]);
+---
+<section id="inside" class="section inside" aria-labelledby="inside-title">
+  <div class="wrap">
+    <div class="head center">
+      <p class="kicker">{d.inside.kicker}</p>
+      <h2 id="inside-title" class="h2">{d.inside.title}</h2>
+      <p class="lead">{d.inside.lead}</p>
+    </div>
+    <ul class="phones" tabindex="0" aria-label={d.inside.title}>
+      {screens.map((s, i) => (
+        <li class={`p p${i}`}>
+          <Phone locale={locale} screen={s} />
+          <p class="cap">{d.inside.screens[s]}</p>
+        </li>
+      ))}
+    </ul>
+    {anySketch && <p class="sketch hand">{d.inside.sketch}</p>}
+  </div>
+</section>
+
+<style>
+  .inside { overflow: clip; }
+  .inside::before {
+    content: ''; position: absolute; left: 50%; top: 52%; translate: -50% -50%;
+    width: min(1100px, 120vw); aspect-ratio: 2.2; border-radius: 50%;
+    background: radial-gradient(closest-side, var(--highlight-soft), transparent);
+    opacity: .9; pointer-events: none;
+  }
+  .phones { list-style: none; padding: 0; display: flex; justify-content: center; align-items: flex-end; gap: clamp(1rem, 4vw, 3.5rem); position: relative; }
+  .p { display: grid; justify-items: center; gap: 1.1rem; }
+  .p0 { rotate: -4deg; translate: 0 18px; }
+  .p2 { rotate: 4deg; translate: 0 18px; }
+  .p1 :global(.phone) { --pw: 300px; }
+  .cap { font-weight: 700; color: var(--muted); text-align: center; font-size: .98rem; }
+  .sketch { text-align: center; margin-top: 2.4rem; font-size: 1.5rem; color: var(--subtle); position: relative; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .p0 { animation: fanL linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
+      .p2 { animation: fanR linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
+      .p1 { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% cover 35%; }
+    }
+  }
+  @keyframes fanL { from { rotate: 0deg; translate: 60% 60px; opacity: 0; } }
+  @keyframes fanR { from { rotate: 0deg; translate: -60% 60px; opacity: 0; } }
+  @keyframes rise { from { translate: 0 60px; opacity: 0; } }
+
+  @media (max-width: 1000px) {
+    .p :global(.phone) { --pw: 210px; }
+    .p1 :global(.phone) { --pw: 232px; }
+  }
+  @media (max-width: 860px) {
+    .p :global(.phone) { --pw: 196px; }
+    .p1 :global(.phone) { --pw: 214px; }
+    .phones { gap: 1.1rem; }
+  }
+  @media (max-width: 760px) {
+    .phones {
+      justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory;
+      padding: 1rem calc(50% - 130px) 2rem; margin-inline: calc(-1 * var(--gutter));
+      scrollbar-width: none; align-items: start;
+    }
+    .phones::-webkit-scrollbar { display: none; }
+    .p { scroll-snap-align: center; rotate: 0deg !important; translate: 0 0 !important; animation: none !important; }
+    .p :global(.phone), .p1 :global(.phone) { --pw: 260px; }
+  }
+</style>

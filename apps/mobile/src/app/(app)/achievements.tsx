@@ -27,8 +27,8 @@ export default function Achievements() {
         <QueryView query={quests} compact isEmpty={(d) => d.length === 0} empty={<Text color="textMuted">{t('achievements.noQuests')}</Text>}>
           {(list) => (
             <View style={{ gap: 8 }}>
-              {list.map((q) => (
-                <Card key={q.id} tone={q.completed ? 'success' : 'default'}>
+              {list.map((q, i) => (
+                <Card key={`${q.id}-${i}`} tone={q.completed ? 'success' : 'default'}>
                   <View style={{ gap: 6 }}>
                     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                       <Text variant="bodyStrong" style={{ flex: 1 }}>{q.title}</Text>
@@ -62,8 +62,11 @@ export default function Achievements() {
                       key={a.key}
                       accessible
                       accessibilityLabel={`${a.title}. ${a.description}. ${a.unlocked ? t('achievements.unlockedOn', { date: formatDate(a.unlockedAt, lang) }) : t('achievements.progress', { progress: a.progress, target: a.target })}`}
-                      style={{ flexGrow: 1, flexBasis: 150, padding: 14, gap: 8, borderRadius: radius.lg, borderWidth: 1, borderColor: a.unlocked ? colors.accent : colors.border, backgroundColor: a.unlocked ? colors.accentSoft : colors.surface, opacity: a.unlocked ? 1 : 0.85 }}>
-                      <Icon name={a.unlocked ? iconFor(a.icon) : 'lock'} color={a.unlocked ? colors.accent : colors.textSubtle} size={28} />
+                      style={{ flexGrow: 1, flexBasis: 150, padding: 14, gap: 8, borderRadius: radius.lg, borderWidth: a.unlocked ? 1 : 1.5, borderStyle: a.unlocked ? 'solid' : 'dashed', borderColor: a.unlocked ? colors.accent : colors.borderStrong, borderBottomWidth: a.unlocked ? 4 : 1.5, backgroundColor: a.unlocked ? colors.accentSoft : colors.surface }}>
+                      {/* an achievement is a stamp: inked when earned, a faint outline while in progress */}
+                      <View style={{ width: 52, height: 52, borderRadius: 26, borderWidth: 2, borderStyle: a.unlocked ? 'solid' : 'dashed', borderColor: a.unlocked ? colors.accent : colors.border, backgroundColor: a.unlocked ? colors.surface : colors.surfaceAlt, alignItems: 'center', justifyContent: 'center', transform: [{ rotate: a.unlocked ? '-8deg' : '0deg' }] }}>
+                        <Icon name={iconFor(a.icon)} color={a.unlocked ? colors.accent : colors.textSubtle} accent={a.unlocked ? colors.highlight : null} size={28} />
+                      </View>
                       <Text variant="bodyStrong">{a.title}</Text>
                       <Text variant="caption" color="textMuted">{a.description}</Text>
                       {a.unlocked ? (

@@ -4,6 +4,7 @@ import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { useActiveCourse, useLang, usePracticeSummary, useReviewSummary } from '@/api/hooks';
+import { Illustration } from '@/components/brand';
 import { Button, Card, Chip, EmptyState, ErrorState, Icon, type IconName, ListGroup, ListRow, Notice, ProgressBar, Screen, Section, Skeleton, Text } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { formatDate, formatPercent } from '@/i18n/format';
@@ -28,13 +29,16 @@ export default function PracticeHome() {
   const modes: ReviewMode[] = ['difficult', 'recent', 'forgotten', 'favorites', 'mixed'];
   return (
     <Screen header={false} tabRoot refreshing={reviews.isRefetching} onRefresh={() => { void reviews.refetch(); void practice.refetch(); }}>
-      <Text variant="title" accessibilityRole="header" style={{ paddingTop: 12 }}>{t('tabs.practice')}</Text>
+      <View style={{ paddingTop: 14, gap: 2 }}>
+        <Text variant="title" accessibilityRole="header">{t('tabs.practice')}</Text>
+        <Text color="textMuted">{t('practice.subtitle')}</Text>
+      </View>
 
       <Card tone="primary">
         {reviews.isPending ? <Skeleton height={80} /> : reviews.error ? <ErrorState error={reviews.error} onRetry={() => reviews.refetch()} compact /> : (
           <View style={{ gap: 10 }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <Icon name="cards" color={colors.primary} size={28} />
+              <Illustration name={summary && summary.due === 0 ? 'tomo-sleep-mailbag' : 'spot-mailbag'} width={summary && summary.due === 0 ? 96 : 72} />
               <View style={{ flex: 1 }}>
                 <Text variant="heading">{summary ? t('practice.dueCount', { count: summary.due }) : t('practice.dueEstimated', { count: estimated ?? 0 })}</Text>
                 <Text variant="caption" color="textMuted">
@@ -61,7 +65,7 @@ export default function PracticeHome() {
                 <Card key={s.skill} onPress={() => router.push({ pathname: '/practice/session', params: { skill: s.skill } })} disabled={disabled} style={{ flexGrow: 1, flexBasis: 150 }} accessibilityLabel={t('practice.skillA11y', { skill: t(`skills.${s.skill}`), percent: formatPercent(s.mastery, lang) })}>
                   <View style={{ gap: 8 }}>
                     <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-                      <Icon name={skillIcon[s.skill] ?? 'target'} color={colors.primary} />
+                      <View style={{ width: 40, height: 40, borderRadius: 12, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' }}><Icon name={skillIcon[s.skill] ?? 'target'} color={colors.primary} /></View>
                       {s.weak ? <Chip size="sm" tone="accent" label={t('practice.weak')} /> : null}
                     </View>
                     <Text variant="bodyStrong">{t(`skills.${s.skill}`)}</Text>

@@ -1,17 +1,30 @@
-import Svg, { Path, Rect } from 'react-native-svg';
+import { Image, View } from 'react-native';
 
+import { illustrations } from '@gentlingo/brand/illustrations';
 import { useTheme } from '@/design/theme';
+import { Text } from './Text';
 
-/** Brand mark (Gentlingo): a speech bubble with a two-leaf sprout, a new language growing gently. Same geometry as store-assets/marketing/brand/icon.svg. */
+/** Brand mark: Tomo's head on a teal disc (same art as the splash and favicon). */
 export function Logo({ size = 56, label }: { size?: number; label?: string }) {
+  return (
+    <Image
+      source={illustrations['tomo-head-badge']}
+      style={{ width: size, height: size }}
+      resizeMode="contain"
+      accessible={!!label}
+      accessibilityLabel={label}
+      accessibilityRole={label ? 'image' : undefined}
+    />
+  );
+}
+
+/** Logo lockup: Tomo disc + "Gentlingo" set in Young Serif. */
+export function Lockup({ size = 40, name }: { size?: number; name: string }) {
   const { colors } = useTheme();
   return (
-    <Svg width={size} height={size} viewBox="180 184 664 696" accessible={!!label} accessibilityLabel={label} accessibilityRole={label ? 'image' : undefined}>
-      <Rect x={196} y={200} width={632} height={560} rx={176} fill={colors.primary} />
-      <Path d="M300 690 Q306 800 232 864 Q372 846 470 748 Z" fill={colors.primary} />
-      <Path d="M512 640 C512 590 506 520 514 446" stroke={colors.background} strokeWidth={30} strokeLinecap="round" fill="none" />
-      <Path d="M506 505 Q383 506 338 392 Q461 390 506 505 Z" fill={colors.background} />
-      <Path d="M518 455 Q657 462 700 330 Q561 322 518 455 Z" fill={colors.accent} />
-    </Svg>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: Math.round(size * 0.28) }} accessible accessibilityRole="header" accessibilityLabel={name}>
+      <Logo size={size} />
+      <Text variant="heading" style={{ fontSize: Math.round(size * 0.62), lineHeight: Math.round(size * 0.8), color: colors.text }}>{name}</Text>
+    </View>
   );
 }

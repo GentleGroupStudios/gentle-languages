@@ -135,7 +135,7 @@
     "youWillLearn": "Vous allez apprendre",
     "notYetAvailable": "Pas encore disponible",
     "testTitle": "Test du chapitre",
-    "testBody": "Envie de faire le point ? Le test se débloque quand vous avez terminé les leçons du chapitre.",
+    "testBody": "Envie de faire le point ? Vous pouvez passer le test à tout moment ; il est plus utile une fois les leçons du chapitre terminées.",
     "startTest": "Passer le test du chapitre"
   },
   "common": {
@@ -264,7 +264,6 @@
       "email_taken": "Un compte existe déjà avec cette adresse e-mail.",
       "email_not_verified": "Veuillez d’abord confirmer votre adresse e-mail.",
       "account_locked": "Trop de tentatives échouées. Votre compte est temporairement bloqué : réessayez plus tard.",
-      "lesson_locked": "Cette leçon n’est pas encore débloquée.",
       "not_enrolled": "Vous ne suivez pas ce cours.",
       "ai_unavailable": "Le tuteur IA est actuellement indisponible.",
       "ai_limit_reached": "Vous avez atteint la limite de messages IA pour aujourd’hui.",
@@ -394,7 +393,8 @@
     "grammarSub": "Explications claires et exemples",
     "vocabSub": "Tous les mots de votre cours",
     "downloadsSub": "Gérer les chapitres hors ligne",
-    "coursesSub": "Ajouter ou changer de langue"
+    "coursesSub": "Ajouter ou changer de langue",
+    "subtitle": "Dictionnaire, lecture, écoute et grammaire."
   },
   "export": {
     "title": "Exporter mes données",
@@ -526,6 +526,8 @@
     "streakDays_other": "Série de {{count}} jours",
     "xpToday": "{{xp}} XP aujourd’hui",
     "levels": "Niveaux",
+    "levelsHint": "Tous les niveaux sont ouverts : commencez où vous voulez.",
+    "yourLevel": "Votre niveau",
     "levelProgress": "Progression dans le niveau {{level}}",
     "levelA11y": "Niveau {{level}}, {{title}}, {{percent}} terminé",
     "lessonsDone": "{{done}} leçons sur {{total}}",
@@ -539,7 +541,11 @@
     "noCourseBody": "Choisissez la langue que vous voulez apprendre et la langue des explications.",
     "chooseCourse": "Choisir un cours",
     "switchCourse": "Changer de cours",
-    "manageCourses": "Gérer les cours"
+    "manageCourses": "Gérer les cours",
+    "today": "Aujourd'hui",
+    "dailyGoal": "Objectif du jour",
+    "stampCollected": "tampon obtenu",
+    "collected": "Obtenu"
   },
   "leaderboard": {
     "title": "Classement de la semaine",
@@ -592,7 +598,6 @@
     "checkpoint": "Bilan"
   },
   "lessonState": {
-    "locked": "Verrouillée",
     "available": "Disponible",
     "in_progress": "En cours",
     "completed": "Terminée"
@@ -792,7 +797,8 @@
     "writingSub": "Des sujets avec commentaires ou liste de vérification",
     "speakingSub": "Enregistrez-vous et comparez",
     "emptyTitle": "Rien à travailler ici pour l’instant",
-    "emptyBody": "Terminez quelques leçons et des exercices pour cette compétence apparaîtront."
+    "emptyBody": "Terminez quelques leçons et des exercices pour cette compétence apparaîtront.",
+    "subtitle": "Révisez ce que vous avez appris, un peu chaque jour."
   },
   "privacy": {
     "title": "Confidentialité",
@@ -832,7 +838,13 @@
     "displayName": "Nom d’affichage",
     "emailFixed": "Votre adresse e-mail ne peut pas être modifiée ici.",
     "saved": "Profil enregistré.",
-    "security": "Sécurité"
+    "security": "Sécurité",
+    "passport": "Passeport linguistique",
+    "holder": "Nom",
+    "stamps": "Tampons de niveau",
+    "stampsCount": "{{n}} sur {{total}} obtenus",
+    "stampOpen": "ouvert, pas encore obtenu",
+    "stampsHint": "Terminez un niveau pour obtenir son tampon. Tous les niveaux sont ouverts."
   },
   "reader": {
     "fontSize": "Taille du texte",
@@ -894,7 +906,8 @@
     "practiceMistakes": "Revoir les erreurs",
     "nextLesson": "Leçon suivante",
     "done": "Terminé",
-    "none": "Aucun résultat à afficher"
+    "none": "Aucun résultat à afficher",
+    "accuracy": "Précision"
   },
   "review": {
     "title": "Révision",
@@ -1205,7 +1218,8 @@
     "deleteOne": "Supprimer {{title}}",
     "deleteOneTitle": "Supprimer cette conversation ?",
     "deleteOneBody": "Cette conversation sera définitivement supprimée.",
-    "deleted": "Conversation supprimée."
+    "deleted": "Conversation supprimée.",
+    "subtitle": "Entraînez-vous à converser avec Tomo, à votre rythme."
   },
   "upgrade": {
     "title": "Créez votre compte",
@@ -1268,7 +1282,8 @@
     "haveAccount": "J’ai déjà un compte",
     "tryGuest": "Essayer sans compte",
     "guestHint": "Vous pourrez créer un compte plus tard et conserver votre progression.",
-    "interfaceLanguage": "Langue de l’application"
+    "interfaceLanguage": "Langue de l’application",
+    "note": "Chaque mot est une lettre venue d'ailleurs."
   },
   "writing": {
     "title": "Écriture",

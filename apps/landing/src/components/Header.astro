@@ -1,0 +1,135 @@
+---
+import Icon from './Icon.astro';
+import Wordmark from './Wordmark.astro';
+import { locales, nativeNames, pathFor, t, type Locale, type PageKey } from '../i18n/locales';
+interface Props { locale: Locale; page: PageKey }
+const { locale, page } = Astro.props;
+const d = t(locale);
+const home = pathFor(locale);
+const anchor = (id: string) => (page === 'home' ? `#${id}` : `${home}#${id}`);
+const links = [
+  ['languages', d.nav.languages],
+  ['levels', d.nav.levels],
+  ['lesson', d.nav.lesson],
+  ['review', d.nav.review],
+  ['faq', d.nav.faq],
+] as const;
+---
+<header class="site-header">
+  <div class="airmail" aria-hidden="true"></div>
+  <div class="bar wrap">
+    <a class="brand" href={home} aria-label={d.nav.home}>
+      <img src="/art/tomo-head-badge.svg" alt="" width="40" height="40" />
+      <Wordmark class="brand-word" title="Gentlingo" />
+    </a>
+    <nav class="nav" aria-label={d.nav.main}>
+      <ul>
+        {links.map(([id, label]) => <li><a href={anchor(id)}>{label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="tools">
+      <button class="tool lang-btn" type="button" popovertarget="lang-menu" aria-label={`${d.nav.language}: ${nativeNames[locale]}`}>
+        <Icon name="globe" size={20} />
+        <span class="code" aria-hidden="true">{locale.toUpperCase()}</span>
+      </button>
+      <div id="lang-menu" class="lang-menu paper" popover>
+        <p class="lang-title">{d.nav.language}</p>
+        <ul>
+          {locales.map((l) => (
+            <li>
+              <a href={pathFor(l, page)} hreflang={t(l).htmlLang} lang={t(l).htmlLang} aria-current={l === locale ? 'page' : undefined}>
+                <span class="code">{l.toUpperCase()}</span> {nativeNames[l]}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <button class="tool theme-btn" type="button" data-theme-toggle aria-label={d.nav.theme} aria-pressed="false">
+        <Icon name="moon" size={20} class="i-moon" />
+        <Icon name="sun" size={20} class="i-sun" />
+      </button>
+    </div>
+  </div>
+  <div class="route" aria-hidden="true">
+    <span class="route-tomo"><img src="/art/tomo-head.svg" alt="" width="30" height="30" /></span>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: color-mix(in srgb, var(--bg) 94%, transparent);
+    border-bottom: 1.5px dashed color-mix(in srgb, var(--border-strong) 55%, transparent);
+    view-transition-name: site-header;
+  }
+  .bar { display: flex; align-items: center; gap: 1.5rem; min-height: 68px; }
+  .brand { display: inline-flex; align-items: center; gap: .6rem; color: var(--text); text-decoration: none; flex: none; }
+  .brand img { width: 40px; height: 40px; }
+  .brand :global(.brand-word) { height: 27px; width: auto; margin-top: 2px; }
+  .nav { margin-inline: auto; }
+  .nav ul { display: flex; gap: .25rem; list-style: none; padding: 0; }
+  .nav a {
+    display: block; padding: .5rem .8rem; border-radius: 999px;
+    color: var(--muted); font-weight: 600; font-size: .95rem; text-decoration: none;
+  }
+  .nav a:hover { color: var(--text); background: var(--surface-alt); }
+  .tools { display: flex; align-items: center; gap: .4rem; margin-left: auto; }
+  .nav + .tools { margin-left: 0; }
+  .tool {
+    display: inline-flex; align-items: center; gap: .35rem;
+    min-width: 44px; min-height: 44px; padding: 0 .7rem; justify-content: center;
+    border: 1.5px solid var(--border); border-radius: 999px; background: var(--surface);
+    color: var(--text); cursor: pointer; font-size: .85rem;
+  }
+  .tool:hover { border-color: var(--border-strong); }
+  .theme-btn { padding: 0; width: 44px; }
+  .theme-btn :global(.i-sun) { display: none; }
+  :global(:root[data-theme='dark']) .theme-btn :global(.i-sun) { display: block; }
+  :global(:root[data-theme='dark']) .theme-btn :global(.i-moon) { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .theme-btn :global(.i-sun) { display: block; }
+    :global(:root:not([data-theme='light'])) .theme-btn :global(.i-moon) { display: none; }
+  }
+
+  .lang-menu {
+    position: fixed; inset: auto; top: 84px; right: var(--gutter);
+    margin: 0; padding: .6rem; min-width: 13rem;
+    color: var(--text);
+  }
+  .lang-menu::backdrop { background: transparent; }
+  .lang-title { font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); padding: .35rem .6rem .5rem; }
+  .lang-menu ul { list-style: none; padding: 0; }
+  .lang-menu a {
+    display: flex; gap: .7rem; align-items: center; padding: .55rem .6rem; border-radius: var(--r-sm);
+    color: var(--text); text-decoration: none; font-weight: 600;
+  }
+  .lang-menu a .code { font-size: .75rem; color: var(--subtle); width: 1.6rem; }
+  .lang-menu a:hover { background: var(--surface-alt); }
+  .lang-menu a[aria-current='page'] { background: var(--primary-soft); color: var(--text); }
+
+  /* delivery route: Tomo walks along the bottom edge of the header as you scroll */
+  .route { display: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+      .route { display: block; position: absolute; left: 0; right: 0; bottom: -16px; height: 0; pointer-events: none; }
+      .route-tomo {
+        position: absolute; left: 0; top: 0; width: 30px; height: 30px;
+        animation: route linear both; animation-timeline: scroll(root);
+      }
+      .route-tomo img { width: 30px; height: 30px; filter: drop-shadow(0 2px 2px rgb(0 0 0 / .15)); }
+    }
+  }
+  @keyframes route {
+    from { transform: translateX(8px); opacity: 0; }
+    3% { opacity: 1; }
+    to { transform: translateX(calc(100vw - 46px)); opacity: 1; }
+  }
+
+  @media (max-width: 960px) {
+    .nav { display: none; }
+    .tools { margin-left: auto; }
+  }
+  @media (max-width: 380px) {
+    .brand :global(.brand-word) { height: 23px; }
+  }
+</style>

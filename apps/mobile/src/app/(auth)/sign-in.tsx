@@ -5,7 +5,8 @@ import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { api } from '@/api';
-import { Button, Notice, Screen, Text, TextField } from '@/components/ui';
+import { Button, Notice, Screen, TextField } from '@/components/ui';
+import { AuthIntro } from '@/components/shared/AuthIntro';
 import { signInSchema } from '@/features/auth/schemas';
 import { SocialButtons } from '@/features/auth/SocialButtons';
 import { useApiFormError } from '@/features/auth/useApiForm';
@@ -27,7 +28,7 @@ export default function SignIn() {
 
   return (
     <Screen title={t('auth.signInTitle')} back keyboard>
-      <Text color="textMuted">{t('auth.signInSubtitle')}</Text>
+      <AuthIntro art="tomo-wave" text={t('auth.signInSubtitle')} />
       {formError ? <Notice tone="danger" message={formError} /> : null}
       <Controller control={control} name="email" render={({ field, fieldState }) => (
         <TextField label={t('auth.email')} icon="mail" value={field.value} onChangeText={field.onChange} onBlur={field.onBlur} error={fieldState.error?.message} keyboardType="email-address" autoCapitalize="none" autoComplete="email" textContentType="emailAddress" testID="signin-email" />

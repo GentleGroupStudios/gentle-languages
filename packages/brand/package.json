@@ -1,0 +1,16 @@
+{
+  "name": "@gentlingo/brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gentlingo brand system: Tomo illustration library, icon set, design tokens, app icon sources and brand guide.",
+  "type": "module",
+  "main": "tokens.ts",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:icons": "node src/build.mjs icons",
+    "build:art": "node src/build.mjs art"
+  },
+  "devDependencies": {
+    "opentype.js": "1.3.4"
+  }
+}

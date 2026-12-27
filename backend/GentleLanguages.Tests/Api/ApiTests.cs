@@ -181,6 +181,90 @@ public class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
         else create.StatusCode.Should().Be(HttpStatusCode.ServiceUnavailable);
     }
 
+    // ------------------------------------------------ open levels: nothing is locked behind earlier progress
+
+    [Fact]
+    public async Task Fresh_A1_learner_sees_no_locked_level_chapter_or_lesson()
+    {
+        var client = await factory.GuestAsync();
+        (await client.PostAsJsonAsync($"/api/v1/courses/{Course}/enroll", new { startLevel = "A1" })).EnsureSuccessStatusCode();
+
+        var overview = await client.GetFromJsonAsync<JsonObject>($"/api/v1/courses/{Course}/overview?ui=en");
+        var levels = overview!["levels"]!.AsArray();
+        levels.Select(l => l!["level"]!.GetValue<string>()).Should().Equal("A1", "A2", "B1", "B2", "C1");
+        levels.Should().OnlyContain(l => l!["state"]!.GetValue<string>() == "available", "no progress yet and no level is locked");
+
+        foreach (var level in new[] { "A1", "B1", "B2", "C1" })
+        {
+            var detail = await client.GetFromJsonAsync<JsonObject>($"/api/v1/courses/{Course}/levels/{level}");
+            var chapters = detail!["chapters"]!.AsArray();
+            chapters.Should().NotBeEmpty();
+            chapters.Should().OnlyContain(c => c!["state"]!.GetValue<string>() != "locked");
+            var lessons = chapters.SelectMany(c => c!["units"]!.AsArray().SelectMany(u => u!["lessons"]!.AsArray())).ToList();
+            lessons.Should().OnlyContain(l => l!["state"]!.GetValue<string>() != "locked", $"{level} lessons must be open");
+            // every chapter with published lessons offers its test straight away
+            chapters.Where(c => c!["units"]!.AsArray().SelectMany(u => u!["lessons"]!.AsArray()).Any(l => l!["available"]!.GetValue<bool>()))
+                .Should().OnlyContain(c => c!["testAvailable"]!.GetValue<bool>());
+        }
+    }
+
+    [Fact]
+    public async Task Fresh_A1_learner_can_open_and_complete_a_B2_lesson()
+    {
+        var client = await factory.GuestAsync();
+        (await client.PostAsJsonAsync($"/api/v1/courses/{Course}/enroll", new { startLevel = "A1" })).EnsureSuccessStatusCode();
+
+        // a late chapter of B2, far ahead of anything the learner has done
+        var b2 = await client.GetFromJsonAsync<JsonObject>($"/api/v1/courses/{Course}/levels/B2");
+        var lessonId = b2!["chapters"]!.AsArray().Last(c => c!["units"]!.AsArray().SelectMany(u => u!["lessons"]!.AsArray()).Any(l => l!["available"]!.GetValue<bool>()))!
+            ["units"]!.AsArray().SelectMany(u => u!["lessons"]!.AsArray()).First(l => l!["available"]!.GetValue<bool>())!["id"]!.GetValue<string>();
+
+        var res = await client.GetAsync($"/api/v1/lessons/{lessonId}?courseId={Course}");
+        res.StatusCode.Should().Be(HttpStatusCode.OK, "levels are never locked");
+        var exercises = (await res.Content.ReadFromJsonAsync<JsonObject>())!["exercises"]!.AsArray();
+        exercises.Should().NotBeEmpty();
+
+        var all = new
+        {
+            attemptId = Guid.NewGuid(), courseId = Course, mode = "lesson",
+            startedAt = DateTime.UtcNow.AddMinutes(-6), completedAt = DateTime.UtcNow,
+            answers = exercises.Select(e => new { exerciseId = e!["id"]!.GetValue<string>(), response = new { kind = "text", text = "x" }, timeMs = 5000 }),
+        };
+        var submit = await client.PostAsJsonAsync($"/api/v1/lessons/{lessonId}/attempts", all);
+        submit.StatusCode.Should().Be(HttpStatusCode.OK);
+        (await submit.Content.ReadFromJsonAsync<JsonObject>())!["lessonCompleted"]!.GetValue<bool>().Should().BeTrue();
+
+        // progress is still tracked: the B2 level now shows the completed lesson
+        var after = await client.GetFromJsonAsync<JsonObject>($"/api/v1/courses/{Course}/levels/B2");
+        after!["level"]!["completedLessons"]!.GetValue<int>().Should().Be(1);
+        after["level"]!["state"]!.GetValue<string>().Should().Be("in_progress");
+    }
+
+    [Fact]
+    public async Task Fresh_A1_learner_can_take_a_B2_chapter_test_and_level_test()
+    {
+        var client = await factory.GuestAsync();
+        (await client.PostAsJsonAsync($"/api/v1/courses/{Course}/enroll", new { startLevel = "A1" })).EnsureSuccessStatusCode();
+        var b2 = await client.GetFromJsonAsync<JsonObject>($"/api/v1/courses/{Course}/levels/B2");
+        var chapterId = b2!["chapters"]!.AsArray().Last(c => c!["testAvailable"]!.GetValue<bool>())!["id"]!.GetValue<string>();
+
+        (await client.GetAsync($"/api/v1/assessments/chapter/{chapterId}?courseId={Course}")).StatusCode.Should().Be(HttpStatusCode.OK);
+        (await client.GetAsync($"/api/v1/assessments/level/B2?courseId={Course}")).StatusCode.Should().Be(HttpStatusCode.OK);
+    }
+
+    [Fact]
+    public async Task Placement_only_suggests_a_level_and_learners_may_start_at_B2_directly()
+    {
+        var client = await factory.GuestAsync();
+        (await client.PostAsJsonAsync($"/api/v1/courses/{Course}/enroll", new { startLevel = "B2" })).EnsureSuccessStatusCode();
+        var overview = await client.GetFromJsonAsync<JsonObject>($"/api/v1/courses/{Course}/overview?ui=en");
+        overview!["enrollment"]!["currentLevel"]!.GetValue<string>().Should().Be("B2");
+        overview["continueLesson"]!["level"]!.GetValue<string>().Should().Be("B2", "continue learning starts at the chosen level");
+        // levels below and above are open too
+        overview["levels"]!.AsArray().Should().OnlyContain(l => l!["state"]!.GetValue<string>() == "available");
+        (await client.GetAsync($"/api/v1/lessons/de-a1-c01-l01?courseId={Course}")).StatusCode.Should().Be(HttpStatusCode.OK);
+    }
+
     [Fact]
     public async Task Sandbox_subscription_unlocks_premium()
     {

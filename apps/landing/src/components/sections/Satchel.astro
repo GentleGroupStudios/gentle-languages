@@ -1,0 +1,54 @@
+---
+import Icon from '../Icon.astro';
+import { t, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const d = t(Astro.props.locale);
+---
+<section id="features" class="section satchel" aria-labelledby="satchel-title">
+  <div class="wrap">
+    <div class="head center">
+      <p class="kicker">{d.satchel.kicker}</p>
+      <h2 id="satchel-title" class="h2">{d.satchel.title}</h2>
+    </div>
+    <ul class="tags">
+      {d.satchel.items.map((it, i) => (
+        <li class="tag reveal" style={`--r:${[-1, .8, -.5, 1, -.8, .6][i]}deg`}>
+          <span class="ico"><Icon name={it.icon} size={30} accent /></span>
+          <h3>{it.title}</h3>
+          <p>{it.text}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="tutor"><Icon name="tutor" size={22} /> {d.satchel.tutor}</p>
+  </div>
+</section>
+
+<style>
+  .tags { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.1rem, 2.5vw, 1.75rem); }
+  .tag {
+    position: relative; rotate: var(--r);
+    padding: 1.8rem 1.6rem 1.7rem 1.6rem;
+    background: var(--surface);
+    border: 2px solid var(--ink); border-radius: 6px 22px 22px 22px;
+    box-shadow: var(--sh-paper);
+  }
+  :global(:root[data-theme='dark']) .tag { border-color: var(--border-strong); }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .tag { border-color: var(--border-strong); } }
+  .tag::before { /* luggage-tag eyelet */
+    content: ''; position: absolute; top: 14px; right: 16px; width: 14px; height: 14px; border-radius: 50%;
+    background: var(--bg); border: 2px solid var(--border-strong);
+  }
+  .ico { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 16px; background: var(--primary-soft); color: var(--text); margin-bottom: 1.1rem; }
+  h3 { font-size: 1.35rem; margin-bottom: .45rem; }
+  .tag p { color: var(--muted); font-size: 1rem; }
+  .tutor { display: flex; justify-content: center; align-items: center; gap: .5rem; margin-top: 2.2rem; color: var(--muted); font-weight: 600; text-align: center; }
+  .tutor :global(.icon) { flex: none; }
+  @media (max-width: 960px) { .tags { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) {
+    .tags { grid-template-columns: 1fr; gap: .9rem; }
+    .tag { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; padding: 1.2rem 2.4rem 1.2rem 1.1rem; rotate: 0deg; }
+    .ico { grid-row: span 2; margin: 0; width: 3rem; height: 3rem; }
+    h3 { font-size: 1.2rem; margin-bottom: .25rem; }
+    .tag p { font-size: .95rem; }
+  }
+</style>

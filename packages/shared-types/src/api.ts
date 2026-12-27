@@ -33,7 +33,7 @@ export type ErrorCode =
   | 'validation_failed' | 'not_found' | 'unauthorized' | 'forbidden' | 'conflict'
   | 'invalid_credentials' | 'email_not_verified' | 'account_locked' | 'email_taken'
   | 'invalid_token' | 'rate_limited' | 'premium_required' | 'ai_unavailable' | 'ai_limit_reached'
-  | 'speech_unavailable' | 'tts_unavailable' | 'provider_not_configured' | 'not_enrolled' | 'lesson_locked'
+  | 'speech_unavailable' | 'tts_unavailable' | 'provider_not_configured' | 'not_enrolled'
   | 'internal_error';
 
 export interface ProblemDetails {
@@ -133,7 +133,8 @@ export interface CourseDto {
   isEnrolled: boolean;
 }
 
-export type LessonState = 'locked' | 'available' | 'in_progress' | 'completed';
+/** Progress state only — levels, chapters and lessons are never locked (anyone may start at any CEFR level). */
+export type LessonState = 'available' | 'in_progress' | 'completed';
 
 export interface LessonSummaryDto {
   id: string; order: number; kind: LessonKind; title: string; targetTitle: string | null;

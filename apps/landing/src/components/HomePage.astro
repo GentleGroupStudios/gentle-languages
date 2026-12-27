@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from './sections/Hero.astro';
+import Facts from './sections/Facts.astro';
+import Languages from './sections/Languages.astro';
+import Levels from './sections/Levels.astro';
+import Lesson from './sections/Lesson.astro';
+import Inside from './sections/Inside.astro';
+import Mailbag from './sections/Mailbag.astro';
+import Lantern from './sections/Lantern.astro';
+import Satchel from './sections/Satchel.astro';
+import Faq from './sections/Faq.astro';
+import Cta from './sections/Cta.astro';
+import { locales, pathFor, t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+const site = Astro.site!;
+const url = new URL(pathFor(locale), site).href;
+// Structured data: no ratings, prices or download counts (none exist yet).
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': new URL('/#organization', site).href,
+    name: 'Gentlingo',
+    url: new URL('/', site).href,
+    logo: new URL('/icon-512.png', site).href,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'MobileApplication',
+    name: 'Gentlingo',
+    url,
+    description: d.meta.description,
+    applicationCategory: 'EducationalApplication',
+    operatingSystem: 'iOS, Android, Web',
+    inLanguage: locales.map((l) => t(l).htmlLang),
+    image: new URL('/icon-512.png', site).href,
+    publisher: { '@id': new URL('/#organization', site).href },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: d.htmlLang,
+    mainEntity: d.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<Base locale={locale} page="home" title={d.meta.title} description={d.meta.description} jsonLd={jsonLd}>
+  <Hero locale={locale} />
+  <Facts locale={locale} />
+  <Languages locale={locale} />
+  <Levels locale={locale} />
+  <Lesson locale={locale} />
+  <Inside locale={locale} />
+  <Mailbag locale={locale} />
+  <Lantern locale={locale} />
+  <Satchel locale={locale} />
+  <Faq locale={locale} />
+  <Cta locale={locale} />
+</Base>

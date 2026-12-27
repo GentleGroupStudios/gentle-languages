@@ -131,7 +131,7 @@
     "youWillLearn": "Öğrenecekleriniz",
     "notYetAvailable": "Henüz hazır değil",
     "testTitle": "Bölüm sınavı",
-    "testBody": "İlerlemenizi kontrol etmeye hazır mısınız? Sınav, bölümün derslerini bitirdiğinizde açılır.",
+    "testBody": "İlerlemenizi kontrol etmeye hazır mısınız? Sınava istediğiniz zaman girebilirsiniz; en faydalı olduğu an, bölümün derslerini bitirdiğiniz zamandır.",
     "startTest": "Bölüm sınavına gir"
   },
   "common": {
@@ -255,7 +255,6 @@
       "email_taken": "Bu e-posta adresiyle zaten bir hesap var.",
       "email_not_verified": "Lütfen önce e-posta adresinizi onaylayın.",
       "account_locked": "Çok fazla başarısız deneme. Hesabınız geçici olarak kilitlendi — daha sonra tekrar deneyin.",
-      "lesson_locked": "Bu ders henüz açılmadı.",
       "not_enrolled": "Bu kursa kayıtlı değilsiniz.",
       "ai_unavailable": "Yapay zekâ öğretmeni şu anda kullanılamıyor.",
       "ai_limit_reached": "Bugünkü yapay zekâ mesaj sınırına ulaştınız.",
@@ -384,7 +383,8 @@
     "grammarSub": "Açık anlatımlar ve örnekler",
     "vocabSub": "Kursunuzdaki tüm kelimeler",
     "downloadsSub": "Çevrimdışı bölümleri yönetin",
-    "coursesSub": "Dil ekleyin veya değiştirin"
+    "coursesSub": "Dil ekleyin veya değiştirin",
+    "subtitle": "Sözlük, okuma, dinleme ve dil bilgisi."
   },
   "export": {
     "title": "Verilerimi dışa aktar",
@@ -512,6 +512,8 @@
     "streakDays_other": "{{count}} günlük seri",
     "xpToday": "Bugün {{xp}} XP",
     "levels": "Seviyeler",
+    "levelsHint": "Tüm seviyeler açık — istediğiniz yerden başlayın.",
+    "yourLevel": "Seviyeniz",
     "levelProgress": "{{level}} seviyesindeki ilerleme",
     "levelA11y": "Seviye {{level}}, {{title}}, {{percent}} tamamlandı",
     "lessonsDone": "{{total}} dersten {{done}} tanesi",
@@ -524,7 +526,11 @@
     "noCourseBody": "Öğrenmek istediğiniz dili ve açıklamaların dilini seçin.",
     "chooseCourse": "Kurs seç",
     "switchCourse": "Kurs değiştir",
-    "manageCourses": "Kursları yönet"
+    "manageCourses": "Kursları yönet",
+    "today": "Bugün",
+    "dailyGoal": "Günlük hedef",
+    "stampCollected": "damga kazanıldı",
+    "collected": "Kazanıldı"
   },
   "leaderboard": {
     "title": "Haftalık sıralama",
@@ -576,7 +582,6 @@
     "checkpoint": "Ara değerlendirme"
   },
   "lessonState": {
-    "locked": "Kilitli",
     "available": "Hazır",
     "in_progress": "Devam ediyor",
     "completed": "Tamamlandı"
@@ -767,7 +772,8 @@
     "writingSub": "Geri bildirimli veya kontrol listeli görevler",
     "speakingSub": "Kendinizi kaydedin ve karşılaştırın",
     "emptyTitle": "Burada henüz çalışılacak bir şey yok",
-    "emptyBody": "Birkaç ders tamamlayın; bu beceri için alıştırmalar burada görünecek."
+    "emptyBody": "Birkaç ders tamamlayın; bu beceri için alıştırmalar burada görünecek.",
+    "subtitle": "Öğrendiklerinizi her gün biraz tekrar edin."
   },
   "privacy": {
     "title": "Gizlilik",
@@ -807,7 +813,13 @@
     "displayName": "Görünen ad",
     "emailFixed": "E-posta adresiniz burada değiştirilemez.",
     "saved": "Profil kaydedildi.",
-    "security": "Güvenlik"
+    "security": "Güvenlik",
+    "passport": "Dil pasaportu",
+    "holder": "Ad",
+    "stamps": "Seviye damgaları",
+    "stampsCount": "{{total}} damgadan {{n}} tanesi kazanıldı",
+    "stampOpen": "açık, henüz kazanılmadı",
+    "stampsHint": "Bir seviyeyi tamamlayarak damgasını kazanın. Tüm seviyeler açık."
   },
   "reader": {
     "fontSize": "Yazı boyutu",
@@ -866,7 +878,8 @@
     "practiceMistakes": "Hataları çalış",
     "nextLesson": "Sonraki ders",
     "done": "Tamam",
-    "none": "Gösterilecek sonuç yok"
+    "none": "Gösterilecek sonuç yok",
+    "accuracy": "Doğruluk"
   },
   "review": {
     "title": "Tekrar",
@@ -1172,7 +1185,8 @@
     "deleteOne": "{{title}} sohbetini sil",
     "deleteOneTitle": "Bu sohbet silinsin mi?",
     "deleteOneBody": "Bu sohbet kalıcı olarak silinecek.",
-    "deleted": "Sohbet silindi."
+    "deleted": "Sohbet silindi.",
+    "subtitle": "Tomo ile kendi hızınızda konuşma alıştırması yapın."
   },
   "upgrade": {
     "title": "Hesabınızı oluşturun",
@@ -1232,7 +1246,8 @@
     "haveAccount": "Zaten bir hesabım var",
     "tryGuest": "Hesapsız deneyin",
     "guestHint": "Daha sonra hesap oluşturup ilerlemenizi koruyabilirsiniz.",
-    "interfaceLanguage": "Uygulama dili"
+    "interfaceLanguage": "Uygulama dili",
+    "note": "Her kelime bir yerden gelen bir mektuptur."
   },
   "writing": {
     "title": "Yazma",

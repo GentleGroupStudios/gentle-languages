@@ -1,0 +1,25 @@
+---
+// Renders the drafts from docs/legal (copied to src/legal by scripts/sync-assets.mjs).
+import { marked } from 'marked';
+import DocShell from './DocShell.astro';
+import { t, type Locale } from '../i18n/locales';
+interface Props { locale: Locale; doc: 'privacy' | 'terms' }
+const { locale, doc } = Astro.props;
+const d = t(locale);
+const files = import.meta.glob('../legal/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+let md = files[`../legal/${doc}.${locale}.md`] ?? files[`../legal/${doc}.en.md`];
+md = md
+  .replace(/^>.*\n+/, '') // the draft blockquote: shown as the banner instead
+  .replace(/^# .*\n+/m, ''); // the H1: rendered by the shell
+let html = await marked.parse(md, { gfm: true });
+html = html
+  .replace(/\[([^\]\n]{1,80})\](?!\()/g, '<mark class="ph">[$1]</mark>') // highlight placeholders
+  .replace(/<h([23])>(\d+\.)/g, '<h$1><span class="lv">$2</span>')
+  .replace(/<table>/g, '<div class="table-wrap"><table>')
+  .replace(/<\/table>/g, '</table></div>');
+const title = doc === 'privacy' ? d.legal.privacyTitle : d.legal.termsTitle;
+const description = doc === 'privacy' ? d.legal.privacyDescription : d.legal.termsDescription;
+---
+<DocShell locale={locale} page={doc} title={title} description={description} art={doc === 'privacy' ? '/art/spot-envelope.svg' : '/art/spot-letter.svg'} draft>
+  <Fragment set:html={html} />
+</DocShell>

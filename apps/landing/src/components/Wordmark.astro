@@ -1,0 +1,9 @@
+---
+// Outlined Young Serif wordmark, recoloured to currentColor so it follows the theme.
+import raw from '../brand/logo/wordmark.svg?raw';
+interface Props { class?: string; title?: string }
+const { class: cls = '', title = 'Gentlingo' } = Astro.props;
+const vb = raw.match(/viewBox="([^"]+)"/)?.[1] ?? '0 0 586 140';
+const inner = raw.replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<title>.*?<\/title>/, '').replace(/fill="#[0-9A-Fa-f]{6}"/g, 'fill="currentColor"');
+---
+<svg class={`wordmark ${cls}`} viewBox={vb} role="img" aria-label={title} set:html={inner} />

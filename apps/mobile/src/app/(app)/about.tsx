@@ -5,7 +5,8 @@ import * as Updates from 'expo-updates';
 import { Platform, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
-import { Card, ListGroup, ListRow, Logo, Screen, Text } from '@/components/ui';
+import { Illustration } from '@/components/brand';
+import { Card, ListGroup, ListRow, Lockup, Screen, Text } from '@/components/ui';
 import { env } from '@/config/env';
 
 /** App identity, version/build/update info and legal links. */
@@ -17,8 +18,8 @@ export default function About() {
   return (
     <Screen back title={t('about.title')}>
       <View style={{ alignItems: 'center', gap: 8, paddingVertical: 16 }}>
-        <Logo size={56} />
-        <Text variant="title">{env.appName}</Text>
+        <Illustration name="tomo-hero" width={170} />
+        <Lockup size={40} name={env.appName} />
         <Text color="textMuted" align="center">{t('about.tagline')}</Text>
       </View>
       <Card padded={false}>

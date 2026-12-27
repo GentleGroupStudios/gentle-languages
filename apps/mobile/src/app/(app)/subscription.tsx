@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { api } from '@/api';
 import { errorMessageKey } from '@/api/errors';
 import { useLang, useSubscriptionStatus } from '@/api/hooks';
+import { AirmailStripe, Illustration } from '@/components/brand';
 import { Button, Card, Chip, Icon, Notice, QueryView, Screen, Section, Text, toast } from '@/components/ui';
 import { useTheme } from '@/design/theme';
 import { purchaseProduct, restoreStorePurchases, storeBillingAvailable } from '@/features/billing/store';
@@ -69,7 +70,7 @@ export default function Subscription() {
             {user?.isGuest ? <Notice tone="info" message={t('subscription.guestNote')} /> : null}
             <Card tone={active ? 'accent' : 'sunken'}>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-                <Icon name="gem" color={active ? colors.accent : colors.textSubtle} size={28} />
+                <Illustration name={active ? 'tomo-proud-stamp' : 'spot-envelope'} width={active ? 80 : 60} />
                 <View style={{ flex: 1, gap: 2 }}>
                   <Text variant="bodyStrong">{active ? t('subscription.premiumActive') : t('subscription.freePlan')}</Text>
                   {sub ? (
@@ -93,14 +94,15 @@ export default function Subscription() {
               {list.map((p) => {
                 const current = sub?.planKey === p.key && active;
                 return (
-                  <Card key={p.id} selected={current}>
-                    <View style={{ gap: 8 }}>
+                  <Card key={p.id} selected={current} padded={false}>
+                    <AirmailStripe height={6} />
+                    <View style={{ gap: 8, padding: 16 }}>
                       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                         <Text variant="heading" style={{ flex: 1 }}>{p.title}</Text>
                         {p.trialDays ? <Chip size="sm" tone="success" label={t('subscription.trial', { count: p.trialDays })} /> : null}
                       </View>
                       <Text color="textMuted">{p.description}</Text>
-                      <Text variant="subheading">{p.priceDisplay ?? t(`subscription.per.${p.period}`)}</Text>
+                      <Text variant="stat" color="primary" style={{ fontSize: 24 }}>{p.priceDisplay ?? t(`subscription.per.${p.period}`)}</Text>
                       {p.features.map((f, i) => (
                         <View key={i} style={{ flexDirection: 'row', gap: 8 }}><Icon name="check" size={18} color={colors.success} /><Text variant="callout" style={{ flex: 1 }}>{f}</Text></View>
                       ))}

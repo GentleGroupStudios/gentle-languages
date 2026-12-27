@@ -6,7 +6,8 @@ import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
 import { api } from '@/api';
-import { Button, Notice, Screen, Text, TextField } from '@/components/ui';
+import { Button, Notice, Screen, TextField } from '@/components/ui';
+import { AuthIntro } from '@/components/shared/AuthIntro';
 import { emailSchema, passwordSchema } from '@/features/auth/schemas';
 import { useApiFormError } from '@/features/auth/useApiForm';
 import { useSession } from '@/stores/session';
@@ -37,7 +38,7 @@ export default function ResetPassword() {
         </>
       ) : (
         <>
-          <Text color="textMuted">{t('auth.resetSubtitle')}</Text>
+          <AuthIntro art="tomo-think" text={t('auth.resetSubtitle')} />
           {formError ? <Notice tone="danger" message={formError} /> : null}
           <Controller control={control} name="email" render={({ field, fieldState }) => (
             <TextField label={t('auth.email')} value={field.value} onChangeText={field.onChange} error={fieldState.error?.message} keyboardType="email-address" autoCapitalize="none" />

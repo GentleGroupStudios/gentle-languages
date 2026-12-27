@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { api } from '@/api';
 import { Checkbox } from '@/components/shared/Checkbox';
 import { Button, Notice, Screen, Text, TextField } from '@/components/ui';
+import { AuthIntro } from '@/components/shared/AuthIntro';
 import { registerSchema } from '@/features/auth/schemas';
 import { SocialButtons } from '@/features/auth/SocialButtons';
 import { useApiFormError } from '@/features/auth/useApiForm';
@@ -32,7 +33,7 @@ export default function Register() {
 
   return (
     <Screen title={t('auth.registerTitle')} back keyboard>
-      <Text color="textMuted">{t('auth.registerSubtitle')}</Text>
+      <AuthIntro art="tomo-read-letter" text={t('auth.registerSubtitle')} />
       {formError ? <Notice tone="danger" message={formError} /> : null}
       <Controller control={control} name="displayName" render={({ field, fieldState }) => (
         <TextField label={t('auth.displayName')} icon="profile" value={field.value} onChangeText={field.onChange} onBlur={field.onBlur} error={fieldState.error?.message} autoComplete="name" textContentType="name" />
